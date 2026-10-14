@@ -4592,6 +4592,11 @@
 /* The broadcast tube owns the artwork; none of these elements travels with a card.
    A narrow screen gets registration marks/decals, a wide screen reveals the courts. */
 @layer components {
+  /* The home backdrop retains its tube texture and sports art, without waveform assets. */
+  .has-venue-background .broadcast-air::before,
+  .has-venue-background .broadcast-air::after {
+    background-image: none;
+  }
   .ambient-broadcast-art { position: absolute; inset: 0; pointer-events: none; --ambient-green: #20d77b; --ambient-cyan: #45c7d4; --ambient-pink: #ef6baf; --ambient-amber: #f0b93f; }
   .broadcast-air { opacity: 1; }
   [data-paper] .broadcast-air { opacity: 1; }
@@ -4635,5 +4640,92 @@
   @media (prefers-reduced-motion: reduce) {
     .ambient-broadcast-art * { animation: none !important; }
     .ambient-travel { display: none; }
+  }
+}
+
+/* Shared venue artwork. Review controls remain exclusive to development preview mode. */
+@layer components {
+  .venue-preview-art {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+    --venue-green: #54bd91;
+    --venue-cyan: #70bfc9;
+    --venue-pink: #cc829f;
+    --venue-amber: #c5aa6b;
+    --venue-cream: #cfc9ad;
+    --venue-neon: #38e57d;
+    --venue-glow: rgb(56 229 125 / .65);
+  }
+  .venue-preview-art[data-mode='light'] {
+    --venue-green: #377d61;
+    --venue-cyan: #327a87;
+    --venue-pink: #965374;
+    --venue-amber: #9c702a;
+    --venue-cream: #655b48;
+    --venue-neon: #167a46;
+    --venue-glow: rgb(39 177 100 / .28);
+  }
+  .venue-preview-art::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url('/assets/backgrounds/venue-grain.svg') repeat;
+    opacity: .075;
+  }
+  .venue-preview-desktop, .venue-preview-mobile { position: absolute; inset: 0; opacity: var(--venue-strength, 1); }
+  .venue-preview-mobile { display: none; }
+  .venue-preview-art svg { width: 100%; height: 100%; display: block; fill: none; stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; }
+  .venue-preview-art .venue {
+    color: color-mix(in srgb, var(--venue-neon) calc(var(--venue-lit, 0) * 100%), var(--venue-base-ink));
+    opacity: calc(var(--venue-base-opacity, .7) * (1 - var(--venue-lit, 0)) + var(--venue-lit, 0));
+    stroke: currentColor;
+    stroke-width: calc(1.25 + var(--venue-lit, 0) * .65);
+  }
+  .venue-preview-art .detail { opacity: .48; stroke-width: .75; }
+  .venue-preview-art .feature-detail { opacity: .75; stroke-width: .95; }
+  .venue-preview-art .feature-line { opacity: .95; stroke-width: 1.6; }
+  .venue-preview-art .venue-scroll-plane { transform: translate(calc(var(--venue-pan, 0px) * var(--venue-sway, 1)), calc(var(--venue-scroll, 0px) * var(--venue-depth, 1) * -1)); }
+  .venue-preview-art .venue-scroll-plane[data-energized] { filter: drop-shadow(0 0 calc(3px * var(--venue-lit, 0)) var(--venue-glow)) drop-shadow(0 0 calc(7px * var(--venue-lit, 0)) var(--venue-glow)); }
+  .venue-preview-art .runner { stroke-width: 2; stroke-dasharray: 3 97; stroke-dashoffset: 0; opacity: .72; animation: venue-preview-lap var(--duration, 32s) linear infinite; animation-delay: var(--delay, 0s); }
+  .venue-preview-desktop > svg { animation: venue-preview-drift 54s ease-in-out infinite; }
+  .venue-preview-art[data-paused='true'] * { animation-play-state: paused; }
+  @keyframes venue-preview-lap { to { stroke-dashoffset: -100; } }
+  @keyframes venue-preview-drift { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(5px, -3px); } }
+  .venue-preview-controls { position: relative; z-index: 2; width: calc(100% - 32px); max-width: 1428px; margin: 16px auto 0; padding: 14px 16px; border: 1px solid color-mix(in srgb, var(--mp-primary) 28%, transparent); background: var(--mp-surface); color: var(--mp-text); font-size: 12px; }
+  .venue-preview-heading { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+  .venue-preview-heading strong { color: var(--mp-primary); font-family: monospace; text-transform: uppercase; letter-spacing: .12em; }
+  .venue-preview-heading span { opacity: .7; }
+  .venue-preview-options, .venue-preview-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+  .venue-preview-tools { margin-top: 10px; }
+  .venue-preview-controls button { padding: 6px 10px; border: 1px solid color-mix(in srgb, var(--mp-text) 25%, transparent); background: transparent; color: inherit; cursor: pointer; }
+  .venue-preview-controls button:hover, .venue-preview-controls button:focus-visible { border-color: var(--mp-primary); outline-offset: 3px; }
+  .venue-preview-controls button[aria-pressed='true'] { background: var(--mp-primary); border-color: var(--mp-primary); color: var(--mp-surface); }
+  .venue-preview-options button { display: flex; gap: 6px; align-items: baseline; }
+  .venue-preview-options button span { font-size: 11px; }
+  .venue-preview-tools label { display: flex; align-items: center; gap: 7px; }
+  .venue-preview-tools input { width: 90px; accent-color: var(--mp-primary); }
+  .venue-preview-tools output { font-variant-numeric: tabular-nums; min-width: 3ch; }
+  :root[data-venue-art-only='true'] .has-venue-preview > :is(header, main, footer, nav),
+  :root[data-venue-art-only='true'] .has-venue-preview > div:not(.venue-preview-art):not(.broadcast-air) { visibility: hidden; pointer-events: none; }
+  @media (max-width: 767px) {
+    .venue-preview-desktop { display: none; }
+    .venue-preview-mobile { display: block; }
+    .venue-preview-controls { padding: 12px; }
+    .venue-preview-heading { flex-direction: column; gap: 3px; }
+    .venue-preview-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .venue-preview-options button { min-width: 0; min-height: 36px; }
+    .venue-preview-options button span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .venue-preview-art * { animation: none !important; }
+    .venue-preview-art .runner { display: none; }
+    .venue-preview-art .venue-scroll-plane { transform: none; }
+    .venue-preview-art .venue-scroll-plane[data-energized] { filter: none; }
+  }
+  @media print {
+    .venue-background-art, .venue-preview-controls { display: none !important; }
   }
 }

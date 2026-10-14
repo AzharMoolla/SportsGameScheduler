@@ -1,5 +1,7 @@
 # Pre-launch gate — 2026-10-07
 
+Latest scoped release: venue backgrounds published and live-verified on 2026-10-14; see the release entry below. Historical full-launch assessments remain separate from this existing public beta update.
+
 Latest evidence: [design and workflow audit](design-review/WORKFLOW-AUDIT.md). Local UI and deployed subscription checks improved; the full application is not publicly deployed and this gate is not complete.
 
 This is an initial conservative assessment of every Section 7 check. BLOCKED means evidence or implementation remains; it does not assert that a defect has already been confirmed. This is not certification or permission to deploy.
@@ -94,3 +96,13 @@ See [design review](design-review/REFRESH.md) and [restoration status](RESTORE-S
 Owner authorized publication and Cloudflare deployment. Normal production build and revised seasonal live-data check pass; Olympics are optional while no active programme exists, and baseball's postseason minimum is one actual upcoming fixture rather than 100. Baseball near-term API-Sports hydration is now connected. Saved archives, accessible poster groups and unavailable Google sign-in were corrected. This supersedes the earlier coverage-only release blockers; the complete gate still has unverified account delivery/lifecycle, recovery and owner legal review. See [current release assessment](releases/2026-10-09.md).
 
 2026-10-09 account/message pass: prepared conditional Google/Apple/Microsoft UI and branded auth/event templates; 131 unit tests and 12 desktop/mobile message/sign-in checks pass, plus push navigation and Deno notification checks. Provider activation, real sign-in/merge, SMTP and actual inbox delivery remain BLOCKED pending owner consent/credentials. No fan delivery enabled. See docs/auth-and-messages-2026-10-09.md.
+
+## 2026-10-14 venue artwork release
+
+Owner authorized publication after testing. The scoped decorative release passes: Home uses Diagonal Program, discovery/general sports use Touchline Closeups, combat uses Fight Night, and schedules/tools/account/legal use Quiet Scorebook. Geometry is authored SVG with separated desktop/mobile layouts and reproducible local generators. Heartbeat layers are retired; scroll emphasis uses the Silbo neon style, with light/dark palettes, hidden-page pausing, reduced-motion support and print suppression. No new runtime AI, dependency, tracking, processor or user-data flow.
+
+Evidence: lint, TypeScript, 152 unit tests, 50 focused desktop/mobile browser checks (6 platform-specific skips), strict critical live-data verification, full production/SEO build, Wrangler dry run, and built-site checks at 1920/1024/768/390 px in both themes. Native theme controls, route changes, missing chunks, SVG safety, scroll handoff and the tablet header overlap regression are covered. See [background study](home-background-study-2026-10-14.md).
+
+PASS for this release's brand/product truthfulness, asset/dependency hygiene, decorative semantics, foreground accessibility smoke, responsive motion and deployment preparation. NOT APPLICABLE for billing, auth, notifications and retention changes. Broader authenticated account lifecycle, provider/inbox delivery, recovery and owner legal review remain BLOCKED as recorded above; this visual update does not assert general launch readiness or enable fan delivery.
+
+Published Worker version `c697d299-0b28-4f10-ab13-8e8f01b69711`. The seven-route, four-width production browser checks pass on https://silbosports.com in both themes after deployment, including loaded foreground content, native controls, background chunks, scroll handoff, reduced motion, print and navigation. Previous version `364e23b8-bbc7-4f53-8bb9-d4f61c398da9` is recorded for rollback.

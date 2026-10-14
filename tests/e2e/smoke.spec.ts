@@ -167,90 +167,44 @@ test.describe('adaptive presentation', () => {
 
   })
 
-  test('desktop homepage artwork stays edge-anchored and spans ultrawide gutters', async ({ page }, testInfo) => {
+  test('desktop venue artwork fills responsive gutters without stretching geometry', async ({ page }, testInfo) => {
     test.skip(testInfo.project.name !== 'desktop-chromium', 'desktop responsive-art regression')
-
-    const samples: Array<{ viewport: number; sideWidth: number }> = []
-    for (const viewport of [960, 1440, 1920, 2560, 3440]) {
-      await page.setViewportSize({ width: viewport, height: 1000 })
+    for (const width of [960, 1440, 1920, 2560, 3440]) {
+      await page.setViewportSize({ width, height: 1000 })
       await page.goto('/')
-      await expect.poll(() => page.locator('html').getAttribute('data-browser')).toBe('enhanced')
-
-      const geometry = await page.evaluate(() => {
-        const left = document.querySelector<HTMLElement>('.crt-side-signal-left')!.getBoundingClientRect()
-        const right = document.querySelector<HTMLElement>('.crt-side-signal-right')!.getBoundingClientRect()
-        const leftTrace = document.querySelector<HTMLElement>('.crt-side-signal-left .crt-signal-trace')!.getBoundingClientRect()
-        const leftPixel = document.querySelector<HTMLElement>('.crt-side-signal-left .crt-pixel-cyan')!.getBoundingClientRect()
-        const rightPixel = document.querySelector<HTMLElement>('.crt-side-signal-right .crt-pixel-cyan')!.getBoundingClientRect()
-        return {
-          documentWidth: document.documentElement.scrollWidth,
-          viewportWidth: window.innerWidth,
-          left: { x: left.x, right: left.right, width: left.width },
-          right: { x: right.x, right: right.right, width: right.width },
-          leftTrace: { x: leftTrace.x, right: leftTrace.right },
-          leftPixelX: leftPixel.x,
-          rightPixelGap: window.innerWidth - rightPixel.right,
-        }
-      })
-
-      expect(geometry.documentWidth, `${viewport}px should not overflow horizontally`).toBeLessThanOrEqual(
-        geometry.viewportWidth,
-      )
-      expect(geometry.left.x).toBeLessThanOrEqual(14)
-      expect(viewport - geometry.right.right).toBeLessThanOrEqual(14)
-      expect(geometry.leftPixelX).toBeLessThanOrEqual(120)
-      expect(geometry.rightPixelGap).toBeLessThanOrEqual(120)
-      expect(geometry.leftTrace.x).toBeLessThanOrEqual(80)
-
-      if (viewport >= 1920) {
-        const gutter = (viewport - 1460) / 2
-        expect(geometry.left.right - gutter, `${viewport}px artwork should overlap the content rail`).toBeGreaterThanOrEqual(175)
-        expect(geometry.leftTrace.right, `${viewport}px trace should cross the outer gutter`).toBeGreaterThan(gutter)
-      }
-
-      samples.push({ viewport, sideWidth: geometry.left.width })
+      const art = page.locator('.venue-background-art')
+      await expect(art).toHaveAttribute('data-ready', 'true')
+      const bounds = (await art.boundingBox())!
+      expect(bounds.x).toBe(0)
+      expect(bounds.y).toBe(0)
+      expect(bounds.width).toBe(width)
+      expect(bounds.height).toBe(1000)
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
+      const scales = await art.locator('.venue-preview-desktop .venue use').evaluateAll(nodes => nodes.map(node => {
+        const matrix = (node as SVGGraphicsElement).getScreenCTM()!
+        return [Math.hypot(matrix.a, matrix.b), Math.hypot(matrix.c, matrix.d)]
+      }))
+      expect(scales).toHaveLength(8)
+      for (const [x, y] of scales) expect(x).toBeCloseTo(y, 5)
     }
-
-    expect(samples.map(({ sideWidth }) => Math.round(sideWidth))).toEqual([260, 260, 422, 806, 1270])
   })
 
-  test('desktop homepage CRT artwork loops on long scrolls', async ({ page }, testInfo) => {
+  test('desktop venue motion stays bounded and the neon sequence reaches the final venue', async ({ page }, testInfo) => {
     test.skip(testInfo.project.name !== 'desktop-chromium', 'desktop scroll-motion regression')
-
     await page.goto('/')
-    await expect(page.getByRole('heading', { name: /your sports\.\s*your time/i })).toBeVisible()
-    const legLength = await page.evaluate(() => Math.max(1200, window.innerHeight * 1.75))
-    await expect
-      .poll(() =>
-        page.evaluate(() => ({
-          browser: document.documentElement.dataset.browser,
-          effects: document.documentElement.dataset.visualEffects,
-          initialized: getComputedStyle(document.documentElement).getPropertyValue('--crt-side-left-x').trim() !== '',
-        })),
-      )
-      .toEqual({ browser: 'enhanced', effects: 'enhanced', initialized: true })
-    await expect
-      .poll(() => page.evaluate(() => document.documentElement.scrollHeight - window.innerHeight))
-      .toBeGreaterThanOrEqual(legLength * 2)
-
-    const sampleLeftOffset = async (scrollY: number) => {
-      await page.evaluate((top) => {
-        window.scrollTo({ top, behavior: 'instant' })
-        window.dispatchEvent(new Event('scroll'))
-      }, scrollY)
-      await expect.poll(() => page.evaluate(() => window.scrollY)).toBeCloseTo(scrollY, 0)
-      return expect
-        .poll(() =>
-          page.evaluate(() =>
-            Number.parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--crt-side-left-x')),
-          ),
-        )
+    await expect(page.locator('.home-hero')).toBeVisible()
+    const art = page.locator('.venue-background-art')
+    await expect(art).toHaveAttribute('data-ready', 'true')
+    for (const fraction of [0, 1 / 3, 2 / 3, 1]) {
+      await page.evaluate(part => window.scrollTo(0, (document.documentElement.scrollHeight - innerHeight) * part), fraction)
+      await expect.poll(() => art.evaluate(el => Number.parseFloat((el as HTMLElement).style.getPropertyValue('--venue-scroll')))).toBeLessThanOrEqual(20)
+      expect(await art.evaluate(el => Number.parseFloat((el as HTMLElement).style.getPropertyValue('--venue-scroll')))).toBeGreaterThanOrEqual(-20)
+      expect((await art.boundingBox())!.y).toBe(0)
     }
-
-    await (await sampleLeftOffset(legLength / 2)).toBeCloseTo(-55, 0)
-    await (await sampleLeftOffset(legLength)).toBeCloseTo(-110, 0)
-    await (await sampleLeftOffset(legLength * 1.5)).toBeCloseTo(-55, 0)
-    await (await sampleLeftOffset(legLength * 2)).toBeCloseTo(0, 0)
+    await expect.poll(async () => {
+      await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight))
+      return art.getAttribute('data-lit-venue')
+    }).toBe('baseball')
   })
 
   test('system theme changes are followed until the visitor chooses explicitly', async ({ page }) => {
@@ -267,43 +221,18 @@ test.describe('adaptive presentation', () => {
     await expect(page.locator('html')).toHaveAttribute('data-surface', 'broadcast')
   })
 
-  test('mobile routes stay within the viewport and use the static effects path', async ({ page }, testInfo) => {
+  test('mobile routes stay within the viewport and use proportionate venue crops', async ({ page }, testInfo) => {
     test.skip(testInfo.project.name !== 'mobile-chromium', 'mobile presentation regression')
-
     for (const path of ['/', '/sports/basketball', '/other-sports']) {
       await page.goto(path)
-      const presentation = await page.evaluate(() => {
-        const broadcastAir = document.querySelector<HTMLElement>('.broadcast-air')
-        const mobileArtwork = broadcastAir ? getComputedStyle(broadcastAir, '::after') : null
-        const artworkHeight = Number.parseFloat(mobileArtwork?.backgroundSize.split(' ')[1] ?? '0')
-
-        return {
-          viewportWidth: window.innerWidth,
-          documentWidth: document.documentElement.scrollWidth,
-          effects: document.documentElement.dataset.visualEffects,
-          liveSignals: [...document.querySelectorAll<HTMLElement>('.page-signal-live')].filter(
-            (element) => getComputedStyle(element).display !== 'none',
-          ).length,
-          staticSignals: [...document.querySelectorAll<HTMLElement>('.page-signal-ghost')].filter(
-            (element) => getComputedStyle(element).display !== 'none',
-          ).length,
-          artworkDisplay: mobileArtwork?.display,
-          artworkHeight,
-          hasCoarseScanlines: broadcastAir
-            ? getComputedStyle(broadcastAir).backgroundImage.includes('repeating-linear-gradient')
-            : false,
-        }
-      })
-
-      expect(presentation.documentWidth, `${path} should not overflow horizontally`).toBeLessThanOrEqual(
-        presentation.viewportWidth,
-      )
-      expect(presentation.effects).toBe('reduced')
-      expect(presentation.liveSignals).toBe(0)
-      expect(presentation.artworkDisplay).toBe('block')
-      expect(presentation.artworkHeight).toBeGreaterThanOrEqual(720)
-      expect(presentation.hasCoarseScanlines).toBe(true)
-      expect(presentation.staticSignals).toBe(path === '/' ? 0 : 2)
+      const art = page.locator('.venue-background-art')
+      await expect(art).toHaveAttribute('data-ready', 'true')
+      await expect(art.locator('.venue-preview-mobile')).toHaveCSS('display', 'block')
+      await expect(art.locator('.venue-preview-desktop')).toHaveCSS('display', 'none')
+      await expect(art.locator('.venue-preview-mobile svg')).toHaveAttribute('viewBox', '0 0 720 1280')
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
+      await expect(page.locator('.page-signal-live,.page-signal-ghost')).toHaveCount(0)
+      expect(await page.locator('.broadcast-air').evaluate(el => getComputedStyle(el).backgroundImage.includes('repeating-linear-gradient'))).toBe(true)
     }
   })
 })

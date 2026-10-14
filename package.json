@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "npm run brand:assets && tsc -b && npm run verify:live-data -- --strict && vite build && node scripts/generate-seo-assets.mjs",
+    "build": "npm run brand:assets && npm run brand:venues && tsc -b && npm run verify:live-data -- --strict && vite build && node scripts/generate-seo-assets.mjs",
     "lint": "eslint .",
     "test": "vitest run",
     "test:e2e": "playwright test",
@@ -14,6 +14,7 @@
     "verify:prod": "node scripts/verify-production-readiness.mjs",
     "verify:live-data": "node scripts/verify-live-data.mjs",
     "brand:assets": "node scripts/generate-brand-assets.mjs",
+    "brand:venues": "node design/venue-backgrounds/build-atlas.cjs && node design/venue-backgrounds/prepare-home-preview.cjs",
     "images": "node scripts/optimize-images.mjs",
     "preview": "vite preview",
     "cloudflare:deploy": "npm run build && wrangler deploy",
