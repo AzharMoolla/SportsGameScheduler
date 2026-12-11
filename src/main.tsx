@@ -3,6 +3,7 @@ import { lazy, StrictMode, Suspense } from 'react'
 import { createRoot } from 'react-dom/client'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import './styles/tailwind.css'
+import './styles/fan.css'
 import { AppShell } from './app/AppShell'
 import { AppStateProvider } from './app/state'
 import { registerServiceWorker } from './lib/pwa'
@@ -42,6 +43,7 @@ const EventDetailPage = lazy(() => import('./pages/EventDetail').then((m) => ({ 
 const AlertSettingsPage = lazy(() => import('./pages/AlertSettings').then((m) => ({ default: m.AlertSettingsPage })))
 const AdminPage = lazy(() => import('./pages/AdminPage').then((m) => ({ default: m.AdminPage })))
 const AccountPage = lazy(() => import('./pages/Account').then((m) => ({ default: m.AccountPage })))
+const PricingPage = lazy(() => import('./pages/Pricing').then((m) => ({ default: m.PricingPage })))
 const PrivacyPage = lazy(() => import('./pages/Legal').then((m) => ({ default: m.PrivacyPage })))
 const TermsPage = lazy(() => import('./pages/Legal').then((m) => ({ default: m.TermsPage })))
 const AboutPage = lazy(() => import('./pages/Content').then((m) => ({ default: m.AboutPage })))
@@ -83,6 +85,8 @@ const router = createBrowserRouter([
       { path: '/settings/alerts', element: lazyRoute(<AlertSettingsPage />) },
       { path: '/admin', element: lazyRoute(<AdminPage />) },
       { path: '/account', element: lazyRoute(<AccountPage />) },
+      { path: '/pricing', element: lazyRoute(<PricingPage />) },
+      { path: '/store', element: lazyRoute(<PricingPage />) },
       { path: '/privacy', element: lazyRoute(<PrivacyPage />) },
       { path: '/terms', element: lazyRoute(<TermsPage />) },
       { path: '/about', element: lazyRoute(<AboutPage />) },

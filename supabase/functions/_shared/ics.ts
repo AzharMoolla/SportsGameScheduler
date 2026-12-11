@@ -198,7 +198,7 @@ export function eventToVevent(event: FeedEvent, options: RenderOptions = {}): st
     event.venue_name ? `LOCATION:${escapeIcsText(event.venue_name)}` : '',
     descParts.length ? `DESCRIPTION:${escapeIcsText(descParts.join('\n'))}` : '',
     // Reminders: only on timed, non-cancelled events (alarms on all-day TBD entries are noise).
-    ...(!dateOnly && !cancelled ? (options.reminderMinutes ?? []).flatMap(valarm) : []),
+    ...(!tentative && !cancelled && event.status !== 'finished' ? (options.reminderMinutes ?? []).filter(n => Number.isInteger(n) && n >= 0 && n <= 10080).flatMap(valarm) : []),
     'END:VEVENT',
   ]
 

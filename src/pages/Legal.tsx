@@ -6,7 +6,7 @@ import { useDocumentMeta } from '../lib/seo'
 // Public information describing the data used for schedules, accounts and alerts.
 
 const CONTACT_EMAIL = 'privacy@silbosports.com'
-const LAST_UPDATED = 'October 9, 2026'
+const LAST_UPDATED = 'October 23, 2026'
 
 function LegalLayout({ title, intro, children }: PropsWithChildren<{ title: string; intro: ReactNode }>) {
   return (
@@ -93,6 +93,7 @@ export function PrivacyPage() {
             <strong>Basic technical data</strong> — standard server logs (IP address, browser type, timestamps) kept by our
             hosting providers for security and abuse prevention.
           </li>
+          <li><strong>Billing</strong> — if you subscribe to Silbo Fan, Stripe handles checkout and payment details. We store Stripe customer and subscription identifiers, plan status, payment access dates and minimal webhook receipts. We do not store your full card number or security code.</li>
         </ul>
         <p>
           We do not knowingly collect data from children under 13 (or under 16 in the EU/UK). {brand.appName} is a general
@@ -117,7 +118,9 @@ export function PrivacyPage() {
         <ul>
           <li><strong>Supabase</strong> — authentication and database (your account, follows, preferences).</li>
           <li><strong>Cloudflare</strong> — hosting and content delivery.</li>
-          <li><strong>Email delivery</strong> — sign-in emails use Supabase authentication. Email and push event alerts are currently paused; Resend is a configured option for future alert delivery.</li>
+          <li><strong>Email delivery</strong> — sign-in emails use Supabase authentication and configured email delivery. Opted-in event emails use Resend; push delivery uses your browser's push provider.</li>
+          <li><strong>Stripe</strong> — subscription checkout, billing management and payment records. Payment information you enter in Stripe is handled under <a href="https://stripe.com/privacy">Stripe's privacy policy</a>.</li>
+          <li><strong>Currency estimates</strong> — Cloudflare provides a country estimate from your network connection to suggest a display currency; we do not request GPS location or save that country in your account. Our server fetches public exchange rates from the Bank of Canada without sending it your account or browser information. Your chosen display currency is remembered on this device and overrides the suggestion.</li>
           <li><strong>Broadcasters</strong> — direct links open the broadcaster&apos;s own website, which has its own privacy policy. Silbo adds no affiliate tracking.</li>
         </ul>
       </Section>
@@ -141,6 +144,7 @@ export function PrivacyPage() {
           for 30 days and dispatch logs for 14 days. Our current Supabase Free project has no automatic database backup service;
           we do not promise a backup deletion period that has not been established.
         </p>
+        <p>Account deletion first cancels recurring Fan billing, then removes our account-linked billing mappings. Stripe may retain payment and invoice records according to its obligations and policies; deleting a Silbo account does not erase those financial records. We do not store full card details in Silbo.</p>
       </Section>
 
       <Section id="changes" heading="Changes to this policy">
@@ -186,6 +190,18 @@ export function TermsPage() {
           <li>Don&apos;t use the service to break the law, infringe others&apos; rights, scrape at scale, or disrupt the service.</li>
           <li>We may suspend accounts that abuse the service or its providers.</li>
         </ul>
+      </Section>
+
+      <Section id="fan-billing" heading="Silbo Fan subscriptions">
+        <p>Core schedules, following teams, local-time display and one-time calendar exports are free. Silbo Fan adds managed email/push reminders and live calendar subscriptions. Fan is US$5 per month or US$25 per year, billed in advance and renewed automatically at the selected interval until cancelled. These are USD base prices; any local-currency estimate is labelled, and checkout shows the actual charge and applicable taxes before you confirm payment.</p>
+        <p>You can cancel renewal through Manage subscription in your account. Access normally continues until the paid billing period ends. Your free schedule and follows remain after Fan access ends. Account deletion cancels billing before deleting the account and ends its access. A full refund or disputed payment can also suspend paid access.</p>
+        <p>Push requires a supported browser/device and permission. Calendar refresh and reminder support depend on the receiving calendar app. Sports coverage and source updates vary, and reminders cannot guarantee that you will never miss a game. For billing issues, email <a href="mailto:support@silbosports.com">support@silbosports.com</a>. Nothing here limits rights that cannot be excluded under applicable law.</p>
+      </Section>
+
+      <Section id="fan-refunds" heading="Fan refunds">
+        <p>If Silbo Fan is not right for you, request a full refund of your first subscription payment within seven days of that payment. This applies to either the monthly or yearly plan. Email <a href="mailto:support@silbosports.com">support@silbosports.com</a> from your account email and include your receipt or invoice reference. Do not send card details.</p>
+        <p>We process approved refunds through Stripe to the original payment method. A full refund ends paid access and we cancel future renewals; your free schedule and follows remain. Your bank determines when the refund appears.</p>
+        <p>Renewals and requests made after the first seven days are reviewed individually for service failures or billing mistakes. Cancelling renewal alone does not request a refund. This policy does not limit any mandatory consumer rights.</p>
       </Section>
 
       <Section id="custom" heading="Custom leagues &amp; shared schedules">

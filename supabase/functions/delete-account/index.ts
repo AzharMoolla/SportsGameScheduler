@@ -5,6 +5,7 @@
 // with ON DELETE CASCADE, so deleting the auth user cleans up everything in one step.
 
 import { createClient } from 'npm:@supabase/supabase-js@2'
+import { cancelCustomerBilling, configured, stripeClient } from '../_shared/billing.ts'
 
 const SUPABASE_URL = Deno.env.get('SUPABASE_URL')!
 const SERVICE_ROLE_KEY = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!
@@ -44,11 +45,16 @@ Deno.serve(async (req) => {
   const admin = createClient(SUPABASE_URL, SERVICE_ROLE_KEY, {
     auth: { autoRefreshToken: false, persistSession: false },
   })
-  // Revoke refresh sessions before deleting the account; access tokens still expire normally.
-  const { error: signOutError } = await admin.auth.admin.signOut(token, 'global')
-  if (signOutError) return json({ error: 'Could not revoke account sessions. Please try again.' }, 500)
-  const { error: deleteError } = await admin.auth.admin.deleteUser(userId)
-  if (deleteError) return json({ error: 'Could not delete your account. Please try again.' }, 500)
+  // Keep the same durable customer lock as Checkout until deletion completes, then Checkout
+  // revalidates the account inside its lock before creating any new customer or payment session.
+  try {
+    await cancelCustomerBilling(configured ? stripeClient() : null, userId, async () => {
+      const { error: signOutError } = await admin.auth.admin.signOut(token, 'global')
+      if (signOutError) throw new Error('Session revocation failed')
+      const { error: deleteError } = await admin.auth.admin.deleteUser(userId)
+      if (deleteError) throw new Error('Account deletion failed')
+    })
+  } catch { return json({ error: 'Could not confirm billing cancellation and account deletion. Please try again or contact support.' }, 503) }
 
   return json({ ok: true })
 })

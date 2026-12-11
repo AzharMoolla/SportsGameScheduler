@@ -7,9 +7,10 @@ project_id = "bgbkqxdsjnbsizwkslsr"
 [functions.calendar-feed]
 verify_jwt = false
 
-# Cron-invoked workers authenticate with the anon JWT from cron.job, so JWT verification stays on.
+# Notifications authorizes POST with a server-only credential or an atomic single-use cron ticket.
+# GET exposes only channel availability and the public VAPID key for browser opt-in.
 [functions.notifications]
-verify_jwt = true
+verify_jwt = false
 
 [functions.provider-sync]
 verify_jwt = true
@@ -53,3 +54,21 @@ verify_jwt = true
 # delete-account resolves the caller from their own bearer token; verification on is correct.
 [functions.delete-account]
 verify_jwt = true
+
+# Billing resolves each caller with Supabase Auth; Stripe webhook verifies its raw-body signature.
+[functions.billing]
+verify_jwt = false
+[functions.stripe-webhook]
+verify_jwt = false
+[functions.billing-rates]
+verify_jwt = false
+[functions.billing-readiness]
+# Validates the exact server-only legacy/default secret key itself; rejects users and anon.
+verify_jwt = false
+
+[functions.billing-qa]
+# Exact server-secret authorization; sandbox-only account/key and 24-hour run.
+verify_jwt = false
+[functions.billing-qa-webhook]
+# Exact sandbox signing secret and false livemode required; cannot grant live access.
+verify_jwt = false

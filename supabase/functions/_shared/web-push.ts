@@ -12,6 +12,19 @@ export type PushSubscriptionKeys = {
   auth: string
 }
 
+// Chromium's staging service is also used by embedded Chromium browsers. Keep
+// exact hosts rather than trusting arbitrary google.com endpoints (SSRF).
+// https://chromium.googlesource.com/chromium/src/+/40644b8cf2b03be542976e7d1192c653e389c14e
+export function allowedPushEndpoint(value: string): URL {
+  const endpoint = new URL(value)
+  const hosts = ['fcm.googleapis.com', 'jmt17.google.com', 'updates.push.services.mozilla.com', 'web.push.apple.com']
+  if (endpoint.protocol !== 'https:' || endpoint.username || endpoint.password || endpoint.port ||
+      !(hosts.includes(endpoint.hostname) || endpoint.hostname.endsWith('.notify.windows.com'))) {
+    throw new Error('Unsupported push endpoint')
+  }
+  return endpoint
+}
+
 /** Test seam: fixed sender keypair + salt so the RFC test vector can be reproduced exactly. */
 export type EncryptTestOverrides = {
   senderKeys?: CryptoKeyPair

@@ -1,4 +1,20 @@
-# Pre-launch gate — 2026-10-07
+# Pre-launch gate — current assessment 2026-10-22
+
+## 2026-10-23 billing acceptance update
+
+Actual sandbox Checkout, monthly/yearly renewals, failed-payment recovery, refund blocking, cancellation and cancellation-before-Auth-deletion cleanup pass. Shared handlers are deployed; live read-only readiness passes. All disposable billing users/subscriptions are removed, the test webhook is disabled, and public checkout remains false. 172 unit tests, lint, TypeScript, Deno checks and the normal strict-data production build pass. Refund copy is staged for review. Tax collection is unchanged at the owner's request; registration is uncertain. Supported-device visible push acceptance, recovery for paid user data, final policy and applicable tax/source-rights/retention review remain open. [Current evidence and limits](releases/2026-10-23-billing-acceptance.md) supersede pending billing-test statements below.
+
+## 2026-10-22 paid-acquisition planning update
+
+The approved offer is **US$5/month or US$25/year**, annual first. The store, currency estimates, Canadian origin statement and server-enforced Fan gates are published. Stripe live account identity, charge capability, exact prices and default cancellation portal pass the administrator-only readiness check. Checkout remains disabled until isolated subscription/payment lifecycle acceptance is complete. No real charge, ad spend or marketing tracker was introduced.
+
+Real production evidence: owner sign-in completed; eight reminder/change email kinds arrived in the authorized inbox; Google Calendar imported the private QA event. Stable UID, changed SEQUENCE/time/venue and cancellation were verified at the feed endpoint. Google's later polling and visible OS push receipt are separate checks. Browser registration/opt-out and two Google-accepted encrypted pushes pass after an exact-provider compatibility fix. Channel consent/dispatch and NULL-provider duplicate-capture regressions pass. QA data/access is removed; temporary access was not a Stripe payment.
+
+Current checks: 166 unit tests and 26 focused desktop/mobile browser tests pass; lint and TypeScript pass. Normal strict-data build passed before the server-only push changes. See [implementation evidence](releases/2026-10-22-billing-implementation.md) and [launch sequence](releases/2026-10-22-paid-launch-plan.md).
+
+Scoped PASS: truthful USD offer/savings and labelled estimates; both themes/mobile/keyboard store checks; protected backend gates and private-league ownership; verified sender and real inbox delivery; live feed import and server updates; no client billing credentials. BLOCKED for accepting payments: actual Stripe lifecycle acceptance, confirmed support contact/tax decisions, supported-device delivery acceptance, account deletion/renewal end-to-end and broader recovery/retention/legal review. SMS is a proposal, not an advertised paid benefit. The historical entries below describe their dates and are superseded where this update provides newer evidence.
+
+## Historical restoration and release assessments
 
 Latest scoped release: venue backgrounds published and live-verified on 2026-10-14; see the release entry below. Historical full-launch assessments remain separate from this existing public beta update.
 

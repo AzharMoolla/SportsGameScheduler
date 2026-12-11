@@ -70,12 +70,13 @@ const criticalSports = [
   { key: 'rugby', minUpcoming: 10, minLeagues: 1 },
   { key: 'esports', minUpcoming: 10, minLeagues: 1 },
   { key: 'hockey', minUpcoming: 1, minLeagues: 1 },
-  { key: 'snooker', minUpcoming: 1, minLeagues: 1 },
   { key: 'darts', minUpcoming: 1, minLeagues: 1 },
 ]
 
-// Olympic fixtures are seasonal; an inactive programme does not block a release.
-const optionalSports = ['tennis', 'athletics', 'cycling', 'cricket', 'volleyball', 'handball', 'olympic_sports']
+// These lanes can lack published fixtures. Snooker's licensed provider returned zero
+// on 2026-10-22; the public coverage notice discloses this gap. Do not invent fixtures
+// or count an empty lane as verified paid coverage. See the Oct 22 billing release.
+const optionalSports = ['tennis', 'athletics', 'cycling', 'cricket', 'volleyball', 'handball', 'olympic_sports', 'snooker']
 
 async function countRows(label, query) {
   const { count, error } = await query

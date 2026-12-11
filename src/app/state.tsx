@@ -33,6 +33,7 @@ export function AppStateProvider({ children }: PropsWithChildren) {
   const [systemSurfaceMode, setSystemSurfaceMode] = useState<SurfaceMode>(() => getSystemSurfaceMode())
   const [authReady, setAuthReady] = useState(!isSupabaseConfigured)
   const [user, setUser] = useState<User | null>(null)
+  const [syncError, setSyncError] = useState('')
 
   useEffect(() => {
     let mounted = true
@@ -92,7 +93,7 @@ export function AppStateProvider({ children }: PropsWithChildren) {
         // First sign-in with no server profile yet: seed it from local prefs.
         await saveRemotePrefs(supabase, user.id, getPreferences())
       }
-    })
+    }).catch(() => { if (!cancelled) setSyncError('Account sync failed. Your device copy is saved, but reminders may not reflect these changes. Reload to retry.') })
     return () => {
       cancelled = true
     }
@@ -106,11 +107,11 @@ export function AppStateProvider({ children }: PropsWithChildren) {
         (f) => f.targetType === follow.targetType && f.targetId === follow.targetId && f.intent === follow.intent,
       )
       if (user && isDbFollow(follow)) {
-        getSupabaseClient().then((supabase) => {
+        getSupabaseClient().then(async (supabase) => {
           if (!supabase) return
-          if (nowFollowing) void pushFollow(supabase, user.id, follow)
-          else void removeFollow(supabase, user.id, follow)
-        })
+          if (nowFollowing) await pushFollow(supabase, user.id, follow)
+          else await removeFollow(supabase, user.id, follow)
+        }).catch(() => setSyncError('Account sync failed. Your device copy is saved, but reminders may not reflect these changes. Reload to retry.'))
       }
     },
     [user],
@@ -121,9 +122,9 @@ export function AppStateProvider({ children }: PropsWithChildren) {
       savePreferences(next)
       setPrefsState(next)
       if (user) {
-        getSupabaseClient().then((supabase) => {
-          if (supabase) void saveRemotePrefs(supabase, user.id, next)
-        })
+        getSupabaseClient().then(async (supabase) => {
+          if (supabase) await saveRemotePrefs(supabase, user.id, next)
+        }).catch(() => setSyncError('Account settings could not sync. Your device copy is saved; reload to retry.'))
       }
     },
     [user],
@@ -148,7 +149,7 @@ export function AppStateProvider({ children }: PropsWithChildren) {
     if (!supabase) throw new Error('Supabase is not configured')
     const { error } = await supabase.auth.signInWithOtp({
       email,
-      options: { emailRedirectTo: window.location.origin },
+        options: { emailRedirectTo: ['/pricing','/store'].includes(window.location.pathname.replace(/\/+$/, '')) ? `${window.location.origin}/pricing?interval=${new URLSearchParams(window.location.search).get('interval') === 'month' ? 'month' : 'year'}` : window.location.origin },
     })
     if (error) throw error
   }, [])
@@ -174,6 +175,7 @@ export function AppStateProvider({ children }: PropsWithChildren) {
   const value = useMemo(
     () => ({
       follows,
+        syncError,
       toggleFollow,
       followedTeams,
       followedEventIds,
@@ -194,6 +196,7 @@ export function AppStateProvider({ children }: PropsWithChildren) {
     [
       authReady,
       follows,
+        syncError,
       followedTeams,
       followedEventIds,
       followedLeagueIds,

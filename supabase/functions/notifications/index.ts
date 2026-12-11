@@ -6,9 +6,10 @@
 import { createClient } from 'npm:@supabase/supabase-js@2'
 import { alertCopyFor } from '../_shared/alert-copy.ts'
 import { formatAlertStart, renderSilboAlertEmail, type WatchOption } from '../_shared/email-template.ts'
-import { encryptWebPushPayload } from '../_shared/web-push.ts'
+import { allowedPushEndpoint, encryptWebPushPayload } from '../_shared/web-push.ts'
 import { authorizeMaintenance } from '../_shared/maintenance-auth.ts'
 import { safeEmailUrl } from '../_shared/email-shell.ts'
+import { isStaleForKind } from '../_shared/notification-state.ts'
 
 const supabase = createClient(
   Deno.env.get('SUPABASE_URL')!,
@@ -29,6 +30,7 @@ type Delivery = {
   event_id: string | null
   channel: 'email' | 'push'
   kind: string
+  attempts: number
 }
 
 type EventForAlert = {
@@ -37,29 +39,28 @@ type EventForAlert = {
   starts_at: string | null
   timezone: string | null
   league_id: string | null
+  custom_league_id: string | null
   venues: { name: string | null } | null
   leagues: { name: string | null } | null
   sports: { key: string | null } | null
   metadata: Record<string, unknown> | null
 }
 
+function alertVenue(row: EventForAlert) {
+  return row.venues?.name || (typeof row.metadata?.customVenue === 'string' ? row.metadata.customVenue : null)
+}
+function alertLeague(row: EventForAlert) {
+  return row.leagues?.name || (typeof row.metadata?.customLeagueName === 'string' ? row.metadata.customLeagueName : null)
+}
+function alertEventUrl(row: EventForAlert, eventId: string) {
+  return row.custom_league_id ? `${APP_URL}/custom-leagues/${row.custom_league_id}/admin` : `${APP_URL}/events/${eventId}`
+}
+
 // Last line of defense against alerting on concluded events (the DB trigger, materializer, and
 // claim RPC all guard this too): a change alert for an event that has started or finished is
 // noise, and a reminder is only worth sending within a short grace window after kickoff.
-const REMINDER_GRACE_MS = 15 * 60 * 1000
-function isStaleForKind(kind: string, event: { status: string | null; starts_at: string | null }): boolean {
-  if (event.status === 'finished') return true
-  // "Starts soon" for a cancelled/postponed match is nonsense; the cancellation alert is the one
-  // that should reach the user.
-  if (kind === 'reminder' && (event.status === 'cancelled' || event.status === 'postponed')) return true
-  if (!event.starts_at) return false
-  const start = new Date(event.starts_at).getTime()
-  if (Number.isNaN(start)) return false
-  const graceMs = kind === 'reminder' ? REMINDER_GRACE_MS : 0
-  return Date.now() > start + graceMs
-}
-
 class SkipDelivery extends Error {}
+class RetryDelivery extends Error {}
 
 // Some feeds (e.g. the openfootball World Cup dataset) carry knockout fixtures as slot-code
 // placeholders that never resolve to real teams — "1E vs 3A/B/C/D/F", "1C vs 2F", "W49 vs W50".
@@ -211,15 +212,14 @@ async function fetchWatchOptions(
 }
 
 async function sendReminderEmail(delivery: Delivery) {
-  if (!EMAIL_FROM) throw new Error('A verified EMAIL_FROM sender is required')
-  if (!RESEND_API_KEY) throw new Error('RESEND_API_KEY/RESENDAPI not configured')
+  if (!EMAIL_FROM || !RESEND_API_KEY) throw new RetryDelivery('Email delivery is awaiting sender configuration')
   if (!delivery.user_id || !delivery.event_id) throw new Error('Delivery missing user or event')
 
   const [{ data: user }, { data: event }, { data: profile }] = await Promise.all([
     supabase.auth.admin.getUserById(delivery.user_id),
     supabase
       .from('events')
-      .select('title, status, starts_at, timezone, league_id, metadata, venues(name), leagues(name), sports(key)')
+      .select('title, status, starts_at, starts_at_tbd, timezone, league_id, custom_league_id, metadata, venues(name), leagues(name), sports(key)')
       .eq('id', delivery.event_id)
       .single(),
     supabase
@@ -245,17 +245,17 @@ async function sendReminderEmail(delivery: Delivery) {
   const prefs = (profile ?? {}) as { default_timezone: string | null; locale: string | null; hour12: boolean | null; broadcast_region: string | null; region_code: string | null }
   const region = regionFromProfile(prefs.locale, prefs.default_timezone, prefs.broadcast_region || prefs.region_code)
   const manageUrl = `${APP_URL}/settings/alerts`
-  const eventUrl = `${APP_URL}/events/${delivery.event_id}`
-  const watch = await fetchWatchOptions(delivery.event_id, row.league_id, row.sports?.key ?? null, region)
-  const calendarUrl = buildCalendarUrl(row.title, row.starts_at, row.venues?.name ?? null, eventUrl)
+  const eventUrl = alertEventUrl(row, delivery.event_id)
+  const watch = row.custom_league_id ? [] : await fetchWatchOptions(delivery.event_id, row.league_id, row.sports?.key ?? null, region)
+  const calendarUrl = buildCalendarUrl(row.title, row.starts_at, alertVenue(row), eventUrl)
   const copy = alertCopyFor(
     delivery.kind,
     {
       title: row.title,
       starts_at: row.starts_at,
       timezone: row.timezone,
-      venue_name: row.venues?.name ?? null,
-      league_name: row.leagues?.name ?? null,
+      venue_name: alertVenue(row),
+      league_name: alertLeague(row),
     },
     manageUrl,
   )
@@ -267,8 +267,8 @@ async function sendReminderEmail(delivery: Delivery) {
       title: row.title,
       starts_at: row.starts_at,
       timezone: row.timezone,
-      venue_name: row.venues?.name ?? null,
-      league_name: row.leagues?.name ?? null,
+      venue_name: alertVenue(row),
+      league_name: alertLeague(row),
     },
     manageUrl,
     eventUrl,
@@ -284,7 +284,8 @@ async function sendReminderEmail(delivery: Delivery) {
 
   const request: RequestInit = {
     method: 'POST',
-    headers: { authorization: `Bearer ${RESEND_API_KEY}`, 'content-type': 'application/json' },
+    signal: AbortSignal.timeout(10000),
+    headers: { authorization: `Bearer ${RESEND_API_KEY}`, 'content-type': 'application/json', 'Idempotency-Key': `silbo-alert-${delivery.id}` },
     body: JSON.stringify({
       from: EMAIL_FROM,
       to: [email],
@@ -298,14 +299,19 @@ async function sendReminderEmail(delivery: Delivery) {
       ],
     }),
   }
-  let response = await fetch(RESEND_ENDPOINT, request)
+  let response: Response
+  try { response = await fetch(RESEND_ENDPOINT, request) } catch { throw new RetryDelivery('Email provider unavailable') }
   // Resend caps at 5 req/s; on a burst (many fixtures due at once) back off once and retry so an
   // alert is never silently dropped. The per-send throttle in the dispatch loop makes this rare.
   if (response.status === 429) {
     await sleep(1200)
     response = await fetch(RESEND_ENDPOINT, request)
   }
-  if (!response.ok) throw new Error(await resendError(response))
+  if (!response.ok) {
+    const message = await resendError(response)
+    if (response.status === 429 || response.status >= 500) throw new RetryDelivery(message)
+    throw new Error(message)
+  }
 }
 
 async function sendPushNotification(delivery: Delivery) {
@@ -321,7 +327,7 @@ async function sendPushNotification(delivery: Delivery) {
   let payload: string | null = null
   if (delivery.event_id) {
     const [{ data: event }, { data: profile }] = await Promise.all([
-      supabase.from('events').select('title, status, starts_at, timezone, venues(name), leagues(name)').eq('id', delivery.event_id).maybeSingle(),
+      supabase.from('events').select('title, status, starts_at, starts_at_tbd, timezone, custom_league_id, metadata, venues(name), leagues(name)').eq('id', delivery.event_id).maybeSingle(),
       supabase.from('profiles').select('default_timezone, hour12').eq('user_id', delivery.user_id).maybeSingle(),
     ])
     if (event) {
@@ -338,26 +344,32 @@ async function sendPushNotification(delivery: Delivery) {
           title: row.title,
           starts_at: row.starts_at,
           timezone: row.timezone,
-          venue_name: row.venues?.name ?? null,
-          league_name: row.leagues?.name ?? null,
+          venue_name: alertVenue(row),
+          league_name: alertLeague(row),
         },
         `${APP_URL}/settings/alerts`,
       )
       payload = JSON.stringify({
         title: copy.subject,
         body: [formatAlertStart(row.starts_at, profile?.default_timezone || row.timezone || 'UTC', profile?.hour12)?.full, copy.lead].filter(Boolean).join(' · '),
-        url: `${APP_URL}/events/${delivery.event_id}`,
+        url: alertEventUrl(row, delivery.event_id),
         tag: `silbo-${delivery.event_id}-${delivery.kind}`,
+        expiresAt: row.starts_at,
       })
-    }
+    } else throw new SkipDelivery('Missing event for delivery')
   }
 
+  let accepted = 0
+  let failed = 0
   for (const subscription of subscriptions) {
-    const result = await deliverWebPush(subscription, delivery, payload)
-    if (result === 'gone') {
-      await supabase.from('push_subscriptions').delete().eq('id', subscription.id)
-    }
+    try {
+      const result = await deliverWebPush(subscription, delivery, payload)
+      if (result === 'gone') await supabase.from('push_subscriptions').delete().eq('id', subscription.id)
+      else accepted++
+    } catch { failed++ }
   }
+  if (!accepted && failed) throw new RetryDelivery('No push service accepted the notification')
+  if (!accepted) throw new SkipDelivery('All device subscriptions expired')
 }
 
 async function deliverWebPush(
@@ -365,24 +377,23 @@ async function deliverWebPush(
   delivery: Delivery,
   payload: string | null,
 ): Promise<'ok' | 'gone'> {
-  if (!VAPID_PUBLIC_KEY || !VAPID_PRIVATE_KEY) throw new SkipDelivery('VAPID keys not configured')
-  const aud = new URL(subscription.endpoint).origin
+  if (!VAPID_PUBLIC_KEY || !VAPID_PRIVATE_KEY) throw new RetryDelivery('Push delivery is awaiting configuration')
+  const endpoint = allowedPushEndpoint(subscription.endpoint)
+  const aud = endpoint.origin
   const jwt = await createVapidJwt(aud)
 
-  // Encrypt per RFC 8291. If this subscription's keys are corrupt, fall back to an empty push —
-  // the service worker shows its generic notification, which beats dropping the alert.
+  // Encrypt per RFC 8291. Corrupt receiver keys invalidate this device subscription.
   let body: Uint8Array | null = null
   if (payload) {
     try {
       body = await encryptWebPushPayload({ p256dh: subscription.p256dh, auth: subscription.auth }, payload)
-    } catch (_) {
-      body = null
-    }
+    } catch (_) { return 'gone' }
   }
 
   const headers: Record<string, string> = {
     authorization: `vapid t=${jwt}, k=${VAPID_PUBLIC_KEY}`,
-    ttl: '3600',
+    ttl: String(Math.max(0, Math.min(3600, payload && JSON.parse(payload).expiresAt
+      ? Math.floor((new Date(JSON.parse(payload).expiresAt).getTime() - Date.now()) / 1000) : 3600))),
     urgency: delivery.kind === 'reminder' ? 'normal' : 'high',
   }
   if (body) {
@@ -394,9 +405,10 @@ async function deliverWebPush(
     method: 'POST',
     headers,
     body: body ? (body as unknown as BodyInit) : undefined,
+    signal: AbortSignal.timeout(10000),
   })
   if (response.status === 404 || response.status === 410) return 'gone'
-  if (!response.ok) throw new Error(`Web Push failed: ${response.status} ${await response.text()}`)
+  if (!response.ok) throw new Error(`Web Push failed: ${response.status}`)
   return 'ok'
 }
 
@@ -454,66 +466,109 @@ async function createVapidJwt(aud: string) {
   return `${input}.${bytesToBase64Url(new Uint8Array(signature))}`
 }
 
+const cors = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET, POST, OPTIONS', 'Access-Control-Allow-Headers': 'authorization, apikey, content-type, x-client-info', 'Cache-Control': 'no-store' }
+
 Deno.serve(async (request) => {
+  // Public configuration only. Private keys, addresses, recipients and queue contents never leave.
+  if (request.method === 'OPTIONS') return new Response(null, { headers: cors })
+  if (request.method === 'GET') {
+    const enabled = Deno.env.get('NOTIFICATIONS_ENABLED') === 'true'
+    return Response.json({ enabled, email: enabled && Boolean(RESEND_API_KEY && EMAIL_FROM),
+      push: enabled && Boolean(VAPID_PUBLIC_KEY && VAPID_PRIVATE_KEY), vapidPublicKey: VAPID_PUBLIC_KEY }, { headers: cors })
+  }
+  let ticket: string | null = null
+  let diagnostics = false
+  let testEmail = false
   const rejected = await authorizeMaintenance(request, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY'))
-  if (rejected) return rejected
-  // Design/template deployment never turns delivery on. Enable after opt-in and sender tests.
-  if (Deno.env.get('NOTIFICATIONS_ENABLED') !== 'true') return Response.json({ ok: true, paused: true })
+  if (rejected) {
+    if (request.method !== 'POST') return rejected
+    const body = await request.json().catch(() => null)
+    if (!body || typeof body.ticket !== 'string' || !/^[0-9a-f-]{36}$/i.test(body.ticket)) return rejected
+    const { data, error } = await supabase.from('maintenance_hydration_requests')
+      .update({ claimed_at: new Date().toISOString(), status: 'running' })
+      .eq('id', body.ticket).eq('worker', 'notifications').is('claimed_at', null)
+      .gt('created_at', new Date(Date.now() - 180000).toISOString()).select('id,payload').maybeSingle()
+    if (error || !data) return rejected
+    ticket = data.id
+    diagnostics = data.payload?.diagnostics === true
+    testEmail = diagnostics && data.payload?.testEmail === true
+  }
+  if (diagnostics) {
+    let resend: Record<string, unknown> = { configured: Boolean(RESEND_API_KEY) }
+    if (RESEND_API_KEY) {
+      const response = await fetch('https://api.resend.com/domains', {
+        headers: { Authorization: `Bearer ${RESEND_API_KEY}` }, signal: AbortSignal.timeout(10000),
+      })
+      const body = await response.json().catch(() => null)
+      resend = { configured: true, httpStatus: response.status,
+        domains: (body?.data ?? []).map((d: { name: string; status: string }) => ({ name: d.name, status: d.status })) }
+    }
+    let testResult: Record<string, unknown> | null = null
+    if (testEmail && RESEND_API_KEY && EMAIL_FROM) {
+      // Fixed provider simulator address: this check cannot target a real fan or arbitrary inbox.
+      const event = { title: 'Silbo notification delivery check', starts_at: '2030-01-01T20:00:00Z', timezone: 'America/Toronto' }
+      const manageUrl = `${APP_URL}/settings/alerts`
+      const email = renderSilboAlertEmail({ appUrl: APP_URL, event, manageUrl, kind: 'reminder',
+        copy: alertCopyFor('reminder', event, manageUrl), displayTimezone: 'America/Toronto' })
+      const response = await fetch(RESEND_ENDPOINT, { method: 'POST',
+        headers: { Authorization: `Bearer ${RESEND_API_KEY}`, 'Content-Type': 'application/json', 'Idempotency-Key': `silbo-diagnostic-${ticket}` },
+        body: JSON.stringify({ from: EMAIL_FROM, to: ['delivered@resend.dev'], subject: email.subject, html: email.html, text: email.text }),
+        signal: AbortSignal.timeout(10000) })
+      const result = await response.json().catch(() => null)
+      testResult = { httpStatus: response.status, accepted: response.ok, id: result?.id ?? null }
+    }
+    let vapidSignatureValid = false
+    if (VAPID_PUBLIC_KEY && VAPID_PRIVATE_KEY) {
+      const jwt = await createVapidJwt('https://web.push.apple.com')
+      const parts = jwt.split('.')
+      const key = await crypto.subtle.importKey('raw', base64UrlToBytes(VAPID_PUBLIC_KEY), { name: 'ECDSA', namedCurve: 'P-256' }, false, ['verify'])
+      vapidSignatureValid = await crypto.subtle.verify({ name: 'ECDSA', hash: 'SHA-256' }, key,
+        base64UrlToBytes(parts[2]), new TextEncoder().encode(`${parts[0]}.${parts[1]}`))
+    }
+    return finish({ ok: true, diagnostics: true, enabled: Deno.env.get('NOTIFICATIONS_ENABLED') === 'true',
+      emailSenderConfigured: Boolean(EMAIL_FROM), pushConfigured: Boolean(VAPID_PUBLIC_KEY && VAPID_PRIVATE_KEY), vapidSignatureValid, resend, testResult })
+  }
+  async function finish(result: Record<string, unknown>, status = 200) {
+    if (ticket) await supabase.from('maintenance_hydration_requests').update({
+      finished_at: new Date().toISOString(), status: status >= 400 ? 'failed' : 'success', result,
+    }).eq('id', ticket)
+    return Response.json(result, { status, headers: cors })
+  }
+  if (Deno.env.get('NOTIFICATIONS_ENABLED') !== 'true') return finish({ ok: true, paused: true })
   const { data: materialized, error: materializeError } = await supabase.rpc('materialize_reminders')
-  if (materializeError) {
-    return Response.json({ ok: false, error: String(materializeError.message) }, { status: 500 })
-  }
-
-  const { data: materializedChanges, error: changeMaterializeError } = await supabase.rpc(
-    'materialize_change_notifications',
-  )
-  if (changeMaterializeError) {
-    return Response.json({ ok: false, error: String(changeMaterializeError.message) }, { status: 500 })
-  }
-
-  const { data: claimed, error: claimError } = await supabase.rpc('claim_due_notifications')
-  if (claimError) {
-    return Response.json({ ok: false, error: String(claimError.message) }, { status: 500 })
-  }
-
-  let sent = 0
-  let failed = 0
-  let skipped = 0
-
-  let emailsSent = 0
+  if (materializeError) return finish({ ok: false, error: materializeError.message }, 500)
+  const { data: materializedChanges, error: changeError } = await supabase.rpc('materialize_change_notifications')
+  if (changeError) return finish({ ok: false, error: changeError.message }, 500)
+  const { data: claimed, error: claimError } = await supabase.rpc('claim_due_notifications', { batch_size: 50 })
+  if (claimError) return finish({ ok: false, error: claimError.message }, 500)
+  let sent = 0, failed = 0, skipped = 0, retried = 0, emailsSent = 0
   for (const delivery of (claimed ?? []) as Delivery[]) {
     try {
-      if (delivery.channel === 'push') {
-        await sendPushNotification(delivery)
-      } else {
-        // Stay under Resend's 5/s cap when a batch of email alerts comes due together.
-        if (emailsSent > 0) await sleep(220)
-        emailsSent += 1
+      const { data: allowed, error } = await supabase.rpc('notification_dispatch_allowed', { delivery_id: delivery.id })
+      if (error) throw new RetryDelivery('Could not verify current alert preferences')
+      if (!allowed) throw new SkipDelivery('No current alert consent')
+      if (delivery.channel === 'push') await sendPushNotification(delivery)
+      else {
+        // Resend's default account limit is 2 requests/second.
+        if (emailsSent++ > 0) await sleep(600)
         await sendReminderEmail(delivery)
       }
-      await supabase
-        .from('notification_deliveries')
-        .update({ status: 'sent', sent_at: new Date().toISOString(), error: null })
-        .eq('id', delivery.id)
-      sent += 1
+      const { error: saveError } = await supabase.from('notification_deliveries')
+        .update({ status: 'sent', sent_at: new Date().toISOString(), error: null }).eq('id', delivery.id)
+      if (saveError) throw new RetryDelivery('Could not record accepted delivery')
+      sent++
     } catch (error) {
       const isSkip = error instanceof SkipDelivery
-      await supabase
-        .from('notification_deliveries')
-        .update({ status: isSkip ? 'skipped' : 'failed', error: errorMessage(error) })
-        .eq('id', delivery.id)
-      if (isSkip) skipped += 1
-      else failed += 1
+      const retry = error instanceof RetryDelivery && delivery.attempts < 3
+      const { error: saveError } = await supabase.from('notification_deliveries').update({
+        status: isSkip ? 'skipped' : retry ? 'pending' : 'failed', error: errorMessage(error),
+        ...(retry ? { scheduled_for: new Date(Date.now() + delivery.attempts * 120000).toISOString() } : {}),
+      }).eq('id', delivery.id)
+      if (saveError) return finish({ ok: false, error: 'Could not record delivery result', sent, failed, skipped, retried }, 500)
+      if (isSkip) skipped++
+      else if (retry) retried++
+      else failed++
     }
   }
-
-  return Response.json({
-    ok: true,
-    materialized,
-    materializedChanges,
-    claimed: claimed?.length ?? 0,
-    sent,
-    failed,
-    skipped,
-  })
+  return finish({ ok: failed === 0, materialized, materializedChanges, claimed: claimed?.length ?? 0, sent, failed, skipped, retried })
 })

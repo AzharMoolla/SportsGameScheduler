@@ -34,3 +34,18 @@ Owner requested Google, Apple if available, useful additional providers, and imp
 ## Deployment
 
 Published the tested sign-in UI, push navigation and brand assets to silbosports.com (Cloudflare version f75a19f7-5b7e-40e3-b184-8d84cf3a5139). Deployed notifications version 1 to the restored Supabase project with JWT/service authorization and default-off dispatch. Unauthenticated POST returns 401. No notification cron exists. Account templates remain local until SMTP is configured; Google/Apple/Microsoft remain disabled pending owner setup.
+
+## 2026-10-13 verification
+
+Public Auth settings still report Google, Apple and Microsoft disabled; email is enabled and confirmation is required. The correct project SMTP dashboard still has custom SMTP switched off. Google Auth Platform pages for Silbo Sports fail to load after one retry, so Google-side consent/client completion could not be verified. The application implementation is shipped, but provider activation and branded email delivery remain open. No secrets read, email sent or notification jobs enabled.
+
+
+### Saved configuration inventory
+
+Dashboard metadata confirms THESPORTSDB_API_KEY, PANDASCORE_TOKEN, RESEND_API_KEY and APISPORTS_KEY are saved as Edge Function secrets. These do not populate Auth provider or SMTP settings. Google provider fields contain saved entries, but credential validity has not been verified; leave disabled pending review and an actual login check. Custom SMTP sender, sender name, host, username and password are empty. No secret values revealed or configuration saved during this inventory.
+
+## 2026-10-22 production acceptance update
+
+Historical disabled-delivery statements above are superseded. Verified Silbo domain, restricted Resend sending key and Auth SMTP are configured. Production Site URL and redirect allowlist replace the old localhost values. Owner magic-link login completed; all eight supported reminder/change email kinds reached the authorized inbox. Auth template editors were cleaned to remove appended default content; only confirmation/magic-link workflows were exercised, not a real change of the owner's email or credentials.
+
+Browser push registration and opt-out succeeded. Google accepted two encrypted QA pushes after an exact-host Chromium staging compatibility fix (notification worker v11); visible OS receipt remains a separate owner confirmation. Google Calendar imported a private schedule; stable UID, version changes and cancellation were verified at the feed endpoint, while Google's later polling was not proven. All QA alerts, device subscription, calendar subscription, feed, league, follows and temporary Fan access were removed; the revoked URL returns 404 and the owner account is unpaid again. No marketing permission or SMS enrollment was inferred.

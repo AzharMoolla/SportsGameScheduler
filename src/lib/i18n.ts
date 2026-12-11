@@ -51,7 +51,7 @@ const english: Messages = {
   'home.export.notesTitle': 'Notes text',
   'home.export.notesBody': 'Tidy plain text, grouped by day, for notes, email, or planning with the family.',
   'home.export.alertsTitle': 'Calendar reminders',
-  'home.export.alertsBody': 'Include reminders in an ICS download or live subscription. Email and push delivery are not enabled yet.',
+  'home.export.alertsBody': 'Calendar reminders work with one-time downloads. Silbo Fan adds managed email and push alerts plus live calendar sync.',
   'explore.title': 'Sports directory',
   'explore.body': 'Browse supported sport families, live coverage status, and source-readiness notes as new leagues come online.',
   'explore.live': 'Live',

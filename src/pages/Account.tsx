@@ -7,6 +7,8 @@ import { getSupabaseClient } from '../lib/supabase'
 import { resolveFollowLabels, type FollowLabel } from '../data/alerts'
 import { loadRemoteFeeds } from '../data/feeds'
 import { localeOptions } from '../lib/i18n'
+import { FanPlanBanner } from '../components/FanPlanBanner'
+import { useFanAccess } from '../lib/useFanAccess'
 
 // Account basics (account plan Phase 5): show who you are, what you've followed, and give a clear
 // path to export your data and delete your account (GDPR). Sign-in itself stays in the header
@@ -17,6 +19,7 @@ const LOCAL_KEYS = ['mp.follows', 'mp.prefs', 'mp.feeds', 'mp.customLeagues']
 export function AccountPage() {
   const { auth, prefs, follows, followedTeams, followedLeagueIds, followedCompetitorIds } = useAppState()
   const navigate = useNavigate()
+  const fanAccess = useFanAccess()
   const [labels, setLabels] = useState<FollowLabel[]>([])
   const [feedCount, setFeedCount] = useState<number | null>(null)
   const [confirming, setConfirming] = useState(false)
@@ -35,7 +38,7 @@ export function AccountPage() {
     getSupabaseClient().then(async (supabase) => {
       if (!supabase || !userId || cancelled) return
       const [resolved, feeds] = await Promise.all([
-        resolveFollowLabels(supabase, followedLeagueIds, followedCompetitorIds),
+        resolveFollowLabels(supabase, follows),
         loadRemoteFeeds(supabase, userId),
       ])
       if (cancelled) return
@@ -119,6 +122,8 @@ export function AccountPage() {
         </div>
       </header>
 
+      {fanAccess.allowed ? <Panel><PanelHeading title="Silbo Fan" subtitle="Your Fan access is active." /><Link to="/pricing" className="font-semibold text-primary underline">Manage your subscription</Link></Panel> : <FanPlanBanner title="Your schedule, with a little backup." />}
+
       <Panel>
         <PanelHeading title="Profile" subtitle="Your sign-in and display settings." />
         <dl className="grid grid-cols-1 gap-3 text-sm sm:grid-cols-2">
@@ -197,7 +202,7 @@ export function AccountPage() {
         <PanelHeading title="Delete account" subtitle="Permanently remove your account and all associated data." />
         <p className="mb-3 flex items-start gap-2 text-sm text-ink/65">
           <AlertTriangle size={16} className="mt-0.5 shrink-0 text-flap-chg" aria-hidden="true" />
-          This deletes your profile, follows, calendar feeds, alert preferences, and custom leagues. It can&apos;t be undone.
+          This cancels your Fan billing and deletes your profile, follows, calendar feeds, alert preferences, and custom leagues. It can&apos;t be undone. Stripe may retain payment records.
           Consider <Link to="/exports" className="text-primary underline">exporting your schedule</Link> first.
         </p>
         {!confirming ? (

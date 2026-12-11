@@ -1,4 +1,14 @@
-# Data inventory — restoration baseline
+# Data inventory — current update 2026-10-22
+
+23 October: isolated Stripe acceptance completed using disposable Auth identities, false-livemode billing rows and test clocks. All disposable users/subscriptions are removed. The service-role-only QA run stores synthetic resource IDs and results; no card details, credentials or bearer sessions. Minimal test webhook receipts remain for audit. The QA webhook is disabled and the completed run rejects mutations. Live checkout remains off for remaining release checks. See [current evidence](releases/2026-10-23-billing-acceptance.md).
+
+The 22 October billing/notification update supersedes historical disabled/future statements below. No card number or security code enters Silbo storage: Stripe-hosted Checkout/portal handles payment details. Supabase stores user-to-customer IDs, subscription/price/status/paid-through state, minimal webhook receipts and short-lived serialized checkout attempts. Users can manage/cancel through the portal; deletion first cancels pending/renewable billing before Auth removal. Real payment/deletion lifecycle acceptance remains pending, so public checkout is off.
+
+Auth SMTP and user-requested reminders use a domain-restricted Resend sending key. A real owner login and eight alert kinds reached the authorized inbox. Profile timezone determines displayed reminder time. Email/push choices are explicit, transactional and per follow, with server-controlled activation timestamps per channel; they do not imply marketing consent. Private custom schedules normalize to private events for owner-only delivery. Device endpoint/key material remains server-side with RLS; browsers grant permission separately. Calendar tokens are hashed; users can revoke/pause feeds, including after paid access expires. Temporary test access, fixtures, subscriptions and bearer URL files were removed after acceptance checks.
+
+Pricing requests a coarse ISO country suggestion from Cloudflare and dated public exchange rates from the backend. No GPS, account identity or calendar data is sent to the Bank of Canada. Currency preference is stored locally; estimates do not change the USD charge. No new analytics/pixels were added. Delivery records are bounded to 30 days and dispatch logs to 14 days; user-content recovery and complete processor/log retention remain release checks. The current Free database has no automatic backup service. Disposable QA fixtures and access must be removed after tests; test emails may remain in the owner's inbox.
+
+## Historical restoration inventory
 
 2026-10-07. Categories reflect application source and restored database. The old database, including 11 accounts, was deleted. They cannot be recovered from schema/configuration snapshots. Public provider data and synthetic feed isolation/update checks are verified; real account flows and recovery remain unverified.
 
@@ -12,7 +22,7 @@
 | Reminder email / push subscriptions | User-requested alerts | Supabase, Resend, browser push providers | Verify opt-in, cancellation, account deletion propagation and stale-endpoint cleanup; do not infer marketing permission. |
 | Requests / operational logs | Reliability and security | Supabase and Cloudflare | Region, contents, redaction and retention are unverified. Define bounded retention before launch. |
 | Provider/service credentials | Server ingestion and delivery | Local private environment / Supabase secrets | Never client bundle or Git. Upload only to intended project, restrict access and rotate lost/obsolete credentials. |
-| Payments | Future support / premium | Not implemented | Define benefits, processor, cancellation and data flows if this feature is approved. No card data is currently required by the app. |
+| Payments | Approved Fan subscriptions | Stripe payment details; Supabase minimal billing state | Implemented with public checkout disabled pending payment lifecycle acceptance; see current update above. |
 
 Outstanding decisions: actual hosting regions and cross-border flows; retention periods per category; deletion/export coverage; recovery for user-created data; permitted provider/image use. Do not invent retention periods or claim legal compliance.
 

@@ -5,6 +5,7 @@ import type { SignInProvider } from '../lib/authProviders'
 
 export type AppState = {
   follows: Follow[]
+  syncError?: string
   toggleFollow: (follow: Follow) => void
   followedTeams: string[]
   followedEventIds: string[]

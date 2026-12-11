@@ -121,6 +121,13 @@ export default {
 
     if (request.method === 'GET' || request.method === 'HEAD') {
       const { pathname } = requestUrl
+      if (pathname === '/api/display-country') {
+        // Coarse edge country only; no GPS permission or IP is returned/stored.
+        const country = (request as Request & { cf?: { country?: unknown } }).cf?.country
+        return Response.json({ country: typeof country === 'string' && /^[A-Z]{2}$/.test(country) ? country : null }, {
+          headers: { 'Cache-Control': 'private, no-store', 'X-Robots-Tag': 'noindex' },
+        })
+      }
       const entity =
         idFrom(pathname, 'events', 'event') ??
         idFrom(pathname, 'leagues', 'league') ??

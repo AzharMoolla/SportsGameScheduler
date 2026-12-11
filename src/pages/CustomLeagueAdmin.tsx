@@ -25,7 +25,7 @@ import {
 export function CustomLeagueAdminPage() {
   const { leagueId } = useParams()
   const navigate = useNavigate()
-  const { auth } = useAppState()
+  const { auth, follows, toggleFollow } = useAppState()
   const userId = auth.user?.id
   const [league, setLeague] = useState<CustomLeague | undefined>(() =>
     getCustomLeagues().find((item) => item.id === leagueId),
@@ -228,6 +228,10 @@ export function CustomLeagueAdminPage() {
           </div>
         </div>
         <div className="flex flex-wrap gap-2">
+          <Button variant="subtle" onClick={() => toggleFollow({ targetType: 'custom_league', targetId: league.id, intent: 'track' })}>
+            {follows.some(f => f.targetType === 'custom_league' && f.targetId === league.id && f.intent === 'track') ? 'Following league' : 'Follow league'}
+          </Button>
+          <Link to="/settings/alerts" className="inline-flex items-center px-3 text-sm font-bold text-primary underline">Manage alerts</Link>
           <Button variant={league.shareEnabled === false ? 'ghost' : 'subtle'} onClick={toggleShare}>
             {league.shareEnabled === false ? 'Enable share' : 'Disable share'}
           </Button>

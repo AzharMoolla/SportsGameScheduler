@@ -15,6 +15,7 @@ import { Link } from 'react-router-dom'
 import { useAppState } from '../app/state-context'
 import { GlobalEventBoard, PosterFeatureStrip } from '../components/PosterMotifs'
 import { GlobalSearch } from '../components/GlobalSearch'
+import { FanPlanBanner } from '../components/FanPlanBanner'
 import { LinkButton, Panel, PanelHeading } from '../components/ui'
 import { filterMatchesForTeams, filterUpcomingMatches, useMatches } from '../data/liveMatches'
 import { dedupeSpotlightBySport, useSpotlightEvents } from '../data/spotlight'
@@ -112,6 +113,8 @@ export function HomePage() {
           </Link>
         </Panel>
       </section>
+
+      <FanPlanBanner />
 
       <div className="home-board hidden sm:block" data-home-section="world-board">
         <GlobalEventBoard events={spotlightBySport} variant="room" />

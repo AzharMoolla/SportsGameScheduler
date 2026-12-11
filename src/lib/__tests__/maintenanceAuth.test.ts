@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { authorizeMaintenance } from '../../../supabase/functions/_shared/maintenance-auth.ts'
+import { authorizeMaintenance } from '../../../supabase/functions/_shared/maintenance-auth'
 
 function request(token?: string, method = 'POST') {
   return new Request('https://example.test/job', { method, headers: token ? { Authorization: `Bearer ${token}` } : {} })
@@ -21,4 +21,15 @@ describe('maintenance authorization', () => {
   it('rejects accidental reads even with valid credentials', async () => {
     expect((await authorizeMaintenance(request('server-only', 'GET'), 'server-only'))?.status).toBe(405)
   })
+})
+
+it('allows only the configured server credential, including the new default key format', async () => {
+  const req = (headers: Record<string, string>) => new Request('https://example.invalid/admin', { method: 'POST', headers })
+  expect(await authorizeMaintenance(req({ authorization: 'Bearer service-secret' }), 'service-secret')).toBeNull()
+  expect(await authorizeMaintenance(req({ apikey: 'sb_secret_example' }), 'service-secret','sb_secret_example')).toBeNull()
+  const rejectedHeaders: Record<string, string>[] = [{}, { authorization: 'Bearer ordinary-user-jwt' }, { apikey: 'sb_publishable_example' }, { apikey: 'sb_secret_wrong' }]
+  for (const headers of rejectedHeaders) {
+    expect((await authorizeMaintenance(req(headers), 'service-secret','sb_secret_example'))?.status).toBe(401)
+  }
+  expect((await authorizeMaintenance(req({ apikey: 'sb_secret_example' }), 'service-secret'))?.status).toBe(401)
 })

@@ -6,7 +6,7 @@ import type { Follow, Preferences } from '../lib/store'
 // into user_follows and preferences into profiles, and merge anything created locally first.
 
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i
-const DB_TARGET_TYPES = new Set(['sport', 'league', 'competitor', 'event', 'custom_league'])
+const DB_TARGET_TYPES = new Set(['sport', 'league', 'team', 'competitor', 'event', 'custom_league'])
 
 // Only follows that reference a real DB entity (uuid id) can live in user_follows.target_id.
 // World Cup "team" follows use country-name string ids and stay local-only for now.
@@ -15,14 +15,15 @@ export function isDbFollow(follow: Follow): boolean {
 }
 
 function sameFollow(a: Follow, b: Follow): boolean {
-  return a.targetType === b.targetType && a.targetId === b.targetId
+  return a.targetType === b.targetType && a.targetId === b.targetId && a.intent === b.intent
 }
 
 export async function loadRemoteFollows(supabase: SupabaseClient, userId: string): Promise<Follow[]> {
-  const { data } = await supabase
+  const { data, error } = await supabase
     .from('user_follows')
     .select('target_type, target_id, intent')
     .eq('user_id', userId)
+  if (error) throw error
   return (data ?? []).map((row) => ({
     targetType: row.target_type as Follow['targetType'],
     targetId: row.target_id as string,
@@ -32,20 +33,23 @@ export async function loadRemoteFollows(supabase: SupabaseClient, userId: string
 
 export async function pushFollow(supabase: SupabaseClient, userId: string, follow: Follow): Promise<void> {
   if (!isDbFollow(follow)) return
-  await supabase.from('user_follows').upsert(
+  const { error } = await supabase.from('user_follows').upsert(
     { user_id: userId, target_type: follow.targetType, target_id: follow.targetId, intent: follow.intent },
-    { onConflict: 'user_id,target_type,target_id' },
+    { onConflict: 'user_id,target_type,target_id,intent' },
   )
+  if (error) throw error
 }
 
 export async function removeFollow(supabase: SupabaseClient, userId: string, follow: Follow): Promise<void> {
   if (!isDbFollow(follow)) return
-  await supabase
+  const { error } = await supabase
     .from('user_follows')
     .delete()
     .eq('user_id', userId)
     .eq('target_type', follow.targetType)
     .eq('target_id', follow.targetId)
+    .eq('intent', follow.intent)
+  if (error) throw error
 }
 
 // On sign-in: union remote follows with local DB-eligible follows, push the local-only ones up,
@@ -59,10 +63,11 @@ export async function mergeFollowsOnSignIn(
   const localDbEligible = localFollows.filter(isDbFollow)
   const localOnly = localDbEligible.filter((l) => !remote.some((r) => sameFollow(r, l)))
   if (localOnly.length) {
-    await supabase.from('user_follows').upsert(
+    const { error } = await supabase.from('user_follows').upsert(
       localOnly.map((f) => ({ user_id: userId, target_type: f.targetType, target_id: f.targetId, intent: f.intent })),
-      { onConflict: 'user_id,target_type,target_id' },
+      { onConflict: 'user_id,target_type,target_id,intent' },
     )
+    if (error) throw error
   }
   // Keep non-DB (team/WC) local follows, plus the unified DB set (remote ∪ localOnly).
   const localNonDb = localFollows.filter((f) => !isDbFollow(f))
@@ -70,11 +75,12 @@ export async function mergeFollowsOnSignIn(
 }
 
 export async function loadRemotePrefs(supabase: SupabaseClient, userId: string): Promise<Partial<Preferences> | null> {
-  const { data } = await supabase
+  const { data, error } = await supabase
     .from('profiles')
     .select('default_timezone, default_city, locale, hour12, region_code, broadcast_region')
     .eq('user_id', userId)
     .maybeSingle()
+  if (error) throw error
   if (!data) return null
   const prefs: Partial<Preferences> = {}
   if (data.default_timezone) prefs.timezone = data.default_timezone
@@ -87,7 +93,7 @@ export async function loadRemotePrefs(supabase: SupabaseClient, userId: string):
 }
 
 export async function saveRemotePrefs(supabase: SupabaseClient, userId: string, prefs: Preferences): Promise<void> {
-  await supabase.from('profiles').upsert(
+  const { error } = await supabase.from('profiles').upsert(
     {
       user_id: userId,
       default_timezone: prefs.timezone,
@@ -100,4 +106,5 @@ export async function saveRemotePrefs(supabase: SupabaseClient, userId: string, 
     },
     { onConflict: 'user_id' },
   )
+  if (error) throw error
 }

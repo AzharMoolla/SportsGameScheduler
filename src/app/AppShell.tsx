@@ -56,6 +56,7 @@ const footerLinks = [
   { to: '/custom-leagues', label: 'Create League' },
   { to: '/settings/alerts', label: 'Alerts' },
   { to: '/account', label: 'Account' },
+  { to: '/pricing', label: 'Silbo Fan' },
   { to: '/blog', label: 'Blog' },
   { to: '/about', label: 'About' },
   { to: '/how-it-works', label: 'How it works' },
@@ -161,7 +162,7 @@ export function AppShell() {
   // Theme follows the sport in the URL where there is one; the root uses a neutral all-sports mood.
   const { sportKey } = useParams()
   const location = useLocation()
-  const { prefs, surfaceMode, setPrefs, follows } = useAppState()
+  const { prefs, surfaceMode, setPrefs, follows, syncError } = useAppState()
   const spotlightEvents = useSpotlightEvents(prefs.regionCode)
   const footerSpotlightEvents = useMemo(() => dedupeSpotlightBySport(spotlightEvents), [spotlightEvents])
   // First-run onboarding: only for a brand-new visitor (no prior pass, nothing followed yet).
@@ -232,6 +233,7 @@ export function AppShell() {
           : <VenueBackground key={location.pathname} backgroundId={backgroundId} light={programMode} />}
 
         <main id="main-content" tabIndex={-1} className={`page-scene page-scene-${pageScene} relative z-[1] isolate mx-auto w-full max-w-[1460px] px-4 pb-28 pt-5 lg:py-6`}>
+          {syncError && <p role="alert" className="mb-4 rounded-lg border border-amber-600/40 bg-surface p-3 text-sm text-ink">{syncError}</p>}
           <div className="page-scene-content relative z-[1]">
             {pageScene === 'home' && <LiveTicker />}
             <Outlet />
@@ -259,7 +261,7 @@ export function AppShell() {
             </div>
           </div>
           <MediaCredits />
-          <p className="mt-3 text-xs text-ink/60">Public beta: coverage varies by sport and country. Email and push delivery remain paused; use calendar reminders.</p>
+          <p className="mt-3 text-xs text-ink/60">Public beta: coverage varies by sport and country. Set up optional email, push or calendar reminders in Alerts.</p>
         </footer>
 
         <MobileNav locale={prefs.locale} />

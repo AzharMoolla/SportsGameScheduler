@@ -710,7 +710,7 @@ export function MySchedulePage() {
     const minutes = flow.answers.reminder_timing === '15_minutes' ? 15 : flow.answers.reminder_timing === '1_day' ? 1440 : 60
     const events = (flow.answers.reminder_scope === 'visible_matches' ? liveSchedule : myEvents.events)
     downloadBlob(createMultiSportIcsBlob(events, { reminderMinutes: [minutes] }), exportFilename('reminders', 'ics'))
-    setMessage('Calendar downloaded with reminders. Import it into your calendar to receive them. Email and push alerts are not enabled.')
+    setMessage('Calendar downloaded with reminders. Import it into your calendar to receive them. Manage email and push separately in alert settings.')
   }
 
   function finalActionLabel() {

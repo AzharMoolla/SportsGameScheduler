@@ -36,6 +36,7 @@ export type CalendarFeed = {
   filters: {
     teams?: string[]
     sportKey?: string
+    sportIds?: string[]
     leagueIds?: string[]
     competitorIds?: string[]
     eventIds?: string[]

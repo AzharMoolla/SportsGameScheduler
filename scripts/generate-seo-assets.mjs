@@ -9,6 +9,13 @@ const origin = process.env.SILBO_SEO_ORIGIN ?? 'https://silbosports.com'
 
 const staticRoutes = [
   {
+    path: '/pricing',
+    title: 'Silbo Fan plans — US$5 monthly or US$25 yearly',
+    description: 'Built in Canada for sports fans everywhere. Compare free schedules with Silbo Fan reminders and live calendar sync. Save US$35 with annual billing.',
+    priority: '0.6',
+    changefreq: 'monthly',
+  },
+  {
     path: '/',
     title: 'Silbo Sports - every game, in your calendar',
     description:

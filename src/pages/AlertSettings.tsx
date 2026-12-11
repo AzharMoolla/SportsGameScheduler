@@ -5,8 +5,11 @@ import { useAppState } from '../app/state-context'
 import { Badge, Button, EmptyState, Panel } from '../components/ui'
 import { SignUpNudge } from '../components/SignUpNudge'
 import { getSupabaseClient } from '../lib/supabase'
-import { disableBrowserPush, enableBrowserPush, pushSupported, vapidPublicKey } from '../lib/push'
+import { configurePush, disableBrowserPush, enableBrowserPush, pushSupported } from '../lib/push'
 import {
+  alertKey,
+  loadAlertAvailability,
+  type AlertAvailability,
   defaultAlertPref,
   deleteAlertPreference,
   loadAlertPreferences,
@@ -16,6 +19,8 @@ import {
   type FollowLabel,
 } from '../data/alerts'
 import { ALERT_KIND_COPY } from '../../supabase/functions/_shared/alert-copy'
+import { useFanAccess } from '../lib/useFanAccess'
+import { FanFeatureGate } from '../components/FanFeatureGate'
 
 const LEAD_OPTIONS = [
   { value: 15, label: '15 min before' },
@@ -46,19 +51,25 @@ const ALERT_OPTIONS: Array<{
 ]
 
 export function AlertSettingsPage() {
-  const { auth, followedLeagueIds, followedCompetitorIds } = useAppState()
+  const { auth, follows } = useAppState()
+  const fanAccess = useFanAccess()
   const [labels, setLabels] = useState<FollowLabel[]>([])
   const [prefs, setPrefs] = useState<Record<string, AlertChannelPref>>({})
   const [loadedKey, setLoadedKey] = useState('')
   const [message, setMessage] = useState('')
+  const [busy, setBusy] = useState(false)
+  const [availability, setAvailability] = useState<AlertAvailability | null>(null)
+  useEffect(() => {
+    loadAlertAvailability().then(status => { configurePush(status.vapidPublicKey); setAvailability(status) }).catch(() => setMessage('Delivery status is temporarily unavailable. Your saved preferences are unchanged.'))
+  }, [])
   // Permission priming: explain push before triggering the browser's permission prompt, so a
   // user who isn't ready taps "Not now" instead of "Block" (which is sticky and hard to undo).
   const [pushPriming, setPushPriming] = useState<string | null>(null)
 
   const userId = auth.user?.id
   const followKey = useMemo(
-    () => [...followedLeagueIds, ...followedCompetitorIds].sort().join(','),
-    [followedLeagueIds, followedCompetitorIds],
+    () => follows.map(f => alertKey(f.targetType, f.targetId)).sort().join(','),
+    [follows],
   )
   const dataKey = userId ? `${userId}|${followKey}` : ''
   const loading = Boolean(userId) && loadedKey !== dataKey
@@ -74,13 +85,18 @@ export function AlertSettingsPage() {
         return
       }
       const [resolved, existing] = await Promise.all([
-        resolveFollowLabels(supabase, followedLeagueIds, followedCompetitorIds),
+        resolveFollowLabels(supabase, follows),
         loadAlertPreferences(supabase, userId),
       ])
       if (cancelled) return
       setLabels(resolved)
-      setPrefs(Object.fromEntries(existing.map((p) => [p.targetId, p])))
+      setPrefs(Object.fromEntries(existing.map((p) => [alertKey(p.targetType, p.targetId), p])))
       setLoadedKey(dataKey)
+    }).catch(() => {
+      if (!cancelled) {
+        setMessage('Could not load alert preferences. Please reload to try again.')
+        setLoadedKey(dataKey)
+      }
     })
     return () => {
       cancelled = true
@@ -89,21 +105,30 @@ export function AlertSettingsPage() {
   }, [dataKey])
 
   async function persist(pref: AlertChannelPref) {
-    setPrefs((current) => ({ ...current, [pref.targetId]: pref }))
-    const supabase = await getSupabaseClient()
-    if (supabase && userId) await saveAlertPreference(supabase, userId, pref)
-    setMessage('Alerts updated.')
+    if (busy) return
+    setBusy(true)
+    try {
+      const supabase = await getSupabaseClient()
+      if (!supabase || !userId) throw new Error('Sign in to save alerts.')
+      await saveAlertPreference(supabase, userId, pref)
+      setPrefs(current => ({ ...current, [alertKey(pref.targetType, pref.targetId)]: pref }))
+      setMessage('Alerts updated.')
+    } catch {
+      setMessage('Could not save alerts. Your previous settings are still in place. Please try again.')
+    } finally { setBusy(false) }
   }
 
   async function disable(label: FollowLabel) {
-    setPrefs((current) => {
-      const next = { ...current }
-      delete next[label.id]
-      return next
-    })
-    const supabase = await getSupabaseClient()
-    if (supabase && userId) await deleteAlertPreference(supabase, userId, label.type, label.id)
-    setMessage('Alerts turned off for that follow.')
+    if (busy) return
+    setBusy(true)
+    try {
+      const supabase = await getSupabaseClient()
+      if (!supabase || !userId) throw new Error('Sign in to save alerts.')
+      await deleteAlertPreference(supabase, userId, label.type, label.id)
+      setPrefs(current => { const next = { ...current }; delete next[alertKey(label.type, label.id)]; return next })
+      setMessage('Alerts turned off for that follow.')
+    } catch { setMessage('Could not turn off alerts. Please try again.') }
+    finally { setBusy(false) }
   }
 
   function toggleEmail(label: FollowLabel, on: boolean) {
@@ -112,20 +137,38 @@ export function AlertSettingsPage() {
   }
 
   async function togglePush(pref: AlertChannelPref, on: boolean) {
-    if (!userId) return
+    if (!userId || busy) return
     try {
       if (on) await enableBrowserPush(userId)
-      else await disableBrowserPush()
+      // A per-follow opt-out must preserve this device's subscription for other follows.
       await persist({ ...pref, pushEnabled: on })
-      setMessage(on ? 'Browser push enabled for this device.' : 'Browser push disabled for this device.')
     } catch (error) {
       setMessage(error instanceof Error ? error.message : 'Browser push could not be updated.')
     }
   }
 
+  async function setDevicePush(on: boolean) {
+    if (!userId || busy) return
+    setBusy(true)
+    try {
+      if (on) await enableBrowserPush(userId)
+      else await disableBrowserPush()
+      setMessage(on ? 'This device can now receive your enabled push alerts.' : 'Push disabled on this device. Your other devices and follow preferences are unchanged.')
+    } catch (error) { setMessage(error instanceof Error ? error.message : 'Could not update this device.') }
+    finally { setBusy(false) }
+  }
+
+  const deliveryNotice = !availability
+    ? 'Checking email and push delivery status…'
+    : !availability.enabled
+      ? 'Email and push delivery are not active yet. You can save your preferences now and use calendar reminders below.'
+      : [availability.email ? 'Email reminders are available.' : 'Email delivery is awaiting sender setup.', availability.push ? 'Push reminders are available on supported devices.' : 'Push delivery is awaiting setup.'].join(' ')
+
   if (!auth.configured) {
     return <EmptyState title="Alerts unavailable" body="Alert settings will appear here once account sync is connected." />
   }
+
+  if (!fanAccess.allowed) return <FanFeatureGate feature="alerts" ready={fanAccess.ready} signedIn={Boolean(auth.user)} />
 
   if (!auth.user) {
     return (
@@ -139,7 +182,7 @@ export function AlertSettingsPage() {
             </p>
           </div>
         </div>
-        <p className="text-sm text-ink/70">Email and push delivery are paused during restoration. Calendar files and subscriptions can include working calendar reminders.</p>
+        <p className="text-sm text-ink/70" role="status">{deliveryNotice}</p>
         <SignUpNudge trigger="alerts" />
         <Link to="/my-schedule">
           <Button variant="ghost">Back to My Schedule</Button>
@@ -150,7 +193,7 @@ export function AlertSettingsPage() {
 
   return (
     <div className="space-y-4">
-      <Panel><p className="text-sm text-ink/70">Email and push delivery are paused during restoration. Preferences can be saved, but no messages will be sent until delivery is enabled and tested. Use calendar reminders for now.</p></Panel>
+      <Panel><p className="text-sm text-ink/70">{deliveryNotice}</p></Panel>
       <div className="flex items-center gap-2">
         <BellRing size={20} className="text-primary" />
         <div>
@@ -175,17 +218,26 @@ export function AlertSettingsPage() {
           </li>
           <li className="flex gap-2">
             <BellRing size={14} className="mt-0.5 shrink-0 text-primary" />
-            <span>We only message you about <strong className="font-semibold text-ink/85">leagues and players you follow</strong> — never marketing. Nothing sends until you switch a follow on below.</span>
+            <span>We only message you about <strong className="font-semibold text-ink/85">sports, leagues, teams and games you follow</strong> — never marketing. Nothing sends until you switch a follow on below.</span>
           </li>
         </ul>
       </Panel>
 
+      <Panel className="space-y-2 text-sm text-ink/70">
+        <p>Push preferences sync to your account. Register each phone or browser that should receive them. On iPhone or iPad, add Silbo to your Home Screen and open it there first.</p>
+        <div className="flex flex-wrap gap-2">
+          <Button disabled={busy || !availability?.push || !pushSupported()} onClick={() => void setDevicePush(true)}>Enable push on this device</Button>
+          <Button variant="ghost" disabled={busy} onClick={() => void setDevicePush(false)}>Disable push on this device</Button>
+        </div>
+      </Panel>
+      <Panel className="space-y-2 text-sm text-ink/70"><p>Calendar reminders work through your calendar app. Choose reminder times when exporting or subscribing to your schedule, then allow notifications in that app. Subscription refresh and reminder support depend on your calendar provider.</p><Link className="font-semibold text-primary underline" to="/calendar">Set up calendar reminders</Link></Panel>
+      {message && <p role="status" className="text-sm font-medium text-primary">{message}</p>}
       {loading ? (
         <p className="board-label py-10 text-center text-ink/50">Loading alerts…</p>
       ) : labels.length === 0 ? (
         <EmptyState
           title="No follows to alert on yet"
-          body="Follow a league or player from any sport, then come back to set reminders."
+          body="Follow a sport, league, team or game, then come back to set reminders."
         >
           <Link to="/explore">
             <Button variant="ghost">Explore sports</Button>
@@ -194,10 +246,10 @@ export function AlertSettingsPage() {
       ) : (
         <>
           {labels.map((label) => {
-            const pref = prefs[label.id]
+            const pref = prefs[alertKey(label.type, label.id)]
             const on = Boolean(pref)
             return (
-              <Panel key={label.id} className="space-y-3">
+              <Panel key={alertKey(label.type, label.id)} className="space-y-3"><fieldset disabled={busy} className="space-y-3">
                 <div className="flex items-center justify-between gap-3">
                   <div className="flex items-center gap-2">
                     <h3 className="font-bold">{label.name}</h3>
@@ -228,29 +280,27 @@ export function AlertSettingsPage() {
                             <Smartphone size={14} className="text-primary" /> Browser push
                           </span>
                           <span className="mt-0.5 block text-xs text-ink/50">
-                            {pushSupported()
-                              ? 'Sends alerts to this browser.'
-                              : vapidPublicKey
-                                ? 'This browser does not support web push.'
-                                : 'Set VITE_VAPID_PUBLIC_KEY plus function VAPID secrets to enable.'}
+                            {availability?.push && pushSupported()
+                              ? 'Enable on each device you want alerts on.'
+                              : 'On iPhone or iPad, add Silbo to your Home Screen and open it there. Push requires a supported browser and active delivery.'}
                           </span>
                         </span>
                         <input
                           type="checkbox"
                           checked={pref.pushEnabled}
-                          disabled={!pushSupported()}
+                          disabled={!pref.pushEnabled && (!availability?.push || !pushSupported())}
                           onChange={(e) => {
                             const wantsOn = e.target.checked
                             const needsPermission =
                               typeof Notification !== 'undefined' && Notification.permission !== 'granted'
-                            if (wantsOn && needsPermission) setPushPriming(label.id)
+                            if (wantsOn && needsPermission) setPushPriming(alertKey(label.type, label.id))
                             else void togglePush(pref, wantsOn)
                           }}
                         />
                       </label>
                     </div>
 
-                    {pushPriming === label.id && (
+                    {pushPriming === alertKey(label.type, label.id) && (
                       <div className="rounded-lg border border-primary/25 bg-primary/8 px-3 py-2.5">
                         <p className="text-sm font-semibold text-ink/85">Enable browser push on this device?</p>
                         <p className="mt-1 text-xs text-ink/55">
@@ -318,10 +368,10 @@ export function AlertSettingsPage() {
                     </div>
                   </div>
                 )}
-              </Panel>
+              </fieldset></Panel>
             )
           })}
-          {message && <p className="text-sm font-medium text-primary">{message}</p>}
+
           <p className="text-xs text-ink/45">
             Changes save instantly to your account and apply across your devices. Alerts fire from the moment a
             followed event's time, venue, lineup, or status changes — Silbo never messages you about anything you

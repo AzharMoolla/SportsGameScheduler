@@ -1,4 +1,12 @@
-# Third parties — restoration inventory
+# Third parties — current update 2026-10-22
+
+Current operational changes supersede the historical disabled/planned entries below. Supabase remains the Canada Central database/Auth/Edge host. Cloudflare serves the published frontend and coarse country suggestion; no additional tracking provider was installed. Resend now sends Supabase Auth and requested sports alerts for verified silbosports.com through a domain-limited sending key. Existing inbound Cloudflare MX records were preserved. Root mail handling did not migrate to Resend.
+
+Cloudflare Email Routing forwards support/privacy and auth/alerts aliases to the pre-existing verified owner inbox; tests for support/privacy were recorded as Forwarded. This is inbound customer correspondence, separate from Resend's outbound transactional delivery. Existing aliases and catch-all were preserved.
+
+Stripe's existing WasFirst live account is now Silbo Sports under the same legal owner. It receives hosted payment/customer/billing data; Supabase holds only IDs and entitlement/event state. Live keys/signing secrets are server-only. Portal, USD prices, charge capability and reconciliation read scopes verify, but checkout is disabled pending lifecycle acceptance. An isolated sandbox is available; no real card was charged. Bank of Canada supplies public rates without fan identity. Calendar consumers receive selected content through a revocable bearer URL; Google import was verified and Google controls polling. Browser push providers receive encrypted payloads and endpoint metadata only after device opt-in. Google accepted two QA pushes after the exact staging-host compatibility fix. SMS has no provider or phone-number collection yet.
+
+## Historical restoration inventory
 
 2026-10-07. The old Supabase database and Cloudflare hosting were deleted. New database schema/configuration and provider data are restored in Canada Central. Cloudflare is resumed with a temporary restoration Worker. The full frontend remains local for review.
 
@@ -10,13 +18,13 @@
 | API-Sports / PandaScore | Server-side sports/esports ingestion | API-Sports key verified on 12 active Free endpoints; near-term basketball, hockey, handball, American football and rugby import added 775 events. Four bounded batches/day enabled; current-season and MMA date restrictions remain. PandaScore operational. No fan identity sent to ingestion providers. See data/apisports-access-2026-10-08.md. |
 | OpenF1 | Public racing schedule/session data | Read-only public feed verified; no fan identity required. |
 | World Athletics / TFRRS / Cricsheet / Openfootball | Supplementary public/experimental ingestion sources | Some probes succeeded; prove coverage, attribution and permitted use before production inclusion. |
-| Resend | Reminder email destination and event content | User added new key; delivery/unsubscribe and retention must be verified before enabling. No outbound reminders enabled. |
+| Resend | Auth and requested reminder email | Operational verified Silbo domain/SMTP; eight real QA alert kinds arrived. See current update above. |
 | Browser push providers | Opt-in push endpoint/key material and notification delivery | Regenerate VAPID credentials; verify opt-in, revocation and endpoint cleanup. |
 | Remote image hosts | Team/league imagery; browser requests expose normal network metadata | Inventory actual hosts, caching and rights before release; they are external requests even without advertising. |
 | Wikimedia Commons thumbnails | Two attributed athlete photos loaded by browsers from thumb.wikimedia.org | Explicit creator/source/CC licence records and footer credits added. Requests expose ordinary IP/network metadata. Broader coverage and local asset rights remain incomplete. |
 | Broadcasters | Direct outbound viewing links | 111 destinations audited 2026-10-08: 107 reachable, four need browser/network follow-up, zero confirmed 404/410 after repairs. Country-level routing improved; no guarantee of postcode-level entitlement. No affiliate commission links intended. |
 | Anthropic | Optional offline blog-drafting script | Not an app runtime feature. Review script inputs and authorization before any use; do not send private user data. |
-| Stripe | Possible future support/premium billing | Planned only; no current payment integration or subscription promises. |
+| Stripe | Fan subscription billing | Implemented; live readiness passes; checkout remains off pending isolated payment lifecycle acceptance. |
 
 Ads and affiliate UI/configuration were removed locally; this has not been deployed. No analytics or tracking provider was added. Re-audit network requests when the restored app is running.
 

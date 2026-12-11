@@ -8,6 +8,8 @@ import { getSupabaseClient } from '../lib/supabase'
 import { useCustomLeagues } from '../data/customLeagues'
 import { mergeFeedsOnSignIn, sha256Hex } from '../data/feeds'
 import { getFeeds, newId, newToken, saveFeeds, type CalendarFeed } from '../lib/store'
+import { useFanAccess } from '../lib/useFanAccess'
+import { FanFeatureGate } from '../components/FanFeatureGate'
 
 // Live subscribed calendars (Objective 6). When signed in, feeds are persisted to Supabase with a
 // hashed token (a DB leak can't reuse the URL) and resolved by the deployed calendar-feed
@@ -23,25 +25,27 @@ function webcalUrl(feed: CalendarFeed) {
 }
 
 export function CalendarFeedsPage({ embedded = false, customLeagueId }: { embedded?: boolean; customLeagueId?: string } = {}) {
-  const { followedLeagueIds, followedCompetitorIds, followedEventIds, prefs, auth } = useAppState()
+  const { follows, followedLeagueIds, followedCompetitorIds, followedEventIds, prefs, auth } = useAppState()
+  const fanAccess = useFanAccess()
   const [feeds, setFeeds] = useState<CalendarFeed[]>(() => getFeeds())
   const [name, setName] = useState('My sports schedule')
   const [includePlaceholders, setIncludePlaceholders] = useState(false)
   const [includeBroadcasts, setIncludeBroadcasts] = useState(false)
+  const [reminderLead, setReminderLead] = useState(60)
   const [message, setMessage] = useState('')
   const [busy, setBusy] = useState(false)
 
   const { leagues } = useCustomLeagues()
   const signedIn = Boolean(auth.user)
   const selectedCustomIds = customLeagueId ? [customLeagueId] : leagues.map(league => league.id)
-  const currentFilters = { leagueIds: customLeagueId ? [] : followedLeagueIds, competitorIds: customLeagueId ? [] : followedCompetitorIds, eventIds: customLeagueId ? [] : followedEventIds, customLeagueIds: selectedCustomIds, reminderMinutes: [60] }
-  const followCount = currentFilters.leagueIds.length + currentFilters.competitorIds.length + currentFilters.eventIds.length + selectedCustomIds.length
+  const currentFilters = { sportIds: customLeagueId ? [] : follows.filter(f => f.targetType === 'sport').map(f => f.targetId), leagueIds: customLeagueId ? [] : followedLeagueIds, competitorIds: customLeagueId ? [] : [...new Set([...followedCompetitorIds, ...follows.filter(f => f.targetType === 'team' && /^[0-9a-f-]{36}$/i.test(f.targetId)).map(f => f.targetId)])], eventIds: customLeagueId ? [] : followedEventIds, customLeagueIds: selectedCustomIds, reminderMinutes: reminderLead < 0 ? [] : [reminderLead] }
+  const followCount = currentFilters.sportIds.length + currentFilters.leagueIds.length + currentFilters.competitorIds.length + currentFilters.eventIds.length + selectedCustomIds.length
 
   // When signed in, the DB is the source of truth. Claim any feed previewed while signed-out into
   // the account, then show the unified server list. Tokens held locally on this device are
   // re-attached so their URL stays copyable; feeds created on another device list without a URL.
   useEffect(() => {
-    if (!auth.user) return
+    if (!auth.user || !fanAccess.allowed) return
     let cancelled = false
     getSupabaseClient().then(async (supabase) => {
       if (!supabase || cancelled) return
@@ -51,7 +55,7 @@ export function CalendarFeedsPage({ embedded = false, customLeagueId }: { embedd
     return () => {
       cancelled = true
     }
-  }, [auth.user])
+  }, [auth.user, fanAccess.allowed])
 
   function persistLocal(next: CalendarFeed[]) {
     saveFeeds(next)
@@ -156,6 +160,8 @@ export function CalendarFeedsPage({ embedded = false, customLeagueId }: { embedd
     finally { setBusy(false) }
   }
 
+  if (!fanAccess.allowed) return <FanFeatureGate feature="calendar" ready={fanAccess.ready} signedIn={Boolean(auth.user)} />
+
   return (
     <div className="space-y-4">
       {!embedded && (
@@ -180,6 +186,12 @@ export function CalendarFeedsPage({ embedded = false, customLeagueId }: { embedd
           {!signedIn && <SignUpNudge trigger="feed" className="mb-3" />}
           <form onSubmit={createFeed} className="space-y-3">
             <Field label="Feed name" value={name} onChange={(e) => setName(e.target.value)} required />
+            <label className="flex items-center justify-between gap-2 text-sm text-ink/70">
+              Calendar reminder
+              <select aria-label="Calendar reminder" value={reminderLead} onChange={e => setReminderLead(Number(e.target.value))} className="rounded-lg border border-primary/20 bg-surface px-2 py-1">
+                <option value={-1}>No reminder</option><option value={15}>15 min before</option><option value={30}>30 min before</option><option value={60}>1 hour before</option><option value={180}>3 hours before</option><option value={1440}>1 day before</option>
+              </select>
+            </label>
             <label className="flex items-center gap-2 text-sm text-ink/70">
               <input
                 type="checkbox"
@@ -227,7 +239,7 @@ export function CalendarFeedsPage({ embedded = false, customLeagueId }: { embedd
                   {!signedIn ? 'Sign in to activate a live URL' : feed.token ? feedUrl(feed) : 'Generate a new URL to subscribe from this device'}
                 </p>
                 <p className="text-xs text-ink/50">
-                  {(feed.filters.leagueIds?.length ?? 0) + (feed.filters.competitorIds?.length ?? 0) + (feed.filters.eventIds?.length ?? 0) + (feed.filters.customLeagueIds?.length ?? 0)} picks - {feed.timezone}
+                  {(feed.filters.sportIds?.length ?? 0) + (feed.filters.leagueIds?.length ?? 0) + (feed.filters.competitorIds?.length ?? 0) + (feed.filters.eventIds?.length ?? 0) + (feed.filters.customLeagueIds?.length ?? 0)} picks - {feed.timezone}
                   {feed.includePlaceholders ? ' - TBD included' : ''}
                 </p>
               </div>

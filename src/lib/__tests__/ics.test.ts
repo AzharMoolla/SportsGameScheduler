@@ -66,6 +66,11 @@ describe('sportEmoji', () => {
   })
 })
 
+test.each(['cancelled', 'postponed', 'finished', 'time_tbd'])('calendar omits alarms for %s events', status => {
+  const ics = serverEventToVevent({ id: 'test', title: 'Game', starts_at: '2026-11-01T12:00:00Z', updated_at: '2026-10-21T12:00:00Z', status, version: 1 }, { reminderMinutes: [15, 60] })
+  expect(ics).not.toContain('BEGIN:VALARM')
+})
+
 describe('createMultiSportIcsBlob', () => {
   async function render(events: LiveEvent[], options?: { reminderMinutes?: number[] }) {
     return (await createMultiSportIcsBlob(events, options).text())

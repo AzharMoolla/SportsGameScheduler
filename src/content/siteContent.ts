@@ -63,15 +63,15 @@ export const faqContent = {
   faqs: [
     {
       q: 'Is Silbo Sports free?',
-      a: 'Yes. Silbo Sports is free to use, with no ads or affiliate promotions.',
+      a: 'Core schedules are free: explore sports, follow teams, see local start times and download a one-time calendar. Silbo Fan adds managed reminders and live calendar sync for US$5/month or US$25/year. Silbo has no ads or affiliate promotions.',
     },
     {
       q: 'Do I need an account?',
-      a: 'No. You can follow teams and build a schedule without signing in — your picks are stored in your browser. Signing in with a magic link or Google syncs your schedule and preferences across your devices and lets you create live calendar subscriptions.',
+      a: 'No. You can follow teams and build a schedule without signing in — your picks are stored in your browser. Signing in syncs your schedule and preferences across devices. Managed alerts and live calendar subscriptions also require an active Silbo Fan plan.',
     },
     {
       q: 'Which sports and leagues are covered?',
-      a: 'Soccer, basketball, American football, hockey, tennis, golf, motorsport, combat sports, baseball, track and field, and the Olympic sports, plus expansion sports such as cricket, rugby, volleyball, handball, cycling, snooker, darts and esports. You can also create custom league schedules for sport that no mainstream provider tracks.',
+      a: 'Browse soccer, basketball, American football, hockey, golf, motorsport, combat sports, baseball, rugby, handball, darts and esports. Other sport pages may have no published fixtures: coverage varies by competition and season, and our Snooker source currently has no upcoming events. Check your teams and games before subscribing. You can also create custom league schedules for sports our providers do not track.',
     },
     {
       q: 'How are start times converted?',
