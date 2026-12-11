@@ -50,8 +50,8 @@ test('country default respects a manual choice made before its response arrives'
   })
   await page.goto('/pricing')
   await expect.poll(() => countryRequests).toBeGreaterThan(0)
-  await page.getByLabel('Display currency').selectOption('GBP')
   const countryResponse = page.waitForResponse('**/api/display-country')
+  await page.getByLabel('Display currency').selectOption('GBP')
   replyCountry()
   await countryResponse
   await expect(page.getByLabel('Display currency')).toHaveValue('GBP')

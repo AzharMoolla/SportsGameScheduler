@@ -63,14 +63,15 @@ function loadDeployedSecretNames() {
   if (!/^[a-z0-9]+$/i.test(projectRef)) return
 
   try {
-    const output = execSync(`npx supabase secrets list --project-ref ${projectRef}`, {
+    const output = execSync(`npx supabase secrets list --project-ref ${projectRef} --output json`, {
       cwd: root,
       encoding: 'utf8',
       stdio: ['ignore', 'pipe', 'ignore'],
       timeout: 60_000,
     })
     const parsed = JSON.parse(output)
-    for (const item of parsed.secrets ?? []) {
+    const items = Array.isArray(parsed) ? parsed : (parsed?.secrets ?? [])
+    for (const item of items) {
       if (item?.name) deployedSecretNames.add(String(item.name))
     }
   } catch (_) {

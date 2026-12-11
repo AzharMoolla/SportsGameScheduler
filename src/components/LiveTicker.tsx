@@ -89,9 +89,12 @@ export function LiveTicker() {
       onFocusCapture={() => { targetSpeed.current = 0 }}
       onBlurCapture={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) targetSpeed.current = NORMAL_SPEED }}
       aria-label="This week's events ticker">
-      <div className="pointer-events-none absolute inset-y-0 left-0 z-10 flex items-center gap-1.5 bg-gradient-to-r from-surface via-surface/95 to-transparent pl-3 pr-8">
-        <Radio size={13} className="text-primary" aria-hidden="true" />
-        <span className="font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-primary">This week</span>
+      <div className="pointer-events-none absolute inset-y-0 left-0 z-10 flex items-stretch">
+        <div className="flex items-center gap-1.5 bg-surface pl-3 pr-2.5">
+          <Radio size={13} className="text-primary" aria-hidden="true" />
+          <span className="font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-primary">This week</span>
+        </div>
+        <div className="w-6 bg-gradient-to-r from-surface to-transparent" aria-hidden="true" />
       </div>
       <div className={reduceMotion ? 'flex w-full gap-2 overflow-x-auto whitespace-nowrap pl-32' : 'flex w-max items-center whitespace-nowrap pl-40'}
         style={reduceMotion ? { transform: 'none' } : undefined} ref={trackRef}>

@@ -74,21 +74,14 @@ function DesktopNav({ locale }: { locale?: string | null }) {
           key={to}
           to={to}
           end={to === '/'}
-          className="relative flex items-center gap-2 whitespace-nowrap rounded-lg px-3 py-2 text-sm font-semibold"
+          className={({ isActive }) =>
+            `relative flex items-center gap-2 whitespace-nowrap rounded-lg px-3 py-2 text-sm font-semibold transition-colors ${
+              isActive ? 'bg-primary text-void' : 'text-ink/70 hover:text-primary'
+            }`
+          }
         >
-          {({ isActive }) => (
-            <>
-              {isActive && <span className="absolute inset-0 rounded-lg bg-primary transition-colors" />}
-              <span
-                className={`relative z-10 flex items-center gap-2 transition-colors ${
-                  isActive ? 'text-void' : 'text-ink/70 hover:text-primary'
-                }`}
-              >
-                <Icon size={16} />
-                <span>{t(labelKey, undefined, locale)}</span>
-              </span>
-            </>
-          )}
+          <Icon size={16} />
+          <span>{t(labelKey, undefined, locale)}</span>
         </NavLink>
       ))}
     </nav>

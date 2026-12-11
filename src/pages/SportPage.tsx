@@ -298,12 +298,24 @@ function LiveSportPage({ sport }: { sport: SportInfo }) {
     downloadBlob(createMultiSportIcsBlob([seasonMarkerToEvent(marker)], { reminderMinutes: [] }), exportFilename('season-return', 'ics'))
   }
 
+  const upcomingEventsCount = useMemo(
+    () => events.filter((event) => event.status !== 'finished').length,
+    [events],
+  )
+  const shownUpcomingCount = useMemo(
+    () => shownEvents.filter((event) => event.status !== 'finished').length,
+    [shownEvents],
+  )
+  const trackedTeamsCount = useMemo(() => competitorOptionsFromEvents(events).length, [events])
+
   const stats = [
     { value: String(leagues.length), label: leagues.length === 1 ? 'League' : 'Leagues' },
-    { value: String(events.length), label: 'Upcoming' },
+    { value: String(upcomingEventsCount), label: 'Upcoming' },
     isIndividual
       ? { value: roster.players.length >= 500 ? '500+' : String(roster.players.length), label: 'Players' }
-      : { value: pluralizeEventNoun(sport.eventNoun), label: 'Tracked' },
+      : trackedTeamsCount > 0
+        ? { value: String(trackedTeamsCount), label: trackedTeamsCount === 1 ? 'Team' : 'Teams' }
+        : { value: String(leagues.length), label: leagues.length === 1 ? 'Competition' : 'Competitions' },
   ]
 
   return (
@@ -385,7 +397,9 @@ function LiveSportPage({ sport }: { sport: SportInfo }) {
                 </>
               ) : shownEvents.length > 0 ? (
                 <>
-                  <p className="text-sm font-semibold text-ink/60">{shownEvents.length} upcoming</p>
+                  <p className="text-sm font-semibold text-ink/60">
+                    {shownUpcomingCount} upcoming{shownEvents.length > shownUpcomingCount ? ` · ${shownEvents.length - shownUpcomingCount} recent` : ''}
+                  </p>
                   <SchedulePagination page={eventPage} pageCount={eventPageCount} total={shownEvents.length} onPageChange={changeEventPage} label="events" />
                   {pagedShownEvents.map((event) => (
                       <div key={event.id} className="space-y-2">
@@ -979,6 +993,7 @@ function SportEntityFilters({
           else onToggleCompetitorFollow({ id: option.id, name: option.label })
         }}
         aria-pressed={followed}
+        aria-label={followed ? `Following ${option.label}` : `Follow ${option.label}`}
         title={followed ? `Following ${option.label}` : `Follow ${option.label}`}
         className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full transition-colors ${followed ? 'text-primary' : 'text-ink/35 hover:bg-primary/10 hover:text-primary'}`}
       >
@@ -1330,6 +1345,7 @@ function TeamChip({
         type="button"
         onClick={() => onToggleFollow(team)}
         aria-pressed={followed}
+        aria-label={followed ? `Following ${team.name}` : `Follow ${team.name}`}
         title={followed ? `Following ${team.name}` : `Follow ${team.name}`}
         className="flex h-7 w-7 items-center justify-center rounded-full text-ink/45 transition-colors hover:text-primary"
       >
@@ -1528,9 +1544,11 @@ function RaceWeekendCard({
                     : session.label || RACE_SESSION_LABELS[session.kind]}
                 </p>
                 <p className="font-mono text-[10px] uppercase tracking-wide text-ink/45">
-                  {event.startsAt && !event.startsAtTbd
+                  {event.startsAt && !session.timeTbd
                     ? `${formatDate(event.startsAt, timeZone, opts)} · ${formatTime(event.startsAt, timeZone, opts)}`
-                    : 'Time TBD'}
+                    : event.startsAt
+                      ? `${formatDate(event.startsAt, 'UTC', opts)} · Time TBD`
+                      : 'Time TBD'}
                 </p>
               </div>
               <button

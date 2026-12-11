@@ -292,7 +292,7 @@ function sportAliases(sportKey: string | null | undefined) {
     american_football: ['american_football', 'football', 'nfl', 'cfl'],
     athletics: ['athletics', 'track', 'track_field'],
     olympic_sports: ['olympic_sports', 'olympic'],
-    motorsport: ['motorsport', 'f1'],
+    motorsport: ['motorsport'],
   }
   return aliases[key] ?? [key]
 }

@@ -46,7 +46,7 @@ export function PricingPage() {
   useEffect(() => {
     if (localStorage.getItem('silbo.displayCurrency')) return
     let cancelled = false
-    fetch('/api/display-country', { signal: AbortSignal.timeout(5000), cache: 'no-store' })
+    fetch('/api/display-country', { signal: AbortSignal.timeout(10000), cache: 'no-store' })
       .then(r => r.ok ? r.json() : null).then(data => {
         if (!cancelled && !localStorage.getItem('silbo.displayCurrency') && typeof data?.country === 'string') setCurrency(currencyForRegion(data.country))
       }).catch(() => {})

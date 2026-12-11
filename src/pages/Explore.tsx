@@ -1,6 +1,6 @@
 import { ArrowRight, CalendarClock, Database, PlusCircle, Search, Check } from 'lucide-react'
 import { useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { useAppState } from '../app/state-context'
 import { GlobalSearch } from '../components/GlobalSearch'
 import { SportAssetIcon } from '../components/SportAssetIcon'
@@ -17,7 +17,11 @@ function LiveRouteCard({ sport, dense = false }: { sport: SportInfo; dense?: boo
   const schedule = useSportSchedule(sport.canonicalSportKey)
   const theme = withSurfaceMode(getTheme(sport.key), surfaceMode)
   const iconVariant = surfaceMode === 'program' ? 'brush' : 'neon3d'
-  const liveReady = schedule.configured && !schedule.loading && schedule.events.length > 0
+  const upcomingCount = useMemo(
+    () => schedule.events.filter((event) => event.status !== 'finished').length,
+    [schedule.events],
+  )
+  const liveReady = schedule.configured && !schedule.loading && upcomingCount > 0
   const route = sport.key === 'custom' ? '/other-sports' : `/sports/${sport.key}`
 
   return (
@@ -56,10 +60,10 @@ function LiveRouteCard({ sport, dense = false }: { sport: SportInfo; dense?: boo
 
       <div className="mt-4 flex items-center gap-3 self-end border-t border-primary/12 pt-3">
         <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink/45">
-          {schedule.loading ? '...' : `${schedule.leagues.length} leagues`}
+          {schedule.loading ? '...' : `${schedule.leagues.length} ${schedule.leagues.length === 1 ? 'league' : 'leagues'}`}
         </span>
         <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink/45">
-          {schedule.loading ? '...' : `${schedule.events.length} upcoming`}
+          {schedule.loading ? '...' : `${upcomingCount} upcoming`}
         </span>
         <span className="ml-auto inline-flex items-center gap-1 text-sm font-bold text-primary">
           Open <ArrowRight size={14} />
@@ -70,7 +74,8 @@ function LiveRouteCard({ sport, dense = false }: { sport: SportInfo; dense?: boo
 }
 
 export function ExplorePage() {
-  const [query, setQuery] = useState('')
+  const [searchParams] = useSearchParams()
+  const [query, setQuery] = useState(() => searchParams.get('q') ?? '')
 
   const filteredSecondarySports = useMemo(() => {
     const q = query.trim().toLowerCase()

@@ -32,7 +32,7 @@ interface HTMLRewriterInstance {
 declare const HTMLRewriter: { new (): HTMLRewriterInstance }
 
 const ORIGIN = 'https://silbosports.com'
-const OG_IMAGE = `${ORIGIN}/og-cover-2026-07.png`
+const OG_IMAGE = `${ORIGIN}/og-cover-2026-07-crt.png`
 
 // Silbo converts every time to the visitor's zone client-side; the crawlable copy is rendered in
 // UTC (formatWhen appends "UTC") so the fact is unambiguous for engines reading the static shell.

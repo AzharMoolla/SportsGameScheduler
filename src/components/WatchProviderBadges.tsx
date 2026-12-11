@@ -37,6 +37,8 @@ const STYLE_RULES: Array<{ pattern: RegExp; style: BadgeStyle }> = [
   { pattern: /itv/i, style: { label: 'ITV', className: 'border-[#00a6a6]/35 bg-[#00a6a6] text-void' } },
   { pattern: /nba/i, style: { label: 'NBA', className: 'border-[#17408b]/35 bg-[#17408b] text-white' } },
   { pattern: /mlb/i, style: { label: 'MLB', className: 'border-[#002d72]/35 bg-[#002d72] text-white' } },
+  { pattern: /\bmls\b/i, style: { label: 'MLS', className: 'border-paper-ink/35 bg-paper-ink text-paper' } },
+  { pattern: /apple/i, style: { label: 'ATV', className: 'border-paper-ink/35 bg-paper-ink text-paper' } },
   { pattern: /formula|f1/i, style: { label: 'F1', className: 'border-[#e10600]/35 bg-[#e10600] text-white' } },
   { pattern: /wimbledon/i, style: { label: 'WIM', className: 'border-[#006b54]/35 bg-[#006b54] text-white' } },
 ]

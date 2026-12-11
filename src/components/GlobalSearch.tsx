@@ -47,12 +47,20 @@ export function GlobalSearch({ placeholder, autoFocus }: { placeholder: string; 
     if (!results.length) return
     if (e.key === 'ArrowDown') {
       e.preventDefault()
-      setOpen(true)
-      setActive((i) => (i + 1) % results.length)
+      if (!open) {
+        setOpen(true)
+        setActive(0)
+      } else {
+        setActive((i) => (i + 1) % results.length)
+      }
     } else if (e.key === 'ArrowUp') {
       e.preventDefault()
-      setOpen(true)
-      setActive((i) => (i - 1 + results.length) % results.length)
+      if (!open) {
+        setOpen(true)
+        setActive(results.length - 1)
+      } else {
+        setActive((i) => (i - 1 + results.length) % results.length)
+      }
     } else if (e.key === 'Enter' && open) {
       e.preventDefault()
       const choice = results[activeIndex]

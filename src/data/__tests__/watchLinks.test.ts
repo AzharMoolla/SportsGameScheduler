@@ -88,8 +88,15 @@ describe('fallbackWatchOptions league-specific rights', () => {
     }
   })
 
-  it('an unmatched league still returns non-empty regional fallback', () => {
-    expect(names('US', 'soccer', 'Some Obscure League').length).toBeGreaterThan(0)
+  it('an unmatched league still returns non-empty regional fallback without league-exclusive services', () => {
+    const soccerFallback = names('US', 'soccer', 'Some Obscure League')
+    expect(soccerFallback.length).toBeGreaterThan(0)
+    expect(soccerFallback).not.toContain('MLS on Apple TV')
+    expect(names('US', 'soccer', 'Major League Soccer')).toContain('MLS on Apple TV')
+
+    const motorsportFallback = names('US', 'motorsport', 'Formula E')
+    expect(motorsportFallback).not.toContain('F1 TV')
+    expect(names('US', 'motorsport', 'Formula 1')).toContain('F1 TV')
   })
 
   it('does not substitute an unrelated country or sport for missing coverage', () => {

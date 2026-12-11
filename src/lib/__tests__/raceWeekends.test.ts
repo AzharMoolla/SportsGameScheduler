@@ -8,7 +8,7 @@ import {
 
 function ev(title: string, iso: string | null, extra: Partial<RaceEventInput> = {}): RaceEventInput {
   return {
-    id: title,
+    id: `${title}-${iso ?? 'null'}`,
     title,
     startsAt: iso ? new Date(iso) : null,
     startsAtTbd: iso === null,
@@ -23,6 +23,17 @@ describe('parseRaceWeekendTitle', () => {
     expect(parseRaceWeekendTitle('Monaco Grand Prix - Practice 1')).toEqual({
       weekend: 'Monaco Grand Prix',
       label: 'Practice 1',
+    })
+  })
+
+  it('splits space-separated session suffixes from TheSportsDB titles', () => {
+    expect(parseRaceWeekendTitle('Jeddah ePrix Free Practice 1')).toEqual({
+      weekend: 'Jeddah ePrix',
+      label: 'Free Practice 1',
+    })
+    expect(parseRaceWeekendTitle('Abu Dhabi Grand Prix Qualifying')).toEqual({
+      weekend: 'Abu Dhabi Grand Prix',
+      label: 'Qualifying',
     })
   })
 
@@ -60,7 +71,7 @@ describe('groupRaceWeekends', () => {
     expect(monaco.name).toBe('Monaco Grand Prix')
     expect(monaco.sessions.map((s) => s.kind)).toEqual(['practice', 'qualifying', 'race'])
     expect(monaco.race?.event.title).toBe('Monaco Grand Prix - Race')
-    expect(monaco.venue).toBe('Circuit de Monaco') // inherited from whichever session carries it
+    expect(monaco.venue).toBe('Circuit de Monaco')
     expect(monaco.start?.toISOString()).toBe('2026-05-22T11:30:00.000Z')
     expect(monaco.end?.toISOString()).toBe('2026-05-24T13:00:00.000Z')
   })
@@ -72,6 +83,31 @@ describe('groupRaceWeekends', () => {
     ]
     const weekends = groupRaceWeekends(events)
     expect(weekends.map((w) => w.name)).toEqual(['Monaco Grand Prix', 'Spanish Grand Prix'])
+  })
+
+  it('does not merge identically named weekends from consecutive seasons (e.g. 2026 vs 2027)', () => {
+    const events = [
+      ev('Abu Dhabi Grand Prix Qualifying', '2026-12-05T14:00:00Z'),
+      ev('Abu Dhabi Grand Prix Qualifying', '2027-12-10T14:00:00Z'),
+    ]
+    const weekends = groupRaceWeekends(events)
+    expect(weekends).toHaveLength(2)
+    expect(weekends[0].start?.getUTCFullYear()).toBe(2026)
+    expect(weekends[1].start?.getUTCFullYear()).toBe(2027)
+    expect(weekends[0].key).not.toBe(weekends[1].key)
+  })
+
+  it('marks duplicate 00:00Z placeholder sessions as timeTbd without penalizing unique 00:00Z sessions', () => {
+    const events = [
+      ev('Jeddah ePrix Free Practice 2', '2026-12-18T00:00:00Z', { leagueName: 'Formula E' }),
+      ev('Jeddah ePrix Qualifying', '2026-12-18T00:00:00Z', { leagueName: 'Formula E' }),
+      ev('Jeddah ePrix', '2026-12-18T00:00:00Z', { leagueName: 'Formula E' }),
+      ev('Australian Grand Prix - Practice 1', '2027-03-14T00:00:00Z', { leagueName: 'Formula 1' }),
+    ]
+    const weekends = groupRaceWeekends(events)
+    expect(weekends).toHaveLength(2)
+    expect(weekends[0].sessions.every((s) => s.timeTbd === true)).toBe(true)
+    expect(weekends[1].sessions[0].timeTbd).toBe(false)
   })
 
   it('sinks undated weekends to the bottom', () => {

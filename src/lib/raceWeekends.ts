@@ -22,6 +22,8 @@ export type RaceSession<E extends RaceEventInput = RaceEventInput> = {
   event: E
   kind: RaceSessionKind
   label: string
+  /** True when the start clock time is unconfirmed (e.g. startsAtTbd or date-only 00:00Z cluster). */
+  timeTbd?: boolean
 }
 
 export type RaceWeekend<E extends RaceEventInput = RaceEventInput> = {
@@ -59,53 +61,119 @@ export function classifyRaceSession(label: string): RaceSessionKind {
 // hyphenated word stay intact. A title with no separator is treated as the race itself.
 export function parseRaceWeekendTitle(title: string): { weekend: string; label: string } {
   const idx = title.lastIndexOf(' - ')
-  if (idx === -1) return { weekend: title.trim(), label: 'Race' }
-  return { weekend: title.slice(0, idx).trim(), label: title.slice(idx + 3).trim() }
+  if (idx !== -1) {
+    return { weekend: title.slice(0, idx).trim(), label: title.slice(idx + 3).trim() }
+  }
+  const trailingMatch = title
+    .trim()
+    .match(/^(.*?)\s+(Free Practice\s*\d*|Practice\s*\d*|FP\d+|Sprint Qualifying|Sprint Shootout|Sprint|Qualifying|Warm[\s-]*Up)$/i)
+  if (trailingMatch && trailingMatch[1].trim()) {
+    return { weekend: trailingMatch[1].trim(), label: trailingMatch[2].trim() }
+  }
+  return { weekend: title.trim(), label: 'Race' }
 }
 
 function timeOf(date: Date | null): number {
   return date ? date.getTime() : Number.POSITIVE_INFINITY
 }
 
+const MAX_WEEKEND_SPAN_MS = 14 * 86_400_000
+
+function isUtcMidnight(date: Date | null): boolean {
+  return Boolean(
+    date &&
+      date.getUTCHours() === 0 &&
+      date.getUTCMinutes() === 0 &&
+      date.getUTCSeconds() === 0 &&
+      date.getUTCMilliseconds() === 0,
+  )
+}
+
 export function groupRaceWeekends<E extends RaceEventInput>(events: E[]): RaceWeekend<E>[] {
-  const byWeekend = new Map<string, RaceWeekend<E>>()
+  const byTitle = new Map<string, { weekend: string; leagueName: string; sessions: RaceSession<E>[] }>()
 
   for (const event of events) {
     const { weekend, label } = parseRaceWeekendTitle(event.title)
-    const key = `${event.leagueName}::${weekend}`.toLowerCase()
+    const baseKey = `${event.leagueName}::${weekend}`.toLowerCase()
     const kind = classifyRaceSession(label)
     const session: RaceSession<E> = { event, kind, label }
 
-    let group = byWeekend.get(key)
-    if (!group) {
-      group = {
-        key,
-        name: weekend,
-        leagueName: event.leagueName,
-        venue: event.venue,
-        sessions: [],
-        start: null,
-        end: null,
-        race: null,
-      }
-      byWeekend.set(key, group)
+    let bucket = byTitle.get(baseKey)
+    if (!bucket) {
+      bucket = { weekend, leagueName: event.leagueName, sessions: [] }
+      byTitle.set(baseKey, bucket)
     }
-    group.sessions.push(session)
-    if (!group.venue && event.venue) group.venue = event.venue
+    bucket.sessions.push(session)
   }
 
-  const weekends = [...byWeekend.values()]
-  for (const group of weekends) {
-    group.sessions.sort((a, b) => {
+  const weekends: RaceWeekend<E>[] = []
+
+  for (const [baseKey, bucket] of byTitle.entries()) {
+    const sorted = [...bucket.sessions].sort((a, b) => {
       const ta = timeOf(a.event.startsAt)
       const tb = timeOf(b.event.startsAt)
       if (ta !== tb) return ta - tb
       return SESSION_ORDER[a.kind] - SESSION_ORDER[b.kind]
     })
-    const dated = group.sessions.map((s) => s.event.startsAt).filter((d): d is Date => Boolean(d))
-    group.start = dated.length ? dated[0] : null
-    group.end = dated.length ? dated[dated.length - 1] : null
-    group.race = group.sessions.find((s) => s.kind === 'race') ?? null
+
+    // Split identically named weekends from different seasons/months (e.g. Dec 2026 vs Dec 2027
+    // Abu Dhabi GP) whenever dated sessions are separated by more than 14 days.
+    const clusters: RaceSession<E>[][] = []
+    for (const session of sorted) {
+      const ts = session.event.startsAt?.getTime() ?? null
+      const current = clusters[clusters.length - 1]
+      if (!current) {
+        clusters.push([session])
+        continue
+      }
+      const prevDated = [...current].reverse().find((s) => s.event.startsAt)?.event.startsAt?.getTime() ?? null
+      if (ts !== null && prevDated !== null && ts - prevDated > MAX_WEEKEND_SPAN_MS) {
+        clusters.push([session])
+      } else if (ts === null && prevDated !== null) {
+        clusters.push([session])
+      } else {
+        current.push(session)
+      }
+    }
+
+    clusters.forEach((sessions, idx) => {
+      // Detect date-only midnight-UTC placeholder timestamps (e.g. TheSportsDB stamping Practice,
+      // Qualifying, and Race on the exact same 00:00:00Z timestamp when clock times aren't set).
+      const midnightCounts = new Map<number, number>()
+      for (const s of sessions) {
+        if (!s.event.startsAtTbd && isUtcMidnight(s.event.startsAt)) {
+          const t = s.event.startsAt!.getTime()
+          midnightCounts.set(t, (midnightCounts.get(t) ?? 0) + 1)
+        }
+      }
+      const normalizedSessions = sessions.map((s) => {
+        const duplicateMidnight =
+          !s.event.startsAtTbd &&
+          isUtcMidnight(s.event.startsAt) &&
+          (midnightCounts.get(s.event.startsAt!.getTime()) ?? 0) > 1
+        return {
+          ...s,
+          timeTbd: Boolean(s.event.startsAtTbd || !s.event.startsAt || duplicateMidnight),
+        }
+      })
+
+      const dated = normalizedSessions.map((s) => s.event.startsAt).filter((d): d is Date => Boolean(d))
+      const start = dated.length ? dated[0] : null
+      const end = dated.length ? dated[dated.length - 1] : null
+      const venue = normalizedSessions.map((s) => s.event.venue).find((v): v is string => Boolean(v)) ?? null
+      const suffix = clusters.length > 1 ? `::${start ? start.toISOString().slice(0, 10) : `undated-${idx}`}` : ''
+
+      weekends.push({
+        key: `${baseKey}${suffix}`,
+        name: bucket.weekend,
+        leagueName: bucket.leagueName,
+        venue,
+        sessions: normalizedSessions,
+        start,
+        end,
+        race: normalizedSessions.find((s) => s.kind === 'race') ?? null,
+      })
+    })
   }
 
   // Weekends in chronological order; undated weekends sink to the bottom.
