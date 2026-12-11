@@ -114,6 +114,15 @@ const sportRoutes = [
   ['combat', 'Combat sports schedule & fight cards', 'UFC, PFL, boxing, main cards, prelims, fighters, and late changes.'],
   ['track', 'Track & field schedule', 'World Athletics, Diamond League, trials, heats, finals, and athlete-follow scheduling.'],
   ['olympic', 'Olympic sports schedule', 'Olympics, swimming, gymnastics, medal events, and federation schedule windows.'],
+  ['baseball', 'Baseball schedule & live times', 'MLB, NPB, KBO, NCAA, postseason, and first-pitch times in your local timezone.'],
+  ['cricket', 'Cricket schedule & match times', 'IPL, ICC World Cups, Test series, Big Bash, and T20 fixtures in your local time.'],
+  ['rugby', 'Rugby schedule & kickoff times', 'Six Nations, Rugby World Cup, Premiership, URC, and international tests in your local time.'],
+  ['volleyball', 'Volleyball schedule & live times', 'FIVB, Volleyball Nations League, CEV, and club fixtures in your local timezone.'],
+  ['handball', 'Handball schedule & live times', 'EHF Champions League, Bundesliga, World Championship, and domestic fixtures in your local time.'],
+  ['cycling', 'Cycling race calendar & stage times', 'UCI World Tour, Tour de France, Giro, Vuelta, and Classics schedule in your local time.'],
+  ['snooker', 'Snooker tournament schedule & session times', 'World Snooker Tour, Triple Crown, Crucible, and ranking event sessions in your local time.'],
+  ['darts', 'Darts tournament schedule & session times', 'PDC World Darts Championship, Premier League Darts, and televised stage sessions in your local time.'],
+  ['esports', 'Esports tournament schedule & match times', 'League of Legends, Counter-Strike 2, VALORANT, Dota 2, and major brackets in your local time.'],
 ].map(([key, title, description]) => ({
   path: `/sports/${key}`,
   title: `${title} - Silbo Sports`,
@@ -135,6 +144,15 @@ const SPORT_CANONICAL = {
   combat: 'combat_sports',
   track: 'athletics',
   olympic: 'olympic_sports',
+  baseball: 'baseball',
+  cricket: 'cricket',
+  rugby: 'rugby',
+  volleyball: 'volleyball',
+  handball: 'handball',
+  cycling: 'cycling',
+  snooker: 'snooker',
+  darts: 'darts',
+  esports: 'esports',
 }
 
 const LOCAL_TIME_NOTE =
