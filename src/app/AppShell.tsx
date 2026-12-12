@@ -177,6 +177,12 @@ export function AppShell() {
   const pageScene = pageSceneForPath(location.pathname)
   const backgroundId = venueBackgroundForPath(location.pathname, sportKey ?? baseTheme.key)
   const previewBackground = import.meta.env.DEV && pageScene === 'home' && ['02', '04', '05', '06'].includes(new URLSearchParams(location.search).get('bg') ?? '')
+  function toggleSurfaceMode() {
+    const root = document.documentElement
+    root.dataset.themeSwitching = 'true'
+    setPrefs({ ...prefs, themeMode: programMode ? 'broadcast' : 'program' })
+    requestAnimationFrame(() => requestAnimationFrame(() => { delete root.dataset.themeSwitching }))
+  }
 
   useEffect(() => {
     const root = document.documentElement
@@ -208,7 +214,7 @@ export function AppShell() {
             <div className="flex items-center justify-self-end gap-1.5 sm:gap-2">
               <button
                 type="button"
-                onClick={() => setPrefs({ ...prefs, themeMode: programMode ? 'broadcast' : 'program' })}
+                onClick={toggleSurfaceMode}
                 title={t(programMode ? 'app.theme.toBroadcast' : 'app.theme.toProgram', undefined, prefs.locale)}
                 aria-label={t(programMode ? 'app.theme.toBroadcast' : 'app.theme.toProgram', undefined, prefs.locale)}
                 className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-primary/30 text-primary transition-colors hover:bg-primary/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:h-10 sm:w-10"
@@ -222,7 +228,7 @@ export function AppShell() {
         </header>
 
         {previewBackground
-          ? <HomeBackgroundPreview light={programMode} onToggleTheme={() => setPrefs({ ...prefs, themeMode: programMode ? 'broadcast' : 'program' })} />
+          ? <HomeBackgroundPreview light={programMode} onToggleTheme={toggleSurfaceMode} />
           : <VenueBackground key={location.pathname} backgroundId={backgroundId} light={programMode} />}
 
         <main id="main-content" tabIndex={-1} className={`page-scene page-scene-${pageScene} relative z-[1] isolate mx-auto w-full max-w-[1460px] px-4 pb-28 pt-5 lg:py-6`}>

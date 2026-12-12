@@ -153,7 +153,8 @@ export function ExplorePage() {
               onChange={(event) => setQuery(event.target.value)}
               placeholder="Search more sports"
               aria-label="Search more sports"
-              className="w-full bg-transparent text-sm outline-none"
+              enterKeyHint="search"
+              className="w-full bg-transparent text-base outline-none sm:text-sm"
             />
           </label>
           <Link to="/other-sports" className="inline-flex items-center gap-1 text-sm font-bold text-primary">

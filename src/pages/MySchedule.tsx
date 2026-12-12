@@ -251,7 +251,7 @@ function CompactScheduleRow({
   return (
     <li className="grid grid-cols-[56px_1fr] gap-3 rounded-lg border border-primary/12 bg-page/55 px-3 py-2 sm:grid-cols-[76px_1fr_auto]">
       <div className="text-center font-mono uppercase">
-        <p className="text-[10px] font-bold text-primary">
+        <p className="text-[10px] font-bold tabular-nums text-primary">
           {item.startsAt ? formatTime(item.startsAt, timeZone, timeOptions) : 'TBD'}
         </p>
         <p className="mt-0.5 text-[9px] tracking-wide text-ink/40">
@@ -1036,7 +1036,7 @@ export function MySchedulePage() {
                 {flow.flowId === 'settings' && (
                   <div className="space-y-3">
                     <div className="rounded-lg border border-primary/20 bg-page/50 p-3">
-                      <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink/45">Timezone</p>
+                      <p className="font-mono text-[10px] uppercase tracking-[0.16em] tabular-nums text-ink/45">Timezone</p>
                       <p className="mt-1 text-sm font-semibold">{timeZone}</p>
                     </div>
                     <CityPicker compact />
@@ -1144,7 +1144,8 @@ export function MySchedulePage() {
                   onChange={(event) => setPreviewQuery(event.target.value)}
                   aria-label="Search your schedule"
                   placeholder="Search matches, teams, leagues"
-                  className="w-full bg-transparent text-sm outline-none placeholder:text-ink/40"
+                  enterKeyHint="search"
+                  className="w-full bg-transparent text-base outline-none placeholder:text-ink/40 sm:text-sm"
                 />
               </label>
             </div>
@@ -1181,7 +1182,7 @@ export function MySchedulePage() {
 
             {filteredPreviewItems.length > REVIEW_PAGE_SIZE && (
               <div className="flex flex-wrap items-center justify-between gap-2 border-t border-primary/10 pt-3">
-                <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink/45">
+                <p className="font-mono text-[10px] uppercase tracking-[0.16em] tabular-nums text-ink/45">
                   Page {activePreviewPage} of {previewPageCount}
                 </p>
                 <div className="flex gap-2">
@@ -1195,7 +1196,7 @@ export function MySchedulePage() {
               </div>
             )}
 
-            <div className="flex flex-wrap gap-x-3 gap-y-1 border-t border-primary/10 pt-3 text-xs font-semibold text-ink/50">
+            <div className="flex flex-wrap gap-x-3 gap-y-1 border-t border-primary/10 pt-3 text-xs font-semibold tabular-nums text-ink/50">
               <span>{totalVisible} visible {totalVisible === 1 ? 'event' : 'events'}</span>
               <span>{dateRangeLabel(allVisibleDates, timeZone, prefs.locale, prefs.hour12)}</span>
               <span>{selectedTeamsSummary} / {venueCount} {venueCount === 1 ? 'venue' : 'venues'}</span>
@@ -1217,7 +1218,7 @@ export function MySchedulePage() {
           <div className="space-y-2.5 md:space-y-3">
             {reviewGroups.map(([group, picks]) => (
               <div key={group} className="space-y-1.5">
-                <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink/45">{group}</p>
+                <p className="font-mono text-[10px] uppercase tracking-[0.16em] tabular-nums text-ink/45">{group}</p>
                 <div className="flex max-h-24 flex-wrap gap-1.5 overflow-y-auto pr-1 md:max-h-none">
                   {picks.map((pick) => (
                     <span
@@ -1225,7 +1226,7 @@ export function MySchedulePage() {
                       className="group inline-flex max-w-full items-center gap-1.5 rounded-full border border-primary/20 bg-page/70 px-2.5 py-1 text-xs font-bold text-ink/75"
                     >
                       <span className="truncate">{pick.label}</span>
-                      {pick.count > 0 && <span className="font-mono text-[10px] text-ink/40">{pick.count}</span>}
+                      {pick.count > 0 && <span className="font-mono text-[10px] tabular-nums text-ink/40">{pick.count}</span>}
                       <button
                         type="button"
                         onClick={() => removeReviewPick(pick)}

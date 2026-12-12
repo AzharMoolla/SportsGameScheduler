@@ -1023,7 +1023,7 @@ function SportEntityFilters({
                 <Icon size={14} />
                 <span className="hidden truncate sm:inline">{label}</span>
                 <span className="truncate sm:hidden">{item.id === 'competitions' ? 'Cups' : label}</span>
-                {count > 0 && <span className="font-mono text-[10px] opacity-75">{count}</span>}
+                {count > 0 && <span className="font-mono text-[10px] tabular-nums opacity-75">{count}</span>}
               </button>
             )
           })}
@@ -1036,7 +1036,8 @@ function SportEntityFilters({
               onChange={(event) => setQuery(event.target.value)}
               aria-label={`Search ${activeMode}`}
               placeholder={`Search ${activeMode === 'leagues' ? 'leagues' : activeMode === 'competitors' ? competitorLabel.toLowerCase() : competitionLabel.toLowerCase()}`}
-              className="w-full bg-transparent text-sm outline-none placeholder:text-ink/40"
+              className="w-full bg-transparent text-base outline-none placeholder:text-ink/40 sm:text-sm"
+              enterKeyHint="search"
             />
           </label>
           {allSelectedCount > 0 && (

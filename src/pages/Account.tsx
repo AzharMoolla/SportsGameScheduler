@@ -148,7 +148,7 @@ export function AccountPage() {
 
       <Panel>
         <PanelHeading title="What you follow" subtitle="Everything synced to this account." />
-        <div className="flex flex-wrap gap-2">
+        <div className="flex flex-wrap gap-2 tabular-nums">
           <Badge tone="muted"><ListChecks size={13} /> {followedTeams.length} teams</Badge>
           <Badge tone="muted">{followedLeagueIds.length} leagues</Badge>
           <Badge tone="muted">{followedCompetitorIds.length} players/competitors</Badge>
@@ -218,7 +218,7 @@ export function AccountPage() {
               <input
                 value={confirmText}
                 onChange={(e) => setConfirmText(e.target.value)}
-                className="w-full rounded-lg border border-flap-chg/30 bg-surface px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-flap-chg/40"
+                className="w-full rounded-lg border border-flap-chg/30 bg-surface px-3 py-2 text-base outline-none focus:ring-2 focus:ring-flap-chg/40 sm:text-sm"
                 placeholder="DELETE"
                 autoFocus
               />

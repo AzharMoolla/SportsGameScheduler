@@ -4729,3 +4729,27 @@
     .venue-background-art, .venue-preview-controls { display: none !important; }
   }
 }
+
+/* AGENT_UI_DESIGN_BEST_PRACTICES shared polish: atomic theme swaps, overscroll containment, touch & underline hygiene. */
+@layer components {
+  .silbo-modal-panel,
+  .silbo-floating-panel,
+  .silbo-popover-panel,
+  .sport-switcher-menu,
+  .auth-popover {
+    overscroll-behavior: contain;
+  }
+  .silbo-button,
+  .home-sport-link {
+    touch-action: manipulation;
+  }
+  a[class~='underline'],
+  .editorial-surface a {
+    text-underline-offset: 0.18em;
+  }
+  html[data-theme-switching='true'] *,
+  html[data-theme-switching='true'] *::before,
+  html[data-theme-switching='true'] *::after {
+    transition: none !important;
+  }
+}

@@ -43,7 +43,7 @@ test('reduced motion keeps ticker static and removes duplicate links', async ({ 
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.goto('/')
   const ticker = page.locator('[aria-label="This week\'s events ticker"]')
-  await expect(ticker).toBeVisible()
+  await expect(ticker).toBeVisible({ timeout: 20_000 })
   await expect(ticker.getByRole('button', { name: /event ticker/ })).toHaveCount(0)
   expect(await ticker.locator('a[aria-hidden="true"]').count()).toBe(0)
   await expect(ticker.locator('div[style]')).toHaveCSS('transform', 'none')

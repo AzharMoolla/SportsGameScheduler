@@ -4,6 +4,11 @@ Before public-facing implementation or release work, read and follow
 user's explicit scope and authorization. Optional tools are selected by need;
 this pointer does not enable hooks, tracking, external providers or deployment.
 <!-- agent-project-playbook:end -->
+<!-- agent-ui-design-best-practices:begin -->
+Before creating or modifying user-facing pages, shared UI primitives, styling,
+responsive layouts, or HTML emails, consult `AGENT_UI_DESIGN_BEST_PRACTICES.md`
+alongside Silbo's Channel S broadcast/programme identity.
+<!-- agent-ui-design-best-practices:end -->
 
 ## Scheduler context
 

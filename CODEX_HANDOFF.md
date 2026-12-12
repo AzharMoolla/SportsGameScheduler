@@ -14,6 +14,7 @@
 2. `119460f` applies surgical Phase 2 frontend/worker fixes (cross-season race weekends, duplicate `00:00Z` UI display, `MLS on Apple TV` / `F1 TV` fallback isolation, `GlobalSearch` combobox reopen index, `sw.js` `/api/` bypass, Worker CRT OG image & trace sampling, readiness JSON parsing).
 3. `8ea5c15` adds the standalone zero-LLM sports announcement & roundup bot (`scripts/media-bot/`).
 4. `3f2f487` adds the deterministic SEO/growth/anti-slop workflows (`scripts/marketing/growth-engine.mjs`) and adds the 9 missing secondary `/sports/:key` hubs to `scripts/generate-seo-assets.mjs`.
+5. Follow-up maintenance pass adopts `AGENT_UI_DESIGN_BEST_PRACTICES.md`, fixes light-mode `/pricing` period-toggle contrast + mobile `<16px` input auto-zoom + `tabular-nums` + atomic theme swaps, and upgrades all 8 match notification email templates (`supabase/functions/_shared/email-shell.ts`, `email-template.ts`).
 
 *(Two legacy scratch scripts in the repo root, `.notification-edit.cjs` and `.notification-worker-edit.cjs`, remain untracked on disk so nothing was deleted without owner confirmation.)*
 
@@ -99,8 +100,8 @@ Querying `public.leagues` (`is_public = true`, 607 total rows on `bgbkqxdsjnbsiz
 
 ## Issue 6 — Commercial Checkout Activation & Paid-User Backup Checklist (`LB-02`)
 
-Before setting `checkoutEnabled = true` in `supabase/functions/billing/` and deploying `antigravity/maint-bot-growth` to `main`:
-1. **Merge & clean root scratch files:** Review/remove untracked `.notification-edit.cjs` and `.notification-worker-edit.cjs`, merge `antigravity/maint-bot-growth` into `main`, and deploy Cloudflare Worker (`npm run cloudflare:deploy`) so updated `Legal.tsx` (7-day refund terms), `worker/index.ts` (CRT OG cover), `sw.js`, and 19-sport `sitemap.xml` are live.
+Before setting `update public.billing_configuration set checkout_enabled = true where id = true;` on `bgbkqxdsjnbsizwkslsr` and deploying `antigravity/maint-bot-growth` to `main`:
+1. **Merge, deploy Worker & redeploy `notifications` Edge Function:** Review/remove untracked `.notification-edit.cjs` and `.notification-worker-edit.cjs`, merge `antigravity/maint-bot-growth` into `main`, deploy Cloudflare Worker (`npm run cloudflare:deploy`) so updated `Legal.tsx` (7-day refund terms), `worker/index.ts` (CRT OG cover), `sw.js`, and 19-sport `sitemap.xml` are live, and redeploy `supabase functions deploy notifications` (plus paste updated `supabase/templates/*.html` into Auth templates if desired) so the upgraded Channel S ticket emails are live in production.
 2. **Paid-data backup off Supabase Free tier:** Because Supabase Free projects have no automatic point-in-time or daily backups (`DATA_INVENTORY.md:9`), schedule a nightly encrypted dump/export of user-state tables (`profiles`, `user_follows`, `calendar_feeds`, `alert_preferences`, `push_subscriptions`, `custom_leagues`, `fan_billing_*`) to private Cloudflare R2 or encrypted off-site storage before accepting real customer money.
 3. **Tennis Q1 2027 hydration (`NF-09`):** Connect or promote an ATP/WTA/Australian Open schedule source (`0` upcoming fixtures currently in `tennis`) before January 2027.
 4. **Owner sign-offs:** Tax registration decision (`docs/releases/2026-10-23-billing-acceptance.md`), physical-device push receipt visual check, and Supabase CLI re-login (`npx supabase login`).

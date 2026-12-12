@@ -83,7 +83,8 @@ export function TimezonePicker({
           aria-expanded={open && results.length > 0}
           aria-controls={listId}
           aria-autocomplete="list"
-          className="min-w-0 flex-1 bg-transparent text-sm font-medium outline-none placeholder:text-ink/70"
+          enterKeyHint="search"
+          className="min-w-0 flex-1 bg-transparent text-base font-medium outline-none placeholder:text-ink/70 sm:text-sm"
         />
       </label>
 

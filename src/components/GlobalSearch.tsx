@@ -91,7 +91,8 @@ export function GlobalSearch({ placeholder, autoFocus }: { placeholder: string; 
           aria-controls={listId}
           aria-autocomplete="list"
           aria-activedescendant={showDropdown && results.length ? `${listId}-${activeIndex}` : undefined}
-          className="min-w-0 flex-1 bg-transparent text-sm outline-none"
+          enterKeyHint="search"
+          className="min-w-0 flex-1 bg-transparent text-base outline-none sm:text-sm"
         />
       </label>
 

@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | `npm run lint` (`eslint .`) | **PASS (0 errors)** | Clean across all React/TS source files and new unit test suites (`mediaBot.test.ts`, `growthEngine.test.ts`). |
 | `npx tsc -b` | **PASS (0 errors)** | Clean strict TypeScript build across `tsconfig.app.json` and `tsconfig.node.json`. |
-| `npm run test` (`vitest run`) | **PASS (35 files / 188 tests)** | Increased from 33 files / 172 tests at baseline to **35 files / 188 passing tests** (+3 race-weekend/watch regression tests, +9 media-bot/Sharp/Postiz tests, +4 growth-engine tests). |
+| `npm run test` (`vitest run`) | **PASS (35 files / 196 tests)** | Increased from 33 files / 172 tests at baseline to **35 files / 196 passing tests** (+3 race-weekend/watch regression tests, +8 Channel S match notification email-kind tests across all `ALERT_KINDS`, +9 media-bot/Sharp/Postiz tests, +4 growth-engine tests). |
 | `npm run verify:live-data -- --strict` | **PASS (11/11 critical sports)** | 6,250+ upcoming public events verified across 15 active sport lanes (`soccer: 2140`, `basketball: 1205`, `hockey: 984`, `golf: 303`, `handball: 273`, `motorsport: 210`, `esports: 180`, `volleyball: 102`, `american_football: 83`, `rugby: 67`, `cricket: 40`, `baseball: 27`, `snooker: 26`, `combat_sports: 21`, `darts: 9`). 4 optional/seasonal lanes currently have `0` upcoming (`tennis`, `athletics`, `cycling`, `olympic_sports`). |
 | `npm run build` | **PASS (`4.68s`)** | Full brand asset generation, 6 SVG venue layouts, `tsc -b`, strict live-data gate, Vite production bundle (`8111 modules`), and `796` static/entity SEO HTML pages + `sitemap.xml` generated. |
 | Playwright `smoke.spec.ts` + `alerts.spec.ts` | **PASS (51 passed, 5 platform skips, 0 failed)** | Core routes, 11 primary sport hubs, match-card expansion, light/dark theme switching, desktop venue geometry, mobile venue crops, and alert settings verified on `desktop-chromium` and `mobile-chromium` (Pixel 7). |
@@ -37,7 +37,7 @@
 ### 2.3 Full WCAG 2.2 AA `axe-core` Scan (With `color-contrast` Enabled)
 - Tested `/`, `/explore`, `/pricing`, `/sports/soccer`, `/my-schedule`, and `/exports` in both `broadcast` (dark) and `program` (light) modes with `['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']` and **without** `smoke.spec.ts`'s `.disableRules(['color-contrast'])` exclusion:
   - **Semantic/ARIA/Keyboard rules:** **0 violations across all 12 route-theme combinations.**
-  - **Color contrast (`color-contrast`):** Fixed the active desktop nav link (`2.3:1` in `program` mode -> fixed in `119460f`); escalated global muted metadata tokens (`text-ink/45`, `text-paper-ink/40`) and `src/styles/fan.css` light-mode `.fan-saving-tag` contrast tuning to Codex (`CODEX_HANDOFF.md`).
+  - **Color contrast (`color-contrast`):** Fixed the active desktop nav link (`2.3:1` in `program` mode -> fixed in `119460f`) and light-mode `/pricing` `.fan-period label.selected` (`src/styles/fan.css`); escalated global muted metadata tokens (`text-ink/45`, `text-paper-ink/40`) contrast tuning to Codex (`CODEX_HANDOFF.md`).
 
 ---
 

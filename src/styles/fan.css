@@ -6,13 +6,14 @@
 .fan-offer-story { border-right:1px dashed color-mix(in srgb,var(--mp-primary) 30%,transparent); }
 .fan-offer-price { background:color-mix(in srgb,var(--mp-primary) 4%,var(--mp-surface)); }
 .fan-period { display:grid; grid-template-columns:1.2fr 1fr; padding:.3rem; gap:.3rem; border:1px solid color-mix(in srgb,var(--mp-primary) 25%,transparent); border-radius:.65rem; }
-.fan-period label { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:.4rem; position:relative; padding:.8rem .4rem; border-radius:.4rem; font-size:.875rem; font-weight:700; cursor:pointer; }
+.fan-period label { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:.4rem; position:relative; padding:.8rem .4rem; border-radius:.4rem; font-size:.875rem; font-weight:700; cursor:pointer; touch-action:manipulation; }
 .fan-period label.selected { background:var(--mp-primary); color:var(--color-void); }
+[data-paper] .fan-period label.selected { color:var(--mp-ticket-stub-text); }
 .fan-period label:focus-within { outline:2px solid var(--mp-primary); outline-offset:3px; }
 .fan-period input { position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:pointer; }
-.fan-saving-tag { border:1px solid currentColor; border-radius:.3rem; padding:.15rem .35rem; font-size:.65rem; white-space:nowrap; }
+.fan-saving-tag { border:1px solid currentColor; border-radius:.3rem; padding:.15rem .35rem; font-size:.65rem; white-space:nowrap; font-variant-numeric:tabular-nums; }
 .fan-price-display { padding:2rem 0 1.5rem; }
-.fan-amount { display:flex; align-items:baseline; gap:.2rem; font-family:var(--font-head); font-size:clamp(3.5rem,8vw,6.5rem); letter-spacing:-.06em; line-height:1.1; margin:.5rem 0 .75rem; }
+.fan-amount { display:flex; align-items:baseline; gap:.2rem; font-family:var(--font-head); font-size:clamp(3.5rem,8vw,6.5rem); letter-spacing:-.06em; line-height:1.1; margin:.5rem 0 .75rem; font-variant-numeric:tabular-nums; }
 .fan-currency { font-family:var(--font-sans); font-size:1rem; font-weight:700; letter-spacing:0; align-self:flex-start; padding-top:1.2rem; }
 .fan-price-period { font-family:var(--font-sans); font-size:1rem; letter-spacing:0; opacity:.65; }
 .fan-free { display:flex; align-items:center; justify-content:space-between; gap:2rem; padding:2rem 0; border-bottom:1px solid color-mix(in srgb,var(--mp-primary) 20%,transparent); }

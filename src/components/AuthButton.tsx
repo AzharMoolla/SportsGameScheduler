@@ -89,7 +89,7 @@ export function AuthButton() {
         </div>
         {providers.length > 0 && <div className="my-4 flex items-center gap-3 text-xs text-ink/60"><span className="h-px flex-1 bg-ink/15" />or use your email<span className="h-px flex-1 bg-ink/15" /></div>}
         <form onSubmit={submitMagicLink} className="mt-4 space-y-2">
-          <label className="block"><span className="mb-1 block text-sm font-medium text-ink/80">Email</span><input type="email" autoComplete="email" required value={email} onChange={(event) => setEmail(event.target.value)} placeholder="you@example.com" className="w-full rounded-lg border border-primary/25 bg-surface px-3 py-3 text-sm outline-none focus:ring-2 focus:ring-primary/40" /></label>
+          <label className="block"><span className="mb-1 block text-sm font-medium text-ink/80">Email</span><input type="email" autoComplete="email" enterKeyHint="send" required value={email} onChange={(event) => setEmail(event.target.value)} placeholder="you@example.com" className="w-full rounded-lg border border-primary/25 bg-surface px-3 py-3 text-base outline-none focus:ring-2 focus:ring-primary/40 sm:text-sm" /></label>
           <Button className="min-h-11 w-full" type="submit" disabled={busy}><Mail size={16} />{busy ? 'Please wait…' : 'Send magic link'}<ArrowRight size={15} /></Button>
           <p className="text-xs text-ink/65">A secure, one-time link. No password to remember.</p>
         </form>

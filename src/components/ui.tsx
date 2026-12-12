@@ -101,7 +101,7 @@ export function Field({
     <label className={cx('block', className)}>
       <span className="mb-1 block text-sm font-medium text-ink/70">{label}</span>
       <input
-        className="w-full rounded-lg border border-primary/20 bg-surface px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-primary/40"
+        className="w-full rounded-lg border border-primary/20 bg-surface px-3 py-2 text-base outline-none focus:ring-2 focus:ring-primary/40 sm:text-sm"
         {...props}
       />
     </label>
