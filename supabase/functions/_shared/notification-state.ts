@@ -3,7 +3,7 @@ export function isStaleForKind(kind: string, event: { status: string | null; sta
   if (event.status === 'finished' || event.status === 'live') return true
   const cancelled = event.status === 'cancelled' || event.status === 'postponed'
   if (kind === 'cancellation' ? !cancelled : cancelled) return true
-  if (kind === 'reminder' && (!event.starts_at || event.starts_at_tbd)) return true
+  if (['reminder', 'time_set'].includes(kind) && (!event.starts_at || event.starts_at_tbd)) return true
   if (!event.starts_at) return false
   const start = new Date(event.starts_at).getTime()
   return !Number.isFinite(start) || now >= start

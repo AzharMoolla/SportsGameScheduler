@@ -167,7 +167,7 @@ export function CalendarFeedsPage({ embedded = false, customLeagueId }: { embedd
       {!embedded && (
         <div>
           <h1 className="text-xl font-extrabold text-primary">Silbo Sync</h1>
-          <p className="text-sm text-ink/60">
+          <p className="text-sm text-muted">
             A <strong>subscribed calendar feed</strong> keeps itself up to date when match times change. A
             one-time <strong>.ics download</strong> is just a snapshot. Prefer feeds for anything ongoing.
           </p>
@@ -186,13 +186,13 @@ export function CalendarFeedsPage({ embedded = false, customLeagueId }: { embedd
           {!signedIn && <SignUpNudge trigger="feed" className="mb-3" />}
           <form onSubmit={createFeed} className="space-y-3">
             <Field label="Feed name" value={name} onChange={(e) => setName(e.target.value)} required />
-            <label className="flex items-center justify-between gap-2 text-sm text-ink/70">
+            <label className="flex items-center justify-between gap-2 text-sm text-muted">
               Calendar reminder
               <select aria-label="Calendar reminder" value={reminderLead} onChange={e => setReminderLead(Number(e.target.value))} className="rounded-lg border border-primary/20 bg-surface px-2 py-1">
                 <option value={-1}>No reminder</option><option value={15}>15 min before</option><option value={30}>30 min before</option><option value={60}>1 hour before</option><option value={180}>3 hours before</option><option value={1440}>1 day before</option>
               </select>
             </label>
-            <label className="flex items-center gap-2 text-sm text-ink/70">
+            <label className="flex items-center gap-2 text-sm text-muted">
               <input
                 type="checkbox"
                 checked={includePlaceholders}
@@ -200,7 +200,7 @@ export function CalendarFeedsPage({ embedded = false, customLeagueId }: { embedd
               />
               Include events with a date but provisional time
             </label>
-            <label className="flex items-center gap-2 text-sm text-ink/70">
+            <label className="flex items-center gap-2 text-sm text-muted">
               <input
                 type="checkbox"
                 checked={includeBroadcasts}
@@ -212,16 +212,16 @@ export function CalendarFeedsPage({ embedded = false, customLeagueId }: { embedd
               <CalendarPlus size={15} /> {busy ? 'Creating…' : 'Create feed'}
             </Button>
             {followCount === 0 && (
-              <p className="text-xs text-ink/50">Save an event, follow a league or player, or create a community schedule first, then create a feed for them.</p>
+              <p className="text-xs text-muted">Save an event, follow a league or player, or create a community schedule first, then create a feed for them.</p>
             )}
           </form>
-          <p className="mt-3 text-xs text-ink/50">Share a feed URL only with people who may see every selected event, including community notes. A feed holds up to 500 events and 30 days of history.
+          <p className="mt-3 text-xs text-muted">Share a feed URL only with people who may see every selected event, including community notes. A feed holds up to 500 events and 30 days of history.
             Calendar apps decide their own refresh timing — updates can take a few hours to appear.
           </p>
         </Panel>
 
         <div className="min-w-0 space-y-3">
-          <Panel><PanelHeading title="Subscribe in your calendar" /><p className="text-sm text-ink/70">Apple Calendar on Mac: File → New Calendar Subscription, paste the URL, then choose an auto-refresh interval. On iPhone: Calendar → Calendars → Add Calendar → Add Subscription Calendar. Google Calendar on the web: Other calendars → + → From URL. Outlook on the web: Add calendar → Subscribe from web.</p></Panel>
+          <Panel><PanelHeading title="Subscribe in your calendar" /><p className="text-sm text-muted">Apple Calendar on Mac: File → New Calendar Subscription, paste the URL, then choose an auto-refresh interval. On iPhone: Calendar → Calendars → Add Calendar → Add Subscription Calendar. Google Calendar on the web: Other calendars → + → From URL. Outlook on the web: Add calendar → Subscribe from web.</p></Panel>
           {feeds.length === 0 && (
             <EmptyState
               title="No feeds yet"
@@ -235,10 +235,10 @@ export function CalendarFeedsPage({ embedded = false, customLeagueId }: { embedd
                   <h3 className="font-bold">{feed.name}</h3>
                   {!signedIn ? <Badge tone="muted">Preview</Badge> : feed.isActive ? <Badge tone="secondary">Active</Badge> : <Badge tone="muted">Disabled</Badge>}
                 </div>
-                <p className="mt-0.5 truncate font-mono text-xs text-ink/50">
+                <p className="mt-0.5 truncate font-mono text-xs text-muted">
                   {!signedIn ? 'Sign in to activate a live URL' : feed.token ? feedUrl(feed) : 'Generate a new URL to subscribe from this device'}
                 </p>
-                <p className="text-xs text-ink/50">
+                <p className="text-xs text-muted">
                   {(feed.filters.sportIds?.length ?? 0) + (feed.filters.leagueIds?.length ?? 0) + (feed.filters.competitorIds?.length ?? 0) + (feed.filters.eventIds?.length ?? 0) + (feed.filters.customLeagueIds?.length ?? 0)} picks - {feed.timezone}
                   {feed.includePlaceholders ? ' - TBD included' : ''}
                 </p>
@@ -265,7 +265,7 @@ export function CalendarFeedsPage({ embedded = false, customLeagueId }: { embedd
 
           <Panel className="min-w-0 overflow-hidden">
             <PanelHeading title="How to subscribe" />
-            <ol className="list-decimal space-y-2 pl-5 text-sm text-ink/70">
+            <ol className="list-decimal space-y-2 pl-5 text-sm text-muted">
               <li>
                 <strong>Apple Calendar:</strong> File → New Calendar Subscription (Mac) or Settings →
                 Calendar → Accounts → Add Subscribed Calendar (iPhone), then paste the feed URL.
@@ -277,7 +277,7 @@ export function CalendarFeedsPage({ embedded = false, customLeagueId }: { embedd
                 <strong>Outlook:</strong> Add calendar → Subscribe from web, paste the feed URL.
               </li>
             </ol>
-            <p className="mt-3 text-xs text-ink/50">
+            <p className="mt-3 text-xs text-muted">
               Feed URLs contain an unguessable token, so they work without a login. Anyone with the URL can
               read that feed — delete it if a link leaks.
             </p>

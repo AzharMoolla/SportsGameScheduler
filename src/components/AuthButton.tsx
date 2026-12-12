@@ -81,21 +81,21 @@ export function AuthButton() {
     {open && <div id="silbo-sign-in" ref={panel} role="region" aria-labelledby="sign-in-title" className="auth-popover fixed inset-x-3 top-[4.6rem] z-50 max-h-[calc(100dvh-6rem)] overflow-y-auto rounded-card border border-primary/20 bg-surface shadow-xl sm:absolute sm:inset-x-auto sm:right-0 sm:top-[calc(100%+10px)] sm:w-96">
       <div aria-hidden="true" className="flex h-1"><span className="flex-1 bg-primary" /><span className="flex-1 bg-cyan-400" /><span className="flex-1 bg-amber-400" /><span className="flex-1 bg-pink-400" /></div>
       <div className="p-5">
-        <div className="flex items-start justify-between gap-3"><div><p className="font-mono text-[10px] uppercase tracking-[.2em] text-primary">Your personal sports board</p><h2 id="sign-in-title" className="mt-2 text-xl font-bold text-ink">Take your schedule with you.</h2></div><button type="button" aria-label="Close sign in" onClick={() => { setOpen(false); trigger.current?.querySelector<HTMLButtonElement>('button')?.focus() }} className="rounded p-1.5 text-ink/65 hover:bg-primary/10 focus-visible:outline-2 focus-visible:outline-primary"><X size={18} /></button></div>
-        <p className="mt-2 text-sm leading-relaxed text-ink/70">Sync your follows and preferences across devices. Your local schedule stays with you.</p>
+        <div className="flex items-start justify-between gap-3"><div><p className="font-mono text-[10px] uppercase tracking-[.2em] text-primary">Your personal sports board</p><h2 id="sign-in-title" className="mt-2 text-xl font-bold text-ink">Take your schedule with you.</h2></div><button type="button" aria-label="Close sign in" onClick={() => { setOpen(false); trigger.current?.querySelector<HTMLButtonElement>('button')?.focus() }} className="rounded p-1.5 text-muted hover:bg-primary/10 focus-visible:outline-2 focus-visible:outline-primary"><X size={18} /></button></div>
+        <p className="mt-2 text-sm leading-relaxed text-muted">Sync your follows and preferences across devices. Your local schedule stays with you.</p>
         <div className="mt-4 space-y-2" aria-busy={providersLoading}>
           {SIGN_IN_PROVIDERS.filter(({ id }) => providers.includes(id)).map(({ id, label }) => <button key={id} onClick={() => void signIn(id)} disabled={busy} className="flex min-h-11 w-full items-center justify-center gap-3 rounded-lg border border-ink/20 bg-surface px-4 py-3 text-sm font-semibold text-ink transition-colors hover:bg-primary/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary disabled:opacity-50"><ProviderMark provider={id} />{id === 'apple' ? 'Sign in' : 'Continue'} with {label}</button>)}
-          {providersLoading && <p role="status" className="text-xs text-ink/65">Checking sign-in options…</p>}
+          {providersLoading && <p role="status" className="text-xs text-muted">Checking sign-in options…</p>}
         </div>
-        {providers.length > 0 && <div className="my-4 flex items-center gap-3 text-xs text-ink/60"><span className="h-px flex-1 bg-ink/15" />or use your email<span className="h-px flex-1 bg-ink/15" /></div>}
+        {providers.length > 0 && <div className="my-4 flex items-center gap-3 text-xs text-muted"><span className="h-px flex-1 bg-ink/15" />or use your email<span className="h-px flex-1 bg-ink/15" /></div>}
         <form onSubmit={submitMagicLink} className="mt-4 space-y-2">
           <label className="block"><span className="mb-1 block text-sm font-medium text-ink/80">Email</span><input type="email" autoComplete="email" enterKeyHint="send" required value={email} onChange={(event) => setEmail(event.target.value)} placeholder="you@example.com" className="w-full rounded-lg border border-primary/25 bg-surface px-3 py-3 text-base outline-none focus:ring-2 focus:ring-primary/40 sm:text-sm" /></label>
           <Button className="min-h-11 w-full" type="submit" disabled={busy}><Mail size={16} />{busy ? 'Please wait…' : 'Send magic link'}<ArrowRight size={15} /></Button>
-          <p className="text-xs text-ink/65">A secure, one-time link. No password to remember.</p>
+          <p className="text-xs text-muted">A secure, one-time link. No password to remember.</p>
         </form>
         {message && <p role="status" aria-live="polite" className="mt-3 rounded-lg bg-primary/10 p-3 text-sm font-medium text-ink">{message}</p>}
-        {follows.length > 0 && <p className="mt-4 text-xs text-ink/65">Your {follows.length} local {follows.length === 1 ? 'follow merges' : 'follows merge'} into your account when you sign in.</p>}
-        <p className="mt-4 border-t border-ink/10 pt-3 text-xs text-ink/60">Read our <Link className="underline" to="/privacy" onClick={() => setOpen(false)}>Privacy Policy</Link> and <Link className="underline" to="/terms" onClick={() => setOpen(false)}>Terms</Link>.</p>
+        {follows.length > 0 && <p className="mt-4 text-xs text-muted">Your {follows.length} local {follows.length === 1 ? 'follow merges' : 'follows merge'} into your account when you sign in.</p>}
+        <p className="mt-4 border-t border-ink/10 pt-3 text-xs text-muted">Read our <Link className="underline" to="/privacy" onClick={() => setOpen(false)}>Privacy Policy</Link> and <Link className="underline" to="/terms" onClick={() => setOpen(false)}>Terms</Link>.</p>
       </div>
     </div>}
   </div>

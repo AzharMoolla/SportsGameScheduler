@@ -70,7 +70,7 @@ export function SportSwitcher() {
         aria-haspopup="menu"
         title={open ? 'Open the full sports directory' : 'Pick a sport'}
         className={`sport-switcher-trigger relative flex h-10 items-center gap-2 whitespace-nowrap rounded-lg px-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${
-          sportsArea ? 'bg-primary text-void' : 'text-ink/70 hover:bg-primary/10 hover:text-primary'
+          sportsArea ? 'bg-primary text-void' : 'text-muted hover:bg-primary/10 hover:text-primary'
         }`}
       >
         <Trophy size={16} />
@@ -88,7 +88,7 @@ export function SportSwitcher() {
             className="sport-switcher-menu silbo-scrollbar fixed inset-x-3 top-[4.2rem] z-50 max-h-[calc(100svh-5.2rem)] origin-top overflow-y-auto rounded-2xl border border-primary/15 bg-surface p-2.5 shadow-xl sm:absolute sm:inset-x-auto sm:left-0 sm:top-[calc(100%+10px)] sm:w-[38rem]"
           >
             <div className="flex flex-wrap items-end justify-between gap-2 px-1 pb-2">
-              <p className="board-label text-ink/40">Pick your sport</p>
+              <p className="board-label text-muted">Pick your sport</p>
               <button
                 type="button"
                 onClick={openDirectory}
@@ -118,13 +118,13 @@ export function SportSwitcher() {
                   >
                     <SportAssetIcon sportKey={sport.key} size="channel" variant={sportIconVariant} className="channel-tile-icon" label={`${sport.label} icon`} />
                     <span className="min-w-0 flex-1">
-                      <span className="block font-mono text-[9px] tracking-[0.22em] text-ink/40">
+                      <span className="block font-mono text-[9px] tracking-[0.22em] text-muted">
                         CH {String(index + 1).padStart(2, '0')}
                       </span>
                       <span className="block truncate text-base font-black uppercase leading-none" style={{ color: theme.colors.primary }}>
                         {current?.title === 'MLB Playoffs' ? 'Baseball · Playoffs' : sport.label}
                       </span>
-                      <span className="mt-1 block truncate font-mono text-[10px] uppercase tracking-wide text-ink/60">
+                      <span className="mt-1 block truncate font-mono text-[10px] uppercase tracking-wide text-muted">
                         {sport.flagshipLeague}
                       </span>
                     </span>

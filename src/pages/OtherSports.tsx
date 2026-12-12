@@ -98,7 +98,7 @@ function OtherSportRouteCard({ sport }: { sport: SportInfo }) {
           <SportGlyph sport={sport.key} label={`${sport.label} icon`} color={theme.colors.primary} accent={theme.colors.accent} />
           <div className="min-w-0">
             <h3 className="truncate text-base font-black uppercase leading-none text-primary">{sport.label}</h3>
-            <p className="mt-1 truncate font-mono text-[10px] uppercase tracking-wide text-ink/45">
+            <p className="mt-1 truncate font-mono text-[10px] uppercase tracking-wide text-muted">
               {sport.flagshipLeague}
             </p>
           </div>
@@ -108,13 +108,13 @@ function OtherSportRouteCard({ sport }: { sport: SportInfo }) {
         </Badge>
       </div>
 
-      <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-ink/64">{sport.tagline}</p>
+      <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-muted">{sport.tagline}</p>
 
       <div className="mt-4 grid min-w-0 grid-cols-2 items-center gap-x-3 gap-y-1 border-t border-primary/12 pt-3 sm:grid-cols-[auto_auto_minmax(3.5rem,1fr)]">
-        <span className="whitespace-nowrap font-mono text-[9px] uppercase tracking-[0.14em] text-ink/45">
+        <span className="whitespace-nowrap font-mono text-[9px] uppercase tracking-[0.14em] text-muted">
           {schedule.loading ? '...' : `${schedule.leagues.length} leagues`}
         </span>
-        <span className="whitespace-nowrap font-mono text-[9px] uppercase tracking-[0.14em] text-ink/45">
+        <span className="whitespace-nowrap font-mono text-[9px] uppercase tracking-[0.14em] text-muted">
           {schedule.loading ? '...' : `${schedule.events.length} upcoming`}
         </span>
         <span className="col-span-2 inline-flex items-center justify-self-start whitespace-nowrap text-sm font-bold text-primary sm:col-span-1 sm:justify-self-end">
@@ -160,11 +160,11 @@ export function OtherSportsPage() {
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
             <h2 className="text-lg font-extrabold text-primary">Live routes</h2>
-            <p className="text-sm text-ink/60">
+            <p className="text-sm text-muted">
               Baseball is promoted as a full channel; the rest stay here until their coverage proves it deserves the top switcher.
             </p>
           </div>
-          <span className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.16em] text-ink/45">
+          <span className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
             <Database size={13} /> Coverage queue
           </span>
         </div>
@@ -182,7 +182,7 @@ export function OtherSportsPage() {
             <Sparkles size={18} className="text-primary" />
           </PanelHeading>
           <label className="mb-3 flex items-center gap-2 rounded-lg border border-primary/20 bg-page/60 px-3 py-2">
-            <Search size={15} className="text-ink/40" />
+            <Search size={15} className="text-muted" />
             <input
               value={query}
               onChange={(event) => setQuery(event.target.value)}
@@ -197,7 +197,7 @@ export function OtherSportsPage() {
                 type="button"
                 onClick={() => setLane(item)}
               className={`min-h-9 whitespace-nowrap rounded-lg border px-3 py-2 text-center font-mono text-[9px] uppercase tracking-[0.12em] transition-colors ${
-                  lane === item ? 'border-primary bg-primary text-void' : 'border-primary/20 text-ink/60 hover:bg-primary/8'
+                  lane === item ? 'border-primary bg-primary text-void' : 'border-primary/20 text-muted hover:bg-primary/8'
                 }`}
               >
                 {item === 'all' ? 'All' : laneLabel(item)}
@@ -229,7 +229,7 @@ export function OtherSportsPage() {
                 />
                 <div className="min-w-0">
                   <h3 className="truncate text-base font-black uppercase leading-tight text-primary">{sport.name}</h3>
-                  <p className="mt-1 text-[13px] leading-relaxed text-ink/62">{sport.note}</p>
+                  <p className="mt-1 text-[13px] leading-relaxed text-muted">{sport.note}</p>
                 </div>
                 <span className="shrink-0 rounded-sm bg-primary/12 px-1.5 py-0.5 font-mono text-[8px] font-bold uppercase tracking-[0.18em] text-primary">
                   {laneLabel(sport.lane)}
@@ -239,7 +239,7 @@ export function OtherSportsPage() {
           ))}
           {filteredCommunitySports.length === 0 && (
             <Panel className="sm:col-span-2 xl:col-span-3">
-              <p className="text-sm text-ink/55">No sports match that filter yet.</p>
+              <p className="text-sm text-muted">No sports match that filter yet.</p>
             </Panel>
           )}
         </div>

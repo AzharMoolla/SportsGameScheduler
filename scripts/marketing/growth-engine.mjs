@@ -258,7 +258,7 @@ async function fetchLiveCoverageSummary(rootDir = process.cwd()) {
 
   const rows = await Promise.all(
     sportsKeys.map(async (sportKey) => {
-      const [{ count: upcomingCount }, { count: leagueCount }] = await Promise.all([
+      const [{ count: upcomingCount, error: eventError }, { count: leagueCount, error: leagueError }] = await Promise.all([
         supabase
           .from('events')
           .select('id, sports!inner(key)', { count: 'exact', head: true })
@@ -272,6 +272,7 @@ async function fetchLiveCoverageSummary(rootDir = process.cwd()) {
           .eq('sports.key', sportKey)
           .eq('is_public', true),
       ])
+      if (eventError || leagueError) throw new Error(`Coverage query failed for ${sportKey}; refusing to report a data outage as zero fixtures.`)
       return { sportKey, upcomingCount: upcomingCount ?? 0, leagueCount: leagueCount ?? 0 }
     }),
   )
@@ -312,7 +313,7 @@ export async function generateWeeklyReport({
     `- **Standby (0-fixture) lanes requiring schedule-drop watch:** ${standbySports.join(', ') || 'none'}`,
     '',
     '## 2. Automated Sports Media Bot & Spend Cap Status',
-    `- **Month (${mKey}) API spend:** US$${botUsage.spendUsd.toFixed(2)} / US$${ledger.limits.monthlySpendCapUsd.toFixed(2)} hard cap (0 LLM tokens used)`,
+    `- **Month (${mKey}) recorded API cost estimate:** US$${botUsage.spendUsd.toFixed(2)} / US$${ledger.limits.monthlySpendCapUsd.toFixed(2)} local budget (0 LLM tokens used). Provider-side billing caps must be configured separately.`,
     `- **Month (${mKey}) X posts published:** ${botUsage.xPosts} / ${ledger.limits.monthlyXPostCap} cap (${botUsage.totalPosts} total cross-platform posts)`,
     `- **Pending retry queue items:** ${ledger.state.retryQueue.length}`,
     '',

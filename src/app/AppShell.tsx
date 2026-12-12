@@ -76,7 +76,7 @@ function DesktopNav({ locale }: { locale?: string | null }) {
           end={to === '/'}
           className={({ isActive }) =>
             `relative flex items-center gap-2 whitespace-nowrap rounded-lg px-3 py-2 text-sm font-semibold transition-colors ${
-              isActive ? 'bg-primary text-void' : 'text-ink/70 hover:text-primary'
+              isActive ? 'bg-primary text-void' : 'text-muted hover:text-primary'
             }`
           }
         >
@@ -105,7 +105,7 @@ function MobileNav({ locale }: { locale?: string | null }) {
               `group flex h-11 min-w-11 items-center justify-center gap-1.5 rounded-xl px-2 text-[10px] font-bold leading-none transition-colors ${
                 isActive
                   ? 'min-w-[4.85rem] bg-primary text-void shadow-[0_-1px_12px_color-mix(in_srgb,var(--mp-primary)_16%,transparent)]'
-                  : 'text-ink/55 hover:bg-primary/10 hover:text-primary'
+                  : 'text-muted hover:bg-primary/10 hover:text-primary'
               }`
             }
           >
@@ -143,7 +143,7 @@ function BrandBlock() {
         <span className="neon-text block whitespace-nowrap font-display text-[1rem] leading-none tracking-wide min-[390px]:text-lg sm:text-2xl">
           Silbo Sports
         </span>
-        <span className="hidden max-w-[18rem] truncate font-mono text-[10px] uppercase tracking-[0.18em] text-ink/45 lg:block">
+        <span className="hidden max-w-[18rem] truncate font-mono text-[10px] uppercase tracking-[0.18em] text-muted lg:block">
           {brand.tagline}
         </span>
       </span>
@@ -247,12 +247,12 @@ export function AppShell() {
           <div className="border-t border-primary/15 pt-5">
             <div className="color-bars mb-4 h-1.5 w-28 opacity-70" aria-hidden="true" />
             <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
-              <p className="max-w-2xl font-mono text-[10px] uppercase tracking-[0.18em] text-ink/45">
+              <p className="max-w-2xl font-mono text-[10px] uppercase tracking-[0.18em] text-muted">
                 {t('app.footerDisclaimer', undefined, prefs.locale)}
               </p>
               <nav aria-label="Footer navigation" className="flex flex-wrap gap-x-4 gap-y-2 text-sm font-semibold">
                 {footerLinks.map((item) => (
-                  <Link key={item.to} to={item.to} className="text-ink/58 transition-colors hover:text-primary">
+                  <Link key={item.to} to={item.to} className="text-muted transition-colors hover:text-primary">
                     {item.label}
                   </Link>
                 ))}
@@ -260,7 +260,7 @@ export function AppShell() {
             </div>
           </div>
           <MediaCredits />
-          <p className="mt-3 text-xs text-ink/60">Public beta: coverage varies by sport and country. Set up optional email, push or calendar reminders in Alerts.</p>
+          <p className="mt-3 text-xs text-muted">Public beta: coverage varies by sport and country. Set up optional email, push or calendar reminders in Alerts.</p>
         </footer>
 
         <MobileNav locale={prefs.locale} />

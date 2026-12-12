@@ -34,6 +34,7 @@ type Delivery = {
 }
 
 type EventForAlert = {
+  starts_at_tbd: boolean
   title: string
   status: string | null
   starts_at: string | null
@@ -253,6 +254,7 @@ async function sendReminderEmail(delivery: Delivery) {
     {
       title: row.title,
       starts_at: row.starts_at,
+      starts_at_tbd: row.starts_at_tbd,
       timezone: row.timezone,
       venue_name: alertVenue(row),
       league_name: alertLeague(row),
@@ -266,6 +268,7 @@ async function sendReminderEmail(delivery: Delivery) {
     event: {
       title: row.title,
       starts_at: row.starts_at,
+      starts_at_tbd: row.starts_at_tbd,
       timezone: row.timezone,
       venue_name: alertVenue(row),
       league_name: alertLeague(row),
@@ -351,7 +354,7 @@ async function sendPushNotification(delivery: Delivery) {
       )
       payload = JSON.stringify({
         title: copy.subject,
-        body: [formatAlertStart(row.starts_at, profile?.default_timezone || row.timezone || 'UTC', profile?.hour12)?.full, copy.lead].filter(Boolean).join(' · '),
+        body: [formatAlertStart(row.starts_at, profile?.default_timezone || row.timezone || 'UTC', profile?.hour12, row.starts_at_tbd)?.full, copy.lead].filter(Boolean).join(' · '),
         url: alertEventUrl(row, delivery.event_id),
         tag: `silbo-${delivery.event_id}-${delivery.kind}`,
         expiresAt: row.starts_at,

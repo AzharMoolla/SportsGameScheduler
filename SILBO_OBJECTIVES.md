@@ -1,5 +1,7 @@
 # Silbo Sports — Commercial Readiness & Growth Objectives
 
+> 12 December checkpoint: the owner deferred X/Postiz account creation and requested the rest of the groundwork. Code for objectives 1.3–1.6 is prepared; full recovery and deployment are not complete. A gated standalone operations workflow and four utility-guide drafts are now available. Distinguish implementation from activation. See [current verified status](docs/releases/2026-12-12-readiness.md).
+
 **Last updated:** 2026-12-11  
 **Primary Objective:** Reach verified commercial readiness for `Silbo Fan` (`US$25/yr` · `US$5/mo`) while operating a self-sustaining, zero-LLM organic schedule-distribution engine that runs independently of Antigravity sessions.
 

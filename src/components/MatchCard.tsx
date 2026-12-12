@@ -36,7 +36,7 @@ function TeamMark({ name, highlighted }: { name: string; highlighted: boolean })
       className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full border leading-none ${
         highlighted
           ? 'border-ticket-stub bg-ticket-stub text-ticket-stub-text shadow-[0_0_0_2px_rgba(22,163,74,0.12)]'
-          : 'border-paper-ink/15 bg-paper-ink/5 text-paper-ink/70'
+          : 'border-paper-ink/15 bg-paper-ink/5 text-paper-muted'
       } text-[9px] font-black`}
     >
       {teamInitials(name)}
@@ -128,10 +128,10 @@ export function MatchCard({
               <div className="min-w-0">
                 <div className="flex flex-wrap items-center gap-x-2 text-base font-bold text-paper-ink">
                   <TeamLabel name={match.team1} highlighted={highlightTeams.includes(match.team1)} />
-                  <em className="font-mono text-[10px] font-semibold not-italic text-paper-ink/40">VS</em>
+                  <em className="font-mono text-[10px] font-semibold not-italic text-paper-muted">VS</em>
                   <TeamLabel name={match.team2} highlighted={highlightTeams.includes(match.team2)} />
                 </div>
-                <div className="mt-1 flex flex-wrap gap-x-3 gap-y-1 font-mono text-[11px] uppercase tracking-wide text-paper-ink/55">
+                <div className="mt-1 flex flex-wrap gap-x-3 gap-y-1 font-mono text-[11px] uppercase tracking-wide text-paper-muted">
                   {match.group && <span>{match.group}</span>}
                   <span>{match.round}</span>
                   <span>{match.ground}</span>
@@ -169,7 +169,7 @@ export function MatchCard({
             onClick={() => setExpanded((current) => !current)}
             aria-expanded={expanded}
             aria-label={`${expanded ? 'Collapse' : 'Expand'} details for ${title}`}
-            className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-paper-ink/8 text-paper-ink/70 hover:bg-paper-ink/12 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+            className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-paper-ink/8 text-paper-muted hover:bg-paper-ink/12 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
           >
             <ChevronDown size={16} className={`transition-transform ${expanded ? 'rotate-180' : ''}`} />
           </button>
@@ -179,7 +179,7 @@ export function MatchCard({
       <FinalResult status={match.exportEvent?.status ?? "scheduled"} metadata={match.exportEvent?.metadata} />
       {expanded && (
         <div className="mx-4 mb-3 grid animate-[ticket-open_160ms_ease-out] gap-3 border-t border-dashed border-paper-ink/25 pt-3 text-paper-ink md:grid-cols-[1fr_280px]">
-          <div className="grid gap-2 text-sm text-paper-ink/70 sm:grid-cols-2">
+          <div className="grid gap-2 text-sm text-paper-muted sm:grid-cols-2">
             <div className="rounded-lg bg-paper-ink/5 p-3">
               <p className="mb-1 flex items-center gap-2 font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-paper-ink">
                 <RadioTower size={13} /> Match details

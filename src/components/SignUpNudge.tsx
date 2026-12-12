@@ -81,7 +81,7 @@ export function SignUpNudge({ trigger, className = '' }: { trigger: SignUpTrigge
   return (
     <div className={`rounded-card border border-primary/20 bg-primary/5 p-4 ${className}`}>
       <h3 className="text-base font-bold text-primary">{copy.title}</h3>
-      <p className="mt-1 text-sm text-ink/65">{copy.body}</p>
+      <p className="mt-1 text-sm text-muted">{copy.body}</p>
       <form onSubmit={sendLink} className="mt-3 flex flex-col gap-2 sm:flex-row">
         <input
           type="email"

@@ -17,7 +17,8 @@ export function safeEmailUrl(value: string | null | undefined, fallback = 'https
   }
 }
 
-export function emailButton(label: string, url: string, secondary = false) {
+export function emailButton(label: string, url: string, secondary = false, broadcast = false) {
+  if (broadcast) return `<a class="${secondary ? 'secondary-button' : 'primary-button'}" href="${escapeEmailHtml(url)}" style="display:block;text-align:center;background:${secondary ? '#17241c' : '#38e57d'};color:${secondary ? '#77ffad' : '#0b120e'};border:2px solid #38e57d;border-radius:8px;text-decoration:none;padding:14px 18px;font:700 15px/1.25 'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;">${escapeEmailHtml(label)}</a>`
   return `<a class="${secondary ? 'secondary-button' : 'primary-button'}" href="${escapeEmailHtml(url)}" style="display:block;text-align:center;background:${secondary ? '#fffaf0' : '#0b6f44'};color:${secondary ? '#0b6f44' : '#ffffff'};border:2px solid #0b6f44;border-radius:8px;text-decoration:none;padding:14px 18px;font:700 15px/1.25 'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;">${escapeEmailHtml(label)}</a>`
 }
 
@@ -34,10 +35,18 @@ export function renderEmailShell(options: {
   appUrl?: string
   accentColor?: string
   channelCode?: string
+  appearance?: 'program' | 'broadcast'
 }) {
   const appUrl = safeEmailUrl(options.appUrl).replace(/\/$/, '')
   const accent = options.accentColor && SAFE_HEX.test(options.accentColor) ? options.accentColor : '#54ff9f'
   const channelCode = options.channelCode ?? 'CH·S'
+  const broadcast = options.appearance === 'broadcast'
+  const canvas = broadcast ? '#0d1411' : '#f3eddd'
+  const panel = broadcast ? '#171b18' : '#fffaf0'
+  const border = broadcast ? '#28533a' : '#b9cdbd'
+  const footer = broadcast ? '#121916' : '#edf1e6'
+  const muted = broadcast ? '#b9c8bf' : '#53675f'
+  const link = broadcast ? '#77ffad' : '#0b6f44'
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="supported-color-schemes" content="light dark"><title>${escapeEmailHtml(options.title)}</title>
 <style>
@@ -45,7 +54,7 @@ body{margin:0;padding:0;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothi
 table{border-collapse:separate}
 a{color:#0b6f44}
 p{overflow-wrap:break-word}
-.email-bg{background-color:#f3eddd}
+.email-bg{background-color:${canvas}}
 .broadcast-header{background-color:#171b18}
 .section-pad{padding:28px}
 .panel{width:100%;max-width:600px}
@@ -84,11 +93,11 @@ p{overflow-wrap:break-word}
   .secondary-button{background-color:#1e2923!important;color:#77ffad!important;border-color:#54ff9f!important}
   .email-link{color:#77ffad!important}
 }
-</style></head><body style="margin:0;background:#f3eddd;font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;color:#17352d">
+</style></head><body style="margin:0;background:${canvas};font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;color:${broadcast ? '#f4ead8' : '#17352d'}">
 <div style="display:none;max-height:0;overflow:hidden;mso-hide:all;opacity:0;color:transparent">${escapeEmailHtml(options.preheader)}</div>
-<table class="email-bg" role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f3eddd;padding:32px 12px"><tr><td align="center">
+<table class="email-bg" role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:${canvas};padding:32px 12px"><tr><td align="center">
 <!--[if mso]><table role="presentation" width="600"><tr><td><![endif]-->
-<table class="panel" role="presentation" width="100%" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:#fffaf0;border:1px solid #b9cdbd;border-radius:14px;overflow:hidden;box-shadow:0 10px 28px rgba(17,36,28,0.08)">
+<table class="panel" role="presentation" width="100%" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:${panel};border:2px solid ${border};border-radius:18px;overflow:hidden">
 <tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="table-layout:fixed"><tr>${SIGNAL_BARS.map(color => `<td height="5" style="background:${color};font-size:1px;line-height:5px">&nbsp;</td>`).join('')}</tr></table></td></tr>
 <tr><td class="broadcast-header" style="padding:22px 28px;background-color:#171b18;border-bottom:2px solid ${accent}">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
@@ -97,8 +106,8 @@ p{overflow-wrap:break-word}
 </tr></table>
 <p style="margin:14px 0 0;color:#b9c7bd;font:700 10px/1.5 'IBM Plex Mono','SF Mono',Consolas,'Courier New',monospace;letter-spacing:2px;text-transform:uppercase"><span style="color:${accent}">&#9679;</span>&nbsp;&nbsp;${escapeEmailHtml(options.eyebrow)}</p>
 </td></tr>
-<tr><td class="section-pad" style="padding:28px;background:#fffaf0">${options.body}</td></tr>
-<tr><td class="footer email-muted" style="padding:22px 28px;background:#edf1e6;border-top:1px solid #c6d7c9;color:#53675f;font:400 12px/1.7 'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif">${options.footer}<p style="margin:14px 0 0"><a class="email-link" href="${escapeEmailHtml(appUrl)}/my-schedule" style="color:#0b6f44;font-weight:700;text-decoration:underline">My schedule</a> &nbsp;&middot;&nbsp; <a class="email-link" href="${escapeEmailHtml(appUrl)}/settings/alerts" style="color:#0b6f44;text-decoration:underline">Alert settings</a> &nbsp;&middot;&nbsp; <a class="email-link" href="${escapeEmailHtml(appUrl)}/privacy" style="color:#0b6f44;text-decoration:underline">Privacy</a> &nbsp;&middot;&nbsp; Silbo Sports</p></td></tr>
+<tr><td class="section-pad" style="padding:28px;background:${panel}">${options.body}</td></tr>
+<tr><td class="footer email-muted" style="padding:22px 28px;background:${footer};border-top:1px solid ${border};color:${muted};font:400 12px/1.7 'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif">${options.footer}<p style="margin:14px 0 0"><a class="email-link" href="${escapeEmailHtml(appUrl)}/my-schedule" style="color:${link};font-weight:700;text-decoration:underline">My schedule</a> &nbsp;&middot;&nbsp; <a class="email-link" href="${escapeEmailHtml(appUrl)}/settings/alerts" style="color:${link};text-decoration:underline">Alert settings</a> &nbsp;&middot;&nbsp; <a class="email-link" href="${escapeEmailHtml(appUrl)}/privacy" style="color:${link};text-decoration:underline">Privacy</a> &nbsp;&middot;&nbsp; Silbo Sports</p></td></tr>
 </table><!--[if mso]></td></tr></table><![endif]-->
 </td></tr></table></body></html>`
 }

@@ -1,5 +1,5 @@
 import { createClient } from '@supabase/supabase-js'
-import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs'
+import { existsSync, readFileSync, writeFileSync, mkdirSync, openSync, closeSync, unlinkSync } from 'node:fs'
 import path from 'node:path'
 import process from 'node:process'
 import { fileURLToPath } from 'node:url'
@@ -8,6 +8,7 @@ import { BotLedger, evaluateCandidates } from './detector.mjs'
 import { renderAnnouncementCard, renderRoundupCard } from './graphics.mjs'
 import { PostizClient, PostizError } from './postiz-client.mjs'
 import { formatRoundupWindowLabel, selectRoundupEvents } from './roundups.mjs'
+import { isUnconfirmedMidnightPlaceholder } from '../../supabase/functions/_shared/thesportsdb-time.ts'
 
 // Standalone CLI for Silbo Sports Automated Media Bot.
 // Operates completely deterministically with zero LLM inference tokens and runs via OS cron,
@@ -51,6 +52,9 @@ function parseArgs(argv) {
     else if (arg.startsWith('--lookback-hours=')) opts.lookbackHours = Math.max(1, Number(arg.split('=')[1]) || 24)
     else if (arg.startsWith('--out-dir=')) opts.outDir = path.resolve(root, arg.split('=')[1])
   }
+  if (!['events', 'daily', 'weekly', 'monthly'].includes(opts.mode)) throw new Error('Invalid bot mode.')
+  if (!['landscape', 'portrait', 'story'].includes(opts.format)) throw new Error('Invalid graphic format.')
+  if (!['dry-run', 'draft', 'schedule', 'now'].includes(opts.publishMode)) throw new Error('Invalid publishing mode.')
   return opts
 }
 
@@ -76,10 +80,11 @@ async function hydrateParticipants(supabase, events) {
   const map = new Map()
   for (let i = 0; i < ids.length; i += 150) {
     const slice = ids.slice(i, i + 150)
-    const { data } = await supabase
+    const { data, error } = await supabase
       .from('event_competitors')
       .select('event_id, role, competitors(id, name, country, kind, logo_url)')
       .in('event_id', slice)
+    if (error) throw new Error(`participants select failed: ${error.message}`)
     for (const row of data ?? []) {
       if (!row.competitors?.name) continue
       const list = map.get(row.event_id) ?? []
@@ -100,12 +105,13 @@ async function hydrateParticipants(supabase, events) {
 function mapDbEvent(row, spotlightByEventId = new Map()) {
   const spot = spotlightByEventId.get(row.id)
   const meta = row.metadata ?? {}
+  const tbd = isUnconfirmedMidnightPlaceholder({ startsAt: row.starts_at, startsAtTbd: row.starts_at_tbd, providerKey: row.provider_key, sportKey: row.sports?.key, precision: meta.starts_at_precision, hasMatchupTeams: Boolean(row.home_competitor_id && row.away_competitor_id) })
   return {
     id: row.id,
     title: row.title,
     startsAt: row.starts_at,
-    startsAtTbd: Boolean(row.starts_at_tbd),
-    startsAtPrecision: meta.starts_at_precision ?? 'exact',
+    startsAtTbd: tbd,
+    startsAtPrecision: tbd ? 'date' : meta.starts_at_precision ?? 'exact',
     certainty: meta.certainty ?? 'confirmed',
     status: row.status ?? 'scheduled',
     providerKey: row.provider_key ?? null,
@@ -114,15 +120,15 @@ function mapDbEvent(row, spotlightByEventId = new Map()) {
     sportKey: row.sports?.key ?? null,
     venue: row.venues?.name ?? null,
     globalImportance: spot?.global_importance ?? null,
-    spotlightConfidence: spot?.provider_confidence ?? null,
+    spotlightConfidence: spot?.source_confidence === 'official' ? 95 : null,
   }
 }
 
-async function fetchRecentAnnouncementItems(supabase, lookbackHours) {
+export async function fetchRecentAnnouncementItems(supabase, lookbackHours) {
   const sinceIso = new Date(Date.now() - lookbackHours * 3600_000).toISOString()
   const nowIso = new Date().toISOString()
 
-  const [{ data: changes }, { data: spotlights }] = await Promise.all([
+  const [{ data: changes, error: changesError }, { data: spotlights, error: spotlightError }] = await Promise.all([
     supabase
       .from('event_change_log')
       .select('id, event_id, change_type, significance, old_value, new_value, source, created_at')
@@ -132,11 +138,15 @@ async function fetchRecentAnnouncementItems(supabase, lookbackHours) {
       .limit(400),
     supabase
       .from('spotlight_events')
-      .select('event_id, global_importance, provider_confidence')
+      .select('event_id, global_importance, source_confidence')
       .eq('is_active', true)
       .gte('starts_at', nowIso)
       .limit(200),
   ])
+  if (changesError) throw new Error(`change log select failed: ${changesError.message}`)
+  if (spotlightError) throw new Error(`spotlight select failed: ${spotlightError.message}`)
+  // No changes means no announcements. Never relabel old fixtures as newly confirmed.
+  if (!changes?.length) return []
 
   const spotlightByEventId = new Map()
   for (const s of spotlights ?? []) {
@@ -148,7 +158,7 @@ async function fetchRecentAnnouncementItems(supabase, lookbackHours) {
 
   // Fallback when change log has no recent rows in window: scan newly updated upcoming marquee events
   const EVENT_SELECT =
-    'id, title, starts_at, starts_at_tbd, status, kind, metadata, provider_key, league_id, updated_at, leagues(name), sports(key), venues(name)'
+    'id, title, starts_at, starts_at_tbd, home_competitor_id, away_competitor_id, status, kind, metadata, provider_key, league_id, updated_at, leagues(name), sports(key), venues(name)'
   let eventsData = []
   if (eventIds.length > 0) {
     for (let i = 0; i < eventIds.length; i += 150) {
@@ -209,7 +219,7 @@ async function fetchWindowEvents(supabase, horizonDays) {
   const now = new Date()
   const end = new Date(now.getTime() + horizonDays * 86_400_000)
   const EVENT_SELECT =
-    'id, title, starts_at, starts_at_tbd, status, kind, metadata, provider_key, league_id, updated_at, leagues(name), sports!inner(key), venues(name)'
+    'id, title, starts_at, starts_at_tbd, home_competitor_id, away_competitor_id, status, kind, metadata, provider_key, league_id, updated_at, leagues(name), sports!inner(key), venues(name)'
   const prioritySports = [
     'soccer',
     'american_football',
@@ -225,7 +235,7 @@ async function fetchWindowEvents(supabase, horizonDays) {
     'esports',
   ]
 
-  const [perSportResponses, { data: spotlights }] = await Promise.all([
+  const [perSportResponses, { data: spotlights, error: spotlightError }] = await Promise.all([
     Promise.all(
       prioritySports.map((sportKey) =>
         supabase
@@ -242,11 +252,12 @@ async function fetchWindowEvents(supabase, horizonDays) {
     ),
     supabase
       .from('spotlight_events')
-      .select('event_id, global_importance, provider_confidence')
+      .select('event_id, global_importance, source_confidence')
       .eq('is_active', true)
       .gte('starts_at', now.toISOString())
       .limit(200),
   ])
+  if (spotlightError) throw new Error(`spotlight select failed: ${spotlightError.message}`)
 
   const rows = []
   for (const res of perSportResponses) {
@@ -265,7 +276,7 @@ async function fetchWindowEvents(supabase, horizonDays) {
   )
 }
 
-export async function runMediaBot(argv = process.argv.slice(2)) {
+async function runUnlocked(argv) {
   const opts = parseArgs(argv)
   const { url, key } = loadPublicSupabaseConfig()
   if (!url || !key) {
@@ -277,12 +288,14 @@ export async function runMediaBot(argv = process.argv.slice(2)) {
   })
   const ledger = new BotLedger(opts.stateFile)
   const postiz = new PostizClient({ publishMode: opts.publishMode })
+  postiz.effectivePostType() // Validate approval before reads, rendering, or uploads.
   mkdirSync(opts.outDir, { recursive: true })
 
   if (['daily', 'weekly', 'monthly'].includes(opts.mode)) {
     const horizonMap = { daily: 1, weekly: 7, monthly: 31 }
     const rawEvents = await fetchWindowEvents(supabase, horizonMap[opts.mode])
     const selected = selectRoundupEvents(rawEvents, opts.mode)
+    if (!selected.length) throw new Error('No verified fixtures for roundup; refusing an empty announcement.')
     const windowLabel = formatRoundupWindowLabel(opts.mode)
     const captions = buildRoundupCaptions(opts.mode, selected, windowLabel)
     const cardFormat = opts.mode === 'daily' && opts.format === 'landscape' ? 'landscape' : opts.format
@@ -292,13 +305,34 @@ export async function runMediaBot(argv = process.argv.slice(2)) {
       { format: cardFormat, rootDir: root, outputPath: pngPath },
     )
     const targets = resolvePostizTargets(captions)
-    const publishResult = await postiz.publishMultiPlatform({
-      targets,
-      pngBuffer: rendered.buffer,
-      filename: path.basename(pngPath),
-      altText: captions.altText,
-      tags: ['silbo-roundup', opts.mode],
-    })
+    const candidate = {
+      fingerprint: `roundup:${opts.mode}:${new Date().toISOString().slice(0, 10)}`,
+      kind: `roundup_${opts.mode}`,
+      event: { id: `roundup-${opts.mode}`, title: windowLabel, sportKey: 'multi' },
+    }
+    if (opts.publishMode !== 'dry-run') {
+      if (ledger.hasFingerprint(candidate.fingerprint)) return { mode: opts.mode, skipped: 'duplicate_roundup' }
+      for (const target of targets) {
+        const gate = ledger.canPublish('multi', { platform: target.platform })
+        if (!gate.allowed) return { mode: opts.mode, skipped: gate.reason }
+      }
+    }
+    let publishResult
+    try {
+      publishResult = await postiz.publishMultiPlatform({
+        targets, pngBuffer: rendered.buffer, filename: path.basename(pngPath), altText: captions.altText,
+      })
+    } catch (error) {
+      if (opts.publishMode !== 'dry-run') {
+        ledger.state.fingerprints[candidate.fingerprint] = { status: 'needs_review', recordedAt: new Date().toISOString() }
+        ledger.save()
+      }
+      throw error
+    }
+    if (!publishResult.dryRun) {
+      ledger.recordPublished(candidate, publishResult)
+      ledger.save()
+    }
     const manifestOut = path.join(opts.outDir, `roundup-${opts.mode}.json`)
     writeFileSync(
       manifestOut,
@@ -314,11 +348,14 @@ export async function runMediaBot(argv = process.argv.slice(2)) {
   const rawItems = await fetchRecentAnnouncementItems(supabase, opts.lookbackHours)
   const { accepted, rejected } = evaluateCandidates(rawItems, ledger)
   const dueRetries = ledger.dueRetries().map((r) => r.candidate)
-  const queue = [...dueRetries, ...accepted].slice(0, opts.limit)
+  const pending = new Set(ledger.state.retryQueue.map(r => r.fingerprint))
+  const queue = [...new Map([...dueRetries, ...accepted.filter(c => !pending.has(c.fingerprint))].map(c => [c.fingerprint, c])).values()].slice(0, opts.limit)
 
   const outputs = []
   for (const candidate of queue) {
-    const gate = ledger.canPublish(candidate.event.sportKey, { platform: 'x', estimatedCostUsd: 0 })
+    const targets = resolvePostizTargets(buildAnnouncementCaptions(candidate))
+    const gate = targets.map(target => ledger.canPublish(candidate.event.sportKey, { platform: target.platform, estimatedCostUsd: 0 })).find(result => !result.allowed) ?? { allowed: true }
+    if (ledger.hasFingerprint(candidate.fingerprint)) continue
     if (!gate.allowed && opts.publishMode !== 'dry-run') {
       console.log(`[silbo-media-bot] skipped "${candidate.event.title}" (${gate.reason})`)
       continue
@@ -344,11 +381,11 @@ export async function runMediaBot(argv = process.argv.slice(2)) {
         pngBuffer: rendered.buffer,
         filename: path.basename(pngPath),
         altText: captions.altText,
-        tags: ['silbo-announcement', candidate.kind],
       })
-      ledger.clearRetry(candidate.fingerprint)
       if (!publishResult.dryRun) {
+        ledger.clearRetry(candidate.fingerprint)
         ledger.recordPublished(candidate, publishResult)
+        ledger.save() // Persist each success, even if a later post fails.
       }
       outputs.push({
         fingerprint: candidate.fingerprint,
@@ -363,7 +400,14 @@ export async function runMediaBot(argv = process.argv.slice(2)) {
     } catch (err) {
       if (err instanceof PostizError && err.retryable) {
         ledger.enqueueRetry(candidate, err.message)
+        ledger.save()
       } else {
+        if (opts.publishMode !== 'dry-run') {
+          // A timeout/failed response may follow a successful remote create. Quarantine
+          // rather than automatically reposting it during the next lookback scan.
+          ledger.state.fingerprints[candidate.fingerprint] = { status: 'needs_review', recordedAt: new Date().toISOString() }
+          ledger.save()
+        }
         throw err
       }
     }
@@ -379,6 +423,25 @@ export async function runMediaBot(argv = process.argv.slice(2)) {
     `[silbo-media-bot] evaluated ${rawItems.length} changes -> ${accepted.length} newsworthy (${rejected.length} filtered), rendered ${outputs.length} announcements (${opts.publishMode}).`,
   )
   return { evaluated: rawItems.length, accepted: accepted.length, rejected: rejected.length, outputs }
+}
+
+export async function runMediaBot(argv = process.argv.slice(2)) {
+  const opts = parseArgs(argv)
+  const lock = `${opts.stateFile}.lock`
+  mkdirSync(path.dirname(lock), { recursive: true })
+  let fd
+  try {
+    fd = openSync(lock, 'wx')
+  } catch (error) {
+    if (error.code === 'EEXIST') throw new Error('Another media run holds the ledger lock. Check the process before removing a stale lock.')
+    throw error
+  }
+  try {
+    return await runUnlocked(argv)
+  } finally {
+    closeSync(fd)
+    unlinkSync(lock)
+  }
 }
 
 const isDirectRun = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)

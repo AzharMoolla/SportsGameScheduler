@@ -2,6 +2,8 @@
 // Calendar apps cannot send JWTs. All private custom data also requires owner matching.
 import { createClient } from 'npm:@supabase/supabase-js@2'
 import { renderCalendar, type FeedEvent } from '../_shared/ics.ts'
+import { isUnconfirmedMidnightPlaceholder } from '../_shared/thesportsdb-time.ts'
+import { expandLeagueIds } from '../_shared/league-identity.ts'
 import { checkRateLimit, rateLimitKey, rateLimitedResponse } from '../_shared/rate-limit.ts'
 const supabase = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!)
 const APP_URL = Deno.env.get('APP_URL') ?? 'https://silbosports.com'
@@ -26,7 +28,7 @@ Deno.serve(async req => {
   try {
     const filters = (feed.filters ?? {}) as Record<string, unknown>
     const selected = new Map<string, FeedEvent>()
-    const leagueIds = ids(filters.leagueIds)
+    const leagueIds = expandLeagueIds(ids(filters.leagueIds))
     const sportIds = ids(filters.sportIds)
     const competitorIds = ids(filters.competitorIds)
     const explicitEventIds = ids(filters.eventIds)
@@ -43,7 +45,7 @@ Deno.serve(async req => {
         if (offset >= 9000) throw new Error('Selection too large')
       }
     }
-    const select = 'id,title,starts_at,starts_at_tbd,updated_at,version,status,metadata,venues(name),sports(key),leagues(name)' + (feed.include_broadcasts ? ',broadcasts(country,channel,kind,stream_url)' : '')
+    const select = 'id,title,starts_at,starts_at_tbd,provider_key,home_competitor_id,away_competitor_id,updated_at,version,status,metadata,venues(name),sports(key),leagues(name)' + (feed.include_broadcasts ? ',broadcasts(country,channel,kind,stream_url)' : '')
     const includePlaceholders = feed.include_placeholders
     async function load(column: string, picks: string[], retainExplicit = false) {
       for (let i = 0; i < picks.length; i += 100) {
@@ -54,8 +56,17 @@ Deno.serve(async req => {
         if (!includePlaceholders) query = query.eq('starts_at_tbd', false)
         const { data, error } = await query
         if (error) throw error
-        for (const row of (data ?? []) as unknown as Array<{ id: string; title: string; starts_at: string; starts_at_tbd: boolean; updated_at: string; version: number; status: string; metadata: { ends_at?: string }; venues: { name: string } | null; sports: { key: string } | null; leagues: { name: string } | null; broadcasts?: FeedEvent['broadcasts'] }>) {
-          selected.set(row.id, { id: row.id, title: row.title, starts_at: row.starts_at, starts_at_tbd: row.starts_at_tbd, ends_at: row.metadata?.ends_at, updated_at: row.updated_at, version: row.version, status: row.status, venue_name: row.venues?.name, sport_key: row.sports?.key, league_name: row.leagues?.name, broadcasts: row.broadcasts ?? [] })
+        for (const row of (data ?? []) as unknown as Array<{ id: string; title: string; starts_at: string; starts_at_tbd: boolean; provider_key: string | null; home_competitor_id: string | null; away_competitor_id: string | null; updated_at: string; version: number; status: string; metadata: { ends_at?: string; starts_at_precision?: string }; venues: { name: string } | null; sports: { key: string } | null; leagues: { name: string } | null; broadcasts?: FeedEvent['broadcasts'] }>) {
+          const effectiveTbd = isUnconfirmedMidnightPlaceholder({
+            startsAt: row.starts_at,
+            startsAtTbd: row.starts_at_tbd,
+            providerKey: row.provider_key,
+            sportKey: row.sports?.key,
+            hasMatchupTeams: Boolean(row.home_competitor_id && row.away_competitor_id),
+            precision: row.metadata?.starts_at_precision,
+          })
+          if (!includePlaceholders && effectiveTbd) continue
+          selected.set(row.id, { id: row.id, title: row.title, starts_at: row.starts_at, starts_at_tbd: effectiveTbd, ends_at: row.metadata?.ends_at, updated_at: row.updated_at, version: row.version, status: row.status, venue_name: row.venues?.name, sport_key: row.sports?.key, league_name: row.leagues?.name, broadcasts: row.broadcasts ?? [] })
         }
         }
       }

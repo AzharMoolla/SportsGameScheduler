@@ -42,7 +42,7 @@ function EntityContext({ name, noun, sportKey }: { name: string; noun: string; s
             All {sportLabel ?? 'sport'} schedules <ArrowRight size={14} />
           </Link>
         ) : null}
-        <Link to="/calendar" className="inline-flex items-center gap-1 text-sm font-semibold text-ink/65 hover:text-primary">
+        <Link to="/calendar" className="inline-flex items-center gap-1 text-sm font-semibold text-muted hover:text-primary">
           <CalendarPlus size={14} /> Sync to your calendar
         </Link>
       </div>
@@ -66,12 +66,12 @@ function UpcomingEvents({ events, sportKey }: { events: LiveEvent[]; sportKey: s
           >
             <span className="text-lg leading-none">{sportEmoji(e.sportKey ?? sportKey)}</span>
             <span className="min-w-0 flex-1 truncate text-sm font-semibold">{e.title}</span>
-            <span className="shrink-0 font-mono text-xs text-ink/55 max-sm:ml-8 max-sm:w-[calc(100%-2rem)] max-sm:shrink max-sm:whitespace-normal">
+            <span className="shrink-0 font-mono text-xs text-muted max-sm:ml-8 max-sm:w-[calc(100%-2rem)] max-sm:shrink max-sm:whitespace-normal">
               {e.startsAt
                 ? `${formatLongDate(e.startsAt, prefs.timezone, { locale: prefs.locale, hour12: prefs.hour12 ?? undefined })} ${formatTime(e.startsAt, prefs.timezone, { locale: prefs.locale, hour12: prefs.hour12 ?? undefined })}`
                 : 'TBD'}
             </span>
-            <ArrowRight size={15} className="shrink-0 text-ink/40" />
+            <ArrowRight size={15} className="shrink-0 text-muted" />
           </Link>
         </li>
       ))}
@@ -95,7 +95,7 @@ export function LeaguePage() {
     robots: !loading && (!league || events.length === 0) ? 'noindex, follow' : undefined,
   })
 
-  if (loading) return <p className="board-label py-10 text-center text-ink/50">Loading league…</p>
+  if (loading) return <p className="board-label py-10 text-center text-muted">Loading league…</p>
   if (!configured) return <EmptyState title="Schedule unavailable" body="League schedules will appear here once coverage is connected." />
   if (!league) {
     return (
@@ -108,16 +108,16 @@ export function LeaguePage() {
   const following = followedLeagueIds.includes(league.id)
   return (
     <div className="space-y-4">
-      <Link to="/explore" className="inline-flex items-center gap-1.5 text-sm text-ink/60 hover:text-primary">
+      <Link to="/explore" className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-primary">
         <ArrowLeft size={15} /> Explore
       </Link>
       <Panel className="flex items-start justify-between gap-3">
         <div className="min-w-0">
-          <p className="font-mono text-[11px] uppercase tracking-wide text-ink/50">
+          <p className="font-mono text-[11px] uppercase tracking-wide text-muted">
             {sportEmoji(league.sportKey)} League{league.country ? ` · ${league.country}` : ''}
           </p>
           <h1 className="text-2xl font-extrabold text-primary">{league.name}</h1>
-          <p className="mt-1 text-sm text-ink/55">{events.length} upcoming · times in {prefs.timezone}</p>
+          <p className="mt-1 text-sm text-muted">{events.length} upcoming · times in {prefs.timezone}</p>
         </div>
         <Button
           variant={following ? 'subtle' : 'solid'}
@@ -148,7 +148,7 @@ export function TeamPage() {
     robots: !loading && (!competitor || events.length === 0) ? 'noindex, follow' : undefined,
   })
 
-  if (loading) return <p className="board-label py-10 text-center text-ink/50">Loading…</p>
+  if (loading) return <p className="board-label py-10 text-center text-muted">Loading…</p>
   if (!configured) return <EmptyState title="Schedule unavailable" body="This schedule will appear here once coverage is connected." />
   if (!competitor) {
     return (
@@ -161,18 +161,18 @@ export function TeamPage() {
   const following = followedCompetitorIds.includes(competitor.id)
   return (
     <div className="space-y-4">
-      <Link to="/explore" className="inline-flex items-center gap-1.5 text-sm text-ink/60 hover:text-primary">
+      <Link to="/explore" className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-primary">
         <ArrowLeft size={15} /> Explore
       </Link>
       <Panel className="flex items-start justify-between gap-3">
         <div className="min-w-0">
-          <p className="font-mono text-[11px] uppercase tracking-wide text-ink/50">
+          <p className="font-mono text-[11px] uppercase tracking-wide text-muted">
             {sportEmoji(competitor.sportKey)} {competitor.kind === 'person' ? 'Player' : 'Team'}
             {competitor.country ? ` · ${competitor.country}` : ''}
           </p>
           {competitor.logoUrl && <img src={competitor.logoUrl} alt={`${competitor.name} portrait`} loading="lazy" className="mb-3 h-24 w-24 rounded-lg object-cover" />}
           <h1 className="text-2xl font-extrabold text-primary">{competitor.name}</h1>
-          <p className="mt-1 text-sm text-ink/55">{events.length} upcoming · times in {prefs.timezone}</p>
+          <p className="mt-1 text-sm text-muted">{events.length} upcoming · times in {prefs.timezone}</p>
         </div>
         <Button
           variant={following ? 'subtle' : 'solid'}

@@ -48,11 +48,11 @@ export function CustomLeaguesPage() {
     <div className="space-y-4">
       <div>
         <h1 className="text-xl font-extrabold text-primary">Community Schedules</h1>
-        <p className="text-sm text-ink/60">
+        <p className="text-sm text-muted">
           Little league, kids' hockey, pickup soccer, school teams - build the schedule once, then enable
           a public link when it is ready for families.
         </p>
-        <p className="mt-1 text-xs text-ink/45">
+        <p className="mt-1 text-xs text-muted">
           {signedIn
             ? 'Account sync enabled — your leagues can follow you across devices.'
             : 'Saved on this device. Sign in to sync across devices and publish share links that work anywhere.'}
@@ -68,7 +68,7 @@ export function CustomLeaguesPage() {
           <form onSubmit={createLeague} className="space-y-3">
             <Field label="League name" value={name} onChange={(e) => setName(e.target.value)} placeholder="Maple Ridge U10 Hockey" required />
             <label className="block">
-              <span className="mb-1 block text-sm font-medium text-ink/70">Sport</span>
+              <span className="mb-1 block text-sm font-medium text-muted">Sport</span>
               <select
                 value={sportKey}
                 onChange={(e) => setSportKey(e.target.value)}
@@ -103,7 +103,7 @@ export function CustomLeaguesPage() {
                   <Badge tone="muted">{sportLabels.get(league.sportKey) ?? league.sportKey}</Badge>
                   {league.shareEnabled === false ? <Badge tone="warning">Private</Badge> : <Badge tone="secondary">Shared</Badge>}
                 </div>
-                <p className="mt-0.5 flex items-center gap-2 text-xs text-ink/50">
+                <p className="mt-0.5 flex items-center gap-2 text-xs text-muted">
                   <CalendarDays size={12} /> {league.events.length} events - {league.teams.length} teams
                   {league.location && <> - {league.location}</>}
                 </p>

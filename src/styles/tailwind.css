@@ -13,7 +13,7 @@
  *     border-primary restyle per sport without touching component code.
  */
 
-@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;700&display=swap');
+@import './fonts.css';
 @import 'tailwindcss';
 
 @theme {
@@ -21,6 +21,9 @@
   --color-page: var(--mp-bg, #171b18);
   --color-surface: var(--mp-surface, #212622);
   --color-ink: var(--mp-text, #f4ead8);
+  /* Opaque muted text keeps readable contrast on both broadcast and paper panels. */
+  --color-muted: color-mix(in srgb, var(--mp-text, #f4ead8) 75%, var(--mp-surface, #212622));
+  --color-paper-muted: color-mix(in srgb, #1d1812 75%, #f4ead8);
   --color-primary: var(--mp-primary, #38e57d);
   --color-secondary: var(--mp-secondary, #f4ead8);
   --color-accent: var(--mp-accent, #46e8ff);
@@ -108,6 +111,9 @@
 }
 
 @layer components {
+  .ticket-paper {
+    --color-muted: var(--color-paper-muted);
+  }
   .silbo-scrollbar {
     scrollbar-width: thin;
     scrollbar-color: color-mix(in srgb, var(--mp-primary) 62%, transparent) color-mix(in srgb, var(--mp-surface) 90%, #000);

@@ -500,7 +500,7 @@ export function SportIdentityTile({ sportKey }: { sportKey: string }) {
         <h2>{sport.label}</h2>
         <p>{sport.tagline}</p>
       </div>
-      <ShieldCheck size={24} className="text-paper-ink/45" />
+      <ShieldCheck size={24} className="text-paper-muted" />
     </div>
   )
 }

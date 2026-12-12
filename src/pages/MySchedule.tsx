@@ -254,15 +254,15 @@ function CompactScheduleRow({
         <p className="text-[10px] font-bold tabular-nums text-primary">
           {item.startsAt ? formatTime(item.startsAt, timeZone, timeOptions) : 'TBD'}
         </p>
-        <p className="mt-0.5 text-[9px] tracking-wide text-ink/40">
+        <p className="mt-0.5 text-[9px] tracking-wide text-muted">
           {item.startsAt ? formatLongDate(item.startsAt, timeZone, timeOptions).split(',')[0] : 'Date'}
         </p>
       </div>
       <div className="min-w-0">
         <p className="truncate text-sm font-extrabold text-ink">{item.title}</p>
-        <p className="mt-0.5 truncate text-xs text-ink/50">{item.subtitle}</p>
+        <p className="mt-0.5 truncate text-xs text-muted">{item.subtitle}</p>
       </div>
-      <div className="hidden min-w-[92px] text-right text-xs text-ink/45 sm:block">
+      <div className="hidden min-w-[92px] text-right text-xs text-muted sm:block">
         <span className="font-mono">{sportEmoji(item.sportKey)}</span>
         {item.venue && <p className="truncate">{item.venue}</p>}
       </div>
@@ -833,7 +833,7 @@ export function MySchedulePage() {
       <div className="grid gap-3 md:grid-cols-[minmax(0,1fr)_auto] md:items-start">
         <div>
           <h1 className="text-xl font-extrabold text-primary">{t('schedule.title', undefined, prefs.locale)}</h1>
-          <p className="max-w-3xl text-sm text-ink/60">
+          <p className="max-w-3xl text-sm text-muted">
             Review your saved games, sync them to your calendar, download static copies, print, share, and manage
             reminders from one place.
           </p>
@@ -878,7 +878,7 @@ export function MySchedulePage() {
                   Step {flow.stepIndex + 1} of {activeFlow.steps.length}
                 </p>
                 <h2 className="mt-1 text-xl font-extrabold text-primary">{activeFlow.title}</h2>
-                <p className="mt-1 text-sm text-ink/60">{currentStep.question}</p>
+                <p className="mt-1 text-sm text-muted">{currentStep.question}</p>
               </div>
               <Button variant="ghost" className="px-2" onClick={closeFlow} aria-label="Close guide">
                 <X size={16} />
@@ -913,7 +913,7 @@ export function MySchedulePage() {
                         )}
                       </span>
                       {description && (
-                        <span className={`mt-1 block text-xs ${selected ? 'text-void/70' : 'text-ink/55'}`}>
+                        <span className={`mt-1 block text-xs ${selected ? 'text-void/70' : 'text-muted'}`}>
                           {description}
                         </span>
                       )}
@@ -927,7 +927,7 @@ export function MySchedulePage() {
               <div className="space-y-4">
                 <Panel className="bg-page/55">
                   <p className="text-sm font-semibold text-ink">{finalRecommendation()}</p>
-                  <p className="mt-2 text-xs text-ink/55">
+                  <p className="mt-2 text-xs text-muted">
                     {finalSelectionSummary()}
                   </p>
                 </Panel>
@@ -937,9 +937,9 @@ export function MySchedulePage() {
                     <div className="flex items-start gap-2">
                       <Info size={16} className="mt-0.5 shrink-0 text-primary" />
                       <div>
-                        <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink/55">Best fit check</p>
+                        <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted">Best fit check</p>
                         <p className="mt-1 text-sm font-bold text-ink">{currentBestFitAdvice.title}</p>
-                        <p className="mt-1 text-xs leading-relaxed text-ink/65">{currentBestFitAdvice.body}</p>
+                        <p className="mt-1 text-xs leading-relaxed text-muted">{currentBestFitAdvice.body}</p>
                       </div>
                     </div>
                   </div>
@@ -979,14 +979,14 @@ export function MySchedulePage() {
                           }`}
                         >
                           {t(item.labelKey, undefined, prefs.locale)}
-                          <span className={`block text-xs font-normal ${template === item.key ? 'text-void/70' : 'text-ink/50'}`}>
+                          <span className={`block text-xs font-normal ${template === item.key ? 'text-void/70' : 'text-muted'}`}>
                             {item.hint}
                           </span>
                         </button>
                       ))}
                     </div>
                     <div className="flex items-center gap-2">
-                      <span className="text-xs font-semibold uppercase tracking-wide text-ink/50">Image style</span>
+                      <span className="text-xs font-semibold uppercase tracking-wide text-muted">Image style</span>
                       <div className="ml-auto inline-flex overflow-hidden rounded-lg border border-primary/20">
                         {(['light', 'dark'] as const).map((variantKey) => (
                           <button
@@ -997,7 +997,7 @@ export function MySchedulePage() {
                             className={`px-3 py-1.5 text-xs font-semibold capitalize transition-colors ${
                               posterVariant === variantKey
                                 ? 'bg-primary text-void'
-                                : 'bg-page/60 text-ink/60 hover:text-primary'
+                                : 'bg-page/60 text-muted hover:text-primary'
                             }`}
                           >
                             {variantKey}
@@ -1005,7 +1005,7 @@ export function MySchedulePage() {
                         ))}
                       </div>
                     </div>
-                    <p className="text-xs text-ink/50">
+                    <p className="text-xs text-muted">
                       {flow.answers.download_intent === 'print_or_save'
                         ? `PDF pages paginate at ${MAX_EVENTS_BY_TEMPLATE[template]} events per page.`
                         : `Poster images paginate at ${MAX_EVENTS_BY_TEMPLATE[template]} events per page if you choose the image path.`}
@@ -1025,7 +1025,7 @@ export function MySchedulePage() {
                   (flow.answers.calendar_update_mode ?? 'live_subscription') === 'live_subscription' && <CalendarFeedsPage embedded />}
 
                 {flow.flowId === 'reminders' && (
-                  <div className="rounded-lg border border-primary/20 bg-page/50 p-3 text-sm text-ink/65">
+                  <div className="rounded-lg border border-primary/20 bg-page/50 p-3 text-sm text-muted">
                     Calendar files can include a 1-hour reminder today. Email and push delivery still live in the reminder settings.
                     <Link to="/settings/alerts" className="mt-3 inline-flex items-center gap-2 font-semibold text-primary">
                       Open reminder settings
@@ -1036,11 +1036,11 @@ export function MySchedulePage() {
                 {flow.flowId === 'settings' && (
                   <div className="space-y-3">
                     <div className="rounded-lg border border-primary/20 bg-page/50 p-3">
-                      <p className="font-mono text-[10px] uppercase tracking-[0.16em] tabular-nums text-ink/45">Timezone</p>
+                      <p className="font-mono text-[10px] uppercase tracking-[0.16em] tabular-nums text-muted">Timezone</p>
                       <p className="mt-1 text-sm font-semibold">{timeZone}</p>
                     </div>
                     <CityPicker compact />
-                    <label className="flex items-center gap-2 rounded-lg border border-primary/20 bg-page/50 px-3 py-2 text-sm text-ink/70">
+                    <label className="flex items-center gap-2 rounded-lg border border-primary/20 bg-page/50 px-3 py-2 text-sm text-muted">
                       <input type="checkbox" checked={hidePast} onChange={(event) => setHidePast(event.target.checked)} />
                       Hide finished matches
                     </label>
@@ -1123,10 +1123,10 @@ export function MySchedulePage() {
                 ))}
               </div>
               <div className="flex flex-wrap items-center justify-between gap-3 border-t border-primary/10 pt-2 sm:border-t-0 sm:pt-0">
-                <span className="inline-flex items-center gap-1 text-xs font-semibold text-ink/45">
+                <span className="inline-flex items-center gap-1 text-xs font-semibold text-muted">
                   <ListFilter size={13} className="text-primary" /> {cityLabel}
                 </span>
-                <label className="flex items-center gap-2 text-sm text-ink/70">
+                <label className="flex items-center gap-2 text-sm text-muted">
                   <input type="checkbox" checked={hidePast} onChange={(event) => setHidePast(event.target.checked)} />
                   {t('schedule.hideFinished', undefined, prefs.locale)}
                 </label>
@@ -1138,14 +1138,14 @@ export function MySchedulePage() {
             <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
               <PanelHeading title="Review schedule" subtitle={`${filteredPreviewItems.length} events after filters and removed picks`} />
               <label className="flex h-10 min-w-[240px] items-center gap-2 rounded-lg border border-primary/20 bg-page/60 px-3">
-                <Search size={15} className="text-ink/40" />
+                <Search size={15} className="text-muted" />
                 <input
                   value={previewQuery}
                   onChange={(event) => setPreviewQuery(event.target.value)}
                   aria-label="Search your schedule"
                   placeholder="Search matches, teams, leagues"
                   enterKeyHint="search"
-                  className="w-full bg-transparent text-base outline-none placeholder:text-ink/40 sm:text-sm"
+                  className="w-full bg-transparent text-base outline-none placeholder:text-muted sm:text-sm"
                 />
               </label>
             </div>
@@ -1182,7 +1182,7 @@ export function MySchedulePage() {
 
             {filteredPreviewItems.length > REVIEW_PAGE_SIZE && (
               <div className="flex flex-wrap items-center justify-between gap-2 border-t border-primary/10 pt-3">
-                <p className="font-mono text-[10px] uppercase tracking-[0.16em] tabular-nums text-ink/45">
+                <p className="font-mono text-[10px] uppercase tracking-[0.16em] tabular-nums text-muted">
                   Page {activePreviewPage} of {previewPageCount}
                 </p>
                 <div className="flex gap-2">
@@ -1196,7 +1196,7 @@ export function MySchedulePage() {
               </div>
             )}
 
-            <div className="flex flex-wrap gap-x-3 gap-y-1 border-t border-primary/10 pt-3 text-xs font-semibold tabular-nums text-ink/50">
+            <div className="flex flex-wrap gap-x-3 gap-y-1 border-t border-primary/10 pt-3 text-xs font-semibold tabular-nums text-muted">
               <span>{totalVisible} visible {totalVisible === 1 ? 'event' : 'events'}</span>
               <span>{dateRangeLabel(allVisibleDates, timeZone, prefs.locale, prefs.hour12)}</span>
               <span>{selectedTeamsSummary} / {venueCount} {venueCount === 1 ? 'venue' : 'venues'}</span>
@@ -1208,7 +1208,7 @@ export function MySchedulePage() {
         <Panel className="h-fit space-y-3 xl:sticky xl:top-20">
           <PanelHeading title="Included picks" subtitle={`${reviewPicks.length} shown from ${followCount} active follows`} />
           {undoTarget && (
-            <div className="flex items-center gap-2 rounded-lg border border-primary/25 bg-primary/8 px-3 py-2 text-xs text-ink/70">
+            <div className="flex items-center gap-2 rounded-lg border border-primary/25 bg-primary/8 px-3 py-2 text-xs text-muted">
               <span className="min-w-0 flex-1 truncate">Removed {undoTarget.label}.</span>
               <button type="button" onClick={undoRemove} className="inline-flex items-center gap-1 font-bold text-primary">
                 <RotateCcw size={12} /> Undo remove
@@ -1218,7 +1218,7 @@ export function MySchedulePage() {
           <div className="space-y-2.5 md:space-y-3">
             {reviewGroups.map(([group, picks]) => (
               <div key={group} className="space-y-1.5">
-                <p className="font-mono text-[10px] uppercase tracking-[0.16em] tabular-nums text-ink/45">{group}</p>
+                <p className="font-mono text-[10px] uppercase tracking-[0.16em] tabular-nums text-muted">{group}</p>
                 <div className="flex max-h-24 flex-wrap gap-1.5 overflow-y-auto pr-1 md:max-h-none">
                   {picks.map((pick) => (
                     <span
@@ -1226,12 +1226,12 @@ export function MySchedulePage() {
                       className="group inline-flex max-w-full items-center gap-1.5 rounded-full border border-primary/20 bg-page/70 px-2.5 py-1 text-xs font-bold text-ink/75"
                     >
                       <span className="truncate">{pick.label}</span>
-                      {pick.count > 0 && <span className="font-mono text-[10px] tabular-nums text-ink/40">{pick.count}</span>}
+                      {pick.count > 0 && <span className="font-mono text-[10px] tabular-nums text-muted">{pick.count}</span>}
                       <button
                         type="button"
                         onClick={() => removeReviewPick(pick)}
                         title={`Remove ${pick.label} from this export`}
-                        className="rounded-full text-ink/25 opacity-70 transition-opacity hover:text-flap-chg group-hover:opacity-100"
+                        className="rounded-full text-muted opacity-70 transition-opacity hover:text-flap-chg group-hover:opacity-100"
                       >
                         <X size={12} />
                       </button>
@@ -1241,7 +1241,7 @@ export function MySchedulePage() {
               </div>
             ))}
             {reviewPicks.length === 0 && (
-              <p className="rounded-lg border border-primary/15 bg-page/50 px-3 py-2 text-sm text-ink/55">
+              <p className="rounded-lg border border-primary/15 bg-page/50 px-3 py-2 text-sm text-muted">
                 Everything is temporarily removed. Use undo or add more picks.
               </p>
             )}
@@ -1268,29 +1268,29 @@ export function MySchedulePage() {
           <button type="button" onClick={() => openFlow('calendar')} className="rounded-lg border border-primary/20 bg-page/60 px-3 py-3 text-left transition-colors hover:bg-primary/8">
             <CalendarCheck size={18} />
             <span className="mt-2 block text-sm font-bold">Add to calendar</span>
-            <span className="mt-1 block text-xs text-ink/55">Live updates or one-time import.</span>
+            <span className="mt-1 block text-xs text-muted">Live updates or one-time import.</span>
           </button>
           <button type="button" onClick={() => openFlow('download')} className="rounded-lg border border-export/25 bg-page/60 px-3 py-3 text-left transition-colors hover:bg-export/8">
             <Download size={18} />
             <span className="mt-2 block text-sm font-bold">Download</span>
-            <span className="mt-1 block text-xs text-ink/55">PDF, CSV, ICS, or share.</span>
+            <span className="mt-1 block text-xs text-muted">PDF, CSV, ICS, or share.</span>
           </button>
           <button type="button" onClick={() => openFlow('reminders')} className="rounded-lg border border-primary/20 bg-page/60 px-3 py-3 text-left transition-colors hover:bg-primary/8">
             <BellRing size={18} />
             <span className="mt-2 block text-sm font-bold">Reminders</span>
-            <span className="mt-1 block text-xs text-ink/55">Kickoff and change alerts.</span>
+            <span className="mt-1 block text-xs text-muted">Kickoff and change alerts.</span>
           </button>
           <button type="button" onClick={() => openFlow('settings')} className="rounded-lg border border-primary/20 bg-page/60 px-3 py-3 text-left transition-colors hover:bg-primary/8">
             <SlidersHorizontal size={18} />
             <span className="mt-2 block text-sm font-bold">Settings</span>
-            <span className="mt-1 block text-xs text-ink/55">Timezone and display.</span>
+            <span className="mt-1 block text-xs text-muted">Timezone and display.</span>
           </button>
         </div>
       </Panel>
 
       <div className="flex flex-wrap items-center gap-3 rounded-card border border-dashed border-flap-tbd/50 bg-flap-tbd/8 px-4 py-3">
         <span className="flap flap-tbd shrink-0">{t('schedule.tbdDates', undefined, prefs.locale)}</span>
-        <p className="min-w-0 flex-1 text-sm text-ink/70">
+        <p className="min-w-0 flex-1 text-sm text-muted">
           {tbdSlotCount ? `${tbdSlotCount} selected events still have provisional times.` : 'Saved events and followed leagues appear here. Live calendar URLs update as fixtures change.'}
         </p>
       </div>

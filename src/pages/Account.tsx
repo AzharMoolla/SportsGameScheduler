@@ -91,7 +91,7 @@ export function AccountPage() {
   }
 
   if (!auth.ready) {
-    return <p className="board-label py-10 text-center text-ink/50" role="status">Loading your account…</p>
+    return <p className="board-label py-10 text-center text-muted" role="status">Loading your account…</p>
   }
 
   if (!auth.user) {
@@ -118,7 +118,7 @@ export function AccountPage() {
         <UserCircle size={32} className="text-primary" aria-hidden="true" />
         <div>
           <h1 className="font-display text-2xl tracking-wide text-ink">Your account</h1>
-          <p className="text-sm text-ink/55">{auth.user.email}</p>
+          <p className="text-sm text-muted">{auth.user.email}</p>
         </div>
       </header>
 
@@ -128,19 +128,19 @@ export function AccountPage() {
         <PanelHeading title="Profile" subtitle="Your sign-in and display settings." />
         <dl className="grid grid-cols-1 gap-3 text-sm sm:grid-cols-2">
           <div>
-            <dt className="text-ink/50">Email</dt>
+            <dt className="text-muted">Email</dt>
             <dd className="font-medium text-ink/85">{auth.user.email}</dd>
           </div>
           <div>
-            <dt className="text-ink/50">Timezone</dt>
+            <dt className="text-muted">Timezone</dt>
             <dd className="font-medium text-ink/85">{prefs.timezone}</dd>
           </div>
           <div>
-            <dt className="text-ink/50">Language</dt>
+            <dt className="text-muted">Language</dt>
             <dd className="font-medium text-ink/85">{localeLabel}</dd>
           </div>
           <div>
-            <dt className="text-ink/50">Region</dt>
+            <dt className="text-muted">Region</dt>
             <dd className="font-medium text-ink/85">{prefs.regionCode}</dd>
           </div>
         </dl>
@@ -160,14 +160,14 @@ export function AccountPage() {
         {(leagueLabels.length > 0 || competitorLabels.length > 0) && (
           <div className="mt-4 space-y-2 text-sm">
             {leagueLabels.length > 0 && (
-              <p className="text-ink/70">
-                <span className="text-ink/45">Leagues: </span>
+              <p className="text-muted">
+                <span className="text-muted">Leagues: </span>
                 {leagueLabels.map((l) => l.name).join(', ')}
               </p>
             )}
             {competitorLabels.length > 0 && (
-              <p className="text-ink/70">
-                <span className="text-ink/45">Players/competitors: </span>
+              <p className="text-muted">
+                <span className="text-muted">Players/competitors: </span>
                 {competitorLabels.map((l) => l.name).join(', ')}
               </p>
             )}
@@ -200,7 +200,7 @@ export function AccountPage() {
 
       <Panel className="border-flap-chg/40">
         <PanelHeading title="Delete account" subtitle="Permanently remove your account and all associated data." />
-        <p className="mb-3 flex items-start gap-2 text-sm text-ink/65">
+        <p className="mb-3 flex items-start gap-2 text-sm text-muted">
           <AlertTriangle size={16} className="mt-0.5 shrink-0 text-flap-chg" aria-hidden="true" />
           This cancels your Fan billing and deletes your profile, follows, calendar feeds, alert preferences, and custom leagues. It can&apos;t be undone. Stripe may retain payment records.
           Consider <Link to="/exports" className="text-primary underline">exporting your schedule</Link> first.

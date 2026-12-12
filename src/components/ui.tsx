@@ -66,7 +66,7 @@ export function PanelHeading({
     <div className="silbo-panel-heading mb-4 flex items-start justify-between gap-3">
       <div>
         <h2 className="text-sm font-bold uppercase tracking-[0.14em] text-primary">{title}</h2>
-        {subtitle && <p className="mt-0.5 text-sm normal-case tracking-normal text-ink/60">{subtitle}</p>}
+        {subtitle && <p className="mt-0.5 text-sm normal-case tracking-normal text-muted">{subtitle}</p>}
       </div>
       {children}
     </div>
@@ -82,7 +82,7 @@ export function Badge({
     primary: 'bg-primary/12 text-primary border border-primary/30',
     secondary: 'bg-primary text-void',
     warning: 'bg-flap-tbd/12 text-flap-tbd border border-flap-tbd/50',
-    muted: 'bg-ink/8 text-ink/60 border border-ink/15',
+    muted: 'bg-ink/8 text-muted border border-ink/15',
   }
   return (
     <span
@@ -99,7 +99,7 @@ export function Field({
 }: InputHTMLAttributes<HTMLInputElement> & { label: string }) {
   return (
     <label className={cx('block', className)}>
-      <span className="mb-1 block text-sm font-medium text-ink/70">{label}</span>
+      <span className="mb-1 block text-sm font-medium text-muted">{label}</span>
       <input
         className="w-full rounded-lg border border-primary/20 bg-surface px-3 py-2 text-base outline-none focus:ring-2 focus:ring-primary/40 sm:text-sm"
         {...props}
@@ -116,7 +116,7 @@ export function EmptyState({
   return (
     <Panel className="p-10 text-center">
       <h3 className="text-lg font-bold text-primary">{title}</h3>
-      <p className="mx-auto mt-2 max-w-md text-sm text-ink/60">{body}</p>
+      <p className="mx-auto mt-2 max-w-md text-sm text-muted">{body}</p>
       {children && <div className="mt-4 flex justify-center gap-2">{children}</div>}
     </Panel>
   )

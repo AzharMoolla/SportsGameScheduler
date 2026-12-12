@@ -1,4 +1,6 @@
-# Pre-launch gate — current assessment 2026-10-22
+# Pre-launch gate — current assessment 2026-12-12
+
+> [Current verified readiness checkpoint](releases/2026-12-12-readiness.md) supersedes historical restoration statuses below. The live Stripe account is configured, but checkout remains disabled. Groundwork includes fonts/contrast, date precision, canonical leagues, broadcast alert emails and deterministic operations; deployment, duplicate-event reconciliation, complete recovery, real delivery and tax/release acceptance remain open.
 
 ## 2026-10-23 billing acceptance update
 

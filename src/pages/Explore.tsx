@@ -44,7 +44,7 @@ function LiveRouteCard({ sport, dense = false }: { sport: SportInfo; dense?: boo
             <h2 className={`${dense ? 'text-base' : 'text-lg'} font-black uppercase leading-tight text-primary`}>
               {displaySportLabel(sport.canonicalSportKey, sport.label, prefs.locale, prefs.regionCode)}
             </h2>
-            <p className="mt-1 truncate font-mono text-[10px] uppercase tracking-wide text-ink/45">
+            <p className="mt-1 truncate font-mono text-[10px] uppercase tracking-wide text-muted">
               {sport.flagshipLeague}
             </p>
           </div>
@@ -54,15 +54,15 @@ function LiveRouteCard({ sport, dense = false }: { sport: SportInfo; dense?: boo
         </Badge>
       </div>
 
-      <p className={`${dense ? 'mt-2 text-[13px]' : 'mt-3 text-sm'} line-clamp-2 leading-relaxed text-ink/62`}>
+      <p className={`${dense ? 'mt-2 text-[13px]' : 'mt-3 text-sm'} line-clamp-2 leading-relaxed text-muted`}>
         {sport.tagline}
       </p>
 
       <div className="mt-4 flex items-center gap-3 self-end border-t border-primary/12 pt-3">
-        <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink/45">
+        <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
           {schedule.loading ? '...' : `${schedule.leagues.length} ${schedule.leagues.length === 1 ? 'league' : 'leagues'}`}
         </span>
-        <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink/45">
+        <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
           {schedule.loading ? '...' : `${upcomingCount} upcoming`}
         </span>
         <span className="ml-auto inline-flex items-center gap-1 text-sm font-bold text-primary">
@@ -96,11 +96,11 @@ export function ExplorePage() {
           <div className="color-bars h-2 w-full" aria-hidden="true" />
           <div className="space-y-5 p-5 sm:p-6">
             <div className="max-w-3xl">
-              <p className="board-label text-ink/45">Sports hub</p>
+              <p className="board-label text-muted">Sports hub</p>
               <h1 className="mt-2 font-display text-3xl font-black uppercase leading-none text-primary sm:text-5xl">
                 Find your sport.
               </h1>
-              <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ink/64 sm:text-base">
+              <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted sm:text-base">
                 Race weekends, weeknight games and everything in between. Browse a sport, find your teams, and build a schedule that fits your life.
               </p>
               <div className="mt-4 max-w-xl">
@@ -122,7 +122,7 @@ export function ExplorePage() {
             {['Follow a team, league or athlete.', 'See every start in your local time.', 'Save your schedule to a calendar or share it.'].map((step) =>
               <li key={step} className="flex gap-3"><Check size={18} className="shrink-0 text-primary" aria-hidden="true" /> {step}</li>)}
           </ul>
-          <p className="mt-6 border-t border-primary/15 pt-4 text-sm text-ink/65">No account needed to explore. Your follows stay saved in this browser.</p>
+          <p className="mt-6 border-t border-primary/15 pt-4 text-sm text-muted">No account needed to explore. Your follows stay saved in this browser.</p>
         </Panel>
       </section>
 
@@ -130,9 +130,9 @@ export function ExplorePage() {
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
             <h2 className="text-lg font-extrabold text-primary">Pick a sport</h2>
-            <p className="text-sm text-ink/60">Open a sport to find leagues, teams and upcoming events.</p>
+            <p className="text-sm text-muted">Open a sport to find leagues, teams and upcoming events.</p>
           </div>
-          <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink/45">Your starting lineup</span>
+          <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted">Your starting lineup</span>
         </div>
         <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
           {coreSports.map((sport) => (
@@ -147,7 +147,7 @@ export function ExplorePage() {
             <Database size={18} className="text-primary" />
           </PanelHeading>
           <label className="mb-3 flex items-center gap-2 rounded-lg border border-primary/20 bg-page/60 px-3 py-2">
-            <Search size={15} className="text-ink/40" />
+            <Search size={15} className="text-muted" />
             <input
               value={query}
               onChange={(event) => setQuery(event.target.value)}
@@ -168,7 +168,7 @@ export function ExplorePage() {
           ))}
           {filteredSecondarySports.length === 0 && (
             <Panel className="sm:col-span-2 xl:col-span-3">
-              <p className="text-sm text-ink/55">No live routes match that search yet.</p>
+              <p className="text-sm text-muted">No live routes match that search yet.</p>
             </Panel>
           )}
         </div>

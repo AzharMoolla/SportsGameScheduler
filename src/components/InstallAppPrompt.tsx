@@ -52,7 +52,7 @@ export function InstallAppPrompt() {
         </span>
         <div className="min-w-0 flex-1">
           <p className="text-sm font-black text-primary">Save Silbo to your phone</p>
-          <p className="mt-0.5 text-xs leading-relaxed text-ink/62">Open schedules faster from your home screen.</p>
+          <p className="mt-0.5 text-xs leading-relaxed text-muted">Open schedules faster from your home screen.</p>
           <div className="mt-2 flex gap-2">
             <Button className="px-3 py-1.5 text-xs" onClick={install}>
               Install
@@ -65,7 +65,7 @@ export function InstallAppPrompt() {
         <button
           type="button"
           onClick={dismiss}
-          className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-ink/45 hover:bg-primary/10 hover:text-primary"
+          className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-muted hover:bg-primary/10 hover:text-primary"
           aria-label="Dismiss install prompt"
         >
           <X size={16} />

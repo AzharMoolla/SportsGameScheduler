@@ -3,6 +3,7 @@ import { getSupabaseClient } from '../lib/supabase'
 import { sportRoutes } from '../domain/sports'
 import { teams as worldCupTeams } from './worldcup'
 import { isPublicLeagueName } from './liveSport'
+import { canonicalLeagueId } from '../lib/leagueIdentity'
 
 // Global search across everything Silbo knows: sport families and World Cup nations resolve
 // instantly from static data; leagues and players/competitors come from Supabase. Replaces the
@@ -72,14 +73,18 @@ export function useGlobalSearch(query: string): { results: SearchResult[]; loadi
       }
       const like = `%${q.replace(/[%_]/g, (m) => `\\${m}`)}%`
       const [leagues, competitors] = await Promise.all([
-        supabase.from('leagues').select('id, name').ilike('name', like).limit(8),
+        supabase.from('leagues').select('id, name, country').eq('is_public', true).ilike('name', like).limit(12),
         supabase.from('competitors').select('id, name, country').ilike('name', like).limit(8),
       ])
       if (current !== seq.current) return
       const results: SearchResult[] = []
+      const seenLeagues = new Set<string>()
       for (const row of leagues.data ?? []) {
         if (!isPublicLeagueName(row.name as string)) continue
-        results.push({ id: `league:${row.id}`, kind: 'league', label: row.name as string, sublabel: 'League', to: `/leagues/${row.id}` })
+        const id = canonicalLeagueId(row.id)
+        if (seenLeagues.has(id)) continue
+        seenLeagues.add(id)
+        results.push({ id: `league:${id}`, kind: 'league', label: row.name as string, sublabel: row.country ? `League · ${row.country}` : 'League', to: `/leagues/${id}` })
       }
       for (const row of competitors.data ?? []) {
         results.push({

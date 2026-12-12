@@ -88,20 +88,20 @@ export function AdminPage() {
       </EmptyState>
     )
   }
-  if (!data) return <p className="board-label py-10 text-center text-ink/50">Loading admin stats...</p>
+  if (!data) return <p className="board-label py-10 text-center text-muted">Loading admin stats...</p>
 
   return (
     <div className="space-y-4">
       <div>
         <h1 className="text-xl font-extrabold text-primary">Admin Observability</h1>
-        <p className="text-sm text-ink/55">Snapshot generated {relativeTimeFromNow(new Date(data.generated_at))}.</p>
+        <p className="text-sm text-muted">Snapshot generated {relativeTimeFromNow(new Date(data.generated_at))}.</p>
       </div>
 
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         {Object.entries(data.totals).map(([k, v]) => (
           <Panel key={k} className="text-center">
             <p className="text-2xl font-black text-primary">{v.toLocaleString()}</p>
-            <p className="font-mono text-[10px] uppercase tracking-wide text-ink/45">{k.replace(/_/g, ' ')}</p>
+            <p className="font-mono text-[10px] uppercase tracking-wide text-muted">{k.replace(/_/g, ' ')}</p>
           </Panel>
         ))}
       </div>
@@ -115,7 +115,7 @@ export function AdminPage() {
           <div className="mt-3 overflow-x-auto">
             <table className="w-full text-sm">
               <thead>
-                <tr className="text-left font-mono text-[10px] uppercase tracking-wide text-ink/45">
+                <tr className="text-left font-mono text-[10px] uppercase tracking-wide text-muted">
                   <th className="py-1">Provider</th>
                   <th className="py-1 text-right">Active</th>
                   <th className="py-1 text-right">Stale</th>
@@ -130,7 +130,7 @@ export function AdminPage() {
                     <td className="py-1 text-right">{target.active}</td>
                     <td className="py-1 text-right">{target.stale}</td>
                     <td className="py-1 text-right">{target.errored}</td>
-                    <td className="py-1 text-right font-mono text-[10px] text-ink/45">
+                    <td className="py-1 text-right font-mono text-[10px] text-muted">
                       {target.last_checked_at ? relativeTimeFromNow(new Date(target.last_checked_at)) : 'never'}
                     </td>
                   </tr>
@@ -154,7 +154,7 @@ export function AdminPage() {
           <div className="mt-3 overflow-x-auto">
             <table className="w-full text-sm">
               <thead>
-                <tr className="text-left font-mono text-[10px] uppercase tracking-wide text-ink/45">
+                <tr className="text-left font-mono text-[10px] uppercase tracking-wide text-muted">
                   <th className="py-1">Target</th>
                   <th className="py-1">Mode</th>
                   <th className="py-1">Status</th>
@@ -168,12 +168,12 @@ export function AdminPage() {
                     <td className="py-1.5 pr-3">
                       <div className="font-semibold">{target.target_key}</div>
                       {target.terms_note && (
-                        <div className="mt-0.5 max-w-lg text-xs font-normal text-ink/45" title={target.terms_note}>
+                        <div className="mt-0.5 max-w-lg text-xs font-normal text-muted" title={target.terms_note}>
                           {target.terms_note}
                         </div>
                       )}
                       {target.last_error && (
-                        <div className="mt-0.5 max-w-lg truncate text-xs text-ink/55" style={{ color: 'var(--color-flap-chg)' }} title={target.last_error}>
+                        <div className="mt-0.5 max-w-lg truncate text-xs text-muted" style={{ color: 'var(--color-flap-chg)' }} title={target.last_error}>
                           {target.last_error}
                         </div>
                       )}
@@ -186,10 +186,10 @@ export function AdminPage() {
                         {target.last_status ?? 'never run'}
                       </Badge>
                     </td>
-                    <td className="py-1.5 text-right font-mono text-[10px] text-ink/45">
+                    <td className="py-1.5 text-right font-mono text-[10px] text-muted">
                       {target.last_checked_at ? relativeTimeFromNow(new Date(target.last_checked_at)) : 'never'}
                     </td>
-                    <td className="py-1.5 text-right font-mono text-[10px] text-ink/45">
+                    <td className="py-1.5 text-right font-mono text-[10px] text-muted">
                       {target.last_changed_at ? relativeTimeFromNow(new Date(target.last_changed_at)) : '—'}
                     </td>
                   </tr>
@@ -198,7 +198,7 @@ export function AdminPage() {
             </table>
           </div>
         ) : (
-          <p className="mt-3 text-sm text-ink/55">No source targets reported.</p>
+          <p className="mt-3 text-sm text-muted">No source targets reported.</p>
         )}
       </Panel>
 
@@ -230,7 +230,7 @@ export function AdminPage() {
         <div className="overflow-x-auto">
           <table className="w-full text-sm">
             <thead>
-              <tr className="text-left font-mono text-[10px] uppercase tracking-wide text-ink/45">
+              <tr className="text-left font-mono text-[10px] uppercase tracking-wide text-muted">
                 <th className="py-1">Sport</th>
                 <th className="py-1 text-right">Leagues</th>
                 <th className="py-1 text-right">Events</th>
@@ -257,11 +257,11 @@ export function AdminPage() {
           {data.recent_runs.map((r, i) => (
             <li key={i} className="flex items-center gap-2">
               <Badge tone={r.status === 'success' ? 'secondary' : r.status === 'running' ? 'muted' : 'warning'}>{r.status}</Badge>
-              {r.provider_key && <span className="font-mono text-[10px] uppercase text-ink/45">{r.provider_key}</span>}
-              <span className="text-ink/60">
+              {r.provider_key && <span className="font-mono text-[10px] uppercase text-muted">{r.provider_key}</span>}
+              <span className="text-muted">
                 {r.fetched ?? 0} fetched - {r.changed ?? 0} changed
               </span>
-              <span className="ml-auto font-mono text-[10px] text-ink/45">
+              <span className="ml-auto font-mono text-[10px] text-muted">
                 {r.finished_at ? relativeTimeFromNow(new Date(r.finished_at)) : 'in progress'}
               </span>
             </li>

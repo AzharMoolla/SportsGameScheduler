@@ -84,7 +84,7 @@ export function TimezonePicker({
           aria-controls={listId}
           aria-autocomplete="list"
           enterKeyHint="search"
-          className="min-w-0 flex-1 bg-transparent text-base font-medium outline-none placeholder:text-ink/70 sm:text-sm"
+          className="min-w-0 flex-1 bg-transparent text-base font-medium outline-none placeholder:text-muted sm:text-sm"
         />
       </label>
 
@@ -95,7 +95,7 @@ export function TimezonePicker({
           className="silbo-popover-panel absolute left-0 right-0 z-50 mt-1 max-h-72 overflow-y-auto rounded-xl border border-primary/20 bg-surface p-1.5 shadow-xl"
         >
           {results.length === 0 ? (
-            <p className="px-3 py-2 text-sm text-ink/50">No city or timezone matches “{query.trim()}”.</p>
+            <p className="px-3 py-2 text-sm text-muted">No city or timezone matches “{query.trim()}”.</p>
           ) : (
             results.map((option, index) => {
               const offset = zoneOffsetLabel(option.zone)
@@ -115,9 +115,9 @@ export function TimezonePicker({
                 >
                   <span className="min-w-0 flex-1">
                     <span className="block truncate text-sm font-semibold text-ink">
-                      {option.label} <span className="font-normal text-ink/45">{option.region}</span>
+                      {option.label} <span className="font-normal text-muted">{option.region}</span>
                     </span>
-                    <span className="block truncate font-mono text-[10px] uppercase tracking-wide text-ink/45">
+                    <span className="block truncate font-mono text-[10px] uppercase tracking-wide text-muted">
                       {offset}
                       {aliasNote}
                     </span>

@@ -1,0 +1,54 @@
+name: Silbo operations
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '13 0,6,12,18 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: silbo-operations
+  cancel-in-progress: false
+
+jobs:
+  health-and-drafts:
+    # Enable explicitly after merging/reviewing the workflow. No paid provider or social secrets.
+    if: vars.SILBO_OPERATIONS_ENABLED == 'true' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SILBO_BOT_PUBLISH_MODE: dry-run
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            .cache/media-bot/ledger.json
+            .cache/operations/state.json
+          key: silbo-operations-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: silbo-operations-
+      - run: npm ci
+      - run: npm run verify:live-data -- --strict
+      - run: npm run operations:run
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: |
+            .cache/media-bot/ledger.json
+            .cache/operations/state.json
+          key: silbo-operations-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: silbo-operations-${{ github.run_id }}
+          retention-days: 14
+          path: |
+            .cache/operations/latest.json
+            .cache/marketing/weekly-report-*
+            .cache/media-bot/out/

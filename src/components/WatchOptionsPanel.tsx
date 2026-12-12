@@ -21,12 +21,12 @@ const VARIANTS = {
   default: {
     link: 'border-primary/25 bg-primary/8 text-primary hover:border-primary/45 hover:bg-primary/15',
     icon: 'bg-primary text-void',
-    note: 'text-ink/40',
+    note: 'text-muted',
   },
   paper: {
     link: 'border-paper-ink/20 bg-paper-ink/[0.06] text-paper-ink hover:border-paper-ink/35 hover:bg-paper-ink/10',
     icon: 'bg-ticket-stub text-ticket-stub-text',
-    note: 'text-paper-ink/50',
+    note: 'text-paper-muted',
   },
 } as const
 
@@ -48,7 +48,7 @@ export function WatchOptionsPanel({
   return (
     <div className={compact ? 'space-y-2' : 'space-y-2.5'}>
       {!compact && (
-        <p className={`text-sm ${variant === 'paper' ? 'text-paper-ink/60' : 'text-ink/55'}`}>
+        <p className={`text-sm ${variant === 'paper' ? 'text-paper-muted' : 'text-muted'}`}>
           {t('event.watchNoBroadcast', undefined, locale)}
         </p>
       )}

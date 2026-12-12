@@ -132,7 +132,7 @@ export function ExportStudioPage() {
     <div className="space-y-4">
       <div>
         <h1 className="text-xl font-extrabold text-primary">{t('export.title', undefined, prefs.locale)}</h1>
-        <p className="text-sm text-ink/60">
+        <p className="text-sm text-muted">
           {t('export.body', undefined, prefs.locale)}
         </p>
       </div>
@@ -153,7 +153,7 @@ export function ExportStudioPage() {
             <CalendarDays size={18} />
             <h2 className="font-bold">{t('export.liveSync', undefined, prefs.locale)}</h2>
           </div>
-          <p className="mt-2 text-sm text-ink/62">
+          <p className="mt-2 text-sm text-muted">
             {t('export.liveSyncBody', undefined, prefs.locale)}
           </p>
         </button>
@@ -172,7 +172,7 @@ export function ExportStudioPage() {
             <FileImage size={18} />
             <h2 className="font-bold">{t('export.staticPacks', undefined, prefs.locale)}</h2>
           </div>
-          <p className="mt-2 text-sm text-ink/62">
+          <p className="mt-2 text-sm text-muted">
             {t('export.staticPacksBody', undefined, prefs.locale)}
           </p>
         </button>
@@ -201,13 +201,13 @@ export function ExportStudioPage() {
                   }`}
                 >
                   {t(item.labelKey, undefined, prefs.locale)}
-                  <span className={`block text-xs font-normal ${template === item.key ? 'text-void/70' : 'text-ink/50'}`}>
+                  <span className={`block text-xs font-normal ${template === item.key ? 'text-void/70' : 'text-muted'}`}>
                     {item.hint}
                   </span>
                 </button>
               ))}
             </div>
-            <p className="mt-3 text-sm text-ink/70">
+            <p className="mt-3 text-sm text-muted">
               {t(
                 'export.pageHint',
                 {
@@ -224,7 +224,7 @@ export function ExportStudioPage() {
           <Panel className="space-y-2">
             <PanelHeading title={t('export.actions', undefined, prefs.locale)} />
             <div className="flex items-center gap-2 pb-1">
-              <span className="text-xs font-semibold uppercase tracking-wide text-ink/50">Image style</span>
+              <span className="text-xs font-semibold uppercase tracking-wide text-muted">Image style</span>
               <div className="ml-auto inline-flex overflow-hidden rounded-lg border border-primary/20">
                 {(['light', 'dark'] as const).map((variantKey) => (
                   <button
@@ -235,7 +235,7 @@ export function ExportStudioPage() {
                     className={`px-3 py-1.5 text-xs font-semibold capitalize transition-colors ${
                       posterVariant === variantKey
                         ? 'bg-primary text-void'
-                        : 'bg-surface text-ink/60 hover:bg-primary/5'
+                        : 'bg-surface text-muted hover:bg-primary/5'
                     }`}
                   >
                     {variantKey}
@@ -290,7 +290,7 @@ export function ExportStudioPage() {
             <Share2 size={18} className="text-primary" />
           </PanelHeading>
           {schedule.length === 0 ? (
-            <p className="py-10 text-center text-sm text-ink/50">{t('export.emptyPreview', undefined, prefs.locale)}</p>
+            <p className="py-10 text-center text-sm text-muted">{t('export.emptyPreview', undefined, prefs.locale)}</p>
           ) : (
             <div className="space-y-2">
               {(pages[0] ?? []).map((match) => (
@@ -305,11 +305,11 @@ export function ExportStudioPage() {
                   <span className="min-w-0 flex-1 text-sm font-semibold">
                     {match.team1}{match.team2 ? ` vs ${match.team2}` : ''}
                   </span>
-                  <span className="hidden truncate text-xs text-ink/50 sm:block">{match.ground}</span>
+                  <span className="hidden truncate text-xs text-muted sm:block">{match.ground}</span>
                 </div>
               ))}
               {pages.length > 1 && (
-                <p className="pt-1 text-xs text-ink/50">
+                <p className="pt-1 text-xs text-muted">
                   + {schedule.length - (pages[0]?.length ?? 0)} more events on {pages.length - 1} additional page
                   {pages.length > 2 ? 's' : ''}.
                 </p>

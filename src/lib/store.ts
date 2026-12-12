@@ -1,4 +1,5 @@
 import type { CommunityImage } from './mediaRights'
+import { canonicalFollow } from './leagueIdentity'
 // Local persistence layer, deliberately shaped like the future Supabase API surface.
 //
 // Until the backend is connected, follows, preferences, calendar feeds, and custom leagues
@@ -121,7 +122,7 @@ export function newToken() {
 // --- follows ---------------------------------------------------------------
 
 export function getFollows(): Follow[] {
-  return read<Follow[]>(KEYS.follows, [])
+  return [...new Map(read<Follow[]>(KEYS.follows, []).map(canonicalFollow).map(f => [`${f.targetType}:${f.targetId}:${f.intent}`, f])).values()]
 }
 
 export function saveFollows(follows: Follow[]) {
@@ -129,6 +130,7 @@ export function saveFollows(follows: Follow[]) {
 }
 
 export function toggleFollow(follow: Follow): Follow[] {
+  follow = canonicalFollow(follow)
   const follows = getFollows()
   const exists = follows.some(
     (f) => f.targetType === follow.targetType && f.targetId === follow.targetId && f.intent === follow.intent,

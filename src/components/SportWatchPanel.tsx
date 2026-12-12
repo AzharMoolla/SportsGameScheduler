@@ -21,7 +21,7 @@ export function SportWatchPanel({ sport, regionCode, broadcastRegionCode, classN
       <PanelHeading title="Where to watch" subtitle={watchSubtitle}>
         <Tv size={17} className="text-primary" />
       </PanelHeading>
-      <p className="mb-3 text-sm text-ink/60">{watchTitle}</p>
+      <p className="mb-3 text-sm text-muted">{watchTitle}</p>
       <WatchOptionsPanel leagueName={leagueName} sportKey={sportKey ?? sport.key} regionCode={broadcastRegionCode ?? regionCode} locale={locale} limit={3} compact />
     </Panel>
   )

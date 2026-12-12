@@ -81,7 +81,7 @@ function activePageFor(state: { key: string; page: number }, key: string, pageCo
 // that Silbo has a live schedule and recent sync state.
 function DataFreshness({ lastUpdated }: { lastUpdated: Date | null }) {
   return (
-    <p className="flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-wide text-ink/45">
+    <p className="flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-wide text-muted">
       <span className="inline-block h-1.5 w-1.5 rounded-full bg-primary" />
       Live schedule{lastUpdated ? ` · synced ${relativeTimeFromNow(lastUpdated)}` : ''}
     </p>
@@ -114,7 +114,7 @@ function SchedulePagination({
 
   return (
     <nav className="flex flex-col gap-2 rounded-xl border border-primary/15 bg-surface/70 px-3 py-2 sm:flex-row sm:items-center sm:justify-between" aria-label="Schedule pages">
-      <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-ink/50">
+      <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted">
         Showing {start}-{end} of {total} {label}
       </p>
       <div className="flex flex-wrap items-center gap-1.5">
@@ -122,7 +122,7 @@ function SchedulePagination({
           type="button"
           onClick={() => go(page - 1)}
           disabled={page === 1}
-          className="rounded-full border border-primary/25 px-3 py-1.5 font-mono text-[10px] uppercase tracking-wide text-ink/70 transition-colors hover:bg-primary/10 disabled:cursor-not-allowed disabled:opacity-35"
+          className="rounded-full border border-primary/25 px-3 py-1.5 font-mono text-[10px] uppercase tracking-wide text-muted transition-colors hover:bg-primary/10 disabled:cursor-not-allowed disabled:opacity-35"
         >
           Prev
         </button>
@@ -131,7 +131,7 @@ function SchedulePagination({
           const showGap = previous && pageNumber - previous > 1
           return (
             <span key={pageNumber} className="flex items-center gap-1.5">
-              {showGap && <span className="px-1 font-mono text-[10px] text-ink/35">...</span>}
+              {showGap && <span className="px-1 font-mono text-[10px] text-muted">...</span>}
               <button
                 type="button"
                 onClick={() => go(pageNumber)}
@@ -139,7 +139,7 @@ function SchedulePagination({
                 className={`h-8 min-w-8 rounded-full border px-2 font-mono text-[10px] font-bold transition-colors ${
                   pageNumber === page
                     ? 'border-primary bg-primary text-void'
-                    : 'border-primary/25 text-ink/70 hover:bg-primary/10 hover:text-primary'
+                    : 'border-primary/25 text-muted hover:bg-primary/10 hover:text-primary'
                 }`}
               >
                 {pageNumber}
@@ -151,7 +151,7 @@ function SchedulePagination({
           type="button"
           onClick={() => go(page + 1)}
           disabled={page === pageCount}
-          className="rounded-full border border-primary/25 px-3 py-1.5 font-mono text-[10px] uppercase tracking-wide text-ink/70 transition-colors hover:bg-primary/10 disabled:cursor-not-allowed disabled:opacity-35"
+          className="rounded-full border border-primary/25 px-3 py-1.5 font-mono text-[10px] uppercase tracking-wide text-muted transition-colors hover:bg-primary/10 disabled:cursor-not-allowed disabled:opacity-35"
         >
           Next
         </button>
@@ -344,7 +344,7 @@ function LiveSportPage({ sport }: { sport: SportInfo }) {
       {!configured ? (
         <EmptyState title="Schedule unavailable" body="This sport's live schedule will appear here once coverage is connected." />
       ) : loading ? (
-        <p className="board-label py-10 text-center text-ink/50">Tuning channel…</p>
+        <p className="board-label py-10 text-center text-muted">Tuning channel…</p>
       ) : (
         <>
           <DataFreshness lastUpdated={lastUpdated} />
@@ -378,7 +378,7 @@ function LiveSportPage({ sport }: { sport: SportInfo }) {
             <section className="min-w-0 space-y-3">
               {isMotorsport && raceWeekends.length > 0 ? (
                 <>
-                  <p className="text-sm font-semibold text-ink/60">
+                  <p className="text-sm font-semibold text-muted">
                     {raceWeekends.length} race {raceWeekends.length === 1 ? 'weekend' : 'weekends'} upcoming
                   </p>
                   {raceWeekends.map((weekend) => (
@@ -397,7 +397,7 @@ function LiveSportPage({ sport }: { sport: SportInfo }) {
                 </>
               ) : shownEvents.length > 0 ? (
                 <>
-                  <p className="text-sm font-semibold text-ink/60">
+                  <p className="text-sm font-semibold text-muted">
                     {shownUpcomingCount} upcoming{shownEvents.length > shownUpcomingCount ? ` · ${shownEvents.length - shownUpcomingCount} recent` : ''}
                   </p>
                   <SchedulePagination page={eventPage} pageCount={eventPageCount} total={shownEvents.length} onPageChange={changeEventPage} label="events" />
@@ -492,17 +492,17 @@ function CoverageStandbyNotice({
         </div>
         <div className="space-y-4 p-4">
           <div>
-            <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-ink/45">Connected · awaiting fixtures</p>
+            <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted">Connected · awaiting fixtures</p>
             <h3 className="mt-1 text-xl font-extrabold text-primary">{title}</h3>
-            <p className="mt-2 max-w-3xl text-sm text-ink/65">{body}</p>
+            <p className="mt-2 max-w-3xl text-sm text-muted">{body}</p>
           </div>
           <dl className="grid gap-2 sm:grid-cols-3">
             <div className="rounded-lg border border-primary/15 bg-page/45 px-3 py-2">
-              <dt className="font-mono text-[10px] uppercase tracking-wide text-ink/45">Leagues ready</dt>
+              <dt className="font-mono text-[10px] uppercase tracking-wide text-muted">Leagues ready</dt>
               <dd className="text-sm font-extrabold text-ink">{leagueCount}</dd>
             </div>
             <div className="rounded-lg border border-primary/15 bg-page/45 px-3 py-2">
-              <dt className="font-mono text-[10px] uppercase tracking-wide text-ink/45">
+              <dt className="font-mono text-[10px] uppercase tracking-wide text-muted">
                 {isIndividual ? 'Players tracked' : 'Event type'}
               </dt>
               <dd className="truncate text-sm font-extrabold text-ink">
@@ -510,7 +510,7 @@ function CoverageStandbyNotice({
               </dd>
             </div>
             <div className="rounded-lg border border-primary/15 bg-page/45 px-3 py-2">
-              <dt className="font-mono text-[10px] uppercase tracking-wide text-ink/45">Next update</dt>
+              <dt className="font-mono text-[10px] uppercase tracking-wide text-muted">Next update</dt>
               <dd className="text-sm font-extrabold text-ink">Automatic</dd>
             </div>
           </dl>
@@ -553,7 +553,7 @@ function SeasonReturnNotice({
 
   return (
     <div className="space-y-3">
-      <p className="text-sm font-semibold text-ink/60">Season break - next marker</p>
+      <p className="text-sm font-semibold text-muted">Season break - next marker</p>
       <article className="ticket-paper flex w-full items-stretch overflow-hidden max-sm:flex-col">
         <div className="flex w-32 shrink-0 flex-col items-center justify-center bg-ticket-stub px-2 py-4 text-center text-ticket-stub-text max-sm:w-full max-sm:flex-row max-sm:justify-between max-sm:px-4">
           <span className="font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-ticket-stub-text/75">
@@ -563,12 +563,12 @@ function SeasonReturnNotice({
           <span className="font-mono text-[9px] uppercase tracking-wide text-ticket-stub-text/70">Return</span>
         </div>
         <div className="min-w-0 flex-1 px-4 py-4">
-          <p className="mb-1 font-mono text-[10px] uppercase tracking-wide text-paper-ink/45">{marker.leagueName}</p>
+          <p className="mb-1 font-mono text-[10px] uppercase tracking-wide text-paper-muted">{marker.leagueName}</p>
           <h3 className="truncate text-lg font-bold text-paper-ink">{marker.title}</h3>
-          <p className="mt-1 font-mono text-[11px] uppercase tracking-wide text-paper-ink/55">
+          <p className="mt-1 font-mono text-[11px] uppercase tracking-wide text-paper-muted">
             {formatLongDate(marker.startsAt, timeZone, opts)} · season marker
           </p>
-          <p className="mt-2 max-w-3xl text-sm text-paper-ink/65">{marker.body}</p>
+          <p className="mt-2 max-w-3xl text-sm text-paper-muted">{marker.body}</p>
         </div>
         <div className="flex shrink-0 items-center border-l border-paper-ink/10 px-3 max-sm:border-l-0 max-sm:border-t max-sm:px-4 max-sm:py-3">
           <button
@@ -614,7 +614,7 @@ function FollowButton({
       } ${
         active
           ? 'border-primary bg-primary/15 text-primary'
-          : 'border-primary/25 text-ink/70 hover:bg-primary/10'
+          : 'border-primary/25 text-muted hover:bg-primary/10'
       }`}
     >
       <Star size={size === 'sm' ? 11 : 13} className={active ? 'fill-primary' : ''} />
@@ -897,7 +897,7 @@ function ParticipantMarks({ participants }: { participants?: LiveEvent['particip
           />
         ))}
       </div>
-      <span className="truncate text-xs font-semibold text-paper-ink/55">
+      <span className="truncate text-xs font-semibold text-paper-muted">
         {shown.map((participant) => participant.name).join(' / ')}
       </span>
     </div>
@@ -995,7 +995,7 @@ function SportEntityFilters({
         aria-pressed={followed}
         aria-label={followed ? `Following ${option.label}` : `Follow ${option.label}`}
         title={followed ? `Following ${option.label}` : `Follow ${option.label}`}
-        className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full transition-colors ${followed ? 'text-primary' : 'text-ink/35 hover:bg-primary/10 hover:text-primary'}`}
+        className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full transition-colors ${followed ? 'text-primary' : 'text-muted hover:bg-primary/10 hover:text-primary'}`}
       >
         <Star size={13} className={followed ? 'fill-primary' : ''} />
       </button>
@@ -1018,7 +1018,7 @@ function SportEntityFilters({
                   setMode(item.id)
                   setQuery('')
                 }}
-                className={`motion-filter-tab relative flex min-h-10 items-center justify-center gap-1.5 rounded-lg px-2 text-xs font-bold transition-colors ${activeMode === item.id ? 'is-active bg-primary text-void' : 'text-ink/65 hover:bg-primary/10 hover:text-primary'}`}
+                className={`motion-filter-tab relative flex min-h-10 items-center justify-center gap-1.5 rounded-lg px-2 text-xs font-bold transition-colors ${activeMode === item.id ? 'is-active bg-primary text-void' : 'text-muted hover:bg-primary/10 hover:text-primary'}`}
               >
                 <Icon size={14} />
                 <span className="hidden truncate sm:inline">{label}</span>
@@ -1030,13 +1030,13 @@ function SportEntityFilters({
         </div>
         <div className="flex flex-wrap items-center gap-2">
           <label className="flex h-10 min-w-[210px] flex-1 items-center gap-2 rounded-lg border border-primary/20 bg-page/60 px-3 md:flex-none">
-            <Search size={15} className="text-ink/40" />
+            <Search size={15} className="text-muted" />
             <input
               value={query}
               onChange={(event) => setQuery(event.target.value)}
               aria-label={`Search ${activeMode}`}
               placeholder={`Search ${activeMode === 'leagues' ? 'leagues' : activeMode === 'competitors' ? competitorLabel.toLowerCase() : competitionLabel.toLowerCase()}`}
-              className="w-full bg-transparent text-base outline-none placeholder:text-ink/40 sm:text-sm"
+              className="w-full bg-transparent text-base outline-none placeholder:text-muted sm:text-sm"
               enterKeyHint="search"
             />
           </label>
@@ -1044,7 +1044,7 @@ function SportEntityFilters({
             <button
               type="button"
               onClick={onClear}
-              className="flex h-10 items-center gap-1.5 rounded-lg border border-primary/20 px-3 text-xs font-bold text-ink/60 transition-colors hover:bg-primary/10 hover:text-primary"
+              className="flex h-10 items-center gap-1.5 rounded-lg border border-primary/20 px-3 text-xs font-bold text-muted transition-colors hover:bg-primary/10 hover:text-primary"
             >
               <X size={14} /> Clear
             </button>
@@ -1064,7 +1064,7 @@ function SportEntityFilters({
               <button type="button" aria-label={`Filter by ${option.label}`} aria-pressed={selected} onClick={()=>toggleOption(option.id)} className="flex min-h-8 min-w-0 items-center gap-1.5 text-left">
               <FilterLogo option={option} selected={selected} mode={activeMode} />
               <span className="max-w-[220px] truncate text-xs font-bold">{option.label}</span>
-              <span className={`font-mono text-[10px] ${selected ? 'text-void/70' : 'text-ink/40'}`}>{option.count}</span>
+              <span className={`font-mono text-[10px] ${selected ? 'text-void/70' : 'text-muted'}`}>{option.count}</span>
               </button>
               {selected && activeMode === 'competitors' && (
                 <Link
@@ -1082,7 +1082,7 @@ function SportEntityFilters({
         {groupedVisibleOptions.supported.length > 0 && (
           <div className="flex basis-full items-center gap-2 pt-1">
             <span className="h-px flex-1 bg-primary/10" />
-            <span className="font-mono text-[9px] uppercase tracking-[0.16em] text-ink/35">
+            <span className="font-mono text-[9px] uppercase tracking-[0.16em] text-muted">
               No current schedule
             </span>
             <span className="h-px flex-1 bg-primary/10" />
@@ -1096,14 +1096,14 @@ function SportEntityFilters({
               className={`motion-filter-pill relative flex min-h-9 max-w-full items-center gap-1.5 rounded-full border py-1 pl-2 pr-3 text-left transition-colors ${
                 selected
                   ? 'is-selected border-primary bg-primary/80 text-void'
-                  : 'border-primary/15 bg-page/35 text-ink/45 hover:bg-primary/8 hover:text-ink/70'
+                  : 'border-primary/15 bg-page/35 text-muted hover:bg-primary/8 hover:text-muted'
               }`}
             >
               {optionFollowButton(option)}
               <button type="button" aria-label={`Filter by ${option.label}`} aria-pressed={selected} onClick={()=>toggleOption(option.id)} className="flex min-h-8 min-w-0 items-center gap-1.5 text-left">
               <FilterLogo option={option} selected={selected} mode={activeMode} />
               <span className="max-w-[220px] truncate text-xs font-bold">{option.label}</span>
-              <span className={`font-mono text-[9px] uppercase ${selected ? 'text-void/70' : 'text-ink/35'}`}>Soon</span>
+              <span className={`font-mono text-[9px] uppercase ${selected ? 'text-void/70' : 'text-muted'}`}>Soon</span>
               </button>
               {selected && activeMode === 'competitors' && (
                 <Link
@@ -1119,7 +1119,7 @@ function SportEntityFilters({
           )
         })}
         {visibleOptions.length === 0 && (
-          <p className="px-1 py-2 text-sm text-ink/50">
+          <p className="px-1 py-2 text-sm text-muted">
             {mode === 'competitions' ? emptyCompetitionsLabel : `No ${mode === 'leagues' ? 'leagues' : competitorLabel.toLowerCase()} match "${query}".`}
           </p>
         )}
@@ -1144,7 +1144,7 @@ function LeagueChip({
       type="button"
       onClick={onClick}
       className={`flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 font-mono text-[11px] uppercase tracking-wide transition-colors ${
-        active ? 'border-primary bg-primary text-void' : 'border-primary/25 text-ink/70 hover:bg-primary/10'
+        active ? 'border-primary bg-primary text-void' : 'border-primary/25 text-muted hover:bg-primary/10'
       }`}
     >
       {followed && <Star size={11} className={active ? 'fill-void text-void' : 'fill-primary text-primary'} />}
@@ -1169,7 +1169,7 @@ function LeagueFollowToggle({
       aria-pressed={active}
       title={active ? `Following ${league.name}` : `Follow ${league.name}`}
       className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full border transition-colors ${
-        active ? 'border-primary bg-primary/15 text-primary' : 'border-primary/25 text-ink/60 hover:bg-primary/10 hover:text-primary'
+        active ? 'border-primary bg-primary/15 text-primary' : 'border-primary/25 text-muted hover:bg-primary/10 hover:text-primary'
       }`}
     >
       <Star size={14} className={active ? 'fill-primary' : ''} />
@@ -1263,10 +1263,10 @@ function LeagueFilter({
             onClick={() => setOpen((o) => !o)}
             aria-expanded={open}
             className={`flex shrink-0 items-center gap-1 rounded-full border px-3 py-1.5 font-mono text-[11px] uppercase tracking-wide transition-colors ${
-              open ? 'border-primary bg-primary/10 text-primary' : 'border-primary/25 text-ink/70 hover:bg-primary/10'
+              open ? 'border-primary bg-primary/10 text-primary' : 'border-primary/25 text-muted hover:bg-primary/10'
             }`}
           >
-            <Search size={12} /> More <span className="text-ink/45">+{overflowCount}</span>
+            <Search size={12} /> More <span className="text-muted">+{overflowCount}</span>
           </button>
         )}
       </div>
@@ -1274,13 +1274,13 @@ function LeagueFilter({
       {open && (
         <div className="silbo-popover-panel absolute z-40 mt-2 w-72 rounded-xl border border-primary/20 bg-surface p-2 shadow-xl">
           <label className="mb-2 flex items-center gap-2 rounded-lg border border-primary/20 bg-page/60 px-3 py-2">
-            <Search size={14} className="text-ink/40" />
+            <Search size={14} className="text-muted" />
             <input
               autoFocus
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Search leagues"
-              className="w-full bg-transparent text-sm text-ink outline-none placeholder:text-ink/40"
+              className="w-full bg-transparent text-sm text-ink outline-none placeholder:text-muted"
             />
           </label>
           <ul className="silbo-scrollbar max-h-72 space-y-0.5 overflow-y-auto">
@@ -1310,7 +1310,7 @@ function LeagueFilter({
               </li>
             ))}
             {filtered.length === 0 && (
-              <li className="px-3 py-2 text-sm text-ink/50">No leagues match “{query}”.</li>
+              <li className="px-3 py-2 text-sm text-muted">No leagues match “{query}”.</li>
             )}
           </ul>
         </div>
@@ -1348,7 +1348,7 @@ function TeamChip({
         aria-pressed={followed}
         aria-label={followed ? `Following ${team.name}` : `Follow ${team.name}`}
         title={followed ? `Following ${team.name}` : `Follow ${team.name}`}
-        className="flex h-7 w-7 items-center justify-center rounded-full text-ink/45 transition-colors hover:text-primary"
+        className="flex h-7 w-7 items-center justify-center rounded-full text-muted transition-colors hover:text-primary"
       >
         <Star size={12} className={followed ? 'fill-primary text-primary' : ''} />
       </button>
@@ -1398,17 +1398,17 @@ function TeamFilter({
   return (
     <div className="flex flex-col gap-1.5 rounded-xl border border-primary/15 bg-surface/60 p-2.5">
       <div className="flex items-center justify-between gap-2">
-        <p className="flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.18em] text-ink/45">
+        <p className="flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.18em] text-muted">
           <Star size={11} className="text-primary" /> Follow a team in this league
         </p>
         {teams.length > 10 && (
           <label className="flex items-center gap-1.5 rounded-full border border-primary/20 bg-page/60 px-2.5 py-1">
-            <Search size={12} className="text-ink/40" />
+            <Search size={12} className="text-muted" />
             <input
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Find team"
-              className="w-24 bg-transparent text-xs outline-none placeholder:text-ink/40"
+              className="w-24 bg-transparent text-xs outline-none placeholder:text-muted"
             />
           </label>
         )}
@@ -1418,7 +1418,7 @@ function TeamFilter({
           type="button"
           onClick={() => onSelect(null)}
           className={`flex h-9 shrink-0 items-center rounded-full border px-3 font-mono text-[11px] uppercase tracking-wide transition-colors ${
-            selectedId === null ? 'border-primary bg-primary text-void' : 'border-primary/25 text-ink/70 hover:bg-primary/10'
+            selectedId === null ? 'border-primary bg-primary text-void' : 'border-primary/25 text-muted hover:bg-primary/10'
           }`}
         >
           All teams
@@ -1433,7 +1433,7 @@ function TeamFilter({
             onToggleFollow={onToggleFollow}
           />
         ))}
-        {filtered.length === 0 && <span className="px-2 py-2 text-xs text-ink/50">No teams match “{query}”.</span>}
+        {filtered.length === 0 && <span className="px-2 py-2 text-xs text-muted">No teams match “{query}”.</span>}
       </div>
     </div>
   )
@@ -1493,7 +1493,7 @@ function RaceWeekendCard({
           </span>
           <div className="min-w-0">
             <h3 className="truncate text-base font-bold text-primary">{weekend.name}</h3>
-            <p className="mt-0.5 flex flex-wrap gap-x-3 font-mono text-[11px] uppercase tracking-wide text-ink/50">
+            <p className="mt-0.5 flex flex-wrap gap-x-3 font-mono text-[11px] uppercase tracking-wide text-muted">
               <span>{dateRange}</span>
               {weekend.venue && <span>{weekend.venue}</span>}
               <span>
@@ -1532,7 +1532,7 @@ function RaceWeekendCard({
             <li key={event.id} className="flex items-center gap-3 px-4 py-2.5">
               <span
                 className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-md ${
-                  isRace ? 'bg-primary/15 text-primary' : 'bg-ink/8 text-ink/55'
+                  isRace ? 'bg-primary/15 text-primary' : 'bg-ink/8 text-muted'
                 }`}
                 aria-hidden="true"
               >
@@ -1544,7 +1544,7 @@ function RaceWeekendCard({
                     ? session.label
                     : session.label || RACE_SESSION_LABELS[session.kind]}
                 </p>
-                <p className="font-mono text-[10px] uppercase tracking-wide text-ink/45">
+                <p className="font-mono text-[10px] uppercase tracking-wide text-muted">
                   {event.startsAt && !session.timeTbd
                     ? `${formatDate(event.startsAt, timeZone, opts)} · ${formatTime(event.startsAt, timeZone, opts)}`
                     : event.startsAt
@@ -1557,7 +1557,7 @@ function RaceWeekendCard({
                 onClick={() => onAddSession(event)}
                 aria-label={`Add ${session.label} to schedule`}
                 className={`shrink-0 rounded-lg border p-2 transition-colors ${
-                  added ? 'ticket-added-pulse border-primary bg-primary/15 text-primary' : 'border-primary/25 text-ink/60 hover:bg-primary/10'
+                  added ? 'ticket-added-pulse border-primary bg-primary/15 text-primary' : 'border-primary/25 text-muted hover:bg-primary/10'
                 }`}
               >
                 {added ? <Check size={14} /> : <Download size={14} />}
@@ -1628,24 +1628,24 @@ function EventTicket({
           )}
         </div>
         <div className={`min-w-0 flex-1 px-4 ${isFightCard ? 'py-4' : 'py-3'}`}>
-          {isFightCard && <p className="mb-1 font-mono text-[10px] uppercase tracking-wide text-paper-ink/45">Fight card</p>}
+          {isFightCard && <p className="mb-1 font-mono text-[10px] uppercase tracking-wide text-paper-muted">Fight card</p>}
           <h3 className={`truncate font-bold text-paper-ink ${isFightCard ? 'text-lg' : 'text-base'}`}>
             {parts ? (
               <>
-                {parts[0]} <span className="font-mono text-[10px] not-italic text-paper-ink/40">VS</span> {parts[1]}
+                {parts[0]} <span className="font-mono text-[10px] not-italic text-paper-muted">VS</span> {parts[1]}
               </>
             ) : (
               event.title
             )}
           </h3>
-          <p className="mt-1 flex flex-wrap gap-x-3 font-mono text-[11px] uppercase tracking-wide text-paper-ink/55">
+          <p className="mt-1 flex flex-wrap gap-x-3 font-mono text-[11px] uppercase tracking-wide text-paper-muted">
             {event.leagueName && <span>{event.leagueName}</span>}
             {event.venue && <span>{event.venue}</span>}
             {event.startsAt && !event.startsAtTbd && <span>{formatLongDate(event.startsAt, timeZone, opts)}</span>}
           </p>
           <ParticipantMarks participants={event.participants} />
           {isFightCard && (
-            <p className="mt-2 text-xs font-semibold text-paper-ink/60">
+            <p className="mt-2 text-xs font-semibold text-paper-muted">
               Open for main-event detail. Full bout order appears when the provider supplies it.
             </p>
           )}
@@ -1678,7 +1678,7 @@ function EventTicket({
           to={`/events/${event.id}`}
           title="Open event page"
           aria-label={`Open the event page for ${event.title}`}
-          className="silbo-opaque-primary-hover flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-paper-ink/8 text-paper-ink/70 transition-colors hover:bg-primary hover:text-void focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+          className="silbo-opaque-primary-hover flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-paper-ink/8 text-paper-muted transition-colors hover:bg-primary hover:text-void focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
         >
           <ArrowUpRight size={16} />
         </Link>
@@ -1687,7 +1687,7 @@ function EventTicket({
           onClick={onToggle}
           aria-expanded={expanded}
           aria-label={`${expanded ? 'Collapse' : 'Expand'} details for ${event.title}`}
-          className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-paper-ink/8 text-paper-ink/70 transition-colors hover:bg-paper-ink/12 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+          className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-paper-ink/8 text-paper-muted transition-colors hover:bg-paper-ink/12 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
         >
           <ChevronDown size={16} className={`transition-transform ${expanded ? 'rotate-180' : ''}`} />
         </button>
@@ -1710,7 +1710,7 @@ function EventQuickDetails({ eventId }: { eventId: string }) {
   if (loading) {
     return (
       <Panel className="border-primary/20 bg-surface/85 py-3">
-        <p className="font-mono text-[10px] uppercase tracking-wide text-ink/45">Loading details...</p>
+        <p className="font-mono text-[10px] uppercase tracking-wide text-muted">Loading details...</p>
       </Panel>
     )
   }
@@ -1718,7 +1718,7 @@ function EventQuickDetails({ eventId }: { eventId: string }) {
   if (!configured) {
     return (
       <Panel className="border-primary/20 bg-surface/85 py-3">
-        <p className="text-sm text-ink/55">Live details will appear here once coverage is connected.</p>
+        <p className="text-sm text-muted">Live details will appear here once coverage is connected.</p>
       </Panel>
     )
   }
@@ -1757,7 +1757,7 @@ function EventQuickDetails({ eventId }: { eventId: string }) {
     <Panel className="space-y-3 border-primary/20 bg-surface/90">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
-          <p className="font-mono text-[10px] uppercase tracking-wide text-ink/45">Quick details</p>
+          <p className="font-mono text-[10px] uppercase tracking-wide text-muted">Quick details</p>
           <h4 className="text-base font-bold text-primary">{event.title}</h4>
         </div>
         <Badge tone={event.status === 'scheduled' ? 'secondary' : event.status === 'finished' ? 'muted' : 'warning'}>{event.status}</Badge>
@@ -1766,7 +1766,7 @@ function EventQuickDetails({ eventId }: { eventId: string }) {
       <dl className="grid gap-2 sm:grid-cols-3">
         {facts.map(([label, value]) => (
           <div key={label} className="rounded-lg border border-primary/15 bg-page/45 px-3 py-2">
-            <dt className="font-mono text-[10px] uppercase tracking-wide text-ink/45">{label}</dt>
+            <dt className="font-mono text-[10px] uppercase tracking-wide text-muted">{label}</dt>
             <dd className="truncate text-sm font-semibold text-ink">{value}</dd>
           </div>
         ))}
@@ -1775,7 +1775,7 @@ function EventQuickDetails({ eventId }: { eventId: string }) {
       <div className="rounded-lg border border-dashed border-primary/25 bg-page/45 p-3">
         <div className="grid gap-3">
           <section>
-            <p className="mb-1 flex items-center gap-2 font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-ink/55">
+            <p className="mb-1 flex items-center gap-2 font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-muted">
               <Tv size={13} /> Where to watch
             </p>
             <WatchOptionsPanel
@@ -1789,7 +1789,7 @@ function EventQuickDetails({ eventId }: { eventId: string }) {
             />
           </section>
         </div>
-        <p className="mt-3 flex items-center gap-1.5 text-xs font-semibold text-ink/70">
+        <p className="mt-3 flex items-center gap-1.5 text-xs font-semibold text-muted">
           <Bell size={12} /> Alert settings can watch time, participant, venue, and broadcast updates.
         </p>
       </div>
@@ -1814,7 +1814,7 @@ function EventQuickDetails({ eventId }: { eventId: string }) {
       {event.bouts.length > 0 && (
         <div className="grid gap-3 lg:grid-cols-[minmax(0,1fr)_260px]">
           <div className="space-y-1.5">
-            <p className="font-mono text-[10px] uppercase tracking-wide text-ink/45">
+            <p className="font-mono text-[10px] uppercase tracking-wide text-muted">
               {titleInferredBouts ? 'Main-event estimate' : 'Fight card estimates'}
             </p>
             {event.bouts.map((bout, index) => {
@@ -1831,7 +1831,7 @@ function EventQuickDetails({ eventId }: { eventId: string }) {
                   }`}
                 >
                   <span className="min-w-0 truncate font-semibold">{boutTitle(bout, index)}</span>
-                  <span className={`shrink-0 font-mono text-[10px] uppercase ${active ? 'text-void/70' : 'text-ink/50'}`}>
+                  <span className={`shrink-0 font-mono text-[10px] uppercase ${active ? 'text-void/70' : 'text-muted'}`}>
                     {estimatedStart ? `${formatTime(estimatedStart, prefs.timezone, opts)} est.` : 'TBD'}
                   </span>
                 </button>
@@ -1840,32 +1840,32 @@ function EventQuickDetails({ eventId }: { eventId: string }) {
           </div>
           {selectedBout && (
             <div className="rounded-lg border border-primary/15 bg-page/45 p-3">
-              <p className="font-mono text-[10px] uppercase tracking-wide text-ink/45">
+              <p className="font-mono text-[10px] uppercase tracking-wide text-muted">
                 Bout {selectedBout.order ?? selectedBoutIndex + 1}
               </p>
               <h5 className="mt-1 text-sm font-extrabold text-primary">{boutTitle(selectedBout, selectedBoutIndex)}</h5>
               <dl className="mt-3 space-y-2 text-xs">
                 {selectedBout.weightClass && (
                   <div>
-                    <dt className="font-mono uppercase tracking-wide text-ink/40">Class</dt>
+                    <dt className="font-mono uppercase tracking-wide text-muted">Class</dt>
                     <dd className="font-semibold text-ink">{selectedBout.weightClass}</dd>
                   </div>
                 )}
                 {selectedBout.scheduledRounds && (
                   <div>
-                    <dt className="font-mono uppercase tracking-wide text-ink/40">Rounds</dt>
+                    <dt className="font-mono uppercase tracking-wide text-muted">Rounds</dt>
                     <dd className="font-semibold text-ink">{selectedBout.scheduledRounds}</dd>
                   </div>
                 )}
                 <div>
-                  <dt className="font-mono uppercase tracking-wide text-ink/40">Status</dt>
+                  <dt className="font-mono uppercase tracking-wide text-muted">Status</dt>
                   <dd className="font-semibold text-ink">{readableSportFact(selectedBout.status)}</dd>
                 </div>
               </dl>
             </div>
           )}
           {titleInferredBouts && (
-            <p className="lg:col-span-2 rounded-lg border border-primary/15 bg-page/45 px-3 py-2 text-xs font-semibold text-ink/55">
+            <p className="lg:col-span-2 rounded-lg border border-primary/15 bg-page/45 px-3 py-2 text-xs font-semibold text-muted">
               Main event inferred from the provider title. Full undercard order is still pending a structured source.
             </p>
           )}
@@ -1873,7 +1873,7 @@ function EventQuickDetails({ eventId }: { eventId: string }) {
       )}
 
       {event.sportKey === 'combat_sports' && event.bouts.length === 0 && (
-        <div className="rounded-lg border border-primary/15 bg-page/45 px-3 py-2 text-sm text-ink/55">
+        <div className="rounded-lg border border-primary/15 bg-page/45 px-3 py-2 text-sm text-muted">
           This event has no structured bout list yet. If the provider exposes a headliner or full card, it will appear here as a selectable fight list.
         </div>
       )}
@@ -1941,11 +1941,11 @@ function RosterPanel({
         <Users size={18} className="text-primary" />
       </PanelHeading>
       {players.length === 0 ? (
-        <p className="text-sm text-ink/55">{loading ? 'Loading roster…' : 'Players appear here as rosters hydrate.'}</p>
+        <p className="text-sm text-muted">{loading ? 'Loading roster…' : 'Players appear here as rosters hydrate.'}</p>
       ) : (
         <>
           <label className="mb-3 flex items-center gap-2 rounded-lg border border-primary/20 bg-page/60 px-3 py-2">
-            <Search size={15} className="text-ink/40" />
+            <Search size={15} className="text-muted" />
             <input
               value={query}
               onChange={(e) => setQuery(e.target.value)}
@@ -1961,14 +1961,14 @@ function RosterPanel({
                 <li key={p.id} className="flex items-center justify-between gap-2 rounded-lg px-2 py-1.5 text-sm hover:bg-primary/8">
                   {approvedSportsImage(null, p.name) && <img src={approvedSportsImage(null, p.name)!} alt="" loading="lazy" className="h-9 w-9 shrink-0 rounded-full object-cover" />}
                   <span className="min-w-0 flex-1 truncate font-medium">{p.name}</span>
-                  {p.country && <span className="shrink-0 font-mono text-[10px] uppercase text-ink/45">{p.country}</span>}
+                  {p.country && <span className="shrink-0 font-mono text-[10px] uppercase text-muted">{p.country}</span>}
                   <button
                     type="button"
                     onClick={() => onToggle(p.id, p.name)}
                     aria-pressed={following}
                     title={following ? `Following ${p.name}` : `Follow ${p.name}`}
                     className={`shrink-0 rounded-full p-1 transition-colors ${
-                      following ? 'text-primary' : 'text-ink/30 hover:text-primary'
+                      following ? 'text-primary' : 'text-muted hover:text-primary'
                     }`}
                   >
                     <Star size={14} className={following ? 'fill-primary' : ''} />

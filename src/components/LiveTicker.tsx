@@ -38,7 +38,7 @@ function TickerItem({ event, timeZone, locale, hour12, duplicate = false }: { du
         <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-export/80">{event.featureLabel ?? sport.label}</span>
       )}
       <span className="font-semibold text-ink/90 transition-colors group-hover:text-export">{event.title}</span>
-      <span className="font-mono text-[11px] uppercase tracking-wide text-ink/45">{when}</span>
+      <span className="font-mono text-[11px] uppercase tracking-wide text-muted">{when}</span>
     </Link>
   )
 }

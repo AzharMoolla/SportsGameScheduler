@@ -72,7 +72,7 @@ export function HomePage() {
               {quickSports.map((sport) => <Link key={sport.key} to={`/sports/${sport.key}`} className="home-sport-link">{sport.label}</Link>)}
             </nav>
           </div>
-          <p className="mt-5 flex items-center gap-2 text-xs text-ink/65"><Clock size={14} aria-hidden="true" /> {t('home.localTime', { timezone: prefs.timezone }, prefs.locale)}</p>
+          <p className="mt-5 flex items-center gap-2 text-xs text-muted"><Clock size={14} aria-hidden="true" /> {t('home.localTime', { timezone: prefs.timezone }, prefs.locale)}</p>
         </div>
 
         <Panel className="home-next-panel flex flex-col self-start">
@@ -93,7 +93,7 @@ export function HomePage() {
                   <p className="text-sm font-bold">
                     {event.title}
                   </p>
-                  <p className="text-xs text-ink/55">
+                  <p className="text-xs text-muted">
                     {formatLongDate(event.startsAt, prefs.timezone, { locale: prefs.locale, hour12: prefs.hour12 ?? undefined })} at{' '}
                     {formatTime(event.startsAt, prefs.timezone, { locale: prefs.locale, hour12: prefs.hour12 ?? undefined })}
                   </p>
@@ -103,7 +103,7 @@ export function HomePage() {
           ) : (
             <div className="flex flex-col rounded-xl bg-page/70 p-5">
               <Trophy size={26} className="text-primary" />
-              <p className="mt-3 text-sm text-ink/65">
+              <p className="mt-3 text-sm text-muted">
                 {personalEvents.loading ? t('schedule.loadingLive', undefined, prefs.locale) : t('home.pickPrompt', { module: brand.modules.schedule.toLowerCase() }, prefs.locale)}
               </p>
             </div>
@@ -130,7 +130,7 @@ export function HomePage() {
               </span>
               <div>
                 <h3 className="text-sm font-bold text-primary sm:text-base">{t(titleKey, undefined, prefs.locale)}</h3>
-                <p className="mt-1 hidden text-sm text-ink/60 sm:block">{t(bodyKey, undefined, prefs.locale)}</p>
+                <p className="mt-1 hidden text-sm text-muted sm:block">{t(bodyKey, undefined, prefs.locale)}</p>
               </div>
             </Panel>
           ))}
@@ -141,7 +141,7 @@ export function HomePage() {
             <PanelHeading title={t('home.watchTitle', undefined, prefs.locale)} subtitle={t('home.watchSubtitle', undefined, prefs.locale)}>
               <Tv size={18} className="text-primary" />
             </PanelHeading>
-            <p className="text-sm text-ink/60">
+            <p className="text-sm text-muted">
               {t('home.watchBody', undefined, prefs.locale)}
             </p>
           </Panel>
@@ -210,7 +210,7 @@ function HomeExplainer() {
             {howItWorksContent.steps.map((step) => (
               <div key={step.heading} className="rounded-xl border border-primary/15 bg-page/60 p-4">
                 <h4 className="font-bold text-primary">{step.heading}</h4>
-                <p className="mt-1.5 text-sm leading-relaxed text-ink/65">{step.paragraphs[0]}</p>
+                <p className="mt-1.5 text-sm leading-relaxed text-muted">{step.paragraphs[0]}</p>
               </div>
             ))}
           </div>

@@ -67,7 +67,7 @@ export function LanguageMenu() {
                   selected ? 'bg-primary/12 font-semibold text-primary' : 'text-ink/80 hover:bg-primary/8'
                 }`}
               >
-                <span className="font-mono text-[10px] uppercase text-ink/45">{locale.shortLabel}</span>
+                <span className="font-mono text-[10px] uppercase text-muted">{locale.shortLabel}</span>
                 <span className="flex-1">{locale.label}</span>
                 {selected && <Check size={15} className="text-primary" />}
               </button>

@@ -48,8 +48,8 @@ export function FightTimingPanel({ event, timezone, locale, hour12 }: { event: E
   }
   return <Panel className="space-y-3">
     <PanelHeading title="Fight timing" subtitle="Predicted ring-walk windows in your timezone" />
-    <p className="text-xs text-ink/60">Card start and headliner start are different. Estimates use known bout order, rounds, available recent results and confirmed live timing. Walkouts, decisions and broadcast pauses can change these windows.</p>
-    {event.bouts.some(bout => bout.metadata.source === 'cito') && <p className="text-xs text-ink/60">Announced fight-card data: <a className="underline" href="https://citoapi.com" target="_blank" rel="noopener noreferrer">Cito API</a>. Matchups can change; running order and individual start times remain unconfirmed.</p>}
+    <p className="text-xs text-muted">Card start and headliner start are different. Estimates use known bout order, rounds, available recent results and confirmed live timing. Walkouts, decisions and broadcast pauses can change these windows.</p>
+    {event.bouts.some(bout => bout.metadata.source === 'cito') && <p className="text-xs text-muted">Announced fight-card data: <a className="underline" href="https://citoapi.com" target="_blank" rel="noopener noreferrer">Cito API</a>. Matchups can change; running order and individual start times remain unconfirmed.</p>}
     <p className="text-sm font-semibold">Main card: {mainCardStart ? `${formatTime(mainCardStart,timezone,options)} scheduled` : mainCardWindow?.expected ? `${formatTime(mainCardWindow.earliest!,timezone,options)}–${formatTime(mainCardWindow.latest!,timezone,options)} estimated` : 'segment timing not available yet'}</p>
     <div className="space-y-2">{windows.map(window=>{
       const bout=event.bouts.find(b=>b.id===window.id)!
@@ -59,11 +59,11 @@ export function FightTimingPanel({ event, timezone, locale, hour12 }: { event: E
         <div className="flex flex-wrap items-center justify-between gap-2"><h3 className="font-semibold">{name}{main ? ' · Main event' : ''}</h3><span className="font-mono text-xs">{bout.status}</span></div>
         <p className="mt-1 font-semibold">{window.expected ? window.basis==='provider' || (window.basis==='live' && bout.status==='live') ?
           formatTime(window.expected,timezone,options) : `${formatTime(window.earliest!,timezone,options)}–${formatTime(window.latest!,timezone,options)} estimated` : 'Timing unavailable'}</p>
-        <p className="mt-1 text-xs text-ink/60">{window.note}</p>
+        <p className="mt-1 text-xs text-muted">{window.note}</p>
         {bout.status!=='finished' && bout.status!=='cancelled' && <button type="button" aria-pressed={watched.includes(bout.id)} onClick={()=>void toggle(bout.id)} className="mt-2 rounded border border-primary/30 px-3 py-1.5 text-xs font-bold">{watched.includes(bout.id) ? 'Stop fight alerts' : 'Alert me for this fight'}</button>}
       </article>
     })}</div>
     <p role="status" aria-live="polite" className="text-sm text-primary">{message}</p>
-    <p className="text-[11px] text-ink/55">Alerts work while this page is open. Estimates refresh from available data every 30 seconds; this does not guarantee a live provider update. Background email/push alerts are not enabled.</p>
+    <p className="text-[11px] text-muted">Alerts work while this page is open. Estimates refresh from available data every 30 seconds; this does not guarantee a live provider update. Background email/push alerts are not enabled.</p>
   </Panel>
 }

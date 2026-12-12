@@ -1,7 +1,7 @@
 // Shared self-hosted Postiz REST API client with strict safety rails:
 // 1. Public publishing (`now` | `schedule`) is REFUSED unless `approvePublicPosting === true`
 //    (or env `SILBO_BOT_APPROVE_PUBLIC_POSTING=true`), defaulting safely to `dry-run` or `draft`.
-// 2. Enforces monthly API spend cap ($0 default) and monthly X post budget before network calls.
+// 2. Caller supplies the persistent rate/budget ledger. Provider invoices require account caps too.
 // 3. Never logs or prints API keys, headers, or bearer credentials.
 
 export class PostizError extends Error {
@@ -47,6 +47,9 @@ export class PostizClient {
   }
 
   effectivePostType() {
+    if (!['dry-run', 'draft', 'schedule', 'now'].includes(this.publishMode)) {
+      throw new PostizError('Invalid publishing mode.', { status: 400 })
+    }
     if (this.publishMode === 'dry-run') return 'dry-run'
     if ((this.publishMode === 'now' || this.publishMode === 'schedule') && !this.approvePublicPosting) {
       throw new PostizError(
@@ -78,14 +81,14 @@ export class PostizClient {
     } catch (err) {
       throw new PostizError(`Postiz network failure on ${endpoint}: ${err instanceof Error ? err.message : 'timeout'}`, {
         status: 0,
-        retryable: true,
+        retryable: endpoint !== '/public/v1/posts',
       })
     }
 
     if (!response.ok) {
       const retryAfterRaw = response.headers?.get?.('retry-after')
       const retryAfterSeconds = retryAfterRaw && /^\d+$/.test(retryAfterRaw) ? Number(retryAfterRaw) : null
-      const retryable = response.status === 429 || response.status >= 500
+      const retryable = response.status === 429 || (endpoint !== '/public/v1/posts' && response.status >= 500)
       throw new PostizError(`Postiz HTTP ${response.status} on ${endpoint}`, {
         status: response.status,
         retryable,
@@ -166,6 +169,8 @@ export class PostizClient {
         ],
         settings: {
           __type: PLATFORM_SETTINGS_TYPE[target.platform] ?? target.platform,
+          ...(['x', 'twitter'].includes(target.platform) ? { who_can_reply_post: 'everyone', made_with_ai: false, paid_partnership: false } : {}),
+          ...(target.platform === 'instagram' ? { post_type: 'post' } : {}),
         },
       })),
     }
@@ -177,6 +182,7 @@ export class PostizClient {
     })
 
     const postId = Array.isArray(res) ? res[0]?.postId ?? res[0]?.id ?? null : res?.postId ?? res?.id ?? null
+    if (!postId) throw new PostizError('Postiz returned no post ID; reconcile the request before retrying.', { retryable: false })
     return {
       dryRun: false,
       postType,

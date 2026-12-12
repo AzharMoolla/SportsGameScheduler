@@ -80,7 +80,7 @@ function GameCta({ eventId }: { eventId: string }) {
   if (loading || !event) return null
 
   const opts = { locale: prefs.locale, hour12: prefs.hour12 ?? undefined }
-  const when = event.startsAt
+  const when = event.startsAt && !event.startsAtTbd
     ? `${formatLongDate(event.startsAt, prefs.timezone, opts)} at ${formatTime(event.startsAt, prefs.timezone, opts)} (${prefs.timezone})`
     : 'a time to be confirmed'
 
@@ -88,7 +88,7 @@ function GameCta({ eventId }: { eventId: string }) {
     <Panel className="not-prose my-8 border-primary/30 bg-primary/5">
       <p className="board-label mb-2 text-xs uppercase tracking-[0.18em] text-primary/70">Catch the game</p>
       <p className="text-base font-bold text-ink">{event.title}</p>
-      <p className="mt-1 text-sm text-ink/70">
+      <p className="mt-1 text-sm text-muted">
         Kicks off {when}
         {event.leagueName ? ` · ${event.leagueName}` : ''}. See it in your own timezone, find where to watch, and get a
         reminder before it starts on {brand.appName}.
@@ -124,10 +124,10 @@ function BlogCard({ post }: { post: BlogPost }) {
       className="group flex flex-col rounded-card border border-primary/15 bg-surface/72 p-5 transition-colors hover:bg-primary/6"
     >
       {published ? (
-        <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink/45">{published}</p>
+        <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted">{published}</p>
       ) : null}
       <h2 className="mt-2 text-lg font-extrabold text-primary">{post.title}</h2>
-      {post.dek ? <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-ink/65">{post.dek}</p> : null}
+      {post.dek ? <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-muted">{post.dek}</p> : null}
       <span className="mt-4 inline-flex items-center gap-1 text-sm font-bold text-primary">
         Read <ArrowRight size={14} />
       </span>
@@ -149,13 +149,13 @@ export function BlogIndexPage() {
       <header className="border-b border-primary/15 pb-6">
         <p className="board-label mb-2 text-xs uppercase tracking-[0.2em] text-primary/70">{brand.appName}</p>
         <h1 className="font-display text-3xl tracking-wide text-ink sm:text-4xl">The Silbo Sports blog</h1>
-        <p className="mt-3 text-base text-ink/65">
+        <p className="mt-3 text-base text-muted">
           What is coming up across the sports you follow — every story links to the local-time schedule and where to watch.
         </p>
       </header>
 
       {loading ? (
-        <p className="board-label py-10 text-center text-ink/50">Loading…</p>
+        <p className="board-label py-10 text-center text-muted">Loading…</p>
       ) : posts.length === 0 ? (
         <EmptyState
           title={configured ? 'No posts yet' : 'Blog coming soon'}
@@ -203,7 +203,7 @@ export function BlogPostPage() {
       : null,
   )
 
-  if (loading) return <p className="board-label py-10 text-center text-ink/50">Loading…</p>
+  if (loading) return <p className="board-label py-10 text-center text-muted">Loading…</p>
   if (!post) {
     return (
       <EmptyState title="Article not found" body="This post doesn’t exist or hasn’t been published yet.">
@@ -227,8 +227,8 @@ export function BlogPostPage() {
           <Link to="/blog" className="hover:text-primary">{brand.appName} blog</Link>
         </p>
         <h1 className="font-display text-3xl tracking-wide text-ink sm:text-4xl">{post.title}</h1>
-        {post.dek ? <p className="mt-3 text-base text-ink/65">{post.dek}</p> : null}
-        <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.16em] text-ink/40">
+        {post.dek ? <p className="mt-3 text-base text-muted">{post.dek}</p> : null}
+        <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.16em] text-muted">
           {post.author}{published ? ` · ${published}` : ''}
         </p>
       </header>
@@ -244,7 +244,7 @@ export function BlogPostPage() {
       </div>
 
       <footer className="mt-10 border-t border-primary/15 pt-6">
-        <p className="text-sm text-ink/65">
+        <p className="text-sm text-muted">
           Follow the sports you love and keep every fixture in your local time with{' '}
           <Link to="/explore" className="text-primary underline">{brand.appName}</Link>.
         </p>

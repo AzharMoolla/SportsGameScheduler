@@ -13,7 +13,7 @@ alongside Silbo's Channel S broadcast/programme identity.
 ## Scheduler context
 
 - React/Vite/TypeScript app with Supabase functions and Cloudflare hosting. Preserve the existing sports poster design.
-- Restore a fan-first, ad-free scheduler. Do not reintroduce ads, affiliate redirects or ticket commissions. Support payments and premium benefits are future product decisions, not shipped functionality.
+- Maintain a fan-first, ad-free scheduler. Do not reintroduce ads, affiliate redirects or ticket commissions. The owner has selected Silbo Fan subscriptions; billing, alerts and live feeds are implemented, but public checkout remains disabled while the verified service/recovery gates in `docs/releases/2026-12-12-readiness.md` remain open.
 - The previous database and hosting were deleted. New Supabase project: `bgbkqxdsjnbsizwkslsr`; connector and database access verified ACTIVE_HEALTHY in Canada Central; CLI permission still needs the new-account login. Never use the old project as a deployment target or mix a new URL with old credentials.
 - Preserve `marketing/` and existing agent configuration. Keep secrets server-side; never print their values.
 - Consult `docs/DATA_INVENTORY.md`, `docs/THIRD_PARTIES.md`, `docs/TOOLING_DECISIONS.md` and `docs/PRE_LAUNCH_GATE.md` for data flows, tool decisions and release blockers.

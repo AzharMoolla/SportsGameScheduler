@@ -57,7 +57,7 @@ export function selectRoundupEvents(rawEvents, period = 'weekly') {
     seenEntities.add(entityKey)
 
     const mKey =
-      ev.startsAt && !ev.startsAtTbd && isUtcMidnightIso(ev.startsAt)
+      ev.startsAt && !ev.startsAtTbd && ev.startsAtPrecision !== 'exact' && isUtcMidnightIso(ev.startsAt)
         ? `${normalizeEntityToken(ev.leagueName)}|${new Date(ev.startsAt).toISOString().slice(0, 10)}`
         : null
     const timeTbd = Boolean(ev.startsAtTbd || (mKey && (midnightCounts.get(mKey) ?? 0) > 1))

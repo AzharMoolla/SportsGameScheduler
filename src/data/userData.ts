@@ -1,5 +1,6 @@
 import type { SupabaseClient } from '@supabase/supabase-js'
 import type { Follow, Preferences } from '../lib/store'
+import { canonicalFollow, expandLeagueIds } from '../lib/leagueIdentity'
 
 // Server-side persistence for follows + preferences. The app keeps working fully offline on
 // localStorage (see store.ts); when a user signs in, these helpers mirror DB-eligible follows
@@ -28,10 +29,11 @@ export async function loadRemoteFollows(supabase: SupabaseClient, userId: string
     targetType: row.target_type as Follow['targetType'],
     targetId: row.target_id as string,
     intent: (row.intent as Follow['intent']) ?? 'watch',
-  }))
+  })).map(canonicalFollow)
 }
 
 export async function pushFollow(supabase: SupabaseClient, userId: string, follow: Follow): Promise<void> {
+  follow = canonicalFollow(follow)
   if (!isDbFollow(follow)) return
   const { error } = await supabase.from('user_follows').upsert(
     { user_id: userId, target_type: follow.targetType, target_id: follow.targetId, intent: follow.intent },
@@ -47,7 +49,7 @@ export async function removeFollow(supabase: SupabaseClient, userId: string, fol
     .delete()
     .eq('user_id', userId)
     .eq('target_type', follow.targetType)
-    .eq('target_id', follow.targetId)
+    .in('target_id', follow.targetType === 'league' ? expandLeagueIds([follow.targetId]) : [follow.targetId])
     .eq('intent', follow.intent)
   if (error) throw error
 }

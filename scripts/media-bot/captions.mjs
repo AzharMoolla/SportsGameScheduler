@@ -195,7 +195,7 @@ export function buildAnnouncementCaptions(candidate) {
 }
 
 const PERIOD_HEADERS = {
-  daily: "TODAY'S SPORTS SLATE",
+  daily: 'NEXT 24 HOURS IN SPORTS',
   weekly: 'THIS WEEK ON THE CALENDAR',
   monthly: 'MONTHLY MAJOR SCHEDULE',
 }

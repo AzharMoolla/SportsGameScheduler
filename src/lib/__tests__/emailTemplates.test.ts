@@ -27,6 +27,22 @@ describe('Supabase auth email templates', () => {
 })
 
 describe('Channel S match notification email templates', () => {
+  test('keeps a date-only event on its published date with no countdown or false timed calendar link', () => {
+    const event = { title: 'Jeddah practice', starts_at: '2026-12-18T00:00:00Z', starts_at_tbd: true }
+    const manageUrl = 'https://silbosports.com/settings/alerts'
+    const rendered = renderSilboAlertEmail({
+      appUrl: 'https://silbosports.com', event, manageUrl, kind: 'new_event',
+      copy: alertCopyFor('new_event', event, manageUrl), displayTimezone: 'America/Toronto',
+      calendarUrl: 'https://calendar.google.com/calendar/render?dates=20261218T000000Z',
+      nowMs: Date.parse('2026-12-17T20:00:00Z'),
+    })
+    expect(rendered.html).toContain('Dec 18')
+    expect(rendered.html).toContain('Time TBD')
+    expect(rendered.html).not.toContain('Starts in about')
+    expect(rendered.html).not.toContain('calendar.google.com')
+    expect(rendered.text).not.toContain('7:00 PM')
+    expect(rendered.text).toContain('time to be confirmed')
+  })
   const sampleEvent = {
     title: 'Canada vs Switzerland',
     starts_at: '2026-06-24T19:00:00Z',

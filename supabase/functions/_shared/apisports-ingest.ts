@@ -1,6 +1,7 @@
 import type { SupabaseClient } from 'npm:@supabase/supabase-js@2'
 import { normalizeApiSportsGame, sameApiSportsResult, apiSportsResultMetadata } from './apisports-normalize.ts'
 import { normalizeText } from './provider-reconcile.ts'
+import { canonicalLeagueId } from './league-identity.ts'
 
 export async function ingestApiSportsGames(db:SupabaseClient,endpoint:string,sportKey:string,date:string,raw:Record<string,unknown>[]) {
   // MMA records remain source evidence until card grouping/order has been verified.
@@ -15,14 +16,14 @@ export async function ingestApiSportsGames(db:SupabaseClient,endpoint:string,spo
   for(const game of games){
     if(leagueMap.has(game.league.id)) continue
     const direct=leagues.find(row=>row.provider_key==='apisports' && row.provider_league_id===game.league.id)
-    if(direct){leagueMap.set(game.league.id,direct.id);continue}
+    if(direct){leagueMap.set(game.league.id,canonicalLeagueId(direct.id));continue}
     const matches=leagues.filter(row=>normalizeText(row.name)===normalizeText(game.league.name) &&
       (!row.country || !game.league.country || normalizeText(row.country)===normalizeText(game.league.country)))
     if(matches.length===1){leagueMap.set(game.league.id,matches[0].id);continue}
     const row=check(await db.from('leagues').upsert({sport_id:sport.id,provider_key:'apisports',provider_league_id:game.league.id,
       name:game.league.name,country:game.league.country,is_public:true},{onConflict:'provider_key,provider_league_id'}).select('id').single())
     if(!row) throw new Error('League write returned no identity')
-    leagueMap.set(game.league.id,row.id)
+    leagueMap.set(game.league.id,canonicalLeagueId(row.id))
   }
   const seeds=[...new Map(games.flatMap(game=>[game.home,game.away]).map(team=>[team.id,team])).values()]
   const competitorRows=seeds.map(team=>({sport_id:sport.id,kind:'team',name:team.name,provider_key:'apisports',provider_competitor_id:team.id}))
@@ -43,7 +44,7 @@ export async function ingestApiSportsGames(db:SupabaseClient,endpoint:string,spo
     const identity=identityMap.get(game.id)
     const matches=existing.filter(row=>identity ? row.id===identity :
       (row.provider_key==='apisports' && row.provider_event_id===game.id) ||
-      (normalizeText(row.title)===normalizeText(game.title) && row.league_id===leagueMap.get(game.league.id) &&
+      (normalizeText(row.title)===normalizeText(game.title) && canonicalLeagueId(row.league_id)===leagueMap.get(game.league.id) &&
         Math.abs(Date.parse(row.starts_at)-Date.parse(game.startsAt))<=10*60000))
     if(matches.length>1) continue // Ambiguous matches are kept in source staging.
     const old=matches[0]

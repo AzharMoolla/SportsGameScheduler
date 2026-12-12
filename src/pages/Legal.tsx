@@ -14,15 +14,15 @@ function LegalLayout({ title, intro, children }: PropsWithChildren<{ title: stri
       <header className="mb-8 border-b border-primary/15 pb-6">
         <p className="board-label mb-2 text-xs uppercase tracking-[0.2em] text-primary/70">{brand.appName}</p>
         <h1 className="font-display text-3xl tracking-wide text-ink sm:text-4xl">{title}</h1>
-        <p className="mt-3 text-sm text-ink/60">{intro}</p>
-        <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.16em] text-ink/40">
+        <p className="mt-3 text-sm text-muted">{intro}</p>
+        <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.16em] text-muted">
           Last updated {LAST_UPDATED}
         </p>
       </header>
       <div className="space-y-7 text-sm leading-relaxed text-ink/80 [&_a]:text-primary [&_a]:underline [&_h2]:mt-2 [&_h2]:font-display [&_h2]:text-lg [&_h2]:tracking-wide [&_h2]:text-ink [&_li]:ml-1 [&_ul]:list-disc [&_ul]:space-y-1 [&_ul]:pl-5">
         {children}
       </div>
-      <footer className="mt-10 border-t border-primary/15 pt-6 text-sm text-ink/55">
+      <footer className="mt-10 border-t border-primary/15 pt-6 text-sm text-muted">
         Questions? Email <a className="text-primary underline" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.{' '}
         See also our{' '}
         <Link className="text-primary underline" to="/terms">

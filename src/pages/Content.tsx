@@ -16,7 +16,7 @@ function ContentLayout({ title, intro, children }: PropsWithChildren<{ title: st
       <header className="mb-8 border-b border-primary/15 pb-6">
         <p className="board-label mb-2 text-xs uppercase tracking-[0.2em] text-primary/70">{brand.appName}</p>
         <h1 className="font-display text-3xl tracking-wide text-ink sm:text-4xl">{title}</h1>
-        <p className="mt-3 text-base text-ink/65">{intro}</p>
+        <p className="mt-3 text-base text-muted">{intro}</p>
       </header>
       <div className="space-y-8 text-sm leading-relaxed text-ink/80 [&_a]:text-primary [&_a]:underline [&_h2]:font-display [&_h2]:text-lg [&_h2]:tracking-wide [&_h2]:text-ink">
         {children}
@@ -132,7 +132,7 @@ export function FaqPage() {
           </div>
         ))}
       </dl>
-      <p className="border-t border-primary/15 pt-6 text-ink/65">
+      <p className="border-t border-primary/15 pt-6 text-muted">
         Still stuck? See <Link to="/how-it-works">how it works</Link> or read the{' '}
         <Link to="/privacy">Privacy Policy</Link>.
       </p>

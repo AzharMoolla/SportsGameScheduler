@@ -14,6 +14,7 @@ import {
 } from '../lib/store'
 import { getSupabaseClient, isSupabaseConfigured } from '../lib/supabase'
 import { SIGN_IN_PROVIDERS, type SignInProvider } from '../lib/authProviders'
+import { canonicalFollow } from '../lib/leagueIdentity'
 import {
   isDbFollow,
   mergeFollowsOnSignIn,
@@ -101,6 +102,7 @@ export function AppStateProvider({ children }: PropsWithChildren) {
 
   const toggleFollow = useCallback(
     (follow: Follow) => {
+      follow = canonicalFollow(follow)
       const next = storeToggleFollow(follow)
       setFollows(next)
       const nowFollowing = next.some(

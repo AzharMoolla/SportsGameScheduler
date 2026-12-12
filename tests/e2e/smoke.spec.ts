@@ -129,7 +129,6 @@ test.describe('accessibility smoke', () => {
       await page.goto(path)
       const results = await new AxeBuilder({ page })
         .withTags(['wcag2a', 'wcag2aa'])
-        .disableRules(['color-contrast'])
         .analyze()
       const serious = results.violations.filter((violation) => ['serious', 'critical'].includes(violation.impact ?? ''))
       expect(serious, `${path} serious a11y violations`).toEqual([])

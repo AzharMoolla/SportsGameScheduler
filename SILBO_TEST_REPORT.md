@@ -1,5 +1,7 @@
 # Silbo Sports — Verification & Test Report
 
+> 12 December checkpoint: new verification and its limitations are recorded in [the current readiness report](docs/releases/2026-12-12-readiness.md). Earlier Antigravity counts below are historical. No new inbox delivery, physical push receipt, off-site restore, live charge or actual Postiz draft submission has been claimed.
+
 **Test Date:** 2026-12-10 to 2026-12-11  
 **Branch:** `antigravity/maint-bot-growth`  
 **Environment:** Windows 11 · Node.js `v22.19.0` · Vite `8.0.16` · Vitest `4.1.8` · Playwright `1.61.0` · Supabase `bgbkqxdsjnbsizwkslsr` (live read-only verification)
@@ -12,7 +14,7 @@
 | --- | --- | --- |
 | `npm run lint` (`eslint .`) | **PASS (0 errors)** | Clean across all React/TS source files and new unit test suites (`mediaBot.test.ts`, `growthEngine.test.ts`). |
 | `npx tsc -b` | **PASS (0 errors)** | Clean strict TypeScript build across `tsconfig.app.json` and `tsconfig.node.json`. |
-| `npm run test` (`vitest run`) | **PASS (35 files / 196 tests)** | Increased from 33 files / 172 tests at baseline to **35 files / 196 passing tests** (+3 race-weekend/watch regression tests, +8 Channel S match notification email-kind tests across all `ALERT_KINDS`, +9 media-bot/Sharp/Postiz tests, +4 growth-engine tests). |
+| `npm run test` (`vitest run`) | **PASS (37 files / 204 tests)** | Increased from 33 files / 172 tests at baseline to **37 files / 204 passing tests** (+3 race-weekend/watch regression tests, +8 Channel S match notification email-kind tests, +5 TheSportsDB midnight-UTC TBD/ICS tests, +3 AES-256-GCM paid-user backup tests, +9 media-bot/Sharp/Postiz tests, +4 growth-engine tests). |
 | `npm run verify:live-data -- --strict` | **PASS (11/11 critical sports)** | 6,250+ upcoming public events verified across 15 active sport lanes (`soccer: 2140`, `basketball: 1205`, `hockey: 984`, `golf: 303`, `handball: 273`, `motorsport: 210`, `esports: 180`, `volleyball: 102`, `american_football: 83`, `rugby: 67`, `cricket: 40`, `baseball: 27`, `snooker: 26`, `combat_sports: 21`, `darts: 9`). 4 optional/seasonal lanes currently have `0` upcoming (`tennis`, `athletics`, `cycling`, `olympic_sports`). |
 | `npm run build` | **PASS (`4.68s`)** | Full brand asset generation, 6 SVG venue layouts, `tsc -b`, strict live-data gate, Vite production bundle (`8111 modules`), and `796` static/entity SEO HTML pages + `sitemap.xml` generated. |
 | Playwright `smoke.spec.ts` + `alerts.spec.ts` | **PASS (51 passed, 5 platform skips, 0 failed)** | Core routes, 11 primary sport hubs, match-card expansion, light/dark theme switching, desktop venue geometry, mobile venue crops, and alert settings verified on `desktop-chromium` and `mobile-chromium` (Pixel 7). |

@@ -372,16 +372,21 @@ export class BotLedger {
     }
     try {
       const parsed = JSON.parse(fs.readFileSync(this.stateFilePath, 'utf8'))
+      if (!parsed || parsed.version !== 1 || !parsed.fingerprints || !parsed.publishedEntities || !Array.isArray(parsed.postHistory) || !Array.isArray(parsed.retryQueue) || !parsed.monthlyUsage) {
+        throw new Error('Invalid ledger schema')
+      }
       return { ...this._defaultState(), ...parsed }
     } catch {
-      return this._defaultState()
+      throw new Error('Media ledger is unreadable; restore it before publishing to avoid duplicate posts.')
     }
   }
 
   save() {
     if (!this.stateFilePath) return
     fs.mkdirSync(path.dirname(this.stateFilePath), { recursive: true })
-    fs.writeFileSync(this.stateFilePath, JSON.stringify(this.state, null, 2))
+    const temporary = `${this.stateFilePath}.${process.pid}.tmp`
+    fs.writeFileSync(temporary, JSON.stringify(this.state, null, 2))
+    fs.renameSync(temporary, this.stateFilePath)
   }
 
   monthKey(now = new Date()) {
@@ -527,7 +532,7 @@ export class BotLedger {
     const existingIdx = this.state.retryQueue.findIndex((item) => item.fingerprint === payload.fingerprint)
     const attempts = existingIdx >= 0 ? this.state.retryQueue[existingIdx].attempts + 1 : 1
     if (attempts > this.limits.maxRetries) {
-      if (existingIdx >= 0) this.state.retryQueue.splice(existingIdx, 1)
+      if (existingIdx >= 0) this.state.retryQueue[existingIdx].exhausted = true
       return { queued: false, reason: 'max_retries_exceeded', attempts }
     }
     const backoffMinutes = [5, 20, 60][Math.min(attempts - 1, 2)]
@@ -546,7 +551,7 @@ export class BotLedger {
 
   dueRetries(now = new Date()) {
     const nowMs = now.getTime()
-    return this.state.retryQueue.filter((item) => new Date(item.nextAttemptAt).getTime() <= nowMs)
+    return this.state.retryQueue.filter((item) => !item.exhausted && new Date(item.nextAttemptAt).getTime() <= nowMs)
   }
 
   clearRetry(fingerprint) {
@@ -562,7 +567,7 @@ export function evaluateCandidates(rawItems, ledger, options = {}) {
   const midnightByLeagueDate = new Map()
   for (const item of collapsed) {
     const iso = item.event?.startsAt
-    if (!item.event?.startsAtTbd && isUtcMidnightIso(iso)) {
+    if (!item.event?.startsAtTbd && item.event?.startsAtPrecision !== 'exact' && isUtcMidnightIso(iso)) {
       const k = `${normalizeEntityToken(item.event.leagueName)}|${new Date(iso).toISOString().slice(0, 10)}`
       midnightByLeagueDate.set(k, (midnightByLeagueDate.get(k) ?? 0) + 1)
     }
@@ -575,7 +580,7 @@ export function evaluateCandidates(rawItems, ledger, options = {}) {
     const event = item.event
     const iso = event?.startsAt
     const midnightKey =
-      iso && !event.startsAtTbd && isUtcMidnightIso(iso)
+      iso && !event.startsAtTbd && event.startsAtPrecision !== 'exact' && isUtcMidnightIso(iso)
         ? `${normalizeEntityToken(event.leagueName)}|${new Date(iso).toISOString().slice(0, 10)}`
         : null
     const duplicateMidnightCluster = midnightKey ? (midnightByLeagueDate.get(midnightKey) ?? 0) > 1 : false

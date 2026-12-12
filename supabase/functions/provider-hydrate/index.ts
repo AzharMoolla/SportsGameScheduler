@@ -1,5 +1,6 @@
 import { authorizeMaintenance } from '../_shared/maintenance-auth.ts'
 import { mergeCombatEnrichment } from '../_shared/combat-enrichment.ts'
+import { theSportsDbStartsAt } from '../_shared/thesportsdb-time.ts'
 // Paced TheSportsDB hydrator (MP3 data-source work; plan Objective 4).
 //
 // Cron-driven, checkpointed, rate-limit-safe. Each invocation:
@@ -90,14 +91,8 @@ function normalizeStatus(raw: string | null | undefined): string {
   return 'scheduled'
 }
 
-function startsAtFor(ev: RawEvent): { iso: string | null; tbd: boolean } {
-  if (ev.strTimestamp) return { iso: new Date(ev.strTimestamp).toISOString(), tbd: false }
-  if (ev.dateEvent) {
-    const time = ev.strTime && ev.strTime !== '00:00:00' ? ev.strTime : '00:00:00'
-    const tbd = !ev.strTime || ev.strTime === '00:00:00'
-    return { iso: new Date(`${ev.dateEvent}T${time}Z`).toISOString(), tbd }
-  }
-  return { iso: null, tbd: true }
+function startsAtFor(ev: RawEvent, sportKey?: string): { iso: string | null; tbd: boolean } {
+  return theSportsDbStartsAt(ev, sportKey)
 }
 
 async function payloadHash(value: unknown): Promise<string> {
@@ -323,7 +318,7 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
 
   for (const ev of raw) {
     if (!ev.idEvent) continue
-    const { iso, tbd } = startsAtFor(ev)
+    const { iso, tbd } = startsAtFor(ev, ctx.sportKey)
     const status = normalizeStatus(ev.strStatus ?? ev.strPostponed)
     const title = ev.strEvent ?? `${ev.strHomeTeam ?? ''} vs ${ev.strAwayTeam ?? ''}`.trim()
     const prior = existing.get(ev.idEvent)
@@ -333,7 +328,7 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
     const validScore = (value: string | null | undefined) => value != null && /^\d+(?:\.\d+)?$/.test(String(value)) ? Number(value) : null
     const homeScore = validScore(ev.intHomeScore)
     const awayScore = validScore(ev.intAwayScore)
-    const metadata = { round: ev.intRound ?? null, season: ev.strSeason ?? null, source: 'thesportsdb',
+    const metadata = { round: ev.intRound ?? null, season: ev.strSeason ?? null, source: 'thesportsdb', starts_at_precision: tbd ? 'date' : 'exact',
       ...(status === 'finished' || homeScore !== null || awayScore !== null ? { result: {
         home_score: homeScore, away_score: awayScore, home_team: ev.strHomeTeam ?? null, away_team: ev.strAwayTeam ?? null,
       } } : {}) }
@@ -412,7 +407,7 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
           title,
           status,
           starts_at: effectiveStart,
-          starts_at_tbd: tbd,
+          starts_at_tbd: enrichedCard ? false : tbd,
           venue_id: ev.strVenue ? venueMap.get(ev.strVenue) ?? null : null,
           version: prior.version + 1,
           updated_at: checkedAt,

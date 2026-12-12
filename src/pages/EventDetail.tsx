@@ -68,7 +68,7 @@ export function EventDetailPage() {
   )
 
   if (loading) {
-    return <p className="board-label py-10 text-center text-ink/50">{t('event.loading', undefined, prefs.locale)}</p>
+    return <p className="board-label py-10 text-center text-muted">{t('event.loading', undefined, prefs.locale)}</p>
   }
 
   if (!configured) {
@@ -99,7 +99,7 @@ export function EventDetailPage() {
 
   return (
     <div className="space-y-4">
-      <Link to="/my-schedule" className="inline-flex items-center gap-1.5 text-sm text-ink/60 hover:text-primary">
+      <Link to="/my-schedule" className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-primary">
         <ArrowLeft size={15} /> {t('event.backSchedule', undefined, prefs.locale)}
       </Link>
 
@@ -107,7 +107,7 @@ export function EventDetailPage() {
         <div className="motion-only event-bumper-grid" aria-hidden="true" />
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
-            <p className="font-mono text-[11px] uppercase tracking-wide text-ink/50">
+            <p className="font-mono text-[11px] uppercase tracking-wide text-muted">
               {sportEmoji(event.sportKey)}{' '}
               {event.leagueId && event.leagueName ? (
                 <Link to={`/leagues/${event.leagueId}`} className="hover:text-primary hover:underline">
@@ -126,7 +126,7 @@ export function EventDetailPage() {
         <dl className="grid gap-3 sm:grid-cols-2">
           <div className="flex items-center gap-2 text-sm">
             <CalendarDays size={16} className="shrink-0 text-primary" />
-            <span>{when} <span className="text-ink/50">({prefs.timezone})</span></span>
+            <span>{when} <span className="text-muted">({prefs.timezone})</span></span>
           </div>
           {venue && (
             <div className="flex items-center gap-2 text-sm">
@@ -138,7 +138,7 @@ export function EventDetailPage() {
 
         {/* Plain-language answer line: states the key fact in prose for users and for AI/answer
             engines that render JS, and frames the local-time + reminder value. */}
-        <p className="text-sm text-ink/70">
+        <p className="text-sm text-muted">
           {event.title}
           {event.leagueName ? ` (${event.leagueName})` : ''}{' '}
           {event.startsAt
@@ -210,16 +210,16 @@ export function EventDetailPage() {
                       {c.name}
                     </Link>
                     {c.role && c.role !== 'participant' && (
-                      <span className="ml-2 font-mono text-[10px] uppercase text-ink/40">{c.role}</span>
+                      <span className="ml-2 font-mono text-[10px] uppercase text-muted">{c.role}</span>
                     )}
                   </span>
-                  {c.country && <span className="shrink-0 font-mono text-[10px] uppercase text-ink/45">{c.country}</span>}
+                  {c.country && <span className="shrink-0 font-mono text-[10px] uppercase text-muted">{c.country}</span>}
                   <button
                     type="button"
                     onClick={() => toggleFollow({ targetType: 'competitor', targetId: c.id, intent: 'watch' })}
                     aria-pressed={following}
                     title={following ? `Following ${c.name}` : `Follow ${c.name}`}
-                    className={`shrink-0 rounded-full p-1 transition-colors ${following ? 'text-primary' : 'text-ink/30 hover:text-primary'}`}
+                    className={`shrink-0 rounded-full p-1 transition-colors ${following ? 'text-primary' : 'text-muted hover:text-primary'}`}
                   >
                     <Star size={14} className={following ? 'fill-primary' : ''} />
                   </button>
@@ -236,7 +236,7 @@ export function EventDetailPage() {
         </PanelHeading>
         {event.broadcasts.some(b => b.country.toUpperCase() === regionCode.toUpperCase()) ? (
           <div className="space-y-2">
-          <p className="text-xs text-ink/60">{regionCode} channel listings · local blackout and subscription restrictions may apply.</p>
+          <p className="text-xs text-muted">{regionCode} channel listings · local blackout and subscription restrictions may apply.</p>
           <ul className="space-y-1 text-sm">
             {event.broadcasts.filter(b => b.country.toUpperCase() === regionCode.toUpperCase()).map((b, i) => {
               const provider = matchWatchProvider(b.channel, regionCode)
@@ -244,7 +244,7 @@ export function EventDetailPage() {
               const href = safeWatchUrl(b.streamUrl) ?? link?.href
               return (
                 <li key={`${b.country}-${b.channel}-${i}`} className="flex items-center gap-2">
-                  <span className="font-mono text-[10px] uppercase text-ink/45">{b.country}</span>
+                  <span className="font-mono text-[10px] uppercase text-muted">{b.country}</span>
                   {href ? (
                     <a
                       href={href}
@@ -257,7 +257,7 @@ export function EventDetailPage() {
                   ) : (
                     <span className="font-medium">{b.channel}</span>
                   )}
-                  <span className="text-ink/40">· {b.kind}</span>
+                  <span className="text-muted">· {b.kind}</span>
                 </li>
               )
             })}
@@ -294,7 +294,7 @@ function EventNotes({ event }: { event: NonNullable<ReturnType<typeof useEvent>[
       <dl className="grid gap-2 sm:grid-cols-4">
         {facts.map(([label, value]) => (
           <div key={label} className="rounded-lg border border-primary/15 bg-page/45 px-3 py-2">
-            <dt className="font-mono text-[10px] uppercase tracking-wide text-ink/45">{label}</dt>
+            <dt className="font-mono text-[10px] uppercase tracking-wide text-muted">{label}</dt>
             <dd className="text-sm font-semibold text-ink">{value}</dd>
           </div>
         ))}

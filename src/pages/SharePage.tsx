@@ -45,7 +45,7 @@ export function SharePage() {
 
   if (!league) {
     if (loading) {
-      return <p className="board-label py-10 text-center text-ink/50">Loading schedule…</p>
+      return <p className="board-label py-10 text-center text-muted">Loading schedule…</p>
     }
     return (
       <EmptyState
@@ -88,7 +88,7 @@ export function SharePage() {
         <Badge tone="muted" className="mb-2">Shared schedule</Badge>
         <h1 className="text-2xl font-extrabold text-primary">{league.name}</h1>
         {communityImageUrl(league.image) && <img src={communityImageUrl(league.image)} alt={`${league.name} image`} className="mx-auto mt-3 h-20 w-20 rounded-lg object-contain" />}
-        <p className="text-sm text-ink/60">
+        <p className="text-sm text-muted">
           {sportLabels.get(league.sportKey) ?? league.sportKey}
           {league.location && <> - {league.location}</>} - all times {league.timezone}
         </p>
@@ -126,10 +126,10 @@ export function SharePage() {
                   </h3>
                   {event.status !== 'scheduled' && <Badge tone="warning">{event.status}</Badge>}
                 </div>
-                <p className="mt-0.5 text-sm text-ink/60">
+                <p className="mt-0.5 text-sm text-muted">
                   {formatLongDate(starts, league.timezone)} at {formatTime(starts, league.timezone)}
                 </p>
-                <p className="text-xs text-ink/50">
+                <p className="text-xs text-muted">
                   {event.venue}
                   {event.arriveEarlyMinutes ? <> - arrive {event.arriveEarlyMinutes} min early</> : null}
                   {event.uniformColor && <> - uniform: {event.uniformColor}</>}
@@ -141,7 +141,7 @@ export function SharePage() {
         })}
       </div>
 
-      <p className="text-center font-mono text-[10px] uppercase tracking-[0.2em] text-ink/40">
+      <p className="text-center font-mono text-[10px] uppercase tracking-[0.2em] text-muted">
         Powered by {brand.appName}
       </p>
       </div>

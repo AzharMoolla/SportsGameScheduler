@@ -1,7 +1,9 @@
 # Silbo Sports — Autonomous Marketing & Media Bot Operations Manual
 
+> 12 December operating plan: use `npm run operations:run` and `.github/workflows/silbo-operations.yml`. The six-hour workflow is prepared but gated off; default mode is dry-run. The owner will create Silbo X/Postiz accounts later. Four utility-guide drafts are in `marketing/evergreen-guides/`. Provider billing caps are separate from the local estimated-cost ledger. See [runtime details and limits](docs/releases/2026-12-12-readiness.md).
+
 **Last updated:** 2026-12-11  
-**Core Rule:** Antigravity *builds* the marketing automation—it is *not* the runtime dependency. Every script documented below is standalone Node 22 ESM code requiring **zero LLM tokens**, **zero third-party tracking cookies**, and **US$0.00 default API spend**, so it continues operating on any VPS, Windows Task Scheduler, or GitHub Actions runner even when Antigravity is closed.
+**Core Rule:** Antigravity *builds* the marketing automation—it is *not* the runtime dependency. Every script documented below is standalone Node 22 ESM code requiring **zero LLM tokens**, **zero third-party tracking cookies**, and **local estimated-cost limits (provider-side billing caps still required)**, so it continues operating on any VPS, Windows Task Scheduler, or GitHub Actions runner even when Antigravity is closed.
 
 ---
 
@@ -24,7 +26,7 @@ Evaluated per `AGENT_PROJECT_PLAYBOOK.md` Section 1.4/1.5 (dependency minimizati
 ## 2. Automated Sports Media Bot (`scripts/media-bot/`)
 
 ### Architecture & Safety Guarantees
-1. **Database-driven (`cli.mjs`, `detector.mjs`):** Reads `public.event_change_log`, `public.events`, `public.event_competitors`, and `public.spotlight_events` from Supabase (`bgbkqxdsjnbsizwkslsr`) using the read-only publishable key.
+1. **Database-driven (`cli.mjs`, `detector.mjs`):** Reads `public.event_change_log`, `public.events`, `public.event_competitors`, and `public.spotlight_events` from Supabase (`bgbkqxdsjnbsizwkslsr`) using the publishable key under public-read RLS.
 2. **Signal filtering (`detector.mjs`):**
    - Classifies changes into `fixture_confirmed`, `fight_announcement`, `tournament_draw`, `race_schedule`, `time_confirmed`, `rescheduled`, and `schedule_drop`.
    - **Newsworthiness gate:** Deterministic 0–100 score (`minNewsworthinessScore: 65`, sport-scoped Tier-1/Tier-2 leagues + marquee stage multipliers; `TBD vs TBD` scored `0`).

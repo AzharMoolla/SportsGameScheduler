@@ -9,7 +9,7 @@ export function CommunityImageUpload({ label, image, onChange }: { label: string
   return <div className="space-y-2 rounded-lg border border-primary/20 p-3">
     <p className="text-sm font-semibold">{label}</p>
     {src && <img src={src} alt={label} className="h-16 w-16 rounded-lg object-contain" />}
-    <label className="flex gap-2 text-xs text-ink/70"><input type="checkbox" checked={permission} onChange={e=>setPermission(e.target.checked)} />I have permission to use and share this image.</label>
+    <label className="flex gap-2 text-xs text-muted"><input type="checkbox" checked={permission} onChange={e=>setPermission(e.target.checked)} />I have permission to use and share this image.</label>
     <input aria-label={label} type="file" accept="image/png,image/jpeg,image/webp" disabled={!permission || busy} className="block w-full text-xs" onChange={async e=>{
       const file=e.target.files?.[0]; e.target.value=''; if(!file) return
       setBusy(true); setMessage('')
@@ -18,6 +18,6 @@ export function CommunityImageUpload({ label, image, onChange }: { label: string
       finally{setBusy(false)}
     }} />
     {src && <button type="button" className="text-xs underline" onClick={()=>onChange(undefined)}>Remove image</button>}
-    {message && <p role="status" className="text-xs text-ink/70">{message}</p>}
+    {message && <p role="status" className="text-xs text-muted">{message}</p>}
   </div>
 }

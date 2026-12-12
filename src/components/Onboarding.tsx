@@ -92,7 +92,7 @@ export function Onboarding({ onClose }: { onClose: () => void }) {
           type="button"
           onClick={skip}
           aria-label="Skip setup"
-          className="absolute right-3 top-3 rounded-lg p-1.5 text-ink/40 transition-colors hover:bg-primary/10 hover:text-primary"
+          className="absolute right-3 top-3 rounded-lg p-1.5 text-muted transition-colors hover:bg-primary/10 hover:text-primary"
         >
           <X size={18} />
         </button>
@@ -106,7 +106,7 @@ export function Onboarding({ onClose }: { onClose: () => void }) {
         {step === 0 && (
           <div>
             <h2 className="font-display text-2xl tracking-wide text-ink">What do you follow?</h2>
-            <p className="mt-1 text-sm text-ink/60">
+            <p className="mt-1 text-sm text-muted">
               Pick the sports you care about. Silbo spans all of them — not just the World Cup. You can change this anytime.
             </p>
             <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
@@ -122,7 +122,7 @@ export function Onboarding({ onClose }: { onClose: () => void }) {
                     className={`flex items-center gap-2 rounded-lg border px-3 py-2.5 text-left text-sm font-semibold transition-colors ${
                       active
                         ? 'border-primary bg-primary/15 text-primary'
-                        : 'border-primary/20 text-ink/70 hover:border-primary/40 hover:bg-primary/5'
+                        : 'border-primary/20 text-muted hover:border-primary/40 hover:bg-primary/5'
                     }`}
                   >
                     <Icon size={17} className="shrink-0" />
@@ -135,7 +135,7 @@ export function Onboarding({ onClose }: { onClose: () => void }) {
               })}
             </div>
             <div className="mt-5 flex items-center justify-between gap-3">
-              <button type="button" onClick={skip} className="text-sm font-medium text-ink/50 hover:text-ink/80">
+              <button type="button" onClick={skip} className="text-sm font-medium text-muted hover:text-ink/80">
                 Skip
               </button>
               <Button onClick={() => setStep(hasLeaguesStep ? 1 : 2)}>
@@ -148,22 +148,22 @@ export function Onboarding({ onClose }: { onClose: () => void }) {
         {step === 1 && (
           <div>
             <h2 className="font-display text-2xl tracking-wide text-ink">Follow a few leagues</h2>
-            <p className="mt-1 text-sm text-ink/60">
+            <p className="mt-1 text-sm text-muted">
               Following a league fills your schedule with its games. Pick any to start — you can add teams and more on each
               sport&apos;s page later.
             </p>
 
             <div className="mt-4 max-h-[320px] space-y-4 overflow-y-auto pr-1">
               {leaguesLoading ? (
-                <p className="board-label py-6 text-center text-ink/50">Finding popular leagues…</p>
+                <p className="board-label py-6 text-center text-muted">Finding popular leagues…</p>
               ) : groups.length === 0 ? (
-                <p className="py-6 text-center text-sm text-ink/55">
+                <p className="py-6 text-center text-sm text-muted">
                   We&apos;ll set you up on each sport&apos;s page — open one to follow its leagues and teams.
                 </p>
               ) : (
                 groups.map((group) => (
                   <div key={group.sportKey}>
-                    <p className="mb-1.5 font-mono text-[10px] uppercase tracking-[0.18em] text-ink/45">{group.sportLabel}</p>
+                    <p className="mb-1.5 font-mono text-[10px] uppercase tracking-[0.18em] text-muted">{group.sportLabel}</p>
                     <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
                       {group.leagues.map((league) => {
                         const active = followedLeagueIds.has(league.id)
@@ -176,7 +176,7 @@ export function Onboarding({ onClose }: { onClose: () => void }) {
                             className={`flex items-center gap-2 rounded-lg border px-3 py-2 text-left text-sm font-semibold transition-colors ${
                               active
                                 ? 'border-primary bg-primary/15 text-primary'
-                                : 'border-primary/20 text-ink/70 hover:border-primary/40 hover:bg-primary/5'
+                                : 'border-primary/20 text-muted hover:border-primary/40 hover:bg-primary/5'
                             }`}
                           >
                             <span className="min-w-0 truncate">{league.name}</span>
@@ -191,7 +191,7 @@ export function Onboarding({ onClose }: { onClose: () => void }) {
             </div>
 
             <div className="mt-5 flex items-center justify-between gap-3">
-              <button type="button" onClick={() => setStep(0)} className="text-sm font-medium text-ink/50 hover:text-ink/80">
+              <button type="button" onClick={() => setStep(0)} className="text-sm font-medium text-muted hover:text-ink/80">
                 Back
               </button>
               <Button onClick={() => setStep(2)}>
@@ -204,7 +204,7 @@ export function Onboarding({ onClose }: { onClose: () => void }) {
         {step === 2 && (
           <div>
             <h2 className="font-display text-2xl tracking-wide text-ink">Confirm your timezone</h2>
-            <p className="mt-1 text-sm text-ink/60">
+            <p className="mt-1 text-sm text-muted">
               Every time on Silbo shows in this zone. We detected{' '}
               <span className="font-semibold text-ink/80">{zoneCityLabel(prefs.timezone)}</span>
               {zoneOffsetLabel(prefs.timezone) ? ` (${zoneOffsetLabel(prefs.timezone)})` : ''} — search to change it.
@@ -250,7 +250,7 @@ export function Onboarding({ onClose }: { onClose: () => void }) {
               </div>
             </div>
 
-            <p className="mt-4 rounded-lg bg-primary/5 px-3 py-2 text-xs leading-relaxed text-ink/60">
+            <p className="mt-4 rounded-lg bg-primary/5 px-3 py-2 text-xs leading-relaxed text-muted">
               You can keep building your schedule on each sport&apos;s page, then save or export it anytime from the{' '}
               <span className="font-semibold text-ink/75">My Schedule</span> tab. Timezone is adjustable there and on Exports too.
             </p>
@@ -259,7 +259,7 @@ export function Onboarding({ onClose }: { onClose: () => void }) {
               <button
                 type="button"
                 onClick={() => setStep(hasLeaguesStep ? 1 : 0)}
-                className="text-sm font-medium text-ink/50 hover:text-ink/80"
+                className="text-sm font-medium text-muted hover:text-ink/80"
               >
                 Back
               </button>

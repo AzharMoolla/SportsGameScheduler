@@ -50,6 +50,10 @@ test('reduced motion keeps ticker static and removes duplicate links', async ({ 
 })
 
 test('home and explore reflow at 320px without horizontal scrolling', async ({ page }) => {
+  const fontRequests: string[] = []
+  page.on('request', (req) => {
+    if (/fonts\.googleapis\.com|fonts\.gstatic\.com/i.test(req.url())) fontRequests.push(req.url())
+  })
   await page.setViewportSize({ width: 320, height: 800 })
   for (const route of ['/', '/explore']) {
     await page.goto(route)
@@ -57,6 +61,7 @@ test('home and explore reflow at 320px without horizontal scrolling', async ({ p
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
     expect(await page.locator('main a button, main button a').count()).toBe(0)
   }
+  expect(fontRequests).toEqual([])
 })
 
 test('skip link moves keyboard focus to the main content', async ({ page }) => {

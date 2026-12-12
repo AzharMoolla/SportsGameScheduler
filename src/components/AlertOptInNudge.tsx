@@ -39,7 +39,7 @@ export function AlertOptInNudge() {
         <p className="font-semibold text-ink/90">
           {signedIn ? 'Never miss a kickoff' : 'Want reminders for what you follow?'}
         </p>
-        <p className="mt-0.5 text-ink/60">
+        <p className="mt-0.5 text-muted">
           {signedIn
             ? 'Switch on email or browser alerts for your leagues and players — kickoff reminders plus time, venue, and lineup changes. Off until you choose; only ever about things you follow.'
             : 'Sign in to turn on kickoff reminders and schedule-change alerts for everything you follow. Off until you choose; only ever about things you follow.'}
@@ -56,7 +56,7 @@ export function AlertOptInNudge() {
         type="button"
         onClick={dismiss}
         aria-label="Dismiss alert reminder"
-        className="shrink-0 text-ink/40 transition-colors hover:text-ink/70"
+        className="shrink-0 text-muted transition-colors hover:text-muted"
       >
         <X size={16} />
       </button>

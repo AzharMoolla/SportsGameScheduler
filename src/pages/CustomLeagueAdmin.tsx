@@ -73,7 +73,7 @@ export function CustomLeagueAdminPage() {
 
   if (!league) {
     if (checkingRemote) {
-      return <p className="board-label py-10 text-center text-ink/50">Loading league…</p>
+      return <p className="board-label py-10 text-center text-muted">Loading league…</p>
     }
     return (
       <EmptyState title="League not found" body={message || 'It may have been deleted, or it lives on another device — sign in to sync.'}>
@@ -221,7 +221,7 @@ export function CustomLeagueAdminPage() {
           </Button>
           <div>
             <h1 className="text-xl font-extrabold text-primary">{league.name}</h1>
-            <p className="text-sm text-ink/60">
+            <p className="text-sm text-muted">
               {sportLabels.get(league.sportKey) ?? league.sportKey} - {league.timezone}
               {league.location && <> - {league.location}</>}
             </p>
@@ -245,15 +245,15 @@ export function CustomLeagueAdminPage() {
       </div>
       {message && <p className="text-sm font-medium text-primary">{message}</p>}
 
-      {!userId && <p className="text-sm text-ink/60">Local preview only. Sign in to publish sharing links and live calendar feeds.</p>}
+      {!userId && <p className="text-sm text-muted">Local preview only. Sign in to publish sharing links and live calendar feeds.</p>}
       <Panel className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h2 className="font-bold text-primary">Share privacy</h2>
-          <p className="text-sm text-ink/60">
+          <p className="text-sm text-muted">
             Public shares are off by default. Event notes stay private unless you include them.
           </p>
         </div>
-        <label className="flex items-center gap-2 text-sm font-semibold text-ink/70">
+        <label className="flex items-center gap-2 text-sm font-semibold text-muted">
           <input type="checkbox" checked={Boolean(league.includeNotesInShare)} onChange={toggleShareNotes} />
           Include notes on public page
         </label>
@@ -264,7 +264,7 @@ export function CustomLeagueAdminPage() {
         <Field label="League name" defaultValue={league.name} onBlur={e=>{ if(e.target.value.trim() && e.target.value!==league.name) save({...league,name:e.target.value.trim()}) }} />
         <Field label="Home location" defaultValue={league.location} onBlur={e=>{ if(e.target.value!==league.location) save({...league,location:e.target.value}) }} />
         <Field label="League timezone" defaultValue={league.timezone} onBlur={e=>{ try { new Intl.DateTimeFormat('en',{timeZone:e.target.value}).format(); if(e.target.value!==league.timezone) save({...league,timezone:e.target.value}) } catch { setMessage('Use a valid timezone such as America/Toronto.'); e.target.value=league.timezone } }} />
-        <p className="text-xs text-ink/60">Changing the timezone changes how existing events display; their actual start times stay the same.</p>
+        <p className="text-xs text-muted">Changing the timezone changes how existing events display; their actual start times stay the same.</p>
       </Panel>
       {userId && <CalendarFeedsPage embedded customLeagueId={league.id} />}
       <div className="grid gap-4 lg:grid-cols-[340px_1fr]">
@@ -290,7 +290,7 @@ export function CustomLeagueAdminPage() {
                   <button
                     type="button"
                     onClick={() => removeTeam(team.id)}
-                    className="text-ink/40 hover:text-red-600"
+                    className="text-muted hover:text-red-600"
                     title="Remove team"
                   >
                     <Trash2 size={14} />
@@ -332,7 +332,7 @@ export function CustomLeagueAdminPage() {
                 type="file"
                 accept=".csv,text/csv"
                 onChange={loadImportFile}
-                className="block w-full text-sm text-ink/60 file:mr-3 file:rounded-lg file:border file:border-primary/20 file:bg-surface file:px-3 file:py-2 file:text-sm file:font-semibold file:text-primary"
+                className="block w-full text-sm text-muted file:mr-3 file:rounded-lg file:border file:border-primary/20 file:bg-surface file:px-3 file:py-2 file:text-sm file:font-semibold file:text-primary"
               />
               <textarea
                 value={csvImportText}
@@ -363,13 +363,13 @@ export function CustomLeagueAdminPage() {
                     </h3>
                     {item.status !== 'scheduled' && <Badge tone="warning">{item.status}</Badge>}
                   </div>
-                  <p className="mt-0.5 text-xs text-ink/55">
+                  <p className="mt-0.5 text-xs text-muted">
                     {formatLongDate(starts, league.timezone)} at {formatTime(starts, league.timezone)}
                     {item.venue && <> - {item.venue}</>}
                     {item.arriveEarlyMinutes ? <> - arrive {item.arriveEarlyMinutes} min early</> : null}
                     {item.uniformColor && <> - uniform: {item.uniformColor}</>}
                   </p>
-                  {item.notes && <p className="mt-0.5 text-xs text-ink/45">{item.notes}</p>}
+                  {item.notes && <p className="mt-0.5 text-xs text-muted">{item.notes}</p>}
                 </div>
 <div className="flex gap-1.5">
                   <Button variant="ghost" onClick={()=>{ const wall=leagueWallTime(item.startsAt,league.timezone); setEditingId(item.id); setEventTitle(item.title); setEventDate(wall.date); setEventTime(wall.time); setEventVenue(item.venue); setEventOpponent(item.opponent??''); setEventNotes(item.notes??''); setEventArrive(String(item.arriveEarlyMinutes??30)); setEventUniform(item.uniformColor??''); setDuration(String(item.endsAt ? (new Date(item.endsAt).getTime()-starts.getTime())/60000 : 120)); window.scrollTo({top:0,behavior:'smooth'}) }}>Edit</Button>

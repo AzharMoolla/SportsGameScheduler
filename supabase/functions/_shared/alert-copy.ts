@@ -12,6 +12,7 @@ export const ALERT_KINDS = [
 export type AlertKind = (typeof ALERT_KINDS)[number]
 
 export type AlertCopyEvent = {
+  starts_at_tbd?: boolean
   title: string
   starts_at?: string | null
   timezone?: string | null
@@ -71,7 +72,7 @@ export const ALERT_KIND_COPY: Record<AlertKind, { label: string; settingLabel: s
 function eventDetails(event: AlertCopyEvent) {
   return [
     event.league_name ? `League: ${event.league_name}` : '',
-    event.starts_at ? `Start: ${new Date(event.starts_at).toUTCString()}` : '',
+    event.starts_at_tbd ? 'Start time to be confirmed' : event.starts_at ? `Start: ${new Date(event.starts_at).toUTCString()}` : '',
     event.venue_name ? `Venue: ${event.venue_name}` : '',
   ].filter(Boolean)
 }

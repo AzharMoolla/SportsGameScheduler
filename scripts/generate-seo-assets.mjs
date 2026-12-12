@@ -2,6 +2,7 @@ import fs from 'node:fs/promises'
 import path from 'node:path'
 import { createClient } from '@supabase/supabase-js'
 import { writeBrandAssets } from './generate-brand-assets.mjs'
+import { canonicalLeagueId } from '../supabase/functions/_shared/league-identity.ts'
 
 const root = process.cwd()
 const distDir = path.join(root, 'dist')
@@ -203,7 +204,7 @@ function fixtureListHtml(events) {
   const items = events
     .slice(0, 25)
     .map((e) => {
-      const when = formatWhenUtc(e.starts_at)
+      const when = e.starts_at_tbd ? null : formatWhenUtc(e.starts_at)
       const time = when
         ? ` — <time datetime="${escapeXml(e.starts_at)}">${escapeXml(when)}</time>`
         : ' — start time to be confirmed'
@@ -475,8 +476,8 @@ function eventStructuredData(event, performers) {
     name: event.title,
     description: `${descriptionParts.join(' ')}. See the start time in your local timezone, find where to watch, and add it to your calendar with Silbo Sports.`,
     image: [`${origin}/og-cover-2026-07-crt.png`],
-    startDate: start.toISOString(),
-    endDate: end.toISOString(),
+    startDate: event.starts_at_tbd ? start.toISOString().slice(0, 10) : start.toISOString(),
+    ...(!event.starts_at_tbd ? { endDate: end.toISOString() } : {}),
     eventStatus: eventStatusUrl(event.status),
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     location,
@@ -486,15 +487,6 @@ function eventStructuredData(event, performers) {
       '@type': 'Organization',
       name: event.leagues?.name || 'Silbo Sports',
       url: event.league_id ? `${origin}/leagues/${event.league_id}` : origin,
-    },
-    offers: {
-      '@type': 'Offer',
-      name: 'Free Silbo Sports schedule page',
-      url,
-      price: '0',
-      priceCurrency: 'USD',
-      availability: 'https://schema.org/InStock',
-      validFrom: new Date(0).toISOString(),
     },
     url,
   }
@@ -535,7 +527,8 @@ async function fetchDbRoutes() {
       .limit(2000),
   ])
 
-  const events = eventsRes.data ?? []
+  if (eventsRes.error || leaguesRes.error || teamsRes.error) throw new Error('SEO data reads failed; refusing to generate a partial sitemap.')
+  const events = (eventsRes.data ?? []).map(event => ({ ...event, league_id: event.league_id ? canonicalLeagueId(event.league_id) : null }))
 
   // Competitor ids that appear in an upcoming public fixture → the only team pages worth indexing.
   const eventIds = events.map((e) => e.id).filter(Boolean)
@@ -590,6 +583,7 @@ async function fetchDbRoutes() {
 
   // Only leagues with at least one upcoming fixture are indexable (the Worker noindexes empty ones).
   const leagueRoutes = (leaguesRes.data ?? [])
+    .filter(league => canonicalLeagueId(league.id) === league.id)
     .filter((league) => (byLeague.get(league.id)?.length ?? 0) > 0)
     .map((league) => ({
       path: `/leagues/${league.id}`,

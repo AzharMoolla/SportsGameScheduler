@@ -73,7 +73,7 @@ export function GlobalSearch({ placeholder, autoFocus }: { placeholder: string; 
   return (
     <div ref={ref} className="relative">
       <label className="global-search-field flex min-h-12 items-center gap-3 rounded-lg border border-primary/25 bg-page px-4 py-3 focus-within:ring-2 focus-within:ring-primary/40">
-        <Search size={18} className="text-ink/40" />
+        <Search size={18} className="text-muted" />
         <input
           value={query}
           autoFocus={autoFocus}
@@ -103,7 +103,7 @@ export function GlobalSearch({ placeholder, autoFocus }: { placeholder: string; 
           className="silbo-popover-panel absolute left-0 right-0 z-40 mt-2 max-h-80 overflow-y-auto rounded-xl border border-primary/20 bg-surface p-1.5 shadow-xl"
         >
           {results.length === 0 ? (
-            <p className="px-3 py-3 text-sm text-ink/50">
+            <p className="px-3 py-3 text-sm text-muted">
               {loading ? 'Searching…' : query.trim().length < 2 ? 'Keep typing to search every sport…' : `No matches for “${query.trim()}”.`}
             </p>
           ) : (
@@ -128,7 +128,7 @@ export function GlobalSearch({ placeholder, autoFocus }: { placeholder: string; 
                   </span>
                   <span className="min-w-0 flex-1">
                     <span className="block truncate text-sm font-semibold text-ink">{result.label}</span>
-                    <span className="block truncate font-mono text-[10px] uppercase tracking-wide text-ink/45">
+                    <span className="block truncate font-mono text-[10px] uppercase tracking-wide text-muted">
                       {result.sublabel}
                     </span>
                   </span>

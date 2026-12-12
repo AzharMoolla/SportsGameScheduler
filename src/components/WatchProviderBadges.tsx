@@ -78,10 +78,10 @@ export function WatchProviderBadges({
   const { links } = useWatchOptions({ eventId, leagueId, leagueName, sportKey, regionCode: region, limit })
   const visible = links.slice(0, maxVisible)
   const extra = Math.max(0, links.length - visible.length)
-  const iconClass = variant === 'paper' ? 'text-paper-ink/45' : 'text-ink/45'
+  const iconClass = variant === 'paper' ? 'text-paper-muted' : 'text-muted'
   const extraClass = variant === 'paper'
-    ? 'border-paper-ink/15 bg-paper-ink/5 text-paper-ink/55'
-    : 'border-primary/20 bg-primary/8 text-ink/55'
+    ? 'border-paper-ink/15 bg-paper-ink/5 text-paper-muted'
+    : 'border-primary/20 bg-primary/8 text-muted'
 
   if (!visible.length) return null
 

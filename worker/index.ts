@@ -17,6 +17,8 @@
 // asset, untouched. Any error falls through to the unmodified asset response, so the SPA can never
 // be taken down by this code.
 
+import { canonicalLeagueId } from '../supabase/functions/_shared/league-identity'
+
 interface Env {
   ASSETS: { fetch: (request: Request | string) => Promise<Response> }
   SUPABASE_URL: string
@@ -134,6 +136,10 @@ export default {
         idFrom(pathname, 'teams', 'team') ??
         idFrom(pathname, 'sports', 'sport')
       if (entity) {
+        if (entity.kind === 'league' && canonicalLeagueId(entity.id) !== entity.id) {
+          requestUrl.pathname = `/leagues/${canonicalLeagueId(entity.id)}`
+          return Response.redirect(requestUrl.toString(), 308)
+        }
         try {
           const rewritten = await renderMeta(request, env, entity)
           if (rewritten) return rewritten
@@ -388,8 +394,8 @@ function eventStructuredData(row: EventRow, performers: Array<{ name: string; ki
     name: row.title,
     description: `${descriptionParts.join(' ')}. See the start time in your local timezone, find where to watch, and add it to your calendar with Silbo Sports.`,
     image: [OG_IMAGE],
-    startDate: start.toISOString(),
-    endDate: end.toISOString(),
+    startDate: row.starts_at_tbd ? start.toISOString().slice(0, 10) : start.toISOString(),
+    ...(!row.starts_at_tbd ? { endDate: end.toISOString() } : {}),
     eventStatus: eventStatusUrl(row.status),
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     location,
@@ -399,15 +405,6 @@ function eventStructuredData(row: EventRow, performers: Array<{ name: string; ki
       '@type': 'Organization',
       name: row.leagues?.name || 'Silbo Sports',
       url: row.league_id ? `${ORIGIN}/leagues/${row.league_id}` : ORIGIN,
-    },
-    offers: {
-      '@type': 'Offer',
-      name: 'Free Silbo Sports schedule page',
-      url,
-      price: '0',
-      priceCurrency: 'USD',
-      availability: 'https://schema.org/InStock',
-      validFrom: new Date(0).toISOString(),
     },
     url,
   }

@@ -15,6 +15,7 @@ describe('queued notification state changes', () => {
   it('does not announce already-live games or send a timed reminder for TBD', () => {
     expect(isStaleForKind('reminder', { ...upcoming, status: 'live' }, now)).toBe(true)
     expect(isStaleForKind('reminder', { ...upcoming, starts_at_tbd: true }, now)).toBe(true)
+    expect(isStaleForKind('time_set', { ...upcoming, starts_at_tbd: true }, now)).toBe(true)
     expect(isStaleForKind('new_event', { ...upcoming, starts_at: null }, now)).toBe(false)
   })
 })

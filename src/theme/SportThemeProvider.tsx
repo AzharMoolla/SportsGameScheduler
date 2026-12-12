@@ -27,6 +27,7 @@ export function SportThemeProvider({ theme, children }: PropsWithChildren<{ them
           '--color-page': theme.colors.bg,
           '--color-surface': theme.colors.surface,
           '--color-ink': theme.colors.text,
+          '--color-muted': `color-mix(in srgb, ${theme.colors.text} 75%, ${theme.colors.surface})`,
           '--color-primary': theme.colors.primary,
           '--color-secondary': theme.colors.secondary,
           '--color-accent': theme.colors.accent,

@@ -1,4 +1,5 @@
 import { scheduleVisibilityFilter } from '../lib/eventLifecycle'
+import { canonicalLeagueId, expandLeagueIds } from '../lib/leagueIdentity'
 import { fightDiscipline, type FightHistory } from '../lib/fightTiming'
 import { approvedSportsImage } from '../lib/mediaRights'
 import type { SupabaseClient } from '@supabase/supabase-js'
@@ -165,7 +166,7 @@ export function useSportSchedule(canonicalSportKey: string): SportSchedule {
       }
 
       const visibilityFilter = scheduleVisibilityFilter()
-      let leaguesData: Array<{ id: string; name: string; logo_url: string | null }> | null = null
+      let leaguesData: Array<{ id: string; name: string; country?: string | null; logo_url: string | null }> | null = null
       let eventRows: EventRow[] | null = null
       let leaguesReadFailed = false
       let eventsReadFailed = false
@@ -173,7 +174,7 @@ export function useSportSchedule(canonicalSportKey: string): SportSchedule {
         leaguesData = (await retryRead(() =>
           supabase
             .from('leagues')
-            .select('id, name, logo_url, sports!inner(key)')
+            .select('id, name, country, logo_url, sports!inner(key)')
             .eq('sports.key', canonicalSportKey)
             .eq('is_public', true)
             .order('display_rank', { ascending: true })
@@ -210,7 +211,11 @@ export function useSportSchedule(canonicalSportKey: string): SportSchedule {
         : (leaguesData ?? [])
       const allLeagues: LiveLeague[] = baseLeagues
         .filter((l) => isPublicLeagueName(l.name))
-        .map((l) => ({ id: l.id, name: l.name.trim(), logoUrl: approvedSportsImage(l.logo_url)}))
+        .map((l) => {
+          const country = 'country' in l && typeof l.country === 'string' ? l.country : null
+          const ambiguous = country && baseLeagues.some(other => canonicalLeagueId(other.id) !== canonicalLeagueId(l.id) && other.name.trim().toLowerCase() === l.name.trim().toLowerCase())
+          return { id: l.id, name: `${l.name.trim()}${ambiguous ? ` · ${country}` : ''}`, logoUrl: approvedSportsImage(l.logo_url) }
+        })
       const leagueNames = new Map(allLeagues.map((l) => [l.id, l.name]))
       const leagueLogos = new Map(allLeagues.map((l) => [l.id, l.logoUrl]))
       const visibleLeagueIds = new Set(leagueNames.keys())
@@ -218,7 +223,7 @@ export function useSportSchedule(canonicalSportKey: string): SportSchedule {
       const rows = (eventRows ?? []) as EventRow[]
       for (const row of rows) {
         if (!row.league_id || !isPublicLeagueName(row.leagues?.name)) continue
-        leagueNames.set(row.league_id, row.leagues!.name.trim())
+        if (!leagueNames.has(row.league_id)) leagueNames.set(row.league_id, row.leagues!.name.trim())
         if (!leagueLogos.has(row.league_id)) leagueLogos.set(row.league_id, row.leagues!.logo_url)
         visibleLeagueIds.add(row.league_id)
       }
@@ -252,7 +257,8 @@ export function useSportSchedule(canonicalSportKey: string): SportSchedule {
       const derivedLeagues: LiveLeague[] = [...leagueNames.entries()]
         .filter(([id]) => !leagueIdsAlreadyListed.has(id))
         .map(([id, name]) => ({ id, name, logoUrl: approvedSportsImage(leagueLogos.get(id) ?? null)}))
-      const leagues = [...allLeagues, ...derivedLeagues]
+      const leagues = [...new Map([...allLeagues, ...derivedLeagues].map(league => [canonicalLeagueId(league.id), { ...league, id: canonicalLeagueId(league.id) }])).values()]
+      for (const event of events) if (event.leagueId) event.leagueId = canonicalLeagueId(event.leagueId)
 
       // Keep the full public league catalogue visible. The UI separates leagues with fixtures
       // from supported leagues whose next schedule has not landed yet.
@@ -318,7 +324,7 @@ function mapMyEvent(row: MyEventRow): LiveEvent {
     status: row.status,
     kind: row.kind,
     metadata: { ...row.metadata, updated_at: row.updated_at, version: row.version },
-    leagueId: row.league_id,
+    leagueId: row.league_id ? canonicalLeagueId(row.league_id) : null,
     leagueName: publicLeagueName(row.leagues?.name),
     sportKey: row.sports?.key ?? null,
     venue: row.venues?.name ?? null,
@@ -385,7 +391,7 @@ export function useMyEvents(
             supabase
               .from('events')
               .select(MY_EVENT_SELECT)
-              .in('league_id', leagueIds)
+              .in('league_id', expandLeagueIds(leagueIds))
               .eq('visibility', 'public')
 
               .or(visibilityFilter)
@@ -695,11 +701,11 @@ export function useLeague(leagueId: string | undefined): {
       }
       const visibilityFilter = scheduleVisibilityFilter()
       const [{ data: leagueRow }, { data: eventRows }] = await Promise.all([
-        supabase.from('leagues').select('id, name, country, logo_url, is_public, sports(key)').eq('id', leagueId).eq('is_public', true).maybeSingle(),
+        supabase.from('leagues').select('id, name, country, logo_url, is_public, sports(key)').eq('id', canonicalLeagueId(leagueId)).eq('is_public', true).maybeSingle(),
         supabase
           .from('events')
           .select(MY_EVENT_SELECT)
-          .eq('league_id', leagueId)
+          .in('league_id', expandLeagueIds([leagueId]))
           .eq('visibility', 'public')
 
           .or(visibilityFilter)

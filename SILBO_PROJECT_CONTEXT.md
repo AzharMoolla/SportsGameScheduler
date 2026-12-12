@@ -1,5 +1,7 @@
 # Silbo Sports — Persistent Project Context
 
+> Current status (12 December 2026): Codex is completing the groundwork on `codex/commercial-readiness`; Antigravity is no longer the operating dependency. See [verified readiness checkpoint](docs/releases/2026-12-12-readiness.md). Production checkout, social posting and the new scheduled workflow are not active. The architecture below is historical context, not proof of deployment.
+
 **Last verified:** 2026-12-11  
 **Production URL:** https://silbosports.com  
 **Active maintenance branch:** `antigravity/maint-bot-growth`  

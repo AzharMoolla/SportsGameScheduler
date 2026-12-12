@@ -391,7 +391,7 @@ export async function renderRoundupCard(
   const accent = '#38e57d'
 
   const periodTitles = {
-    daily: "TODAY'S SPORTS SLATE",
+    daily: 'NEXT 24 HOURS IN SPORTS',
     weekly: 'THIS WEEK IN SPORTS',
     monthly: 'MONTHLY MAJOR CALENDAR',
   }
@@ -445,7 +445,7 @@ export async function renderRoundupCard(
     ${textPath(kit.fonts.mono, `${windowLabel.toUpperCase()}  /  TIMES SHOWN IN ET & UK  /  CONVERT TO YOUR ZONE ON SILBO`, { x: M, y: 166, size: 13, fill: accent })}
     ${rowsSvg}
     <rect x="${M}" y="${footerTop}" width="${innerW}" height="${footerH}" rx="18" fill="#141916" stroke="${accent}" stroke-opacity="0.25"/>
-    ${textPath(kit.fonts.sans, 'Follow once. Auto-sync every game to your calendar.', { x: M + 26, y: footerTop + 21, size: 20, fill: '#f4ead8', opacity: 0.9 })}
+    ${textPath(kit.fonts.sans, 'Local times. Free calendar exports. More on Silbo.', { x: M + 26, y: footerTop + 21, size: 20, fill: '#f4ead8', opacity: 0.9 })}
     ${textPath(kit.fonts.mono, 'SILBOSPORTS.COM', { x: M + innerW - 26, y: footerTop + 23, size: 18, fill: accent, anchor: 'right top' })}
   </svg>`
 

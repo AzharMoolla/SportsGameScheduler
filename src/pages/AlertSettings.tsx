@@ -177,12 +177,12 @@ export function AlertSettingsPage() {
           <BellRing size={20} className="text-primary" />
           <div>
             <h1 className="text-xl font-extrabold text-primary">Alerts</h1>
-            <p className="text-sm text-ink/60">
+            <p className="text-sm text-muted">
               Get a heads-up the moment a followed event's time, venue, lineup, or status changes.
             </p>
           </div>
         </div>
-        <p className="text-sm text-ink/70" role="status">{deliveryNotice}</p>
+        <p className="text-sm text-muted" role="status">{deliveryNotice}</p>
         <SignUpNudge trigger="alerts" />
         <Link to="/my-schedule">
           <Button variant="ghost">Back to My Schedule</Button>
@@ -193,19 +193,19 @@ export function AlertSettingsPage() {
 
   return (
     <div className="space-y-4">
-      <Panel><p className="text-sm text-ink/70">{deliveryNotice}</p></Panel>
+      <Panel><p className="text-sm text-muted">{deliveryNotice}</p></Panel>
       <div className="flex items-center gap-2">
         <BellRing size={20} className="text-primary" />
         <div>
           <h1 className="text-xl font-extrabold text-primary">Alerts</h1>
-          <p className="text-sm text-ink/60">
+          <p className="text-sm text-muted">
             Choose which schedule changes matter, and where Silbo should send them. Email goes to{' '}
             {auth.user.email ?? 'your account email'}.
           </p>
         </div>
       </div>
 
-      <Panel className="space-y-2 border-primary/15 bg-primary/5 text-sm text-ink/70">
+      <Panel className="space-y-2 border-primary/15 bg-primary/5 text-sm text-muted">
         <p className="font-semibold text-ink/85">How Silbo alerts work</p>
         <ul className="space-y-1.5">
           <li className="flex gap-2">
@@ -223,17 +223,17 @@ export function AlertSettingsPage() {
         </ul>
       </Panel>
 
-      <Panel className="space-y-2 text-sm text-ink/70">
+      <Panel className="space-y-2 text-sm text-muted">
         <p>Push preferences sync to your account. Register each phone or browser that should receive them. On iPhone or iPad, add Silbo to your Home Screen and open it there first.</p>
         <div className="flex flex-wrap gap-2">
           <Button disabled={busy || !availability?.push || !pushSupported()} onClick={() => void setDevicePush(true)}>Enable push on this device</Button>
           <Button variant="ghost" disabled={busy} onClick={() => void setDevicePush(false)}>Disable push on this device</Button>
         </div>
       </Panel>
-      <Panel className="space-y-2 text-sm text-ink/70"><p>Calendar reminders work through your calendar app. Choose reminder times when exporting or subscribing to your schedule, then allow notifications in that app. Subscription refresh and reminder support depend on your calendar provider.</p><Link className="font-semibold text-primary underline" to="/calendar">Set up calendar reminders</Link></Panel>
+      <Panel className="space-y-2 text-sm text-muted"><p>Calendar reminders work through your calendar app. Choose reminder times when exporting or subscribing to your schedule, then allow notifications in that app. Subscription refresh and reminder support depend on your calendar provider.</p><Link className="font-semibold text-primary underline" to="/calendar">Set up calendar reminders</Link></Panel>
       {message && <p role="status" className="text-sm font-medium text-primary">{message}</p>}
       {loading ? (
-        <p className="board-label py-10 text-center text-ink/50">Loading alerts…</p>
+        <p className="board-label py-10 text-center text-muted">Loading alerts…</p>
       ) : labels.length === 0 ? (
         <EmptyState
           title="No follows to alert on yet"
@@ -279,7 +279,7 @@ export function AlertSettingsPage() {
                           <span className="inline-flex items-center gap-2 font-semibold">
                             <Smartphone size={14} className="text-primary" /> Browser push
                           </span>
-                          <span className="mt-0.5 block text-xs text-ink/50">
+                          <span className="mt-0.5 block text-xs text-muted">
                             {availability?.push && pushSupported()
                               ? 'Enable on each device you want alerts on.'
                               : 'On iPhone or iPad, add Silbo to your Home Screen and open it there. Push requires a supported browser and active delivery.'}
@@ -303,7 +303,7 @@ export function AlertSettingsPage() {
                     {pushPriming === alertKey(label.type, label.id) && (
                       <div className="rounded-lg border border-primary/25 bg-primary/8 px-3 py-2.5">
                         <p className="text-sm font-semibold text-ink/85">Enable browser push on this device?</p>
-                        <p className="mt-1 text-xs text-ink/55">
+                        <p className="mt-1 text-xs text-muted">
                           Your browser will ask for notification permission. You'll get a popup when{' '}
                           <strong className="font-semibold text-ink/75">{label.name}</strong> has a kickoff reminder or
                           schedule change — even when Silbo isn't open. Turn it off here or in your browser any time.
@@ -329,7 +329,7 @@ export function AlertSettingsPage() {
                     <label className="flex items-center justify-between gap-2 rounded-lg border border-primary/15 bg-page/45 px-3 py-2 text-sm text-ink/75">
                       <span>
                         <span className="block font-semibold">{ALERT_KIND_COPY.reminder.settingLabel}</span>
-                        <span className="text-xs text-ink/50">{ALERT_KIND_COPY.reminder.description}</span>
+                        <span className="text-xs text-muted">{ALERT_KIND_COPY.reminder.description}</span>
                       </span>
                       <select
                         value={pref.remindMinutesBefore}
@@ -360,7 +360,7 @@ export function AlertSettingsPage() {
                             />
                             <span>
                               <span className="block font-semibold">{copy.settingLabel}</span>
-                              <span className="text-xs text-ink/50">{copy.description}</span>
+                              <span className="text-xs text-muted">{copy.description}</span>
                             </span>
                           </label>
                         )
@@ -372,7 +372,7 @@ export function AlertSettingsPage() {
             )
           })}
 
-          <p className="text-xs text-ink/45">
+          <p className="text-xs text-muted">
             Changes save instantly to your account and apply across your devices. Alerts fire from the moment a
             followed event's time, venue, lineup, or status changes — Silbo never messages you about anything you
             don't follow.

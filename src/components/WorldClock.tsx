@@ -32,7 +32,7 @@ export function WorldClock() {
         }).format(new Date(nowMs))
         return (
           <div key={slot.zone + slot.label} className="bg-surface px-4 py-2.5 text-center">
-            <p className="font-mono text-[9px] uppercase tracking-[0.24em] text-ink/45">{slot.label}</p>
+            <p className="font-mono text-[9px] uppercase tracking-[0.24em] text-muted">{slot.label}</p>
             <p className={`font-head text-lg leading-tight ${CLOCK_COLORS[index % CLOCK_COLORS.length]}`}>{time}</p>
           </div>
         )
