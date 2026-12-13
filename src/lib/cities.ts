@@ -1,3 +1,5 @@
+import { zoneCityLabel } from './timezones'
+
 export const cityOptions = [
   { label: 'Toronto', zone: 'America/Toronto' },
   { label: 'New York', zone: 'America/New_York' },
@@ -12,5 +14,5 @@ export const cityOptions = [
 ]
 
 export function cityLabelFor(timezone: string, city: string) {
-  return city || cityOptions.find((item) => item.zone === timezone)?.label || 'Your city'
+  return city || cityOptions.find((item) => item.zone === timezone)?.label || zoneCityLabel(timezone)
 }

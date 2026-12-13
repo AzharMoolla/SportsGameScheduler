@@ -34,8 +34,8 @@ jobs:
           key: silbo-operations-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: silbo-operations-
       - run: npm ci
-      - run: npm run verify:live-data -- --strict
       - run: npm run operations:run
+      - run: npm run verify:live-data -- --strict
       - uses: actions/cache/save@v4
         if: always()
         with:
@@ -50,5 +50,6 @@ jobs:
           retention-days: 14
           path: |
             .cache/operations/latest.json
+            .cache/operations/data-health.*
             .cache/marketing/weekly-report-*
             .cache/media-bot/out/

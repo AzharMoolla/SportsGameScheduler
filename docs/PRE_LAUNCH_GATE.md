@@ -1,4 +1,6 @@
-# Pre-launch gate — current assessment 2026-12-12
+# Pre-launch gate — current assessment 2026-12-13
+
+> [Schedule accuracy and data-health checkpoint](releases/2026-12-13-schedule-data-health.md): local UX fixes are prepared, but the live public fixture audit fails. Backend time precision, duplicate identity reconciliation, recovery and real alert acceptance remain launch blockers. Cron success and fixture counts do not establish accuracy.
 
 > [Current verified readiness checkpoint](releases/2026-12-12-readiness.md) supersedes historical restoration statuses below. The live Stripe account is configured, but checkout remains disabled. Groundwork includes fonts/contrast, date precision, canonical leagues, broadcast alert emails and deterministic operations; deployment, duplicate-event reconciliation, complete recovery, real delivery and tax/release acceptance remain open.
 

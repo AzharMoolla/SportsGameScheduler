@@ -1,5 +1,6 @@
 import type { CommunityImage } from './mediaRights'
 import { canonicalFollow } from './leagueIdentity'
+import { suggestViewingRegion } from './viewingRegion'
 // Local persistence layer, deliberately shaped like the future Supabase API surface.
 //
 // Until the backend is connected, follows, preferences, calendar feeds, and custom leagues
@@ -168,7 +169,7 @@ export function toggleSavedMatch(key: string): string[] {
 export function getPreferences(): Preferences {
   const guessedZone = Intl.DateTimeFormat().resolvedOptions().timeZone || 'America/Toronto'
   const guessedLocale = navigator.language || 'en-US'
-  const guessedRegion = guessedLocale.split('-')[1]?.toUpperCase() || 'US'
+  const guessedRegion = suggestViewingRegion(guessedZone, guessedLocale)
   return {
     timezone: guessedZone,
     city: '',

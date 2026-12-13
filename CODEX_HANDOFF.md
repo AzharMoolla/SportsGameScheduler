@@ -1,6 +1,8 @@
 # Silbo — current engineering handoff
 
-Updated 12 December 2026. Branch: `codex/commercial-readiness`.
+Updated 13 December 2026. Branch: `codex/commercial-readiness`.
+
+Newest checkpoint: [schedule accuracy and data health](docs/releases/2026-12-13-schedule-data-health.md). Schedule filtering/date-only rendering, aligned actions and region suggestions are fixed locally. A new deterministic public audit fails on 193 uncertain times stored as exact, 29 stale live flags and 494 duplicate candidates; 1,376 twelve-hour freshness warnings. No production changes or new email tests yet. The operations workflow is still gated off. Preserve the owner's unavailable saved reference and never fabricate a Stripe subscription to grant QA access.
 
 The verified checkpoint, exact evidence, staged changes and release sequence are in [docs/releases/2026-12-12-readiness.md](docs/releases/2026-12-12-readiness.md). This supersedes the Antigravity completion claims. Groundwork is prepared; production activation has not happened.
 

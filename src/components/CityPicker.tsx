@@ -24,11 +24,12 @@ export function CityPicker({ compact = false }: { compact?: boolean }) {
           value={prefs.regionCode}
           onChange={(event) => setPrefs({ ...prefs, regionCode: event.target.value, broadcastRegion: event.target.value })}
           aria-label="Region"
+          title="Viewing region for broadcast coverage. Event times use your selected time zone."
           className="min-w-0 flex-1 bg-transparent text-sm font-medium outline-none"
         >
           {regionOptions.map((region) => (
             <option key={region.code} value={region.code}>
-              {region.code}
+              {compact ? region.code : region.label}
             </option>
           ))}
         </select>

@@ -1,4 +1,4 @@
-import { inScheduleRange } from '../lib/scheduleRange'
+import { inScheduleRange, isUpcomingScheduleEvent } from '../lib/scheduleRange'
 import {
   BellRing,
   CalendarCheck,
@@ -58,6 +58,7 @@ type PreviewItem = {
   title: string
   subtitle: string
   startsAt: Date | null
+  startsAtTbd?: boolean
   venue: string
   sportKey: string
   searchable: string
@@ -208,14 +209,14 @@ const guidedFlows: Record<GuidedFlowId, FlowConfig> = {
   },
 }
 
-function dateRangeLabel(dates: Date[], timeZone: string, locale?: string | null, hour12?: boolean | null) {
+function dateRangeLabel(dates: Array<{ date: Date; dateOnly?: boolean }>, timeZone: string, locale?: string | null, hour12?: boolean | null) {
   if (dates.length === 0) return 'No scheduled dates yet'
-  const sorted = [...dates].sort((a, b) => a.getTime() - b.getTime())
+  const sorted = [...dates].sort((a, b) => a.date.getTime() - b.date.getTime())
   const first = sorted[0]
   const last = sorted[sorted.length - 1]
   const options = displayTimeOptions(locale, hour12)
-  if (first.toDateString() === last.toDateString()) return formatLongDate(first, timeZone, options)
-  return `${formatLongDate(first, timeZone, options)} - ${formatLongDate(last, timeZone, options)}`
+  const label = (value: typeof first) => formatLongDate(value.date, value.dateOnly ? 'UTC' : timeZone, options)
+  return label(first) === label(last) ? label(first) : `${label(first)} - ${label(last)}`
 }
 
 function optionLabel(step: FlowStep | undefined, answer: string | undefined, fallback: string) {
@@ -249,13 +250,13 @@ function CompactScheduleRow({
 }) {
   const timeOptions = displayTimeOptions(locale, hour12)
   return (
-    <li className="grid grid-cols-[56px_1fr] gap-3 rounded-lg border border-primary/12 bg-page/55 px-3 py-2 sm:grid-cols-[76px_1fr_auto]">
+    <li className="grid grid-cols-[96px_minmax(0,1fr)] gap-3 rounded-lg border border-primary/12 bg-page/55 px-3 py-2 sm:grid-cols-[110px_minmax(0,1fr)_auto]">
       <div className="text-center font-mono uppercase">
         <p className="text-[10px] font-bold tabular-nums text-primary">
-          {item.startsAt ? formatTime(item.startsAt, timeZone, timeOptions) : 'TBD'}
+          {item.startsAt && !item.startsAtTbd ? formatTime(item.startsAt, timeZone, timeOptions) : 'Time TBD'}
         </p>
         <p className="mt-0.5 text-[9px] tracking-wide text-muted">
-          {item.startsAt ? formatLongDate(item.startsAt, timeZone, timeOptions).split(',')[0] : 'Date'}
+          {item.startsAt ? new Intl.DateTimeFormat(locale || 'en', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', timeZone: item.startsAtTbd ? 'UTC' : timeZone }).format(item.startsAt) : 'Date TBD'}
         </p>
       </div>
       <div className="min-w-0">
@@ -273,7 +274,7 @@ function CompactScheduleRow({
 export function MySchedulePage() {
   const { followedTeams, followedLeagueIds, followedCompetitorIds, followedEventIds, prefs, surfaceMode } = useAppState()
   const [range, setRange] = useState<RangeKey>('all')
-  const [hidePast, setHidePast] = useState(true)
+  const [hidePast, setHidePast] = useState(false)
   // Individually-saved matches (read once on mount; "Add to schedule" elsewhere persists them).
   const [savedMatchKeys] = useState<string[]>(() => getSavedMatchKeys())
   const [flow, setFlow] = useState<FlowState>({ flowId: null, stepIndex: 0, answers: {} })
@@ -355,7 +356,7 @@ export function MySchedulePage() {
       .filter(
         (match) =>
           inScheduleRange(match.startsAt, range, nowMs, timeZone) &&
-          (!hidePast || match.startsAt.getTime() > nowMs - 2 * 3600_000),
+          (!hidePast || isUpcomingScheduleEvent({ startsAt: match.startsAt, status: match.exportEvent?.status }, nowMs, timeZone)),
       )
       .sort((a, b) => a.startsAt.getTime() - b.startsAt.getTime())
   }, [baseMatches, range, hidePast, nowMs, timeZone])
@@ -371,8 +372,8 @@ export function MySchedulePage() {
         .filter(
           (event) =>
             event.startsAt &&
-            inScheduleRange(event.startsAt, range, nowMs, timeZone) &&
-            (!hidePast || event.startsAt.getTime() > nowMs - 2 * 3600_000),
+            inScheduleRange(event.startsAt, range, nowMs, timeZone, event.startsAtTbd) &&
+            (!hidePast || isUpcomingScheduleEvent(event, nowMs, timeZone)),
         )
         .sort((a, b) => (a.startsAt?.getTime() ?? 0) - (b.startsAt?.getTime() ?? 0)),
     [myEvents.events, range, hidePast, nowMs, timeZone],
@@ -380,8 +381,8 @@ export function MySchedulePage() {
 
   const allVisibleDates = useMemo(
     () => [
-      ...schedule.map((match) => match.startsAt),
-      ...liveSchedule.flatMap((event) => (event.startsAt ? [event.startsAt] : [])),
+      ...schedule.map((match) => ({ date: match.startsAt })),
+      ...liveSchedule.flatMap((event) => (event.startsAt ? [{ date: event.startsAt, dateOnly: event.startsAtTbd }] : [])),
     ],
     [schedule, liveSchedule],
   )
@@ -458,9 +459,10 @@ export function MySchedulePage() {
       ...leaguePicks,
       ...competitorPicks,
       ...myEvents.events.filter(event=>followedEventIds.includes(event.id)).map(event=>({targetType:'event' as const,targetId:event.id,label:event.title,group:'Saved events',count:1})),
+      ...(!myEvents.loading && !myEvents.error ? followedEventIds.filter(id=>!hiddenKeys.has(`event:${id}`) && !myEvents.events.some(event=>event.id===id)).map(id=>({targetType:'event' as const,targetId:id,label:'Saved event currently unavailable',group:'Unavailable events',count:0})) : []),
       ...[...new Map(myEvents.events.filter(event=>event.metadata?.custom_league_id).map(event=>[String(event.metadata!.custom_league_id),event])).values()].map(event=>({targetType:'custom_league' as const,targetId:String(event.metadata!.custom_league_id),label:event.leagueName,group:'Community',count:myEvents.events.filter(item=>item.leagueId===event.leagueId).length})),
     ]
-  }, [activeFollowedCompetitorIds, activeFollowedLeagueIds, followedEventIds, followCounts, myEvents.events])
+  }, [activeFollowedCompetitorIds, activeFollowedLeagueIds, followedEventIds, followCounts, myEvents.events, myEvents.loading, myEvents.error, hiddenKeys])
 
   const reviewGroups = useMemo(() => {
     const groups = new Map<string, ReviewPick[]>()
@@ -488,6 +490,7 @@ export function MySchedulePage() {
       title: event.title,
       subtitle: [event.leagueName, event.sportKey?.replace(/_/g, ' ')].filter(Boolean).join(' - '),
       startsAt: event.startsAt,
+      startsAtTbd: event.startsAtTbd,
       venue: event.venue ?? '',
       sportKey: event.sportKey ?? 'soccer',
       searchable: `${event.title} ${event.leagueName} ${event.venue ?? ''} ${(event.participants ?? []).map((p) => p.name).join(' ')}`,
@@ -752,7 +755,7 @@ export function MySchedulePage() {
       const timing = optionLabel(guidedFlows.reminders.steps[1], flow.answers.reminder_timing, '1 hour before')
       return `We will mark ${scope.toLowerCase()} for reminders ${timing.toLowerCase()}, using ${timeZone}.`
     }
-    return `Times are shown in ${cityLabel}. Hide finished matches is ${hidePast ? 'on' : 'off'}.`
+    return `Times are shown in ${cityLabel}. Upcoming and live only is ${hidePast ? 'on' : 'off'}.`
   }
 
   function finalSelectionSummary() {
@@ -1042,7 +1045,7 @@ export function MySchedulePage() {
                     <CityPicker compact />
                     <label className="flex items-center gap-2 rounded-lg border border-primary/20 bg-page/50 px-3 py-2 text-sm text-muted">
                       <input type="checkbox" checked={hidePast} onChange={(event) => setHidePast(event.target.checked)} />
-                      Hide finished matches
+                      Show only upcoming and live events
                     </label>
                   </div>
                 )}
@@ -1136,7 +1139,7 @@ export function MySchedulePage() {
 
           <Panel className="space-y-3">
             <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
-              <PanelHeading title="Review schedule" subtitle={`${filteredPreviewItems.length} events after filters and removed picks`} />
+              <PanelHeading title="Review schedule" subtitle={`${filteredPreviewItems.length} shown · ${baseMatches.length + myEvents.events.length} saved events before date and visibility filters`} />
               <label className="flex h-10 min-w-[240px] items-center gap-2 rounded-lg border border-primary/20 bg-page/60 px-3">
                 <Search size={15} className="text-muted" />
                 <input
@@ -1176,8 +1179,12 @@ export function MySchedulePage() {
             ) : (
               <EmptyState
                 title={previewQuery ? 'No matching events' : t('schedule.noRangeTitle', undefined, prefs.locale)}
-                body={previewQuery ? 'Try a team, league, venue, or competition name from your selected schedule.' : t('schedule.noRangeBody', undefined, prefs.locale)}
+                body={previewQuery ? 'Try a team, league, venue, or competition name from your selected schedule.' : 'Your picks are still saved. None match this date range and visibility setting. Open All saved to review their full dates.'}
               />
+            )}
+
+            {filteredPreviewItems.length === 0 && (range !== 'all' || hidePast || previewQuery) && (
+              <Button variant="ghost" onClick={() => { setRange('all'); setHidePast(false); setPreviewQuery('') }}>Show all saved events</Button>
             )}
 
             {filteredPreviewItems.length > REVIEW_PAGE_SIZE && (

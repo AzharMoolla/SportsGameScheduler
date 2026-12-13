@@ -19,6 +19,7 @@
     "bot:roundup:monthly": "node scripts/media-bot/cli.mjs --mode=monthly --format=portrait --dry-run",
     "growth:report": "node scripts/marketing/growth-engine.mjs --task=weekly-report",
     "operations:run": "node scripts/operations/run.mjs",
+    "data:health": "node scripts/operations/run.mjs --health-only",
     "growth:seo": "node scripts/marketing/growth-engine.mjs --task=seo-audit",
     "growth:lint-copy": "node scripts/marketing/growth-engine.mjs --task=lint-copy",
     "backup:fan-state": "node scripts/backup-fan-state.mjs",

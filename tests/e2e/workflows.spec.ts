@@ -3,6 +3,13 @@ import { readFile } from 'node:fs/promises'
 import sharp from 'sharp'
 
 test.beforeEach(async ({page})=>{
+  await page.clock.setFixedTime(new Date('2026-12-13T17:00:00Z'))
+  const leagueId='44444444-4444-4444-8444-444444444444'
+  await page.route('**/rest/v1/**', route => {
+    const url=new URL(route.request().url())
+    const rows=url.pathname.endsWith('/events') ? [{id:'11111111-1111-4111-8111-111111111111',title:'Audit United vs Test City',starts_at:'2026-12-16T20:00:00Z',starts_at_tbd:false,provider_key:'thesportsdb',status:'scheduled',league_id:leagueId,leagues:{name:'UEFA Champions League',logo_url:null},sports:{key:'soccer'},venues:null,kind:'match',metadata:{starts_at_precision:'exact'},version:1,updated_at:'2026-12-13T16:00:00Z'}] : url.pathname.endsWith('/leagues') ? [{id:leagueId,name:'UEFA Champions League',country:'Europe',logo_url:null,sports:{key:'soccer'}}] : []
+    return route.fulfill({json:rows})
+  })
   await page.addInitScript(()=>{localStorage.setItem('mp.onboarded','1');localStorage.setItem('mp.prefs',JSON.stringify({themeMode:'program',timezone:'America/Toronto',regionCode:'CA',broadcastRegion:'CA'}))})
 })
 
@@ -16,7 +23,7 @@ test('a saved individual fixture survives navigation and exports through the mai
   await page.getByRole('button',{name:'Add to schedule',exact:true}).first().click()
   await page.goto('/my-schedule')
   await page.getByRole('button', { name: /Settings.*Timezone and display/ }).click()
-  await page.getByRole('checkbox', { name: 'Hide finished matches' }).uncheck()
+  await page.getByRole('checkbox', { name: 'Show only upcoming and live events' }).uncheck()
   await page.getByRole('button', { name: 'Close guide' }).click()
   await expect(page.locator('main')).toContainText(title)
   await page.getByRole('button',{name:/^Download/}).click()
@@ -72,13 +79,12 @@ test('community fixtures use league time, edits preserve IDs, and photos have bo
   await expect(page.locator('main')).toContainText('Community practice')
 })
 
-test('calendar preview cannot issue a fake live link',async ({page})=>{
+test('signed-out visitors cannot issue a fake live calendar link',async ({page})=>{
   await page.addInitScript(()=>localStorage.setItem('mp.follows',JSON.stringify([{targetType:'league',targetId:'11111111-1111-4111-8111-111111111111',intent:'watch'}])))
   await page.goto('/calendar')
-  await page.getByRole('button',{name:'Create feed',exact:true}).click()
-  await expect(page.getByText('Sign in to activate a live URL')).toBeVisible()
-  await expect(page.getByRole('button',{name:'Copy URL',exact:true})).toBeDisabled()
-  await expect(page.getByRole('button',{name:'Open webcal subscribe link',exact:true})).toBeDisabled()
+  await expect(page.getByRole('heading',{name:'Live calendar sync with Silbo Fan'})).toBeVisible()
+  await expect(page.getByRole('button',{name:'Create feed',exact:true})).toHaveCount(0)
+  await expect(page.locator('a[href^="webcal:"]')).toHaveCount(0)
 })
 
 test('DAZN stays readable in light and dark modes',async ({page})=>{

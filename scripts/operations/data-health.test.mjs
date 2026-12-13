@@ -1,0 +1,32 @@
+import { describe, expect, it } from 'vitest'
+import { assessEventHealth } from './data-health.mjs'
+
+const now = Date.parse('2026-12-13T17:00:00Z')
+const fixture = { id: 'a', title: 'Team A vs Team B', league_id: 'league', sports: { key: 'hockey' }, provider_key: 'thesportsdb', starts_at: '2026-12-14T00:00:00Z', starts_at_tbd: false, metadata: { starts_at_precision: 'exact' }, status: 'scheduled', last_checked_at: '2026-12-13T16:00:00Z' }
+describe('public fixture health', () => {
+  it('accepts confirmed midnight starts and flags date-only precision stored as exact', () => {
+    expect(assessEventHealth([fixture], now).ok).toBe(true)
+    const report = assessEventHealth([{ ...fixture, metadata: { starts_at_precision: 'date' } }], now)
+    expect(report.counts['date-only-stored-as-exact']).toBe(1)
+  })
+  it('does not let one freshly checked event conceal stale provider records', () => {
+    const report = assessEventHealth([fixture, { ...fixture, id: 'b', title: 'Other', last_checked_at: '2026-10-01T00:00:00Z' }], now)
+    expect(report.counts['upcoming-event-not-checked-in-12h']).toBe(1)
+    expect(report.counts['upcoming-event-not-checked-in-48h']).toBe(1)
+    expect(report.providers['hockey/thesportsdb']).toEqual({ upcoming: 2, stale: 1 })
+    expect(report.ok).toBe(false)
+  })
+  it('flags abandoned live records and duplicate candidates without merging them', () => {
+    const rows = [fixture, { ...fixture, id: 'b', provider_key: 'other' }, { ...fixture, id: 'c', starts_at: '2026-10-10T22:00:00Z', status: 'live' }]
+    const report = assessEventHealth(rows, now)
+    expect(report.counts['stale-live-status']).toBe(1)
+    expect(report.duplicateGroups[0].eventIds).toEqual(['a', 'b'])
+    expect(rows).toHaveLength(3)
+  })
+  it('reports a twelve-hour freshness warning separately from the failure threshold', () => {
+    const report = assessEventHealth([{ ...fixture, last_checked_at: '2026-12-12T16:00:00Z' }], now)
+    expect(report.counts['upcoming-event-not-checked-in-12h']).toBe(1)
+    expect(report.counts['upcoming-event-not-checked-in-48h']).toBeUndefined()
+    expect(report.ok).toBe(true)
+  })
+})

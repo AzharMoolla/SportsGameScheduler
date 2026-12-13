@@ -24,7 +24,7 @@ const STYLE_RULES: Array<{ pattern: RegExp; style: BadgeStyle }> = [
   { pattern: /tsn|ctv|rds/i, style: { label: 'TSN', className: 'border-[#d71920]/35 bg-[#d71920] text-white' } },
   { pattern: /espn/i, style: { label: 'ESPN', className: 'border-[#cc0000]/35 bg-[#cc0000] text-white' } },
   { pattern: /dazn/i, style: { label: 'DAZN', className: 'border-paper-ink/35 bg-paper-ink text-paper' } },
-  { pattern: /fubo/i, style: { label: 'FUBO', className: 'border-[#fb5a1d]/35 bg-[#fb5a1d] text-white' } },
+  { pattern: /fubo/i, style: { label: 'FUBO', className: 'border-[#fb5a1d]/35 bg-[#fb5a1d] text-void' } },
   { pattern: /sling/i, style: { label: 'SLING', className: 'border-[#00a7e1]/35 bg-[#00a7e1] text-void' } },
   { pattern: /peacock/i, style: { label: 'PEA', className: 'border-[#5b2d90]/35 bg-[#5b2d90] text-white' } },
   { pattern: /paramount/i, style: { label: 'P+', className: 'border-[#0064ff]/35 bg-[#0064ff] text-white' } },

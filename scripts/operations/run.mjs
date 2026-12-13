@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url'
 import { createClient } from '@supabase/supabase-js'
 import { runMediaBot } from '../media-bot/cli.mjs'
 import { generateWeeklyReport } from '../marketing/growth-engine.mjs'
+import { runDataHealth } from './data-health.mjs'
 
 // Deterministic unattended maintenance. No LLMs, personal-data exports, or public posting.
 // Set POSTIZ_* server-side to create drafts; publishing remains a separate release action.
@@ -26,6 +27,13 @@ try {
   const statePath = path.join(outDir, 'state.json')
   const state = existsSync(statePath) ? JSON.parse(readFileSync(statePath, 'utf8')) : {}
   const db = createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false } })
+  const health = await runDataHealth(db, outDir)
+  checks.push({ name: 'fixture-data-health', ok: health.ok, eventsChecked: health.eventsChecked, counts: health.counts })
+  if (!health.ok) throw new Error('Fixture data health failed; inspect data-health.json before creating promotional drafts.')
+  if (process.argv.includes('--health-only')) {
+    writeFileSync(path.join(outDir, 'latest.json'), JSON.stringify({ ok: true, startedAt, checks }, null, 2))
+    console.log(`Data health passed: ${health.eventsChecked} public fixtures.`)
+  } else {
   for (const [name, endpoint] of [['website', 'https://silbosports.com/'], ['sitemap', 'https://silbosports.com/sitemap.xml'], ['billing', `${url}/functions/v1/billing`], ['notifications', `${url}/functions/v1/notifications`]]) {
     const response = await fetch(endpoint, { signal: AbortSignal.timeout(15_000) })
     if (!response.ok) throw new Error(`${name} returned HTTP ${response.status}`)
@@ -69,6 +77,7 @@ try {
   renameSync(`${statePath}.tmp`, statePath)
   writeFileSync(path.join(outDir, 'latest.json'), JSON.stringify({ ok: true, startedAt, completedAt: state.lastCompletedAt, mode, checks }, null, 2))
   console.log(`Silbo operations passed: ${checks.length} health checks; ${mode} graphics and reports refreshed.`)
+  }
 } catch (error) {
   writeFileSync(path.join(outDir, 'latest.json'), JSON.stringify({ ok: false, startedAt, failedAt: new Date().toISOString(), checks, error: error.message }, null, 2))
   console.error(`Silbo operations failed: ${error.message}`)

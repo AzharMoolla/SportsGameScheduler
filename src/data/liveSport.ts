@@ -1,11 +1,17 @@
 import { scheduleVisibilityFilter } from '../lib/eventLifecycle'
 import { canonicalLeagueId, expandLeagueIds } from '../lib/leagueIdentity'
+import { isUnconfirmedMidnightPlaceholder } from '../../supabase/functions/_shared/thesportsdb-time'
+
 import { fightDiscipline, type FightHistory } from '../lib/fightTiming'
 import { approvedSportsImage } from '../lib/mediaRights'
 import type { SupabaseClient } from '@supabase/supabase-js'
 import { useEffect, useState } from 'react'
 import { getSupabaseClient } from '../lib/supabase'
 import { readCache, retryRead, writeCache } from '../lib/resilience'
+
+function timeIsTbd(row: { starts_at: string | null; starts_at_tbd: boolean; provider_key?: string | null; metadata: Record<string, unknown> | null }, sportKey?: string | null) {
+  return isUnconfirmedMidnightPlaceholder({ startsAt: row.starts_at, startsAtTbd: row.starts_at_tbd, providerKey: row.provider_key, sportKey, precision: typeof row.metadata?.starts_at_precision === 'string' ? row.metadata.starts_at_precision : null })
+}
 
 // Generic live read layer for any sport: leagues, upcoming events, and (for individual
 // sports) the athlete roster — all from Supabase, gated by the public-read RLS policy.
@@ -48,6 +54,7 @@ export type SportSchedule = {
 }
 
 type EventRow = {
+  provider_key?: string | null
   id: string
   title: string
   starts_at: string | null
@@ -188,7 +195,7 @@ export function useSportSchedule(canonicalSportKey: string): SportSchedule {
           supabase
             .from('events')
             .select(
-              'id, title, starts_at, starts_at_tbd, status, kind, metadata, league_id, updated_at, venues(name), leagues(name, logo_url), sports!inner(key)',
+              'id, title, starts_at, starts_at_tbd, provider_key, status, kind, metadata, league_id, updated_at, venues(name), leagues(name, logo_url), sports!inner(key)',
             )
             .eq('sports.key', canonicalSportKey)
             .eq('visibility', 'public')
@@ -242,7 +249,7 @@ export function useSportSchedule(canonicalSportKey: string): SportSchedule {
           id: row.id,
           title: row.title,
           startsAt: row.starts_at ? new Date(row.starts_at) : null,
-          startsAtTbd: row.starts_at_tbd,
+          startsAtTbd: timeIsTbd(row, canonicalSportKey),
           status: row.status,
           kind: row.kind,
           metadata: row.metadata ?? {},
@@ -297,6 +304,7 @@ export function useSportSchedule(canonicalSportKey: string): SportSchedule {
 }
 
 type MyEventRow = {
+  provider_key?: string | null
   updated_at: string
   version: number
   id: string
@@ -313,14 +321,14 @@ type MyEventRow = {
 }
 
 const MY_EVENT_SELECT =
-  'id, title, starts_at, starts_at_tbd, updated_at, version, status, kind, metadata, league_id, venues(name), sports(key), leagues(name)'
+  'id, title, starts_at, starts_at_tbd, provider_key, updated_at, version, status, kind, metadata, league_id, venues(name), sports(key), leagues(name)'
 
 function mapMyEvent(row: MyEventRow): LiveEvent {
   return {
     id: row.id,
     title: row.title,
     startsAt: row.starts_at ? new Date(row.starts_at) : null,
-    startsAtTbd: row.starts_at_tbd,
+    startsAtTbd: timeIsTbd(row, row.sports?.key),
     status: row.status,
     kind: row.kind,
     metadata: { ...row.metadata, updated_at: row.updated_at, version: row.version },
@@ -514,7 +522,7 @@ export function useEvent(eventId: string | undefined, liveUpdates = false): { ev
         supabase
           .from('events')
           .select(
-            'id, title, starts_at, starts_at_tbd, status, league_id, kind, metadata, venues(name, city, country), sports(key), leagues(name)',
+            'id, title, starts_at, starts_at_tbd, provider_key, status, league_id, kind, metadata, venues(name, city, country), sports(key), leagues(name)',
           )
           .eq('id', eventId)
           .maybeSingle(),
@@ -538,6 +546,7 @@ export function useEvent(eventId: string | undefined, liveUpdates = false): { ev
         return
       }
       const r = row as unknown as {
+        provider_key?: string | null
         id: string
         title: string
         starts_at: string | null
@@ -634,7 +643,7 @@ export function useEvent(eventId: string | undefined, liveUpdates = false): { ev
           id: r.id,
           title: r.title,
           startsAt: r.starts_at ? new Date(r.starts_at) : null,
-          startsAtTbd: r.starts_at_tbd,
+          startsAtTbd: timeIsTbd(r, r.sports?.key),
           status: r.status,
           kind: r.kind,
           metadata: r.metadata ?? {},

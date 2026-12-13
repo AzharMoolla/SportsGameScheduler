@@ -1597,7 +1597,7 @@ function EventTicket({
 
   return (
     <article
-      className={`motion-ticket ticket-paper group flex w-full items-stretch overflow-hidden max-sm:flex-col ${
+      className={`motion-ticket ticket-paper group grid w-full grid-cols-1 items-stretch overflow-hidden lg:grid-cols-[minmax(0,1fr)_28rem] ${
         expanded ? 'is-expanded ring-2 ring-primary/25' : ''
       } ${isFightCard ? 'min-h-[104px]' : ''}`}
     >
@@ -1624,7 +1624,10 @@ function EventTicket({
               {isFightCard && <span className="font-mono text-[9px] uppercase tracking-wide text-ticket-stub-text/70">Card starts</span>}
             </>
           ) : (
-            <strong className={`font-head ${isFightCard ? 'text-lg' : 'text-sm'}`}>TBD</strong>
+            <>
+              {event.startsAt && <span className="font-mono text-[10px] font-bold uppercase tracking-[0.12em]">{formatDate(event.startsAt, 'UTC', opts)}</span>}
+              <strong className={`font-head ${isFightCard ? 'text-lg' : 'text-sm'}`}>Time TBD</strong>
+            </>
           )}
         </div>
         <div className={`min-w-0 flex-1 px-4 ${isFightCard ? 'py-4' : 'py-3'}`}>
@@ -1641,9 +1644,15 @@ function EventTicket({
           <p className="mt-1 flex flex-wrap gap-x-3 font-mono text-[11px] uppercase tracking-wide text-paper-muted">
             {event.leagueName && <span>{event.leagueName}</span>}
             {event.venue && <span>{event.venue}</span>}
-            {event.startsAt && !event.startsAtTbd && <span>{formatLongDate(event.startsAt, timeZone, opts)}</span>}
+            {event.startsAt && <span>{formatLongDate(event.startsAt, event.startsAtTbd ? 'UTC' : timeZone, opts)}</span>}
           </p>
           <ParticipantMarks participants={event.participants} />
+          <FinalResult status={event.status} metadata={event.metadata} className="mt-2 text-sm font-semibold text-paper-ink" />
+          {event.status !== 'scheduled' && event.status !== 'finished' && (
+            <span className="mt-2 inline-flex">
+              <Badge tone="warning">{event.status}</Badge>
+            </span>
+          )}
           {isFightCard && (
             <p className="mt-2 text-xs font-semibold text-paper-muted">
               Open for main-event detail. Full bout order appears when the provider supplies it.
@@ -1651,7 +1660,7 @@ function EventTicket({
           )}
         </div>
       </button>
-      <div className="flex shrink-0 items-center gap-2 border-l border-paper-ink/10 px-3 max-sm:flex-wrap max-sm:border-l-0 max-sm:border-t max-sm:px-4 max-sm:py-3">
+      <div role="group" aria-label={`Actions for ${event.title}`} className="flex min-w-0 flex-wrap items-center justify-end gap-2 border-t border-paper-ink/10 px-3 py-3 lg:flex-nowrap lg:border-l lg:border-t-0 max-sm:px-4">
         <WatchProviderBadges
           eventId={event.id}
           leagueId={event.leagueId}
@@ -1659,13 +1668,13 @@ function EventTicket({
           sportKey={event.sportKey}
           regionCode={regionCode}
           maxVisible={2}
-          className="max-sm:order-first max-sm:w-full"
+          className="mr-auto min-w-0 max-sm:order-first max-sm:w-full"
         />
         <button
           type="button"
           onClick={onAdd}
           aria-live="polite"
-          className={`inline-flex min-w-[116px] items-center justify-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-bold transition-colors max-sm:flex-1 ${
+          className={`inline-flex w-36 shrink-0 items-center justify-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-bold transition-colors max-sm:flex-1 ${
             added
               ? 'ticket-added-pulse border-ticket-stub bg-ticket-stub text-ticket-stub-text'
               : 'border-ticket-stub/30 text-paper-ink hover:bg-ticket-stub/10'
@@ -1692,12 +1701,6 @@ function EventTicket({
           <ChevronDown size={16} className={`transition-transform ${expanded ? 'rotate-180' : ''}`} />
         </button>
       </div>
-      <FinalResult status={event.status} metadata={event.metadata} />
-      {event.status !== 'scheduled' && (
-        <span className="m-3 self-start">
-          <Badge tone={event.status === 'finished' ? 'muted' : 'warning'}>{event.status}</Badge>
-        </span>
-      )}
     </article>
   )
 }

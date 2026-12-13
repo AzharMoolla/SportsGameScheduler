@@ -1,7 +1,8 @@
 // Provider status is authoritative. A recent unconfirmed start stays visible for a
-// day without being labelled live; known live events remain until completion.
+// day without being labelled live. Bound stale live flags so abandoned provider
+// records cannot stay in upcoming discovery indefinitely (including multi-day sports).
 export function scheduleVisibilityFilter(now = Date.now()) {
-  return `starts_at.gte.${new Date(now).toISOString()},status.eq.live,and(status.eq.finished,completed_at.gte.${new Date(now - 48 * 3600_000).toISOString()}),and(status.eq.scheduled,starts_at.gte.${new Date(now - 24 * 3600_000).toISOString()})`
+  return `starts_at.gte.${new Date(now).toISOString()},and(status.eq.live,starts_at.gte.${new Date(now - 7 * 86400_000).toISOString()}),and(status.eq.finished,completed_at.gte.${new Date(now - 48 * 3600_000).toISOString()}),and(status.eq.scheduled,starts_at.gte.${new Date(now - 24 * 3600_000).toISOString()})`
 }
 
 export function finalResultText(status: string, metadata?: Record<string, unknown> | null): string | null {
