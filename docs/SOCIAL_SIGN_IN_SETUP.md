@@ -10,7 +10,7 @@ Created **Silbo Sports — production web sign-in**, a Web application client in
 
 The authorized JavaScript origin is `https://silbosports.com`. The client secret was transferred directly into Supabase's masked provider field, without writing it to disk, clipboard or logs. Provider settings were saved and the public Auth configuration confirms Google availability. Consent branding uses the live home/privacy/terms pages; audience is In production and only openid, email and profile scopes are configured. No sensitive or restricted scopes were added.
 
-The real hosted OAuth flow reaches Google's account chooser and personal passkey verification. The temporary test tab was closed to release its Windows authentication modal during other QA. Final callback, same-account identity linking and retained Fan access still need the owner's personal authentication. Do not bypass that check or claim full OAuth acceptance yet. Keep magic-link fallback and automatic verified-email linking; do not enable manual identity linking just for this test. Do not place credentials in frontend environment variables or Git.
+The owner completed real Google sign-in on 13 December. Database verification confirms Google and email identities attached to the existing user UUID, retained follows and active Fan access through the normal entitlement function. Google callback/account-linking acceptance is complete. Keep magic-link fallback and automatic verified-email linking; manual identity linking was not enabled. Do not place credentials in frontend environment variables or Git.
 
 [Official Supabase Google configuration](https://supabase.com/docs/guides/auth/social-sign-in/auth-google).
 

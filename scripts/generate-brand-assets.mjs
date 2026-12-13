@@ -64,17 +64,12 @@ export function createFaviconSvg(logoPath) {
 }
 
 export function createEmailLockupSvgWithText(logoPath, text) {
-  return `<svg width="430" height="96" viewBox="0 0 430 96" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <filter id="softGlow" x="-18%" y="-45%" width="136%" height="190%">
-      <feGaussianBlur stdDeviation="1.5" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
-  <path transform="translate(0 12) scale(0.14)" d="${logoPath}" fill="${brandGreen}" fill-rule="evenodd" opacity="0.42" filter="url(#softGlow)"/>
-  <path transform="translate(0 12) scale(0.14)" d="${logoPath}" fill="${brandGreen}" fill-rule="evenodd"/>
-  ${textPath(text.display, 'SILBO SPORTS', { x: 112, y: 28, size: 37, fill: brandGreen, opacity: 0.42 })}
-  ${textPath(text.display, 'SILBO SPORTS', { x: 112, y: 28, size: 37, fill: brandGreen })}
+  // Opaque pixels travel with the wordmark when mail clients recolour the HTML.
+  // No glow: crisp cream lettering stays readable at mobile and Retina sizes.
+  return `<svg width="480" height="112" viewBox="0 0 480 112" xmlns="http://www.w3.org/2000/svg">
+  <rect width="480" height="112" fill="#171b18"/>
+  <path transform="translate(16 20) scale(0.14)" d="${logoPath}" fill="${brandGreen}" fill-rule="evenodd"/>
+  ${textPath(text.display, 'SILBO SPORTS', { x: 128, y: 36, size: 37, fill: '#f4ead8' })}
 </svg>
 `
 }
@@ -275,7 +270,9 @@ export async function writeBrandAssets(targetDir, { rootDir = defaultRoot } = {}
     .png()
     .toFile(path.join(targetDir, 'pwa-maskable-512x512.png'))
   await fs.mkdir(path.join(targetDir, 'assets/brand'), { recursive: true })
-  await sharp(Buffer.from(emailLockupSvg)).resize(258, 58).png().toFile(path.join(targetDir, 'assets/brand/silbo-email-lockup.png'))
+  const emailLockupPng = await sharp(Buffer.from(emailLockupSvg)).resize(960, 224).flatten({ background: '#171b18' }).removeAlpha().png().toBuffer()
+  await fs.writeFile(path.join(targetDir, 'assets/brand/silbo-email-lockup.png'), emailLockupPng)
+  await fs.writeFile(path.join(targetDir, 'assets/brand/silbo-email-lockup-v2.png'), emailLockupPng)
 
   // Raster favicons. The browser tab uses favicon.svg, but Google Search (and other engines) use
   // favicon.ico / the PNG rel=icon links — so these MUST be regenerated from the current mark too,

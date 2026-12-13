@@ -68,12 +68,16 @@ p{overflow-wrap:break-word}
   .time-cell,.details-cell{box-sizing:border-box!important;display:block!important;width:auto!important}
   .time-cell{border-right:0!important;border-bottom:2px dashed rgba(255,248,235,0.3)!important;padding:18px!important}
   .details-cell{padding:18px!important}
-  .brand-lockup{width:170px!important;height:auto!important}
+  .brand-lockup{width:216px!important;height:auto!important}
 }
 @media(prefers-color-scheme:dark){
   .email-bg{background-color:#0d1411!important}
   .panel,.section-pad{background-color:#161e1a!important;border-color:#2b3d34!important}
   .email-copy,.title{color:#f7efe0!important}
+  .time-cell{background-color:#11261a!important;color:#fff8eb!important;border-color:#32473c!important}
+  .time-kicker{color:#b8f3d2!important}
+  .time-value{color:#fff8eb!important}
+  .time-meta{color:#d7f7e5!important}
   .email-muted{color:#b9c8bf!important}
   .ticket-label{color:#8fa69a!important}
   .event-ticket{background-color:#1e2923!important;border-color:#32473c!important}
@@ -99,7 +103,7 @@ p{overflow-wrap:break-word}
 <tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="table-layout:fixed"><tr>${SIGNAL_BARS.map(color => `<td height="5" style="background:${color};font-size:1px;line-height:5px">&nbsp;</td>`).join('')}</tr></table></td></tr>
 <tr><td class="broadcast-header" style="padding:22px 28px;background-color:#171b18;border-bottom:2px solid ${accent}">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
-<td valign="middle"><a href="${escapeEmailHtml(appUrl)}" style="text-decoration:none;color:#54ff9f;font:900 20px/1.2 'Segoe UI',Helvetica,Arial,sans-serif"><img class="brand-lockup" src="${escapeEmailHtml(appUrl)}/assets/brand/silbo-email-lockup.png" width="228" height="51" alt="Silbo Sports" style="display:block;width:228px;max-width:100%;height:auto;border:0;color:#54ff9f;font:900 20px/1.2 'Segoe UI',Helvetica,Arial,sans-serif"></a></td>
+<td valign="middle"><a href="${escapeEmailHtml(appUrl)}" style="text-decoration:none;color:#54ff9f;font:900 20px/1.2 'Segoe UI',Helvetica,Arial,sans-serif"><img class="brand-lockup" src="${escapeEmailHtml(appUrl)}/assets/brand/silbo-email-lockup-v2.png" width="240" height="56" alt="Silbo Sports" style="display:block;width:240px;max-width:100%;height:auto;border:0;background-color:#171b18;color:#f4ead8;font:900 20px/1.2 'Segoe UI',Helvetica,Arial,sans-serif"></a></td>
 </tr></table>
 <p style="margin:14px 0 0;color:#b9c7bd;font:700 10px/1.5 'IBM Plex Mono','SF Mono',Consolas,'Courier New',monospace;letter-spacing:2px;text-transform:uppercase"><span style="color:${accent}">&#9679;</span>&nbsp;&nbsp;${escapeEmailHtml(options.eyebrow)}</p>
 </td></tr>
