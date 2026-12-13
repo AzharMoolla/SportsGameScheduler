@@ -119,7 +119,7 @@ export default {
       const cache = typeof caches === 'undefined' ? undefined : (caches as CacheStorage & { default?: Cache }).default
       // Cache only anonymous public HTML/XML, keyed without tracking/filter parameters.
       // This response never reads cookies or an account token from the visitor.
-      const cacheKey = new Request(`${ORIGIN}${pathname}?seo-version=20261213-1`)
+      const cacheKey = new Request(`${ORIGIN}${pathname}?seo-version=20261213-2`)
       const cacheable = pathname === '/sitemap.xml' || /^\/(events|leagues|teams|sports|blog)\/[^/]+$/.test(pathname)
       if (cacheable && cache) {
         const hit = await cache.match(cacheKey)

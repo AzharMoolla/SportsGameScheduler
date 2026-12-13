@@ -50,7 +50,7 @@ describe('eventStructuredData', () => {
     expect(data).not.toHaveProperty('endDate')
   })
 
-  it('does not invent a street address or an organizer URL when only a venue name is known', () => {
+  it('omits Event markup when only a venue name is known, without inventing an address', () => {
     const data = eventStructuredData({
       id: 'event-2',
       title: 'Vikingur Reykjavik vs Gyori ETO',
@@ -60,16 +60,7 @@ describe('eventStructuredData', () => {
       venue: 'Vikingsvollur',
     })
 
-    expect(data!.location).toMatchObject({
-      '@type': 'Place',
-      name: 'Vikingsvollur',
-    })
-    expect(data!.performer).toEqual([
-      { '@type': 'PerformingGroup', name: 'Vikingur Reykjavik' },
-      { '@type': 'PerformingGroup', name: 'Gyori ETO' },
-    ])
-    expect(data!.location).not.toHaveProperty('address')
-    expect(data!.organizer).toEqual({ '@type': 'Organization', name: 'UEFA Champions League' })
+    expect(data).toBeNull()
   })
 
   it('marks person competitors as performers for individual sports', () => {
@@ -122,5 +113,8 @@ describe('eventStructuredData', () => {
     expect(data).not.toHaveProperty('endDate')
     expect(data).not.toHaveProperty('offers')
     expect(data).not.toHaveProperty('organizer')
+  })
+  it('never advertises unresolved bracket slots as actual performers',()=>{
+    expect(eventStructuredData({id:'bracket',title:'W49 vs W50',startsAt:new Date('2027-01-03T00:00:00Z'),venue:'Ground',venueCity:'Toronto'})).toBeNull()
   })
 })

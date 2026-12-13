@@ -1,7 +1,7 @@
 import { writeFileSync, mkdirSync } from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
-import { SEO_ORIGIN, PRIVATE_PATH } from '../seo-policy.ts'
+import { SEO_ORIGIN, PRIVATE_PATH, PUBLIC_STATIC_PATHS } from '../seo-policy.ts'
 
 // Public URLs only; no account cookies, API keys or third-party audit services.
 export async function auditPublicSeo(fetcher=fetch) {
@@ -19,6 +19,9 @@ export async function auditPublicSeo(fetcher=fetch) {
  await read('robots-discovery','/robots.txt',(r,b)=>r.status===200&&b.includes('Sitemap: https://silbosports.com/sitemap.xml'))
  await read('information-page-no-redirect-loop','/how-it-works',(r)=>r.status===200)
  await read('information-page-canonical-slash','/how-it-works/',(r)=>r.status===308&&r.headers.get('location')===SEO_ORIGIN+'/how-it-works')
+ for(const route of PUBLIC_STATIC_PATHS.filter(route=>route!=='/')){
+  await read(`static-canonical:${route}`,route,(r,b)=>r.status===200&&b.includes(`rel="canonical" href="${SEO_ORIGIN}${route}"`)&&b.includes('data-ssr-summary'))
+ }
  const sitemap=await read('public-sitemap','/sitemap.xml',(r,b)=>{
   const urls=[...b.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1])
   return r.status===200&&r.headers.get('content-type')?.includes('xml')&&urls.length>=100&&urls.length<45000&&new Set(urls).size===urls.length&&urls.every(value=>{try{const u=new URL(value);return u.origin===SEO_ORIGIN&&!PRIVATE_PATH.test(u.pathname)}catch{return false}})

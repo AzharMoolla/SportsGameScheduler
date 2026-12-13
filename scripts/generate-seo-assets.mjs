@@ -13,6 +13,12 @@ const origin = process.env.SILBO_SEO_ORIGIN ?? 'https://silbosports.com'
 
 const staticRoutes = [
   {
+    path: '/other-sports',
+    title: 'More sports schedules | Silbo Sports',
+    description: 'Browse more sports and competitions, with local start times and calendar tools.',
+    priority: '0.6', changefreq: 'weekly',
+  },
+  {
     path: '/pricing',
     title: 'Silbo Fan plans — US$5 monthly or US$25 yearly',
     description: 'Built in Canada for sports fans everywhere. Compare free schedules with Silbo Fan reminders and live calendar sync. Save US$35 with annual billing.',
@@ -220,6 +226,8 @@ function paragraphsHtml(paragraphs) {
 
 function staticPageBody(routePath, blogBody = '') {
   if (routePath === '/faq') return ssrSection(faqContent.title, faqContent.faqs.map(faq => `<h2>${escapeXml(faq.q)}</h2><p>${escapeXml(faq.a)}</p>`).join(''))
+  if (routePath === '/other-sports') return ssrSection('More sports schedules', '<p>Find competitions across sports, check the fixtures currently available, and build a schedule in your local time.</p><ul>' + sportRoutes.map(route=>`<li><a href="${escapeXml(route.path)}">${escapeXml(route.title.replace(' - Silbo Sports',''))}</a></li>`).join('') + '</ul>')
+  if (routePath === '/pricing') return ssrSection('Silbo Fan plans', '<p>Core schedules, local start times and one-time calendar downloads are free. Silbo Fan adds managed reminders and live calendar subscriptions for US$5/month or US$25/year.</p><p>Coverage varies by competition, season and country. Check your teams and games and current plan availability before subscribing.</p><p><a href="/explore">Check sports coverage</a> · <a href="/how-it-works">How calendar sync works</a> · <a href="/terms">Subscription terms</a></p>')
   const bodies = {
     '/': ssrSection(
       'Silbo Sports - every game, in your calendar',

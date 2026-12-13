@@ -10,13 +10,14 @@ export function sportsEventSchema(event: SportsEventFacts, origin = 'https://sil
   const start = new Date(event.startsAt)
   if (!Number.isFinite(start.getTime()) || event.status === 'finished') return null
   const names = event.title.split(/\s+(?:vs\.?|versus|v\.?)\s+/i).map(name => name.trim())
-  const inferred = names.length === 2 && names.every(name => name && !/^(tbd|tbc|unknown)$/i.test(name))
+  const placeholder = /^(?:tbd|tbc|unknown|[1-4][A-L](?:\/[A-L])*|[WL]\d{1,3})$/i
+  const inferred = names.length === 2 && names.every(name => name && !placeholder.test(name))
     ? names.map(name => ({ name, kind: 'team' })) : []
-  const competitors = event.competitors?.filter(item => item.name.trim()) ?? []
+  const competitors = event.competitors?.filter(item => item.name.trim() && !placeholder.test(item.name.trim())) ?? []
   const performers = (competitors.length ? competitors : inferred).map(item => ({
     '@type': item.kind === 'person' ? 'Person' : 'PerformingGroup', name: item.name,
   }))
-  if (!(event.venue || event.venueCity || event.venueCountry) || !performers.length) return null
+  if (!(event.venueCity || event.venueCountry) || !performers.length) return null
   const description = [event.title, event.leagueName ? `in ${event.leagueName}` : '', event.venue ? `at ${event.venue}` : ''].filter(Boolean).join(' ')
   return {
     '@context': 'https://schema.org', '@type': 'SportsEvent',

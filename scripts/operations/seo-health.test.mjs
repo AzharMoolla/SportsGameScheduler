@@ -1,10 +1,11 @@
 import { describe,it,expect } from 'vitest'
 import { auditPublicSeo } from './seo-health.mjs'
+import { PUBLIC_STATIC_PATHS } from '../seo-policy.ts'
 const fixture=(badModule=false,privateLeak=false)=>async url=>{
  const path=new URL(url).pathname
  if(path==='/')return new Response('<link rel="canonical" href="https://silbosports.com/"><section data-ssr-summary>Sports schedules</section>',{status:200})
  if(path==='/robots.txt')return new Response('Sitemap: https://silbosports.com/sitemap.xml')
- if(path==='/how-it-works')return new Response('Guide')
+ if(PUBLIC_STATIC_PATHS.includes(path))return new Response(`<link rel="canonical" href="https://silbosports.com${path}"><section data-ssr-summary>Page content</section>`)
  if(path==='/how-it-works/')return new Response(null,{status:308,headers:{Location:'https://silbosports.com/how-it-works'}})
  if(path==='/sitemap.xml')return new Response(`<urlset>${Array.from({length:100},(_,i)=>`<url><loc>https://silbosports.com/blog/guide-${i}</loc></url>`).join('')}${privateLeak?'<url><loc>https://silbosports.com/account</loc></url>':''}</urlset>`,{headers:{'Content-Type':'application/xml'}})
  if(path==='/account')return new Response('',{headers:{'X-Robots-Tag':'noindex,nofollow','Cache-Control':'private, no-store'}})
