@@ -22,12 +22,25 @@ export function VenueBackground({ backgroundId, light, paused = false, strength 
 
   useEffect(() => {
     let cancelled = false
-    void version.load(compact ? 'mobile' : 'desktop').then(module => {
+    let idle: number | undefined, timer: number | undefined
+    const load = () => { void version.load(compact ? 'mobile' : 'desktop').then(module => {
       const source = module.default
       markupCache.set(cacheKey, source)
       if (!cancelled) setMarkup(source)
-    }).catch(() => { /* Static tube texture remains usable if an artwork chunk cannot load. */ })
-    return () => { cancelled = true }
+    }).catch(() => { /* Static tube texture remains usable if an artwork chunk cannot load. */ }) }
+    // Decoration must not compete with the page's text, controls and fonts on first load.
+    const schedule = () => {
+      if (typeof window.requestIdleCallback === 'function') idle = window.requestIdleCallback(load, { timeout: 1500 })
+      else timer = window.setTimeout(load, 0)
+    }
+    if (document.readyState === 'complete') schedule()
+    else window.addEventListener('load', schedule, { once: true })
+    return () => {
+      cancelled = true
+      window.removeEventListener('load', schedule)
+      if (idle !== undefined) window.cancelIdleCallback(idle)
+      if (timer !== undefined) window.clearTimeout(timer)
+    }
   }, [version, compact, cacheKey])
 
   useEffect(() => {

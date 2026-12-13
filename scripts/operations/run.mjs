@@ -5,6 +5,7 @@ import { createClient } from '@supabase/supabase-js'
 import { runMediaBot } from '../media-bot/cli.mjs'
 import { generateWeeklyReport } from '../marketing/growth-engine.mjs'
 import { runDataHealth } from './data-health.mjs'
+import { auditPublicSeo } from './seo-health.mjs'
 
 // Deterministic unattended maintenance. No LLMs, personal-data exports, or public posting.
 // Set POSTIZ_* server-side to create drafts; publishing remains a separate release action.
@@ -27,8 +28,13 @@ try {
   const statePath = path.join(outDir, 'state.json')
   const state = existsSync(statePath) ? JSON.parse(readFileSync(statePath, 'utf8')) : {}
   const db = createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false } })
+  // Crawl/HTTP checks still run when unresolved historical data blocks promotional drafts.
+  const seo = await auditPublicSeo()
+  writeFileSync(path.join(outDir, 'seo-health.json'), JSON.stringify(seo, null, 2))
+  checks.push({ name: 'crawl-and-indexing-health', ok: seo.ok, sitemapUrls: seo.sitemapUrls, checks: seo.checks })
   const health = await runDataHealth(db, outDir)
   checks.push({ name: 'fixture-data-health', ok: health.ok, eventsChecked: health.eventsChecked, counts: health.counts })
+  if (!seo.ok) throw new Error('Public crawl health failed; inspect seo-health.json before creating promotional drafts.')
   if (!health.ok) throw new Error('Fixture data health failed; inspect data-health.json before creating promotional drafts.')
   if (process.argv.includes('--health-only')) {
     writeFileSync(path.join(outDir, 'latest.json'), JSON.stringify({ ok: true, startedAt, checks }, null, 2))
