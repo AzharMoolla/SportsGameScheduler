@@ -16,6 +16,16 @@ const PERIOD_CONFIG = {
   monthly: { horizonDays: 31, maxItems: 10, maxPerSport: 2 },
 }
 
+// Captions, alt text and renderer must describe the same visible fixtures.
+export function roundupRows(events, format = 'portrait') {
+  return events.slice(0, ({ landscape: 4, portrait: 7, story: 10 })[format] ?? 7)
+}
+
+export function roundupFingerprint(period, now = new Date()) {
+  const day = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Toronto' }).format(now)
+  return `roundup:${period}:${day}`
+}
+
 export function formatRoundupWindowLabel(period, now = new Date()) {
   const end = new Date(now.getTime() + (PERIOD_CONFIG[period]?.horizonDays ?? 7) * 86_400_000)
   const fmt = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'America/New_York' })
@@ -61,6 +71,8 @@ export function selectRoundupEvents(rawEvents, period = 'weekly') {
         ? `${normalizeEntityToken(ev.leagueName)}|${new Date(ev.startsAt).toISOString().slice(0, 10)}`
         : null
     const timeTbd = Boolean(ev.startsAtTbd || (mKey && (midnightCounts.get(mKey) ?? 0) > 1))
+    // A date-only event cannot be promised to start within the next 24 hours.
+    if (period === 'daily' && (timeTbd || ev.startsAtPrecision === 'date')) continue
     const kind = ev.sportKey === 'combat_sports' ? 'fight_announcement' : ev.sportKey === 'motorsport' ? 'race_schedule' : 'fixture_confirmed'
     const score = scoreNewsworthiness(ev, kind)
 

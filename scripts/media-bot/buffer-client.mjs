@@ -1,0 +1,122 @@
+// Documented Buffer GraphQL + single-request tus image upload. No X developer key.
+export const SILBO_BUFFER_LIMITS = {
+  maxPostsPerHour: 1, maxPostsPerDay: 2, maxPostsPerSportPerDay: 1,
+  minMinutesBetweenPosts: 90, monthlyXPostCap: 60, monthlySpendCapUsd: 0,
+}
+
+export class BufferError extends Error {
+  constructor(message, { retryable = false } = {}) {
+    super(message)
+    this.name = 'BufferError'
+    this.retryable = retryable
+  }
+}
+
+export class BufferClient {
+  constructor({ apiKey = process.env.SILBO_BUFFER_API_KEY ?? '', organizationId = process.env.SILBO_BUFFER_ORGANIZATION_ID ?? '',
+    channelId = process.env.SILBO_BUFFER_X_CHANNEL_ID ?? '', publishMode = process.env.SILBO_BOT_PUBLISH_MODE ?? 'dry-run',
+    approvePublicPosting = process.env.SILBO_BOT_APPROVE_PUBLIC_POSTING === 'true', fetchImpl = globalThis.fetch } = {}) {
+    Object.assign(this, { apiKey, organizationId, channelId, publishMode, approvePublicPosting, fetchImpl })
+    this.requests = 0
+    this.verifiedChannel = false
+  }
+
+  effectivePostType() {
+    if (!['dry-run', 'draft', 'schedule', 'now'].includes(this.publishMode)) throw new BufferError('Invalid publishing mode')
+    if (['schedule', 'now'].includes(this.publishMode) && !this.approvePublicPosting) throw new BufferError('Public Buffer publishing requires explicit approval')
+    return this.publishMode
+  }
+
+  async request(url, init) {
+    if (!this.apiKey) throw new BufferError('Dedicated Silbo Buffer credentials are not configured')
+    if (++this.requests > 8) throw new BufferError('Buffer request budget reached')
+    let response
+    try {
+      response = await this.fetchImpl(url, { ...init, redirect: 'error', signal: AbortSignal.timeout(30_000),
+        headers: { Authorization: `Bearer ${this.apiKey}`, ...init.headers } })
+    } catch {
+      // A write may have succeeded before the connection dropped. Never blindly repeat it.
+      throw new BufferError('Buffer response was interrupted; reconcile the remote state before retrying')
+    }
+    if (!response.ok) throw new BufferError(`Buffer HTTP ${response.status}`, { retryable: response.status === 429 })
+    return response.json()
+  }
+
+  async graphql(query, variables) {
+    const result = await this.request('https://api.buffer.com', { method: 'POST',
+      headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ query, variables }) })
+    if (result.errors?.length || !result.data) {
+      const reason = String(result.errors?.[0]?.message ?? 'No response data').replaceAll(this.apiKey, '[redacted]').slice(0, 200)
+      throw new BufferError(`Buffer GraphQL request failed: ${reason}`)
+    }
+    return result.data
+  }
+
+  async assertChannel() {
+    if (this.verifiedChannel) return
+    if (!this.organizationId || !this.channelId) throw new BufferError('Dedicated Silbo Buffer organization and channel IDs are required')
+    const { channel } = await this.graphql(`query SilboChannel($input: ChannelInput!) {
+      channel(input: $input) { id name service organizationId isDisconnected isLocked isQueuePaused }
+    }`, { input: { id: this.channelId } })
+    if (!channel || channel.id !== this.channelId || channel.organizationId !== this.organizationId ||
+      channel.service !== 'twitter' || channel.name.replace(/^@/, '').toLowerCase() !== 'silbosports' ||
+      channel.isDisconnected || channel.isLocked || (this.publishMode !== 'draft' && channel.isQueuePaused)) {
+      throw new BufferError('Buffer channel must be the connected, unlocked @SilboSports account in the configured organization')
+    }
+    this.verifiedChannel = true
+  }
+
+  async discoverAccount() {
+    const { account } = await this.graphql('query SilboOrganizations { account { organizations { id name } } }', {})
+    const organizations = (account?.organizations ?? []).filter(org => !this.organizationId || org.id === this.organizationId)
+    if (organizations.length !== 1) throw new BufferError('Choose the dedicated Silbo Buffer organization explicitly')
+    const organization = organizations[0]
+    const { channels } = await this.graphql(`query SilboChannels($input: ChannelsInput!) {
+      channels(input: $input) { id name service organizationId }
+    }`, { input: { organizationId: organization.id } })
+    const matches = (channels ?? []).filter(channel => channel.service === 'twitter' &&
+      channel.name.replace(/^@/, '').toLowerCase() === 'silbosports' && (!this.channelId || channel.id === this.channelId))
+    if (matches.length !== 1) throw new BufferError('Exactly one connected @SilboSports X channel is required')
+    this.organizationId = organization.id
+    this.channelId = matches[0].id
+    await this.assertChannel()
+    return { organizationId: this.organizationId, channelId: this.channelId, organizationName: organization.name }
+  }
+
+  async uploadMedia(bytes, filename) {
+    if (!Buffer.isBuffer(bytes) || !bytes.length || bytes.length > 10 * 1024 * 1024 || !/\.png$/i.test(filename)) {
+      throw new BufferError('A PNG image under 10 MB is required')
+    }
+    const asset = await this.request('https://uploads.buffer.com/uploads', { method: 'POST', headers: {
+      'Tus-Resumable': '1.0.0', 'Content-Type': 'application/offset+octet-stream', 'Upload-Length': String(bytes.length),
+      'Upload-Metadata': `filename ${Buffer.from(filename).toString('base64')},organizationId ${Buffer.from(this.organizationId).toString('base64')}`,
+    }, body: bytes })
+    if (!asset.id || asset.status !== 'ready' || asset.type !== 'image') throw new BufferError('Buffer image is not ready; do not create a text-only replacement')
+    return asset.id
+  }
+
+  async publishMultiPlatform({ targets, pngBuffer, filename = 'silbo-schedule.png', altText, scheduledAtIso = null }) {
+    const postType = this.effectivePostType()
+    if (postType === 'dry-run') return { dryRun: true, postType, provider: 'buffer', platforms: targets.map(t => t.platform) }
+    if (targets.length !== 1 || targets[0].platform !== 'x' || targets[0].integrationId !== this.channelId || !targets[0].content || !altText) {
+      throw new BufferError('Exactly one configured Silbo X target, caption and image description are required')
+    }
+    if (scheduledAtIso && (!Number.isFinite(Date.parse(scheduledAtIso)) || Date.parse(scheduledAtIso) <= Date.now())) throw new BufferError('Scheduled publishing time must be in the future')
+    await this.assertChannel()
+    const assetId = await this.uploadMedia(pngBuffer, filename)
+    const input = { channelId: this.channelId, text: targets[0].content, schedulingType: 'automatic',
+      mode: postType === 'now' ? 'shareNow' : scheduledAtIso ? 'customScheduled' : 'addToQueue',
+      saveToDraft: postType === 'draft', needsApproval: false,
+      assets: [{ image: { id: assetId, metadata: { altText } } }],
+      ...(scheduledAtIso ? { dueAt: scheduledAtIso } : {}),
+    }
+    const { createPost } = await this.graphql(`mutation SilboPost($input: CreatePostInput!) {
+      createPost(input: $input) { __typename ... on PostActionSuccess { post { id status text } } ... on MutationError { message } }
+    }`, { input })
+    if (!createPost?.post?.id || (postType === 'draft' && createPost.post.status !== 'draft')) {
+      const reason = String(createPost?.message ?? createPost?.__typename ?? 'Unknown result').replaceAll(this.apiKey, '[redacted]').slice(0, 200)
+      throw new BufferError(`Buffer did not confirm the requested post state (${reason}); reconcile before retrying`)
+    }
+    return { dryRun: false, postType, provider: 'buffer', postId: createPost.post.id, platforms: ['x'], costUsd: 0 }
+  }
+}

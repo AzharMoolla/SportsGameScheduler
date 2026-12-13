@@ -1,5 +1,7 @@
 # Silbo X account and first drafts
 
+**Current update:** the owner selected a dedicated Free Buffer account and connected `@SilboSports`. Email is verified; the approved scoped API key is encrypted in GitHub Actions. See [Buffer workflow](BUFFER-SETUP.md) and [additional destinations/Discord foundation](../EXPANSION.md). Historical Postiz connection notes below are superseded. First external draft acceptance is in progress; no public post has been authorized by merely selecting this route.
+
 Verified 13 December 2026: owner is signed into **[@SilboSports](https://x.com/SilboSports)**. No post, profile change, paid upgrade or publishing authorization was submitted. Production subscriptions are live; the post-release public data audit passes with zero duplicate groups or severe stale-data errors. See [launch acceptance](../../../docs/releases/2026-12-13-subscription-launch.md).
 
 ## Profile copy for review

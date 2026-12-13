@@ -1,5 +1,7 @@
 # Silbo X bot setup
 
+**Current route:** owner selected dedicated Free Buffer on 13 December 2026. X is connected and the scoped key is saved in encrypted GitHub Actions storage. Use [Buffer setup and acceptance](BUFFER-SETUP.md). Postiz instructions below are retained as an optional adapter reference; they are no longer the active Silbo setup task. The shared local Postiz/Temporal installation stays intact.
+
 ## Prepared
 
 The bot detects confirmed fixtures and meaningful changes, writes factual captions and renders PNG cards with Silbo's existing fonts and colours. It uses no language model per post. It supports event announcements and daily/weekly/monthly roundups, event links with campaign tags, alt text, duplicate protection, posting budgets and uncertain-result quarantine.

@@ -13,13 +13,41 @@ import {
   buildAnnouncementCaptions,
   buildRoundupCaptions,
   estimateXLength,
+  formatZoneClock,
 } from '../../scripts/media-bot/captions.mjs'
 import { findVerifiedAsset, monogramForEntity } from '../../scripts/media-bot/media-cache.mjs'
 import { renderAnnouncementCard, renderRoundupCard } from '../../scripts/media-bot/graphics.mjs'
 import { PostizClient, PostizError } from '../../scripts/media-bot/postiz-client.mjs'
-import { selectRoundupEvents } from '../../scripts/media-bot/roundups.mjs'
+import { selectRoundupEvents, roundupRows, roundupFingerprint } from '../../scripts/media-bot/roundups.mjs'
 
 describe('media-bot detector, deduplication, bulk protection, and budgets', () => {
+  it('keeps the CTA and limits captions and alt text to the actual image rows', () => {
+    const events = Array.from({ length: 8 }, (_, i) => ({ title: `Team ${i} home vs Team ${i} away`, startsAt: '2026-12-14T00:00:00Z' }))
+    const shown = roundupRows(events, 'landscape')
+    const captions = buildRoundupCaptions('daily', shown, 'Sun, Dec 13, 2026')
+    expect(shown).toHaveLength(4)
+    expect(captions.altText).toContain(events[3].title)
+    expect(captions.altText).not.toContain(events[4].title)
+    expect(captions.x).toContain('Fan adds reminders.')
+    expect(estimateXLength(captions.x)).toBeLessThanOrEqual(280)
+    expect(captions.threads).toContain('Mon 12:00 AM UK')
+    expect([...captions.threads].length).toBeLessThanOrEqual(500)
+    expect([...captions.mastodon].length).toBeLessThanOrEqual(500)
+  })
+
+  it('shows cross-midnight weekday changes and uses timezone rules across DST', () => {
+    expect(formatZoneClock('2026-12-14T00:00:00Z', 'Europe/London', 'America/New_York')).toBe('Mon 12:00 AM')
+    expect(formatZoneClock('2026-12-13T23:00:00Z', 'Europe/London', 'America/New_York')).toBe('11:00 PM')
+    expect(formatZoneClock('2026-03-29T23:30:00Z', 'Europe/London', 'America/New_York')).toBe('Mon 12:30 AM')
+    expect(roundupFingerprint('daily', new Date('2026-12-13T23:59:00Z'))).toBe(roundupFingerprint('daily', new Date('2026-12-14T00:01:00Z')))
+    expect(roundupFingerprint('daily', new Date('2026-12-14T05:01:00Z'))).not.toBe(roundupFingerprint('daily', new Date('2026-12-14T00:01:00Z')))
+  })
+
+  it('does not advertise date-only fixtures as confirmed starts in the next 24 hours', () => {
+    const row = { id: 'date-only', title: 'World Darts Championship', leagueName: 'PDC Darts', sportKey: 'darts', startsAt: '2026-12-14T00:00:00Z', startsAtTbd: true }
+    expect(selectRoundupEvents([row], 'daily')).toHaveLength(0)
+    expect(selectRoundupEvents([row], 'weekly')).toHaveLength(1)
+  })
   it('scores Tier-1 marquee fixtures high and rejects TBD placeholders', () => {
     const uclFinal = {
       id: 'ev-1',

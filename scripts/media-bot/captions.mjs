@@ -43,14 +43,18 @@ export const WORLD_ZONES = [
   { label: 'CET', city: 'PARIS', tz: 'Europe/Paris' },
 ]
 
-export function formatZoneClock(iso, tz) {
+export function formatZoneClock(iso, tz, dayZone = null) {
   const date = new Date(iso)
   if (Number.isNaN(date.getTime())) return 'TBD'
-  return new Intl.DateTimeFormat('en-US', {
+  const clock = new Intl.DateTimeFormat('en-US', {
     hour: 'numeric',
     minute: '2-digit',
     timeZone: tz,
   }).format(date)
+  if (dayZone && formatShortDate(iso, tz) !== formatShortDate(iso, dayZone)) {
+    return `${new Intl.DateTimeFormat('en-US', { weekday: 'short', timeZone: tz }).format(date)} ${clock}`
+  }
+  return clock
 }
 
 export function formatShortDate(iso, tz = 'America/New_York') {
@@ -68,7 +72,7 @@ export function formatZoneStrip(iso, timeTbd = false) {
   if (!iso) return 'Date & start time TBD'
   if (timeTbd) return `${formatShortDate(iso, 'UTC')} · Start time TBD`
   const day = formatShortDate(iso, 'America/New_York')
-  const clocks = WORLD_ZONES.map((z) => `${formatZoneClock(iso, z.tz)} ${z.label}`).join(' · ')
+  const clocks = WORLD_ZONES.map((z) => `${formatZoneClock(iso, z.tz, 'America/New_York')} ${z.label}`).join(' · ')
   return `${day} · ${clocks}`
 }
 
@@ -141,7 +145,7 @@ export function buildAnnouncementCaptions(candidate) {
       venueLine,
       'Local time + calendar sync:',
     ],
-    xUrl,
+    `Build your schedule. Fan adds reminders.\n${xUrl}`,
     278,
     true,
   )
@@ -188,7 +192,8 @@ export function buildAnnouncementCaptions(candidate) {
   return {
     x: xText,
     bluesky: blueskyText,
-    threads: longForm,
+    threads: clampToMaxChars(longForm.split('\n').filter(Boolean).slice(0, -1), threadsUrl, 498),
+    mastodon: clampToMaxChars(longForm.split('\n').filter(Boolean).slice(0, -1), buildEntityUrl(candidate, 'mastodon'), 498),
     instagram: longForm,
     altText,
   }
@@ -207,14 +212,14 @@ export function buildRoundupCaptions(period, events, windowLabel) {
   const webUrl = `${ORIGIN}/explore?utm_source=social&utm_medium=social_bot&utm_campaign=${encodeURIComponent(`${period}_roundup`)}`
 
   const shortLines = events.slice(0, 4).map((e) => {
-    const day = e.startsAt ? formatShortDate(e.startsAt, 'America/New_York') : 'TBD'
+    const day = e.startsAt ? formatShortDate(e.startsAt, e.timeTbd ? 'UTC' : 'America/New_York') : 'TBD'
     const clock = e.startsAt && !e.timeTbd ? ` ${formatZoneClock(e.startsAt, 'America/New_York')} ET` : ''
     return `• ${e.title} (${day}${clock})`
   })
 
   const xText = clampToMaxChars(
-    [header, ...shortLines, 'Your timezone + calendar sync:'],
-    xUrl,
+    [header, ...shortLines],
+    `Your sports, local times. Fan adds reminders.\n${xUrl}`,
     278,
     true,
   )
@@ -231,7 +236,7 @@ export function buildRoundupCaptions(period, events, windowLabel) {
     const when = e.startsAt
       ? e.timeTbd
         ? `${formatShortDate(e.startsAt, 'UTC')} · Time TBD`
-        : `${formatShortDate(e.startsAt, 'America/New_York')} · ${formatZoneClock(e.startsAt, 'America/New_York')} ET / ${formatZoneClock(e.startsAt, 'Europe/London')} UK`
+        : `${formatShortDate(e.startsAt, 'America/New_York')} · ${formatZoneClock(e.startsAt, 'America/New_York')} ET / ${formatZoneClock(e.startsAt, 'Europe/London', 'America/New_York')} UK`
       : 'Date TBD'
     return `• ${league}${e.title} — ${when}`
   })
@@ -241,19 +246,19 @@ export function buildRoundupCaptions(period, events, windowLabel) {
     '',
     ...fullLines,
     '',
-    'Follow your teams once and get every kickoff, race session, and fight card in your local time:',
+    'Build your free local-time schedule. Silbo Fan adds managed reminders and live calendar sync:',
     webUrl,
   ].join('\n')
 
   const altText = `${header}. ${events
-    .slice(0, 6)
     .map((e) => e.title)
     .join('; ')}. Multi-sport schedule poster by Silbo Sports.`
 
   return {
     x: xText,
     bluesky: blueskyText,
-    threads: longForm,
+    threads: clampToMaxChars([header, ...fullLines], `Free schedules. Fan adds reminders.\n${webUrl}`, 498),
+    mastodon: clampToMaxChars([header, ...fullLines], `Free schedules. Fan adds reminders.\n${webUrl}`, 498),
     instagram: longForm,
     altText,
   }

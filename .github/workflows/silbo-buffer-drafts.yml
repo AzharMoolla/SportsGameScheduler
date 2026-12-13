@@ -1,0 +1,85 @@
+name: Silbo Buffer drafts
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Local preview or an unpublished Buffer draft
+        type: choice
+        options: [dry-run, draft]
+        default: dry-run
+      initialize_ledger:
+        description: First draft only, after checking Buffer has no matching draft
+        type: boolean
+        default: false
+  schedule:
+    - cron: '23 13 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: silbo-buffer-drafts
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    if: github.event_name == 'workflow_dispatch' || vars.SILBO_BUFFER_DRAFTS_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run data:health
+      - name: Verify the dedicated Silbo Buffer account
+        if: github.event_name != 'workflow_dispatch' || inputs.mode == 'draft'
+        id: buffer
+        env:
+          SILBO_BUFFER_API_KEY: ${{ secrets.SILBO_BUFFER_API_KEY }}
+          SILBO_BUFFER_ORGANIZATION_ID: ${{ vars.SILBO_BUFFER_ORGANIZATION_ID }}
+          SILBO_BUFFER_X_CHANNEL_ID: ${{ vars.SILBO_BUFFER_X_CHANNEL_ID }}
+          SILBO_BUFFER_KEY_EXPIRES_AT: ${{ vars.SILBO_BUFFER_KEY_EXPIRES_AT }}
+        run: node scripts/media-bot/buffer-account.mjs
+      - uses: actions/cache/restore@v4
+        id: ledger
+        with:
+          path: .cache/media-bot/buffer-ledger.json
+          key: silbo-buffer-ledger-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: silbo-buffer-ledger-
+      - name: Require retained state before creating drafts
+        env:
+          MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'draft' }}
+          RESTORED: ${{ steps.ledger.outputs.cache-matched-key }}
+          INITIALIZE: ${{ github.event_name == 'workflow_dispatch' && inputs.initialize_ledger || 'false' }}
+        run: |
+          if [ "$MODE" = draft ] && [ -z "$RESTORED" ] && [ "$INITIALIZE" != true ]; then
+            echo 'Publishing state is missing. Reconcile Buffer before explicitly initializing it.'
+            exit 1
+          fi
+      - name: Generate the graphic and create only an unpublished draft
+        env:
+          SILBO_BOT_PROVIDER: buffer
+          SILBO_BOT_LEDGER_PATH: .cache/media-bot/buffer-ledger.json
+          SILBO_BUFFER_API_KEY: ${{ secrets.SILBO_BUFFER_API_KEY }}
+          SILBO_BUFFER_ORGANIZATION_ID: ${{ steps.buffer.outputs.organization_id }}
+          SILBO_BUFFER_X_CHANNEL_ID: ${{ steps.buffer.outputs.channel_id }}
+          MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'draft' }}
+        run: node scripts/media-bot/cli.mjs --mode=daily --format=landscape --publish="$MODE"
+      - uses: actions/cache/save@v4
+        if: always() && hashFiles('.cache/media-bot/buffer-ledger.json') != ''
+        with:
+          path: .cache/media-bot/buffer-ledger.json
+          key: silbo-buffer-ledger-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: silbo-buffer-preview-${{ github.run_id }}
+          retention-days: 14
+          path: |
+            .cache/media-bot/out/roundup-daily*
+            .cache/operations/data-health.*
+            .cache/operations/seo-health.json

@@ -5,6 +5,7 @@ import sharp from 'sharp'
 import TextToSVG from 'text-to-svg'
 import { WORLD_ZONES, formatShortDate, formatZoneClock } from './captions.mjs'
 import { monogramForEntity, resolveCachedVerifiedBadge } from './media-cache.mjs'
+import { roundupRows } from './roundups.mjs'
 
 // Reusable, zero-LLM Sharp + TextToSVG poster & announcement renderer.
 // Reuses Silbo's exact fonts, traced whistle mark, CRT broadcast dark palette, and 5-color bars.
@@ -312,7 +313,7 @@ export async function renderAnnouncementCard(
         <rect x="${M + 42}" y="${clockBoxY}" width="${clockBoxW}" height="${clockBoxH}" rx="16" fill="#101512" stroke="${accent}" stroke-opacity="0.38" stroke-width="2"/>
         ${WORLD_ZONES.map((z, idx) => {
           const x = M + 42 + idx * colW
-          const clock = formatZoneClock(ev.startsAt, z.tz)
+          const clock = formatZoneClock(ev.startsAt, z.tz, 'America/New_York')
           return `
             ${idx > 0 ? `<line x1="${x}" y1="${clockBoxY + 14}" x2="${x}" y2="${clockBoxY + clockBoxH - 14}" stroke="${accent}" stroke-opacity="0.2"/>` : ''}
             ${textPath(kit.fonts.mono, `${z.city} (${z.label})`, { x: x + colW / 2, y: clockBoxY + 22, size: 12, fill: '#f4ead8', opacity: 0.58, anchor: 'center top' })}
@@ -404,8 +405,7 @@ export async function renderRoundupCard(
     monthly: 'MONTHLY MAJOR CALENDAR',
   }
   const headline = periodTitles[period] ?? 'SPORTS SCHEDULE ROUNDUP'
-  const maxRows = format === 'landscape' ? 4 : format === 'portrait' ? 7 : 10
-  const shown = events.slice(0, maxRows)
+  const shown = roundupRows(events, format)
 
   const headerBottom = 196
   const footerH = 66
@@ -422,8 +422,9 @@ export async function renderRoundupCard(
       const dateStr = ev.startsAt ? formatShortDate(ev.startsAt, ev.timeTbd ? 'UTC' : 'America/New_York').toUpperCase() : 'DATE TBD'
       const timeStr =
         ev.startsAt && !ev.timeTbd
-          ? `${formatZoneClock(ev.startsAt, 'America/New_York')} ET / ${formatZoneClock(ev.startsAt, 'Europe/London')} UK`
+          ? `${formatZoneClock(ev.startsAt, 'America/New_York')} ET`
           : 'TIME TBD'
+      const ukTime = ev.startsAt && !ev.timeTbd ? `${formatZoneClock(ev.startsAt, 'Europe/London', 'America/New_York')} UK` : ''
       const leagueStr = fitSingleLine(
         kit.fonts.mono,
         `${(ev.leagueName || ev.sportKey || 'SPORT').toUpperCase()}${ev.venue ? `  /  ${ev.venue.toUpperCase()}` : ''}`,
@@ -438,8 +439,9 @@ export async function renderRoundupCard(
           <rect width="${stubW}" height="${rowH}" rx="16" fill="#11261a"/>
           <rect x="${stubW - 14}" width="14" height="${rowH}" fill="#11261a"/>
           <rect width="6" height="${rowH}" rx="3" fill="${rowAccent}"/>
-          ${textPath(kit.fonts.mono, dateStr, { x: 20, y: Math.round(rowH * 0.24), size: 15, fill: rowAccent })}
-          ${textPath(kit.fonts.mono, timeStr, { x: 20, y: Math.round(rowH * 0.56), size: 12, fill: '#f4ead8', opacity: 0.82 })}
+          ${textPath(kit.fonts.mono, dateStr, { x: 20, y: Math.round(rowH * 0.16), size: 15, fill: rowAccent })}
+          ${textPath(kit.fonts.mono, timeStr, { x: 20, y: Math.round(rowH * 0.47), size: 12, fill: '#f4ead8', opacity: 0.82 })}
+          ${textPath(kit.fonts.mono, ukTime, { x: 20, y: Math.round(rowH * 0.73), size: 12, fill: '#f4ead8', opacity: 0.82 })}
           ${textPath(kit.fonts.mono, leagueStr, { x: stubW + 22, y: Math.round(rowH * 0.22), size: 13, fill: rowAccent, opacity: 0.9 })}
           ${textPath(kit.fonts.sans, matchStr, { x: stubW + 22, y: Math.round(rowH * 0.50), size: format === 'landscape' ? 23 : 24, fill: '#f4ead8' })}
         </g>

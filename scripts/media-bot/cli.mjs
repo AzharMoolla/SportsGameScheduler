@@ -7,7 +7,8 @@ import { buildAnnouncementCaptions, buildRoundupCaptions } from './captions.mjs'
 import { BotLedger, evaluateCandidates } from './detector.mjs'
 import { renderAnnouncementCard, renderRoundupCard } from './graphics.mjs'
 import { PostizClient, PostizError } from './postiz-client.mjs'
-import { formatRoundupWindowLabel, selectRoundupEvents } from './roundups.mjs'
+import { BufferClient, BufferError, SILBO_BUFFER_LIMITS } from './buffer-client.mjs'
+import { formatRoundupWindowLabel, selectRoundupEvents, roundupRows, roundupFingerprint } from './roundups.mjs'
 import { isUnconfirmedMidnightPlaceholder } from '../../supabase/functions/_shared/thesportsdb-time.ts'
 
 // Standalone CLI for Silbo Sports Automated Media Bot.
@@ -41,7 +42,7 @@ function parseArgs(argv) {
     limit: 3,
     lookbackHours: 24,
     outDir: path.join(root, '.cache', 'media-bot', 'out'),
-    stateFile: path.join(root, '.cache', 'media-bot', 'ledger.json'),
+    stateFile: path.resolve(root, process.env.SILBO_BOT_LEDGER_PATH ?? '.cache/media-bot/ledger.json'),
   }
   for (const arg of argv) {
     if (arg === '--dry-run') opts.publishMode = 'dry-run'
@@ -58,7 +59,11 @@ function parseArgs(argv) {
   return opts
 }
 
-function resolvePostizTargets(captions) {
+function resolvePublishingTargets(captions) {
+  if (process.env.SILBO_BOT_PROVIDER === 'buffer') {
+    return process.env.SILBO_BUFFER_X_CHANNEL_ID
+      ? [{ platform: 'x', integrationId: process.env.SILBO_BUFFER_X_CHANNEL_ID, content: captions.x }] : []
+  }
   const targets = []
   if (process.env.POSTIZ_X_INTEGRATION_ID) {
     targets.push({ platform: 'x', integrationId: process.env.POSTIZ_X_INTEGRATION_ID, content: captions.x })
@@ -286,27 +291,29 @@ async function runUnlocked(argv) {
   const supabase = createClient(url, key, {
     auth: { persistSession: false, autoRefreshToken: false },
   })
-  const ledger = new BotLedger(opts.stateFile)
-  const postiz = new PostizClient({ publishMode: opts.publishMode })
-  postiz.effectivePostType() // Validate approval before reads, rendering, or uploads.
+  const provider = process.env.SILBO_BOT_PROVIDER ?? 'postiz'
+  if (!['postiz', 'buffer'].includes(provider)) throw new Error('Unknown publishing provider')
+  const ledger = new BotLedger(opts.stateFile, provider === 'buffer' ? SILBO_BUFFER_LIMITS : {})
+  const publisher = provider === 'buffer' ? new BufferClient({ publishMode: opts.publishMode }) : new PostizClient({ publishMode: opts.publishMode })
+  publisher.effectivePostType() // Validate approval before reads, rendering, or uploads.
   mkdirSync(opts.outDir, { recursive: true })
 
   if (['daily', 'weekly', 'monthly'].includes(opts.mode)) {
     const horizonMap = { daily: 1, weekly: 7, monthly: 31 }
     const rawEvents = await fetchWindowEvents(supabase, horizonMap[opts.mode])
-    const selected = selectRoundupEvents(rawEvents, opts.mode)
+    const cardFormat = opts.format
+    const selected = roundupRows(selectRoundupEvents(rawEvents, opts.mode), cardFormat)
     if (!selected.length) throw new Error('No verified fixtures for roundup; refusing an empty announcement.')
     const windowLabel = formatRoundupWindowLabel(opts.mode)
     const captions = buildRoundupCaptions(opts.mode, selected, windowLabel)
-    const cardFormat = opts.mode === 'daily' && opts.format === 'landscape' ? 'landscape' : opts.format
     const pngPath = path.join(opts.outDir, `roundup-${opts.mode}-${cardFormat}.png`)
     const rendered = await renderRoundupCard(
       { period: opts.mode, windowLabel, events: selected },
       { format: cardFormat, rootDir: root, outputPath: pngPath },
     )
-    const targets = resolvePostizTargets(captions)
+    const targets = resolvePublishingTargets(captions)
     const candidate = {
-      fingerprint: `roundup:${opts.mode}:${new Date().toISOString().slice(0, 10)}`,
+      fingerprint: roundupFingerprint(opts.mode),
       kind: `roundup_${opts.mode}`,
       event: { id: `roundup-${opts.mode}`, title: windowLabel, sportKey: 'multi' },
     }
@@ -319,7 +326,7 @@ async function runUnlocked(argv) {
     }
     let publishResult
     try {
-      publishResult = await postiz.publishMultiPlatform({
+      publishResult = await publisher.publishMultiPlatform({
         targets, pngBuffer: rendered.buffer, filename: path.basename(pngPath), altText: captions.altText,
       })
     } catch (error) {
@@ -353,7 +360,7 @@ async function runUnlocked(argv) {
 
   const outputs = []
   for (const candidate of queue) {
-    const targets = resolvePostizTargets(buildAnnouncementCaptions(candidate))
+    const targets = resolvePublishingTargets(buildAnnouncementCaptions(candidate))
     const gate = targets.map(target => ledger.canPublish(candidate.event.sportKey, { platform: target.platform, estimatedCostUsd: 0 })).find(result => !result.allowed) ?? { allowed: true }
     if (ledger.hasFingerprint(candidate.fingerprint)) continue
     if (!gate.allowed && opts.publishMode !== 'dry-run') {
@@ -375,8 +382,8 @@ async function runUnlocked(argv) {
     })
 
     try {
-      const targets = resolvePostizTargets(captions)
-      const publishResult = await postiz.publishMultiPlatform({
+      const targets = resolvePublishingTargets(captions)
+      const publishResult = await publisher.publishMultiPlatform({
         targets,
         pngBuffer: rendered.buffer,
         filename: path.basename(pngPath),
@@ -398,7 +405,7 @@ async function runUnlocked(argv) {
         publishResult,
       })
     } catch (err) {
-      if (err instanceof PostizError && err.retryable) {
+      if ((err instanceof PostizError || err instanceof BufferError) && err.retryable) {
         ledger.enqueueRetry(candidate, err.message)
         ledger.save()
       } else {
