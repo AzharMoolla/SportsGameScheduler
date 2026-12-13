@@ -28,10 +28,13 @@ Deno.serve(async req => {
       if(Date.now()>deadline-8000) break
       const date=new Date(Date.now()+offset*86400000).toISOString().slice(0,10)
       if(body.cached===true){
-        const {data,error}=await db.from('provider_event_sources').select('raw_payload').eq('provider_key','apisports')
+        const {data,error}=await db.from('provider_event_sources').select('raw_payload,last_seen_at').eq('provider_key','apisports')
           .eq('metadata->>endpoint',endpoint).eq('metadata->>queried_date',date).limit(1000)
         if(error || data?.length===1000) return Response.json({ok:false,error:'Cached source read failed or requires pagination'},{status:500})
-        const counts=await ingestApiSportsGames(db,endpoint,sport,date,(data??[]).map(row=>row.raw_payload))
+        const observations=(data??[]).map(row=>Date.parse(row.last_seen_at))
+        if(observations.some(stamp=>!Number.isFinite(stamp))) throw new Error('Cached sources lack observation times')
+        const observedAt=observations.length ? new Date(Math.min(...observations)).toISOString() : new Date().toISOString()
+        const counts=await ingestApiSportsGames(db,endpoint,sport,date,(data??[]).map(row=>row.raw_payload),observedAt)
         output.push({endpoint,date,status:'cached_success',...counts})
         continue
       }

@@ -18,6 +18,7 @@ import {
 // local leagues are merged up. Mirrors the follows pattern in src/data/userData.ts.
 
 type LeagueRow = {
+  updated_at: string
   id: string
   name: string
   timezone: string
@@ -32,6 +33,7 @@ type LeagueRow = {
 function rowToLeague(row: LeagueRow): CustomLeague {
   const payload = row.payload ?? {}
   return {
+    updatedAt: row.updated_at,
     id: row.id,
     name: row.name,
     sportKey: payload.sportKey ?? 'custom',
@@ -62,18 +64,42 @@ function leagueToRow(userId: string, league: CustomLeague) {
 }
 
 export async function loadRemoteLeagues(supabase: SupabaseClient, userId: string): Promise<CustomLeague[]> {
+  // Creation may still be in flight when the owner opens Manage immediately afterward.
+  await Promise.all([...pendingLeagueWrites.entries()].filter(([key]) => key.startsWith(`${userId}:`)).map(([, write]) => write))
   const { data, error } = await supabase
     .from('custom_leagues')
-    .select('id, name, timezone, location, public_token, share_enabled, include_notes_in_share, created_at, payload')
+    .select('id, name, timezone, location, public_token, share_enabled, include_notes_in_share, created_at, updated_at, payload')
     .eq('owner_user_id', userId)
     .order('created_at', { ascending: false })
   if (error) throw error
   return ((data ?? []) as LeagueRow[]).map(rowToLeague)
 }
 
-export async function upsertRemoteLeague(supabase: SupabaseClient, userId: string, league: CustomLeague): Promise<void> {
-  const { error } = await supabase.from('custom_leagues').upsert(leagueToRow(userId, league), { onConflict: 'id' })
-  if (error) throw error
+const pendingLeagueWrites = new Map<string, Promise<CustomLeague>>()
+export async function upsertRemoteLeague(supabase: SupabaseClient, userId: string, league: CustomLeague): Promise<CustomLeague> {
+  const key = `${userId}:${league.id}`
+  const previous = pendingLeagueWrites.get(key)
+  const write = (async () => {
+    const last = previous ? await previous : undefined
+    const revision = last?.updatedAt ?? league.updatedAt
+    const row = leagueToRow(userId, league)
+    const result = revision
+      ? await supabase.from('custom_leagues').update(row).eq('id', league.id).eq('owner_user_id', userId).eq('updated_at', revision).select('updated_at').maybeSingle()
+      : await supabase.from('custom_leagues').insert(row).select('updated_at').single()
+    if (result.error) throw result.error
+    if (!result.data) throw new Error('This schedule changed in another tab or device. Your draft is kept here; reload the account copy before editing again.')
+    return { ...league, updatedAt: result.data.updated_at }
+  })()
+  pendingLeagueWrites.set(key, write)
+  try { return await write }
+  finally { if (pendingLeagueWrites.get(key) === write) pendingLeagueWrites.delete(key) }
+}
+
+// A completed earlier write must not replace a newer draft made while it was in flight.
+export function rememberLeagueRevision(draft: CustomLeague, saved: CustomLeague) {
+  const current = getCustomLeagues().find(item => item.id === draft.id)
+  if (!current) return
+  upsertLocalLeague({ ...current, updatedAt: saved.updatedAt })
 }
 
 export async function deleteRemoteLeague(supabase: SupabaseClient, id: string): Promise<void> {
@@ -133,7 +159,12 @@ export function useCustomLeagues() {
     (league: CustomLeague) => {
       upsertLocalLeague(league)
       setLeagues(getCustomLeagues())
-      if (userId) getSupabaseClient().then((supabase) => supabase && upsertRemoteLeague(supabase, userId, league)).catch(() => setSyncError('Saved on this device, but account sync failed.'))
+      if (userId) getSupabaseClient().then(async supabase => {
+        if (!supabase) throw new Error('Account services unavailable')
+        const saved = await upsertRemoteLeague(supabase, userId, league)
+        rememberLeagueRevision(league, saved)
+        setLeagues(getCustomLeagues())
+      }).catch(error => setSyncError(error instanceof Error ? error.message : 'Saved on this device, but account sync failed.'))
     },
     [userId],
   )

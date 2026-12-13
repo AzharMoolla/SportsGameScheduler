@@ -7,7 +7,7 @@ import { leagueTimeToUtc, leagueWallTime } from '../lib/leagueTime'
 import { CalendarFeedsPage } from './CalendarFeeds'
 import { Badge, Button, EmptyState, Field, Panel, PanelHeading } from '../components/ui'
 import { customLeagueSportOptions } from '../domain/sports'
-import { loadRemoteLeagues, upsertRemoteLeague } from '../data/customLeagues'
+import { loadRemoteLeagues, rememberLeagueRevision, upsertRemoteLeague } from '../data/customLeagues'
 import { copyToClipboard } from '../lib/clipboard'
 import { parseCustomLeagueEventsCsv } from '../lib/customLeagueImport'
 import { getSupabaseClient } from '../lib/supabase'
@@ -35,30 +35,31 @@ export function CustomLeagueAdminPage() {
   const [editingId, setEditingId] = useState<string | null>(null)
   const [duration, setDuration] = useState('120')
   const [message, setMessage] = useState('')
-  const [checkingRemote, setCheckingRemote] = useState(Boolean(userId) && !league)
+  const [loadedAccountKey, setLoadedAccountKey] = useState('')
+  const [accountReadError, setAccountReadError] = useState(false)
+  const accountKey = userId ? `${userId}:${leagueId}` : ''
+  const checkingRemote = Boolean(userId) && loadedAccountKey !== accountKey
 
-  // Cross-device: if the league isn't on this device but the user is signed in, pull it from
-  // the account.
+  // Always read the account copy before editing; a cached league can be older than another tab.
   useEffect(() => {
-    // Only runs the remote lookup when the league is missing locally and the user is signed in;
-    // in every other case checkingRemote already initialized to false.
-    if (league || !userId || !leagueId) return
+    if (!userId || !leagueId) return
     let cancelled = false
     getSupabaseClient().then(async (supabase) => {
-      if (!supabase || cancelled) return
+      if (cancelled) return
+      if (!supabase) throw new Error('Account services unavailable')
       const remote = await loadRemoteLeagues(supabase, userId)
       const found = remote.find((l) => l.id === leagueId)
       if (cancelled) return
       if (found) {
         saveCustomLeagues([...getCustomLeagues().filter((l) => l.id !== found.id), found])
         setLeague(found)
-      }
-      setCheckingRemote(false)
-    }).catch(() => { if (!cancelled) { setCheckingRemote(false); setMessage('Could not load the account copy. Please reconnect and try again.') } })
+      } else setLeague(undefined)
+      setLoadedAccountKey(`${userId}:${leagueId}`)
+    }).catch(() => { if (!cancelled) { setAccountReadError(true); setLoadedAccountKey(`${userId}:${leagueId}`) } })
     return () => {
       cancelled = true
     }
-  }, [league, userId, leagueId])
+  }, [userId, leagueId])
 
   const [eventTitle, setEventTitle] = useState('')
   const [eventDate, setEventDate] = useState('')
@@ -71,10 +72,9 @@ export function CustomLeagueAdminPage() {
   const [csvImportText, setCsvImportText] = useState('')
   const sportLabels = new Map<string, string>(customLeagueSportOptions.map((sport) => [sport.key, sport.label]))
 
+  if (!auth.ready || checkingRemote) return <p className="board-label py-10 text-center text-muted">Loading latest schedule…</p>
+  if (accountReadError) return <EmptyState title="Account copy unavailable" body="Your device copy is kept. Reconnect and reload before editing this schedule."><Button onClick={() => window.location.reload()}>Reload account copy</Button></EmptyState>
   if (!league) {
-    if (checkingRemote) {
-      return <p className="board-label py-10 text-center text-muted">Loading league…</p>
-    }
     return (
       <EmptyState title="League not found" body={message || 'It may have been deleted, or it lives on another device — sign in to sync.'}>
         <Link to="/custom-leagues">
@@ -89,9 +89,11 @@ export function CustomLeagueAdminPage() {
     catch(error) { setMessage(error instanceof Error ? error.message : 'Could not save on this device.'); return }
     if (userId) getSupabaseClient().then(async supabase => {
       if (!supabase) throw new Error('Connection unavailable')
-      await upsertRemoteLeague(supabase, userId, next)
+      const saved = await upsertRemoteLeague(supabase, userId, next)
+      rememberLeagueRevision(next, saved)
+      setLeague(current => current ? { ...current, updatedAt: saved.updatedAt } : current)
       setMessage('Saved to your account.')
-    }).catch(() => setMessage('Saved on this device, but account sync failed. Keep this page open and retry your change when connected.'))
+    }).catch(error => setMessage(error instanceof Error ? error.message : 'Saved on this device, but account sync failed. Keep this page open and retry your change when connected.'))
   }
 
   function addTeam(event: FormEvent) {

@@ -76,6 +76,7 @@ export type CustomEvent = {
 }
 
 export type CustomLeague = {
+  updatedAt?: string
   image?: CommunityImage
   id: string
   name: string

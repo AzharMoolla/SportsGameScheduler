@@ -75,7 +75,7 @@ describe('Channel S match notification email templates', () => {
 
     if (kind === 'cancellation') {
       expect(rendered.html).toContain('class="flap-alert"')
-      expect(rendered.html).toContain('CH·S // OFF')
+      expect(rendered.html).not.toContain('CH·S')
       expect(rendered.html).not.toContain('Add to calendar')
       expect(rendered.html).not.toContain('Starts in about')
     } else if (kind === 'time_change' || kind === 'venue_change') {

@@ -10,6 +10,7 @@ import { allowedPushEndpoint, encryptWebPushPayload } from '../_shared/web-push.
 import { authorizeMaintenance } from '../_shared/maintenance-auth.ts'
 import { safeEmailUrl } from '../_shared/email-shell.ts'
 import { isStaleForKind } from '../_shared/notification-state.ts'
+import { isUnconfirmedMidnightPlaceholder } from '../_shared/thesportsdb-time.ts'
 
 const supabase = createClient(
   Deno.env.get('SUPABASE_URL')!,
@@ -34,6 +35,7 @@ type Delivery = {
 }
 
 type EventForAlert = {
+  provider_key?: string | null
   starts_at_tbd: boolean
   title: string
   status: string | null
@@ -45,6 +47,12 @@ type EventForAlert = {
   leagues: { name: string | null } | null
   sports: { key: string | null } | null
   metadata: Record<string, unknown> | null
+}
+
+function withTimePrecision(row: EventForAlert): EventForAlert {
+  return { ...row, starts_at_tbd: isUnconfirmedMidnightPlaceholder({ startsAt: row.starts_at,
+    startsAtTbd: row.starts_at_tbd, providerKey: row.provider_key, sportKey: row.sports?.key,
+    precision: typeof row.metadata?.starts_at_precision === 'string' ? row.metadata.starts_at_precision : null }) }
 }
 
 function alertVenue(row: EventForAlert) {
@@ -220,7 +228,7 @@ async function sendReminderEmail(delivery: Delivery) {
     supabase.auth.admin.getUserById(delivery.user_id),
     supabase
       .from('events')
-      .select('title, status, starts_at, starts_at_tbd, timezone, league_id, custom_league_id, metadata, venues(name), leagues(name), sports(key)')
+      .select('title, status, starts_at, starts_at_tbd, provider_key, timezone, league_id, custom_league_id, metadata, venues(name), leagues(name), sports(key)')
       .eq('id', delivery.event_id)
       .single(),
     supabase
@@ -233,7 +241,7 @@ async function sendReminderEmail(delivery: Delivery) {
   if (!isEmail(email)) throw new SkipDelivery('Missing or invalid recipient email')
   if (!event) throw new SkipDelivery('Missing event for delivery')
 
-  const row = event as unknown as EventForAlert
+  const row = withTimePrecision(event as unknown as EventForAlert)
   // Never mail an unresolved slot-code placeholder (e.g. "1E vs 3A/B/C/D/F"). The event is read
   // fresh here, so a resolved fixture always renders correctly; this only guards the never-resolving
   // skeleton rows. Skipped (not failed) so it doesn't churn retries.
@@ -330,11 +338,11 @@ async function sendPushNotification(delivery: Delivery) {
   let payload: string | null = null
   if (delivery.event_id) {
     const [{ data: event }, { data: profile }] = await Promise.all([
-      supabase.from('events').select('title, status, starts_at, starts_at_tbd, timezone, custom_league_id, metadata, venues(name), leagues(name)').eq('id', delivery.event_id).maybeSingle(),
+      supabase.from('events').select('title, status, starts_at, starts_at_tbd, provider_key, timezone, custom_league_id, metadata, venues(name), leagues(name), sports(key)').eq('id', delivery.event_id).maybeSingle(),
       supabase.from('profiles').select('default_timezone, hour12').eq('user_id', delivery.user_id).maybeSingle(),
     ])
     if (event) {
-      const row = event as unknown as EventForAlert
+      const row = withTimePrecision(event as unknown as EventForAlert)
       if (isUnresolvedPlaceholderTitle(row.title)) {
         throw new SkipDelivery(`Unresolved placeholder fixture title: ${row.title}`)
       }

@@ -34,12 +34,10 @@ export function renderEmailShell(options: {
   footer: string
   appUrl?: string
   accentColor?: string
-  channelCode?: string
   appearance?: 'program' | 'broadcast'
 }) {
   const appUrl = safeEmailUrl(options.appUrl).replace(/\/$/, '')
   const accent = options.accentColor && SAFE_HEX.test(options.accentColor) ? options.accentColor : '#54ff9f'
-  const channelCode = options.channelCode ?? 'CH·S'
   const broadcast = options.appearance === 'broadcast'
   const canvas = broadcast ? '#0d1411' : '#f3eddd'
   const panel = broadcast ? '#171b18' : '#fffaf0'
@@ -102,7 +100,6 @@ p{overflow-wrap:break-word}
 <tr><td class="broadcast-header" style="padding:22px 28px;background-color:#171b18;border-bottom:2px solid ${accent}">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
 <td valign="middle"><a href="${escapeEmailHtml(appUrl)}" style="text-decoration:none;color:#54ff9f;font:900 20px/1.2 'Segoe UI',Helvetica,Arial,sans-serif"><img class="brand-lockup" src="${escapeEmailHtml(appUrl)}/assets/brand/silbo-email-lockup.png" width="228" height="51" alt="Silbo Sports" style="display:block;width:228px;max-width:100%;height:auto;border:0;color:#54ff9f;font:900 20px/1.2 'Segoe UI',Helvetica,Arial,sans-serif"></a></td>
-<td valign="middle" align="right" style="padding-left:12px;white-space:nowrap"><span style="display:inline-block;padding:4px 8px;border:1px solid #2f3e36;border-radius:4px;background:#202723;color:${accent};font:700 10px/1.2 'IBM Plex Mono','SF Mono',Consolas,'Courier New',monospace;letter-spacing:1.8px;text-transform:uppercase">${escapeEmailHtml(channelCode)}</span></td>
 </tr></table>
 <p style="margin:14px 0 0;color:#b9c7bd;font:700 10px/1.5 'IBM Plex Mono','SF Mono',Consolas,'Courier New',monospace;letter-spacing:2px;text-transform:uppercase"><span style="color:${accent}">&#9679;</span>&nbsp;&nbsp;${escapeEmailHtml(options.eyebrow)}</p>
 </td></tr>

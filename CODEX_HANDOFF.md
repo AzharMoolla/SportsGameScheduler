@@ -2,9 +2,9 @@
 
 Updated 13 December 2026. Branch: `codex/commercial-readiness`.
 
-Newest checkpoint: [schedule accuracy and data health](docs/releases/2026-12-13-schedule-data-health.md). Schedule filtering/date-only rendering, aligned actions and region suggestions are fixed locally. A new deterministic public audit fails on 193 uncertain times stored as exact, 29 stale live flags and 494 duplicate candidates; 1,376 twelve-hour freshness warnings. No production changes or new email tests yet. The operations workflow is still gated off. Preserve the owner's unavailable saved reference and never fabricate a Stripe subscription to grant QA access.
+Newest checkpoint: [live release and alert acceptance](docs/releases/2026-12-13-live-acceptance.md). Owner-approved frontend/Worker deployed and six-hour monitoring is active; main CI passed. The 193 uncertain-time errors are corrected in production. All eight email kinds reached Gmail; email buttons, opt-out and calendar UID/cancellation passed. One push was provider-accepted; visible receipt is unconfirmed. Temporary owner-only QA access must be revoked and QA state cleaned before finishing. Community concurrency protection is prepared/tested and its timestamp trigger is applied; deploy its frontend and verify fresh account reads. API-Sports observation freshness is fixed; redeploy the final cache-regression guards. Remaining audit errors: 29 stale API-Sports live flags and 494 duplicate candidates. Do not invent finals or merge placeholder games by title.
 
-The verified checkpoint, exact evidence, staged changes and release sequence are in [docs/releases/2026-12-12-readiness.md](docs/releases/2026-12-12-readiness.md). This supersedes the Antigravity completion claims. Groundwork is prepared; production activation has not happened.
+The earlier groundwork and unresolved recovery/payment gates remain in [docs/releases/2026-12-12-readiness.md](docs/releases/2026-12-12-readiness.md). New live evidence above supersedes its deployment/notification statuses.
 
 ## Meaningful unresolved work
 

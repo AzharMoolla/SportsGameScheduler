@@ -37,7 +37,12 @@ export function assessEventHealth(events, now = Date.now()) {
       duplicates.set(key, group)
     }
   }
-  const duplicateGroups = [...duplicates.values()].filter(group => group.length > 1).map(group => ({ eventIds: group.map(event => event.id), providers: [...new Set(group.map(event => event.provider_key))] }))
+  const duplicateGroups = [...duplicates.values()].filter(group => group.length > 1).map(group => ({
+    title: group[0].title, startsAt: group[0].starts_at, sport: group[0].sports?.key,
+    leagueId: canonicalLeagueId(group[0].league_id),
+    eventIds: group.map(event => event.id), providers: [...new Set(group.map(event => event.provider_key))],
+    sources: group.map(event => ({ eventId: event.id, provider: event.provider_key, providerEventId: event.provider_event_id })),
+  }))
   const counts = {}
   for (const finding of findings) counts[finding.code] = (counts[finding.code] ?? 0) + 1
   if (duplicateGroups.length) counts['possible-duplicate-fixtures'] = duplicateGroups.length
@@ -58,7 +63,7 @@ export async function runDataHealth(db, outDir) {
   // Bounded 30-day archive + 180-day future inventory, including abandoned live flags.
   for (let page = 0; page < maxPages; page++) {
     const { data, error } = await db.from('events')
-      .select('id,title,starts_at,starts_at_tbd,status,provider_key,league_id,last_checked_at,precision:metadata->>starts_at_precision,sports(key)')
+      .select('id,title,starts_at,starts_at_tbd,status,provider_key,provider_event_id,league_id,last_checked_at,precision:metadata->>starts_at_precision,sports(key)')
       .eq('visibility', 'public')
       .or(`and(starts_at.gte.${new Date(now - 30 * DAY).toISOString()},starts_at.lte.${new Date(now + 180 * DAY).toISOString()}),status.eq.live,starts_at.is.null`)
       .order('id').range(page * pageSize, (page + 1) * pageSize - 1).abortSignal(AbortSignal.timeout(20_000))

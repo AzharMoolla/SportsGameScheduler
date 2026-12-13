@@ -25,7 +25,6 @@ type AlertVisualTheme = {
   flapBorder: string
   flapText: string
   headerAccent: string
-  channelCode: string
   stubBg: string
   stubKicker: string
   stubMeta: string
@@ -39,7 +38,6 @@ const ALERT_THEMES: Record<AlertKind, AlertVisualTheme> = {
     flapBorder: '#38e57d',
     flapText: '#77ffad',
     headerAccent: '#54ff9f',
-    channelCode: 'CH·S // LIVE',
     stubBg: '#11261a',
     stubKicker: '#b8f3d2',
     stubMeta: '#d7f7e5',
@@ -51,7 +49,6 @@ const ALERT_THEMES: Record<AlertKind, AlertVisualTheme> = {
     flapBorder: '#38e57d',
     flapText: '#77ffad',
     headerAccent: '#54ff9f',
-    channelCode: 'CH·S // SET',
     stubBg: '#11261a',
     stubKicker: '#b8f3d2',
     stubMeta: '#d7f7e5',
@@ -63,7 +60,6 @@ const ALERT_THEMES: Record<AlertKind, AlertVisualTheme> = {
     flapBorder: '#b7791f',
     flapText: '#ffd34d',
     headerAccent: '#f0b93f',
-    channelCode: 'CH·S // CHG',
     stubBg: '#11261a',
     stubKicker: '#ffe08a',
     stubMeta: '#d7f7e5',
@@ -75,7 +71,6 @@ const ALERT_THEMES: Record<AlertKind, AlertVisualTheme> = {
     flapBorder: '#b7791f',
     flapText: '#ffd34d',
     headerAccent: '#f0b93f',
-    channelCode: 'CH·S // VEN',
     stubBg: '#11261a',
     stubKicker: '#ffe08a',
     stubMeta: '#d7f7e5',
@@ -87,7 +82,6 @@ const ALERT_THEMES: Record<AlertKind, AlertVisualTheme> = {
     flapBorder: '#c53030',
     flapText: '#ff9687',
     headerAccent: '#ff6a55',
-    channelCode: 'CH·S // OFF',
     stubBg: '#311816',
     stubKicker: '#ffd5d0',
     stubMeta: '#f7d8d4',
@@ -99,7 +93,6 @@ const ALERT_THEMES: Record<AlertKind, AlertVisualTheme> = {
     flapBorder: '#0e6977',
     flapText: '#7ee6f0',
     headerAccent: '#45c7d4',
-    channelCode: 'CH·S // NEW',
     stubBg: '#12282d',
     stubKicker: '#b9eef4',
     stubMeta: '#d7f5f8',
@@ -111,7 +104,6 @@ const ALERT_THEMES: Record<AlertKind, AlertVisualTheme> = {
     flapBorder: '#0e6977',
     flapText: '#7ee6f0',
     headerAccent: '#45c7d4',
-    channelCode: 'CH·S // DRAW',
     stubBg: '#12282d',
     stubKicker: '#b9eef4',
     stubMeta: '#d7f5f8',
@@ -123,7 +115,6 @@ const ALERT_THEMES: Record<AlertKind, AlertVisualTheme> = {
     flapBorder: '#0e6977',
     flapText: '#7ee6f0',
     headerAccent: '#45c7d4',
-    channelCode: 'CH·S // TV',
     stubBg: '#12282d',
     stubKicker: '#b9eef4',
     stubMeta: '#d7f5f8',
@@ -226,7 +217,6 @@ ${watchHtml}${actionsHtml}`
     appUrl,
     appearance: 'broadcast',
     accentColor: visual.headerAccent,
-    channelCode: visual.channelCode,
     footer: `You enabled event alerts for your follows. <a class="email-link" href="${escapeHtml(manageUrl)}" style="color:#38e57d;font-weight:700">Manage or stop alerts</a> at any time. Schedule and viewing details may change; open the event for the latest information.`,
   })
   return { subject: options.copy.subject, text, html }
