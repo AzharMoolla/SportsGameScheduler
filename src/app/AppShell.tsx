@@ -234,12 +234,13 @@ export function AppShell() {
             <DesktopNav locale={prefs.locale} />
 
             <div className="flex items-center justify-self-end gap-1 sm:gap-2">
-              <GlobalScheduleSearch />
+              <AuthButton />
+              <GlobalScheduleSearch reducedEffects={effects.reduced} theme={theme} />
               <button type="button" onClick={effects.toggle} aria-pressed={effects.reduced}
                 aria-label={t('app.effects.toggle', undefined, prefs.locale)} disabled={effects.system}
                 title={t(effects.system ? 'app.effects.system' : effects.reduced ? 'app.effects.reduced' : 'app.effects.full', undefined, prefs.locale)}
-                className="inline-flex h-11 items-center justify-center gap-2 rounded-lg border border-primary/30 px-3 text-sm font-semibold text-primary transition-colors hover:bg-primary/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary max-sm:w-11 max-sm:px-0">
-                {effects.reduced ? <Play size={16} /> : <Pause size={16} />}<span className="hidden xl:inline">{t('app.effects.label', undefined, prefs.locale)}</span>
+                className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-primary/30 text-primary transition-colors hover:bg-primary/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                {effects.reduced ? <Play size={16} /> : <Pause size={16} />}
               </button>
               <button
                 type="button"
@@ -251,7 +252,6 @@ export function AppShell() {
                 {programMode ? <Moon size={17} /> : <Sun size={17} />}
               </button>
               <LanguageMenu />
-              <AuthButton />
             </div>
           </div>
         </header>
