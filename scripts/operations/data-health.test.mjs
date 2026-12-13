@@ -14,6 +14,14 @@ it('reviewed aliases remain counted as source rows without being separate fixtur
 const now = Date.parse('2026-12-13T17:00:00Z')
 const fixture = { id: 'a', title: 'Team A vs Team B', league_id: 'league', sports: { key: 'hockey' }, provider_key: 'thesportsdb', starts_at: '2026-12-14T00:00:00Z', starts_at_tbd: false, metadata: { starts_at_precision: 'exact' }, status: 'scheduled', last_checked_at: '2026-12-13T16:00:00Z' }
 describe('public fixture health', () => {
+  it('distinguishes unknown parallel bracket slots but still catches duplicate provider slot identities', () => {
+    const slot = { ...fixture, sports: { key: 'esports' }, title: 'Round 2: TBD vs TBD', provider_key: 'pandascore', provider_event_id: 'match-1' }
+    const separate = assessEventHealth([slot, { ...slot, id: 'b', provider_event_id: 'match-2' }], now)
+    expect(separate.ok).toBe(true)
+    expect(separate.counts['unresolved-bracket-participants']).toBe(2)
+    expect(separate.duplicateGroups).toHaveLength(0)
+    expect(assessEventHealth([slot, { ...slot, id: 'b' }], now).duplicateGroups).toHaveLength(1)
+  })
   it('accepts confirmed midnight starts and flags date-only precision stored as exact', () => {
     expect(assessEventHealth([fixture], now).ok).toBe(true)
     const report = assessEventHealth([{ ...fixture, metadata: { starts_at_precision: 'date' } }], now)

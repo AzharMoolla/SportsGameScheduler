@@ -1,4 +1,6 @@
-# Third parties — current update 2026-10-22
+# Third parties — current update 2026-12-13
+
+Four public official factual calendars now supplement tournament/meeting coverage: Tennis Australia, WTA, Diamond League and World Athletics Indoor Tour. Server-side reads carry no fan identity. Source reads are cached six hours; four calendar targets refresh daily within existing caps. Only dates, factual event/location names, stable source IDs and official links are stored; no article text, photos or assumed team-logo rights were imported. These date-only entries do not claim complete player/match/heat coverage. No new paid service or runtime LLM. See [release details](releases/2026-12-13-subscription-launch.md). Existing Stripe, Google, Resend, browser push and recovery acceptance supersedes historical disabled-service statements below.
 
 Current operational changes supersede the historical disabled/planned entries below. Supabase remains the Canada Central database/Auth/Edge host. Cloudflare serves the published frontend and coarse country suggestion; no additional tracking provider was installed. Resend now sends Supabase Auth and requested sports alerts for verified silbosports.com through a domain-limited sending key. Existing inbound Cloudflare MX records were preserved. Root mail handling did not migrate to Resend.
 

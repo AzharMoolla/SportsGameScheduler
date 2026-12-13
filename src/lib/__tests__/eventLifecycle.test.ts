@@ -18,6 +18,7 @@ describe('event lifecycle', () => {
     expect(filter).toContain('and(status.eq.scheduled,starts_at.gte.2026-10-07T12:00:00.000Z)')
   })
   it('shows a real score including zero, without inventing missing results', () => {
+    expect(finalResultText('finished', { result: { home_score: 0, away_score: 0, home_penalties: 2, away_penalties: 4 } })).toBe('Final: 0 – 0 · Penalties: 2–4')
     expect(finalResultText('finished', { result: { home_score: 0, away_score: 2, home_team: 'A', away_team: 'B' } })).toBe('Final: A 0 – B 2')
     expect(finalResultText('finished', { result: { home_score: null, away_score: 2 } })).toMatch(/awaiting provider/)
     expect(finalResultText('live', { result: { home_score: 1, away_score: 2 } })).toBeNull()

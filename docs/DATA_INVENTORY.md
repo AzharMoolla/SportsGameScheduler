@@ -1,4 +1,6 @@
-# Data inventory — current update 2026-10-22
+# Data inventory — current update 2026-12-13
+
+Official all-day calendars now store factual tournament/meeting dates with source URL, stable UID, exclusive end date and explicit unknown-time precision. They receive no account data. Daily source refresh is bounded and attributed. Historical identity repairs preserve aliases/old URLs and private before-images, including any scoped saved-follow migration; review evidence containing account references stays private and excluded from Git. Notification acceptance history remains, temporary test follows/preferences were removed. Real payment, Google account linking, physical push and encrypted database/Auth restore passed. See [current release evidence](releases/2026-12-13-subscription-launch.md); older pending/disabled assertions below are historical.
 
 23 October: isolated Stripe acceptance completed using disposable Auth identities, false-livemode billing rows and test clocks. All disposable users/subscriptions are removed. The service-role-only QA run stores synthetic resource IDs and results; no card details, credentials or bearer sessions. Minimal test webhook receipts remain for audit. The QA webhook is disabled and the completed run rejects mutations. Live checkout remains off for remaining release checks. See [current evidence](releases/2026-10-23-billing-acceptance.md).
 

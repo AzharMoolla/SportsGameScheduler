@@ -1,3 +1,7 @@
+## Current release checkpoint — 13 December 2026
+
+This checkpoint supersedes historical pending Google, Windows push and data-cleanup statements below. Owner Google login/account linking and a real Windows server notification/correct-match click are accepted. All live-payment receipts completed. Data health passes: 484 reviewed aliases, zero duplicate groups, zero >7-day stale-live errors and zero 48-hour freshness errors. Twelve-hour and unknown-participant warnings remain visible. Official daily calendars provide 68 tennis tournaments and 92 athletics meetings as date-only entries, not full individual-match coverage. SportsDB v24 prevents exact late-provider duplicates, maintains ordered participant fields and resumes CPU-bounded work without advancing incomplete targets. The real acceptance refresh succeeded with two API calls, eight canonical links, 80 changed rows and zero inserts. Keep existing enabled, budgeted refresh and notification jobs enabled; historical restoration instructions to disable them no longer apply. Checkout activation follows final source CI/production probes in [release evidence](docs/releases/2026-12-13-subscription-launch.md). Owner already authorized activation once those pass. No additional live payment is needed.
+
 <!-- agent-project-playbook:begin -->
 Before public-facing implementation or release work, read and follow
 `AGENT_PROJECT_PLAYBOOK.md`. Preserve project-specific instructions and the

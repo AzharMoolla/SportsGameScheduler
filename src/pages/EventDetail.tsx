@@ -14,7 +14,7 @@ import { t } from '../lib/i18n'
 import { useDocumentMeta, useJsonLd } from '../lib/seo'
 import { eventStructuredData } from '../lib/eventStructuredData'
 import { displayedEventStatus } from '../lib/eventLifecycle'
-import { formatLongDate, formatTime } from '../lib/time'
+import { eventWhen } from '../lib/eventWhen'
 
 // A fixture is perishable once finished, or once its start is comfortably past (covers events whose
 // status never flips). 6h grace matches the Worker's window for long formats.
@@ -89,9 +89,7 @@ export function EventDetailPage() {
   }
 
   const timeOpts = { locale: prefs.locale, hour12: prefs.hour12 ?? undefined }
-  const when = event.startsAt
-    ? `${formatLongDate(event.startsAt, prefs.timezone, timeOpts)} · ${formatTime(event.startsAt, prefs.timezone, timeOpts)}`
-    : t('event.timeTbd', undefined, prefs.locale)
+  const when = eventWhen(event, prefs.timezone, timeOpts, t('event.timeTbd', undefined, prefs.locale))
   const venue = [event.venue, event.venueCity, event.venueCountry].filter(Boolean).join(', ')
   const leagueFollowed = event.leagueId ? followedLeagueIds.includes(event.leagueId) : false
   const regionCode = prefs.broadcastRegion || prefs.regionCode
@@ -129,7 +127,7 @@ export function EventDetailPage() {
         <dl className="grid gap-3 sm:grid-cols-2">
           <div className="flex items-center gap-2 text-sm">
             <CalendarDays size={16} className="shrink-0 text-primary" />
-            <span>{when} <span className="text-muted">({prefs.timezone})</span></span>
+            <span>{when} {!event.startsAtTbd && <span className="text-muted">({prefs.timezone})</span>}</span>
           </div>
           {venue && (
             <div className="flex items-center gap-2 text-sm">
@@ -138,17 +136,6 @@ export function EventDetailPage() {
             </div>
           )}
         </dl>
-
-        {/* Plain-language answer line: states the key fact in prose for users and for AI/answer
-            engines that render JS, and frames the local-time + reminder value. */}
-        <p className="text-sm text-muted">
-          {event.title}
-          {event.leagueName ? ` (${event.leagueName})` : ''}{' '}
-          {event.startsAt
-            ? `${t('event.startsLine', undefined, prefs.locale)} ${when} (${prefs.timezone}).`
-            : `${t('event.timeTbd', undefined, prefs.locale)}.`}{' '}
-          {t('event.summaryTail', undefined, prefs.locale)}
-        </p>
 
         <div className="flex flex-wrap gap-2 pt-1">
           <Button variant="subtle" aria-pressed={followedEventIds.includes(event.id)} onClick={()=>toggleFollow({targetType:'event',targetId:event.id,intent:'watch'})}><Star size={15} />{followedEventIds.includes(event.id) ? 'Saved to My Schedule' : 'Save to My Schedule'}</Button>
@@ -176,20 +163,6 @@ export function EventDetailPage() {
             <Bell size={15} /> {t('event.getReminders', undefined, prefs.locale)}
           </Link>
         </div>
-      </Panel>
-
-      {/* Plain-language Q&A. People search the literal question ("what time is the netherlands
-          game", "what time is the grey cup 2026"); Google ranks/snippets from VISIBLE on-page text,
-          not just the meta tag, so we answer it in words right here. */}
-      <Panel>
-        <h2 className="text-lg font-extrabold text-primary">What time is {event.title}?</h2>
-        <p className="mt-2 text-sm leading-relaxed text-ink/75">
-          {event.startsAt
-            ? `${event.title} starts at ${when} (${prefs.timezone})${venue ? ` at ${venue}` : ''}${
-                event.leagueName ? `, part of ${event.leagueName}` : ''
-              }. Silbo Sports shows the start time in your own timezone — add it to your calendar or turn on a reminder so you don't miss kickoff.`
-            : `${event.title}'s start time is still to be confirmed${venue ? ` at ${venue}` : ''}. Follow it on Silbo Sports and the time will appear here in your local timezone as soon as it's set.`}
-        </p>
       </Panel>
 
       {event.bouts.length > 0 && <FightTimingPanel event={event} locale={prefs.locale} hour12={prefs.hour12} timezone={prefs.timezone} />}

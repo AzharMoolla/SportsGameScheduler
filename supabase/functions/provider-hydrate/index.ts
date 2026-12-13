@@ -2,6 +2,8 @@ import { authorizeMaintenance } from '../_shared/maintenance-auth.ts'
 import { preserveFinalResult } from '../_shared/result-state.ts'
 import { mergeCombatEnrichment } from '../_shared/combat-enrichment.ts'
 import { theSportsDbStartsAt } from '../_shared/thesportsdb-time.ts'
+import { exactTeamFixture, type TeamFixtureIdentity } from '../_shared/team-fixture-identity.ts'
+import { expandLeagueIds } from '../_shared/league-identity.ts'
 // Paced TheSportsDB hydrator (MP3 data-source work; plan Objective 4).
 //
 // Cron-driven, checkpointed, rate-limit-safe. Each invocation:
@@ -63,14 +65,14 @@ class BudgetSpent extends Error {}
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
-type Counters = { calls: number; leaguesVerified: number; teams: number; events: number; changed: number }
+type Counters = { calls: number; leaguesVerified: number; teams: number; events: number; changed: number; linked: number; ambiguous: number }
 
 function makeApi(counters: Counters) {
   return async function api(path: string): Promise<Record<string, unknown>> {
     if (counters.calls >= CALL_BUDGET) throw new BudgetSpent()
     await sleep(CALL_SPACING_MS)
     counters.calls += 1
-    const res = await fetch(`${BASE}/${path}`)
+    const res = await fetch(`${BASE}/${path}`, { signal: AbortSignal.timeout(15_000) })
     if (res.status === 429) throw new RateLimited()
     if (!res.ok) throw new Error(`TheSportsDB ${path} -> ${res.status}`)
     return (await res.json()) as Record<string, unknown>
@@ -276,15 +278,53 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
   const pids = raw.map((ev) => ev.idEvent!).filter(Boolean)
   const existing = new Map<
     string,
-    { id: string; title: string; status: string; starts_at: string | null; version: number; payload_hash: string | null; metadata: Record<string, unknown> }
+    { id: string; title: string; status: string; starts_at: string | null; version: number; payload_hash: string | null; metadata: Record<string, unknown>; canonical_event_id: string | null; home_competitor_id: string | null; away_competitor_id: string | null }
   >()
   for (let i = 0; i < pids.length; i += 200) {
-    const { data } = await supabase
+    const { data, error } = await supabase
       .from('events')
-      .select('id, provider_event_id, title, status, starts_at, version, payload_hash, metadata')
+      .select('id, provider_event_id, title, status, starts_at, version, payload_hash, metadata, canonical_event_id, home_competitor_id, away_competitor_id')
       .eq('provider_key', 'thesportsdb')
       .in('provider_event_id', pids.slice(i, i + 200))
+    if (error) throw error
     for (const e of data ?? []) existing.set(e.provider_event_id, e)
+  }
+
+  const linkedIds = new Map<string, string>()
+  for (let i = 0; i < pids.length; i += 200) {
+    const { data, error } = await supabase.from('event_external_ids').select('external_id,event_id')
+      .eq('provider_key', 'thesportsdb').in('external_id', pids.slice(i, i + 200))
+    if (error) throw error
+    for (const row of data ?? []) linkedIds.set(row.external_id, row.event_id)
+  }
+  const teamSport = ['soccer','basketball','hockey','american_football'].includes(ctx.sportKey)
+  const starts = teamSport ? [...new Set(raw.filter(ev => ev.idEvent && !existing.has(ev.idEvent) && !linkedIds.has(ev.idEvent))
+    .map(ev => startsAtFor(ev, ctx.sportKey)).filter(time => time.iso && !time.tbd).map(time => time.iso!))] : []
+  const candidates: TeamFixtureIdentity[] = []
+  const relationName = (value: unknown): string => {
+    const row = (Array.isArray(value) ? value[0] : value) as { name?: string } | null
+    return row?.name ?? ''
+  }
+  for (let i = 0; i < starts.length; i += 100) {
+    const { data, error } = await supabase.from('events')
+      .select('id,title,starts_at,home:competitors!home_competitor_id(name),away:competitors!away_competitor_id(name)')
+      .eq('sport_id', ctx.sportId).in('league_id', expandLeagueIds([ctx.leagueId]))
+      .is('canonical_event_id', null).is('custom_league_id', null).eq('visibility', 'public')
+      .in('starts_at', starts.slice(i, i + 100)).limit(1000)
+    if (error) throw error
+    if (data?.length === 1000) throw new Error('Exact fixture candidate window exceeded its row budget')
+    for (const row of data ?? []) candidates.push({ ...row, home_name: relationName(row.home), away_name: relationName(row.away) })
+  }
+  const sourceLinks: Array<Record<string, unknown>> = []
+  const sourceRows: Array<Record<string, unknown>> = []
+  function recordLink(ev: RawEvent, eventId: string, title: string, startsAt: string | null) {
+    const observedAt = new Date().toISOString()
+    sourceLinks.push({ provider_key: 'thesportsdb', external_id: ev.idEvent, event_id: eventId,
+      source_confidence: 'provider', match_confidence: 100, last_seen_at: observedAt, metadata: { identity: 'exact-known-team-fixture' } })
+    sourceRows.push({ provider_key: 'thesportsdb', external_id: ev.idEvent, event_id: eventId, sport_key: ctx.sportKey,
+      provider_league_id: ev.idLeague ?? null, normalized_title: title, starts_at: startsAt,
+      raw_payload: ev, last_seen_at: observedAt, metadata: { identity: 'exact-known-team-fixture' } })
+    counters.linked++
   }
 
   const kind = kindForSport(ctx.sportKey)
@@ -317,15 +357,28 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
     })
   }
 
+  let incomplete = false
   for (const ev of raw) {
+    // Leave time to flush actual observations and source links before the hosted wall limit.
+    // A partial target keeps its cursor so the next run replays it idempotently.
+    if (Date.now() > deadline - 20_000 || counters.changed >= 80) { incomplete = true; break }
     if (!ev.idEvent) continue
     const { iso, tbd } = startsAtFor(ev, ctx.sportKey)
     const incomingStatus = normalizeStatus(ev.strStatus ?? ev.strPostponed)
     const title = ev.strEvent ?? `${ev.strHomeTeam ?? ''} vs ${ev.strAwayTeam ?? ''}`.trim()
     const prior = existing.get(ev.idEvent)
+    // A reviewed alias observation must not reopen or rewrite the canonical event.
+    const knownLink = prior?.canonical_event_id || (!prior ? linkedIds.get(ev.idEvent) : null)
+    if (knownLink) { recordLink(ev, knownLink, title, iso); continue }
+    if (!prior && teamSport && iso && !tbd) {
+      const matches = exactTeamFixture(candidates, { title, startsAt: iso, home: ev.strHomeTeam ?? '', away: ev.strAwayTeam ?? '' })
+      if (matches.length > 1) { counters.ambiguous++; continue }
+      if (matches.length === 1) { recordLink(ev, matches[0].id, title, iso); continue }
+    }
     const inferred = inferredCombatByEvent.get(ev.idEvent)
     const homeId = ev.idHomeTeam ? competitorMap.get(ev.idHomeTeam) : inferred?.[0] ? competitorMap.get(inferred[0].id) : undefined
     const awayId = ev.idAwayTeam ? competitorMap.get(ev.idAwayTeam) : inferred?.[1] ? competitorMap.get(inferred[1].id) : undefined
+    const participantChanged = teamSport && prior && ((prior.home_competitor_id ?? null) !== (homeId ?? null) || (prior.away_competitor_id ?? null) !== (awayId ?? null))
     const validScore = (value: string | null | undefined) => value != null && /^\d+(?:\.\d+)?$/.test(String(value)) ? Number(value) : null
     const homeScore = validScore(ev.intHomeScore)
     const awayScore = validScore(ev.intAwayScore)
@@ -351,7 +404,9 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
       // and season feeds keep serving old fixtures — re-inserting them (with fresh ids) broke
       // permalinks and churned ~3.6k deletes+inserts every night.
       if (iso && new Date(iso).getTime() < Date.now() - 30 * 24 * 3600_000) continue
+      const eventId = crypto.randomUUID()
       toInsert.push({
+        id: eventId,
         sport_id: ctx.sportId,
         league_id: ctx.leagueId,
         venue_id: ev.strVenue ? venueMap.get(ev.strVenue) ?? null : null,
@@ -372,9 +427,10 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
         source_confidence: 'provider',
       })
       inserts.push({ pid: ev.idEvent, home: homeId, away: awayId })
+      if (teamSport && iso && !tbd) candidates.push({ id: eventId, title, starts_at: iso, home_name: ev.strHomeTeam ?? '', away_name: ev.strAwayTeam ?? '' })
       counters.events += 1
     } else {
-      if (prior.payload_hash === hash) {
+      if (prior.payload_hash === hash && !participantChanged) {
         // Preserve unchanged participation/bouts and update freshness in bulk.
         // Full-season refreshes must fit the hosted function's wall-clock limit.
         unchangedIds.push(prior.id)
@@ -385,7 +441,7 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
       const enrichedCard = enrichment.enriched
       const effectiveStart = enrichment.startsAt
       const mergedMetadata = enrichment.metadata
-      const visibleChange = prior.title !== title || prior.status !== status || prior.starts_at !== iso || prior.payload_hash !== hash
+      const visibleChange = prior.title !== title || prior.status !== status || prior.starts_at !== iso || prior.payload_hash !== hash || participantChanged
       if (!visibleChange) {
         await supabase
           .from('events')
@@ -393,6 +449,7 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
             payload_hash: hash,
             last_checked_at: checkedAt,
             metadata: mergedMetadata,
+            ...(teamSport && !enrichedCard ? { home_competitor_id: homeId ?? null, away_competitor_id: awayId ?? null } : {}),
             venue_id: ev.strVenue ? venueMap.get(ev.strVenue) ?? null : null,
           })
           .eq('id', prior.id)
@@ -417,6 +474,7 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
           payload_hash: hash,
           source_confidence: 'provider',
           metadata: mergedMetadata,
+          ...(teamSport && !enrichedCard ? { home_competitor_id: homeId ?? null, away_competitor_id: awayId ?? null } : {}),
         })
         .eq('id', prior.id)
       if (timingChange) {
@@ -464,6 +522,14 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
       if (eventId) await replaceTitleInferredBout(eventId, ins.home, ins.away)
     }
   }
+  // Linked pending inserts now exist; source mappings can be committed without dangling IDs.
+  for (let i = 0; i < sourceLinks.length; i += 200) {
+    const { error } = await supabase.from('event_external_ids').upsert(sourceLinks.slice(i, i + 200), { onConflict: 'provider_key,external_id' })
+    if (error) throw error
+    const { error: sourceError } = await supabase.from('provider_event_sources').upsert(sourceRows.slice(i, i + 200), { onConflict: 'provider_key,external_id' })
+    if (sourceError) throw sourceError
+  }
+  if (incomplete) throw new BudgetSpent()
 }
 
 // ---- target / run types --------------------------------------------------
@@ -494,7 +560,7 @@ Deno.serve(async (req) => {
     return Response.json({ ok: false, error: 'THESPORTSDB_API_KEY not configured' }, { status: 500 })
   }
 
-  const counters: Counters = { calls: 0, leaguesVerified: 0, teams: 0, events: 0, changed: 0 }
+  const counters: Counters = { calls: 0, leaguesVerified: 0, teams: 0, events: 0, changed: 0, linked: 0, ambiguous: 0 }
   const api = makeApi(counters)
   const now = Date.now()
   const body = await req.json().catch(() => ({})) as { sportKey?: string; future?: boolean }

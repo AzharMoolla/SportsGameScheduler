@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { officialCalendarIcs, parseAustralianSummer, parseDiamondCalendar } from '../../../worker/official-calendars'
+import { officialCalendarIcs, parseAustralianSummer, parseDiamondCalendar, parseWtaCalendar, parseIndoorCalendar } from '../../../worker/official-calendars'
 import { parseIcsFeed } from '../../../supabase/functions/_shared/ics-feed'
 
 test('official calendar date ranges remain all-day with stable source identities and exclusive ends', () => {
@@ -22,4 +22,25 @@ test('a malformed or partial athletics source fails closed rather than publishin
   expect(parsed).toHaveLength(15)
   expect(parsed[0]).toMatchObject({allDay:true, startsAt:'2027-08-25T00:00:00.000Z',endsAt:'2027-08-27T00:00:00.000Z'})
   expect(parsed[0].url).toMatch(/^https:/)
+})
+
+
+test('WTA structured dates exclude Australian duplicates and reject invalid seasons or dates', () => {
+  const items=Array.from({length:60},(_,i)=>({'@type':'SportsEvent','@id':'https://www.wtatennis.com/tournaments/'+i+'/event/2027',name:'Tournament '+i,startDate:'2027-02-01',endDate:'2027-02-07',superEvent:{'@id':'https://www.wtatennis.com/id/season/2027'}}))
+  const duplicate={...items[0],'@id':'https://www.wtatennis.com/tournaments/australian-open'}
+  const html=(data:unknown)=>'<script type="application/ld+json">'+JSON.stringify(data)+'</script>'
+  const parsed=parseWtaCalendar(html([...items,duplicate,items[0]]))
+  expect(parsed).toHaveLength(60)
+  expect(parsed[0].end).toBe('2027-02-08')
+  expect(() => parseWtaCalendar(html([{...items[0],startDate:'2027-02-30'},...items.slice(1)]))).toThrow()
+  expect(() => parseWtaCalendar('<script type="application/ld+json">[]</script>')).toThrow()
+})
+test('World Athletics indoor structured calendar preserves IDs and date ranges without session times', () => {
+  const results=Array.from({length:75},(_,i)=>({id:7000000+i,name:'Meeting '+i,venue:'Arena',startDate:'2027-01-09',endDate:'2027-01-10'}))
+  const html=(season:string,rows=results)=>'<script id="__NEXT_DATA__">'+JSON.stringify({props:{pageProps:{calendarEvents:{parameters:{season,competitionGroupId:3677},results:rows}}}})+'</script>'
+  expect(parseIndoorCalendar(html('2026/27'))).toHaveLength(75)
+  const event=parseIcsFeed(officialCalendarIcs(parseIndoorCalendar(html('2026/27')),'Indoor')).events[0]
+  expect(event).toMatchObject({allDay:true,startsAt:'2027-01-09T00:00:00.000Z',endsAt:'2027-01-11T00:00:00.000Z'})
+  expect(() => parseIndoorCalendar(html('2025/26'))).toThrow()
+  expect(() => parseIndoorCalendar(html('2026/27',[...results.slice(1),results[1]]))).toThrow()
 })

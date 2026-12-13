@@ -33,7 +33,12 @@ export function assessEventHealth(events, now = Date.now()) {
       providers.set(key, summary)
     }
     if (event.league_id && Number.isFinite(start) && normalizedTitle(event.title)) {
-      const key = `${canonicalLeagueId(event.league_id)}|${normalizedTitle(event.title)}|${new Date(start).toISOString()}`
+      // Parallel bracket slots can share a caption and kickoff before either team is known.
+      // Their provider match IDs identify separate slots; TBD text cannot establish duplication.
+      const unknownPairing = event.sports?.key === 'esports' && /\b(?:TBD|TBC)\s+vs\.?\s+(?:TBD|TBC)\b/i.test(event.title)
+      if (unknownPairing) add('unresolved-bracket-participants', 'warning', event)
+      const identity = unknownPairing ? `slot:${event.provider_key}:${event.provider_event_id || event.id}` : normalizedTitle(event.title)
+      const key = `${canonicalLeagueId(event.league_id)}|${identity}|${new Date(start).toISOString()}`
       const group = duplicates.get(key) ?? []
       group.push(event)
       duplicates.set(key, group)

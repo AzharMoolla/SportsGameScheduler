@@ -20,3 +20,51 @@ test('recent final results remain in the schedule and on their event page', asyn
   await page.goto(`/events/${id}`)
   await expect(page.getByLabel('Final result')).toContainText('Final: Lifecycle A 0 – Lifecycle B 14')
 })
+
+test('date-only tournament pages keep the source dates without a fake local kickoff', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('mp.onboarded', '1')
+    localStorage.setItem('mp.prefs', JSON.stringify({ timezone: 'America/Toronto', locale: 'en', hour12: true }))
+  })
+  const id = 'aaaaaaaa-2222-4444-8888-bbbbbbbbbbbb'
+  await page.route('**/rest/v1/events?*', route => route.fulfill({ json: [{
+    id, title: 'Australian Open — Tournament dates', status: 'scheduled', kind: 'tournament',
+    starts_at: '2027-01-10T00:00:00Z', starts_at_tbd: true, version: 1,
+    league_id: null, leagues: { name: 'Australian summer tennis' }, sports: { key: 'tennis' }, venues: null,
+    metadata: { starts_at_precision: 'date', ends_at: '2027-02-01T00:00:00Z' },
+  }] }))
+  await page.goto(`/events/${id}`)
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Australian Open — Tournament dates')
+  const bumper = page.locator('.event-bumper')
+  await expect(bumper).toContainText(/January 10.*31, 2027/)
+  await expect(bumper).toContainText('Time to be confirmed')
+  await expect(bumper).not.toContainText(/7:00 PM|12:00 AM|America\/Toronto|February/)
+  await expect(page.getByRole('heading', { name: /^What time is/ })).toHaveCount(0)
+  const download = page.waitForEvent('download')
+  await page.getByRole('button', { name: /Download calendar ICS/ }).click()
+  const stream = await (await download).createReadStream()
+  const chunks: Buffer[] = []
+  for await (const chunk of stream!) chunks.push(Buffer.from(chunk))
+  const ics = Buffer.concat(chunks).toString('utf8')
+  expect(ics).toContain('DTSTART;VALUE=DATE:20270110')
+  expect(ics).not.toContain('BEGIN:VALARM')
+})
+
+test('an exact midnight UTC kickoff is shown once in local time and verified penalties remain visible', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('mp.onboarded', '1')
+    localStorage.setItem('mp.prefs', JSON.stringify({ timezone: 'America/Toronto', locale: 'en', hour12: true }))
+  })
+  const id = 'aaaaaaaa-3333-4444-8888-bbbbbbbbbbbb'
+  await page.route('**/rest/v1/events?*', route => route.fulfill({ json: [{
+    id, title: 'Final A vs Final B', status: 'finished', kind: 'match',
+    starts_at: '2026-12-14T00:00:00Z', starts_at_tbd: false, version: 1,
+    league_id: null, leagues: { name: 'Cup final' }, sports: { key: 'soccer' }, venues: null,
+    metadata: { result: { home_score: 0, away_score: 0, home_penalties: 2, away_penalties: 4, home_team: 'Final A', away_team: 'Final B' } },
+  }] }))
+  await page.goto(`/events/${id}`)
+  await expect(page.locator('.event-bumper')).toContainText('December 13, 2026')
+  await expect(page.locator('.event-bumper')).toContainText('7:00 PM')
+  await expect(page.getByLabel('Final result')).toContainText('Penalties: 2–4')
+  await expect(page.getByRole('heading', { name: /^What time is/ })).toHaveCount(0)
+})

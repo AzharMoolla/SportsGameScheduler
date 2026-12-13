@@ -20,6 +20,7 @@ type SourceTarget = {
   cadence_minutes: number
   payload_hash: string | null
   last_checked_at: string | null
+  events_synced_at: string | null
 }
 
 type ExistingEvent = {
@@ -27,6 +28,7 @@ type ExistingEvent = {
   title: string
   status: string
   starts_at: string | null
+  starts_at_tbd: boolean
   version: number
   payload_hash: string | null
 }
@@ -79,14 +81,14 @@ async function upsertIcsEvent(target: SourceTarget, sportId: string, event: IcsF
   if (linked?.event_id) {
     const { data } = await supabase
       .from('events')
-      .select('id, title, status, starts_at, version, payload_hash')
+      .select('id, title, status, starts_at, starts_at_tbd, version, payload_hash')
       .eq('id', linked.event_id)
       .maybeSingle()
     existing = data as ExistingEvent | null
   } else {
     const { data } = await supabase
       .from('events')
-      .select('id, title, status, starts_at, version, payload_hash')
+      .select('id, title, status, starts_at, starts_at_tbd, version, payload_hash')
       .eq('provider_key', providerKey)
       .eq('provider_event_id', externalId)
       .maybeSingle()
@@ -100,6 +102,7 @@ async function upsertIcsEvent(target: SourceTarget, sportId: string, event: IcsF
     raw_uid: event.uid,
     sequence: event.sequence,
     all_day: event.allDay,
+    starts_at_precision: event.allDay ? 'date' : 'exact',
     ends_at: event.endsAt,
     timezone: event.timezone,
     description: event.description,
@@ -107,19 +110,20 @@ async function upsertIcsEvent(target: SourceTarget, sportId: string, event: IcsF
   }
 
   if (existing) {
-    if (existing.payload_hash === eventHash) {
-      await supabase.from('events').update({ last_checked_at: checkedAt }).eq('id', existing.id)
+    if (existing.payload_hash === eventHash && existing.starts_at_tbd === event.allDay) {
+      const { error } = await supabase.from('events').update({ last_checked_at: checkedAt }).eq('id', existing.id)
+      if (error) throw error
       return { skipped: false, changed: false }
     }
 
     const nextStatus = eventStatusFromIcs(event.status)
     const visibleChange =
-      existing.title !== event.summary || existing.status !== nextStatus || existing.starts_at !== event.startsAt
+      existing.title !== event.summary || existing.status !== nextStatus || existing.starts_at !== event.startsAt || existing.starts_at_tbd !== event.allDay
     const updatePayload: Record<string, unknown> = {
       title: event.summary,
       status: nextStatus,
       starts_at: event.startsAt,
-      starts_at_tbd: false,
+      starts_at_tbd: event.allDay,
       venue_id: venueId,
       metadata,
       payload_hash: eventHash,
@@ -174,7 +178,7 @@ async function upsertIcsEvent(target: SourceTarget, sportId: string, event: IcsF
       status: eventStatusFromIcs(event.status),
       title: event.summary,
       starts_at: event.startsAt,
-      starts_at_tbd: false,
+      starts_at_tbd: event.allDay,
       visibility: 'public',
       metadata,
       payload_hash: eventHash,
@@ -210,7 +214,7 @@ Deno.serve(async (req) => {
   // weren't due yet, nothing ran even when others were overdue.
   let query = supabase
     .from('source_targets')
-    .select('id, target_key, source_type, url, sport_key, league_id, expected_name, source_confidence, dry_run, cadence_minutes, payload_hash, last_checked_at')
+    .select('id, target_key, source_type, url, sport_key, league_id, expected_name, source_confidence, dry_run, cadence_minutes, payload_hash, last_checked_at, events_synced_at')
     .eq('is_active', true)
     .order('priority', { ascending: true })
     .limit(50)
@@ -229,13 +233,23 @@ Deno.serve(async (req) => {
     try {
       const response = await fetch(fetchUrl(target.url), {
         headers: { accept: 'text/calendar, text/plain;q=0.9, */*;q=0.5' },
+        signal: AbortSignal.timeout(25000),
       })
       if (!response.ok) throw new Error(`fetch ${response.status}`)
       const text = await response.text()
       const feedHash = await sha256Hex(text)
       const parsed = parseIcsFeed(text)
+      if (!parsed.events.length) throw new Error('Empty or unrecognized calendar; existing schedule retained')
+      if (!target.dry_run && !dryRunOverride && parsed.events.some(event => !event.allDay && event.timezone !== 'UTC')) {
+        throw new Error('Floating or TZID calendar times require timezone review before activation')
+      }
 
-      if (target.payload_hash === feedHash && !dryRunOverride) {
+      if (target.payload_hash === feedHash && target.events_synced_at && !target.dry_run && !dryRunOverride) {
+        if (!target.dry_run) {
+          const { error } = await supabase.from('events').update({ last_checked_at: checkedAt })
+            .eq('provider_key', 'ics_feed').contains('metadata', { source_target_id: target.id })
+          if (error) throw error
+        }
         await supabase
           .from('source_targets')
           .update({ last_checked_at: checkedAt, last_status: `unchanged:${parsed.events.length}`, last_error: null })
@@ -292,5 +306,6 @@ Deno.serve(async (req) => {
     }
   }
 
-  return Response.json({ ok: true, processed: results.length, results })
+  const ok = results.every(result => result.status !== 'error')
+  return Response.json({ ok, processed: results.length, results }, { status: ok ? 200 : 502 })
 })

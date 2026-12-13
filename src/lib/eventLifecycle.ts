@@ -12,7 +12,9 @@ export function finalResultText(status: string, metadata?: Record<string, unknow
   const home = score(result?.home_score)
   const away = score(result?.away_score)
   if (home === null || away === null) return 'Final result awaiting provider confirmation'
-  return `Final: ${typeof result?.home_team === 'string' ? result.home_team + ' ' : ''}${home} – ${typeof result?.away_team === 'string' ? result.away_team + ' ' : ''}${away}`
+  const penaltiesHome = score(result?.home_penalties), penaltiesAway = score(result?.away_penalties)
+  const penalties = penaltiesHome !== null && penaltiesAway !== null ? ` · Penalties: ${penaltiesHome}–${penaltiesAway}` : ''
+  return `Final: ${typeof result?.home_team === 'string' ? result.home_team + ' ' : ''}${home} – ${typeof result?.away_team === 'string' ? result.away_team + ' ' : ''}${away}${penalties}`
 }
 
 export function displayedEventStatus(status: string, startsAt: Date | null, now = Date.now()): string {

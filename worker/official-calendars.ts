@@ -46,6 +46,48 @@ export function parseAustralianSummer(html: string): CalendarEvent[] {
   return events
 }
 
+
+function exactDate(value: unknown): string {
+  if (typeof value !== 'string' || !/^20\d{2}-\d{2}-\d{2}$/.test(value) || new Date(value).toISOString().slice(0,10) !== value) throw new Error('Unrecognized date-only source value')
+  return value
+}
+export function parseWtaCalendar(html: string): CalendarEvent[] {
+  const events: CalendarEvent[] = []
+  const seen = new Set<string>()
+  // The Australian adapter already owns these tournament ranges, including qualifying/opening week.
+  const australianIds = /\/tournaments\/(?:united-cup|australian-open|800\/brisbane\/2027|2096\/canberra-125\/2027|1050\/hobart\/2027|2014\/adelaide\/2027)$/
+  function visit(value: unknown) {
+    if (!value || typeof value !== 'object') return
+    const row = value as Record<string, unknown>
+    const parent = row.superEvent as Record<string, unknown> | undefined
+    if (row['@type'] === 'SportsEvent' && parent?.['@id'] === 'https://www.wtatennis.com/id/season/2027') {
+      const url = String(row['@id'])
+      if (!/^https:\/\/www\.wtatennis\.com\/tournaments\//.test(url) || typeof row.name !== 'string') throw new Error('WTA identity needs review')
+      const start = exactDate(row.startDate), end = exactDate(row.endDate)
+      if (!start.startsWith('2027-') || end < start || Date.parse(end)-Date.parse(start)>32*86400_000) throw new Error('WTA date range needs review')
+      if (!seen.has(url) && !australianIds.test(url)) events.push({uid:'wta:2027:'+url.split('/tournaments/')[1],title:text(row.name)+' · tournament dates',start,end:nextDay(end),location:'See official tournament page',url})
+      seen.add(url)
+    }
+    for (const item of Object.values(row)) if (item && typeof item === 'object') visit(item)
+  }
+  for (const match of html.matchAll(/<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)) visit(JSON.parse(match[1]))
+  if (seen.size<50 || seen.size>100 || events.length<40) throw new Error('WTA calendar changed shape; existing schedule retained')
+  return events
+}
+export function parseIndoorCalendar(html: string): CalendarEvent[] {
+  const raw = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/)?.[1]
+  if (!raw) throw new Error('World Athletics calendar missing structured data')
+  const calendar = JSON.parse(raw).props?.pageProps?.calendarEvents
+  if (calendar?.parameters?.season !== '2026/27' || calendar.parameters.competitionGroupId !== 3677 || !Array.isArray(calendar.results) || calendar.results.length<70 || calendar.results.length>150) throw new Error('Indoor calendar season/shape needs review')
+  const events: CalendarEvent[] = calendar.results.map((row: {id:number;name:string;venue:string;startDate:string;endDate:string}) => {
+    const start=exactDate(row.startDate),end=exactDate(row.endDate)
+    if (!Number.isSafeInteger(row.id) || !row.name || !row.venue || start<'2026-12-01' || start>'2027-04-01' || end<start || Date.parse(end)-Date.parse(start)>7*86400_000) throw new Error('Indoor event identity/dates need review')
+    return {uid:'wa-indoor:'+row.id,title:text(row.name)+' · meeting dates',start,end:nextDay(end),location:text(row.venue),url:'https://worldathletics.org/competition/calendar-results/results/'+row.id}
+  })
+  if (new Set(events.map(event=>event.uid)).size !== events.length) throw new Error('Indoor source contains duplicate identities')
+  return events
+}
+
 const escapeIcs = (value: string) => value.replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/;/g,'\\;').replace(/,/g,'\\,')
 function fold(line: string) {
   const encoder = new TextEncoder(); const lines: string[] = []; let current = ''
@@ -60,6 +102,8 @@ export function officialCalendarIcs(events: CalendarEvent[], title: string, now 
 
 export async function officialCalendarResponse(pathname: string, request: Request, ctx?: {waitUntil: (promise: Promise<unknown>) => void}): Promise<Response | null> {
   const configs = {
+    '/calendars/wta-2027.ics': {url:'https://www.wtatennis.com/tournaments?status=all&year=2027',title:'WTA tournament dates 2027',parse:parseWtaCalendar},
+    '/calendars/world-athletics-indoor-2027.ics': {url:'https://worldathletics.org/competitions/world-athletics-indoor-tour',title:'World Athletics Indoor Tour dates 2026/27',parse:parseIndoorCalendar},
     '/calendars/diamond-league.ics': {url:'https://www.diamondleague.com/calendar/',title:'Diamond League dates',parse:parseDiamondCalendar},
     '/calendars/australian-tennis-2027.ics': {url:'https://ausopen.com/articles/news/australian-summer-tennis-calendar-locked-2027',title:'Australian summer tennis dates 2027',parse:parseAustralianSummer},
   }
@@ -73,7 +117,7 @@ export async function officialCalendarResponse(pathname: string, request: Reques
     const source = await fetch(config.url,{headers:{'User-Agent':'SilboSportsCalendar/1.0 (+https://silbosports.com/about)'},signal:AbortSignal.timeout(15000)})
     if (!source.ok) throw new Error('Official calendar unavailable')
     const html = await source.text()
-    if (html.length > 2_000_000) throw new Error('Official calendar exceeded its size budget')
+    if (html.length > 4_000_000) throw new Error('Official calendar exceeded its size budget')
     const events = config.parse(html)
     const response = new Response(officialCalendarIcs(events,config.title),{headers:{'Content-Type':'text/calendar; charset=utf-8','Cache-Control':'public, max-age=21600','X-Robots-Tag':'noindex','X-Silbo-Source':config.url}})
     if (cache && ctx) ctx.waitUntil(cache.put(key,response.clone()).catch(() => {}))
