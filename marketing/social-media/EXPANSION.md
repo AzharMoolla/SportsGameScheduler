@@ -5,7 +5,7 @@ The owner requested investigation and groundwork for Bluesky, Threads, Mastodon 
 | Destination | Fit and integration | Next prerequisite |
 | --- | --- | --- |
 | X | Verified `@SilboSports`; dedicated Buffer pipeline | Real draft acceptance, then separately accepted public scheduling |
-| Bluesky | Buffer supports text/image posts; reuse the generated PNG and bounded Bluesky caption | Owner-controlled account and Buffer connection |
+| Bluesky | Owner connected `silbosports.bsky.social` to dedicated Buffer; independent draft job reuses the generated PNG and bounded caption | Secure credential replacement and real draft acceptance |
 | Threads | Official API supports text/image/video/carousels; use Buffer's approved integration rather than another custom Meta app | Owner-controlled Threads account and Buffer connection |
 | Mastodon | Official status/media API supports publishing; server-specific bot/advertising rules must be checked, and identify an automated account appropriately | Choose an instance that permits this feed, create the account, then connect |
 | Discord | HTTP slash-command bot backed by the same public schedule search; local Discord timestamps adapt to the viewer | Owner's Discord application/public key and test guild, then signed endpoint/deployment/install acceptance |
