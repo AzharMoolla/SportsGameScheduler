@@ -257,7 +257,8 @@ export function EventDetailPage() {
 
 function EventNotes({ event }: { event: NonNullable<ReturnType<typeof useEvent>['event']> }) {
   const facts = [
-    event.kind ? ['Format', readableFact(event.kind)] : null,
+    // An all-day source calendar does not establish an individual match format.
+    event.kind && event.metadata.all_day !== true ? ['Format', readableFact(event.kind)] : null,
     factFromMetadata(event.metadata, 'season', 'Season'),
     factFromMetadata(event.metadata, 'round', 'Round'),
   ].filter((fact): fact is [string, string] => Boolean(fact && fact[1]))

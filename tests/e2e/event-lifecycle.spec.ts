@@ -31,7 +31,7 @@ test('date-only tournament pages keep the source dates without a fake local kick
     id, title: 'Australian Open — Tournament dates', status: 'scheduled', kind: 'tournament',
     starts_at: '2027-01-10T00:00:00Z', starts_at_tbd: true, version: 1,
     league_id: null, leagues: { name: 'Australian summer tennis' }, sports: { key: 'tennis' }, venues: null,
-    metadata: { starts_at_precision: 'date', ends_at: '2027-02-01T00:00:00Z' },
+    metadata: { all_day: true, starts_at_precision: 'date', ends_at: '2027-02-01T00:00:00Z' },
   }] }))
   await page.goto(`/events/${id}`)
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Australian Open — Tournament dates')
@@ -40,6 +40,7 @@ test('date-only tournament pages keep the source dates without a fake local kick
   await expect(bumper).toContainText('Time to be confirmed')
   await expect(bumper).not.toContainText(/7:00 PM|12:00 AM|America\/Toronto|February/)
   await expect(page.getByRole('heading', { name: /^What time is/ })).toHaveCount(0)
+  await expect(page.getByRole('heading', { name: 'Event details', exact: true })).toHaveCount(0)
   const download = page.waitForEvent('download')
   await page.getByRole('button', { name: /Download calendar ICS/ }).click()
   const stream = await (await download).createReadStream()
