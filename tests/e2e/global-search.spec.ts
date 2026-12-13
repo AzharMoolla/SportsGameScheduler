@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test'
+import AxeBuilder from '@axe-core/playwright'
 
 test('global search opens, finds date-only fixtures, navigates with keyboard and fits narrow screens', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('mp.onboarded', '1'))
@@ -20,6 +21,8 @@ test('global search opens, finds date-only fixtures, navigates with keyboard and
   await expect(result).toBeVisible()
   await expect(result).toContainText('Jan 7')
   await expect(result).toContainText('Time TBD')
+  const accessibility = await new AxeBuilder({ page }).include('#global-schedule-search').analyze()
+  expect(accessibility.violations).toEqual([])
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
   await field.press('Escape')
   await expect(page.getByRole('button', { name: 'Search sports schedules', exact: true })).toBeFocused()

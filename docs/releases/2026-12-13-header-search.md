@@ -7,3 +7,7 @@ Search opens in a gently animated modal with a pill field and separate rounded f
 Validation: 262 unit tests, lint and strict production build passed. Focused browser coverage checks search navigation, date-only dates, Escape/focus restoration, focus cycling, reduced-effects blur removal and widths 320/768/1024/1440. Light-mode desktop and 320px real-result screenshots inspected. The previous CI SEO test referenced a removed footer Home link; it now uses the visible brand home link.
 
 This interface release does not close the remaining data, OS notification visibility or public checkout readiness gates. Official calendar adapters are a separate workstream; publishing their endpoints alone does not populate the database.
+
+Production Worker: 9d63eaf1-2318-4423-b5cb-a6e9fec57113. Source a6c7e8a is pushed to main and the working branch. Live HTTP 200, real Toronto result navigation, animated dismissal and restored background interactivity pass. All three focused mobile checks pass. Local full desktop run: 107 pass, one intentional mobile-only skip and one headless Chromium GPU/browser crash; all seven search/loaded-contrast checks subsequently pass in a single-worker run. Hosted CI is checked separately.
+
+Hosted CI49161021142 passed for a6c7e8a. Additional open-modal accessibility inspection found result wrapper list semantics; wrappers now use presentation roles so the listbox owns its options correctly. The permanent search browser test now runs axe on the open panel, including loaded results.
