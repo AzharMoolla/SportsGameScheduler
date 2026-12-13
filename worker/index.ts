@@ -19,6 +19,7 @@
 
 import { canonicalLeagueId, expandLeagueIds } from '../supabase/functions/_shared/league-identity'
 import { sportsEventSchema } from '../supabase/functions/_shared/sports-event'
+import { officialCalendarResponse } from './official-calendars'
 import { PUBLIC_STATIC_PATHS, PRIVATE_PATH, ENTITY_PATH, sitemapXml, readableSummary, articleHtml } from '../scripts/seo-policy'
 
 interface Env {
@@ -105,6 +106,10 @@ export default {
 
     if (request.method === 'GET' || request.method === 'HEAD') {
       const { pathname } = requestUrl
+      if (pathname.startsWith('/calendars/')) {
+        const calendar = await officialCalendarResponse(pathname,request,ctx)
+        if (calendar) return calendar
+      }
       if (pathname.length > 1 && pathname.endsWith('/')) {
         requestUrl.pathname = pathname.replace(/\/+$/, '')
         return Response.redirect(requestUrl.toString(), 308)

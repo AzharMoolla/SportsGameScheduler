@@ -1,0 +1,84 @@
+type CalendarEvent = { uid: string; title: string; start: string; end: string; location: string; url: string }
+const months = ['january','february','march','april','may','june','july','august','september','october','november','december']
+const text = (html: string) => html.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&#(?:160|xA0);|&nbsp;/gi, ' ').replace(/\s+/g, ' ').trim()
+function date(year: number, month: string, day: number) {
+  const index = months.findIndex(name => name.startsWith(month.toLowerCase()))
+  if (index < 0 || day < 1 || day > 31) throw new Error('Unrecognized calendar date')
+  const value = new Date(Date.UTC(year, index, day))
+  if (value.getUTCMonth() !== index) throw new Error('Invalid calendar date')
+  return value.toISOString().slice(0,10)
+}
+const nextDay = (value: string) => new Date(Date.parse(value) + 86400_000).toISOString().slice(0,10)
+
+export function parseDiamondCalendar(html: string): CalendarEvent[] {
+  const year = Number(html.match(/Calendar (20\d{2})/)?.[1])
+  if (year < 2026 || year > 2035 || !year) throw new Error('Unrecognized Diamond League season')
+  const events: CalendarEvent[] = []
+  for (const match of html.matchAll(/<a\b[^>]*href="(https?:\/\/([a-z]+)\.diamondleague\.com\/?)[^"]*"[^>]*>([\s\S]*?)<\/a>/g)) {
+    const body = match[3]
+    const day = body.match(/>(\d{1,2})(?:[–-](\d{1,2}))?\s+(May|June|July|August|September|October)<\/span>/i)
+    const city = body.match(/>\s*([^<>]+\([A-Z]{3}\))\s*<\/span>/)?.[1]?.trim()
+    if (!day || !city) continue
+    const start = date(year,day[3],Number(day[1]))
+    const end = nextDay(date(year,day[3],Number(day[2] ?? day[1])))
+    if (events.some(event => event.uid.endsWith(`:${match[2]}`))) continue
+    events.push({ uid: `diamond-league:${year}:${match[2]}`, title: `Diamond League · ${city}`, start,end,location:city,url:match[1].replace(/^http:/,'https:') })
+  }
+  if (events.length !== 15) throw new Error('Diamond League calendar changed shape; review before importing')
+  return events
+}
+
+export function parseAustralianSummer(html: string): CalendarEvent[] {
+  if (!/<title>[^<]*2027/i.test(html)) throw new Error('Unrecognized Australian tennis season')
+  const expected = ['United Cup','Brisbane International','Canberra International','Adelaide International','Hobart International','Australian Open']
+  const events: CalendarEvent[] = []
+  for (const match of html.matchAll(/<h6[^>]*>([^<]+)<\/h6>\s*<p[^>]*>([\s\S]*?)<\/p>/g)) {
+    const title = text(match[1])
+    if (!expected.includes(title)) continue
+    const parts = match[2].split(/<br\s*\/?>/i).map(text)
+    const dates = [...parts[0].matchAll(/(\d{1,2})(?:st|nd|rd|th)?\s+(January|February)/g)]
+    if (dates.length !== 2 || !parts[1]) throw new Error('Australian tennis date range needs review')
+    const start = date(2027,dates[0][2],Number(dates[0][1]))
+    const end = nextDay(date(2027,dates[1][2],Number(dates[1][1])))
+    events.push({uid:`australian-summer:2027:${title.toLowerCase().replace(/[^a-z]+/g,'-')}`,title:`${title} · tournament dates`,start,end,location:parts[1],url:'https://ausopen.com/articles/news/australian-summer-tennis-calendar-locked-2027'})
+  }
+  if (events.length !== expected.length || new Set(events.map(event => event.uid)).size !== expected.length) throw new Error('Australian tennis calendar changed shape; review before importing')
+  return events
+}
+
+const escapeIcs = (value: string) => value.replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/;/g,'\\;').replace(/,/g,'\\,')
+function fold(line: string) {
+  const encoder = new TextEncoder(); const lines: string[] = []; let current = ''
+  for (const char of line) { if (encoder.encode(current + char).length > 73) { lines.push(current); current = ' ' }; current += char }
+  lines.push(current); return lines.join('\r\n')
+}
+export function officialCalendarIcs(events: CalendarEvent[], title: string, now = new Date()) {
+  const stamp = now.toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'')
+  return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Silbo Sports//Official calendar facts//EN','CALSCALE:GREGORIAN',`X-WR-CALNAME:${title}`,
+    ...events.flatMap(event => ['BEGIN:VEVENT',`UID:${event.uid}@silbosports.com`,`DTSTAMP:${stamp}`,`DTSTART;VALUE=DATE:${event.start.replaceAll('-','')}`,`DTEND;VALUE=DATE:${event.end.replaceAll('-','')}`,`SUMMARY:${escapeIcs(event.title)}`,`LOCATION:${escapeIcs(event.location)}`,`URL:${event.url}`,'DESCRIPTION:Published event dates only. Individual sessions and start times are not yet confirmed. Check the official source.','STATUS:CONFIRMED','END:VEVENT']), 'END:VCALENDAR',''].map(fold).join('\r\n')
+}
+
+export async function officialCalendarResponse(pathname: string, request: Request, ctx?: {waitUntil: (promise: Promise<unknown>) => void}): Promise<Response | null> {
+  const configs = {
+    '/calendars/diamond-league.ics': {url:'https://www.diamondleague.com/calendar/',title:'Diamond League dates',parse:parseDiamondCalendar},
+    '/calendars/australian-tennis-2027.ics': {url:'https://ausopen.com/articles/news/australian-summer-tennis-calendar-locked-2027',title:'Australian summer tennis dates 2027',parse:parseAustralianSummer},
+  }
+  const config = configs[pathname as keyof typeof configs]
+  if (!config) return null
+  const cache = typeof caches === 'undefined' ? undefined : (caches as CacheStorage & {default?: Cache}).default
+  const key = new Request(`https://silbosports.com${pathname}?adapter=1`)
+  const hit = await cache?.match(key)
+  if (hit) return new Response(request.method === 'HEAD' ? null : hit.body,hit)
+  try {
+    const source = await fetch(config.url,{headers:{'User-Agent':'SilboSportsCalendar/1.0 (+https://silbosports.com/about)'},signal:AbortSignal.timeout(15000)})
+    if (!source.ok) throw new Error('Official calendar unavailable')
+    const html = await source.text()
+    if (html.length > 2_000_000) throw new Error('Official calendar exceeded its size budget')
+    const events = config.parse(html)
+    const response = new Response(officialCalendarIcs(events,config.title),{headers:{'Content-Type':'text/calendar; charset=utf-8','Cache-Control':'public, max-age=21600','X-Robots-Tag':'noindex','X-Silbo-Source':config.url}})
+    if (cache && ctx) ctx.waitUntil(cache.put(key,response.clone()).catch(() => {}))
+    return new Response(request.method === 'HEAD' ? null : response.body,response)
+  } catch {
+    return new Response('Official calendar could not be verified. Existing schedule retained.',{status:503,headers:{'Cache-Control':'no-store','X-Robots-Tag':'noindex'}})
+  }
+}
