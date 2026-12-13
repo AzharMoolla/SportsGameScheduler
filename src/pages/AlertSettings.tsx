@@ -176,7 +176,7 @@ export function AlertSettingsPage() {
         <div className="flex items-center gap-2">
           <BellRing size={20} className="text-primary" />
           <div>
-            <h1 className="text-xl font-extrabold text-primary">Alerts</h1>
+            <h1 className="text-[clamp(1.618rem,4vw,2.618rem)] font-extrabold leading-tight text-primary">Alerts</h1>
             <p className="text-sm text-muted">
               Get a heads-up the moment a followed event's time, venue, lineup, or status changes.
             </p>
@@ -197,7 +197,7 @@ export function AlertSettingsPage() {
       <div className="flex items-center gap-2">
         <BellRing size={20} className="text-primary" />
         <div>
-          <h1 className="text-xl font-extrabold text-primary">Alerts</h1>
+          <h1 className="text-[clamp(1.618rem,4vw,2.618rem)] font-extrabold leading-tight text-primary">Alerts</h1>
           <p className="text-sm text-muted">
             Choose which schedule changes matter, and where Silbo should send them. Email goes to{' '}
             {auth.user.email ?? 'your account email'}.
@@ -249,7 +249,7 @@ export function AlertSettingsPage() {
             const pref = prefs[alertKey(label.type, label.id)]
             const on = Boolean(pref)
             return (
-              <Panel key={alertKey(label.type, label.id)} className="space-y-3"><fieldset disabled={busy} className="space-y-3">
+              <Panel key={alertKey(label.type, label.id)} className="space-y-3" style={{ borderRadius: 20, padding: 12 }}><fieldset disabled={busy} className="space-y-3">
                 <div className="flex items-center justify-between gap-3">
                   <div className="flex items-center gap-2">
                     <h3 className="font-bold">{label.name}</h3>
@@ -264,7 +264,7 @@ export function AlertSettingsPage() {
                 {on && pref && (
                   <div className="space-y-3 border-t border-primary/10 pt-3">
                     <div className="grid gap-2 sm:grid-cols-2">
-                      <label className="flex items-center justify-between gap-3 rounded-lg border border-primary/15 bg-page/45 px-3 py-2 text-sm text-ink/75">
+                      <label className="silbo-check-row has-checked:border-primary/35 flex items-center justify-between gap-3 rounded-lg border border-primary/15 bg-page/45 px-3 py-2 text-sm text-ink/75">
                         <span className="inline-flex items-center gap-2 font-semibold">
                           <Mail size={14} className="text-primary" /> Email
                         </span>
@@ -274,7 +274,7 @@ export function AlertSettingsPage() {
                           onChange={(e) => persist({ ...pref, emailEnabled: e.target.checked })}
                         />
                       </label>
-                      <label className="flex items-center justify-between gap-3 rounded-lg border border-primary/15 bg-page/45 px-3 py-2 text-sm text-ink/75">
+                      <label className="silbo-check-row has-checked:border-primary/35 flex items-center justify-between gap-3 rounded-lg border border-primary/15 bg-page/45 px-3 py-2 text-sm text-ink/75">
                         <span>
                           <span className="inline-flex items-center gap-2 font-semibold">
                             <Smartphone size={14} className="text-primary" /> Browser push
@@ -350,7 +350,7 @@ export function AlertSettingsPage() {
                         return (
                           <label
                             key={key}
-                            className="flex items-start gap-3 rounded-lg border border-primary/15 bg-page/45 px-3 py-2 text-sm text-ink/75"
+                            className="silbo-check-row has-checked:border-primary/35 flex items-start gap-3 rounded-lg border border-primary/15 bg-page/45 px-3 py-2 text-sm text-ink/75"
                           >
                             <input
                               className="mt-1"

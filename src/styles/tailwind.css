@@ -66,6 +66,40 @@
     text-rendering: optimizeLegibility;
   }
 
+  input[type='checkbox'] {
+    appearance: none;
+    display: inline-grid;
+    place-content: center;
+    flex: 0 0 auto;
+    inline-size: 1.125rem;
+    block-size: 1.125rem;
+    vertical-align: middle;
+    border: 1.5px solid color-mix(in srgb, var(--mp-text, #f4ead8) 62%, var(--mp-surface, #212622));
+    border-radius: 0.32rem;
+    background: var(--mp-surface, #212622);
+    cursor: pointer;
+    transition: border-color 160ms ease, background-color 160ms ease, box-shadow 160ms ease;
+  }
+  input[type='checkbox']::after {
+    content: '';
+    inline-size: 0.55rem;
+    block-size: 0.3rem;
+    border-left: 2px solid var(--mp-primary, #38e57d);
+    border-bottom: 2px solid var(--mp-primary, #38e57d);
+    opacity: 0;
+    transform: translateY(-0.06rem) rotate(-45deg) scale(0.55);
+    transition: opacity 140ms ease, transform 180ms cubic-bezier(.2,.75,.25,1);
+  }
+  input[type='checkbox']:checked {
+    border-color: var(--mp-primary, #38e57d);
+    background: color-mix(in srgb, var(--mp-primary, #38e57d) 12%, var(--mp-surface, #212622));
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--mp-primary, #38e57d) 12%, transparent);
+  }
+  input[type='checkbox']:checked::after { opacity: 1; transform: translateY(-0.06rem) rotate(-45deg) scale(1); }
+  input[type='checkbox']:indeterminate::after { opacity: 1; border-left: 0; block-size: 0; transform: none; }
+  input[type='checkbox']:focus-visible { outline: 2px solid var(--mp-primary, #38e57d); outline-offset: 3px; }
+  input[type='checkbox']:disabled { opacity: 0.5; cursor: not-allowed; }
+
   html[data-surface='broadcast'] {
     background: #171b18;
     color-scheme: dark;
@@ -4757,5 +4791,25 @@
   html[data-theme-switching='true'] *::before,
   html[data-theme-switching='true'] *::after {
     transition: none !important;
+  }
+  .silbo-check-row { transition: background-color 180ms ease, border-color 180ms ease; cursor: pointer; }
+  .silbo-check-row:has(input:focus-visible) { outline: 2px solid var(--mp-primary); outline-offset: 2px; }
+  .silbo-check-row:has(input:disabled) { cursor: not-allowed; }
+  .silbo-modal-panel, .silbo-floating-panel, .silbo-popover-panel, .sport-switcher-menu, .auth-popover {
+    animation: silbo-panel-enter 180ms cubic-bezier(.2,.75,.25,1) both;
+    transform-origin: top center;
+  }
+  .silbo-modal-panel { transform-origin: center; }
+  @keyframes silbo-panel-enter {
+    from { opacity: 0; transform: translateY(-6px) scale(.985); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    input[type='checkbox'], input[type='checkbox']::after, .silbo-check-row { transition: none; }
+    .silbo-modal-panel, .silbo-floating-panel, .silbo-popover-panel, .sport-switcher-menu, .auth-popover { animation: none; }
+  }
+  @media (forced-colors: active) {
+    input[type='checkbox'] { appearance: auto; }
+    input[type='checkbox']::after { display: none; }
   }
 }

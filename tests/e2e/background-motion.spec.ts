@@ -7,8 +7,8 @@ test.beforeEach(async ({ page }) => {
   })
 })
 
-test('published page roles have their own venue art without review controls', async ({ page }) => {
-  for (const [path, background] of [['/', '02'], ['/explore', '04'], ['/sports/combat', '05'], ['/sports/soccer', '04'], ['/my-schedule', '06'], ['/exports', '06'], ['/privacy', '06']]) {
+for (const [path, background] of [['/', '02'], ['/explore', '04'], ['/sports/combat', '05'], ['/sports/soccer', '04'], ['/my-schedule', '06'], ['/exports', '06'], ['/privacy', '06']]) {
+  test(`${path} has its own venue art without review controls`, async ({ page }) => {
     await page.goto(path)
     const art = page.locator('.venue-background-art')
     await expect(art).toHaveAttribute('data-background', background)
@@ -22,8 +22,8 @@ test('published page roles have their own venue art without review controls', as
     expect(await page.locator('.broadcast-air').evaluate(el => getComputedStyle(el, '::after').backgroundImage)).toBe('none')
     await expect(page.locator('main')).toBeVisible()
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
-  }
-})
+  })
+}
 
 test('home scroll neon hands off in both surfaces and stops for reduced motion', async ({ page }, testInfo) => {
   if (testInfo.project.name.startsWith('desktop')) await page.setViewportSize({ width: 1920, height: 1080 })
