@@ -15,6 +15,8 @@ export type FeedEvent = {
   updated_at: string
   version: number
   status: string
+  /** Retire an old duplicate UID without claiming the sporting event was cancelled. */
+  withdrawn_duplicate?: boolean
   venue_name?: string | null
   sport_key?: string | null
   league_name?: string | null
@@ -161,7 +163,7 @@ export function eventToVevent(event: FeedEvent, options: RenderOptions = {}): st
   const meta = event.sport_key ? SPORT_META[event.sport_key] : undefined
   // STATUS:CANCELLED rendering varies wildly across clients (some strike through, some ignore
   // it) — say it in the title so a cancellation is unmissable everywhere.
-  const baseTitle = cancelled ? `Cancelled: ${event.title}` : event.title
+  const baseTitle = event.withdrawn_duplicate ? `Duplicate removed: ${event.title}` : cancelled ? `Cancelled: ${event.title}` : event.title
   const summary = meta ? `${meta.emoji} ${baseTitle}` : baseTitle
 
   const categories = [meta?.label, event.league_name].filter(Boolean) as string[]

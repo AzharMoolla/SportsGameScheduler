@@ -107,6 +107,7 @@ export async function findCandidateEvent(db: SupabaseClient, search: CandidateSe
     .from('events')
     .select('id, title, status, starts_at, version, payload_hash, provider_key, provider_event_id, league_id, venue_id, metadata')
     .eq('sport_id', search.sportId)
+    .is('canonical_event_id', null)
     .gte('starts_at', from)
     .lte('starts_at', to)
     .neq('visibility', 'private')

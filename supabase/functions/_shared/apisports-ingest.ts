@@ -33,7 +33,7 @@ export async function ingestApiSportsGames(db:SupabaseClient,endpoint:string,spo
   const competitorMap=new Map(competitors.map(row=>[row.provider_competitor_id,row.id]))
   const from=new Date(Date.parse(`${date}T00:00:00Z`)-12*3600000).toISOString()
   const to=new Date(Date.parse(`${date}T00:00:00Z`)+36*3600000).toISOString()
-  const existing=check(await db.from('events').select('*').eq('sport_id',sport.id).eq('visibility','public').is('custom_league_id',null)
+  const existing=check(await db.from('events').select('*').eq('sport_id',sport.id).eq('visibility','public').is('canonical_event_id',null).is('custom_league_id',null)
     .in('provider_key',['thesportsdb','apisports','pandascore','openf1','apisports_f1','ics'])
     .gte('starts_at',from).lte('starts_at',to).limit(1000))??[]
   if(existing.length===1000) throw new Error('Candidate window needs pagination before importing')

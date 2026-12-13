@@ -1,6 +1,7 @@
 import type { SupabaseClient } from '@supabase/supabase-js'
 import type { Follow, Preferences } from '../lib/store'
 import { canonicalFollow, expandLeagueIds } from '../lib/leagueIdentity'
+import { loadEventIdentities, eventIdentityIds } from '../lib/eventIdentity'
 
 // Server-side persistence for follows + preferences. The app keeps working fully offline on
 // localStorage (see store.ts); when a user signs in, these helpers mirror DB-eligible follows
@@ -20,6 +21,7 @@ function sameFollow(a: Follow, b: Follow): boolean {
 }
 
 export async function loadRemoteFollows(supabase: SupabaseClient, userId: string): Promise<Follow[]> {
+  await loadEventIdentities(supabase)
   const { data, error } = await supabase
     .from('user_follows')
     .select('target_type, target_id, intent')
@@ -33,6 +35,7 @@ export async function loadRemoteFollows(supabase: SupabaseClient, userId: string
 }
 
 export async function pushFollow(supabase: SupabaseClient, userId: string, follow: Follow): Promise<void> {
+  await loadEventIdentities(supabase)
   follow = canonicalFollow(follow)
   if (!isDbFollow(follow)) return
   const { error } = await supabase.from('user_follows').upsert(
@@ -43,13 +46,14 @@ export async function pushFollow(supabase: SupabaseClient, userId: string, follo
 }
 
 export async function removeFollow(supabase: SupabaseClient, userId: string, follow: Follow): Promise<void> {
+  await loadEventIdentities(supabase)
   if (!isDbFollow(follow)) return
   const { error } = await supabase
     .from('user_follows')
     .delete()
     .eq('user_id', userId)
     .eq('target_type', follow.targetType)
-    .in('target_id', follow.targetType === 'league' ? expandLeagueIds([follow.targetId]) : [follow.targetId])
+    .in('target_id', follow.targetType === 'league' ? expandLeagueIds([follow.targetId]) : follow.targetType === 'event' ? eventIdentityIds(follow.targetId) : [follow.targetId])
     .eq('intent', follow.intent)
   if (error) throw error
 }
@@ -62,6 +66,7 @@ export async function mergeFollowsOnSignIn(
   localFollows: Follow[],
 ): Promise<Follow[]> {
   const remote = await loadRemoteFollows(supabase, userId)
+  localFollows = [...new Map(localFollows.map(canonicalFollow).map(f => [`${f.targetType}:${f.targetId}:${f.intent}`, f])).values()]
   const localDbEligible = localFollows.filter(isDbFollow)
   const localOnly = localDbEligible.filter((l) => !remote.some((r) => sameFollow(r, l)))
   if (localOnly.length) {

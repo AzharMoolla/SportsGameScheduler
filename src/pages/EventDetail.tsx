@@ -35,7 +35,7 @@ const STATUS_TONE: Record<string, 'secondary' | 'muted' | 'warning'> = {
 export function EventDetailPage() {
   const { eventId } = useParams()
   const { prefs, toggleFollow, followedLeagueIds, followedCompetitorIds, followedEventIds } = useAppState()
-  const { event, loading, configured } = useEvent(eventId, true)
+  const { event, loading, configured, error } = useEvent(eventId, true)
 
   useDocumentMeta({
     title: event ? `${event.title} — when & where to watch | Silbo Sports` : 'Event — Silbo Sports',
@@ -76,6 +76,7 @@ export function EventDetailPage() {
   }
 
   if (!event) {
+    if (error) return <EmptyState title="Could not refresh this event" body={error} />
     return (
       <EmptyState title={t('event.notFoundTitle', undefined, prefs.locale)} body={t('event.notFoundBody', undefined, prefs.locale)}>
         <Link to="/my-schedule">

@@ -136,6 +136,11 @@ export default {
         idFrom(pathname, 'teams', 'team') ??
         idFrom(pathname, 'sports', 'sport')
       if (entity) {
+        if (entity.kind === 'event') {
+          const rows = await supabaseSelect<{ canonical_event_id: string | null }>(env, `events?id=eq.${encodeURIComponent(entity.id)}&visibility=eq.public&select=canonical_event_id&limit=1`).catch(() => null)
+          const canonical = rows?.[0]?.canonical_event_id
+          if (canonical) return Response.redirect(`${ORIGIN}/events/${canonical}`, 308)
+        }
         if (entity.kind === 'league' && canonicalLeagueId(entity.id) !== entity.id) {
           requestUrl.pathname = `/leagues/${canonicalLeagueId(entity.id)}`
           return Response.redirect(requestUrl.toString(), 308)
@@ -294,7 +299,7 @@ async function upcomingEvents(env: Env, filter: string, extraSelect = ''): Promi
   const nowIso = new Date(Date.now() - 3 * 3600_000).toISOString()
   const path =
     `events?select=${LIST_SELECT}${extraSelect}&${filter}` +
-    `&visibility=eq.public&status=neq.finished&starts_at=gte.${nowIso}&order=starts_at.asc&limit=24`
+    `&visibility=eq.public&canonical_event_id=is.null&status=neq.finished&starts_at=gte.${nowIso}&order=starts_at.asc&limit=24`
   return (await supabaseSelect<ListEventRow>(env, path)) ?? []
 }
 

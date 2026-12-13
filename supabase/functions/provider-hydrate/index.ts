@@ -1,4 +1,5 @@
 import { authorizeMaintenance } from '../_shared/maintenance-auth.ts'
+import { preserveFinalResult } from '../_shared/result-state.ts'
 import { mergeCombatEnrichment } from '../_shared/combat-enrichment.ts'
 import { theSportsDbStartsAt } from '../_shared/thesportsdb-time.ts'
 // Paced TheSportsDB hydrator (MP3 data-source work; plan Objective 4).
@@ -319,7 +320,7 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
   for (const ev of raw) {
     if (!ev.idEvent) continue
     const { iso, tbd } = startsAtFor(ev, ctx.sportKey)
-    const status = normalizeStatus(ev.strStatus ?? ev.strPostponed)
+    const incomingStatus = normalizeStatus(ev.strStatus ?? ev.strPostponed)
     const title = ev.strEvent ?? `${ev.strHomeTeam ?? ''} vs ${ev.strAwayTeam ?? ''}`.trim()
     const prior = existing.get(ev.idEvent)
     const inferred = inferredCombatByEvent.get(ev.idEvent)
@@ -328,10 +329,11 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
     const validScore = (value: string | null | undefined) => value != null && /^\d+(?:\.\d+)?$/.test(String(value)) ? Number(value) : null
     const homeScore = validScore(ev.intHomeScore)
     const awayScore = validScore(ev.intAwayScore)
-    const metadata = { round: ev.intRound ?? null, season: ev.strSeason ?? null, source: 'thesportsdb', starts_at_precision: tbd ? 'date' : 'exact',
-      ...(status === 'finished' || homeScore !== null || awayScore !== null ? { result: {
+    const incomingMetadata = { round: ev.intRound ?? null, season: ev.strSeason ?? null, source: 'thesportsdb', starts_at_precision: tbd ? 'date' : 'exact',
+      ...(incomingStatus === 'finished' || homeScore !== null || awayScore !== null ? { result: {
         home_score: homeScore, away_score: awayScore, home_team: ev.strHomeTeam ?? null, away_team: ev.strAwayTeam ?? null,
       } } : {}) }
+    const { status, metadata } = preserveFinalResult(prior, incomingStatus, incomingMetadata)
     const checkedAt = new Date().toISOString()
     const hash = await payloadHash({
       title,

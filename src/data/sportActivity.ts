@@ -19,7 +19,7 @@ async function loadActivity(): Promise<ActivityEvent[]> {
     for (let offset = 0; offset < 3000; offset += 1000) {
       const { data, error } = await client.from('events')
         .select('id,title,starts_at,starts_at_tbd,status,metadata,sports(key),leagues(name)')
-        .eq('visibility', 'public').not('status', 'in', '(finished,cancelled,postponed)')
+        .eq('visibility', 'public').is('canonical_event_id', null).not('status', 'in', '(finished,cancelled,postponed)')
         .gte('starts_at', new Date(now - 3 * 3600000).toISOString())
         .lte('starts_at', new Date(now + 28 * DAY).toISOString())
         .order('starts_at').order('id').range(offset, offset + 999)

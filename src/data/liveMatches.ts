@@ -46,7 +46,7 @@ async function fetchLiveMatches(): Promise<{ matches: Match[]; source: MatchSour
     )
     .eq('leagues.provider_key', WORLD_CUP_PROVIDER_KEY)
     .eq('leagues.provider_league_id', WORLD_CUP_PROVIDER_LEAGUE_ID)
-    .eq('visibility', 'public')
+    .eq('visibility', 'public').is('canonical_event_id', null)
     // Confirmed-team matches only (placeholder knockout slots have no competitors yet).
     .not('home_competitor_id', 'is', null)
     .not('away_competitor_id', 'is', null)

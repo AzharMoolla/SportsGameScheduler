@@ -1,3 +1,4 @@
+import { canonicalEventId, loadEventIdentities } from '../lib/eventIdentity'
 import { scheduleVisibilityFilter } from '../lib/eventLifecycle'
 import { canonicalLeagueId, expandLeagueIds } from '../lib/leagueIdentity'
 import { isUnconfirmedMidnightPlaceholder } from '../../supabase/functions/_shared/thesportsdb-time'
@@ -198,7 +199,7 @@ export function useSportSchedule(canonicalSportKey: string): SportSchedule {
               'id, title, starts_at, starts_at_tbd, provider_key, status, kind, metadata, league_id, updated_at, venues(name), leagues(name, logo_url), sports!inner(key)',
             )
             .eq('sports.key', canonicalSportKey)
-            .eq('visibility', 'public')
+            .eq('visibility', 'public').is('canonical_event_id', null)
             .or(visibilityFilter)
             .order('starts_at', { ascending: true })
             .limit(250),
@@ -389,9 +390,10 @@ export function useMyEvents(
       const byId = new Map<string, LiveEvent>()
 
       try {
+        await loadEventIdentities(supabase)
         if (savedEventIds.length) {
           // Explicit saves remain accessible as archive records after ordinary listings expire.
-          const rows = await retryRead(() => supabase.from('events').select(MY_EVENT_SELECT).in('id', savedEventIds).eq('visibility', 'public').order('starts_at')) as unknown as MyEventRow[] | null
+          const rows = await retryRead(() => supabase.from('events').select(MY_EVENT_SELECT).in('id', savedEventIds.map(canonicalEventId)).eq('visibility', 'public').is('canonical_event_id', null).order('starts_at')) as unknown as MyEventRow[] | null
           for (const row of rows ?? []) byId.set(row.id, mapMyEvent(row))
         }
         if (leagueIds.length) {
@@ -400,7 +402,7 @@ export function useMyEvents(
               .from('events')
               .select(MY_EVENT_SELECT)
               .in('league_id', expandLeagueIds(leagueIds))
-              .eq('visibility', 'public')
+              .eq('visibility', 'public').is('canonical_event_id', null)
 
               .or(visibilityFilter)
               .order('starts_at', { ascending: true })
@@ -413,14 +415,14 @@ export function useMyEvents(
           const links = (await retryRead(() =>
             supabase.from('event_competitors').select('event_id').in('competitor_id', competitorIds),
           )) as { event_id: string }[] | null
-          const eventIds = [...new Set((links ?? []).map((l) => l.event_id))]
+          const eventIds = [...new Set((links ?? []).map((l) => canonicalEventId(l.event_id)))]
           for (let i = 0; i < eventIds.length; i += 200) {
             const data = (await retryRead(() =>
               supabase
                 .from('events')
                 .select(MY_EVENT_SELECT)
                 .in('id', eventIds.slice(i, i + 200))
-                .eq('visibility', 'public')
+                .eq('visibility', 'public').is('canonical_event_id', null)
 
                 .or(visibilityFilter)
                 .order('starts_at', { ascending: true }),
@@ -490,9 +492,9 @@ export type EventDetail = LiveEvent & {
 }
 
 // Full single-event read for the event detail page (the target of calendar "View" links).
-export function useEvent(eventId: string | undefined, liveUpdates = false): { event: EventDetail | null; loading: boolean; configured: boolean } {
+export function useEvent(eventId: string | undefined, liveUpdates = false): { event: EventDetail | null; loading: boolean; configured: boolean; error?: string } {
   const [revision, setRevision] = useState(0)
-  const [state, setState] = useState<{ forKey: string; event: EventDetail | null; configured: boolean }>({
+  const [state, setState] = useState<{ forKey: string; event: EventDetail | null; configured: boolean; error?: string }>({
     forKey: 'init',
     event: null,
     configured: true,
@@ -518,26 +520,28 @@ export function useEvent(eventId: string | undefined, liveUpdates = false): { ev
         setState({ forKey: key, event: null, configured: false })
         return
       }
+      await loadEventIdentities(supabase)
+      const resolvedEventId = canonicalEventId(eventId)
       const [{ data: row }, { data: comps }, { data: casts }, boutsRes] = await Promise.all([
         supabase
           .from('events')
           .select(
             'id, title, starts_at, starts_at_tbd, provider_key, status, league_id, kind, metadata, venues(name, city, country), sports(key), leagues(name)',
           )
-          .eq('id', eventId)
+          .eq('id', resolvedEventId)
           .maybeSingle(),
         supabase
           .from('event_competitors')
           .select('role, position, competitors(id, name, country, kind, logo_url)')
-          .eq('event_id', eventId)
+          .eq('event_id', resolvedEventId)
           .order('position', { ascending: true }),
-        supabase.from('broadcasts').select('country, channel, stream_url, kind, source_key, last_checked_at').eq('event_id', eventId),
+        supabase.from('broadcasts').select('country, channel, stream_url, kind, source_key, last_checked_at').eq('event_id', resolvedEventId),
         supabase
           .from('event_bouts')
           .select(
             'id, bout_order, weight_class, red_corner_competitor_id, blue_corner_competitor_id, scheduled_rounds, est_start_window, status, metadata',
           )
-          .eq('event_id', eventId)
+          .eq('event_id', resolvedEventId)
           .order('bout_order', { ascending: true, nullsFirst: false }),
       ])
       if (cancelled) return
@@ -659,7 +663,7 @@ export function useEvent(eventId: string | undefined, liveUpdates = false): { ev
           broadcasts,
         },
       })
-    })
+    }).catch(() => { if (!cancelled) setState(previous => ({ ...previous, forKey: key, event: previous.forKey === key ? previous.event : null, error: 'Please check your connection and reload. Your saved schedule is preserved.' })) })
 
     return () => {
       cancelled = true
@@ -667,7 +671,7 @@ export function useEvent(eventId: string | undefined, liveUpdates = false): { ev
   }, [eventId, revision])
 
   const loading = state.forKey !== (eventId ?? '')
-  return { event: loading ? null : state.event, loading, configured: state.configured }
+  return { event: loading ? null : state.event, loading, configured: state.configured, error: state.error }
 }
 
 function parsePostgresRange(range: string | null): [Date | null, Date | null] {
@@ -715,7 +719,7 @@ export function useLeague(leagueId: string | undefined): {
           .from('events')
           .select(MY_EVENT_SELECT)
           .in('league_id', expandLeagueIds([leagueId]))
-          .eq('visibility', 'public')
+          .eq('visibility', 'public').is('canonical_event_id', null)
 
           .or(visibilityFilter)
           .order('starts_at', { ascending: true })
@@ -755,8 +759,9 @@ export function useCompetitor(competitorId: string | undefined): {
   events: LiveEvent[]
   loading: boolean
   configured: boolean
+  error?: string
 } {
-  const [state, setState] = useState<{ forKey: string; competitor: CompetitorInfo | null; events: LiveEvent[]; configured: boolean }>({
+  const [state, setState] = useState<{ forKey: string; competitor: CompetitorInfo | null; events: LiveEvent[]; configured: boolean; error?: string }>({
     forKey: 'init',
     competitor: null,
     events: [],
@@ -788,8 +793,9 @@ export function useCompetitor(competitorId: string | undefined): {
       }
       const c = row as unknown as { id: string; name: string; country: string | null; logo_url: string | null; kind: string; sports: { key: string } | null }
 
+      await loadEventIdentities(supabase)
       const { data: links } = await supabase.from('event_competitors').select('event_id').eq('competitor_id', competitorId)
-      const eventIds = [...new Set((links ?? []).map((l) => l.event_id as string))]
+      const eventIds = [...new Set((links ?? []).map((l) => canonicalEventId(l.event_id as string)))]
       const visibilityFilter = scheduleVisibilityFilter()
       const byId = new Map<string, LiveEvent>()
       for (let i = 0; i < eventIds.length; i += 200) {
@@ -797,7 +803,7 @@ export function useCompetitor(competitorId: string | undefined): {
           .from('events')
           .select(MY_EVENT_SELECT)
           .in('id', eventIds.slice(i, i + 200))
-          .eq('visibility', 'public')
+          .eq('visibility', 'public').is('canonical_event_id', null)
 
           .or(visibilityFilter)
           .order('starts_at', { ascending: true })
@@ -811,14 +817,14 @@ export function useCompetitor(competitorId: string | undefined): {
         competitor: { id: c.id, name: c.name, sportKey: c.sports?.key ?? null, country: c.country, logoUrl: approvedSportsImage(c.logo_url, c.name), kind: c.kind },
         events,
       })
-    })
+    }).catch(() => { if (!cancelled) setState(previous => ({ ...previous, forKey: key, competitor: previous.forKey === key ? previous.competitor : null, events: previous.forKey === key ? previous.events : [], error: 'Check your connection and reload to refresh this schedule.' })) })
     return () => {
       cancelled = true
     }
   }, [competitorId])
 
   const loading = state.forKey !== (competitorId ?? '')
-  return { competitor: loading ? null : state.competitor, events: loading ? [] : state.events, loading, configured: state.configured }
+  return { competitor: loading ? null : state.competitor, events: loading ? [] : state.events, loading, configured: state.configured, error: state.error }
 }
 
 export type LeagueTeam = { id: string; name: string; country: string | null }

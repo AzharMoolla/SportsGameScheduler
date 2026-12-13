@@ -505,7 +505,7 @@ async function fetchDbRoutes() {
     supabase
       .from('events')
       .select('id, title, starts_at, starts_at_tbd, status, kind, league_id, leagues(name), sports(key), venues(name, city, country)')
-      .eq('visibility', 'public')
+      .eq('visibility', 'public').is('canonical_event_id', null)
       .gte('starts_at', nowIso)
       .order('starts_at', { ascending: true })
       .limit(600),

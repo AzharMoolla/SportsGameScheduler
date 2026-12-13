@@ -15,6 +15,7 @@ import {
 import { getSupabaseClient, isSupabaseConfigured } from '../lib/supabase'
 import { SIGN_IN_PROVIDERS, type SignInProvider } from '../lib/authProviders'
 import { canonicalFollow } from '../lib/leagueIdentity'
+import { loadEventIdentities } from '../lib/eventIdentity'
 import {
   isDbFollow,
   mergeFollowsOnSignIn,
@@ -35,6 +36,20 @@ export function AppStateProvider({ children }: PropsWithChildren) {
   const [authReady, setAuthReady] = useState(!isSupabaseConfigured)
   const [user, setUser] = useState<User | null>(null)
   const [syncError, setSyncError] = useState('')
+
+  useEffect(() => {
+    let cancelled = false
+    getSupabaseClient().then(async db => {
+      if (!db) return
+      await loadEventIdentities(db)
+      if (!cancelled) setFollows(current => {
+        const normalized = [...new Map(current.map(canonicalFollow).map(f => [`${f.targetType}:${f.targetId}:${f.intent}`, f])).values()]
+        saveFollows(normalized)
+        return normalized
+      })
+    }).catch(() => { if (!cancelled) setSyncError('Could not refresh saved-game identities. Your device copy is preserved; reload to retry.') })
+    return () => { cancelled = true }
+  }, [])
 
   useEffect(() => {
     let mounted = true

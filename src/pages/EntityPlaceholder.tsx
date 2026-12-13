@@ -136,7 +136,7 @@ export function LeaguePage() {
 export function TeamPage() {
   const { teamId } = useParams()
   const { prefs, toggleFollow, followedCompetitorIds } = useAppState()
-  const { competitor, events, loading, configured } = useCompetitor(teamId)
+  const { competitor, events, loading, configured, error } = useCompetitor(teamId)
 
   useDocumentMeta({
     title: competitor ? `${competitor.name} schedule — Silbo Sports` : 'Team — Silbo Sports',
@@ -151,6 +151,7 @@ export function TeamPage() {
   if (loading) return <p className="board-label py-10 text-center text-muted">Loading…</p>
   if (!configured) return <EmptyState title="Schedule unavailable" body="This schedule will appear here once coverage is connected." />
   if (!competitor) {
+    if (error) return <EmptyState title="Could not refresh this schedule" body={error} />
     return (
       <EmptyState title="Not found" body="This team or player isn't in the catalog yet.">
         <Link to="/explore"><Button variant="ghost">Back to Explore</Button></Link>

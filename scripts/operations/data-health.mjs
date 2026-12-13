@@ -13,6 +13,8 @@ export function assessEventHealth(events, now = Date.now()) {
   const providers = new Map()
   const add = (code, severity, event) => findings.push({ code, severity, eventId: event.id, sport: event.sports?.key ?? null, provider: event.provider_key })
   for (const event of events) {
+    // Reviewed aliases remain stored for provenance/old URLs but are not separate fixtures.
+    if (event.canonical_event_id) continue
     const start = Date.parse(event.starts_at)
     const checked = Date.parse(event.last_checked_at)
     const upcoming = Number.isFinite(start) && start >= now && start <= now + 30 * DAY
@@ -48,7 +50,8 @@ export function assessEventHealth(events, now = Date.now()) {
   if (duplicateGroups.length) counts['possible-duplicate-fixtures'] = duplicateGroups.length
   return {
     ok: !findings.some(finding => finding.severity === 'error') && duplicateGroups.length === 0,
-    checkedAt: new Date(now).toISOString(), eventsChecked: events.length, counts,
+    checkedAt: new Date(now).toISOString(), eventsChecked: events.length, reviewedAliases: events.filter(event => event.canonical_event_id).length,
+    upcomingDuplicateGroups: duplicateGroups.filter(group => Date.parse(group.startsAt) >= now).length, counts,
     freshnessPolicy: { warningHours: 12, errorHours: 48, horizonDays: 30 },
     providers: Object.fromEntries(providers), findings, duplicateGroups,
     limitations: ['Public fixtures only; private saved references, queue delivery, Auth, and backups require separate acceptance checks.', 'Duplicate candidates require provider/source review; identical titles and starts are not sufficient authority to merge.', 'An empty sport may be seasonal; coverage must be disclosed rather than fabricated.'],
@@ -63,7 +66,7 @@ export async function runDataHealth(db, outDir) {
   // Bounded 30-day archive + 180-day future inventory, including abandoned live flags.
   for (let page = 0; page < maxPages; page++) {
     const { data, error } = await db.from('events')
-      .select('id,title,starts_at,starts_at_tbd,status,provider_key,provider_event_id,league_id,last_checked_at,precision:metadata->>starts_at_precision,sports(key)')
+      .select('id,canonical_event_id,title,starts_at,starts_at_tbd,status,provider_key,provider_event_id,league_id,last_checked_at,precision:metadata->>starts_at_precision,sports(key)')
       .eq('visibility', 'public')
       .or(`and(starts_at.gte.${new Date(now - 30 * DAY).toISOString()},starts_at.lte.${new Date(now + 180 * DAY).toISOString()}),status.eq.live,starts_at.is.null`)
       .order('id').range(page * pageSize, (page + 1) * pageSize - 1).abortSignal(AbortSignal.timeout(20_000))
@@ -74,7 +77,7 @@ export async function runDataHealth(db, outDir) {
       if (!events.length) { report.ok = false; report.counts['empty-public-inventory'] = 1 }
       mkdirSync(outDir, { recursive: true })
       writeFileSync(path.join(outDir, 'data-health.json'), JSON.stringify(report, null, 2))
-      writeFileSync(path.join(outDir, 'data-health.md'), `# Silbo data health\n\nChecked ${report.checkedAt}; ${events.length} public fixtures.\n\nResult: ${report.ok ? 'PASS' : 'FAIL'}\n\n${Object.entries(report.counts).map(([code, count]) => `- ${code}: ${count}`).join('\n') || 'No findings.'}\n\nFreshness: 12-hour warning, 48-hour error for starts within 30 days. This is a monitoring policy, not a promised refresh SLA.\n\n${report.limitations.join('\n\n')}\n`)
+      writeFileSync(path.join(outDir, 'data-health.md'), `# Silbo data health\n\nChecked ${report.checkedAt}; ${events.length} public source rows, including ${report.reviewedAliases} reviewed aliases.\n\nUpcoming duplicate candidates: ${report.upcomingDuplicateGroups}.\n\nResult: ${report.ok ? 'PASS' : 'FAIL'}\n\n${Object.entries(report.counts).map(([code, count]) => `- ${code}: ${count}`).join('\n') || 'No findings.'}\n\nFreshness: 12-hour warning, 48-hour error for starts within 30 days. This is a monitoring policy, not a promised refresh SLA.\n\n${report.limitations.join('\n\n')}\n`)
       return report
     }
   }

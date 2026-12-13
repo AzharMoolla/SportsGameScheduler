@@ -71,7 +71,7 @@ for (const sport of MAIN_SPORTS) {
         .from('events')
         .select('id, sports!inner(key)', { count: 'exact', head: true })
         .eq('sports.key', sport.canonical)
-        .eq('visibility', 'public'),
+        .eq('visibility', 'public').is('canonical_event_id', null),
     ),
     countRows(
       `${sport.canonical} upcoming`,
@@ -79,7 +79,7 @@ for (const sport of MAIN_SPORTS) {
         .from('events')
         .select('id, sports!inner(key)', { count: 'exact', head: true })
         .eq('sports.key', sport.canonical)
-        .eq('visibility', 'public')
+        .eq('visibility', 'public').is('canonical_event_id', null)
         .neq('status', 'finished')
         .gte('starts_at', since),
     ),

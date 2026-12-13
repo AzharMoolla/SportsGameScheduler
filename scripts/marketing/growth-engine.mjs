@@ -263,7 +263,7 @@ async function fetchLiveCoverageSummary(rootDir = process.cwd()) {
           .from('events')
           .select('id, sports!inner(key)', { count: 'exact', head: true })
           .eq('sports.key', sportKey)
-          .eq('visibility', 'public')
+          .eq('visibility', 'public').is('canonical_event_id', null)
           .neq('status', 'finished')
           .gte('starts_at', nowIso),
         supabase

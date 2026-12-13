@@ -1,6 +1,16 @@
 import { describe, expect, it } from 'vitest'
 import { assessEventHealth } from './data-health.mjs'
 
+it('reviewed aliases remain counted as source rows without being separate fixture candidates', () => {
+  const now = Date.parse('2026-12-13T12:00:00Z')
+  const event = { id: 'canonical', title: 'Home vs Away', starts_at: '2026-12-14T12:00:00Z', starts_at_tbd: false, status: 'scheduled', league_id: 'league', last_checked_at: '2026-12-13T12:00:00Z', provider_key: 'thesportsdb', sports: { key: 'soccer' } }
+  const report = assessEventHealth([event, { ...event, id: 'alias', canonical_event_id: 'canonical', provider_key: 'apisports' }], now)
+  expect(report.ok).toBe(true)
+  expect(report.eventsChecked).toBe(2)
+  expect(report.reviewedAliases).toBe(1)
+  expect(report.upcomingDuplicateGroups).toBe(0)
+})
+
 const now = Date.parse('2026-12-13T17:00:00Z')
 const fixture = { id: 'a', title: 'Team A vs Team B', league_id: 'league', sports: { key: 'hockey' }, provider_key: 'thesportsdb', starts_at: '2026-12-14T00:00:00Z', starts_at_tbd: false, metadata: { starts_at_precision: 'exact' }, status: 'scheduled', last_checked_at: '2026-12-13T16:00:00Z' }
 describe('public fixture health', () => {

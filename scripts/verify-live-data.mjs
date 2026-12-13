@@ -100,7 +100,7 @@ async function verifySport({ key, minUpcoming, minLeagues }) {
         .from('events')
         .select('id, sports!inner(key)', { count: 'exact', head: true })
         .eq('sports.key', key)
-        .eq('visibility', 'public')
+        .eq('visibility', 'public').is('canonical_event_id', null)
         .neq('status', 'finished')
         .gte('starts_at', nowIso),
     ),
@@ -108,7 +108,7 @@ async function verifySport({ key, minUpcoming, minLeagues }) {
       .from('events')
       .select('id, title, starts_at, starts_at_tbd, status, kind, metadata, league_id, venues(name), sports!inner(key)')
       .eq('sports.key', key)
-      .eq('visibility', 'public')
+      .eq('visibility', 'public').is('canonical_event_id', null)
       .neq('status', 'finished')
       .gte('starts_at', nowIso)
       .order('starts_at', { ascending: true })
@@ -141,7 +141,7 @@ async function verifyOptionalSport(key) {
         .from('events')
         .select('id, sports!inner(key)', { count: 'exact', head: true })
         .eq('sports.key', key)
-        .eq('visibility', 'public')
+        .eq('visibility', 'public').is('canonical_event_id', null)
         .neq('status', 'finished')
         .gte('starts_at', nowIso),
     ),
