@@ -80,7 +80,7 @@ export function LiveTicker() {
     return () => { cancelAnimationFrame(raf); window.removeEventListener('resize', measure) }
   }, [events, reduceMotion, paused])
 
-  if (!events.length) return null
+  if (!events.length) return <div className="mb-5 h-10" aria-hidden="true" />
   const loop = reduceMotion ? events : [...events, ...events]
   return (
     <div className="relative mb-5 overflow-hidden rounded-xl border border-primary/15 bg-surface py-2 pr-12"

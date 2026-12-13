@@ -3,24 +3,32 @@ import type { VenueBackgroundId } from '../lib/venueBackground'
 import { venueBackgrounds } from './venueBackgrounds'
 
 type Props = { backgroundId: VenueBackgroundId; light: boolean; paused?: boolean; strength?: number; scrollEnabled?: boolean; glowEnabled?: boolean }
-type Markup = { desktop: string; mobile: string }
-const markupCache = new Map<VenueBackgroundId, Markup>()
+const markupCache = new Map<string, string>()
 
 export function VenueBackground({ backgroundId, light, paused = false, strength = 1, scrollEnabled = true, glowEnabled = true }: Props) {
   const version = venueBackgrounds.find(item => item.id === backgroundId)!
   const [hidden, setHidden] = useState(() => document.hidden)
   const artRef = useRef<HTMLDivElement>(null)
-  const [markup, setMarkup] = useState<Markup | null>(() => markupCache.get(backgroundId) ?? null)
+  const [compact, setCompact] = useState(() => window.matchMedia('(max-width: 767px)').matches)
+  const cacheKey = `${backgroundId}-${compact ? 'mobile' : 'desktop'}`
+  const [markup, setMarkup] = useState<string | null>(() => markupCache.get(cacheKey) ?? null)
+
+  useEffect(() => {
+    const media = window.matchMedia('(max-width: 767px)')
+    const update = () => setCompact(media.matches)
+    media.addEventListener('change', update)
+    return () => media.removeEventListener('change', update)
+  }, [])
 
   useEffect(() => {
     let cancelled = false
-    void version.load().then(([desktop, mobile]) => {
-      const source = { desktop: desktop.default, mobile: mobile.default }
-      markupCache.set(backgroundId, source)
+    void version.load(compact ? 'mobile' : 'desktop').then(module => {
+      const source = module.default
+      markupCache.set(cacheKey, source)
       if (!cancelled) setMarkup(source)
     }).catch(() => { /* Static tube texture remains usable if an artwork chunk cannot load. */ })
     return () => { cancelled = true }
-  }, [version, backgroundId])
+  }, [version, compact, cacheKey])
 
   useEffect(() => {
     const sync = () => setHidden(document.hidden)
@@ -99,8 +107,7 @@ export function VenueBackground({ backgroundId, light, paused = false, strength 
   return (
       <div ref={artRef} className="venue-background-art venue-preview-art" data-background={version.id} data-ready={Boolean(markup)} data-mode={light ? 'light' : 'dark'} data-paused={paused || hidden} aria-hidden="true" style={{ '--venue-strength': strength } as CSSProperties}>
         {/* Trusted, repository-authored SVG only. Embedded styles/scripts were removed and all IDs scoped at preparation. */}
-        <div className="venue-preview-desktop" dangerouslySetInnerHTML={{ __html: markup?.desktop ?? '' }} />
-        <div className="venue-preview-mobile" dangerouslySetInnerHTML={{ __html: markup?.mobile ?? '' }} />
+        <div className={compact ? 'venue-preview-mobile' : 'venue-preview-desktop'} dangerouslySetInnerHTML={{ __html: markup ?? '' }} />
       </div>
   )
 }

@@ -26,7 +26,7 @@ function upsertCanonical(href: string) {
   el.setAttribute('href', href)
 }
 
-const BASE_TITLE = 'Silbo Sports — every game, in your calendar'
+const BASE_TITLE = 'Sports schedules in your local time | Silbo Sports'
 const DEFAULT_ROBOTS = 'index, follow, max-image-preview:large'
 
 export function useDocumentMeta(opts: {
@@ -46,7 +46,12 @@ export function useDocumentMeta(opts: {
     if (title) document.title = title
     if (description) upsertMetaByName('description', description)
     if (canonicalPath) upsertCanonical(`${SEO_ORIGIN}${canonicalPath}`)
-    if (robots) upsertMetaByName('robots', robots)
+    upsertMetaByName('robots', robots ?? DEFAULT_ROBOTS)
+    for (const [property, content] of [['og:title', title], ['og:description', description], ['og:url', canonicalPath ? `${SEO_ORIGIN}${canonicalPath}` : undefined]]) {
+      if (content) document.head.querySelector(`meta[property="${property}"]`)?.setAttribute('content', content)
+    }
+    if (title) upsertMetaByName('twitter:title', title)
+    if (description) upsertMetaByName('twitter:description', description)
     return () => {
       document.title = BASE_TITLE
       if (robots) upsertMetaByName('robots', DEFAULT_ROBOTS)

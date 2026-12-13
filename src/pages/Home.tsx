@@ -69,7 +69,7 @@ export function HomePage() {
           <div className="home-search mt-7 border-t border-primary/15 pt-5">
             <p className="mb-3 text-sm font-semibold text-ink/75">{t('home.searchLead', undefined, prefs.locale)}</p>
             <GlobalSearch placeholder={t('home.searchPlaceholder', undefined, prefs.locale)} />
-            <nav className="mt-3 flex flex-wrap gap-2" aria-label="Popular sports">
+            <nav className="mt-3 flex min-h-[4.5rem] flex-wrap gap-2 sm:min-h-9" aria-label="Popular sports">
               {quickSports.map((sport) => <Link key={sport.key} to={`/sports/${sport.key}`} className="home-sport-link">{sport.label}</Link>)}
             </nav>
           </div>

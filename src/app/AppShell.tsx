@@ -21,6 +21,19 @@ import { getSport } from '../domain/sports'
 import { t } from '../lib/i18n'
 import { getTheme, withSurfaceMode } from '../theme/themes'
 import { SportThemeProvider } from '../theme/SportThemeProvider'
+import { useDocumentMeta } from '../lib/seo'
+import { PRIVATE_PATH } from '../../scripts/seo-policy'
+
+const staticPageMeta: Record<string, { title: string; description: string }> = {
+  '/': { title: 'Sports schedules in your local time | Silbo Sports', description: 'Follow teams and leagues across sports. Find upcoming fixtures, local start times and where to watch, then build your personal sports calendar.' },
+  '/explore': { title: 'Explore sports schedules - Silbo Sports', description: 'Browse upcoming games, races, tournaments and fight cards in your local time.' },
+  '/other-sports': { title: 'More sports schedules | Silbo Sports', description: 'Browse more sports and competitions, with local start times and calendar tools.' },
+}
+function StaticRouteMeta({ pathname }: { pathname: string }) {
+  const meta = staticPageMeta[pathname]
+  useDocumentMeta({ ...meta, title: meta?.title ?? 'Your schedule and account | Silbo Sports', canonicalPath: PRIVATE_PATH.test(pathname) ? undefined : pathname, robots: PRIVATE_PATH.test(pathname) ? 'noindex, nofollow' : undefined })
+  return null
+}
 
 const desktopNavItems = [
   { to: '/my-schedule', labelKey: 'nav.mySchedule', mobileLabelKey: 'nav.mobile.schedule', icon: ListChecks },
@@ -200,6 +213,7 @@ export function AppShell() {
 
   return (
     <SportThemeProvider theme={theme}>
+      {(staticPageMeta[location.pathname] || PRIVATE_PATH.test(location.pathname)) && <StaticRouteMeta key={location.pathname} pathname={location.pathname} />}
       <div className={`app-scene-${pageScene} has-venue-background ${previewBackground ? 'has-venue-preview' : ''} min-h-svh bg-page text-ink motif-${theme.motifs.background}`}>
         <div className="broadcast-air" aria-hidden="true" />
         {/* PERF: no backdrop-blur on the sticky header — blur over a fixed gradient forces a

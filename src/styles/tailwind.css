@@ -4753,6 +4753,8 @@
   @media (max-width: 767px) {
     .venue-preview-desktop { display: none; }
     .venue-preview-mobile { display: block; }
+    .venue-preview-art .runner { display: none; animation: none; }
+    .venue-preview-art .venue-scroll-plane[data-energized] { filter: none; }
     .venue-preview-controls { padding: 12px; }
     .venue-preview-heading { flex-direction: column; gap: 3px; }
     .venue-preview-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }

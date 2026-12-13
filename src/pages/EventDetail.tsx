@@ -43,7 +43,7 @@ export function EventDetailPage() {
     description: event
       ? `${event.title}${event.leagueName ? ` · ${event.leagueName}` : ''} — start time in your local timezone, where to watch, and add to your schedule.`
       : undefined,
-    canonicalPath: eventId ? `/events/${eventId}` : undefined,
+    canonicalPath: event?.id ? `/events/${event.id}` : eventId ? `/events/${eventId}` : undefined,
     // A finished/past fixture is perishable: noindex,follow so dead fixtures don't rot in the index
     // while humans deep-linking from a calendar entry still see the page. Mirrors the Worker's
     // isPerishable so JS-rendering crawlers get the same directive on hydration.
@@ -56,6 +56,7 @@ export function EventDetailPage() {
           id: event.id,
           title: event.title,
           startsAt: event.startsAt,
+          startsAtTbd: event.startsAtTbd,
           status: event.status,
           sportKey: event.sportKey,
           leagueId: event.leagueId,

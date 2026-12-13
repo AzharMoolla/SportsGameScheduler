@@ -26,7 +26,6 @@ describe('eventStructuredData', () => {
       description: expect.stringContaining('UEFA Champions League'),
       image: ['https://silbosports.com/og-cover-2026-07-crt.png'],
       startDate: '2026-07-07T19:00:00.000Z',
-      endDate: '2026-07-07T20:55:00.000Z',
       eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
       organizer: {
         '@type': 'Organization',
@@ -42,20 +41,16 @@ describe('eventStructuredData', () => {
           addressCountry: 'GB',
         },
       },
-      offers: {
-        '@type': 'Offer',
-        price: '0',
-        priceCurrency: 'USD',
-        url: 'https://silbosports.com/events/event-1',
-      },
     })
     expect(data!.performer).toEqual([
       { '@type': 'PerformingGroup', name: 'Arsenal' },
       { '@type': 'PerformingGroup', name: 'Barcelona' },
     ])
+    expect(data).not.toHaveProperty('offers')
+    expect(data).not.toHaveProperty('endDate')
   })
 
-  it('keeps an address fallback when only the venue name is known', () => {
+  it('does not invent a street address or an organizer URL when only a venue name is known', () => {
     const data = eventStructuredData({
       id: 'event-2',
       title: 'Vikingur Reykjavik vs Gyori ETO',
@@ -68,14 +63,13 @@ describe('eventStructuredData', () => {
     expect(data!.location).toMatchObject({
       '@type': 'Place',
       name: 'Vikingsvollur',
-      address: 'Vikingsvollur',
     })
     expect(data!.performer).toEqual([
       { '@type': 'PerformingGroup', name: 'Vikingur Reykjavik' },
       { '@type': 'PerformingGroup', name: 'Gyori ETO' },
     ])
-    // No leagueId → organizer url falls back to the site origin, still a valid absolute URL.
-    expect(data!.organizer).toMatchObject({ name: 'UEFA Champions League', url: 'https://silbosports.com' })
+    expect(data!.location).not.toHaveProperty('address')
+    expect(data!.organizer).toEqual({ '@type': 'Organization', name: 'UEFA Champions League' })
   })
 
   it('marks person competitors as performers for individual sports', () => {
@@ -97,7 +91,7 @@ describe('eventStructuredData', () => {
       { '@type': 'Person', name: 'Fighter A' },
       { '@type': 'Person', name: 'Fighter B' },
     ])
-    expect(data!.endDate).toBe('2026-08-01T07:00:00.000Z')
+    expect(data).not.toHaveProperty('endDate')
   })
 
   it('returns null (no invalid Event markup) when there is no location at all', () => {
@@ -121,5 +115,12 @@ describe('eventStructuredData', () => {
       venue: 'Tokyo Street Circuit',
     })
     expect(data).toBeNull()
+  })
+  it('preserves a date-only start without manufacturing a midnight kickoff', () => {
+    const data = eventStructuredData({ id:'date-only',title:'Team A vs Team B',startsAt:new Date('2027-01-03T00:00:00Z'),startsAtTbd:true,venue:'Ground',venueCity:'Toronto' })
+    expect(data?.startDate).toBe('2027-01-03')
+    expect(data).not.toHaveProperty('endDate')
+    expect(data).not.toHaveProperty('offers')
+    expect(data).not.toHaveProperty('organizer')
   })
 })

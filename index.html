@@ -11,6 +11,9 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preload" href="/src/assets/fonts/archivo-black-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/src/assets/fonts/space-grotesk-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preconnect" href="https://bgbkqxdsjnbsizwkslsr.supabase.co" crossorigin />
     <meta name="theme-color" content="#f4ead8" />
     <script>
       // Resolve the surface before React paints: system preference by default, light if the
@@ -27,7 +30,7 @@
         document.querySelector('meta[name="theme-color"]')?.setAttribute('content', surface === 'broadcast' ? '#171b18' : '#f4ead8')
       })()
     </script>
-    <title>Silbo Sports - every game, in your calendar</title>
+    <title>Sports schedules in your local time | Silbo Sports</title>
     <meta
       name="description"
       content="Follow your teams, leagues, drivers, and fighters across every sport. Silbo Sports turns scattered fixtures into one local-time schedule you can sync, export, and share."

@@ -3,6 +3,9 @@ import path from 'node:path'
 import { createClient } from '@supabase/supabase-js'
 import { writeBrandAssets } from './generate-brand-assets.mjs'
 import { canonicalLeagueId } from '../supabase/functions/_shared/league-identity.ts'
+import { sportsEventSchema } from '../supabase/functions/_shared/sports-event.ts'
+import { readableSummary, sitemapXml, articleHtml } from './seo-policy.ts'
+import { faqContent } from '../src/content/siteContent.ts'
 
 const root = process.cwd()
 const distDir = path.join(root, 'dist')
@@ -18,7 +21,7 @@ const staticRoutes = [
   },
   {
     path: '/',
-    title: 'Silbo Sports - every game, in your calendar',
+    title: 'Sports schedules in your local time | Silbo Sports',
     description:
       'One schedule for every sport you follow. Local times, live calendar feeds, poster exports, and alerts.',
     priority: '1.0',
@@ -45,6 +48,7 @@ const staticRoutes = [
     description: 'Subscribe once and let your sports calendar update when event times change.',
     priority: '0.5',
     changefreq: 'monthly',
+    robots: 'noindex, follow',
   },
   {
     path: '/custom-leagues',
@@ -159,28 +163,6 @@ const SPORT_CANONICAL = {
 const LOCAL_TIME_NOTE =
   'Silbo Sports shows each start time converted to your local timezone, lists where to watch, and lets you add fixtures to your calendar or get a reminder before kickoff.'
 
-const SPORT_TIMING_MINUTES = {
-  soccer: 115,
-  basketball: 140,
-  american_football: 195,
-  hockey: 150,
-  baseball: 165,
-  tennis: 150,
-  golf: 300,
-  motorsport: 120,
-  combat_sports: 300,
-  athletics: 150,
-  olympic_sports: 150,
-  cricket: 210,
-  rugby: 105,
-  volleyball: 110,
-  handball: 80,
-  cycling: 300,
-  snooker: 180,
-  darts: 120,
-  esports: 120,
-}
-
 function formatWhenUtc(iso) {
   if (!iso) return null
   const date = new Date(iso)
@@ -230,18 +212,14 @@ function leagueLinksHtml(events) {
 // Crawler-visible, visually-hidden summary injected into #root. React's createRoot().render()
 // replaces #root on mount, so JS users never see it — same progressive-enhancement contract the
 // Worker uses for the live entity routes.
-function ssrSection(heading, innerHtml) {
-  return (
-    `<section data-ssr-summary style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">` +
-    `<h1>${escapeXml(heading)}</h1>${innerHtml}</section>`
-  )
-}
+const ssrSection = readableSummary
 
 function paragraphsHtml(paragraphs) {
   return paragraphs.map((paragraph) => `<p>${escapeXml(paragraph)}</p>`).join('')
 }
 
 function staticPageBody(routePath, blogBody = '') {
+  if (routePath === '/faq') return ssrSection(faqContent.title, faqContent.faqs.map(faq => `<h2>${escapeXml(faq.q)}</h2><p>${escapeXml(faq.a)}</p>`).join(''))
   const bodies = {
     '/': ssrSection(
       'Silbo Sports - every game, in your calendar',
@@ -414,84 +392,9 @@ async function writeRouteHtml(baseHtml, route) {
   await fs.writeFile(path.join(routeDir, 'index.html'), html)
 }
 
-function eventStatusUrl(status) {
-  if (status === 'cancelled') return 'https://schema.org/EventCancelled'
-  if (status === 'postponed') return 'https://schema.org/EventPostponed'
-  return 'https://schema.org/EventScheduled'
-}
-
-function performerType(kind) {
-  return kind === 'person' ? 'Person' : 'PerformingGroup'
-}
-
-function inferredMatchPerformers(title) {
-  const names = title
-    .split(/\s+(?:vs\.?|versus|v\.?)\s+/i)
-    .map((name) => name.trim())
-    .filter(Boolean)
-  if (names.length !== 2 || names.some((name) => /^(?:tbd|tbc|unknown)$/i.test(name))) return []
-  return names.map((name) => ({ '@type': 'PerformingGroup', name }))
-}
-
 function eventStructuredData(event, performers) {
-  if (!event.starts_at) return null
-  const start = new Date(event.starts_at)
-  if (Number.isNaN(start.getTime())) return null
-  const url = `${origin}/events/${event.id}`
-  const sportKey = event.sports?.key
-  const end = new Date(start.getTime() + (SPORT_TIMING_MINUTES[sportKey] ?? 120) * 60_000)
-  const explicitPerformers = (performers ?? [])
-    .filter((competitor) => competitor.name)
-    .map((competitor) => ({ '@type': performerType(competitor.kind), name: competitor.name }))
-  const mappedPerformers = explicitPerformers.length ? explicitPerformers : inferredMatchPerformers(event.title)
-  const venue = event.venues
-  // A SportsEvent is physical: it needs a real Place location. If we have no venue/city/country we
-  // can't emit a valid one — skip the JSON-LD entirely (a page with no rich result beats an invalid
-  // one that Google flags). Attendance mode is always Offline; never VirtualLocation/Mixed for sports.
-  const location =
-    venue?.name || venue?.city || venue?.country
-      ? {
-          '@type': 'Place',
-          name: venue.name || venue.city || event.leagues?.name || 'Venue to be confirmed',
-          address:
-            venue.city || venue.country
-              ? {
-                  '@type': 'PostalAddress',
-                  ...(venue.city ? { addressLocality: venue.city } : {}),
-                  ...(venue.country ? { addressCountry: venue.country } : {}),
-                }
-              : venue.name,
-        }
-      : null
-  if (!location || !mappedPerformers.length) return null
-  const descriptionParts = [
-    event.title,
-    event.leagues?.name ? `in ${event.leagues.name}` : null,
-    venue?.name ? `at ${venue.name}` : null,
-  ].filter(Boolean)
-
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'SportsEvent',
-    name: event.title,
-    description: `${descriptionParts.join(' ')}. See the start time in your local timezone, find where to watch, and add it to your calendar with Silbo Sports.`,
-    image: [`${origin}/og-cover-2026-07-crt.png`],
-    startDate: event.starts_at_tbd ? start.toISOString().slice(0, 10) : start.toISOString(),
-    ...(!event.starts_at_tbd ? { endDate: end.toISOString() } : {}),
-    eventStatus: eventStatusUrl(event.status),
-    eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
-    location,
-    performer: mappedPerformers,
-    competitor: mappedPerformers,
-    organizer: {
-      '@type': 'Organization',
-      name: event.leagues?.name || 'Silbo Sports',
-      url: event.league_id ? `${origin}/leagues/${event.league_id}` : origin,
-    },
-    url,
-  }
+ return sportsEventSchema({id:event.id,title:event.title,startsAt:event.starts_at,startsAtTbd:event.starts_at_tbd,status:event.status,leagueId:event.league_id,leagueName:event.leagues?.name,venue:event.venues?.name,venueCity:event.venues?.city,venueCountry:event.venues?.country,competitors:performers},origin)
 }
-
 async function fetchDbRoutes() {
   await readEnvFile()
   await readWranglerPublicSupabaseEnv()
@@ -506,6 +409,7 @@ async function fetchDbRoutes() {
       .from('events')
       .select('id, title, starts_at, starts_at_tbd, status, kind, league_id, leagues(name), sports(key), venues(name, city, country)')
       .eq('visibility', 'public').is('canonical_event_id', null)
+      .is('custom_league_id', null).neq('status', 'finished')
       .gte('starts_at', nowIso)
       .order('starts_at', { ascending: true })
       .limit(600),
@@ -615,43 +519,41 @@ async function fetchDbRoutes() {
 
   // Published blog posts. Same-domain articles that link back to schedule pages — list them so they
   // get crawled. Best-effort: skipped silently if the table isn't present yet.
-  const { data: blogData } = await supabase
+  const { data: blogData, error: blogError } = await supabase
     .from('blog_posts')
-    .select('slug, seo_description, dek, updated_at')
+    .select('slug, title, seo_description, dek, updated_at, published_at, body_markdown')
     .eq('status', 'published')
+    .lte('published_at', new Date().toISOString())
     .order('published_at', { ascending: false })
     .limit(500)
+  if (blogError) throw new Error('Published article read failed')
   const blogRoutes = (blogData ?? []).map((post) => ({
     path: `/blog/${post.slug}`,
-    title: `Silbo Sports blog`,
+    title: `${post.title} | Silbo Sports`,
     description: post.seo_description ?? post.dek ?? 'A Silbo Sports article.',
     priority: '0.6',
     changefreq: 'monthly',
+    lastModified: post.updated_at,
+    bodyHtml: ssrSection(post.title, (post.dek ? `<p>${escapeXml(post.dek)}</p>` : '') + articleHtml(post.body_markdown)),
   }))
 
   const blogBody = blogRoutes.length
     ? `<ul>${blogRoutes.map((route) => `<li><a href="${escapeXml(route.path)}">${escapeXml(route.description)}</a></li>`).join('')}</ul>`
     : ''
 
-  return { routes: [...leagueRoutes, ...eventRoutes, ...teamRoutes, ...blogRoutes], sportBodies, blogBody }
+  const {data: inventory, error: inventoryError} = await supabase.rpc('public_seo_inventory')
+  if (inventoryError || !Array.isArray(inventory)) throw new Error('Public SEO inventory failed; refusing a truncated sitemap')
+  return { routes: [...leagueRoutes, ...eventRoutes, ...teamRoutes, ...blogRoutes], sportBodies, blogBody, inventory }
 }
 
-async function writeSitemap(routes) {
-  const urls = routes
-    .filter((route) => !route.robots?.includes('noindex'))
-    .map(
-      (route) =>
-        `  <url><loc>${escapeXml(`${origin}${route.path === '/' ? '/' : route.path}`)}</loc><changefreq>${route.changefreq}</changefreq><priority>${route.priority}</priority></url>`,
-    )
-    .join('\n')
-  await fs.writeFile(
-    path.join(distDir, 'sitemap.xml'),
-    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`,
-  )
+async function writeSitemap(routes, inventory) {
+  const pages = routes.filter(route => !route.robots?.includes('noindex') && !/^\/(events|leagues|teams|blog)\//.test(route.path))
+  const publicInventory = inventory.filter(route => !route.path.startsWith('/leagues/') || canonicalLeagueId(route.path.split('/')[2]) === route.path.split('/')[2])
+  await fs.writeFile(path.join(distDir, 'sitemap.xml'), sitemapXml([...pages, ...publicInventory]))
 }
 
 const baseHtml = await fs.readFile(path.join(distDir, 'index.html'), 'utf8')
-const { routes: dbRoutes, sportBodies, blogBody } = await fetchDbRoutes()
+const { routes: dbRoutes, sportBodies, blogBody, inventory } = await fetchDbRoutes()
 
 // Attach the live fixture body to each static /sports shell (the path the Worker serves on error).
 const sportRoutesWithBodies = sportRoutes.map((route) => {
@@ -667,7 +569,7 @@ const staticRoutesWithBodies = staticRoutes.map((route) => ({
 
 const routes = [...staticRoutesWithBodies, ...sportRoutesWithBodies, ...dbRoutes]
 await Promise.all(routes.map((route) => writeRouteHtml(baseHtml, route)))
-await writeSitemap(routes)
+await writeSitemap(routes, inventory)
 await writeBrandAssets(distDir, { rootDir: root })
 
 console.log(`Generated SEO HTML for ${routes.length} routes, sitemap.xml, and brand assets.`)

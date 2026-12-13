@@ -58,7 +58,7 @@ function lazyRoute(element: React.ReactNode) {
   return (
     <Suspense
       fallback={
-        <p className="board-label px-2 py-10 text-center text-muted" role="status">
+        <p className="board-label min-h-[calc(100svh-10rem)] px-2 py-10 text-center text-muted" role="status">
           Tuning channel…
         </p>
       }

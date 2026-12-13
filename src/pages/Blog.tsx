@@ -8,6 +8,7 @@ import { useEvent } from '../data/liveSport'
 import { brand } from '../domain/brand'
 import { SEO_ORIGIN, useDocumentMeta, useJsonLd } from '../lib/seo'
 import { formatLongDate, formatTime } from '../lib/time'
+import { safeArticleHref } from '../../scripts/seo-policy'
 
 // Silbo Sports blog. Articles are stored in Supabase (src/data/blog.ts) and rendered here on the
 // same domain, so internal links pass equity to the schedule pages. Each post can be tied to a real
@@ -35,7 +36,8 @@ function renderInline(text: string, keyBase: string): ReactNode[] {
     else if (match[2]) nodes.push(<em key={key}>{match[2]}</em>)
     else if (match[3]) nodes.push(<code key={key} className="rounded bg-primary/10 px-1 py-0.5 text-[0.85em]">{match[3]}</code>)
     else if (match[4] && match[5]) {
-      const href = match[5]
+      const href = safeArticleHref(match[5])
+      if (!href) { nodes.push(match[4]); lastIndex = pattern.lastIndex; continue }
       const internal = href.startsWith('/')
       nodes.push(
         internal ? (

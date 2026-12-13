@@ -17,7 +17,9 @@
 // asset, untouched. Any error falls through to the unmodified asset response, so the SPA can never
 // be taken down by this code.
 
-import { canonicalLeagueId } from '../supabase/functions/_shared/league-identity'
+import { canonicalLeagueId, expandLeagueIds } from '../supabase/functions/_shared/league-identity'
+import { sportsEventSchema } from '../supabase/functions/_shared/sports-event'
+import { PUBLIC_STATIC_PATHS, PRIVATE_PATH, ENTITY_PATH, sitemapXml, readableSummary, articleHtml } from '../scripts/seo-policy'
 
 interface Env {
   ASSETS: { fetch: (request: Request | string) => Promise<Response> }
@@ -49,30 +51,10 @@ type Meta = {
   heading: string
   summaryHtml: string
   jsonLd?: Record<string, unknown>
+  jsonLdId?: string
+  redirect?: string
   /** Past/finished entities set this so the URL drops out of the index without breaking humans. */
   noindex?: boolean
-}
-
-const SPORT_TIMING_MINUTES: Record<string, number> = {
-  soccer: 115,
-  basketball: 140,
-  american_football: 195,
-  hockey: 150,
-  baseball: 165,
-  tennis: 150,
-  golf: 300,
-  motorsport: 120,
-  combat_sports: 300,
-  athletics: 150,
-  olympic_sports: 150,
-  cricket: 210,
-  rugby: 105,
-  volleyball: 110,
-  handball: 80,
-  cycling: 300,
-  snooker: 180,
-  darts: 120,
-  esports: 120,
 }
 
 // Route sport key → backend canonical key + display copy. Mirrors src/domain/sports.ts but kept
@@ -113,7 +95,7 @@ const CANON_TO_ROUTE: Record<string, string> = Object.fromEntries(
 )
 
 export default {
-  async fetch(request: Request, env: Env): Promise<Response> {
+  async fetch(request: Request, env: Env, ctx?: { waitUntil: (promise: Promise<unknown>) => void }): Promise<Response> {
     const requestUrl = new URL(request.url)
     if (requestUrl.protocol !== 'https:' || requestUrl.hostname === 'www.silbosports.com') {
       requestUrl.protocol = 'https:'
@@ -123,6 +105,55 @@ export default {
 
     if (request.method === 'GET' || request.method === 'HEAD') {
       const { pathname } = requestUrl
+      if (pathname.length > 1 && pathname.endsWith('/')) {
+        requestUrl.pathname = pathname.replace(/\/+$/, '')
+        return Response.redirect(requestUrl.toString(), 308)
+      }
+      if (pathname === '/store') return Response.redirect(`${ORIGIN}/pricing`, 308)
+      const sportRoute = pathname.match(/^\/sports\/([^/]+)(?:\/[^/]+)?$/)
+      if (sportRoute) {
+        const route = SPORT_ALIASES[sportRoute[1]] ?? CANON_TO_ROUTE[sportRoute[1]] ?? sportRoute[1]
+        if (SPORTS[route] && pathname !== `/sports/${route}`) return Response.redirect(`${ORIGIN}/sports/${route}`, 308)
+      }
+      if (PRIVATE_PATH.test(pathname)) return privateShell(request, env)
+      const cache = typeof caches === 'undefined' ? undefined : (caches as CacheStorage & { default?: Cache }).default
+      // Cache only anonymous public HTML/XML, keyed without tracking/filter parameters.
+      // This response never reads cookies or an account token from the visitor.
+      const cacheKey = new Request(`${ORIGIN}${pathname}?seo-version=20261213-1`)
+      const cacheable = pathname === '/sitemap.xml' || /^\/(events|leagues|teams|sports|blog)\/[^/]+$/.test(pathname)
+      if (cacheable && cache) {
+        const hit = await cache.match(cacheKey)
+        if (hit) { const headers = new Headers(hit.headers); headers.set('X-Silbo-SEO-Cache', 'HIT'); return new Response(request.method === 'HEAD' ? null : hit.body, { status: hit.status, headers }) }
+      }
+      const remember = (response: Response) => {
+        const headers = new Headers(response.headers)
+        headers.set('X-Silbo-SEO-Cache', 'MISS')
+        response = new Response(response.body, { status: response.status, headers })
+        if (cache && [200, 308].includes(response.status)) {
+          const job = cache.put(cacheKey, response.clone()).catch(() => {})
+          if (ctx) ctx.waitUntil(job)
+        }
+        return response
+      }
+      if (pathname === '/sitemap.xml') {
+        try {
+          const inventory = await supabaseSelect<{ path: string; lastModified?: string }>(env, 'rpc/public_seo_inventory')
+          const routes = (inventory ?? []).filter(route => !route.path.startsWith('/leagues/') || canonicalLeagueId(route.path.split('/')[2]) === route.path.split('/')[2])
+          const xml = sitemapXml([...PUBLIC_STATIC_PATHS.map(path => ({ path })), ...Object.keys(SPORTS).map(key => ({ path: `/sports/${key}` })), ...routes])
+          return remember(new Response(xml, { headers: { 'Content-Type': 'application/xml; charset=utf-8', 'Cache-Control': 'public, max-age=0, s-maxage=900', 'X-Content-Type-Options': 'nosniff' } }))
+        } catch {
+          // The build contains the same full inventory as a bounded outage fallback.
+          const fallback = await env.ASSETS.fetch(new Request(`${ORIGIN}/sitemap.xml`))
+          if (fallback.ok && fallback.headers.get('content-type')?.includes('xml')) return fallback
+          return unavailable()
+        }
+      }
+      if (/^\/blog\/[^/]+$/.test(pathname)) {
+        try {
+          const meta = await blogMeta(env, pathname.slice(6))
+          return meta ? remember(await rewriteMeta(request, env, meta)) : renderNoindexShell(request, env)
+        } catch { return unavailable() }
+      }
       if (pathname === '/api/display-country') {
         // Coarse edge country only; no GPS permission or IP is returned/stored.
         const country = (request as Request & { cf?: { country?: unknown } }).cf?.country
@@ -136,26 +167,20 @@ export default {
         idFrom(pathname, 'teams', 'team') ??
         idFrom(pathname, 'sports', 'sport')
       if (entity) {
-        if (entity.kind === 'event') {
-          const rows = await supabaseSelect<{ canonical_event_id: string | null }>(env, `events?id=eq.${encodeURIComponent(entity.id)}&visibility=eq.public&select=canonical_event_id&limit=1`).catch(() => null)
-          const canonical = rows?.[0]?.canonical_event_id
-          if (canonical) return Response.redirect(`${ORIGIN}/events/${canonical}`, 308)
-        }
+        if (entity.kind !== 'sport' && !ENTITY_PATH.test(pathname)) return renderNoindexShell(request, env)
         if (entity.kind === 'league' && canonicalLeagueId(entity.id) !== entity.id) {
           requestUrl.pathname = `/leagues/${canonicalLeagueId(entity.id)}`
           return Response.redirect(requestUrl.toString(), 308)
         }
         try {
           const rewritten = await renderMeta(request, env, entity)
-          if (rewritten) return rewritten
+          if (rewritten) return remember(rewritten)
           // Entity route but no matching public record (deleted id, private league, bad slug). The
           // SPA still renders a "not found" shell — keep that URL out of the index so unknown ids
           // don't accrue thin pages, while staying a 200 so humans who deep-link aren't broken.
           const noindexed = await renderNoindexShell(request, env)
           if (noindexed) return noindexed
-        } catch {
-          // fall through to the unmodified asset response below
-        }
+        } catch { return unavailable() }
       }
     }
     const response = await env.ASSETS.fetch(request)
@@ -164,6 +189,7 @@ export default {
       return new Response('Asset not found', { status: 404, headers: { 'Cache-Control': 'no-store', 'Content-Type': 'text/plain' } })
     }
     if (response.headers.get('content-type')?.includes('text/html')) {
+      if (!PUBLIC_STATIC_PATHS.includes(requestUrl.pathname)) return renderNoindexShell(request, env)
       const headers = new Headers(response.headers)
       headers.set('Cache-Control', 'no-cache')
       return new Response(response.body, { status: response.status, statusText: response.statusText, headers })
@@ -176,7 +202,8 @@ type Entity = { kind: 'event' | 'league' | 'team' | 'sport'; id: string }
 
 function idFrom(pathname: string, segment: string, kind: Entity['kind']): Entity | null {
   const m = pathname.match(new RegExp(`^/${segment}/([^/]+)/?$`))
-  return m ? { kind, id: decodeURIComponent(m[1]) } : null
+  if (!m) return null
+  try { return { kind, id: decodeURIComponent(m[1]) } } catch { return { kind, id: '' } }
 }
 
 async function renderMeta(request: Request, env: Env, entity: Entity): Promise<Response | null> {
@@ -189,15 +216,23 @@ async function renderMeta(request: Request, env: Env, entity: Entity): Promise<R
           ? await teamMeta(env, entity.id)
           : await sportMeta(env, entity.id)
   if (!meta) return null
+  if (meta.redirect) return new Response(null, { status: 308, headers: { Location: meta.redirect, 'Cache-Control': 'public, max-age=0, s-maxage=120' } })
+  return rewriteMeta(request, env, meta)
+}
+
+async function rewriteMeta(request: Request, env: Env, meta: Meta): Promise<Response> {
 
   const assetResponse = await env.ASSETS.fetch(new Request(`${ORIGIN}/`, { headers: request.headers }))
   const contentType = assetResponse.headers.get('content-type') ?? ''
-  if (!contentType.includes('text/html')) return null
+  if (!contentType.includes('text/html')) return unavailable()
 
   const headers = new Headers(assetResponse.headers)
   // Edge-cache the rewritten shell briefly so scraper/AI bursts don't hammer Supabase, while
   // staying fresh enough during a live tournament where times and statuses move.
-  headers.set('cache-control', 'public, max-age=0, must-revalidate, s-maxage=300')
+  headers.set('cache-control', 'public, max-age=0, must-revalidate, s-maxage=120')
+  headers.delete('etag')
+  headers.delete('content-length')
+  if (meta.noindex) headers.set('X-Robots-Tag', 'noindex, follow')
 
   let rewriter = new HTMLRewriter()
     .on('title', new TextSetter(meta.title))
@@ -226,15 +261,30 @@ async function renderMeta(request: Request, env: Env, entity: Entity): Promise<R
 // Fetch the static shell and force robots=noindex,follow without touching anything else. Used for
 // entity routes whose id resolves to no public record, so the SPA's "not found" view never earns
 // an index entry. A short edge cache keeps scraper bursts off Supabase.
-async function renderNoindexShell(request: Request, env: Env): Promise<Response | null> {
+async function renderNoindexShell(request: Request, env: Env): Promise<Response> {
   const assetResponse = await env.ASSETS.fetch(new Request(`${ORIGIN}/`, { headers: request.headers }))
   const contentType = assetResponse.headers.get('content-type') ?? ''
-  if (!contentType.includes('text/html')) return null
+  if (!contentType.includes('text/html')) return unavailable()
   const headers = new Headers(assetResponse.headers)
-  headers.set('cache-control', 'public, max-age=0, must-revalidate, s-maxage=300')
+  headers.set('cache-control', 'no-store')
+  headers.set('X-Robots-Tag', 'noindex, follow')
+  headers.delete('etag')
+  headers.delete('content-length')
   return new HTMLRewriter()
+    .on('title', new TextSetter('Page not found | Silbo Sports'))
     .on('meta[name="robots"]', new AttrSetter('content', 'noindex, follow'))
-    .transform(new Response(assetResponse.body, { status: 200, headers }))
+    .on('#root', new RootInjector({ title: '', description: '', canonical: '', heading: 'Page not found', summaryHtml: '<p>This schedule is unavailable. <a href="/explore">Explore current sports schedules</a>.</p>' }))
+    .transform(new Response(assetResponse.body, { status: 404, headers }))
+}
+
+function unavailable() { return new Response('Schedule temporarily unavailable. Please try again shortly.', { status: 503, headers: { 'Retry-After': '60', 'Cache-Control': 'no-store', 'Content-Type': 'text/plain; charset=utf-8' } }) }
+
+async function privateShell(request: Request, env: Env) {
+  const response = await env.ASSETS.fetch(request)
+  const headers = new Headers(response.headers)
+  headers.set('X-Robots-Tag', 'noindex, nofollow')
+  headers.set('Cache-Control', 'private, no-store')
+  return new HTMLRewriter().on('meta[name="robots"]', new AttrSetter('content', 'noindex, nofollow')).transform(new Response(response.body, { status: response.status, headers }))
 }
 
 class TextSetter {
@@ -259,11 +309,10 @@ class AttrSetter {
 class RootInjector {
   private meta: Meta
   constructor(meta: Meta) { this.meta = meta }
-  element(el: { prepend: (content: string, opts: { html: boolean }) => void }) {
+  element(el: { setInnerContent: (content: string, opts: { html: boolean }) => void }) {
     const block =
-      `<section data-ssr-summary style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">` +
-      `<h1>${escapeHtml(this.meta.heading)}</h1>${this.meta.summaryHtml}</section>`
-    el.prepend(block, { html: true })
+      readableSummary(this.meta.heading, this.meta.summaryHtml)
+    el.setInnerContent(block, { html: true })
   }
 }
 
@@ -273,7 +322,7 @@ class JsonLdInjector {
   element(el: { append: (content: string, opts: { html: boolean }) => void }) {
     if (!this.meta.jsonLd) return
     el.append(
-      `<script type="application/ld+json" id="jsonld-event">${escapeJsonScript(this.meta.jsonLd)}</script>`,
+      `<script type="application/ld+json" id="${this.meta.jsonLdId ?? 'jsonld-event'}">${escapeJsonScript(this.meta.jsonLd)}</script>`,
       { html: true },
     )
   }
@@ -340,6 +389,8 @@ function sportHubLink(canonicalKey: string | null | undefined): string {
 
 type EventRow = {
   id: string
+  canonical_event_id: string | null
+  custom_league_id: string | null
   title: string
   starts_at: string | null
   starts_at_tbd: boolean | null
@@ -355,85 +406,19 @@ type EventPerformerRow = {
   competitors: { name: string | null; kind: string | null } | null
 }
 
-function eventStatusUrl(status: string | null): string {
-  if (status === 'cancelled') return 'https://schema.org/EventCancelled'
-  if (status === 'postponed') return 'https://schema.org/EventPostponed'
-  return 'https://schema.org/EventScheduled'
-}
-
-function performerType(kind: string | null): string {
-  return kind === 'person' ? 'Person' : 'PerformingGroup'
-}
-
-function inferredMatchPerformers(title: string): Array<{ '@type': string; name: string }> {
-  const names = title
-    .split(/\s+(?:vs\.?|versus|v\.?)\s+/i)
-    .map((name) => name.trim())
-    .filter(Boolean)
-  if (names.length !== 2 || names.some((name) => /^(?:tbd|tbc|unknown)$/i.test(name))) return []
-  return names.map((name) => ({ '@type': 'PerformingGroup', name }))
-}
-
 function eventStructuredData(row: EventRow, performers: Array<{ name: string; kind: string | null }>): Record<string, unknown> | undefined {
-  if (!row.starts_at) return undefined
-  const start = new Date(row.starts_at)
-  if (Number.isNaN(start.getTime())) return undefined
-  const url = `${ORIGIN}/events/${row.id}`
-  const end = new Date(start.getTime() + (SPORT_TIMING_MINUTES[row.sports?.key ?? ''] ?? 120) * 60_000)
-  const venue = row.venues
-  const explicitPerformers = performers.map((performer) => ({ '@type': performerType(performer.kind), name: performer.name }))
-  const mappedPerformers = explicitPerformers.length ? explicitPerformers : inferredMatchPerformers(row.title)
-  const location =
-    venue?.name || venue?.city || venue?.country
-    ? {
-        '@type': 'Place',
-        name: venue.name || venue.city || row.leagues?.name || 'Venue to be confirmed',
-        address:
-          venue.city || venue.country
-            ? {
-                '@type': 'PostalAddress',
-                ...(venue.city ? { addressLocality: venue.city } : {}),
-                ...(venue.country ? { addressCountry: venue.country } : {}),
-              }
-            : venue.name,
-      }
-    : null
-  if (!location || !mappedPerformers.length) return undefined
-  const descriptionParts = [
-    row.title,
-    row.leagues?.name ? `in ${row.leagues.name}` : null,
-    venue?.name ? `at ${venue.name}` : null,
-  ].filter(Boolean)
-
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'SportsEvent',
-    name: row.title,
-    description: `${descriptionParts.join(' ')}. See the start time in your local timezone, find where to watch, and add it to your calendar with Silbo Sports.`,
-    image: [OG_IMAGE],
-    startDate: row.starts_at_tbd ? start.toISOString().slice(0, 10) : start.toISOString(),
-    ...(!row.starts_at_tbd ? { endDate: end.toISOString() } : {}),
-    eventStatus: eventStatusUrl(row.status),
-    eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
-    location,
-    performer: mappedPerformers,
-    competitor: mappedPerformers,
-    organizer: {
-      '@type': 'Organization',
-      name: row.leagues?.name || 'Silbo Sports',
-      url: row.league_id ? `${ORIGIN}/leagues/${row.league_id}` : ORIGIN,
-    },
-    url,
-  }
+  if(!row.starts_at)return undefined
+  return sportsEventSchema({id:row.id,title:row.title,startsAt:row.starts_at,startsAtTbd:row.starts_at_tbd,status:row.status,leagueId:row.league_id,leagueName:row.leagues?.name,venue:row.venues?.name,venueCity:row.venues?.city,venueCountry:row.venues?.country,competitors:performers}) ?? undefined
 }
-
 async function eventMeta(env: Env, id: string): Promise<Meta | null> {
   const rows = await supabaseSelect<EventRow>(
     env,
-    `events?id=eq.${encodeURIComponent(id)}&select=id,title,starts_at,starts_at_tbd,status,kind,league_id,leagues(name),sports(key),venues(name,city,country)&limit=1`,
+    `events?id=eq.${encodeURIComponent(id)}&visibility=eq.public&select=id,canonical_event_id,custom_league_id,title,starts_at,starts_at_tbd,status,kind,league_id,leagues(name),sports(key),venues(name,city,country)&limit=1`,
   )
   const row = rows?.[0]
   if (!row?.title) return null
+  if (row.canonical_event_id) return { title: '', description: '', canonical: '', heading: '', summaryHtml: '', redirect: `${ORIGIN}/events/${row.canonical_event_id}` }
+  if (row.league_id) row.league_id = canonicalLeagueId(row.league_id)
   const performerRows = await supabaseSelect<EventPerformerRow>(
     env,
     `event_competitors?event_id=eq.${encodeURIComponent(id)}&select=competitors(name,kind)&limit=20`,
@@ -475,7 +460,7 @@ async function eventMeta(env: Env, id: string): Promise<Meta | null> {
     heading: when ? `${row.title} — ${when}` : row.title,
     summaryHtml,
     jsonLd: eventStructuredData(row, performers),
-    noindex: isPerishable(row.status, row.starts_at),
+    noindex: !!row.custom_league_id || isPerishable(row.status, row.starts_at),
   }
 }
 
@@ -489,7 +474,7 @@ async function leagueMeta(env: Env, id: string): Promise<Meta | null> {
   const row = rows?.[0]
   if (!row?.name) return null
 
-  const events = await upcomingEvents(env, `league_id=eq.${encodeURIComponent(id)}`)
+  const events = await upcomingEvents(env, `league_id=in.(${expandLeagueIds([id]).map(encodeURIComponent).join(',')})`)
   const description = `${row.name} upcoming fixtures in your local timezone — ${
     events.length ? `next up: ${events[0].title}. ` : ''
   }Follow ${row.name}, see where to watch, and sync the schedule to your calendar with Silbo Sports.`
@@ -587,19 +572,13 @@ async function sportMeta(env: Env, key: string): Promise<Meta | null> {
 // Team/player upcoming events, resolved through the event_competitors join (no league_id needed on
 // the fixture). Two small reads keep it robust across PostgREST embedded-filter quirks.
 async function teamEvents(env: Env, competitorId: string): Promise<ListEventRow[]> {
-  const links = await supabaseSelect<{ event_id: string }>(
-    env,
-    `event_competitors?competitor_id=eq.${encodeURIComponent(competitorId)}&select=event_id&limit=400`,
-  )
-  const ids = [...new Set((links ?? []).map((l) => l.event_id))].filter(Boolean)
-  if (!ids.length) return []
-  return upcomingEvents(env, `id=in.(${ids.slice(0, 200).map(encodeURIComponent).join(',')})`)
+  return upcomingEvents(env, `event_competitors.competitor_id=eq.${encodeURIComponent(competitorId)}`, ',event_competitors!inner(competitor_id)')
 }
 
 // --- helpers ----------------------------------------------------------------
 
 async function supabaseSelect<T>(env: Env, path: string): Promise<T[] | null> {
-  if (!env.SUPABASE_URL || !env.SUPABASE_PUBLISHABLE_KEY) return null
+  if (!env.SUPABASE_URL || !env.SUPABASE_PUBLISHABLE_KEY) throw new Error('Public schedule service unavailable')
   const res = await fetch(`${env.SUPABASE_URL}/rest/v1/${path}`, {
     signal: AbortSignal.timeout(5000),
     headers: {
@@ -608,8 +587,20 @@ async function supabaseSelect<T>(env: Env, path: string): Promise<T[] | null> {
       accept: 'application/json',
     },
   })
-  if (!res.ok) return null
+  if (!res.ok) throw new Error('Public schedule read failed')
   return (await res.json()) as T[]
+}
+
+async function blogMeta(env: Env, slug: string): Promise<Meta | null> {
+  if (!/^[a-z0-9-]+$/.test(slug)) return null
+  const rows = await supabaseSelect<{ title: string; dek: string | null; seo_description: string | null; body_markdown: string; author: string | null; published_at: string; updated_at: string }>(env, `blog_posts?slug=eq.${encodeURIComponent(slug)}&status=eq.published&published_at=lte.${new Date().toISOString()}&select=title,dek,seo_description,body_markdown,author,published_at,updated_at&limit=1`)
+  const post = rows?.[0]
+  if (!post) return null
+  const description = post.seo_description || post.dek || post.title
+  return { title: `${post.title} | Silbo Sports`, description, canonical: `${ORIGIN}/blog/${slug}`, heading: post.title, jsonLdId: 'jsonld-blog-article',
+    summaryHtml: (post.dek ? `<p>${escapeHtml(post.dek)}</p>` : '') + articleHtml(post.body_markdown),
+    jsonLd: { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: post.title, description, datePublished: post.published_at, dateModified: post.updated_at, ...(post.author ? { author: { '@type': post.author === 'Silbo Sports' ? 'Organization' : 'Person', name: post.author } } : {}), publisher: { '@type': 'Organization', name: 'Silbo Sports', url: ORIGIN }, mainEntityOfPage: `${ORIGIN}/blog/${slug}` },
+  }
 }
 
 // A fixture is perishable once it has finished, or once its start time is comfortably in the past

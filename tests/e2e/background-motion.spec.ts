@@ -13,7 +13,7 @@ for (const [path, background] of [['/', '02'], ['/explore', '04'], ['/sports/com
     const art = page.locator('.venue-background-art')
     await expect(art).toHaveAttribute('data-background', background)
     await expect(art).toHaveAttribute('data-ready', 'true')
-    await expect(art.locator('.venue-preview-desktop .venue')).toHaveCount(8)
+    await expect(art.locator('.venue')).toHaveCount(8)
     await expect(art).toHaveAttribute('aria-hidden', 'true')
     await expect(art).toHaveCSS('position', 'fixed')
     await expect(art).toHaveCSS('pointer-events', 'none')
@@ -34,8 +34,14 @@ test('home scroll neon hands off in both surfaces and stops for reduced motion',
   const crop = testInfo.project.name.startsWith('desktop') ? '.venue-preview-desktop' : '.venue-preview-mobile'
   const glow = (sport: string) => art.evaluate((el, key) => Number((el as HTMLElement).style.getPropertyValue(`--venue-lit-${key}`)), sport)
   await expect.poll(() => glow('soccer')).toBe(1)
-  const offset = await art.locator(`${crop} .runner`).first().evaluate(el => getComputedStyle(el).strokeDashoffset)
-  await expect.poll(() => art.locator(`${crop} .runner`).first().evaluate(el => getComputedStyle(el).strokeDashoffset)).not.toBe(offset)
+  if (testInfo.project.name.startsWith('desktop')) {
+    const offset = await art.locator(`${crop} .runner`).first().evaluate(el => getComputedStyle(el).strokeDashoffset)
+    await expect.poll(() => art.locator(`${crop} .runner`).first().evaluate(el => getComputedStyle(el).strokeDashoffset)).not.toBe(offset)
+    await expect(art.locator('.venue-preview-mobile')).toHaveCount(0)
+  } else {
+    await expect(art.locator(`${crop} .runner`).first()).toHaveCSS('display','none')
+    await expect(art.locator('.venue-preview-desktop')).toHaveCount(0)
+  }
   for (const mode of ['program', 'broadcast']) {
     const toggle = page.getByRole('button', { name: mode === 'broadcast' ? 'Switch to Broadcast Dark' : 'Switch to Program Light', exact: true })
     await toggle.click()

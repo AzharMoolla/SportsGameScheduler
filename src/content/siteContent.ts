@@ -71,7 +71,7 @@ export const faqContent = {
     },
     {
       q: 'Which sports and leagues are covered?',
-      a: 'Browse soccer, basketball, American football, hockey, golf, motorsport, combat sports, baseball, rugby, handball, darts and esports. Other sport pages may have no published fixtures: coverage varies by competition and season, and our Snooker source currently has no upcoming events. Check your teams and games before subscribing. You can also create custom league schedules for sports our providers do not track.',
+      a: 'Browse soccer, basketball, American football, hockey, golf, motorsport, combat sports, baseball, rugby, handball, darts and esports. Coverage varies by competition and season; each sport page shows the fixtures currently available. Check your teams and games before subscribing. You can also create custom league schedules for sports our providers do not track.',
     },
     {
       q: 'How are start times converted?',
