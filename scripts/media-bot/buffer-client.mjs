@@ -1,4 +1,8 @@
-// Documented Buffer GraphQL + single-request tus image upload. No X developer key.
+// One destination per job: independent ledgers prevent partial cross-platform retries.
+export const BUFFER_DESTINATIONS = {
+  x: { service: 'twitter', handle: 'silbosports', channelEnv: 'SILBO_BUFFER_X_CHANNEL_ID' },
+  bluesky: { service: 'bluesky', handle: 'silbosports.bsky.social', channelEnv: 'SILBO_BUFFER_BLUESKY_CHANNEL_ID' },
+}
 export const SILBO_BUFFER_LIMITS = {
   maxPostsPerHour: 1, maxPostsPerDay: 2, maxPostsPerSportPerDay: 1,
   minMinutesBetweenPosts: 90, monthlyXPostCap: 60, monthlySpendCapUsd: 0,
@@ -14,9 +18,12 @@ export class BufferError extends Error {
 
 export class BufferClient {
   constructor({ apiKey = process.env.SILBO_BUFFER_API_KEY ?? '', organizationId = process.env.SILBO_BUFFER_ORGANIZATION_ID ?? '',
-    channelId = process.env.SILBO_BUFFER_X_CHANNEL_ID ?? '', publishMode = process.env.SILBO_BOT_PUBLISH_MODE ?? 'dry-run',
+    platform = process.env.SILBO_BUFFER_PLATFORM ?? 'x',
+    channelId = process.env[BUFFER_DESTINATIONS[platform]?.channelEnv] ?? '', publishMode = process.env.SILBO_BOT_PUBLISH_MODE ?? 'dry-run',
     approvePublicPosting = process.env.SILBO_BOT_APPROVE_PUBLIC_POSTING === 'true', fetchImpl = globalThis.fetch } = {}) {
-    Object.assign(this, { apiKey, organizationId, channelId, publishMode, approvePublicPosting, fetchImpl })
+    if (!BUFFER_DESTINATIONS[platform]) throw new BufferError('Unsupported Silbo Buffer destination')
+    Object.assign(this, { apiKey, organizationId, channelId, platform, publishMode, approvePublicPosting, fetchImpl })
+    this.destination = BUFFER_DESTINATIONS[platform]
     this.requests = 0
     this.verifiedChannel = false
   }
@@ -29,14 +36,16 @@ export class BufferClient {
 
   async request(url, init) {
     if (!this.apiKey) throw new BufferError('Dedicated Silbo Buffer credentials are not configured')
+    if (!/^[\x21-\x7e]+$/.test(this.apiKey)) throw new BufferError('The stored Buffer credential contains masked or non-ASCII characters; securely replace it with the actual copied key')
     if (++this.requests > 8) throw new BufferError('Buffer request budget reached')
     let response
     try {
       response = await this.fetchImpl(url, { ...init, redirect: 'error', signal: AbortSignal.timeout(30_000),
         headers: { Authorization: `Bearer ${this.apiKey}`, ...init.headers } })
-    } catch {
+    } catch (error) {
       // A write may have succeeded before the connection dropped. Never blindly repeat it.
-      throw new BufferError('Buffer response was interrupted; reconcile the remote state before retrying')
+      const code = String(error?.cause?.code ?? error?.name ?? 'network').replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 40)
+      throw new BufferError(`Buffer response was interrupted (${code}); reconcile the remote state before retrying`)
     }
     if (!response.ok) throw new BufferError(`Buffer HTTP ${response.status}`, { retryable: response.status === 429 })
     return response.json()
@@ -59,9 +68,9 @@ export class BufferClient {
       channel(input: $input) { id name service organizationId isDisconnected isLocked isQueuePaused }
     }`, { input: { id: this.channelId } })
     if (!channel || channel.id !== this.channelId || channel.organizationId !== this.organizationId ||
-      channel.service !== 'twitter' || channel.name.replace(/^@/, '').toLowerCase() !== 'silbosports' ||
+      channel.service !== this.destination.service || channel.name.replace(/^@/, '').toLowerCase() !== this.destination.handle ||
       channel.isDisconnected || channel.isLocked || (this.publishMode !== 'draft' && channel.isQueuePaused)) {
-      throw new BufferError('Buffer channel must be the connected, unlocked @SilboSports account in the configured organization')
+      throw new BufferError(`Buffer channel must be the connected, unlocked @${this.destination.handle} account in the configured organization`)
     }
     this.verifiedChannel = true
   }
@@ -74,9 +83,9 @@ export class BufferClient {
     const { channels } = await this.graphql(`query SilboChannels($input: ChannelsInput!) {
       channels(input: $input) { id name service organizationId }
     }`, { input: { organizationId: organization.id } })
-    const matches = (channels ?? []).filter(channel => channel.service === 'twitter' &&
-      channel.name.replace(/^@/, '').toLowerCase() === 'silbosports' && (!this.channelId || channel.id === this.channelId))
-    if (matches.length !== 1) throw new BufferError('Exactly one connected @SilboSports X channel is required')
+    const matches = (channels ?? []).filter(channel => channel.service === this.destination.service &&
+      channel.name.replace(/^@/, '').toLowerCase() === this.destination.handle && (!this.channelId || channel.id === this.channelId))
+    if (matches.length !== 1) throw new BufferError(`Exactly one connected @${this.destination.handle} ${this.platform} channel is required`)
     this.organizationId = organization.id
     this.channelId = matches[0].id
     await this.assertChannel()
@@ -98,8 +107,8 @@ export class BufferClient {
   async publishMultiPlatform({ targets, pngBuffer, filename = 'silbo-schedule.png', altText, scheduledAtIso = null }) {
     const postType = this.effectivePostType()
     if (postType === 'dry-run') return { dryRun: true, postType, provider: 'buffer', platforms: targets.map(t => t.platform) }
-    if (targets.length !== 1 || targets[0].platform !== 'x' || targets[0].integrationId !== this.channelId || !targets[0].content || !altText) {
-      throw new BufferError('Exactly one configured Silbo X target, caption and image description are required')
+    if (targets.length !== 1 || targets[0].platform !== this.platform || targets[0].integrationId !== this.channelId || !targets[0].content || !altText) {
+      throw new BufferError('Exactly one configured Silbo target, caption and image description are required')
     }
     if (scheduledAtIso && (!Number.isFinite(Date.parse(scheduledAtIso)) || Date.parse(scheduledAtIso) <= Date.now())) throw new BufferError('Scheduled publishing time must be in the future')
     await this.assertChannel()
@@ -117,6 +126,6 @@ export class BufferClient {
       const reason = String(createPost?.message ?? createPost?.__typename ?? 'Unknown result').replaceAll(this.apiKey, '[redacted]').slice(0, 200)
       throw new BufferError(`Buffer did not confirm the requested post state (${reason}); reconcile before retrying`)
     }
-    return { dryRun: false, postType, provider: 'buffer', postId: createPost.post.id, platforms: ['x'], costUsd: 0 }
+    return { dryRun: false, postType, provider: 'buffer', postId: createPost.post.id, platforms: [this.platform], costUsd: 0 }
   }
 }

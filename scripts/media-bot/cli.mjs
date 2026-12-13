@@ -7,7 +7,7 @@ import { buildAnnouncementCaptions, buildRoundupCaptions } from './captions.mjs'
 import { BotLedger, evaluateCandidates } from './detector.mjs'
 import { renderAnnouncementCard, renderRoundupCard } from './graphics.mjs'
 import { PostizClient, PostizError } from './postiz-client.mjs'
-import { BufferClient, BufferError, SILBO_BUFFER_LIMITS } from './buffer-client.mjs'
+import { BufferClient, BufferError, SILBO_BUFFER_LIMITS, BUFFER_DESTINATIONS } from './buffer-client.mjs'
 import { formatRoundupWindowLabel, selectRoundupEvents, roundupRows, roundupFingerprint } from './roundups.mjs'
 import { isUnconfirmedMidnightPlaceholder } from '../../supabase/functions/_shared/thesportsdb-time.ts'
 
@@ -61,8 +61,11 @@ function parseArgs(argv) {
 
 function resolvePublishingTargets(captions) {
   if (process.env.SILBO_BOT_PROVIDER === 'buffer') {
-    return process.env.SILBO_BUFFER_X_CHANNEL_ID
-      ? [{ platform: 'x', integrationId: process.env.SILBO_BUFFER_X_CHANNEL_ID, content: captions.x }] : []
+    const platform = process.env.SILBO_BUFFER_PLATFORM ?? 'x'
+    const destination = BUFFER_DESTINATIONS[platform]
+    if (!destination) throw new Error('Unsupported Silbo Buffer destination')
+    const channelId = process.env[destination.channelEnv]
+    return channelId ? [{ platform, integrationId: channelId, content: captions[platform] }] : []
   }
   const targets = []
   if (process.env.POSTIZ_X_INTEGRATION_ID) {

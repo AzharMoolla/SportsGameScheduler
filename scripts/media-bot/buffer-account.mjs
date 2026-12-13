@@ -9,4 +9,4 @@ if (expiry && (!Number.isFinite(Date.parse(expiry)) || Date.parse(expiry) - Date
 const account = await new BufferClient({ publishMode: 'draft' }).discoverAccount()
 if (!process.env.GITHUB_OUTPUT) throw new Error('Use this discovery command inside the configured GitHub workflow')
 appendFileSync(process.env.GITHUB_OUTPUT, `organization_id=${account.organizationId}\nchannel_id=${account.channelId}\n`)
-console.log('Verified dedicated Buffer channel @SilboSports; runtime IDs configured without changing other Buffer connections.')
+console.log(`Verified dedicated Silbo Buffer destination ${process.env.SILBO_BUFFER_PLATFORM ?? 'x'}; runtime IDs configured without changing other Buffer connections.`)

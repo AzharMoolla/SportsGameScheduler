@@ -27,7 +27,7 @@ it('uses no credentials or requests in dry-run and blocks unapproved public post
 it('refuses another brand or disconnected channel before uploading anything', async () => {
   let requests = 0
   const client = new BufferClient({ ...options, fetchImpl: async () => { requests++; return Response.json({ data: { channel: { ...channel, name: 'DubDubDone' } } }) } })
-  await expect(client.publishMultiPlatform(payload)).rejects.toThrow('@SilboSports')
+  await expect(client.publishMultiPlatform(payload)).rejects.toThrow(/@silbosports/i)
   expect(requests).toBe(1)
 })
 
@@ -61,4 +61,39 @@ it('does not retry an ambiguous create response or replace a failed graphic with
   expect(error.retryable).toBe(false)
   expect(error.message).not.toContain('test-placeholder')
   expect(creates).toBe(1)
+})
+
+it('rejects a masked credential before making an HTTP request', async () => {
+  let requests = 0
+  const client = new BufferClient({ ...options, apiKey: 'masked••••credential', fetchImpl: async () => { requests++; return Response.json({}) } })
+  await expect(client.discoverAccount()).rejects.toThrow('masked or non-ASCII')
+  expect(requests).toBe(0)
+})
+
+it('discovers Bluesky without selecting the X channel or another Bluesky brand', async () => {
+  const bluesky = { ...channel, id: 'silbo-bsky', service: 'bluesky', name: 'silbosports.bsky.social' }
+  let count = 0
+  const client = new BufferClient({ apiKey: options.apiKey, platform: 'bluesky', publishMode: 'draft', fetchImpl: async () => {
+    count++
+    return Response.json({ data: count === 1 ? { account: { organizations: [{ id: 'silbo-org', name: 'Silbo' }] } }
+      : count === 2 ? { channels: [channel, { ...bluesky, name: 'another.bsky.social' }, bluesky] } : { channel: bluesky } })
+  } })
+  expect((await client.discoverAccount()).channelId).toBe('silbo-bsky')
+  expect(count).toBe(3)
+})
+
+it('creates a Bluesky draft independently and refuses mixed destination batches', async () => {
+  const bluesky = { ...channel, id: 'silbo-bsky', service: 'bluesky', name: 'silbosports.bsky.social' }
+  const requests: RequestInit[] = []
+  const client = new BufferClient({ ...options, platform: 'bluesky', channelId: bluesky.id, fetchImpl: async (url: string, init: RequestInit) => {
+    requests.push(init)
+    if (url.includes('uploads.')) return Response.json({ id: 'asset-bsky', status: 'ready', type: 'image' })
+    if (String(init.body).includes('SilboChannel')) return Response.json({ data: { channel: bluesky } })
+    return Response.json({ data: { createPost: { post: { id: 'draft-bsky', status: 'draft' } } } })
+  } })
+  const target = { platform: 'bluesky', integrationId: bluesky.id, content: 'Bluesky caption' }
+  await expect(client.publishMultiPlatform({ ...payload, targets: [target, ...payload.targets] })).rejects.toThrow('Exactly one')
+  expect(requests).toHaveLength(0)
+  expect(await client.publishMultiPlatform({ ...payload, targets: [target] })).toMatchObject({ postId: 'draft-bsky', platforms: ['bluesky'] })
+  expect(JSON.parse(String(requests[2].body)).variables.input).toMatchObject({ channelId: bluesky.id, text: 'Bluesky caption', saveToDraft: true })
 })

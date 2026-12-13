@@ -27,6 +27,12 @@ jobs:
     if: github.event_name == 'workflow_dispatch' || vars.SILBO_BUFFER_DRAFTS_ENABLED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        platform: [x, bluesky]
+    env:
+      SILBO_BUFFER_PLATFORM: ${{ matrix.platform }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -42,14 +48,15 @@ jobs:
           SILBO_BUFFER_API_KEY: ${{ secrets.SILBO_BUFFER_API_KEY }}
           SILBO_BUFFER_ORGANIZATION_ID: ${{ vars.SILBO_BUFFER_ORGANIZATION_ID }}
           SILBO_BUFFER_X_CHANNEL_ID: ${{ vars.SILBO_BUFFER_X_CHANNEL_ID }}
+          SILBO_BUFFER_BLUESKY_CHANNEL_ID: ${{ vars.SILBO_BUFFER_BLUESKY_CHANNEL_ID }}
           SILBO_BUFFER_KEY_EXPIRES_AT: ${{ vars.SILBO_BUFFER_KEY_EXPIRES_AT }}
         run: node scripts/media-bot/buffer-account.mjs
       - uses: actions/cache/restore@v4
         id: ledger
         with:
           path: .cache/media-bot/buffer-ledger.json
-          key: silbo-buffer-ledger-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: silbo-buffer-ledger-
+          key: silbo-buffer-ledger-${{ matrix.platform }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: silbo-buffer-ledger-${{ matrix.platform }}-
       - name: Require retained state before creating drafts
         env:
           MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'draft' }}
@@ -67,17 +74,18 @@ jobs:
           SILBO_BUFFER_API_KEY: ${{ secrets.SILBO_BUFFER_API_KEY }}
           SILBO_BUFFER_ORGANIZATION_ID: ${{ steps.buffer.outputs.organization_id }}
           SILBO_BUFFER_X_CHANNEL_ID: ${{ steps.buffer.outputs.channel_id }}
+          SILBO_BUFFER_BLUESKY_CHANNEL_ID: ${{ steps.buffer.outputs.channel_id }}
           MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'draft' }}
         run: node scripts/media-bot/cli.mjs --mode=daily --format=landscape --publish="$MODE"
       - uses: actions/cache/save@v4
         if: always() && hashFiles('.cache/media-bot/buffer-ledger.json') != ''
         with:
           path: .cache/media-bot/buffer-ledger.json
-          key: silbo-buffer-ledger-${{ github.run_id }}-${{ github.run_attempt }}
+          key: silbo-buffer-ledger-${{ matrix.platform }}-${{ github.run_id }}-${{ github.run_attempt }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: silbo-buffer-preview-${{ github.run_id }}
+          name: silbo-buffer-preview-${{ matrix.platform }}-${{ github.run_id }}
           retention-days: 14
           path: |
             .cache/media-bot/out/roundup-daily*
