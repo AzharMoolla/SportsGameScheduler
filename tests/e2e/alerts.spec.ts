@@ -141,6 +141,8 @@ test('staging push registration warns that actual delivery is unverified', async
 })
 
 test('header controls share a height and desktop navigation shares hover surfaces', async ({ page }) => {
+  // Compare settled hover surfaces, not a random intermediate transition frame.
+  await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.goto('/pricing')
   const header = page.locator('header.sticky')
   const account = header.getByRole('link', { name: 'Your account', exact: true })

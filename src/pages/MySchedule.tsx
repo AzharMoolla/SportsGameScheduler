@@ -695,7 +695,7 @@ export function MySchedulePage() {
     if ((flow.answers.calendar_update_mode ?? 'live_subscription') === 'one_time_import') {
       return exportIcs(matchesToExport)
     }
-    setMessage('Use the Silbo Sync controls to create, copy, or open a live calendar feed.')
+    setMessage('Use the live calendar sync controls to create, copy, or open a live calendar feed.')
   }
 
   function enableReminderFlow() {

@@ -28,6 +28,6 @@ describe('createScheduleCsv', () => {
 
 describe('exportCompletionMessage', () => {
   test('keeps one-time calendar copy honest about live updates', () => {
-    expect(exportCompletionMessage('ics')).toContain('Use Silbo Sync for automatic updates')
+    expect(exportCompletionMessage('ics')).toContain('Use live calendar sync for automatic updates')
   })
 })

@@ -33,7 +33,7 @@ export function buildExportAdvice({
   const isStaticVisual = method === 'pdf' || method === 'image' || method === 'share'
   const isDense = eventCount >= DENSE_EVENT_LIMIT
   const liveCopy = hasLiveFollows
-    ? 'Silbo Sync is cleaner because it keeps your followed sports in one updating calendar feed.'
+    ? 'live calendar sync is cleaner because it keeps your followed sports in one updating calendar feed.'
     : 'An ICS file will be easier to search, sort, and manage in a calendar.'
 
   if (isStaticVisual && hasLongStaticExport) {

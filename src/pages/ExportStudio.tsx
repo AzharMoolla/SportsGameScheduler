@@ -1,5 +1,6 @@
 import { CalendarDays, Copy, Download, FileImage, FileSpreadsheet, Share2 } from 'lucide-react'
 import { useMemo, useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import { useAppState } from '../app/state-context'
 import { cityLabelFor } from '../lib/cities'
 import { Button, Panel, PanelHeading } from '../components/ui'
@@ -28,7 +29,13 @@ type ExportMode = 'static' | 'sync'
 
 export function ExportStudioPage() {
   const { followedTeams, followedLeagueIds, followedCompetitorIds, followedEventIds, prefs, surfaceMode } = useAppState()
-  const [mode, setMode] = useState<ExportMode>('static')
+  const [searchParams, setSearchParams] = useSearchParams()
+  const mode: ExportMode = searchParams.get('mode') === 'sync' ? 'sync' : 'static'
+  const setMode = (value: ExportMode) => setSearchParams(current => {
+    const next = new URLSearchParams(current)
+    next.set('mode', value)
+    return next
+  }, { replace: true })
   const [template, setTemplate] = useState<ExportTemplate>('poster')
   const [posterVariant, setPosterVariant] = useState<PosterVariant>(
     surfaceMode === 'program' ? 'light' : 'dark',

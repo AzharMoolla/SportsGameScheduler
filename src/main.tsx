@@ -1,7 +1,7 @@
 /* eslint-disable react-refresh/only-export-components -- entry file, not hot-reloaded */
 import { lazy, StrictMode, Suspense } from 'react'
 import { createRoot } from 'react-dom/client'
-import { createBrowserRouter, RouterProvider } from 'react-router-dom'
+import { createBrowserRouter, Navigate, RouterProvider } from 'react-router-dom'
 import './styles/tailwind.css'
 import './styles/fan.css'
 import { AppShell } from './app/AppShell'
@@ -32,7 +32,6 @@ const SportPage = lazy(() => import('./pages/SportPage').then((m) => ({ default:
 const OtherSportsPage = lazy(() => import('./pages/OtherSports').then((m) => ({ default: m.OtherSportsPage })))
 const ExplorePage = lazy(() => import('./pages/Explore').then((m) => ({ default: m.ExplorePage })))
 const ExportStudioPage = lazy(() => import('./pages/ExportStudio').then((m) => ({ default: m.ExportStudioPage })))
-const CalendarFeedsPage = lazy(() => import('./pages/CalendarFeeds').then((m) => ({ default: m.CalendarFeedsPage })))
 const CustomLeaguesPage = lazy(() => import('./pages/CustomLeagues').then((m) => ({ default: m.CustomLeaguesPage })))
 const CustomLeagueAdminPage = lazy(() =>
   import('./pages/CustomLeagueAdmin').then((m) => ({ default: m.CustomLeagueAdminPage })),
@@ -82,7 +81,7 @@ const router = createBrowserRouter([
       { path: '/leagues/:leagueId', element: lazyRoute(<LeaguePage />) },
       { path: '/teams/:teamId', element: lazyRoute(<TeamPage />) },
       { path: '/events/:eventId', element: lazyRoute(<EventDetailPage />) },
-      { path: '/calendar', element: lazyRoute(<CalendarFeedsPage />) },
+      { path: '/calendar', element: <Navigate to="/exports?mode=sync" replace /> },
       { path: '/exports', element: lazyRoute(<ExportStudioPage />) },
       { path: '/settings/alerts', element: lazyRoute(<AlertSettingsPage />) },
       { path: '/admin', element: lazyRoute(<AdminPage />) },

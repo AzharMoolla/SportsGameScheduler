@@ -15,6 +15,7 @@ import { Onboarding } from '../components/Onboarding'
 import { SpotlightRail } from '../components/PosterMotifs'
 import { SilboBrandMark } from '../components/SilboMark'
 import { SportSwitcher } from '../components/SportSwitcher'
+import { GlobalScheduleSearch } from '../components/GlobalScheduleSearch'
 import { dedupeSpotlightBySport, useSpotlightEvents } from '../data/spotlight'
 import { hasOnboarded } from '../lib/onboarding'
 import { useAppState } from './state-context'
@@ -62,22 +63,26 @@ const mobileNavItems = [
   { to: '/custom-leagues', labelKey: 'nav.customLeagues', mobileLabelKey: 'nav.mobile.create', icon: PlusCircle },
 ]
 
-const footerLinks = [
-  { to: '/', label: 'Home' },
-  { to: '/my-schedule', label: 'My Schedule' },
-  { to: '/explore', label: 'Explore sports' },
-  { to: '/exports', label: 'Exports' },
-  { to: '/calendar', label: 'Silbo Sync' },
-  { to: '/custom-leagues', label: 'Create League' },
-  { to: '/settings/alerts', label: 'Alerts' },
-  { to: '/account', label: 'Account' },
-  { to: '/pricing', label: 'Silbo Fan' },
-  { to: '/blog', label: 'Blog' },
-  { to: '/about', label: 'About' },
-  { to: '/how-it-works', label: 'How it works' },
-  { to: '/faq', label: 'FAQ' },
-  { to: '/privacy', label: 'Privacy' },
-  { to: '/terms', label: 'Terms' },
+const footerGroups = [
+  { label: 'Your schedule', links: [
+    { to: '/explore', label: 'Explore sports' },
+    { to: '/my-schedule', label: 'My schedule' },
+    { to: '/exports', label: 'Calendar & exports' },
+    { to: '/settings/alerts', label: 'Reminders' },
+    { to: '/custom-leagues', label: 'Create a league' },
+  ] },
+  { label: 'Your account', links: [
+    { to: '/account', label: 'Account' },
+    { to: '/pricing', label: 'Plans' },
+    { to: '/how-it-works', label: 'How it works' },
+    { to: '/faq', label: 'Help & FAQ' },
+  ] },
+  { label: 'Silbo Sports', links: [
+    { to: '/about', label: 'About' },
+    { to: '/blog', label: 'Blog' },
+    { to: '/privacy', label: 'Privacy' },
+    { to: '/terms', label: 'Terms' },
+  ] },
 ]
 
 function DesktopNav({ locale }: { locale?: string | null }) {
@@ -228,7 +233,8 @@ export function AppShell() {
 
             <DesktopNav locale={prefs.locale} />
 
-            <div className="flex items-center justify-self-end gap-1.5 sm:gap-2">
+            <div className="flex items-center justify-self-end gap-1 sm:gap-2">
+              <GlobalScheduleSearch />
               <button type="button" onClick={effects.toggle} aria-pressed={effects.reduced}
                 aria-label={t('app.effects.toggle', undefined, prefs.locale)} disabled={effects.system}
                 title={t(effects.system ? 'app.effects.system' : effects.reduced ? 'app.effects.reduced' : 'app.effects.full', undefined, prefs.locale)}
@@ -275,17 +281,18 @@ export function AppShell() {
               <p className="max-w-2xl font-mono text-[10px] uppercase tracking-[0.18em] text-muted">
                 {t('app.footerDisclaimer', undefined, prefs.locale)}
               </p>
-              <nav aria-label="Footer navigation" className="flex flex-wrap gap-x-4 gap-y-2 text-sm font-semibold">
-                {footerLinks.map((item) => (
-                  <Link key={item.to} to={item.to} className="text-muted transition-colors hover:text-primary">
-                    {item.label}
-                  </Link>
-                ))}
+              <nav aria-label="Footer navigation" className="grid grid-cols-2 gap-x-8 gap-y-5 text-sm sm:grid-cols-3">
+                {footerGroups.map(group => <div key={group.label}>
+                  <p className="mb-2 font-semibold text-ink">{group.label}</p>
+                  <ul className="space-y-2">{group.links.map(item => <li key={item.to}>
+                    <Link to={item.to} className="inline-block rounded-sm text-muted transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">{item.label}</Link>
+                  </li>)}</ul>
+                </div>)}
               </nav>
             </div>
           </div>
           <MediaCredits />
-          <p className="mt-3 text-xs text-muted">Public beta: coverage varies by sport and country. Set up optional email, push or calendar reminders in Alerts.</p>
+          <p className="mt-3 text-xs text-muted">Public beta: coverage varies by sport and country. Set up email and push in Reminders, or take your schedule to your calendar in Calendar & exports.</p>
         </footer>
 
         <MobileNav locale={prefs.locale} />

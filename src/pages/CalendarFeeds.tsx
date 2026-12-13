@@ -166,7 +166,7 @@ export function CalendarFeedsPage({ embedded = false, customLeagueId }: { embedd
     <div className="space-y-4">
       {!embedded && (
         <div>
-          <h1 className="text-xl font-extrabold text-primary">Silbo Sync</h1>
+          <h1 className="text-xl font-extrabold text-primary">Live calendar sync</h1>
           <p className="text-sm text-muted">
             A <strong>subscribed calendar feed</strong> keeps itself up to date when match times change. A
             one-time <strong>.ics download</strong> is just a snapshot. Prefer feeds for anything ongoing.

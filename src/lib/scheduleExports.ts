@@ -33,7 +33,7 @@ export function exportCompletionMessage(kind: 'image' | 'images' | 'pdf' | 'ics'
   if (kind === 'images') return `${count} readable pages downloaded - long schedules stay legible.`
   if (kind === 'image') return 'Schedule image downloaded.'
   if (kind === 'pdf') return count > 1 ? `${count} page PDF downloaded.` : 'Schedule PDF downloaded.'
-  if (kind === 'ics') return 'Calendar snapshot downloaded. Use Silbo Sync for automatic updates.'
+  if (kind === 'ics') return 'Calendar snapshot downloaded. Use live calendar sync for automatic updates.'
   if (kind === 'csv') return 'Spreadsheet-ready CSV downloaded.'
   if (kind === 'share') return 'Schedule opened in your share sheet.'
   return 'Plain-text schedule copied - paste it into Notes, Keep, Notion, or a group chat.'

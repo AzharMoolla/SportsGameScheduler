@@ -4,6 +4,7 @@ import { useLocation, useNavigate, useParams } from 'react-router-dom'
 import { useAppState } from '../app/state-context'
 import { sports } from '../domain/sports'
 import { useSportActivity } from '../data/sportActivity'
+import { coverageForSport, useSportCoverage } from '../data/sportCoverage'
 import { getTheme, withSurfaceMode } from '../theme/themes'
 import { SportAssetIcon } from './SportAssetIcon'
 
@@ -18,6 +19,7 @@ export function SportSwitcher() {
   const { sportKey } = useParams()
   const { surfaceMode } = useAppState()
   const activity = useSportActivity()
+  const coverage = useSportCoverage()
   const orderedSports = [...sports].sort((a,b) => (activity.ranked.find(item=>item.sportKey===b.canonicalSportKey)?.score ?? -1) - (activity.ranked.find(item=>item.sportKey===a.canonicalSportKey)?.score ?? -1))
   const activeKey =
     location.pathname === '/'
@@ -99,8 +101,9 @@ export function SportSwitcher() {
             </div>
             <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
               {orderedSports.map((sport) => {
-                const index = sports.indexOf(sport)
                 const current = activity.ranked.find(item=>item.sportKey===sport.canonicalSportKey)
+                const published = coverageForSport(coverage.rows, sport.canonicalSportKey)
+                const hasFixtures = Boolean(published?.upcoming_count)
                 const theme = withSurfaceMode(getTheme(sport.key), surfaceMode)
                 const isActive = sport.key === activeKey
                 return (
@@ -118,9 +121,6 @@ export function SportSwitcher() {
                   >
                     <SportAssetIcon sportKey={sport.key} size="channel" variant={sportIconVariant} className="channel-tile-icon" label={`${sport.label} icon`} />
                     <span className="min-w-0 flex-1">
-                      <span className="block font-mono text-[9px] tracking-[0.22em] text-muted">
-                        CH {String(index + 1).padStart(2, '0')}
-                      </span>
                       <span className="block truncate text-base font-black uppercase leading-none" style={{ color: theme.colors.primary }}>
                         {current?.title === 'MLB Playoffs' ? 'Baseball · Playoffs' : sport.label}
                       </span>
@@ -129,14 +129,15 @@ export function SportSwitcher() {
                       </span>
                     </span>
                     <span
+                      title={published ? `${published.upcoming_count} published upcoming events${published.timed_count < published.upcoming_count ? '; some start times are still to be confirmed' : ''}` : 'Open the sport to check its published schedule'}
                       className="absolute right-2 top-2 rounded-sm px-1.5 py-0.5 font-mono text-[8px] font-bold tracking-[0.18em]"
                       style={
-                        current
+                        hasFixtures
                           ? { background: theme.colors.primary, color: '#0b0a08' }
                           : { background: 'color-mix(in srgb, var(--mp-text) 18%, transparent)', color: 'var(--mp-text)' }
                       }
                     >
-                      {current ? current.title === 'MLB Playoffs' ? 'PLAYOFFS' : 'UPCOMING' : activity.loading ? 'CHECKING' : 'NO FIXTURES'}
+                      {hasFixtures ? published?.timed_count ? 'UPCOMING' : 'DATES LISTED' : coverage.loading ? 'CHECKING' : coverage.error || !published ? 'CHECK SCHEDULE' : 'NOT PUBLISHED'}
                     </span>
                   </button>
                 )

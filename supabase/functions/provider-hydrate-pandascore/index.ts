@@ -17,9 +17,10 @@ const TOKEN = Deno.env.get('PANDASCORE_TOKEN') ?? ''
 const BASE = Deno.env.get('PANDASCORE_BASE_URL') ?? 'https://api.pandascore.co'
 // PandaScore path slugs. CS2 data is still served under the historical "csgo" path; COD is "codmw".
 const GAMES = (Deno.env.get('PANDASCORE_GAMES') ?? 'lol,dota2,csgo,codmw,r6siege').split(',').map((g) => g.trim()).filter(Boolean)
-const PER_PAGE = Number(Deno.env.get('PANDASCORE_PER_PAGE') ?? 50)
+const PER_PAGE = Math.min(100, Math.max(1, Number(Deno.env.get('PANDASCORE_PER_PAGE') ?? 100) || 100))
 const CALL_SPACING_MS = Number(Deno.env.get('PANDASCORE_SPACING_MS') ?? 400)
-const CALL_BUDGET = Math.min(5, Math.max(1, Number(Deno.env.get('PANDASCORE_CALL_BUDGET') ?? 5) || 5))
+// Five discovery calls plus one existing-match lifecycle batch, not per-match polling.
+const CALL_BUDGET = Math.min(6, Math.max(1, Number(Deno.env.get('PANDASCORE_CALL_BUDGET') ?? 6) || 6))
 
 const supabase = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!)
 
@@ -266,7 +267,8 @@ async function upsertMatches(sportId: string, game: string, matches: PsMatch[], 
       source_confidence: 'provider',
     }
     if (visibleChange) updatePayload.updated_at = checkedAt
-    await supabase.from('events').update(updatePayload).eq('id', prior.id)
+    const { error: updateError } = await supabase.from('events').update(updatePayload).eq('id', prior.id)
+    if (updateError) throw updateError
     queueParticipants(prior.id, homeId, awayId)
     if (prior.starts_at !== iso || prior.status !== status) {
       await supabase.from('event_status_history').insert({
@@ -286,17 +288,17 @@ async function upsertMatches(sportId: string, game: string, matches: PsMatch[], 
       .from('events')
       .update({ last_checked_at: new Date().toISOString() })
       .in('id', unchangedIds)
-    if (error) console.error(`pandascore ${game} last_checked_at batch failed:`, error.message)
+    if (error) throw error
   }
 
   if (participantEventIds.size) {
     // Skip the insert if the delete failed so a retry next tick can't leave duplicate rows.
     const { error: delError } = await supabase.from('event_competitors').delete().in('event_id', [...participantEventIds])
     if (delError) {
-      console.error(`pandascore ${game} participant delete batch failed:`, delError.message)
+      throw delError
     } else if (participantRows.length) {
       const { error: insError } = await supabase.from('event_competitors').insert(participantRows)
-      if (insError) console.error(`pandascore ${game} participant insert batch failed:`, insError.message)
+      if (insError) throw insError
     }
   }
 }
@@ -320,6 +322,32 @@ Deno.serve(async (req) => {
 
   try {
     const sportId = await ensureSportId()
+    // Upcoming endpoints drop completed/cancelled matches. Revisit stored identities
+    // directly, reserving room for stale future fixtures beyond discovery's first page.
+    const now = Date.now()
+    const base = () => supabase.from('events').select('provider_event_id')
+      .eq('provider_key', PROVIDER_KEY).eq('visibility', 'public')
+      .is('canonical_event_id', null).in('status', ['scheduled', 'live', 'postponed'])
+    const { data: future, error: futureError } = await base()
+      .gte('starts_at', new Date(now).toISOString()).lte('starts_at', new Date(now + 30 * 86400_000).toISOString())
+      .lt('last_checked_at', new Date(now - 24 * 3600_000).toISOString())
+      .order('last_checked_at').limit(20)
+    if (futureError) throw futureError
+    const { data: past, error: pastError } = await base()
+      .gte('starts_at', new Date(now - 30 * 86400_000).toISOString()).lt('starts_at', new Date(now).toISOString())
+      .lt('last_checked_at', new Date(now - 12 * 3600_000).toISOString())
+      .order('last_checked_at').limit(80)
+    if (pastError) throw pastError
+    const ids = [...new Set([...(future ?? []), ...(past ?? [])].map(row => row.provider_event_id))]
+      .filter((id): id is string => typeof id === 'string' && /^\d+$/.test(id)).slice(0, 100)
+    if (ids.length) {
+      const allowed = new Set(ids)
+      const matches = await api(`/matches?filter[id]=${ids.join(',')}&per_page=100`, counters)
+      // Only returned identities are refreshed; absence is not proof of cancellation.
+      const reviewed = matches.filter(match => allowed.has(String(match.id)))
+      await upsertMatches(sportId, 'esports', reviewed, counters)
+      counters.matches += reviewed.length
+    }
     for (const game of onlyGames) {
       try {
         const matches = await api(
