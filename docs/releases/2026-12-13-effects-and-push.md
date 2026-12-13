@@ -8,11 +8,15 @@ Removed both the inset glass frame and the older broadcast texture's thick round
 
 An experimental full-screen displacement map was measured and rejected before deployment: it substantially slowed the software-rendered desktop. No full-screen SVG displacement filter, WebGL loop, new dependency, or tracker ships in this release. A GPU-disabled Chromium scroll sample is a local lab diagnostic, not a guarantee of Vivaldi/phone frame rates.
 
+With the final static-background/reduced-mode changes, a 1.8-second GPU-disabled scroll sample recorded reduced-mode p95 frame intervals around 16.8ms on both desktop and mobile emulation, versus about 49.9ms/33.4ms with full decoration. This small sequential sample is environment-sensitive and is not a field-vitals measurement.
+
 ## Push acceptance and limits
 
 The owner confirmed seeing the local device test in Windows. Local display does not prove server delivery. The normal paid worker accepted a disposable private test reminder and early push-only tests for real public matches. The owner reported no visible match banner in the embedded browser. Its saved endpoint uses Chromium's staging service, so that registration now shows an explicit warning instead of ordinary enabled copy. The Vivaldi device was subsequently registered on the production FCM host and a further real-match test was accepted. Visible OS receipt/click still requires separate verification.
 
 Added **Check received alerts**, which reads only this service worker's active Silbo match notifications, exposes safe same-origin event links, and makes clear that it is neither permanent history nor proof of an OS banner. Dismissed notices are not retained. No extra recipient telemetry or acknowledgement endpoint was added. Provider match URLs use `/events/{id}`; custom league alerts use the owner's league administration page. The real Ningbo match destination was independently loaded and displayed the correct title and Toronto start time.
+
+All temporary test follows/preferences and the disposable private league/event were removed after acceptance checks; real public fixtures and their accepted-delivery records were preserved. Vivaldi's UI subsequently could not be activated by desktop automation, so a server banner/click and that browser's deployed receipt diagnostic were not falsely reported as verified.
 
 ## Payment checkpoint
 
@@ -25,3 +29,9 @@ Lint, TypeScript, 258 unit tests and translation validation passed. Focused aler
 The 10:35 UTC public audit inspected 23,035 source rows, including 24 reviewed aliases: **zero upcoming duplicate groups**, 470 historical candidates, 29 stale-live statuses and 693 freshness warnings. All crawl checks passed with 7,462 sitemap URLs. Overall data health still fails, so promotion/public checkout is not presented as ready.
 
 Google and Apple handlers/buttons already exist and fail closed on disabled public Auth flags. Google Cloud's existing Silbo Sports project currently has no OAuth client; an exact-callback web client form is prepared, pending credential-creation confirmation. Apple remains disabled pending a verified Apple Developer account, App/Services IDs, signing key, relay email setup and secret-rotation ownership. See [sign-in configuration](../SOCIAL_SIGN_IN_SETUP.md). No provider credentials or private customer URLs are committed.
+
+## Deployment
+
+Source **41c84df** was pushed to `codex/commercial-readiness` and `main`. Worker **e2cb1a7b-a40e-49be-b04d-c9e3d938d4f8** is live on both production domains using `--keep-vars`. The final strict-data build completed with 748 generated SEO routes. Live homepage and new cursor asset returned 200, and homepage references the exact built `index-CGK2bngO.js` bundle. Production browser inspection verified the header toggle, its reduced state, the restored full state and clean edge-to-edge perimeter. The owner-selected reduced setting remains per-device; the review toggle was restored after verification.
+
+Initial CI 49100710780 passed lint, translation validation, units and 101 desktop browser cases, with one existing mobile/tablet-related skip, but failed the older test requiring continuous background runner animation. That assertion was updated to require no idle runner or SVG animation while retaining the existing scroll-lighting, both-theme, navigation, reduced-motion and tablet-control checks. Focused desktop/mobile background checks then passed 19 cases with one intentional mobile skip. No deployed application code changed for this correction. Stripe's event API separately confirmed one pending webhook on the active subscription-created event; its receipt is genuinely awaiting delivery/retry, not merely an outdated local label.

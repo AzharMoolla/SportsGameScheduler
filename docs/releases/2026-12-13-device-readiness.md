@@ -1,5 +1,7 @@
 # Device notifications, translation resources and owner checkout — 13 December 2026
 
+> Later acceptance supersedes pending-payment/deployment statements below: the owner completed live payment, matching Fan access and portal were verified, and the temporary owner checkout window was revoked. New effects/device diagnostics are deployed. See the [current acceptance and limitations](2026-12-13-effects-and-push.md). Public checkout remains closed and actual server-push display is still unverified.
+
 The owner requested standard per-device notification onboarding, reuse of suitable open-source tools, translation preparation, licensed imagery and continued subscription readiness. They subsequently authorized a real card checkout and asked for the live site's purchase button. They confirmed upgrading TheSportsDB after reviewing its Small Business requirement. This is owner-reported plan confirmation, not an independently inspected invoice. Private invoice amounts are not included here.
 
 ## Delivered changes
