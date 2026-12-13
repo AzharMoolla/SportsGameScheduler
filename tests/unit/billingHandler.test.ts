@@ -1,5 +1,6 @@
 import { describe, expect, it, vi } from 'vitest'
 import { createBillingHandler, type BillingHandlerRuntime } from '../../supabase/functions/_shared/billing-handler'
+import { checkoutAllowed } from '../../supabase/functions/_shared/billing-launch-access'
 
 function setup({ signedIn = true, enabled = false } = {}) {
   const stripeClient = vi.fn(() => { throw new Error('Stripe must not be called for a rejected request') })
@@ -9,6 +10,21 @@ function setup({ signedIn = true, enabled = false } = {}) {
 }
 
 describe('billing request boundary', () => {
+  it('limits launch checkout to the authenticated owner before expiry', async () => {
+    const config = { checkout_enabled: false, launch_user_id: 'owner', launch_until: '2026-12-13T12:00:00Z' }
+    const now = Date.parse('2026-12-13T10:00:00Z')
+    expect(checkoutAllowed(config, undefined, now)).toBe(false)
+    expect(checkoutAllowed(config, 'another-user', now)).toBe(false)
+    expect(checkoutAllowed(config, 'owner', now)).toBe(true)
+    expect(checkoutAllowed(config, 'owner', now + 3 * 3600_000)).toBe(false)
+    const handler = createBillingHandler({ configured: true, APP_URL: 'https://silbosports.com',
+      getCheckoutEnabled: async id => checkoutAllowed(config, id, now),
+      admin: { auth: { getUser: async token => ({ data: { user: token === 'valid-owner' ? { id: 'owner' } : null }, error: null }) } },
+    } as unknown as BillingHandlerRuntime)
+    expect(await (await handler(new Request('https://silbosports.com'))).json()).toEqual({ checkoutEnabled: false })
+    expect(await (await handler(new Request('https://silbosports.com', { headers: { Authorization: 'Bearer invalid' } }))).json()).toEqual({ checkoutEnabled: false })
+    expect(await (await handler(new Request('https://silbosports.com', { headers: { Authorization: 'Bearer valid-owner' } }))).json()).toEqual({ checkoutEnabled: true })
+  })
   it('reports the closed purchase gate without reaching Stripe', async () => {
     const { handler, stripeClient } = setup()
     expect(await (await handler(new Request('https://example.invalid', { method: 'GET' }))).json()).toEqual({ checkoutEnabled: false })

@@ -40,7 +40,7 @@ export function LanguageMenu() {
         aria-expanded={open}
         aria-label="Change language"
         title="Change language"
-        className="inline-flex h-9 items-center gap-1 rounded-lg border border-primary/30 px-2 text-primary transition-colors hover:bg-primary/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:h-10 sm:gap-1.5 sm:px-2.5"
+        className="inline-flex h-11 items-center gap-1 rounded-lg border border-primary/30 px-2 text-primary transition-colors hover:bg-primary/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:gap-1.5 sm:px-2.5"
       >
         <Languages size={16} />
         <span className="font-mono text-[10px] font-bold uppercase sm:text-[11px]">{current?.shortLabel ?? 'EN'}</span>

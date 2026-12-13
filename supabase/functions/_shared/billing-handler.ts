@@ -11,7 +11,7 @@ export type BillingHandlerRuntime = {
   stripeClient: () => Stripe;
   assertStripeAccount: (stripe: Stripe) => Promise<void>;
   withBillingLock: <T>(subject: string, action: () => Promise<T>) => Promise<T>;
-  getCheckoutEnabled: () => Promise<boolean>;
+  getCheckoutEnabled: (userId?: string) => Promise<boolean>;
   devOrigin?: string;
   portalConfiguration?: string;
 };
@@ -48,7 +48,12 @@ export function createBillingHandler(runtime: BillingHandlerRuntime) {
       return new Response(null, { headers: headers(req) });
     }
     const enabled = configured && await getCheckoutEnabled();
-    if (req.method === "GET") return json({ checkoutEnabled: enabled });
+    if (req.method === "GET") {
+      if (enabled || !configured || !req.headers.has("authorization")) return json({ checkoutEnabled: enabled });
+      const token = req.headers.get("authorization")!.replace(/^Bearer\s+/i, "");
+      const { data, error } = await admin.auth.getUser(token);
+      return json({ checkoutEnabled: !error && !!data.user && await getCheckoutEnabled(data.user.id) });
+    }
     if (req.method !== "POST") {
       return json({ error: "Method not allowed" }, 405);
     }
@@ -80,7 +85,7 @@ export function createBillingHandler(runtime: BillingHandlerRuntime) {
       body.action === "checkout" && body.interval !== "month" &&
       body.interval !== "year"
     ) return json({ error: "Choose monthly or yearly" }, 400);
-    if (body.action === "checkout" && !enabled) {
+    if (body.action === "checkout" && !enabled && !await getCheckoutEnabled(auth.user.id)) {
       return json({ error: "Subscriptions are not open yet" }, 503);
     }
     try {

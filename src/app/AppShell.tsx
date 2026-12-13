@@ -88,8 +88,8 @@ function DesktopNav({ locale }: { locale?: string | null }) {
           to={to}
           end={to === '/'}
           className={({ isActive }) =>
-            `relative flex items-center gap-2 whitespace-nowrap rounded-lg px-3 py-2 text-sm font-semibold transition-colors ${
-              isActive ? 'bg-primary text-void' : 'text-muted hover:text-primary'
+            `relative flex h-11 items-center gap-2 whitespace-nowrap rounded-lg px-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${
+              isActive ? 'bg-primary text-void' : 'text-muted hover:bg-primary/10 hover:text-primary'
             }`
           }
         >
@@ -216,6 +216,7 @@ export function AppShell() {
       {(staticPageMeta[location.pathname] || PRIVATE_PATH.test(location.pathname)) && <StaticRouteMeta key={location.pathname} pathname={location.pathname} />}
       <div className={`app-scene-${pageScene} has-venue-background ${previewBackground ? 'has-venue-preview' : ''} min-h-svh bg-page text-ink motif-${theme.motifs.background}`}>
         <div className="broadcast-air" aria-hidden="true" />
+        <div className="crt-glass" aria-hidden="true" />
         {/* PERF: no backdrop-blur on the sticky header — blur over a fixed gradient forces a
             full-viewport recomposite on every scroll frame. Near-opaque surface instead. */}
         <a href="#main-content" className="silbo-skip-link">Skip to content</a>
@@ -231,7 +232,7 @@ export function AppShell() {
                 onClick={toggleSurfaceMode}
                 title={t(programMode ? 'app.theme.toBroadcast' : 'app.theme.toProgram', undefined, prefs.locale)}
                 aria-label={t(programMode ? 'app.theme.toBroadcast' : 'app.theme.toProgram', undefined, prefs.locale)}
-                className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-primary/30 text-primary transition-colors hover:bg-primary/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:h-10 sm:w-10"
+                className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-primary/30 text-primary transition-colors hover:bg-primary/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
               >
                 {programMode ? <Moon size={17} /> : <Sun size={17} />}
               </button>

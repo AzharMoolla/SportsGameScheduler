@@ -2,11 +2,13 @@
 // verifying its license, creator, attribution and any additional commercial restrictions.
 export type ClearedImage = { name: string; url: string; source: string; creator: string; license: string; licenseUrl: string; changes: string; reviewedAt: string }
 export const clearedSportsImages: ClearedImage[] = [
+  { name: 'Max Verstappen', url: '/assets/portraits/max-verstappen-morio-2017.jpg', source: 'https://commons.wikimedia.org/wiki/File:Max_Verstappen_2017_Malaysia_1.jpg', creator: 'Morio', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', changes: 'Wikimedia 250px thumbnail; displayed in a circular frame. Photograph from 2017; image and presentation adaptations remain CC BY-SA 4.0.', reviewedAt: '2026-12-13' },
+  { name: 'Lewis Hamilton', url: '/assets/portraits/lewis-hamilton-morio-2016.jpg', source: 'https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2016_Malaysia_2.jpg', creator: 'Morio', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', changes: 'Wikimedia 250px thumbnail; displayed in a circular frame. Photograph from 2016; image and presentation adaptations remain CC BY-SA 4.0.', reviewedAt: '2026-12-13' },
   { name: 'Novak Djokovic', url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Novak_Djokovic_%2816650975118%29_%28cropped%29.jpg/250px-Novak_Djokovic_%2816650975118%29_%28cropped%29.jpg', source: 'https://commons.wikimedia.org/wiki/File:Novak_Djokovic_(16650975118)_(cropped).jpg', creator: 'Christian Mesiano; crop by Joalbertine', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', changes: 'Existing Commons crop; displayed in a thumbnail frame.', reviewedAt: '2026-10-07' },
   { name: 'Oleksandr Usyk', url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Oleksandr_Usyk.jpg/250px-Oleksandr_Usyk.jpg', source: 'https://commons.wikimedia.org/wiki/File:Oleksandr_Usyk.jpg', creator: 'KuRaG; crop by Ahonc', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/', changes: 'Existing Commons crop; displayed in a thumbnail frame.', reviewedAt: '2026-10-07' },
 ]
 export function approvedSportsImage(url: string | null | undefined, name?: string): string | null {
-  const portrait = name ? clearedSportsImages.find(image => image.name === name) : undefined
+  const portrait = name ? clearedSportsImages.find(image => image.name.toLocaleLowerCase('en') === name.trim().toLocaleLowerCase('en')) : undefined
   if (portrait) return portrait.url
   if (!url) return null
   if (url.startsWith('/assets/')) return url

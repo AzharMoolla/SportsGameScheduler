@@ -4,7 +4,40 @@ export let vapidPublicKey = (import.meta.env.VITE_VAPID_PUBLIC_KEY as string | u
 export function configurePush(publicKey: string) { vapidPublicKey = publicKey }
 
 export function pushSupported() {
-  return Boolean(vapidPublicKey && 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window)
+  return Boolean(vapidPublicKey && 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window && !pushInstallRequired())
+}
+
+export function pushInstallRequired() {
+  const ios = /iPad|iPhone|iPod/.test(navigator.userAgent ?? '') || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
+  const standalone = window.matchMedia?.('(display-mode: standalone)').matches || (navigator as Navigator & { standalone?: boolean }).standalone
+  return Boolean(ios && !standalone)
+}
+
+export type DevicePushState = 'install-required' | 'unsupported' | 'blocked' | 'not-enabled' | 'enabled'
+
+// A synced follow preference is not proof that this browser has registered an endpoint.
+export async function readDevicePushState(userId: string): Promise<DevicePushState> {
+  if (pushInstallRequired()) return 'install-required'
+  if (!pushSupported()) return 'unsupported'
+  if (Notification.permission === 'denied') return 'blocked'
+  if (Notification.permission !== 'granted') return 'not-enabled'
+  const registration = await within(navigator.serviceWorker.getRegistration('/sw.js'), 15000, 'Device registration check timed out.')
+  const subscription = await within(registration?.pushManager.getSubscription() ?? Promise.resolve(null), 15000, 'Device registration check timed out.')
+  if (!subscription) return 'not-enabled'
+  const db = await getSupabaseClient()
+  if (!db) return 'not-enabled'
+  const { data, error } = await db.from('push_subscriptions').select('endpoint').eq('user_id', userId).eq('endpoint', subscription.endpoint).abortSignal(AbortSignal.timeout(15000)).maybeSingle()
+  if (error) throw error
+  return data ? 'enabled' : 'not-enabled'
+}
+
+export async function showLocalPushTest() {
+  if (Notification.permission !== 'granted') throw new Error('Enable notifications on this device first.')
+  const registration = await readyRegistration()
+  await registration.showNotification('Silbo Sports — device test', {
+    body: 'This device can display notifications. Scheduled delivery is tested separately.',
+    icon: '/assets/brand/notification-icon.png', tag: 'silbo-device-test', data: { url: '/settings/alerts' },
+  })
 }
 
 function base64UrlToUint8Array(value: string) {
@@ -29,8 +62,10 @@ async function within<T>(operation: Promise<T>, milliseconds: number, message: s
 }
 
 export async function enableBrowserPush(userId: string) {
+  if (pushInstallRequired()) throw new Error('On iPhone or iPad, add Silbo to your Home Screen, open it there, then enable push.')
   if (!pushSupported()) throw new Error('Browser push is not configured for this build.')
-  const permission = await within(Notification.requestPermission(), 30000, 'Notification permission is still pending. Check your browser’s permission prompt, then try again.')
+  if (Notification.permission === 'denied') throw new Error('Notifications are blocked for Silbo. Allow them in this browser’s site settings, then return here and enable this device.')
+  const permission = Notification.permission === 'granted' ? 'granted' : await within(Notification.requestPermission(), 30000, 'Notification permission is still pending. Check your browser’s permission prompt, then try again.')
   if (permission !== 'granted') throw new Error('Notification permission was not granted.')
 
   const registration = await readyRegistration()

@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "npm run brand:assets && npm run brand:venues && tsc -b && npm run verify:live-data -- --strict && vite build && node scripts/generate-seo-assets.mjs",
     "lint": "eslint .",
+    "translations:check": "node scripts/check-translations.mjs",
     "test": "vitest run",
     "test:e2e": "playwright test",
     "provider:verify": "node scripts/verify-providers.mjs",

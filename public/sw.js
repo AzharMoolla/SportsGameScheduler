@@ -1,6 +1,6 @@
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open('silbo-app-shell-v1').then((cache) =>
+    caches.open('silbo-app-shell-v2').then((cache) =>
       cache.addAll(['/', '/site.webmanifest', '/favicon.svg', '/apple-touch-icon.png', '/pwa-192x192.png']),
     ),
   )
@@ -11,7 +11,7 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((keys) => Promise.all(keys.filter((key) => key !== 'silbo-app-shell-v1').map((key) => caches.delete(key))))
+      .then((keys) => Promise.all(keys.filter((key) => key.startsWith('silbo-app-shell-') && key !== 'silbo-app-shell-v2').map((key) => caches.delete(key))))
       .then(() => self.clients.claim()),
   )
 })
@@ -26,11 +26,14 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(event.request)
         .then((response) => {
-          const copy = response.clone()
-          caches.open('silbo-app-shell-v1').then((cache) => cache.put('/', copy))
+          // Keep the home shell as the offline entry, never an event/private/error page.
+          if (url.pathname === '/' && response.ok && !response.redirected && !/no-store|private/i.test(response.headers.get('Cache-Control') || '')) {
+            const copy = response.clone()
+            event.waitUntil(caches.open('silbo-app-shell-v2').then((cache) => cache.put('/', copy)))
+          }
           return response
         })
-        .catch(() => caches.match('/') || Response.error()),
+        .catch(async () => await caches.match('/') || new Response('<!doctype html><html lang="en"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Silbo Sports — offline</title><h1>You’re offline</h1><p>Reconnect to load your latest schedule.</p><p><a href="/">Try again</a></p></html>', { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' } })),
     )
     return
   }

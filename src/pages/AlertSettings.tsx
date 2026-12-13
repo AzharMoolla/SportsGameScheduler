@@ -21,6 +21,7 @@ import {
 import { ALERT_KIND_COPY } from '../../supabase/functions/_shared/alert-copy'
 import { useFanAccess } from '../lib/useFanAccess'
 import { FanFeatureGate } from '../components/FanFeatureGate'
+import { DevicePushSettings } from '../components/DevicePushSettings'
 
 const LEAD_OPTIONS = [
   { value: 15, label: '15 min before' },
@@ -51,7 +52,7 @@ const ALERT_OPTIONS: Array<{
 ]
 
 export function AlertSettingsPage() {
-  const { auth, follows } = useAppState()
+  const { auth, follows, prefs: appPrefs } = useAppState()
   const fanAccess = useFanAccess()
   const [labels, setLabels] = useState<FollowLabel[]>([])
   const [prefs, setPrefs] = useState<Record<string, AlertChannelPref>>({})
@@ -223,13 +224,7 @@ export function AlertSettingsPage() {
         </ul>
       </Panel>
 
-      <Panel className="space-y-2 text-sm text-muted">
-        <p>Push preferences sync to your account. Register each phone or browser that should receive them. On iPhone or iPad, add Silbo to your Home Screen and open it there first.</p>
-        <div className="flex flex-wrap gap-2">
-          <Button disabled={busy || !availability?.push || !pushSupported()} onClick={() => void setDevicePush(true)}>Enable push on this device</Button>
-          <Button variant="ghost" disabled={busy} onClick={() => void setDevicePush(false)}>Disable push on this device</Button>
-        </div>
-      </Panel>
+      <DevicePushSettings userId={auth.user.id} available={Boolean(availability?.push)} busy={busy} locale={appPrefs.locale} onToggle={setDevicePush} />
       <Panel className="space-y-2 text-sm text-muted"><p>Calendar reminders work through your calendar app. Choose reminder times when exporting or subscribing to your schedule, then allow notifications in that app. Subscription refresh and reminder support depend on your calendar provider.</p><Link className="font-semibold text-primary underline" to="/calendar">Set up calendar reminders</Link></Panel>
       {message && <p role="status" className="text-sm font-medium text-primary">{message}</p>}
       {loading ? (

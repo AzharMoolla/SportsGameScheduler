@@ -64,3 +64,80 @@ test('calendar feeds include followed sports and selected reminder timing', asyn
   expect(body.filters.eventIds).toEqual([eventId])
   expect(body.filters.reminderMinutes).toEqual([15])
 })
+
+test('blocked device permissions show recovery instead of requesting repeatedly', async ({ page }) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(Notification, 'permission', { configurable: true, get: () => 'denied' })
+    Notification.requestPermission = async () => { throw new Error('Permission must not be requested automatically') }
+  })
+  await page.goto('/settings/alerts')
+  await expect(page.getByText('Notifications are blocked in this browser.', { exact: true })).toBeVisible()
+  await expect(page.getByText(/Open this browser’s site settings/)).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Enable push on this device', exact: true })).toHaveCount(0)
+  await page.getByRole('button', { name: 'Check again', exact: true }).click()
+  await expect(page.getByText('Notifications are blocked in this browser.', { exact: true })).toBeVisible()
+})
+
+test('iPad desktop mode explains Home Screen installation', async ({ page }) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(navigator, 'platform', { configurable: true, value: 'MacIntel' })
+    Object.defineProperty(navigator, 'maxTouchPoints', { configurable: true, value: 5 })
+  })
+  await page.goto('/settings/alerts')
+  await expect(page.getByText('Install Silbo on your Home Screen to enable push.', { exact: true })).toBeVisible()
+  await expect(page.getByText('Choose Add to Home Screen.', { exact: true })).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Enable push on this device', exact: true })).toHaveCount(0)
+})
+
+test('registered device offers an explicit local display test without claiming server delivery', async ({ page }) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(Notification, 'permission', { configurable: true, get: () => 'granted' })
+    const registration = {
+      pushManager: { getSubscription: async () => ({ endpoint: 'https://fcm.googleapis.com/test-device' }) },
+      showNotification: async (title: string) => { document.documentElement.dataset.testNotification = title },
+    }
+    Object.defineProperty(navigator, 'serviceWorker', { configurable: true, value: { register: async () => registration, ready: Promise.resolve(registration), getRegistration: async () => registration } })
+  })
+  await page.route('**/rest/v1/push_subscriptions*', route => route.fulfill({ json: { endpoint: 'https://fcm.googleapis.com/test-device' } }))
+  await page.goto('/settings/alerts')
+  await expect(page.getByText('This device is registered for your enabled push alerts.', { exact: true })).toBeVisible()
+  await page.getByRole('button', { name: 'Show a device test', exact: true }).click()
+  await expect(page.locator('html')).toHaveAttribute('data-test-notification', 'Silbo Sports — device test')
+  await expect(page.getByText(/This tests display on this device, not scheduled server delivery/)).toBeVisible()
+})
+
+test('French device guidance stays readable on narrow screens', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('mp.prefs', JSON.stringify({ locale: 'fr', themeMode: 'broadcast' }))
+    Object.defineProperty(Notification, 'permission', { configurable: true, get: () => 'default' })
+  })
+  await page.goto('/settings/alerts')
+  const heading = page.getByRole('heading', { name: 'Notifications sur cet appareil', exact: true })
+  await expect(heading).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Activer sur cet appareil', exact: true })).toBeVisible()
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
+  await heading.scrollIntoViewIfNeeded()
+  await page.screenshot({ path: `.cache/qa/device-alerts-${page.viewportSize()!.width}.png` })
+})
+
+test('header controls share a height and desktop navigation shares hover surfaces', async ({ page }) => {
+  await page.goto('/pricing')
+  const header = page.locator('header.sticky')
+  const account = header.getByRole('link', { name: 'Your account', exact: true })
+  await expect(account).toBeVisible()
+  const controls = [account, header.getByRole('button', { name: /Switch to/ }), header.getByRole('button', { name: 'Change language', exact: true })]
+  const heights = await Promise.all(controls.map(control => control.evaluate(el => el.getBoundingClientRect().height)))
+  expect(heights.every(height => height === 44)).toBe(true)
+  expect(await page.locator('.crt-glass').evaluate(el => getComputedStyle(el).pointerEvents)).toBe('none')
+  if (page.viewportSize()!.width >= 1024) {
+    const sports = header.getByRole('button', { name: 'Sports', exact: true })
+    const schedule = header.getByRole('link', { name: 'My Schedule', exact: true })
+    await sports.hover()
+    const sportsBackground = await sports.evaluate(el => getComputedStyle(el).backgroundColor)
+    await schedule.hover()
+    await expect.poll(() => schedule.evaluate(el => getComputedStyle(el).backgroundColor)).toBe(sportsBackground)
+  }
+  await header.getByRole('button', { name: 'Change language', exact: true }).click()
+  await expect(page.getByRole('menuitemradio', { name: /Français/ })).toBeVisible()
+  await page.screenshot({ path: `.cache/qa/crt-glass-header-${page.viewportSize()!.width}.png` })
+})

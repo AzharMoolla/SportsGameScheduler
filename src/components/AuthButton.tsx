@@ -73,11 +73,11 @@ export function AuthButton() {
     finally { setBusy(false) }
   }
 
-  if (!auth.configured) return <Button variant="ghost" disabled title="Account sync is not available in this environment" aria-label="Local-only mode" className="max-sm:h-9 max-sm:w-9 max-sm:px-0"><UserCircle size={16} /><span className="hidden sm:inline">Local</span></Button>
-  if (auth.user) return <Link to="/account" title={auth.user.email ?? 'Account'} aria-label="Your account" className="inline-flex items-center justify-center gap-2 rounded-lg bg-primary/12 px-4 py-2 text-sm font-semibold text-primary transition-colors hover:bg-primary/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary max-sm:h-9 max-sm:w-9 max-sm:px-0"><UserCircle size={16} /><span className="hidden sm:inline">Account</span></Link>
+  if (!auth.configured) return <Button variant="ghost" disabled title="Account sync is not available in this environment" aria-label="Local-only mode" className="h-11 max-sm:w-11 max-sm:px-0"><UserCircle size={16} /><span className="hidden sm:inline">Local</span></Button>
+  if (auth.user) return <Link to="/account" title={auth.user.email ?? 'Account'} aria-label="Your account" className="inline-flex h-11 items-center justify-center gap-2 rounded-lg border border-primary/30 bg-primary/12 px-3 text-sm font-semibold text-primary transition-colors hover:bg-primary/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary max-sm:w-11 max-sm:px-0"><UserCircle size={16} /><span className="hidden sm:inline">Account</span></Link>
 
   return <div className="relative" ref={trigger}>
-    <Button variant="ghost" onClick={() => { setOpen(!open); if (!open) setProvidersLoading(true) }} className="max-sm:h-9 max-sm:w-9 max-sm:px-0" aria-label="Sign in" aria-expanded={open} aria-controls="silbo-sign-in"><LogIn size={16} /><span className="hidden sm:inline">Sign in</span></Button>
+    <Button variant="ghost" onClick={() => { setOpen(!open); if (!open) setProvidersLoading(true) }} className="h-11 max-sm:w-11 max-sm:px-0" aria-label="Sign in" aria-expanded={open} aria-controls="silbo-sign-in"><LogIn size={16} /><span className="hidden sm:inline">Sign in</span></Button>
     {open && <div id="silbo-sign-in" ref={panel} role="region" aria-labelledby="sign-in-title" className="auth-popover fixed inset-x-3 top-[4.6rem] z-50 max-h-[calc(100dvh-6rem)] overflow-y-auto rounded-card border border-primary/20 bg-surface shadow-xl sm:absolute sm:inset-x-auto sm:right-0 sm:top-[calc(100%+10px)] sm:w-96">
       <div aria-hidden="true" className="flex h-1"><span className="flex-1 bg-primary" /><span className="flex-1 bg-cyan-400" /><span className="flex-1 bg-amber-400" /><span className="flex-1 bg-pink-400" /></div>
       <div className="p-5">

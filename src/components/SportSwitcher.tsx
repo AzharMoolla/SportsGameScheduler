@@ -69,7 +69,7 @@ export function SportSwitcher() {
         aria-expanded={open}
         aria-haspopup="menu"
         title={open ? 'Open the full sports directory' : 'Pick a sport'}
-        className={`sport-switcher-trigger relative flex h-10 items-center gap-2 whitespace-nowrap rounded-lg px-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${
+        className={`sport-switcher-trigger relative flex h-11 items-center gap-2 whitespace-nowrap rounded-lg px-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${
           sportsArea ? 'bg-primary text-void' : 'text-muted hover:bg-primary/10 hover:text-primary'
         }`}
       >

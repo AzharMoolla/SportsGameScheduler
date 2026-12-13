@@ -22,8 +22,9 @@ export function PricingPage() {
   })
   const [rates, setRates] = useState<FanRates | null>(null)
   const access = useFanAccess()
-  const [available, setAvailable] = useState(false)
-  const [checked, setChecked] = useState(false)
+  const [billingStatus, setBillingStatus] = useState<{ userId?: string; enabled: boolean; checked: boolean }>({ enabled: false, checked: false })
+  const available = billingStatus.userId === auth.user?.id && billingStatus.enabled
+  const checked = billingStatus.userId === auth.user?.id && billingStatus.checked
   const [busy, setBusy] = useState(false)
   const [message, setMessage] = useState('')
   const [email, setEmail] = useState('')
@@ -32,11 +33,19 @@ export function PricingPage() {
 
   useEffect(() => {
     let cancelled = false
-    fetch(`${import.meta.env.VITE_SUPABASE_URL}/functions/v1/billing`, { signal: AbortSignal.timeout(10000) })
-      .then(r => r.ok ? r.json() : null).then(data => { if (!cancelled) setAvailable(data?.checkoutEnabled === true) })
-      .catch(() => {}).finally(() => { if (!cancelled) setChecked(true) })
+    async function checkAvailability() {
+      const client = await getSupabaseClient()
+      const session = client ? (await client.auth.getSession()).data.session : null
+      return fetch(`${import.meta.env.VITE_SUPABASE_URL}/functions/v1/billing`, {
+        signal: AbortSignal.timeout(10000),
+        headers: session ? { Authorization: `Bearer ${session.access_token}` } : undefined,
+      })
+    }
+    checkAvailability()
+      .then(r => r.ok ? r.json() : null).then(data => { if (!cancelled) setBillingStatus({ userId: auth.user?.id, enabled: data?.checkoutEnabled === true, checked: true }) })
+      .catch(() => { if (!cancelled) setBillingStatus({ userId: auth.user?.id, enabled: false, checked: true }) })
     return () => { cancelled = true }
-  }, [])
+  }, [auth.user?.id])
 
   useEffect(() => {
     let cancelled = false
@@ -77,7 +86,7 @@ export function PricingPage() {
   return <div className="fan-store mx-auto max-w-6xl">
     <header className="fan-intro">
       <p className="board-label text-primary">Built in Canada. For fans everywhere.</p>
-      <h1>Be there for<br /><span className="text-primary">the next big moment.</span></h1>
+      <h1>Be there for<br />the next <span className="text-primary">big moment.</span></h1>
       <p className="mt-5 max-w-xl text-base leading-relaxed text-ink/75">Your teams are worth keeping up with. Get reminders before they play, a heads-up when plans change, and a calendar that keeps pace.</p>
     </header>
 
