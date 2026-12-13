@@ -33,6 +33,6 @@ test('email delivery errors remain readable without revealing raw diagnostics', 
   await page.getByRole('button', { name: 'Sign in', exact: true }).click()
   await page.locator('#silbo-sign-in').getByRole('textbox', { name: 'Email', exact: true }).fill('test@example.com')
   await page.getByRole('button', { name: 'Send magic link', exact: true }).click()
-  await expect(page.getByRole('status')).toContainText('wait a few minutes')
+  await expect(page.locator('#silbo-sign-in').getByRole('status')).toContainText('wait a few minutes')
   await expect(page.getByText('Private mail transport diagnostic')).toHaveCount(0)
 })
