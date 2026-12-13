@@ -10,7 +10,7 @@ Match cards use approved portraits/crests on the two sides. An approved image ma
 
 ## Account handoff
 
-Return with the chosen Silbo X handle and the deployed Postiz HTTPS URL. Connect that X account inside Postiz. Keep the X login/recovery methods under the owner's control. The runtime needs the following server-side settings; never send credentials through chat or commit them:
+Verified 13 December 2026 in the owner's signed-in browser: **[@SilboSports](https://x.com/SilboSports)**. The account is created; profile setup and publishing connection remain. Post-release public data health still passes, and subscriptions are live. The remaining account handoff is the deployed Postiz HTTPS URL and connection of this exact X account inside Postiz. A local Postiz container exists on loopback port 5000; its existence alone does not establish a configured Silbo publishing integration. Keep X login/recovery methods under the owner's control. The runtime needs the following server-side settings; never send credentials through chat or commit them:
 
 | Setting | Value / purpose |
 | --- | --- |
