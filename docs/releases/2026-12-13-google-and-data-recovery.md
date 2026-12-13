@@ -27,3 +27,19 @@ At 16:09 UTC the public scan included 22,961 source rows and 424 reviewed aliase
 Follow-up at 16:15 UTC: the budgeted soccer hydration succeeded with four provider calls, and both Bundesliga fixtures now have genuine provider-check timestamps from this run. The new audit has zero 48-hour freshness errors and 651 twelve-hour warnings; zero upcoming duplicate groups, 71 historical candidates and 24 stale-live errors remain. A repaired historical alias URL returned HTTP 308 to its exact canonical event. No source rows were deleted.
 
 Local lint, 258 unit tests, translation validation and the strict production build passed. SQL acceptance passed against the hosted database inside rolled-back transactions, including a rerunnable test using transaction-local fixture copies after the committed repair. No new paid service, analytics package or provider subscription was introduced.
+
+## Additional reviewed finals
+
+Seven more stale records were corrected after two-source review and a rolled-back rehearsal, reducing abandoned live flags from 24 to 17. Original provider values and check timestamps remain in result-review metadata; no old reminder was queued and historical completion cursors remain outside recent results. This includes correcting the unfinished 1–1 Greensboro score to 1–2 and the unfinished 11–11 Estrellas score to 12–11. Source URLs are retained with each correction; ignored local full-row snapshots support recovery.
+
+| Fixture date | Home / away final | Primary result evidence |
+| --- | --- | --- |
+| 10 October | Hartford 1–7 Wilkes-Barre/Scranton | [AHL game report](https://theahl.com/stats/game-center/1029112) |
+| 17 October | Fayetteville 2–3 Roanoke | [Marksmen report](https://marksmenhockey.com/news/2026/marksmen-fall-to-rail-yard-dawgs-in-overtime/) |
+| 17 October | South Carolina 4–3 Greenville | [Stingrays report](https://stingrayshockey.com/news/2026/10/stingrays-weekly-report-october-19) |
+| 24 October | Greensboro 1–2 Greenville | [Gargoyles news release](https://www.oursportscentral.com/services/releases/gargoyles-pick-up-first-point-of-season-swamp-rabbits-stun-in-2-1-ot-final/n-6424334) |
+| 24 October | Columbus 2–8 Binghamton | [Box score](https://www.binghamtonhockey.net/BB/Boxscores/2627/Oct/BBboxscore102426.shtml) |
+| 15 November | Fort Wayne 4–3 Cincinnati | [Komets results report](https://www.oursportscentral.com/affiliations/edmonton-oilers/mlt-50) |
+| 24 October | Estrellas 12–11 Gigantes | [Dated results](https://www.baseballrd.com/lidom?date=2026-10-24&phase=regular) |
+
+Further research found date conflicts in Zulia/Margarita reports and a Navojoa doubleheader. Those records were deliberately left unchanged pending game-level identity verification; matching team names alone cannot identify the correct game or final score.
