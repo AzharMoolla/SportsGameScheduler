@@ -1,3 +1,4 @@
+import { displayedEventStatus } from '../lib/eventLifecycle'
 import { estimateFightCard, fightDiscipline } from '../lib/fightTiming'
 import { FightTimingPanel } from '../components/FightTimingPanel'
 import { FinalResult } from '../components/FinalResult'
@@ -1650,7 +1651,7 @@ function EventTicket({
           <FinalResult status={event.status} metadata={event.metadata} className="mt-2 text-sm font-semibold text-paper-ink" />
           {event.status !== 'scheduled' && event.status !== 'finished' && (
             <span className="mt-2 inline-flex">
-              <Badge tone="warning">{event.status}</Badge>
+              <Badge tone="warning">{displayedEventStatus(event.status, event.startsAt)}</Badge>
             </span>
           )}
           {isFightCard && (
@@ -1763,7 +1764,7 @@ function EventQuickDetails({ eventId }: { eventId: string }) {
           <p className="font-mono text-[10px] uppercase tracking-wide text-muted">Quick details</p>
           <h4 className="text-base font-bold text-primary">{event.title}</h4>
         </div>
-        <Badge tone={event.status === 'scheduled' ? 'secondary' : event.status === 'finished' ? 'muted' : 'warning'}>{event.status}</Badge>
+        <Badge tone={event.status === 'scheduled' ? 'secondary' : event.status === 'finished' ? 'muted' : 'warning'}>{displayedEventStatus(event.status, event.startsAt)}</Badge>
       </div>
 
       <dl className="grid gap-2 sm:grid-cols-3">

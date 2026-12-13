@@ -14,3 +14,10 @@ export function finalResultText(status: string, metadata?: Record<string, unknow
   if (home === null || away === null) return 'Final result awaiting provider confirmation'
   return `Final: ${typeof result?.home_team === 'string' ? result.home_team + ' ' : ''}${home} – ${typeof result?.away_team === 'string' ? result.away_team + ' ' : ''}${away}`
 }
+
+export function displayedEventStatus(status: string, startsAt: Date | null, now = Date.now()): string {
+  const start = startsAt?.getTime() ?? NaN
+  return status === 'live' && (!Number.isFinite(start) || start < now - 7 * 86400_000)
+    ? 'Status unconfirmed'
+    : status.replaceAll('_', ' ')
+}

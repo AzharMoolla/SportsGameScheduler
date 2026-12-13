@@ -1,5 +1,13 @@
 import { describe, expect, it } from 'vitest'
-import { finalResultText, scheduleVisibilityFilter } from '../eventLifecycle'
+import { displayedEventStatus, finalResultText, scheduleVisibilityFilter } from '../eventLifecycle'
+
+it('labels abandoned live reports as unconfirmed without inventing a final status', () => {
+  const now = Date.parse('2026-12-13T17:00:00Z')
+  expect(displayedEventStatus('live', new Date('2026-10-10T22:00:00Z'), now)).toBe('Status unconfirmed')
+  expect(displayedEventStatus('live', new Date(NaN), now)).toBe('Status unconfirmed')
+  expect(displayedEventStatus('live', new Date('2026-12-13T15:00:00Z'), now)).toBe('live')
+  expect(displayedEventStatus('finished', new Date('2026-10-10T22:00:00Z'), now)).toBe('finished')
+})
 
 describe('event lifecycle', () => {
   it('keeps live and recently completed events beyond their start, with a 48-hour completion cutoff', () => {

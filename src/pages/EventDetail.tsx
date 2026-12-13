@@ -13,6 +13,7 @@ import { createMultiSportIcsBlob, sportEmoji } from '../lib/ics'
 import { t } from '../lib/i18n'
 import { useDocumentMeta, useJsonLd } from '../lib/seo'
 import { eventStructuredData } from '../lib/eventStructuredData'
+import { displayedEventStatus } from '../lib/eventLifecycle'
 import { formatLongDate, formatTime } from '../lib/time'
 
 // A fixture is perishable once finished, or once its start is comfortably past (covers events whose
@@ -120,7 +121,7 @@ export function EventDetailPage() {
             </p>
             <h1 className="text-2xl font-extrabold text-primary">{event.title}</h1>
           </div>
-          <Badge tone={STATUS_TONE[event.status] ?? 'muted'}>{event.status}</Badge>
+          <Badge tone={STATUS_TONE[event.status] ?? 'muted'}>{displayedEventStatus(event.status, event.startsAt)}</Badge>
         </div>
 
         <FinalResult status={event.status} metadata={event.metadata} />
