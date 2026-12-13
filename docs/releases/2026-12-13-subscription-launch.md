@@ -1,6 +1,6 @@
 # Subscription release acceptance — 13 December 2026
 
-This checkpoint supersedes historical restoration and pending Google/push/data notes. Public checkout activation is recorded separately below after final release acceptance; passing compilation alone does not enable it.
+This checkpoint supersedes historical restoration and pending Google/push/data notes. Public subscriptions are LIVE following final CI and production acceptance. Checkout was enabled on 13 December 2026 at 22:32 UTC (5:32 PM Toronto).
 
 ## Data repairs and prevention
 
@@ -30,7 +30,7 @@ Official sources: [Australian summer](https://ausopen.com/articles/news/australi
 
 Date-only event pages preserve the source calendar dates across user timezones, display the exclusive-end range correctly, and explicitly say the time is unconfirmed. Their calendar exports use DATE values and omit timed reminders. Exact kickoffs still convert to the selected timezone. Removed the duplicated introductory time paragraph and separate repeated time-answer panel while preserving metadata and structured data.
 
-Hosted/local migration versions: `20261213211524`, `20261213212856`, `20261213213236`. ICS ingestion v10; SportsDB hydrator v24. Other existing providers retain their accepted versions.
+Hosted/local migration versions: `20261213211524`, `20261213212856`, `20261213213236`, `20261213222513`. ICS ingestion v10; SportsDB hydrator v24. Other existing providers retain their accepted versions. The final migration closes abandoned hydration diagnostic rows after a one-hour lease so normal 30-day sync-log/14-day request retention can remove them. It preserves actual failure reasons and never changes event/provider freshness; rollback rehearsal closed only the expired row, and post-apply checks show no expired running logs. All public tables retain RLS.
 
 ## Delivery, account and billing acceptance
 
@@ -44,6 +44,19 @@ Encrypted nightly database and Auth backups, seven daily/four weekly retention, 
 
 ## Release validation and activation
 
-Local lint, 269 unit tests, translations validation, Deno checks and the strict live-data production build passed. Desktop/mobile focused acceptance covers alerts, Fan gates, event identity, date-only calendar exports, exact local times and penalty results. Final source CI, production deployment, post-deployment probes and the last budgeted refresh are recorded at closeout. Checkout stays false until these pass.
+Local lint, 269 unit tests, translations validation, Deno checks and the strict live-data production build passed. Desktop/mobile focused acceptance covers alerts, Fan gates, event identity, date-only calendar exports, exact local times and penalty results. Final source CI, production deployment, post-deployment probes and the last budgeted refresh are recorded at closeout. Checkout was enabled only after these passed.
+
+The budgeted production refresh passed in 21 seconds: two provider API calls, eight source IDs linked to canonical fixtures, zero new event rows, 80 genuine updates and a clean budget stop with the incomplete target cursor retained. A fresh public audit still passes over 22,894 source rows, with 484 aliases, zero duplicate groups and zero severe freshness/stale-live errors. The 387 twelve-hour warnings and 148 unresolved bracket participants remain explicitly reported.
+
+Hosted [operations acceptance](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/49171877161) passed all seven service/data/crawl/graphics checks and strict fixture verification. The unchanged operations schedule is enabled; graphics remain dry-run only. The first source [CI acceptance](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/49171820527) passed 269 units, 110 desktop browser cases (one intentional skip), lint, translations and strict build. Final application source `66c20d4` additionally suppresses the default “Match” format for all-day calendars. Its final CI result is recorded at closeout. Final Worker `8dce232c-e766-4e28-b3ff-deb40e47b0b3` is live, and production browser/HTTP probes passed for real date ranges, exact Toronto kickoff, both new all-day feeds, available email/push and unauthenticated checkout rejection (401).
+
+The legacy `verify:prod` helper reported four unproven local secret-presence checks because this machine's Supabase CLI cannot authenticate to list remote secret names. It did not establish missing deployed configuration. Actual provider calls, accepted email/push delivery, public runtime channel status and correct production destinations independently verify these services. No server secrets were copied locally or invented merely to satisfy that helper. This discovery limitation remains documented; do not report that helper as passing.
 
 The separate design workshop contains the owner's original prompts and 17 original images in ignored local storage. Its open redesign proposals are not subscription benefits or implemented changes. X/Postiz account setup remains with the owner; the deterministic graphic bot is prepared but does not publish publicly.
+
+
+## Final activation
+
+Final application [CI49172087812](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/49172087812), source `66c20d4`, passed 269 units, 110 desktop browser checks (one intentional skip), lint, translations and strict production build. Its first attempt had one native Chromium process crash; all four contrast cases passed separately and the complete hosted rerun passed without weakening tests. The final log-retention migration was verified separately by rollback rehearsal, hosted application, active cron and RLS/expired-log queries.
+
+At 22:32 UTC, the authorized singleton billing flag changed from false to true. Production GET confirms availability; both monthly and yearly purchase buttons are enabled, anonymous selection reaches the proper sign-in form, and unauthenticated checkout POST still returns 401. No extra payment, Stripe session, cancellation or refund was created. Live offer remains US$5/month or US$25/year. Current production Worker is `8dce232c-e766-4e28-b3ff-deb40e47b0b3`. All application changes are saved on main and the commercial-readiness branch; final documentation and the already-verified retention migration are saved separately without rebuilding unchanged application assets.
