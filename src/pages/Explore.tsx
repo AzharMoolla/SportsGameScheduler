@@ -1,3 +1,5 @@
+import { coverageForSport, useSportCoverage } from '../data/sportCoverage'
+import { ProgrammeArt } from '../components/ProgrammeArt'
 import { ArrowRight, CalendarClock, Database, PlusCircle, Search, Check } from 'lucide-react'
 import { useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
@@ -12,26 +14,29 @@ import { getTheme, withSurfaceMode } from '../theme/themes'
 
 const coreSports = sports.filter((sport) => sport.key !== 'custom')
 
-function LiveRouteCard({ sport, dense = false }: { sport: SportInfo; dense?: boolean }) {
+function LiveRouteCard({ coverage, sport, dense = false }: { coverage: ReturnType<typeof useSportCoverage>; sport: SportInfo; dense?: boolean }) {
   const { prefs, surfaceMode } = useAppState()
   const schedule = useSportSchedule(sport.canonicalSportKey)
   const theme = withSurfaceMode(getTheme(sport.key), surfaceMode)
   const iconVariant = surfaceMode === 'program' ? 'brush' : 'neon3d'
-  const upcomingCount = useMemo(
+  const published = coverageForSport(coverage.rows, sport.canonicalSportKey)
+  const localCount = useMemo(
     () => schedule.events.filter((event) => event.status !== 'finished').length,
     [schedule.events],
   )
-  const liveReady = schedule.configured && !schedule.loading && upcomingCount > 0
+  const upcomingCount = published?.upcoming_count ?? localCount
+  const liveReady = upcomingCount > 0
   const route = sport.key === 'custom' ? '/other-sports' : `/sports/${sport.key}`
 
   return (
     <Link
       to={route}
-      className={`group grid h-full rounded-card border bg-surface/72 transition-colors hover:bg-primary/6 ${
+      className={`programme-directory group grid h-full rounded-card border bg-surface/72 transition-colors hover:bg-primary/6 ${
         dense ? 'min-h-[132px] p-3' : 'min-h-[178px] p-4'
       }`}
       style={{ borderColor: `${theme.colors.primary}33` }}
     >
+      <ProgrammeArt sportKey={sport.key} />
       <div className="flex min-w-0 flex-col items-start gap-3">
         <div className="flex w-full min-w-0 items-center gap-3">
           <SportAssetIcon
@@ -50,7 +55,7 @@ function LiveRouteCard({ sport, dense = false }: { sport: SportInfo; dense?: boo
           </div>
         </div>
         <Badge tone={liveReady ? 'secondary' : 'muted'} className="shrink-0 whitespace-nowrap">
-          {schedule.loading ? 'Checking' : liveReady ? 'Fixtures available' : 'Explore leagues'}
+          {published ? liveReady ? published.timed_count ? 'Upcoming' : 'Dates listed' : 'Not published' : schedule.loading ? 'Checking' : liveReady ? 'Fixtures available' : 'Explore leagues'}
         </Badge>
       </div>
 
@@ -63,7 +68,7 @@ function LiveRouteCard({ sport, dense = false }: { sport: SportInfo; dense?: boo
           {schedule.loading ? '...' : `${schedule.leagues.length} ${schedule.leagues.length === 1 ? 'league' : 'leagues'}`}
         </span>
         <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
-          {schedule.loading ? '...' : `${upcomingCount} upcoming`}
+          {!published && schedule.loading ? '...' : `${upcomingCount} upcoming`}
         </span>
         <span className="ml-auto inline-flex items-center gap-1 text-sm font-bold text-primary">
           Open <ArrowRight size={14} />
@@ -74,6 +79,7 @@ function LiveRouteCard({ sport, dense = false }: { sport: SportInfo; dense?: boo
 }
 
 export function ExplorePage() {
+  const coverage = useSportCoverage()
   const [searchParams] = useSearchParams()
   const [query, setQuery] = useState(() => searchParams.get('q') ?? '')
 
@@ -92,7 +98,7 @@ export function ExplorePage() {
   return (
     <div className="space-y-6">
       <section className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_360px]">
-        <Panel className="relative overflow-hidden p-0">
+        <Panel className="relative p-0">
           <div className="color-bars h-2 w-full" aria-hidden="true" />
           <div className="space-y-5 p-5 sm:p-6">
             <div className="max-w-3xl">
@@ -136,7 +142,7 @@ export function ExplorePage() {
         </div>
         <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
           {coreSports.map((sport) => (
-            <LiveRouteCard key={sport.key} sport={sport} />
+            <LiveRouteCard coverage={coverage} key={sport.key} sport={sport} />
           ))}
         </div>
       </section>
@@ -164,7 +170,7 @@ export function ExplorePage() {
 
         <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
           {filteredSecondarySports.map((sport) => (
-            <LiveRouteCard key={sport.key} sport={sport} dense />
+            <LiveRouteCard coverage={coverage} key={sport.key} sport={sport} dense />
           ))}
           {filteredSecondarySports.length === 0 && (
             <Panel className="sm:col-span-2 xl:col-span-3">

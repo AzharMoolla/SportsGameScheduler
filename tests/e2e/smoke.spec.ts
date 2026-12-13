@@ -227,11 +227,27 @@ test.describe('adaptive presentation', () => {
       const art = page.locator('.venue-background-art')
       await expect(art).toHaveAttribute('data-ready', 'true')
       await expect(art.locator('.venue-preview-mobile')).toHaveCSS('display', 'block')
-      await expect(art.locator('.venue-preview-desktop')).toHaveCSS('display', 'none')
+      await expect(art.locator('.venue-preview-desktop')).toHaveCount(0)
       await expect(art.locator('.venue-preview-mobile svg')).toHaveAttribute('viewBox', '0 0 720 1280')
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
       await expect(page.locator('.page-signal-live,.page-signal-ghost')).toHaveCount(0)
       expect(await page.locator('.broadcast-air').evaluate(el => getComputedStyle(el).backgroundImage.includes('repeating-linear-gradient'))).toBe(true)
     }
   })
+})
+
+test('empty schedule keeps a readable title and actions on paper', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('mp.onboarded', '1'))
+  await page.emulateMedia({ colorScheme: 'light' })
+  await page.goto('/my-schedule')
+  const empty = page.locator('.programme-empty').first()
+  await expect(empty).toBeVisible()
+  const colors = await empty.evaluate(el => ({
+    text: getComputedStyle(el.querySelector('h3')!).color,
+    surface: getComputedStyle(el).backgroundColor,
+  }))
+  expect(contrastRatio(colors.text, colors.surface)).toBeGreaterThanOrEqual(4.5)
+  const action = empty.locator('.silbo-button').first()
+  await expect(action).toBeVisible()
+  expect(await renderedContrast(action)).toBeGreaterThanOrEqual(4.5)
 })

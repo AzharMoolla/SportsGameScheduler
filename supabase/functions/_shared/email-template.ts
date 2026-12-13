@@ -38,7 +38,7 @@ const ALERT_THEMES: Record<AlertKind, AlertVisualTheme> = {
     flapBorder: '#0b6f44',
     flapText: '#155433',
     headerAccent: '#54ff9f',
-    stubBg: '#e5eee3',
+    stubBg: '#c6ebd4',
     stubKicker: '#24583c',
     stubMeta: '#355947',
     ticketNote: 'Start shown in your selected timezone.',
@@ -49,7 +49,7 @@ const ALERT_THEMES: Record<AlertKind, AlertVisualTheme> = {
     flapBorder: '#0b6f44',
     flapText: '#155433',
     headerAccent: '#54ff9f',
-    stubBg: '#e5eee3',
+    stubBg: '#c6ebd4',
     stubKicker: '#24583c',
     stubMeta: '#355947',
     ticketNote: 'Confirmed kickoff shown in your selected timezone.',
@@ -60,7 +60,7 @@ const ALERT_THEMES: Record<AlertKind, AlertVisualTheme> = {
     flapBorder: '#9b6532',
     flapText: '#764819',
     headerAccent: '#f0b93f',
-    stubBg: '#e5eee3',
+    stubBg: '#c6ebd4',
     stubKicker: '#764819',
     stubMeta: '#355947',
     ticketNote: 'Updated start shown in your selected timezone.',
@@ -71,7 +71,7 @@ const ALERT_THEMES: Record<AlertKind, AlertVisualTheme> = {
     flapBorder: '#9b6532',
     flapText: '#764819',
     headerAccent: '#f0b93f',
-    stubBg: '#e5eee3',
+    stubBg: '#c6ebd4',
     stubKicker: '#764819',
     stubMeta: '#355947',
     ticketNote: 'Updated venue · start shown in your selected timezone.',
@@ -93,7 +93,7 @@ const ALERT_THEMES: Record<AlertKind, AlertVisualTheme> = {
     flapBorder: '#28616a',
     flapText: '#245b65',
     headerAccent: '#45c7d4',
-    stubBg: '#e5eff0',
+    stubBg: '#c8e8ed',
     stubKicker: '#245b65',
     stubMeta: '#35575b',
     ticketNote: 'Added to your followed board · shown in your selected timezone.',
@@ -104,7 +104,7 @@ const ALERT_THEMES: Record<AlertKind, AlertVisualTheme> = {
     flapBorder: '#28616a',
     flapText: '#245b65',
     headerAccent: '#45c7d4',
-    stubBg: '#e5eff0',
+    stubBg: '#c8e8ed',
     stubKicker: '#245b65',
     stubMeta: '#35575b',
     ticketNote: 'Updated matchup · start shown in your selected timezone.',
@@ -115,7 +115,7 @@ const ALERT_THEMES: Record<AlertKind, AlertVisualTheme> = {
     flapBorder: '#28616a',
     flapText: '#245b65',
     headerAccent: '#45c7d4',
-    stubBg: '#e5eff0',
+    stubBg: '#c8e8ed',
     stubKicker: '#245b65',
     stubMeta: '#35575b',
     ticketNote: 'Viewing guide updated · start shown in your selected timezone.',
@@ -177,13 +177,13 @@ export function renderSilboAlertEmail(options: RenderAlertEmailOptions) {
     `Manage alerts: ${manageUrl}`,
   ].filter(Boolean).join('\n')
 
-  const statusHtml = `<div style="margin:0 0 16px"><span class="${visual.flapClass}" style="display:inline-block;margin:0 8px 6px 0;padding:5px 10px;border:1px solid ${visual.flapBorder};border-radius:4px;background:${visual.flapBg};color:${visual.flapText};font:700 11px/1.3 'IBM Plex Mono','SF Mono',Consolas,'Courier New',monospace;letter-spacing:1.8px;text-transform:uppercase">${escapeHtml(kindLabel.toUpperCase())}</span>${countdown ? `<span class="countdown-pill tabular" style="display:inline-block;margin:0 0 6px;padding:5px 10px;border:1px solid #bdcdbc;border-radius:999px;background:#edf1e6;color:#385044;font:600 12px/1.3 'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif">${escapeHtml(countdown)} &middot; at send time</span>` : ''}</div>`
+  const statusHtml = `<div style="margin:0 0 16px"><span class="${visual.flapClass}" style="display:inline-block;margin:0 8px 6px 0;padding:5px 10px;border:1px solid ${visual.flapBorder};border-radius:4px;background:${visual.flapBg};color:${visual.flapText};font:700 11px/1.3 'Segoe UI',Arial,sans-serif;letter-spacing:1.8px;text-transform:uppercase">${escapeHtml(kindLabel.toUpperCase())}</span>${countdown ? `<span class="countdown-pill tabular" style="display:inline-block;margin:0 0 6px;padding:5px 10px;border:1px solid #bdcdbc;border-radius:999px;background:#edf1e6;color:#385044;font:600 12px/1.3 'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif">${escapeHtml(countdown)} &middot; at send time</span>` : ''}</div>`
 
   const watchHtml = watch.length
-    ? `<div style="margin-top:24px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:10px"><tr><td valign="middle"><span class="ticket-label" style="color:#53675f;font:700 11px/1.4 'IBM Plex Mono','SF Mono',Consolas,'Courier New',monospace;letter-spacing:1.8px;text-transform:uppercase">Where to watch</span></td>${options.region ? `<td valign="middle" align="right"><span class="region-pill" style="display:inline-block;padding:2px 8px;border:1px solid #bdcdbc;border-radius:999px;background:#edf1e6;color:#385044;font:700 10px/1.4 'IBM Plex Mono','SF Mono',Consolas,'Courier New',monospace;letter-spacing:1.4px">${escapeHtml(options.region)}</span></td>` : ''}</tr></table><table role="presentation" width="100%" cellpadding="0" cellspacing="0">${watch
+    ? `<div style="margin-top:24px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:10px"><tr><td valign="middle"><span class="ticket-label" style="color:#53675f;font:700 11px/1.4 'Segoe UI',Arial,sans-serif;letter-spacing:1.8px;text-transform:uppercase">Where to watch</span></td>${options.region ? `<td valign="middle" align="right"><span class="region-pill" style="display:inline-block;padding:2px 8px;border:1px solid #bdcdbc;border-radius:999px;background:#edf1e6;color:#385044;font:700 10px/1.4 'Segoe UI',Arial,sans-serif;letter-spacing:1.4px">${escapeHtml(options.region)}</span></td>` : ''}</tr></table><table role="presentation" width="100%" cellpadding="0" cellspacing="0">${watch
         .map(
           item =>
-            `<tr><td style="padding:0 0 8px"><a class="watch-card email-link" href="${escapeHtml(safeEmailUrl(item.url))}" style="display:block;padding:12px 14px;border:1px solid #c8d1c3;border-left:4px solid #0b6f44;border-radius:8px;background:#f3f2e8;color:#17352d;text-decoration:none"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td valign="middle" class="email-copy" style="color:#17352d;font:700 14px/1.4 'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif">${escapeHtml(item.name)}</td><td valign="middle" align="right" style="padding-left:10px;white-space:nowrap"><span class="watch-cta" style="display:inline-block;padding:4px 9px;border:1px solid #abc4ad;border-radius:6px;background:#e5eee3;color:#0b6f44;font:700 11px/1.2 'IBM Plex Mono','SF Mono',Consolas,'Courier New',monospace;letter-spacing:0.6px;text-transform:uppercase">Official &rarr;</span></td></tr></table></a></td></tr>`,
+            `<tr><td style="padding:0 0 8px"><a class="watch-card email-link" href="${escapeHtml(safeEmailUrl(item.url))}" style="display:block;padding:12px 14px;border:1px solid #c8d1c3;border-left:4px solid #0b6f44;border-radius:8px;background:#f3f2e8;color:#17352d;text-decoration:none"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td valign="middle" class="email-copy" style="color:#17352d;font:700 14px/1.4 'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif">${escapeHtml(item.name)}</td><td valign="middle" align="right" style="padding-left:10px;white-space:nowrap"><span class="watch-cta" style="display:inline-block;padding:4px 9px;border:1px solid #abc4ad;border-radius:6px;background:#e5eee3;color:#0b6f44;font:700 11px/1.2 'Segoe UI',Arial,sans-serif;letter-spacing:0.6px;text-transform:uppercase">Official &rarr;</span></td></tr></table></a></td></tr>`,
         )
         .join('')}</table><p class="email-muted" style="margin:4px 0 0;color:#53675f;font:400 12px/1.6 'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif">Confirm event coverage with the broadcaster. Location, subscription and blackout restrictions can apply.</p></div>`
     : ''
@@ -193,18 +193,18 @@ export function renderSilboAlertEmail(options: RenderAlertEmailOptions) {
     : `<div style="margin-top:26px">${emailButton('View event', eventUrl)}</div>`
 
   const body = `${statusHtml}
-<h1 class="title email-copy" style="margin:0;color:#17352d;font:900 31px/1.14 'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;letter-spacing:-0.6px">${escapeHtml(options.event.title)}</h1>
+<h1 class="title email-copy" style="margin:0;color:#17352d;font:900 34px/1.1 'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;letter-spacing:-1px">${escapeHtml(options.event.title)}</h1>
 <p class="email-muted" style="margin:12px 0 22px;color:#53675f;font:400 16px/1.58 'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif">${escapeHtml(options.copy.lead)}</p>
-<table class="event-ticket" role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:1px solid #b9cdbd;border-radius:12px;overflow:hidden;background:#f3f2e8"><tr>
+<table class="event-ticket" role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:1px solid #b9cdbd;border-radius:16px;overflow:hidden;background:#f3f2e8"><tr>
 <td class="time-cell" width="41%" valign="top" style="width:41%;padding:20px;background-color:${visual.stubBg};color:#17352d;border-right:2px dashed rgba(36,88,60,0.24)">
-<p class="time-kicker" style="margin:0;color:${visual.stubKicker};font:700 11px/1.4 'IBM Plex Mono','SF Mono',Consolas,'Courier New',monospace;letter-spacing:1.6px;text-transform:uppercase">${escapeHtml(kind === 'cancellation' ? `${start?.day ?? 'Schedule'} · Off board` : (start?.day ?? 'Start time'))}</p>
+<p class="time-kicker" style="margin:0;color:${visual.stubKicker};font:700 11px/1.4 'Segoe UI',Arial,sans-serif;letter-spacing:.3px">${escapeHtml(kind === 'cancellation' ? `${start?.day ?? 'Schedule'} · Off board` : (start?.day ?? 'Start time'))}</p>
 <p class="time-value tabular" style="margin:8px 0;color:#17352d;font:900 26px/1.12 'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;letter-spacing:-0.4px;font-variant-numeric:tabular-nums">${escapeHtml(kind === 'cancellation' ? (start?.time ?? 'OFF BOARD') : (start?.time ?? 'TBD'))}</p>
-<p class="time-meta tabular" style="margin:0;color:${visual.stubMeta};font:600 12px/1.5 'IBM Plex Mono','SF Mono',Consolas,'Courier New',monospace">${escapeHtml(start?.zone ?? 'TBD')}<br><span style="font-weight:400;opacity:0.92">${escapeHtml(start?.timezone ?? 'Time to be confirmed')}</span></p>
+<p class="time-meta tabular" style="margin:0;color:${visual.stubMeta};font:600 12px/1.5 'Segoe UI',Arial,sans-serif">${escapeHtml(start?.zone ?? 'TBD')}<br><span style="font-weight:400;opacity:0.92">${escapeHtml(start?.timezone ?? 'Time to be confirmed')}</span></p>
 </td>
 <td class="details-cell" valign="top" style="padding:20px;background-color:#f3f2e8">
-<p class="ticket-label" style="margin:0;color:#53675f;font:700 10px/1.4 'IBM Plex Mono','SF Mono',Consolas,'Courier New',monospace;letter-spacing:1.6px;text-transform:uppercase">Competition</p>
+<p class="ticket-label" style="margin:0;color:#53675f;font:700 10px/1.4 'Segoe UI',Arial,sans-serif;letter-spacing:.3px">Competition</p>
 <p class="email-copy" style="margin:4px 0 0;color:#17352d;font:800 16px/1.38 'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif">${escapeHtml(options.event.league_name ?? 'Scheduled event')}</p>
-${options.event.venue_name ? `<p class="ticket-label" style="margin:12px 0 0;color:#53675f;font:700 10px/1.4 'IBM Plex Mono','SF Mono',Consolas,'Courier New',monospace;letter-spacing:1.6px;text-transform:uppercase">Venue</p><p class="email-copy" style="margin:3px 0 0;color:#17352d;font:600 14px/1.4 'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif">${escapeHtml(options.event.venue_name)}</p>` : ''}
+${options.event.venue_name ? `<p class="ticket-label" style="margin:12px 0 0;color:#53675f;font:700 10px/1.4 'Segoe UI',Arial,sans-serif;letter-spacing:.3px">Venue</p><p class="email-copy" style="margin:3px 0 0;color:#17352d;font:600 14px/1.4 'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif">${escapeHtml(options.event.venue_name)}</p>` : ''}
 <p class="email-muted" style="margin:14px 0 0;padding-top:10px;border-top:1px solid rgba(11,111,68,0.14);color:#53675f;font:400 12px/1.5 'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif">${escapeHtml(visual.ticketNote)}</p>
 </td></tr></table>
 ${watchHtml}${actionsHtml}`

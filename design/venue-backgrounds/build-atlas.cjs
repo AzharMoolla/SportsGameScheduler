@@ -16,11 +16,28 @@ symbols.soccer = R(0,0,105,68)+P('M52.5 0V68')+C(52.5,34,9.15)+C(52.5,34,.28,'fi
  R(-2,30.34,2,7.32,'class="detail"')+C(11,34,.22,'fill="currentColor"')+
  P(`M16.5 ${fmt(34-dy)}A9.15 9.15 0 0 1 16.5 ${fmt(34+dy)}`)+
  P('M0 1A1 1 0 0 0 1 0M0 67A1 1 0 0 1 1 68')+'</g>').join('')+loop('M0 0H105V68H0Z');
+// Net mesh, touchline technical areas and the two bench canopies.
+for (const end of [0, 1]) {
+  let net = ''
+  for (let i = 1; i < 8; i++) net += P('M-2 ' + fmt(30.34 + i * .915) + 'h2')
+  for (const x of [-1.4, -.7]) net += P('M' + x + ' 30.34v7.32')
+  symbols.soccer += '<g class="detail" transform="' + (end ? 'translate(105 68) rotate(180)' : 'translate(0 0)') + '">' + net + '</g>'
+}
+for (const x of [29, 62]) {
+  symbols.soccer += R(x,-5,14,4,'class="detail" stroke-dasharray="3 3"') + R(x+1,-6,12,1.6,'class="feature-detail"')
+}
 // NFL: yards. 120 x 53 1/3 includes two 10-yard end zones; pro hashes are 70 ft 9 in from sideline.
 let nfl = R(0,0,120,160/3)+R(10,0,100,160/3,'class="detail"');
 for(let x=15;x<110;x+=5) nfl += P(`M${x} 0V${160/3}`);
 for(let x=11;x<110;x++) if(x%5) nfl += P(`M${x} 0v.6667M${x} ${160/3}v-.6667M${x} 23.5833v.6667M${x} 29.75v-.6667`,'class="detail"');
 for(let x=20;x<=100;x+=10) {const n=Math.min(x-10,110-x);nfl+=`<g fill="currentColor" stroke="none" opacity=".68" font-family="monospace" font-size="3" text-anchor="middle"><text x="${x}" y="13">${n}</text><text transform="translate(${x} ${160/3-12}) rotate(180)">${n}</text></g>`;}
+// End-zone goal structures and pylons, mirrored at the opposite goal line.
+for (const x of [0,120]) {
+  const sign=x===0?-1:1
+  nfl+=P('M'+x+' 23.5833v6.1667M'+x+' 26.6667h'+(sign*2),'class="feature-line"')
+  nfl+=C(x+sign*2,26.6667,.34,'fill="currentColor"')
+  for (const y of [0,160/3]) for(const offset of [0,10]) nfl+=R(x-sign*offset-.24,y-.24,.48,.48,'fill="var(--amber)" stroke="none"')
+}
 symbols.football=nfl+loop(`M10 0H110V${160/3}H10Z`);
 // MLB: feet. Fixed infield; illustrative fence is explicitly not a claimed MLB stadium survey.
 const b=90/Math.sqrt(2);
@@ -40,6 +57,9 @@ for(const [x,y] of [[b,-b],[0,-2*b],[-b,-b]]) baseball+=C(fmt(x),fmt(y),10,'clas
 baseball+=`<clipPath id="baseball-grass-clip">${P(sector)}</clipPath><g clip-path="url(#baseball-grass-clip)" opacity=".12">`;
 for(let y=-360;y<-155;y+=25)baseball+=P(`M-235 ${y}H237`,'stroke-width=".6"');
 baseball+='</g>';
+// Parallel running lane on the first-base side and dugout outlines.
+baseball+=P('M33.94 -29.70L65.76 -61.52','class="feature-detail"')
+for(const sign of [-1,1]) baseball+='<g transform="scale('+sign+' 1) rotate(-45)">'+R(35,23,44,11,'class="feature-detail"')+R(38,30,38,2,'class="detail"')+'</g>'
 symbols.baseball=baseball+loop(`M0 0L${fmt(b)} ${fmt(-b)}L0 ${fmt(-2*b)}L${fmt(-b)} ${fmt(-b)}Z`);
 // Square canvas footprint stays proportionate; a shallow elevation projection separates four ropes.
 let boxing=R(-.65,-.65,7.4,7.4,'class="feature-detail"')+R(0,0,6.1,6.1,'fill="currentColor" fill-opacity=".025" class="detail"');
@@ -50,6 +70,9 @@ for(const [x,y,i] of [[0,0,0],[6.1,0,1],[6.1,6.1,2],[0,6.1,3]]){
 for(const x of [6.1/3,6.1*2/3])boxing+=P(`M${fmt(x)} -.455v.315M${fmt(x)} 5.645v.315`,'class="feature-line"');
 boxing+=R(6.16,2.6,.47,1.1,'class="feature-detail"');
 for(let i=1;i<4;i++)boxing+=P(`M6.16 ${fmt(2.6+i*.275)}h.47`,'class="feature-detail"');
+for(const y of [6.1/3,6.1*2/3]) {
+  for(const x of [0,6.1]) boxing+=R(x-.045,y-.35,.09,.35,'class="detail" fill="currentColor"')
+}
 symbols.boxing=boxing+loop('M0 -.455H6.1V5.645H0Z');
 // UFC standard footprint: regular eight-sided cage, 30 ft across flats; 38 ft outer deck.
 const oct = a => {const t=a*Math.tan(Math.PI/8);return [[-t,-a],[t,-a],[a,-t],[a,t],[t,a],[-t,a],[-a,t],[-a,-t]];};
@@ -67,6 +90,7 @@ for(let i=0;i<8;i++){
  cage+=R(fmt(a[0]-.25),fmt(a[1]-.92),.5,1.18,'rx=".1" fill="currentColor" stroke="none"');
 }
 cage+=P('M-1.5 -15.72H1.5M-1.5 14.28H1.5','stroke="var(--amber)" stroke-width="2.8"')+P('M-1.5 -15.72v.72M1.5 -15.72v.72M-1.5 14.28v.72M1.5 14.28v.72','class="feature-detail"');
+for (const [x,y] of cageCorners) cage+=C(fmt(x),fmt(y-.72),.28,'class="feature-line" fill="currentColor"')
 symbols.octagon=cage+loop(poly(oct(15)));
 // Indianapolis oval centreline model in thousandths of a mile. Actual straight/turn lengths.
 const radius=250/(Math.PI/2),tw=625+2*radius,th=125+2*radius;
@@ -77,6 +101,12 @@ race+=P(`M${fmt(tw/2)} ${fmt(th-12)}v24`,'stroke="var(--cream)" stroke-width="2"
 for(let row=0;row<4;row++)for(let col=0;col<4;col++)if((row+col)%2===0)race+=R(fmt(tw/2+col*2.4),fmt(th-9.47+row*2.37),2.4,2.37,'fill="var(--cream)" stroke="none"');
 for(let i=0;i<8;i++)race+=P(`M${fmt(tw/2+30+i*16)} ${fmt(th-8)}h8v4M${fmt(tw/2+38+i*16)} ${fmt(th-4)}h8v3`,'class="feature-detail"');
 [[tw-radius-30,th-radius+40,'1'],[tw-radius-30,radius-40,'2'],[radius+30,radius-40,'3'],[radius+30,th-radius+40,'4']].forEach(([x,y,n])=>{race+=`<text x="${fmt(x)}" y="${fmt(y)}" font-family="monospace" font-size="21" fill="currentColor" stroke="none" opacity=".7">T${n}</text>`;});
+// Parallel outer safety fence and banked-turn curb stripes.
+race+=R(-8,-8,fmt(tw+16),fmt(th+16),'rx="'+fmt(radius+8)+'" class="detail"')
+for (const x of [radius,tw-radius]) for (const y of [radius,th-radius]) {
+  const directionX=x===radius?-1:1, directionY=y===radius?-1:1
+  race+='<g transform="translate('+fmt(x)+' '+fmt(y)+') scale('+directionX+' '+directionY+')">'+P('M149.7 0A149.7 149.7 0 0 1 0 149.7','stroke-dasharray="4 4" class="feature-line"')+'</g>'
+}
 symbols.racing=race+`<rect vector-effect="non-scaling-stroke" class="runner" pathLength="100" width="${fmt(tw)}" height="${fmt(th)}" rx="${fmt(radius)}"/>`;
 // World Athletics 400 m standard curb: 84.39 m straights / 36.50 m bends. Lane width 1.22 m.
 let athletics='';for(let lane=0;lane<=8;lane++){const r=36.5+lane*1.22;athletics+=R(-r,-r,fmt(84.39+2*r),fmt(2*r),`rx="${r}" class="${lane?'detail':''}"`);}
@@ -87,12 +117,27 @@ for(let lane=1;lane<=8;lane++){
  if(advance<=18.39)athletics+=P(`M${fmt(66+advance)} ${-r}v-1.22`,'class="feature-line"');
  else {const theta=(advance-18.39)/(r+.2);athletics+=P(`M${fmt(84.39+r*Math.sin(theta))} ${fmt(-r*Math.cos(theta))}L${fmt(84.39+(r+1.22)*Math.sin(theta))} ${fmt(-(r+1.22)*Math.cos(theta))}`,'class="feature-line"');}
 }
+// Sprint straight and run-out alongside the oval. The finish is at x=66.
+for(let lane=0;lane<=8;lane++) {
+  const y=fmt(-36.5-lane*1.22)
+  athletics+=P('M-37 '+y+'H0M84.39 '+y+'H87','class="detail"')
+}
+athletics+=P('M-34 -36.5v-9.76','class="feature-line"')
+athletics+=R(2,26,54,1.22,'class="detail"')+R(57,25.2,9,2.82,'class="feature-detail"')
 symbols.athletics=athletics+`<rect vector-effect="non-scaling-stroke" class="runner" pathLength="100" x="-40.16" y="-40.16" width="164.71" height="80.32" rx="40.16"/>`;
 // FIBA 28 x 15 m; hoop centres 1.575 m from endline, 6.75 m 3pt radius, 0.90 m sidelines.
 const tx=1.575+Math.sqrt(6.75**2-6.6**2);
 symbols.basketball=R(0,0,28,15)+P('M14 0V15')+C(14,7.5,1.8)+[0,1].map(end=>`<g transform="${end?'translate(28 15) rotate(180)':''}">`+
  P('M0 5.05H5.8V9.95H0')+P('M5.8 5.7A1.8 1.8 0 0 1 5.8 9.3')+P('M5.8 5.7A1.8 1.8 0 0 0 5.8 9.3','stroke-dasharray=".2 .2" class="detail"')+
  P(`M0 .9H${fmt(tx)}A6.75 6.75 0 0 1 ${fmt(tx)} 14.1H0`)+P('M1.575 6.25A1.25 1.25 0 0 1 1.575 8.75')+P('M1.2 6.6v1.8')+C(1.575,7.5,.225)+'</g>').join('')+loop('M0 0H28V15H0Z');
+// Key lane marks, basket supports and scorer tables.
+for(const end of [0,1]) {
+  let marks=P('M.375 6.25h1.2M.375 8.75h1.2M1.2 7.5h.15','class="feature-detail"')
+  for(const x of [1.75,2.6,3,3.85,4.7]) marks+=P('M'+x+' 5.05v-.15M'+x+' 9.95v.15','class="feature-line"')
+  marks+=P('M8.325 15v.15M8.325 0v-.15','class="feature-line"')
+  symbols.basketball+='<g transform="'+(end?'translate(28 15) rotate(180)':'translate(0 0)')+'">'+marks+'</g>'
+}
+symbols.basketball+=R(12,-1.3,4,.7,'class="detail"')
 // Layouts: x,y, uniform scale, rotation, ink, opacity. Geometry is never stretched or morphed.
 const layouts=[
  {id:'01-venue-atlas',name:'Venue Atlas',role:'Homepage',desc:'The full sports family, framed by exact pitch and field plans. Recommended foundation.',items:[['soccer',65,610,4.7,-90,'green',.82],['football',1640,685,4.6,-90,'cyan',.67],['baseball',325,1010,1.65,-18,'amber',.65],['racing',1190,970,.8,-20,'cyan',.55],['octagon',1670,790,5.7,22.5,'pink',.76],['boxing',120,715,23,-12,'pink',.6],['athletics',300,85,3.8,-18,'green',.45],['basketball',1560,86,9,18,'amber',.55]]},

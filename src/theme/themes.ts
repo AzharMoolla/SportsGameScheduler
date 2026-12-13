@@ -31,10 +31,10 @@ export type SportTheme = {
 // r/WebApps launch feedback — pure black + bright green read "tech product"; charcoal +
 // deeper pitch neon reads "floodlit stadium"), warm panels, cream type, gold export CTAs.
 const broadcastBase = {
-  bg: '#171b18',
-  surface: '#212622',
-  text: '#f4ead8',
-  secondary: '#f4ead8',
+  bg: '#151a17',
+  surface: '#202720',
+  text: '#f2e8d6',
+  secondary: '#f2e8d6',
   export: '#ffc24b',
   ticketStubText: '#fff3d7',
 }
@@ -56,7 +56,7 @@ function broadcast(
   }
 }
 
-export const neutralTheme = broadcast('neutral', 'All Sports', '#2ee06f', '#46e8ff', {
+export const neutralTheme = broadcast('neutral', 'All Sports', '#7ce09a', '#86c9e5', {
   background: 'neutral',
   cardShape: 'slab',
 })
@@ -101,7 +101,7 @@ export const combatTheme = broadcast('combat', 'Combat Sports', '#ff4fd8', '#ff6
   cardShape: 'poster',
 }, '#7d1737')
 
-export const trackTheme = broadcast('track', 'Track & Field', '#ffc24b', '#ff5247', {
+export const trackTheme = broadcast('track', 'Track & Field', '#ffdc38', '#ff5247', {
   background: 'track',
   cardShape: 'scoreboard',
 }, '#8f6115')
@@ -134,8 +134,8 @@ export const posterChromeTheme: SportTheme = {
   mode: 'paper',
   colors: {
     bg: '#f1e6cf',
-    surface: '#fbf5e9',
-    text: '#1d1812',
+    surface: '#fffaf0',
+    text: '#202b23',
     primary: '#241d15',
     secondary: '#e9b949',
     accent: '#9a6a12',
@@ -152,11 +152,11 @@ export const paperTheme: SportTheme = {
   label: 'Program',
   mode: 'paper',
   colors: {
-    bg: '#f4ead8',
+    bg: '#f2e8d6',
     surface: '#fbf5e9',
-    text: '#1d1812',
-    primary: '#155e38',
-    secondary: '#1d1812',
+    text: '#202b23',
+    primary: '#14613f',
+    secondary: '#202b23',
     accent: '#b3541e',
     export: '#9a6a12',
     ticketStub: '#155e38',
@@ -213,7 +213,7 @@ const programPrimary: Record<string, string> = {
   tennis: '#566815',
   golf: '#275c38',
   combat: '#7d1737',
-  track: '#8a5a12',
+  track: '#464019',
   olympic: '#284f8f',
   baseball: '#9a3a1a',
   cricket: '#5b3b8c',
@@ -235,11 +235,11 @@ export function withSurfaceMode(theme: SportTheme, mode: 'broadcast' | 'program'
     mode: 'paper',
     colors: {
       ...theme.colors,
-      bg: theme.key === 'soccer' ? '#f1f0eb' : theme.key === 'golf' ? '#edf3e2' : theme.key === 'tennis' ? '#f4f3d7' : '#f4ead8',
+      bg: '#f6f1e5',
       surface: '#fbf5e9',
-      text: '#1d1812',
+      text: '#202b23',
       primary,
-      secondary: '#1d1812',
+      secondary: '#202b23',
       accent: theme.colors.ticketStub,
       export: '#b3541e',
       ticketStub: primary,

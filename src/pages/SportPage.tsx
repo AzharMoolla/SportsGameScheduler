@@ -883,7 +883,7 @@ function ParticipantBadge({
   return <CountryFlagMark name={name} country={country} size={size} fallback={fallback} />
 }
 
-function ParticipantMarks({ participants }: { participants?: LiveEvent['participants'] }) {
+function ParticipantMarks({ participants, title }: { title: string; participants?: LiveEvent['participants'] }) {
   const shown = (participants ?? []).slice(0, 3)
   if (!shown.length) return null
   return (
@@ -898,7 +898,7 @@ function ParticipantMarks({ participants }: { participants?: LiveEvent['particip
           />
         ))}
       </div>
-      <span className="truncate text-xs font-semibold text-paper-muted">
+      <span className={shown.every(p => title.includes(p.name)) ? "sr-only" : "truncate text-xs font-semibold text-paper-muted"}>
         {shown.map((participant) => participant.name).join(' / ')}
       </span>
     </div>
@@ -1598,7 +1598,7 @@ function EventTicket({
 
   return (
     <article
-      className={`motion-ticket ticket-paper group grid w-full grid-cols-1 items-stretch overflow-hidden lg:grid-cols-[minmax(0,1fr)_28rem] ${
+      className={`programme-ticket motion-ticket ticket-paper group grid w-full grid-cols-1 items-stretch overflow-hidden lg:grid-cols-[minmax(0,1fr)_29rem] ${
         expanded ? 'is-expanded ring-2 ring-primary/25' : ''
       } ${isFightCard ? 'min-h-[104px]' : ''}`}
     >
@@ -1610,7 +1610,7 @@ function EventTicket({
         aria-label={`${expanded ? 'Hide' : 'Show'} details for ${event.title}`}
       >
         <div
-          className={`flex shrink-0 flex-col items-center justify-center bg-ticket-stub px-2 text-center text-ticket-stub-text ${
+          className={`programme-time flex shrink-0 flex-col items-center justify-center px-2 text-center ${
             isFightCard ? 'w-32 py-4' : 'w-24 py-3'
           } max-sm:w-full max-sm:flex-row max-sm:justify-between max-sm:px-4`}
         >
@@ -1647,7 +1647,7 @@ function EventTicket({
             {event.venue && <span>{event.venue}</span>}
             {event.startsAt && <span>{formatLongDate(event.startsAt, event.startsAtTbd ? 'UTC' : timeZone, opts)}</span>}
           </p>
-          <ParticipantMarks participants={event.participants} />
+          <ParticipantMarks participants={event.participants} title={event.title} />
           <FinalResult status={event.status} metadata={event.metadata} className="mt-2 text-sm font-semibold text-paper-ink" />
           {event.status !== 'scheduled' && event.status !== 'finished' && (
             <span className="mt-2 inline-flex">
@@ -1661,7 +1661,7 @@ function EventTicket({
           )}
         </div>
       </button>
-      <div role="group" aria-label={`Actions for ${event.title}`} className="flex min-w-0 flex-wrap items-center justify-end gap-2 border-t border-paper-ink/10 px-3 py-3 lg:flex-nowrap lg:border-l lg:border-t-0 max-sm:px-4">
+      <div role="group" aria-label={`Actions for ${event.title}`} className="programme-actions flex min-w-0 flex-wrap items-center justify-end gap-2 border-t border-paper-ink/10 px-3 py-3 lg:flex-nowrap lg:border-l lg:border-t-0 max-sm:px-4">
         <WatchProviderBadges
           eventId={event.id}
           leagueId={event.leagueId}
@@ -1675,13 +1675,13 @@ function EventTicket({
           type="button"
           onClick={onAdd}
           aria-live="polite"
-          className={`inline-flex w-36 shrink-0 items-center justify-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-bold transition-colors max-sm:flex-1 ${
+          className={`programme-add inline-flex w-36 shrink-0 items-center justify-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-bold transition-colors max-sm:flex-1 ${
             added
               ? 'ticket-added-pulse border-ticket-stub bg-ticket-stub text-ticket-stub-text'
               : 'border-ticket-stub/30 text-paper-ink hover:bg-ticket-stub/10'
           }`}
         >
-          <Download size={13} />
+          {added ? <Check size={16} /> : <Download size={16} />}
           {added ? 'Added!' : 'Add to schedule'}
         </button>
         <Link

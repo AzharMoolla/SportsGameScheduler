@@ -43,14 +43,16 @@ function TickerItem({ event, timeZone, locale, hour12, duplicate = false }: { du
   )
 }
 
-export function LiveTicker() {
+export function LiveTicker({ reduced = false }: { reduced?: boolean }) {
   const { prefs } = useAppState()
   const { events } = useTickerEvents()
   const trackRef = useRef<HTMLDivElement>(null)
   const offsetRef = useRef(0)
   const targetSpeed = useRef(NORMAL_SPEED)
   const [paused, setPaused] = useState(false)
-  const [reduceMotion, setReduceMotion] = useState(() => window.matchMedia('(prefers-reduced-motion: reduce)').matches)
+  const [systemMotion, setReduceMotion] = useState(() => window.matchMedia('(prefers-reduced-motion: reduce)').matches)
+
+  const reduceMotion = reduced || systemMotion
 
   useEffect(() => {
     const media = window.matchMedia('(prefers-reduced-motion: reduce)')
@@ -83,7 +85,7 @@ export function LiveTicker() {
   if (!events.length) return <div className="mb-5 h-10" aria-hidden="true" />
   const loop = reduceMotion ? events : [...events, ...events]
   return (
-    <div className="relative mb-5 overflow-hidden rounded-xl border border-primary/15 bg-surface py-2 pr-12"
+    <div className="programme-ticker relative mb-5 overflow-hidden rounded-xl border border-primary/15 bg-surface py-2 pr-12"
       onMouseEnter={() => { targetSpeed.current = 0 }}
       onMouseLeave={() => { targetSpeed.current = NORMAL_SPEED }}
       onFocusCapture={() => { targetSpeed.current = 0 }}

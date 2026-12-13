@@ -114,7 +114,7 @@ export function AccountPage() {
 
   return (
     <div className="mx-auto max-w-2xl space-y-5">
-      <header className="flex items-center gap-3">
+      <header className="programme-heading flex items-center gap-3">
         <UserCircle size={32} className="text-primary" aria-hidden="true" />
         <div>
           <h1 className="font-display text-2xl tracking-wide text-ink">Your account</h1>

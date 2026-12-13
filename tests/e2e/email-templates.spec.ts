@@ -6,7 +6,9 @@ test.describe('email template presentation', () => {
       await page.setViewportSize({ width: 390, height: 844 })
       await page.emulateMedia({ colorScheme })
       await page.route('**/assets/brand/silbo-email-lockup-v2.png', route => route.fulfill({ path: 'public/assets/brand/silbo-email-lockup-v2.png', contentType: 'image/png' }))
+      await page.route('**/assets/brand/programme-email-sunset.png', route => route.fulfill({ path: 'public/assets/brand/programme-email-sunset.png', contentType: 'image/png' }))
       await page.goto('/docs/previews/emails/time_set.html')
+      await expect(page.locator('img[src*=programme-email-sunset]')).toHaveJSProperty('naturalWidth', 352)
       const contrast = await page.evaluate(() => {
         const rgb = (value: string) => (value.match(/[\d.]+/g) ?? []).slice(0, 3).map(Number)
         const luminance = (channels: number[]) => channels.map(v => {

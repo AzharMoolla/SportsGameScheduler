@@ -1,3 +1,4 @@
+import '../styles/programme.css'
 import { MediaCredits } from '../components/MediaCredits'
 import { CRTGlass } from '../components/CRTGlass'
 import { VenueBackground } from '../components/VenueBackground'
@@ -265,12 +266,12 @@ export function AppShell() {
         <main id="main-content" tabIndex={-1} className={`page-scene page-scene-${pageScene} relative z-[1] isolate mx-auto w-full max-w-[1460px] px-4 pb-28 pt-5 lg:py-6`}>
           {syncError && <p role="alert" className="mb-4 rounded-lg border border-amber-600/40 bg-surface p-3 text-sm text-ink">{syncError}</p>}
           <div className="page-scene-content relative z-[1]">
-            {pageScene === 'home' && <LiveTicker />}
+            {pageScene === 'home' && <LiveTicker reduced={effects.reduced} />}
             <Outlet />
           </div>
         </main>
 
-        <div className="relative z-[1] mx-auto hidden w-full max-w-[1460px] px-4 pb-3 md:block">
+        <div className="relative z-[1] mx-auto hidden w-full max-w-[1232px] px-4 pb-3 md:block">
           <SpotlightRail events={footerSpotlightEvents} />
         </div>
 

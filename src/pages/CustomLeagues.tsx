@@ -46,7 +46,7 @@ export function CustomLeaguesPage() {
 
   return (
     <div className="space-y-4">
-      <div>
+      <div className="programme-heading">
         <h1 className="text-xl font-extrabold text-primary">Community Schedules</h1>
         <p className="text-sm text-muted">
           Little league, kids' hockey, pickup soccer, school teams - build the schedule once, then enable

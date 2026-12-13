@@ -1,3 +1,4 @@
+import { ProgrammeArt } from '../components/ProgrammeArt'
 import { FightTimingPanel } from '../components/FightTimingPanel'
 import { FinalResult } from '../components/FinalResult'
 import { ArrowLeft, Bell, CalendarDays, Download, MapPin, Star, Tv } from 'lucide-react'
@@ -9,7 +10,7 @@ import { useEvent } from '../data/liveSport'
 import { matchWatchProvider, safeWatchUrl, watchLinkFor } from '../lib/watchProviders'
 import { exportFilename } from '../domain/brand'
 import { downloadBlob } from '../lib/clipboard'
-import { createMultiSportIcsBlob, sportEmoji } from '../lib/ics'
+import { createMultiSportIcsBlob } from '../lib/ics'
 import { t } from '../lib/i18n'
 import { useDocumentMeta, useJsonLd } from '../lib/seo'
 import { eventStructuredData } from '../lib/eventStructuredData'
@@ -104,12 +105,13 @@ export function EventDetailPage() {
         <ArrowLeft size={15} /> {t('event.backSchedule', undefined, prefs.locale)}
       </Link>
 
-      <Panel className="event-bumper space-y-3">
-        <div className="motion-only event-bumper-grid" aria-hidden="true" />
+      <section className="programme-cover programme-event event-bumper">
+        <div className="space-y-4">
+
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
             <p className="font-mono text-[11px] uppercase tracking-wide text-muted">
-              {sportEmoji(event.sportKey)}{' '}
+
               {event.leagueId && event.leagueName ? (
                 <Link to={`/leagues/${event.leagueId}`} className="hover:text-primary hover:underline">
                   {event.leagueName}
@@ -120,7 +122,7 @@ export function EventDetailPage() {
             </p>
             <h1 className="text-2xl font-extrabold text-primary">{event.title}</h1>
           </div>
-          <Badge tone={STATUS_TONE[event.status] ?? 'muted'}>{displayedEventStatus(event.status, event.startsAt)}</Badge>
+          <Badge className="shrink-0 whitespace-nowrap" tone={STATUS_TONE[event.status] ?? 'muted'}>{displayedEventStatus(event.status, event.startsAt)}</Badge>
         </div>
 
         <FinalResult status={event.status} metadata={event.metadata} />
@@ -163,7 +165,9 @@ export function EventDetailPage() {
             <Bell size={15} /> {t('event.getReminders', undefined, prefs.locale)}
           </Link>
         </div>
-      </Panel>
+        </div>
+        <ProgrammeArt sportKey={event.sportKey ?? "custom"} eager />
+      </section>
 
       {event.bouts.length > 0 && <FightTimingPanel event={event} locale={prefs.locale} hour12={prefs.hour12} timezone={prefs.timezone} />}
 

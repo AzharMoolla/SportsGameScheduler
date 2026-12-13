@@ -1,3 +1,4 @@
+import { getTheme } from './themes'
 import type { CSSProperties, PropsWithChildren } from 'react'
 import type { SportTheme } from './themes'
 
@@ -15,6 +16,7 @@ export function SportThemeProvider({ theme, children }: PropsWithChildren<{ them
       data-paper={theme.mode === 'paper' ? '' : undefined}
       style={
         {
+          '--programme-sport': getTheme(theme.key).colors.primary,
           '--mp-bg': theme.colors.bg,
           '--mp-surface': theme.colors.surface,
           '--mp-text': theme.colors.text,

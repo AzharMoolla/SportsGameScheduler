@@ -114,10 +114,10 @@ export function EmptyState({
   children,
 }: PropsWithChildren<{ title: string; body: string }>) {
   return (
-    <Panel className="p-10 text-center">
+    <section className="programme-empty">
       <h3 className="text-lg font-bold text-primary">{title}</h3>
       <p className="mx-auto mt-2 max-w-md text-sm text-muted">{body}</p>
-      {children && <div className="mt-4 flex justify-center gap-2">{children}</div>}
-    </Panel>
+      {children && <div className="mt-4 flex flex-wrap justify-center gap-2">{children}</div>}
+    </section>
   )
 }

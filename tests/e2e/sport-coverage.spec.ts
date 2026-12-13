@@ -9,7 +9,18 @@ test('sport picker counts date-only and secondary fixtures independently of prom
     { sport_key: 'tennis', upcoming_count: 0, timed_count: 0, next_starts_at: null },
   ] }))
   await page.goto('/')
-  await page.locator('.sport-switcher-trigger').click()
+  const trigger = page.locator('.sport-switcher-trigger')
+  await expect(page.getByRole('main')).toBeVisible()
+  if (!await trigger.isVisible()) {
+    await page.getByRole('navigation', { name: 'Primary mobile navigation' }).getByRole('link', { name: 'Sports', exact: true }).click()
+    const directory = page.locator('.programme-directory')
+    for (const [sport, status] of [['Golf', 'Dates listed'], ['Motorsport', 'Upcoming'], ['Cricket', 'Upcoming'], ['Tennis', 'Not published']]) {
+      await expect(directory.filter({ has: page.getByRole('img', { name: sport + ' icon', exact: true }) })).toContainText(status)
+    }
+    await expect(page.getByRole('main')).not.toContainText('NO FIXTURES')
+    return
+  }
+  await trigger.click()
   const menu = page.getByRole('menu')
   await expect(menu.getByRole('menuitem', { name: /Golf icon/ })).toContainText('DATES LISTED')
   await expect(menu.getByRole('menuitem', { name: /Motorsport icon/ })).toContainText('UPCOMING')

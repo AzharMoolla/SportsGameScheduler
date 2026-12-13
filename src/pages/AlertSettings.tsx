@@ -174,7 +174,7 @@ export function AlertSettingsPage() {
   if (!auth.user) {
     return (
       <div className="space-y-4">
-        <div className="flex items-center gap-2">
+        <div className="programme-heading flex items-center gap-2">
           <BellRing size={20} className="text-primary" />
           <div>
             <h1 className="text-[clamp(1.618rem,4vw,2.618rem)] font-extrabold leading-tight text-primary">Alerts</h1>

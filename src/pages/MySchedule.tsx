@@ -834,7 +834,7 @@ export function MySchedulePage() {
   return (
     <div className="space-y-4">
       <div className="grid gap-3 md:grid-cols-[minmax(0,1fr)_auto] md:items-start">
-        <div>
+        <div className="programme-heading">
           <h1 className="text-xl font-extrabold text-primary">{t('schedule.title', undefined, prefs.locale)}</h1>
           <p className="max-w-3xl text-sm text-muted">
             Review your saved games, sync them to your calendar, download static copies, print, share, and manage

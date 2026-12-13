@@ -13,7 +13,7 @@ const KIND_ICON: Record<SearchResultKind, typeof Search> = {
   competitor: User,
 }
 
-export function GlobalSearch({ placeholder, autoFocus }: { placeholder: string; autoFocus?: boolean }) {
+export function GlobalSearch({ placeholder, autoFocus, actionLabel }: { actionLabel?: string; placeholder: string; autoFocus?: boolean }) {
   const [query, setQuery] = useState('')
   const [open, setOpen] = useState(false)
   const [active, setActive] = useState(0)
@@ -72,7 +72,7 @@ export function GlobalSearch({ placeholder, autoFocus }: { placeholder: string; 
 
   return (
     <div ref={ref} className="relative">
-      <label className="global-search-field flex min-h-12 items-center gap-3 rounded-lg border border-primary/25 bg-page px-4 py-3 focus-within:ring-2 focus-within:ring-primary/40">
+      <div className="global-search-field flex min-h-12 items-center gap-3 rounded-lg border border-primary/25 bg-page px-4 py-3 focus-within:ring-2 focus-within:ring-primary/40">
         <Search size={18} className="text-muted" />
         <input
           value={query}
@@ -94,7 +94,14 @@ export function GlobalSearch({ placeholder, autoFocus }: { placeholder: string; 
           enterKeyHint="search"
           className="min-w-0 flex-1 bg-transparent text-base outline-none sm:text-sm"
         />
-      </label>
+        {actionLabel && <button type="button" className="programme-search" onClick={() => {
+          if (showDropdown && results[activeIndex]) go(results[activeIndex].to)
+          else {
+            ref.current?.querySelector('input')?.focus()
+            setOpen(true)
+          }
+        }}>{actionLabel}</button>}
+      </div>
 
       {showDropdown && (
         <div

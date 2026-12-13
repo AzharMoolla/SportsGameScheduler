@@ -1,3 +1,4 @@
+import { ProgrammeArt } from './ProgrammeArt'
 import type { CSSProperties } from 'react'
 import { ArrowRight } from 'lucide-react'
 import { Link, useSearchParams } from 'react-router-dom'
@@ -111,6 +112,18 @@ export function SportChannelBanner({
   const coverageBody =
     body ??
     `${sport?.flagshipLeague ?? 'Live sports'} coverage will light up as soon as schedules are ready. Follow what matters and Silbo keeps it in your timezone.`
+  if (!searchParams.has('art')) {
+    return <section className="programme-cover">
+      <div>
+        <p>{kicker}</p>
+        <h1>{channelTitle}</h1>
+        <p>{coverageBody}</p>
+        <dl>{stats.map(stat => <div key={stat.label}><dt>{stat.value}</dt><dd>{stat.label}</dd></div>)}</dl>
+        {ctaTo && <Link to={ctaTo}>{ctaLabel} <ArrowRight size={16} /></Link>}
+      </div>
+      <ProgrammeArt sportKey={sportKey} eager />
+    </section>
+  }
   const bannerStyle: BannerStyle =
     surfaceMode === 'program'
       ? {

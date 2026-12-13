@@ -4,20 +4,21 @@ import {
   Camera,
   ChevronRight,
   ChevronDown,
-  Clock,
+  Check,
+  Plus,
   FileText,
   ArrowRight,
   Trophy,
   Tv,
   Users,
 } from 'lucide-react'
-import { useMemo } from 'react'
+import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useAppState } from '../app/state-context'
 import { GlobalEventBoard, PosterFeatureStrip } from '../components/PosterMotifs'
 import { GlobalSearch } from '../components/GlobalSearch'
 import { FanPlanBanner } from '../components/FanPlanBanner'
-import { LinkButton, Panel, PanelHeading } from '../components/ui'
+import { Panel, PanelHeading } from '../components/ui'
 import { filterMatchesForTeams, filterUpcomingMatches, useMatches } from '../data/liveMatches'
 import { dedupeSpotlightBySport, useSpotlightEvents } from '../data/spotlight'
 import { getSport } from '../domain/sports'
@@ -38,7 +39,7 @@ const exportPaths = [
 
 
 export function HomePage() {
-  const { followedTeams, followedLeagueIds, followedCompetitorIds, followedEventIds, prefs } = useAppState()
+  const { followedTeams, followedLeagueIds, followedCompetitorIds, followedEventIds, prefs, toggleFollow } = useAppState()
   const { matches } = useMatches()
   const personalEvents = useMyEvents(followedLeagueIds, followedCompetitorIds, followedEventIds)
   const now = useNow()
@@ -49,41 +50,48 @@ export function HomePage() {
 
   const upcomingEvents = useMemo(() => {
     const live = personalEvents.events.filter((event) => event.startsAt && event.startsAt.getTime() > now)
-      .map((event) => ({ id: event.id, title: event.title, startsAt: event.startsAt!, to: `/events/${event.id}` }))
+      .map((event) => ({ id: event.id, title: event.title, startsAt: event.startsAt!, tbd: event.startsAtTbd, to: `/events/${event.id}` }))
     const legacy = followedTeams.length ? filterUpcomingMatches(filterMatchesForTeams(matches, followedTeams))
-      .map((match) => ({ id: `${match.date}-${match.team1}-${match.team2}`, title: `${match.team1} vs ${match.team2}`, startsAt: match.startsAt, to: '/my-schedule' })) : []
+      .map((match) => ({ id: `${match.date}-${match.team1}-${match.team2}`, title: `${match.team1} vs ${match.team2}`, startsAt: match.startsAt, tbd: false, to: '/my-schedule' })) : []
     return [...live, ...legacy].sort((a, b) => a.startsAt.getTime() - b.startsAt.getTime()).slice(0, 3)
   }, [personalEvents.events, followedTeams, matches, now])
+  const [selectedDay, setSelectedDay] = useState('')
+  const [browseDays, setBrowseDays] = useState(false)
+  const dateLabel = new Intl.DateTimeFormat(prefs.locale || 'en', {
+    timeZone: prefs.timezone, weekday: 'short', day: 'numeric', month: 'short',
+  })
+  const upcoming = activity.events.filter(event => event.startsAt.getTime() > now)
+  const dates = [...new Set(upcoming.map(event => dateLabel.format(event.startsAt)))].slice(0, 3)
+  const selected = dates.includes(selectedDay) ? selectedDay : dates[0]
+  const featured = upcoming.filter(event => dateLabel.format(event.startsAt) === selected).slice(0, 2)
+  const showPersonal = upcomingEvents.length > 0 && (!browseDays || !featured.length)
   const quickSports = activity.ranked.slice(0,6).flatMap(item => { const sport = getSport(item.sportKey); return sport ? [sport] : [] })
   return (
-    <div className="space-y-6">
-      <section className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_390px]" data-home-section="hero">
+    <div className="programme-home space-y-6">
+      <section className="grid items-center gap-6 lg:grid-cols-[1.15fr_1fr] lg:gap-16" data-home-section="hero">
         <div className="home-hero rounded-card border border-primary/15 bg-surface p-5 sm:p-8">
-          <p className="board-label mb-4 text-primary">{t('home.kicker', undefined, prefs.locale)}</p>
           <h1 className="home-headline whitespace-pre-line font-head text-primary">{t('home.headline', undefined, prefs.locale)}</h1>
           <p className="mt-5 max-w-xl text-base leading-relaxed text-ink/75">{t('home.body', undefined, prefs.locale)}</p>
-          <div className="mt-6 flex flex-wrap gap-3">
-            <LinkButton to="/explore">{t('home.exploreSports', undefined, prefs.locale)} <ArrowRight size={17} aria-hidden="true" /></LinkButton>
-            <LinkButton to="/my-schedule" variant="ghost">{t('nav.mySchedule', undefined, prefs.locale)}</LinkButton>
-          </div>
-          <div className="home-search mt-7 border-t border-primary/15 pt-5">
-            <p className="mb-3 text-sm font-semibold text-ink/75">{t('home.searchLead', undefined, prefs.locale)}</p>
-            <GlobalSearch placeholder={t('home.searchPlaceholder', undefined, prefs.locale)} />
-            <nav className="mt-3 flex min-h-[4.5rem] flex-wrap gap-2 sm:min-h-9" aria-label="Popular sports">
+          <div className="home-search mt-5">
+            <GlobalSearch actionLabel="Search" placeholder={t('home.searchPlaceholder', undefined, prefs.locale)} />
+            <Link to="/explore" className="mt-2 inline-flex min-h-11 items-center gap-2 font-bold text-primary">{t('home.exploreSports', undefined, prefs.locale)} <ArrowRight size={17} aria-hidden="true" /></Link>
+            <nav className="flex flex-wrap gap-2" aria-label="Popular sports">
               {quickSports.map((sport) => <Link key={sport.key} to={`/sports/${sport.key}`} className="home-sport-link">{sport.label}</Link>)}
             </nav>
           </div>
-          <p className="mt-5 flex items-center gap-2 text-xs text-muted"><Clock size={14} aria-hidden="true" /> {t('home.localTime', { timezone: prefs.timezone }, prefs.locale)}</p>
         </div>
 
-        <Panel className="home-next-panel flex flex-col self-start">
+        <Panel className="home-next-panel flex flex-col">
           <PanelHeading
-            title={t('home.nextEvents', undefined, prefs.locale)}
+            title={!showPersonal && featured.length ? 'Coming up' : t('home.nextEvents', undefined, prefs.locale)}
             subtitle={t('home.localTime', { timezone: prefs.timezone }, prefs.locale)}
-          >
-            <Clock size={18} className="text-primary" />
-          </PanelHeading>
-          {upcomingEvents.length ? (
+          />
+          {upcomingEvents.length > 0 && featured.length > 0 && (
+            <button className="min-h-11 self-start text-sm font-bold text-primary" onClick={() => setBrowseDays(!browseDays)}>
+              {showPersonal ? 'Browse upcoming events' : 'Show saved events'}
+            </button>
+          )}
+          {showPersonal ? (
             <div className="space-y-2">
               {upcomingEvents.map((event) => (
                 <Link
@@ -95,12 +103,31 @@ export function HomePage() {
                     {event.title}
                   </p>
                   <p className="text-xs text-muted">
-                    {formatLongDate(event.startsAt, prefs.timezone, { locale: prefs.locale, hour12: prefs.hour12 ?? undefined })} at{' '}
-                    {formatTime(event.startsAt, prefs.timezone, { locale: prefs.locale, hour12: prefs.hour12 ?? undefined })}
+                    {formatLongDate(event.startsAt, event.tbd ? 'UTC' : prefs.timezone, { locale: prefs.locale, hour12: prefs.hour12 ?? undefined })} · {' '}
+                    {event.tbd ? 'Time TBD' : formatTime(event.startsAt, prefs.timezone, { locale: prefs.locale, hour12: prefs.hour12 ?? undefined })}
                   </p>
                 </Link>
               ))}
             </div>
+          ) : featured.length ? (
+            <>
+              <div className="programme-days">
+                {dates.map(date => <button key={date} aria-pressed={date === selected} onClick={() => setSelectedDay(date)}>{date}</button>)}
+              </div>
+              <div className="programme-fixtures" key={selected}>
+                {featured.map(event => {
+                  const saved = followedEventIds.includes(event.id)
+                  return <div key={event.id}>
+                    <Link to={`/events/${event.id}`}><strong>{event.title}</strong><small>{event.leagueName}</small></Link>
+                    <time dateTime={event.startsAt.toISOString()}>{formatTime(event.startsAt, prefs.timezone, { locale: prefs.locale, hour12: prefs.hour12 ?? undefined })}</time>
+                    <button aria-label={`${saved ? 'Remove' : 'Save'} ${event.title}`} aria-pressed={saved}
+                      onClick={() => { setBrowseDays(true); toggleFollow({ targetType: 'event', targetId: event.id, intent: 'watch' }) }}>
+                      {saved ? <Check size={17} /> : <Plus size={17} />}
+                    </button>
+                  </div>
+                })}
+              </div>
+            </>
           ) : (
             <div className="flex flex-col rounded-xl bg-page/70 p-5">
               <Trophy size={26} className="text-primary" />
@@ -115,50 +142,30 @@ export function HomePage() {
         </Panel>
       </section>
 
+      <div className="home-board" data-home-section="world-board">
+        <GlobalEventBoard events={spotlightBySport} />
+      </div>
+
       <FanPlanBanner />
 
-      <div className="home-board hidden sm:block" data-home-section="world-board">
-        <GlobalEventBoard events={spotlightBySport} variant="room" />
-      </div>
 
-
-      <section className="grid gap-4 lg:grid-cols-[1fr_320px]" data-home-section="tools">
-        <div className="grid gap-3 sm:grid-cols-2">
-          {exportPaths.map(({ icon: Icon, titleKey, bodyKey }) => (
-            <Panel key={titleKey} className="flex gap-3 max-sm:p-3">
-              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
-                <Icon size={19} />
-              </span>
-              <div>
-                <h3 className="text-sm font-bold text-primary sm:text-base">{t(titleKey, undefined, prefs.locale)}</h3>
-                <p className="mt-1 hidden text-sm text-muted sm:block">{t(bodyKey, undefined, prefs.locale)}</p>
-              </div>
-            </Panel>
+      <section className="programme-tools" data-home-section="tools">
+        <h2>Build your sports calendar</h2>
+        <PosterFeatureStrip />
+        <div className="programme-help">
+          {[
+            ...exportPaths,
+            { icon: Tv, titleKey: 'home.watchTitle', bodyKey: 'home.watchBody' },
+            { icon: Users, titleKey: 'home.customTitle', bodyKey: 'home.customSubtitle' },
+          ].map(({ icon: Icon, titleKey, bodyKey }) => (
+            <details key={titleKey} name="programme-tools">
+              <summary><Icon size={18} />{t(titleKey, undefined, prefs.locale)}<ChevronDown size={17} /></summary>
+              <p>{t(bodyKey, undefined, prefs.locale)}</p>
+              {titleKey === 'home.customTitle' && <Link to="/custom-leagues">{t('home.customCta', undefined, prefs.locale)} <ArrowRight size={16} /></Link>}
+            </details>
           ))}
         </div>
-
-        <div className="space-y-3">
-          <Panel>
-            <PanelHeading title={t('home.watchTitle', undefined, prefs.locale)} subtitle={t('home.watchSubtitle', undefined, prefs.locale)}>
-              <Tv size={18} className="text-primary" />
-            </PanelHeading>
-            <p className="text-sm text-muted">
-              {t('home.watchBody', undefined, prefs.locale)}
-            </p>
-          </Panel>
-          <Panel>
-            <PanelHeading title={t('home.customTitle', undefined, prefs.locale)} subtitle={t('home.customSubtitle', undefined, prefs.locale)}>
-              <Users size={18} className="text-primary" />
-            </PanelHeading>
-            <LinkButton to="/custom-leagues" className="w-full" variant="ghost">{t('home.customCta', undefined, prefs.locale)}</LinkButton>
-          </Panel>
-        </div>
       </section>
-
-      <div className="hidden sm:block">
-        <PosterFeatureStrip />
-      </div>
-
       <HomeExplainer />
     </div>
   )
@@ -181,7 +188,7 @@ function HomeExplainer() {
         <Link to="/about" className="inline-flex items-center gap-1 text-sm font-bold text-primary">About Silbo <ChevronRight size={15} /></Link>
       </div>
       <div className="grid items-stretch gap-3 sm:grid-cols-3" aria-label="How Silbo works">
-        {steps.map(step => <div key={step.title} className="rounded-xl border border-primary/15 bg-surface p-4">
+        {steps.map(step => <div key={step.title} className="border-l-2 border-primary/25 pl-4">
           <h3 className="font-bold text-ink">{step.title}</h3>
           <p className="mt-2 text-sm leading-relaxed text-muted">{step.body}</p>
         </div>)}

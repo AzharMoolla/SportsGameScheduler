@@ -21,9 +21,9 @@ test(`${art} study loads in both themes and reflows on mobile`, async ({ page },
 })
 }
 
-test('approved watercolor art is the default basketball light banner', async ({ page }) => {
+test('approved watercolor art remains available as the concept basketball light banner', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('mp.onboarded', '1'))
-  await page.goto('/sports/basketball')
+  await page.goto('/sports/basketball?art=concept')
   const lightToggle = page.getByRole('button', { name: 'Switch to Program Light', exact: true })
   if (await lightToggle.isVisible()) await lightToggle.click()
   await expect(page.locator('.sport-channel-banner--concept')).toHaveCSS('background-image', /basketball-program-clean-v8.webp/)

@@ -1,3 +1,4 @@
+import { ProgrammeArt } from './ProgrammeArt'
 import { Search, X } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
@@ -81,6 +82,7 @@ export function GlobalScheduleSearch({ reducedEffects = false, theme }: { reduce
           initial={{ opacity: reducedEffects ? 1 : 0, y: reducedEffects ? 0 : 4 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: reducedEffects ? 0 : 0.14, delay: reducedEffects ? 0 : Math.min(index, 5) * 0.015 }}>
           <button id={`schedule-result-${index}`} type="button" role="option" tabIndex={-1} aria-selected={selected === index} onClick={() => visit(row)} onPointerMove={() => setSelected(index)}
             className={`w-full rounded-[2rem] border bg-surface px-5 py-3 text-left shadow-md transition-colors motion-reduce:transition-none ${selected === index ? 'border-primary/60 ring-1 ring-primary/30' : 'border-primary/15 hover:border-primary/40'}`}>
+            <ProgrammeArt sportKey={row.sport_key ?? "custom"} />
             <span className="block text-sm font-semibold text-ink">{row.title}</span>
             <span className="mt-1 block text-xs text-muted">{row.league_name ?? row.sport_key} · {new Intl.DateTimeFormat(prefs.locale || 'en', { month: 'short', day: 'numeric', ...(row.starts_at_tbd ? { timeZone: 'UTC' } : { timeZone: prefs.timezone, hour: 'numeric', minute: '2-digit' }) }).format(new Date(row.starts_at))}{row.starts_at_tbd ? ' · Time TBD' : ''}</span>
           </button>

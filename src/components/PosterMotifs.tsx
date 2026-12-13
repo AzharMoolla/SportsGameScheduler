@@ -1,6 +1,7 @@
 import {
   ArrowRight,
-  Bell,
+  ChevronLeft,
+  ChevronRight,
   CalendarCheck,
   Clock3,
   Globe2,
@@ -10,12 +11,13 @@ import {
   type LucideIcon,
 } from 'lucide-react'
 import type { CSSProperties } from 'react'
-import { memo, useCallback, useEffect, useRef, useState } from 'react'
+import { useState } from 'react'
+import { ProgrammeArt, ProgrammeGlobe } from './ProgrammeArt'
+import type { SpotlightEvent } from '../data/spotlight'
 import { Link } from 'react-router-dom'
 import { useAppState } from '../app/state-context'
 import { getSport } from '../domain/sports'
-import { getTheme, withSurfaceMode } from '../theme/themes'
-import { SilboBrandMark } from './SilboMark'
+import { getTheme } from '../theme/themes'
 import { SportAssetIcon } from './SportAssetIcon'
 import { Button } from './ui'
 
@@ -136,18 +138,6 @@ export function SportObjectIcon({
   )
 }
 
-function EventBlueprint({ sportKey }: { sportKey: string }) {
-  const kind = sportObjectKind(sportKey)
-  const { surfaceMode } = useAppState()
-  const iconVariant = surfaceMode === 'program' ? 'brush' : 'neon3d'
-
-  return (
-    <div className={`event-blueprint event-blueprint-${kind}`}>
-      <SportAssetIcon sportKey={sportKey} size="poster" variant={iconVariant} className="event-blueprint-icon" />
-    </div>
-  )
-}
-
 export function TournamentCapsule({
   title,
   kicker = 'Global tournament capsule',
@@ -203,267 +193,92 @@ export function TournamentCapsule({
   )
 }
 
-// Memoized so a change to the board's active index only re-renders the two cards whose
-// `active` flips — not all ~11 cards (each of which renders a sport asset). Without this,
-// sweeping the mouse across the board re-rendered the whole stack on every pointer move.
-const EventPosterCard = memo(function EventPosterCard({
-  event,
-  index,
-  active = false,
-  onActivate,
-}: {
-  event: PosterEvent
-  index: number
-  active?: boolean
-  onActivate?: (index: number) => void
-}) {
-  const { surfaceMode } = useAppState()
-  const theme = withSurfaceMode(getTheme(event.sportKey), surfaceMode)
-  const focus = onActivate ? () => onActivate(index) : undefined
-  const wrapperStyle = {
-    '--poster-primary': theme.colors.primary,
-    '--poster-accent': theme.colors.accent,
-  } as CSSProperties
-  const sportLabel = getSport(event.sportKey)?.label ?? theme.label
-
-  const inner = (
-    <article className={`event-poster-card ${active ? 'is-active' : ''}`}>
-      <div className="event-poster-art" aria-hidden="true">
-        <span className="event-poster-number">{String(index + 1).padStart(2, '0')}</span>
-        <EventBlueprint sportKey={event.sportKey} />
-      </div>
-      <div className="event-poster-copy">
-        <div>
-          <p>{event.label}</p>
-          <h3>{event.title}</h3>
-          <span>{event.detail}</span>
-        </div>
-        <em>
-          {sportLabel}
-          <ArrowRight size={13} />
-        </em>
-      </div>
-    </article>
-  )
-
-  return event.href ? (
-    <Link to={event.href} className="poster-card-link" style={wrapperStyle} onFocus={focus} onMouseEnter={focus}>
-      {inner}
-    </Link>
-  ) : (
-    <div className="poster-card-link" style={wrapperStyle}>
-      {inner}
-    </div>
-  )
-})
-
-// How many poster cards fit the stack at a given width — so the board never overflows into a
-// horizontal scroll. Card + gap widths mirror the CSS clamps in tailwind.css.
-function fitCount(containerWidth: number, viewportWidth: number, variant: 'compact' | 'room', total: number) {
-  const gap = variant === 'room' ? Math.min(24, Math.max(10, viewportWidth * 0.02)) : 12
-  const cardW = variant === 'room' ? Math.min(285, Math.max(230, viewportWidth * 0.19)) : 210
-  const n = Math.floor((containerWidth + gap) / (cardW + gap))
-  return Math.max(1, Math.min(n, total))
-}
-
 export function SpotlightRail({ events }: { events: PosterEvent[] }) {
-  const { surfaceMode } = useAppState()
-  const iconVariant = surfaceMode === 'program' ? 'brush' : 'neon3d'
   const visibleEvents = events.slice(0, 6)
 
   if (!visibleEvents.length) return null
 
   return (
-    <section className="site-spotlight-rail" aria-labelledby="site-spotlight-title">
-      <div className="site-spotlight-header">
-        <div>
-          <p className="board-label text-neon-magenta">Around the schedules</p>
-          <h2 id="site-spotlight-title">Big games coming up</h2>
-        </div>
-        <Link to="/explore">
-          Explore all <ArrowRight size={14} />
-        </Link>
-      </div>
-      <div className="site-spotlight-grid">
-        {visibleEvents.map((event) => {
-          const theme = withSurfaceMode(getTheme(event.sportKey), surfaceMode)
-          return (
-            <Link
-              key={`${event.sportKey}-${event.title}`}
-              to={event.href ?? '/explore'}
-              className="site-spotlight-card"
-              style={{ '--spotlight-primary': theme.colors.primary, '--spotlight-accent': theme.colors.accent } as CSSProperties}
-            >
-              <SportAssetIcon sportKey={event.sportKey} size="sm" variant={iconVariant} />
-              <div>
-                <p>{event.label}</p>
-                <strong>{event.title}</strong>
-                <span>{event.detail}</span>
-              </div>
-            </Link>
-          )
-        })}
+    <section className="programme-rail" aria-labelledby="site-spotlight-title">
+      <header>
+        <h2 id="site-spotlight-title">Big games coming up</h2>
+        <Link to="/explore">Explore all <ArrowRight size={16} /></Link>
+      </header>
+      <div>
+        {visibleEvents.map(event => (
+          <Link key={event.sportKey + event.title} to={event.href ?? '/explore'}>
+            <ProgrammeArt sportKey={event.sportKey} />
+            <div>
+              <strong>{event.title}</strong>
+              <span>{event.detail}</span>
+            </div>
+          </Link>
+        ))}
       </div>
     </section>
   )
 }
 
-export function GlobalEventBoard({ events, variant = 'compact' }: { events: PosterEvent[]; variant?: 'compact' | 'room' }) {
-  const [activeIndex, setActiveIndex] = useState(0)
-  const [isMobileCarousel, setIsMobileCarousel] = useState(false)
-  const { surfaceMode } = useAppState()
-  const activeEvent = events[activeIndex] ?? events[0]
-  const activeTheme = withSurfaceMode(getTheme(activeEvent?.sportKey ?? 'neutral'), surfaceMode)
-  const iconVariant = surfaceMode === 'program' ? 'brush' : 'neon3d'
-  const activate = useCallback((index: number) => setActiveIndex((current) => (current === index ? current : index)), [])
-
-  // Render only the cards that fit the viewport — no horizontal scroll on any screen.
-  const stackRef = useRef<HTMLDivElement>(null)
-  const [visibleCount, setVisibleCount] = useState(variant === 'room' ? 4 : 5)
-  useEffect(() => {
-    const el = stackRef.current
-    if (!el) return
-    const media = window.matchMedia('(max-width: 760px)')
-    const recompute = () => {
-      setIsMobileCarousel(media.matches)
-      if (!media.matches) setVisibleCount(fitCount(el.clientWidth, window.innerWidth, variant, events.length))
-    }
-    recompute()
-    const observer = new ResizeObserver(recompute)
-    observer.observe(el)
-    media.addEventListener('change', recompute)
-    return () => {
-      observer.disconnect()
-      media.removeEventListener('change', recompute)
-    }
-  }, [variant, events.length])
-
-  const onStackScroll = useCallback(() => {
-    if (!isMobileCarousel) return
-    const stack = stackRef.current
-    if (!stack) return
-    const stackBox = stack.getBoundingClientRect()
-    const stackCenter = stackBox.left + stackBox.width / 2
-    const cards = Array.from(stack.children) as HTMLElement[]
-    const closest = cards.reduce(
-      (best, card, index) => {
-        const box = card.getBoundingClientRect()
-        const distance = Math.abs(box.left + box.width / 2 - stackCenter)
-        return distance < best.distance ? { index, distance } : best
-      },
-      { index: activeIndex, distance: Number.POSITIVE_INFINITY },
-    )
-    activate(closest.index)
-  }, [activate, activeIndex, isMobileCarousel])
-
-  function scrollToCard(index: number) {
-    const card = stackRef.current?.children[index] as HTMLElement | undefined
-    card?.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' })
+export function GlobalEventBoard({ events }: { events: SpotlightEvent[] }) {
+  const { prefs } = useAppState()
+  const [selection, select] = useState(0)
+  const [expanded, expand] = useState(false)
+  const cards = events.length ? events : ['soccer', 'basketball', 'hockey', 'motorsport'].map(sportKey => ({
+    sportKey, href: `/sports/${sportKey}`, detail: getSport(sportKey)!.label, startsAt: null,
+  }))
+  const index = selection < cards.length ? selection : 0
+  const active = cards[index]
+  const start = expanded ? 0 : Math.floor(index / 4) * 4
+  const visible = expanded ? cards : cards.slice(start, start + 4)
+  function when(value?: string | null) {
+    if (!value) return 'Browse fixtures'
+    return new Intl.DateTimeFormat(prefs.locale || 'en', {
+      timeZone: prefs.timezone, weekday: 'short', day: 'numeric', month: 'short',
+      hour: 'numeric', minute: '2-digit', hour12: prefs.hour12 ?? undefined,
+    }).format(new Date(value))
   }
-
-  // Chromium drives the pip entrance off a CSS scroll-timeline. Firefox/Safari don't support
-  // scroll-driven animations, so we trigger a one-time time-based entrance when the board scrolls
-  // into view. The class is inert in Chromium (its rule lives under `@supports not (...)`).
-  const boardRef = useRef<HTMLElement>(null)
-  const [revealed, setRevealed] = useState(false)
-  useEffect(() => {
-    const el = boardRef.current
-    if (!el || revealed) return
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries.some((entry) => entry.isIntersecting)) {
-          setRevealed(true)
-          observer.disconnect()
-        }
-      },
-      { rootMargin: '0px 0px -15% 0px' },
-    )
-    observer.observe(el)
-    return () => observer.disconnect()
-  }, [revealed])
-
-  const visibleEvents = isMobileCarousel ? events : events.slice(0, visibleCount)
-
-  return (
-    <section
-      ref={boardRef}
-      className={`global-event-board ${variant === 'room' ? 'global-event-board-room' : ''} ${revealed ? 'is-revealed' : ''}`}
-    >
-      <div className="poster-orbit poster-orbit-one" aria-hidden="true" />
-      <div className="poster-orbit poster-orbit-two" aria-hidden="true" />
-      <div className="poster-globe" aria-hidden="true" />
-
-      <div className="relative z-[1] flex flex-wrap items-start justify-between gap-4">
-        <div>
-          <p className="board-label text-neon-magenta">Around the sports world</p>
-          <h2>{variant === 'room' ? 'Find your next fixture.' : 'Your sports poster board.'}</h2>
-          {activeEvent && (
-            <div className="globe-signal-preview" style={{ '--signal-preview-color': activeTheme.colors.primary } as CSSProperties}>
-              <SportAssetIcon sportKey={activeEvent.sportKey} size="sm" variant={iconVariant} />
-              <div>
-                <p>{activeEvent.label}</p>
-                <strong>{activeEvent.title}</strong>
-                <span>{activeEvent.detail}</span>
-              </div>
-              {activeEvent.href && (
-                <Link to={activeEvent.href} aria-label={`Open ${activeEvent.title}`}>
-                  <ArrowRight size={18} />
-                </Link>
-              )}
-            </div>
-          )}
-        </div>
-        <Bell size={24} className="text-export max-sm:hidden" />
+  return <section aria-label="Featured sports">
+    <div className="programme-world">
+      <ProgrammeGlobe active={index} />
+      <p>Around the sports world</p>
+      <h2>Find your next fixture.</h2>
+      <div className="programme-chooser">
+        {cards.length > 1 && <button aria-label="Previous sport" onClick={() => select((index + cards.length - 1) % cards.length)}><ChevronLeft /></button>}
+        <Link to={active.href}>
+          <strong>{active.detail}</strong>
+          <span>{when(active.startsAt)}</span>
+        </Link>
+        {cards.length > 1 && <button aria-label="Next sport" onClick={() => select((index + 1) % cards.length)}><ChevronRight /></button>}
       </div>
-
-      <div className="poster-stack" role="group" ref={stackRef} onScroll={onStackScroll} aria-label="Featured sports boards">
-        {visibleEvents.map((event, index) => (
-          <EventPosterCard
-            key={event.title}
-            event={event}
-            index={index}
-            active={index === activeIndex}
-            onActivate={activate}
-          />
-        ))}
-      </div>
-
-      <div className="poster-carousel-dots" role="group" aria-label="Choose featured board">
-        {visibleEvents.map((event, index) => (
-          <button
-            key={event.title}
-            type="button"
-            aria-label={`Show ${event.title}`}
-            aria-current={index === activeIndex}
-            onClick={() => scrollToCard(index)}
-          />
-        ))}
-      </div>
-    </section>
-  )
+    </div>
+    <div className="programme-grid">
+      {visible.map((card, i) => <Link key={card.sportKey} to={card.href}
+        onFocus={() => select(start + i)} onMouseEnter={() => select(start + i)}
+        className="programme-poster" data-selected={start + i === index}>
+        <ProgrammeArt sportKey={card.sportKey} />
+        <strong>{getSport(card.sportKey)?.label ?? card.sportKey}<ArrowRight size={18} /></strong>
+        <span>{when(card.startsAt)}</span>
+      </Link>)}
+    </div>
+    <div className="flex flex-wrap items-center justify-between gap-3 px-3 pt-4 text-sm">
+      <span className="text-muted">{prefs.timezone}</span>
+      {cards.length > 4 && <button className="min-h-11 font-semibold text-primary" aria-expanded={expanded} onClick={() => expand(!expanded)}>
+        {expanded ? 'Show fewer' : 'Show all featured sports'}
+      </button>}
+      <Link className="inline-flex min-h-11 items-center gap-2 font-bold text-primary" to="/explore">All sports <ArrowRight size={16} /></Link>
+    </div>
+  </section>
 }
 
 export function PosterFeatureStrip() {
   return (
-    <section className="feature-ribbon" aria-label="Schedule tools">
-      <div className="feature-ribbon-lead">
-        <SilboBrandMark size={50} color="var(--mp-primary)" />
-        <div>
-          <h2>Build your sports calendar</h2>
-          <p>Add individual events, follow the things that repeat, and keep every start time local.</p>
-        </div>
-      </div>
+    <nav className="programme-shortcuts" aria-label="Schedule tools">
       {featureItems.map(({ icon: Icon, title, body, href }) => (
-        <Link key={title} to={href} className="feature-ribbon-cell">
-          <Icon size={22} strokeWidth={1.8} />
-          <div>
-            <h3>{title}</h3>
-            <p>{body}</p>
-          </div>
-          <ArrowRight size={15} className="feature-ribbon-arrow" />
+        <Link key={title} to={href} title={body}>
+          <Icon size={17} />{title}<ArrowRight size={15} />
         </Link>
       ))}
-    </section>
+    </nav>
   )
 }
 

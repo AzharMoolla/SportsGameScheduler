@@ -137,7 +137,7 @@ export function ExportStudioPage() {
 
   return (
     <div className="space-y-4">
-      <div>
+      <div className="programme-heading">
         <h1 className="text-xl font-extrabold text-primary">{t('export.title', undefined, prefs.locale)}</h1>
         <p className="text-sm text-muted">
           {t('export.body', undefined, prefs.locale)}

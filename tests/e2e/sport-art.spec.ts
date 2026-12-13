@@ -8,7 +8,7 @@ for (const sport of refreshed) {
   test(`${sport} has matching banner and menu emblems in both themes`, async ({ page }, testInfo) => {
     await page.addInitScript(() => localStorage.setItem('mp.onboarded', '1'))
     await page.emulateMedia({ reducedMotion: 'reduce' })
-    await page.goto(`/sports/${sport}`)
+    await page.goto(`/sports/${sport}?art=concept`)
     for (const mode of ['broadcast', 'program']) {
       const revision = sport === 'football' ? (mode === 'program' ? 'v14' : 'v15') : mode === 'program' && sport === 'combat' ? 'v8' : sport === 'hockey' ? 'v7' : remaining.includes(sport) ? 'v6' : sport === 'soccer' ? 'v1' : 'v2'
       const bannerRevision = sport === 'football' ? (mode === 'program' ? 'v14' : 'v15') : mode === 'broadcast' && sport === 'combat' ? 'v12' : mode === 'program' && ['combat', 'olympic', 'custom'].includes(sport) ? 'v8' : sport === 'hockey' ? 'v7' : remaining.includes(sport) ? 'v6' : sport === 'tennis' ? (mode === 'program' ? 'v5' : 'v4') : sport === 'golf' ? 'v3' : sport === 'soccer' && mode === 'program' ? 'v1' : 'v2'
@@ -31,14 +31,23 @@ for (const sport of refreshed) {
       await expect(icon).toHaveAttribute('src', `/assets/sport-icons/studio/${sport}-${mode}-${revision}.webp`)
       await expect.poll(() => icon.evaluate((image) => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0)
       if (desktopMenu) await page.keyboard.press('Escape')
-      else await page.goto(`/sports/${sport}`)
+      else await page.goto(`/sports/${sport}?art=concept`)
     }
   })
 }
 
-
-
-
-
-
-
+test('tennis programme cover loads in both themes and fits the viewport', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('mp.onboarded', '1'))
+  await page.goto('/sports/tennis')
+  const cover = page.locator('.programme-cover')
+  await expect(cover).toBeVisible()
+  for (const theme of ['Broadcast Dark', 'Program Light']) {
+    const toggle = page.getByRole('button', { name: 'Switch to ' + theme, exact: true })
+    if (await toggle.isVisible()) await toggle.click()
+    const image = cover.locator('img')
+    await expect(image).toHaveAttribute('src', '/assets/programme/tennis.webp')
+    await expect.poll(() => image.evaluate(img => (img as HTMLImageElement).naturalWidth)).toBeGreaterThan(0)
+    await expect(cover.getByRole('link')).toBeVisible()
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+  }
+})
