@@ -3,6 +3,7 @@ import {
   CalendarDays,
   Camera,
   ChevronRight,
+  ChevronDown,
   Clock,
   FileText,
   ArrowRight,
@@ -23,7 +24,7 @@ import { getSport } from '../domain/sports'
 import { useSportActivity } from '../data/sportActivity'
 import { usePersonalEvents as useMyEvents } from '../data/personalSchedule'
 import { brand } from '../domain/brand'
-import { aboutContent, faqContent, howItWorksContent } from '../content/siteContent'
+import { faqContent } from '../content/siteContent'
 import { t } from '../lib/i18n'
 import { formatLongDate, formatTime } from '../lib/time'
 import { useNow } from '../lib/useNow'
@@ -163,77 +164,42 @@ export function HomePage() {
   )
 }
 
-// Visible, original prose on the homepage so a first-time visitor lands on
-// real content explaining what the product is and how it works — not just the scheduling tool. Copy
-// lives in src/content/siteContent.ts; deeper detail is on /about, /how-it-works and /faq.
+// Keep the homepage concise; full explanations remain on the dedicated guide pages.
 function HomeExplainer() {
+  const steps = [
+    { title: 'Follow your favourites', body: 'Pick teams, leagues and events across sports. Your choices come together in My Schedule.' },
+    { title: 'See your local start times', body: 'Check confirmed times in your chosen timezone. Unconfirmed starts stay clearly marked.' },
+    { title: 'Take your schedule with you', body: 'Download a calendar for free, or use Silbo Fan for managed reminders and live calendar sync.' },
+  ]
   return (
-    <section aria-labelledby="home-explainer-heading" className="mt-2 border-t border-primary/15 pt-6" data-home-section="explainer">
-      <details className="rounded-card border border-primary/15 bg-surface p-4 sm:hidden">
-        <summary className="cursor-pointer text-sm font-black uppercase tracking-[0.14em] text-primary">
-          About, help, and FAQs
-        </summary>
-        <div className="mt-4 space-y-4 text-sm leading-relaxed text-ink/75">
-          <p>{aboutContent.intro}</p>
-          <Link to="/about" className="inline-flex items-center gap-1 font-bold text-primary">
-            More about Silbo Sports <ChevronRight size={15} />
-          </Link>
-          <div className="grid gap-2">
-            <Link to="/how-it-works" className="inline-flex items-center justify-between rounded-lg bg-page/60 px-3 py-2 font-bold text-primary">
-              How it works <ChevronRight size={15} />
-            </Link>
-            <Link to="/faq" className="inline-flex items-center justify-between rounded-lg bg-page/60 px-3 py-2 font-bold text-primary">
-              Common questions <ChevronRight size={15} />
-            </Link>
-          </div>
+    <section aria-labelledby="home-explainer-heading" className="mt-2 space-y-5 border-t border-primary/15 pt-6" data-home-section="explainer">
+      <div className="flex flex-wrap items-end justify-between gap-3">
+        <div className="max-w-2xl space-y-2">
+          <h2 id="home-explainer-heading" className="font-display text-2xl tracking-wide text-ink">Your sports, in one schedule</h2>
+          <p className="text-sm leading-relaxed text-muted">Follow the teams and events you care about. See when they start where you are, then save them to your calendar.</p>
         </div>
-      </details>
-
-      <div className="hidden space-y-6 sm:block">
-      {/* Intro and the how-it-works steps sit side by side on desktop so the section fills the page
-          width like the rest of the home page and stays short. Text stays readable via max-w caps. */}
-      <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] lg:items-start">
-        <div className="max-w-2xl space-y-3 text-sm leading-relaxed text-ink/80">
-          <h2 id="home-explainer-heading" className="font-display text-2xl tracking-wide text-ink">
-            What is Silbo Sports?
-          </h2>
-          <p>{aboutContent.intro}</p>
-          <p>{aboutContent.sections[0].paragraphs[0]}</p>
-          <Link to="/about" className="inline-flex items-center gap-1 text-sm font-bold text-primary">
-            More about Silbo Sports <ChevronRight size={15} />
-          </Link>
-        </div>
-
-        <div className="space-y-3">
-          <h3 className="font-display text-lg tracking-wide text-ink">How it works</h3>
-          <div className="grid gap-3 sm:grid-cols-3">
-            {howItWorksContent.steps.map((step) => (
-              <div key={step.heading} className="rounded-xl border border-primary/15 bg-page/60 p-4">
-                <h4 className="font-bold text-primary">{step.heading}</h4>
-                <p className="mt-1.5 text-sm leading-relaxed text-muted">{step.paragraphs[0]}</p>
-              </div>
-            ))}
-          </div>
-          <Link to="/how-it-works" className="inline-flex items-center gap-1 text-sm font-bold text-primary">
-            Read the full guide <ChevronRight size={15} />
-          </Link>
-        </div>
+        <Link to="/about" className="inline-flex items-center gap-1 text-sm font-bold text-primary">About Silbo <ChevronRight size={15} /></Link>
       </div>
-
-      <div className="space-y-3 text-sm leading-relaxed text-ink/80">
+      <div className="grid items-stretch gap-3 sm:grid-cols-3" aria-label="How Silbo works">
+        {steps.map(step => <div key={step.title} className="rounded-xl border border-primary/15 bg-surface p-4">
+          <h3 className="font-bold text-ink">{step.title}</h3>
+          <p className="mt-2 text-sm leading-relaxed text-muted">{step.body}</p>
+        </div>)}
+      </div>
+      <Link to="/how-it-works" className="inline-flex items-center gap-1 text-sm font-bold text-primary">Read the full guide <ChevronRight size={15} /></Link>
+      <div className="space-y-3">
         <h3 className="font-display text-lg tracking-wide text-ink">Common questions</h3>
-        <dl className="grid gap-x-10 gap-y-4 sm:grid-cols-2">
-          {faqContent.faqs.slice(0, 4).map((faq) => (
-            <div key={faq.q} className="border-b border-primary/10 pb-4">
-              <dt className="font-semibold text-ink">{faq.q}</dt>
-              <dd className="mt-1.5 text-ink/75">{faq.a}</dd>
-            </div>
+        <div className="grid items-start gap-2 lg:grid-cols-2">
+          {faqContent.faqs.slice(0, 4).map(faq => (
+            <details key={faq.q} className="silbo-accordion group rounded-xl border border-primary/15 bg-surface">
+              <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-4 rounded-xl p-4 text-sm font-semibold text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                {faq.q}<ChevronDown size={16} className="shrink-0 text-primary transition-transform duration-200 group-open:rotate-180 motion-reduce:transition-none" />
+              </summary>
+              <div className="px-4 pb-4 text-sm leading-relaxed text-muted">{faq.a}</div>
+            </details>
           ))}
-        </dl>
-        <Link to="/faq" className="inline-flex items-center gap-1 text-sm font-bold text-primary">
-          See all FAQs <ChevronRight size={15} />
-        </Link>
-      </div>
+        </div>
+        <Link to="/faq" className="inline-flex items-center gap-1 text-sm font-bold text-primary">See all FAQs <ChevronRight size={15} /></Link>
       </div>
     </section>
   )

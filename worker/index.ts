@@ -153,7 +153,17 @@ export default {
         }
       }
     }
-    return env.ASSETS.fetch(request)
+    const response = await env.ASSETS.fetch(request)
+    // SPA fallback HTML is never a valid module. Do not cache it under an immutable asset URL.
+    if (requestUrl.pathname.startsWith('/assets/') && /\.(js|css)$/.test(requestUrl.pathname) && response.headers.get('content-type')?.includes('text/html')) {
+      return new Response('Asset not found', { status: 404, headers: { 'Cache-Control': 'no-store', 'Content-Type': 'text/plain' } })
+    }
+    if (response.headers.get('content-type')?.includes('text/html')) {
+      const headers = new Headers(response.headers)
+      headers.set('Cache-Control', 'no-cache')
+      return new Response(response.body, { status: response.status, statusText: response.statusText, headers })
+    }
+    return response
   },
 }
 
@@ -182,7 +192,7 @@ async function renderMeta(request: Request, env: Env, entity: Entity): Promise<R
   const headers = new Headers(assetResponse.headers)
   // Edge-cache the rewritten shell briefly so scraper/AI bursts don't hammer Supabase, while
   // staying fresh enough during a live tournament where times and statuses move.
-  headers.set('cache-control', 'public, max-age=120, s-maxage=300')
+  headers.set('cache-control', 'public, max-age=0, must-revalidate, s-maxage=300')
 
   let rewriter = new HTMLRewriter()
     .on('title', new TextSetter(meta.title))
@@ -216,24 +226,24 @@ async function renderNoindexShell(request: Request, env: Env): Promise<Response 
   const contentType = assetResponse.headers.get('content-type') ?? ''
   if (!contentType.includes('text/html')) return null
   const headers = new Headers(assetResponse.headers)
-  headers.set('cache-control', 'public, max-age=120, s-maxage=300')
+  headers.set('cache-control', 'public, max-age=0, must-revalidate, s-maxage=300')
   return new HTMLRewriter()
     .on('meta[name="robots"]', new AttrSetter('content', 'noindex, follow'))
     .transform(new Response(assetResponse.body, { status: 200, headers }))
 }
 
 class TextSetter {
-  constructor(private value: string) {}
+  private value: string
+  constructor(value: string) { this.value = value }
   element(el: { setInnerContent: (v: string) => void }) {
     el.setInnerContent(this.value)
   }
 }
 
 class AttrSetter {
-  constructor(
-    private attr: string,
-    private value: string,
-  ) {}
+  private attr: string
+  private value: string
+  constructor(attr: string, value: string) { this.attr = attr; this.value = value }
   element(el: { setAttribute: (name: string, value: string) => void }) {
     el.setAttribute(this.attr, this.value)
   }
@@ -242,7 +252,8 @@ class AttrSetter {
 // Inject a crawler-visible summary as the first child of #root. React's createRoot().render()
 // replaces #root's children on mount, so JS users never see duplicated content.
 class RootInjector {
-  constructor(private meta: Meta) {}
+  private meta: Meta
+  constructor(meta: Meta) { this.meta = meta }
   element(el: { prepend: (content: string, opts: { html: boolean }) => void }) {
     const block =
       `<section data-ssr-summary style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">` +
@@ -252,7 +263,8 @@ class RootInjector {
 }
 
 class JsonLdInjector {
-  constructor(private meta: Meta) {}
+  private meta: Meta
+  constructor(meta: Meta) { this.meta = meta }
   element(el: { append: (content: string, opts: { html: boolean }) => void }) {
     if (!this.meta.jsonLd) return
     el.append(

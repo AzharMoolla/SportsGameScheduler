@@ -5,6 +5,7 @@ import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import './styles/tailwind.css'
 import './styles/fan.css'
 import { AppShell } from './app/AppShell'
+import { RouteError } from './components/RouteError'
 import { AppStateProvider } from './app/state'
 import { registerServiceWorker } from './lib/pwa'
 
@@ -70,6 +71,7 @@ function lazyRoute(element: React.ReactNode) {
 const router = createBrowserRouter([
   {
     element: <AppShell />,
+    errorElement: <RouteError />,
     children: [
       { path: '/', element: lazyRoute(<HomePage />) },
       { path: '/my-schedule', element: lazyRoute(<MySchedulePage />) },

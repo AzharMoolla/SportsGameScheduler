@@ -3,6 +3,7 @@ import { loadEnv, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { existsSync, readFileSync } from 'node:fs'
+import { retainBuildAssets } from './scripts/retain-build-assets'
 
 type PublicSupabaseEnv = {
   url?: string
@@ -73,7 +74,7 @@ export default defineConfig(({ mode }) => {
   const supabaseEnv = resolvePublicSupabaseEnv(mode)
 
   return {
-    plugins: [requireSupabaseEnv(supabaseEnv), react(), tailwindcss()],
+    plugins: [requireSupabaseEnv(supabaseEnv), retainBuildAssets(), react(), tailwindcss()],
     define: {
       'import.meta.env.VITE_SUPABASE_URL': JSON.stringify(supabaseEnv.url ?? ''),
       'import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY': JSON.stringify(supabaseEnv.publishableKey ?? ''),

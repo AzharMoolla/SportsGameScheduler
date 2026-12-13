@@ -4800,13 +4800,15 @@
     transform-origin: top center;
   }
   .silbo-modal-panel { transform-origin: center; }
+  .silbo-accordion summary::-webkit-details-marker { display: none; }
+  .silbo-accordion[open] > div { animation: silbo-panel-enter 180ms ease-out; }
   @keyframes silbo-panel-enter {
     from { opacity: 0; transform: translateY(-6px) scale(.985); }
     to { opacity: 1; transform: translateY(0) scale(1); }
   }
   @media (prefers-reduced-motion: reduce) {
     input[type='checkbox'], input[type='checkbox']::after, .silbo-check-row { transition: none; }
-    .silbo-modal-panel, .silbo-floating-panel, .silbo-popover-panel, .sport-switcher-menu, .auth-popover { animation: none; }
+    .silbo-modal-panel, .silbo-floating-panel, .silbo-popover-panel, .sport-switcher-menu, .auth-popover, .silbo-accordion[open] > div { animation: none; }
   }
   @media (forced-colors: active) {
     input[type='checkbox'] { appearance: auto; }
