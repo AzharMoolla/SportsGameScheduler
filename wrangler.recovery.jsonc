@@ -1,0 +1,10 @@
+{
+  "name": "silbo-recovery",
+  "main": "scripts/operations/recovery-gateway.mjs",
+  "account_id": "81382f9b2e06bc42d9ef6e1ae2c91144",
+  "compatibility_date": "2026-12-13",
+  "workers_dev": true,
+  "r2_buckets": [{"binding":"RECOVERY","bucket_name":"silbo-recovery"}],
+  "observability": {"enabled":false},
+  "triggers": {"crons":["47 * * * *"]}
+}

@@ -1,6 +1,6 @@
 # Recovery proposal for owner review
 
-Prepared 13 December 2026. No new service, bucket, secret or paid plan is activated by this document.
+Prepared 13 December 2026. The owner subsequently approved the private R2 route. See [implemented recovery and acceptance](releases/2026-12-13-recovery.md) for current status; the proposal below is the original design. No paid Supabase plan was activated.
 
 ## Proposed low-cost route
 
@@ -20,9 +20,7 @@ Cloudflare currently includes 10 GB-month of Standard storage, one million Class
 
 Supabase Pro currently starts at US$25/month, with the first project included and seven days of daily backups. Extra projects/usage can cost more. This provides a managed baseline; it does not replace independent recovery evidence or an isolated restore drill. Database backups do not contain Storage object bytes. [Supabase pricing](https://supabase.com/pricing), [backup coverage](https://supabase.com/docs/guides/platform/backups).
 
-## Current blockers
+## Current status
 
-- The local environment has Docker installed but its engine is not running; no local Postgres dump tools or database-export credentials were found in the project environment.
-- The existing encrypted application export excludes Auth/schema/storage. No complete export/restore has been demonstrated.
-- Choose/approve the backup destination and protected credential/key setup before private data leaves the production provider. Paid-plan activation also needs explicit approval.
-- Checkout remains disabled until the service, recovery and release checks pass.
+The approved private R2 route is implemented and undergoing recorded acceptance. Original Docker/credential/destination blockers were resolved. Checkout remains disabled while the broader launch gates are open.
+
