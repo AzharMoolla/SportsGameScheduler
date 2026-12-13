@@ -14,6 +14,7 @@
     "verify:prod": "node scripts/verify-production-readiness.mjs",
     "verify:live-data": "node scripts/verify-live-data.mjs",
     "bot:events": "node scripts/media-bot/cli.mjs --mode=events --dry-run",
+    "bot:preview": "node scripts/media-bot/preview.mjs",
     "bot:roundup:daily": "node scripts/media-bot/cli.mjs --mode=daily --format=landscape --dry-run",
     "bot:roundup:weekly": "node scripts/media-bot/cli.mjs --mode=weekly --format=portrait --dry-run",
     "bot:roundup:monthly": "node scripts/media-bot/cli.mjs --mode=monthly --format=portrait --dry-run",

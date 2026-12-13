@@ -234,7 +234,12 @@ export async function renderAnnouncementCard(
       }),
     ),
   )
-  const attributions = badges.map((b) => b?.attributionText).filter(Boolean)
+  // Competition marks use the same reviewed-asset allowlist as portraits/crests.
+  // Missing marks leave a typographic VS; no invented trophy or fetched search image.
+  const competitionBadge = sides.length >= 2 && ev.leagueName
+    ? await resolveCachedVerifiedBadge(ev.leagueName, { sizePx: 64, offlineOnly: offlineAssetsOnly })
+    : null
+  const attributions = [...new Set([...badges, competitionBadge].map((b) => b?.attributionText).filter(Boolean))]
 
   const panelTop = 122
   const footerH = 66
@@ -261,7 +266,10 @@ export async function renderAnnouncementCard(
     sides.length >= 2
       ? `
         ${renderCrestOrShieldSvg(badges[0], sides[0].name, { cx: M + 84, cy: crestY, radius: badgeRadius, accent, fonts: kit.fonts })}
-        ${textPath(kit.fonts.mono, 'VS', { x: M + 152, y: crestY, size: 16, fill: '#ffc24b', anchor: 'center middle' })}
+        ${competitionBadge
+          ? `${renderCrestOrShieldSvg(competitionBadge, ev.leagueName, { cx: M + 152, cy: crestY - 7, radius: 19, accent, fonts: kit.fonts })}
+             ${textPath(kit.fonts.mono, 'VS', { x: M + 152, y: crestY + 25, size: 12, fill: '#ffc24b', anchor: 'center middle' })}`
+          : textPath(kit.fonts.mono, 'VS', { x: M + 152, y: crestY, size: 16, fill: '#ffc24b', anchor: 'center middle' })}
         ${renderCrestOrShieldSvg(badges[1], sides[1].name, { cx: M + 220, cy: crestY, radius: badgeRadius, accent: '#46e8ff', fonts: kit.fonts })}
         ${textPath(kit.fonts.mono, leagueUpper, { x: M + 292, y: crestY - 14, size: 15, fill: accent })}
         ${textPath(
