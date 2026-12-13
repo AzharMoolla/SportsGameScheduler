@@ -1,14 +1,16 @@
 # Social sign-in activation
 
-Verified 13 December 2026. The restored Supabase project is `bgbkqxdsjnbsizwkslsr`; Google and Apple public Auth flags are false. Magic-link email is enabled and has already been exercised. Frontend handlers and availability-driven provider buttons are implemented; there is no need to add an OAuth SDK or show non-working buttons.
+Verified 13 December 2026. The restored Supabase project is `bgbkqxdsjnbsizwkslsr`; Google is now enabled and Apple remains disabled. Magic-link email remains available. Existing frontend handlers and availability-driven provider buttons support this without a new OAuth SDK.
 
 ## Google
 
-Use the existing **Silbo Sports** Google Cloud project `model-magnet-511106-f4`, preserving other products' projects. Its Clients page showed no OAuth clients. Prepared a Web application client named **Silbo Sports — production web sign-in** with the single authorized redirect:
+Created **Silbo Sports — production web sign-in**, a Web application client in the existing **Silbo Sports** Cloud project `model-magnet-511106-f4`. The single authorized redirect is:
 
 `https://bgbkqxdsjnbsizwkslsr.supabase.co/auth/v1/callback`
 
-Supabase's hosted redirect flow does not require an additional browser SDK or JavaScript origins. Credential creation and private transfer into the correct Supabase Google provider settings await owner confirmation. Do not put client secrets in frontend environment variables, Git, chat, screenshots or logs. Inspect consent branding/audience, production domain/policy links and minimal identity scopes before enabling. Verify public provider settings, real consent/callback, existing-account linking and retained follows/subscription access. Retain email fallback and verify cancellation/error handling.
+The authorized JavaScript origin is `https://silbosports.com`. The client secret was transferred directly into Supabase's masked provider field, without writing it to disk, clipboard or logs. Provider settings were saved and the public Auth configuration confirms Google availability. Consent branding uses the live home/privacy/terms pages; audience is In production and only openid, email and profile scopes are configured. No sensitive or restricted scopes were added.
+
+The real hosted OAuth flow reaches Google's account chooser and personal passkey verification. The temporary test tab was closed to release its Windows authentication modal during other QA. Final callback, same-account identity linking and retained Fan access still need the owner's personal authentication. Do not bypass that check or claim full OAuth acceptance yet. Keep magic-link fallback and automatic verified-email linking; do not enable manual identity linking just for this test. Do not place credentials in frontend environment variables or Git.
 
 [Official Supabase Google configuration](https://supabase.com/docs/guides/auth/social-sign-in/auth-google).
 
