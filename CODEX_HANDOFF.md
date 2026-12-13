@@ -1,3 +1,12 @@
+# Latest task — SEO / Cloudflare, 13 December 2026
+
+SEO release `03d6c5b` is live (Worker `54efbef8-c440-4ecc-b5f4-4ae0a4b69050`), CI 49089983493 green: 249 unit/94 desktop browser/one skip plus lint/TypeScript/strict build. See [SEO acceptance](docs/releases/2026-12-13-seo.md) for details. Public sitemap is live, automatically refreshed and approximately 7,500 URLs; three evergreen guides published. Readable initial HTML, true 404/503 handling, normalized canonical routes, public-only edge caching and factual shared Event markup deployed. Explicit Cloudflare asset `drop-trailing-slash` fixes the live-acceptance redirect loop; exact old HTTP/www how-it-works URL returns canonical 200. Seventeen live crawl checks pass and run within the enabled six-hour operations job. Overall operations still correctly fail on 470 historical candidates/29 stale live/699 freshness warnings; zero upcoming duplicate groups.
+
+Search Console is authenticated in IAB tab 7. New sitemap submission succeeded; calendar guide live test is available/indexable and indexing request queued; old soft-404 validation started. Manual actions and Security issues both show no issues. Do not claim Google has indexed the new inventory. Lighthouse lab scores were 39 before, 67/77 after; CLS improved from .577 to 0/.039, latest LCP1.14s, but CPU benchmark varied and startup blocking still needs work. Not a field-vitals or ranking guarantee.
+
+NEXT REQUIRED STEP: Cloudflare dashboard authentication. IAB tab 6 holds the normal GitHub login for the owner's existing Cloudflare profile (azharmoolla@gmail.com). Request takeover for authentication at turn end; after the owner signs in, inspect the live zone settings/rules/DNS/bots/cache/TLS/Crawler Hints. Wrangler OAuth can deploy but zone-settings/DNS/rules reads return403; never invent their state or create a broad token. Zone36aaf13e9bbd5a5bcb969718f43fef19 is active/unpaused/Free. Public DNS/cert tests pass, TLS1.3, cert expires2027-03-05; existing MX/SPF/Google-verification preserved. No new analytics, paid service, social post or checkout activation. Browser tab7 is marked as a deliverable for validation status. Takeover state must be checked on the next turn.
+
+Previous recovery, launch and cleanup details follow. Do not execute inherited notification scratch files.
 # Silbo — current engineering handoff
 
 Updated 13 December 2026. Branch: `codex/commercial-readiness`.
@@ -31,4 +40,5 @@ Manual GitHub recovery run [49085843204](https://github.com/AzharMoolla/silbo-re
 Preserve inherited untracked `.notification-edit.cjs` and `.notification-worker-edit.cjs`; neither was executed. The real repository is the Desktop path, not the Documents cwd. Use `wrangler deploy --keep-vars` for the app and the explicit `wrangler.recovery.jsonc` only for the backup gateway.
 
 Cleanup limitation: automatic approval review blocked deletion of seven local `C:/Users/azhar/AppData/Local/Temp/silbo-restore-*` directories, including an attempt with exact literal paths. Reason returned: blocked by policy. Do not route around this restriction. The seven directories now allow only the current user and SYSTEM; a sample dump ACL was checked. Test Docker containers are removed. Owner manual deletion remains required; no plaintext recovery data was uploaded. See the recovery release note for exact folder names.
+
 

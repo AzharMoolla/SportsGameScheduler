@@ -1,3 +1,4 @@
+> Current update, 13 December 2026: technical SEO acceptance and current limitations are recorded in [the SEO release](releases/2026-12-13-seo.md); current recovery/alert evidence is in [the recovery release](releases/2026-12-13-recovery.md). Checkout remains disabled for unresolved data/payment/push/owner policy gates. The historical matrix below is not an assertion that restored billing is unimplemented or that no recovery exists.
 # Pre-launch gate — current assessment 2026-12-13
 
 > [Live release and notification acceptance](releases/2026-12-13-live-acceptance.md): frontend fixes and six-hour monitoring are active; 193 uncertain times are corrected; eight real Gmail alert kinds, email buttons, opt-out and calendar UID/cancellation pass. Data identity/stale status errors, complete recovery, physical push receipt and final payment/release gates remain open. Checkout is disabled.
@@ -126,3 +127,4 @@ Evidence: lint, TypeScript, 152 unit tests, 50 focused desktop/mobile browser ch
 PASS for this release's brand/product truthfulness, asset/dependency hygiene, decorative semantics, foreground accessibility smoke, responsive motion and deployment preparation. NOT APPLICABLE for billing, auth, notifications and retention changes. Broader authenticated account lifecycle, provider/inbox delivery, recovery and owner legal review remain BLOCKED as recorded above; this visual update does not assert general launch readiness or enable fan delivery.
 
 Published Worker version `c697d299-0b28-4f10-ab13-8e8f01b69711`. The seven-route, four-width production browser checks pass on https://silbosports.com in both themes after deployment, including loaded foreground content, native controls, background chunks, scroll handoff, reduced motion, print and navigation. Previous version `364e23b8-bbc7-4f53-8bb9-d4f61c398da9` is recorded for rollback.
+
