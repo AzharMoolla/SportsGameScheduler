@@ -95,6 +95,10 @@ test('registered device offers an explicit local display test without claiming s
     const registration = {
       pushManager: { getSubscription: async () => ({ endpoint: 'https://fcm.googleapis.com/test-device' }) },
       showNotification: async (title: string) => { document.documentElement.dataset.testNotification = title },
+      getNotifications: async () => [
+        { title: 'Match reminder', tag: 'silbo-22222222-2222-4222-8222-222222222222-reminder', data: { url: '/events/22222222-2222-4222-8222-222222222222' } },
+        { title: 'Unsafe destination', tag: 'silbo-22222222-2222-4222-8222-222222222222-reminder', data: { url: 'https://example.invalid/' } },
+      ],
     }
     Object.defineProperty(navigator, 'serviceWorker', { configurable: true, value: { register: async () => registration, ready: Promise.resolve(registration), getRegistration: async () => registration } })
   })
@@ -104,6 +108,9 @@ test('registered device offers an explicit local display test without claiming s
   await page.getByRole('button', { name: 'Show a device test', exact: true }).click()
   await expect(page.locator('html')).toHaveAttribute('data-test-notification', 'Silbo Sports — device test')
   await expect(page.getByText(/This tests display on this device, not scheduled server delivery/)).toBeVisible()
+  await page.getByRole('button', { name: 'Check received alerts', exact: true }).click()
+  await expect(page.getByRole('link', { name: 'Match reminder', exact: true })).toHaveAttribute('href', '/events/22222222-2222-4222-8222-222222222222')
+  await expect(page.getByRole('link', { name: 'Unsafe destination', exact: true })).toHaveCount(0)
 })
 
 test('French device guidance stays readable on narrow screens', async ({ page }) => {
@@ -118,6 +125,19 @@ test('French device guidance stays readable on narrow screens', async ({ page })
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
   await heading.scrollIntoViewIfNeeded()
   await page.screenshot({ path: `.cache/qa/device-alerts-${page.viewportSize()!.width}.png` })
+})
+
+test('staging push registration warns that actual delivery is unverified', async ({ page }) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(Notification, 'permission', { configurable: true, get: () => 'granted' })
+    const registration = { pushManager: { getSubscription: async () => ({ endpoint: 'https://jmt17.google.com/fcm/send/test-device' }) } }
+    Object.defineProperty(navigator, 'serviceWorker', { configurable: true, value: { getRegistration: async () => registration } })
+  })
+  await page.route('**/rest/v1/push_subscriptions*', route => route.fulfill({ json: { endpoint: 'https://jmt17.google.com/fcm/send/test-device' } }))
+  await page.goto('/settings/alerts')
+  await expect(page.getByText(/This browser uses a test push service/)).toBeVisible()
+  await expect(page.getByText('This device is registered for your enabled push alerts.', { exact: true })).toHaveCount(0)
+  await expect(page.getByRole('button', { name: 'Disable push on this device', exact: true })).toBeEnabled()
 })
 
 test('header controls share a height and desktop navigation shares hover surfaces', async ({ page }) => {

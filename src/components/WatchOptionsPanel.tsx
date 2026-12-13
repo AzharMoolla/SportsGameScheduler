@@ -59,7 +59,7 @@ export function WatchOptionsPanel({
             href={link.href}
             target="_blank"
             rel="noopener noreferrer"
-            className={`group inline-flex min-h-10 items-center justify-center gap-2 rounded-lg border px-3 py-2 text-sm font-extrabold shadow-sm transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${styles.link}`}
+            className={`watch-link-motion group inline-flex min-h-10 items-center justify-center gap-2 rounded-lg border px-3 py-2 text-sm font-extrabold shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${styles.link}`}
           >
             <span className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-md ${styles.icon}`}>
               <Tv size={13} />

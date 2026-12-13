@@ -99,7 +99,7 @@ export function WatchProviderBadges({
               rel="noopener noreferrer"
               title={`${link.scope === 'event' ? 'Event listing' : 'Check coverage'} on ${link.name} for ${region}; local restrictions may apply`}
               onClick={(event) => event.stopPropagation()}
-              className={`watch-provider-badge inline-flex h-7 min-w-10 items-center justify-center rounded-md border px-2 font-mono text-[10px] font-black uppercase leading-none tracking-wide shadow-sm transition-transform [@media(hover:hover)]:hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${style.className}`}
+              className={`watch-provider-badge watch-link-motion inline-flex h-7 min-w-10 items-center justify-center rounded-md border px-2 font-mono text-[10px] font-black uppercase leading-none tracking-wide shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${style.className}`}
             >
               <span>{style.label}</span>
               <ExternalLink size={10} className="ml-1 opacity-70" aria-hidden="true" />

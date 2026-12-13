@@ -13,7 +13,7 @@ export function pushInstallRequired() {
   return Boolean(ios && !standalone)
 }
 
-export type DevicePushState = 'install-required' | 'unsupported' | 'blocked' | 'not-enabled' | 'enabled'
+export type DevicePushState = 'install-required' | 'unsupported' | 'blocked' | 'not-enabled' | 'enabled' | 'staging'
 
 // A synced follow preference is not proof that this browser has registered an endpoint.
 export async function readDevicePushState(userId: string): Promise<DevicePushState> {
@@ -28,7 +28,9 @@ export async function readDevicePushState(userId: string): Promise<DevicePushSta
   if (!db) return 'not-enabled'
   const { data, error } = await db.from('push_subscriptions').select('endpoint').eq('user_id', userId).eq('endpoint', subscription.endpoint).abortSignal(AbortSignal.timeout(15000)).maybeSingle()
   if (error) throw error
-  return data ? 'enabled' : 'not-enabled'
+  if (!data) return 'not-enabled'
+  const endpoint = new URL(subscription.endpoint)
+  return endpoint.hostname === 'jmt17.google.com' || (endpoint.hostname === 'fcm.googleapis.com' && endpoint.pathname.startsWith('/preprod/')) ? 'staging' : 'enabled'
 }
 
 export async function showLocalPushTest() {
@@ -38,6 +40,20 @@ export async function showLocalPushTest() {
     body: 'This device can display notifications. Scheduled delivery is tested separately.',
     icon: '/assets/brand/notification-icon.png', tag: 'silbo-device-test', data: { url: '/settings/alerts' },
   })
+}
+
+// Read only Silbo's still-active match notifications on this device. This is not
+// a server delivery receipt or a claim that an OS banner was visibly presented.
+export async function readActiveMatchAlerts(): Promise<Array<{ title: string; url: string }>> {
+  const registration = await navigator.serviceWorker.getRegistration('/sw.js')
+  const notifications = await registration?.getNotifications() ?? []
+  return notifications.filter(item => /^silbo-[0-9a-f-]{36}-/i.test(item.tag)).flatMap(item => {
+    try {
+      const url = new URL(item.data?.url, location.origin)
+      if (url.origin !== location.origin || !/^\/(events\/[0-9a-f-]{36}|custom-leagues\/[0-9a-f-]{36}\/admin)$/i.test(url.pathname)) return []
+      return [{ title: item.title, url: url.pathname }]
+    } catch { return [] }
+  }).slice(-5).reverse()
 }
 
 function base64UrlToUint8Array(value: string) {

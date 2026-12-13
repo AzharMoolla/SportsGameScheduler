@@ -1,8 +1,10 @@
 import { MediaCredits } from '../components/MediaCredits'
+import { CRTGlass } from '../components/CRTGlass'
 import { VenueBackground } from '../components/VenueBackground'
 import { venueBackgroundForPath } from '../lib/venueBackground'
 import { HomeBackgroundPreview } from '../components/HomeBackgroundPreview'
-import { Home, ListChecks, Moon, PlusCircle, Sun, Trophy } from 'lucide-react'
+import { Home, ListChecks, Moon, PlusCircle, Sun, Trophy, Pause, Play } from 'lucide-react'
+import { useReducedEffects } from '../lib/useReducedEffects'
 import { Link, NavLink, Outlet, useLocation, useParams } from 'react-router-dom'
 import { useEffect, useMemo, useState } from 'react'
 import { AuthButton } from '../components/AuthButton'
@@ -152,7 +154,7 @@ function BrandBlock() {
           <SilboBrandMark size={70} color="var(--mp-primary)" />
         </span>
       </span>
-      <span className="min-w-0">
+      <span className="min-w-0 max-[430px]:hidden">
         <span className="neon-text block whitespace-nowrap font-display text-[1rem] leading-none tracking-wide min-[390px]:text-lg sm:text-2xl">
           Silbo Sports
         </span>
@@ -165,6 +167,7 @@ function BrandBlock() {
 }
 
 export function AppShell() {
+  const effects = useReducedEffects()
   // Theme follows the sport in the URL where there is one; the root uses a neutral all-sports mood.
   const { sportKey } = useParams()
   const location = useLocation()
@@ -216,7 +219,6 @@ export function AppShell() {
       {(staticPageMeta[location.pathname] || PRIVATE_PATH.test(location.pathname)) && <StaticRouteMeta key={location.pathname} pathname={location.pathname} />}
       <div className={`app-scene-${pageScene} has-venue-background ${previewBackground ? 'has-venue-preview' : ''} min-h-svh bg-page text-ink motif-${theme.motifs.background}`}>
         <div className="broadcast-air" aria-hidden="true" />
-        <div className="crt-glass" aria-hidden="true" />
         {/* PERF: no backdrop-blur on the sticky header — blur over a fixed gradient forces a
             full-viewport recomposite on every scroll frame. Near-opaque surface instead. */}
         <a href="#main-content" className="silbo-skip-link">Skip to content</a>
@@ -227,6 +229,12 @@ export function AppShell() {
             <DesktopNav locale={prefs.locale} />
 
             <div className="flex items-center justify-self-end gap-1.5 sm:gap-2">
+              <button type="button" onClick={effects.toggle} aria-pressed={effects.reduced}
+                aria-label={t('app.effects.toggle', undefined, prefs.locale)} disabled={effects.system}
+                title={t(effects.system ? 'app.effects.system' : effects.reduced ? 'app.effects.reduced' : 'app.effects.full', undefined, prefs.locale)}
+                className="inline-flex h-11 items-center justify-center gap-2 rounded-lg border border-primary/30 px-3 text-sm font-semibold text-primary transition-colors hover:bg-primary/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary max-sm:w-11 max-sm:px-0">
+                {effects.reduced ? <Play size={16} /> : <Pause size={16} />}<span className="hidden xl:inline">{t('app.effects.label', undefined, prefs.locale)}</span>
+              </button>
               <button
                 type="button"
                 onClick={toggleSurfaceMode}
@@ -244,7 +252,9 @@ export function AppShell() {
 
         {previewBackground
           ? <HomeBackgroundPreview light={programMode} onToggleTheme={toggleSurfaceMode} />
-          : <VenueBackground key={location.pathname} backgroundId={backgroundId} light={programMode} />}
+          : <VenueBackground key={location.pathname} backgroundId={backgroundId} light={programMode} paused={effects.reduced} scrollEnabled={!effects.reduced} glowEnabled={!effects.reduced} />}
+
+        <CRTGlass reducedEffects={effects.reduced} />
 
         <main id="main-content" tabIndex={-1} className={`page-scene page-scene-${pageScene} relative z-[1] isolate mx-auto w-full max-w-[1460px] px-4 pb-28 pt-5 lg:py-6`}>
           {syncError && <p role="alert" className="mb-4 rounded-lg border border-amber-600/40 bg-surface p-3 text-sm text-ink">{syncError}</p>}

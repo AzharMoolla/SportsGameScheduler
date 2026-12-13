@@ -188,8 +188,8 @@
        fixed transformed backgrounds sit underneath sticky popovers in light mode. */
     transform: none;
     overflow: hidden;
-    border: clamp(6px, 0.7vw, 14px) solid color-mix(in srgb, var(--mp-primary) 7%, rgba(155, 188, 174, 0.08));
-    border-radius: clamp(20px, 3vw, 48px);
+    border: 0;
+    border-radius: 0;
     background:
       /* fine scan lines */
       repeating-linear-gradient(0deg, rgba(6, 9, 7, 0.19) 0 1px, transparent 1px 4px),
@@ -203,34 +203,102 @@
       radial-gradient(820px 520px at 88% 88%, color-mix(in srgb, #45c7d4 6%, transparent), transparent 68%);
   }
 
-  /* Convex tube-glass appearance: static edge reflections, not text distortion.
-     No backdrop blur, SVG displacement, pointer listeners or animation loop. */
+  /* Convex reflections sit behind reading surfaces. Pointer work is edge-only. */
+  .venue-background-art::after {
+    content: ''; position: absolute; inset: 0; pointer-events: none;
+    background: repeating-linear-gradient(0deg, transparent 0 3px, rgb(0 8 3 / .15) 3px 4px),
+      repeating-linear-gradient(90deg, rgb(85 225 139 / .025) 0 1px, transparent 1px 3px);
+    mask-image: radial-gradient(ellipse at center, transparent 22%, black 95%);
+  }
+  /* No full-viewport displacement filter: software rendering makes it too costly. */
+  @media (hover: hover) and (pointer: fine) and (forced-colors: none) {
+    :root {
+      --silbo-cursor: url('/assets/backgrounds/cursor-arrow-normal.svg') 3 2, default;
+      --silbo-link-cursor: url('/assets/backgrounds/cursor-link-normal.svg') 3 2, pointer;
+    }
+    html, body { cursor: var(--silbo-cursor); }
+    :is(a[href], button, summary, [role='button'], input[type='checkbox'], input[type='radio'], select, .silbo-check-row):not(:disabled):not([aria-disabled='true']) { cursor: var(--silbo-link-cursor); }
+    :is(input:not([type]), input[type='text'], input[type='search'], input[type='email'], input[type='url'], input[type='tel'], input[type='password'], input[type='number'], textarea, [contenteditable='true']) { cursor: text; }
+    @media (prefers-reduced-motion: no-preference) {
+      :root[data-cursor-edge='left'] {
+        --silbo-cursor: url('/assets/backgrounds/cursor-arrow-left.svg') 3 2, default;
+        --silbo-link-cursor: url('/assets/backgrounds/cursor-link-left.svg') 3 2, pointer;
+      }
+      :root[data-cursor-edge='right'] {
+        --silbo-cursor: url('/assets/backgrounds/cursor-arrow-right.svg') 3 2, default;
+        --silbo-link-cursor: url('/assets/backgrounds/cursor-link-right.svg') 3 2, pointer;
+      }
+    }
+  }
   .crt-glass {
+    --edge-power: 0;
     position: fixed;
-    inset: 3px;
-    z-index: 45;
+    inset: 0;
+    z-index: 0;
     pointer-events: none;
-    border-radius: clamp(18px, 2.4vw, 38px);
-    border: 1px solid rgba(220, 244, 232, 0.12);
+    border-radius: 0;
     background:
-      radial-gradient(115% 125% at 50% 48%, transparent 76%, rgba(1, 9, 5, 0.22) 100%),
-      radial-gradient(90% 18% at 35% -7%, rgba(233, 251, 242, 0.14), transparent 100%);
-    box-shadow: inset 0 1px 1px rgba(238, 255, 247, 0.18), inset 1px 0 1px rgba(217, 246, 233, 0.07), inset 0 -2px 4px rgba(0, 9, 5, 0.14);
+      radial-gradient(115% 125% at 50% 48%, transparent 73%, rgba(1, 9, 5, 0.34) 100%),
+      radial-gradient(90% 18% at 35% -7%, rgba(233, 251, 242, 0.24), transparent 100%);
+    box-shadow: inset 0 1px 2px rgba(238, 245, 241, 0.1);
   }
 
   .crt-glass::before {
     content: '';
     position: absolute;
-    inset: 1px;
-    border-radius: inherit;
-    border-top: 1px solid rgba(235, 255, 244, 0.09);
-    /* Thin highlight follows the top curve; the reading area stays clear. */
-    mask-image: linear-gradient(90deg, transparent 8%, black 38%, transparent 80%);
+    inset: 0;
+    /* Reflections bleed to the physical viewport; no inset bezel or green rim. */
+    background: radial-gradient(ellipse 9% 24% at 0% 0%, rgb(241 245 242 / .07), transparent 85%),
+      radial-gradient(ellipse 9% 24% at 100% 0%, rgb(241 245 242 / .045), transparent 85%);
+  }
+
+  .crt-edge-glint {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 5px;
+    height: 180px;
+    border-radius: 50%;
+    pointer-events: none;
+    transform: translateY(calc(var(--edge-y, 0px) - 90px));
+    opacity: var(--edge-power);
+    background: radial-gradient(ellipse, rgba(235, 245, 239, 0.3), transparent 72%);
+    box-shadow: 0 0 16px 2px rgb(232 245 238 / .06);
+    transition: opacity 180ms ease-out;
+    will-change: transform, opacity;
+  }
+  .crt-glass[data-edge='right'] .crt-edge-glint { left: auto; right: 0; }
+  @media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) { .crt-edge-glint { display: none; } }
+
+  .watch-link-motion {
+    text-decoration: none;
+    transition: transform 160ms cubic-bezier(.2,.7,.2,1), background-color 160ms ease-out, box-shadow 160ms ease-out;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .watch-link-motion:hover { transform: translateY(-1px); }
+  }
+  .watch-link-motion:active { transform: scale(.98); }
+  @media (prefers-reduced-motion: reduce) {
+    .watch-link-motion { transition: none; }
+    .watch-link-motion:hover, .watch-link-motion:active { transform: none; }
   }
 
   [data-paper] .crt-glass { opacity: 0.45; }
-  @media (max-width: 767px) { .crt-glass { opacity: 0.6; inset: 2px; } }
+  @media (max-width: 767px) { .crt-glass { opacity: 0.6; } }
   @media print, (forced-colors: active) { .crt-glass { display: none; } }
+
+  :root[data-reduced-effects='true'] *,
+  :root[data-reduced-effects='true'] *::before,
+  :root[data-reduced-effects='true'] *::after {
+    animation: none !important; transition: none !important; scroll-behavior: auto !important;
+  }
+  :root[data-reduced-effects='true'] .crt-glass,
+  :root[data-reduced-effects='true'] .venue-background-art,
+  :root[data-reduced-effects='true'] .neon-sport-icon-glow { display: none; }
+  :root[data-reduced-effects='true'] .neon-text { text-shadow: none; }
+  :root[data-reduced-effects='true'] .venue-scroll-plane,
+  :root[data-reduced-effects='true'] .event-blueprint-icon { filter: none !important; transform: none !important; }
+  :root[data-reduced-effects='true'] .broadcast-air { background: radial-gradient(ellipse at top, rgb(94 124 103 / .06), transparent 75%); }
 
   .broadcast-air::before,
   .broadcast-air::after {
@@ -2311,6 +2379,29 @@
       radial-gradient(circle at 76% 24%, color-mix(in srgb, var(--poster-accent) 18%, transparent), transparent 34%),
       linear-gradient(135deg, color-mix(in srgb, var(--poster-primary) 18%, #0e1411) 0%, #131715 100%);
   }
+
+  /* Small tube-screen windows: the print below remains crisp and unfiltered. */
+  .event-poster-art::before {
+    content: ''; position: absolute; inset: 5px; z-index: 2;
+    pointer-events: none; border-radius: 12% / 17%;
+    border: 1px solid color-mix(in srgb, var(--poster-primary) 28%, transparent);
+    background: radial-gradient(100% 35% at 28% -5%, rgb(244 255 248 / .15), transparent 85%);
+    box-shadow: inset 0 0 17px rgb(0 8 4 / .48), inset 0 1px 1px rgb(239 255 247 / .22);
+    transition: opacity 180ms ease-out; opacity: .7;
+  }
+  .poster-card-link:is(:hover, :focus-visible) .event-poster-art::before { opacity: 1; }
+  .event-poster-art .event-blueprint-icon {
+    filter: drop-shadow(-1px 0 color-mix(in srgb, var(--poster-accent) 38%, transparent)) drop-shadow(1px 0 color-mix(in srgb, var(--poster-primary) 35%, transparent));
+  }
+  .poster-globe::before {
+    content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+    background: radial-gradient(ellipse at 32% 16%, rgb(224 255 240 / .13), transparent 40%),
+      radial-gradient(ellipse at center, transparent 52%, rgb(0 8 6 / .5) 98%);
+    box-shadow: inset 2px 2px 4px rgb(182 255 225 / .12), inset -10px -7px 25px rgb(0 8 6 / .25);
+  }
+  [data-paper] .event-poster-art::before { opacity: .45; box-shadow: inset 0 0 13px rgb(60 45 20 / .12), inset 0 1px 1px rgb(255 255 255 / .5); }
+  @media (prefers-reduced-motion: reduce) { .event-poster-art::before { transition: none; } }
+  @media (forced-colors: active) { .event-poster-art::before, .poster-globe::before { display: none; } .event-poster-art .event-blueprint-icon { filter: none; } }
 
   [data-paper] .event-poster-art {
     color: var(--mp-text);
@@ -4757,8 +4848,9 @@
   .venue-preview-art .feature-line { opacity: .95; stroke-width: 1.6; }
   .venue-preview-art .venue-scroll-plane { transform: translate(calc(var(--venue-pan, 0px) * var(--venue-sway, 1)), calc(var(--venue-scroll, 0px) * var(--venue-depth, 1) * -1)); }
   .venue-preview-art .venue-scroll-plane[data-energized] { filter: drop-shadow(0 0 calc(3px * var(--venue-lit, 0)) var(--venue-glow)) drop-shadow(0 0 calc(7px * var(--venue-lit, 0)) var(--venue-glow)); }
-  .venue-preview-art .runner { stroke-width: 2; stroke-dasharray: 3 97; stroke-dashoffset: 0; opacity: .72; animation: venue-preview-lap var(--duration, 32s) linear infinite; animation-delay: var(--delay, 0s); }
-  .venue-preview-desktop > svg { animation: venue-preview-drift 54s ease-in-out infinite; }
+  /* Background responds to deliberate scrolling; no perpetual full-screen repaint. */
+  .venue-preview-art .runner { display: none; }
+  .venue-preview-desktop > svg { animation: none; }
   .venue-preview-art[data-paused='true'] * { animation-play-state: paused; }
   @keyframes venue-preview-lap { to { stroke-dashoffset: -100; } }
   @keyframes venue-preview-drift { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(5px, -3px); } }
