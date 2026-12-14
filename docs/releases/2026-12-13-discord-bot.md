@@ -20,4 +20,6 @@ Hosted rollback-only SQL acceptance passes: identity ownership, two-sided confir
 
 ## Scoped launch review
 
+UI is LIVE on Worker d4c32a5c-4f0b-40d4-9b64-726870b20ebe, source 08dc859 pushed main/branch. Live signed-in account shows existing Fan active and the Discord linking panel. Anonymous live requests to my_discord_link and discord_bot_action both return401; unsigned Edge POST returns401. Four desktop/mobile lifecycle checks pass after fixing same-page fragment changes to refresh identity safely. Strict production live-data build and Wrangler dry-run pass. First supplied social banner uploaded to both X/Bluesky and visually verified. No real Discord account link or guild command receipt yet; setup still requires test guild, encrypted bot token and Discord web sign-in. Prepared GitHub secret form is blank except DISCORD_BOT_TOKEN name; never read/log its entered value.
+
 No new paid service, AI inference, sports-provider call path, analytics or billing SKU. Existing subscription checks and licensed brand asset reused. Discord identity data flow/retention/disconnect disclosed on privacy page and inventory. Client never receives service-role or bot credentials. Existing Stripe, notification, source-watch, backups and social publishing jobs remain intact. Community-roadmap features are not advertised as delivered.
