@@ -43,7 +43,8 @@ function layout(value, face, limit, max, min, lines) {
   throw Error('Needs shorter approved display text: '+text)
 }
 
-export async function renderProgramme(input,{format='landscape',theme='broadcast',maxBytes=950000}={}) {
+export async function renderProgramme(input,{format='landscape',theme='broadcast',maxBytes=950000,maxRowsPerPage=8}={}) {
+  if (!Number.isInteger(maxRowsPerPage) || maxRowsPerPage<1 || maxRowsPerPage>8) throw Error('Invalid page row limit')
   const [W,H]=sizes[format]??[]
   const palette = inks[theme]
   if (!W || !palette || !Object.hasOwn(kinds,input.kind)) throw Error('Unknown layout, theme or kind')
@@ -64,7 +65,7 @@ export async function renderProgramme(input,{format='landscape',theme='broadcast
   if (input.viewing?.verified && (!input.viewing.region || !input.viewing.provider)) throw Error('Incomplete viewing details')
   if (input.kind==='watch' && !input.viewing?.verified) throw Error('Unverified viewing update')
   const pages=[]
-  const pageCount=Math.max(1,Math.ceil(rows.length/8))
+  const pageCount=Math.max(1,Math.ceil(rows.length/maxRowsPerPage))
   const perPage=Math.ceil(rows.length/pageCount)
   for(let pageNo=0;pageNo<pageCount;pageNo++) {
     const items=rows.slice(pageNo*perPage,(pageNo+1)*perPage)

@@ -120,7 +120,7 @@ export function buildAnnouncementCaptions(candidate) {
     : KIND_HEADERS[candidate.kind] ?? 'SCHEDULE SIGNAL'
 
   const leagueTag = ev.leagueName ? `${header} — ${ev.leagueName}` : header
-  const timeLine = formatZoneStrip(ev.startsAt, candidate.timeTbd)
+  const timeLine = ev.status === 'cancelled' ? 'Event cancelled.' : ev.status === 'postponed' ? 'New date and time unconfirmed.' : formatZoneStrip(ev.startsAt, candidate.timeTbd)
   const venueLine = ev.venue ? `Venue: ${ev.venue}` : null
   const correctionLine = candidate.isCorrection && candidate.changeSummary ? `Change: ${candidate.changeSummary}` : null
 

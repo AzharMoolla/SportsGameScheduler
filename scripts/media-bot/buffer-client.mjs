@@ -1,3 +1,5 @@
+import { GitHubDeliveryStore } from './github-delivery-store.mjs'
+
 // One destination per job: independent ledgers prevent partial cross-platform retries.
 export const BUFFER_DESTINATIONS = {
   x: { service: 'twitter', handle: 'silbosports', channelEnv: 'SILBO_BUFFER_X_CHANNEL_ID' },
@@ -25,9 +27,11 @@ export class BufferClient {
   constructor({ apiKey = process.env.SILBO_BUFFER_API_KEY ?? '', organizationId = process.env.SILBO_BUFFER_ORGANIZATION_ID ?? '',
     platform = process.env.SILBO_BUFFER_PLATFORM ?? 'x',
     channelId = process.env[BUFFER_DESTINATIONS[platform]?.channelEnv] ?? '', publishMode = process.env.SILBO_BOT_PUBLISH_MODE ?? 'dry-run',
-    approvePublicPosting = process.env.SILBO_BOT_APPROVE_PUBLIC_POSTING === 'true', fetchImpl = globalThis.fetch } = {}) {
+    approvePublicPosting = process.env.SILBO_BOT_APPROVE_PUBLIC_POSTING === 'true', xAutomationReady = process.env.SILBO_X_AUTOMATION_READY === 'true', fetchImpl = globalThis.fetch,
+    deliveryStore = process.env.SILBO_BOT_DURABLE_STATE === 'true' ? new GitHubDeliveryStore({ platform, limits: SILBO_BUFFER_LIMITS }) : null,
+    wait = ms => new Promise(resolve => setTimeout(resolve, ms)) } = {}) {
     if (!BUFFER_DESTINATIONS[platform]) throw new BufferError('Unsupported Silbo Buffer destination')
-    Object.assign(this, { apiKey, organizationId, channelId, platform, publishMode, approvePublicPosting, fetchImpl })
+    Object.assign(this, { apiKey, organizationId, channelId, platform, publishMode, approvePublicPosting, xAutomationReady, fetchImpl, deliveryStore, wait })
     this.destination = BUFFER_DESTINATIONS[platform]
     this.requests = 0
     this.verifiedChannel = false
@@ -36,6 +40,8 @@ export class BufferClient {
   effectivePostType() {
     if (!['dry-run', 'draft', 'schedule', 'now'].includes(this.publishMode)) throw new BufferError('Invalid publishing mode')
     if (['schedule', 'now'].includes(this.publishMode) && !this.approvePublicPosting) throw new BufferError('Public Buffer publishing requires explicit approval')
+    if (['schedule', 'now'].includes(this.publishMode) && !this.deliveryStore) throw new BufferError('Public publishing requires durable delivery state')
+    if (['schedule', 'now'].includes(this.publishMode) && this.platform === 'x' && !this.xAutomationReady) throw new BufferError('X automation label and public managing-account connection must be verified first')
     return this.publishMode
   }
 
@@ -46,7 +52,7 @@ export class BufferClient {
   async request(url, init) {
     if (!this.apiKey) throw new BufferError('Dedicated Silbo Buffer credentials are not configured')
     if (!/^[\x21-\x7e]+$/.test(this.apiKey)) throw new BufferError('The stored Buffer credential contains masked or non-ASCII characters; securely replace it with the actual copied key')
-    if (++this.requests > 8) throw new BufferError('Buffer request budget reached')
+    if (++this.requests > 12) throw new BufferError('Buffer request budget reached')
     let response
     try {
       response = await this.fetchImpl(url, { ...init, redirect: 'error', signal: AbortSignal.timeout(30_000),
@@ -113,19 +119,43 @@ export class BufferClient {
     return asset.id
   }
 
-  async publishMultiPlatform({ targets, pngBuffer, filename = 'silbo-schedule.png', altText, scheduledAtIso = null }) {
+  async receipt(postId) {
+    const { post } = await this.graphql(`query SilboReceipt($input: PostInput!) { post(input: $input) { id channelId status externalLink } }`, { input: { id: postId } })
+    if (!post || post.id !== postId || post.channelId !== this.channelId) throw new BufferError('Delivery receipt does not match the configured channel')
+    return post
+  }
+
+  async reconcilePublic() {
+    for (const entry of await this.deliveryStore.unsettledPublic()) {
+      if (!entry.result?.postId) throw new BufferError('An earlier delivery has an ambiguous reservation; inspect Buffer before retrying')
+      const post = await this.receipt(entry.result.postId)
+      await this.deliveryStore.confirm(entry, { ...entry.result, deliveryStatus: post.status, externalLink: post.externalLink })
+      if (post.status !== 'sent') throw new BufferError('An earlier public post is not confirmed sent; inspect Buffer before continuing')
+    }
+  }
+
+  async publishMultiPlatform({ targets, pngBuffer, images, filename = 'silbo-schedule.png', altText, scheduledAtIso = null, deliveryKey }) {
     const postType = this.effectivePostType()
     if (postType === 'dry-run') return { dryRun: true, postType, provider: 'buffer', platforms: targets.map(t => t.platform) }
     if (targets.length !== 1 || targets[0].platform !== this.platform || targets[0].integrationId !== this.channelId || !targets[0].content || !altText) {
       throw new BufferError('Exactly one configured Silbo target, caption and image description are required')
     }
     if (scheduledAtIso && (!Number.isFinite(Date.parse(scheduledAtIso)) || Date.parse(scheduledAtIso) <= Date.now())) throw new BufferError('Scheduled publishing time must be in the future')
+    const media = images ?? [{ buffer: pngBuffer, altText }]
+    if (!media.length || media.length > 4 || media.some(image => !Buffer.isBuffer(image.buffer) || !image.buffer.length || image.buffer.length > 10 * 1024 * 1024 || !image.altText)) throw new BufferError('One to four complete PNG pages with alt text are required')
     await this.assertChannel()
-    const assetId = await this.uploadMedia(pngBuffer, filename)
+    if (['now', 'schedule'].includes(postType)) await this.reconcilePublic()
+    const reservation = this.deliveryStore ? await this.deliveryStore.reserve(deliveryKey, postType) : null
+    if (reservation?.existing) return { ...reservation.existing, reconciled: true }
+    const assets = []
+    for (const [index, image] of media.entries()) {
+      const assetId = await this.uploadMedia(image.buffer, index ? filename.replace(/\.png$/i, `-${index + 1}.png`) : filename)
+      assets.push({ image: { id: assetId, metadata: { altText: image.altText } } })
+    }
     const input = { channelId: this.channelId, text: targets[0].content, schedulingType: 'automatic',
       mode: postType === 'now' ? 'shareNow' : scheduledAtIso ? 'customScheduled' : 'addToQueue',
       saveToDraft: postType === 'draft', needsApproval: false,
-      assets: [{ image: { id: assetId, metadata: { altText } } }],
+      assets,
       ...(scheduledAtIso ? { dueAt: scheduledAtIso } : {}),
     }
     const { createPost } = await this.graphql(`mutation SilboPost($input: CreatePostInput!) {
@@ -135,6 +165,19 @@ export class BufferClient {
       const reason = String(createPost?.message ?? createPost?.__typename ?? 'Unknown result').replaceAll(this.apiKey, '[redacted]').slice(0, 200)
       throw new BufferError(`Buffer did not confirm the requested post state (${reason}); reconcile before retrying`)
     }
-    return { dryRun: false, postType, provider: 'buffer', postId: createPost.post.id, platforms: [this.platform], costUsd: 0 }
+    const result = { dryRun: false, postType, provider: 'buffer', postId: createPost.post.id, platforms: [this.platform], costUsd: 0, deliveryStatus: createPost.post.status }
+    if (reservation) await this.deliveryStore.confirm(reservation.claim, result)
+    if (postType === 'now') {
+      for (let attempt = 0; attempt < 6 && this.requests < 12; attempt++) {
+        const post = await this.receipt(result.postId)
+        result.deliveryStatus = post.status; result.externalLink = post.externalLink
+        await this.deliveryStore.confirm(reservation.claim, result)
+        if (post.status === 'sent') return result
+        if (post.status === 'error' || post.status === 'draft' || post.status === 'needs_approval') break
+        await this.wait(2000)
+      }
+      throw new BufferError('Post accepted but public delivery is not confirmed; recorded for reconciliation, do not repost')
+    }
+    return result
   }
 }

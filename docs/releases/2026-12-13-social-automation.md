@@ -1,0 +1,17 @@
+# Programme social automation
+
+Owner delivered the Design Workshop kit and requested continued implementation of automated marketing. Kit commit61870bf was cherry-picked as e450f76, preserving design ownership. No site UI changes. The renderer is now a small adapter for the supplied Programme kit. It retains all selected fixtures, paginates landscape lists at four rows, passes up to four complete images in one post, and creates alt text from each actual page. Tournament shells/date-only starts remain explicit; cancellations do not display obsolete kickoff times. Attribution-required portraits remain unused until a complete credit treatment exists. No invented crests or unlicensed media fallback.
+
+## Durable delivery
+
+The dedicated `silbo-bot-state` GitHub branch is the authoritative delivery ledger, with `.silbo-state/x.json` and `bluesky.json`. It was explicitly initialized once with empty schemaVersion1 files. Do not merge this branch into main, delete it or silently reinitialize it. It contains only fingerprints, nonces, public post IDs, statuses and timestamps; no credentials, fan data or database backup material. Writes use an ephemeral workflow token with contents:write only in the publishing job; no extra persistent credential or paid service. Contents API writes require the prior file SHA and an acknowledged commit. Missing/corrupt state stops delivery.
+
+Flow: verify exact account → check data/crawl health → render/validate every page → reserve fingerprint with an atomic state commit → upload every image → create one post → record its Buffer ID → verify public receipt → record sent status. Draft and public namespaces are separate; now/schedule share the public namespace. Confirmed records survive cache loss. An ambiguous reservation without a post ID blocks new public delivery for review. Known pending IDs are read and reconciled before any new write. Network errors never cause blind repeated public creates. Records retain180 days; hourly/daily/spacing/monthly gates also run against durable state. Maximum12 Buffer requests and24 state requests per client. Existing public source/data costs and API caps are unchanged.
+
+## Operation
+
+`.github/workflows/silbo-buffer-drafts.yml` retains its filename but is named Silbo social publishing. Daily13:23 UTC (08:23 Toronto winter /09:23 summer). Manual runs support dry-run, draft and now, with both/x/bluesky destination selection. Scheduled posting requires repository variable SILBO_BUFFER_PUBLISH_ENABLED=true; otherwise only explicitly enabled draft automation runs. Live posts use shareNow with fresh data, avoiding stale posts waiting in Buffer's default queue. Any health, rendering, identity, state or public receipt failure stops that destination. Other destination jobs are independent.
+
+X additionally requires SILBO_X_AUTOMATION_READY=true, set only after its required public automation label/managing-account connection is verified. Owner authorized @KingKvmquat as managing handle. Until then schedules include only Bluesky; X drafts still work. Source: https://help.x.com/en/using-x/automated-account-labels . Account linking may need owner authentication.
+
+Local302 unit tests and176 kit layouts pass, including cross-process deduplication, unresolved reservations, missing state, multiple images, sent receipts, pagination, unknown dates and byte budgets. Lint/TypeScript pass. Hosted acceptance, public activation and live receipt evidence will be recorded at closeout. No public activation is claimed by this initial document.

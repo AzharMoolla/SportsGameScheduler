@@ -8,7 +8,7 @@ import { BotLedger, evaluateCandidates } from './detector.mjs'
 import { renderAnnouncementCard, renderRoundupCard } from './graphics.mjs'
 import { PostizClient, PostizError } from './postiz-client.mjs'
 import { BufferClient, BufferError, SILBO_BUFFER_LIMITS, bufferLedgerFile } from './buffer-client.mjs'
-import { formatRoundupWindowLabel, selectRoundupEvents, roundupRows, roundupFingerprint } from './roundups.mjs'
+import { formatRoundupWindowLabel, selectRoundupEvents, roundupFingerprint } from './roundups.mjs'
 import { isUnconfirmedMidnightPlaceholder } from '../../supabase/functions/_shared/thesportsdb-time.ts'
 
 // Standalone CLI for Silbo Sports Automated Media Bot.
@@ -111,6 +111,7 @@ function mapDbEvent(row, spotlightByEventId = new Map()) {
   const tbd = isUnconfirmedMidnightPlaceholder({ startsAt: row.starts_at, startsAtTbd: row.starts_at_tbd, providerKey: row.provider_key, sportKey: row.sports?.key, precision: meta.starts_at_precision, hasMatchupTeams: Boolean(row.home_competitor_id && row.away_competitor_id) })
   return {
     id: row.id,
+    kind: row.kind,
     title: row.title,
     startsAt: row.starts_at,
     startsAtTbd: tbd,
@@ -300,7 +301,7 @@ async function runUnlocked(argv) {
     const horizonMap = { daily: 1, weekly: 7, monthly: 31 }
     const rawEvents = await fetchWindowEvents(supabase, horizonMap[opts.mode])
     const cardFormat = opts.format
-    const selected = roundupRows(selectRoundupEvents(rawEvents, opts.mode), cardFormat)
+    const selected = selectRoundupEvents(rawEvents, opts.mode)
     if (!selected.length) throw new Error('No verified fixtures for roundup; refusing an empty announcement.')
     const windowLabel = formatRoundupWindowLabel(opts.mode)
     const captions = buildRoundupCaptions(opts.mode, selected, windowLabel)
@@ -325,7 +326,7 @@ async function runUnlocked(argv) {
     let publishResult
     try {
       publishResult = await publisher.publishMultiPlatform({
-        targets, pngBuffer: rendered.buffer, filename: path.basename(pngPath), altText: captions.altText,
+        targets, pngBuffer: rendered.buffer, images: rendered.pages, filename: path.basename(pngPath), altText: captions.altText, deliveryKey: candidate.fingerprint,
       })
     } catch (error) {
       if (opts.publishMode !== 'dry-run') {
@@ -383,6 +384,8 @@ async function runUnlocked(argv) {
       const publishResult = await publisher.publishMultiPlatform({
         targets,
         pngBuffer: rendered.buffer,
+        images: rendered.pages,
+        deliveryKey: candidate.fingerprint,
         filename: path.basename(pngPath),
         altText: captions.altText,
       })
