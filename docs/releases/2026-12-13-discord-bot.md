@@ -1,4 +1,20 @@
-# Discord pilot: existing Fan account linking
+# Discord release: existing Fan account linking
+
+## Final public release — 14 December 2026 UTC
+
+This section supersedes the earlier pilot/deployment notes below. The public guide is live at https://silbosports.com/discord, linked from the footer and Account. Its installation button reaches the correct Discord application; the management button reaches Account's connected-identity/disconnect panel. Live browser verification retained the owner's existing Fan access and approved King Kumquat link. Setup/help disclosures accurately distinguish delivered commands from future community administration and server feeds.
+
+All nine server-install commands are globally registered: next, schedule, link, confirm, unlink, myschedule, status, leagues, help. Registration run49213304941 succeeded after application-ID verification and the explicit public-release flag. The default registration workflow remains private-test scoped. Edge v3 is ACTIVE. The owner-authorized real private-server account-link, existing-Fan entitlement and temporarily saved public-fixture tests passed; the temporary fixture save was removed. No additional payment or subscription was created.
+
+Combined application source9a9849b is deployed as Worker a22efd55-93c8-47c2-a165-28aa7018b8d9. This includes Design Workshop preview source728428f and the ten favicon/app icon files, each verified byte-for-byte against the release. Home, Discord, account and a real fixture preview return correctly sized1200x630 images; the fixture uses a versioned dynamic PNG. Private account previews remain generic. Rythm-inspired expanded account/server management remains a design concept, not a shipped dashboard.
+
+314 unit tests, six focused desktop/mobile Discord browser tests, lint, strict live-data build and Worker dry-run pass. Final dependency-patch CI49213756480 succeeded with314 units and123 desktop tests plus one intentional skip. The owner independently installed the public app into The Fruit Bowl; its live private /status response recognized the existing Fan identity across servers. React Router7.18.7 and Sharp0.35.5 were verified against their official packages and patched without running install hooks. Runtime-only npm audit reports zero findings. The development-tool dependency tree still reports25 findings, including one critical transitive cross-spawn advisory; broader tooling upgrades are a separate maintenance task and are not described as cleared by this release.
+
+Final live crawl checks pass18/18. The health scan covers22,867 public source rows and reports zero duplicate groups and zero48-hour freshness errors. A legitimate targeted Scottish league refresh cleared13 newly aged observations using one provider call and the existing80-change budget. No timestamps were fabricated, monitoring thresholds relaxed or provider caps increased.482 twelve-hour observations and148 unresolved bracket slots remain warnings. Existing scheduled refresh/cleanup, notifications, source watch, encrypted backups and Bluesky publishing remain enabled; X publishing remains gated pending the manager automation label.
+
+See [final handoff](2026-12-14-project-handoff.md) for remaining limits and operating controls.
+
+## Historical implementation and acceptance notes
 
 Owner authorized a Discord bot, Stripe-backed paid features, existing Fan account linking and tests. No separate checkout/product is created: /myschedule checks private.has_fan_access against current billing state every time. Paid-through cancellations retain the existing site's access behavior; expiry/blocking removes bot access without relying on a cached Discord role. Non-Fan users may link but cannot run paid commands.
 
