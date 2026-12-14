@@ -85,11 +85,6 @@ export function HomePage() {
             title={!showPersonal && featured.length ? 'Coming up' : t('home.nextEvents', undefined, prefs.locale)}
             subtitle={t('home.localTime', { timezone: prefs.timezone }, prefs.locale)}
           />
-          {upcomingEvents.length > 0 && featured.length > 0 && (
-            <button className="min-h-11 self-start text-sm font-bold text-primary" onClick={() => setBrowseDays(!browseDays)}>
-              {showPersonal ? 'Browse upcoming events' : 'Show saved events'}
-            </button>
-          )}
           {showPersonal ? (
             <div className="space-y-2">
               {upcomingEvents.map((event) => (
@@ -135,9 +130,17 @@ export function HomePage() {
               </p>
             </div>
           )}
-          <Link to="/my-schedule" className="mt-3 inline-flex items-center gap-1 text-sm font-bold text-primary">
-            {t('home.continueSchedule', undefined, prefs.locale)} <ChevronRight size={15} />
-          </Link>
+          <div className="fixture-footer">
+            <Link to="/my-schedule" className="inline-flex min-h-11 items-center gap-1 text-sm font-bold text-primary">
+              {t('home.continueSchedule', undefined, prefs.locale)} <ChevronRight size={15} />
+            </Link>
+            {featured.length > 0 && upcomingEvents.length > 0 && (
+              <button className="min-h-11 text-sm font-bold text-primary" onClick={() => setBrowseDays(!browseDays)}
+                aria-label={showPersonal ? 'Browse upcoming events' : 'Show saved events'}>
+                {showPersonal ? 'Upcoming' : 'Saved'}
+              </button>
+            )}
+          </div>
         </Panel>
       </section>
 

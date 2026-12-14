@@ -86,6 +86,19 @@ const footerGroups = [
   ] },
 ]
 
+function ScheduleBadge() {
+  const { followedEventIds, sessionSaves } = useAppState()
+  const saved = new Set(followedEventIds)
+  const count = sessionSaves.ids.filter(id => saved.has(id)).length
+  return <span role="status" aria-atomic="true" className="schedule-counter">
+    <span className="sr-only">{count} {count === 1 ? 'event' : 'events'} added this session</span>
+    <span aria-hidden="true" key={sessionSaves.revision} className="schedule-badge"
+      data-change={!sessionSaves.revision ? 'initial' : sessionSaves.added ? 'add' : 'remove'} data-empty={count === 0}>
+      {count > 99 ? '99+' : count}
+    </span>
+  </span>
+}
+
 function DesktopNav({ locale }: { locale?: string | null }) {
   return (
     <nav aria-label="Main navigation" className="hidden items-center gap-1 justify-self-center lg:flex">
@@ -103,6 +116,7 @@ function DesktopNav({ locale }: { locale?: string | null }) {
         >
           <Icon size={16} />
           <span>{t(labelKey, undefined, locale)}</span>
+          {to === '/my-schedule' && <ScheduleBadge />}
         </NavLink>
       ))}
     </nav>
@@ -123,7 +137,7 @@ function MobileNav({ locale }: { locale?: string | null }) {
             end={to === '/'}
             aria-label={t(labelKey, undefined, locale)}
             className={({ isActive }) =>
-              `group flex h-11 min-w-11 items-center justify-center gap-1.5 rounded-xl px-2 text-[10px] font-bold leading-none transition-colors ${
+              `group relative flex h-11 min-w-11 items-center justify-center gap-1.5 rounded-xl px-2 text-[10px] font-bold leading-none transition-colors ${
                 isActive
                   ? 'min-w-[4.85rem] bg-primary text-void shadow-[0_-1px_12px_color-mix(in_srgb,var(--mp-primary)_16%,transparent)]'
                   : 'text-muted hover:bg-primary/10 hover:text-primary'
@@ -132,6 +146,7 @@ function MobileNav({ locale }: { locale?: string | null }) {
           >
             {({ isActive }) => (
               <>
+                {to === '/my-schedule' && <ScheduleBadge />}
                 <Icon size={19} strokeWidth={2.25} className="shrink-0" />
                 <span className={`${isActive ? 'block max-w-[4rem]' : 'sr-only'} truncate`}>
                   {t(mobileLabelKey, undefined, locale)}

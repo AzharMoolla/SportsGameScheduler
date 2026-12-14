@@ -9,6 +9,7 @@ export type AppState = {
   toggleFollow: (follow: Follow) => void
   followedTeams: string[]
   followedEventIds: string[]
+  sessionSaves: { ids: string[]; revision: number; added: boolean }
   followedLeagueIds: string[]
   followedCompetitorIds: string[]
   prefs: Preferences
