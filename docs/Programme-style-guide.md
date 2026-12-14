@@ -34,10 +34,14 @@ The globe uses separate rear and front arcs. Paint the opaque sphere over the re
 Use 180 ms for control feedback, 3 px of lift and a 450 ms image zoom to 1.05 on hover. Pressed controls scale to 0.975. Avoid moving the text while a fixture is being read. Respect reduced motion and the effects control. Check keyboard navigation, touch, paused ticker, both themes, long names, date-only fixtures and empty schedules. Exercise the existing alternate sport artwork with the art query parameter when changing a banner.
 
 
+## Navigation
+
+Put Search before the account control. Use 44 px controls with 12 px corners, a subtle translucent background and high-contrast text. Reserve a solid sport colour for the current section. Keep inactive centre links unboxed.
+
 ## Event rows, mail and pointer
 
 The time block uses the same sport colour in both modes. Use #FFDC38 for athletics with #111913 text. The link colour is a separate token for reading on pale surfaces. Keep the provider logo independent from the colour of the ticket. Offer 44 px controls for save, visit and expand. At widths below 940 px inside the schedule, move actions onto a second line.
 
 Keep the email header dark with an opaque wordmark and striped sunset. Render titles, status, time, timezone, links and actions as live HTML. Retain the plain-text alternative for alerts. After editing the shared shell regenerate both the account templates and the alert gallery. Check with remote images blocked.
 
-The desktop pointer uses a dark keyline over a paper outline. Gold indicates an action. Keep its hotspot at (3, 2) as it tilts near the edges. Preserve native controls for selection, touch and forced colours.
+The desktop pointer uses a dark keyline over a paper outline. Clip all five sunset stripes to the arrow and reverse their order on links. Keep the tip clear of decorative marks. Keep its hotspot at (3, 2) as it tilts near the edges. Preserve native controls for selection, touch and forced colours.

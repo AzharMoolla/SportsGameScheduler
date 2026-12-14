@@ -221,9 +221,6 @@
   box-shadow:0 0 0 6px #124b37;
 }
 header [aria-controls="silbo-sign-in"] { white-space:nowrap; }
-@media (min-width:1024px) and (max-width:1399px) {
-  header a[href="/"] span.truncate { display:none; }
-}
 
 .programme-heading ~ * .programme-empty {
   background-image:none;
@@ -324,4 +321,36 @@ header [aria-controls="silbo-sign-in"] { white-space:nowrap; }
 }
 @media (max-width:639px) {
   .programme-ticket [aria-label^="Where to watch"] { flex-basis:100%; }
+}
+
+/* Header navigation stays visually lighter than the utility controls. */
+.programme-utilities > :is(a,button),
+.programme-utilities > div > button {
+  background:color-mix(in srgb,var(--mp-text) 7%,transparent);
+  border:1px solid color-mix(in srgb,var(--mp-text) 19%,transparent);
+  border-radius:12px;
+  color:var(--mp-text);
+  white-space:nowrap;
+}
+.programme-utilities > :is(a,button):is(:hover,[aria-expanded=true]):not(:disabled),
+.programme-utilities > div > button:is(:hover,[aria-expanded=true]):not(:disabled) {
+  background:color-mix(in srgb,var(--mp-text) 13%,transparent);
+  border-color:color-mix(in srgb,var(--mp-text) 38%,transparent);
+}
+.has-venue-background > header nav[aria-label="Main navigation"] :is(.sport-switcher-trigger,a) {
+  border-radius:12px;
+}
+.has-venue-background > header nav[aria-label="Main navigation"] :is(.sport-switcher-trigger, a):not(.bg-primary):not([role="menuitem"]) {
+  color:var(--mp-text);
+}
+@media (min-width:1024px) and (max-width:1150px) {
+  .has-venue-background > header .neon-text { font-size:19px; }
+  .has-venue-background > header nav[aria-label="Main navigation"] :is(.sport-switcher-trigger,a:not([role="menuitem"])) { padding-inline:8px; }
+  .programme-utilities { gap:5px; }
+  .programme-utilities [aria-controls="global-schedule-search"] { width:44px; padding:0; }
+  .programme-utilities [aria-controls="global-schedule-search"] span { display:none; }
+}
+
+@media (min-width:520px) and (max-width:767px) {
+  .has-venue-background > header .neon-text { font-size:17px; }
 }

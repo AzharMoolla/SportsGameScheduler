@@ -9,4 +9,4 @@
 - Retro cursors use the site’s cream/green palette and a subtle edge bend, retaining an exact hotspot and native text/resize/disabled semantics. Small poster art and the globe can carry stronger texture/gloss than reading surfaces.
 - Preserve the sports poster/Channel S identity without unnecessary channel-code chips, badges or generic decorative UI.
 
-- Header priority is account/sign-in, then clearly visible search, followed by compact effects/theme/language controls at the outer corner. Search uses a pill field and floating fixture results with soft open/close motion and optional backdrop blur; retain reduced-effects support and keyboard focus management.
+- Header priority is search, then account/sign-in, followed by compact effects/theme/language controls at the outer corner. The search trigger matches the other controls. Open search uses a pill field and floating fixture results with soft open/close motion and optional backdrop blur; retain reduced-effects support and keyboard focus management.

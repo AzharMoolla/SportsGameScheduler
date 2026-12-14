@@ -52,7 +52,7 @@ export function GlobalScheduleSearch({ reducedEffects = false, theme }: { reduce
   }, [open, term])
   return <>
     <button ref={trigger} type="button" aria-label="Search sports schedules" aria-expanded={open} aria-controls="global-schedule-search" onClick={() => setOpen(value => !value)}
-      aria-haspopup="dialog" className="flex h-11 w-11 items-center justify-center gap-2 rounded-full border border-primary/30 bg-primary/10 text-ink transition-colors hover:bg-primary/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary md:w-auto md:px-4"><Search size={19} /><span className="hidden text-sm font-semibold md:inline">Search</span></button>
+      aria-haspopup="dialog" className="flex h-11 w-11 items-center justify-center gap-2 rounded-lg border border-primary/30 bg-primary/10 text-ink transition-colors hover:bg-primary/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary md:w-auto md:px-3"><Search size={19} /><span className="hidden text-sm font-semibold md:inline">Search</span></button>
     {createPortal(<SportThemeProvider theme={theme}><AnimatePresence>{open && <motion.div className="fixed inset-0 z-[100] overflow-y-auto px-3 pb-6 pt-[max(5rem,env(safe-area-inset-top))] sm:pt-[min(18vh,9rem)]"
       initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: reducedEffects ? 0 : 0.16 }}>
       <div aria-hidden="true" onClick={close} className="fixed inset-0 bg-black/35" style={{ backdropFilter: reducedEffects ? undefined : 'blur(5px)' }} />

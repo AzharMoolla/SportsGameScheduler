@@ -32,7 +32,7 @@ test('global search opens, finds date-only fixtures, navigates with keyboard and
   await expect(page).toHaveURL(/\/events\/11111111-1111-4111-8111-111111111111/)
 })
 
-test('header prioritizes account and search while reduced effects avoids background blur', async ({ page }) => {
+test('header puts search before account while reduced effects avoids background blur', async ({ page }) => {
   await page.addInitScript(() => { localStorage.setItem('mp.onboarded', '1'); localStorage.setItem('silbo.reduce-effects', 'true') })
   await page.setViewportSize({ width: 1440, height: 900 })
   await page.goto('/')
@@ -41,11 +41,18 @@ test('header prioritizes account and search while reduced effects avoids backgro
   const account = header.getByRole('button', { name: 'Sign in', exact: true })
   await expect(search).toContainText('Search')
   const accountBox = await account.boundingBox(); const searchBox = await search.boundingBox()
-  expect(accountBox!.x).toBeLessThan(searchBox!.x)
+  expect(searchBox!.x + searchBox!.width).toBeLessThan(accountBox!.x)
+  for (const control of [search, account]) await expect(control).toHaveCSS('border-radius', '12px')
   expect(accountBox!.height).toBe(44)
   expect(searchBox!.height).toBe(44)
-  for (const width of [320, 768, 1024, 1440]) {
+  for (const width of [320, 520, 640, 768, 1024, 1151, 1440]) {
     await page.setViewportSize({ width, height: 900 })
+    expect(await header.evaluate(el => {
+      const brand = el.querySelector('a[href="/"]')!.getBoundingClientRect()
+      const nav = el.querySelector('nav')!.getBoundingClientRect()
+      const tools = el.querySelector('.programme-utilities')!.getBoundingClientRect()
+      return brand.right <= (nav.width ? nav.left : tools.left) && nav.right <= tools.left
+    })).toBe(true)
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
   }
   await search.click()

@@ -160,11 +160,11 @@ function BrandBlock() {
           <SilboBrandMark size={70} color="var(--mp-primary)" />
         </span>
       </span>
-      <span className="min-w-0 max-[430px]:hidden">
+      <span className="min-w-0 max-[519px]:hidden">
         <span className="neon-text block whitespace-nowrap font-display text-[1rem] leading-none tracking-wide min-[390px]:text-lg sm:text-2xl">
           Silbo Sports
         </span>
-        <span className="hidden max-w-[18rem] truncate font-mono text-[10px] uppercase tracking-[0.18em] text-muted lg:block">
+        <span className="hidden whitespace-nowrap text-[11px] text-muted min-[1400px]:block">
           {brand.tagline}
         </span>
       </span>
@@ -229,14 +229,14 @@ export function AppShell() {
             full-viewport recomposite on every scroll frame. Near-opaque surface instead. */}
         <a href="#main-content" className="silbo-skip-link">Skip to content</a>
         <header className="sticky top-0 z-40 border-b border-primary/15 bg-surface/95">
-          <div className="mx-auto grid w-full max-w-[1460px] grid-cols-[minmax(0,1fr)_auto] items-center gap-1.5 px-2.5 py-2.5 sm:gap-4 sm:px-4 lg:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)]">
+          <div className="mx-auto grid w-full max-w-[1460px] grid-cols-[minmax(0,1fr)_auto] items-center gap-1.5 px-2.5 py-2.5 sm:gap-4 sm:px-4 lg:grid-cols-[auto_minmax(0,1fr)_auto]">
             <BrandBlock />
 
             <DesktopNav locale={prefs.locale} />
 
-            <div className="flex items-center justify-self-end gap-1 sm:gap-2">
-              <AuthButton />
+            <div className="programme-utilities flex items-center justify-self-end gap-1 sm:gap-2">
               <GlobalScheduleSearch reducedEffects={effects.reduced} theme={theme} />
+              <AuthButton />
               <button type="button" onClick={effects.toggle} aria-pressed={effects.reduced}
                 aria-label={t('app.effects.toggle', undefined, prefs.locale)} disabled={effects.system}
                 title={t(effects.system ? 'app.effects.system' : effects.reduced ? 'app.effects.reduced' : 'app.effects.full', undefined, prefs.locale)}
