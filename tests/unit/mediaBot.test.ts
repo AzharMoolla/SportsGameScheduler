@@ -18,9 +18,14 @@ import {
 import { findVerifiedAsset, monogramForEntity } from '../../scripts/media-bot/media-cache.mjs'
 import { renderAnnouncementCard, renderRoundupCard } from '../../scripts/media-bot/graphics.mjs'
 import { PostizClient, PostizError } from '../../scripts/media-bot/postiz-client.mjs'
-import { selectRoundupEvents, roundupRows, roundupFingerprint } from '../../scripts/media-bot/roundups.mjs'
+import { selectRoundupEvents, roundupRows, roundupFingerprint, formatRoundupWindowLabel } from '../../scripts/media-bot/roundups.mjs'
 
 describe('media-bot detector, deduplication, bulk protection, and budgets', () => {
+  it('keeps consecutive rematches but collapses exact cross-provider copies in roundups', () => {
+    const game = { id: 'a', title: 'Lakers vs Warriors', leagueName: 'NBA', sportKey: 'basketball', startsAt: '2026-12-14T02:00:00Z', startsAtPrecision: 'exact', participants: [{ name: 'Lakers' }, { name: 'Warriors' }] }
+    const selected = selectRoundupEvents([game, { ...game, id: 'copy', providerKey: 'other' }, { ...game, id: 'b', startsAt: '2026-12-15T02:00:00Z' }], 'weekly')
+    expect(selected.map(row => row.id)).toEqual(['a', 'b'])
+  })
   it('keeps the CTA and limits captions and alt text to the actual image rows', () => {
     const events = Array.from({ length: 8 }, (_, i) => ({ title: `Team ${i} home vs Team ${i} away`, startsAt: '2026-12-14T00:00:00Z' }))
     const shown = roundupRows(events, 'landscape')
@@ -29,6 +34,7 @@ describe('media-bot detector, deduplication, bulk protection, and budgets', () =
     expect(captions.altText).toContain(events[3].title)
     expect(captions.altText).not.toContain(events[4].title)
     expect(captions.x).toContain('Fan adds reminders.')
+    expect(captions.bluesky).toContain('Fan adds reminders.')
     expect(estimateXLength(captions.x)).toBeLessThanOrEqual(280)
     expect(captions.threads).toContain('Mon 12:00 AM UK')
     expect([...captions.threads].length).toBeLessThanOrEqual(500)
@@ -41,6 +47,7 @@ describe('media-bot detector, deduplication, bulk protection, and budgets', () =
     expect(formatZoneClock('2026-03-29T23:30:00Z', 'Europe/London', 'America/New_York')).toBe('Mon 12:30 AM')
     expect(roundupFingerprint('daily', new Date('2026-12-13T23:59:00Z'))).toBe(roundupFingerprint('daily', new Date('2026-12-14T00:01:00Z')))
     expect(roundupFingerprint('daily', new Date('2026-12-14T05:01:00Z'))).not.toBe(roundupFingerprint('daily', new Date('2026-12-14T00:01:00Z')))
+    expect(formatRoundupWindowLabel('weekly', new Date('2026-12-25T02:00:00Z'))).toBe('Dec 24 - Dec 31, 2026')
   })
 
   it('does not advertise date-only fixtures as confirmed starts in the next 24 hours', () => {

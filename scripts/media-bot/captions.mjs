@@ -1,6 +1,4 @@
 // Zero-LLM deterministic caption composer for X, Bluesky, Threads/Instagram, and schedule roundups.
-// Matches Silbo's locked broadcast-booth voice (marketing/social-media/brand/BRAND-SNAPSHOT.md):
-// concise, factual, local-time utility first, zero hype clichés, zero spam hashtag walls.
 
 const ORIGIN = 'https://silbosports.com'
 
@@ -102,7 +100,6 @@ function clampToMaxChars(lines, urlLine, maxChars, xUrlCounting = false) {
   let full = [...active, urlLine].filter(Boolean).join('\n')
   if (measure(full) <= maxChars) return full
 
-  // Drop optional venue/meta lines from bottom up while preserving header, title, time, and link
   while (active.length > 2 && measure([...active, urlLine].join('\n')) > maxChars) {
     active.splice(active.length - 1, 1)
   }
@@ -159,7 +156,7 @@ export function buildAnnouncementCaptions(candidate) {
       venueLine,
       'Convert to your timezone & add to calendar:',
     ],
-    bskyUrl,
+    `Build your schedule. Fan adds reminders.\n${bskyUrl}`,
     298,
     false,
   )
@@ -225,8 +222,8 @@ export function buildRoundupCaptions(period, events, windowLabel) {
   )
 
   const blueskyText = clampToMaxChars(
-    [header, ...shortLines, 'Full slate in your local timezone:'],
-    bskyUrl,
+    [header, ...shortLines],
+    `Your sports, local times. Fan adds reminders.\n${bskyUrl}`,
     298,
     false,
   )

@@ -15,6 +15,25 @@ function message(content: string) {
 }
 function escape(text: string) { return text.replace(/[\\`*_~\[\]<>]/g, '\\$&').replace(/[\r\n]/g, ' ').slice(0, 160) }
 
+async function boundedInteractionBody(request: Request): Promise<string | null> {
+  const limit = 16_384
+  if (Number(request.headers.get('content-length')) > limit) { await request.body?.cancel(); return null }
+  const reader = request.body?.getReader()
+  const chunks: Uint8Array[] = []; let size = 0
+  if (reader) try {
+    while (true) {
+      const { done, value } = await reader.read()
+      if (done) break
+      size += value.byteLength
+      if (size > limit) { await reader.cancel(); return null }
+      chunks.push(value)
+    }
+  } finally { reader.releaseLock() }
+  const body = new Uint8Array(size); let offset = 0
+  for (const chunk of chunks) { body.set(chunk, offset); offset += chunk.byteLength }
+  return new TextDecoder('utf-8', { fatal: true }).decode(body)
+}
+
 export function discordFixtureLines(rows: Fixture[]) {
   return rows.filter(row => /^[0-9a-f-]{36}$/i.test(row.event_id)).slice(0, 5).map(row => {
     const date = row.starts_at ? new Date(row.starts_at) : null
@@ -31,8 +50,9 @@ export async function discordInteraction(request: Request, env: Env, fetcher: ty
   const signature = request.headers.get('X-Signature-Ed25519') ?? ''
   const timestamp = request.headers.get('X-Signature-Timestamp') ?? ''
   if (!/^[a-f0-9]{128}$/i.test(signature) || !/^\d{10}$/.test(timestamp) || Math.abs(Date.now() / 1000 - Number(timestamp)) > 300) return new Response('Invalid signature', { status: 401 })
-  const raw = await request.text()
-  if (raw.length > 16_384) return new Response('Request too large', { status: 413 })
+  let raw: string | null
+  try { raw = await boundedInteractionBody(request) } catch { return new Response('Invalid request body', { status: 400 }) }
+  if (raw === null) return new Response('Request too large', { status: 413 })
   const key = await crypto.subtle.importKey('raw', bytes(env.DISCORD_PUBLIC_KEY!), { name: 'Ed25519' }, false, ['verify'])
   if (!await crypto.subtle.verify('Ed25519', key, bytes(signature), new TextEncoder().encode(timestamp + raw))) return new Response('Invalid signature', { status: 401 })
   let interaction

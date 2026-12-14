@@ -6,10 +6,11 @@ This is a growing destination register, not a claim of complete coverage of ever
 
 ## Monitoring and promotion
 
-- Daily rotating job: at most 12 destinations / 24 HTTP requests; one destination per origin per run. Each destination has a seven-day minimum interval.
+- Daily rotating job: at most 12 destinations per run / 24 HTTP requests per UTC day; one destination per origin per run. Each destination has a 168-hour minimum interval.
 - robots.txt is checked first. Disallowed pages, crawl delays requiring review, redirects, authentication and unavailable robots policies stop the page check. No bypass, fan login, JavaScript rendering or recursive crawl.
 - Conditional ETag/Last-Modified downloads, 2 MB response limit, 20-second timeouts, failure backoff and Retry-After. Retained state is required; missing state fails closed.
 - Reports retain hashes and HTTP metadata, not copied pages. A changed page may reflect navigation/advertising; it is not proof of a fixture change.
+- Daily budgets depend on retained runner state. A run killed before its cache upload can lose the latest counters; reconcile interrupted runs before manually retrying. This is a low-volume page monitor, not a durable billing or publishing ledger.
 - New destinations are added through reviewed Git changes. robots permission and public calendar subscription do not establish commercial redistribution rights.
 - Promote only after rights, timezone/DST, stable IDs, cancellation semantics, sample completeness and canonical duplicate checks pass. Existing approved ingestion jobs retain their own faster cadences.
 - One-time season releases and framework calendars are evidence, not necessarily the current match schedule. Review links and season rollover before using them as backups.

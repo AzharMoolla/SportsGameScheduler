@@ -1,9 +1,28 @@
 import { expect, it } from 'vitest'
-import { BufferClient, BufferError } from '../../scripts/media-bot/buffer-client.mjs'
+import { spawnSync } from 'node:child_process'
+import { BufferClient, BufferError, bufferLedgerFile } from '../../scripts/media-bot/buffer-client.mjs'
 
 const channel = { id: 'silbo-x', name: '@SilboSports', service: 'twitter', organizationId: 'silbo-org', isDisconnected: false, isLocked: false, isQueuePaused: true }
 const payload = { targets: [{ platform: 'x', integrationId: 'silbo-x', content: 'Your sports. Fan adds reminders. https://silbosports.com' }], pngBuffer: Buffer.from('test image bytes'), altText: 'Four upcoming games' }
 const options = { apiKey: 'test-placeholder', organizationId: 'silbo-org', channelId: 'silbo-x', publishMode: 'draft' }
+
+it('owns platform caption routing and isolates manual Buffer ledgers', () => {
+  const client = new BufferClient({ ...options, platform: 'bluesky', channelId: 'silbo-bsky' })
+  expect(client.resolveTargets({ x: 'X copy', bluesky: 'Bluesky copy' })).toEqual([{ platform: 'bluesky', integrationId: 'silbo-bsky', content: 'Bluesky copy' }])
+  expect(bufferLedgerFile('x')).not.toBe(bufferLedgerFile('bluesky'))
+  expect(bufferLedgerFile('x')).not.toBe('.cache/media-bot/ledger.json')
+  expect(() => bufferLedgerFile('../../')).toThrow('Unsupported')
+})
+
+it('rejects missing account-discovery expiry/output configuration before network access', () => {
+  const script = "globalThis.fetch = async () => { throw new Error('Unexpected network access') }; await import('./scripts/media-bot/buffer-account.mjs')"
+  for (const [expiry, message] of [['', 'Rotate the Silbo Buffer key'], [new Date(Date.now() + 365 * 86400_000).toISOString(), 'configured GitHub workflow']]) {
+    const result = spawnSync(process.execPath, ['--input-type=module', '-e', script], { cwd: process.cwd(), encoding: 'utf8', env: { ...process.env, SILBO_BUFFER_KEY_EXPIRES_AT: expiry, GITHUB_OUTPUT: '' } })
+    expect(result.status).toBe(1)
+    expect(result.stderr).toContain(message)
+    expect(result.stderr).not.toContain('Unexpected network access')
+  }
+})
 
 it('discovers and verifies only the dedicated Silbo organization and X handle', async () => {
   let count = 0

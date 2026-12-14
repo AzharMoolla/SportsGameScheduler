@@ -1,14 +1,9 @@
 import {
-  buildCanonicalEntityKey,
   hasPlaceholderParticipants,
   isUtcMidnightIso,
   normalizeEntityToken,
   scoreNewsworthiness,
 } from './detector.mjs'
-
-// Deterministic daily, weekly, and monthly cross-sport roundup selector.
-// Deduplicates cross-provider fixtures (e.g. NBA on apisports vs thesportsdb) and caps per-sport
-// slots so every roundup showcases Silbo's multi-sport breadth.
 
 const PERIOD_CONFIG = {
   daily: { horizonDays: 1, maxItems: 7, maxPerSport: 2 },
@@ -38,13 +33,13 @@ export function formatRoundupWindowLabel(period, now = new Date()) {
       timeZone: 'America/New_York',
     }).format(now)
   }
-  return `${fmt.format(now)} - ${fmt.format(end)}, ${end.getUTCFullYear()}`
+  const year = new Intl.DateTimeFormat('en-US', { year: 'numeric', timeZone: 'America/New_York' }).format(end)
+  return `${fmt.format(now)} - ${fmt.format(end)}, ${year}`
 }
 
 export function selectRoundupEvents(rawEvents, period = 'weekly') {
   const cfg = PERIOD_CONFIG[period] ?? PERIOD_CONFIG.weekly
 
-  // Detect duplicate midnight-UTC timestamps per league+day
   const midnightCounts = new Map()
   for (const ev of rawEvents) {
     if (!ev.startsAtTbd && isUtcMidnightIso(ev.startsAt)) {
@@ -62,7 +57,12 @@ export function selectRoundupEvents(rawEvents, period = 'weekly') {
       continue
     }
 
-    const entityKey = buildCanonicalEntityKey(ev)
+    // Display identity distinguishes real rematches; announcement correction windows do not.
+    const participants = (ev.participants ?? []).map(p => normalizeEntityToken(p.name ?? p)).filter(Boolean).sort()
+    const start = Date.parse(ev.startsAt ?? '')
+    const entityKey = [normalizeEntityToken(ev.sportKey), normalizeEntityToken(ev.leagueName),
+      participants.length >= 2 ? participants.join('::') : normalizeEntityToken(ev.title),
+      Number.isFinite(start) ? new Date(start).toISOString() : ev.id].join('|')
     if (seenEntities.has(entityKey)) continue
     seenEntities.add(entityKey)
 
@@ -96,6 +96,5 @@ export function selectRoundupEvents(rawEvents, period = 'weekly') {
     picked.push(item)
   }
 
-  // Chronological order on the rendered schedule poster
   return picked.sort((a, b) => new Date(a.startsAt ?? 0).getTime() - new Date(b.startsAt ?? 0).getTime())
 }

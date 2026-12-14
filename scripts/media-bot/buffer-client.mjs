@@ -3,6 +3,11 @@ export const BUFFER_DESTINATIONS = {
   x: { service: 'twitter', handle: 'silbosports', channelEnv: 'SILBO_BUFFER_X_CHANNEL_ID' },
   bluesky: { service: 'bluesky', handle: 'silbosports.bsky.social', channelEnv: 'SILBO_BUFFER_BLUESKY_CHANNEL_ID' },
 }
+
+export function bufferLedgerFile(platform = process.env.SILBO_BUFFER_PLATFORM ?? 'x') {
+  if (!BUFFER_DESTINATIONS[platform]) throw new BufferError('Unsupported Silbo Buffer destination')
+  return `.cache/media-bot/buffer-${platform}-ledger.json`
+}
 export const SILBO_BUFFER_LIMITS = {
   maxPostsPerHour: 1, maxPostsPerDay: 2, maxPostsPerSportPerDay: 1,
   minMinutesBetweenPosts: 90, monthlyXPostCap: 60, monthlySpendCapUsd: 0,
@@ -32,6 +37,10 @@ export class BufferClient {
     if (!['dry-run', 'draft', 'schedule', 'now'].includes(this.publishMode)) throw new BufferError('Invalid publishing mode')
     if (['schedule', 'now'].includes(this.publishMode) && !this.approvePublicPosting) throw new BufferError('Public Buffer publishing requires explicit approval')
     return this.publishMode
+  }
+
+  resolveTargets(captions) {
+    return this.channelId ? [{ platform: this.platform, integrationId: this.channelId, content: captions[this.platform] }] : []
   }
 
   async request(url, init) {

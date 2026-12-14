@@ -20,6 +20,20 @@ it('accepts a genuine signed ping and rejects a tampered body', async () => {
   expect((await discordInteraction(new Request('https://bot.test/interactions', { method: 'POST', headers, body: '{"type":2}' }), env)).status).toBe(401)
 })
 
+it('rejects excessive wire bytes before verifying or looking up schedules, including streamed Unicode', async () => {
+  const env = { DISCORD_PUBLIC_KEY: 'a'.repeat(64), SUPABASE_URL: 'https://db.test', SUPABASE_PUBLISHABLE_KEY: 'public' }
+  const headers = { 'X-Signature-Ed25519': 'a'.repeat(128), 'X-Signature-Timestamp': String(Math.floor(Date.now() / 1000)) }
+  let reads = 0, cancelled = false
+  const fetcher = async () => { reads++; return Response.json([]) }
+  const stream = new ReadableStream({ start(controller) { controller.enqueue(new TextEncoder().encode('é'.repeat(9000))) }, cancel() { cancelled = true } })
+  const request = new Request('https://bot.test/interactions', { method: 'POST', headers, body: stream, duplex: 'half' } as RequestInit)
+  expect((await discordInteraction(request, env, fetcher)).status).toBe(413)
+  expect(cancelled).toBe(true)
+  const oversized = new Request('https://bot.test/interactions', { method: 'POST', headers: { ...headers, 'Content-Length': '20000' }, body: '{}' })
+  expect((await discordInteraction(oversized, env, fetcher)).status).toBe(413)
+  expect(reads).toBe(0)
+})
+
 it('uses viewer-local Discord timestamps only for confirmed starts and keeps unknown times explicit', () => {
   const id = 'aaaaaaaa-1111-4444-8888-bbbbbbbbbbbb'
   const lines = discordFixtureLines([{ event_id: id, title: '[Team] vs @everyone', starts_at: '2026-12-14T00:00:00Z', starts_at_tbd: false },

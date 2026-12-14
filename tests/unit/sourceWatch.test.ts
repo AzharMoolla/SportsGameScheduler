@@ -10,19 +10,22 @@ it('honors robots groups, wildcard paths, allow exceptions and crawl delays', ()
   expect(robotsAllows('User-agent: *\nDisallow: /*?secret=*', 'https://example.org/schedule?secret=yes')).toBe(false)
   expect(robotsAllows('User-agent: *\nDisallow: /\nUser-agent: SilboScheduleWatch\nAllow: /schedule$', source.url)).toBe(true)
   expect(robotsAllows('User-agent: *\nCrawl-delay: 30', source.url)).toBe(false)
+  expect(robotsAllows('User-agent: *\nDisallow: /\nUser-agent:\nAllow: /', source.url)).toBe(false)
+  expect(robotsAllows('User-agent: Silbo\nAllow: /schedule\nUser-agent: SilboScheduleWatch\nDisallow: /', source.url)).toBe(false)
 })
 
 it('rejects private URLs, duplicate entries and excessive frequency', () => {
-  expect(() => validateRegistry({ sources: [{ ...source, url: 'http://127.0.0.1/' }] })).toThrow('HTTPS')
+  expect(() => validateRegistry({ sources: [{ ...source, url: 'https://127.0.0.1/' }] })).toThrow('HTTPS')
+  expect(() => validateRegistry({ sources: [{ ...source, url: 'https://localhost/' }] })).toThrow('HTTPS')
   expect(() => validateRegistry({ sources: [source, source] })).toThrow('Duplicate')
   expect(() => validateRegistry({ sources: [{ ...source, monitor: { cadenceHours: 1 } }] })).toThrow('weekly')
+  expect(() => validateRegistry({ sources: [{ ...source, monitor: { cadenceHours: 'weekly' } }] })).toThrow('weekly')
 })
 
 it('retains conditional validators and does not recheck before its interval', async () => {
   const state = { version: 1, sources: {}, hosts: {} }
-  const requests: RequestInit[] = []
   const fetcher = async (url: string, init: RequestInit) => {
-    requests.push(init)
+    expect(init.redirect).toBe('manual')
     return url.endsWith('robots.txt') ? new Response('User-agent: *\nAllow: /') : new Response('Fixtures', { headers: { 'content-type': 'text/html', etag: 'v1' } })
   }
   const first = await watchSources(registry, state, { now, fetcher })
@@ -59,4 +62,15 @@ it('enforces the daily request cap across repeated runs and resets on the next U
   expect((await watchSources(many, state, { now, fetcher })).requests).toBe(24)
   expect((await watchSources(many, state, { now: now + 3600_000, fetcher })).requests).toBe(0)
   expect((await watchSources(many, state, { now: now + 86400_000, fetcher })).requests).toBe(6)
+})
+
+it('applies robots Retry-After to the host and rejects a corrupt retained budget before HTTP', async () => {
+  let calls = 0
+  const fetcher = async () => { calls++; return new Response(null, { status: 429, headers: { 'retry-after': '1814400' } }) }
+  const state = { version: 1 }
+  const report = await watchSources(registry, state, { now, fetcher })
+  expect(report.requests).toBe(1)
+  expect(Date.parse(report.checks[0].nextCheckAt)).toBe(now + 21 * 86400_000)
+  await expect(watchSources(registry, { version: 1, daily: { day: 'invalid', requests: -1 } }, { now, fetcher })).rejects.toThrow('retained request counter')
+  expect(calls).toBe(1)
 })

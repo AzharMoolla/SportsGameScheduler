@@ -7,7 +7,7 @@ import { buildAnnouncementCaptions, buildRoundupCaptions } from './captions.mjs'
 import { BotLedger, evaluateCandidates } from './detector.mjs'
 import { renderAnnouncementCard, renderRoundupCard } from './graphics.mjs'
 import { PostizClient, PostizError } from './postiz-client.mjs'
-import { BufferClient, BufferError, SILBO_BUFFER_LIMITS, BUFFER_DESTINATIONS } from './buffer-client.mjs'
+import { BufferClient, BufferError, SILBO_BUFFER_LIMITS, bufferLedgerFile } from './buffer-client.mjs'
 import { formatRoundupWindowLabel, selectRoundupEvents, roundupRows, roundupFingerprint } from './roundups.mjs'
 import { isUnconfirmedMidnightPlaceholder } from '../../supabase/functions/_shared/thesportsdb-time.ts'
 
@@ -42,7 +42,8 @@ function parseArgs(argv) {
     limit: 3,
     lookbackHours: 24,
     outDir: path.join(root, '.cache', 'media-bot', 'out'),
-    stateFile: path.resolve(root, process.env.SILBO_BOT_LEDGER_PATH ?? '.cache/media-bot/ledger.json'),
+    stateFile: path.resolve(root, process.env.SILBO_BOT_LEDGER_PATH ?? (process.env.SILBO_BOT_PROVIDER === 'buffer'
+      ? bufferLedgerFile() : '.cache/media-bot/ledger.json')),
   }
   for (const arg of argv) {
     if (arg === '--dry-run') opts.publishMode = 'dry-run'
@@ -59,14 +60,8 @@ function parseArgs(argv) {
   return opts
 }
 
-function resolvePublishingTargets(captions) {
-  if (process.env.SILBO_BOT_PROVIDER === 'buffer') {
-    const platform = process.env.SILBO_BUFFER_PLATFORM ?? 'x'
-    const destination = BUFFER_DESTINATIONS[platform]
-    if (!destination) throw new Error('Unsupported Silbo Buffer destination')
-    const channelId = process.env[destination.channelEnv]
-    return channelId ? [{ platform, integrationId: channelId, content: captions[platform] }] : []
-  }
+function resolvePublishingTargets(captions, publisher) {
+  if (publisher instanceof BufferClient) return publisher.resolveTargets(captions)
   const targets = []
   if (process.env.POSTIZ_X_INTEGRATION_ID) {
     targets.push({ platform: 'x', integrationId: process.env.POSTIZ_X_INTEGRATION_ID, content: captions.x })
@@ -314,7 +309,7 @@ async function runUnlocked(argv) {
       { period: opts.mode, windowLabel, events: selected },
       { format: cardFormat, rootDir: root, outputPath: pngPath },
     )
-    const targets = resolvePublishingTargets(captions)
+    const targets = resolvePublishingTargets(captions, publisher)
     const candidate = {
       fingerprint: roundupFingerprint(opts.mode),
       kind: `roundup_${opts.mode}`,
@@ -363,7 +358,8 @@ async function runUnlocked(argv) {
 
   const outputs = []
   for (const candidate of queue) {
-    const targets = resolvePublishingTargets(buildAnnouncementCaptions(candidate))
+    const captions = buildAnnouncementCaptions(candidate)
+    const targets = resolvePublishingTargets(captions, publisher)
     const gate = targets.map(target => ledger.canPublish(candidate.event.sportKey, { platform: target.platform, estimatedCostUsd: 0 })).find(result => !result.allowed) ?? { allowed: true }
     if (ledger.hasFingerprint(candidate.fingerprint)) continue
     if (!gate.allowed && opts.publishMode !== 'dry-run') {
@@ -371,7 +367,6 @@ async function runUnlocked(argv) {
       continue
     }
 
-    const captions = buildAnnouncementCaptions(candidate)
     const slug = String(candidate.event.title)
       .toLowerCase()
       .replace(/[^a-z0-9]+/g, '-')
@@ -385,7 +380,6 @@ async function runUnlocked(argv) {
     })
 
     try {
-      const targets = resolvePublishingTargets(captions)
       const publishResult = await publisher.publishMultiPlatform({
         targets,
         pngBuffer: rendered.buffer,
