@@ -1,0 +1,1553 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-13",
+  "purpose": "Master destination register; inclusion is not complete competition coverage or ingestion permission.",
+  "supportedOrPlannedSports": [
+    "soccer",
+    "basketball",
+    "american_football",
+    "hockey",
+    "tennis",
+    "golf",
+    "motorsport",
+    "combat_sports",
+    "athletics",
+    "olympic_sports",
+    "baseball",
+    "cricket",
+    "rugby",
+    "volleyball",
+    "handball",
+    "cycling",
+    "snooker",
+    "darts",
+    "badminton",
+    "table_tennis",
+    "squash",
+    "netball",
+    "field_hockey",
+    "water_polo",
+    "lacrosse",
+    "softball",
+    "esports"
+  ],
+  "sources": [
+    {
+      "id": "src_2d3a94835162",
+      "name": "English Premier League",
+      "url": "https://pl.ecal.com/",
+      "sports": [
+        "soccer"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "calendar_landing",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/data/ics-calendar-candidates.json",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_2cea5eb6a86f",
+      "name": "Arsenal",
+      "url": "https://www.arsenal.com/calendar",
+      "sports": [
+        "soccer"
+      ],
+      "scope": "team",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "calendar_landing",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/data/ics-calendar-candidates.json",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_c16d2823e69a",
+      "name": "Liverpool FC",
+      "url": "https://liverpoolfc.ecal.com/",
+      "sports": [
+        "soccer"
+      ],
+      "scope": "team",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "calendar_landing",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/data/ics-calendar-candidates.json",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_01d0f66cf1bd",
+      "name": "NBA",
+      "url": "https://nba.ecal.com/",
+      "sports": [
+        "basketball"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "calendar_landing",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/data/ics-calendar-candidates.json",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_d8e01798f66a",
+      "name": "Boston Celtics",
+      "url": "https://www.nba.com/celtics/schedule/download",
+      "sports": [
+        "basketball"
+      ],
+      "scope": "team",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "calendar_landing",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/data/ics-calendar-candidates.json",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_7f02dbe891d5",
+      "name": "MLB",
+      "url": "https://mlb.ecal.com/",
+      "sports": [
+        "baseball"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "calendar_landing",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/data/ics-calendar-candidates.json",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_78635e458dbc",
+      "name": "MLB team-by-team schedules",
+      "url": "https://www.mlb.com/schedule/team-by-team",
+      "sports": [
+        "baseball"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "calendar_landing",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/data/ics-calendar-candidates.json",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_37cfdfb0ae44",
+      "name": "NFL",
+      "url": "https://www.patriots.com/schedule/schedule-sync",
+      "sports": [
+        "american_football"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "calendar_landing",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/data/ics-calendar-candidates.json",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_8444b076e17c",
+      "name": "NHL",
+      "url": "https://nhl.ecal.com/",
+      "sports": [
+        "hockey"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "calendar_landing",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/data/ics-calendar-candidates.json",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_5a3b0e609450",
+      "name": "NHL team schedule pages",
+      "url": "https://www.nhl.com/devils/team/schedule/download-print-sync",
+      "sports": [
+        "hockey"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "calendar_landing",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/data/ics-calendar-candidates.json",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_44878383c03f",
+      "name": "Formula 1",
+      "url": "https://calendar.formula1.com/",
+      "sports": [
+        "motorsport"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "calendar_landing",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/data/ics-calendar-candidates.json",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_396ea5912523",
+      "name": "World Athletics Calendar",
+      "url": "https://worldathletics.org/competition/calendar-results",
+      "sports": [
+        "athletics"
+      ],
+      "scope": "catalog",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "reference",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/data/bridge-provider-candidates.json",
+      "monitor": {
+        "enabled": false,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_f91c0ce00a9c",
+      "name": "OpenTrack",
+      "url": "https://opentrack.run/",
+      "sports": [
+        "athletics"
+      ],
+      "scope": "catalog",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "reference",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/data/bridge-provider-candidates.json",
+      "monitor": {
+        "enabled": false,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_a76f3939c2a4",
+      "name": "TFRRS",
+      "url": "https://www.tfrrs.org/",
+      "sports": [
+        "athletics",
+        "cross_country"
+      ],
+      "scope": "catalog",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "reference",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/data/bridge-provider-candidates.json",
+      "monitor": {
+        "enabled": false,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_99512e40b4b9",
+      "name": "snooker.org API",
+      "url": "https://api.snooker.org/",
+      "sports": [
+        "snooker"
+      ],
+      "scope": "catalog",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "reference",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/data/bridge-provider-candidates.json",
+      "monitor": {
+        "enabled": false,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_0a07be6a9077",
+      "name": "Cricsheet",
+      "url": "https://cricsheet.org/",
+      "sports": [
+        "cricket"
+      ],
+      "scope": "catalog",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "reference",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/data/bridge-provider-candidates.json",
+      "monitor": {
+        "enabled": false,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_9fce21669152",
+      "name": "openfootball / football.db",
+      "url": "https://github.com/openfootball",
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "reference",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/data/bridge-provider-candidates.json",
+      "monitor": {
+        "enabled": false,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_0967b3976ea5",
+      "name": "rugby-data-api",
+      "url": "https://github.com/punkstar/rugby-data-api",
+      "sports": [
+        "rugby"
+      ],
+      "scope": "catalog",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "reference",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/data/bridge-provider-candidates.json",
+      "monitor": {
+        "enabled": false,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_dc2e8436c43f",
+      "name": "SportsDataverse",
+      "url": "https://www.sportsdataverse.org/",
+      "sports": [
+        "american_football",
+        "basketball",
+        "baseball",
+        "hockey",
+        "college_sports"
+      ],
+      "scope": "catalog",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "reference",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/data/bridge-provider-candidates.json",
+      "monitor": {
+        "enabled": false,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_b8343efa2dc8",
+      "name": "API-Sports MMA",
+      "url": "https://api-sports.io/documentation/mma/v1",
+      "sports": [
+        "combat_sports"
+      ],
+      "scope": "catalog",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "reference",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/data/bridge-provider-candidates.json",
+      "monitor": {
+        "enabled": false,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_c91a08cb2b39",
+      "name": "TheSportsDB",
+      "url": "https://www.thesportsdb.com/",
+      "sports": [
+        "all_supported"
+      ],
+      "scope": "catalog",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "reference",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/data/bridge-provider-candidates.json",
+      "monitor": {
+        "enabled": false,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_2bc082b9185d",
+      "name": "ICC official ECAL fixture list",
+      "url": "https://icc.ecal.com/",
+      "sports": [
+        "cricket"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_81522844049e",
+      "name": "Six Nations official ECAL calendar",
+      "url": "https://sixnationsrugby.ecal.com/",
+      "sports": [
+        "rugby"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_5275c1f58a77",
+      "name": "Six Nations article confirming ECAL sync across competitions",
+      "url": "https://www.sixnationsrugby.com/en/m6n/news/dont-miss-a-moment-add-fixtures-to-your-calendar",
+      "sports": [
+        "rugby"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "reference",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": false,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_a77c60a9b83d",
+      "name": "Volleyball World/VBTV ECAL support",
+      "url": "https://support.volleyballworld.com/hc/en-us/articles/25650979049628-What-is-ECAL",
+      "sports": [
+        "volleyball"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "reference",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": false,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_8b6eb51005ca",
+      "name": "Volleyball World calendar",
+      "url": "https://calendar.volleyballworld.com/",
+      "sports": [
+        "volleyball"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_3e4f4e337963",
+      "name": "PDC ECAL launch note",
+      "url": "https://ecal.com/pdc-launches-ecalendar/",
+      "sports": [
+        "darts"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "reference",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": false,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_da21df61c392",
+      "name": "PDC official calendar",
+      "url": "https://www.pdc.tv/calendar/",
+      "sports": [
+        "darts"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_277bfa098099",
+      "name": "WST calendar download note",
+      "url": "https://www.wst.tv/news/2025/october/06/download-our-calendar-to-your-device/",
+      "sports": [
+        "snooker"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "reference",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": false,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_9e2273ddeddc",
+      "name": "CalenGoo/Snooker.org iCalendar",
+      "url": "https://calengoo.de/snooker/snooker.html",
+      "sports": [
+        "snooker"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_12ece7dd12c7",
+      "name": "RugbyFixture free iCalendar feeds",
+      "url": "https://www.rugbyfixture.com/",
+      "sports": [
+        "rugby"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_35703e1687da",
+      "name": "Six Nations RugbyFixture feed page",
+      "url": "https://www.rugbyfixture.com/league/six-nations",
+      "sports": [
+        "rugby"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_7aece2b2a7e3",
+      "name": "BWF World Tour calendar",
+      "url": "https://bwfworldtour.bwfbadminton.com/calendar/",
+      "sports": [
+        "badminton"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_c1918601552a",
+      "name": "BWF corporate calendar",
+      "url": "https://corporate.bwfbadminton.com/events/calendar/",
+      "sports": [
+        "badminton"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_397ead277b3e",
+      "name": "World Table Tennis events",
+      "url": "https://www.worldtabletennis.com/eventslist",
+      "sports": [
+        "table_tennis"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_7070e333f5a4",
+      "name": "World Table Tennis calendar",
+      "url": "https://www.worldtabletennis.com/events_calendar",
+      "sports": [
+        "table_tennis"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_14a78f029e38",
+      "name": "ITTF tournaments",
+      "url": "https://www.ittf.com/tournaments/",
+      "sports": [
+        "table_tennis"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_48819e5e65e8",
+      "name": "PSA Squash Tour tournaments",
+      "url": "https://www.psasquashtour.com/tournaments/",
+      "sports": [
+        "squash"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_4f4b5c426a97",
+      "name": "SquashTV schedule",
+      "url": "https://www.squash.tv/schedule/",
+      "sports": [
+        "squash"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_228bd7aaebfa",
+      "name": "Netball Super League fixtures/results",
+      "url": "https://www.netballsl.com/fixtures-and-results/",
+      "sports": [
+        "netball"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_ab8119a6a1ee",
+      "name": "Netball Australia fixtures",
+      "url": "https://netball.com.au/fixture",
+      "sports": [
+        "netball"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_37f9bb4055ad",
+      "name": "FIH Pro League schedule",
+      "url": "https://www.fih.hockey/events/fih-pro-league/schedule-fixtures-results",
+      "sports": [
+        "field_hockey"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_20e5cd6a53fd",
+      "name": "World Aquatics water polo calendar",
+      "url": "https://www.worldaquatics.com/water-polo/calendar",
+      "sports": [
+        "water_polo"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_059cd03e1e7a",
+      "name": "Premier Lacrosse League schedule",
+      "url": "https://premierlacrosseleague.com/schedule",
+      "sports": [
+        "lacrosse"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_768d0b45e2ab",
+      "name": "World Lacrosse events",
+      "url": "https://worldlacrosse.sport/events/",
+      "sports": [
+        "lacrosse"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_dd35e234afc0",
+      "name": "AUSL schedule",
+      "url": "https://theausl.com/schedule/",
+      "sports": [
+        "softball"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_86d7f2bd6312",
+      "name": "AU/AUX Softball schedule",
+      "url": "https://auprosports.com/aux-softball/schedule/",
+      "sports": [
+        "softball"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_0594839be784",
+      "name": "WBSC softball events",
+      "url": "https://www.wbsc.org/en/disciplines/softball",
+      "sports": [
+        "softball"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_b6c178280dbf",
+      "name": "Riot official esports data",
+      "url": "https://riotesportsdata.com/en-us/",
+      "sports": [
+        "esports"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_ab36f2b18c37",
+      "name": "HLTV Counter-Strike events",
+      "url": "https://www.hltv.org/events",
+      "sports": [
+        "esports"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_e0a4ba4641f1",
+      "name": "Liquipedia API",
+      "url": "https://liquipedia.net/api",
+      "sports": [
+        "esports"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "reference",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": false,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_bc38c56081e9",
+      "name": "OpenF1 API docs",
+      "url": "https://openf1.org/docs/",
+      "sports": [
+        "motorsport"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "reference",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": false,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_9ee97d315554",
+      "name": "SportsDataIO MMA/UFC API",
+      "url": "https://sportsdata.io/mma-ufc-api",
+      "sports": [
+        "combat_sports"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "reference",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": false,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_ba06bb47f89f",
+      "name": "SportsDataIO MMA workflow guide",
+      "url": "https://sportsdata.io/developers/workflow-guide/mma",
+      "sports": [
+        "combat_sports"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "reference",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": false,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_8601961dc66d",
+      "name": "Sportradar MMA marketplace",
+      "url": "https://marketplace.sportradar.com/products/652fc88991cb7d6acdef2532",
+      "sports": [
+        "combat_sports"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_c162c2ceda44",
+      "name": "The Odds API MMA/UFC odds",
+      "url": "https://the-odds-api.com/sports/mma-ufc-odds.html",
+      "sports": [
+        "combat_sports"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "reference",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "docs/other-sports-source-map.md",
+      "monitor": {
+        "enabled": false,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_b8e8405ffdd7",
+      "name": "WTA tournament calendar",
+      "url": "https://www.wtatennis.com/tournaments?status=all&year=2027",
+      "sports": [
+        "tennis"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "primary",
+      "format": "schedule_page",
+      "ingestionStatus": "active_date_calendar",
+      "rightsStatus": "existing_factual_date_adapter",
+      "evidence": "Official page checked 2026-12-13",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 20
+    },
+    {
+      "id": "src_ef742f074ca5",
+      "name": "Australian summer tennis",
+      "url": "https://ausopen.com/articles/news/australian-summer-tennis-calendar-locked-2027",
+      "sports": [
+        "tennis"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "primary",
+      "format": "schedule_page",
+      "ingestionStatus": "active_date_calendar",
+      "rightsStatus": "existing_factual_date_adapter",
+      "evidence": "Official page checked 2026-12-13",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 20
+    },
+    {
+      "id": "src_daef93fbf365",
+      "name": "Diamond League",
+      "url": "https://www.diamondleague.com/calendar/",
+      "sports": [
+        "athletics"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "primary",
+      "format": "schedule_page",
+      "ingestionStatus": "active_date_calendar",
+      "rightsStatus": "existing_factual_date_adapter",
+      "evidence": "Official page checked 2026-12-13",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 20
+    },
+    {
+      "id": "src_a4e570d79280",
+      "name": "World Athletics Indoor Tour",
+      "url": "https://worldathletics.org/competitions/world-athletics-indoor-tour",
+      "sports": [
+        "athletics"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "primary",
+      "format": "schedule_page",
+      "ingestionStatus": "active_date_calendar",
+      "rightsStatus": "existing_factual_date_adapter",
+      "evidence": "Official page checked 2026-12-13",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 20
+    },
+    {
+      "id": "src_1d7f4d716c37",
+      "name": "Basketligaen schedule",
+      "url": "https://www.basketligaen.dk/game-schedule",
+      "sports": [
+        "basketball"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "Official page checked 2026-12-13",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 10
+    },
+    {
+      "id": "src_13e5826b380a",
+      "name": "Basketligaen official calendar",
+      "url": "https://basketligaen.ecal.com/",
+      "sports": [
+        "basketball"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "Official page checked 2026-12-13",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 10
+    },
+    {
+      "id": "src_e12a58ef5cec",
+      "name": "Metal Ligaen official season schedule",
+      "url": "https://metalligaen.dk/nyheder/metal-ligaen-2026-27-her-er-forste-udgave-af-kampprogrammet/",
+      "sports": [
+        "hockey"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "Official page checked 2026-12-13",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 10
+    },
+    {
+      "id": "src_e546a856cf0d",
+      "name": "Rodovre Mighty Bulls schedule/calendar",
+      "url": "https://mightybulls.dk/kampe/metal-ligaen-2026-27/",
+      "sports": [
+        "hockey"
+      ],
+      "scope": "team",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "Official page checked 2026-12-13",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 10
+    },
+    {
+      "id": "src_08c589c4c50f",
+      "name": "Swiss National League schedule/calendar",
+      "url": "https://www.nationalleague.ch/page/modus-spielplan",
+      "sports": [
+        "hockey"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "Official page checked 2026-12-13",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 10
+    },
+    {
+      "id": "src_2189875189f8",
+      "name": "SC Bern official calendar",
+      "url": "https://www.scb.ch/national-league/saison/spielplan/",
+      "sports": [
+        "hockey"
+      ],
+      "scope": "team",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "Official page checked 2026-12-13",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 10
+    },
+    {
+      "id": "src_b355e786cd43",
+      "name": "German ProA and ProB official schedule release",
+      "url": "https://www.2basketballbundesliga.de/spielplan-2026-27-der-barmer-2-basketball-bundesliga-veroeffentlicht/",
+      "sports": [
+        "basketball"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "Official page checked 2026-12-13",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 10
+    },
+    {
+      "id": "src_927343c063fb",
+      "name": "Alps Hockey League season framework",
+      "url": "https://www.alps.hockey/images/downloads/AlpsHL2627_Setting_Schedule.pdf",
+      "sports": [
+        "hockey"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "Official page checked 2026-12-13",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 10
+    },
+    {
+      "id": "src_c0a856512415",
+      "name": "PGA Tour schedule",
+      "url": "https://www.pgatour.com/schedule",
+      "sports": [
+        "golf"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "Official destination checked 2026-12-13",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_1a7d90496e0e",
+      "name": "EHF calendar",
+      "url": "https://www.eurohandball.com/en/calendar/",
+      "sports": [
+        "handball"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "Official destination checked 2026-12-13",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_387d0e1540e0",
+      "name": "UCI road calendar",
+      "url": "https://www.uci.org/calendar/road/2ruOnavHX0dMGTCRozdYAU?tab=calendar-upcoming",
+      "sports": [
+        "cycling"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "Official destination checked 2026-12-13",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    },
+    {
+      "id": "src_6529b2b13d3a",
+      "name": "LA28 official schedule directory",
+      "url": "https://la28.org/en/games-plan.html",
+      "sports": [
+        "olympic_sports"
+      ],
+      "scope": "competition",
+      "competitionIds": [],
+      "teamIds": [],
+      "role": "backup_candidate",
+      "format": "schedule_page",
+      "ingestionStatus": "review_required",
+      "rightsStatus": "review_required",
+      "evidence": "Official destination checked 2026-12-13",
+      "monitor": {
+        "enabled": true,
+        "cadenceHours": 168
+      },
+      "priority": 50
+    }
+  ]
+}

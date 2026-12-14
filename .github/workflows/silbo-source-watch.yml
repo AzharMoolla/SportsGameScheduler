@@ -1,0 +1,50 @@
+name: Silbo schedule source watch
+on:
+  workflow_dispatch:
+    inputs:
+      initialize:
+        description: Initialize only after confirming no retained crawler state exists
+        type: boolean
+        default: false
+  schedule:
+    - cron: '47 9 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: silbo-source-watch
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/cache/restore@v4
+        id: state
+        with:
+          path: .cache/source-watch/state.json
+          key: silbo-source-watch-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: silbo-source-watch-
+      - name: Check only due registered public destinations
+        env:
+          INITIALIZE: ${{ github.event_name == 'workflow_dispatch' && inputs.initialize || 'false' }}
+        run: |
+          if [ "$INITIALIZE" = true ]; then
+            node scripts/operations/source-watch.mjs --initialize
+          else
+            node scripts/operations/source-watch.mjs
+          fi
+      - uses: actions/cache/save@v4
+        if: always() && hashFiles('.cache/source-watch/state.json') != ''
+        with:
+          path: .cache/source-watch/state.json
+          key: silbo-source-watch-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: source-watch-${{ github.run_id }}
+          retention-days: 30
+          path: .cache/source-watch/latest.*

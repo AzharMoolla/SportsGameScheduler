@@ -40,7 +40,6 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npm run data:health
       - name: Verify the dedicated Silbo Buffer account
         if: github.event_name != 'workflow_dispatch' || inputs.mode == 'draft'
         id: buffer
@@ -51,6 +50,7 @@ jobs:
           SILBO_BUFFER_BLUESKY_CHANNEL_ID: ${{ vars.SILBO_BUFFER_BLUESKY_CHANNEL_ID }}
           SILBO_BUFFER_KEY_EXPIRES_AT: ${{ vars.SILBO_BUFFER_KEY_EXPIRES_AT }}
         run: node scripts/media-bot/buffer-account.mjs
+      - run: npm run data:health
       - uses: actions/cache/restore@v4
         id: ledger
         with:
