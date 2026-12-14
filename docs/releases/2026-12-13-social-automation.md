@@ -1,5 +1,9 @@
 # Programme social automation
 
+## X feed crop correction
+
+Owner confirmed X also crops two landscape cards into narrow side-by-side tiles. Scheduled daily X now uses the same single1080x1350 portrait as Bluesky, retaining all seven selected fixtures and their complete alt text. Workflow sourceeda5790 is pushed main/branch; no site deployment is required.32 focused renderer/caption/delivery tests passed, and the fresh local dry-run produced a visually checked complete one-page seven-fixture image. Hosted X dry-run49215327591 verifies the actual scheduled path without publishing again. Today's already-published two-image post is unchanged; the durable delivery ledger is preserved.
+
 ## Final X activation — 13 December 2026 Toronto / 14 December UTC
 
 The owner completed managing-account authentication. X settings confirmed Managing account connected, and the public @SilboSports profile/post display Automated by @KingKvmquat. SILBO_X_AUTOMATION_READY=true now enables X alongside Bluesky in the existing daily13:23UTC schedule (08:23 Toronto winter/09:23 summer).
