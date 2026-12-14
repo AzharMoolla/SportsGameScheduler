@@ -1,5 +1,11 @@
 # Programme social automation
 
+## Final X activation — 13 December 2026 Toronto / 14 December UTC
+
+The owner completed managing-account authentication. X settings confirmed Managing account connected, and the public @SilboSports profile/post display Automated by @KingKvmquat. SILBO_X_AUTOMATION_READY=true now enables X alongside Bluesky in the existing daily13:23UTC schedule (08:23 Toronto winter/09:23 summer).
+
+Live X-only run49215024991 succeeded with existing dedicated Buffer credentials, passing account identity and data/crawl health before rendering/delivery. Durable state confirms public:roundup:daily:2026-12-13, Buffer6b1f759ebee0e9daae216920, deliveryStatus sent. Public post: https://x.com/SilboSports/status/2132337449489584175 . Browser acceptance verified the automation label, spaced caption with two sport emojis, clickable site CTA, and both complete Programme images with individual alt text. No ledger reset, new credential, paid API purchase or Bluesky repost. Existing cross-process reservation/reconciliation and quota guards remain in force. This supersedes earlier X-gated statements below and in the operational handoff.
+
 Owner delivered the Design Workshop kit and requested continued implementation of automated marketing. Kit commit61870bf was cherry-picked as e450f76, preserving design ownership. No site UI changes. The renderer is now a small adapter for the supplied Programme kit. It retains all selected fixtures, paginates landscape lists at four rows, passes up to four complete images in one post, and creates alt text from each actual page. Tournament shells/date-only starts remain explicit; cancellations do not display obsolete kickoff times. Attribution-required portraits remain unused until a complete credit treatment exists. No invented crests or unlicensed media fallback.
 
 ## Durable delivery

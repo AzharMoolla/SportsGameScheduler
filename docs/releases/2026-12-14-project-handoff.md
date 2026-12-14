@@ -1,5 +1,7 @@
 # Silbo operational handoff — 14 December 2026 UTC
 
+Follow-up: X manager label is now verified publicly and X publishing is enabled. Live run49215024991 succeeded; https://x.com/SilboSports/status/2132337449489584175 is verified with text, both images, alt text and site link. This supersedes X-pending statements below. Both platforms use the existing daily13:23UTC schedule. See the social-automation release for receipts.
+
 Subscriptions remain live at US$5/month or US$25/year. Existing live checkout, portal, Google linking, webhook, email and real Windows push/correct-event acceptance remain valid. No additional charge was made for Discord. Public beta coverage limits remain visible.
 
 ## Live release
