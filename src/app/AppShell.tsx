@@ -128,7 +128,7 @@ function MobileNav({ locale }: { locale?: string | null }) {
   return (
     <nav
       aria-label="Primary mobile navigation"
-      className="fixed inset-x-3 bottom-[calc(env(safe-area-inset-bottom)+0.65rem)] z-40 rounded-2xl border border-primary/15 bg-surface/98 px-2 py-2 shadow-[0_-8px_22px_rgba(0,0,0,0.24)] lg:hidden"
+      className="programme-dock fixed inset-x-3 bottom-[calc(env(safe-area-inset-bottom)+0.65rem)] z-40 rounded-2xl border border-primary/15 bg-surface/98 px-2 py-2 shadow-[0_-8px_22px_rgba(0,0,0,0.24)] lg:hidden"
     >
       <div className="mx-auto flex max-w-[21.5rem] items-center justify-between gap-1">
         {mobileNavItems.map(({ to, labelKey, mobileLabelKey, icon: Icon }) => (
@@ -140,7 +140,7 @@ function MobileNav({ locale }: { locale?: string | null }) {
             className={({ isActive }) =>
               `group relative flex h-11 min-w-11 items-center justify-center gap-1.5 rounded-xl px-2 text-[10px] font-bold leading-none transition-colors ${
                 isActive
-                  ? 'min-w-[4.85rem] bg-primary text-void shadow-[0_-1px_12px_color-mix(in_srgb,var(--mp-primary)_16%,transparent)]'
+                  ? 'min-w-[4.85rem] text-primary'
                   : 'text-muted hover:bg-primary/10 hover:text-primary'
               }`
             }
@@ -169,12 +169,7 @@ function BrandBlock() {
       className="group flex min-w-0 justify-self-start items-center gap-2 rounded-xl px-1 py-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:gap-3"
     >
       <span className="flex h-10 w-12 shrink-0 items-center justify-center sm:h-14 sm:w-[4.75rem]">
-        <span className="sm:hidden">
-          <SilboBrandMark size={54} color="var(--mp-primary)" />
-        </span>
-        <span className="hidden sm:block">
-          <SilboBrandMark size={70} color="var(--mp-primary)" />
-        </span>
+        <SilboBrandMark size={56} />
       </span>
       <span className="min-w-0 max-[519px]:hidden">
         <span className="neon-text block whitespace-nowrap font-display text-[1rem] leading-none tracking-wide min-[390px]:text-lg sm:text-2xl">

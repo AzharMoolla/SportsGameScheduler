@@ -1,13 +1,14 @@
 import { ArrowLeft, ArrowRight, CalendarPlus, Star } from 'lucide-react'
 import { Link, useParams } from 'react-router-dom'
 import { useAppState } from '../app/state-context'
-import { Button, EmptyState, Panel } from '../components/ui'
+import { LinkButton, Button, EmptyState, Panel } from '../components/ui'
 import { useCompetitor, useLeague, type LiveEvent } from '../data/liveSport'
 import { getSportGuide } from '../content/sportGuides'
 import { sportRoutes } from '../domain/sports'
-import { sportEmoji } from '../lib/ics'
+import { ProgrammeArt } from '../components/ProgrammeArt'
 import { useDocumentMeta } from '../lib/seo'
-import { formatLongDate, formatTime } from '../lib/time'
+import { eventWhen } from '../lib/eventWhen'
+import { t } from '../lib/i18n'
 
 // Route segment for a sport hub from its canonical key, so an entity page can link "up" to its sport.
 function sportRouteFor(sportKey: string | null): string | null {
@@ -62,14 +63,12 @@ function UpcomingEvents({ events, sportKey }: { events: LiveEvent[]; sportKey: s
         <li key={e.id}>
           <Link
             to={`/events/${e.id}`}
-            className="flex items-center gap-3 rounded-lg bg-page/60 px-3 py-2 hover:bg-primary/10 max-sm:flex-wrap"
+            className="entity-fixture"
           >
-            <span className="text-lg leading-none">{sportEmoji(e.sportKey ?? sportKey)}</span>
-            <span className="min-w-0 flex-1 truncate text-sm font-semibold">{e.title}</span>
-            <span className="shrink-0 font-mono text-xs text-muted max-sm:ml-8 max-sm:w-[calc(100%-2rem)] max-sm:shrink max-sm:whitespace-normal">
-              {e.startsAt
-                ? `${formatLongDate(e.startsAt, prefs.timezone, { locale: prefs.locale, hour12: prefs.hour12 ?? undefined })} ${formatTime(e.startsAt, prefs.timezone, { locale: prefs.locale, hour12: prefs.hour12 ?? undefined })}`
-                : 'TBD'}
+            <ProgrammeArt sportKey={sportRouteFor(e.sportKey ?? sportKey) ?? "custom"} />
+            <span className="min-w-0 text-sm font-semibold">{e.title}</span>
+            <span className="text-sm text-muted">
+              {eventWhen(e, prefs.timezone, { locale: prefs.locale, hour12: prefs.hour12 ?? undefined }, t('event.timeTbd', undefined, prefs.locale))}
             </span>
             <ArrowRight size={15} className="shrink-0 text-muted" />
           </Link>
@@ -100,7 +99,7 @@ export function LeaguePage() {
   if (!league) {
     return (
       <EmptyState title="League not found" body="This league isn't in the catalog yet.">
-        <Link to="/explore"><Button variant="ghost">Back to Explore</Button></Link>
+        <LinkButton to="/explore" variant="ghost">Back to Explore</LinkButton>
       </EmptyState>
     )
   }
@@ -111,15 +110,16 @@ export function LeaguePage() {
       <Link to="/explore" className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-primary">
         <ArrowLeft size={15} /> Explore
       </Link>
-      <Panel className="flex items-start justify-between gap-3">
+      <Panel className="entity-heading flex flex-wrap items-center justify-between gap-3">
         <div className="min-w-0">
           <p className="font-mono text-[11px] uppercase tracking-wide text-muted">
-            {sportEmoji(league.sportKey)} League{league.country ? ` · ${league.country}` : ''}
+            League{league.country ? ` · ${league.country}` : ''}
           </p>
           <h1 className="text-2xl font-extrabold text-primary">{league.name}</h1>
           <p className="mt-1 text-sm text-muted">{events.length} upcoming · times in {prefs.timezone}</p>
         </div>
         <Button
+          aria-pressed={following}
           variant={following ? 'subtle' : 'solid'}
           onClick={() => toggleFollow({ targetType: 'league', targetId: league.id, intent: 'watch' })}
         >
@@ -154,7 +154,7 @@ export function TeamPage() {
     if (error) return <EmptyState title="Could not refresh this schedule" body={error} />
     return (
       <EmptyState title="Not found" body="This team or player isn't in the catalog yet.">
-        <Link to="/explore"><Button variant="ghost">Back to Explore</Button></Link>
+        <LinkButton to="/explore" variant="ghost">Back to Explore</LinkButton>
       </EmptyState>
     )
   }
@@ -165,10 +165,10 @@ export function TeamPage() {
       <Link to="/explore" className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-primary">
         <ArrowLeft size={15} /> Explore
       </Link>
-      <Panel className="flex items-start justify-between gap-3">
+      <Panel className="entity-heading flex flex-wrap items-center justify-between gap-3">
         <div className="min-w-0">
           <p className="font-mono text-[11px] uppercase tracking-wide text-muted">
-            {sportEmoji(competitor.sportKey)} {competitor.kind === 'person' ? 'Player' : 'Team'}
+            {competitor.kind === 'person' ? 'Player' : 'Team'}
             {competitor.country ? ` · ${competitor.country}` : ''}
           </p>
           {competitor.logoUrl && <img src={competitor.logoUrl} alt={`${competitor.name} portrait`} loading="lazy" className="mb-3 h-24 w-24 rounded-lg object-cover" />}
@@ -176,6 +176,7 @@ export function TeamPage() {
           <p className="mt-1 text-sm text-muted">{events.length} upcoming · times in {prefs.timezone}</p>
         </div>
         <Button
+          aria-pressed={following}
           variant={following ? 'subtle' : 'solid'}
           onClick={() => toggleFollow({ targetType: 'competitor', targetId: competitor.id, intent: 'watch' })}
         >

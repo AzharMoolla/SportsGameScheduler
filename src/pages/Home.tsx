@@ -73,7 +73,7 @@ export function HomePage() {
           <p className="mt-5 max-w-xl text-base leading-relaxed text-ink/75">{t('home.body', undefined, prefs.locale)}</p>
           <div className="home-search mt-5">
             <GlobalSearch actionLabel="Search" placeholder={t('home.searchPlaceholder', undefined, prefs.locale)} />
-            <Link to="/explore" className="mt-2 inline-flex min-h-11 items-center gap-2 font-bold text-primary">{t('home.exploreSports', undefined, prefs.locale)} <ArrowRight size={17} aria-hidden="true" /></Link>
+            <Link to="/explore" className="browse-link my-2 inline-flex min-h-11 items-center gap-2 font-bold text-primary">{t('home.exploreSports', undefined, prefs.locale)} <ArrowRight size={17} aria-hidden="true" /></Link>
             <nav className="flex flex-wrap gap-2" aria-label="Popular sports">
               {quickSports.map((sport) => <Link key={sport.key} to={`/sports/${sport.key}`} className="home-sport-link">{sport.label}</Link>)}
             </nav>
@@ -145,7 +145,7 @@ export function HomePage() {
       </section>
 
       <div className="home-board" data-home-section="world-board">
-        <GlobalEventBoard events={spotlightBySport} />
+        <GlobalEventBoard key={spotlightBySport.length ? "fixtures" : "fallback"} events={spotlightBySport} />
       </div>
 
       <FanPlanBanner />

@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { AlertTriangle, CalendarClock, Download, ListChecks, LogOut, Mail, Trash2, UserCircle } from 'lucide-react'
 import { useAppState } from '../app/state-context'
-import { Badge, Button, EmptyState, Panel, PanelHeading } from '../components/ui'
+import { LinkButton, Badge, Button, EmptyState, Panel, PanelHeading } from '../components/ui'
 import { getSupabaseClient } from '../lib/supabase'
 import { resolveFollowLabels, type FollowLabel } from '../data/alerts'
 import { loadRemoteFeeds } from '../data/feeds'
@@ -100,11 +100,9 @@ export function AccountPage() {
         title="Sign in to manage your account"
         body="Use the Sign in button at the top to back up your schedule across devices. Your account, alerts, and feeds are managed here once you're signed in."
       >
-        <Link to="/exports">
-          <Button variant="ghost">
+        <LinkButton to="/exports" variant="ghost">
             <Download size={15} /> Export your schedule
-          </Button>
-        </Link>
+          </LinkButton>
       </EmptyState>
     )
   }
@@ -174,20 +172,12 @@ export function AccountPage() {
           </div>
         )}
         <div className="mt-4 flex flex-wrap gap-2">
-          <Link to="/my-schedule">
-            <Button variant="subtle">My schedule</Button>
-          </Link>
-          <Link to="/calendar">
-            <Button variant="subtle">Calendar feeds</Button>
-          </Link>
-          <Link to="/settings/alerts">
-            <Button variant="subtle">Alerts</Button>
-          </Link>
-          <Link to="/exports">
-            <Button variant="ghost">
+          <LinkButton to="/my-schedule" variant="subtle">My schedule</LinkButton>
+          <LinkButton to="/calendar" variant="subtle">Calendar feeds</LinkButton>
+          <LinkButton to="/settings/alerts" variant="subtle">Alerts</LinkButton>
+          <LinkButton to="/exports" variant="ghost">
               <Download size={15} /> Export my data
-            </Button>
-          </Link>
+            </LinkButton>
         </div>
       </Panel>
 

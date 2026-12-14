@@ -89,6 +89,7 @@ test('signed-out visitors cannot issue a fake live calendar link',async ({page})
 
 test('DAZN stays readable in light and dark modes',async ({page})=>{
   await page.goto('/sports/soccer')
+  await page.getByRole('searchbox',{name:'Search schedule filters'}).fill('UEFA Champions League')
   await page.getByRole('button',{name:'Filter by UEFA Champions League',exact:true}).click()
   const badge=page.getByTitle(/(?:Check coverage|Event listing) on DAZN/).first()
   await expect(badge).toBeVisible()

@@ -86,11 +86,11 @@ export function ExplorePage() {
     <div className="space-y-6">
       <section className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_360px]">
         <Panel className="relative p-0">
-          <div className="color-bars h-2 w-full" aria-hidden="true" />
+          <div className="color-bars h-1.5 w-full" aria-hidden="true" />
           <div className="space-y-5 p-5 sm:p-6">
             <div className="max-w-3xl">
               <p className="board-label text-muted">Sports hub</p>
-              <h1 className="mt-2 font-display text-3xl font-black uppercase leading-none text-primary sm:text-5xl">
+              <h1 className="mt-2 font-head text-3xl leading-none tracking-tight text-primary sm:text-5xl">
                 Find your sport.
               </h1>
               <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted sm:text-base">

@@ -1,9 +1,7 @@
 import type { LucideIcon } from 'lucide-react'
 import type { CSSProperties, ReactNode } from 'react'
 
-// The Silbo whistle mark now uses a traced mask from the supplied logo mockup.
-// CSS owns the finish: neon glow in broadcast mode, inked green in program mode,
-// and sport-channel colour changes through --silbo-color / --mp-primary.
+import silbo from '../assets/silbo.svg?inline'
 
 const TRACE_RATIO = 516 / 642
 
@@ -20,22 +18,8 @@ export type SportGlyphKey =
   | 'olympic'
   | 'custom'
 
-export function SilboBrandMark({
-  size = 40,
-  color = 'var(--mp-primary, #4dff8a)',
-}: {
-  size?: number
-  color?: string
-  peaColor?: string
-  arcs?: boolean
-}) {
-  return (
-    <span
-      className="silbo-mark silbo-trace-mark"
-      style={{ width: size, height: size * TRACE_RATIO, '--silbo-color': color } as CSSProperties}
-      aria-hidden="true"
-    />
-  )
+export function SilboBrandMark({ size = 40 }: { size?: number }) {
+  return <img className="silbo-mark" src={silbo} width={size} height={size} alt="" />
 }
 
 export function SilboChannelBadge({

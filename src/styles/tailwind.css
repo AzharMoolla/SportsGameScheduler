@@ -869,71 +869,11 @@
   .silbo-popover-panel,
   .sport-switcher-menu,
   .auth-popover {
-    isolation: isolate;
-    border-color: color-mix(in srgb, var(--mp-primary) 28%, transparent) !important;
-    background:
-      repeating-linear-gradient(0deg, color-mix(in srgb, var(--mp-primary) 4%, transparent) 0 1px, transparent 1px 5px),
-      radial-gradient(circle at 3% 5%, color-mix(in srgb, #45c7d4 10%, transparent), transparent 120px),
-      radial-gradient(circle at 98% 96%, color-mix(in srgb, #ef6baf 8%, transparent), transparent 140px),
-      color-mix(in srgb, var(--mp-surface) 94%, transparent) !important;
-    box-shadow:
-      inset 0 1px 0 color-mix(in srgb, #f0b93f 18%, transparent),
-      inset 1px 0 0 color-mix(in srgb, #45c7d4 16%, transparent),
-      inset -1px 0 0 color-mix(in srgb, #ef6baf 14%, transparent),
-      0 18px 44px rgba(4, 12, 8, 0.28) !important;
-  }
-
-  .silbo-modal-panel::before,
-  .silbo-floating-panel::before,
-  .silbo-popover-panel::before,
-  .sport-switcher-menu::before,
-  .auth-popover::before {
-    content: '';
-    position: absolute;
-    left: 10%;
-    right: 10%;
-    top: 0;
-    z-index: 2;
-    height: 2px;
-    background: linear-gradient(90deg, transparent, #20d77b, #45c7d4, #ef6baf, transparent);
-    opacity: 0.56;
-    pointer-events: none;
-  }
-
-  .silbo-modal-panel::after,
-  .silbo-floating-panel::after,
-  .silbo-popover-panel::after,
-  .sport-switcher-menu::after,
-  .auth-popover::after {
-    content: '';
-    position: absolute;
-    right: 16px;
-    bottom: 13px;
-    width: 5px;
-    height: 5px;
-    z-index: -1;
-    border-radius: 1px;
-    background: #45c7d4;
-    box-shadow: 9px -5px 0 #ef6baf, 18px 1px 0 #f0b93f, 27px -8px 0 #20d77b;
-    opacity: 0.42;
-    pointer-events: none;
-  }
-
-  [data-paper] .silbo-modal-panel,
-  [data-paper] .silbo-floating-panel,
-  [data-paper] .silbo-popover-panel,
-  [data-paper] .sport-switcher-menu,
-  [data-paper] .auth-popover {
-    background:
-      repeating-linear-gradient(0deg, rgba(31, 85, 70, 0.035) 0 1px, transparent 1px 5px),
-      radial-gradient(circle at 3% 5%, color-mix(in srgb, #45c7d4 9%, transparent), transparent 120px),
-      radial-gradient(circle at 98% 96%, color-mix(in srgb, #ef6baf 7%, transparent), transparent 140px),
-      color-mix(in srgb, var(--mp-surface) 96%, #fff) !important;
-    box-shadow:
-      inset 0 1px 0 color-mix(in srgb, #f0b93f 20%, transparent),
-      inset 1px 0 0 color-mix(in srgb, #45c7d4 18%, transparent),
-      inset -1px 0 0 color-mix(in srgb, #ef6baf 16%, transparent),
-      0 18px 42px rgba(43, 63, 54, 0.18) !important;
+    isolation:isolate;
+    border-color:color-mix(in srgb,var(--mp-text) 18%,transparent) !important;
+    background:color-mix(in srgb,var(--mp-surface) 98%,transparent) !important;
+    box-shadow:0 14px 36px rgb(7 26 19 / .19) !important;
+    border-radius:18px;
   }
 
   :root[data-browser='firefox'] .page-signal-live,
@@ -1084,18 +1024,18 @@
 
   /* Browser-gated finish: Firefox keeps the filled silhouette cheap; enhanced engines get
      the glow/shimmer layers that Chrome and Edge handle smoothly. */
-  .silbo-mark,
   .silbo-channel-badge svg {
     overflow: visible;
   }
 
   .silbo-mark {
-    color: var(--silbo-color, var(--mp-primary));
-    filter: none;
-  }
-
-  :root[data-browser='enhanced'] .silbo-mark {
-    filter: drop-shadow(0 0 8px color-mix(in srgb, var(--silbo-color, var(--mp-primary)) 18%, transparent));
+    display: block;
+    flex: none;
+    max-height: 100%;
+    width: auto;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px #83cdaf42, 0 0 14px #83cdaf38, 3px -2px 10px #ffae611c;
   }
 
   .silbo-trace-mark {
@@ -1151,7 +1091,7 @@
   }
 
   [data-paper] .silbo-mark {
-    filter: drop-shadow(0 1px 0 rgba(29, 24, 18, 0.16));
+    box-shadow: 0 1px 2px #113e3233, 0 0 12px #2e996f40, 3px -2px 9px #ffae6133;
   }
 
   [data-paper] .silbo-orbit-fill {

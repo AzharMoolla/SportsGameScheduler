@@ -1,9 +1,8 @@
 import { communityImageUrl } from '../lib/mediaRights'
 import { CalendarDays, Plus, Settings, Share2, Trash2 } from 'lucide-react'
 import { useState, type FormEvent } from 'react'
-import { Link } from 'react-router-dom'
 import { useAppState } from '../app/state-context'
-import { Badge, Button, EmptyState, Field, Panel, PanelHeading } from '../components/ui'
+import { LinkButton, Badge, Button, EmptyState, Field, Panel, PanelHeading } from '../components/ui'
 import { SignUpNudge } from '../components/SignUpNudge'
 import { customLeagueSportOptions } from '../domain/sports'
 import { useCustomLeagues } from '../data/customLeagues'
@@ -109,16 +108,12 @@ export function CustomLeaguesPage() {
                 </p>
               </div>
               <div className="flex gap-1.5">
-                <Link to={league.shareEnabled === false ? `/custom-leagues/${league.id}/admin` : `/s/${league.publicToken}`}>
-                  <Button variant="subtle" title={league.shareEnabled === false ? 'Enable sharing in admin' : 'Open public share page'}>
+                <LinkButton to={league.shareEnabled === false ? `/custom-leagues/${league.id}/admin` : `/s/${league.publicToken}`} variant="subtle" title={league.shareEnabled === false ? 'Enable sharing in admin' : 'Open public share page'}>
                     <Share2 size={14} /> {league.shareEnabled === false ? 'Sharing settings' : 'Share page'}
-                  </Button>
-                </Link>
-                <Link to={`/custom-leagues/${league.id}/admin`}>
-                  <Button variant="ghost" title="Manage league">
+                  </LinkButton>
+                <LinkButton to={`/custom-leagues/${league.id}/admin`} variant="ghost" title="Manage league">
                     <Settings size={14} /> Manage
-                  </Button>
-                </Link>
+                  </LinkButton>
                 <Button variant="danger" onClick={() => remove(league)} title="Delete league">
                   <Trash2 size={14} />
                 </Button>

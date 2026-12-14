@@ -6,7 +6,7 @@ import { ArrowLeft, Bell, CalendarDays, Download, MapPin, Star, Tv } from 'lucid
 import { Link, useParams } from 'react-router-dom'
 import { useAppState } from '../app/state-context'
 import { WatchOptionsPanel } from '../components/WatchOptionsPanel'
-import { Badge, Button, EmptyState, Panel, PanelHeading } from '../components/ui'
+import { LinkButton, Badge, Button, EmptyState, Panel, PanelHeading } from '../components/ui'
 import { useEvent } from '../data/liveSport'
 import { matchWatchProvider, safeWatchUrl, watchLinkFor } from '../lib/watchProviders'
 import { exportFilename } from '../domain/brand'
@@ -83,9 +83,7 @@ export function EventDetailPage() {
     if (error) return <EmptyState title="Could not refresh this event" body={error} />
     return (
       <EmptyState title={t('event.notFoundTitle', undefined, prefs.locale)} body={t('event.notFoundBody', undefined, prefs.locale)}>
-        <Link to="/my-schedule">
-          <Button variant="ghost">{t('event.backSchedule', undefined, prefs.locale)}</Button>
-        </Link>
+        <LinkButton to="/my-schedule" variant="ghost">{t('event.backSchedule', undefined, prefs.locale)}</LinkButton>
       </EmptyState>
     )
   }
