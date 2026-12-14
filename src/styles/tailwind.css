@@ -4379,28 +4379,8 @@
     color 180ms ease;
 }
 
-:root[data-visual-effects='enhanced'] .motion-filter-tab:hover,
-:root[data-visual-effects='enhanced'] .motion-filter-pill:hover,
 :root[data-visual-effects='enhanced'] .event-bumper-action:hover {
   transform: translateY(-1px);
-}
-
-:root[data-visual-effects='enhanced'] .motion-filter-tab.is-active,
-:root[data-visual-effects='enhanced'] .motion-filter-pill.is-selected {
-  box-shadow:
-    0 0 0 1px color-mix(in srgb, var(--mp-primary) 18%, transparent),
-    0 0 18px color-mix(in srgb, var(--mp-primary) 18%, transparent);
-}
-
-:root[data-visual-effects='enhanced'] .motion-filter-tab.is-active::after,
-:root[data-visual-effects='enhanced'] .motion-filter-pill.is-selected::after {
-  content: '';
-  position: absolute;
-  inset: -2px;
-  border-radius: inherit;
-  border: 1px solid color-mix(in srgb, var(--mp-primary) 48%, transparent);
-  opacity: 0;
-  animation: channel-light-pulse 2.4s ease-out infinite;
 }
 
 :root[data-visual-effects='enhanced'] .motion-ticket {

@@ -1,9 +1,10 @@
+import { ScheduleMark } from '../components/ScheduleMark'
 import { displayedEventStatus } from '../lib/eventLifecycle'
 import { estimateFightCard, fightDiscipline } from '../lib/fightTiming'
 import { FightTimingPanel } from '../components/FightTimingPanel'
 import { FinalResult } from '../components/FinalResult'
 import { approvedSportsImage } from '../lib/mediaRights'
-import { ArrowUpRight, Bell, Check, ChevronDown, Download, Flag, Search, Star, Timer, Trophy, Tv, Users, X } from 'lucide-react'
+import { ArrowUpRight, Bell, ChevronDown, Download, Flag, Search, Star, Timer, Trophy, Tv, Users, X } from 'lucide-react'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { useAppState } from '../app/state-context'
@@ -582,8 +583,7 @@ function SeasonReturnNotice({
                 : 'border-ticket-stub/30 text-paper-ink hover:bg-ticket-stub/10'
             }`}
           >
-            <Download size={13} />
-            {added ? 'Added!' : 'Add to schedule'}
+            <Download size={13} /> Download calendar file
           </button>
         </div>
       </article>
@@ -958,6 +958,7 @@ function SportEntityFilters({
     [showCompetitors],
   )
   const activeMode = filterModes.some((item) => item.id === mode) ? mode : filterModes[0]?.id ?? 'leagues'
+  const activeTab = filterModes.findIndex(item => item.id === activeMode)
   const leagueOptions = useMemo(() => leagueOptionsWithCounts(leagues, events), [leagues, events])
   const competitorOptions = useMemo(() => competitorOptionsFromEvents(events), [events])
   const competitionOptions = useMemo(() => competitionOptionsFromEvents(events, leagues), [events, leagues])
@@ -995,7 +996,7 @@ function SportEntityFilters({
         }}
         aria-pressed={followed}
         aria-label={followed ? `Following ${option.label}` : `Follow ${option.label}`}
-        title={followed ? `Following ${option.label}` : `Follow ${option.label}`}
+        title={followed ? `Unfollow ${option.label}` : `Follow ${option.label}`}
         className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full transition-colors ${followed ? 'text-primary' : 'text-muted hover:bg-primary/10 hover:text-primary'}`}
       >
         <Star size={13} className={followed ? 'fill-primary' : ''} />
@@ -1006,7 +1007,12 @@ function SportEntityFilters({
   return (
     <Panel className="motion-filter-panel space-y-3 border-primary/20 bg-surface/80">
       <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
-        <div className={`grid gap-1 rounded-xl border border-primary/15 bg-page/50 p-1 ${filterModes.length === 2 ? 'grid-cols-2' : 'grid-cols-3'}`}>
+        <div role="group" aria-label="Filter schedule by" className={`programme-tabs grid gap-1 rounded-xl border border-primary/15 bg-page/50 p-1 ${filterModes.length === 2 ? 'grid-cols-2' : 'grid-cols-3'}`}>
+          <span className="programme-tab-indicator" aria-hidden="true"
+            style={{
+              width: 'calc((100% - 4px) / ' + filterModes.length + ' - 4px)',
+              transform: 'translateX(calc(' + activeTab + ' * (100% + 4px)))',
+            }} />
           {filterModes.map((item) => {
             const Icon = item.icon
             const count = selectedByMode[item.id].length
@@ -1014,6 +1020,7 @@ function SportEntityFilters({
             return (
               <button
                 key={item.id}
+                aria-pressed={activeMode === item.id}
                 type="button"
                 onClick={() => {
                   setMode(item.id)
@@ -1053,7 +1060,8 @@ function SportEntityFilters({
         </div>
       </div>
 
-      <div className="silbo-scrollbar flex max-h-36 flex-wrap gap-2 overflow-y-auto pr-1">
+      <p className="programme-filter-hint" aria-live="polite">{activeMode !== 'competitions' && <Star size={15} aria-hidden="true" />} {activeMode === 'competitions' ? 'Choose a competition to filter the schedule.' : 'Select a name to filter. Star it to follow in My Schedule.'}</p>
+      <div key={activeMode} className="programme-options silbo-scrollbar flex max-h-40 flex-wrap gap-2 overflow-y-auto pr-1">
         {groupedVisibleOptions.scheduled.map((option) => {
           const selected = activeIds.includes(option.id)
           return (
@@ -1096,7 +1104,7 @@ function SportEntityFilters({
               key={option.id}
               className={`motion-filter-pill relative flex min-h-9 max-w-full items-center gap-1.5 rounded-full border py-1 pl-2 pr-3 text-left transition-colors ${
                 selected
-                  ? 'is-selected border-primary bg-primary/80 text-void'
+                  ? 'is-selected border-primary bg-primary text-void'
                   : 'border-primary/15 bg-page/35 text-muted hover:bg-primary/8 hover:text-muted'
               }`}
             >
@@ -1168,7 +1176,8 @@ function LeagueFollowToggle({
       type="button"
       onClick={() => onToggle(league)}
       aria-pressed={active}
-      title={active ? `Following ${league.name}` : `Follow ${league.name}`}
+      aria-label={active ? `Following ${league.name}` : `Follow ${league.name}`}
+      title={active ? `Unfollow ${league.name}` : `Follow ${league.name}`}
       className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full border transition-colors ${
         active ? 'border-primary bg-primary/15 text-primary' : 'border-primary/25 text-muted hover:bg-primary/10 hover:text-primary'
       }`}
@@ -1516,11 +1525,12 @@ function RaceWeekendCard({
           <button
             type="button"
             onClick={onAddWeekend}
+            disabled={allAdded}
             className={`inline-flex shrink-0 items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-bold transition-colors ${
               allAdded ? 'ticket-added-pulse border-primary bg-primary/15 text-primary' : 'border-primary/30 text-ink/75 hover:bg-primary/10'
             }`}
           >
-            <Download size={13} /> {allAdded ? 'Weekend added' : 'Add weekend'}
+            <ScheduleMark saved={allAdded} /> {allAdded ? 'Weekend added' : 'Add weekend'}
           </button>
         </div>
       </header>
@@ -1556,12 +1566,13 @@ function RaceWeekendCard({
               <button
                 type="button"
                 onClick={() => onAddSession(event)}
-                aria-label={`Add ${session.label} to schedule`}
+                aria-pressed={added}
+                aria-label={added ? `Remove ${session.label} from schedule` : `Add ${session.label} to schedule`}
                 className={`shrink-0 rounded-lg border p-2 transition-colors ${
                   added ? 'ticket-added-pulse border-primary bg-primary/15 text-primary' : 'border-primary/25 text-muted hover:bg-primary/10'
                 }`}
               >
-                {added ? <Check size={14} /> : <Download size={14} />}
+                <ScheduleMark saved={added} />
               </button>
             </li>
           )
@@ -1675,13 +1686,15 @@ function EventTicket({
           type="button"
           onClick={onAdd}
           aria-live="polite"
+          aria-pressed={added}
+          title={added ? "Remove from My Schedule" : "Add to My Schedule"}
           className={`programme-add inline-flex w-36 shrink-0 items-center justify-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-bold transition-colors max-sm:flex-1 ${
             added
               ? 'ticket-added-pulse border-ticket-stub bg-ticket-stub text-ticket-stub-text'
               : 'border-ticket-stub/30 text-paper-ink hover:bg-ticket-stub/10'
           }`}
         >
-          {added ? <Check size={16} /> : <Download size={16} />}
+          <ScheduleMark saved={added} />
           {added ? 'Added!' : 'Add to schedule'}
         </button>
         <Link
@@ -1902,7 +1915,7 @@ function EventQuickDetails({ eventId }: { eventId: string }) {
           onClick={exportIcs}
           className="inline-flex items-center justify-center gap-1.5 rounded-lg border border-primary/25 px-3 py-2 text-xs font-bold text-ink transition-colors hover:bg-primary/10"
         >
-          <Download size={14} /> Add to schedule
+          <Download size={14} /> Download calendar file
         </button>
       </div>
     </Panel>

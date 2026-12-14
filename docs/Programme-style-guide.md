@@ -29,6 +29,8 @@ Compose around an unmistakable sporting gesture. Leave space around the face, ha
 
 The globe uses separate rear and front arcs. Paint the opaque sphere over the rear arcs and keep the highlighted point on the front arc. Clip only at the outer green panel. Leave clear space around the heading.
 
+Draw venues like overhead plans in a vintage match programme. Keep the playing lines to scale. Build depth around them with terraces, dugouts, pennants and subtle turf bands. Edit design/venue-backgrounds/build-atlas.cjs and regenerate with `npm run brand:venues`. On paper, start the art at 26% opacity on desktop and 18% on phones. Fade the centre behind copy and check the edges with the CRT overlay enabled.
+
 ## Motion and verification
 
 Use 180 ms for control feedback, 3 px of lift and a 450 ms image zoom to 1.05 on hover. Pressed controls scale to 0.975. Avoid moving the text while a fixture is being read. Respect reduced motion and the effects control. Check keyboard navigation, touch, paused ticker, both themes, long names, date-only fixtures and empty schedules. Exercise the existing alternate sport artwork with the art query parameter when changing a banner.
@@ -40,8 +42,8 @@ Put Search before the account control. Use 44 px controls with 12 px corners, a 
 
 ## Event rows, mail and pointer
 
-The time block uses the same sport colour in both modes. Use #FFDC38 for athletics with #111913 text. The link colour is a separate token for reading on pale surfaces. Keep the provider logo independent from the colour of the ticket. Offer 44 px controls for save, visit and expand. At widths below 940 px inside the schedule, move actions onto a second line.
+Use a plus to save an event and a check to show it is saved. A star follows a team, player or league. Use the download arrow for actual file downloads. The time block uses the same sport colour in both modes. Use #FFDC38 for athletics with #111913 text. The link colour is a separate token for reading on pale surfaces. Keep the provider logo independent from the colour of the ticket. Offer 44 px controls for save, visit and expand. At widths below 940 px inside the schedule, move actions onto a second line.
 
 Keep the email header dark with an opaque wordmark and striped sunset. Render titles, status, time, timezone, links and actions as live HTML. Retain the plain-text alternative for alerts. After editing the shared shell regenerate both the account templates and the alert gallery. Check with remote images blocked.
 
-The desktop pointer uses a dark keyline over a paper outline. Clip all five sunset stripes to the arrow and reverse their order on links. Keep the tip clear of decorative marks. Keep its hotspot at (3, 2) as it tilts near the edges. Preserve native controls for selection, touch and forced colours.
+The desktop pointer uses a dark keyline over a paper outline. Clip four vertical sunset stripes to the arrow and reverse their order on links. Keep the tip clear of decorative marks. Keep its hotspot at (3, 2) as it tilts near the edges. Preserve native controls for selection, touch and forced colours.

@@ -1,5 +1,6 @@
+import { ScheduleMark } from '../components/ScheduleMark'
 import { FinalResult } from './FinalResult'
-import { AlertTriangle, Bell, ChevronDown, Download, MapPin, RadioTower, Tv } from 'lucide-react'
+import { AlertTriangle, Bell, ChevronDown, MapPin, RadioTower, Tv } from 'lucide-react'
 import { useState } from 'react'
 import { CountryFlagMark } from './CountryFlagMark'
 import type { Match } from '../domain/match'
@@ -153,6 +154,7 @@ export function MatchCard({
             <button
               type="button"
               onClick={onAddToSchedule}
+              aria-pressed={addedToSchedule}
               aria-live="polite"
               className={`inline-flex min-w-[116px] items-center justify-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-bold transition-colors max-sm:flex-1 ${
                 addedToSchedule
@@ -160,7 +162,7 @@ export function MatchCard({
                   : 'border-ticket-stub/30 text-paper-ink hover:bg-ticket-stub/10'
               }`}
             >
-              <Download size={13} />
+              <ScheduleMark saved={addedToSchedule} />
               {addedToSchedule ? 'Added!' : 'Add to schedule'}
             </button>
           )}

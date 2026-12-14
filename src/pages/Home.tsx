@@ -1,11 +1,10 @@
+import { ScheduleMark } from '../components/ScheduleMark'
 import {
   Bell,
   CalendarDays,
   Camera,
   ChevronRight,
   ChevronDown,
-  Check,
-  Plus,
   FileText,
   ArrowRight,
   Trophy,
@@ -120,9 +119,9 @@ export function HomePage() {
                   return <div key={event.id}>
                     <Link to={`/events/${event.id}`}><strong>{event.title}</strong><small>{event.leagueName}</small></Link>
                     <time dateTime={event.startsAt.toISOString()}>{formatTime(event.startsAt, prefs.timezone, { locale: prefs.locale, hour12: prefs.hour12 ?? undefined })}</time>
-                    <button aria-label={`${saved ? 'Remove' : 'Save'} ${event.title}`} aria-pressed={saved}
+                    <button title={saved ? "Remove from My Schedule" : "Add to My Schedule"} aria-label={`${saved ? 'Remove' : 'Save'} ${event.title}`} aria-pressed={saved}
                       onClick={() => { setBrowseDays(true); toggleFollow({ targetType: 'event', targetId: event.id, intent: 'watch' }) }}>
-                      {saved ? <Check size={17} /> : <Plus size={17} />}
+                      <ScheduleMark saved={saved} />
                     </button>
                   </div>
                 })}

@@ -148,6 +148,54 @@ const layouts=[
  {id:'06-quiet-scorebook',name:'Quiet Scorebook',role:'My Schedule / tools',desc:'A softer all-sport arrangement with generous space and low-noise pigment.',items:[['soccer',60,270,3.8,-90,'green',.56],['football',1880,240,3.7,90,'cyan',.48],['baseball',305,990,1.4,-10,'amber',.43],['racing',1370,960,.73,-25,'cyan',.43],['octagon',1700,650,5.8,22.5,'pink',.42],['boxing',80,640,21,10,'pink',.42],['athletics',370,75,3.8,-12,'green',.33],['basketball',1560,75,9,16,'amber',.38]]}
 ];
 const palette={dark:{bg:'#171f1b',green:'#54bd91',cyan:'#70bfc9',pink:'#cc829f',amber:'#c5aa6b',cream:'#cfc9ad',grain:'#c3c8b8'},light:{bg:'#f2ede1',green:'#377d61',cyan:'#327a87',pink:'#965374',amber:'#9c702a',cream:'#655b48',grain:'#615a43'}};
+
+// Programme illustrations. Surrounds are decorative and sit outside the regulation lines.
+const terraceInk = 'class="feature-detail" fill="currentColor" fill-opacity=".065"'
+function terraces(x,y,width,height,radius,depth,step) {
+  let drawing = ''
+  for(let row=0;row<=3;row++) {
+    const offset=depth*(1+row/3)
+    drawing+=R(fmt(x-offset),fmt(y-offset),fmt(width+2*offset),fmt(height+2*offset),
+      'rx="'+fmt(radius+offset)+'" '+(row===0?'class="feature-line"':'class="detail"'))
+  }
+  for(const side of [0,1]) {
+    let bank=''
+    for(let i=radius;i<width-radius-.1;i+=step) {
+      const length=Math.min(step,width-radius-i)
+      if(length < step*.4) break
+      bank+=R(fmt(i+step*.07),fmt(-depth*2),fmt(length-step*.14),fmt(depth),
+        'rx="'+fmt(depth*.12)+'" '+terraceInk)
+    }
+    drawing+='<g transform="translate('+fmt(x+side*width)+' '+fmt(y+side*height)+') rotate('+(180*side)+')">'+bank+'</g>'
+  }
+  return drawing
+}
+function apron(sport, drawing) {
+  symbols[sport]='<g class="programme-apron" opacity=".73">'+drawing+'</g>'+symbols[sport]
+}
+function pennant(x,y,scale) {
+  return '<g transform="translate('+x+' '+y+') scale('+scale+')">'+
+    P('M0 0v-7','class="feature-line"')+P('M0 -7l5 1.5L0 -4Z','fill="var(--amber)" stroke="none"')+'</g>'
+}
+let pitch=terraces(0,0,105,68,0,7,13.125)
+for(let x=0;x<105;x+=21) pitch+=R(x,0,10.5,68,'fill="currentColor" fill-opacity=".055" stroke="none"')
+for(const x of [-6,111]) pitch+=pennant(x,-5,1.1)
+apron('soccer',pitch)
+apron('football',terraces(0,0,120,160/3,0,6,12)+[0,110].map(x=>R(x,0,10,160/3,'fill="currentColor" fill-opacity=".12" stroke="none"')).join(''))
+apron('basketball',terraces(0,0,28,15,0,1.8,4)+[0,22.2].map(x=>R(x,5.05,5.8,4.9,'fill="currentColor" fill-opacity=".13" stroke="none"')).join(''))
+apron('athletics',terraces(-46.26,-46.26,176.91,92.52,46.26,5.8,12.0557))
+apron('racing',terraces(0,0,tw,th,radius,32,78.125))
+let seats=''
+for(const factor of [1.025,1.06,1.095,1.13]) seats+='<g transform="scale('+factor+')">'+P(fence,'class="feature-detail"')+'</g>'
+for(const sign of [-1,1]) {
+  seats+='<g transform="scale('+sign+' 1) rotate(-45)">'
+  for(let i=0;i<5;i++) seats+=R(i*60,41,54,28,'rx="5" '+terraceInk)
+  seats+='</g>'
+}
+apron('baseball',seats+pennant(-233,-233,6)+pennant(237,-237,6))
+apron('boxing',terraces(-.65,-.65,7.4,7.4,0,.65,1.48))
+apron('octagon',[21,22,23,24].map(n=>P(poly(oct(n)),'class="feature-detail"')).join(''))
+
 const defs=Object.entries(symbols).map(([id,body])=>`<g id="${id}">${body}</g>`).join('');
 function art(layout,mode,{transparent=false,proof=false}={}){
  const p=palette[mode];
@@ -162,6 +210,6 @@ for(const layout of layouts)for(const mode of ['dark','light']){
 }
 fs.writeFileSync(path.join(dir,'layouts.json'),JSON.stringify(layouts,null,2));
 // Proof sheet: full venue drawings, no cropping or quiet mask, to inspect actual geometry.
-const proof=[['soccer','SOCCER · 105 × 68 m',65,150,5.2],['football','NFL · 120 × 53⅓ yd',690,185,4.5],['baseball','BASEBALL · 90 ft basepaths',1550,490,.82],['racing','MOTOR OVAL · 4 turns / 2 long straights',70,670,.6],['boxing','BOXING · 6.10 m inside ropes',765,690,35],['octagon','MMA · regular octagon / 30 ft across',1350,815,6],['basketball','BASKETBALL · 28 × 15 m',60,1090,17],['athletics','ATHLETICS · 8 lanes / 400 m',870,1240,4.7]];
-fs.writeFileSync(path.join(dir,'geometry-proof.svg'),`<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1500" viewBox="0 0 1920 1500"><style>svg{background:#171f1b;color:#8bbfaa;--pink:#cc829f;--cyan:#70bfc9;--amber:#c5aa6b;--cream:#cfc9ad}.venue{fill:none;stroke:currentColor;stroke-width:1.2}.venue path,.venue rect,.venue circle{vector-effect:non-scaling-stroke}.detail{opacity:.5}.feature-detail{opacity:.75;stroke-width:.95}.feature-line{opacity:.95;stroke-width:1.6}.runner{display:none}text{font-family:monospace}</style><defs>${defs}</defs><text x="65" y="55" fill="#f2ede1" font-size="25">SILBO / VENUE GEOMETRY PROOF</text><text x="65" y="85" fill="#8ba095" font-size="14">Fixed geometry. Uniform scale only. Outfield fence, apron and pit-lane details are illustrative.</text>${proof.map(([id,label,x,y,s])=>`<text x="${id==='baseball'?1280:x}" y="${id==='baseball'?130:id==='octagon'?630:id==='athletics'?1010:id==='boxing'?625:y-25}" fill="#cfc9ad" font-size="16">${label}</text><g class="venue" transform="translate(${x} ${y}) scale(${s})"><use href="#${id}"/></g>`).join('')}</svg>`);
+const proof=[['soccer','SOCCER · 105 × 68 m',95,185,4.7],['football','NFL · 120 × 53⅓ yd',745,185,4.05],['baseball','BASEBALL · 90 ft basepaths',1550,535,.84],['racing','MOTOR OVAL · 4 turns / 2 long straights',70,670,.6],['boxing','BOXING · 6.10 m inside ropes',765,690,35],['octagon','MMA · regular octagon / 30 ft across',1350,815,6],['basketball','BASKETBALL · 28 × 15 m',92,1130,15],['athletics','ATHLETICS · 8 lanes / 400 m',995,1235,4.15]];
+fs.writeFileSync(path.join(dir,'geometry-proof.svg'),`<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1500" viewBox="0 0 1920 1500"><style>svg{background:#171f1b;color:#8bbfaa;--pink:#cc829f;--cyan:#70bfc9;--amber:#c5aa6b;--cream:#cfc9ad}.venue{fill:none;stroke:currentColor;stroke-width:1.2}.venue path,.venue rect,.venue circle{vector-effect:non-scaling-stroke}.detail{opacity:.5}.feature-detail{opacity:.75;stroke-width:.95}.feature-line{opacity:.95;stroke-width:1.6}.runner{display:none}text{font-family:monospace}</style><defs>${defs}</defs><text x="65" y="55" fill="#f2ede1" font-size="25">SILBO / VENUE GEOMETRY PROOF</text><text x="65" y="85" fill="#8ba095" font-size="14">Fixed geometry. Uniform scale only. Outfield fence, apron and pit-lane details are illustrative.</text>${proof.map(([id,label,x,y,s])=>`<text x="${id==='baseball'?1280:x}" y="${id==='soccer'?109:id==='baseball'?105:id==='octagon'?630:id==='athletics'?970:id==='boxing'?616:id==='basketball'?1045:y-66}" fill="#cfc9ad" font-size="16">${label}</text><g class="venue" transform="translate(${x} ${y}) scale(${s})"><use href="#${id}"/></g>`).join('')}</svg>`);
 console.log('Built 6 layouts in dark/light, separate animated line layers and geometry proof.');
