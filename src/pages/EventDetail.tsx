@@ -1,3 +1,4 @@
+import { ScheduleMark } from '../components/ScheduleMark'
 import { ProgrammeArt } from '../components/ProgrammeArt'
 import { FightTimingPanel } from '../components/FightTimingPanel'
 import { FinalResult } from '../components/FinalResult'
@@ -140,7 +141,7 @@ export function EventDetailPage() {
         </dl>
 
         <div className="flex flex-wrap gap-2 pt-1">
-          <Button variant="subtle" aria-pressed={followedEventIds.includes(event.id)} onClick={()=>toggleFollow({targetType:'event',targetId:event.id,intent:'watch'})}><Star size={15} />{followedEventIds.includes(event.id) ? 'Saved to My Schedule' : 'Save to My Schedule'}</Button>
+          <Button variant="subtle" aria-pressed={followedEventIds.includes(event.id)} onClick={()=>toggleFollow({targetType:'event',targetId:event.id,intent:'watch'})}><ScheduleMark saved={followedEventIds.includes(event.id)} />{followedEventIds.includes(event.id) ? 'Saved to My Schedule' : 'Save to My Schedule'}</Button>
           {event.leagueId && (
             <Button
               variant={leagueFollowed ? 'subtle' : 'solid'}
