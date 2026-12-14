@@ -51,3 +51,12 @@ it('respects rate-limit retry dates and refuses to run without retained state', 
   expect(Date.parse(report.checks[0].nextCheckAt)).toBeGreaterThanOrEqual(now + 14 * 86400_000)
   expect(report.checks[0].status).toBe('review_required')
 })
+
+it('enforces the daily request cap across repeated runs and resets on the next UTC day', async () => {
+  const many = { ...registry, sources: Array.from({ length: 15 }, (_, i) => ({ ...source, id: `s${i}`, url: `https://league${i}.example.org/schedule` })) }
+  const state = { version: 1 }
+  const fetcher = async (url: string) => url.endsWith('robots.txt') ? new Response(null, { status: 404 }) : new Response('Fixtures')
+  expect((await watchSources(many, state, { now, fetcher })).requests).toBe(24)
+  expect((await watchSources(many, state, { now: now + 3600_000, fetcher })).requests).toBe(0)
+  expect((await watchSources(many, state, { now: now + 86400_000, fetcher })).requests).toBe(6)
+})

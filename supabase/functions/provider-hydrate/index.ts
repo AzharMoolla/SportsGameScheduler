@@ -4,6 +4,7 @@ import { mergeCombatEnrichment } from '../_shared/combat-enrichment.ts'
 import { theSportsDbStartsAt } from '../_shared/thesportsdb-time.ts'
 import { exactTeamFixture, type TeamFixtureIdentity } from '../_shared/team-fixture-identity.ts'
 import { expandLeagueIds } from '../_shared/league-identity.ts'
+import { prioritizeObservations } from '../_shared/refresh-priority.ts'
 // Paced TheSportsDB hydrator (MP3 data-source work; plan Objective 4).
 //
 // Cron-driven, checkpointed, rate-limit-safe. Each invocation:
@@ -278,12 +279,12 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
   const pids = raw.map((ev) => ev.idEvent!).filter(Boolean)
   const existing = new Map<
     string,
-    { id: string; title: string; status: string; starts_at: string | null; version: number; payload_hash: string | null; metadata: Record<string, unknown>; canonical_event_id: string | null; home_competitor_id: string | null; away_competitor_id: string | null }
+    { id: string; title: string; status: string; starts_at: string | null; last_checked_at: string | null; version: number; payload_hash: string | null; metadata: Record<string, unknown>; canonical_event_id: string | null; home_competitor_id: string | null; away_competitor_id: string | null }
   >()
   for (let i = 0; i < pids.length; i += 200) {
     const { data, error } = await supabase
       .from('events')
-      .select('id, provider_event_id, title, status, starts_at, version, payload_hash, metadata, canonical_event_id, home_competitor_id, away_competitor_id')
+      .select('id, provider_event_id, title, status, starts_at, last_checked_at, version, payload_hash, metadata, canonical_event_id, home_competitor_id, away_competitor_id')
       .eq('provider_key', 'thesportsdb')
       .in('provider_event_id', pids.slice(i, i + 200))
     if (error) throw error
@@ -358,7 +359,7 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
   }
 
   let incomplete = false
-  for (const ev of raw) {
+  for (const ev of prioritizeObservations(raw, ev => startsAtFor(ev, ctx.sportKey).iso, ev => existing.get(ev.idEvent ?? '')?.last_checked_at ?? null)) {
     // Leave time to flush actual observations and source links before the hosted wall limit.
     // A partial target keeps its cursor so the next run replays it idempotently.
     if (Date.now() > deadline - 20_000 || counters.changed >= 80) { incomplete = true; break }
@@ -563,7 +564,7 @@ Deno.serve(async (req) => {
   const counters: Counters = { calls: 0, leaguesVerified: 0, teams: 0, events: 0, changed: 0, linked: 0, ambiguous: 0 }
   const api = makeApi(counters)
   const now = Date.now()
-  const body = await req.json().catch(() => ({})) as { sportKey?: string; future?: boolean }
+  const body = await req.json().catch(() => ({})) as { sportKey?: string; providerLeagueId?: string; future?: boolean }
 
   const { data: run } = await supabase
     .from('provider_sync_runs')
@@ -579,6 +580,7 @@ Deno.serve(async (req) => {
     .order(body.future ? 'next_season_synced_at' : 'next_synced_at', { ascending: true, nullsFirst: true })
     .order('priority', { ascending: true })
   if (body.sportKey) targetQuery = targetQuery.eq('sport_key', body.sportKey)
+  if (body.providerLeagueId) targetQuery = targetQuery.eq('provider_league_id', body.providerLeagueId)
   let stopped: 'budget' | 'rate_limited' | 'done' = 'done'
 
   try {

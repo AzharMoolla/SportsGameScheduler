@@ -16,7 +16,7 @@ This is a growing destination register, not a claim of complete coverage of ever
 
 ## Destination index
 
-Registered destinations: 72. Monitoring candidates: 53.
+Registered destinations: 72. Monitoring candidates: 51.
 
 ### soccer
 
@@ -91,10 +91,12 @@ Registered destinations: 72. Monitoring candidates: 53.
 | --- | --- | --- | --- |
 | [API-Sports MMA](https://api-sports.io/documentation/mma/v1) | catalog | review_required | Reference only |
 | [TheSportsDB](https://www.thesportsdb.com/) | catalog | review_required | Reference only |
-| [SportsDataIO MMA/UFC API](https://sportsdata.io/mma-ufc-api) | competition | review_required | Reference only |
-| [SportsDataIO MMA workflow guide](https://sportsdata.io/developers/workflow-guide/mma) | competition | review_required | Reference only |
-| [Sportradar MMA marketplace](https://marketplace.sportradar.com/products/652fc88991cb7d6acdef2532) | competition | review_required | 168 hours minimum |
-| [The Odds API MMA/UFC odds](https://the-odds-api.com/sports/mma-ufc-odds.html) | competition | review_required | Reference only |
+| [SportsDataIO MMA/UFC API](https://sportsdata.io/mma-ufc-api) | catalog | review_required | Reference only |
+| [SportsDataIO MMA workflow guide](https://sportsdata.io/developers/workflow-guide/mma) | catalog | review_required | Reference only |
+| [Sportradar MMA marketplace](https://marketplace.sportradar.com/products/652fc88991cb7d6acdef2532) | catalog | review_required | Reference only |
+| [The Odds API MMA/UFC odds](https://the-odds-api.com/sports/mma-ufc-odds.html) | catalog | review_required | Reference only |
+
+**Gap: no reviewed schedule-page/feed candidate recorded for this sport yet.**
 
 ### athletics
 
@@ -250,6 +252,6 @@ Registered destinations: 72. Monitoring candidates: 53.
 | Destination | Scope | State | Periodic check |
 | --- | --- | --- | --- |
 | [TheSportsDB](https://www.thesportsdb.com/) | catalog | review_required | Reference only |
-| [Riot official esports data](https://riotesportsdata.com/en-us/) | competition | review_required | 168 hours minimum |
+| [Riot official esports data](https://riotesportsdata.com/en-us/) | catalog | review_required | Reference only |
 | [HLTV Counter-Strike events](https://www.hltv.org/events) | competition | review_required | 168 hours minimum |
 | [Liquipedia API](https://liquipedia.net/api) | competition | review_required | Reference only |

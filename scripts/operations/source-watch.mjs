@@ -63,16 +63,21 @@ export async function watchSources(registry, state, { now = Date.now(), fetcher 
   validateRegistry(registry)
   if (state.version !== 1) throw new Error('Missing or incompatible retained crawl state; initialize explicitly after review')
   state.sources ??= {}; state.hosts ??= {}
+  const day = new Date(now).toISOString().slice(0, 10)
+  if (!state.daily) state.daily = { day, requests: Math.min(24, Object.values(state.sources).filter(s => s.checkedAt?.startsWith(day)).length * 2) }
+  if (state.daily.day !== day) state.daily = { day, requests: 0 }
   const report = { checkedAt: new Date(now).toISOString(), requests: 0, checks: [], changed: [], gaps: [] }
   const due = registry.sources.filter(s => s.monitor.enabled && (!state.sources[s.id]?.nextCheckAt || Date.parse(state.sources[s.id].nextCheckAt) <= now))
     .sort((a, b) => (Date.parse(state.sources[a.id]?.checkedAt ?? '') || 0) - (Date.parse(state.sources[b.id]?.checkedAt ?? '') || 0) || (a.priority ?? 50) - (b.priority ?? 50))
   const hosts = new Set()
   const read = async (url, headers = {}) => {
+    if (state.daily.requests >= 24) throw new Error('Daily request budget exhausted')
     report.requests++
+    state.daily.requests++
     return fetcher(url, { redirect: 'manual', signal: AbortSignal.timeout(20_000), headers: { 'User-Agent': `${AGENT}/1.0 (+https://silbosports.com/about)`, ...headers } })
   }
   for (const source of due) {
-    if (report.checks.length >= Math.min(maxSources, 12)) break
+    if (report.checks.length >= Math.min(maxSources, 12) || state.daily.requests > 22) break
     const origin = new URL(source.url).origin
     if (hosts.has(origin) || Date.parse(state.hosts[origin] ?? '') > now) continue
     hosts.add(origin)
@@ -118,6 +123,7 @@ export async function watchSources(registry, state, { now = Date.now(), fetcher 
   }
   report.gaps = registry.supportedOrPlannedSports.filter(sport => !registry.sources.some(source => source.sports.includes(sport) && ['schedule_page', 'calendar_landing'].includes(source.format)))
   report.pending = registry.sources.filter(s => s.ingestionStatus === 'review_required').length
+  report.dailyRequests = state.daily.requests
   return report
 }
 
