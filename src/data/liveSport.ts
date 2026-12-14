@@ -1,5 +1,5 @@
 import { canonicalEventId, loadEventIdentities } from '../lib/eventIdentity'
-import { scheduleVisibilityFilter } from '../lib/eventLifecycle'
+import { recentVisibilityClauses, scheduleVisibilityFilter } from '../lib/eventLifecycle'
 import { canonicalLeagueId, expandLeagueIds } from '../lib/leagueIdentity'
 import { isUnconfirmedMidnightPlaceholder } from '../../supabase/functions/_shared/thesportsdb-time'
 
@@ -173,7 +173,6 @@ export function useSportSchedule(canonicalSportKey: string): SportSchedule {
         return
       }
 
-      const visibilityFilter = scheduleVisibilityFilter()
       let leaguesData: Array<{ id: string; name: string; country?: string | null; logo_url: string | null }> | null = null
       let eventRows: EventRow[] | null = null
       let leaguesReadFailed = false
@@ -192,18 +191,38 @@ export function useSportSchedule(canonicalSportKey: string): SportSchedule {
         leaguesReadFailed = true
       }
       try {
-        eventRows = (await retryRead(() =>
-          supabase
-            .from('events')
-            .select(
-              'id, title, starts_at, starts_at_tbd, provider_key, status, kind, metadata, league_id, updated_at, venues(name), leagues(name, logo_url), sports!inner(key)',
-            )
-            .eq('sports.key', canonicalSportKey)
-            .eq('visibility', 'public').is('canonical_event_id', null)
-            .or(visibilityFilter)
-            .order('starts_at', { ascending: true })
-            .limit(250),
-        )) as EventRow[] | null
+        // Upcoming and recent are fetched separately on purpose. A single ascending,
+        // row-limited query lets past games fill the whole budget: basketball alone had ~690
+        // results inside the recent window against a limit of 250, so every upcoming fixture
+        // was pushed out and the page reported "0 upcoming".
+        const nowIso = new Date().toISOString()
+        const SCHEDULE_SELECT =
+          'id, title, starts_at, starts_at_tbd, provider_key, status, kind, metadata, league_id, updated_at, venues(name), leagues(name, logo_url), sports!inner(key)'
+        const [upcomingRows, recentRows] = await Promise.all([
+          retryRead(() =>
+            supabase
+              .from('events')
+              .select(SCHEDULE_SELECT)
+              .eq('sports.key', canonicalSportKey)
+              .eq('visibility', 'public').is('canonical_event_id', null)
+              .gte('starts_at', nowIso)
+              .order('starts_at', { ascending: true })
+              .limit(250),
+          ) as Promise<EventRow[] | null>,
+          retryRead(() =>
+            supabase
+              .from('events')
+              .select(SCHEDULE_SELECT)
+              .eq('sports.key', canonicalSportKey)
+              .eq('visibility', 'public').is('canonical_event_id', null)
+              .lt('starts_at', nowIso)
+              .or(recentVisibilityClauses())
+              .order('starts_at', { ascending: false })
+              .limit(60),
+          ) as Promise<EventRow[] | null>,
+        ])
+        // Recent comes back newest-first; reverse so the merged list stays ascending.
+        eventRows = [...(recentRows ?? []).reverse(), ...(upcomingRows ?? [])]
       } catch {
         eventsReadFailed = true
       }

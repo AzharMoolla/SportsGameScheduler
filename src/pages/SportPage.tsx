@@ -415,7 +415,7 @@ function LiveSportPage({ sport }: { sport: SportInfo }) {
                   leagueCount={leagues.length}
                   playerCount={roster.players.length}
                   isIndividual={isIndividual}
-                  selectedLeagueName={hasFilters ? 'those filters' : null}
+                  filtered={hasFilters}
                 />
               )}
             </section>
@@ -441,21 +441,21 @@ function CoverageStandbyNotice({
   leagueCount,
   playerCount,
   isIndividual,
-  selectedLeagueName,
+  filtered,
 }: {
   sport: SportInfo
   leagueCount: number
   playerCount: number
   isIndividual: boolean
-  selectedLeagueName: string | null
+  filtered: boolean
 }) {
-  const title = selectedLeagueName
-    ? `No upcoming ${selectedLeagueName} events right now`
+  const title = filtered
+    ? `No ${sport.label} events match these filters`
     : `No upcoming ${sport.label} events right now`
   const body = sport.key === 'snooker'
     ? 'Our current Snooker source has not supplied upcoming fixtures. Live reminders and calendar feeds cannot include games that are missing here. Check the official competition schedule; new fixtures will appear when our source publishes them.'
-    : selectedLeagueName
-    ? 'This league is connected, but it has no scheduled events in the window yet — usually an off-season gap or before the next fixtures are published. New events appear here automatically.'
+    : filtered
+    ? 'Nothing in the current schedule matches the leagues or teams you picked. Clear a filter to see the rest of the channel.'
     : `${sport.label} leagues and competitors are connected, but there are no scheduled events in the window yet. This happens off-season or before the next fixtures are published — new events appear here automatically, no action needed.`
 
   return (
