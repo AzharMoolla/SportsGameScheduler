@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom'
 import { Check, ChevronRight, Clock3, Globe2, X } from 'lucide-react'
 import { useAppState } from '../app/state-context'
 import { Button } from './ui'
+import { ProgrammeArt } from './ProgrammeArt'
 import { TimezonePicker } from './TimezonePicker'
 import { getSport, sports } from '../domain/sports'
 import { useTopLeaguesForSports } from '../data/onboardingLeagues'
@@ -81,16 +82,28 @@ export function Onboarding({ onClose }: { onClose: () => void }) {
       role="dialog"
       aria-modal="true"
       aria-label="Welcome to Silbo Sports"
+      onKeyDown={event => {
+        if (event.defaultPrevented) return
+        if (event.key === 'Escape') { event.preventDefault(); skip() }
+        if (event.key !== 'Tab') return
+        const controls = Array.from(event.currentTarget.querySelectorAll<HTMLElement>(
+          'button:enabled,a[href],select:enabled,input:enabled,[tabindex="0"]',
+        )).filter(el => el.getClientRects().length)
+        const first = controls[0], last = controls.at(-1)
+        if (first && last && event.shiftKey && event.target === first) { event.preventDefault(); last.focus() }
+        if (first && last && !event.shiftKey && event.target === last) { event.preventDefault(); first.focus() }
+      }}
       onMouseDown={(e) => {
         // Click on the backdrop (not the card) dismisses — and counts as onboarded, so it won't re-open.
         if (e.target === e.currentTarget) skip()
       }}
       className="silbo-modal-backdrop fixed inset-0 z-[60] flex items-end justify-center p-3 sm:items-center"
     >
-      <div className="silbo-modal-panel relative w-full max-w-lg rounded-card border border-primary/20 bg-surface p-5 shadow-[0_12px_40px_rgba(0,0,0,0.45)] sm:p-6">
+      <div className="setup-sheet silbo-modal-panel relative w-full max-w-lg rounded-card border border-primary/20 bg-surface p-5 shadow-[0_12px_40px_rgba(0,0,0,0.45)] sm:p-6">
         <button
           type="button"
           onClick={skip}
+          autoFocus
           aria-label="Skip setup"
           className="absolute right-3 top-3 rounded-lg p-1.5 text-muted transition-colors hover:bg-primary/10 hover:text-primary"
         >
@@ -107,11 +120,10 @@ export function Onboarding({ onClose }: { onClose: () => void }) {
           <div>
             <h2 className="font-display text-2xl tracking-wide text-ink">What do you follow?</h2>
             <p className="mt-1 text-sm text-muted">
-              Pick the sports you care about. Silbo spans all of them — not just the World Cup. You can change this anytime.
+              Choose your sports. You can change these anytime.
             </p>
-            <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
+            <div className="setup-sports mt-4 grid grid-cols-2 gap-2">
               {pickable.map((sport) => {
-                const Icon = sport.icon
                 const active = followedSportIds.has(sport.key)
                 return (
                   <button
@@ -125,8 +137,8 @@ export function Onboarding({ onClose }: { onClose: () => void }) {
                         : 'border-primary/20 text-muted hover:border-primary/40 hover:bg-primary/5'
                     }`}
                   >
-                    <Icon size={17} className="shrink-0" />
-                    <span className="min-w-0 truncate">
+                    <ProgrammeArt sportKey={sport.key} />
+                    <span className="min-w-0 leading-tight [overflow-wrap:anywhere]">
                       {displaySportLabel(sport.canonicalSportKey, sport.label, prefs.locale, prefs.regionCode)}
                     </span>
                     {active && <Check size={15} className="ml-auto shrink-0" />}
@@ -134,7 +146,7 @@ export function Onboarding({ onClose }: { onClose: () => void }) {
                 )
               })}
             </div>
-            <div className="mt-5 flex items-center justify-between gap-3">
+            <div className="setup-actions mt-5 flex items-center justify-between gap-3">
               <button type="button" onClick={skip} className="text-sm font-medium text-muted hover:text-ink/80">
                 Skip
               </button>
@@ -179,7 +191,7 @@ export function Onboarding({ onClose }: { onClose: () => void }) {
                                 : 'border-primary/20 text-muted hover:border-primary/40 hover:bg-primary/5'
                             }`}
                           >
-                            <span className="min-w-0 truncate">{league.name}</span>
+                            <span className="min-w-0 leading-tight [overflow-wrap:anywhere]">{league.name}</span>
                             {active && <Check size={15} className="ml-auto shrink-0" />}
                           </button>
                         )
@@ -190,7 +202,7 @@ export function Onboarding({ onClose }: { onClose: () => void }) {
               )}
             </div>
 
-            <div className="mt-5 flex items-center justify-between gap-3">
+            <div className="setup-actions mt-5 flex items-center justify-between gap-3">
               <button type="button" onClick={() => setStep(0)} className="text-sm font-medium text-muted hover:text-ink/80">
                 Back
               </button>

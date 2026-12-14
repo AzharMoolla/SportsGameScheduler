@@ -2,7 +2,7 @@ import { Fragment, type ReactNode } from 'react'
 import { ArrowRight, Bell, CalendarClock, Tv } from 'lucide-react'
 import { Link, useParams } from 'react-router-dom'
 import { useAppState } from '../app/state-context'
-import { Button, EmptyState, Panel } from '../components/ui'
+import { LinkButton, EmptyState, Panel } from '../components/ui'
 import { useBlogPost, useBlogPosts, type BlogPost } from '../data/blog'
 import { useEvent } from '../data/liveSport'
 import { brand } from '../domain/brand'
@@ -96,22 +96,16 @@ function GameCta({ eventId }: { eventId: string }) {
         reminder before it starts on {brand.appName}.
       </p>
       <div className="mt-3 flex flex-wrap gap-2">
-        <Link to={`/events/${event.id}`}>
-          <Button>
+        <LinkButton to={`/events/${event.id}`}>
             <CalendarClock size={15} /> Event details
-          </Button>
-        </Link>
-        <Link to="/settings/alerts">
-          <Button variant="ghost">
+          </LinkButton>
+        <LinkButton to="/settings/alerts" variant="ghost">
             <Bell size={15} /> Get alerts
-          </Button>
-        </Link>
+          </LinkButton>
         {event.sportKey ? (
-          <Link to="/explore">
-            <Button variant="ghost">
+          <LinkButton to="/explore" variant="ghost">
               <Tv size={15} /> Full schedule
-            </Button>
-          </Link>
+            </LinkButton>
         ) : null}
       </div>
     </Panel>
@@ -163,9 +157,7 @@ export function BlogIndexPage() {
           title={configured ? 'No posts yet' : 'Blog coming soon'}
           body={configured ? 'New articles are on the way — check back soon.' : 'The blog will appear here once it is connected.'}
         >
-          <Link to="/explore">
-            <Button variant="ghost">Explore sports</Button>
-          </Link>
+          <LinkButton to="/explore" variant="ghost">Explore sports</LinkButton>
         </EmptyState>
       ) : (
         <div className="grid gap-4 sm:grid-cols-2">
@@ -209,9 +201,7 @@ export function BlogPostPage() {
   if (!post) {
     return (
       <EmptyState title="Article not found" body="This post doesn’t exist or hasn’t been published yet.">
-        <Link to="/blog">
-          <Button variant="ghost">Back to the blog</Button>
-        </Link>
+        <LinkButton to="/blog" variant="ghost">Back to the blog</LinkButton>
       </EmptyState>
     )
   }

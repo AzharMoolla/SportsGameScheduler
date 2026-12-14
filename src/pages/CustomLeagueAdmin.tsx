@@ -5,7 +5,7 @@ import { useAppState } from '../app/state-context'
 import { CommunityImageUpload } from '../components/CommunityImageUpload'
 import { leagueTimeToUtc, leagueWallTime } from '../lib/leagueTime'
 import { CalendarFeedsPage } from './CalendarFeeds'
-import { Badge, Button, EmptyState, Field, Panel, PanelHeading } from '../components/ui'
+import { LinkButton, Badge, Button, EmptyState, Field, Panel, PanelHeading } from '../components/ui'
 import { customLeagueSportOptions } from '../domain/sports'
 import { loadRemoteLeagues, rememberLeagueRevision, upsertRemoteLeague } from '../data/customLeagues'
 import { copyToClipboard } from '../lib/clipboard'
@@ -77,9 +77,7 @@ export function CustomLeagueAdminPage() {
   if (!league) {
     return (
       <EmptyState title="League not found" body={message || 'It may have been deleted, or it lives on another device — sign in to sync.'}>
-        <Link to="/custom-leagues">
-          <Button variant="ghost">Back to Community</Button>
-        </Link>
+        <LinkButton to="/custom-leagues" variant="ghost">Back to Community</LinkButton>
       </EmptyState>
     )
   }
@@ -218,7 +216,7 @@ export function CustomLeagueAdminPage() {
     <div className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="programme-heading flex items-center gap-3">
-          <Button variant="ghost" onClick={() => navigate('/custom-leagues')}>
+          <Button variant="ghost" aria-label="Back to community schedules" onClick={() => navigate('/custom-leagues')}>
             <ArrowLeft size={15} />
           </Button>
           <div>

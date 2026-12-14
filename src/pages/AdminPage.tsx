@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react'
-import { Link } from 'react-router-dom'
 import { useAppState } from '../app/state-context'
-import { Badge, Button, EmptyState, Panel, PanelHeading } from '../components/ui'
+import { LinkButton, Badge, EmptyState, Panel, PanelHeading } from '../components/ui'
 import { getSupabaseClient } from '../lib/supabase'
 import { relativeTimeFromNow } from '../lib/time'
 
@@ -74,7 +73,7 @@ export function AdminPage() {
   if (auth.ready && !auth.user) {
     return (
       <EmptyState title="Admins only" body="Sign in with an admin account to view the observability dashboard.">
-        <Link to="/"><Button variant="ghost">Back home</Button></Link>
+        <LinkButton to="/" variant="ghost">Back home</LinkButton>
       </EmptyState>
     )
   }
@@ -84,7 +83,7 @@ export function AdminPage() {
         title="Not authorized"
         body="Your account isn't on the admin allowlist. Add your email to the ADMIN_EMAILS secret to enable access."
       >
-        <Link to="/"><Button variant="ghost">Back home</Button></Link>
+        <LinkButton to="/" variant="ghost">Back home</LinkButton>
       </EmptyState>
     )
   }

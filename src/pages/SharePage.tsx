@@ -84,7 +84,7 @@ export function SharePage() {
     // not the broadcast control room.
     <SportThemeProvider theme={paperTheme}>
       <div className="mx-auto max-w-2xl space-y-4 rounded-card bg-page p-5 text-ink">
-      <div className="text-center">
+      <div className="entity-heading text-center">
         <Badge tone="muted" className="mb-2">Shared schedule</Badge>
         <h1 className="text-2xl font-extrabold text-primary">{league.name}</h1>
         {communityImageUrl(league.image) && <img src={communityImageUrl(league.image)} alt={`${league.name} image`} className="mx-auto mt-3 h-20 w-20 rounded-lg object-contain" />}
@@ -94,7 +94,7 @@ export function SharePage() {
         </p>
       </div>
 
-      <div className="flex justify-center gap-2">
+      <div className="flex flex-wrap justify-center gap-2">
         <Button variant="ghost" onClick={exportIcs}>
           <Download size={15} /> Add to calendar
         </Button>

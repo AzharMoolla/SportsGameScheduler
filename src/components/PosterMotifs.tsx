@@ -19,7 +19,7 @@ import { useAppState } from '../app/state-context'
 import { getSport } from '../domain/sports'
 import { getTheme } from '../theme/themes'
 import { SportAssetIcon } from './SportAssetIcon'
-import { Button } from './ui'
+import { LinkButton } from './ui'
 
 export type PosterEvent = {
   title: string
@@ -179,11 +179,9 @@ export function TournamentCapsule({
 
       <div className="art-capsule-side">
         <p>{body}</p>
-        <Link to={ctaTo}>
-          <Button variant="ghost" className="border-paper-ink/35 text-paper-ink hover:bg-paper-ink/10">
+        <LinkButton to={ctaTo} variant="ghost" className="border-paper-ink/35 text-paper-ink hover:bg-paper-ink/10">
             {ctaLabel} <ArrowRight size={15} />
-          </Button>
-        </Link>
+          </LinkButton>
       </div>
 
       <div className="art-capsule-city">

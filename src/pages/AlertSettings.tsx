@@ -2,7 +2,7 @@ import { BellRing, Mail, Smartphone } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useAppState } from '../app/state-context'
-import { Badge, Button, EmptyState, Panel } from '../components/ui'
+import { LinkButton, Badge, Button, EmptyState, Panel } from '../components/ui'
 import { SignUpNudge } from '../components/SignUpNudge'
 import { getSupabaseClient } from '../lib/supabase'
 import { configurePush, disableBrowserPush, enableBrowserPush, pushSupported } from '../lib/push'
@@ -185,9 +185,7 @@ export function AlertSettingsPage() {
         </div>
         <p className="text-sm text-muted" role="status">{deliveryNotice}</p>
         <SignUpNudge trigger="alerts" />
-        <Link to="/my-schedule">
-          <Button variant="ghost">Back to My Schedule</Button>
-        </Link>
+        <LinkButton to="/my-schedule" variant="ghost">Back to My Schedule</LinkButton>
       </div>
     )
   }
@@ -195,7 +193,7 @@ export function AlertSettingsPage() {
   return (
     <div className="space-y-4">
       <Panel><p className="text-sm text-muted">{deliveryNotice}</p></Panel>
-      <div className="flex items-center gap-2">
+      <div className="programme-heading flex items-center gap-2">
         <BellRing size={20} className="text-primary" />
         <div>
           <h1 className="text-[clamp(1.618rem,4vw,2.618rem)] font-extrabold leading-tight text-primary">Alerts</h1>
@@ -234,9 +232,7 @@ export function AlertSettingsPage() {
           title="No follows to alert on yet"
           body="Follow a sport, league, team or game, then come back to set reminders."
         >
-          <Link to="/explore">
-            <Button variant="ghost">Explore sports</Button>
-          </Link>
+          <LinkButton to="/explore" variant="ghost">Explore sports</LinkButton>
         </EmptyState>
       ) : (
         <>

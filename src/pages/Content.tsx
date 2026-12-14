@@ -2,7 +2,7 @@ import type { PropsWithChildren, ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight, CalendarDays, Search, Share2 } from 'lucide-react'
 import { brand } from '../domain/brand'
-import { Button, EmptyState } from '../components/ui'
+import { LinkButton, EmptyState } from '../components/ui'
 import { useDocumentMeta, useJsonLd } from '../lib/seo'
 import { aboutContent, faqContent, howItWorksContent, type Faq } from '../content/siteContent'
 
@@ -51,17 +51,11 @@ export function AboutPage() {
         </Section>
       ))}
       <div className="flex flex-wrap gap-2 border-t border-primary/15 pt-6">
-        <Link to="/how-it-works">
-          <Button variant="ghost">
+        <LinkButton to="/how-it-works" variant="ghost">
             How it works <ArrowRight size={15} />
-          </Button>
-        </Link>
-        <Link to="/explore">
-          <Button variant="ghost">Explore sports</Button>
-        </Link>
-        <Link to="/faq">
-          <Button variant="ghost">Read the FAQ</Button>
-        </Link>
+          </LinkButton>
+        <LinkButton to="/explore" variant="ghost">Explore sports</LinkButton>
+        <LinkButton to="/faq" variant="ghost">Read the FAQ</LinkButton>
       </div>
     </ContentLayout>
   )
@@ -92,14 +86,10 @@ export function HowItWorksPage() {
         )
       })}
       <div className="flex flex-wrap gap-2 border-t border-primary/15 pt-6">
-        <Link to="/explore">
-          <Button>
+        <LinkButton to="/explore">
             Start exploring <ArrowRight size={15} />
-          </Button>
-        </Link>
-        <Link to="/faq">
-          <Button variant="ghost">Read the FAQ</Button>
-        </Link>
+          </LinkButton>
+        <LinkButton to="/faq" variant="ghost">Read the FAQ</LinkButton>
       </div>
     </ContentLayout>
   )
@@ -152,12 +142,8 @@ export function NotFoundPage() {
     <div className="py-10">
       <EmptyState title="Page not found" body="That page doesn’t exist or has moved. Try exploring sports or your schedule.">
         <div className="flex flex-wrap justify-center gap-2">
-          <Link to="/explore">
-            <Button variant="ghost">Explore sports</Button>
-          </Link>
-          <Link to="/my-schedule">
-            <Button variant="ghost">My schedule</Button>
-          </Link>
+          <LinkButton to="/explore" variant="ghost">Explore sports</LinkButton>
+          <LinkButton to="/my-schedule" variant="ghost">My schedule</LinkButton>
         </div>
       </EmptyState>
     </div>
