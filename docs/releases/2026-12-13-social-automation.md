@@ -14,4 +14,14 @@ Flow: verify exact account → check data/crawl health → render/validate every
 
 X additionally requires SILBO_X_AUTOMATION_READY=true, set only after its required public automation label/managing-account connection is verified. Owner authorized @KingKvmquat as managing handle. Until then schedules include only Bluesky; X drafts still work. Source: https://help.x.com/en/using-x/automated-account-labels . Account linking may need owner authentication.
 
-Local302 unit tests and176 kit layouts pass, including cross-process deduplication, unresolved reservations, missing state, multiple images, sent receipts, pagination, unknown dates and byte budgets. Lint/TypeScript pass. Hosted acceptance, public activation and live receipt evidence will be recorded at closeout. No public activation is claimed by this initial document.
+Local 304 unit tests and 176 kit layouts pass, including cross-process deduplication, unresolved reservations, missing state, multiple images, sent receipts, pagination, unknown dates and byte budgets. Hosted draft acceptance 49201485607 passed for both destinations with two Programme images per draft. CI 49201485850 passed.
+
+## Live acceptance
+
+SILBO_BUFFER_PUBLISH_ENABLED=true. Bluesky live run 49202446746 passed on b4e23e6: Buffer ID 6b1f5c784e5641fbccfdde9e, status sent, two images with per-page alt text and seven actual fixtures. Public post: https://bsky.app/profile/silbosports.bsky.social/post/3n4lx6gvnci2n . Owner-facing page verified. Fresh-run replay 49202852793 passed without a restored publishing cache: same ID and URL, reconciled=true, no duplicate public create. Durable public key public:roundup:daily:2026-12-13 is confirmed.
+
+Publishing no longer restores or saves Actions cache; durable state owns delivery and quota gates. The read-only health step explicitly uses dry-run mode, preserving its public-write guard. Postiz refuses a multi-page write it cannot deliver completely. No runtime AI calls, paid image generator, or chat quota dependency: scheduled Node code selects fixtures, renders the supplied kit and delivers through Buffer. Third-party quotas, key expiry and service failures still apply; failures stop delivery for review.
+
+X remains gated by SILBO_X_AUTOMATION_READY until the public automation label is verified. Silbo authentication succeeded; the manager-link flow now requires authentication for owner-approved @KingKvmquat. No public X post has been made.
+
+Both social profiles now use the owner-delivered Silbo-Profile-1024.png avatar and an accurate bio disclosing automated roundups and optional Fan reminders; X also has the website field set. Saved profiles were visually verified. Final local validation: 304 tests, lint and TypeScript pass.

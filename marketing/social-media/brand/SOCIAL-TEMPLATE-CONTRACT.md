@@ -1,6 +1,6 @@
 # Social template design handoff
 
-Owner requested templates from the Silbo Design Workshop to match its new site identity. Full brief sent to thread `01a27162-7b1c-7a23-b67f-7c52f9c14595` through the desktop thread-message tool, under explicit owner authorization. Await that kit before treating delivery-test graphics as final or activating public posting.
+Owner requested templates from the Silbo Design Workshop to match its new site identity. Full brief sent to thread `01a27162-7b1c-7a23-b67f-7c52f9c14595` through the desktop thread-message tool, under explicit owner authorization. Kit delivered and integrated on 13 December 2026: design/social-templates, cherry-pick e450f76 from 61870bf. Automation now uses these Programme graphics; 176 layout checks pass. Landscape automation uses the optional maxRowsPerPage=4 for readable long names, with complete pagination and per-page alt text. First two-page Bluesky publication and fresh-run durable replay passed; see docs/releases/2026-12-13-social-automation.md. Attribution-required portraits remain held until a complete credit treatment exists.
 
 Design owns visual direction/assets. This launch chat owns deterministic data bindings, rendering integration, Buffer uploads, alt text, delivery reconciliation and factual acceptance. Coordinate shared-file edits; prefer a dedicated `design/social-templates` kit rather than concurrent edits to runtime files.
 

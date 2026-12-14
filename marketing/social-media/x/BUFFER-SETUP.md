@@ -1,27 +1,29 @@
-# Silbo Buffer pipeline
+# Silbo social publishing
 
-Owner selected a dedicated **Free Buffer account** on 13 December 2026, replacing Postiz as Silbo's publishing route. The separate shared Postiz installation remains intact. The verified X channel is `@SilboSports`, with Toronto timezone. Its initial queue, drafts and sent tabs were empty.
+Owner selected dedicated Free Buffer for X `@SilboSports` and Bluesky `silbosports.bsky.social`. The old personal/DubDubDone Buffer connector and shared Postiz instance remain separate; never use them for Silbo publishing.
 
-The approved one-year key has only `account:read`, `posts:read`, `posts:write`, `assets:read` and `assets:write`. The initial masked-value copy and subsequent tool-output exposure were corrected by owner-approved regeneration and a manual secure GitHub save at 01:26 UTC on 14 December. Both destination identity checks passed in run49192477349; that run stopped at the fixture-freshness gate before creating drafts. Never print credentials or store them in local files. Key expiry: 13 December 2027. Account/channel writes, DMs, engagements, notes, ideas, snippets and insights are off. The separate existing Buffer connector still belongs to the older account; do not replace its login or use it for Silbo publishing.
+## Credentials and cost
 
-## Runtime
+The one-year key is stored only as the encrypted `SILBO_BUFFER_API_KEY` Actions secret. Scopes: account:read, posts:read/write, assets:read/write. No DMs, engagement, channel/account writes or insights. The exposed initial key was regenerated and owner securely saved its replacement. `SILBO_BUFFER_KEY_EXPIRES_AT=2027-12-13`; discovery stops two weeks before expiry. Never print/copy credentials into files or chat.
 
-`.github/workflows/silbo-buffer-drafts.yml` generates the PNG with Sharp/fonts and sends it directly to Buffer using its documented tus upload and GraphQL API. No public media bucket, X developer key, local always-on computer, new runtime dependency or per-post language model is needed.
+No runtime LLM, paid rendering, new database provider, public media bucket or always-on computer. Buffer receives generated PNG bytes directly through documented tus upload; GraphQL creates the post. No automatic credit purchase. [Current API limits](https://developers.buffer.com/guides/api-limits.md): Free requests scale with connected channels; uploads have separate rate limits. Normal daily volume is well within the free allowance.
 
-- `SILBO_BUFFER_API_KEY`: encrypted GitHub Actions secret.
-- `SILBO_BUFFER_KEY_EXPIRES_AT`: repository variable `2027-12-13`; the cloud job fails two weeks before expiry so the key can be rotated.
-- Organization/channel IDs are discovered inside the protected runtime. The client requires a single matching organization and the exact connected, unlocked `@SilboSports` X channel or `silbosports.bsky.social` Bluesky channel. Optional explicit IDs must match; it cannot silently choose another brand. `SILBO_BUFFER_PLATFORM` selects exactly one destination per process.
-- `SILBO_BUFFER_DRAFTS_ENABLED`: stays off until a real cloud draft passes acceptance. Once enabled, runs daily at 13:23 UTC (08:23 Toronto in winter, 09:23 in summer).
-- The workflow accepts only `dry-run` or `draft`. It cannot publish publicly. The publisher also rejects public modes without explicit approval.
+## Schedule and controls
 
-Every run checks live data and crawl health before touching Buffer. API operations have a bounded request budget; there is no automatic credit purchase. Limits are one creation per hour, two per rolling day, one per sport per day and 60 X posts per month. Start with a single daily roundup. Buffer's free limit is ten queued posts at once, not ten posts per month.
+Workflow: `.github/workflows/silbo-buffer-drafts.yml`, displayed as **Silbo social publishing**.
 
-## Draft acceptance
+- Daily13:23 UTC:08:23 Toronto winter /09:23 summer. Fresh daily roundup, up to seven selected fixtures, up to four images in one post. Landscape pages show at most four full-width rows.
+- `SILBO_BUFFER_PUBLISH_ENABLED=true` enables public scheduling. `SILBO_BUFFER_DRAFTS_ENABLED=true` enables only drafts when live publishing is off. Both off pauses automatic deliveries.
+- `SILBO_X_AUTOMATION_READY=true` is required before X can post publicly, after its automation label and public manager connection are verified. Owner authorized @KingKvmquat. Until ready, scheduled runs include only Bluesky; manual X drafts remain available.
+- Manual dispatch: mode dry-run/draft/now and destination both/bluesky/x. Public mode additionally requires the live flag and destination readiness. Live publishing uses shareNow, avoiding stale daily posts in default Buffer queue slots.
+- Exact brand handle, organization, channel ID, connection and pause state are checked. Read-only health runs explicitly use dry-run mode; failed data/crawl health stops all publishing writes. Accounts have independent delivery jobs.
 
-Dispatch the workflow with `mode=draft` and `initialize_ledger=true` only for the first empty account, after verifying the queue/drafts. It checks the exact account, uploads the image, stores an explicitly unpublished draft, and records the returned ID. Inspect the actual Buffer draft: image, alt text, matching caption, local-date rollover and Silbo destination. No test post needs to go public.
+## Durable state and receipts
 
-Captions and alt text now use exactly the graphic's visible row set; UK/world clocks show weekday changes when they cross the ET date. The Fan reminder CTA survives character trimming. Threads/Mastodon-ready captions are capped at 500 characters and Bluesky at 300. Date-only sources stay unconfirmed. Toronto-day fingerprints prevent two daily roundups solely because UTC midnight passed.
+`silbo-bot-state` is the authoritative branch, initialized with `.silbo-state/{x,bluesky}.json`. **Do not delete, reset or merge that branch.** It contains only public-post metadata/fingerprints, with180-day retention. It uses the ephemeral job GitHub token; no extra persistent key. SHA-checked commits reserve each delivery before uploads. Missing/corrupt state, unknown write outcomes and unresolved public receipts stop new public writes. Confirmed public/draft scopes are separate; now/schedule share a public key. Same-day reruns reconcile confirmed records instead of posting again.
 
-One workflow owns Buffer drafts, with independent X and Bluesky jobs and platform-specific ledger caches/artifacts. A failure on one destination does not cancel the other. Concurrent workflow runs are serialized. Missing cached state blocks scheduled drafts instead of silently starting over. Ambiguous post-creation responses are quarantined for review, never blindly repeated. Limits apply independently to each channel. **GitHub cache is not a durable public-publishing ledger**: unattended public scheduling still needs remote-state reconciliation or a durable reservation store before activation. Keep this distinction explicit; creating draft automation does not certify unattended live publishing.
+Publishing jobs do not restore an Actions ledger cache. Local ledger files are diagnostics/supplementary state; durable limits and duplicate checks remain authoritative. One creation/hour, two/rolling day,90-minute spacing,60 X posts/month; default automation is one daily roundup. Every image validates before uploading; all pages upload before one create mutation. No partial carousel or text-only replacement on failure. A known Buffer ID is recorded before receipt polling. Only sent counts as live acceptance; pending/error posts are read and reconciled before any new public delivery. Unknown reservations require operator review, never blind retries.
 
-Official references: [API access](https://support.buffer.com/articles/using-buffers-api-GtIYIQilz5), [uploads](https://developers.buffer.com/guides/hosting-media.md), [drafts](https://developers.buffer.com/examples/create-draft-post.md), [queue limits](https://support.buffer.com/en-us/articles/how-many-posts-can-i-schedule-in-advance-Kmy2IEecqm).
+Programme draft acceptance run49201485607 succeeded for both destinations, with two actual image pages, per-page alt text, Fan CTA and Silbo links. This supersedes legacy single-image draft tests. Final live acceptance evidence is recorded in `docs/releases/2026-12-13-social-automation.md` and the handoff.
+
+See [template contract](../brand/SOCIAL-TEMPLATE-CONTRACT.md), [release architecture](../../../docs/releases/2026-12-13-social-automation.md), [Buffer uploads](https://developers.buffer.com/guides/hosting-media.md) and [X label requirement](https://help.x.com/en/using-x/automated-account-labels).
