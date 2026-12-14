@@ -1,3 +1,4 @@
+import { previewFor } from '../../scripts/preview-policy'
 import { useEffect } from 'react'
 
 // Per-route document head management for an SPA. Modern crawlers (Googlebot) render JS and pick
@@ -49,6 +50,11 @@ export function useDocumentMeta(opts: {
     upsertMetaByName('robots', robots ?? DEFAULT_ROBOTS)
     for (const [property, content] of [['og:title', title], ['og:description', description], ['og:url', canonicalPath ? `${SEO_ORIGIN}${canonicalPath}` : undefined]]) {
       if (content) document.head.querySelector(`meta[property="${property}"]`)?.setAttribute('content', content)
+    }
+    const preview = previewFor(canonicalPath || window.location.pathname)
+    for (const [suffix, value] of [['image', SEO_ORIGIN + preview.image], ['image:alt', preview.alt || title || BASE_TITLE]]) {
+      document.head.querySelector(`meta[property="og:${suffix}"]`)?.setAttribute('content', value)
+      upsertMetaByName('twitter:' + suffix, value)
     }
     if (title) upsertMetaByName('twitter:title', title)
     if (description) upsertMetaByName('twitter:description', description)

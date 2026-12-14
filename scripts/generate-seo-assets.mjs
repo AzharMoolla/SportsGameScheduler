@@ -1,3 +1,4 @@
+import { previewFor } from './preview-policy.ts'
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import { createClient } from '@supabase/supabase-js'
@@ -378,7 +379,9 @@ function injectJsonLd(html, id, data) {
 
 function injectMeta(baseHtml, route) {
   const url = `${origin}${route.path === '/' ? '/' : route.path}`
-  let html = baseHtml
+  const poster = previewFor(route.path)
+  let html = baseHtml.replaceAll('https://silbosports.com/previews/programme-1/home.jpg', origin + poster.image)
+    .replaceAll('Silbo Sports. Every sport, one schedule.', () => escapeXml(poster.alt || route.title))
   html = html.replace(/<title>.*?<\/title>/, `<title>${escapeXml(route.title)}</title>`)
   html = setTag(html, /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/, `<meta name="description" content="${escapeXml(route.description)}" />`)
   html = setTag(html, /<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/, `<link rel="canonical" href="${escapeXml(url)}" />`)
@@ -587,5 +590,6 @@ const routes = [...staticRoutesWithBodies, ...sportRoutesWithBodies, ...dbRoutes
 await Promise.all(routes.map((route) => writeRouteHtml(baseHtml, route)))
 await writeSitemap(routes, inventory)
 await writeBrandAssets(distDir, { rootDir: root })
+await import('./build-previews.mjs')
 
 console.log(`Generated SEO HTML for ${routes.length} routes, sitemap.xml, and brand assets.`)

@@ -22,7 +22,7 @@ export function sportsEventSchema(event: SportsEventFacts, origin = 'https://sil
   return {
     '@context': 'https://schema.org', '@type': 'SportsEvent',
     name: event.title, description: `${description}. See the start time in your local timezone, find where to watch, and add it to your calendar with Silbo Sports.`,
-    image: [`${origin}/og-cover-2026-07-crt.png`],
+    image: [`${origin}/previews/programme-1/events/${event.id}.png`],
     startDate: event.startsAtTbd ? start.toISOString().slice(0, 10) : start.toISOString(),
     eventStatus: `https://schema.org/${event.status === 'cancelled' ? 'EventCancelled' : event.status === 'postponed' ? 'EventPostponed' : 'EventScheduled'}`,
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
