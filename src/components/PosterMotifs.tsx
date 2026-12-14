@@ -11,7 +11,7 @@ import {
   type LucideIcon,
 } from 'lucide-react'
 import type { CSSProperties } from 'react'
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { ProgrammeArt, ProgrammeGlobe } from './ProgrammeArt'
 import type { SpotlightEvent } from '../data/spotlight'
 import { Link } from 'react-router-dom'
@@ -221,13 +221,35 @@ export function GlobalEventBoard({ events }: { events: SpotlightEvent[] }) {
   const { prefs } = useAppState()
   const [selection, select] = useState(0)
   const [expanded, expand] = useState(false)
+  const rail = useRef<HTMLDivElement>(null)
+  const drag = useRef<{ x: number; left: number; index: number } | null>(null)
+  const [compact, setCompact] = useState(() => window.matchMedia('(max-width:820px)').matches)
+  useEffect(() => {
+    const mobile = window.matchMedia('(max-width:820px)')
+    const resize = () => setCompact(mobile.matches)
+    mobile.addEventListener('change', resize)
+    return () => mobile.removeEventListener('change', resize)
+  }, [])
   const cards = events.length ? events : ['soccer', 'basketball', 'hockey', 'motorsport'].map(sportKey => ({
     sportKey, href: `/sports/${sportKey}`, detail: getSport(sportKey)!.label, startsAt: null,
   }))
   const index = selection < cards.length ? selection : 0
+  useEffect(() => {
+    const list = rail.current
+    if (!compact || !list) return
+    const target = list.querySelector<HTMLElement>('[data-selected=true]')
+    if (target) list.scrollTo({ left: target.offsetLeft - (list.children[0] as HTMLElement).offsetLeft, behavior: 'instant' })
+  }, [compact])
   const active = cards[index]
-  const start = expanded ? 0 : Math.floor(index / 4) * 4
-  const visible = expanded ? cards : cards.slice(start, start + 4)
+  const start = expanded || compact ? 0 : Math.floor(index / 4) * 4
+  const visible = expanded || compact ? cards : cards.slice(start, start + 4)
+  function moveTo(next: number) {
+    select(next)
+    const list = rail.current
+    if (!compact || !list) return
+    const target = list.children[next] as HTMLElement
+    if (target) list.scrollTo({ left: target.offsetLeft - (list.children[0] as HTMLElement).offsetLeft, behavior: Math.abs(next - index) > 1 ? "instant" : "auto" })
+  }
   function when(value?: string | null) {
     if (!value) return 'Browse fixtures'
     return new Intl.DateTimeFormat(prefs.locale || 'en', {
@@ -241,8 +263,8 @@ export function GlobalEventBoard({ events }: { events: SpotlightEvent[] }) {
       <p>Around the sports world</p>
       <h2>Find your next fixture.</h2>
       <div className="programme-chooser">
-        {cards.length > 1 && <button aria-label="Previous sport" onClick={() => select((index + cards.length - 1) % cards.length)}><ChevronLeft /></button>}
-        <Link to={active.href}>
+        {cards.length > 1 && <button aria-label="Previous sport" onClick={() => moveTo((index + cards.length - 1) % cards.length)}><ChevronLeft /></button>}
+        <Link to={active.href} aria-live="polite">
           {/* Share a grid cell so the longest localised fixture sets the height. */}
           {cards.map((card, i) => (
             <span key={card.sportKey} aria-hidden={i !== index} className="fixture-preview">
@@ -251,12 +273,47 @@ export function GlobalEventBoard({ events }: { events: SpotlightEvent[] }) {
             </span>
           ))}
         </Link>
-        {cards.length > 1 && <button aria-label="Next sport" onClick={() => select((index + 1) % cards.length)}><ChevronRight /></button>}
+        {cards.length > 1 && <button aria-label="Next sport" onClick={() => moveTo((index + 1) % cards.length)}><ChevronRight /></button>}
       </div>
     </div>
-    <div className="programme-grid">
+    <div className="programme-grid" ref={rail}
+      onDragStart={event => { if (compact) event.preventDefault() }}
+      onPointerDown={event => {
+        if (!compact || event.pointerType !== 'mouse' || event.button !== 0) return
+        drag.current = { x: event.clientX, left: event.currentTarget.scrollLeft, index }
+      }}
+      onPointerMove={event => {
+        const origin = drag.current
+        if (!origin || event.pointerType !== 'mouse') return
+        const list = event.currentTarget
+        const distance = origin.x - event.clientX
+        if (!list.hasPointerCapture(event.pointerId)) {
+          if (Math.abs(distance) < 6) return
+          list.setPointerCapture(event.pointerId)
+          list.dataset.dragging = 'true'
+        }
+        list.scrollLeft = origin.left + distance
+      }}
+      onPointerUp={event => {
+        const origin = drag.current
+        drag.current = null
+        if (!origin || !event.currentTarget.dataset.dragging) return
+        delete event.currentTarget.dataset.dragging
+        const delta = origin.x - event.clientX
+        moveTo(Math.max(0, Math.min(cards.length - 1, origin.index + (Math.abs(delta) > 38 ? Math.sign(delta) : 0))))
+      }}
+      onPointerLeave={event => { if (!event.currentTarget.dataset.dragging) drag.current = null }}
+      onPointerCancel={event => { delete event.currentTarget.dataset.dragging; drag.current = null }}
+      onScroll={event => {
+        if (!compact) return
+        const list = event.currentTarget
+        const [first, second] = Array.from(list.children) as HTMLElement[]
+        if (!second) return
+        const step = second.offsetLeft - first.offsetLeft
+        if (step > 0) select(Math.max(0, Math.min(cards.length - 1, Math.round(list.scrollLeft / step))))
+      }}>
       {visible.map((card, i) => <Link key={card.sportKey} to={card.href}
-        onFocus={() => select(start + i)} onMouseEnter={() => select(start + i)}
+        onFocus={() => moveTo(start + i)} onMouseEnter={() => { if (!compact) select(start + i) }}
         className="programme-poster" data-selected={start + i === index}>
         <ProgrammeArt sportKey={card.sportKey} />
         <strong>{getSport(card.sportKey)?.label ?? card.sportKey}<ArrowRight size={18} /></strong>
@@ -265,7 +322,8 @@ export function GlobalEventBoard({ events }: { events: SpotlightEvent[] }) {
     </div>
     <div className="flex flex-wrap items-center justify-between gap-3 px-3 pt-4 text-sm">
       <span className="text-muted">{prefs.timezone}</span>
-      {cards.length > 4 && <button className="min-h-11 font-semibold text-primary" aria-expanded={expanded} onClick={() => expand(!expanded)}>
+      {compact && <span className="text-muted tabular-nums">{index + 1} / {cards.length}</span>}
+      {!compact && cards.length > 4 && <button className="min-h-11 font-semibold text-primary" aria-expanded={expanded} onClick={() => expand(!expanded)}>
         {expanded ? 'Show fewer' : 'Show all featured sports'}
       </button>}
       <Link className="inline-flex min-h-11 items-center gap-2 font-bold text-primary" to="/explore">All sports <ArrowRight size={16} /></Link>

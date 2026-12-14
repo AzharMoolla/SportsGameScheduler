@@ -52,7 +52,7 @@ export const sports: SportInfo[] = [
     badgeKey: 'soccer',
     enabled: true,
     eventNoun: 'match',
-    tagline: 'Club matches and international football in your time',
+    tagline: 'Club matches, international fixtures and cup ties',
   },
   {
     key: 'basketball',
@@ -64,7 +64,7 @@ export const sports: SportInfo[] = [
     badgeKey: 'basketball',
     enabled: true,
     eventNoun: 'game',
-    tagline: 'Tip-offs, tournaments, and international windows without timezone math',
+    tagline: 'Tip-offs, tournaments and international games',
     sourceNote: 'TheSportsDB, API-SPORTS, SportsDataIO, Sportradar, and official league feeds to compare',
   },
   {
@@ -90,7 +90,7 @@ export const sports: SportInfo[] = [
     badgeKey: 'hockey',
     enabled: true,
     eventNoun: 'game',
-    tagline: 'Every puck drop in your time',
+    tagline: 'League games, playoffs and international hockey',
   },
   {
     key: 'tennis',
@@ -163,7 +163,7 @@ export const sports: SportInfo[] = [
     badgeKey: 'olympic',
     enabled: true,
     eventNoun: 'event',
-    tagline: 'The niche-event umbrella for sports people only remember every four years',
+    tagline: 'Qualifiers, heats and medal events across Olympic sports',
     sourceNote: 'Official federation feeds and Olympic results/schedule licensing need sport-by-sport review',
   },
   {
@@ -176,7 +176,7 @@ export const sports: SportInfo[] = [
     badgeKey: 'baseball',
     enabled: true,
     eventNoun: 'game',
-    tagline: 'First pitches, doubleheaders, and postseason — every start time in your zone',
+    tagline: 'First pitches, doubleheaders and postseason games',
     sourceNote: 'TheSportsDB, API-SPORTS, SportsDataIO, Sportradar, and official league feeds to compare',
   },
   {

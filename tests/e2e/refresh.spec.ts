@@ -73,6 +73,7 @@ test('skip link moves keyboard focus to the main content', async ({ page }) => {
 })
 
 test('changing featured sports keeps posters in place even with a long title', async ({ page }) => {
+  await page.route('**/rest/v1/**', route => route.fulfill({json:[]}))
   await page.goto('/')
   const previews = page.locator('.programme-chooser .fixture-preview')
   await expect(previews.nth(1)).toBeAttached()
@@ -83,4 +84,25 @@ test('changing featured sports keeps posters in place even with a long title', a
   await page.getByRole('button', {name:'Next sport', exact:true}).click()
   await expect(previews.nth(1)).toBeVisible()
   expect(Math.abs(await top() - initial)).toBeLessThan(1)
+})
+
+test('phone posters move by drag and keep the arrow controls in sync', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 })
+  await page.emulateMedia({ reducedMotion:'reduce' })
+  await page.route('**/rest/v1/**', route => route.fulfill({json:[]}))
+  await page.goto('/')
+  const rail = page.locator('.programme-grid')
+  await rail.scrollIntoViewIfNeeded()
+  const cards = rail.locator('.programme-poster')
+  await expect(cards.nth(1)).toBeAttached()
+  const box = await rail.boundingBox()
+  await page.mouse.move(box!.x + 235, box!.y + 60)
+  await page.mouse.down()
+  await page.mouse.move(box!.x + 75, box!.y + 60, {steps:10})
+  await page.mouse.up()
+  await expect(cards.nth(1)).toHaveAttribute('data-selected','true')
+  await page.getByRole('button',{name:'Previous sport',exact:true}).click()
+  await expect(cards.first()).toHaveAttribute('data-selected','true')
+  await expect(page.locator('header [aria-controls="silbo-sign-in"] span')).toHaveText('Sign in')
+  await expect(page.locator('header [aria-controls="silbo-sign-in"] span')).toBeVisible()
 })

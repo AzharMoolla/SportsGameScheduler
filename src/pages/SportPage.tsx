@@ -210,36 +210,17 @@ function SportGuideSection({ canonicalKey, sportLabel }: { canonicalKey: string;
   if (!guide) return null
 
   return (
-    <section aria-labelledby="sport-guide-heading" className="mt-6 space-y-6 border-t border-primary/15 pt-8">
-      <div className="mx-auto max-w-3xl space-y-8 text-sm leading-relaxed text-ink/80">
-        <div className="space-y-3">
-          <h2 id="sport-guide-heading" className="font-display text-2xl tracking-wide text-ink">
-            {guide.heading}
-          </h2>
-          {guide.intro.map((paragraph, i) => (
-            <p key={i}>{paragraph}</p>
-          ))}
-        </div>
-
-        <div className="space-y-3">
-          <h3 className="font-display text-lg tracking-wide text-ink">
-            How to follow {sportLabel.toLowerCase()} in your time zone
-          </h3>
-          <p>{guide.howToWatch}</p>
-        </div>
-
-        <div className="space-y-3">
-          <h3 className="font-display text-lg tracking-wide text-ink">Frequently asked questions</h3>
-          <dl className="space-y-4">
-            {guide.faqs.map((faq) => (
-              <div key={faq.q} className="border-b border-primary/10 pb-4 last:border-0">
-                <dt className="font-semibold text-ink">{faq.q}</dt>
-                <dd className="mt-1.5 text-ink/75">{faq.a}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-      </div>
+    <section aria-labelledby="sport-guide-heading" className="sport-guide">
+      <h2 id="sport-guide-heading">{guide.heading}</h2>
+      <p>Times follow your timezone. Star a favourite to follow it, or use + to save a single event.</p>
+      <details>
+        <summary>About {sportLabel} and how to watch</summary>
+        {guide.intro.map((paragraph, i) => <p key={i}>{paragraph}</p>)}
+        <p>{guide.howToWatch}</p>
+      </details>
+      {guide.faqs.map(faq => (
+        <details key={faq.q}><summary>{faq.q}</summary><p>{faq.a}</p></details>
+      ))}
     </section>
   )
 }
@@ -326,7 +307,7 @@ function LiveSportPage({ sport }: { sport: SportInfo }) {
         title={feature?.bannerTitle}
         kicker={`Channel · ${sport.flagshipLeague}`}
         sportKey={sport.key}
-        body={`${getSportGuide(sport.canonicalSportKey)?.banner ?? `${sport.tagline}.`} Every start time in ${prefs.timezone} — ready to sync, export, or remind you.`}
+        body={`${sport.tagline}. Times in ${prefs.timezone}.`}
         ctaLabel="Sync schedule"
         ctaTo="/calendar"
         stats={stats}
@@ -360,9 +341,6 @@ function LiveSportPage({ sport }: { sport: SportInfo }) {
             followedCompetitorIds={followedCompetitorIds}
             competitorLabel={isIndividual ? 'Players' : 'Teams'}
             competitionLabel={isMotorsport ? 'Sessions / GPs' : isIndividual ? 'Tournaments' : 'Cups / Competitions'}
-            emptyCompetitionsLabel={isMotorsport
-              ? 'Session and Grand Prix filters appear when race weekends are in the current schedule.'
-              : `${sport.label} competition filters appear when the current schedule has cups, playoffs, tournaments, or session types.`}
             showCompetitors={!isMotorsport}
             onToggleLeague={(id) => setSelectedLeagueIds((current) => toggleId(current, id))}
             onToggleCompetitor={(id) => setSelectedCompetitorIds((current) => toggleId(current, id))}
@@ -634,12 +612,6 @@ type FilterOption = {
   logoUrl?: string | null
   source?: 'schedule' | 'supported'
 }
-
-const FILTER_MODES: Array<{ id: FilterMode; label: string; icon: typeof Trophy }> = [
-  { id: 'leagues', label: 'Leagues', icon: Flag },
-  { id: 'competitors', label: 'Teams', icon: Users },
-  { id: 'competitions', label: 'Cups', icon: Trophy },
-]
 
 function toggleId(current: string[], id: string) {
   return current.includes(id) ? current.filter((value) => value !== id) : [...current, id]
@@ -924,7 +896,6 @@ function SportEntityFilters({
   followedCompetitorIds,
   competitorLabel,
   competitionLabel,
-  emptyCompetitionsLabel,
   onToggleLeague,
   onToggleCompetitor,
   onToggleCompetition,
@@ -942,7 +913,6 @@ function SportEntityFilters({
   followedCompetitorIds: string[]
   competitorLabel: string
   competitionLabel: string
-  emptyCompetitionsLabel: string
   onToggleLeague: (id: string) => void
   onToggleCompetitor: (id: string) => void
   onToggleCompetition: (id: string) => void
@@ -951,189 +921,89 @@ function SportEntityFilters({
   onClear: () => void
   showCompetitors?: boolean
 }) {
-  const [mode, setMode] = useState<FilterMode>('leagues')
   const [query, setQuery] = useState('')
-  const filterModes = useMemo(
-    () => FILTER_MODES.filter((item) => showCompetitors || item.id !== 'competitors'),
-    [showCompetitors],
-  )
-  const activeMode = filterModes.some((item) => item.id === mode) ? mode : filterModes[0]?.id ?? 'leagues'
-  const activeTab = filterModes.findIndex(item => item.id === activeMode)
+  const [browse, setBrowse] = useState(false)
   const leagueOptions = useMemo(() => leagueOptionsWithCounts(leagues, events), [leagues, events])
   const competitorOptions = useMemo(() => competitorOptionsFromEvents(events), [events])
   const competitionOptions = useMemo(() => competitionOptionsFromEvents(events, leagues), [events, leagues])
-  const selectedByMode = { leagues: selectedLeagueIds, competitors: selectedCompetitorIds, competitions: selectedCompetitionIds }
-  const activeIds = selectedByMode[activeMode]
-  const allSelectedCount = selectedLeagueIds.length + selectedCompetitorIds.length + selectedCompetitionIds.length
-  const followedLeagues = useMemo(() => new Set(followedLeagueIds), [followedLeagueIds])
-  const followedCompetitors = useMemo(() => new Set(followedCompetitorIds), [followedCompetitorIds])
-  const modeOptions = activeMode === 'leagues' ? leagueOptions : activeMode === 'competitors' ? competitorOptions : competitionOptions
-  const visibleOptions = useMemo(() => {
-    const q = query.trim().toLowerCase()
-    return q ? modeOptions.filter((option) => option.label.toLowerCase().includes(q) || option.meta?.toLowerCase().includes(q)) : modeOptions
-  }, [modeOptions, query])
-  const groupedVisibleOptions = useMemo(() => ({
-    scheduled: visibleOptions.filter((option) => option.count > 0),
-    supported: visibleOptions.filter((option) => option.count === 0),
-  }), [visibleOptions])
+  const groups = [
+    { mode: 'leagues', label: 'Leagues', items: leagueOptions, selected: selectedLeagueIds, toggle: onToggleLeague },
+    { mode: 'competitors', label: competitorLabel, items: competitorOptions, selected: selectedCompetitorIds, toggle: onToggleCompetitor },
+    { mode: 'competitions', label: competitionLabel, items: competitionOptions, selected: selectedCompetitionIds, toggle: onToggleCompetition },
+  ] as const
+  const available = groups.filter(group => showCompetitors || group.mode !== 'competitors')
+  const normalize = (value: string) => value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().trim()
+  const term = normalize(query)
+  const expanded = browse || !!term
+  const leagueKeys = useMemo(() => new Set(leagueOptions.map(league => 'league:' + league.id)), [leagueOptions])
+  const matches = available.map(group => ({ ...group, items: term ? group.items.filter(option =>
+    !leagueKeys.has(option.id) &&
+    normalize(option.label + ' ' + (option.meta ?? '')).includes(term)) : group.items }))
+  const selectedCount = available.reduce((total, group) => total + group.selected.length, 0)
+  const results = matches.reduce((total, group) => total + group.items.length, 0)
+  // Leagues already arrive in editorial display order. Prefer ones with fixtures.
+  const shortcuts = expanded ? [] : available.flatMap(group => group.items
+    .filter(option => option.count > 0 && !option.id.startsWith('league:') && !option.id.startsWith('kind:'))
+    .slice(0, 5).map(option => ({ group, option }))).slice(0, 5)
 
-  function toggleOption(id: string) {
-    if (activeMode === 'leagues') onToggleLeague(id)
-    else if (activeMode === 'competitors') onToggleCompetitor(id)
-    else onToggleCompetition(id)
-  }
-
-  function optionFollowButton(option: FilterOption) {
-    if (activeMode === 'competitions') return null
-    const followed = activeMode === 'leagues' ? followedLeagues.has(option.id) : followedCompetitors.has(option.id)
+  function renderOption(group: (typeof groups)[number], option: FilterOption) {
+    const selected = group.selected.includes(option.id)
+    const league = group.mode === 'leagues'
+    const followed = (league ? followedLeagueIds : followedCompetitorIds).includes(option.id)
+    const follow = league ? onToggleLeagueFollow : onToggleCompetitorFollow
     return (
-      <button
-        type="button"
-        onClick={(event) => {
-          event.stopPropagation()
-          if (activeMode === 'leagues') onToggleLeagueFollow({ id: option.id, name: option.label })
-          else onToggleCompetitorFollow({ id: option.id, name: option.label })
-        }}
-        aria-pressed={followed}
-        aria-label={followed ? `Following ${option.label}` : `Follow ${option.label}`}
-        title={followed ? `Unfollow ${option.label}` : `Follow ${option.label}`}
-        className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full transition-colors ${followed ? 'text-primary' : 'text-muted hover:bg-primary/10 hover:text-primary'}`}
-      >
-        <Star size={13} className={followed ? 'fill-primary' : ''} />
-      </button>
+      <div key={group.mode + option.id} className={'motion-filter-pill flex items-center border border-primary/20 ' + (selected ? 'is-selected' : '')}>
+        {group.mode !== 'competitions' && (
+          <button type="button" className="grid shrink-0 place-items-center"
+            aria-pressed={followed} aria-label={(followed ? 'Following ' : 'Follow ') + option.label}
+            title={(followed ? 'Unfollow ' : 'Follow ') + option.label}
+            onClick={() => follow({ id: option.id, name: option.label })}>
+            <Star size={17} />
+          </button>
+        )}
+        <button type="button" aria-label={'Filter by ' + option.label} aria-pressed={selected}
+          onClick={() => group.toggle(option.id)} className="flex min-w-0 flex-1 items-center gap-2 text-left">
+          <FilterLogo option={option} selected={false} mode={group.mode} />
+          <span className="text-[13px] font-bold">{option.label}</span>
+          <span className="ml-auto">{option.count || 'TBD'}</span>
+        </button>
+        {selected && group.mode !== 'competitions' && (
+          <Link to={(league ? '/leagues/' : '/teams/') + option.id} aria-label={'Open ' + option.label + ' page'}
+            className="grid h-11 w-10 shrink-0 place-items-center"><ArrowUpRight size={16} /></Link>
+        )}
+      </div>
     )
   }
 
   return (
-    <Panel className="motion-filter-panel space-y-3 border-primary/20 bg-surface/80">
-      <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
-        <div role="group" aria-label="Filter schedule by" className={`programme-tabs grid gap-1 rounded-xl border border-primary/15 bg-page/50 p-1 ${filterModes.length === 2 ? 'grid-cols-2' : 'grid-cols-3'}`}>
-          <span className="programme-tab-indicator" aria-hidden="true"
-            style={{
-              width: 'calc((100% - 4px) / ' + filterModes.length + ' - 4px)',
-              transform: 'translateX(calc(' + activeTab + ' * (100% + 4px)))',
-            }} />
-          {filterModes.map((item) => {
-            const Icon = item.icon
-            const count = selectedByMode[item.id].length
-            const label = item.id === 'competitors' ? competitorLabel : item.id === 'competitions' ? competitionLabel : item.label
-            return (
-              <button
-                key={item.id}
-                aria-pressed={activeMode === item.id}
-                type="button"
-                onClick={() => {
-                  setMode(item.id)
-                  setQuery('')
-                }}
-                className={`motion-filter-tab relative flex min-h-10 items-center justify-center gap-1.5 rounded-lg px-2 text-xs font-bold transition-colors ${activeMode === item.id ? 'is-active bg-primary text-void' : 'text-muted hover:bg-primary/10 hover:text-primary'}`}
-              >
-                <Icon size={14} />
-                <span className="hidden truncate sm:inline">{label}</span>
-                <span className="truncate sm:hidden">{item.id === 'competitions' ? 'Cups' : label}</span>
-                {count > 0 && <span className="font-mono text-[10px] tabular-nums opacity-75">{count}</span>}
-              </button>
-            )
-          })}
-        </div>
-        <div className="flex flex-wrap items-center gap-2">
-          <label className="flex h-10 min-w-[210px] flex-1 items-center gap-2 rounded-lg border border-primary/20 bg-page/60 px-3 md:flex-none">
-            <Search size={15} className="text-muted" />
-            <input
-              value={query}
-              onChange={(event) => setQuery(event.target.value)}
-              aria-label={`Search ${activeMode}`}
-              placeholder={`Search ${activeMode === 'leagues' ? 'leagues' : activeMode === 'competitors' ? competitorLabel.toLowerCase() : competitionLabel.toLowerCase()}`}
-              className="w-full bg-transparent text-base outline-none placeholder:text-muted sm:text-sm"
-              enterKeyHint="search"
-            />
-          </label>
-          {allSelectedCount > 0 && (
-            <button
-              type="button"
-              onClick={onClear}
-              className="flex h-10 items-center gap-1.5 rounded-lg border border-primary/20 px-3 text-xs font-bold text-muted transition-colors hover:bg-primary/10 hover:text-primary"
-            >
-              <X size={14} /> Clear
-            </button>
-          )}
-        </div>
+    <section aria-label="Filter schedule by" className="motion-filter-panel schedule-picker">
+      <div className="picker-search">
+        <label>
+          <Search size={18} aria-hidden="true" />
+          <input type="search" value={query} onChange={e => setQuery(e.target.value)}
+            aria-label="Search schedule filters" placeholder={showCompetitors ? 'Leagues, ' + competitorLabel.toLowerCase() + ', ' + (competitorLabel === 'Teams' ? 'cups' : 'events') : 'Leagues, GPs'}
+            onKeyDown={e => { if (e.key === 'Escape') { setQuery(''); setBrowse(false) } }} />
+        </label>
+        <button type="button" aria-controls="sport-filter-options" aria-expanded={expanded}
+          onClick={() => { setQuery(''); setBrowse(!expanded) }}>{expanded ? 'Close' : 'Browse all'}</button>
       </div>
-
-      <p className="programme-filter-hint" aria-live="polite">{activeMode !== 'competitions' && <Star size={15} aria-hidden="true" />} {activeMode === 'competitions' ? 'Choose a competition to filter the schedule.' : 'Select a name to filter. Star it to follow in My Schedule.'}</p>
-      <div key={activeMode} className="programme-options silbo-scrollbar flex max-h-40 flex-wrap gap-2 overflow-y-auto pr-1">
-        {groupedVisibleOptions.scheduled.map((option) => {
-          const selected = activeIds.includes(option.id)
-          return (
-            <div
-              key={option.id}
-              className={`motion-filter-pill relative flex min-h-9 max-w-full items-center gap-1.5 rounded-full border py-1 pl-2 pr-3 text-left transition-colors ${selected ? 'is-selected border-primary bg-primary text-void' : 'border-primary/25 text-ink/75 hover:bg-primary/10 hover:text-primary'}`}
-            >
-              {optionFollowButton(option)}
-              <button type="button" aria-label={`Filter by ${option.label}`} aria-pressed={selected} onClick={()=>toggleOption(option.id)} className="flex min-h-8 min-w-0 items-center gap-1.5 text-left">
-              <FilterLogo option={option} selected={selected} mode={activeMode} />
-              <span className="max-w-[220px] truncate text-xs font-bold">{option.label}</span>
-              <span className={`font-mono text-[10px] ${selected ? 'text-void/70' : 'text-muted'}`}>{option.count}</span>
-              </button>
-              {selected && activeMode === 'competitors' && (
-                <Link
-                  to={`/teams/${option.id}`}
-                  onClick={(event) => event.stopPropagation()}
-                  title={`Open ${option.label} page`}
-                  className="flex h-6 w-6 items-center justify-center rounded-full text-current/75 hover:text-current"
-                >
-                  <ArrowUpRight size={13} />
-                </Link>
-              )}
-            </div>
-          )
-        })}
-        {groupedVisibleOptions.supported.length > 0 && (
-          <div className="flex basis-full items-center gap-2 pt-1">
-            <span className="h-px flex-1 bg-primary/10" />
-            <span className="font-mono text-[9px] uppercase tracking-[0.16em] text-muted">
-              No current schedule
-            </span>
-            <span className="h-px flex-1 bg-primary/10" />
+      {selectedCount > 0 && <div className="picked-filters">
+        {available.map(group => group.items.filter(option => group.selected.includes(option.id)).map(option =>
+          <button key={group.mode + option.id} onClick={() => group.toggle(option.id)} aria-label={'Remove filter ' + option.label}>
+            {option.label} <X size={14} />
+          </button>))}
+        <button onClick={onClear}>Clear all</button>
+      </div>}
+      <div id="sport-filter-options" className={'programme-options silbo-scrollbar ' + (expanded ? 'filter-results' : 'filter-shortcuts')} key={term || String(browse)}>
+        {expanded ? matches.map(group => group.items.length > 0 && (
+          <div role="group" aria-label={group.label} key={group.mode}>
+            <h3>{group.label} <span>{group.items.length}</span></h3>
+            <div className="filter-group">{group.items.map(option => renderOption(group, option))}</div>
           </div>
-        )}
-        {groupedVisibleOptions.supported.map((option) => {
-          const selected = activeIds.includes(option.id)
-          return (
-            <div
-              key={option.id}
-              className={`motion-filter-pill relative flex min-h-9 max-w-full items-center gap-1.5 rounded-full border py-1 pl-2 pr-3 text-left transition-colors ${
-                selected
-                  ? 'is-selected border-primary bg-primary text-void'
-                  : 'border-primary/15 bg-page/35 text-muted hover:bg-primary/8 hover:text-muted'
-              }`}
-            >
-              {optionFollowButton(option)}
-              <button type="button" aria-label={`Filter by ${option.label}`} aria-pressed={selected} onClick={()=>toggleOption(option.id)} className="flex min-h-8 min-w-0 items-center gap-1.5 text-left">
-              <FilterLogo option={option} selected={selected} mode={activeMode} />
-              <span className="max-w-[220px] truncate text-xs font-bold">{option.label}</span>
-              <span className={`font-mono text-[9px] uppercase ${selected ? 'text-void/70' : 'text-muted'}`}>Soon</span>
-              </button>
-              {selected && activeMode === 'competitors' && (
-                <Link
-                  to={`/teams/${option.id}`}
-                  onClick={(event) => event.stopPropagation()}
-                  title={`Open ${option.label} page`}
-                  className="flex h-6 w-6 items-center justify-center rounded-full text-current/75 hover:text-current"
-                >
-                  <ArrowUpRight size={13} />
-                </Link>
-              )}
-            </div>
-          )
-        })}
-        {visibleOptions.length === 0 && (
-          <p className="px-1 py-2 text-sm text-muted">
-            {mode === 'competitions' ? emptyCompetitionsLabel : `No ${mode === 'leagues' ? 'leagues' : competitorLabel.toLowerCase()} match "${query}".`}
-          </p>
-        )}
+        )) : shortcuts.map(({group,option}) => renderOption(group,option))}
+        {expanded && !results && <p role="status">No matches. Try a shorter name.</p>}
       </div>
-    </Panel>
+    </section>
   )
 }
 

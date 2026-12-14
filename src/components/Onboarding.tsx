@@ -217,9 +217,9 @@ export function Onboarding({ onClose }: { onClose: () => void }) {
           <div>
             <h2 className="font-display text-2xl tracking-wide text-ink">Confirm your timezone</h2>
             <p className="mt-1 text-sm text-muted">
-              Every time on Silbo shows in this zone. We detected{' '}
+              Silbo uses your device timezone without asking for your location. Times are shown in{' '}
               <span className="font-semibold text-ink/80">{zoneCityLabel(prefs.timezone)}</span>
-              {zoneOffsetLabel(prefs.timezone) ? ` (${zoneOffsetLabel(prefs.timezone)})` : ''} — search to change it.
+              {zoneOffsetLabel(prefs.timezone) ? ` (${zoneOffsetLabel(prefs.timezone)})` : ''}. You can change it below.
             </p>
 
             <div className="mt-4 space-y-3">

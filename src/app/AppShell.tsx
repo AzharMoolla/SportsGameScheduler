@@ -128,7 +128,7 @@ function MobileNav({ locale }: { locale?: string | null }) {
   return (
     <nav
       aria-label="Primary mobile navigation"
-      className="fixed inset-x-3 bottom-[calc(env(safe-area-inset-bottom)+0.65rem)] z-40 rounded-2xl border border-primary/15 bg-surface/98 px-2 py-2 shadow-[0_-8px_22px_rgba(0,0,0,0.24)] lg:hidden"
+      className="programme-dock fixed inset-x-3 bottom-[calc(env(safe-area-inset-bottom)+0.65rem)] z-40 rounded-2xl border border-primary/15 bg-surface/98 px-2 py-2 shadow-[0_-8px_22px_rgba(0,0,0,0.24)] lg:hidden"
     >
       <div className="mx-auto flex max-w-[21.5rem] items-center justify-between gap-1">
         {mobileNavItems.map(({ to, labelKey, mobileLabelKey, icon: Icon }) => (
@@ -140,7 +140,7 @@ function MobileNav({ locale }: { locale?: string | null }) {
             className={({ isActive }) =>
               `group relative flex h-11 min-w-11 items-center justify-center gap-1.5 rounded-xl px-2 text-[10px] font-bold leading-none transition-colors ${
                 isActive
-                  ? 'min-w-[4.85rem] bg-primary text-void shadow-[0_-1px_12px_color-mix(in_srgb,var(--mp-primary)_16%,transparent)]'
+                  ? 'min-w-[4.85rem] text-primary'
                   : 'text-muted hover:bg-primary/10 hover:text-primary'
               }`
             }
