@@ -55,12 +55,8 @@ jobs:
           SILBO_BUFFER_KEY_EXPIRES_AT: ${{ vars.SILBO_BUFFER_KEY_EXPIRES_AT }}
         run: node scripts/media-bot/buffer-account.mjs
       - run: npm run data:health
-      - uses: actions/cache/restore@v4
-        id: ledger
-        with:
-          path: .cache/media-bot/buffer-ledger.json
-          key: silbo-programme-ledger-${{ matrix.platform }}-${{ env.SILBO_BOT_PUBLISH_MODE }}-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: silbo-programme-ledger-${{ matrix.platform }}-${{ env.SILBO_BOT_PUBLISH_MODE }}-
+        env:
+          SILBO_BOT_PUBLISH_MODE: dry-run
       - name: Render the complete Programme graphic and deliver with durable reservations
         env:
           SILBO_BOT_PROVIDER: buffer
@@ -74,11 +70,6 @@ jobs:
           SILBO_BOT_APPROVE_PUBLIC_POSTING: ${{ vars.SILBO_BUFFER_PUBLISH_ENABLED }}
           SILBO_X_AUTOMATION_READY: ${{ vars.SILBO_X_AUTOMATION_READY }}
         run: node scripts/media-bot/cli.mjs --mode=daily --format=landscape --publish="$SILBO_BOT_PUBLISH_MODE"
-      - uses: actions/cache/save@v4
-        if: always() && hashFiles('.cache/media-bot/buffer-ledger.json') != ''
-        with:
-          path: .cache/media-bot/buffer-ledger.json
-          key: silbo-programme-ledger-${{ matrix.platform }}-${{ env.SILBO_BOT_PUBLISH_MODE }}-${{ github.run_id }}-${{ github.run_attempt }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:

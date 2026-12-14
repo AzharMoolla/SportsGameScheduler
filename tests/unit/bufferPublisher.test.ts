@@ -108,6 +108,14 @@ it('sends every image page in one post and confirms public delivery before succe
   expect(confirmations.at(-1)).toMatchObject({ deliveryStatus: 'sent' })
 })
 
+it('blocks X live publishing until its automation label is ready and validates all pages before HTTP', async () => {
+  let requests = 0
+  const fetchImpl = async () => { requests++; return Response.json({}) }
+  expect(() => new BufferClient({ ...options, publishMode: 'now', approvePublicPosting: true, xAutomationReady: false, deliveryStore: {}, fetchImpl }).effectivePostType()).toThrow('automation label')
+  await expect(new BufferClient({ ...options, fetchImpl }).publishMultiPlatform({ ...payload, images: [{ buffer: Buffer.from('a'), altText: 'Page 1' }, { buffer: null, altText: 'Page 2' }] })).rejects.toThrow('complete PNG pages')
+  expect(requests).toBe(0)
+})
+
 it('discovers Bluesky without selecting the X channel or another Bluesky brand', async () => {
   const bluesky = { ...channel, id: 'silbo-bsky', service: 'bluesky', name: 'silbosports.bsky.social' }
   let count = 0

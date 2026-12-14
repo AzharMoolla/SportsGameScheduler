@@ -294,6 +294,7 @@ async function runUnlocked(argv) {
   if (!['postiz', 'buffer'].includes(provider)) throw new Error('Unknown publishing provider')
   const ledger = new BotLedger(opts.stateFile, provider === 'buffer' ? SILBO_BUFFER_LIMITS : {})
   const publisher = provider === 'buffer' ? new BufferClient({ publishMode: opts.publishMode }) : new PostizClient({ publishMode: opts.publishMode })
+  const durableDelivery = Boolean(publisher.deliveryStore)
   publisher.effectivePostType() // Validate approval before reads, rendering, or uploads.
   mkdirSync(opts.outDir, { recursive: true })
 
@@ -310,13 +311,14 @@ async function runUnlocked(argv) {
       { period: opts.mode, windowLabel, events: selected },
       { format: cardFormat, rootDir: root, outputPath: pngPath },
     )
+    if (rendered.pages.length > 1 && provider !== 'buffer' && opts.publishMode !== 'dry-run') throw new Error('This publisher cannot deliver the complete image set; hold for review')
     const targets = resolvePublishingTargets(captions, publisher)
     const candidate = {
       fingerprint: roundupFingerprint(opts.mode),
       kind: `roundup_${opts.mode}`,
       event: { id: `roundup-${opts.mode}`, title: windowLabel, sportKey: 'multi' },
     }
-    if (opts.publishMode !== 'dry-run') {
+    if (opts.publishMode !== 'dry-run' && !durableDelivery) {
       if (ledger.hasFingerprint(candidate.fingerprint)) return { mode: opts.mode, skipped: 'duplicate_roundup' }
       for (const target of targets) {
         const gate = ledger.canPublish('multi', { platform: target.platform })
@@ -362,8 +364,8 @@ async function runUnlocked(argv) {
     const captions = buildAnnouncementCaptions(candidate)
     const targets = resolvePublishingTargets(captions, publisher)
     const gate = targets.map(target => ledger.canPublish(candidate.event.sportKey, { platform: target.platform, estimatedCostUsd: 0 })).find(result => !result.allowed) ?? { allowed: true }
-    if (ledger.hasFingerprint(candidate.fingerprint)) continue
-    if (!gate.allowed && opts.publishMode !== 'dry-run') {
+    if (ledger.hasFingerprint(candidate.fingerprint) && !durableDelivery) continue
+    if (!gate.allowed && opts.publishMode !== 'dry-run' && !durableDelivery) {
       console.log(`[silbo-media-bot] skipped "${candidate.event.title}" (${gate.reason})`)
       continue
     }

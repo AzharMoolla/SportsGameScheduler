@@ -54,3 +54,17 @@ it('fails closed when durable state is missing or its commit is unacknowledged',
     ? Response.json({ sha: 'initial', encoding: 'base64', size: 100, content: Buffer.from('{"schemaVersion":1,"deliveries":[]}').toString('base64') }) : Response.json({}) })
   await expect(unacknowledged.reserve('first', 'draft')).rejects.toThrow('not acknowledged')
 })
+
+it('does not create a partial carousel or retry its upload after an interrupted image set', async () => {
+  const repo = repository(); let uploads = 0, creates = 0
+  const fetchImpl = async (url: string, init: RequestInit) => {
+    if (url.includes('uploads.')) { uploads++; return uploads === 1 ? Response.json({ id: 'asset', status: 'ready', type: 'image' }) : new Response(null, { status: 500 }) }
+    if (String(init.body).includes('SilboChannel')) return Response.json({ data: { channel: { id: 'x', organizationId: 'org', name: 'SilboSports', service: 'twitter' } } })
+    creates++; return Response.json({})
+  }
+  const options = { apiKey: 'placeholder', organizationId: 'org', channelId: 'x', publishMode: 'draft', fetchImpl }
+  const input = { targets: [{ platform: 'x', integrationId: 'x', content: 'Fixtures' }], altText: 'Fixtures', deliveryKey: 'daily', images: [{ buffer: Buffer.from('a'), altText: 'First page' }, { buffer: Buffer.from('b'), altText: 'Second page' }] }
+  await expect(new BufferClient({ ...options, deliveryStore: repo.store() }).publishMultiPlatform(input)).rejects.toThrow('HTTP 500')
+  await expect(new BufferClient({ ...options, deliveryStore: repo.store() }).publishMultiPlatform(input)).rejects.toThrow('unresolved reservation')
+  expect(uploads).toBe(2); expect(creates).toBe(0)
+})
