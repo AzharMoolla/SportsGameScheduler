@@ -30,6 +30,19 @@ import {
 // (sport/league/competitor/custom_league with uuid ids) sync; World Cup "team" follows stay local.
 
 export function AppStateProvider({ children }: PropsWithChildren) {
+  const [sessionSaves, setSessionSaves] = useState(() => {
+    let ids: string[] = []
+    try {
+      const stored: unknown = JSON.parse(sessionStorage.getItem('mp.sessionEvents') ?? '[]')
+      if (Array.isArray(stored)) ids = stored.filter(id => typeof id === 'string')
+    } catch { /* Storage can be disabled in private browsing. */ }
+    return { ids, revision: 0, added: false }
+  })
+  useEffect(() => {
+    try {
+      sessionStorage.setItem('mp.sessionEvents', JSON.stringify(sessionSaves.ids))
+    } catch { /* The in-memory count still works. */ }
+  }, [sessionSaves])
   const [follows, setFollows] = useState<Follow[]>(() => getFollows())
   const [prefs, setPrefsState] = useState<Preferences>(() => getPreferences())
   const [systemSurfaceMode, setSystemSurfaceMode] = useState<SurfaceMode>(() => getSystemSurfaceMode())
@@ -123,6 +136,17 @@ export function AppStateProvider({ children }: PropsWithChildren) {
       const nowFollowing = next.some(
         (f) => f.targetType === follow.targetType && f.targetId === follow.targetId && f.intent === follow.intent,
       )
+      if (follow.targetType === 'event') {
+        setSessionSaves(previous => {
+          const id = follow.targetId
+          if (previous.ids.includes(id) === nowFollowing) return previous
+          return {
+            ids: nowFollowing ? [...previous.ids, id] : previous.ids.filter(item => item !== id),
+            revision: previous.revision + 1,
+            added: nowFollowing,
+          }
+        })
+      }
       if (user && isDbFollow(follow)) {
         getSupabaseClient().then(async (supabase) => {
           if (!supabase) return
@@ -196,6 +220,7 @@ export function AppStateProvider({ children }: PropsWithChildren) {
       toggleFollow,
       followedTeams,
       followedEventIds,
+      sessionSaves,
       followedLeagueIds,
       followedCompetitorIds,
       prefs,
@@ -216,6 +241,7 @@ export function AppStateProvider({ children }: PropsWithChildren) {
         syncError,
       followedTeams,
       followedEventIds,
+      sessionSaves,
       followedLeagueIds,
       followedCompetitorIds,
       prefs,

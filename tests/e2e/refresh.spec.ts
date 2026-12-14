@@ -71,3 +71,16 @@ test('skip link moves keyboard focus to the main content', async ({ page }) => {
   await page.keyboard.press('Enter')
   await expect(page.locator('#main-content')).toBeFocused()
 })
+
+test('changing featured sports keeps posters in place even with a long title', async ({ page }) => {
+  await page.goto('/')
+  const previews = page.locator('.programme-chooser .fixture-preview')
+  await expect(previews.nth(1)).toBeAttached()
+  await page.evaluate(() => document.fonts.ready)
+  await previews.nth(1).locator('strong').evaluate(el => { el.textContent = 'International doubles championship qualifying round, afternoon session' })
+  const top = () => page.locator('.programme-grid').evaluate(el => el.getBoundingClientRect().top + scrollY)
+  const initial = await top()
+  await page.getByRole('button', {name:'Next sport', exact:true}).click()
+  await expect(previews.nth(1)).toBeVisible()
+  expect(Math.abs(await top() - initial)).toBeLessThan(1)
+})

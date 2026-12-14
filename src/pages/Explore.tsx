@@ -1,8 +1,8 @@
 import { coverageForSport, useSportCoverage } from '../data/sportCoverage'
 import { ProgrammeArt } from '../components/ProgrammeArt'
-import { ArrowRight, CalendarClock, Database, PlusCircle, Search, Check } from 'lucide-react'
-import { useMemo, useState } from 'react'
-import { Link, useSearchParams } from 'react-router-dom'
+import { ArrowRight, CalendarClock, LayoutGrid, PlusCircle, Check } from 'lucide-react'
+import { useMemo } from 'react'
+import { Link, Navigate, useSearchParams } from 'react-router-dom'
 import { useAppState } from '../app/state-context'
 import { GlobalSearch } from '../components/GlobalSearch'
 import { SportAssetIcon } from '../components/SportAssetIcon'
@@ -14,7 +14,7 @@ import { getTheme, withSurfaceMode } from '../theme/themes'
 
 const coreSports = sports.filter((sport) => sport.key !== 'custom')
 
-function LiveRouteCard({ coverage, sport, dense = false }: { coverage: ReturnType<typeof useSportCoverage>; sport: SportInfo; dense?: boolean }) {
+function LiveRouteCard({ coverage, sport }: { coverage: ReturnType<typeof useSportCoverage>; sport: SportInfo }) {
   const { prefs, surfaceMode } = useAppState()
   const schedule = useSportSchedule(sport.canonicalSportKey)
   const theme = withSurfaceMode(getTheme(sport.key), surfaceMode)
@@ -31,9 +31,7 @@ function LiveRouteCard({ coverage, sport, dense = false }: { coverage: ReturnTyp
   return (
     <Link
       to={route}
-      className={`programme-directory group grid h-full rounded-card border bg-surface/72 transition-colors hover:bg-primary/6 ${
-        dense ? 'min-h-[132px] p-3' : 'min-h-[178px] p-4'
-      }`}
+      className="programme-directory group grid h-full min-h-[178px] rounded-card border bg-surface/72 p-4 transition-colors hover:bg-primary/6"
       style={{ borderColor: `${theme.colors.primary}33` }}
     >
       <ProgrammeArt sportKey={sport.key} />
@@ -41,12 +39,12 @@ function LiveRouteCard({ coverage, sport, dense = false }: { coverage: ReturnTyp
         <div className="flex w-full min-w-0 items-center gap-3">
           <SportAssetIcon
             sportKey={sport.key}
-            size={dense ? 'sm' : 'channel'}
+            size="channel"
             variant={iconVariant}
             label={`${sport.label} icon`}
           />
           <div className="min-w-0 flex-1">
-            <h2 className={`${dense ? 'text-base' : 'text-lg'} font-black uppercase leading-tight text-primary`}>
+            <h2 className={`text-lg font-black uppercase leading-tight text-primary`}>
               {displaySportLabel(sport.canonicalSportKey, sport.label, prefs.locale, prefs.regionCode)}
             </h2>
             <p className="mt-1 truncate font-mono text-[10px] uppercase tracking-wide text-muted">
@@ -59,7 +57,7 @@ function LiveRouteCard({ coverage, sport, dense = false }: { coverage: ReturnTyp
         </Badge>
       </div>
 
-      <p className={`${dense ? 'mt-2 text-[13px]' : 'mt-3 text-sm'} line-clamp-2 leading-relaxed text-muted`}>
+      <p className={`mt-3 text-sm line-clamp-2 leading-relaxed text-muted`}>
         {sport.tagline}
       </p>
 
@@ -79,21 +77,10 @@ function LiveRouteCard({ coverage, sport, dense = false }: { coverage: ReturnTyp
 }
 
 export function ExplorePage() {
+  const { surfaceMode } = useAppState()
   const coverage = useSportCoverage()
   const [searchParams] = useSearchParams()
-  const [query, setQuery] = useState(() => searchParams.get('q') ?? '')
-
-  const filteredSecondarySports = useMemo(() => {
-    const q = query.trim().toLowerCase()
-    if (!q) return secondarySports
-    return secondarySports.filter((sport) => {
-      return (
-        sport.label.toLowerCase().includes(q) ||
-        sport.flagshipLeague.toLowerCase().includes(q) ||
-        sport.tagline.toLowerCase().includes(q)
-      )
-    })
-  }, [query])
+  if (searchParams.get('q')) return <Navigate replace to={'/other-sports?' + searchParams} />
 
   return (
     <div className="space-y-6">
@@ -116,7 +103,7 @@ export function ExplorePage() {
 
             <div className="flex flex-wrap gap-2">
               <LinkButton to="/my-schedule"><CalendarClock size={16} /> My schedule</LinkButton>
-              <LinkButton to="/other-sports" variant="ghost"><Database size={16} /> More sports</LinkButton>
+              <LinkButton to="/other-sports" variant="ghost"><LayoutGrid size={16} /> More sports</LinkButton>
               <LinkButton to="/custom-leagues" variant="ghost"><PlusCircle size={16} /> Create league</LinkButton>
             </div>
           </div>
@@ -144,39 +131,17 @@ export function ExplorePage() {
           {coreSports.map((sport) => (
             <LiveRouteCard coverage={coverage} key={sport.key} sport={sport} />
           ))}
-        </div>
-      </section>
-
-      <section className="grid gap-4 lg:grid-cols-[320px_1fr]">
-        <Panel className="h-fit lg:sticky lg:top-20">
-          <PanelHeading title="More sports" subtitle="Find something beyond your usual lineup.">
-            <Database size={18} className="text-primary" />
-          </PanelHeading>
-          <label className="mb-3 flex items-center gap-2 rounded-lg border border-primary/20 bg-page/60 px-3 py-2">
-            <Search size={15} className="text-muted" />
-            <input
-              value={query}
-              onChange={(event) => setQuery(event.target.value)}
-              placeholder="Search more sports"
-              aria-label="Search more sports"
-              enterKeyHint="search"
-              className="w-full bg-transparent text-base outline-none sm:text-sm"
-            />
-          </label>
-          <Link to="/other-sports" className="inline-flex items-center gap-1 text-sm font-bold text-primary">
-            Explore all sports <ArrowRight size={14} />
+          <Link className="programme-directory more-gate group grid h-full p-4" to="/other-sports">
+            <ProgrammeArt sportKey="custom" />
+            <div className="flex items-center gap-3">
+              <SportAssetIcon sportKey="custom" size="channel" variant={surfaceMode === 'program' ? 'brush' : 'neon3d'} label="More sports icon" />
+              <h2 className="text-2xl">More sports</h2>
+            </div>
+            <p className="mt-2 text-sm leading-relaxed">{secondarySports.map(sport => sport.label).join(' · ')}</p>
+            <div className="mt-4 flex items-center justify-between self-end border-t border-current/25 pt-3 text-sm font-bold">
+              See all sports and community options <ArrowRight size={18} />
+            </div>
           </Link>
-        </Panel>
-
-        <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-          {filteredSecondarySports.map((sport) => (
-            <LiveRouteCard coverage={coverage} key={sport.key} sport={sport} dense />
-          ))}
-          {filteredSecondarySports.length === 0 && (
-            <Panel className="sm:col-span-2 xl:col-span-3">
-              <p className="text-sm text-muted">No live routes match that search yet.</p>
-            </Panel>
-          )}
         </div>
       </section>
     </div>

@@ -245,8 +245,13 @@ export function GlobalEventBoard({ events }: { events: SpotlightEvent[] }) {
       <div className="programme-chooser">
         {cards.length > 1 && <button aria-label="Previous sport" onClick={() => select((index + cards.length - 1) % cards.length)}><ChevronLeft /></button>}
         <Link to={active.href}>
-          <strong>{active.detail}</strong>
-          <span>{when(active.startsAt)}</span>
+          {/* Share a grid cell so the longest localised fixture sets the height. */}
+          {cards.map((card, i) => (
+            <span key={card.sportKey} aria-hidden={i !== index} className="fixture-preview">
+              <strong>{card.detail}</strong>
+              <span>{when(card.startsAt)}</span>
+            </span>
+          ))}
         </Link>
         {cards.length > 1 && <button aria-label="Next sport" onClick={() => select((index + 1) % cards.length)}><ChevronRight /></button>}
       </div>
