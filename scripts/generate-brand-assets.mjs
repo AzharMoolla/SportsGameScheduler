@@ -5,9 +5,8 @@ import sharp from 'sharp'
 import TextToSVG from 'text-to-svg'
 
 const defaultRoot = process.cwd()
-const brandGreen = '#4dff8a'
 const warmPaper = '#f4ead8'
-const voidBlack = '#0b0a08'
+const iconBackground = '#113E32'
 const paperInk = '#17130f'
 const ogCoverFilename = 'og-cover-2026-07-crt.png'
 
@@ -44,41 +43,26 @@ function textPath(font, text, { x, y, size, fill, opacity = 1, anchor = 'top' })
   return `<path d="${d}" fill="${fill}"${opacity === 1 ? '' : ` opacity="${opacity}"`}/>`
 }
 
-export function createFaviconSvg(logoPath) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
-  <defs>
-    <radialGradient id="halo" cx="50%" cy="54%" r="55%">
-      <stop offset="0" stop-color="${brandGreen}" stop-opacity="0.16"/>
-      <stop offset="1" stop-color="${brandGreen}" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
-      <feGaussianBlur stdDeviation="0.8" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
-  <rect width="72" height="72" rx="16" fill="${voidBlack}"/>
-  <rect width="72" height="72" rx="16" fill="url(#halo)"/>
-  <path transform="translate(5.2 10.8) scale(0.096)" d="${logoPath}" fill="${brandGreen}" fill-rule="evenodd" filter="url(#glow)"/>
-</svg>
-`
+function placeMark(svg, x, y, size) {
+  return svg.replace('width="1024" height="1024"', `x="${x}" y="${y}" width="${size}" height="${size}"`)
 }
 
-export function createEmailLockupSvgWithText(logoPath, text) {
+export function createEmailLockupSvgWithText(markSvg, text) {
   // Opaque pixels travel with the wordmark when mail clients recolour the HTML.
   // No glow: crisp cream lettering stays readable at mobile and Retina sizes.
   return `<svg width="480" height="112" viewBox="0 0 480 112" xmlns="http://www.w3.org/2000/svg">
   <rect width="480" height="112" fill="#171b18"/>
-  <path transform="translate(16 20) scale(0.14)" d="${logoPath}" fill="${brandGreen}" fill-rule="evenodd"/>
+  ${placeMark(markSvg, 21, 16, 80)}
   ${textPath(text.display, 'SILBO SPORTS', { x: 128, y: 36, size: 37, fill: '#f4ead8' })}
 </svg>
 `
 }
 
-export function createOgCoverSvg(logoPath) {
-  return createOgCoverSvgWithText(logoPath, loadBrandText(defaultRoot))
+export function createOgCoverSvg(markSvg) {
+  return createOgCoverSvgWithText(markSvg, loadBrandText(defaultRoot))
 }
 
-export function createOgCoverSvgWithText(logoPath, text) {
+export function createOgCoverSvgWithText(markSvg, text) {
   return `<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -143,7 +127,7 @@ export function createOgCoverSvgWithText(logoPath, text) {
   </g>
 
   <g transform="translate(34 25)">
-    <path transform="scale(0.105)" d="${logoPath}" fill="#176b49" fill-rule="evenodd"/>
+    ${placeMark(markSvg, 2, -4, 64)}
     ${textPath(text.display, 'SILBO SPORTS', { x: 82, y: 4, size: 34, fill: '#176b49' })}
     ${textPath(text.mono, 'EVERY GAME, MATCH, RACE, AND CARD IN YOUR CALENDAR', { x: 83, y: 44, size: 10, fill: '#245446', opacity: 0.68 })}
     ${textPath(text.mono, 'SPORTS     MY SCHEDULE     CREATE LEAGUE', { x: 605, y: 19, size: 13, fill: '#234b40', opacity: 0.72 })}
@@ -246,27 +230,27 @@ function pngToIco(png, size) {
 
 export async function writeBrandAssets(targetDir, { rootDir = defaultRoot } = {}) {
   await fs.mkdir(targetDir, { recursive: true })
-  const logoPath = await readLogoPath(rootDir)
+  const badgePath = await readLogoPath(rootDir)
   const text = loadBrandText(rootDir)
-  const faviconSvg = createFaviconSvg(logoPath)
+  const faviconSvg = await fs.readFile(path.join(rootDir, 'src/assets/silbo.svg'), 'utf8')
   await fs.mkdir(path.join(targetDir, 'assets/brand'), { recursive: true })
   await sharp(Buffer.from(faviconSvg)).resize(192, 192).png().toFile(path.join(targetDir, 'assets/brand/notification-icon.png'))
-  const badgeSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72"><path transform="translate(5.2 10.8) scale(0.096)" d="${logoPath}" fill="#ffffff" fill-rule="evenodd"/></svg>`
+  const badgeSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72"><path transform="translate(5.2 10.8) scale(0.096)" d="${badgePath}" fill="#ffffff" fill-rule="evenodd"/></svg>`
   await sharp(Buffer.from(badgeSvg)).resize(96, 96).png().toFile(path.join(targetDir, 'assets/brand/notification-badge.png'))
-  const emailLockupSvg = createEmailLockupSvgWithText(logoPath, text)
-  const ogSvg = createOgCoverSvgWithText(logoPath, text)
+  const emailLockupSvg = createEmailLockupSvgWithText(faviconSvg, text)
+  const ogSvg = createOgCoverSvgWithText(faviconSvg, text)
 
   await fs.writeFile(path.join(targetDir, 'favicon.svg'), faviconSvg)
   const ogPng = await sharp(Buffer.from(ogSvg)).png().toBuffer()
   await fs.writeFile(path.join(targetDir, 'og-cover.png'), ogPng)
   await fs.writeFile(path.join(targetDir, ogCoverFilename), ogPng)
-  await sharp(Buffer.from(faviconSvg)).resize(180, 180).png().toFile(path.join(targetDir, 'apple-touch-icon.png'))
+  await sharp(Buffer.from(faviconSvg)).resize(180, 180).flatten({ background: iconBackground }).png().toFile(path.join(targetDir, 'apple-touch-icon.png'))
   await sharp(Buffer.from(faviconSvg)).resize(192, 192).png().toFile(path.join(targetDir, 'pwa-192x192.png'))
   await sharp(Buffer.from(faviconSvg)).resize(512, 512).png().toFile(path.join(targetDir, 'pwa-512x512.png'))
   await sharp(Buffer.from(faviconSvg))
-    .resize(512, 512)
-    .extend({ top: 42, right: 42, bottom: 42, left: 42, background: voidBlack })
-    .resize(512, 512)
+    .resize(428, 428)
+    .flatten({ background: iconBackground })
+    .extend({ top: 42, right: 42, bottom: 42, left: 42, background: iconBackground })
     .png()
     .toFile(path.join(targetDir, 'pwa-maskable-512x512.png'))
   await fs.mkdir(path.join(targetDir, 'assets/brand'), { recursive: true })

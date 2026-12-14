@@ -1024,18 +1024,18 @@
 
   /* Browser-gated finish: Firefox keeps the filled silhouette cheap; enhanced engines get
      the glow/shimmer layers that Chrome and Edge handle smoothly. */
-  .silbo-mark,
   .silbo-channel-badge svg {
     overflow: visible;
   }
 
   .silbo-mark {
-    color: var(--silbo-color, var(--mp-primary));
-    filter: none;
-  }
-
-  :root[data-browser='enhanced'] .silbo-mark {
-    filter: drop-shadow(0 0 8px color-mix(in srgb, var(--silbo-color, var(--mp-primary)) 18%, transparent));
+    display: block;
+    flex: none;
+    max-height: 100%;
+    width: auto;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px #83cdaf42, 0 0 14px #83cdaf38, 3px -2px 10px #ffae611c;
   }
 
   .silbo-trace-mark {
@@ -1091,7 +1091,7 @@
   }
 
   [data-paper] .silbo-mark {
-    filter: drop-shadow(0 1px 0 rgba(29, 24, 18, 0.16));
+    box-shadow: 0 1px 2px #113e3233, 0 0 12px #2e996f40, 3px -2px 9px #ffae6133;
   }
 
   [data-paper] .silbo-orbit-fill {

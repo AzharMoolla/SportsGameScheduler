@@ -92,7 +92,7 @@ export function PricingPage() {
 
     <section className="fan-offer" aria-labelledby="fan-plan-heading">
       <div className="fan-offer-story">
-        <div className="flex items-center justify-between gap-4"><span className="board-label text-primary">Your season ticket to a better schedule</span><SilboBrandMark size={48} color="var(--mp-primary)" /></div>
+        <div className="flex items-center justify-between gap-4"><span className="board-label text-primary">Your season ticket to a better schedule</span><SilboBrandMark size={44} /></div>
         <h2 id="fan-plan-heading" className="mt-8 font-display text-4xl text-ink sm:text-5xl">Silbo Fan</h2>
         <p className="mt-3 max-w-sm text-muted">Less checking. More watching.</p>
         <div className="mt-8 space-y-6">{FAN_FEATURES.map((feature, i) => { const Icon = [BellRing, Clock3, CalendarSync][i]; return <div className="flex gap-4" key={feature.title}><Icon className="mt-1 shrink-0 text-primary" size={21} aria-hidden="true" /><div><h3 className="font-bold text-ink">{feature.title}</h3><p className="mt-1 max-w-sm text-sm leading-relaxed text-muted">{feature.body}</p></div></div> })}</div>
