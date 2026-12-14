@@ -14,9 +14,11 @@ test('sport picker counts date-only and secondary fixtures independently of prom
   if (!await trigger.isVisible()) {
     await page.getByRole('navigation', { name: 'Primary mobile navigation' }).getByRole('link', { name: 'Sports', exact: true }).click()
     const directory = page.locator('.programme-directory')
-    for (const [sport, status] of [['Golf', 'Dates listed'], ['Motorsport', 'Upcoming'], ['Cricket', 'Upcoming'], ['Tennis', 'Not published']]) {
+    for (const [sport, status] of [['Golf', 'Dates listed'], ['Motorsport', 'Upcoming'], ['Tennis', 'Not published']]) {
       await expect(directory.filter({ has: page.getByRole('img', { name: sport + ' icon', exact: true }) })).toContainText(status)
     }
+    await page.locator('.more-gate').click()
+    await expect(directory.filter({ has: page.getByRole('img', { name: 'Cricket icon', exact: true }) })).toContainText('Upcoming · 39')
     await expect(page.getByRole('main')).not.toContainText('NO FIXTURES')
     return
   }

@@ -142,8 +142,10 @@
 .programme-world h2 { max-width:52%; margin: 8px 0 20px; font-size: clamp(32px,3.65vw,49px); letter-spacing:-.045em; }
 .programme-globe { position:absolute; z-index:-1; width:47%; right:0; top:0; pointer-events:none; }
 .programme-chooser { display:flex; align-items:center; gap:8px; max-width: 480px; }
-.programme-chooser a { background:#1b4b40; padding:8px 12px; flex:1; border:1px solid #658b7c; border-radius:12px; overflow-wrap:anywhere; }
-.programme-chooser span { display:block; font-size:14px; color:#d0e6db; }
+.programme-chooser a { display:grid; min-width:0; background:#1b4b40; padding:8px 12px; flex:1; border:1px solid #658b7c; border-radius:12px; overflow-wrap:anywhere; }
+.programme-chooser .fixture-preview { grid-area:1/1; align-self:center; }
+.programme-chooser .fixture-preview[aria-hidden=true] { visibility:hidden; pointer-events:none; }
+.programme-chooser .fixture-preview span { display:block; font-size:14px; color:#d0e6db; }
 .programme-chooser button { background:#184238; }
 .programme-chooser :is(a,button):hover { background:#285c4c; }
 .programme-chooser :focus-visible { outline-color:#ffd074; }

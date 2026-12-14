@@ -90,7 +90,7 @@ function ScheduleBadge() {
   const { followedEventIds, sessionSaves } = useAppState()
   const saved = new Set(followedEventIds)
   const count = sessionSaves.ids.filter(id => saved.has(id)).length
-  return <span role="status" aria-atomic="true" className="schedule-counter">
+  return <span aria-live="polite" aria-atomic="true" className="schedule-counter">
     <span className="sr-only">{count} {count === 1 ? 'event' : 'events'} added this session</span>
     <span aria-hidden="true" key={sessionSaves.revision} className="schedule-badge"
       data-change={!sessionSaves.revision ? 'initial' : sessionSaves.added ? 'add' : 'remove'} data-empty={count === 0}>

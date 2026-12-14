@@ -84,7 +84,7 @@ function OtherSportRouteCard({ sport, coverage }: { sport: SportInfo; coverage: 
   const schedule = useSportSchedule(sport.canonicalSportKey)
   const published = coverageForSport(coverage.rows, sport.canonicalSportKey)
   const count = published?.upcoming_count ?? schedule.events.filter(event => event.status !== 'finished').length
-  const summary = !published && schedule.loading ? 'Checking dates' : count ? count + ' upcoming' : 'No upcoming dates'
+  const summary = !published && schedule.loading ? 'Checking dates' : count ? (published?.timed_count === 0 ? 'Dates listed · ' : 'Upcoming · ') + count : 'No upcoming dates'
   const leagues = schedule.leagues.length
 
   return (

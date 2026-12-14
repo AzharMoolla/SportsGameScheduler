@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test'
 const remaining = ['football', 'hockey', 'motorsport', 'combat', 'track', 'olympic', 'custom']
 const refreshed = ['baseball', 'soccer', 'golf', 'tennis', ...remaining]
 // The mobile directory exposes secondary sports, which share the custom emblem.
-const labels: Record<string, string> = { football: 'American Football', combat: 'Combat Sports', track: 'Track & Field', olympic: 'Olympic Sports', custom: 'Cricket' }
+const labels: Record<string, string> = { football: 'American Football', combat: 'Combat Sports', track: 'Track & Field', olympic: 'Olympic Sports', custom: 'More sports' }
 for (const sport of refreshed) {
   test(`${sport} has matching banner and menu emblems in both themes`, async ({ page }, testInfo) => {
     await page.addInitScript(() => localStorage.setItem('mp.onboarded', '1'))

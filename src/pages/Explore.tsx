@@ -77,6 +77,7 @@ function LiveRouteCard({ coverage, sport }: { coverage: ReturnType<typeof useSpo
 }
 
 export function ExplorePage() {
+  const { surfaceMode } = useAppState()
   const coverage = useSportCoverage()
   const [searchParams] = useSearchParams()
   if (searchParams.get('q')) return <Navigate replace to={'/other-sports?' + searchParams} />
@@ -132,7 +133,10 @@ export function ExplorePage() {
           ))}
           <Link className="programme-directory more-gate group grid h-full p-4" to="/other-sports">
             <ProgrammeArt sportKey="custom" />
-            <h2 className="text-2xl">More sports</h2>
+            <div className="flex items-center gap-3">
+              <SportAssetIcon sportKey="custom" size="channel" variant={surfaceMode === 'program' ? 'brush' : 'neon3d'} label="More sports icon" />
+              <h2 className="text-2xl">More sports</h2>
+            </div>
             <p className="mt-2 text-sm leading-relaxed">{secondarySports.map(sport => sport.label).join(' · ')}</p>
             <div className="mt-4 flex items-center justify-between self-end border-t border-current/25 pt-3 text-sm font-bold">
               See all sports and community options <ArrowRight size={18} />
