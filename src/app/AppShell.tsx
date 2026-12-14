@@ -64,6 +64,22 @@ const mobileNavItems = [
   { to: '/custom-leagues', labelKey: 'nav.customLeagues', mobileLabelKey: 'nav.mobile.create', icon: PlusCircle },
 ]
 
+// Brand glyphs from Simple Icons (CC0), https://simpleicons.org/
+const socialProfiles = [
+  {
+    name: 'X',
+    href: 'https://x.com/SilboSports',
+    label: '@SilboSports',
+    path: 'M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z',
+  },
+  {
+    name: 'Bluesky',
+    href: 'https://bsky.app/profile/silbosports.bsky.social',
+    label: 'Bluesky',
+    path: 'M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026',
+  },
+]
+
 const footerGroups = [
   { label: 'Your schedule', links: [
     { to: '/explore', label: 'Explore sports' },
@@ -290,9 +306,28 @@ export function AppShell() {
           <div className="border-t border-primary/15 pt-5">
             <div className="color-bars mb-4 h-1.5 w-28 opacity-70" aria-hidden="true" />
             <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
-              <p className="max-w-2xl font-mono text-[10px] uppercase tracking-[0.18em] text-muted">
-                {t('app.footerDisclaimer', undefined, prefs.locale)}
-              </p>
+              <div className="max-w-2xl">
+                <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted">
+                  {t('app.footerDisclaimer', undefined, prefs.locale)}
+                </p>
+                <div className="mt-3 flex flex-wrap gap-2">
+                  {socialProfiles.map(profile => (
+                    <a
+                      key={profile.name}
+                      href={profile.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={profile.name === 'X' ? '@SilboSports on X' : 'Bluesky @silbosports.bsky.social'}
+                      className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-ink/15 bg-ink/5 px-3 text-sm font-semibold text-ink transition-colors hover:border-primary/50 hover:bg-primary/10 hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary active:bg-primary/20"
+                    >
+                      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                        <path d={profile.path} />
+                      </svg>
+                      {profile.label}
+                    </a>
+                  ))}
+                </div>
+              </div>
               <nav aria-label="Footer navigation" className="grid grid-cols-2 gap-x-8 gap-y-5 text-sm sm:grid-cols-3">
                 {footerGroups.map(group => <div key={group.label}>
                   <p className="mb-2 font-semibold text-ink">{group.label}</p>
