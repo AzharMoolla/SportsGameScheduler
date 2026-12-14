@@ -54,6 +54,7 @@ type Meta = {
   summaryHtml: string
   jsonLd?: Record<string, unknown>
   jsonLdId?: string
+  previewVersion?: string
   redirect?: string
   /** Past/finished entities set this so the URL drops out of the index without breaking humans. */
   noindex?: boolean
@@ -246,6 +247,7 @@ async function rewriteMeta(request: Request, env: Env, meta: Meta): Promise<Resp
   if (meta.noindex) headers.set('X-Robots-Tag', 'noindex, follow')
 
   const preview = previewFor(new URL(meta.canonical).pathname)
+  if (meta.previewVersion) preview.image += '?v=' + meta.previewVersion
   let rewriter = new HTMLRewriter()
     .on('title', new TextSetter(meta.title))
     .on('meta[name="description"]', new AttrSetter('content', meta.description))
@@ -430,6 +432,12 @@ function eventStructuredData(row: EventRow, performers: Array<{ name: string; ki
   if(!row.starts_at)return undefined
   return sportsEventSchema({id:row.id,title:row.title,startsAt:row.starts_at,startsAtTbd:row.starts_at_tbd,status:row.status,leagueId:row.league_id,leagueName:row.leagues?.name,venue:row.venues?.name,venueCity:row.venues?.city,venueCountry:row.venues?.country,competitors:performers}) ?? undefined
 }
+async function eventRevision(row: EventRow) {
+  const source = JSON.stringify([row.title, row.leagues?.name, row.sports?.key, row.starts_at, row.starts_at_tbd, row.status, row.venues?.name])
+  const hash = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(source))
+  return Array.from(new Uint8Array(hash).slice(0, 8), n => n.toString(16).padStart(2, '0')).join('')
+}
+
 async function eventMeta(env: Env, id: string): Promise<Meta | null> {
   const rows = await supabaseSelect<EventRow>(
     env,
@@ -449,7 +457,8 @@ async function eventMeta(env: Env, id: string): Promise<Meta | null> {
 
   const league = row.leagues?.name ?? null
   const venue = row.venues?.name ?? null
-  const when = formatWhen(row.starts_at, row.starts_at_tbd)
+  const status = ({ cancelled: 'Cancelled', canceled: 'Cancelled', postponed: 'Postponed', finished: 'Finished' } as Record<string,string>)[row.status ?? '']
+  const when = status ? null : formatWhen(row.starts_at, row.starts_at_tbd)
   const leaguePart = league ? ` (${league})` : ''
   const wherePart = venue ? ` at ${venue}` : ''
 
@@ -474,11 +483,12 @@ async function eventMeta(env: Env, id: string): Promise<Meta | null> {
     `<p>${escapeHtml(LOCAL_TIME_NOTE)}</p>`
 
   return {
-    title: `${row.title} — start time & where to watch | Silbo Sports`,
-    description: clamp(description, 300),
+    previewVersion: await eventRevision(row),
+    title: `${row.title} — ${status || 'start time & where to watch'} | Silbo Sports`,
+    description: status ? clamp(`${row.title}${leaguePart} — ${status}.`, 300) : clamp(description, 300),
     canonical: `${ORIGIN}/events/${id}`,
-    heading: when ? `${row.title} — ${when}` : row.title,
-    summaryHtml,
+    heading: status ? row.title + " — " + status : when ? `${row.title} — ${when}` : row.title,
+    summaryHtml: status ? `<p>${status}</p>` + sportHubLink(row.sports?.key) : summaryHtml,
     jsonLd: eventStructuredData(row, performers),
     noindex: !!row.custom_league_id || isPerishable(row.status, row.starts_at),
   }
@@ -671,18 +681,17 @@ function escapeJsonScript(value: unknown): string {
 async function entityPoster(request: Request, env: Env, path: string, ctx?: { waitUntil: (p: Promise<unknown>) => void }) {
   const [kind, id] = path.slice(1).split('/') as [PosterData['kind'], string]
   const cache = typeof caches === 'undefined' ? undefined : (caches as CacheStorage & { default?: Cache }).default
-  const cacheKey = new Request(ORIGIN + previewRoot + path + '.png')
-  const hit = await cache?.match(cacheKey)
   const result = (res: Response) => request.method === 'HEAD' ? new Response(null, res) : res
-  if (hit) return result(hit)
   const asset = (file: string) => env.ASSETS.fetch(new Request(ORIGIN + file))
   let sport = 'home'
   try {
     let data: PosterData | undefined
+    let revision = ''
     if (kind === 'events') {
       const [row] = await supabaseSelect<EventRow>(env,
-        `events?id=eq.${id}&visibility=eq.public&canonical_event_id=is.null&select=title,starts_at,starts_at_tbd,status,custom_league_id,leagues(name),sports(key)&limit=1`) ?? []
+        `events?id=eq.${id}&visibility=eq.public&canonical_event_id=is.null&select=title,starts_at,starts_at_tbd,status,custom_league_id,leagues(name),sports(key),venues(name)&limit=1`) ?? []
       if (row?.custom_league_id) return result(await asset(previewRoot + '/community.jpg'))
+      if (row?.title) revision = await eventRevision(row)
       if (row?.title) data = {
         kind, sport: CANON_TO_ROUTE[row.sports?.key ?? ''] ?? 'home', title: row.title,
         competition: row.leagues?.name, start: row.starts_at, tbd: row.starts_at_tbd, status: row.status,
@@ -695,6 +704,10 @@ async function entityPoster(request: Request, env: Env, path: string, ctx?: { wa
       if (row?.name) data = { kind, title: row.name, competition: row.leagues?.name, sport: CANON_TO_ROUTE[row.sports?.key ?? ''] ?? 'home' }
     }
     if (!data) return new Response(null, { status: 404, headers: { 'Cache-Control': 'no-store' } })
+    // Recheck public visibility before serving cached art. Never key on arbitrary query strings.
+    const cacheKey = new Request(ORIGIN + previewRoot + path + '.png?v=' + revision)
+    const hit = await cache?.match(cacheKey)
+    if (hit) return result(hit)
     sport = data.sport
     const { renderPreview } = await import('./preview-render')
     const png = await renderPreview(data, asset)

@@ -17,6 +17,14 @@ function line(face, value, x, baseline, size, max, color, slant = false) {
 }
 
 const stories = {
+  account: [['My', 'account'], 'Manage your profile and connections.', ['tennis']],
+  calendar: [['Calendar', '& exports'], 'Take your schedule with you.', ['cycling']],
+  alerts: [['Game', 'reminders'], 'Choose when to get a reminder.', ['basketball']],
+  discord: [['Silbo on', 'Discord'], 'Find fixtures and connect your account.', ['esports']],
+  fan: [['Silbo', 'Fan'], 'Compare Free and Fan features.', ['football', 'tennis']],
+  guides: [['News', '& guides'], 'From Silbo Sports.', ['cricket']],
+  privacy: [['Privacy', 'policy'], 'How Silbo Sports handles your data.', []],
+  terms: [['Terms of', 'service'], 'Using Silbo Sports.', []],
   home: [['Every sport.', 'One schedule.'], 'Start times in your time zone.', ['basketball', 'tennis', 'baseball']],
   explore: [['Explore', 'sports'], 'Find your next game, race or fight.', ['hockey', 'track', 'combat']],
   schedule: [['My', 'schedule'], 'Your teams and events in one calendar.', ['soccer', 'basketball']],
@@ -32,7 +40,7 @@ async function collage(keys) {
     const { width, height } = await sharp(data).metadata()
     const w = Math.ceil(630 * width / height)
     const focus = keys.length === 1 ? sportPosters[key]?.[2] ?? .5
-      : ({ basketball: .44, tennis: .31, baseball: .18, hockey: .47, track: .75, combat: .56, soccer: .39 })[key]
+      : ({ football: .73, basketball: .44, tennis: .31, baseball: .18, hockey: .47, track: .75, combat: .56, soccer: .39 })[key]
     const left = boundary + i * step
     const x = Math.round(Math.min(left - 128, Math.max(left + step - w, left + step / 2 - 50 - focus * w)))
     const image = await sharp(data).resize(w, 630).png().toBuffer()
@@ -52,7 +60,7 @@ async function poster(key, dynamic) {
   for (let i = 0; i < 8; i++) {
     svg += `<path d="M${310 + i*33} -30 Q${705 + i*13} -20 ${708 + i*14} 350 T930 730" stroke="${mint}" opacity=".14" stroke-width="1.5" fill="none"/>`
   }
-  svg += await collage(photos)
+  svg += photos.length ? await collage(photos) : '<g transform="translate(701 45) scale(.74)" opacity=".6">' + whistle + '</g>'
   svg += `<g transform="translate(26 19) scale(.207)">${whistle}</g>`
   svg += line(display, 'SILBO SPORTS', 170, 100, 46, 405, cream, true)
   if (!dynamic) {

@@ -11,7 +11,10 @@ describe('programme link previews', () => {
     expect(new Set(posters).size).toBe(19)
     expect(previewFor('/s/private-token')).toEqual(previewFor('/custom-leagues'))
     expect(previewFor('/my-schedule').image).toContain('/schedule.jpg')
-    expect(previewFor('/account')).toEqual(previewFor('/'))
+    expect(previewFor('/account#discord=secret')).toEqual(previewFor('/account'))
+    expect(previewFor('/exports?mode=sync').image).toContain('/calendar.jpg')
+    expect(previewFor('/discord').image).toContain('/discord.jpg')
+    expect(previewFor('/admin').image).toContain('/account.jpg')
     expect(previewFor('/sports/constructor')).toEqual(previewFor('/'))
   })
   it('labels times unambiguously and never publishes an unconfirmed kickoff', () => {

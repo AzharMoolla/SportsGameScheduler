@@ -17,6 +17,7 @@ export function posterDate(data: PosterData) {
   if (!data.start || !Number.isFinite(Date.parse(data.start))) return 'Date to be confirmed'
   const date = new Date(data.start)
   const day = date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' })
+  if (data.status === 'finished') return 'Finished  /  ' + day
   if (data.tbd) return day + '  /  Time TBD'
   return day + '  /  ' + date.toISOString().slice(11, 16) + ' UTC'
 }
