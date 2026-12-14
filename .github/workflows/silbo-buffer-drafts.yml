@@ -69,7 +69,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           SILBO_BOT_APPROVE_PUBLIC_POSTING: ${{ vars.SILBO_BUFFER_PUBLISH_ENABLED }}
           SILBO_X_AUTOMATION_READY: ${{ vars.SILBO_X_AUTOMATION_READY }}
-        run: node scripts/media-bot/cli.mjs --mode=daily --format=landscape --publish="$SILBO_BOT_PUBLISH_MODE"
+        run: node scripts/media-bot/cli.mjs --mode=daily --format="${{ matrix.platform == 'bluesky' && 'portrait' || 'landscape' }}" --publish="$SILBO_BOT_PUBLISH_MODE"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

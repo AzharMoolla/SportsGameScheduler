@@ -21,6 +21,40 @@ import { PostizClient, PostizError } from '../../scripts/media-bot/postiz-client
 import { selectRoundupEvents, roundupRows, roundupFingerprint, formatRoundupWindowLabel } from '../../scripts/media-bot/roundups.mjs'
 
 describe('media-bot detector, deduplication, bulk protection, and budgets', () => {
+  it('separates fixture blocks and keeps sport cues, complete times and tracked links', () => {
+    const events = [
+      { title: 'Atalanta vs Genoa', sportKey: 'soccer', startsAt: '2026-12-14T17:30:00Z' },
+      { title: 'Ottawa Senators vs Buffalo Sabres', sportKey: 'hockey', startsAt: '2026-12-14T19:00:00Z' },
+    ]
+    const captions = buildRoundupCaptions('daily', events, 'Mon, Dec 14, 2026')
+    for (const text of [captions.x, captions.bluesky]) {
+      expect(text).toContain('⚽ Atalanta vs Genoa\nMon, Dec 14 · 12:30 PM ET\n\n🏒 Ottawa Senators')
+      expect(text).toContain('Mon, Dec 14 · 2:00 PM ET\n\nFind your games in local time:\nhttps://silbosports.com/explore?')
+      expect(text).not.toContain('Fan adds reminders')
+    }
+    expect(estimateXLength(captions.x)).toBeLessThanOrEqual(278)
+    expect([...captions.bluesky].length).toBeLessThanOrEqual(298)
+    const uncertain = buildRoundupCaptions('weekly', [{ ...events[0], startsAt: '2026-12-14T00:00:00Z', startsAtPrecision: 'date' }], 'Dec 14 - Dec 21, 2026')
+    expect(uncertain.bluesky).toContain('Mon, Dec 14 · Time TBD')
+    expect(uncertain.bluesky).not.toContain('7:00 PM')
+    const long = buildRoundupCaptions('daily', [{ ...events[0], title: 'An exceptionally long international club name '.repeat(20) }, events[1]], 'Mon, Dec 14, 2026')
+    expect([...long.bluesky].length).toBeLessThanOrEqual(298)
+    expect(long.bluesky).not.toContain('An exceptionally long')
+    expect(long.bluesky).not.toContain('Mon, Dec 14')
+    expect(long.bluesky).toContain('utm_source=bluesky')
+  })
+
+  it('fits the complete seven-game daily roundup into one portrait instead of a cropped multi-image grid', async () => {
+    const events = Array.from({ length: 7 }, (_, i) => ({ id: String(i), title: i === 0 ? 'Ottawa Senators vs Buffalo Sabres' : `Home team ${i} vs Away team ${i}`, startsAt: '2026-12-14T19:00:00Z', sportKey: 'hockey' }))
+    const card = await renderRoundupCard({ period: 'daily', events }, { format: 'portrait' })
+    expect(card.pages).toHaveLength(1)
+    expect(card.rows.map(row => row.id)).toEqual(events.map(row => row.id))
+    expect(card.pages[0].altText).toContain(events[6].title)
+    const metadata = await sharp(card.buffer).metadata()
+    expect([metadata.width, metadata.height]).toEqual([1080, 1350])
+    expect(card.buffer.length).toBeLessThan(950000)
+  })
+
   it('keeps consecutive rematches but collapses exact cross-provider copies in roundups', () => {
     const game = { id: 'a', title: 'Lakers vs Warriors', leagueName: 'NBA', sportKey: 'basketball', startsAt: '2026-12-14T02:00:00Z', startsAtPrecision: 'exact', participants: [{ name: 'Lakers' }, { name: 'Warriors' }] }
     const selected = selectRoundupEvents([game, { ...game, id: 'copy', providerKey: 'other' }, { ...game, id: 'b', startsAt: '2026-12-15T02:00:00Z' }], 'weekly')

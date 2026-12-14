@@ -202,31 +202,36 @@ const PERIOD_HEADERS = {
   monthly: 'MONTHLY MAJOR SCHEDULE',
 }
 
+const SPORT_EMOJI = {
+  soccer: '⚽', basketball: '🏀', american_football: '🏈', hockey: '🏒', baseball: '⚾',
+  tennis: '🎾', golf: '⛳', motorsport: '🏁', combat_sports: '🥊', athletics: '🏃',
+  olympic_sports: '🏅', cricket: '🏏', rugby: '🏉', volleyball: '🏐', handball: '🤾',
+  cycling: '🚴', snooker: '🎱', darts: '🎯', esports: '🎮',
+}
+
+function roundupTeaser(period, events, windowLabel, url, maxChars, measure) {
+  const title = { daily: 'Your next 24 hours in sports', weekly: 'This week in sports', monthly: 'This month in sports' }[period] ?? 'Your sports schedule'
+  const blocks = events.slice(0, 2).map(event => {
+    const dateOnly = event.timeTbd || event.startsAtTbd || event.startsAtPrecision === 'date'
+    const when = event.startsAt ? `${formatShortDate(event.startsAt, dateOnly ? 'UTC' : 'America/New_York')} · ${dateOnly ? 'Time TBD' : `${formatZoneClock(event.startsAt, 'America/New_York')} ET`}` : 'Date and time TBD'
+    return `${SPORT_EMOJI[event.sportKey] ?? '•'} ${event.title}\n${when}`
+  })
+  const cta = `Find your games in local time:\n${url}`
+  const compose = (fan = false) => [title, ...blocks, ...(fan ? ['Silbo Fan adds reminders.'] : []), cta].join('\n\n')
+  // Drop complete fixture blocks, never leave a name without its date or cut a link.
+  while (blocks.length && measure(compose()) > maxChars) blocks.pop()
+  const mentionFan = period !== 'daily' || /^Sun,/.test(windowLabel)
+  return mentionFan && measure(compose(true)) <= maxChars ? compose(true) : compose()
+}
+
 export function buildRoundupCaptions(period, events, windowLabel) {
   const header = `${PERIOD_HEADERS[period] ?? 'SPORTS SCHEDULE ROUNDUP'} · ${windowLabel}`
   const xUrl = `${ORIGIN}/explore?utm_source=x&utm_medium=social_bot&utm_campaign=${encodeURIComponent(`${period}_roundup`)}`
   const bskyUrl = `${ORIGIN}/explore?utm_source=bluesky&utm_medium=social_bot&utm_campaign=${encodeURIComponent(`${period}_roundup`)}`
   const webUrl = `${ORIGIN}/explore?utm_source=social&utm_medium=social_bot&utm_campaign=${encodeURIComponent(`${period}_roundup`)}`
 
-  const shortLines = events.slice(0, 4).map((e) => {
-    const day = e.startsAt ? formatShortDate(e.startsAt, e.timeTbd ? 'UTC' : 'America/New_York') : 'TBD'
-    const clock = e.startsAt && !e.timeTbd ? ` ${formatZoneClock(e.startsAt, 'America/New_York')} ET` : ''
-    return `• ${e.title} (${day}${clock})`
-  })
-
-  const xText = clampToMaxChars(
-    [header, ...shortLines],
-    `Your sports, local times. Fan adds reminders.\n${xUrl}`,
-    278,
-    true,
-  )
-
-  const blueskyText = clampToMaxChars(
-    [header, ...shortLines],
-    `Your sports, local times. Fan adds reminders.\n${bskyUrl}`,
-    298,
-    false,
-  )
+  const xText = roundupTeaser(period, events, windowLabel, xUrl, 278, estimateXLength)
+  const blueskyText = roundupTeaser(period, events, windowLabel, bskyUrl, 298, text => [...text].length)
 
   const fullLines = events.slice(0, 8).map((e) => {
     const league = e.leagueName ? `[${e.leagueName}] ` : ''
