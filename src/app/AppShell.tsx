@@ -108,6 +108,7 @@ function DesktopNav({ locale }: { locale?: string | null }) {
           key={to}
           to={to}
           end={to === '/'}
+          aria-label={t(labelKey, undefined, locale)}
           className={({ isActive }) =>
             `relative flex h-11 items-center gap-2 whitespace-nowrap rounded-lg px-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${
               isActive ? 'bg-primary text-void' : 'text-muted hover:bg-primary/10 hover:text-primary'
