@@ -17,6 +17,8 @@
 // asset, untouched. Any error falls through to the unmodified asset response, so the SPA can never
 // be taken down by this code.
 
+import { previewRoot, previewFor } from '../scripts/preview-policy'
+import type { PosterData } from './preview-layout'
 import { canonicalLeagueId, expandLeagueIds } from '../supabase/functions/_shared/league-identity'
 import { sportsEventSchema } from '../supabase/functions/_shared/sports-event'
 import { officialCalendarResponse } from './official-calendars'
@@ -37,7 +39,6 @@ interface HTMLRewriterInstance {
 declare const HTMLRewriter: { new (): HTMLRewriterInstance }
 
 const ORIGIN = 'https://silbosports.com'
-const OG_IMAGE = `${ORIGIN}/og-cover-2026-07-crt.png`
 
 // Silbo converts every time to the visitor's zone client-side; the crawlable copy is rendered in
 // UTC (formatWhen appends "UTC") so the fact is unambiguous for engines reading the static shell.
@@ -120,11 +121,16 @@ export default {
         const route = SPORT_ALIASES[sportRoute[1]] ?? CANON_TO_ROUTE[sportRoute[1]] ?? sportRoute[1]
         if (SPORTS[route] && pathname !== `/sports/${route}`) return Response.redirect(`${ORIGIN}/sports/${route}`, 308)
       }
+      if (pathname.startsWith(previewRoot + '/') && pathname.endsWith('.png')) {
+        const path = pathname.slice(previewRoot.length, -4)
+        if (!ENTITY_PATH.test(path)) return new Response(null, { status: 404 })
+        return entityPoster(request, env, path, ctx)
+      }
       if (PRIVATE_PATH.test(pathname)) return privateShell(request, env)
       const cache = typeof caches === 'undefined' ? undefined : (caches as CacheStorage & { default?: Cache }).default
       // Cache only anonymous public HTML/XML, keyed without tracking/filter parameters.
       // This response never reads cookies or an account token from the visitor.
-      const cacheKey = new Request(`${ORIGIN}${pathname}?seo-version=20261213-2`)
+      const cacheKey = new Request(`${ORIGIN}${pathname}?seo-version=programme-1`)
       const cacheable = pathname === '/sitemap.xml' || /^\/(events|leagues|teams|sports|blog)\/[^/]+$/.test(pathname)
       if (cacheable && cache) {
         const hit = await cache.match(cacheKey)
@@ -239,16 +245,19 @@ async function rewriteMeta(request: Request, env: Env, meta: Meta): Promise<Resp
   headers.delete('content-length')
   if (meta.noindex) headers.set('X-Robots-Tag', 'noindex, follow')
 
+  const preview = previewFor(new URL(meta.canonical).pathname)
   let rewriter = new HTMLRewriter()
     .on('title', new TextSetter(meta.title))
     .on('meta[name="description"]', new AttrSetter('content', meta.description))
     .on('meta[property="og:title"]', new AttrSetter('content', meta.title))
     .on('meta[property="og:description"]', new AttrSetter('content', meta.description))
     .on('meta[property="og:url"]', new AttrSetter('content', meta.canonical))
-    .on('meta[property="og:image"]', new AttrSetter('content', OG_IMAGE))
+    .on('meta[property="og:image"]', new AttrSetter('content', ORIGIN + preview.image))
+    .on('meta[property="og:image:alt"]', new AttrSetter('content', preview.alt || meta.heading))
+    .on('meta[name="twitter:image:alt"]', new AttrSetter('content', preview.alt || meta.heading))
     .on('meta[name="twitter:title"]', new AttrSetter('content', meta.title))
     .on('meta[name="twitter:description"]', new AttrSetter('content', meta.description))
-    .on('meta[name="twitter:image"]', new AttrSetter('content', OG_IMAGE))
+    .on('meta[name="twitter:image"]', new AttrSetter('content', ORIGIN + preview.image))
     .on('link[rel="canonical"]', new AttrSetter('href', meta.canonical))
     .on('head', new JsonLdInjector(meta))
     .on('#root', new RootInjector(meta))
@@ -289,7 +298,13 @@ async function privateShell(request: Request, env: Env) {
   const headers = new Headers(response.headers)
   headers.set('X-Robots-Tag', 'noindex, nofollow')
   headers.set('Cache-Control', 'private, no-store')
-  return new HTMLRewriter().on('meta[name="robots"]', new AttrSetter('content', 'noindex, nofollow')).transform(new Response(response.body, { status: response.status, headers }))
+  const preview = previewFor(new URL(request.url).pathname)
+  return new HTMLRewriter()
+    .on('meta[property="og:image"]', new AttrSetter('content', ORIGIN + preview.image))
+    .on('meta[name="twitter:image"]', new AttrSetter('content', ORIGIN + preview.image))
+    .on('meta[property="og:image:alt"]', new AttrSetter('content', preview.alt))
+    .on('meta[name="twitter:image:alt"]', new AttrSetter('content', preview.alt))
+    .on('meta[name="robots"]', new AttrSetter('content', 'noindex, nofollow')).transform(new Response(response.body, { status: response.status, headers }))
 }
 
 class TextSetter {
@@ -649,4 +664,48 @@ function escapeHtml(value: string): string {
 
 function escapeJsonScript(value: unknown): string {
   return JSON.stringify(value).replace(/</g, '\\u003c')
+}
+
+// The image endpoint accepts only canonical public IDs. No visitor credentials, text,
+// URLs or private sharing tokens are ever used to build a poster.
+async function entityPoster(request: Request, env: Env, path: string, ctx?: { waitUntil: (p: Promise<unknown>) => void }) {
+  const [kind, id] = path.slice(1).split('/') as [PosterData['kind'], string]
+  const cache = typeof caches === 'undefined' ? undefined : (caches as CacheStorage & { default?: Cache }).default
+  const cacheKey = new Request(ORIGIN + previewRoot + path + '.png')
+  const hit = await cache?.match(cacheKey)
+  const result = (res: Response) => request.method === 'HEAD' ? new Response(null, res) : res
+  if (hit) return result(hit)
+  const asset = (file: string) => env.ASSETS.fetch(new Request(ORIGIN + file))
+  let sport = 'home'
+  try {
+    let data: PosterData | undefined
+    if (kind === 'events') {
+      const [row] = await supabaseSelect<EventRow>(env,
+        `events?id=eq.${id}&visibility=eq.public&canonical_event_id=is.null&select=title,starts_at,starts_at_tbd,status,custom_league_id,leagues(name),sports(key)&limit=1`) ?? []
+      if (row?.custom_league_id) return result(await asset(previewRoot + '/community.jpg'))
+      if (row?.title) data = {
+        kind, sport: CANON_TO_ROUTE[row.sports?.key ?? ''] ?? 'home', title: row.title,
+        competition: row.leagues?.name, start: row.starts_at, tbd: row.starts_at_tbd, status: row.status,
+      }
+    } else {
+      const query = kind === 'teams'
+        ? `competitors?id=eq.${id}&kind=neq.custom_team&select=name,sports(key),leagues(name)&limit=1`
+        : `leagues?id=eq.${id}&is_public=eq.true&select=name,sports(key)&limit=1`
+      const [row] = await supabaseSelect<CompetitorRow>(env, query) ?? []
+      if (row?.name) data = { kind, title: row.name, competition: row.leagues?.name, sport: CANON_TO_ROUTE[row.sports?.key ?? ''] ?? 'home' }
+    }
+    if (!data) return new Response(null, { status: 404, headers: { 'Cache-Control': 'no-store' } })
+    sport = data.sport
+    const { renderPreview } = await import('./preview-render')
+    const png = await renderPreview(data, asset)
+    const response = new Response(new Uint8Array(png), { headers: {
+      'Content-Type': 'image/png', 'Cache-Control': 'public, max-age=120, s-maxage=300',
+      'X-Content-Type-Options': 'nosniff',
+    } })
+    if (cache && ctx) ctx.waitUntil(cache.put(cacheKey, response.clone()))
+    return result(response)
+  } catch {
+    console.warn('Serving fallback programme poster', kind)
+    return result(await asset(previewRoot + '/' + sport + '.jpg'))
+  }
 }

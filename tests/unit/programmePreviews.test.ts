@@ -1,0 +1,38 @@
+import { describe, expect, it } from 'vitest'
+import { previewFor, sportPosters } from '../../scripts/preview-policy'
+import { posterDate, posterText, type PosterData } from '../../worker/preview-layout'
+import worker from '../../worker/index'
+
+const fixture: PosterData = { sport: 'soccer', kind: 'events', title: 'Montréal vs São Paulo', start: '2026-03-08T23:15:00-04:00' }
+
+describe('programme link previews', () => {
+  it('uses a unique poster for every supported sport and protects private links', () => {
+    const posters = Object.keys(sportPosters).map(k => previewFor('/sports/' + k).image)
+    expect(new Set(posters).size).toBe(19)
+    expect(previewFor('/s/private-token')).toEqual(previewFor('/custom-leagues'))
+    expect(previewFor('/my-schedule').image).toContain('/schedule.jpg')
+    expect(previewFor('/account')).toEqual(previewFor('/'))
+    expect(previewFor('/sports/constructor')).toEqual(previewFor('/'))
+  })
+  it('labels times unambiguously and never publishes an unconfirmed kickoff', () => {
+    expect(posterDate(fixture)).toBe('Mar 9, 2026  /  03:15 UTC')
+    expect(posterDate({ ...fixture, tbd: true })).toContain('Time TBD')
+    expect(posterDate({ ...fixture, start: null })).toBe('Date to be confirmed')
+    expect(posterDate({ ...fixture, status: 'cancelled' })).toBe('Cancelled')
+    expect(posterDate({ ...fixture, status: 'postponed' })).toBe('Postponed')
+  })
+  it('escapes artwork text and bounds long fields', () => {
+    const svg = posterText({ ...fixture, competition: 'Ligue <test> & Cup' }, {})
+    expect(svg).toContain('MONTRÉAL')
+    expect(svg.replace(/<[^>]+>/g, ' ').replace(/ +/g, ' ')).toContain('SÃO PAULO')
+    expect(svg).toContain('&lt;TEST&gt; &amp; CUP')
+    expect(posterText({ ...fixture, title: 'a '.repeat(300) }, {}).match(/<text /g)?.length).toBeLessThanOrEqual(7)
+  })
+  it('rejects invalid image IDs before serving assets or querying public records', async () => {
+    const res = await worker.fetch(new Request('https://silbosports.com/previews/programme-1/events/private.png'), {
+      ASSETS: { fetch: async () => { throw Error('unexpected request') } },
+      SUPABASE_URL: '', SUPABASE_PUBLISHABLE_KEY: '',
+    })
+    expect(res.status).toBe(404)
+  })
+})
