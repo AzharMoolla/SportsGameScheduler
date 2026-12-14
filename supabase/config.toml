@@ -72,3 +72,7 @@ verify_jwt = false
 [functions.billing-qa-webhook]
 # Exact sandbox signing secret and false livemode required; cannot grant live access.
 verify_jwt = false
+
+[functions.discord-bot]
+# Discord Ed25519 raw-body signatures + application ID authenticate every interaction.
+verify_jwt = false

@@ -1,0 +1,27 @@
+name: Silbo Discord test setup
+on:
+  workflow_dispatch:
+    inputs:
+      guild_id:
+        description: Private test Discord Server ID
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: silbo-discord-command-registration
+  cancel-in-progress: false
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Verify the Silbo application and register test commands
+        env:
+          DISCORD_TEST_GUILD_ID: ${{ inputs.guild_id }}
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+        run: node scripts/discord/register.mjs

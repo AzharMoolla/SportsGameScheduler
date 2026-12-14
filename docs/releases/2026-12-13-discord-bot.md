@@ -1,0 +1,23 @@
+# Discord pilot: existing Fan account linking
+
+Owner authorized a Discord bot, Stripe-backed paid features, existing Fan account linking and tests. No separate checkout/product is created: /myschedule checks private.has_fan_access against current billing state every time. Paid-through cancellations retain the existing site's access behavior; expiry/blocking removes bot access without relying on a cached Discord role. Non-Fan users may link but cannot run paid commands.
+
+## Implemented pilot
+
+Free /next and /schedule search the existing bounded public RPC and show viewer-local Discord timestamps. /link issues a 192-bit private challenge; only its SHA-256 hash is stored. The account page previews the Discord identity, requires an explicit authenticated approval, and /confirm must then arrive from that same signed Discord identity before activation. Ten-minute expiry, one-to-one uniqueness, consumed-code rejection, /unlink and website disconnect. Disconnect does not cancel Stripe. /status explains entitlement. Fan /myschedule returns at most five saved public canonical scheduled fixtures over seven days, including individual saved games. Private community events are excluded in this pilot, even if followed. /leagues opens the existing website builder and accurately describes unfinished features. All replies are ephemeral with mentions disabled and no-store responses. The bot neither reads conversations nor sends unsolicited DMs.
+
+Signed raw-body Ed25519, five-minute timestamp window, exact application ID, 16KB streamed-byte bound and service-only RPC protect the endpoint. Durable SQL replay receipts and twelve commands/user/minute serialize under a transaction lock. Requests time out instead of exposing internal errors. Private tables have RLS and no browser table privileges. Authenticated web RPCs deliberately use narrowly scoped SECURITY DEFINER functions with auth.uid ownership checks and revoked anonymous execution; service RPC execution is denied to authenticated and anonymous clients. Advisor findings for these intentionally exposed owner-only RPCs and private deny-all RLS are reviewed, not bypassed. Existing leaked-password warning remains unrelated to this feature.
+
+## Deployment and setup
+
+Public application ID 1581876025359601876 and verification key were supplied by the owner and matched in the live portal. discord-bot Edge Function v1 ACTIVE; migration 20261214033436 matches hosted ledger. Endpoint https://bgbkqxdsjnbsizwkslsr.supabase.co/functions/v1/discord-bot accepted by Discord's signed verification when saved. App name, owner avatar, description, terms/privacy URLs saved. Guild install with applications.commands only; user installs disabled for this server pilot. All privileged intents and elevated bot permissions remain off.
+
+Command registration workflow .github/workflows/silbo-discord-setup.yml is manual and guild-scoped. Requires owner-created private test Server ID plus encrypted GitHub Actions secret DISCORD_BOT_TOKEN. Token is only used by the setup job, never the frontend, database or chat; runtime slash replies need no bot token. Script verifies exact application before overwriting its command definitions in the designated test guild. No global commands, scheduled channel feeds, DMs or paid server plan activated by this release. Actual Discord command acceptance requires installation and registration; endpoint PING alone is not that acceptance.
+
+## Validation
+
+Hosted rollback-only SQL acceptance passes: identity ownership, two-sided confirmation, grant isolation, consumed codes, unlinked/non-Fan denial, existing live-billing-state access, individual-event selection, private-event exclusion, expiry, replay, disconnect and rate limits. Synthetic Auth/subscription/event/follow rows all rolled back. Signed endpoint unit tests cover no-read rejection, tampering, byte bounds, token hashing, service failure statuses and private authorized output. Browser tests cover explicit approval, hash navigation, expired links and disconnect on desktop/mobile. Full suite has 309 tests; lint, TypeScript and Deno check passed. Final UI deployment and live guild receipts to be appended after acceptance.
+
+## Scoped launch review
+
+No new paid service, AI inference, sports-provider call path, analytics or billing SKU. Existing subscription checks and licensed brand asset reused. Discord identity data flow/retention/disconnect disclosed on privacy page and inventory. Client never receives service-role or bot credentials. Existing Stripe, notification, source-watch, backups and social publishing jobs remain intact. Community-roadmap features are not advertised as delivered.

@@ -1,6 +1,50 @@
 import { expect, it } from 'vitest'
 import { discordInteraction, discordFixtureLines } from '../../worker/discord-interactions'
 
+async function signedCommand(name: string, fetcher: typeof fetch) {
+  const pair = await crypto.subtle.generateKey('Ed25519', true, ['sign','verify'])
+  const key = Buffer.from(await crypto.subtle.exportKey('raw', pair.publicKey)).toString('hex')
+  const stamp = String(Math.floor(Date.now()/1000))
+  const body = JSON.stringify({ type: 2, id: '999900000000000010', application_id: '999900000000000001', member: { user: { id: '999900000000000002', username: 'Silbo test' } }, data: { name } })
+  const signature = Buffer.from(await crypto.subtle.sign('Ed25519', pair.privateKey, new TextEncoder().encode(stamp+body))).toString('hex')
+  return discordInteraction(new Request('https://bot.test/interactions', { method: 'POST', body, headers: { 'X-Signature-Ed25519': signature, 'X-Signature-Timestamp': stamp } }),
+    { DISCORD_PUBLIC_KEY: key, DISCORD_APPLICATION_ID: '999900000000000001', SUPABASE_URL: 'https://db.test', SUPABASE_PUBLISHABLE_KEY: 'public', SUPABASE_SERVICE_ROLE_KEY: 'test-only-placeholder' }, fetcher)
+}
+
+it('uses signed Discord identity and stores only the hash of a private link challenge', async () => {
+  let argumentsSent: Record<string, string> = {}
+  const response = await signedCommand('link', async (_url, init) => { argumentsSent = JSON.parse(String(init?.body)); return Response.json({ status: 'link_ready' }) })
+  const payload = await response.json()
+  const code = payload.data.content.match(/#discord=([a-f0-9]{48})/)[1]
+  expect(argumentsSent.discord_id).toBe('999900000000000002')
+  expect(argumentsSent.link_hash).toBe(Buffer.from(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(code))).toString('hex'))
+  expect(JSON.stringify(argumentsSent)).not.toContain(code)
+  expect(payload.data.flags).toBe(64)
+  expect(payload.data.allowed_mentions.parse).toEqual([])
+  expect(response.headers.get('cache-control')).toBe('no-store')
+  expect(payload.data.content).toContain('/confirm')
+})
+
+it('never fetches or reveals personal fixtures when the current Fan check fails or the interaction replays', async () => {
+  for (const status of ['fan_required','not_linked','replay','rate_limited']) {
+    let calls = 0
+    const response = await signedCommand('myschedule', async () => { calls++; return Response.json({ status, events: [{ title: 'must not leak' }] }) })
+    const payload = await response.json()
+    expect(calls).toBe(1)
+    expect(payload.data.content).not.toContain('must not leak')
+    expect(payload.data.flags).toBe(64)
+  }
+})
+
+it('renders only authorized saved fixtures in a private response and preserves local timestamps', async () => {
+  const response = await signedCommand('myschedule', async () => Response.json({ status: 'ok', events: [{ event_id: 'aaaaaaaa-1111-4444-8888-bbbbbbbbbbbb', title: 'Saved match @everyone', starts_at: '2026-12-14T19:00:00Z', starts_at_tbd: false }] }))
+  const payload = await response.json()
+  expect(payload.data.content).toContain('Saved match')
+  expect(payload.data.content).toContain('<t:')
+  expect(payload.data.flags).toBe(64)
+  expect(payload.data.allowed_mentions.parse).toEqual([])
+})
+
 it('rejects unsigned Discord traffic before reading schedules', async () => {
   let reads = 0
   const response = await discordInteraction(new Request('https://bot.test/interactions', { method: 'POST', body: '{}' }),

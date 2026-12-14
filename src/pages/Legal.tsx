@@ -6,7 +6,7 @@ import { useDocumentMeta } from '../lib/seo'
 // Public information describing the data used for schedules, accounts and alerts.
 
 const CONTACT_EMAIL = 'privacy@silbosports.com'
-const LAST_UPDATED = 'October 23, 2026'
+const LAST_UPDATED = 'December 13, 2026'
 
 function LegalLayout({ title, intro, children }: PropsWithChildren<{ title: string; intro: ReactNode }>) {
   return (
@@ -123,6 +123,12 @@ export function PrivacyPage() {
           <li><strong>Currency estimates</strong> — Cloudflare provides a country estimate from your network connection to suggest a display currency; we do not request GPS location or save that country in your account. Our server fetches public exchange rates from the Bank of Canada without sending it your account or browser information. Your chosen display currency is remembered on this device and overrides the suggestion.</li>
           <li><strong>Broadcasters</strong> — direct links open the broadcaster&apos;s own website, which has its own privacy policy. Silbo adds no affiliate tracking.</li>
         </ul>
+      </Section>
+
+      <Section id="discord" heading="Optional Discord connection">
+        <p>If you connect the Silbo bot, we store your Discord user ID, display name and the link to your Silbo account. Linking requires approval on Silbo and confirmation in Discord. We check your existing Fan subscription when you request a paid feature; linking does not start another subscription.</p>
+        <p>Command replies are private to you in Discord. When you request your saved schedule, its selected public fixture details are sent to Discord. We do not read server conversations or send unsolicited direct messages. You can disconnect from your account page or with /unlink; account deletion also removes the link.</p>
+        <p>Unfinished link codes expire after ten minutes. We keep short-lived command receipts and rate counters for reliability and abuse prevention, with hourly cleanup of expired records. Discord handles information it receives under <a href="https://discord.com/privacy">its privacy policy</a>.</p>
       </Section>
 
       <Section id="rights" heading="Your rights &amp; choices">

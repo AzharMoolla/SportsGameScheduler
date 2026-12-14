@@ -9,6 +9,7 @@ import { loadRemoteFeeds } from '../data/feeds'
 import { localeOptions } from '../lib/i18n'
 import { FanPlanBanner } from '../components/FanPlanBanner'
 import { useFanAccess } from '../lib/useFanAccess'
+import { DiscordAccountLink } from '../components/DiscordAccountLink'
 
 // Account basics (account plan Phase 5): show who you are, what you've followed, and give a clear
 // path to export your data and delete your account (GDPR). Sign-in itself stays in the header
@@ -98,7 +99,7 @@ export function AccountPage() {
     return (
       <EmptyState
         title="Sign in to manage your account"
-        body="Use the Sign in button at the top to back up your schedule across devices. Your account, alerts, and feeds are managed here once you're signed in."
+        body={window.location.hash.startsWith('#discord=') ? 'Sign in to your existing Silbo account, then reopen the private /link message in Discord to approve the connection. Linking will not create a second subscription.' : "Use the Sign in button at the top to back up your schedule across devices. Your account, alerts, and feeds are managed here once you're signed in."}
       >
         <LinkButton to="/exports" variant="ghost">
             <Download size={15} /> Export your schedule
@@ -121,6 +122,8 @@ export function AccountPage() {
       </header>
 
       {fanAccess.allowed ? <Panel><PanelHeading title="Silbo Fan" subtitle="Your Fan access is active." /><Link to="/pricing" className="font-semibold text-primary underline">Manage your subscription</Link></Panel> : <FanPlanBanner title="Your schedule, with a little backup." />}
+
+      <DiscordAccountLink key={auth.user.id} userId={auth.user.id} />
 
       <Panel>
         <PanelHeading title="Profile" subtitle="Your sign-in and display settings." />
