@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { useLocation } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 import { Button, Panel, PanelHeading } from './ui'
 import { getSupabaseClient } from '../lib/supabase'
 
@@ -49,6 +49,7 @@ export function DiscordAccountLink({ userId }: { userId: string }) {
 
   return <Panel id="discord">
     <PanelHeading title="Discord" subtitle="Use your existing Silbo Fan subscription in Discord. Linking does not create another charge." />
+    <p className="mb-3 text-sm"><Link className="font-semibold text-primary" to="/discord">Add Silbo to a server and view setup instructions</Link></p>
     {linked ? <div className="space-y-3"><p>Connected to <strong>{linked.display_name}</strong> <span className="text-sm text-muted">({linked.discord_user_id})</span>.</p><Button variant="subtle" disabled={busy} onClick={() => update(true)}>Disconnect Discord</Button></div>
       : preview ? <div className="space-y-3"><p>Connect this Silbo account to <strong>{preview.display_name}</strong> <span className="text-sm text-muted">({preview.discord_user_id})</span>?</p><p className="text-sm text-muted">Only approve if you ran /link from this Discord account. You must also confirm inside Discord. Your saved public fixtures will be available privately through /myschedule while Fan is active.</p><Button disabled={busy} onClick={() => update()}>Approve account link</Button></div>
       : <p className="text-sm text-muted">Run /link using the Silbo bot, open its private link here, approve it, then run /confirm in Discord. Free schedule searches do not require linking.</p>}

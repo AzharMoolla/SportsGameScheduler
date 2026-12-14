@@ -1,5 +1,14 @@
 import { expect, it } from 'vitest'
-import { discordInteraction, discordFixtureLines } from '../../worker/discord-interactions'
+import { discordInteraction, discordFixtureLines, upcomingDiscordFixtures } from '../../worker/discord-interactions'
+
+it('filters already-started exact fixtures before selecting the next result, preserving future date-only entries', () => {
+  const rows = [
+    {event_id:'a',title:'Already started',starts_at:'2026-12-14T00:00:00Z',starts_at_tbd:false},
+    {event_id:'b',title:'Next actual start',starts_at:'2026-12-16T01:00:00Z',starts_at_tbd:false},
+    {event_id:'c',title:'Tournament date only',starts_at:'2026-12-17T00:00:00Z',starts_at_tbd:true},
+  ]
+  expect(upcomingDiscordFixtures(rows,new Date('2026-12-14T04:00:00Z')).map(row=>row.event_id)).toEqual(['b','c'])
+})
 
 async function signedCommand(name: string, fetcher: typeof fetch) {
   const pair = await crypto.subtle.generateKey('Ed25519', true, ['sign','verify'])

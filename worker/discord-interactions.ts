@@ -51,6 +51,12 @@ export function discordFixtureLines(rows: Fixture[]) {
   }).join('\n\n')
 }
 
+export function upcomingDiscordFixtures(rows: Fixture[], now = new Date()) {
+  return rows.filter(row => row.starts_at && (row.starts_at_tbd
+    ? row.starts_at.slice(0,10) >= now.toISOString().slice(0,10)
+    : Date.parse(row.starts_at) >= now.getTime()))
+}
+
 export async function discordInteraction(request: Request, env: Env, fetcher: typeof fetch = fetch) {
   if (request.method !== 'POST' || !['/interactions','/discord-bot','/functions/v1/discord-bot'].includes(new URL(request.url).pathname)) return new Response('Not found', { status: 404 })
   if (!/^[a-f0-9]{64}$/i.test(env.DISCORD_PUBLIC_KEY ?? '')) return new Response('Bot setup incomplete', { status: 503 })
@@ -104,13 +110,13 @@ export async function discordInteraction(request: Request, env: Env, fetcher: ty
   const query = Array.isArray(interaction.data.options) ? interaction.data.options.find((option: { name: string }) => option?.name === 'query')?.value : null
   if (typeof query !== 'string' || query.trim().length < 2 || query.length > 80) return message('Enter a team, player or competition name, between 2 and 80 characters.')
   try {
-    const response = await fetcher(`${env.SUPABASE_URL}/rest/v1/rpc/search_public_schedule`, { method: 'POST',
+    const response = await fetcher(`${env.SUPABASE_URL}/rest/v1/rpc/search_discord_schedule`, { method: 'POST',
       headers: { apikey: env.SUPABASE_PUBLISHABLE_KEY, 'Content-Type': 'application/json' },
       body: JSON.stringify({ query_text: query.trim() }), signal: AbortSignal.timeout(1500), redirect: 'error' })
     if (!response.ok) throw new Error('Schedule unavailable')
     const rows = await response.json() as Fixture[]
     if (!Array.isArray(rows)) throw new Error('Unexpected schedule response')
-    const lines = discordFixtureLines(rows.slice(0, interaction.data.name === 'next' ? 1 : 5))
+    const lines = discordFixtureLines(upcomingDiscordFixtures(rows).slice(0, interaction.data.name === 'next' ? 1 : 5))
     return message(lines || 'No upcoming fixtures currently published for that search. Check https://silbosports.com/explore for available coverage.')
   } catch {
     return message('The schedule could not be refreshed right now. Try again, or visit https://silbosports.com/explore.')

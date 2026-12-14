@@ -32,6 +32,7 @@ const staticPageMeta: Record<string, { title: string; description: string }> = {
   '/': { title: 'Sports schedules in your local time | Silbo Sports', description: 'Follow teams and leagues across sports. Find upcoming fixtures, local start times and where to watch, then build your personal sports calendar.' },
   '/explore': { title: 'Explore sports schedules - Silbo Sports', description: 'Browse upcoming games, races, tournaments and fight cards in your local time.' },
   '/other-sports': { title: 'More sports schedules | Silbo Sports', description: 'Browse more sports and competitions, with local start times and calendar tools.' },
+  '/discord': { title: 'Silbo for Discord — sports schedules for your server', description: 'Add Silbo Sports to Discord. Search fixtures in your local time and link your existing Silbo Fan account for private saved schedules.' },
 }
 function StaticRouteMeta({ pathname }: { pathname: string }) {
   const meta = staticPageMeta[pathname]
@@ -87,6 +88,7 @@ const footerGroups = [
     { to: '/exports', label: 'Calendar & exports' },
     { to: '/settings/alerts', label: 'Reminders' },
     { to: '/custom-leagues', label: 'Create a league' },
+    { to: '/discord', label: 'Silbo for Discord' },
   ] },
   { label: 'Your account', links: [
     { to: '/account', label: 'Account' },

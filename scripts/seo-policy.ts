@@ -1,5 +1,5 @@
 export const SEO_ORIGIN = 'https://silbosports.com'
-export const PUBLIC_STATIC_PATHS = ['/', '/explore', '/other-sports', '/pricing', '/about', '/how-it-works', '/faq', '/blog', '/privacy', '/terms']
+export const PUBLIC_STATIC_PATHS = ['/', '/explore', '/other-sports', '/pricing', '/discord', '/about', '/how-it-works', '/faq', '/blog', '/privacy', '/terms']
 export const PRIVATE_PATH = /^\/(?:account|my-schedule|calendar|exports|settings|admin|custom-leagues|s)(?:\/|$)/
 export const ENTITY_PATH = /^\/(events|leagues|teams)\/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$/i
 export const escapeXml = (value: unknown) => String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;')

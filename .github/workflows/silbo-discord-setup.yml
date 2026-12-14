@@ -1,11 +1,16 @@
-name: Silbo Discord test setup
+name: Silbo Discord command setup
 on:
   workflow_dispatch:
     inputs:
       guild_id:
         description: Private test Discord Server ID
-        required: true
+        required: false
         type: string
+      scope:
+        description: Private pilot registration or approved public release
+        type: choice
+        options: [private-test, public]
+        default: private-test
 permissions:
   contents: read
 concurrency:
@@ -24,4 +29,6 @@ jobs:
         env:
           DISCORD_TEST_GUILD_ID: ${{ inputs.guild_id }}
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_REGISTER_GLOBAL: ${{ inputs.scope == 'public' && 'true' || 'false' }}
+          SILBO_DISCORD_PUBLIC_ENABLED: ${{ vars.SILBO_DISCORD_PUBLIC_ENABLED }}
         run: node scripts/discord/register.mjs

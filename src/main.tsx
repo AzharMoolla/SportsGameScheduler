@@ -43,6 +43,7 @@ const EventDetailPage = lazy(() => import('./pages/EventDetail').then((m) => ({ 
 const AlertSettingsPage = lazy(() => import('./pages/AlertSettings').then((m) => ({ default: m.AlertSettingsPage })))
 const AdminPage = lazy(() => import('./pages/AdminPage').then((m) => ({ default: m.AdminPage })))
 const AccountPage = lazy(() => import('./pages/Account').then((m) => ({ default: m.AccountPage })))
+const DiscordPage = lazy(() => import('./pages/Discord').then((m) => ({ default: m.DiscordPage })))
 const PricingPage = lazy(() => import('./pages/Pricing').then((m) => ({ default: m.PricingPage })))
 const PrivacyPage = lazy(() => import('./pages/Legal').then((m) => ({ default: m.PrivacyPage })))
 const TermsPage = lazy(() => import('./pages/Legal').then((m) => ({ default: m.TermsPage })))
@@ -86,6 +87,7 @@ const router = createBrowserRouter([
       { path: '/settings/alerts', element: lazyRoute(<AlertSettingsPage />) },
       { path: '/admin', element: lazyRoute(<AdminPage />) },
       { path: '/account', element: lazyRoute(<AccountPage />) },
+      { path: '/discord', element: lazyRoute(<DiscordPage />) },
       { path: '/pricing', element: lazyRoute(<PricingPage />) },
       { path: '/store', element: lazyRoute(<PricingPage />) },
       { path: '/privacy', element: lazyRoute(<PrivacyPage />) },

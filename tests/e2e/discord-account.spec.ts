@@ -39,3 +39,17 @@ test('expired challenges cannot be approved and a linked user can disconnect', a
   await page.getByRole('button',{name:'Disconnect Discord'}).click()
   await expect(page.getByRole('status').filter({hasText:'subscription is unchanged'})).toBeVisible()
 })
+
+test('public Discord setup has a real installation link, account management and accurate feature limits', async ({page}) => {
+  await page.goto('/discord')
+  await expect(page.getByRole('heading',{name:'Your sports. In your Discord.'})).toBeVisible()
+  const install = page.getByRole('link',{name:'Add to Discord',exact:true})
+  await expect(install).toHaveAttribute('href','https://discord.com/oauth2/authorize?client_id=1581876025359601876')
+  await expect(install).toHaveAttribute('rel','noopener noreferrer')
+  await expect(page.getByRole('link',{name:'Manage your connection'})).toHaveAttribute('href','/account#discord')
+  await page.getByText('Where are my settings?',{exact:true}).click()
+  await expect(page.getByText(/Server Settings → Integrations/)).toBeVisible()
+  await page.getByText('Can the bot read our conversations or post reminders?',{exact:true}).click()
+  await expect(page.getByText(/Discord reminders and server-wide feeds are not available yet/)).toBeVisible()
+  await expect(page.getByRole('navigation',{name:'Footer navigation'}).getByRole('link',{name:'Silbo for Discord'})).toHaveAttribute('href','/discord')
+})

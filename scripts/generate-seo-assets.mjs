@@ -13,6 +13,13 @@ const origin = process.env.SILBO_SEO_ORIGIN ?? 'https://silbosports.com'
 
 const staticRoutes = [
   {
+    path: '/discord',
+    title: 'Silbo for Discord — sports schedules for your server',
+    description: 'Add Silbo Sports to Discord. Search fixtures in your local time and link your existing Silbo Fan account for private saved schedules.',
+    priority: '0.6',
+    changefreq: 'monthly',
+  },
+  {
     path: '/other-sports',
     title: 'More sports schedules | Silbo Sports',
     description: 'Browse more sports and competitions, with local start times and calendar tools.',
@@ -228,6 +235,7 @@ function staticPageBody(routePath, blogBody = '') {
   if (routePath === '/faq') return ssrSection(faqContent.title, faqContent.faqs.map(faq => `<h2>${escapeXml(faq.q)}</h2><p>${escapeXml(faq.a)}</p>`).join(''))
   if (routePath === '/other-sports') return ssrSection('More sports schedules', '<p>Find competitions across sports, check the fixtures currently available, and build a schedule in your local time.</p><ul>' + sportRoutes.map(route=>`<li><a href="${escapeXml(route.path)}">${escapeXml(route.title.replace(' - Silbo Sports',''))}</a></li>`).join('') + '</ul>')
   if (routePath === '/pricing') return ssrSection('Silbo Fan plans', '<p>Core schedules, local start times and one-time calendar downloads are free. Silbo Fan adds managed reminders and live calendar subscriptions for US$5/month or US$25/year.</p><p>Coverage varies by competition, season and country. Check your teams and games and current plan availability before subscribing.</p><p><a href="/explore">Check sports coverage</a> · <a href="/how-it-works">How calendar sync works</a> · <a href="/terms">Subscription terms</a></p>')
+  if (routePath === '/discord') return ssrSection('Silbo for Discord', '<p>Search upcoming sports fixtures privately with /next or /schedule and view start times in your local timezone. Link your existing Silbo Fan account with /link, approve it on Silbo, then /confirm in Discord to use /myschedule. No second subscription is required.</p><p><a href="https://discord.com/oauth2/authorize?client_id=1581876025359601876">Add Silbo Sports to your Discord server</a> · <a href="/account#discord">Manage your Discord connection</a></p><p>Slash-command access only; no conversation reading or administrator permission. Scheduled Discord reminders and server-wide feeds are not available in this version.</p>')
   const bodies = {
     '/': ssrSection(
       'Silbo Sports - every game, in your calendar',
