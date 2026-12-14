@@ -162,6 +162,8 @@ test.describe('adaptive presentation', () => {
 
     const browseCta = page.getByRole('link', { name: 'Browse sports', exact: true })
     await browseCta.hover()
+    // Wait for the opaque hover surface before sampling RGB (transparent reads as black).
+    await expect(browseCta).toHaveCSS('background-color', 'rgb(18, 75, 55)')
     expect(await renderedContrast(browseCta)).toBeGreaterThanOrEqual(4.5)
 
   })

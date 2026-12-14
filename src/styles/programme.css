@@ -611,6 +611,12 @@ button[aria-pressed=true] > .lucide-star { fill:currentColor; }
   html:not([data-reduced-effects=true]) :is(.programme-dock a,.browse-link,.picker-search button) {
     transition:background-color .18s ease,color .18s ease,transform .18s ease;
   }
+  /* Switch ink and paper together. Animate the arrow instead of crossing low-contrast colours. */
+  html:not([data-reduced-effects=true]) .programme-home .browse-link,
+  html:not([data-reduced-effects=true]) .programme-home .browse-link svg {
+    transition:transform .18s ease;
+  }
+  .programme-home .browse-link:is(:hover,:focus-visible) svg { transform:translateX(3px); }
   html:not([data-reduced-effects=true]) :is(.programme-dock a,.browse-link,.picker-search button):active { transform:scale(.96); }
   html:not([data-reduced-effects=true]) .programme-grid { scroll-behavior:smooth; }
 }
