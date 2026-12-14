@@ -1,17 +1,18 @@
-name: Silbo Buffer drafts
+name: Silbo social publishing
 
 on:
   workflow_dispatch:
     inputs:
       mode:
-        description: Local preview or an unpublished Buffer draft
+        description: Preview, unpublished draft, or approved live publishing
         type: choice
-        options: [dry-run, draft]
+        options: [dry-run, draft, now]
         default: dry-run
-      initialize_ledger:
-        description: First draft only, after checking Buffer has no matching draft
-        type: boolean
-        default: false
+      destination:
+        description: Destination for this manual run
+        type: choice
+        options: [both, bluesky, x]
+        default: both
   schedule:
     - cron: '23 13 * * *'
 
@@ -24,15 +25,18 @@ concurrency:
 
 jobs:
   draft:
-    if: github.event_name == 'workflow_dispatch' || vars.SILBO_BUFFER_DRAFTS_ENABLED == 'true'
+    if: github.event_name == 'workflow_dispatch' || vars.SILBO_BUFFER_DRAFTS_ENABLED == 'true' || vars.SILBO_BUFFER_PUBLISH_ENABLED == 'true'
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 10
     strategy:
       fail-fast: false
       matrix:
-        platform: [x, bluesky]
+        platform: ${{ fromJSON(github.event_name == 'workflow_dispatch' && inputs.destination == 'both' && '["x","bluesky"]' || github.event_name == 'workflow_dispatch' && inputs.destination == 'x' && '["x"]' || github.event_name == 'workflow_dispatch' && inputs.destination == 'bluesky' && '["bluesky"]' || vars.SILBO_X_AUTOMATION_READY == 'true' && '["x","bluesky"]' || '["bluesky"]') }}
     env:
       SILBO_BUFFER_PLATFORM: ${{ matrix.platform }}
+      SILBO_BOT_PUBLISH_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || vars.SILBO_BUFFER_PUBLISH_ENABLED == 'true' && 'now' || 'draft' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -41,7 +45,7 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Verify the dedicated Silbo Buffer account
-        if: github.event_name != 'workflow_dispatch' || inputs.mode == 'draft'
+        if: env.SILBO_BOT_PUBLISH_MODE != 'dry-run'
         id: buffer
         env:
           SILBO_BUFFER_API_KEY: ${{ secrets.SILBO_BUFFER_API_KEY }}
@@ -55,19 +59,9 @@ jobs:
         id: ledger
         with:
           path: .cache/media-bot/buffer-ledger.json
-          key: silbo-buffer-ledger-${{ matrix.platform }}-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: silbo-buffer-ledger-${{ matrix.platform }}-
-      - name: Require retained state before creating drafts
-        env:
-          MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'draft' }}
-          RESTORED: ${{ steps.ledger.outputs.cache-matched-key }}
-          INITIALIZE: ${{ github.event_name == 'workflow_dispatch' && inputs.initialize_ledger || 'false' }}
-        run: |
-          if [ "$MODE" = draft ] && [ -z "$RESTORED" ] && [ "$INITIALIZE" != true ]; then
-            echo 'Publishing state is missing. Reconcile Buffer before explicitly initializing it.'
-            exit 1
-          fi
-      - name: Generate the graphic and create only an unpublished draft
+          key: silbo-programme-ledger-${{ matrix.platform }}-${{ env.SILBO_BOT_PUBLISH_MODE }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: silbo-programme-ledger-${{ matrix.platform }}-${{ env.SILBO_BOT_PUBLISH_MODE }}-
+      - name: Render the complete Programme graphic and deliver with durable reservations
         env:
           SILBO_BOT_PROVIDER: buffer
           SILBO_BOT_LEDGER_PATH: .cache/media-bot/buffer-ledger.json
@@ -75,13 +69,16 @@ jobs:
           SILBO_BUFFER_ORGANIZATION_ID: ${{ steps.buffer.outputs.organization_id }}
           SILBO_BUFFER_X_CHANNEL_ID: ${{ steps.buffer.outputs.channel_id }}
           SILBO_BUFFER_BLUESKY_CHANNEL_ID: ${{ steps.buffer.outputs.channel_id }}
-          MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'draft' }}
-        run: node scripts/media-bot/cli.mjs --mode=daily --format=landscape --publish="$MODE"
+          SILBO_BOT_DURABLE_STATE: 'true'
+          GITHUB_TOKEN: ${{ github.token }}
+          SILBO_BOT_APPROVE_PUBLIC_POSTING: ${{ vars.SILBO_BUFFER_PUBLISH_ENABLED }}
+          SILBO_X_AUTOMATION_READY: ${{ vars.SILBO_X_AUTOMATION_READY }}
+        run: node scripts/media-bot/cli.mjs --mode=daily --format=landscape --publish="$SILBO_BOT_PUBLISH_MODE"
       - uses: actions/cache/save@v4
         if: always() && hashFiles('.cache/media-bot/buffer-ledger.json') != ''
         with:
           path: .cache/media-bot/buffer-ledger.json
-          key: silbo-buffer-ledger-${{ matrix.platform }}-${{ github.run_id }}-${{ github.run_attempt }}
+          key: silbo-programme-ledger-${{ matrix.platform }}-${{ env.SILBO_BOT_PUBLISH_MODE }}-${{ github.run_id }}-${{ github.run_attempt }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:

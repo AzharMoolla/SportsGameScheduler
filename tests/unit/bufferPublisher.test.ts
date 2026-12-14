@@ -89,6 +89,25 @@ it('rejects a masked credential before making an HTTP request', async () => {
   expect(requests).toBe(0)
 })
 
+it('sends every image page in one post and confirms public delivery before success', async () => {
+  let uploads = 0, creates = 0, reads = 0
+  const confirmations: Record<string, unknown>[] = []
+  const client = new BufferClient({ ...options, publishMode: 'now', approvePublicPosting: true, xAutomationReady: true, wait: async () => {},
+    deliveryStore: { unsettledPublic: async () => [], reserve: async () => ({ claim: { key: 'public:first' } }), confirm: async (_claim: unknown, result: unknown) => { confirmations.push({ ...result as object }) } },
+    fetchImpl: async (url: string, init: RequestInit) => {
+      const body = String(init.body)
+      if (url.includes('uploads.')) { uploads++; return Response.json({ id: `asset-${uploads}`, status: 'ready', type: 'image' }) }
+      if (body.includes('SilboChannel')) return Response.json({ data: { channel: { ...channel, isQueuePaused: false } } })
+      if (body.includes('SilboReceipt')) { reads++; return Response.json({ data: { post: { id: 'post', channelId: channel.id, status: reads === 1 ? 'sending' : 'sent', externalLink: 'https://x.com/SilboSports/status/1' } } }) }
+      creates++; expect(JSON.parse(body).variables.input.assets).toHaveLength(2)
+      return Response.json({ data: { createPost: { post: { id: 'post', status: 'sending' } } } })
+    } })
+  const result = await client.publishMultiPlatform({ ...payload, deliveryKey: 'first', images: [{ buffer: Buffer.from('a'), altText: 'Page 1' }, { buffer: Buffer.from('b'), altText: 'Page 2' }] })
+  expect(result.deliveryStatus).toBe('sent')
+  expect(uploads).toBe(2); expect(creates).toBe(1)
+  expect(confirmations.at(-1)).toMatchObject({ deliveryStatus: 'sent' })
+})
+
 it('discovers Bluesky without selecting the X channel or another Bluesky brand', async () => {
   const bluesky = { ...channel, id: 'silbo-bsky', service: 'bluesky', name: 'silbosports.bsky.social' }
   let count = 0
