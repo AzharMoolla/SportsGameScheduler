@@ -933,12 +933,17 @@ function SportEntityFilters({
   ] as const
   const available = groups.filter(group => showCompetitors || group.mode !== 'competitors')
   const normalize = (value: string) => value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().trim()
-  const term = normalize(query)
-  const expanded = browse || !!term
+  // Match each word on its own rather than the whole query as one run of characters, so word
+  // order and stray double spaces stop mattering: "raptors toronto" and "toronto  raptors"
+  // both find Toronto Raptors.
+  const terms = normalize(query).split(/\s+/).filter(Boolean)
+  const expanded = browse || terms.length > 0
   const leagueKeys = useMemo(() => new Set(leagueOptions.map(league => 'league:' + league.id)), [leagueOptions])
-  const matches = available.map(group => ({ ...group, items: term ? group.items.filter(option =>
-    !leagueKeys.has(option.id) &&
-    normalize(option.label + ' ' + (option.meta ?? '')).includes(term)) : group.items }))
+  const matches = available.map(group => ({ ...group, items: terms.length ? group.items.filter(option => {
+    if (leagueKeys.has(option.id)) return false
+    const haystack = normalize(option.label + ' ' + (option.meta ?? ''))
+    return terms.every(word => haystack.includes(word))
+  }) : group.items }))
   const selectedCount = available.reduce((total, group) => total + group.selected.length, 0)
   const results = matches.reduce((total, group) => total + group.items.length, 0)
   // Leagues already arrive in editorial display order. Prefer ones with fixtures.
@@ -994,7 +999,7 @@ function SportEntityFilters({
           </button>))}
         <button onClick={onClear}>Clear all</button>
       </div>}
-      <div id="sport-filter-options" className={'programme-options silbo-scrollbar ' + (expanded ? 'filter-results' : 'filter-shortcuts')} key={term || String(browse)}>
+      <div id="sport-filter-options" className={'programme-options silbo-scrollbar ' + (expanded ? 'filter-results' : 'filter-shortcuts')} key={terms.join(' ') || String(browse)}>
         {expanded ? matches.map(group => group.items.length > 0 && (
           <div role="group" aria-label={group.label} key={group.mode}>
             <h3>{group.label} <span>{group.items.length}</span></h3>
