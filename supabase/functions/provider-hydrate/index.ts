@@ -645,9 +645,16 @@ Deno.serve(async (req) => {
         const events = (json.events as RawEvent[] | null) ?? []
         if (events.length) {
           await upsertEvents(ctx, events, counters, now + 100_000)
+          // Advance next_synced_at too. The queue is ordered by next_synced_at, and a full
+          // season sync already includes every upcoming fixture, so it satisfies the "next"
+          // refresh. Leaving it untouched (as this branch did, unlike the empty-season branch
+          // below) kept a just-synced league pinned at the front of the queue: every run
+          // re-synced the same heavy leagues, spent its budget, and never reached the targets
+          // behind them, which then aged past the 48h data-health error.
+          const syncedAt = new Date().toISOString()
           await supabase
             .from('provider_targets')
-            .update({ events_synced_at: new Date().toISOString(), last_status: `season_synced:${events.length}` })
+            .update({ events_synced_at: syncedAt, next_synced_at: syncedAt, last_status: `season_synced:${events.length}` })
             .eq('id', target.id)
         } else {
           // Season string empty/wrong — fall back to upcoming-events delta so the league
