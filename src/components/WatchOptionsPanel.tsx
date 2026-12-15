@@ -1,5 +1,6 @@
-import { ExternalLink, Tv } from 'lucide-react'
+import { ExternalLink } from 'lucide-react'
 import { useWatchOptions } from '../data/watchLinks'
+import { watchBrandStyle } from '../lib/watchBrand'
 import { t } from '../lib/i18n'
 
 type WatchOptionsPanelProps = {
@@ -61,8 +62,13 @@ export function WatchOptionsPanel({
             rel="noopener noreferrer"
             className={`watch-link-motion group inline-flex min-h-10 items-center justify-center gap-2 rounded-lg border px-3 py-2 text-sm font-extrabold shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${styles.link}`}
           >
-            <span className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-md ${styles.icon}`}>
-              <Tv size={13} />
+            {/* Brand colour + short mark per provider. Every row previously carried the same
+                themed TV glyph, so the expanded list read as one undifferentiated block. */}
+            <span
+              className={`flex h-6 shrink-0 items-center justify-center rounded-md border px-1.5 font-mono text-[9px] font-black uppercase leading-none tracking-wide ${watchBrandStyle(link).className}`}
+              aria-hidden="true"
+            >
+              {watchBrandStyle(link).label}
             </span>
             <span className="max-w-[190px] truncate">{link.name}</span>
             <ExternalLink size={13} className="shrink-0 opacity-55 transition-opacity group-hover:opacity-90" />
