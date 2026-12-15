@@ -47,4 +47,14 @@ describe('public fixture health', () => {
     expect(report.counts['upcoming-event-not-checked-in-48h']).toBeUndefined()
     expect(report.ok).toBe(true)
   })
+  it('quarantines one stale league instead of failing the pipeline, but fails a wide outage', () => {
+    const fresh = [1, 2, 3, 4].map(n => ({ ...fixture, id: 'f' + n, title: 'Fresh ' + n }))
+    const stale = { ...fixture, id: 's', title: 'Stale', league_id: 'big-bash', sports: { key: 'cricket' }, last_checked_at: '2026-10-01T00:00:00Z' }
+    const isolated = assessEventHealth([...fresh, stale], now)
+    expect(isolated.ok).toBe(true)
+    expect(isolated.quarantinedLeagues).toEqual([{ leagueId: 'big-bash', sport: 'cricket', provider: 'thesportsdb', stale: 1 }])
+    const outage = assessEventHealth([fresh[0], stale, { ...stale, id: 's2', title: 'Stale 2' }], now)
+    expect(outage.ok).toBe(false)
+    expect(outage.quarantinedLeagues).toEqual([])
+  })
 })

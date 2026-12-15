@@ -27,7 +27,7 @@ alongside Silbo's Channel S broadcast/programme identity.
 - Follow the owner's current interface preferences in `docs/DESIGN_PREFERENCES.md` when changing links, motion, navigation or background effects.
 - Consult `docs/DATA_INVENTORY.md`, `docs/THIRD_PARTIES.md`, `docs/TOOLING_DECISIONS.md` and `docs/PRE_LAUNCH_GATE.md` for data flows, tool decisions and release blockers.
 - Run lint, TypeScript and unit checks for meaningful code changes; use focused browser checks for changed user flows. A build with live-data verification skipped proves compilation only.
-- Keep refresh jobs disabled during restoration. Establish a bounded schedule, API-call budget and observable freshness before enabling cron. Free-plan limits and backup coverage must be verified against current official documentation before deployment.
+- Refresh jobs are enabled and bounded; `docs/OPERATIONS.md` lists every job, its budget, the freshness SLO and the action for each owner alert. Change cadence only through a migration that records the budget maths, and re-check free-plan limits against current official documentation first.
 
 ## Working efficiently (owner 2026-12-15)
 

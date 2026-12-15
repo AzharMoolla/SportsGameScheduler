@@ -161,6 +161,8 @@ export async function fetchRecentAnnouncementItems(supabase, lookbackHours) {
   const eventIds = [...new Set(changeRows.map((c) => c.event_id).filter(Boolean))]
 
   // Fallback when change log has no recent rows in window: scan newly updated upcoming marquee events
+  // Never promote a fixture the pipeline has not re-checked within the 48 h freshness SLO.
+  const freshSinceIso = new Date(Date.now() - 48 * 3600_000).toISOString()
   const EVENT_SELECT =
     'id, title, starts_at, starts_at_tbd, home_competitor_id, away_competitor_id, status, kind, metadata, provider_key, league_id, updated_at, leagues(name), sports(key), venues(name)'
   let eventsData = []
@@ -172,6 +174,7 @@ export async function fetchRecentAnnouncementItems(supabase, lookbackHours) {
         .in('id', eventIds.slice(i, i + 150))
         .eq('visibility', 'public').is('canonical_event_id', null)
         .gte('starts_at', nowIso)
+        .gte('last_checked_at', freshSinceIso)
       if (error) throw new Error(`events select failed: ${error.message}`)
       eventsData.push(...(data ?? []))
     }
@@ -182,6 +185,7 @@ export async function fetchRecentAnnouncementItems(supabase, lookbackHours) {
       .eq('visibility', 'public').is('canonical_event_id', null)
       .neq('status', 'finished')
       .gte('starts_at', nowIso)
+      .gte('last_checked_at', freshSinceIso)
       .order('updated_at', { ascending: false })
       .limit(150)
     if (error) throw new Error(`events fallback select failed: ${error.message}`)

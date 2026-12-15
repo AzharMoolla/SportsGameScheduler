@@ -33,7 +33,9 @@ try {
   writeFileSync(path.join(outDir, 'seo-health.json'), JSON.stringify(seo, null, 2))
   checks.push({ name: 'crawl-and-indexing-health', ok: seo.ok, sitemapUrls: seo.sitemapUrls, checks: seo.checks })
   const health = await runDataHealth(db, outDir)
-  checks.push({ name: 'fixture-data-health', ok: health.ok, eventsChecked: health.eventsChecked, counts: health.counts })
+  checks.push({ name: 'fixture-data-health', ok: health.ok, eventsChecked: health.eventsChecked, counts: health.counts, quarantinedLeagues: health.quarantinedLeagues })
+  // GitHub annotation: one owner-visible warning per run, without failing the job.
+  if (health.quarantinedLeagues.length) console.log(`::warning title=Stale leagues quarantined::${health.quarantinedLeagues.map(l => `${l.sport}/${l.provider} league ${l.leagueId}: ${l.stale} fixtures >48h`).join('; ')}`)
   if (!seo.ok) throw new Error('Public crawl health failed; inspect seo-health.json before creating promotional drafts.')
   if (!health.ok) throw new Error('Fixture data health failed; inspect data-health.json before creating promotional drafts.')
   if (process.argv.includes('--health-only')) {

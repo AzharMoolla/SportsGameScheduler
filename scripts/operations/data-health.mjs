@@ -11,7 +11,7 @@ export function assessEventHealth(events, now = Date.now()) {
   const findings = []
   const duplicates = new Map()
   const providers = new Map()
-  const add = (code, severity, event) => findings.push({ code, severity, eventId: event.id, sport: event.sports?.key ?? null, provider: event.provider_key })
+  const add = (code, severity, event) => findings.push({ code, severity, eventId: event.id, sport: event.sports?.key ?? null, provider: event.provider_key, leagueId: event.league_id ?? null })
   for (const event of events) {
     // Reviewed aliases remain stored for provenance/old URLs but are not separate fixtures.
     if (event.canonical_event_id) continue
@@ -50,6 +50,22 @@ export function assessEventHealth(events, now = Date.now()) {
     eventIds: group.map(event => event.id), providers: [...new Set(group.map(event => event.provider_key))],
     sources: group.map(event => ({ eventId: event.id, provider: event.provider_key, providerEventId: event.provider_event_id })),
   }))
+  // Per-source isolation: when only a small share of upcoming fixtures (a few leagues) is past 48 h,
+  // quarantine those leagues instead of failing the whole pipeline. The media bot independently
+  // refuses fixtures not checked within 48 h, so quarantined fixtures are never promoted.
+  // Above 25% stale it is a pipeline-wide outage and stays a hard error.
+  const upcomingCount = events.filter(event => !event.canonical_event_id && Date.parse(event.starts_at) >= now && Date.parse(event.starts_at) <= now + 30 * DAY).length
+  const staleFindings = findings.filter(finding => finding.code === 'upcoming-event-not-checked-in-48h')
+  const quarantinedLeagues = []
+  if (staleFindings.length && staleFindings.length <= 0.25 * upcomingCount) {
+    const byLeague = new Map()
+    for (const finding of staleFindings) {
+      finding.severity = 'quarantined'
+      const key = finding.leagueId ?? 'unknown'
+      byLeague.set(key, { leagueId: finding.leagueId, sport: finding.sport, provider: finding.provider, stale: (byLeague.get(key)?.stale ?? 0) + 1 })
+    }
+    quarantinedLeagues.push(...byLeague.values())
+  }
   const counts = {}
   for (const finding of findings) counts[finding.code] = (counts[finding.code] ?? 0) + 1
   if (duplicateGroups.length) counts['possible-duplicate-fixtures'] = duplicateGroups.length
@@ -58,7 +74,7 @@ export function assessEventHealth(events, now = Date.now()) {
     checkedAt: new Date(now).toISOString(), eventsChecked: events.length, reviewedAliases: events.filter(event => event.canonical_event_id).length,
     upcomingDuplicateGroups: duplicateGroups.filter(group => Date.parse(group.startsAt) >= now).length, counts,
     freshnessPolicy: { warningHours: 12, errorHours: 48, horizonDays: 30 },
-    providers: Object.fromEntries(providers), findings, duplicateGroups,
+    providers: Object.fromEntries(providers), quarantinedLeagues, findings, duplicateGroups,
     limitations: ['Public fixtures only; private saved references, queue delivery, Auth, and backups require separate acceptance checks.', 'Duplicate candidates require provider/source review; identical titles and starts are not sufficient authority to merge.', 'An empty sport may be seasonal; coverage must be disclosed rather than fabricated.'],
   }
 }
