@@ -28,3 +28,12 @@ alongside Silbo's Channel S broadcast/programme identity.
 - Consult `docs/DATA_INVENTORY.md`, `docs/THIRD_PARTIES.md`, `docs/TOOLING_DECISIONS.md` and `docs/PRE_LAUNCH_GATE.md` for data flows, tool decisions and release blockers.
 - Run lint, TypeScript and unit checks for meaningful code changes; use focused browser checks for changed user flows. A build with live-data verification skipped proves compilation only.
 - Keep refresh jobs disabled during restoration. Establish a bounded schedule, API-call budget and observable freshness before enabling cron. Free-plan limits and backup coverage must be verified against current official documentation before deployment.
+
+## Working efficiently (owner 2026-12-15)
+
+Follow `docs/BENCHMARKS.md`: one batch per fresh session (hand off or `/compact` past 40% context),
+plan in the lead session and delegate whole tasks to `.claude/agents/implementer` (Sonnet) and
+`.claude/agents/checker` (Haiku), keep tool output small, run lint + tsc + vitest + desktop e2e
+once before every push, deploy from a clean worktree of `origin/main`, and score each batch in the
+ledger. Data refresh should be sized to actually keep data fresh: the owner prefers a cheap side
+project but approves more frequent or smaller, smarter scans when the current budget cannot work.
