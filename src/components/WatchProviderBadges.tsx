@@ -1,4 +1,4 @@
-import { ExternalLink, Tv } from 'lucide-react'
+import { ExternalLink } from 'lucide-react'
 import { useWatchOptions } from '../data/watchLinks'
 import { watchBrandStyle } from '../lib/watchBrand'
 
@@ -31,19 +31,23 @@ export function WatchProviderBadges({
   const visible = links.slice(0, maxVisible)
   const hidden = links.slice(visible.length)
   const extra = hidden.length
-  const iconClass = variant === 'paper' ? 'text-paper-muted' : 'text-muted'
   const extraClass = variant === 'paper'
     ? 'border-paper-ink/15 bg-paper-ink/5 text-paper-muted'
     : 'border-primary/20 bg-primary/8 text-muted'
 
   if (!visible.length) return null
 
+  // The row sits in a tight action bar that caps this group's width. The leading TV glyph cost
+  // ~19px (icon plus gap) and said nothing the coloured badges and the aria-label don't already
+  // say, so dropping it is what makes the set fit instead of the "+N" spilling into the parent's
+  // gap and touching the Add to schedule button.
   return (
-    <div className={`flex min-w-0 items-center gap-1.5 ${className}`} aria-label={`Where to watch in ${region}`}>
-      <Tv size={13} className={`shrink-0 ${iconClass}`} aria-hidden="true" />
-      {/* nowrap: these are at most two badges plus a "+N", and wrapping dropped the "+N" onto a
-          second row, leaving it misaligned under the TV icon. */}
-      <div className="flex min-w-0 flex-nowrap items-center gap-1.5">
+    <div
+      className={`flex shrink-0 items-center gap-1.5 ${className}`}
+      style={{ flexShrink: 0 }}
+      aria-label={`Where to watch in ${region}`}
+    >
+      <div className="flex shrink-0 flex-nowrap items-center gap-1.5">
         {visible.map((link) => {
           const style = watchBrandStyle(link)
           return (
