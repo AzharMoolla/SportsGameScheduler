@@ -62,14 +62,16 @@ export function WatchOptionsPanel({
             rel="noopener noreferrer"
             className={`watch-link-motion group inline-flex min-h-10 items-center justify-center gap-2 rounded-lg border px-3 py-2 text-sm font-extrabold shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${styles.link}`}
           >
-            {/* Brand colour + short mark per provider. Every row previously carried the same
-                themed TV glyph, so the expanded list read as one undifferentiated block. */}
+            {/* A brand-coloured swatch, deliberately with no text inside it. Every row used to
+                carry the same themed TV glyph, so the list read as one undifferentiated block.
+                Putting the brand's short mark in here instead failed the colour-contrast gate:
+                white on saturated brand reds (TSN #d71920, F1 #e10600) lands just under 4.5:1.
+                A swatch carries the same colour cue with no text to fail, for every brand, and
+                the provider's real name sits beside it in accessible type. */}
             <span
-              className={`flex h-6 shrink-0 items-center justify-center rounded-md border px-1.5 font-mono text-[9px] font-black uppercase leading-none tracking-wide ${watchBrandStyle(link).className}`}
+              className={`h-6 w-1.5 shrink-0 rounded-full ${watchBrandStyle(link).className}`}
               aria-hidden="true"
-            >
-              {watchBrandStyle(link).label}
-            </span>
+            />
             <span className="max-w-[190px] truncate">{link.name}</span>
             <ExternalLink size={13} className="shrink-0 opacity-55 transition-opacity group-hover:opacity-90" />
           </a>

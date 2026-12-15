@@ -222,7 +222,11 @@ export function useSportSchedule(canonicalSportKey: string): SportSchedule {
           ) as Promise<EventRow[] | null>,
         ])
         // Recent comes back newest-first; reverse so the merged list stays ascending.
-        eventRows = [...(recentRows ?? []).reverse(), ...(upcomingRows ?? [])]
+        // De-duplicate by id: the two queries are disjoint by starts_at against a live database,
+        // but nothing structurally guarantees a row cannot appear in both, and a repeat would
+        // render the same event twice with a duplicate React key.
+        const merged = [...(recentRows ?? []).reverse(), ...(upcomingRows ?? [])]
+        eventRows = [...new Map(merged.map(row => [row.id, row])).values()]
       } catch {
         eventsReadFailed = true
       }
