@@ -63,6 +63,8 @@ const supabase = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPAB
 
 class RateLimited extends Error {}
 class BudgetSpent extends Error {}
+// A target whose season pass hit the per-run row cap; its cursor rotates so it cannot pin the queue.
+class PartialTarget extends BudgetSpent {}
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
@@ -530,7 +532,7 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
     const { error: sourceError } = await supabase.from('provider_event_sources').upsert(sourceRows.slice(i, i + 200), { onConflict: 'provider_key,external_id' })
     if (sourceError) throw sourceError
   }
-  if (incomplete) throw new BudgetSpent()
+  if (incomplete) throw new PartialTarget()
 }
 
 // ---- target / run types --------------------------------------------------
@@ -683,10 +685,19 @@ Deno.serve(async (req) => {
       }
      } catch (targetError) {
        // One league's bad endpoint/data must not abort the whole batch — record and move on.
+       // A partial or failing target moves to the back of the queue (events_synced_at stays
+       // stale, so it resumes next rotation). Without this, UEFA Europa League re-synced the same
+       // 80 rows every run from 2026-12-13 to 12-15 and starved the other 68 targets.
+       if (targetError instanceof PartialTarget) {
+         await supabase.from('provider_targets')
+           .update({ next_synced_at: new Date().toISOString(), last_status: 'partial_season' })
+           .eq('id', target.id)
+         throw targetError
+       }
        if (targetError instanceof RateLimited || targetError instanceof BudgetSpent) throw targetError
        await supabase
          .from('provider_targets')
-         .update({ last_status: 'error', last_error: safeError(targetError) })
+         .update({ next_synced_at: new Date().toISOString(), last_status: 'error', last_error: safeError(targetError) })
          .eq('id', target.id)
      }
     }
