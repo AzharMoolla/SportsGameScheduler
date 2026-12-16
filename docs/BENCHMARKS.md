@@ -37,3 +37,13 @@ vs best).
 | Date | Batch | Points | Hours | Context tokens | Plan used | Pts/hour | Pts/M tokens | Regressions | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-15 | Baseline: live-site recovery | 13 | not measured | 876K | not measured | — | 14.8 | 1 (CI red across 3 commits) | Schedule query (5), search (2), watch badges (3), chip spacing (1), backup run + twice-daily (2). Hydration cursor fix deployed but its goal (data health passing) not yet verified, so 0 until it is. One giant session; do not repeat. |
+| 2026-12-15/16 | Data pipeline "leave it alone" | 17 | ~4 active (spread over 7 h) | 273K | 83% → 92% | ~4.3 | 62 | 0 | Queue rotation for partial/failing targets (5), hourly cadence + cap 30/day migration (3), stale-league quarantine + media-bot 48 h guard (3), skip settled archive rewrites (3), docs/OPERATIONS.md (2), AGENTS/scratch cleanup (1). Stale upcoming fixtures 454 → 3 of 1,810; manual ops run passed. Not yet scored: two consecutive *scheduled* ops passes and scheduled backups (GitHub cron skipped slots). |
+
+## Queued batches
+
+- **Discord bot batch** (owner 2026-12-15; start only once data health is stable). Slash commands such as `/next` only
+  find a team when the name is typed exactly. Make team lookup forgiving the way the site's schedule filter was fixed in
+  `SportPage.tsx` (commit 477d5e0): normalise accents and case, match each word separately, and offer autocomplete or
+  "did you mean" suggestions. The owner also wants the bot expanded: size and scope the feature set with the owner
+  before building. Starting points: the Discord command code (signed commands and Fan linking shipped 2026-12-13; see
+  `docs/releases/2026-12-14-project-handoff.md`) and the `silbo-discord-setup` workflow.
