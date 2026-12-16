@@ -41,6 +41,8 @@ vs best).
 
 ## Queued batches
 
+2026-12-16 verification update: operations/social review(3) and scoped command/graphic roadmap(2) verified; forgiving search(5) is deployed and automated checks pass, but its final Discord browser typing receipt awaits owner sign-in and remains unscored.5verified points in approximately0.4active hours (~12.5points/hour); previous batch~4.3, best measured~12.5, noting the smaller scope. Context/total billed tokens unavailable through this host tool, so points/M tokens is not reported; account weekly usage1%→3% is shared with concurrent chats and cannot be attributed entirely to this batch. No production regression observed. See releases/2026-12-16-discord-and-operations-review.md for CI, live social receipts and remaining source/timer limitations.
+
 - **Discord bot batch** (owner 2026-12-15; start only once data health is stable). Slash commands such as `/next` only
   find a team when the name is typed exactly. Make team lookup forgiving the way the site's schedule filter was fixed in
   `SportPage.tsx` (commit 477d5e0): normalise accents and case, match each word separately, and offer autocomplete or
