@@ -37,7 +37,9 @@ The media bot refuses any fixture with `last_checked_at` older than 48 h, so sta
 
 - Demand: 69 targets × (1 season + ≤3 "next" calls) per day ≤ 276 calls/day. Off-season leagues need fewer.
 - Supply: 24 hourly batches × 20 calls = 480 calls/day (1.7× worst case); 1,920 changed rows/day.
-  A full rotation takes about 4 batches, roughly 4 hours, well inside the 12 h warning.
+  Four batches is the call-only ideal for a rotation. The80-change and100-second limits can require
+  more batches when a season needs many repairs; monitor actual target ages and partial_season counts.
+  The theoretical call allowance alone does not establish a four-hour freshness guarantee.
 - Before 2026-12-15 supply was 180 calls/day, below demand, and one league pinned the queue for two days.
 - Cost: ~1,600 edge-function invocations/month for hydration vs 500,000 on the free plan.
   TheSportsDB premium allows 100 requests/min; the worker paces at about 28/min.

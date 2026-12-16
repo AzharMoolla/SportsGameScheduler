@@ -6,7 +6,7 @@ on:
       mode:
         description: Preview, unpublished draft, or approved live publishing
         type: choice
-        options: [dry-run, draft, now]
+        options: [dry-run, check, draft, now]
         default: dry-run
       destination:
         description: Destination for this manual run
@@ -58,6 +58,7 @@ jobs:
         env:
           SILBO_BOT_PUBLISH_MODE: dry-run
       - name: Render the complete Programme graphic and deliver with durable reservations
+        if: env.SILBO_BOT_PUBLISH_MODE != 'check'
         env:
           SILBO_BOT_PROVIDER: buffer
           SILBO_BOT_LEDGER_PATH: .cache/media-bot/buffer-ledger.json
