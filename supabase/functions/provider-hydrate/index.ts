@@ -373,6 +373,10 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
     // A reviewed alias observation must not reopen or rewrite the canonical event.
     const knownLink = prior?.canonical_event_id || (!prior ? linkedIds.get(ev.idEvent) : null)
     if (knownLink) { recordLink(ev, knownLink, title, iso); continue }
+    // Settled archive: a result recorded more than 7 days ago is not rewritten on every season pass.
+    // Hash-input changes made these rows consume the whole 80-row budget on 2026-12-15, starving
+    // upcoming fixtures in leagues further down the queue.
+    if (prior?.status === 'finished' && iso && Date.parse(iso) < Date.now() - 7 * 86400_000) continue
     if (!prior && teamSport && iso && !tbd) {
       const matches = exactTeamFixture(candidates, { title, startsAt: iso, home: ev.strHomeTeam ?? '', away: ev.strAwayTeam ?? '' })
       if (matches.length > 1) { counters.ambiguous++; continue }
