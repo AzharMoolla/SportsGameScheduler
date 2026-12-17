@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T21:39:21.616Z",
+  "updatedAt": "2026-12-17T22:08:06.588Z",
   "scope": "Append-only research proposal errata; original producer receipts preserved. Not live source IDs or event mappings.",
   "corrections": [
     {
@@ -90,6 +90,16 @@
       "reason": "QA69-C2: preserve explicit producer calendar lifecycle trigger separately from existing editorial review opportunity.",
       "evidence": "docs/atlas-refresh-followups-validation-69.json",
       "appliesTo": "Derived manual research follow-up only, not actual schedule or permission grant",
+      "productionImportEligible": false
+    },
+    {
+      "id": "CORR-80-CLOCK-METADATA",
+      "producerFile": "docs/atlas-run-benchmark-80.json",
+      "field": "clock_projection",
+      "resolvedOverlay": "docs/data/atlas-benchmark-80-clock-overlay.json",
+      "reason": "Ten omitted source end timestamps/start qualifiers restored as separate exact-value overlay after independent full mapping audit; producer immutable and no full-effort or throughput claim.",
+      "evidence": "docs/atlas-run-benchmark-validation-80.json",
+      "appliesTo": "Benchmark timing metadata only; counter arithmetic already verified, no added programme credit",
       "productionImportEligible": false
     }
   ],

@@ -1,0 +1,561 @@
+{
+  "schemaVersion": 1,
+  "packetId": "atlas-brazil-peteca-77",
+  "asOf": "2026-12-17T21:50:15.795Z",
+  "scope": "Fourth country-depth probe: institutional Peteca rules/calendar path, not new-country discovery or Brazil baseline",
+  "status": "partial_pending_independent_qa_budget_overrun",
+  "independentQaRequired": true,
+  "independentQaStatus": "pending",
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "canonicalSportId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "canonicalNovelty": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "countryCoverageComplete": false,
+  "budget": {
+    "primaryTextOpenCap": 6,
+    "primaryTextOpenOperations": 7,
+    "uniquePrimaryDestinations": 5,
+    "lineRangeReopens": 2,
+    "textFinds": 2,
+    "queryCap": 2,
+    "searchQueries": 0,
+    "overrun": 1,
+    "overrunExplanation": "Two line-range reopens after five initial operations exceeded cap. Network stopped; cap not changed.",
+    "mediaFetches": 0,
+    "binaryDownloads": 0,
+    "screenshots": 0,
+    "outreach": 0,
+    "accounts": 0,
+    "spend": 0,
+    "billedCost": null,
+    "costStatus": "unknown"
+  },
+  "sources": [
+    {
+      "id": "BRA77-1",
+      "url": "https://cbpeteca.org.br/regras-oficiais/",
+      "normalizedUrl": "https://cbpeteca.org.br/regras-oficiais/",
+      "sourceId": "atlas-url-76a23565002a9a467f59",
+      "originalSourceIds": [
+        "P3-SRC-0229"
+      ],
+      "currentIndexExactMatch": true,
+      "currentIndexReferences": [],
+      "evidenceMode": "readable_html_text",
+      "canonicalSportId": null,
+      "canonicalEventId": null,
+      "canonicalProviderId": null,
+      "canonicalNovelty": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false,
+      "countryCoverageComplete": false
+    },
+    {
+      "id": "BRA77-2",
+      "url": "https://cbpeteca.org.br/cbp-campeonato-brasileiro-2026/",
+      "normalizedUrl": "https://cbpeteca.org.br/cbp-campeonato-brasileiro-2026/",
+      "sourceId": "atlas-url-555e5ac50aac6e090e35",
+      "originalSourceIds": [
+        "P2-SAM-007"
+      ],
+      "currentIndexExactMatch": true,
+      "currentIndexReferences": [],
+      "evidenceMode": "readable_html_text",
+      "canonicalSportId": null,
+      "canonicalEventId": null,
+      "canonicalProviderId": null,
+      "canonicalNovelty": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false,
+      "countryCoverageComplete": false
+    },
+    {
+      "id": "BRA77-3",
+      "url": "https://cbpeteca.org.br/wp-content/uploads/2026/03/2026-Regras-Oficiais-de-Peteca.pdf",
+      "normalizedUrl": "https://cbpeteca.org.br/wp-content/uploads/2026/03/2026-Regras-Oficiais-de-Peteca.pdf",
+      "sourceId": "atlas-url-38d0b7f4959ce764d0a7",
+      "originalSourceIds": [],
+      "currentIndexExactMatch": false,
+      "currentIndexReferences": [],
+      "evidenceMode": "readable_pdf_text",
+      "canonicalSportId": null,
+      "canonicalEventId": null,
+      "canonicalProviderId": null,
+      "canonicalNovelty": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false,
+      "countryCoverageComplete": false
+    },
+    {
+      "id": "BRA77-4",
+      "url": "https://cbpeteca.org.br/calendario/",
+      "normalizedUrl": "https://cbpeteca.org.br/calendario/",
+      "sourceId": "atlas-url-c76b52b1fa65288d5440",
+      "originalSourceIds": [],
+      "currentIndexExactMatch": false,
+      "currentIndexReferences": [],
+      "evidenceMode": "readable_html_text",
+      "canonicalSportId": null,
+      "canonicalEventId": null,
+      "canonicalProviderId": null,
+      "canonicalNovelty": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false,
+      "countryCoverageComplete": false
+    },
+    {
+      "id": "BRA77-5",
+      "url": "https://cbpeteca.org.br/historia-da-peteca/",
+      "normalizedUrl": "https://cbpeteca.org.br/historia-da-peteca/",
+      "sourceId": "atlas-url-9df10a75a52912960757",
+      "originalSourceIds": [],
+      "currentIndexExactMatch": false,
+      "currentIndexReferences": [],
+      "evidenceMode": "readable_html_text",
+      "canonicalSportId": null,
+      "canonicalEventId": null,
+      "canonicalProviderId": null,
+      "canonicalNovelty": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false,
+      "countryCoverageComplete": false
+    }
+  ],
+  "priorEvidence": {
+    "method": "Fiji33: separate jurisdiction, ruleset, calendar observation, permission and completeness gates; partial evidence only.",
+    "initialProducer": {
+      "file": "docs/atlas-global-expansion-10a.json",
+      "pointers": [
+        "/leads/4",
+        "/leads/8",
+        "/leads/10",
+        "/coverage_gaps/3"
+      ],
+      "ids": [
+        "GE10A-05",
+        "GE10A-09",
+        "GE10A-11"
+      ],
+      "meaning": "CPB failed route, CBCP and North club directories; membership addresses are not event venues."
+    },
+    "initialQa": {
+      "file": "docs/atlas-global-validation-10-11.json",
+      "pointer": "/geography/isoAlpha3ByPart/10a",
+      "meaning": "BRA already researched; zero completed baselines."
+    },
+    "petecaCurrentness": {
+      "file": "docs/atlas-source-currentness-04.json",
+      "pointer": "/leads/4",
+      "meaning": "Existing PEC federation path; not reopened or assumed current fixtures."
+    },
+    "allMatchingCurrentIndexRows": [
+      {
+        "sourceId": "atlas-url-8b96c6f8df56f1e59ebf",
+        "url": "https://cbpeteca.org.br/",
+        "originalSourceIds": [
+          "P3-SRC-0236"
+        ],
+        "newToOriginalRegistry": false,
+        "references": [],
+        "productionEligible": false
+      },
+      {
+        "sourceId": "atlas-url-555e5ac50aac6e090e35",
+        "url": "https://cbpeteca.org.br/cbp-campeonato-brasileiro-2026/",
+        "originalSourceIds": [
+          "P2-SAM-007"
+        ],
+        "newToOriginalRegistry": false,
+        "references": [],
+        "productionEligible": false
+      },
+      {
+        "sourceId": "atlas-url-76a23565002a9a467f59",
+        "url": "https://cbpeteca.org.br/regras-oficiais/",
+        "originalSourceIds": [
+          "P3-SRC-0229"
+        ],
+        "newToOriginalRegistry": false,
+        "references": [],
+        "productionEligible": false
+      },
+      {
+        "sourceId": "atlas-url-9e001967cfbacc4bc2ac",
+        "url": "https://cbpeteca.org.br/wp-content/uploads/2026/03/2026-Regras-Oficiais-de-Peteca.pdf#page=2",
+        "originalSourceIds": [
+          "P3-SRC-0230"
+        ],
+        "newToOriginalRegistry": false,
+        "references": [],
+        "productionEligible": false
+      },
+      {
+        "sourceId": "atlas-url-2ee964377b7910b94f25",
+        "url": "https://clubesparalimpicos.org.br/",
+        "originalSourceIds": [],
+        "newToOriginalRegistry": true,
+        "references": [
+          {
+            "file": "docs/atlas-global-expansion-10a.json",
+            "pointer": "/leads/8/url",
+            "role": "research_reference"
+          },
+          {
+            "file": "docs/atlas-global-expansion-10a.json",
+            "pointer": "/leads/8/normalized_url",
+            "role": "research_reference"
+          },
+          {
+            "file": "docs/atlas-global-validation-10-11.json",
+            "pointer": "/rowReconciliation/8/url",
+            "role": "research_reference"
+          }
+        ],
+        "productionEligible": false
+      },
+      {
+        "sourceId": "atlas-url-7d57ebd39702c207d8a4",
+        "url": "https://clubesparalimpicos.org.br/clubes-filiados/norte/",
+        "originalSourceIds": [],
+        "newToOriginalRegistry": true,
+        "references": [
+          {
+            "file": "docs/atlas-global-expansion-10a.json",
+            "pointer": "/leads/10/url",
+            "role": "research_reference"
+          },
+          {
+            "file": "docs/atlas-global-expansion-10a.json",
+            "pointer": "/leads/10/normalized_url",
+            "role": "research_reference"
+          },
+          {
+            "file": "docs/atlas-global-validation-10-11.json",
+            "pointer": "/rowReconciliation/10/url",
+            "role": "research_reference"
+          }
+        ],
+        "productionEligible": false
+      },
+      {
+        "sourceId": "atlas-url-b1198151ac4d22994636",
+        "url": "https://cpb.org.br/faq/",
+        "originalSourceIds": [],
+        "newToOriginalRegistry": true,
+        "references": [
+          {
+            "file": "docs/atlas-global-expansion-10a.json",
+            "pointer": "/leads/4/url",
+            "role": "research_reference"
+          },
+          {
+            "file": "docs/atlas-global-expansion-10a.json",
+            "pointer": "/leads/4/normalized_url",
+            "role": "research_reference"
+          },
+          {
+            "file": "docs/atlas-global-validation-10-11.json",
+            "pointer": "/rowReconciliation/4/url",
+            "role": "research_reference"
+          }
+        ],
+        "productionEligible": false
+      },
+      {
+        "sourceId": "atlas-url-86d4d5fba59aef19b8ce",
+        "url": "https://pecbrasil.com.br/divisao/federacao-mineira-de-peteca",
+        "originalSourceIds": [
+          "P3-SRC-0123"
+        ],
+        "newToOriginalRegistry": false,
+        "references": [
+          {
+            "file": "docs/atlas-source-currentness-04.json",
+            "pointer": "/leads/4/currentUrl",
+            "role": "research_reference"
+          },
+          {
+            "file": "docs/atlas-source-currentness-04.json",
+            "pointer": "/leads/4/finalUrl",
+            "role": "research_reference"
+          }
+        ],
+        "productionEligible": false
+      },
+      {
+        "sourceId": "atlas-url-9bd0dfcae8271a23adc7",
+        "url": "https://pecbrasil.com.br/torneio/campeonato-brasileiro-de-peteca-2026-2026",
+        "originalSourceIds": [
+          "P2-SAM-008"
+        ],
+        "newToOriginalRegistry": false,
+        "references": [],
+        "productionEligible": false
+      }
+    ],
+    "indexCounts": {
+      "originalUrlGroups": 457,
+      "totalUrlGroups": 1741,
+      "newResearchUrls": 1284,
+      "referencedExistingUrls": 58
+    }
+  },
+  "identity": {
+    "archiveCandidate": {
+      "id": "SP-0109",
+      "label": "Peteca",
+      "canonicalSportId": null
+    },
+    "separateCandidates": [
+      [
+        "SP-0108",
+        "Indiaca"
+      ],
+      [
+        "SP-0069",
+        "Badminton"
+      ],
+      [
+        "SP-0070",
+        "Para badminton"
+      ],
+      [
+        "SP-0079",
+        "Speed badminton (crossminton)"
+      ],
+      [
+        "SP-0116",
+        "Ball badminton"
+      ],
+      [
+        "SP-0117",
+        "AirBadminton"
+      ]
+    ],
+    "comparison": {
+      "archiveLabels": 745,
+      "aliasRows": 26,
+      "currentRoutes": 20,
+      "currentProposals": 9,
+      "petecaAliasMatches": [],
+      "petecaRouteMatches": [],
+      "petecaProposalMatches": [],
+      "badmintonProposal": "OtherSports.tsx existing proposal; not Peteca alias.",
+      "meaning": "Missing labels do not establish novelty; archive IDs are candidates."
+    },
+    "rulesetBoundary": "CBP formal competition rules do not govern all Indigenous/community practices. No community-specific authority or badminton/indiaca rule comparison independently inspected; no merge."
+  },
+  "observations": [
+    {
+      "id": "BRA77-RULES",
+      "sourceIds": [
+        "BRA77-1",
+        "BRA77-3"
+      ],
+      "authority": "Confederação Brasileira de Peteca formal competition rules",
+      "hubHeading": "REGRAS OFICIAIS DE PETECA 2020",
+      "hubEffectiveDate": "2025-08-06",
+      "hubAdoptionMeeting": "2025-07-02",
+      "pdfTitleYear": "2025",
+      "pdfRevision": "Rev. E – 18/03/2026 15:30",
+      "currentness": "Hub links this PDF; heading, effective date and revision remain distinct; globally latest version not proved.",
+      "basicRules": "Singles or doubles, competition regulation chooses format. Hand-only single contact over a net. Best of three sets; first two to21, two-point margin capped25; deciding set to15 capped18. Approved competition changes possible.",
+      "locator": "PDF rules6.1–6.2,8.2–8.5,10.1.1,12.1",
+      "canonicalSportId": null,
+      "canonicalEventId": null,
+      "canonicalProviderId": null,
+      "canonicalNovelty": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false,
+      "countryCoverageComplete": false
+    },
+    {
+      "id": "BRA77-CALENDAR",
+      "sourceIds": [
+        "BRA77-4"
+      ],
+      "actualCalendarEndpoint": "https://cbpeteca.org.br/calendario/",
+      "type": "Public HTML calendar and detail links",
+      "finding": "Extracted listings span June2025–October2026; latest visible date9October2026. No future fixture established on17December2026.",
+      "apiOrIcsEndpoint": null,
+      "permissionStatus": "unknown; public reading is not permission for reuse, storage or automated extraction",
+      "refreshPlan": "Manual research proposal only; no job or approved fetch target",
+      "canonicalSportId": null,
+      "canonicalEventId": null,
+      "canonicalProviderId": null,
+      "canonicalNovelty": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false,
+      "countryCoverageComplete": false
+    },
+    {
+      "id": "BRA77-EDITION",
+      "sourceIds": [
+        "BRA77-2"
+      ],
+      "edition": "37º Campeonato Brasileiro de Peteca / Comunicado01/2026",
+      "publicationDateStated": "2026-10-15",
+      "announcedDates": [
+        "2026-11-20",
+        "2026-11-22"
+      ],
+      "explicitLocation": {
+        "city": "Goiânia",
+        "state": "Goiás",
+        "country": "Brazil",
+        "venue": "Clube de Engenharia de Goiás (GENG), Setor Sul"
+      },
+      "finding": "Historical announced window; Friday9h event start and Saturday8h30 opening distinct. No occurrence confirmation, results, match rows or UTC timestamps inferred.",
+      "registrationPortalLink": "https://igestorsports.com",
+      "portalInspected": false,
+      "canonicalSportId": null,
+      "canonicalEventId": null,
+      "canonicalProviderId": null,
+      "canonicalNovelty": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false,
+      "countryCoverageComplete": false
+    },
+    {
+      "id": "BRA77-COMMUNITY",
+      "sourceIds": [
+        "BRA77-5"
+      ],
+      "finding": "Federation account dated June2020 distinguishes culturally variable community practices from codified competition; not direct community validation.",
+      "rulesTransferredToCommunity": false,
+      "canonicalSportId": null,
+      "canonicalEventId": null,
+      "canonicalProviderId": null,
+      "canonicalNovelty": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false,
+      "countryCoverageComplete": false
+    }
+  ],
+  "photoReference": {
+    "encountered": true,
+    "pageUrl": "https://cbpeteca.org.br/historia-da-peteca/",
+    "captionText": "Minas Shopping - B.Horizonte/MG",
+    "kind": "Incidental image-caption text only",
+    "imageUrl": null,
+    "pixelsFetched": false,
+    "gameActionVerified": false,
+    "author": null,
+    "license": null,
+    "reusePermission": false,
+    "assetReady": false,
+    "canonicalSportId": null,
+    "canonicalEventId": null,
+    "canonicalProviderId": null,
+    "canonicalNovelty": null,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "promotionEligible": false,
+    "countryCoverageComplete": false
+  },
+  "sameDocumentPrior": [
+    {
+      "sourceId": "atlas-url-9e001967cfbacc4bc2ac",
+      "url": "https://cbpeteca.org.br/wp-content/uploads/2026/03/2026-Regras-Oficiais-de-Peteca.pdf#page=2",
+      "originalSourceIds": [
+        "P3-SRC-0230"
+      ],
+      "newToOriginalRegistry": false,
+      "references": [],
+      "productionEligible": false
+    }
+  ],
+  "sourceIdentityNotes": [
+    "Shared normalizer preserves fragments: PDF URL differs exactly from prior #page=2 URL (P3-SRC-0230), same document relationship retained; no new-provider claim.",
+    "Calendar/history endpoint absence is not canonical novelty."
+  ],
+  "snapshots": [
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+      "sha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+      "sha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+      "sha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a"
+    },
+    {
+      "file": "src/domain/sports.ts",
+      "sha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35"
+    },
+    {
+      "file": "src/pages/OtherSports.tsx",
+      "sha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc"
+    },
+    {
+      "file": "docs/data/atlas-taxonomy-review.json",
+      "sha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b"
+    },
+    {
+      "file": "docs/data/atlas-sources-reconciled.json",
+      "sha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "55d8023507d180171b6db5b29e19b754ff801899a4300ff54cb1bcc3e35c9a74"
+    },
+    {
+      "file": "docs/atlas-global-expansion-10a.json",
+      "sha256": "3cca92f7326b48ab0aa4ba699ed7fa5c4d47b0c57e44b909c593f0ce2c41178e"
+    },
+    {
+      "file": "docs/atlas-global-validation-10-11.json",
+      "sha256": "ef778af1b8f8991c469d9e45f64d7f74ddecdb0353620d821198cf1f8f17f762"
+    },
+    {
+      "file": "docs/atlas-source-currentness-04.json",
+      "sha256": "98d3248b85c85fb0f340a099470aaa7198cdcbb8210d770d187de0a95598b4bd"
+    },
+    {
+      "file": "docs/atlas-country-fiji-33.json",
+      "sha256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e"
+    }
+  ],
+  "openQuestions": [
+    "Independent QA: validate hashes, IDs, overrun and source-specific date/rules interpretation.",
+    "Community authority, reusable machine calendar and permission unresolved.",
+    "No future fixtures or Brazil baseline claimed."
+  ],
+  "stopReason": "Network stopped after operation-cap overrun; institutional pathway question partially answered."
+}

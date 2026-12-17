@@ -179,7 +179,13 @@
       "earnedPoints": 0,
       "wholeQuestionResolved": false,
       "producer": "docs/atlas-turkish-wrestling-65.json",
-      "independentQA": "docs/atlas-turkish-wrestling-validation-65.json"
+      "independentQA": "docs/atlas-turkish-wrestling-validation-65.json",
+      "delegatedCap": {
+        "primaryOpenOperations": 10,
+        "queries": 4,
+        "provenance": "lead_attestation_of_explicit_spawn_brief",
+        "proposalIsNotDelegatedCap": true
+      }
     },
     {
       "proposalId": "NEXT36-12",
@@ -215,7 +221,13 @@
       "earnedPoints": 0,
       "wholeQuestionResolved": false,
       "producer": "docs/atlas-hornussen-schedule-68.json",
-      "independentQA": "docs/atlas-hornussen-schedule-validation-68.json"
+      "independentQA": "docs/atlas-hornussen-schedule-validation-68.json",
+      "delegatedCap": {
+        "primaryOpenOperations": 8,
+        "queries": 3,
+        "provenance": "lead_attestation_of_explicit_spawn_brief",
+        "proposalIsNotDelegatedCap": true
+      }
     },
     {
       "proposalId": "NEXT36-27",
@@ -239,7 +251,13 @@
       "earnedPoints": 0,
       "wholeQuestionResolved": false,
       "producer": "docs/atlas-sark-triathlon-71.json",
-      "independentQA": "docs/atlas-sark-triathlon-validation-71.json"
+      "independentQA": "docs/atlas-sark-triathlon-validation-71.json",
+      "delegatedCap": {
+        "primaryOpenOperations": 8,
+        "queries": 3,
+        "provenance": "lead_attestation_of_explicit_spawn_brief",
+        "proposalIsNotDelegatedCap": true
+      }
     },
     {
       "batch": "69",
@@ -317,7 +335,7 @@
       "batch": "77",
       "label": "Brazil Peteca depth probe",
       "recordType": "scope_expansion",
-      "status": "research_returning_with_budget_overrun",
+      "status": "accepted_partial_with_budget_exception",
       "plannedSizePoints": 3,
       "earnedPoints": 0,
       "wholeQuestionResolved": false,
@@ -328,7 +346,113 @@
         "uniqueDestinations": 5,
         "queries": 0,
         "overrun": 1
-      }
+      },
+      "producer": "docs/atlas-brazil-peteca-77.json",
+      "independentQA": "docs/atlas-brazil-peteca-validation-77.json"
+    },
+    {
+      "batch": "78",
+      "label": "Fistball rules and calendar depth",
+      "recordType": "scope_expansion",
+      "status": "accepted_partial_research",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "notAdditionalProgrammePoints": true,
+      "producer": "docs/atlas-fistball-78.json",
+      "independentQA": "docs/atlas-fistball-validation-78.json"
+    },
+    {
+      "batch": "79",
+      "label": "Basque pelota specialties and calendar depth",
+      "recordType": "scope_expansion",
+      "status": "accepted_partial_research",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "notAdditionalProgrammePoints": true,
+      "producer": "docs/atlas-pelota-79.json",
+      "independentQA": "docs/atlas-pelota-validation-79.json"
+    },
+    {
+      "batch": "80",
+      "label": "Observed research throughput benchmark",
+      "recordType": "methodology_extension",
+      "status": "accepted_counter_audit_with_clock_overlay",
+      "plannedSizePoints": 2,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "notAdditionalProgrammePoints": true,
+      "producer": "docs/atlas-run-benchmark-80.json",
+      "independentQA": "docs/atlas-run-benchmark-validation-80.json",
+      "requiredOverlay": "docs/data/atlas-benchmark-80-clock-overlay.json"
+    },
+    {
+      "batch": "81",
+      "label": "Source-backed editorial opportunity briefs",
+      "recordType": "methodology_extension",
+      "status": "accepted_held_editorial_briefs",
+      "plannedSizePoints": 2,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "notAdditionalProgrammePoints": true,
+      "producer": "docs/atlas-content-opportunities-81.json",
+      "independentQA": "docs/atlas-content-opportunities-validation-81.json"
+    },
+    {
+      "batch": "82",
+      "label": "Underwater hockey family depth",
+      "recordType": "scope_expansion",
+      "status": "accepted_partial_research_with_rule_hold",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "notAdditionalProgrammePoints": true,
+      "producer": "docs/atlas-underwater-hockey-82.json",
+      "independentQA": "docs/atlas-underwater-hockey-validation-82.json"
+    },
+    {
+      "batch": "83",
+      "label": "Gateball institutional depth",
+      "recordType": "scope_expansion",
+      "status": "accepted_partial_research",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "notAdditionalProgrammePoints": true,
+      "producer": "docs/atlas-gateball-83.json",
+      "independentQA": "docs/atlas-gateball-validation-83.json"
+    },
+    {
+      "batch": "84",
+      "label": "Deterministic reviewed parent-observation projector",
+      "recordType": "data_management_extension",
+      "status": "accepted_offline_held_projection",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "notAdditionalProgrammePoints": true,
+      "artifact": "docs/data/atlas-reviewed-event-capsules-84.json",
+      "documentation": "docs/atlas-reviewed-event-capsules-84.md",
+      "independentQA": "docs/atlas-reviewed-event-capsules-validation-84.json",
+      "implementationFiles": [
+        "scripts/atlas/reviewed-event-capsules.mjs",
+        "scripts/atlas/reviewed-event-capsules.node-test.mjs"
+      ],
+      "heldParentObservations": 5,
+      "newEventsCredited": 0
+    },
+    {
+      "batch": "85",
+      "label": "Bulk community-knowledge seed eligibility pilot",
+      "recordType": "scope_expansion",
+      "status": "accepted_blocked_zero_row_pilot",
+      "plannedSizePoints": 2,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "notAdditionalProgrammePoints": true,
+      "producer": "docs/atlas-wikidata-seed-pilot-85.json",
+      "independentQA": "docs/atlas-wikidata-seed-pilot-validation-85.json"
     }
   ],
   "usageBaseline": {
@@ -342,27 +466,35 @@
   "importEligible": false,
   "publicationEligible": false,
   "current": {
-    "updatedAt": "2026-12-17T21:49:19.825Z",
+    "updatedAt": "2026-12-17T22:28:10.787Z",
     "acceptedObjectives": 39,
     "earnedPoints": 98,
     "deltaObjectives": 1,
     "deltaPoints": 2,
-    "sourceUrlGroups": 1741,
-    "sharedWeeklyUsedPercent": 92,
+    "sourceUrlGroups": 1763,
+    "sharedWeeklyUsedPercent": 98,
     "usageAttributableToThisRun": false,
     "ci": {
-      "runId": 50161368286,
-      "head": "ad7e461b756132b8e14e51247788411b9071cec6",
-      "conclusion": "success"
+      "runId": 50165926693,
+      "head": "e13cd1b3d21e5acbf9c3cb54fe3c346d07e9d89c",
+      "conclusion": "success",
+      "status": "completed"
     },
     "pendingGate": null,
     "localChecks": {
       "lint": true,
       "typecheck": true,
       "unitTests": 333,
-      "atlasTests": 99,
+      "atlasTests": 108,
       "desktopPassed": 124,
-      "desktopIntentionalSkips": 1
+      "desktopIntentionalSkips": 1,
+      "initialDesktopFailure": "motorsport font-read evaluation context destroyed; focused1/1 and full124/1skip recheck passed unchanged"
+    },
+    "reviewedParentProjection": {
+      "observations": 5,
+      "newEventsCredited": 0,
+      "novelty": "unassessed",
+      "separateFromTyped42": true
     }
   }
 }

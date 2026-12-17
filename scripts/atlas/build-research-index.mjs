@@ -206,7 +206,26 @@ if(process.argv[1]&&resolve(process.argv[1])===import.meta.filename){
       "docs/atlas-athletics-source-contract-75.json",
       "docs/atlas-athletics-source-contract-validation-75.json",
       "docs/atlas-photo-reference-76.json",
-      "docs/atlas-photo-reference-validation-76.json"
+      "docs/atlas-photo-reference-validation-76.json",
+      "docs/atlas-brazil-peteca-77.json",
+      "docs/atlas-brazil-peteca-validation-77.json",
+      "docs/atlas-fistball-78.json",
+      "docs/atlas-fistball-validation-78.json",
+      "docs/atlas-pelota-79.json",
+      "docs/atlas-pelota-validation-79.json",
+      "docs/atlas-run-benchmark-80.json",
+      "docs/atlas-run-benchmark-validation-80.json",
+      "docs/data/atlas-benchmark-80-clock-overlay.json",
+      "docs/atlas-content-opportunities-81.json",
+      "docs/atlas-content-opportunities-validation-81.json",
+      "docs/atlas-underwater-hockey-82.json",
+      "docs/atlas-underwater-hockey-validation-82.json",
+      "docs/atlas-gateball-83.json",
+      "docs/atlas-gateball-validation-83.json",
+      "docs/data/atlas-reviewed-event-capsules-84.json",
+      "docs/atlas-reviewed-event-capsules-validation-84.json",
+      "docs/atlas-wikidata-seed-pilot-85.json",
+      "docs/atlas-wikidata-seed-pilot-validation-85.json"
   ]
   const docs=files.filter(file=>existsSync(resolve(root,file))).map(file=>({file,data:JSON.parse(readFileSync(resolve(root,file),'utf8'))}))
   const report=researchIndex(JSON.parse(readFileSync(resolve(root,'docs/data/atlas-sources-reconciled.json'),'utf8')),docs)
