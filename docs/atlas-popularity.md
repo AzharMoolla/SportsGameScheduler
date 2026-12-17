@@ -1,0 +1,53 @@
+# Sports and competition audience baseline
+
+Research snapshot: 17 December 2026. Owner requested persistent popularity research to inform daily social selection, followed later by sport-family, market and lesser-followed breakdowns. This is a versioned research input; the live publisher has not yet been changed.
+
+## First usable rankings
+
+The seed ledger is `docs/data/atlas-popularity.json`. GWI's August 2025 article gives an 18-market survey view: soccer 49%, basketball about 40%, swimming/badminton 31%, table tennis 29%, gymnastics 25%, athletics 24%, boxing 23%. Volleyball and tennis are described only approximately, with different denominator wording; preserve that uncertainty rather than invent exact scores. These are interest/following/watch indicators from a sampled population, not billions of unique worldwide viewers. This is a partial ranking among collected records, not an exhaustive world top ten.
+
+The same article supplies initial country-specific ordering: Canada hockey 58, American football 33, basketball/soccer 32, baseball 31; US American football 65, basketball/baseball 46. Denominator and panel details need checking against the underlying study before claiming population-wide estimates. Nielsen separately reports global soccer fandom at 51%; keep that as corroboration rather than averaging it into GWI.
+
+For competitions, seed observations include Premier League, F1, NFL, NBA and ICC Men's Cricket World Cup. A reported fanbase estimate, per-telecast audience and total viewing minutes are separate metric families. The World Cup is a tournament and F1 a series; neither is relabelled a domestic league. An all-league global numeric order is not established by this pass.
+
+## How scoring works
+
+- Keep the observed survey percentage as the **interest score, 0–100**, only within its named study, metric, market, population and period. Approximate values stay marked approximate. Unknown is null, never zero.
+- Rank competition observations only within a comparable cohort: same audience unit, geography, platform coverage, time basis and reasonably aligned period. Record methodology changes. A cumulative audience can count repeat viewing; a sum of platform followers can count the same person repeatedly.
+- Each observation has evidence quality, retrieval date, measurement period, review date and usage state. Source confidence is separate from popularity. Rights-holder claims are attributed and cannot establish a cross-provider league table alone.
+- An eventual editorial priority score may combine sport interest (20%), competition interest (30%), confirmed event importance (30%) and current momentum (20%). These are **initial tuning weights**, not measured audience. Publish only when all inputs are available and comparable for the target market; otherwise expose missing components and use a reviewed editorial fallback, without silently renormalizing.
+- Eligibility is checked first: real future/live fixture, fresh source, correct time precision, canonical identity and usable content. A large audience score cannot override stale or fabricated event data.
+- A final or derby should be ranked at event level. A popular sport does not make every fixture equally significant. Avoid counting the same audience evidence twice through both sport and competition.
+
+## Daily social integration acceptance
+
+Research daily candidates from the existing fixture pool. Reserve the main selection for the strongest evidenced events; keep one deliberate under-the-radar discovery when fresh approved data exists. Cap repeated competitions so a large soccer slate cannot fill every slot. Log selected/rejected candidates, evidence version, ranking components, diversity adjustments and tie-breaks. Preserve the existing post idempotency ledger and platform length/image/freshness gates.
+
+Before enabling automatic selection, compare the new scoring in dry-run against actual daily posts for seven days and review missed major events, repetition and regional bias. “Most followed” copy requires comparable evidence; an internal editorial score alone does not justify that public superlative. No new public post or recurring AI call is triggered by this research file.
+
+## Refresh and ownership
+
+Review survey sources quarterly for new editions; replace estimates only when a new observation is published. Check league reports at season end and major audience releases. Review social follower observations monthly using permitted official/API sources, storing each platform separately. Momentum needs a separately licensed/approved source and a short expiry; no daily search scrape is assumed.
+
+The ledger is persistent project data and updates in bounded research passes. Its review dates are reminders, not a claim that a background job is running. Add deterministic validation and a due-review queue before scheduling refresh. Keep old observations to explain changes; do not overwrite history or transfer private fan follows into public audience research.
+
+Future “least popular” views require explicit measured coverage and comparable small-audience data. A missing source or an unfamiliar sport is not evidence of a tiny following. Use “lesser covered in Silbo” or “under the radar” where global audience cannot be established.
+
+## Batches
+
+- P10 [1/3] Build sourced sport-interest baselines by study and market, including unknown/approximate states and refresh dates. This seed pass starts the work; acceptance needs underlying methodology and canonical taxonomy review.
+- P11 [1/3] Build competition audience cohorts within sports, distinguish league/tournament/series and retain metric/market/period definitions.
+- P12 [1/3] Add versioned editorial priority scoring and seven-day social dry-run comparison with repeat caps, event importance and selection receipts.
+- P13 [2/3] Extend audience cohorts by sport family and market; identify genuinely measured small audiences without equating missing data with low popularity.
+
+These four objectives extend the Atlas roadmap; Design chat owns dashboard presentation.
+
+## Sources
+
+- [GWI, 18-market sport-interest overview, 11 Aug 2025](https://www.gwi.com/blog/worlds-most-popular-sports)
+- [Nielsen Global Sports Report 2025](https://www.nielsen.com/insights/2025/global-sports-report-2025/)
+- [Premier League annual report 2024/25](https://resources.premierleague.pulselive.com/premierleague/document/2025/11/17/40ca290f-0ea5-42ff-a9a8-a130ba584940/2024-25-Premier-League-Annual-Report.pdf)
+- [F1 2025 season review](https://corp.formula1.com/formula-1-2025-season-review/)
+- [NFL 2025 regular season measurement](https://www.sportsmediawatch.com/2026/01/nfl-regular-season-viewership-cbs-nbc-top-season/)
+- [NBA 2024/25 national telecasts](https://www.sportsmediawatch.com/2025/04/nba-regular-season-viewership-down-slightly/)
+- [ICC 2023 World Cup viewing minutes](https://www.icc-cricket.com/media-releases/biggest-cricket-world-cup-ever-smashes-broadcast-and-digital-records)
