@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T21:22:59.540Z",
+  "updatedAt": "2026-12-17T21:39:21.616Z",
   "scope": "Append-only research proposal errata; original producer receipts preserved. Not live source IDs or event mappings.",
   "corrections": [
     {
@@ -47,6 +47,50 @@
           "resolvedValue": "Committee remit is organizational/source context only; event country and venue remain unresolved."
         }
       ]
+    },
+    {
+      "id": "CORR-69-STOP-LIVE-0",
+      "producerFile": "docs/atlas-refresh-followups-69.json",
+      "producerLeadId": "F69-62-watch-0",
+      "jsonPointer": "/rows/2",
+      "field": "supplementalLifecycleTrigger",
+      "resolvedValue": {
+        "sourceFile": "docs/atlas-senegal-watch-62.json",
+        "sourcePointer": "/observations/0/review/stopLiveAfter",
+        "stopLiveAfter": "2027-01-03",
+        "datePrecision": "local_event_day_only",
+        "effect": "Hold live claim after local event day unless fresh exact timing; replay requires separate evidence.",
+        "timezone": null,
+        "utcDeadline": null,
+        "legalRightsExpiry": null,
+        "jobCreated": false
+      },
+      "reason": "QA69-C1: preserve explicit producer calendar lifecycle trigger separately from existing editorial review opportunity.",
+      "evidence": "docs/atlas-refresh-followups-validation-69.json",
+      "appliesTo": "Derived manual research follow-up only, not actual schedule or permission grant",
+      "productionImportEligible": false
+    },
+    {
+      "id": "CORR-69-STOP-LIVE-1",
+      "producerFile": "docs/atlas-refresh-followups-69.json",
+      "producerLeadId": "F69-62-watch-1",
+      "jsonPointer": "/rows/3",
+      "field": "supplementalLifecycleTrigger",
+      "resolvedValue": {
+        "sourceFile": "docs/atlas-senegal-watch-62.json",
+        "sourcePointer": "/observations/1/review/stopLiveAfter",
+        "stopLiveAfter": "2027-02-07",
+        "datePrecision": "local_event_day_only",
+        "effect": "Hold live claim after local event day unless fresh exact timing; replay requires separate evidence.",
+        "timezone": null,
+        "utcDeadline": null,
+        "legalRightsExpiry": null,
+        "jobCreated": false
+      },
+      "reason": "QA69-C2: preserve explicit producer calendar lifecycle trigger separately from existing editorial review opportunity.",
+      "evidence": "docs/atlas-refresh-followups-validation-69.json",
+      "appliesTo": "Derived manual research follow-up only, not actual schedule or permission grant",
+      "productionImportEligible": false
     }
   ],
   "freshnessAddendum": "See independent07QA Grenada observation; newer readable news does not rewrite producer retrieval history.",

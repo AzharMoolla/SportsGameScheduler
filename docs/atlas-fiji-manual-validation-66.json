@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "batch": "atlas-fiji-manual-validation-66",
+  "decision": "accepted_bounded_partial_research",
+  "scope": "Independent QA of trace66 only; no whole-objective closure or permissions determination.",
+  "producerInputs": [
+    {
+      "file": "docs/atlas-fiji-manual-66.md",
+      "sha256": "355ffdec34ae95a74d7550924a0cc8ba4561890227f33ada65297192a3ac6209"
+    },
+    {
+      "file": "docs/atlas-fiji-manual-66.json",
+      "sha256": "7fe6c37c913a529f070b25e99837bfd02d6e44501824235bcb77a9f66bf6caf4"
+    }
+  ],
+  "inputHashReplay": {
+    "checks": 6,
+    "matched": 6,
+    "allMatch": true,
+    "basis": "Producer inputSnapshots compared to current file bytes; current index hash793d3adb048986b5828327ade73c43a7ebe41614ac1a0b7478a5da2576f5dd64."
+  },
+  "identityReplay": {
+    "method": "Imported normalizeUrl from scripts/atlas/reconcile-sources.mjs; SHA256 normalized URL first20 prefixed atlas-url-.",
+    "currentIndexCount": 1707,
+    "normalizedUrlsChecked": 4,
+    "normalizedUrlsMatched": 4,
+    "stagingIdsChecked": 4,
+    "stagingIdsMatched": 4,
+    "exactIndexMatchCounts": {
+      "FJ66-01": 1,
+      "FJ66-02": 0,
+      "FJ66-03": 0,
+      "FJ66-04": 0
+    },
+    "canonicalNoveltyInferred": false
+  },
+  "operations": [
+    {
+      "kind": "primary_text_open",
+      "source": "FJ66-01",
+      "url": "https://www.parliament.gov.fj/wp-content/uploads/2023/09/Ministry-of-Education-Heritage-and-Arts-Annual-Report-2019%E2%80%932020.pdf",
+      "locator": "Printed76; zero-based PDF index76; lines4363–4370",
+      "result": "Independently confirms23March2020 workshop and teachers preparing a manual; no completion or inventory established."
+    },
+    {
+      "kind": "primary_text_open",
+      "source": "FJ66-03",
+      "url": "https://www.wipo.int/documents/d/traditional-knowledge/creative-heritage-en-fiji_manual.pdf",
+      "locator": "Cover PDF index0 lines0–12; introduction PDF index2",
+      "result": "Independently confirms May2005 field-research methodology training manual for cultural-mapping officers, distinct from2020games-manual project."
+    }
+  ],
+  "budget": {
+    "maximumPrimaryTextOpens": 2,
+    "primaryTextOpens": 2,
+    "queries": 0,
+    "elibraryRetries": 0,
+    "binaryDownloads": 0,
+    "mediaRequests": 0,
+    "accounts": 0,
+    "spend": 0,
+    "imports": 0,
+    "outreach": 0,
+    "cost": "unknown",
+    "underlyingHttpRequests": "unknown"
+  },
+  "limitations": [
+    "WIPO printed20–22 not independently reopened; producer interpretation retained only as historical context, not current law or permissions.",
+    "No inaccessible eLibrary endpoint retried; failure and index absence do not establish nonexistence or noncompletion.",
+    "Producer independentReviewComplete=false is its immutable as-of state; subsequent QA is recorded here."
+  ],
+  "checks": {
+    "producerInputHashesMatch": true,
+    "allNewCanonicalValuesNull": true,
+    "allSourcePromotionGatesFalse": true,
+    "allTopLevelPromotionAcquisitionGatesFalse": true,
+    "noGameCandidates": true,
+    "noPageLevelGameInventory": true,
+    "fiji33RemainsIncomplete": true,
+    "producerImmutable": true
+  },
+  "completedManualVerified": false,
+  "completedManualTitle": null,
+  "completedManualEdition": null,
+  "currentLawDetermined": false,
+  "reusePermissionDetermined": false,
+  "canonicalEntityIds": null,
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEventId": null,
+  "canonicalNovelty": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "automaticAcquisitionApproved": false,
+  "canonicalCreationApproved": false,
+  "pollingApproved": false,
+  "countryComplete": false,
+  "baselineSurveyed": false,
+  "wholeObjectiveComplete": false,
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "reviewedAtUtc": "2026-12-17T21:28:43.068Z"
+}

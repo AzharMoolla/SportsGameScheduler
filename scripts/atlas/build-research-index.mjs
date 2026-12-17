@@ -184,7 +184,29 @@ if(process.argv[1]&&resolve(process.argv[1])===import.meta.filename){
       "docs/atlas-bahrain-heritage-64.json",
       "docs/atlas-bahrain-heritage-validation-64.json",
       "docs/atlas-turkish-wrestling-65.json",
-      "docs/atlas-turkish-wrestling-validation-65.json"
+      "docs/atlas-turkish-wrestling-validation-65.json",
+      "docs/atlas-fiji-manual-66.json",
+      "docs/atlas-fiji-manual-validation-66.json",
+      "docs/atlas-shinty-season-67.json",
+      "docs/atlas-shinty-season-validation-67.json",
+      "docs/atlas-hornussen-schedule-68.json",
+      "docs/atlas-hornussen-schedule-validation-68.json",
+      "docs/atlas-refresh-followups-69.json",
+      "docs/atlas-refresh-followups-validation-69.json",
+      "docs/atlas-ibm-audience-70.json",
+      "docs/atlas-ibm-audience-validation-70.json",
+      "docs/atlas-sark-triathlon-71.json",
+      "docs/atlas-sark-triathlon-validation-71.json",
+      "docs/atlas-fim-viewing-72.json",
+      "docs/atlas-fim-viewing-validation-72.json",
+      "docs/atlas-europe-compilation-73.json",
+      "docs/atlas-europe-compilation-validation-73.json",
+      "docs/atlas-americas-compilation-74.json",
+      "docs/atlas-americas-compilation-validation-74.json",
+      "docs/atlas-athletics-source-contract-75.json",
+      "docs/atlas-athletics-source-contract-validation-75.json",
+      "docs/atlas-photo-reference-76.json",
+      "docs/atlas-photo-reference-validation-76.json"
   ]
   const docs=files.filter(file=>existsSync(resolve(root,file))).map(file=>({file,data:JSON.parse(readFileSync(resolve(root,file),'utf8'))}))
   const report=researchIndex(JSON.parse(readFileSync(resolve(root,'docs/data/atlas-sources-reconciled.json'),'utf8')),docs)

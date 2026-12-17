@@ -1,0 +1,601 @@
+{
+  "schemaVersion": 1,
+  "batch": 72,
+  "proposalId": "NEXT36-28",
+  "checkedAt": "2026-12-17T21:39:25.367Z",
+  "status": "bounded_research_complete_question_open_pending_qa",
+  "questionClosed": false,
+  "earnedPoints": 0,
+  "canonicalEntityIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "scope": "Pamplona 27 December 2026 (2027 season), then chronologically next confirmed official round Leeds 23 January 2027; CA/US/GB/AU public event availability only.",
+  "budget": {
+    "primaryTextOpenLimit": 5,
+    "primaryTextOpens": 5,
+    "queryLimit": 2,
+    "queries": 2,
+    "playback": 0,
+    "accounts": 0,
+    "cart": 0,
+    "purchases": 0,
+    "spend": 0,
+    "mediaFetches": 0,
+    "retries": 0,
+    "automatedJobs": 0
+  },
+  "queries": [
+    {
+      "query": "site:fim-moto.tv \"X-Trial\" \"2027\" \"territories\"",
+      "result": "no_results_returned"
+    },
+    {
+      "query": "site:fim-xtrial.com \"2027\" \"broadcast\" \"Leeds\"",
+      "result": "no_results_returned"
+    }
+  ],
+  "inputs": [
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5"
+    },
+    {
+      "file": "docs/atlas-viewing-research-27.json",
+      "sha256": "45af7f7ac4461e974fbb5d7fe25a0137ee39e6a75a5b37d4cf61a4d2fd082772"
+    },
+    {
+      "file": "docs/atlas-viewing-validation-27.json",
+      "sha256": "68663a84bfabeab508b9ab41fff0d8fff692db4126f1b393216a9461014f3d74"
+    },
+    {
+      "file": "docs/atlas-research-refresh-37.json",
+      "sha256": "1b888223de3837e066b35598814857bfcb59d1fbee2cff94ac98b00f679c7360"
+    },
+    {
+      "file": "docs/data/atlas-market-inventory.json",
+      "sha256": "946413e0951c360031ead9507c4626ebf7f34c02060c3e29bce21dff6c360d4a"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "db459fa5a751f10f85ba98bae0845f28b9f973c16421826bab0423dc8a4e7ece"
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e"
+    }
+  ],
+  "indexAsOf": {
+    "sha256": "db459fa5a751f10f85ba98bae0845f28b9f973c16421826bab0423dc8a4e7ece",
+    "counts": {
+      "originalUrlGroups": 457,
+      "totalUrlGroups": 1724,
+      "newResearchUrls": 1267,
+      "referencedExistingUrls": 58
+    },
+    "note": "Snapshot before this packet; root may regenerate index concurrently. Counts are provenance only, not earned objectives."
+  },
+  "sources": [
+    {
+      "id": "F72-S1",
+      "url": "https://fim-xtrial.com/es/calendario/pamplona",
+      "normalizedUrl": "https://fim-xtrial.com/es/calendario/pamplona",
+      "stagingSourceId": "atlas-url-ce46fdd87258a2ce827a",
+      "sourceIdOrigin": "current_index_reuse",
+      "originalSourceIds": [],
+      "priorIndexReferences": [
+        {
+          "file": "docs/atlas-licensed-calendar-yield-13.json",
+          "pointer": "/officialChecks/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-licensed-calendar-validation-13.json",
+          "pointer": "/officialChecks/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-viewing-research-27.json",
+          "pointer": "/sources/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-viewing-research-27.json",
+          "pointer": "/sources/2/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-viewing-validation-27.json",
+          "pointer": "/findings/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "checkedAt": "2026-12-17T21:39:25.367Z",
+      "publishedDate": null,
+      "effectiveDate": null,
+      "evidenceRef": "turn781view0",
+      "lines": "30–48, 314–315",
+      "evidence": "2027 season round 2, Pamplona, Navarra Arena, 27 December 2026; VideoPass navigation. No CA/US/GB/AU availability notice retained.",
+      "access": "public_text_readable",
+      "canonicalSourceId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "id": "F72-S2",
+      "url": "https://fim-moto.tv/x_trial",
+      "normalizedUrl": "https://fim-moto.tv/x_trial",
+      "stagingSourceId": "atlas-url-ad5140c3d87a37ad3df6",
+      "sourceIdOrigin": "current_index_reuse",
+      "originalSourceIds": [],
+      "priorIndexReferences": [
+        {
+          "file": "docs/atlas-viewing-research-27.json",
+          "pointer": "/sources/5/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-viewing-research-27.json",
+          "pointer": "/sources/5/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-viewing-research-27.json",
+          "pointer": "/observations/2/destination",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-viewing-validation-27.json",
+          "pointer": "/findings/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-research-refresh-37.json",
+          "pointer": "/policies/11/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-research-refresh-validation-37.json",
+          "pointer": "/policyAudit/11/sourceUrl",
+          "role": "policy_reference"
+        }
+      ],
+      "checkedAt": "2026-12-17T21:39:25.367Z",
+      "publishedDate": null,
+      "effectiveDate": null,
+      "evidenceRef": "turn781view1",
+      "lines": "18–25, 40–59",
+      "evidence": "Live series destination and eight-round 2027 pass announced. Round 2 is 27 December 2026; next listed round 3 is 23 January 2027 at First Direct Bank Arena. No named-market allocation retained.",
+      "access": "public_text_readable",
+      "canonicalSourceId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "id": "F72-S3",
+      "url": "https://fim-xtrial.com/en/calendar/leeds",
+      "normalizedUrl": "https://fim-xtrial.com/en/calendar/leeds",
+      "stagingSourceId": "atlas-url-80b9f0387acf3cc19268",
+      "sourceIdOrigin": "shared_normalizer_sha256_20",
+      "originalSourceIds": [],
+      "priorIndexReferences": [],
+      "checkedAt": "2026-12-17T21:39:25.367Z",
+      "publishedDate": null,
+      "effectiveDate": null,
+      "evidenceRef": "turn782view0",
+      "lines": "21–41",
+      "evidence": "2027 round 3, Leeds, First Direct Bank Arena, 23 January 2027; VideoPass navigation. No CA/US/GB/AU viewing availability notice retained.",
+      "access": "public_text_readable",
+      "canonicalSourceId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "id": "F72-S4",
+      "url": "https://fim-moto.tv/categories/90d51e02-46e6-4942-9717-bb03727adf32",
+      "normalizedUrl": "https://fim-moto.tv/categories/90d51e02-46e6-4942-9717-bb03727adf32",
+      "stagingSourceId": "atlas-url-8caf0bea427bcd568d54",
+      "sourceIdOrigin": "shared_normalizer_sha256_20",
+      "originalSourceIds": [],
+      "priorIndexReferences": [],
+      "checkedAt": "2026-12-17T21:39:25.367Z",
+      "publishedDate": null,
+      "effectiveDate": null,
+      "evidenceRef": "turn782view1",
+      "lines": "14–22",
+      "evidence": "Season 2027 public category shell only; no event-level or territorial availability text retained.",
+      "access": "public_text_readable",
+      "canonicalSourceId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "id": "F72-S5",
+      "url": "https://fim-moto.tv/terms_and_conditions",
+      "normalizedUrl": "https://fim-moto.tv/terms_and_conditions",
+      "stagingSourceId": "atlas-url-6008fd87ca931b9adc2a",
+      "sourceIdOrigin": "current_index_reuse",
+      "originalSourceIds": [],
+      "priorIndexReferences": [
+        {
+          "file": "docs/atlas-viewing-research-27.json",
+          "pointer": "/sources/9/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-viewing-research-27.json",
+          "pointer": "/sources/9/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-viewing-validation-27.json",
+          "pointer": "/findings/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "checkedAt": "2026-12-17T21:39:25.367Z",
+      "publishedDate": null,
+      "effectiveDate": null,
+      "evidenceRef": "turn782view2",
+      "lines": "24–34, 56–58",
+      "evidence": "Account registration and premium subscription required by general terms; personal noncommercial use, consent required for copying/distribution; terms may change. No market availability, rights dates or replay expiry retained.",
+      "access": "public_text_readable",
+      "canonicalSourceId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    }
+  ],
+  "events": [
+    {
+      "id": "F72-PAMPLONA",
+      "eventRef": "yield13:xtrial-pamplona-2026",
+      "priorObservationId": "V27-XTRIAL",
+      "name": "FIM X-Trial Pamplona",
+      "season": 2027,
+      "round": 2,
+      "date": "2026-12-27",
+      "venue": "Navarra Arena",
+      "sourceIds": [
+        "F72-S1",
+        "F72-S2"
+      ],
+      "nextReviewDate": "2026-12-25",
+      "datePrecision": "calendar_date",
+      "startsAtUtc": null,
+      "canonicalEventId": null,
+      "announcementState": "series_destination_announced_event_included",
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "id": "F72-LEEDS",
+      "eventRef": "research72:xtrial-leeds-2027",
+      "priorObservationId": null,
+      "name": "FIM X-Trial Leeds",
+      "season": 2027,
+      "round": 3,
+      "date": "2027-01-23",
+      "venue": "First Direct Bank Arena",
+      "sourceIds": [
+        "F72-S2",
+        "F72-S3"
+      ],
+      "nextReviewDate": "2027-01-21",
+      "datePrecision": "calendar_date",
+      "startsAtUtc": null,
+      "canonicalEventId": null,
+      "announcementState": "series_destination_announced_event_included",
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    }
+  ],
+  "cells": [
+    {
+      "eventId": "F72-PAMPLONA",
+      "market": "CA",
+      "availability": "unknown",
+      "territorialEntitlement": "unknown",
+      "explicitIncludedTerritories": [],
+      "explicitExcludedTerritories": [],
+      "blackouts": "unknown",
+      "accountRequirement": "required_by_general_platform_terms",
+      "premiumSubscriptionRequirement": "required_for_premium_content_by_general_terms",
+      "actualEventEntitlement": "unknown",
+      "playbackTested": false,
+      "rightsHolder": null,
+      "rightsStart": null,
+      "rightsEnd": null,
+      "replayExpiry": null,
+      "language": null,
+      "sessionCoverage": null,
+      "price": null,
+      "sourceIds": [
+        "F72-S1",
+        "F72-S2",
+        "F72-S4",
+        "F72-S5"
+      ],
+      "reason": "No explicit event-by-market availability or exclusion statement found in inspected public text. Unknown is not unavailable; domestic venue and VideoPass navigation do not establish entitlement.",
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "eventId": "F72-PAMPLONA",
+      "market": "US",
+      "availability": "unknown",
+      "territorialEntitlement": "unknown",
+      "explicitIncludedTerritories": [],
+      "explicitExcludedTerritories": [],
+      "blackouts": "unknown",
+      "accountRequirement": "required_by_general_platform_terms",
+      "premiumSubscriptionRequirement": "required_for_premium_content_by_general_terms",
+      "actualEventEntitlement": "unknown",
+      "playbackTested": false,
+      "rightsHolder": null,
+      "rightsStart": null,
+      "rightsEnd": null,
+      "replayExpiry": null,
+      "language": null,
+      "sessionCoverage": null,
+      "price": null,
+      "sourceIds": [
+        "F72-S1",
+        "F72-S2",
+        "F72-S4",
+        "F72-S5"
+      ],
+      "reason": "No explicit event-by-market availability or exclusion statement found in inspected public text. Unknown is not unavailable; domestic venue and VideoPass navigation do not establish entitlement.",
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "eventId": "F72-PAMPLONA",
+      "market": "GB",
+      "availability": "unknown",
+      "territorialEntitlement": "unknown",
+      "explicitIncludedTerritories": [],
+      "explicitExcludedTerritories": [],
+      "blackouts": "unknown",
+      "accountRequirement": "required_by_general_platform_terms",
+      "premiumSubscriptionRequirement": "required_for_premium_content_by_general_terms",
+      "actualEventEntitlement": "unknown",
+      "playbackTested": false,
+      "rightsHolder": null,
+      "rightsStart": null,
+      "rightsEnd": null,
+      "replayExpiry": null,
+      "language": null,
+      "sessionCoverage": null,
+      "price": null,
+      "sourceIds": [
+        "F72-S1",
+        "F72-S2",
+        "F72-S4",
+        "F72-S5"
+      ],
+      "reason": "No explicit event-by-market availability or exclusion statement found in inspected public text. Unknown is not unavailable; domestic venue and VideoPass navigation do not establish entitlement.",
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "eventId": "F72-PAMPLONA",
+      "market": "AU",
+      "availability": "unknown",
+      "territorialEntitlement": "unknown",
+      "explicitIncludedTerritories": [],
+      "explicitExcludedTerritories": [],
+      "blackouts": "unknown",
+      "accountRequirement": "required_by_general_platform_terms",
+      "premiumSubscriptionRequirement": "required_for_premium_content_by_general_terms",
+      "actualEventEntitlement": "unknown",
+      "playbackTested": false,
+      "rightsHolder": null,
+      "rightsStart": null,
+      "rightsEnd": null,
+      "replayExpiry": null,
+      "language": null,
+      "sessionCoverage": null,
+      "price": null,
+      "sourceIds": [
+        "F72-S1",
+        "F72-S2",
+        "F72-S4",
+        "F72-S5"
+      ],
+      "reason": "No explicit event-by-market availability or exclusion statement found in inspected public text. Unknown is not unavailable; domestic venue and VideoPass navigation do not establish entitlement.",
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "eventId": "F72-LEEDS",
+      "market": "CA",
+      "availability": "unknown",
+      "territorialEntitlement": "unknown",
+      "explicitIncludedTerritories": [],
+      "explicitExcludedTerritories": [],
+      "blackouts": "unknown",
+      "accountRequirement": "required_by_general_platform_terms",
+      "premiumSubscriptionRequirement": "required_for_premium_content_by_general_terms",
+      "actualEventEntitlement": "unknown",
+      "playbackTested": false,
+      "rightsHolder": null,
+      "rightsStart": null,
+      "rightsEnd": null,
+      "replayExpiry": null,
+      "language": null,
+      "sessionCoverage": null,
+      "price": null,
+      "sourceIds": [
+        "F72-S2",
+        "F72-S3",
+        "F72-S4",
+        "F72-S5"
+      ],
+      "reason": "No explicit event-by-market availability or exclusion statement found in inspected public text. Unknown is not unavailable; domestic venue and VideoPass navigation do not establish entitlement.",
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "eventId": "F72-LEEDS",
+      "market": "US",
+      "availability": "unknown",
+      "territorialEntitlement": "unknown",
+      "explicitIncludedTerritories": [],
+      "explicitExcludedTerritories": [],
+      "blackouts": "unknown",
+      "accountRequirement": "required_by_general_platform_terms",
+      "premiumSubscriptionRequirement": "required_for_premium_content_by_general_terms",
+      "actualEventEntitlement": "unknown",
+      "playbackTested": false,
+      "rightsHolder": null,
+      "rightsStart": null,
+      "rightsEnd": null,
+      "replayExpiry": null,
+      "language": null,
+      "sessionCoverage": null,
+      "price": null,
+      "sourceIds": [
+        "F72-S2",
+        "F72-S3",
+        "F72-S4",
+        "F72-S5"
+      ],
+      "reason": "No explicit event-by-market availability or exclusion statement found in inspected public text. Unknown is not unavailable; domestic venue and VideoPass navigation do not establish entitlement.",
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "eventId": "F72-LEEDS",
+      "market": "GB",
+      "availability": "unknown",
+      "territorialEntitlement": "unknown",
+      "explicitIncludedTerritories": [],
+      "explicitExcludedTerritories": [],
+      "blackouts": "unknown",
+      "accountRequirement": "required_by_general_platform_terms",
+      "premiumSubscriptionRequirement": "required_for_premium_content_by_general_terms",
+      "actualEventEntitlement": "unknown",
+      "playbackTested": false,
+      "rightsHolder": null,
+      "rightsStart": null,
+      "rightsEnd": null,
+      "replayExpiry": null,
+      "language": null,
+      "sessionCoverage": null,
+      "price": null,
+      "sourceIds": [
+        "F72-S2",
+        "F72-S3",
+        "F72-S4",
+        "F72-S5"
+      ],
+      "reason": "No explicit event-by-market availability or exclusion statement found in inspected public text. Unknown is not unavailable; domestic venue and VideoPass navigation do not establish entitlement.",
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "eventId": "F72-LEEDS",
+      "market": "AU",
+      "availability": "unknown",
+      "territorialEntitlement": "unknown",
+      "explicitIncludedTerritories": [],
+      "explicitExcludedTerritories": [],
+      "blackouts": "unknown",
+      "accountRequirement": "required_by_general_platform_terms",
+      "premiumSubscriptionRequirement": "required_for_premium_content_by_general_terms",
+      "actualEventEntitlement": "unknown",
+      "playbackTested": false,
+      "rightsHolder": null,
+      "rightsStart": null,
+      "rightsEnd": null,
+      "replayExpiry": null,
+      "language": null,
+      "sessionCoverage": null,
+      "price": null,
+      "sourceIds": [
+        "F72-S2",
+        "F72-S3",
+        "F72-S4",
+        "F72-S5"
+      ],
+      "reason": "No explicit event-by-market availability or exclusion statement found in inspected public text. Unknown is not unavailable; domestic venue and VideoPass navigation do not establish entitlement.",
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    }
+  ],
+  "counts": {
+    "events": 2,
+    "eventMarketCells": 8,
+    "unknownAvailabilityCells": 8,
+    "verifiedTerritorialEntitlements": 0
+  },
+  "rights": {
+    "commercialRepublicationPermission": "not_established",
+    "contentAcquired": false,
+    "termsCurrentness": "public text observed on checkedAt; effective date/version unknown",
+    "rightsCurrentness": "unknown",
+    "expiry": "unknown"
+  },
+  "limitations": [
+    "Budget exhausted after five public text opens and two queries; no further source access attempted.",
+    "Season/category announcement does not prove country entitlement or actual playback. No free-access claim.",
+    "Existing Pamplona identity preserved. Leeds is a research key only; no canonical entity created.",
+    "Old 2026 prices excluded. No account, checkout, playback, VPN, downloads, outreach, UI, imports or polling jobs.",
+    "Eight unknown cells record a research gap, not eight completed rights checks. No whole-question completion or objective points."
+  ],
+  "review": {
+    "independentQa": "pending_root_review",
+    "refreshTrigger": "Official event-by-market availability/restriction notice or manual pre-event review; no job scheduled.",
+    "stopLiveInterpretationAfter": {
+      "F72-PAMPLONA": "2026-12-27",
+      "F72-LEEDS": "2027-01-23"
+    },
+    "replayRequiresSeparateEvidence": true
+  },
+  "localValidation": {
+    "sourceIdsUseSharedNormalizer": true,
+    "existingSourceIdsPreserved": true,
+    "eightCells": true,
+    "allCanonicalIdsNull": true,
+    "allGatesFalse": true
+  }
+}

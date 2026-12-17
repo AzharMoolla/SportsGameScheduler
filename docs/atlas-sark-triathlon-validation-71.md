@@ -1,0 +1,9 @@
+# Sark Triathlon 71 independent QA — partial hold
+
+The producer remains immutable. NEXT36-24 stays partial with zero earned points, zero added objectives and zero new events for known parent GG33-E02. All promotion gates remain false and canonical IDs null.
+
+Three text-open attempts and zero queries: the [current 2027 organiser detail](https://www.guernseytriathlon.com/events-1/sark-triathlon-4) was inaccessible in this QA tool. Its producer-observed 10 April 2027, 10:00–14:00, Sark-only card is therefore not independently reproduced here. This failure establishes neither cancellation nor contradictory scheduling. Current precise venue, course, classes, coordinates, timezone and UTC remain unknown; no historical details are inherited.
+
+The [2026 organiser page](https://www.guernseytriathlon.com/events-1/sark-triathlon-2026) freshly confirms 11 April 2026, 11:30–14:30, Maseline Harbour and visible 16+ standard triathlon/duathlon/team-relay options. Read More is collapsed, preventing a full-programme claim. The [27 May 2025 tourism guide](https://www.visitguernsey.com/articles/2025/your-guide-to-running-in-sark/) separately confirms its historical 250m/8km/14km description and relay/tandem/duathlon context. These do not establish a 2027 route or route change. The community notice and its link/window were not independently rerun.
+
+All six input hashes match the producer snapshot. All six shared-normalizer identities match; prior pointers and current-index references validate against 1717 source records. Four source URLs absent from that index establish no novelty. Source, event and top-level gates stay false; canonical IDs stay null. See the JSON for exact hashes, locators and failed-current verification status. No media, downloads, spending, accounts, outreach, imports or publication. No whole-objective closure.

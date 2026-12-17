@@ -1,0 +1,579 @@
+{
+  "schemaVersion": 1,
+  "batch": 68,
+  "queueId": "NEXT36-23",
+  "asOfUtc": "2026-12-17T21:25:34Z",
+  "timestampMeaning": "Evidence assembly checkpoint; task duration not measured",
+  "result": "partial_header_mapping_resolved_organizer_category_clock_and_revision_authority_unresolved",
+  "completedWholeQuestion": false,
+  "earnedPoints": 0,
+  "independentReviewRequired": true,
+  "independentReviewStatus": "pending_independent_QA",
+  "canonicalProviderId": null,
+  "canonicalSportId": null,
+  "canonicalRulesetId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEventId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "promotionEligible": false,
+  "budget": {
+    "maxPrimaryTextOpens": 8,
+    "actualPrimaryTextOpenAttempts": 7,
+    "readableResponses": 4,
+    "failedOrChallengeResponses": 2,
+    "thinOrganizerRootResponses": 1,
+    "maxQueries": 3,
+    "actualQueries": 2,
+    "mediaFetches": 0,
+    "binaryFetches": 0,
+    "downloads": 0,
+    "outreach": 0,
+    "accounts": 0,
+    "spend": 0,
+    "productionWrites": 0,
+    "jobs": 0,
+    "underlyingHttpRequests": null
+  },
+  "inputHashes": [
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5"
+    },
+    {
+      "file": "docs/atlas-global-expansion-12b.json",
+      "sha256": "cf47cc4e09d2bc22569c11821cd5a18624eeaa3b556a07ef8a03ef31e6cc14f8"
+    },
+    {
+      "file": "docs/atlas-global-validation-12.json",
+      "sha256": "6af94aaea422dfa9f35700e493311dfb0bc41dbf285a3230079f12c873f72504"
+    },
+    {
+      "file": "docs/atlas-source-currentness-03.json",
+      "sha256": "e009e77fdc7272c3dcbc1ba28b3ae63a5c5b8cbe443ff6c13a07ca49255a736a"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "793d3adb048986b5828327ade73c43a7ebe41614ac1a0b7478a5da2576f5dd64"
+    },
+    {
+      "file": "docs/data/atlas-sources-reconciled.json",
+      "sha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a"
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e"
+    }
+  ],
+  "priorEvidence": [
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "pointer": "/definitions/22",
+      "scope": "Exact NEXT36-23 proposal"
+    },
+    {
+      "file": "docs/atlas-global-expansion-12b.json",
+      "pointer": "/leads/1",
+      "scope": "Existing partial planner producer EXP12B-002"
+    },
+    {
+      "file": "docs/atlas-global-validation-12.json",
+      "pointer": "/rowReconciliation/13",
+      "scope": "QA identity agrees; evidence remains partial"
+    },
+    {
+      "file": "docs/atlas-source-currentness-03.json",
+      "pointer": "/leads/4",
+      "scope": "Already identifies class columns and unknown timezone"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "pointer": "/sources",
+      "scope": "Lookup by normalized URL; source identity reused, no index write"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "H68-S1",
+      "url": "https://ehv.ch/spielplaner/",
+      "normalizedUrl": "https://ehv.ch/spielplaner/",
+      "stagingSourceId": "atlas-url-6016aad9228b2c0ebe46",
+      "originalSourceIds": [
+        "P3-SRC-0062"
+      ],
+      "presentInIndexSnapshot": true,
+      "absenceMeaning": "Index absence is not novelty, completeness or permission evidence",
+      "authority": "Eidgenoessischer Hornusserverband official website",
+      "sourceVersion": null,
+      "sourceRevisionDate": null,
+      "effectiveDate": null,
+      "calendarAcquisitionPermission": "unknown",
+      "redistributionPermission": "unknown",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false
+    },
+    {
+      "ref": "H68-S2",
+      "url": "https://ehv.ch/nachwuchs-anlaesse/",
+      "normalizedUrl": "https://ehv.ch/nachwuchs-anlaesse/",
+      "stagingSourceId": "atlas-url-95956020e0178df1fce5",
+      "originalSourceIds": [],
+      "presentInIndexSnapshot": false,
+      "absenceMeaning": "Index absence is not novelty, completeness or permission evidence",
+      "authority": "Eidgenoessischer Hornusserverband official website",
+      "sourceVersion": null,
+      "sourceRevisionDate": null,
+      "effectiveDate": null,
+      "calendarAcquisitionPermission": "unknown",
+      "redistributionPermission": "unknown",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false
+    },
+    {
+      "ref": "H68-S3",
+      "url": "https://ehv.ch/feste-und-diverses/",
+      "normalizedUrl": "https://ehv.ch/feste-und-diverses/",
+      "stagingSourceId": "atlas-url-c485fb6688ba1f8e9e11",
+      "originalSourceIds": [],
+      "presentInIndexSnapshot": false,
+      "absenceMeaning": "Index absence is not novelty, completeness or permission evidence",
+      "authority": "Eidgenoessischer Hornusserverband official website",
+      "sourceVersion": null,
+      "sourceRevisionDate": null,
+      "effectiveDate": null,
+      "calendarAcquisitionPermission": "unknown",
+      "redistributionPermission": "unknown",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false
+    },
+    {
+      "ref": "H68-S4",
+      "url": "https://hornusserfeste2027.ch/",
+      "normalizedUrl": "https://hornusserfeste2027.ch/",
+      "stagingSourceId": "atlas-url-6a593053034c03b7377b",
+      "originalSourceIds": [],
+      "presentInIndexSnapshot": false,
+      "absenceMeaning": "Index absence is not novelty, completeness or permission evidence",
+      "authority": "Organizer site linked by federation; article access challenged",
+      "sourceVersion": null,
+      "sourceRevisionDate": null,
+      "effectiveDate": null,
+      "calendarAcquisitionPermission": "unknown",
+      "redistributionPermission": "unknown",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false
+    },
+    {
+      "ref": "H68-S5",
+      "url": "https://www.hornusserweg.ch/erleben/die-saison",
+      "normalizedUrl": "https://www.hornusserweg.ch/erleben/die-saison",
+      "stagingSourceId": "atlas-url-dfa43a5e1e9f52fb1cff",
+      "originalSourceIds": [],
+      "presentInIndexSnapshot": true,
+      "absenceMeaning": "Index absence is not novelty, completeness or permission evidence",
+      "authority": "EHV project explicitly attributed in footer",
+      "sourceVersion": null,
+      "sourceRevisionDate": null,
+      "effectiveDate": null,
+      "calendarAcquisitionPermission": "unknown",
+      "redistributionPermission": "unknown",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false
+    },
+    {
+      "ref": "H68-S6",
+      "url": "https://hornusserfeste2027.ch/pressemitteilung-1-jahr-vor-dem-fest/",
+      "normalizedUrl": "https://hornusserfeste2027.ch/pressemitteilung-1-jahr-vor-dem-fest/",
+      "stagingSourceId": "atlas-url-42822068511c5c444ef1",
+      "originalSourceIds": [],
+      "presentInIndexSnapshot": false,
+      "absenceMeaning": "Index absence is not novelty, completeness or permission evidence",
+      "authority": "Organizer site linked by federation; article access challenged",
+      "sourceVersion": null,
+      "sourceRevisionDate": null,
+      "effectiveDate": null,
+      "calendarAcquisitionPermission": "unknown",
+      "redistributionPermission": "unknown",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false
+    }
+  ],
+  "openLog": [
+    {
+      "sourceRef": "H68-S1",
+      "result": "readable_table",
+      "webRef": "turn757view0"
+    },
+    {
+      "sourceRef": "H68-S2",
+      "result": "readable_navigation_only",
+      "webRef": "turn760view0"
+    },
+    {
+      "sourceRef": "H68-S3",
+      "result": "readable_organizer_links",
+      "webRef": "turn760view1"
+    },
+    {
+      "sourceRef": "H68-S4",
+      "result": "thin_title_response",
+      "webRef": "turn762view0"
+    },
+    {
+      "sourceRef": "H68-S4",
+      "result": "inaccessible_reread",
+      "webRef": "turn763view0"
+    },
+    {
+      "sourceRef": "H68-S5",
+      "result": "readable_federation_project",
+      "webRef": "turn763view1"
+    },
+    {
+      "sourceRef": "H68-S6",
+      "result": "verification_challenge",
+      "webRef": "turn766view0"
+    }
+  ],
+  "queries": [
+    "Hornussen Aeschi 2027 Maedchen Frauen 4 September",
+    "site:hornusserfeste2027.ch Veteranentag Nachwuchsfest September 2027"
+  ],
+  "headerContract": {
+    "sourceLocator": "Planner line 154",
+    "identityColumns": [
+      "Name",
+      "Jahr",
+      "Verband",
+      "Organisator",
+      "Spielort"
+    ],
+    "classColumnRange": [
+      1,
+      8
+    ],
+    "classHeaderPattern": "N. Stkl.",
+    "meaning": "Strength-class cells; neither start/end pairs nor age/gender columns",
+    "emptyCellMeaning": "No value observed; not cancellation, no category and no event absence",
+    "rowEditionAuthority": "Jahr cell; do not inherit another edition from heading proximity",
+    "noStableRowId": true
+  },
+  "samples": [
+    {
+      "observationKey": "H68-federal-2027",
+      "sourceRef": "H68-S1",
+      "edition": 2027,
+      "sourceRowLabel": "Eidg. Hornusserfest",
+      "evidenceLocator": "line 186",
+      "grain": "parent_festival_class_sessions",
+      "classCells": [
+        {
+          "classColumn": 1,
+          "localDate": "2027-08-27",
+          "localStartTime": "13:00"
+        },
+        {
+          "classColumn": 2,
+          "localDate": "2027-08-27",
+          "localStartTime": "13:00"
+        },
+        {
+          "classColumn": 3,
+          "localDate": "2027-08-21",
+          "localStartTime": "13:00"
+        },
+        {
+          "classColumn": 4,
+          "localDate": "2027-08-21",
+          "localStartTime": "13:00"
+        },
+        {
+          "classColumn": 5,
+          "localDate": "2027-08-20",
+          "localStartTime": "13:00"
+        },
+        {
+          "classColumn": 6,
+          "localDate": "2027-08-20",
+          "localStartTime": "13:00"
+        },
+        {
+          "classColumn": 7,
+          "localDate": "2027-08-28",
+          "localStartTime": "13:00"
+        },
+        {
+          "classColumn": 8,
+          "localDate": "2027-08-28",
+          "localStartTime": "13:00"
+        }
+      ],
+      "timezone": null,
+      "startsAtUtc": null,
+      "participants": null,
+      "gender": null,
+      "age": null,
+      "sourceEventUid": null,
+      "novelty": "not_assessed",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false
+    },
+    {
+      "observationKey": "H68-veteran-2027",
+      "sourceRef": "H68-S1",
+      "edition": 2027,
+      "sourceRowLabel": "Veteranentag MWHV",
+      "evidenceLocator": "line 187",
+      "grain": "category_meeting",
+      "classCells": [
+        {
+          "classColumn": 1,
+          "localDate": "2027-09-03",
+          "localStartTime": "12:00"
+        }
+      ],
+      "timezone": null,
+      "startsAtUtc": null,
+      "participants": null,
+      "gender": null,
+      "age": null,
+      "sourceEventUid": null,
+      "novelty": "not_assessed",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false
+    },
+    {
+      "observationKey": "H68-girls-2027",
+      "sourceRef": "H68-S1",
+      "edition": 2027,
+      "sourceRowLabel": "Mädchenhornussen",
+      "evidenceLocator": "line 188",
+      "grain": "category_meeting",
+      "classCells": [
+        {
+          "classColumn": 1,
+          "localDate": "2027-09-04",
+          "localStartTime": "09:30"
+        }
+      ],
+      "timezone": null,
+      "startsAtUtc": null,
+      "participants": null,
+      "gender": null,
+      "age": null,
+      "sourceEventUid": null,
+      "novelty": "not_assessed",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false
+    },
+    {
+      "observationKey": "H68-anniversary-2027",
+      "sourceRef": "H68-S1",
+      "edition": 2027,
+      "sourceRowLabel": "Jubiläumshornussen 125 Jahre HG Dieboldshausen",
+      "evidenceLocator": "line 189",
+      "grain": "parent_anniversary_meeting",
+      "classCells": [
+        {
+          "classColumn": 1,
+          "localDate": "2027-09-04",
+          "localStartTime": "12:00"
+        },
+        {
+          "classColumn": 2,
+          "localDate": "2027-09-04",
+          "localStartTime": "12:00"
+        }
+      ],
+      "timezone": null,
+      "startsAtUtc": null,
+      "participants": null,
+      "gender": null,
+      "age": null,
+      "sourceEventUid": null,
+      "novelty": "not_assessed",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false
+    },
+    {
+      "observationKey": "H68-women-2027",
+      "sourceRef": "H68-S1",
+      "edition": 2027,
+      "sourceRowLabel": "Frauenhornussen",
+      "evidenceLocator": "line 191",
+      "grain": "category_meeting",
+      "classCells": [
+        {
+          "classColumn": 1,
+          "localDate": "2027-09-04",
+          "localStartTime": "13:00"
+        }
+      ],
+      "timezone": null,
+      "startsAtUtc": null,
+      "participants": null,
+      "gender": null,
+      "age": null,
+      "sourceEventUid": null,
+      "novelty": "not_assessed",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false
+    },
+    {
+      "observationKey": "H68-youth-2027",
+      "sourceRef": "H68-S1",
+      "edition": 2027,
+      "sourceRowLabel": "Eidg. Nachwuchsfest",
+      "evidenceLocator": "line 192",
+      "grain": "parent_youth_festival_class_sessions",
+      "classCells": [
+        {
+          "classColumn": 1,
+          "localDate": "2027-09-05",
+          "localStartTime": "10:00"
+        },
+        {
+          "classColumn": 2,
+          "localDate": "2027-09-11",
+          "localStartTime": "10:00"
+        },
+        {
+          "classColumn": 3,
+          "localDate": "2027-09-12",
+          "localStartTime": "10:00"
+        }
+      ],
+      "timezone": null,
+      "startsAtUtc": null,
+      "participants": null,
+      "gender": null,
+      "age": null,
+      "sourceEventUid": null,
+      "novelty": "not_assessed",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false
+    }
+  ],
+  "corroboration": {
+    "sourceRef": "H68-S5",
+    "locators": [
+      "lines 95–97",
+      "lines 107–111",
+      "line 142"
+    ],
+    "finding": "EHV project corroborates youth edition dates and the Aeschi girls/women day; does not corroborate class-cell clocks or establish eligibility rules.",
+    "organizerReference": "H68-S6",
+    "organizerFinding": "Search excerpt supports organizer identity and festival preparation only. Full article challenged; no independent class/category schedule acceptance."
+  },
+  "uncertaintyContract": [
+    "Preserve repeated equal cells as class associations within one parent; do not emit duplicate fixtures.",
+    "Do not collapse noncontinuous youth dates into continuous multi-day play.",
+    "Festival date windows and listed class starts are different grains; no end time or match pairings established.",
+    "A meeting name supplies a source category label only; no numerical age rule, gender eligibility or participant demographics assigned.",
+    "Neighbouring anniversary row acquires no youth, women or veteran category by proximity.",
+    "Planner controls this snapshot mapping; precedence versus later organizer revision unknown. Recheck both on publication/revision.",
+    "Administrative/navigation rows, downloads and championship links are not scheduled meetings.",
+    "No UTC conversion without source timezone evidence.",
+    "Category-specific organizer schedule and current revision authority remain unresolved; stop after challenge rather than bypass it."
+  ],
+  "scopeLimits": "Bounded sample only; no complete calendar, production parser, taxonomy creation, provider acquisition clearance or novel-event count.",
+  "nextReview": "Independent reviewer must verify exact class alignment, edition isolation, repeated-cell treatment and holds; no earned points until whole question resolved."
+}

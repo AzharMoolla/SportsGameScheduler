@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "packetId": "atlas-athletics-source-contract-75",
+  "scope": "SOURCE-RECONNAISSANCE75 only; no implementation or deployment",
+  "asOf": "2026-12-17T21:43:04.692Z",
+  "status": "partial_hold_no_current_payload",
+  "wholeQuestionClosed": false,
+  "completed": false,
+  "earnedPoints": 0,
+  "independentQaRequired": true,
+  "independentQaStatus": "pending",
+  "budget": {
+    "officialReadOnlyAttempts": 2,
+    "webOpens": 1,
+    "inMemoryHttpGets": 1,
+    "queries": 0,
+    "redirectsFollowed": 0,
+    "payloadFiles": 0,
+    "mediaFetches": 0,
+    "productionCalls": 0,
+    "jobs": 0,
+    "spend": 0,
+    "outreach": 0,
+    "billedCost": null
+  },
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3"
+    },
+    {
+      "path": "AGENT_PROJECT_PLAYBOOK.md",
+      "sha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae"
+    },
+    {
+      "path": "docs/BENCHMARKS.md",
+      "sha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4"
+    },
+    {
+      "path": "supabase/functions/provider-hydrate-world-athletics/index.ts",
+      "sha256": "9dbf6d9713ca881f4d5b0b5f622166f4485a871bb4d614faa508a0a13cc03ad6"
+    },
+    {
+      "path": "worker/official-calendars.ts",
+      "sha256": "1d07eba0c790d7e574f3fdcdccd0c2038c992f6112b5639118490cca2250e1e3"
+    },
+    {
+      "path": "supabase/functions/ics-feed-ingest/index.ts",
+      "sha256": "5c8470c715b980a6e04babc26230b3e05677c8f985b02880f98d4d1b6959f300"
+    },
+    {
+      "path": "src/lib/__tests__/officialCalendars.test.ts",
+      "sha256": "17eb8a496876eaefadaed2f9a7242e5cd1bb2bff505f215eeb750a831fa46f91"
+    },
+    {
+      "path": "docs/releases/2026-12-16-discord-and-operations-review.md",
+      "sha256": "4b61e81387be150b29313da247f9e1409f62208102d8bf3ec854356977b8a415"
+    },
+    {
+      "path": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e"
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "sha256": "db459fa5a751f10f85ba98bae0845f28b9f973c16421826bab0423dc8a4e7ece"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://worldathletics.org/competition/calendar-results",
+      "normalizedUrl": "https://worldathletics.org/competition/calendar-results",
+      "stagingSourceId": "atlas-url-396ea5912523ff7ac618",
+      "normalizer": "scripts/atlas/reconcile-sources.mjs#normalizeUrl",
+      "indexSourceIds": [],
+      "canonicalSourceId": null,
+      "promotionEligible": false,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "url": "https://worldathletics.org/competitions/world-athletics-indoor-tour",
+      "normalizedUrl": "https://worldathletics.org/competitions/world-athletics-indoor-tour",
+      "stagingSourceId": "atlas-url-a4e570d79280218bbe2d",
+      "normalizer": "scripts/atlas/reconcile-sources.mjs#normalizeUrl",
+      "indexSourceIds": [],
+      "canonicalSourceId": null,
+      "promotionEligible": false,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "url": "https://worldathletics.org/competitions/world-athletics-indoor-tour/calendar-results/index",
+      "normalizedUrl": "https://worldathletics.org/competitions/world-athletics-indoor-tour/calendar-results/index",
+      "stagingSourceId": "atlas-url-dc43ab27ff650794b85e",
+      "normalizer": "scripts/atlas/reconcile-sources.mjs#normalizeUrl",
+      "indexSourceIds": [],
+      "canonicalSourceId": null,
+      "promotionEligible": false,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    }
+  ],
+  "acquisition": [
+    {
+      "url": "https://worldathletics.org/competition/calendar-results",
+      "method": "web.open",
+      "evidenceRef": "turn794view0",
+      "result": "Internal Error; URL not accessible via tool",
+      "bodyAvailable": false
+    },
+    {
+      "url": "https://worldathletics.org/competition/calendar-results",
+      "method": "node fetch GET in-memory",
+      "redirectPolicy": "error",
+      "timeoutMs": 20000,
+      "result": "TypeError: fetch failed; cause Error: unexpected redirect",
+      "redirectTarget": null,
+      "status": null,
+      "bodyAvailable": false
+    }
+  ],
+  "observedCurrentPayload": {
+    "rootPath": null,
+    "keys": null,
+    "rowKeys": null,
+    "dateGranularity": null,
+    "uniqueIdCount": null,
+    "itemCount": null,
+    "bodyHash": null,
+    "currentnessVerified": false
+  },
+  "localContracts": {
+    "provider": {
+      "path": "supabase/functions/provider-hydrate-world-athletics/index.ts",
+      "sourceUrl": "https://worldathletics.org/competition/calendar-results",
+      "container": "Exact __NEXT_DATA__ application/json script",
+      "rowsPath": "props.pageProps.initialEvents.results",
+      "countPath": "props.pageProps.initialEvents.hits",
+      "expectedRowKeys": [
+        "id",
+        "name",
+        "startDate",
+        "endDate",
+        "venue",
+        "area",
+        "disciplines",
+        "competitionGroup",
+        "rankingCategory",
+        "hasResults",
+        "hasApiResults",
+        "hasStartlist"
+      ],
+      "identity": "id or name:startDate:venue fallback; stability not verified",
+      "dates": "date-only or parseable timestamp; existing code converts date-only start to noon UTC",
+      "invoked": false,
+      "warning": "Writes provider staging, targets and sync-run metadata despite dry-run metadata",
+      "currentFailureReproduced": false
+    },
+    "worker": {
+      "path": "worker/official-calendars.ts",
+      "sourceUrl": "https://worldathletics.org/competitions/world-athletics-indoor-tour/calendar-results/index",
+      "legacyRoot": "props.pageProps.calendarEvents.parameters/results",
+      "flightContainer": "self.__next_f.push JSON array string member containing initialData",
+      "flightRoot": "initialData.requestParameters/items",
+      "season": "2026/27",
+      "competitionGroupId": 3677,
+      "itemBounds": [
+        70,
+        150
+      ],
+      "expectedRowKeys": [
+        "id",
+        "name",
+        "ISOStartDate",
+        "ISOEndDate",
+        "venue.displayName"
+      ],
+      "identity": "Unique safe-integer id required",
+      "dates": "Strict date-only meeting dates",
+      "currentCompatibilityVerified": false
+    }
+  },
+  "history": {
+    "priorFailure": "16 December release review reported indoor503 and missing __NEXT_DATA__; historical snapshot",
+    "localFixCommit": "76b28d4cee59156528ebd117b1755e091c1572f4",
+    "localFix": "Worker Next Flight fallback and two-minute grace for ICS cadence_minutes>=1440",
+    "existingTests": "Synthetic75-row Flight success; wrong-season and short-array rejection",
+    "testsExecutedThisTask": false,
+    "liveVerificationThisTask": false,
+    "reconciliation": "Do not declare indoor failure present or claim deployment verified; separate provider parser remains legacy locally"
+  },
+  "proposedStagedPlan": [
+    "Acquire authorized bounded response after reviewing redirects; separate global and indoor schemas",
+    "Verify actual roots/keys, pagination/count semantics, source-native IDs, season/group and date granularity",
+    "Minimal offline fixtures: legacy/Flight containers, escaping/truncation, absent roots, wrong season/group, duplicate/missing IDs, partial/empty pages, invalid/inverted dates",
+    "Offline daily-cadence boundaries around grace and ordinary cadence; invalid/future timestamps and four-target fairness",
+    "Separate rights/currentness and staging acceptance before any proposed production work"
+  ],
+  "rights": {
+    "publicAccessIsPermission": false,
+    "commercialReuse": "unknown/held",
+    "termsCurrentnessVerified": false,
+    "sourceCurrentness": "unknown; no response body",
+    "mediaRightsCleared": false
+  },
+  "canonicalProviderId": null,
+  "canonicalSportId": null,
+  "canonicalEventIds": null,
+  "promotionEligible": false,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "automatedFetchingApproved": false,
+  "limitations": [
+    "Acquisition failure does not establish upstream outage, source format or parser root cause",
+    "No event invention, date conversion, canonical identity assignment or payload retention",
+    "No functions, DB, auth, service endpoints or jobs called"
+  ]
+}
