@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "batch": "29a-independent-review",
+  "reviewedAt": "2026-12-17T11:33:05.878Z",
+  "producer": {
+    "file": "docs/atlas-guide-novuss-29.json",
+    "sha256": "aabada0c505ed31c74826fc3b550017ea9cd679db7905dc461b711b09ffe083c",
+    "document": "docs/atlas-guide-novuss-29.md",
+    "documentSha256": "b54be90d7c4805de6c3f23fe1a256c13d251bd3b006922db8f8f3541b6a96855"
+  },
+  "budget": {
+    "primaryOpens": 4,
+    "maximumPrimaryOpens": 4,
+    "searchQueries": 0,
+    "maximumQueries": 1,
+    "textFindCalls": 6,
+    "mediaFetches": 0,
+    "downloads": 0,
+    "previews": 0
+  },
+  "retrievals": [
+    {
+      "source": "N29-S1",
+      "url": "https://novuss-lnf.lv/wp-content/uploads/2025/03/Novusa-noteikumi-papildinajums-9.03.2025.pdf",
+      "status": "readable PDF text; no media preview",
+      "locator": "PDF page indices 0,1,2,5,6,10,11,12"
+    },
+    {
+      "source": "N29-S2",
+      "url": "https://novuss-lnf.lv/wp-content/uploads/2026/11/2026_Latvijas_individuala_kausa_nolikums.pdf",
+      "status": "readable PDF text",
+      "locator": "PDF page index0, lines1–14"
+    },
+    {
+      "source": "N29-S4",
+      "url": "https://novuss-lnf.lv/vesture/",
+      "status": "readable",
+      "locator": "history paragraphs at extracted lines3–8"
+    },
+    {
+      "source": "N29-S6",
+      "url": "https://www.novuss-sport.org/novuss-en/",
+      "status": "tool internal retrieval error; not independently reconfirmed",
+      "locator": null
+    }
+  ],
+  "factChecks": [
+    {
+      "fact": "N29-F01",
+      "status": "supported_with_minor_locator_correction",
+      "evidence": "Eight-piece setup §1.2; normal singles result §12.3; exceptions §§12.4–12.5.",
+      "requiredCorrection": "Add §12.3 to producer locator; present locator omits the clause directly stating normal victory."
+    },
+    {
+      "fact": "N29-F02",
+      "status": "supported",
+      "evidence": "§§11.1,12.1,13.1 distinguish individual, paired and aggregate team competition; event regulation can specify another aggregation."
+    },
+    {
+      "fact": "N29-F03",
+      "status": "supported",
+      "evidence": "§16.1 supports majority-set conclusion, optional all-set play and possible even-set draw."
+    },
+    {
+      "fact": "N29-F04",
+      "status": "appropriately_unknown",
+      "evidence": "§3.1 leaves set count to regulations; §5.1.14 concerns shot delay. Neither establishes a universal match length."
+    },
+    {
+      "fact": "N29-F05",
+      "status": "supported",
+      "evidence": "§6.1.1 addresses unsuccessful own-piece pocketing; remaining §6 and §7 govern other faults and penalties."
+    },
+    {
+      "fact": "N29-F06",
+      "status": "supported_with_uncertainty_preserved",
+      "evidence": "Federation history explicitly qualifies origin accounts, dates surviving rules and its institutional formation. Producer avoids a precise global invention claim."
+    },
+    {
+      "fact": "N29-F07",
+      "status": "not_independently_reconfirmed",
+      "evidence": "English project page unavailable to review tool. Retain producer-observed provenance only; do not promote similarity to identity equivalence."
+    }
+  ],
+  "versionCheck": {
+    "status": "pass",
+    "approvalDate": "2024-03-09",
+    "effectiveDate": "2024-03-10",
+    "amendmentApprovalDate": "2025-03-09",
+    "amendedClauses": [
+      "2.8",
+      "7.1.9"
+    ],
+    "evidence": "PDF header index0 lines1–3",
+    "caution": "Header does not establish that no later edition exists. Source filename/upload folder is not the effective date."
+  },
+  "termsCheck": {
+    "status": "acceptable_working_glosses_only",
+    "languageSpecialistReviewed": false,
+    "evidence": "Equipment and role terms appear in the Latvian rules; concise English glosses remain explicitly provisional."
+  },
+  "eventCheck": {
+    "status": "pass_scheduled_observation_only",
+    "date": "2026-12-19",
+    "registrationDeadlineLocal": "09:30",
+    "startLocal": "10:00",
+    "venueRoom": "5th floor, room530",
+    "evidence": "N29-S2 PDF index0 lines11–14",
+    "utcStart": null,
+    "timezoneVerified": false,
+    "caution": "Do not replace start with registration cutoff or infer an end time. Scheduled evidence is not proof of future occurrence."
+  },
+  "heritageCheck": {
+    "status": "properly_held",
+    "reopened": false,
+    "inscriptionVerified": false,
+    "evidence": "Producer marks N29-S5 body_failed_search_excerpt_only and accepts no inscription claim."
+  },
+  "mediaCheck": {
+    "status": "properly_held",
+    "reference": "MEDIA26-01",
+    "visuallyVerified": false,
+    "assetReady": false,
+    "note": "No media inspected; existing attribution, license, ShareAlike and modification obligations remain asset-level requirements."
+  },
+  "watchCheck": {
+    "status": "unknown_not_researched",
+    "entitlementVerified": false,
+    "note": "Organizer filming clause is not a viewer access grant."
+  },
+  "offlineChecks": {
+    "factCount": 7,
+    "uniqueFactIds": true,
+    "sourceReferencesResolve": true,
+    "sourceUrlIdsPass": true,
+    "producerGatesClosed": true,
+    "sourceGatesClosed": true,
+    "canonicalIdsRemainNull": true,
+    "indexSnapshotSha256": "41afe1e48f53df33a5420133d965dc2a31c0b7b130873ea01a3f35e16794fbee",
+    "indexRows": 1514
+  },
+  "recommendation": "Research-only acceptance; N29-F01 locator correction resolved. Translation and independent F07 reconfirmation remain held. No public guide, production import or canonical creation approval.",
+  "gates": {
+    "productionApproved": false,
+    "importApproved": false,
+    "publicationApproved": false,
+    "canonicalCreationApproved": false,
+    "mediaApproved": false,
+    "watchApproved": false
+  },
+  "producerEdited": false,
+  "resolutionRecheck": {
+    "reviewedAt": "2026-12-17T11:33:47.863Z",
+    "producerSha256": "87d8135d798c616a69db88cbdaf277ed67856415b3de87083a41094f1dc41170",
+    "fact": "N29-F01",
+    "locator": "§§1.2,12.1,12.3–12.5; PDF indices1,10–11",
+    "status": "resolved",
+    "producerResolutionNote": "Independent review correction: N29-F01 now explicitly cites§12.3 for normal set victory, retaining§§12.4–12.5 exceptions; no factual scope or gate change.",
+    "scope": "Only requested locator correction and continuing gate closure verified; original review retained.",
+    "gatesStillClosed": true
+  }
+}

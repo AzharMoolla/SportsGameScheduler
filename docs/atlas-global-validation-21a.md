@@ -1,0 +1,9 @@
+# Independent21a review
+
+14URL normalizations/IDs/reuse flags pass against current1447URLindex; all14new tothat snapshot. Eight M49joins matchqueue. Every promotionflagfalse; sole Marathon2027observation remainsyearonly withnullvenue/eventcountry/canonicalID. Exactinputbytehashes savedinJSON.
+
+Fiveprimaryopens/onequery, no produceredits. OfficialChristmasIslandsearch freshly repeats2027datescoming; commercialoperatorfailedfreshretrieval, soGolfOpenpackagewindow remainsheld. Additionalsearch-onlyWA tourism monthrange andaggregator15Augustclaim are followupleads, notdateapproval. KEP2005andCasey2017institutionalpagesfreshlyretrievedbutboundedextracts didnotreachspecificsportparagraphs: storedhistoricalclaims remainproducerobservations, notfreshlycorroboratedfixtures.
+
+Bouvetprimarybodyconfirmsstrictactivityregulation, witha usefulnuance: landing/staybasicallydoesnotrequirepermission, whileaircraftlandings andspecifiedactivitiesneedpermission/restriction. Avoidblanketentrypermitclaims. Policycontextisnotno-sportproof.
+
+ATA/UMI/SGS/ATFsubarea gaps remainexplicit; facilities/informalhistoricalgames not2027competitions. Acceptidentityandconservativeholding decisions withinthese limitations. Zero completecountries orfullycorroboratedfuturecompetitions; no production/publication/importclearance.

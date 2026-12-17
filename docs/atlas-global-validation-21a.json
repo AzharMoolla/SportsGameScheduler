@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-17T11:05:08.347Z",
+  "scope": "Independent bounded review of21a; five primary opens and one search. No producer edits.",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "countryCoverageComplete": false,
+  "inputs": [
+    {
+      "file": "docs/atlas-global-expansion-21a.json",
+      "sha256": "6bdd25dd79328d3a2714d6fbbb5c7e86eb7bfac82e0402b2e275bea95b60e0a4"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "76c1440d9081236449561e50571c768e7ef5724ed2dbd2a139a9065421fcf198"
+    },
+    {
+      "file": "docs/data/atlas-global-expansion-queue.json",
+      "sha256": "333e99a5507c401142aadcaf1412fa6eff227b7dc167518f90db19e8af0d31f7"
+    }
+  ],
+  "offlineChecks": {
+    "leads": 14,
+    "distinctNormalizedUrls": 14,
+    "currentIndexUrlGroups": 1447,
+    "normalizedUrlsPass": 14,
+    "stagingSourceIdsPass": 14,
+    "newToCurrentIndexPass": 14,
+    "newToCurrentIndexCount": 14,
+    "m49JoinsPass": 8,
+    "promotionFlagsFalse": true,
+    "singleFutureObservationYearOnly": true,
+    "identityErrors": []
+  },
+  "primarySamples": [
+    {
+      "lead": "EXP21A-003",
+      "url": "https://www.christmas.net.au/whats-on",
+      "result": "Page readable but bounded open extraction stopped before marathon body. Targeted single search freshly reproduces official-site2027dates-coming excerpt. Preserve year precision; no exact day accepted."
+    },
+    {
+      "lead": "EXP21A-009",
+      "url": "https://www.christmasisland.net.au/",
+      "result": "Fresh open failed. Producer already holds GolfOpen commercial package date claim rather than competition record. Reviewer cannot freshly corroborate package detail."
+    },
+    {
+      "lead": "EXP21A-010",
+      "url": "https://www.bas.ac.uk/blogpost/king-edward-point-diary-february-2005/",
+      "result": "Institutional page fresh open confirms28February2005date and SouthGeorgia context; bounded extract did not reach sport paragraph. Historical-sport claim not independently upgraded. No future fixture."
+    },
+    {
+      "lead": "EXP21A-012",
+      "url": "https://www.antarctica.gov.au/news/stations/casey/2017/this-week-at-casey-30-june-2017/",
+      "result": "Institutional2017station page readable; bounded extract mostly navigation. Specific boot-toss/curling details not freshly reverified within cap. Producer restriction informal/historical/notIOC retained."
+    },
+    {
+      "lead": "EXP21A-005",
+      "url": "https://npolar.no/en/regulations-bouvetoya-nature-reserve/",
+      "result": "Fresh primary body confirms regulated reserve activity. Nuance: landing/stay basically does not require permission; aircraft landing and specified disturbing activities require permission/restriction. Do not simplify into blanket entry-permit requirement. Source does not prove no sport."
+    }
+  ],
+  "additionalSearchFindings": [
+    {
+      "url": "https://www.westernaustralia.com/en/event/christmas-island-marathon/5c4005e3bf21490a077f2551",
+      "mode": "search_only_unopened",
+      "claim": "Search excerpt gives1–31August2027. No upgrade from month listing to actual competition days."
+    },
+    {
+      "url": "https://rundais.org/explore/marathons-australia/",
+      "mode": "search_only_unopened",
+      "claim": "Aggregator search gives15August2027; not organizer-corroborated and conflicts with retained official dates-coming precision. Follow-up only."
+    }
+  ],
+  "scopeChecks": [
+    "ATA only Casey historical public community pilot, not allAntarctic stations/programmes.",
+    "SGS only SouthGeorgia KEP historicalpath; SouthSandwich remainsunsearched.",
+    "UMI only Midwayinstitutionalpath; Wake,Baker,Howland,Jarvis,Johnston,Kingman,Palmyra,Navassa remainunsurveyed.",
+    "ATF guide2019and namedKerguelen/Crozet facilities cannotcoverallsubdistricts or currentactivity.",
+    "CXR Marathon2027yearonlyhasnull eventCountry/venue/canonicalID; sourcecountrydoesnotforceeventcountry.",
+    "CCK undatedweekly activities not expanded into future recurringfixtures.",
+    "Reserve/permitpolicy implies accesscontext, not N/A status or absence ofsport."
+  ],
+  "findings": [
+    {
+      "severity": "clarification",
+      "lead": "EXP21A-005",
+      "note": "Retain nuanced Bouvetlanding vsaircraft permissions; producer broadstatement not an erroneous blanketlandingclaim as written."
+    },
+    {
+      "severity": "limitation",
+      "note": "Three substantivebodyparagraph claims were not independently reached in bounded fresh extracts. Accept stored discovery with producer claims, not fully reverified factual rows."
+    }
+  ],
+  "disposition": "Accept bounded staging/identity and conservative holding decisions only. Zero countries complete, zero fully corroborated futurecompetitions, no import/publication/production clearance. No substantive producer correction required; granularfreshQA limitations retained.",
+  "budget": {
+    "maxPrimaryOpens": 5,
+    "actualPrimaryOpens": 5,
+    "maxQueries": 1,
+    "actualQueries": 1,
+    "scriptedNetworkFetches": 0
+  }
+}

@@ -107,7 +107,7 @@ test('malformed/unread inputs fail explicitly; malformed observations are held a
   assert.deepEqual(project({leads:[null,{url:'ftp://a.test'},{}]}).issues.map(issue => issue.code).sort(),['invalid_source_url','missing_or_invalid_url','missing_or_invalid_url'])
   assert.equal(project({newProducerRows:[]}).issues[0].code,'unsupported_snapshot_shape')
   assert.throws(() => loadCompletedInputs([]),/explicit/)
-  assert.throws(() => loadCompletedInputs(['docs/atlas-global-expansion-19a.json']),/whitelist/)
+  assert.throws(() => loadCompletedInputs(['docs/atlas-global-expansion-unreviewed.json']),/whitelist/)
   assert.throws(() => loadCompletedInputs(['../docs/atlas-global-expansion-04a.json']),/whitelist/)
 })
 

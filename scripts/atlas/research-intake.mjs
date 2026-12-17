@@ -4,7 +4,7 @@ import {resolve} from 'node:path'
 import {normalizeUrl} from './reconcile-sources.mjs'
 
 // Deliberately no discovery/glob. Only explicitly reviewed completed snapshots.
-export const COMPLETED_INPUTS = Object.freeze([...['04a','04b','04c','05a','05b','05c','06a','06b','06c','07a','07b','07c','08a','08b','09a','09b','10a','10b','11c','12a','12b','13a','13b','14a','14b','15a','15b','16a','16b','17a','17b'].map(part => `docs/atlas-global-expansion-${part}.json`),'docs/atlas-country-bhutan-08c.json'])
+export const COMPLETED_INPUTS = Object.freeze([...['04a','04b','04c','05a','05b','05c','06a','06b','06c','07a','07b','07c','08a','08b','09a','09b','10a','10b','11c','12a','12b','13a','13b','14a','14b','15a','15b','16a','16b','17a','17b','18a','18b','19a','19b','20a','20b','21a','21b'].map(part => `docs/atlas-global-expansion-${part}.json`),'docs/atlas-country-bhutan-08c.json'])
 const collections = ['leads','sources','failed_destination_checks','held_or_failed_checks','held_checks','failedExploratoryAttempts','unopenedPathways','unopened_search_only','unopened_direct_links']
 const markers = {
   readable: ['rendered_primary','readable','readable_existing_source','pdf_text_inspected','primary_readable','primary_pdf_text_inspected'],
