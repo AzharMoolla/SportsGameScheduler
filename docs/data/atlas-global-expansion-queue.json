@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T11:12:28.667Z",
+  "updatedAt": "2026-12-17T11:56:09.134Z",
   "purpose": "Open-ended worldwide research expansion beyond starter Parts1–3. Country/area survey batches are child work, separate from the133 programme milestones and their350 points.",
   "geographyReference": "docs/data/atlas-global-geography-reference.json",
   "starterPackageBoundary": "Starting evidence only; neither original457URLgroups nor717sportlabels is a ceiling",
@@ -10,7 +10,7 @@
     "unsearchedAreas": 0,
     "sportingJurisdictionExtensions": 2,
     "completedRegionalDiscoveryReceipts": 39,
-    "deepCountryPilotsReviewedIncomplete": 1,
+    "deepCountryPilotsReviewedIncomplete": 3,
     "regionalDiscoveryBatchesInProgress": 0,
     "confidentlySurveyedAreas": 0
   },
@@ -3282,13 +3282,18 @@
       "effort": "Initial discovery survey estimate; split deeper sport/federation/event work when evidence warrants. Not measured active hours.",
       "seedEvidenceStatus": "Existing Parts1–3 may contain useful evidence; join review pending, not presumed empty or covered",
       "newExpansionReceipts": [
-        "docs/atlas-global-expansion-18b.json"
+        "docs/atlas-global-expansion-18b.json",
+        "docs/atlas-country-fiji-33.json"
       ],
       "searchLanguages": [],
       "sourcesInspected": 0,
       "confirmedFutureEventObservations": 0,
       "coverageConfidence": "partial_discovery_only_not_baseline_surveyed",
-      "unsearchedFamilyLenses": [
+      "unsearchedFamilyLenses": [],
+      "productionImportEligible": false,
+      "initialCountrySurveyStatus": "not_started",
+      "sourceSearchPasses": 0,
+      "unverifiedFamilyLenses": [
         "team_ball",
         "bat_club_field",
         "racket_paddle",
@@ -3311,9 +3316,198 @@
         "traditional_local",
         "other_emerging_unclassified"
       ],
-      "productionImportEligible": false,
-      "initialCountrySurveyStatus": "not_started",
-      "sourceSearchPasses": 0
+      "initialFamilySearchOutcomes": [
+        {
+          "family": "team_ball",
+          "status": "evidence_reviewed",
+          "gap": "Football fixture depth; netball competition types; rugby/basketball/hockey still directory or search only.",
+          "evidence": "docs/atlas-country-fiji-33.json",
+          "sourceIds": [
+            "FJ33-07",
+            "FJ33-15",
+            "FJ33-21",
+            "FJ33-28",
+            "FJ33-29"
+          ]
+        },
+        {
+          "family": "bat_club_field",
+          "status": "source_found",
+          "gap": "Cricket/baseball/softball directory only; individual federation calendars uninspected.",
+          "evidence": "docs/atlas-country-fiji-33.json",
+          "sourceIds": [
+            "FJ33-01"
+          ]
+        },
+        {
+          "family": "racket_paddle",
+          "status": "source_found",
+          "gap": "Badminton/tennis/squash/table-tennis branches not directly opened.",
+          "evidence": "docs/atlas-country-fiji-33.json",
+          "sourceIds": [
+            "FJ33-01"
+          ]
+        },
+        {
+          "family": "net_wall",
+          "status": "source_found",
+          "gap": "Volleyball directory only, no independent competition detail.",
+          "evidence": "docs/atlas-country-fiji-33.json",
+          "sourceIds": [
+            "FJ33-01"
+          ]
+        },
+        {
+          "family": "combat_grappling",
+          "status": "evidence_reviewed",
+          "gap": "Boxing club pathway reviewed; judo/karate/taekwondo only directory, traditional grappling rules unresolved.",
+          "evidence": "docs/atlas-country-fiji-33.json",
+          "sourceIds": [
+            "FJ33-24"
+          ]
+        },
+        {
+          "family": "strength_power",
+          "status": "evidence_reviewed",
+          "gap": "Weightlifting club pathway reviewed; powerlifting/bodybuilding direct calendars uninspected.",
+          "evidence": "docs/atlas-country-fiji-33.json",
+          "sourceIds": [
+            "FJ33-23"
+          ]
+        },
+        {
+          "family": "athletics_running_walking",
+          "status": "evidence_reviewed",
+          "gap": "Calendar reobserved, no heats/session clocks or walking-specific sweep.",
+          "evidence": "docs/atlas-country-fiji-33.json",
+          "sourceIds": [
+            "FJ33-08"
+          ]
+        },
+        {
+          "family": "endurance_multisport",
+          "status": "evidence_reviewed",
+          "gap": "Triathlon club and revival-intent profile; running-race search results not organizer-verified.",
+          "evidence": "docs/atlas-country-fiji-33.json",
+          "sourceIds": [
+            "FJ33-13"
+          ]
+        },
+        {
+          "family": "cycling",
+          "status": "evidence_reviewed",
+          "gap": "Committee description reviewed, directory-linked website failed; no2027dates.",
+          "evidence": "docs/atlas-country-fiji-33.json",
+          "sourceIds": [
+            "FJ33-17",
+            "FJ33-22"
+          ]
+        },
+        {
+          "family": "wheeled_skate",
+          "status": "searched_no_reliable_primary_result",
+          "gap": "Skateboarding term searched in bundled query; local organizer not retrieved.",
+          "evidence": "docs/atlas-country-fiji-33.json",
+          "sourceIds": []
+        },
+        {
+          "family": "ice_snow",
+          "status": "searched_no_reliable_primary_result",
+          "gap": "Ice/skating terms searched, no reliable Fiji organizer; no absence inference.",
+          "evidence": "docs/atlas-country-fiji-33.json",
+          "sourceIds": []
+        },
+        {
+          "family": "aquatic_watercraft",
+          "status": "evidence_reviewed",
+          "gap": "Va’a and aquatics branches; sailing directory only and rowing local calendar unresolved.",
+          "evidence": "docs/atlas-country-fiji-33.json",
+          "sourceIds": [
+            "FJ33-05",
+            "FJ33-06",
+            "FJ33-12",
+            "FJ33-14",
+            "FJ33-16"
+          ]
+        },
+        {
+          "family": "underwater",
+          "status": "searched_no_reliable_primary_result",
+          "gap": "Commercial recreational trip result is not competition/governing evidence; no local rules body inspected.",
+          "evidence": "docs/atlas-country-fiji-33.json",
+          "sourceIds": []
+        },
+        {
+          "family": "aerial",
+          "status": "searched_no_reliable_primary_result",
+          "gap": "Parachute/aerial bundled terms searched, no reliable sport organizer retrieved.",
+          "evidence": "docs/atlas-country-fiji-33.json",
+          "sourceIds": []
+        },
+        {
+          "family": "equestrian_animal",
+          "status": "searched_no_reliable_primary_result",
+          "gap": "Equestrian terms searched, no reliable competition organizer retrieved; gamefishing/animal disciplines not swept.",
+          "evidence": "docs/atlas-country-fiji-33.json",
+          "sourceIds": []
+        },
+        {
+          "family": "precision_target",
+          "status": "evidence_reviewed",
+          "gap": "Darts/snooker pathway reviewed; archery/shooting/golf directory only, no current fixtures.",
+          "evidence": "docs/atlas-country-fiji-33.json",
+          "sourceIds": [
+            "FJ33-10",
+            "FJ33-11"
+          ]
+        },
+        {
+          "family": "mind_tabletop",
+          "status": "evidence_reviewed",
+          "gap": "Chess body/current discovery calendar inspected; embed shell, other mind games untouched.",
+          "evidence": "docs/atlas-country-fiji-33.json",
+          "sourceIds": [
+            "FJ33-03",
+            "FJ33-26",
+            "FJ33-27"
+          ]
+        },
+        {
+          "family": "dance_movement",
+          "status": "evidence_reviewed",
+          "gap": "Gymnastics community pathway; dance/cultural performance competition identity unverified.",
+          "evidence": "docs/atlas-country-fiji-33.json",
+          "sourceIds": [
+            "FJ33-30"
+          ]
+        },
+        {
+          "family": "motor",
+          "status": "searched_no_reliable_primary_result",
+          "gap": "Motorsport/racing terms searched, no verified organizer or schedule.",
+          "evidence": "docs/atlas-country-fiji-33.json",
+          "sourceIds": []
+        },
+        {
+          "family": "traditional_local",
+          "status": "evidence_reviewed",
+          "gap": "Traditional-games documentation route and Bilibili reference; tiqa/ulutoa/veisaga rules/organizers remain unverified.",
+          "evidence": "docs/atlas-country-fiji-33.json",
+          "sourceIds": [
+            "FJ33-06",
+            "FJ33-09"
+          ]
+        },
+        {
+          "family": "other_emerging_unclassified",
+          "status": "searched_no_reliable_primary_result",
+          "gap": "Esports term searched without verified primary local league; kabaddi query mostly non-Fiji noise.",
+          "evidence": "docs/atlas-country-fiji-33.json",
+          "sourceIds": []
+        }
+      ],
+      "deepReviewEvidence": "docs/atlas-country-fiji-validation-33.json",
+      "deepCategoryScope": "21familyrows+8crosscutrows;not168cells"
     },
     {
       "batchId": "WORLD-246",
@@ -10556,13 +10750,18 @@
       "effort": "Initial discovery survey estimate; split deeper sport/federation/event work when evidence warrants. Not measured active hours.",
       "seedEvidenceStatus": "Existing Parts1–3 may contain useful evidence; join review pending, not presumed empty or covered",
       "newExpansionReceipts": [
-        "docs/atlas-global-expansion-21b.json"
+        "docs/atlas-global-expansion-21b.json",
+        "docs/atlas-country-guernsey-33.json"
       ],
       "searchLanguages": [],
       "sourcesInspected": 0,
       "confirmedFutureEventObservations": 0,
       "coverageConfidence": "partial_discovery_only_not_baseline_surveyed",
-      "unsearchedFamilyLenses": [
+      "unsearchedFamilyLenses": [],
+      "productionImportEligible": false,
+      "initialCountrySurveyStatus": "not_started",
+      "sourceSearchPasses": 0,
+      "unverifiedFamilyLenses": [
         "team_ball",
         "bat_club_field",
         "racket_paddle",
@@ -10585,9 +10784,192 @@
         "traditional_local",
         "other_emerging_unclassified"
       ],
-      "productionImportEligible": false,
-      "initialCountrySurveyStatus": "not_started",
-      "sourceSearchPasses": 0
+      "initialFamilySearchOutcomes": [
+        {
+          "family": "team_ball",
+          "status": "evidence_reviewed",
+          "gap": "At most named subdiscipline pathways, not whole family coverage",
+          "evidence": "docs/atlas-country-guernsey-33.json",
+          "sourceIds": [
+            "GG33-04"
+          ]
+        },
+        {
+          "family": "bat_club_field",
+          "status": "evidence_reviewed",
+          "gap": "At most named subdiscipline pathways, not whole family coverage",
+          "evidence": "docs/atlas-country-guernsey-33.json",
+          "sourceIds": [
+            "GG33-03",
+            "GG33-08",
+            "GG33-10"
+          ]
+        },
+        {
+          "family": "racket_paddle",
+          "status": "evidence_reviewed",
+          "gap": "At most named subdiscipline pathways, not whole family coverage",
+          "evidence": "docs/atlas-country-guernsey-33.json",
+          "sourceIds": [
+            "GG33-21",
+            "GG33-22"
+          ]
+        },
+        {
+          "family": "net_wall",
+          "status": "source_found",
+          "gap": "At most named subdiscipline pathways, not whole family coverage",
+          "evidence": "docs/atlas-country-guernsey-33.json",
+          "sourceIds": [
+            "GG33-24"
+          ]
+        },
+        {
+          "family": "combat_grappling",
+          "status": "evidence_reviewed",
+          "gap": "At most named subdiscipline pathways, not whole family coverage",
+          "evidence": "docs/atlas-country-guernsey-33.json",
+          "sourceIds": [
+            "GG33-27"
+          ]
+        },
+        {
+          "family": "strength_power",
+          "status": "searched_no_reliable_result",
+          "gap": "At most named subdiscipline pathways, not whole family coverage",
+          "evidence": "docs/atlas-country-guernsey-33.json",
+          "sourceIds": []
+        },
+        {
+          "family": "athletics_running_walking",
+          "status": "evidence_reviewed",
+          "gap": "At most named subdiscipline pathways, not whole family coverage",
+          "evidence": "docs/atlas-country-guernsey-33.json",
+          "sourceIds": [
+            "GG33-15",
+            "GG33-25"
+          ]
+        },
+        {
+          "family": "endurance_multisport",
+          "status": "evidence_reviewed",
+          "gap": "At most named subdiscipline pathways, not whole family coverage",
+          "evidence": "docs/atlas-country-guernsey-33.json",
+          "sourceIds": [
+            "GG33-16",
+            "GG33-30"
+          ]
+        },
+        {
+          "family": "cycling",
+          "status": "source_found",
+          "gap": "At most named subdiscipline pathways, not whole family coverage",
+          "evidence": "docs/atlas-country-guernsey-33.json",
+          "sourceIds": []
+        },
+        {
+          "family": "wheeled_skate",
+          "status": "searched_no_reliable_result",
+          "gap": "At most named subdiscipline pathways, not whole family coverage",
+          "evidence": "docs/atlas-country-guernsey-33.json",
+          "sourceIds": []
+        },
+        {
+          "family": "ice_snow",
+          "status": "searched_no_reliable_result",
+          "gap": "At most named subdiscipline pathways, not whole family coverage",
+          "evidence": "docs/atlas-country-guernsey-33.json",
+          "sourceIds": []
+        },
+        {
+          "family": "aquatic_watercraft",
+          "status": "evidence_reviewed",
+          "gap": "At most named subdiscipline pathways, not whole family coverage",
+          "evidence": "docs/atlas-country-guernsey-33.json",
+          "sourceIds": [
+            "GG33-14",
+            "GG33-18",
+            "GG33-28"
+          ]
+        },
+        {
+          "family": "underwater",
+          "status": "evidence_reviewed",
+          "gap": "At most named subdiscipline pathways, not whole family coverage",
+          "evidence": "docs/atlas-country-guernsey-33.json",
+          "sourceIds": [
+            "GG33-20"
+          ]
+        },
+        {
+          "family": "aerial",
+          "status": "searched_no_reliable_result",
+          "gap": "At most named subdiscipline pathways, not whole family coverage",
+          "evidence": "docs/atlas-country-guernsey-33.json",
+          "sourceIds": []
+        },
+        {
+          "family": "equestrian_animal",
+          "status": "searched_no_reliable_result",
+          "gap": "At most named subdiscipline pathways, not whole family coverage",
+          "evidence": "docs/atlas-country-guernsey-33.json",
+          "sourceIds": []
+        },
+        {
+          "family": "precision_target",
+          "status": "evidence_reviewed",
+          "gap": "At most named subdiscipline pathways, not whole family coverage",
+          "evidence": "docs/atlas-country-guernsey-33.json",
+          "sourceIds": [
+            "GG33-05",
+            "GG33-12",
+            "GG33-11"
+          ]
+        },
+        {
+          "family": "mind_tabletop",
+          "status": "evidence_reviewed",
+          "gap": "At most named subdiscipline pathways, not whole family coverage",
+          "evidence": "docs/atlas-country-guernsey-33.json",
+          "sourceIds": [
+            "GG33-13",
+            "GG33-19",
+            "GG33-26"
+          ]
+        },
+        {
+          "family": "dance_movement",
+          "status": "searched_no_reliable_result",
+          "gap": "At most named subdiscipline pathways, not whole family coverage",
+          "evidence": "docs/atlas-country-guernsey-33.json",
+          "sourceIds": []
+        },
+        {
+          "family": "motor",
+          "status": "evidence_reviewed",
+          "gap": "At most named subdiscipline pathways, not whole family coverage",
+          "evidence": "docs/atlas-country-guernsey-33.json",
+          "sourceIds": [
+            "GG33-11"
+          ]
+        },
+        {
+          "family": "traditional_local",
+          "status": "searched_no_reliable_result",
+          "gap": "At most named subdiscipline pathways, not whole family coverage",
+          "evidence": "docs/atlas-country-guernsey-33.json",
+          "sourceIds": []
+        },
+        {
+          "family": "other_emerging_unclassified",
+          "status": "searched_no_reliable_result",
+          "gap": "At most named subdiscipline pathways, not whole family coverage",
+          "evidence": "docs/atlas-country-guernsey-33.json",
+          "sourceIds": []
+        }
+      ],
+      "deepReviewEvidence": "docs/atlas-country-guernsey-validation-33.json",
+      "deepCategoryScope": "168explicitfamily/categorycells;146unsearched"
     },
     {
       "batchId": "WORLD-832",

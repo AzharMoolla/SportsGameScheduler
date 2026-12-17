@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T11:43:10.326Z",
+  "generatedAt": "2026-12-17T12:03:36.859Z",
   "scope": "Deterministic held research-lead projection; producer claims are not independently verified sources/events",
   "output": "docs/data/atlas-research-leads-v2.json",
-  "outputSha256": "f7e081990f5278d68c672d791a085b2a8bc6ab36c7da6b7f37ef1973eca47e6c",
+  "outputSha256": "18e646ed0133e06b6be108d02e97ffcbe4db9ece121be5ab817240340bb6fef5",
   "storage": {
     "lineEndings": "LF for owned Atlas JSON/modules via .gitattributes",
     "rawAndGitFilteredBytesMatch": true,
@@ -209,9 +209,19 @@
         "filteredGitBlobHash": "1b47124f7188e71415f48a3e71062eeccd86c2c2"
       },
       {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "rawGitBlobHash": "f6f0e756f22ff1803342033dd466caa53a545646",
+        "filteredGitBlobHash": "f6f0e756f22ff1803342033dd466caa53a545646"
+      },
+      {
+        "file": "docs/atlas-country-fiji-33.json",
+        "rawGitBlobHash": "00e9a7d368574ff995d5966678368e9884b3edfb",
+        "filteredGitBlobHash": "00e9a7d368574ff995d5966678368e9884b3edfb"
+      },
+      {
         "file": "scripts/atlas/research-intake.mjs",
-        "rawGitBlobHash": "d93cba68f9c5e58486e694e47383c4369c9fe933",
-        "filteredGitBlobHash": "d93cba68f9c5e58486e694e47383c4369c9fe933"
+        "rawGitBlobHash": "03d9d16d31a112e5ce9ea2401347fb5a71732162",
+        "filteredGitBlobHash": "03d9d16d31a112e5ce9ea2401347fb5a71732162"
       },
       {
         "file": "scripts/atlas/build-research-intake.mjs",
@@ -230,8 +240,8 @@
       },
       {
         "file": "docs/data/atlas-research-source-index.json",
-        "rawGitBlobHash": "e9e7d3c4d4aa037dcd6732721284be3662f930a3",
-        "filteredGitBlobHash": "e9e7d3c4d4aa037dcd6732721284be3662f930a3"
+        "rawGitBlobHash": "4474c30bd5b1f06fc251012a34136421eebf8d97",
+        "filteredGitBlobHash": "4474c30bd5b1f06fc251012a34136421eebf8d97"
       },
       {
         "file": "docs/data/atlas-sources-reconciled.json",
@@ -243,7 +253,7 @@
   "implementationFiles": [
     {
       "file": "scripts/atlas/research-intake.mjs",
-      "sha256": "55371c64ad3c61a3ee3992d82bcaa30b3b606be87b334caf62e3bc83b0f71e4f"
+      "sha256": "84f9e1c7d9a28294ae9a669c88670d7199c8c7fb2c59ba4a1139083ff2a097b2"
     },
     {
       "file": "scripts/atlas/build-research-intake.mjs",
@@ -261,29 +271,29 @@
   "identityInputs": [
     {
       "file": "docs/data/atlas-research-source-index.json",
-      "sha256": "ad3495cb641cad71fdeb4ff3c3c772f97eeb34e632aca54d4ded1bbfc044a37e"
+      "sha256": "ee1a517623c621594a7c7ba6ce15adc2a9f2b7047f58920181c3b245b8e41894"
     },
     {
       "file": "docs/data/atlas-sources-reconciled.json",
       "sha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a"
     }
   ],
-  "snapshotCount": 40,
+  "snapshotCount": 42,
   "counts": {
-    "observations": 793,
-    "urlGroups": 791,
-    "primaryLeadRows": 767,
+    "observations": 853,
+    "urlGroups": 848,
+    "primaryLeadRows": 827,
     "supplementalPathways": 26
   },
   "evidenceTiers": {
     "inspected": 163,
-    "partial": 144,
+    "partial": 148,
     "search_only": 50,
-    "failed": 165,
-    "readable": 238,
+    "readable": 277,
+    "unknown": 15,
+    "failed": 168,
     "unopened": 13,
-    "integrityheld": 19,
-    "unknown": 1
+    "integrityheld": 19
   },
   "rejectedRows": 3,
   "schemaValidation": true,

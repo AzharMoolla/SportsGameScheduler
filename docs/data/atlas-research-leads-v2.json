@@ -7,6 +7,14 @@
       "snapshotSHA256": "3cafc1566d107a89d8e3f7e521465c0c76f11d4fbc18b7659150b9f20aaf068e"
     },
     {
+      "file": "docs/atlas-country-fiji-33.json",
+      "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+    },
+    {
+      "file": "docs/atlas-country-guernsey-33.json",
+      "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+    },
+    {
       "file": "docs/atlas-global-expansion-04a.json",
       "snapshotSHA256": "272e3517f5df99ffbe4492c85da9de3565320534248816fcf19dbc05c2bd5bee"
     },
@@ -164,9 +172,9 @@
     }
   ],
   "counts": {
-    "observations": 793,
-    "urlGroups": 791,
-    "primaryLeadRows": 767,
+    "observations": 853,
+    "urlGroups": 848,
+    "primaryLeadRows": 827,
     "supplementalPathways": 26
   },
   "collectionCounts": [
@@ -175,6 +183,20 @@
       "pointer": "/leads",
       "recordType": "primary_lead",
       "projectedRows": 27,
+      "rejectedRows": 0
+    },
+    {
+      "file": "docs/atlas-country-fiji-33.json",
+      "pointer": "/sources",
+      "recordType": "primary_lead",
+      "projectedRows": 30,
+      "rejectedRows": 0
+    },
+    {
+      "file": "docs/atlas-country-guernsey-33.json",
+      "pointer": "/leads",
+      "recordType": "primary_lead",
+      "projectedRows": 30,
       "rejectedRows": 0
     },
     {
@@ -2283,6 +2305,4208 @@
       "permission": {
         "status": "unknown",
         "claims": [],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-5e7e03753af57200e1ca44ff",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-b337086a5c7d99323284",
+      "sourceUrl": "https://www.fasanoc.org.fj/nf",
+      "rawUrl": "https://www.fasanoc.org.fj/nf",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/0/stagingSourceId",
+          "value": "atlas-url-b337086a5c7d99323284"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/0",
+        "originalLeadId": "FJ33-01",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/0",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/sources/0/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/0/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/0/role",
+          "value": "national federation directory"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/0/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-192d47031ad89fce277435e6",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-fb5fb7817b21bface0ee",
+      "sourceUrl": "https://www.fijisportscouncil.com.fj/national-sports-organisations/",
+      "rawUrl": "https://www.fijisportscouncil.com.fj/national-sports-organisations/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/1/stagingSourceId",
+          "value": "atlas-url-fb5fb7817b21bface0ee"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/1",
+        "originalLeadId": "FJ33-02",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/1",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/1/status",
+            "value": "failed_open_search_excerpt_only"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/1/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/1/role",
+          "value": "venue agency association directory"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/1/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [
+        "unmapped_missing_or_conflicting_evidence"
+      ],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-41504dc360483d94d6c0d038",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-b15a34b0b8b94e0f31f9",
+      "sourceUrl": "https://www.fasanoc.org.fj/nf/billiards-snooker",
+      "rawUrl": "https://www.fasanoc.org.fj/nf/billiards-snooker",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/10/stagingSourceId",
+          "value": "atlas-url-b15a34b0b8b94e0f31f9"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/10",
+        "originalLeadId": "FJ33-11",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/10",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "partial",
+        "claims": [
+          {
+            "pointer": "/sources/10/status",
+            "value": "readable_sparse"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/10/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/10/role",
+          "value": "sport association profile"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/10/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-2b039b357ff9c9ebb0091abf",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-3ee5218d047ef026d629",
+      "sourceUrl": "https://www.fasanoc.org.fj/nf/outrigger-canoe-racing",
+      "rawUrl": "https://www.fasanoc.org.fj/nf/outrigger-canoe-racing",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/11/stagingSourceId",
+          "value": "atlas-url-3ee5218d047ef026d629"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/11",
+        "originalLeadId": "FJ33-12",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/11",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/sources/11/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/11/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/11/role",
+          "value": "sport association profile"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/11/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-25fcee9768c2fc0b1f39e092",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-d45102d6362463e485a8",
+      "sourceUrl": "https://www.fasanoc.org.fj/nf/triathlon",
+      "rawUrl": "https://www.fasanoc.org.fj/nf/triathlon",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/12/stagingSourceId",
+          "value": "atlas-url-d45102d6362463e485a8"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/12",
+        "originalLeadId": "FJ33-13",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/12",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/sources/12/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/12/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/12/role",
+          "value": "sport association profile"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/12/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-9c0e4ca26378f0367f83160c",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-f382cd5064e3c55cb4c0",
+      "sourceUrl": "https://www.fasanoc.org.fj/nf/swimming",
+      "rawUrl": "https://www.fasanoc.org.fj/nf/swimming",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/13/stagingSourceId",
+          "value": "atlas-url-f382cd5064e3c55cb4c0"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/13",
+        "originalLeadId": "FJ33-14",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/13",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/13/status",
+            "value": "readable_stale_mixed"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/13/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/13/role",
+          "value": "sport association profile"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/13/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [
+        "unmapped_missing_or_conflicting_evidence"
+      ],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-5894a1f88612a50f3a4e927e",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-e4c6a4cadc4ede99f74a",
+      "sourceUrl": "https://www.fijifootball.com.fj/competition-list/",
+      "rawUrl": "https://www.fijifootball.com.fj/competition-list/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/14/stagingSourceId",
+          "value": "atlas-url-e4c6a4cadc4ede99f74a"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/14",
+        "originalLeadId": "FJ33-15",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/14",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/sources/14/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/14/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/14/role",
+          "value": "shared regional competition directory"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/14/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-d59191abd3fb975fbaae9642",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-11f3e3d6bdef3b2cb91d",
+      "sourceUrl": "https://fijiaquatics.com/",
+      "rawUrl": "https://fijiaquatics.com/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/15/stagingSourceId",
+          "value": "atlas-url-11f3e3d6bdef3b2cb91d"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/15",
+        "originalLeadId": "FJ33-16",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/15",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/15/status",
+            "value": "readable_redirect"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/15/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/15/role",
+          "value": "aquatics federation"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/15/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [
+        "unmapped_missing_or_conflicting_evidence"
+      ],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-cf96258cb3266bb07b2618ba",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-1560397ac2ee84ab4b1e",
+      "sourceUrl": "https://www.fasanoc.org.fj/nf/cycling",
+      "rawUrl": "https://www.fasanoc.org.fj/nf/cycling",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/16/stagingSourceId",
+          "value": "atlas-url-1560397ac2ee84ab4b1e"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/16",
+        "originalLeadId": "FJ33-17",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/16",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/sources/16/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/16/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/16/role",
+          "value": "sport association profile"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/16/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-9c0f302a8d3a359dcf73aa9f",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-a3b5407b00a6e4ac985b",
+      "sourceUrl": "https://www.fasanoc.org.fj/nf/netball",
+      "rawUrl": "https://www.fasanoc.org.fj/nf/netball",
+      "originalSourceIds": [
+        "P2-OCE-017"
+      ],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/17/stagingSourceId",
+          "value": "atlas-url-a3b5407b00a6e4ac985b"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/17",
+        "originalLeadId": "FJ33-18",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/17",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/17/status",
+            "value": "readable_stale_mixed"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/17/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/17/role",
+          "value": "sport association profile"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/17/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [
+        "unmapped_missing_or_conflicting_evidence"
+      ],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-b4b147fa9e567df6280f5fdb",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-2aa1dcf2b90d4b67162e",
+      "sourceUrl": "https://www.fasanoc.org.fj/about/programme",
+      "rawUrl": "https://www.fasanoc.org.fj/about/programme",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/18/stagingSourceId",
+          "value": "atlas-url-2aa1dcf2b90d4b67162e"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/18",
+        "originalLeadId": "FJ33-19",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/18",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/18/status",
+            "value": "readable_stale_mixed"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/18/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/18/role",
+          "value": "committee programmes"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/18/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [
+        "unmapped_missing_or_conflicting_evidence"
+      ],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-efae6516a67ed925db68316a",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-019d03125eee91e0850c",
+      "sourceUrl": "https://www.fasanoc.org.fj/about/commissions",
+      "rawUrl": "https://www.fasanoc.org.fj/about/commissions",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/19/stagingSourceId",
+          "value": "atlas-url-019d03125eee91e0850c"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/19",
+        "originalLeadId": "FJ33-20",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/19",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/sources/19/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/19/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/19/role",
+          "value": "committee commissions"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/19/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-645de9976b1bad4b6299d26a",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-a5bfed2e8de9e8dccbfe",
+      "sourceUrl": "https://www.fijichessfederation.com/",
+      "rawUrl": "https://www.fijichessfederation.com/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/2/stagingSourceId",
+          "value": "atlas-url-a5bfed2e8de9e8dccbfe"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/2",
+        "originalLeadId": "FJ33-03",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/2",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/sources/2/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/2/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/2/role",
+          "value": "chess federation"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/2/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-61d89bfcfa15266687a5bf1f",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-9c439af3d4b94ffad471",
+      "sourceUrl": "https://www.netballfiji.org/",
+      "rawUrl": "https://www.netballfiji.org/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/20/stagingSourceId",
+          "value": "atlas-url-9c439af3d4b94ffad471"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/20",
+        "originalLeadId": "FJ33-21",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/20",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/20/status",
+            "value": "readable_redirect"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/20/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/20/role",
+          "value": "netball federation"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/20/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [
+        "unmapped_missing_or_conflicting_evidence"
+      ],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-360a44674af49860c53905dd",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-3e623cf078ff8635a0d8",
+      "sourceUrl": "https://fjcycling.com/",
+      "rawUrl": "https://fjcycling.com/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/21/stagingSourceId",
+          "value": "atlas-url-3e623cf078ff8635a0d8"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/21",
+        "originalLeadId": "FJ33-22",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/21",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "failed",
+        "claims": [
+          {
+            "pointer": "/sources/21/status",
+            "value": "failed_open"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/21/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/21/role",
+          "value": "directory-linked cycling site"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/21/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-e49b84707d7cd163857423c4",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-733397cfe11b38562f5c",
+      "sourceUrl": "https://www.fasanoc.org.fj/nf/weightlifting",
+      "rawUrl": "https://www.fasanoc.org.fj/nf/weightlifting",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/22/stagingSourceId",
+          "value": "atlas-url-733397cfe11b38562f5c"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/22",
+        "originalLeadId": "FJ33-23",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/22",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/sources/22/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/22/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/22/role",
+          "value": "sport association profile"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/22/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-3dae2744dab223d4a8e2b9f7",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-9cea432a034c3dc88d17",
+      "sourceUrl": "https://www.fasanoc.org.fj/nf/boxing",
+      "rawUrl": "https://www.fasanoc.org.fj/nf/boxing",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/23/stagingSourceId",
+          "value": "atlas-url-9cea432a034c3dc88d17"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/23",
+        "originalLeadId": "FJ33-24",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/23",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/sources/23/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/23/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/23/role",
+          "value": "sport association profile"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/23/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-2753fb8e3cdc9da3be75e095",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-138ddb5842793308982f",
+      "sourceUrl": "https://www.paralympic.org/npc/fiji",
+      "rawUrl": "https://www.paralympic.org/npc/fiji",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/24/stagingSourceId",
+          "value": "atlas-url-138ddb5842793308982f"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/24",
+        "originalLeadId": "FJ33-25",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/24",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/sources/24/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "international"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/24/publisherJurisdiction",
+          "value": "international"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/24/role",
+          "value": "international governing-body directory"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/24/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-5866f346611d4fb8f396c17c",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-043194c09d7e3b7f1713",
+      "sourceUrl": "https://www.fijichessfederation.com/events/",
+      "rawUrl": "https://www.fijichessfederation.com/events/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/25/stagingSourceId",
+          "value": "atlas-url-043194c09d7e3b7f1713"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/25",
+        "originalLeadId": "FJ33-26",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/25",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/25/status",
+            "value": "readable_iframe_only"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/25/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/25/role",
+          "value": "federation event landing page"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/25/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [
+        "unmapped_missing_or_conflicting_evidence"
+      ],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-b60f928a77ab9180307bf02a",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-a20e8b46c9223bcba276",
+      "sourceUrl": "https://calendar.google.com/calendar/embed?color=%23039be5&color=%230b8043&ctz=Pacific/Fiji&height=150&mode=AGENDA&showPrint=0&showTitle=0&src=ZW4uZmojaG9saWRheUBncm91cC52LmNhbGVuZGFyLmdvb2dsZS5jb20&src=bmFkaWNoZXNzMUBnbWFpbC5jb20&title=Upcoming+Fiji+Chess+Events&wkst=2",
+      "rawUrl": "https://calendar.google.com/calendar/embed?color=%23039be5&color=%230b8043&ctz=Pacific/Fiji&height=150&mode=AGENDA&showPrint=0&showTitle=0&src=ZW4uZmojaG9saWRheUBncm91cC52LmNhbGVuZGFyLmdvb2dsZS5jb20&src=bmFkaWNoZXNzMUBnbWFpbC5jb20&title=Upcoming+Fiji+Chess+Events&wkst=2",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/26/stagingSourceId",
+          "value": "atlas-url-a20e8b46c9223bcba276"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/26",
+        "originalLeadId": "FJ33-27",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/26",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/26/status",
+            "value": "zero_line_shell"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Google-hosted; federation-linked"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/26/publisherJurisdiction",
+          "value": "Google-hosted; federation-linked"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/26/role",
+          "value": "federation-linked calendar embed"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/26/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [
+        "unmapped_missing_or_conflicting_evidence"
+      ],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-249b67226fceaf98089275b1",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-59aebc90764d14436f64",
+      "sourceUrl": "https://www.netballfiji.org/domestic-tournaments/",
+      "rawUrl": "https://www.netballfiji.org/domestic-tournaments/",
+      "originalSourceIds": [
+        "P2-OCE-015"
+      ],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/27/stagingSourceId",
+          "value": "atlas-url-59aebc90764d14436f64"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/27",
+        "originalLeadId": "FJ33-28",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/27",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/27/status",
+            "value": "readable_year_unspecified"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/27/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/27/role",
+          "value": "federation tournament profiles"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/27/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [
+        "unmapped_missing_or_conflicting_evidence"
+      ],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-f8c110caad1a2e731939c661",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-381b9a546ac6d780023a",
+      "sourceUrl": "https://www.fijifootball.com.fj/competition-list/fiji-fa-womens-senior-league--2026-northern-zone--2731735869/",
+      "rawUrl": "https://www.fijifootball.com.fj/competition-list/fiji-fa-womens-senior-league--2026-northern-zone--2731735869/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/28/stagingSourceId",
+          "value": "atlas-url-381b9a546ac6d780023a"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/28",
+        "originalLeadId": "FJ33-29",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/28",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/28/status",
+            "value": "readable_past_placeholder_times"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/28/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/28/role",
+          "value": "women's regional competition schedule"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/28/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [
+        "unmapped_missing_or_conflicting_evidence"
+      ],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-bfbe65810be09b022d6812d9",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-56b14c1eb7d81d6b9f3d",
+      "sourceUrl": "https://www.fasanoc.org.fj/nf/gymnastics",
+      "rawUrl": "https://www.fasanoc.org.fj/nf/gymnastics",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/29/stagingSourceId",
+          "value": "atlas-url-56b14c1eb7d81d6b9f3d"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/29",
+        "originalLeadId": "FJ33-30",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/29",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/sources/29/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/29/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/29/role",
+          "value": "sport association profile"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/29/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-c02f106ba17898d5b8f2e5c8",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-018d63c298c8428b0896",
+      "sourceUrl": "https://www.fasanoc.org.fj/nf/paralympics",
+      "rawUrl": "https://www.fasanoc.org.fj/nf/paralympics",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/3/stagingSourceId",
+          "value": "atlas-url-018d63c298c8428b0896"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/3",
+        "originalLeadId": "FJ33-04",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/3",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/sources/3/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/3/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/3/role",
+          "value": "national committee profile"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/3/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-6dcbc206475f26433210e05e",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-6b9d4be716696bba4b29",
+      "sourceUrl": "https://fijiancup.com/va-a/",
+      "rawUrl": "https://fijiancup.com/va-a/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/4/stagingSourceId",
+          "value": "atlas-url-6b9d4be716696bba4b29"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/4",
+        "originalLeadId": "FJ33-05",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/4",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/4/status",
+            "value": "readable_redirect"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "New Zealand"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/4/publisherJurisdiction",
+          "value": "New Zealand"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/4/role",
+          "value": "commercial event organizer"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/4/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [
+        "unmapped_missing_or_conflicting_evidence"
+      ],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-1b9ff05d8f529dfc89dc57ab",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-15b8367f4dc4cc68197d",
+      "sourceUrl": "https://fijiancup.com/va-a/faqs/",
+      "rawUrl": "https://fijiancup.com/va-a/faqs/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/5/stagingSourceId",
+          "value": "atlas-url-15b8367f4dc4cc68197d"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/5",
+        "originalLeadId": "FJ33-06",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/5",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/5/status",
+            "value": "readable_redirect"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "New Zealand"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/5/publisherJurisdiction",
+          "value": "New Zealand"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/5/role",
+          "value": "commercial event organizer FAQ"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/5/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [
+        "unmapped_missing_or_conflicting_evidence"
+      ],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-467350cabc2e2be6e1b363dd",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-cf4509b8aa708a9a5a94",
+      "sourceUrl": "https://www.fijifootball.com.fj/competition-list/extra-senior-league-2027-vanua-levu-zone-2732577109/",
+      "rawUrl": "https://www.fijifootball.com.fj/competition-list/extra-senior-league-2027-vanua-levu-zone-2732577109/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/6/stagingSourceId",
+          "value": "atlas-url-cf4509b8aa708a9a5a94"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/6",
+        "originalLeadId": "FJ33-07",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/6",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/sources/6/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/6/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/6/role",
+          "value": "national football competition schedule"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/6/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-ee52c0ebeca14a90e11e9aff",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-65a4bcf0bd12e03d8930",
+      "sourceUrl": "https://athleticsfiji.com/competition-calendar/",
+      "rawUrl": "https://athleticsfiji.com/competition-calendar/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/7/stagingSourceId",
+          "value": "atlas-url-65a4bcf0bd12e03d8930"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/7",
+        "originalLeadId": "FJ33-08",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/7",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/7/status",
+            "value": "readable_reobservation"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/7/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/7/role",
+          "value": "athletics federation calendar"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/7/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [
+        "unmapped_missing_or_conflicting_evidence"
+      ],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-a25127ca1b1ed8e0f2df18d8",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-2ca7359818744dbb30e7",
+      "sourceUrl": "https://www.parliament.gov.fj/wp-content/uploads/2023/09/Ministry-of-Education-Heritage-and-Arts-Annual-Report-2019%E2%80%932020.pdf",
+      "rawUrl": "https://www.parliament.gov.fj/wp-content/uploads/2023/09/Ministry-of-Education-Heritage-and-Arts-Annual-Report-2019%E2%80%932020.pdf",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/8/stagingSourceId",
+          "value": "atlas-url-2ca7359818744dbb30e7"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/8",
+        "originalLeadId": "FJ33-09",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/8",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/8/status",
+            "value": "readable_pdf_text"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/8/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/8/role",
+          "value": "government historical programme report"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/8/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [
+        "unmapped_missing_or_conflicting_evidence"
+      ],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-88cf199374a3e38fac374896",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-96ff683327f654259ff0",
+      "sourceUrl": "https://www.fasanoc.org.fj/nf/darts",
+      "rawUrl": "https://www.fasanoc.org.fj/nf/darts",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/sources/9/stagingSourceId",
+          "value": "atlas-url-96ff683327f654259ff0"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/9",
+        "originalLeadId": "FJ33-10",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/9",
+        "snapshotSHA256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/sources/9/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [
+        "Fiji"
+      ],
+      "sourceJurisdictionClaims": [
+        {
+          "pointer": "/sources/9/publisherJurisdiction",
+          "value": "Fiji"
+        }
+      ],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/sources/9/role",
+          "value": "sport association profile"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/sources/9/permissions",
+            "value": "Unknown acquisition/redistribution/media rights; public access is not a license."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-13014d3c260f85d1e1a3b960",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-0532e0a18582a36350de",
+      "sourceUrl": "https://guernseysports.com/",
+      "rawUrl": "https://guernseysports.com/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/0/stagingSourceId",
+          "value": "atlas-url-0532e0a18582a36350de"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/0",
+        "originalLeadId": "GG33-01",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/0",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/0/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/0/role",
+          "value": "multisport commission hub"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/0/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-12781d9ae6d2f350fa5b2e4e",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-dcd6d50623a58e096900",
+      "sourceUrl": "https://governmenthouse.gg/the-role-of-the-lieutenant-governor-in-the-bailiwick-of-guernsey/",
+      "rawUrl": "https://governmenthouse.gg/the-role-of-the-lieutenant-governor-in-the-bailiwick-of-guernsey/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/1/stagingSourceId",
+          "value": "atlas-url-dcd6d50623a58e096900"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/1",
+        "originalLeadId": "GG33-02",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/1",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/1/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/1/role",
+          "value": "institutional jurisdiction context"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/1/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-48b923a4da42f48f87fcd28e",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-2e0ddc84988fabb0227b",
+      "sourceUrl": "https://www.visitalderney.com/explore/sports/",
+      "rawUrl": "https://www.visitalderney.com/explore/sports/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/10/stagingSourceId",
+          "value": "atlas-url-2e0ddc84988fabb0227b"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/10",
+        "originalLeadId": "GG33-11",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/10",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/10/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/10/role",
+          "value": "official tourism organizer directory"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/10/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-33a9cabdcbaf1919ff5f9cc9",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-abd123185ee0c0b6ce1a",
+      "sourceUrl": "https://guernseypetanque.co.uk/",
+      "rawUrl": "https://guernseypetanque.co.uk/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/11/stagingSourceId",
+          "value": "atlas-url-abd123185ee0c0b6ce1a"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/11",
+        "originalLeadId": "GG33-12",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/11",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/11/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/11/role",
+          "value": "local pétanque club"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/11/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-1e0639efb13bc69b8cbf987e",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-21386f76efa463633a88",
+      "sourceUrl": "https://guernseyeuchre.com/index_files/sheet001.htm",
+      "rawUrl": "https://guernseyeuchre.com/index_files/sheet001.htm",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/12/stagingSourceId",
+          "value": "atlas-url-21386f76efa463633a88"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/12",
+        "originalLeadId": "GG33-13",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/12",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/12/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/12/role",
+          "value": "local mind-game league"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/12/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-3994d343a8c5dc5271221498",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-e7e3a9380c906a76f816",
+      "sourceUrl": "https://www.guernseyrowingclub.org.gg/calendar",
+      "rawUrl": "https://www.guernseyrowingclub.org.gg/calendar",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/13/stagingSourceId",
+          "value": "atlas-url-e7e3a9380c906a76f816"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/13",
+        "originalLeadId": "GG33-14",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/13",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "partial",
+        "claims": [
+          {
+            "pointer": "/leads/13/status",
+            "value": "partial"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/13/role",
+          "value": "rowing organizer calendar"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/13/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-d412c2d6315781c49959dc9c",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-d439342acc487140d0bb",
+      "sourceUrl": "https://guernseyathletics.org.gg/",
+      "rawUrl": "https://guernseyathletics.org.gg/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/14/stagingSourceId",
+          "value": "atlas-url-d439342acc487140d0bb"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/14",
+        "originalLeadId": "GG33-15",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/14",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/14/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/14/role",
+          "value": "athletics organizer"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/14/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-123143c265e1ecad8a838b76",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-47a58bc18b30aea6dbf8",
+      "sourceUrl": "https://www.guernseytriathlon.com/events",
+      "rawUrl": "https://www.guernseytriathlon.com/events",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/15/stagingSourceId",
+          "value": "atlas-url-47a58bc18b30aea6dbf8"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/15",
+        "originalLeadId": "GG33-16",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/15",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/15/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/15/role",
+          "value": "multisport organizer calendar"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/15/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-f6c9fd631900181eea8d63e2",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-4a828c2cd1cbd978eef5",
+      "sourceUrl": "https://www.royal.uk/crown-dependencies?page=2",
+      "rawUrl": "https://www.royal.uk/crown-dependencies?page=2",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/16/stagingSourceId",
+          "value": "atlas-url-4a828c2cd1cbd978eef5"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/16",
+        "originalLeadId": "GG33-17",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/16",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/16/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/16/role",
+          "value": "institutional island context"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/16/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-335e10a081a8d7caf0681473",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-71908adf4f1fedf9ad7d",
+      "sourceUrl": "https://www.visitguernsey.com/experiences/island-hopping/herm",
+      "rawUrl": "https://www.visitguernsey.com/experiences/island-hopping/herm",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/17/stagingSourceId",
+          "value": "atlas-url-71908adf4f1fedf9ad7d"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/17",
+        "originalLeadId": "GG33-18",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/17",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/17/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/17/role",
+          "value": "official tourism recreation"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/17/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-6e2cc83ab76fca30d0232430",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-9bbee09e01c8653ad1cc",
+      "sourceUrl": "https://www.guernseyeuchre.com/rules.html",
+      "rawUrl": "https://www.guernseyeuchre.com/rules.html",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/18/stagingSourceId",
+          "value": "atlas-url-9bbee09e01c8653ad1cc"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/18",
+        "originalLeadId": "GG33-19",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/18",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/18/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/18/role",
+          "value": "local league rules"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/18/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-758366ec57306d2034dfeab4",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-81cda7d685a7649ca28f",
+      "sourceUrl": "https://www.bdsac.org.gg/",
+      "rawUrl": "https://www.bdsac.org.gg/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/19/stagingSourceId",
+          "value": "atlas-url-81cda7d685a7649ca28f"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/19",
+        "originalLeadId": "GG33-20",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/19",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/19/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/19/role",
+          "value": "local sub-aqua club"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/19/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-e92227c4440f0fa2fff533f6",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-bd384ad8d1f65b31997d",
+      "sourceUrl": "https://guernseycricket.com/",
+      "rawUrl": "https://guernseycricket.com/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/2/stagingSourceId",
+          "value": "atlas-url-bd384ad8d1f65b31997d"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/2",
+        "originalLeadId": "GG33-03",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/2",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/2/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/2/role",
+          "value": "sport governing-body hub"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/2/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-807f03d1d8c45175c057bde5",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-4fae7e7b2bb527a0723a",
+      "sourceUrl": "https://www.gtta.org.uk/",
+      "rawUrl": "https://www.gtta.org.uk/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/20/stagingSourceId",
+          "value": "atlas-url-4fae7e7b2bb527a0723a"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/20",
+        "originalLeadId": "GG33-21",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/20",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/20/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/20/role",
+          "value": "table tennis governing body"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/20/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-983491dbd567a54aba20ec7b",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-007f4499d50a273eb826",
+      "sourceUrl": "https://badminton.org.gg/",
+      "rawUrl": "https://badminton.org.gg/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/21/stagingSourceId",
+          "value": "atlas-url-007f4499d50a273eb826"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/21",
+        "originalLeadId": "GG33-22",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/21",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/21/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/21/role",
+          "value": "badminton governing body"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/21/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-be9edbd4752fcc7b7c564ce1",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-6c21371553785c46bdb7",
+      "sourceUrl": "https://guernseysports.com/media/2603/gsc-annual-review-2024-final.pdf",
+      "rawUrl": "https://guernseysports.com/media/2603/gsc-annual-review-2024-final.pdf",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/22/stagingSourceId",
+          "value": "atlas-url-6c21371553785c46bdb7"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/22",
+        "originalLeadId": "GG33-23",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/22",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "failed",
+        "claims": [
+          {
+            "pointer": "/leads/22/status",
+            "value": "failed"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/22/role",
+          "value": "historical annual review"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/22/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-4ff01dd58df629b4bb5f559e",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-bc262c5dab102d9fe3f0",
+      "sourceUrl": "https://guernseysports.com/media/2605/1187466-uk-youth-games-brochure-2025-final-for-publication.pdf",
+      "rawUrl": "https://guernseysports.com/media/2605/1187466-uk-youth-games-brochure-2025-final-for-publication.pdf",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/23/stagingSourceId",
+          "value": "atlas-url-bc262c5dab102d9fe3f0"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/23",
+        "originalLeadId": "GG33-24",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/23",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "failed",
+        "claims": [
+          {
+            "pointer": "/leads/23/status",
+            "value": "failed"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/23/role",
+          "value": "historical youth programme booklet"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/23/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-1ec70fa45215e1ad750b4782",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-3c1fbbb429ff5c8c5bbd",
+      "sourceUrl": "https://www.guernseymarathon.com/",
+      "rawUrl": "https://www.guernseymarathon.com/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/24/stagingSourceId",
+          "value": "atlas-url-3c1fbbb429ff5c8c5bbd"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/24",
+        "originalLeadId": "GG33-25",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/24",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/24/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/24/role",
+          "value": "race organizer"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/24/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-b955a6283fba3917de9531bc",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-e2bef31f3cc8cf2f49d6",
+      "sourceUrl": "https://www.europechess.org/federations/guernsey/",
+      "rawUrl": "https://www.europechess.org/federations/guernsey/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/25/stagingSourceId",
+          "value": "atlas-url-e2bef31f3cc8cf2f49d6"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/25",
+        "originalLeadId": "GG33-26",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/25",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/25/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/25/role",
+          "value": "international-body membership corroboration"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/25/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-cf3a889b91e506d70e77c5a0",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-1fc6b000d0af9c483864",
+      "sourceUrl": "https://www.alderney.life/vibrant-community",
+      "rawUrl": "https://www.alderney.life/vibrant-community",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/26/stagingSourceId",
+          "value": "atlas-url-1fc6b000d0af9c483864"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/26",
+        "originalLeadId": "GG33-27",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/26",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/26/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/26/role",
+          "value": "local community discovery directory, authority not independently established"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/26/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-677ead210a1921b2e5df5528",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-234df724082816f4a842",
+      "sourceUrl": "https://www.alderneysailingclub.com/",
+      "rawUrl": "https://www.alderneysailingclub.com/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/27/stagingSourceId",
+          "value": "atlas-url-234df724082816f4a842"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/27",
+        "originalLeadId": "GG33-28",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/27",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/27/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/27/role",
+          "value": "local sailing organizer"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/27/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-08d4118e6e8d9a304d92a822",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-18818ac4f2dd9f8ce2bf",
+      "sourceUrl": "https://guernseypetanque.co.uk/calendar/",
+      "rawUrl": "https://guernseypetanque.co.uk/calendar/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/28/stagingSourceId",
+          "value": "atlas-url-18818ac4f2dd9f8ce2bf"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/28",
+        "originalLeadId": "GG33-29",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/28",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "partial",
+        "claims": [
+          {
+            "pointer": "/leads/28/status",
+            "value": "partial"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/28/role",
+          "value": "club calendar"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/28/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-b492f77c1504395e7633cd60",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-0a6cb8a3907bbb7c4b10",
+      "sourceUrl": "https://www.guernseytriathlon.com/events-1/sark-triathlon-4",
+      "rawUrl": "https://www.guernseytriathlon.com/events-1/sark-triathlon-4",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/29/stagingSourceId",
+          "value": "atlas-url-0a6cb8a3907bbb7c4b10"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/29",
+        "originalLeadId": "GG33-30",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/29",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/29/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/29/role",
+          "value": "organizer future event"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/29/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-654bbab879cc7667f462bece",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-fc4a118aafaeff6d18b3",
+      "sourceUrl": "https://www.sarksportsclub.com/gallery",
+      "rawUrl": "https://www.sarksportsclub.com/gallery",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/3/stagingSourceId",
+          "value": "atlas-url-fc4a118aafaeff6d18b3"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/3",
+        "originalLeadId": "GG33-04",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/3",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/3/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/3/role",
+          "value": "local club multi-sport account"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/3/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-6a3bdafd3eed92e520735a4d",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-434b4ac28268125378c3",
+      "sourceUrl": "https://guernseysports.com/directory/disability-sports/guernsey-sports-association-for-the-disabled/",
+      "rawUrl": "https://guernseysports.com/directory/disability-sports/guernsey-sports-association-for-the-disabled/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/4/stagingSourceId",
+          "value": "atlas-url-434b4ac28268125378c3"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/4",
+        "originalLeadId": "GG33-05",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/4",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/4/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/4/role",
+          "value": "actual adaptive club listing"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/4/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-f3d9403fa1fb3da111d1dc19",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-c141651db041489a9a58",
+      "sourceUrl": "https://guernseysports.com/directory/",
+      "rawUrl": "https://guernseysports.com/directory/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/5/stagingSourceId",
+          "value": "atlas-url-c141651db041489a9a58"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/5",
+        "originalLeadId": "GG33-06",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/5",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "partial",
+        "claims": [
+          {
+            "pointer": "/leads/5/status",
+            "value": "partial"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/5/role",
+          "value": "directory shell"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/5/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-a707e86ce111ac292fefabd7",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-26fd89b60f330f94f4a6",
+      "sourceUrl": "https://guernseysports.com/programmes/disability-and-parasport/",
+      "rawUrl": "https://guernseysports.com/programmes/disability-and-parasport/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/6/stagingSourceId",
+          "value": "atlas-url-26fd89b60f330f94f4a6"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/6",
+        "originalLeadId": "GG33-07",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/6",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/6/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/6/role",
+          "value": "policy/terminology"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/6/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-70d2fc4c9b764c274b6ee126",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-3e732ddb00b7c8d9deca",
+      "sourceUrl": "https://guernseycricket.com/social-and-community-cricket/nations-cup/about-nations-cup/",
+      "rawUrl": "https://guernseycricket.com/social-and-community-cricket/nations-cup/about-nations-cup/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/7/stagingSourceId",
+          "value": "atlas-url-3e732ddb00b7c8d9deca"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/7",
+        "originalLeadId": "GG33-08",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/7",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/7/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/7/role",
+          "value": "organizer retrospective, diaspora/community"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/7/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-5d3e59bf977fd2578dadac1c",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-b1facc5bed39cac7d2a1",
+      "sourceUrl": "https://guernseycricket.com/social-and-community-cricket/other-recreational-and-community-cricket-opportunities/table-cricket/",
+      "rawUrl": "https://guernseycricket.com/social-and-community-cricket/other-recreational-and-community-cricket-opportunities/table-cricket/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/8/stagingSourceId",
+          "value": "atlas-url-b1facc5bed39cac7d2a1"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/8",
+        "originalLeadId": "GG33-09",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/8",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/8/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/8/role",
+          "value": "adaptive format development"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/8/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
+        "allowedUses": []
+      },
+      "issues": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "atlas-intake-542ce837f3bd628a58530fa8",
+      "recordType": "primary_lead",
+      "sourceId": "atlas-url-ad255366d9cb5c39b025",
+      "sourceUrl": "https://guernseycricket.com/social-and-community-cricket/other-recreational-and-community-cricket-opportunities/womens-social-softball-cricket/",
+      "rawUrl": "https://guernseycricket.com/social-and-community-cricket/other-recreational-and-community-cricket-opportunities/womens-social-softball-cricket/",
+      "originalSourceIds": [],
+      "producerSourceIdClaims": [
+        {
+          "pointer": "/leads/9/stagingSourceId",
+          "value": "atlas-url-ad255366d9cb5c39b025"
+        }
+      ],
+      "provenance": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/9",
+        "originalLeadId": "GG33-10",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "rawSnapshotRef": {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "pointer": "/leads/9",
+        "snapshotSHA256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+      },
+      "evidence": {
+        "tier": "readable",
+        "claims": [
+          {
+            "pointer": "/leads/9/status",
+            "value": "readable"
+          }
+        ],
+        "verificationStatus": "producer_claim_only"
+      },
+      "researchTargetAreas": [],
+      "researchTargetAreaClaims": [],
+      "sourceJurisdictionLabels": [],
+      "sourceJurisdictionClaims": [],
+      "eventLocationClaims": [],
+      "verifiedEventLocation": null,
+      "claimedRole": [
+        {
+          "pointer": "/leads/9/role",
+          "value": "women/girls proposed programme"
+        }
+      ],
+      "claimedPublisher": [],
+      "authority": {
+        "status": "unverified",
+        "claims": []
+      },
+      "permission": {
+        "status": "unknown",
+        "claims": [
+          {
+            "pointer": "/leads/9/rights",
+            "value": "Public text availability is not automated acquisition, redistribution, media or viewing clearance. No open license verified."
+          }
+        ],
         "allowedUses": []
       },
       "issues": [],

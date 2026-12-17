@@ -173,3 +173,20 @@ test('actual later rights claims remain visible without granting allowed uses',(
   }
   assert.equal(validateProjection(report),true,JSON.stringify(validateProjection.errors))
 });
+
+test('deep country publisher and permission claims never infer event location or permission',()=>{
+  const report=researchIntake({documents:[archived('docs/atlas-country-fiji-33.json')]})
+  assert.equal(report.counts.primaryLeadRows,30)
+  const publisher=report.observations.find(row=>row.sourceJurisdictionClaims.some(c=>c.pointer.endsWith('/publisherJurisdiction')))
+  assert.ok(publisher)
+  assert.deepEqual(publisher.eventLocationClaims,[])
+  assert.equal(publisher.verifiedEventLocation,null)
+  const rights=report.observations.filter(row=>row.permission.claims.some(c=>c.pointer.endsWith('/permissions')))
+  assert.equal(rights.length,30)
+  for(const row of rights){
+    assert.equal(row.permission.status,'unknown')
+    assert.deepEqual(row.permission.allowedUses,[])
+    assert.equal(row.importEligible,false)
+  }
+  assert.equal(validateProjection(report),true,JSON.stringify(validateProjection.errors))
+});
