@@ -58,7 +58,29 @@ if(process.argv[1]&&resolve(process.argv[1])===import.meta.filename){
       "docs/data/atlas-noc-html-fixture-01.json",
       "docs/atlas-global-expansion-06a.json",
       "docs/atlas-global-expansion-06b.json",
-      "docs/atlas-global-expansion-06c.json"
+      "docs/atlas-global-expansion-06c.json",
+      "docs/atlas-global-expansion-07a.json",
+      "docs/atlas-global-expansion-07b.json",
+      "docs/atlas-global-expansion-07c.json",
+      "docs/atlas-global-validation-07.json",
+      "docs/data/atlas-research-corrections.json",
+      "docs/atlas-global-expansion-08a.json",
+      "docs/atlas-global-expansion-08b.json",
+      "docs/atlas-global-expansion-09a.json",
+      "docs/atlas-global-expansion-09b.json",
+      "docs/atlas-country-bhutan-08c.json",
+      "docs/atlas-country-bhutan-validation-08c.json",
+      "docs/atlas-global-validation-08-09.json",
+      "docs/atlas-global-expansion-10a.json",
+      "docs/atlas-global-expansion-10b.json",
+      "docs/atlas-global-expansion-11c.json",
+      "docs/atlas-global-validation-10-11.json",
+      "docs/atlas-native-format-source-11.json",
+      "docs/atlas-global-expansion-12a.json",
+      "docs/atlas-global-expansion-12b.json",
+      "docs/atlas-global-validation-12.json",
+      "docs/atlas-licensed-calendar-yield-12.json",
+      "docs/atlas-licensed-calendar-yield-13.json"
   ]
   const docs=files.filter(file=>existsSync(resolve(root,file))).map(file=>({file,data:JSON.parse(readFileSync(resolve(root,file),'utf8'))}))
   const report=researchIndex(JSON.parse(readFileSync(resolve(root,'docs/data/atlas-sources-reconciled.json'),'utf8')),docs)

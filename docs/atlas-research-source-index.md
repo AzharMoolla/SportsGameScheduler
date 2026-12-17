@@ -2,7 +2,9 @@
 
 The original Phase1–3 source ledger remains immutable. New audience, policy, event, photo and guide evidence is indexed separately by scripts/atlas/build-research-index.mjs, producing [atlas-research-source-index.json](data/atlas-research-source-index.json). The index reuses the original deterministic source ID whenever a URL already exists and attaches file/JSON-pointer provenance rather than another source row.
 
-At this revision,457 original URL groups plus362 newly referenced URLs produce819 unique URL groups. The new links include photo file pages, license documents, policy pages, venue evidence, geographic discovery and audience references; **they are not362 new fixture feeds, leagues or approved connectors**. Forty original URL groups receive additional research references. Counts change as the approved input-file list grows.
+At this revision,457 original URL groups plus661 newly referenced URLs produce1118 unique URL groups. The new links include photo file pages, license documents, policy pages, venue evidence, geographic discovery and audience references; **they are not661 new fixture feeds, leagues or approved connectors**. Forty-five original URL groups receive additional research references. Counts change as the approved input-file list grows.
+
+Research proposal corrections are explicit overlays in [atlas-research-corrections.json](data/atlas-research-corrections.json). The first corrects a producer's raw-root-URL hash to the shared normalized URL identity; its original receipt is retained. Such errata never rewrite live canonical event/provider IDs or transfer permission between observations.
 
 Every index row remains productionEligible=false. Per-file image permissions do not authorize extracting a federation calendar. A license link is typed as a license reference; it is not a sporting event source. The index deliberately does not transfer rights, merge competition identities or fetch any URL.
 

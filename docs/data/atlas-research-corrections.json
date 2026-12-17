@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-17T08:51:05.596Z",
+  "scope": "Append-only research proposal errata; original producer receipts preserved. Not live source IDs or event mappings.",
+  "corrections": [
+    {
+      "id": "CORR-07B-011-SOURCEHASH",
+      "producerFile": "docs/atlas-global-expansion-07b.json",
+      "producerLeadId": "car07b-11",
+      "field": "sourceId",
+      "rawProducerClaim": "atlas-url-98912a1eae49d428f0fe",
+      "normalizedUrl": "http://www.netballbarbados.com/",
+      "resolvedStagingSourceId": "atlas-url-0fde7197837e2be10cb3",
+      "reason": "Producer hashed raw root URL without slash; shared normalizer/index identity requires normalized URL",
+      "evidence": "docs/atlas-global-validation-07.json",
+      "appliesTo": "Staging source proposal only; no canonical/provider/event identity change",
+      "productionImportEligible": false
+    }
+  ],
+  "freshnessAddendum": "See independent07QA Grenada observation; newer readable news does not rewrite producer retrieval history.",
+  "productionImportEligible": false
+}

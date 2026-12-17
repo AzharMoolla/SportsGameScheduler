@@ -4,7 +4,7 @@ Owner instruction: work consecutive batches for six hours, prevent duplicate dat
 
 - Started 17 December 2026 **07:05:38 UTC** (02:05:38 Toronto).
 - Hard stop **13:05:38 UTC** (08:05:38 Toronto) the same day. Do not extend the window without a new request.
-- Local continuation heartbeat: **620c6a73-8dd6-4cec-9734-9ae212afbfc8**, scheduled every 30 minutes through the stop time in this existing chat. This is continuation of research work, not a live data-ingestion cron. Never create a second heartbeat for this same run. Confirm/pause the existing automation at final closeout.
+- Local continuation heartbeat: **620c6a73-8dd6-4cec-9734-9ae212afbfc8**, now every10minutes through the stop time in this existing chat (updated09:40UTC to reduce idle gaps and include the final deadline check; same automation, no new job). This is continuation of research work, not a live data-ingestion cron. Never create a second heartbeat for this same run. Delete the existing automation at final closeout as instructed by the heartbeat controller.
 - Working checkout: **C:/Users/azhar/.codex/worktrees/silbo-athletics/World Cup Scheduler**. Real shared repo is Desktop/World Cup Scheduler; Documents/world cup scheduler is stale.
 
 ## Read first on continuation
@@ -78,3 +78,55 @@ Read docs/atlas-checkpoint-02.md for scoped accepted work. Ledger29verified/70po
 Active bounded agents: source_triage→07a SouthAsia/MiddleEast; open_calendar_sources→07b Caribbean; taxonomy→07c EastAfrica/Horn/IndianOcean. Read returned07 receipts and review/update queue before assigning08. Do not count unknown/failed/unopened pages as inspected or countries covered. Web batches now capped at two primary pages to prevent truncated-result evidence loss. Each region pass has15primarypageops/6queries, allnewdataheld. No images generated/downloaded/previewed.
 
 Design returned docs/atlas-dashboard-survey-receipt.md authorizing root to review/regenerate/commit its four files (dashboard-surveys helper, builder,template,generatedHTML). Root checked current44/248data at360/1320px. Preserve future concurrent files; inspect status before each commit. Countryqueue is required build input. Always regenerate after ledger/queue changes.
+
+## Saved checkpoint and next live workers —08:45UTC
+
+Branch pushed through84df74e1a93bf893afc575cd5af40cb6a8ee8774. DraftPR13 title now “Expand worldwide Atlas research and improve sport caption fallbacks”. CI50012632860 is running for this exact head; check it, do not quote earlier CI as proof. Code commits751ba72 and a6df35a are included. GitHub connector PR-edit API403 integration permission; existing authenticated gh CLI successfully updated metadata (not an approval rejection).
+
+All three07a/b/c receipts returned and are intentionally uncommitted/unindexed pending next review. Current committed countryqueue/index/dashboard snapshot stops at06:44M49area passes+Kosovo,819URLreferences,29verified/70points. Do not lose07files or mistake committed44areas for latest completed discovery work.
+
+Fresh active agents now /root/global08a (NorthAfrica/Nile), /root/global08b (remainingEast/SEAsia), /root/bhutan08c (deepBhutancountry21-family/crosscut pilot). Each has24primarypageops/10queries, no subagents, deadline13:05:38UTC and staged-only boundaries. Original source_triage/open_calendar_sources/taxonomy tasks07 are complete. Preserve partial08files until returned; then review, normalize IDs, updatequeue/index and regenerateDesign-owned dashboard using returned builder. Root’s latest full npm test328+73passed; lint/tscpassed; focusedtracking dashboard44/248data passed360/1320px.
+
+## Quiet heartbeat continuation —08:52UTC
+
+CI50012632860 SUCCEEDED for pushedhead84df74e; draftPRbody updated through authenticatedCLI. Working07review nowcomplete:40distinctleadURLs,39new,oneJOArecheck; one raw-root-URL hash proposal mismatch overlaid in docs/data/atlas-research-corrections.json (no producer snapshot or liveID rewrite).07freshness/accessvariations in independentQA retained. Working index869URLrefs (457+412),41original groupsreferenced; workingqueue60M49area passes+Kosovo,0baseline-surveyed. Dashboardregenerated; these updates are local until next deliberate gated push.
+
+08a/08bsourceparts andBhutandeep08c returned. global08a completed independent07QA. Currentactive workers /root/global08b independently reviews Bhutan08c and /root/intake_v2 implements typedoffline leadprojection/schema/tests without editingrootledger/index/queue. Inspectcollaborationstatus. Keep08files immutableuntilreview; allresearchgatesfalse. No recurringphotooutputs/generatedimages/spend/DBwrites. Rootmaycontinuewithbounded08review thennewglobalcountries;hardstop13:05:38UTC unchanged.
+
+## Next-turn handoff —2026-12-17T08:55:34.230Z
+
+Quiet heartbeat reviewed07a/b/c and rebuilt local queue/index/dashboard:60M49area discovery passes+Kosovo,869URLrefs(457+412),41originalgroupsreferenced. Rootmilestonesremain29verified/70points; no newpoints for URLcounts. Pushedhead84df74e CI50012632860passed; PRdescriptionnowlinksactualsuccess. Do notclaimlocal869stateispushed: remoteheadstillcontains819URLsnapshot and44areas.
+
+08a/08b anddeepBhutan08c allreturned. BhutanindependentQA retainedIN_PROGRESS:27correctURLIDs,21family+8crosscutmatrix pointersconsistent,but7of8reviewerpageopensfailedandonlyDegorlandingtitlefresh; no primarycricketdate/rulebodyupgrade. Do notmarkbaseline surveyed. KeepBhutanproducer/revieweraccessdifference asobservations, notfabricationjudgment.
+
+Newintakev2fourfilescomplete(eightfocusedtests,168primary+21supplemental=189projectionobservations,3missingURLrejections), notyetleadaccepted. Itnevercreatesnewprovider/permission/authority andallpromotionfalse. Separateprimaryrowsvsfailedsupplements. Freshchecker /root/intake_check reviewingcode/tests/schema, owns docs/atlas-research-intake-v2-review.md/json. Waitforreviewbeforedatasetgeneration or acceptance.
+
+Fresh /root/global09a researchesEuropeanmicro/smallerjurisdictions and /root/global09b CentralAmerica, each24pageops/10queries,own09filesonly. Theyremainactive. Existingglobal08a/global08b/Bhutan/intake_v2completed. Leaveuncommitted07/08/review/newintakefilesintact. Priorrootdatafilesandgenerateddashboarddirtyareownedongoingresearch, notDesignleftovers. Design mayseparatelycorrectemptybenchmarkcopy; inspectnewdiffs/ownershipbeforestaging.
+
+At next9:05heartbeat, readthisfile/listagents/status, accept/fixintakeQA, review08and09boundedreceipts, updateglobalqueue/sourceindexwithscopefultiers, thencontinuetonewregions/depth. Allnewdataremainsstaged, noDB/service/account/spend/outreach/posting/artwork. Hardstop13:05:38UTC remainsinforce; neverextend.
+
+## Quiet heartbeat wrap —2026-12-17T09:01:41.417Z
+
+07review and local869index/60area queue preserved.08a/08b/Bhutanprofile+independentreview allsavedbutnotintegratedintoqueue/indexyet.09aand09breturned:7Europeanareas24URLreceiptsand6CentralAmericanareas23URLsrespectively;reviewreceipts beforecounting. No currentcountrybaselinecomplete.
+
+Rootacceptedofflineintakev2afterindependentchecker. Oneboundarydefectfixed:positive rowmarkerscannotupgradefailed/held/unopenedcollections;rawclaimand evidence_collection_conflict retained. SchemaenumandmeaningfulnegativefixturesAjvvalidationfixedtoo.9focusedtests/syntax/schema/order/189archivedobservations pass. No pointsforfixesorURLcounts. Producerdocs updated, reviewerhistoryretained. No bigprojectiondatasetcreated.
+
+Allcurrentagentscompleted; nextheartbeatcanassignfreshboundedcountrybranches/deepQA. Rootremotehead84df74eCIgreen,workingchangesuncommittedpendingnextfullrequiredpushgates. Preserveall07/08/09/intake/reviewfiles. No paidservice/account/jobchanges, DBimports,outreach,posts,photosdownloaded/generated/previewed. Continueuntil13:05:38UTC; nextpulse9:05UTCshouldchooseindependent08/09review+coverageupdateandnewgaps.
+
+## Quiet continuation — 2026-12-17T09:50:31.707Z
+
+Root accepted C02 after independent13-test recheck and five repaired reproductions: bounded real filtered three-event ICS fixture plus synthetic revision tests only. Ledger now34 verified /84points,24in_progress,2blocked(C03,S06); initial4/8 means run delta30accepted objectives/76points. H02/H03/H04/H06 were accepted for selected standard Korfball first research scope; H05 remains incomplete. Never equate fixtures with competitive coverage or production approval.
+
+Local sourceindex997URLgroups,86M49discovery passes+Kosovo,0baseline-surveyed;10a/10b/11c returned but deliberately await independentreview before integration. /root/global12_review owns validation10-11 only(8primaryopens/3queries). /root/global12a owns7newWest/CentralAfrican areas; /root/global12b owns7newEuropean countries; each24opens/10queries and must inspect queue to avoid duplicates. All preserve false import/publicationgates. No recurring photos.
+
+Yield12 single256KiBJSONGET returnedHTTP206 truncatedprefix of serverdeclared409816bytes; zero parsed/retained eventobjects, no competitive yield or novelty. Rawprefix discarded; no retry. Saved honest heldreceipt, no objectivepoints. Later separatelybounded pass may fetch full~410KiB if sensible, but must validate licensedfact scope and primarycompetitiveexamples before claims.
+
+Latest required checks: lint+tsc passed; npmtest328app+96AtlasNodepassed. Earlier full desktop121passed/1skip/2transientfailures with both last-failed focused retriespassing. GeneratedQAimages restored fromHEAD after test so artworkunchanged. .gitattributes AtlasLF rule and canonicalizedJSON ensure saved hashes Git-reproducible. Current uncommitted code/research preserves intakev2, global07–11, validation and C02; remote remains84df74e with exactCI50012632860success. Do not describe newdata as pushed. Need reviewed integration, focused dashboard test, checkpoint03 + explicitownedstaging/push and exactnewheadCI.
+
+Hardstop13:05:38UTC unchanged; sameheartbeat now10mincadence. Atdeadline deleteautomation620c6a73-8dd6-4cec-9734-9ae212afbfc8 and measuredhandoff. InternalDesign coordination authorized, inspect concurrent edits beforecommit.
+
+## Review integration — 2026-12-17 09:57 UTC
+
+Independent10–11QA accepted normalization/identity of71URLs (69absent997baseline,2reuses), selecteddates supported, otherclaims producer-only. Root integrated20newM49 targets:106/248areas have discoverypasses,142unsearched,2separatesportingjurisdictions,0baseline-surveyed. Currentindex1078URLgroups(457original+621newreferences;43originalgroupsgainreferences), includesnativeformat sourcepolicy URLs. URLgroups are notfeeds/providers. Intakeprojection deliberately remains17reviewedsnapshots through09+Bhutan:315observations/313URLgroups; regeneratedreceipt/schema/reversedreplay and22Git-vsrawhashchecks pass with currentindex.
+
+Focused dashboard at360/1320 passes expected34verified/84points,106discoveryareas,0/248baseline, nooverflow/pageerrors. Returned12a/12b notyetintegrated; /root/global12_review independentlyreviews them now. Nativeformatworker separatelyauthorized one≤512KiBfullJSONprobe undernewyield13 (1feedGET+4officialchecksmaximum); yield12honestzero retained. Nootheractivewriters except thesetwo. Next useful step review12, integrateclaims conservatively, checkpoint03 explicitownedcommit/push (allrequiredgates already run withfocusedflakeretry); inspectDesign/newworkers beforestaging.
