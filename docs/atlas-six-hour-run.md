@@ -35,9 +35,9 @@ Design chat **01a27162-7b1c-7a23-b67f-7c52f9c14595** has uncommitted dashboard t
 
 Research subagents initially:
 
-- source_triage: source/permission/photo/event ledgers; current follow-up is independent dedup/source validation.
-- taxonomy: taxonomy/guide/hierarchy/viewing/geography; current follow-up is P09 CLI/alt text wiring.
-- audience_review: audience cohorts and offline validation; current follow-up is deterministic refresh planning.
+- source_triage: source/permission/photo/event/venue ledgers; latest follow-up verifies three ambiguous coordinate/official-source cases.
+- taxonomy: taxonomy/guide/hierarchy/viewing/geography, P09 captions and data-only random discovery. All returned work still needs lead acceptance as scoped.
+- audience_review: audience cohorts, independent intake checks, refresh planner and audience competition identity proposals.
 
 Read returned diffs. Agents do not mutate production, status ledger, dashboard or roadmap; root accepts/scorers.
 
@@ -58,6 +58,10 @@ Read returned diffs. Agents do not mutate production, status ledger, dashboard o
 Use node --test scripts/atlas/*.node-test.mjs for offline guards, plus named reproduction scripts. Source/market/taxonomy generators preserve IDs and validate counts. Status verified requires an evidence receipt and appropriate scope; a contract can close a definition objective, but cannot close a production integration objective. Leave incomplete global dataset objectives in progress despite small successful pilots.
 
 Before any push, AGENTS requires lint, tsc, vitest and desktop e2e once. Push only explicit owned commits; never git add . in the shared worktree. No production deploy is needed for research/docs. Rebase against new main commits only after inspecting concurrent design changes.
+
+First research checkpoint is on branch codex/atlas-research-2026-12-17 and draft PR13: https://github.com/AzharMoolla/SportsGameScheduler/pull/13 . It was rebased onto Design main57c29ef, resolving overlapping caption/CLI/graphic-alt changes while preserving league and verified esports labels. Local validation after integration:328 app tests plus28 then37 Atlas Node tests; lint/tsc passed. Desktop run119pass/1skip with4Vite-navigation/timing failures, all4passed on focused rerun. Hosted CI50003099761 is the authoritative final gate for that pushed checkpoint. Later local random/index/venue commits are not automatically on the PR until the next deliberate push.
+
+The root preserved and committed the Design Workshop's four dashboard files after review, without changing their styling. There are no longer pre-existing dirty dashboard files to stash or discard. Always inspect current status, since Design can continue elsewhere.
 
 Benchmark honestly: record elapsed wall time, source/tool calls and accepted facts/objectives. Active labour and billed tokens are not measured by wall time. Parallel agent throughput is not a per-person rate. Do not put untimed or zero-hour batches into active-hour dashboard metrics. Fixes to newly introduced prototype errors earn no extra points.
 

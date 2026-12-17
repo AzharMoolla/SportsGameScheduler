@@ -7,7 +7,7 @@ export function researchIndex(core,documents){
   const rows=new Map(core.sources.map(source=>[source.normalized_url,{sourceId:source.staging_source_id,url:source.normalized_url,originalSourceIds:source.observations.map(o=>o.original_source_id),newToOriginalRegistry:false,references:[],productionEligible:false}]))
   for(const {file,data} of documents){
     function visit(value,pointer){
-      if(typeof value==='string'&&/^https?:\/\//.test(value)){
+      if(typeof value==='string'&&/^https?:\/\/\S+$/.test(value)){
         const url=normalizeUrl(value)
         if(!rows.has(url))rows.set(url,{sourceId:'atlas-url-'+createHash('sha256').update(url).digest('hex').slice(0,20),url,originalSourceIds:[],newToOriginalRegistry:true,references:[],productionEligible:false})
         const role=/license|licence/i.test(pointer)?'license_reference':/filePageUrl/.test(pointer)?'media_file_reference':/terms|policy/i.test(pointer)?'policy_reference':'research_reference'
@@ -24,7 +24,7 @@ export function researchIndex(core,documents){
 }
 if(process.argv[1]&&resolve(process.argv[1])===import.meta.filename){
   const root=resolve(import.meta.dirname,'../..')
-  const files=['docs/atlas-korfball-research.json','docs/atlas-image-research-01.json','docs/atlas-image-research-02.json','docs/atlas-event-research-01.json','docs/atlas-audience-identity-join.json','docs/data/atlas-popularity.json','docs/data/atlas-audience-review.json','docs/data/atlas-audience-review-02.json','docs/data/atlas-source-permissions-01.json','docs/data/atlas-directory-yield-01.json','docs/atlas-venue-coordinates-01.json']
+  const files=['docs/atlas-korfball-research.json','docs/atlas-image-research-01.json','docs/atlas-image-research-02.json','docs/atlas-event-research-01.json','docs/atlas-audience-identity-join.json','docs/data/atlas-popularity.json','docs/data/atlas-audience-review.json','docs/data/atlas-audience-review-02.json','docs/data/atlas-source-permissions-01.json','docs/data/atlas-directory-yield-01.json','docs/data/atlas-venue-coordinates-01.json']
   const docs=files.filter(file=>existsSync(resolve(root,file))).map(file=>({file,data:JSON.parse(readFileSync(resolve(root,file),'utf8'))}))
   const report=researchIndex(JSON.parse(readFileSync(resolve(root,'docs/data/atlas-sources-reconciled.json'),'utf8')),docs)
   report.indexedFiles=docs.map(doc=>doc.file)
