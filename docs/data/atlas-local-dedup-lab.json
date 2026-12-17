@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-12-17T08:06:17.334Z",
+  "scope": "Synthetic isolated local PostgreSQL lab; NOT existing ingester validation",
+  "container_name": "atlas-dedup-lab-1797494777334-29932",
+  "image_id": "sha256:69bacad2d537e24ac7f3e54cf875c3f0c2e8a985a40db3f63d27ab777748cd67",
+  "production_connections": 0,
+  "checks": [
+    {
+      "label": "Repeated import retains canonical ID",
+      "passed": true,
+      "canonical_id": "00000000-0000-4000-8000-000000000001"
+    },
+    {
+      "label": "Six concurrent same-provider imports converge under unique constraints",
+      "passed": true,
+      "clients": [
+        {
+          "action": "staged",
+          "backend_pid": 134,
+          "canonical_id": "00000000-0000-4000-8000-000000000001",
+          "transaction_id": 746
+        },
+        {
+          "action": "staged",
+          "backend_pid": 164,
+          "canonical_id": "00000000-0000-4000-8000-000000000001",
+          "transaction_id": 747
+        },
+        {
+          "action": "staged",
+          "backend_pid": 168,
+          "canonical_id": "00000000-0000-4000-8000-000000000001",
+          "transaction_id": 751
+        },
+        {
+          "action": "staged",
+          "backend_pid": 167,
+          "canonical_id": "00000000-0000-4000-8000-000000000001",
+          "transaction_id": 750
+        },
+        {
+          "action": "staged",
+          "backend_pid": 166,
+          "canonical_id": "00000000-0000-4000-8000-000000000001",
+          "transaction_id": 749
+        },
+        {
+          "action": "staged",
+          "backend_pid": 165,
+          "canonical_id": "00000000-0000-4000-8000-000000000001",
+          "transaction_id": 748
+        }
+      ],
+      "counts": {
+        "events": 1,
+        "mappings": 1
+      }
+    },
+    {
+      "label": "Concurrent independent provider UIDs map to reviewed canonical identity",
+      "passed": true,
+      "clients": [
+        {
+          "action": "staged",
+          "backend_pid": 189,
+          "canonical_id": "00000000-0000-4000-8000-000000000001",
+          "transaction_id": 752
+        },
+        {
+          "action": "staged",
+          "backend_pid": 190,
+          "canonical_id": "00000000-0000-4000-8000-000000000001",
+          "transaction_id": 753
+        }
+      ],
+      "counts": {
+        "events": 1,
+        "mappings": 3
+      }
+    },
+    {
+      "label": "Reviewed reschedule changes date without creating event",
+      "passed": true,
+      "row": {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "date": "2027-01-05",
+        "state": "scheduled"
+      }
+    },
+    {
+      "label": "Cancellation preserves canonical ID and date",
+      "passed": true,
+      "row": {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "date": "2027-01-05",
+        "state": "cancelled"
+      }
+    },
+    {
+      "label": "Conflicting canonical mapping rolls back candidate event and preserves original",
+      "passed": true,
+      "exit_code": 3,
+      "error": "canonical_mapping_collision",
+      "counts": {
+        "events": 1,
+        "collision_event_exists": false,
+        "mapping_preserved": true
+      }
+    },
+    {
+      "label": "Missing/unreviewed identities and missing external UID hold without writes",
+      "passed": true,
+      "held": [
+        {
+          "action": "hold",
+          "reason": "missing_identity_or_external_uid"
+        },
+        {
+          "action": "hold",
+          "reason": "identity_not_reviewed"
+        },
+        {
+          "action": "hold",
+          "reason": "identity_not_reviewed"
+        },
+        {
+          "action": "hold",
+          "reason": "missing_identity_or_external_uid"
+        }
+      ],
+      "counts": {
+        "events": 1,
+        "mappings": 3
+      }
+    },
+    {
+      "label": "Reviewed doubleheader games and ruleset children remain distinct",
+      "passed": true,
+      "rows": [
+        {
+          "id": "00000000-0000-4000-8000-000000000004",
+          "key": "reviewed:doubleheader-game-1",
+          "parent_id": null,
+          "ruleset": "outdoor"
+        },
+        {
+          "id": "00000000-0000-4000-8000-000000000005",
+          "key": "reviewed:doubleheader-game-2",
+          "parent_id": null,
+          "ruleset": "outdoor"
+        },
+        {
+          "id": "00000000-0000-4000-8000-000000000007",
+          "key": "reviewed:edition-indoor-child",
+          "parent_id": "00000000-0000-4000-8000-000000000006",
+          "ruleset": "indoor"
+        },
+        {
+          "id": "00000000-0000-4000-8000-000000000008",
+          "key": "reviewed:edition-outdoor-child",
+          "parent_id": "00000000-0000-4000-8000-000000000006",
+          "ruleset": "outdoor"
+        },
+        {
+          "id": "00000000-0000-4000-8000-000000000006",
+          "key": "reviewed:edition-parent",
+          "parent_id": null,
+          "ruleset": "edition"
+        }
+      ]
+    }
+  ],
+  "cleanup": {
+    "attempted": true,
+    "confirmed": true,
+    "stop_exit_code": 0
+  },
+  "previous_attempts": [
+    {
+      "started_at": "2026-12-17T08:05:11.141Z",
+      "passed": false,
+      "checks": 1,
+      "failure": "Error: SQL failed: ERROR:  syntax error at or near \"$\"\nLINE 1: DO $ BEGIN PERFORM pg_sleep(0.2);\n           ^",
+      "cleanup": {
+        "attempted": true,
+        "confirmed": true,
+        "stop_exit_code": 0
+      }
+    }
+  ],
+  "image": {
+    "id": "sha256:69bacad2d537e24ac7f3e54cf875c3f0c2e8a985a40db3f63d27ab777748cd67",
+    "digests": [
+      "postgres@sha256:69bacad2d537e24ac7f3e54cf875c3f0c2e8a985a40db3f63d27ab777748cd67"
+    ],
+    "tags": [
+      "postgres:17-alpine"
+    ],
+    "created": "2026-12-08T01:21:51.579206933Z",
+    "postgres_version": "17.12"
+  },
+  "actual_container_config": {
+    "network": "none",
+    "port_bindings": {},
+    "mount_types": [],
+    "tmpfs": {
+      "/var/lib/postgresql/data": "rw,nosuid,size=128m",
+      "/var/run/postgresql": "rw,nosuid,size=8m"
+    },
+    "memory_bytes": 268435456,
+    "nano_cpus": 1000000000,
+    "pids_limit": 96,
+    "auto_remove": true
+  },
+  "isolation": {
+    "network": "none",
+    "published_ports": [],
+    "bind_mounts": [],
+    "pgdata": "tmpfs 128 MiB",
+    "memory": "256 MiB",
+    "cpus": 1,
+    "pids": 96,
+    "auto_remove": true,
+    "auth": "trust confined to network-disabled disposable container; Unix socket only"
+  },
+  "server_version": "17.12",
+  "final_counts": {
+    "events": 6,
+    "mappings": 8,
+    "reviewed_identities": 8
+  },
+  "passed": true,
+  "finished_at": "2026-12-17T08:06:45.440Z",
+  "limitations": [
+    "Synthetic schema/function only; not production ingester or existing constraint validation.",
+    "Reviewed keys preassigned by hand; no fuzzy identity discovery or automatic cross-provider matching.",
+    "No source priority, stale revision ordering, unknown timezone, real provider completeness or authorization model tested.",
+    "Concurrency is bounded local clients, not sustained load or global exactly-once delivery.",
+    "No live-calendar objective completed."
+  ]
+}

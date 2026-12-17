@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "batch": "46-independent-code-review",
+  "reviewedAt": "2026-12-17T12:22:44.412Z",
+  "scope": "Offline code/test and synthetic input review; no release, posting, playback or media",
+  "focusedTests": {
+    "command": "node node_modules/vitest/vitest.mjs run tests/unit/captionSportMarkers.test.ts -t \"^(?!actual rendered page)\"",
+    "passed": 12,
+    "skipped": 1,
+    "failed": 0,
+    "skipReason": "Optional graphics test skipped; no media generated"
+  },
+  "independentRepros": [
+    {
+      "name": "unknown_identity_plus_league",
+      "pass": true,
+      "evidence": "SCHEDULE DROP — Novuss · QA series"
+    },
+    {
+      "name": "all_announcement_source_fields_sanitized",
+      "pass": true,
+      "evidence": "CORRECTION · UPDATED — Novuss · LEFT RIGHT\nLEFT RIGHT: 2 upcoming fixtures added\nChange: LEFT RIGHT\nSun, Feb 3 · Start time TBD\nVenue: LEFT RIGHT\nHighlights:\n• LEFT RIGHT (Sun, Feb 3)\nSee your local start time, regional where-to-watch links, and one-tap calendar export on Silbo Sports:\nhttps://silbosports.com/events/QA46-SYNTHETIC?utm_source=threads&utm_medium=social_bot&utm_campaign=correction"
+    },
+    {
+      "name": "roundup_window_and_source_fields_sanitized",
+      "pass": true,
+      "evidence": "NEXT 24 HOURS IN SPORTS · LEFT RIGHT. Novuss · LEFT RIGHT · LEFT RIGHT. Multi-sport schedule poster by Silbo Sports."
+    },
+    {
+      "name": "civil_date_helpers",
+      "pass": true,
+      "evidence": [
+        "Sun, Feb 3",
+        "Sun, Feb 3 · Start time TBD"
+      ]
+    },
+    {
+      "name": "bare_date_no_fabricated_clocks",
+      "pass": true,
+      "evidence": {
+        "announcement": "Novuss. SCHEDULE DROP — Novuss · QA series: QA programme. Sun, Feb 3 · Start time TBD. Schedule card from Silbo Sports.",
+        "roundup": "NEXT 24 HOURS IN SPORTS · QA window\n• [Novuss · QA series] QA programme — Sun, Feb 3 · Time TBD\nBuild your free local-time schedule. Silbo Fan adds managed reminders and live calendar sync:\nhttps://silbosports.com/explore?utm_source=social&utm_medium=social_bot&utm_campaign=daily_roundup"
+      }
+    },
+    {
+      "name": "first_eight_caption_alt_rows_and_immutability",
+      "pass": true,
+      "evidence": "NEXT 24 HOURS IN SPORTS · QA window. Novuss · QA series · UNIQUEQA0; Novuss · QA series · UNIQUEQA1; Novuss · QA series · UNIQUEQA2; Novuss · QA series · UNIQUEQA3; Novuss · QA series · UNIQUEQA4; Novuss · QA series · UNIQUEQA5; Novuss · QA series · UNIQUEQA6; Novuss · QA series · UNIQUEQA7. Multi-sport schedule poster by Silbo Sports."
+    },
+    {
+      "name": "internal_unicode_budgets_and_links",
+      "pass": true,
+      "evidence": {
+        "x": 290,
+        "bluesky": 296,
+        "threads": 493,
+        "mastodon": 494,
+        "instagram": 1998,
+        "altText": 899
+      }
+    },
+    {
+      "name": "familiar_header_presentation",
+      "pass": true,
+      "evidence": "SCHEDULE DROP — QA series"
+    },
+    {
+      "name": "missing_date_uncertainty",
+      "pass": true,
+      "evidence": "Novuss. SCHEDULE DROP — Novuss · QA series: QA programme. Date & start time TBD. Schedule card from Silbo Sports."
+    }
+  ],
+  "productionApproved": false,
+  "publicationApproved": false,
+  "socialActivationApproved": false,
+  "p09CompletionClaimed": false,
+  "networkOperations": 0,
+  "mediaOperations": 0,
+  "producerEdited": false,
+  "inputs": [
+    {
+      "file": "scripts/media-bot/captions.mjs",
+      "sha256": "b6ae5235bae96d50510157762e18724c1b61e12356bc6017c7139ed1f42ad6a0"
+    },
+    {
+      "file": "scripts/media-bot/sport-markers.mjs",
+      "sha256": "9372c504b9eff2d01826d79cfd75be4a346791ae17e7e322691ceebf6b6164af"
+    },
+    {
+      "file": "tests/unit/captionSportMarkers.test.ts",
+      "sha256": "390be1780ed378cd0acbb84626eaaa86d77805e099dbbcce8d68e66bcea8d601"
+    },
+    {
+      "file": "docs/atlas-caption-research-44.json",
+      "sha256": "3926f85217d5f5dc84d32db716107d2630a9cd53107c6b639ef54bfbe5400629"
+    },
+    {
+      "file": "docs/atlas-caption-fix-46.json",
+      "sha256": "6c8a430b30628755ec07214fdaedd89418df61a57a9d1ada77ebe3c231787a82"
+    },
+    {
+      "file": "scripts/media-bot/roundups.mjs",
+      "sha256": "566a126e8a06af4d815b544a57ee7e1d39cbf00031380a4acac72ccc872f910b"
+    },
+    {
+      "file": "scripts/media-bot/cli.mjs",
+      "sha256": "091d44707123489619d9ed22a2472d04b2d23929dd380361ae94b17e5771a9e1"
+    },
+    {
+      "file": "scripts/media-bot/graphics.mjs",
+      "sha256": "cdcfd1d700efcdffa7aeac3ed56265e48163c4c44452245141530f1b6c810135"
+    },
+    {
+      "file": "scripts/media-bot/buffer-client.mjs",
+      "sha256": "134a3ecb1fa5a01cc82b809e2300a59d06c5aa8bd8a159f751cdecf2f328ec9b"
+    },
+    {
+      "file": "design/social-templates/render.mjs",
+      "sha256": "0f31eac717003a1703057f7acbbd3944591dc32bd51538cd93aca2e7ecb7db53"
+    }
+  ],
+  "producerFileHashesMatch": true,
+  "baselineHashMatches": true,
+  "findings": [
+    {
+      "id": "CAP46-QA01",
+      "severity": "scope-limitation",
+      "status": "resolved_with_explicit_preview_contract",
+      "claim": "The ninth roundup row is not universally hidden by the renderer.",
+      "evidence": [
+        {
+          "file": "scripts/media-bot/roundups.mjs",
+          "locator": "PERIOD_CONFIG.monthly.maxItems=10; selectRoundupEvents returns selected list"
+        },
+        {
+          "file": "scripts/media-bot/cli.mjs",
+          "locator": "312–319: same selected list enters captions and renderRoundupCard; roundupRows not applied"
+        },
+        {
+          "file": "scripts/media-bot/captions.mjs",
+          "locator": "275,286: captions and summary alt slice first8"
+        },
+        {
+          "file": "scripts/media-bot/graphics.mjs",
+          "locator": "24–33,56+: all mapped rows paginate; page-specific alt covers actual page rows"
+        },
+        {
+          "file": "scripts/media-bot/buffer-client.mjs",
+          "locator": "144–153: images supply page-specific altText to Buffer"
+        }
+      ],
+      "decision": "Nine-input pure test proves caption slicing, not actual poster equivalence. Monthly 9–10 visible fixtures may exceed caption summary. Buffer page alt is separately populated; missing Buffer image alt is not established. No graphics execution performed.",
+      "originalStatus": "remaining",
+      "resolution": "Summary alt now considers all selected rows and prefixes selected count, bounded900; caption body remains first8 preview. Long summary alt may truncate; per-page graphics alt remains separate and unchanged."
+    }
+  ],
+  "acceptance": {
+    "boundedIdentityControlsDateAndInternalBudgetFixes": "accepted offline",
+    "exactPosterSummaryEquivalence": "Resolved as explicit8-row caption preview plus all-selected bounded summary alt; per-page alt remains authoritative for page content",
+    "release": "not approved",
+    "p09": "in_progress"
+  },
+  "limitations": [
+    "Focused graphics test skipped; no pixels rendered or visually inspected.",
+    "Code-point internal budget measurements are not external platform maxima.",
+    "X evidence count290 is raw code points; weighted link-aware check passed separately.",
+    "No end-to-end publisher/API/platform acceptance performed.",
+    "Existing first8 summary behavior is not a newly established regression; no code changed by reviewer."
+  ],
+  "completedAt": "2026-12-17T12:24:58.435Z",
+  "recheck": {
+    "completedAt": "2026-12-17T12:28:42.960Z",
+    "focusedTests": {
+      "passed": 12,
+      "skipped": 1,
+      "failed": 0,
+      "durationMs": 459
+    },
+    "independentRepros": [
+      {
+        "name": "unknown_identity_plus_league",
+        "pass": true,
+        "evidence": "SCHEDULE DROP — Novuss · QA series"
+      },
+      {
+        "name": "all_announcement_source_fields_sanitized",
+        "pass": true,
+        "evidence": "CORRECTION · UPDATED — Novuss · LEFT RIGHT\nLEFT RIGHT: 2 upcoming fixtures added\nChange: LEFT RIGHT\nSun, Feb 3 · Start time TBD\nVenue: LEFT RIGHT\nHighlights:\n• LEFT RIGHT (Sun, Feb 3)\nSee your local start time, regional where-to-watch links, and one-tap calendar export on Silbo Sports:\nhttps://silbosports.com/events/QA46-SYNTHETIC?utm_source=threads&utm_medium=social_bot&utm_campaign=correction"
+      },
+      {
+        "name": "roundup_window_and_source_fields_sanitized",
+        "pass": true,
+        "evidence": "NEXT 24 HOURS IN SPORTS · LEFT RIGHT. 1 selected events. Novuss · LEFT RIGHT · LEFT RIGHT. Multi-sport schedule poster by Silbo Sports."
+      },
+      {
+        "name": "civil_date_helpers",
+        "pass": true,
+        "evidence": "Civil day retained; invalid date and clock TBD"
+      },
+      {
+        "name": "bare_date_no_fabricated_clocks",
+        "pass": true,
+        "evidence": "Novuss. SCHEDULE DROP — Novuss · QA series: QA programme. Sun, Feb 3 · Start time TBD. Schedule card from Silbo Sports."
+      },
+      {
+        "name": "first_eight_body_preview_and_immutability",
+        "pass": true,
+        "evidence": "MONTHLY MAJOR SCHEDULE · QA window. 9 selected events. Novuss · QA series · UNIQUEQA0; Novuss · QA series · UNIQUEQA1; Novuss · QA series · UNIQUEQA2; Novuss · QA series · UNIQUEQA3; Novuss · QA series · UNIQUEQA4; Novuss · QA series · UNIQUEQA5; Novuss · QA series · UNIQUEQA6; Novuss · QA series · UNIQUEQA7; Novuss · QA series · UNIQUEQA8. Multi-sport schedule poster by Silbo Sports."
+      },
+      {
+        "name": "internal_unicode_budgets_and_links",
+        "pass": true,
+        "evidence": {
+          "xWeighted": 267,
+          "instagram": 1998,
+          "alt": 899
+        }
+      },
+      {
+        "name": "familiar_header_presentation",
+        "pass": true,
+        "evidence": "SCHEDULE DROP — QA series"
+      },
+      {
+        "name": "missing_date_uncertainty",
+        "pass": true,
+        "evidence": "Novuss. SCHEDULE DROP — Novuss · QA series: QA programme. Date & start time TBD. Schedule card from Silbo Sports."
+      },
+      {
+        "name": "monthly_ten_selected_summary_scope",
+        "pass": true,
+        "evidence": "MONTHLY MAJOR SCHEDULE · QA window. 10 selected events. Novuss · QA series · Selected 1; Novuss · QA series · Selected 2; Novuss · QA series · Selected 3; Novuss · QA series · Selected 4; Novuss · QA series · Selected 5; Novuss · QA series · Selected 6; Novuss · QA series · Selected 7; Novuss · QA series · Selected 8; Novuss · QA series · Selected 9; Novuss · QA series · Selected 10. Multi-sport schedule poster by Silbo Sports."
+      }
+    ],
+    "inputs": [
+      {
+        "file": "scripts/media-bot/captions.mjs",
+        "sha256": "dd20a89ab58d1f644606f602b36e2dbd19851abba10f24726c65e578877da711"
+      },
+      {
+        "file": "scripts/media-bot/sport-markers.mjs",
+        "sha256": "9372c504b9eff2d01826d79cfd75be4a346791ae17e7e322691ceebf6b6164af"
+      },
+      {
+        "file": "tests/unit/captionSportMarkers.test.ts",
+        "sha256": "a247f3a6915a9fb449321be1b03f8c3050061939a9216400bd4ebd1fd8b2002b"
+      },
+      {
+        "file": "docs/atlas-caption-research-44.json",
+        "sha256": "3926f85217d5f5dc84d32db716107d2630a9cd53107c6b639ef54bfbe5400629"
+      },
+      {
+        "file": "docs/atlas-caption-fix-46.json",
+        "sha256": "bdb8a8f39f4ac68d91ac60690e3080439cd16209bbf1c45c2d2fc32b7a28db98"
+      },
+      {
+        "file": "scripts/media-bot/roundups.mjs",
+        "sha256": "566a126e8a06af4d815b544a57ee7e1d39cbf00031380a4acac72ccc872f910b"
+      },
+      {
+        "file": "scripts/media-bot/cli.mjs",
+        "sha256": "091d44707123489619d9ed22a2472d04b2d23929dd380361ae94b17e5771a9e1"
+      },
+      {
+        "file": "scripts/media-bot/graphics.mjs",
+        "sha256": "cdcfd1d700efcdffa7aeac3ed56265e48163c4c44452245141530f1b6c810135"
+      },
+      {
+        "file": "scripts/media-bot/buffer-client.mjs",
+        "sha256": "134a3ecb1fa5a01cc82b809e2300a59d06c5aa8bd8a159f751cdecf2f328ec9b"
+      },
+      {
+        "file": "design/social-templates/render.mjs",
+        "sha256": "0f31eac717003a1703057f7acbbd3944591dc32bd51538cd93aca2e7ecb7db53"
+      }
+    ],
+    "producerHashesMatch": true,
+    "baselineHashMatches": true,
+    "originalFindingRetained": true,
+    "graphicsRendered": false,
+    "codeEdited": false
+  }
+}

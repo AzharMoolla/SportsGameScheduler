@@ -1,0 +1,1211 @@
+{
+  "schemaVersion": 1,
+  "batchId": "WORLD-064-08c",
+  "country": "Bhutan",
+  "isoAlpha3": "BTN",
+  "startedAt": "2026-12-17T08:42:42Z",
+  "status": "in_progress",
+  "scope": "Bounded deep-country pilot; overlapping family lenses are search accounting, not distinct sport counts or national completeness",
+  "budget": {
+    "queries": 10,
+    "primaryPageOperations": 24,
+    "readablePrimaryResponses": 23,
+    "failedPrimaryResponses": 1,
+    "maxQueries": 10,
+    "maxPrimaryPageOperations": 24,
+    "maxPagesPerCall": 2
+  },
+  "gates": {
+    "manualResearchAuthorized": true,
+    "automatedAcquisitionApproved": false,
+    "publicationApproved": false,
+    "productionImportEligible": false,
+    "countryComplete": false,
+    "independentReviewComplete": false
+  },
+  "queries": [
+    "Bhutan traditional sports khuru degor rules archery federation",
+    "Bhutan Paralympic committee women sports ability Bhutan society sports",
+    "Bhutan football federation 2026 2027 women premier league fixtures basketball cricket calendar",
+    "འབྲུག ཁུ་རུ་ མདའ་ རྩེད་རིགས འགྲན་བསྡུར",
+    "Bhutan sports federation swimming rowing canoe sailing winter ice equestrian gymnastics",
+    "Bhutan sports federation boxing judo karate taekwondo weightlifting tennis badminton table tennis",
+    "Bhutan basketball volleyball hockey rugby handball baseball softball kabaddi federation",
+    "Bhutan cycling athletics golf chess esports motorsport traditional sports competition calendar 2027",
+    "Bhutan women masters diaspora triathlon paragliding diving dancesport competition",
+    "site.bbs.bt ཁུ་རུ་ འགྲན་བསྡུར"
+  ],
+  "languageReview": {
+    "English": "page text reviewed",
+    "Dzongkha": "Two original-script discovery queries returned mostly noise. Bilingual government policy text retrieved; English section used. Institutional handbook search excerpt includes khuru and bilingual sport names, but primary open failed. No fluent Dzongkha comprehension or validated translation claimed.",
+    "otherLocalLanguages": "unsearched"
+  },
+  "pathways": [
+    {
+      "name": "National committee and sport federations",
+      "leadIds": [
+        "BT08C-01",
+        "BT08C-06",
+        "BT08C-11",
+        "BT08C-12",
+        "BT08C-22"
+      ],
+      "limit": "BOC directory alone does not establish national coverage; individual football and basketball pages inspected."
+    },
+    {
+      "name": "Traditional/community/cultural and education",
+      "leadIds": [
+        "BT08C-03",
+        "BT08C-04",
+        "BT08C-07",
+        "BT08C-08",
+        "BT08C-09",
+        "BT08C-14",
+        "BT08C-19",
+        "BT08C-24"
+      ],
+      "limit": "Tourism descriptions and BBS community reporting corroborate traditions; no current BIGSA organizer-owned calendar inspected."
+    },
+    {
+      "name": "Disability, women and inclusive competition",
+      "leadIds": [
+        "BT08C-02",
+        "BT08C-13",
+        "BT08C-16",
+        "BT08C-17",
+        "BT08C-18",
+        "BT08C-21",
+        "BT08C-23"
+      ],
+      "limit": "BPC and Special Olympics remain distinct; disability policy is not classification or proof of delivery."
+    }
+  ],
+  "leads": [
+    {
+      "id": "BT08C-01",
+      "url": "https://bhutanolympiccommittee.org/",
+      "providerGroup": "bhutan-noc",
+      "role": "national_committee",
+      "evidenceMode": "page_inspected",
+      "currentness": "December 2026 posts; old Asian Games future language still present",
+      "finding": "Cycling and chess news branches; School Games parent reobserved",
+      "refresh": "Quarterly discovery; School Games separate near-term trigger",
+      "stagingSourceId": "atlas-url-de33dd1f8ea8cc8cabaf",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": true,
+      "priorReceiptFiles": [
+        "docs/atlas-global-expansion-05c.json"
+      ],
+      "newEndpoint": false,
+      "existingProviderHost": true,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-02",
+      "url": "https://bhutanparalympiccommittee.org/",
+      "providerGroup": "bhutan-bpc",
+      "role": "national_para_body",
+      "evidenceMode": "page_inspected",
+      "currentness": "2026 recent competition reports coexist with May 2025 festival banner",
+      "finding": "Para-athletics, shooting, archery, badminton and table-tennis pathways; past overseas meets do not become Bhutan-hosted fixtures",
+      "refresh": "Monthly news review; quarterly branch discovery",
+      "stagingSourceId": "atlas-url-f482538001e49f1400bb",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-03",
+      "url": "https://bhutan.travel/adventure-experiences",
+      "providerGroup": "bhutan-tourism",
+      "role": "national_tourism_cultural_reference",
+      "evidenceMode": "page_inspected",
+      "currentness": "Undated descriptive page",
+      "finding": "Traditional archery, khuru and degor descriptions plus other games; recreational rafting/cycling not competition calendars",
+      "refresh": "Annual guide review; rule change trigger",
+      "stagingSourceId": "atlas-url-a4a21d3332d5eb895262",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-04",
+      "url": "https://education.gov.bt/pages/publications-by-departments/",
+      "providerGroup": "bhutan-education",
+      "role": "government_rules_directory",
+      "evidenceMode": "page_inspected",
+      "currentness": "Lists 2020 rule booklets",
+      "finding": "Archery, Degor and Khuru rules landing pages followed individually",
+      "refresh": "Annual version review",
+      "stagingSourceId": "atlas-url-0014d6dc081fc5e56151",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-05",
+      "url": "https://bsv.bt/bhutan-set-to-welcome-international-cricket-for-a-landmark-festival/",
+      "providerGroup": "bhutan-bsv",
+      "role": "committee_commercial_arm_event_announcement",
+      "evidenceMode": "page_inspected",
+      "currentness": "Festival 4 December 2026–2 February 2027",
+      "finding": "Six cricket competitions described; event windows only, no match clocks",
+      "refresh": "Manual followup before next subcompetition; no polling approved",
+      "stagingSourceId": "atlas-url-ff67f664959455d2f98b",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-06",
+      "url": "https://bhutanfootball.org/bob-womens-national-league-2026-fixtures-released/",
+      "providerGroup": "bhutan-football",
+      "role": "women_league_announcement",
+      "evidenceMode": "page_inspected",
+      "currentness": "May 2 season opening now historical",
+      "finding": "2026 women's league; no readable full fixture table or future date extracted",
+      "refresh": "New season announcement trigger",
+      "stagingSourceId": "atlas-url-194df1a85a49cf25a36b",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-07",
+      "url": "https://education.gov.bt/download/khuru-rules-booklet-2020/",
+      "providerGroup": "bhutan-education",
+      "role": "khuru_rules_file_landing",
+      "evidenceMode": "page_inspected",
+      "currentness": "Title 2020; landing created/updated April 9 2025",
+      "finding": "File listing inspected, rulebook body not obtained; effective version unverified",
+      "refresh": "Annual or new rules notice",
+      "stagingSourceId": "atlas-url-de86661a1325b6ec1e42",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-08",
+      "url": "https://education.gov.bt/download/degor-rules-booklet-2020/",
+      "providerGroup": "bhutan-education",
+      "role": "degor_rules_file_landing",
+      "evidenceMode": "page_inspected",
+      "currentness": "Title 2020; landing updated April 9 2025",
+      "finding": "File listing only; current competition application unknown",
+      "refresh": "Annual or new rules notice",
+      "stagingSourceId": "atlas-url-7d6dc2ddf6071d6441b4",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-09",
+      "url": "https://www.bbs.bt/181947/",
+      "providerGroup": "bhutan-bbs",
+      "role": "community_traditional_sport_report",
+      "evidenceMode": "page_inspected",
+      "currentness": "Article date not securely separable from dynamic site header; construction state not accepted as current",
+      "finding": "BIGSA official quoted: men's/women's khuru provision; distances differ from tourism summary",
+      "refresh": "On BIGSA current rules/centre announcement",
+      "stagingSourceId": "atlas-url-8ff767a6d05e59b6a1d9",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-10",
+      "url": "https://bhutanolympiccommittee.org/18th-national-school-games/",
+      "providerGroup": "bhutan-noc",
+      "role": "youth_parent_reobservation",
+      "evidenceMode": "page_inspected",
+      "currentness": "22–26 December 2026; fixtures still coming soon",
+      "finding": "Reuses EXP05C-003 and research05c-bhutan-national-school-games-2026; no new event",
+      "refresh": "Before parent window, then organizer change trigger",
+      "stagingSourceId": "atlas-url-d686ecc3acc3c20f2cf1",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": true,
+      "priorReceiptFiles": [
+        "docs/atlas-global-expansion-05c.json"
+      ],
+      "newEndpoint": false,
+      "existingProviderHost": true,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-11",
+      "url": "https://bhutanbasketball.org/",
+      "providerGroup": "bhutan-basketball",
+      "role": "national_federation",
+      "evidenceMode": "page_inspected",
+      "currentness": "2026 news; upcoming section has names without dates",
+      "finding": "A-League/B-League/Queen's Cup and school 3x3 pathways",
+      "refresh": "Monthly in season, quarterly discovery",
+      "stagingSourceId": "atlas-url-f3fabe560d81a20d0f62",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-12",
+      "url": "https://bhutanfootball.org/competition-department/competition-calendar/",
+      "providerGroup": "bhutan-football",
+      "role": "calendar_shell",
+      "evidenceMode": "page_inspected",
+      "currentness": "Heading only in retrieved text",
+      "finding": "No readable dates; not proof national calendar empty",
+      "refresh": "Next season or rendering change trigger",
+      "stagingSourceId": "atlas-url-0f747526192eb580b49f",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-13",
+      "url": "https://bhutanbasketball.org/queens-cup/",
+      "providerGroup": "bhutan-basketball",
+      "role": "women_competition_profile",
+      "evidenceMode": "page_inspected",
+      "currentness": "Undated competition explanation; homepage has historical 2026 championship report",
+      "finding": "Women's basketball club competition; no next-edition dates",
+      "refresh": "New season announcement",
+      "stagingSourceId": "atlas-url-d80eb4a35ab4f9d93f0b",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-14",
+      "url": "https://education.gov.bt/download/archery-rules-booklet-2020/",
+      "providerGroup": "bhutan-education",
+      "role": "archery_rules_file_landing",
+      "evidenceMode": "page_inspected",
+      "currentness": "2020 title; April 9 2025 landing metadata",
+      "finding": "Rulebook content and scope not read; cannot apply to international, traditional and para variants indiscriminately",
+      "refresh": "Annual version review",
+      "stagingSourceId": "atlas-url-98ff2d95aca5232a7cab",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-15",
+      "url": "https://specialolympicsbhutan.org/about-us/",
+      "providerGroup": "bhutan-special-olympics",
+      "role": "intellectual_disability_sport_organization",
+      "evidenceMode": "page_inspected",
+      "currentness": "Narrative references 2024 expansion; undated page",
+      "finding": "Self-described accredited Special Olympics programme and BPC affiliate; separate eligibility pathway",
+      "refresh": "Quarterly programme discovery",
+      "stagingSourceId": "atlas-url-13716bcda84f56a60c4a",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-16",
+      "url": "https://dpobhutan.org/wp-content/uploads/2024/09/National-Policy-for-Persons-with-Dsiabilities.pdf",
+      "providerGroup": "bhutan-dpo",
+      "role": "disability_organization_hosted_government_policy",
+      "evidenceMode": "pdf_text_retrieved",
+      "currentness": "Document 2019; upload path 2024 is not revision",
+      "finding": "Bilingual government policy, not a sport calendar or eligibility authority",
+      "refresh": "Annual policy supersession check",
+      "stagingSourceId": "atlas-url-6012b54ea3117a5edd8b",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-17",
+      "url": "https://specialolympicsbhutan.org/activity-calendar-2026/",
+      "providerGroup": "bhutan-special-olympics",
+      "role": "inclusive_activity_calendar",
+      "evidenceMode": "page_inspected",
+      "currentness": "2026 month programme; December is annual review/planning for 2027",
+      "finding": "May–June regional Games, September 15–21 Unified competitions, October–November national competition; historical planning windows, no future fixtures",
+      "refresh": "January 2027 programme announcement",
+      "stagingSourceId": "atlas-url-e99a9f017e09ad93e401",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-18",
+      "url": "https://bhutanparalympiccommittee.org/boccia-the-paralympic-sport-of-precision-now-in-bhutan/",
+      "providerGroup": "bhutan-bpc",
+      "role": "local_boccia_introduction",
+      "evidenceMode": "page_inspected",
+      "currentness": "Undated programme description",
+      "finding": "Boccia introduced with training/equipment phase; next phase planned, no dates. Refers international rules/classification to World Boccia",
+      "refresh": "Programme phase announcement",
+      "stagingSourceId": "atlas-url-ecd68a4767006d9fa249",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-19",
+      "url": "https://www.bbs.bt/57805/",
+      "providerGroup": "bhutan-bbs",
+      "role": "women_traditional_sport_report",
+      "evidenceMode": "page_inspected",
+      "currentness": "Image label includes 2016; dynamic 2026 site header not article date",
+      "finding": "Second women's open khuru tournament attributed to BIGSA; historical lead, not 2026 edition or current exclusivity claim",
+      "refresh": "New organizer edition announcement",
+      "stagingSourceId": "atlas-url-8f0b4971cfb06b19ad42",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-20",
+      "url": "https://www.ftm.edu.bt/wp-content/uploads/2024/11/Student-Hand-Book-2024%E0%BC%8C-final.pdf",
+      "providerGroup": "bhutan-traditional-medicine-faculty",
+      "role": "Dzongkha_institutional_sport_pathway",
+      "evidenceMode": "search_result_then_failed_open",
+      "currentness": "2024 handbook title/path",
+      "finding": "Search excerpt includes khuru and bilingual badminton/football/basketball/table tennis. No student or campus details copied; not a fixture",
+      "refresh": "Next handbook edition; local-language review",
+      "stagingSourceId": "atlas-url-13d90592a0621744fc41",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-21",
+      "url": "https://bhutanparalympiccommittee.org/struggle-to-strength-aiming-for-greatness/",
+      "providerGroup": "bhutan-bpc",
+      "role": "junior_archery_competition_retrospective",
+      "evidenceMode": "page_inspected",
+      "currentness": "January 22–23 2026 events historical",
+      "finding": "Bhutan Archery Federation Druk Chundu Stage-I: women's individual and mixed team reported; no child names, medical narratives or private locations retained",
+      "refresh": "Federation next edition notice",
+      "stagingSourceId": "atlas-url-ab710c09e19dcb5e4cb2",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-22",
+      "url": "https://bhutanfootball.org/",
+      "providerGroup": "bhutan-football",
+      "role": "federation_league_home",
+      "evidenceMode": "page_inspected",
+      "currentness": "2026 season tables; June 29 fixture heading has inconsistent weekday/year",
+      "finding": "BPL/WNL pathways; live/HT-looking values may be stale, no fixture staged",
+      "refresh": "Next season and schedule integrity review",
+      "stagingSourceId": "atlas-url-4f2866b4a427e7c4725c",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-23",
+      "url": "https://www.paralympic.org/npc/bhutan",
+      "providerGroup": "ipc",
+      "role": "international_membership_corroboration",
+      "evidenceMode": "page_inspected",
+      "currentness": "Directory plus recent content; contact update date unclear",
+      "finding": "Corroborates Bhutan Paralympic Committee identity, not national calendar",
+      "refresh": "Annual identity review",
+      "stagingSourceId": "atlas-url-85d1fb51c7ee82cb009f",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": true,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-24",
+      "url": "https://moh.gov.bt/wp-content/uploads/2025/01/National-Physical-Activity-guidelines-.pdf",
+      "providerGroup": "bhutan-health",
+      "role": "government_traditional_sport_glossary_reference",
+      "evidenceMode": "pdf_text_retrieved",
+      "currentness": "2011 guideline; 2025 upload not new rules",
+      "finding": "Traditional-sport glossary/search-exposed page 66 supports khuru/degor/keshey terminology; historical reference only",
+      "refresh": "Annual guide/version review",
+      "stagingSourceId": "atlas-url-89d7b9f3876fd3b9eff4",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-25",
+      "url": "https://www.bbs.bt/184012/",
+      "providerGroup": "bhutan-bbs",
+      "role": "community_breaking_pathway",
+      "evidenceMode": "search_result_only",
+      "currentness": "2024 Olympics planning historical",
+      "finding": "Gokab community pathway; no current affiliation or competition inferred",
+      "refresh": "Community new competition announcement",
+      "stagingSourceId": "atlas-url-4c1f3d2f967585d01653",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-26",
+      "url": "https://www.moice.gov.bt/wp-content/uploads/2023/03/2.-IOS-Project-Descriptions.pdf#page=270",
+      "providerGroup": "bhutan-moice",
+      "role": "old_government_sport_directory_reference",
+      "evidenceMode": "search_result_only",
+      "currentness": "2020 study; 2023 upload not revision",
+      "finding": "Combat, strength, racket, skating and rafting federation leads only; not current activity verification",
+      "refresh": "Find current individual organization sources",
+      "stagingSourceId": "atlas-url-31ce454dba0df1865bde",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-27",
+      "url": "https://www.youtube.com/watch?v=X1j47op7_3M",
+      "providerGroup": "bhutan-football-video-claim",
+      "role": "claimed_official_past_match_watch_lead",
+      "evidenceMode": "search_result_only",
+      "currentness": "2026-09-19 women's league match",
+      "finding": "Uploader/description claim official broadcast; no verified national-federation backlink or supported market/rights evidence",
+      "refresh": "Verify federation channel linkage and event/market entitlement before publishing",
+      "stagingSourceId": "atlas-url-97f2603a9482a815cd93",
+      "originalSourceIds": [],
+      "alreadyInOriginal457": false,
+      "alreadyInCurrent819": false,
+      "priorReceiptFiles": [],
+      "newEndpoint": true,
+      "existingProviderHost": true,
+      "productionEligible": false
+    }
+  ],
+  "defaultSourcePolicy": {
+    "access": "Public readable pages except BT08C-20 failed; search-only leads explicitly marked",
+    "acquisition": "Manual factual research only; no API, account, polling, challenge bypass or bulk fetch",
+    "reuse": "No license or automated acquisition permission established. Public access is not redistribution clearance",
+    "refresh": "Proposed manual triggers only; no timers or connectors created"
+  },
+  "familyMatrix": [
+    {
+      "family": "team_ball",
+      "status": "evidence_reviewed",
+      "queries": [
+        3,
+        7
+      ],
+      "leadIds": [
+        "BT08C-06",
+        "BT08C-11",
+        "BT08C-13"
+      ],
+      "gap": "Football/basketball branches inspected; rugby/hockey/handball unresolved"
+    },
+    {
+      "family": "bat_club_field",
+      "status": "evidence_reviewed",
+      "queries": [
+        3,
+        7,
+        8
+      ],
+      "leadIds": [
+        "BT08C-05"
+      ],
+      "gap": "Cricket windows; baseball/softball and golf competition branches unreviewed"
+    },
+    {
+      "family": "racket_paddle",
+      "status": "evidence_reviewed",
+      "queries": [
+        6
+      ],
+      "leadIds": [
+        "BT08C-02",
+        "BT08C-10",
+        "BT08C-20"
+      ],
+      "gap": "Youth/para badminton/table tennis evidence; tennis federation calendar unresolved"
+    },
+    {
+      "family": "net_wall",
+      "status": "evidence_reviewed",
+      "queries": [
+        7
+      ],
+      "leadIds": [
+        "BT08C-10"
+      ],
+      "gap": "Youth volleyball parent only; adult league unreviewed"
+    },
+    {
+      "family": "combat_grappling",
+      "status": "source_found",
+      "queries": [
+        5,
+        6
+      ],
+      "leadIds": [
+        "BT08C-26"
+      ],
+      "gap": "Old judo/karate/boxing/Taekwondo references; no current federation calendar reviewed"
+    },
+    {
+      "family": "strength_power",
+      "status": "source_found",
+      "queries": [
+        6
+      ],
+      "leadIds": [
+        "BT08C-26"
+      ],
+      "gap": "Weightlifting directory reference only"
+    },
+    {
+      "family": "athletics_running_walking",
+      "status": "evidence_reviewed",
+      "queries": [
+        8
+      ],
+      "leadIds": [
+        "BT08C-02",
+        "BT08C-03",
+        "BT08C-23"
+      ],
+      "gap": "Para and marathon pathways, no organizer marathon edition inspected"
+    },
+    {
+      "family": "endurance_multisport",
+      "status": "searched_no_reliable_result",
+      "queries": [
+        9
+      ],
+      "leadIds": [],
+      "gap": "Triathlon not established; ultrarunning is not automatically multisport"
+    },
+    {
+      "family": "cycling",
+      "status": "evidence_reviewed",
+      "queries": [
+        8
+      ],
+      "leadIds": [
+        "BT08C-01",
+        "BT08C-03"
+      ],
+      "gap": "Current trails news/cultural pathway; 2027 Tour date search-only and tentative, not staged"
+    },
+    {
+      "family": "wheeled_skate",
+      "status": "source_found",
+      "queries": [
+        5
+      ],
+      "leadIds": [
+        "BT08C-26"
+      ],
+      "gap": "Old skating reference only; no current competition"
+    },
+    {
+      "family": "ice_snow",
+      "status": "searched_no_reliable_result",
+      "queries": [
+        5
+      ],
+      "leadIds": [],
+      "gap": "No reliable local schedule in bounded query, not absence of sport"
+    },
+    {
+      "family": "aquatic_watercraft",
+      "status": "evidence_reviewed",
+      "queries": [
+        5
+      ],
+      "leadIds": [
+        "BT08C-03",
+        "BT08C-26"
+      ],
+      "gap": "Recreational rafting/kayaking; competitive watercraft/swimming calendars unreviewed"
+    },
+    {
+      "family": "underwater",
+      "status": "searched_no_reliable_result",
+      "queries": [
+        9
+      ],
+      "leadIds": [],
+      "gap": "Diving query returned no reliable competitive underwater source; freediving/finswimming not separately searched"
+    },
+    {
+      "family": "aerial",
+      "status": "searched_no_reliable_result",
+      "queries": [
+        9
+      ],
+      "leadIds": [],
+      "gap": "Paragliding query yielded no reliable competition source; other aerial disciplines unsearched"
+    },
+    {
+      "family": "equestrian_animal",
+      "status": "searched_no_reliable_result",
+      "queries": [
+        5
+      ],
+      "leadIds": [],
+      "gap": "No reliable competition result; traditional animal-sport pathways require dedicated review"
+    },
+    {
+      "family": "precision_target",
+      "status": "evidence_reviewed",
+      "queries": [
+        1,
+        4,
+        6,
+        10
+      ],
+      "leadIds": [
+        "BT08C-07",
+        "BT08C-08",
+        "BT08C-09",
+        "BT08C-14",
+        "BT08C-18",
+        "BT08C-21"
+      ],
+      "gap": "Traditional, modern, para archery and boccia separate; current rules versions unresolved"
+    },
+    {
+      "family": "mind_tabletop",
+      "status": "evidence_reviewed",
+      "queries": [
+        8
+      ],
+      "leadIds": [
+        "BT08C-01",
+        "BT08C-10"
+      ],
+      "gap": "Chess news/youth parent only; other tabletop disciplines unsearched"
+    },
+    {
+      "family": "dance_movement",
+      "status": "source_found",
+      "queries": [
+        5,
+        9
+      ],
+      "leadIds": [
+        "BT08C-25"
+      ],
+      "gap": "Historical breaking community lead; no present competition or gymnastics organization reviewed"
+    },
+    {
+      "family": "motor",
+      "status": "searched_no_reliable_result",
+      "queries": [
+        8
+      ],
+      "leadIds": [],
+      "gap": "No reliable competitive motorsport result; motorcycle tourism not competition"
+    },
+    {
+      "family": "traditional_local",
+      "status": "evidence_reviewed",
+      "queries": [
+        1,
+        4,
+        8,
+        10
+      ],
+      "leadIds": [
+        "BT08C-03",
+        "BT08C-07",
+        "BT08C-08",
+        "BT08C-09",
+        "BT08C-19",
+        "BT08C-24"
+      ],
+      "gap": "Three partial guide capsules; no current organizer calendar"
+    },
+    {
+      "family": "other_emerging_unclassified",
+      "status": "source_found",
+      "queries": [
+        8
+      ],
+      "leadIds": [
+        "BT08C-25"
+      ],
+      "gap": "Esports search had no reliable local lead; breaking overlap recorded without distinct-sport inflation"
+    }
+  ],
+  "categoryMatrix": [
+    {
+      "category": "women",
+      "status": "evidence_reviewed",
+      "leadIds": [
+        "BT08C-05",
+        "BT08C-06",
+        "BT08C-13",
+        "BT08C-19"
+      ],
+      "gap": "Dedicated women's organization not found; family-wide women's calendars not surveyed"
+    },
+    {
+      "category": "men",
+      "status": "evidence_reviewed",
+      "leadIds": [
+        "BT08C-05",
+        "BT08C-22"
+      ],
+      "gap": "No all-family men's sweep"
+    },
+    {
+      "category": "mixed_open",
+      "status": "evidence_reviewed",
+      "leadIds": [
+        "BT08C-17",
+        "BT08C-21"
+      ],
+      "gap": "Mixed archery historical; Unified Sports is a distinct inclusive programme, not synonymous with mixed gender"
+    },
+    {
+      "category": "para_adaptive",
+      "status": "evidence_reviewed",
+      "leadIds": [
+        "BT08C-02",
+        "BT08C-15",
+        "BT08C-17",
+        "BT08C-18",
+        "BT08C-23"
+      ],
+      "gap": "Sport-specific international classification not reviewed; deaf sport unsearched"
+    },
+    {
+      "category": "youth",
+      "status": "evidence_reviewed",
+      "leadIds": [
+        "BT08C-10",
+        "BT08C-18",
+        "BT08C-21"
+      ],
+      "gap": "Parent only, no child identities, private youth logistics, coordinates or new unverified fixtures retained"
+    },
+    {
+      "category": "masters",
+      "status": "searched_no_reliable_result",
+      "leadIds": [],
+      "gap": "Query9 returned foreign promotional Games lead; excluded pending local corroboration"
+    },
+    {
+      "category": "traditional_indigenous",
+      "status": "evidence_reviewed",
+      "leadIds": [
+        "BT08C-03",
+        "BT08C-09",
+        "BT08C-19"
+      ],
+      "gap": "Dzongkha organizer-level validation missing"
+    },
+    {
+      "category": "local_diaspora",
+      "status": "searched_no_reliable_result",
+      "leadIds": [],
+      "gap": "Query9 did not establish reliable diaspora competition source"
+    }
+  ],
+  "dateObservations": [
+    {
+      "id": "BT08C-E01",
+      "name": "Bhutan Cricket Festival 2026–2027",
+      "sourceLeadId": "BT08C-05",
+      "startDate": "2026-12-04",
+      "endDate": "2027-02-02",
+      "precision": "inclusive_parent_date_range",
+      "startsAtUtc": null,
+      "organizerEvidence": "BSV identifies itself as BOC commercial arm and supporting event environment; cricket technical organizer not independently confirmed",
+      "place": "Gelephu International Cricket Ground, Gelephu, Bhutan",
+      "sourceNativeUid": null,
+      "category": "men and women in separate competitions",
+      "subwindows": [
+        {
+          "name": "Gelephu Men's T20I Series",
+          "startDate": "2026-12-04",
+          "endDate": "2026-12-13",
+          "state": "past"
+        },
+        {
+          "name": "Gelephu Men's T20I Tri-Series",
+          "startDate": "2026-12-15",
+          "endDate": "2026-12-24",
+          "state": "ongoing_window"
+        },
+        {
+          "name": "Bhutan–Maldives Men's Friendship Series",
+          "startDate": "2026-12-26",
+          "endDate": "2026-12-30",
+          "state": "future_window"
+        },
+        {
+          "name": "Lotus Cup",
+          "startDate": null,
+          "endDate": null,
+          "state": "January_context_no_exact_dates"
+        },
+        {
+          "name": "Mindful Cup",
+          "startDate": "2027-01-22",
+          "endDate": "2027-01-28",
+          "state": "future_window"
+        },
+        {
+          "name": "Bhutan–Oman Women's T20I Friendship Series",
+          "startDate": "2027-01-30",
+          "endDate": "2027-02-02",
+          "state": "future_window"
+        }
+      ],
+      "limitation": "Windows do not create individual matches, time zones or kickoffs; technical calendar corroboration pending",
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-E02",
+      "reobservationOf": "research05c-bhutan-national-school-games-2026",
+      "existingSourceId": "EXP05C-003",
+      "sourceLeadId": "BT08C-10",
+      "name": "18th National School Games 2026",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-26",
+      "precision": "inclusive_parent_date_range",
+      "startsAtUtc": null,
+      "place": "Sarpang Dzongkhag, Bhutan",
+      "fixtureState": "Official schedule coming soon; no confirmed fixtures",
+      "newEvent": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-E03",
+      "sourceLeadId": "BT08C-17",
+      "name": "Special Olympics Bhutan 2026 activity programme",
+      "precision": "mixed_month_windows_and_one_week",
+      "state": "historical_planning_calendar",
+      "futureCompetitionDates": false,
+      "productionEligible": false
+    },
+    {
+      "id": "BT08C-E04",
+      "sourceLeadId": "BT08C-21",
+      "name": "Druk Chundu Archery Stage-I",
+      "dates": [
+        "2026-01-22",
+        "2026-01-23"
+      ],
+      "category": "women's individual; mixed team; junior-focused event with para participation",
+      "state": "historical_secondary_organizer_report",
+      "productionEligible": false
+    }
+  ],
+  "guideCapsules": [
+    {
+      "sport": "Khuru",
+      "status": "partial_research_not_publishable_rules",
+      "history": "Bhutanese dart tradition; contemporary community/women's competition evidenced separately",
+      "objective": "Throw darts toward targets",
+      "format": "Tourism reference describes teams of 8–12; no universal format accepted",
+      "scoring": "Exact scoring not reviewed",
+      "terminology": [
+        "khuru",
+        "ཁུ་རུ་"
+      ],
+      "roles": "Player/team; no formal positions established",
+      "rulesSourceLeadId": "BT08C-07",
+      "culturalSourceLeadId": "BT08C-03",
+      "corroborationLeadIds": [
+        "BT08C-09",
+        "BT08C-19",
+        "BT08C-24"
+      ],
+      "conflict": "Tourism says about20m; BBS quotes BIGSA35m men/27m women. Preserve variant/source context; do not merge into universal rules",
+      "effectiveDate": null,
+      "glossaryUrl": "https://moh.gov.bt/wp-content/uploads/2025/01/National-Physical-Activity-guidelines-.pdf#page=66",
+      "imageReference": null
+    },
+    {
+      "sport": "Degor",
+      "status": "partial_research_not_publishable_rules",
+      "history": "Traditional Bhutanese target game; origin chronology unreviewed",
+      "objective": "Throw flat stones toward a wooden target; proximity/hits score in cultural description",
+      "format": "Tourism describes two teams of six",
+      "scoring": "Full points/tie rules unreviewed",
+      "terminology": [
+        "degor",
+        "digor_alias_candidate_not_canonicalized"
+      ],
+      "roles": "Thrower/team",
+      "rulesSourceLeadId": "BT08C-08",
+      "culturalSourceLeadId": "BT08C-03",
+      "effectiveDate": null,
+      "glossaryUrl": "https://moh.gov.bt/wp-content/uploads/2025/01/National-Physical-Activity-guidelines-.pdf#page=66",
+      "imageReference": null
+    },
+    {
+      "sport": "Bhutanese traditional archery",
+      "status": "partial_research_ruleset_boundary_required",
+      "history": "Tourism reference links historical bow use and present festive/social play",
+      "objective": "Shoot arrows at a target",
+      "format": "Cultural description gives two teams and about145m; not an Olympic/para rule",
+      "scoring": "Complete scoring/rounds unreviewed",
+      "terminology": [
+        "traditional_archery",
+        "recurve_is_separate_equipment_ruleset_lead"
+      ],
+      "roles": "Archer/team; formal roster unverified",
+      "rulesSourceLeadId": "BT08C-14",
+      "culturalSourceLeadId": "BT08C-03",
+      "effectiveDate": null,
+      "guideUrl": "https://education.gov.bt/download/archery-rules-booklet-2020/",
+      "limitation": "2020 booklet landing inspected only, body and traditional-versus-school scope unknown; modern junior/para event does not establish traditional rules",
+      "imageReference": null
+    }
+  ],
+  "viewing": {
+    "leadIds": [
+      "BT08C-27",
+      "BT08C-10"
+    ],
+    "finding": "Past women's football video is search-only uploader claim. School Games page promises daily highlights without an established playable event link. No supported-market entitlement verified.",
+    "globalRights": false,
+    "watchPublicationEligible": false
+  },
+  "audience": {
+    "status": "unknown",
+    "reason": "No properly scoped audience/participation study inspected. Tourism popularity language, narrative crowd estimates and video view counts are not national audience measurement; unknown never means unpopular."
+  },
+  "images": {
+    "candidates": [],
+    "reason": "Optional image research skipped within cap; no media downloads, generated assets, bytes or previews."
+  },
+  "confidence": {
+    "geography": "national institutions plus selected local/cultural branches; no district-wide census",
+    "sourceAuthority": "strong committee/federation identities, mixed currentness and one failed language source",
+    "eventYield": "one additional cricket parent candidate with subwindows; old youth parent reobserved; no match fixture",
+    "language": "low Dzongkha depth",
+    "guideDepth": "three partial capsules, rule bodies/effective dates unresolved",
+    "viewing": "low; no market rights",
+    "placePrecision": "named public adult venue for cricket, district-only youth",
+    "acquisition": "manual only",
+    "coverage": "Not baseline surveyed; family results reflect one bounded query pass, not exhaustive searches"
+  },
+  "nextWork": [
+    "Verify cricket technical organizer calendar and future subwindow revisions without inventing matches",
+    "Reobserve School Games fixture release with youth privacy review",
+    "Obtain current BIGSA and federation-owned rules/calendars; verify 2020 booklet bodies/effective versions",
+    "Human Dzongkha review and independent local-language sport/category sweeps",
+    "Resolve current individual combat/strength/water/wheeled sources and unsearched sport subbranches",
+    "Keep deaf, Special Olympics, Paralympic, mixed-gender and Unified categories separate",
+    "Independent review before any baseline-surveyed state; production promotion remains separately gated"
+  ],
+  "comparison": {
+    "originalUrlGroups": 457,
+    "currentUrlGroups": 819,
+    "allOriginalAndCurrentGroupsCompared": true,
+    "receiptFiles": [
+      "docs/atlas-event-research-01.json",
+      "docs/atlas-event-research-02.json",
+      "docs/atlas-global-expansion-04a.json",
+      "docs/atlas-global-expansion-04b.json",
+      "docs/atlas-global-expansion-04c.json",
+      "docs/atlas-global-expansion-05a.json",
+      "docs/atlas-global-expansion-05b.json",
+      "docs/atlas-global-expansion-05c.json",
+      "docs/atlas-global-expansion-06a.json",
+      "docs/atlas-global-expansion-06b.json",
+      "docs/atlas-global-expansion-06c.json",
+      "docs/atlas-global-expansion-07a.json",
+      "docs/atlas-global-expansion-07b.json",
+      "docs/atlas-global-expansion-07c.json"
+    ],
+    "method": "Conservative normalizeUrl exact equality; fragments/www/protocol preserved; existing provider host is supporting grouping evidence, not organization identity proof. Title-token comparison below is candidate check, not semantic deduplication.",
+    "eventChecks": [
+      {
+        "file": "docs/atlas-event-research-01.json",
+        "matchedTokens": []
+      },
+      {
+        "file": "docs/atlas-event-research-02.json",
+        "matchedTokens": []
+      },
+      {
+        "file": "docs/atlas-global-expansion-04a.json",
+        "matchedTokens": []
+      },
+      {
+        "file": "docs/atlas-global-expansion-04b.json",
+        "matchedTokens": []
+      },
+      {
+        "file": "docs/atlas-global-expansion-04c.json",
+        "matchedTokens": []
+      },
+      {
+        "file": "docs/atlas-global-expansion-05a.json",
+        "matchedTokens": []
+      },
+      {
+        "file": "docs/atlas-global-expansion-05b.json",
+        "matchedTokens": []
+      },
+      {
+        "file": "docs/atlas-global-expansion-05c.json",
+        "matchedTokens": [
+          "18th National School Games",
+          "Sarpang"
+        ]
+      },
+      {
+        "file": "docs/atlas-global-expansion-06a.json",
+        "matchedTokens": []
+      },
+      {
+        "file": "docs/atlas-global-expansion-06b.json",
+        "matchedTokens": []
+      },
+      {
+        "file": "docs/atlas-global-expansion-06c.json",
+        "matchedTokens": []
+      },
+      {
+        "file": "docs/atlas-global-expansion-07a.json",
+        "matchedTokens": []
+      },
+      {
+        "file": "docs/atlas-global-expansion-07b.json",
+        "matchedTokens": []
+      },
+      {
+        "file": "docs/atlas-global-expansion-07c.json",
+        "matchedTokens": []
+      }
+    ],
+    "originalEventFiles": [
+      {
+        "phase": 2,
+        "rows": 8,
+        "matchedTokens": []
+      },
+      {
+        "phase": 3,
+        "rows": 12,
+        "matchedTokens": []
+      }
+    ]
+  },
+  "counts": {
+    "urlLeads": 27,
+    "newEndpoints": 25,
+    "reusedExactUrls": 2,
+    "providerGroups": 15,
+    "newProvidersClaimed": 0,
+    "individualFixtures": 0,
+    "additionalParentEventCandidates": 1,
+    "reobservedYouthParents": 1,
+    "guideCapsulesPartial": 3,
+    "familyStatuses": {
+      "unsearched": 0,
+      "searched_no_reliable_result": 6,
+      "source_found": 5,
+      "evidence_reviewed": 10
+    }
+  },
+  "endedAt": "2026-12-17T08:48:36Z"
+}

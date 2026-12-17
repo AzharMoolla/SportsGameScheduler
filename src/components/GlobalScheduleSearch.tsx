@@ -40,7 +40,8 @@ export function GlobalScheduleSearch({ reducedEffects = false, theme }: { reduce
     if (!open || term.length < 2) return
     const controller = new AbortController()
     const timer = setTimeout(() => {
-      setState({ rows: [], loading: true, error: false })
+      // Reopening refreshes the same term. Keep its options usable until the response arrives.
+      setState(previous => ({ ...previous, loading: true, error: false }))
       void getSupabaseClient().then(async client => {
         if (!client) throw new Error('Search unavailable')
         const { data, error } = await client.rpc('search_public_schedule', { query_text: term }).abortSignal(controller.signal)
@@ -69,7 +70,14 @@ export function GlobalScheduleSearch({ reducedEffects = false, theme }: { reduce
     }} initial={{ y: reducedEffects ? 0 : -8 }} animate={{ y: 0 }} exit={{ y: reducedEffects ? 0 : -4 }} transition={{ duration: reducedEffects ? 0 : 0.18, ease: 'easeOut' }} className="relative mx-auto w-full max-w-2xl">
       <div role="search" aria-label="Search upcoming fixtures" className="flex items-center gap-2 rounded-full border border-primary/25 bg-surface p-1.5 pl-4 shadow-xl focus-within:ring-2 focus-within:ring-primary/40"><Search size={20} aria-hidden="true" className="shrink-0 text-primary" /><input ref={input} type="search" value={query} maxLength={80} placeholder="Team, player, league or event" aria-label="Team, player, league or event"
         role="combobox" aria-autocomplete="list" aria-expanded={term.length >= 2 && state.rows.length > 0} aria-controls="schedule-search-results" aria-activedescendant={state.rows[selected] ? `schedule-result-${selected}` : undefined}
-        onChange={event => { setQuery(event.target.value); setState({ rows: [], loading: event.target.value.trim().length >= 2, error: false }) }}
+        onChange={event => {
+          const next = event.target.value.trim()
+          setQuery(event.target.value)
+          if (next !== term) {
+            setSelected(0)
+            setState({ rows: [], loading: next.length >= 2, error: false })
+          }
+        }}
         onKeyDown={event => {
           if (event.key === 'ArrowDown') { event.preventDefault(); setSelected(value => Math.max(0, Math.min(value + 1, state.rows.length - 1))) }
           if (event.key === 'ArrowUp') { event.preventDefault(); setSelected(value => Math.max(0, value - 1)) }

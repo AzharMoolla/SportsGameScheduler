@@ -75,3 +75,39 @@ test('legacy sync route lands in the single calendar and exports workspace', asy
   await expect(footer.getByRole('link', { name: 'Calendar & exports' })).toHaveCount(1)
   await expect(footer).not.toContainText('Silbo Sync')
 })
+
+test('Enter still opens the selected event while reopened search is refreshing', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('mp.onboarded', '1'))
+  const rpc = '**/rest/v1/rpc/search_public_schedule'
+  const event = { event_id: '11111111-1111-4111-8111-111111111111', title: 'Toronto tournament', starts_at: '2027-01-07T00:00:00Z', starts_at_tbd: true, sport_key: 'tennis', league_name: 'Tour' }
+  await page.route(rpc, route => route.fulfill({ json: [event] }))
+  await page.goto('/')
+  const trigger = page.getByRole('button', { name: 'Search sports schedules', exact: true })
+  const field = page.getByRole('combobox', { name: 'Team, player, league or event' })
+  await trigger.click()
+  await field.fill('Toronto')
+  const option = page.getByRole('option', { name: event.title, exact: false })
+  await expect(option).toBeVisible()
+  await field.press('Escape')
+  await expect(trigger).toBeFocused()
+
+  let release!: () => void
+  const held = new Promise<void>(resolve => { release = resolve })
+  await page.route(rpc, async route => {
+    await held
+    await route.fulfill({ json: [event] })
+  })
+  try {
+    const refresh = page.waitForRequest(rpc)
+    await trigger.click()
+    await refresh
+    await expect(option).toHaveAttribute('aria-selected', 'true')
+    await expect(field).toBeFocused()
+    await field.fill('Toronto ')
+    await expect(option).toBeVisible()
+    await field.press('Enter')
+    await expect(page).toHaveURL(/\/events\/11111111-1111-4111-8111-111111111111/)
+  } finally {
+    release()
+  }
+})

@@ -1,0 +1,799 @@
+{
+  "schemaVersion": 1,
+  "batch": "69",
+  "reviewedAtUtc": "2026-12-17T21:38:26.046Z",
+  "result": "corrections_required_before_bounded_registry_acceptance",
+  "producerFile": "docs/atlas-refresh-followups-69.json",
+  "producerSha256": "952d8bab52138575564e7c84b8f5f50caaea3e38ec6f9c780e3793fc34ad9271",
+  "producerMarkdownSha256": "2afcf2bb4f8c96ec28a6d1052769be0b9ca66791d4c0ed2e2da83f5988860987",
+  "producerImmutable": true,
+  "scope": {
+    "rows": 19,
+    "acceptedProducerPackets": 17,
+    "batches": [
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "58",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68"
+    ],
+    "excludedBatch": "57",
+    "sourceReferences": 81,
+    "inputSnapshots": 37
+  },
+  "checks": {
+    "uniqueKeys": true,
+    "allPointersAndSourceIdentitiesMatch": true,
+    "threeExplicitEditorialDatesMatch": true,
+    "allOtherReviewDatesNull": true,
+    "allTopLevelApprovalGatesFalse": true,
+    "canonicalCreationApproved": false,
+    "earnedPointsZero": true,
+    "completedObjectivesAddedZero": true
+  },
+  "requiredCorrections": [
+    {
+      "id": "QA69-C1",
+      "rowKey": "F69-62-watch-0",
+      "registryPointer": "/rows/2",
+      "producerFile": "docs/atlas-senegal-watch-62.json",
+      "producerPointer": "/observations/0/review/stopLiveAfter",
+      "value": "2027-01-03",
+      "semanticsPointer": "/observations/0/review/semantics",
+      "requiredChange": "Append a supplemental date-only live-claim retirement/hold trigger: no live claim after the local event day without fresh exact timing; replay requires separate evidence. Preserve the earlier editorial review date. Do not infer UTC midnight, legal rights expiry, occurrence, playback or a scheduled job.",
+      "resolution": "pending_root_errata_overlay_producer_immutable"
+    },
+    {
+      "id": "QA69-C2",
+      "rowKey": "F69-62-watch-1",
+      "registryPointer": "/rows/3",
+      "producerFile": "docs/atlas-senegal-watch-62.json",
+      "producerPointer": "/observations/1/review/stopLiveAfter",
+      "value": "2027-02-07",
+      "semanticsPointer": "/observations/1/review/semantics",
+      "requiredChange": "Append a supplemental date-only live-claim retirement/hold trigger: no live claim after the local event day without fresh exact timing; replay requires separate evidence. Preserve the earlier editorial review date. Do not infer UTC midnight, legal rights expiry, occurrence, playback or a scheduled job.",
+      "resolution": "pending_root_errata_overlay_producer_immutable"
+    }
+  ],
+  "rowChecks": [
+    {
+      "rowKey": "F69-65-programme",
+      "registryPointer": "/rows/0",
+      "producer": {
+        "file": "docs/atlas-turkish-wrestling-65.json",
+        "pointer": "/freshnessOverlay"
+      },
+      "independentQA": {
+        "file": "docs/atlas-turkish-wrestling-validation-65.json",
+        "pointer": "/scopeChecks"
+      },
+      "sourceReferences": 2,
+      "checks": {
+        "producerPointerResolves": true,
+        "qaPointerResolves": true,
+        "sourceIdentityMatches": true,
+        "explicitReviewDateMatches": true,
+        "allRowGatesFalse": true
+      },
+      "semanticDisposition": "accepted_manual_hold_only"
+    },
+    {
+      "rowKey": "F69-65-results",
+      "registryPointer": "/rows/1",
+      "producer": {
+        "file": "docs/atlas-turkish-wrestling-65.json",
+        "pointer": "/sessionReconciliation"
+      },
+      "independentQA": {
+        "file": "docs/atlas-turkish-wrestling-validation-65.json",
+        "pointer": "/scopeChecks"
+      },
+      "sourceReferences": 2,
+      "checks": {
+        "producerPointerResolves": true,
+        "qaPointerResolves": true,
+        "sourceIdentityMatches": true,
+        "explicitReviewDateMatches": true,
+        "allRowGatesFalse": true
+      },
+      "semanticDisposition": "accepted_manual_hold_only"
+    },
+    {
+      "rowKey": "F69-62-watch-0",
+      "registryPointer": "/rows/2",
+      "producer": {
+        "file": "docs/atlas-senegal-watch-62.json",
+        "pointer": "/observations/0"
+      },
+      "independentQA": {
+        "file": "docs/atlas-senegal-watch-validation-62.json",
+        "pointer": "/findings"
+      },
+      "sourceReferences": 3,
+      "checks": {
+        "producerPointerResolves": true,
+        "qaPointerResolves": true,
+        "sourceIdentityMatches": true,
+        "explicitReviewDateMatches": true,
+        "allRowGatesFalse": true
+      },
+      "semanticDisposition": "bounded_with_required_lifecycle_overlay"
+    },
+    {
+      "rowKey": "F69-62-watch-1",
+      "registryPointer": "/rows/3",
+      "producer": {
+        "file": "docs/atlas-senegal-watch-62.json",
+        "pointer": "/observations/1"
+      },
+      "independentQA": {
+        "file": "docs/atlas-senegal-watch-validation-62.json",
+        "pointer": "/findings"
+      },
+      "sourceReferences": 3,
+      "checks": {
+        "producerPointerResolves": true,
+        "qaPointerResolves": true,
+        "sourceIdentityMatches": true,
+        "explicitReviewDateMatches": true,
+        "allRowGatesFalse": true
+      },
+      "semanticDisposition": "bounded_with_required_lifecycle_overlay"
+    },
+    {
+      "rowKey": "F69-53-season",
+      "registryPointer": "/rows/4",
+      "producer": {
+        "file": "docs/atlas-yoles-research-53.json",
+        "pointer": "/unresolved"
+      },
+      "independentQA": {
+        "file": "docs/atlas-yoles-validation-53.json",
+        "pointer": "/limits"
+      },
+      "sourceReferences": 6,
+      "checks": {
+        "producerPointerResolves": true,
+        "qaPointerResolves": true,
+        "sourceIdentityMatches": true,
+        "explicitReviewDateMatches": true,
+        "allRowGatesFalse": true
+      },
+      "semanticDisposition": "accepted_manual_hold_only"
+    },
+    {
+      "rowKey": "F69-54-nor",
+      "registryPointer": "/rows/5",
+      "producer": {
+        "file": "docs/atlas-stir-wingfoil-54.json",
+        "pointer": "/nextTrigger"
+      },
+      "independentQA": {
+        "file": "docs/atlas-stir-wingfoil-validation-54.json",
+        "pointer": "/limitations"
+      },
+      "sourceReferences": 3,
+      "checks": {
+        "producerPointerResolves": true,
+        "qaPointerResolves": true,
+        "sourceIdentityMatches": true,
+        "explicitReviewDateMatches": true,
+        "allRowGatesFalse": true
+      },
+      "semanticDisposition": "accepted_manual_hold_only"
+    },
+    {
+      "rowKey": "F69-68-categories",
+      "registryPointer": "/rows/6",
+      "producer": {
+        "file": "docs/atlas-hornussen-schedule-68.json",
+        "pointer": "/uncertaintyContract"
+      },
+      "independentQA": {
+        "file": "docs/atlas-hornussen-schedule-validation-68.json",
+        "pointer": "/holds"
+      },
+      "sourceReferences": 4,
+      "checks": {
+        "producerPointerResolves": true,
+        "qaPointerResolves": true,
+        "sourceIdentityMatches": true,
+        "explicitReviewDateMatches": true,
+        "allRowGatesFalse": true
+      },
+      "semanticDisposition": "accepted_manual_hold_only"
+    },
+    {
+      "rowKey": "F69-52-permission",
+      "registryPointer": "/rows/7",
+      "producer": {
+        "file": "docs/atlas-guatemala-calendar-52.json",
+        "pointer": "/nextTrigger"
+      },
+      "independentQA": {
+        "file": "docs/atlas-guatemala-calendar-validation-52.json",
+        "pointer": "/findings"
+      },
+      "sourceReferences": 2,
+      "checks": {
+        "producerPointerResolves": true,
+        "qaPointerResolves": true,
+        "sourceIdentityMatches": true,
+        "explicitReviewDateMatches": true,
+        "allRowGatesFalse": true
+      },
+      "semanticDisposition": "accepted_manual_hold_only"
+    },
+    {
+      "rowKey": "F69-64-errata",
+      "registryPointer": "/rows/8",
+      "producer": {
+        "file": "docs/atlas-bahrain-heritage-64.json",
+        "pointer": "/records/1"
+      },
+      "independentQA": {
+        "file": "docs/atlas-bahrain-heritage-validation-64.json",
+        "pointer": "/requiredCorrections"
+      },
+      "sourceReferences": 3,
+      "checks": {
+        "producerPointerResolves": true,
+        "qaPointerResolves": true,
+        "sourceIdentityMatches": true,
+        "explicitReviewDateMatches": true,
+        "allRowGatesFalse": true
+      },
+      "semanticDisposition": "accepted_manual_hold_only"
+    },
+    {
+      "rowKey": "F69-67-authority",
+      "registryPointer": "/rows/9",
+      "producer": {
+        "file": "docs/atlas-shinty-season-67.json",
+        "pointer": "/versionPrecedence"
+      },
+      "independentQA": {
+        "file": "docs/atlas-shinty-season-validation-67.json",
+        "pointer": "/limits"
+      },
+      "sourceReferences": 4,
+      "checks": {
+        "producerPointerResolves": true,
+        "qaPointerResolves": true,
+        "sourceIdentityMatches": true,
+        "explicitReviewDateMatches": true,
+        "allRowGatesFalse": true
+      },
+      "semanticDisposition": "accepted_manual_hold_only"
+    },
+    {
+      "rowKey": "F69-58-edition",
+      "registryPointer": "/rows/10",
+      "producer": {
+        "file": "docs/atlas-cook-bowls-58.json",
+        "pointer": "/limits"
+      },
+      "independentQA": {
+        "file": "docs/atlas-cook-bowls-validation-58.json",
+        "pointer": "/holds"
+      },
+      "sourceReferences": 5,
+      "checks": {
+        "producerPointerResolves": true,
+        "qaPointerResolves": true,
+        "sourceIdentityMatches": true,
+        "explicitReviewDateMatches": true,
+        "allRowGatesFalse": true
+      },
+      "semanticDisposition": "accepted_manual_hold_only"
+    },
+    {
+      "rowKey": "F69-51-terminal-rule",
+      "registryPointer": "/rows/11",
+      "producer": {
+        "file": "docs/atlas-andada-research-51.json",
+        "pointer": "/openQuestions"
+      },
+      "independentQA": {
+        "file": "docs/atlas-andada-validation-51.json",
+        "pointer": "/findings"
+      },
+      "sourceReferences": 5,
+      "checks": {
+        "producerPointerResolves": true,
+        "qaPointerResolves": true,
+        "sourceIdentityMatches": true,
+        "explicitReviewDateMatches": true,
+        "allRowGatesFalse": true
+      },
+      "semanticDisposition": "accepted_manual_hold_only"
+    },
+    {
+      "rowKey": "F69-55-regional-rules",
+      "registryPointer": "/rows/12",
+      "producer": {
+        "file": "docs/atlas-uril-research-55.json",
+        "pointer": "/unresolved"
+      },
+      "independentQA": {
+        "file": "docs/atlas-uril-validation-55.json",
+        "pointer": "/holds"
+      },
+      "sourceReferences": 6,
+      "checks": {
+        "producerPointerResolves": true,
+        "qaPointerResolves": true,
+        "sourceIdentityMatches": true,
+        "explicitReviewDateMatches": true,
+        "allRowGatesFalse": true
+      },
+      "semanticDisposition": "accepted_manual_hold_only"
+    },
+    {
+      "rowKey": "F69-59-authority",
+      "registryPointer": "/rows/13",
+      "producer": {
+        "file": "docs/atlas-maori-sport-59.json",
+        "pointer": "/holds"
+      },
+      "independentQA": {
+        "file": "docs/atlas-maori-sport-validation-59.json",
+        "pointer": "/reviewLimits"
+      },
+      "sourceReferences": 5,
+      "checks": {
+        "producerPointerResolves": true,
+        "qaPointerResolves": true,
+        "sourceIdentityMatches": true,
+        "explicitReviewDateMatches": true,
+        "allRowGatesFalse": true
+      },
+      "semanticDisposition": "accepted_manual_hold_only"
+    },
+    {
+      "rowKey": "F69-60-names-rules",
+      "registryPointer": "/rows/14",
+      "producer": {
+        "file": "docs/atlas-djibouti-games-60.json",
+        "pointer": "/holds"
+      },
+      "independentQA": {
+        "file": "docs/atlas-djibouti-games-validation-60.json",
+        "pointer": "/verdict"
+      },
+      "sourceReferences": 7,
+      "checks": {
+        "producerPointerResolves": true,
+        "qaPointerResolves": true,
+        "sourceIdentityMatches": true,
+        "explicitReviewDateMatches": true,
+        "allRowGatesFalse": true
+      },
+      "semanticDisposition": "accepted_manual_hold_only"
+    },
+    {
+      "rowKey": "F69-61-local-rules",
+      "registryPointer": "/rows/15",
+      "producer": {
+        "file": "docs/atlas-limalama-research-61.json",
+        "pointer": "/remaining"
+      },
+      "independentQA": {
+        "file": "docs/atlas-limalama-validation-61.json",
+        "pointer": "/status"
+      },
+      "sourceReferences": 5,
+      "checks": {
+        "producerPointerResolves": true,
+        "qaPointerResolves": true,
+        "sourceIdentityMatches": true,
+        "explicitReviewDateMatches": true,
+        "allRowGatesFalse": true
+      },
+      "semanticDisposition": "accepted_manual_hold_only"
+    },
+    {
+      "rowKey": "F69-63-community",
+      "registryPointer": "/rows/16",
+      "producer": {
+        "file": "docs/atlas-philippine-games-63.json",
+        "pointer": "/remainingGates"
+      },
+      "independentQA": {
+        "file": "docs/atlas-philippine-games-validation-63.json",
+        "pointer": "/remainingGates"
+      },
+      "sourceReferences": 9,
+      "checks": {
+        "producerPointerResolves": true,
+        "qaPointerResolves": true,
+        "sourceIdentityMatches": true,
+        "explicitReviewDateMatches": true,
+        "allRowGatesFalse": true
+      },
+      "semanticDisposition": "accepted_manual_hold_only"
+    },
+    {
+      "rowKey": "F69-66-manual",
+      "registryPointer": "/rows/17",
+      "producer": {
+        "file": "docs/atlas-fiji-manual-66.json",
+        "pointer": "/outcome"
+      },
+      "independentQA": {
+        "file": "docs/atlas-fiji-manual-validation-66.json",
+        "pointer": "/limitations"
+      },
+      "sourceReferences": 4,
+      "checks": {
+        "producerPointerResolves": true,
+        "qaPointerResolves": true,
+        "sourceIdentityMatches": true,
+        "explicitReviewDateMatches": true,
+        "allRowGatesFalse": true
+      },
+      "semanticDisposition": "accepted_manual_hold_only"
+    },
+    {
+      "rowKey": "F69-56-contact-holds",
+      "registryPointer": "/rows/18",
+      "producer": {
+        "file": "docs/atlas-public-corrections-56.json",
+        "pointer": "/records"
+      },
+      "independentQA": {
+        "file": "docs/atlas-public-corrections-validation-56.json",
+        "pointer": "/retainedHolds"
+      },
+      "sourceReferences": 3,
+      "checks": {
+        "producerPointerResolves": true,
+        "qaPointerResolves": true,
+        "sourceIdentityMatches": true,
+        "explicitReviewDateMatches": true,
+        "allRowGatesFalse": true
+      },
+      "semanticDisposition": "accepted_manual_hold_only"
+    }
+  ],
+  "inputSnapshotChecks": [
+    {
+      "file": "docs/atlas-research-refresh-37.md",
+      "sha256": "0fd25b4fbd946e69a4aacefbeb64993949df9ef3234d9b32bb7f6ea8126eb11b",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "0fd25b4fbd946e69a4aacefbeb64993949df9ef3234d9b32bb7f6ea8126eb11b",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-research-refresh-37.json",
+      "sha256": "1b888223de3837e066b35598814857bfcb59d1fbee2cff94ac98b00f679c7360",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "1b888223de3837e066b35598814857bfcb59d1fbee2cff94ac98b00f679c7360",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-four-hour-status.json",
+      "sha256": "5fb3398d6f450e51e5abaa9b61bf587cc9b38ebc4b3479a378b0f9cefd5bb478",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "5fb3398d6f450e51e5abaa9b61bf587cc9b38ebc4b3479a378b0f9cefd5bb478",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-andada-research-51.json",
+      "sha256": "375a9d84fd7dbca7406ab608e16913707c55c588b5901c6b2bb08464e38a3d28",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "375a9d84fd7dbca7406ab608e16913707c55c588b5901c6b2bb08464e38a3d28",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-andada-validation-51.json",
+      "sha256": "5b9ba8d5d5052f0c7d22a9bbf192633ce9b6222dcf4e652353d904040ca2b286",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "5b9ba8d5d5052f0c7d22a9bbf192633ce9b6222dcf4e652353d904040ca2b286",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-guatemala-calendar-52.json",
+      "sha256": "ff61d916f9a07a3563b755029260e3a7f1878168bc11c0b25976710a854a9ee3",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "ff61d916f9a07a3563b755029260e3a7f1878168bc11c0b25976710a854a9ee3",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-guatemala-calendar-validation-52.json",
+      "sha256": "5368cd6d35fbfe87db1152126cee33b3033f3e53fceef71c8d71fa0b248142d0",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "5368cd6d35fbfe87db1152126cee33b3033f3e53fceef71c8d71fa0b248142d0",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-yoles-research-53.json",
+      "sha256": "f9d85c5c64d734dea643b275121c99618f49bd157e39ce75b5275c538947ce23",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "f9d85c5c64d734dea643b275121c99618f49bd157e39ce75b5275c538947ce23",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-yoles-validation-53.json",
+      "sha256": "c76ea8aa0518e35da3931df9dca439ecca91640114b06e6455168f6a575f8c69",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "c76ea8aa0518e35da3931df9dca439ecca91640114b06e6455168f6a575f8c69",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-stir-wingfoil-54.json",
+      "sha256": "6216b8178a99200fb98cace1a1850fca181405ec9c9dfc5ba15c5ec0924b3af4",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "6216b8178a99200fb98cace1a1850fca181405ec9c9dfc5ba15c5ec0924b3af4",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-stir-wingfoil-validation-54.json",
+      "sha256": "8b0f6b97f8d278c544c24a3d80a02eb266aba71d4df0f55586d15a5501aa8282",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "8b0f6b97f8d278c544c24a3d80a02eb266aba71d4df0f55586d15a5501aa8282",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-uril-research-55.json",
+      "sha256": "4179d7da122b131a2b520dc8b8beb14fc79af44c5cdcd8ed8a03d98613332f35",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "4179d7da122b131a2b520dc8b8beb14fc79af44c5cdcd8ed8a03d98613332f35",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-uril-validation-55.json",
+      "sha256": "1d2ca935ecc99fbb6959f343bf2ce600e9da8e171c1be44cf92475887ecf9cbd",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "1d2ca935ecc99fbb6959f343bf2ce600e9da8e171c1be44cf92475887ecf9cbd",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-public-corrections-56.json",
+      "sha256": "d9569e9356771a4d29d448154354bfcb572619bd112774cee591ee9d1ad40384",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "d9569e9356771a4d29d448154354bfcb572619bd112774cee591ee9d1ad40384",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-public-corrections-validation-56.json",
+      "sha256": "6807784f3368873d83b044c8277bffa9734cafb03d129be4a353046f36845b1d",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "6807784f3368873d83b044c8277bffa9734cafb03d129be4a353046f36845b1d",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-cook-bowls-58.json",
+      "sha256": "1c3962bd146c0d34a784a84bf7d941ee3d72238e7265dfe74931bb769cc5d1ee",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "1c3962bd146c0d34a784a84bf7d941ee3d72238e7265dfe74931bb769cc5d1ee",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-cook-bowls-validation-58.json",
+      "sha256": "9a1233c316269f110ec37954e52331dc50557e3dc8127a2530ad0c6d0533b48f",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "9a1233c316269f110ec37954e52331dc50557e3dc8127a2530ad0c6d0533b48f",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-maori-sport-59.json",
+      "sha256": "f14c1b687faad3079a2ce62983375b519c3a5c01e29a4e77eef07e05ff2a7d6c",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "f14c1b687faad3079a2ce62983375b519c3a5c01e29a4e77eef07e05ff2a7d6c",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-maori-sport-validation-59.json",
+      "sha256": "0c188bba481105c1923c4b23208e1f03194cf2ed2fb8f031dce0a83a852bb87e",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "0c188bba481105c1923c4b23208e1f03194cf2ed2fb8f031dce0a83a852bb87e",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-djibouti-games-60.json",
+      "sha256": "d9ce8824d30ff79c5a6132c4f6a4642864211dbfa9264d4d684d8dab9cc6305f",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "d9ce8824d30ff79c5a6132c4f6a4642864211dbfa9264d4d684d8dab9cc6305f",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-djibouti-games-validation-60.json",
+      "sha256": "6ea617ff0119b887338b2a84aaf9795c3a49f1737ad1744538c89a7e63852918",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "6ea617ff0119b887338b2a84aaf9795c3a49f1737ad1744538c89a7e63852918",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-limalama-research-61.json",
+      "sha256": "62f5d9332e3f4cb91462bcd38a733ccac6d99c53cb3836366880968984442300",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "62f5d9332e3f4cb91462bcd38a733ccac6d99c53cb3836366880968984442300",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-limalama-validation-61.json",
+      "sha256": "07ef43adca1bdba5114aa13d197513ed06e3816da3a5431c508b634ee74f8816",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "07ef43adca1bdba5114aa13d197513ed06e3816da3a5431c508b634ee74f8816",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-senegal-watch-62.json",
+      "sha256": "abada07888d2bab7a1f81e85ad0136a90fdaaeaef21b6618309e57e8e8ad2b5e",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "abada07888d2bab7a1f81e85ad0136a90fdaaeaef21b6618309e57e8e8ad2b5e",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-senegal-watch-validation-62.json",
+      "sha256": "b996d8490013163a79230264fddcf681b33bee4a157adf4c7c2d8dea42817a6f",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "b996d8490013163a79230264fddcf681b33bee4a157adf4c7c2d8dea42817a6f",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-philippine-games-63.json",
+      "sha256": "b02b0ae8da0501b4ba46d592ce0075c0577ef2623497752b07a2d3bac10a975b",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "b02b0ae8da0501b4ba46d592ce0075c0577ef2623497752b07a2d3bac10a975b",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-philippine-games-validation-63.json",
+      "sha256": "cd28ee08a17a122c75fe8d2df0b5fa56ba022b688ef3b689d594ad5f9e9b3f12",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "cd28ee08a17a122c75fe8d2df0b5fa56ba022b688ef3b689d594ad5f9e9b3f12",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-bahrain-heritage-64.json",
+      "sha256": "b9781313c85e8d3101dc5318f45cdb680c01a935422362db57f6d9cb4a06cb34",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "b9781313c85e8d3101dc5318f45cdb680c01a935422362db57f6d9cb4a06cb34",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-bahrain-heritage-validation-64.json",
+      "sha256": "9d4c94b04d13648ff46c427ae724d4fb8654526dfa343be0e8212dd6bd4f72ea",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "9d4c94b04d13648ff46c427ae724d4fb8654526dfa343be0e8212dd6bd4f72ea",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-turkish-wrestling-65.json",
+      "sha256": "885c41fe2346041ae272164b7f9d1140132051c66b6ada06505a322aa6b5676b",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "885c41fe2346041ae272164b7f9d1140132051c66b6ada06505a322aa6b5676b",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-turkish-wrestling-validation-65.json",
+      "sha256": "971528518ae8ae7dbf60047a78ce91a94fa52f35d93290d4d17e96ae85096bb0",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "971528518ae8ae7dbf60047a78ce91a94fa52f35d93290d4d17e96ae85096bb0",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-fiji-manual-66.json",
+      "sha256": "7fe6c37c913a529f070b25e99837bfd02d6e44501824235bcb77a9f66bf6caf4",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "7fe6c37c913a529f070b25e99837bfd02d6e44501824235bcb77a9f66bf6caf4",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-fiji-manual-validation-66.json",
+      "sha256": "839e0be8f54054d4eee622c71dbf38b890415b04f0f75920b9497ce0a0c5eb79",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "839e0be8f54054d4eee622c71dbf38b890415b04f0f75920b9497ce0a0c5eb79",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-shinty-season-67.json",
+      "sha256": "4a784e13681095c21a10d4f81421bb33c90f2049a1c451dfff80cff11639cf87",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "4a784e13681095c21a10d4f81421bb33c90f2049a1c451dfff80cff11639cf87",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-shinty-season-validation-67.json",
+      "sha256": "b5c0265f91fd57a7645d4a4e6f76fb585d948a6956660351a2ac2fdf8102d0c1",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "b5c0265f91fd57a7645d4a4e6f76fb585d948a6956660351a2ac2fdf8102d0c1",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-hornussen-schedule-68.json",
+      "sha256": "8ec56faab6bd04f8fc553a1ee20af4fc69bb81509f7d4499a658520ffeef5c10",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "8ec56faab6bd04f8fc553a1ee20af4fc69bb81509f7d4499a658520ffeef5c10",
+      "matchesAsOfSnapshot": true
+    },
+    {
+      "file": "docs/atlas-hornussen-schedule-validation-68.json",
+      "sha256": "9046e4aa7d5839a2a654ab98a91b258ae6849b348103b910467adf96b4487813",
+      "asOf": "2026-12-17T21:35:19.827Z",
+      "currentSha256": "9046e4aa7d5839a2a654ab98a91b258ae6849b348103b910467adf96b4487813",
+      "matchesAsOfSnapshot": true
+    }
+  ],
+  "historicalMutableIndexDrift": {
+    "observedNestedReceipts": 32,
+    "distinctHistoricalHashes": [
+      "f3a939dbb5bda5b090166533e7cbfb9f21f38f390b207f82abe6e88303ce0d52",
+      "c477e97acab131b7b69c38eb1ee44c2e5cc01095435495c6b8faeb0250cd6e30",
+      "83a7bd2d582ef99d1754ac56292caea2107da382aa12cb578935db4919a8bf54",
+      "793d3adb048986b5828327ade73c43a7ebe41614ac1a0b7478a5da2576f5dd64"
+    ],
+    "currentIndexSha256": "884518a932742a8a0e6cf105e74c8a9526c7b9ca106963a143799a6721d16cdc",
+    "meaning": "Producer/QA nested index hashes are historical receipts, not assertions of current equality. Concurrent rebuilding explains drift; never rewrite immutable receipts.",
+    "examples": [
+      {
+        "file": "docs/atlas-turkish-wrestling-65.json",
+        "pointer": "/inputInventory/13",
+        "target": "docs/data/atlas-research-source-index.json",
+        "historicalSha256": "f3a939dbb5bda5b090166533e7cbfb9f21f38f390b207f82abe6e88303ce0d52",
+        "currentSha256": "884518a932742a8a0e6cf105e74c8a9526c7b9ca106963a143799a6721d16cdc"
+      },
+      {
+        "file": "docs/atlas-senegal-watch-62.json",
+        "pointer": "/sourceSnapshots/1",
+        "target": "docs/data/atlas-research-source-index.json",
+        "historicalSha256": "c477e97acab131b7b69c38eb1ee44c2e5cc01095435495c6b8faeb0250cd6e30",
+        "currentSha256": "884518a932742a8a0e6cf105e74c8a9526c7b9ca106963a143799a6721d16cdc"
+      },
+      {
+        "file": "docs/atlas-senegal-watch-validation-62.json",
+        "pointer": "/identityAudit/snapshotChecks/1",
+        "target": "docs/data/atlas-research-source-index.json",
+        "historicalSha256": "c477e97acab131b7b69c38eb1ee44c2e5cc01095435495c6b8faeb0250cd6e30",
+        "currentSha256": "884518a932742a8a0e6cf105e74c8a9526c7b9ca106963a143799a6721d16cdc"
+      }
+    ]
+  },
+  "semanticReview": {
+    "priorities": "December competition then January/February viewing opportunities reasonably precede later edition/permission/cultural blockers; this order grants no authority.",
+    "precision": "Three editorial review dates agree exactly with producer pointers. Post27December result trigger remains event-context evidence trigger, not invented28December check. Senegal local-day stop-live triggers must also be carried by the correction overlay.",
+    "accessAndAuthority": "No-repeat reasons retain failed/challenged/unread routes without nonexistence inference; changed linked editions or separately bounded purpose can reopen. Permission, community/language and governing-edition checks remain conditions.",
+    "identity": "Source URLs/IDs remain distinct from parent/session/class identity; no www joins, fragment changes, additional event counts or canonical IDs. M59 uses computedStagingSourceId; batch56 has no native producerSourceId for its three URL identities and retains null.",
+    "refresh37": "F69-65-programme refines the existing R37-03 review at the same21December opportunity. Coalesce jointly due inspection and preserve field decisions; no duplicate milestone, earned point or second accomplished objective.",
+    "retirement": "Retirement closes only the named field follow-up after linked evidence plus independent review or documented supersession; does not close whole research, clear rights, infer play or supply results."
+  },
+  "budget": {
+    "networkRequestsMade": 0,
+    "mediaRequestsMade": 0,
+    "ui": 0,
+    "imports": 0,
+    "outreach": 0,
+    "spend": 0,
+    "databaseWrites": 0,
+    "timerChanges": 0,
+    "jobsCreated": 0
+  },
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "activationApproved": false,
+  "automatedFetchingApproved": false,
+  "pollingApproved": false,
+  "productionImportApproved": false,
+  "publicationApproved": false,
+  "socialActivationApproved": false,
+  "limits": [
+    "Offline derivation QA only; no current publisher text revalidation.",
+    "Producer registry and original research/QA packets remain immutable.",
+    "Root must append the two exact producer-derived lifecycle triggers before recording bounded research acceptance.",
+    "Current hashes prove local bytes at this review time only; immutable as-of receipts do not promise ongoing mutable-index equality."
+  ]
+}

@@ -1,0 +1,436 @@
+{
+  "schemaVersion": 1,
+  "scope": "Bounded S05 research identity ledger; no global entity resolver",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "automaticMergeEligible": false,
+  "canonicalProviderId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEventId": null,
+  "cases": [
+    {
+      "caseId": "STIR2027",
+      "edition": 2027,
+      "kind": "regatta parent and distance race/rally division",
+      "dateGrain": "day range",
+      "dates": [
+        "2027-04-08",
+        "2027-04-11"
+      ],
+      "relationship": "Three Sheets component_of STIR, explicit organizer statement",
+      "reviewDecision": "Preserve two observations and parent/component proposal; zero canonical merges",
+      "sources": [
+        {
+          "url": "https://stthomasinternationalregatta.com/2027-st-thomas-international-regatta/",
+          "role": "official organizer announcement",
+          "nativeKey": null,
+          "researchRef": "EXP20B-001",
+          "normalizedUrl": "https://stthomasinternationalregatta.com/2027-st-thomas-international-regatta/",
+          "stagingSourceId": "atlas-url-8f815769ce7203142822",
+          "originalSourceIds": [],
+          "canonicalProviderId": null,
+          "canonicalEventId": null,
+          "productionEligible": false,
+          "importEligible": false,
+          "publicationEligible": false
+        },
+        {
+          "url": "https://threesheetsvi.com/",
+          "role": "division organizer landing",
+          "nativeKey": null,
+          "researchRef": "EXP20B-015",
+          "normalizedUrl": "https://threesheetsvi.com/",
+          "stagingSourceId": "atlas-url-3308530a29fc92bab79f",
+          "originalSourceIds": [],
+          "canonicalProviderId": null,
+          "canonicalEventId": null,
+          "productionEligible": false,
+          "importEligible": false,
+          "publicationEligible": false
+        }
+      ],
+      "evidenceFiles": [
+        "docs/atlas-global-expansion-20b.json",
+        "docs/atlas-global-validation-20.json"
+      ],
+      "uncertainty": "Native keys, individual races and legal organizer identity unresolved",
+      "canonicalEventId": null,
+      "canonicalCompetitionId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "inputHashes": [
+        {
+          "file": "docs/atlas-global-expansion-20b.json",
+          "sha256": "5ec8dc2bfb2cb291c153c39cf1c7ee12748c1cf5f406f959e6ae31794174fe1a"
+        },
+        {
+          "file": "docs/atlas-global-validation-20.json",
+          "sha256": "eff4337c5487dc07f8ee16e224beedd6725ee811d7c52a29e20f27b680d6b967"
+        }
+      ]
+    },
+    {
+      "caseId": "BUCKET2027-SBH4",
+      "edition": 2027,
+      "kind": "programme/race scope plus separate parent/class regatta",
+      "dateGrain": "scope-qualified day ranges",
+      "dates": {
+        "bucketProgramme": [
+          "2027-03-17",
+          "2027-03-21"
+        ],
+        "bucketRacing": [
+          "2027-03-18",
+          "2027-03-21"
+        ],
+        "sbh4": "2027-03-06"
+      },
+      "relationship": "Bucket race window within programme; SBH4 separate named parent with native class children",
+      "reviewDecision": "Retain date scopes and four native class IDs; no duplicate-event or four new canonical-event claim",
+      "sources": [
+        {
+          "url": "https://bucketregatta.com/wp-content/uploads/2026/09/SBB2027-Notice-of-Race_22-Sept-2026.pdf",
+          "role": "official Notice of Race",
+          "nativeKey": null,
+          "researchRef": "EXP21B-024",
+          "normalizedUrl": "https://bucketregatta.com/wp-content/uploads/2026/09/SBB2027-Notice-of-Race_22-Sept-2026.pdf",
+          "stagingSourceId": "atlas-url-c40b409068bf23060525",
+          "originalSourceIds": [],
+          "canonicalProviderId": null,
+          "canonicalEventId": null,
+          "productionEligible": false,
+          "importEligible": false,
+          "publicationEligible": false
+        },
+        {
+          "url": "https://www.ffvoile.fr/ffv/sportif/CalendrierFiche.asp?id=148727",
+          "role": "federation calendar",
+          "nativeKey": {
+            "parent": "CO_ID:148727",
+            "classes": [
+              "EP_ID:304490",
+              "EP_ID:304489",
+              "EP_ID:304491",
+              "EP_ID:304492"
+            ]
+          },
+          "researchRef": "EXP21B-007",
+          "normalizedUrl": "https://www.ffvoile.fr/ffv/sportif/CalendrierFiche.asp?id=148727",
+          "stagingSourceId": "atlas-url-3c1ff330ecd7120ad777",
+          "originalSourceIds": [],
+          "canonicalProviderId": null,
+          "canonicalEventId": null,
+          "productionEligible": false,
+          "importEligible": false,
+          "publicationEligible": false
+        }
+      ],
+      "evidenceFiles": [
+        "docs/atlas-global-expansion-21b.json",
+        "docs/atlas-global-validation-21b.json"
+      ],
+      "uncertainty": "NOR header16September differs22September filename; FFVoile encoding damage; USA correspondence address not racecountry",
+      "canonicalEventId": null,
+      "canonicalCompetitionId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "inputHashes": [
+        {
+          "file": "docs/atlas-global-expansion-21b.json",
+          "sha256": "82c1d39b909f49b49aeb6a6f7aca5f4a8ef45b1f1bf1aabe5414247caa891985"
+        },
+        {
+          "file": "docs/atlas-global-validation-21b.json",
+          "sha256": "6bc9a3afc29f1cfd06bf50e85d5235524dfe5585aee6f3ca4b3ae5fcb00ed455"
+        }
+      ]
+    },
+    {
+      "caseId": "C1PORTIMAO2026",
+      "edition": 2026,
+      "kind": "compiled race and official broader programme",
+      "dateGrain": "day range and minute-local clocks",
+      "dates": {
+        "programme": [
+          "2026-12-18",
+          "2026-12-20"
+        ],
+        "raceStartLocal": "2026-12-19T16:00",
+        "raceEndLocal": "2026-12-20T16:00",
+        "timezone": null,
+        "utc": null
+      },
+      "relationship": "Same-race candidate supported by distinctive title/place/edition and saved independent official check",
+      "reviewDecision": "Keep programme preparation separate; no canonical mapping or timezone inference",
+      "sources": [
+        {
+          "url": "https://iberianapex.com/api/eventos.json",
+          "role": "licensed independent factual compilation",
+          "nativeKey": "c1-eurocup-24h-portimao-2026",
+          "researchRef": "yield13 retainedObjects/nativeSourceId",
+          "normalizedUrl": "https://iberianapex.com/api/eventos.json",
+          "stagingSourceId": "atlas-url-708d3efc2f70fb063039",
+          "originalSourceIds": [],
+          "canonicalProviderId": null,
+          "canonicalEventId": null,
+          "productionEligible": false,
+          "importEligible": false,
+          "publicationEligible": false
+        },
+        {
+          "url": "https://c1eurocup.com/en/horarios",
+          "role": "official organizer corroboration",
+          "nativeKey": null,
+          "researchRef": "yield13 officialChecks/nativeSourceId",
+          "normalizedUrl": "https://c1eurocup.com/en/horarios",
+          "stagingSourceId": "atlas-url-93308a7604e65ff86330",
+          "originalSourceIds": [],
+          "canonicalProviderId": null,
+          "canonicalEventId": null,
+          "productionEligible": false,
+          "importEligible": false,
+          "publicationEligible": false
+        }
+      ],
+      "evidenceFiles": [
+        "docs/atlas-licensed-calendar-yield-13.json",
+        "docs/atlas-licensed-calendar-validation-13.json"
+      ],
+      "uncertainty": "Native key stability and JSON end inclusivity unknown; compilation license does not cover official page",
+      "canonicalEventId": null,
+      "canonicalCompetitionId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "inputHashes": [
+        {
+          "file": "docs/atlas-licensed-calendar-yield-13.json",
+          "sha256": "7fefc250a39fcd41a00b4dafe5cfa1527584c06709c34a3aceb47b0433941edf"
+        },
+        {
+          "file": "docs/atlas-licensed-calendar-validation-13.json",
+          "sha256": "ac5c0d47feb13bc0c2223acbb8f979de49fae4f180e4b5d5f9c38c0ece488b83"
+        }
+      ]
+    },
+    {
+      "caseId": "SEA-ASEANPARA",
+      "edition": "2027 and separate historical2026claim",
+      "kind": "distinct multisport parents and repeated same-publisher Para listing",
+      "dateGrain": "year; one displayed day; contradictory historical edition",
+      "dates": {
+        "sea": 2027,
+        "paraDisplayed": "2027-10-17",
+        "paraRange": null,
+        "historicalUrlYear": 2026,
+        "historicalSearchYear": 2025
+      },
+      "relationship": "Two SDSC URLs candidate one Para parent; SEA differs from Para; Thailand historical edition separate",
+      "reviewDecision": "No universalSEA merge, no Singapore-local fixture and no full Para range from single displayed day",
+      "sources": [
+        {
+          "url": "https://www.seagamesmalaysia2027.org/",
+          "role": "Malaysia organizer",
+          "nativeKey": null,
+          "researchRef": "EXP14A-024",
+          "normalizedUrl": "https://www.seagamesmalaysia2027.org/",
+          "stagingSourceId": "atlas-url-a58c16bedee7740c049d",
+          "originalSourceIds": [],
+          "canonicalProviderId": null,
+          "canonicalEventId": null,
+          "productionEligible": false,
+          "importEligible": false,
+          "publicationEligible": false
+        },
+        {
+          "url": "https://sdsc.org.sg/calendar-of-events/",
+          "role": "Singapore adaptive calendar",
+          "nativeKey": null,
+          "researchRef": "sg-sdsc-calendar / 08b-asean-para-2027",
+          "normalizedUrl": "https://sdsc.org.sg/calendar-of-events/",
+          "stagingSourceId": "atlas-url-7cca4b1587e7d915adfe",
+          "originalSourceIds": [],
+          "canonicalProviderId": null,
+          "canonicalEventId": null,
+          "productionEligible": false,
+          "importEligible": false,
+          "publicationEligible": false
+        },
+        {
+          "url": "https://sdsc.org.sg/sdsc_events/asean-para-games-2027/",
+          "role": "same-publisher child title support",
+          "nativeKey": null,
+          "researchRef": "sg-asean-parent",
+          "normalizedUrl": "https://sdsc.org.sg/sdsc_events/asean-para-games-2027/",
+          "stagingSourceId": "atlas-url-1bccdc33c4f069abfce9",
+          "originalSourceIds": [],
+          "canonicalProviderId": null,
+          "canonicalEventId": null,
+          "productionEligible": false,
+          "importEligible": false,
+          "publicationEligible": false
+        },
+        {
+          "url": "https://en.tatoli.tl/2026/01/08/38-paralympians-to-represent-timor-leste-at-2026-asean-para-games-in-thailand/14/",
+          "role": "delegation news search lead",
+          "nativeKey": null,
+          "researchRef": "EXP05C-018",
+          "normalizedUrl": "https://en.tatoli.tl/2026/01/08/38-paralympians-to-represent-timor-leste-at-2026-asean-para-games-in-thailand/14/",
+          "stagingSourceId": "atlas-url-c4b00bee7199cb7e419e",
+          "originalSourceIds": [],
+          "canonicalProviderId": null,
+          "canonicalEventId": null,
+          "productionEligible": false,
+          "importEligible": false,
+          "publicationEligible": false
+        }
+      ],
+      "evidenceFiles": [
+        "docs/atlas-global-expansion-14a.json",
+        "docs/atlas-global-expansion-08b.json",
+        "docs/atlas-global-expansion-05c.json"
+      ],
+      "uncertainty": "Further repeated same SEA edition in country directories not demonstrated by these inputs; original event CSV join not repeated",
+      "canonicalEventId": null,
+      "canonicalCompetitionId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "inputHashes": [
+        {
+          "file": "docs/atlas-global-expansion-14a.json",
+          "sha256": "17f56e5163fa443f27edb15c61ee42cf2caffb2fb750ce6ed93149ce87b45397"
+        },
+        {
+          "file": "docs/atlas-global-expansion-08b.json",
+          "sha256": "be6b4da088608fbe92a7ef5a15575c9b7adda4684e7c7ba173875eea58c641b9"
+        },
+        {
+          "file": "docs/atlas-global-expansion-05c.json",
+          "sha256": "aaeefb68a4db8c565ca7014b56bc43f2e32cc1555fbca5477b011e3ff02d3bc8"
+        }
+      ]
+    },
+    {
+      "caseId": "FID-FEMUNDO",
+      "edition": "body identities; Copa2027; unknown Ticketera year",
+      "kind": "distinct governing bodies and unresolved competition editions",
+      "dateGrain": "not applicable for bodies; day range for Copa; unknown year for Ticketera",
+      "dates": {
+        "copa": [
+          "2027-03-18",
+          "2027-03-20"
+        ],
+        "copaHost": "Panama",
+        "ticketeraProgramme": "September29–October5",
+        "ticketeraCompetition": "October1–4",
+        "ticketeraYear": null
+      },
+      "relationship": "Distinct FID and FEMUNDO bodies; FEMUNDO repeated banner one parent evidence",
+      "reviewDecision": "No worldtitle/edition-number merge; do not project Ticketera21stworld to2027 or FEMUNDO seventhworld2026",
+      "sources": [
+        {
+          "url": "https://fidomino.org/federaciones/",
+          "role": "FID international body",
+          "nativeKey": null,
+          "researchRef": "EXP16B-004",
+          "normalizedUrl": "https://fidomino.org/federaciones/",
+          "stagingSourceId": "atlas-url-4b9805e5d43caf507170",
+          "originalSourceIds": [],
+          "canonicalProviderId": null,
+          "canonicalEventId": null,
+          "productionEligible": false,
+          "importEligible": false,
+          "publicationEligible": false
+        },
+        {
+          "url": "https://www.femundo.org/",
+          "role": "FEMUNDO different international body",
+          "nativeKey": null,
+          "researchRef": "EXP16B-005",
+          "normalizedUrl": "https://www.femundo.org/",
+          "stagingSourceId": "atlas-url-8280fd36d7e4b39acd9b",
+          "originalSourceIds": [],
+          "canonicalProviderId": null,
+          "canonicalEventId": null,
+          "productionEligible": false,
+          "importEligible": false,
+          "publicationEligible": false
+        },
+        {
+          "url": "https://www.femundo.org/evento?slug=copanaciones2027",
+          "role": "FEMUNDO event landing",
+          "nativeKey": "slug:copanaciones2027",
+          "researchRef": "EXP16B-020",
+          "normalizedUrl": "https://www.femundo.org/evento?slug=copanaciones2027",
+          "stagingSourceId": "atlas-url-94040984db1d7c203847",
+          "originalSourceIds": [],
+          "canonicalProviderId": null,
+          "canonicalEventId": null,
+          "productionEligible": false,
+          "importEligible": false,
+          "publicationEligible": false
+        },
+        {
+          "url": "https://www.ticketera.com/events/detail/world-domino-championship",
+          "role": "commercial event listing",
+          "nativeKey": null,
+          "researchRef": "EXP16B-013",
+          "normalizedUrl": "https://www.ticketera.com/events/detail/world-domino-championship",
+          "stagingSourceId": "atlas-url-d83cfc131917b003f47d",
+          "originalSourceIds": [],
+          "canonicalProviderId": null,
+          "canonicalEventId": null,
+          "productionEligible": false,
+          "importEligible": false,
+          "publicationEligible": false
+        }
+      ],
+      "evidenceFiles": [
+        "docs/atlas-global-expansion-16b.json",
+        "docs/atlas-global-validation-16.json"
+      ],
+      "uncertainty": "National affiliate/legal-entity mapping incomplete. Date scope does not resolve absent year",
+      "canonicalEventId": null,
+      "canonicalCompetitionId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "inputHashes": [
+        {
+          "file": "docs/atlas-global-expansion-16b.json",
+          "sha256": "0743500a13ca74651d10f47e7aedb09638da5227afd4adb33fd3be370acf73bd"
+        },
+        {
+          "file": "docs/atlas-global-validation-16.json",
+          "sha256": "e8893a23189b3fcca659327a9dc0f46a6c31ec3852138123371bde8c3b9afab1"
+        }
+      ]
+    }
+  ],
+  "originalJoinLimit": "Exact normalized source URLs only; no original eventCSV or productionDB rescan. Unmatched source is not proven novelty.",
+  "network": {
+    "primaryOpens": 0,
+    "queries": 0
+  },
+  "limitations": [
+    "Saved producer and independent review evidence reused; no fresh source currentness claim",
+    "No same-date duplicate logic",
+    "No source/media/viewing rights inherited",
+    "No automatic redirects, merges or production entity creation"
+  ],
+  "createdAt": "2026-12-17T11:16:50.507Z",
+  "sourceRegistrySnapshot": {
+    "urlGroups": 1492,
+    "sha256": "fa7459af87f50111d554d9adac050f46425f552783e448e2aa4bb69c8efd1bff"
+  },
+  "counts": {
+    "caseFamilies": 5,
+    "sourceObservations": 14,
+    "canonicalLinks": 0,
+    "merges": 0
+  }
+}

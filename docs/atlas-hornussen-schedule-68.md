@@ -1,0 +1,9 @@
+# Hornussen schedule mapping — batch 68
+
+Partial result for NEXT36-23; zero earned points. Independent QA is pending. The [JSON packet](atlas-hornussen-schedule-68.json) contains the bounded class-cell sample, source identities, input hashes and access log as of 17 December 2026, 21:25 UTC.
+
+The [official EHV planner](https://ehv.ch/spielplaner/) separates the edition year from eight strength-class columns. Repeated date/time values describe class associations within a parent meeting. They do not establish separate fixtures. The sampled youth festival has three noncontinuous class dates; its overall envelope must not become continuous play. Girls, women and veteran labels belong to named rows. Adjacent anniversary rows receive no inherited category. Each retained clock is local with unknown timezone, and all participant, numeric age and gender eligibility fields remain null.
+
+The [EHV Hornusserweg project](https://www.hornusserweg.ch/erleben/die-saison) corroborates the youth edition days and Aeschi girls/women day. It does not confirm class clocks. The [federation directory](https://ehv.ch/feste-und-diverses/) identifies the [Dieboldshausen organizer](https://hornusserfeste2027.ch/). Its [preparation article](https://hornusserfeste2027.ch/pressemitteilung-1-jahr-vor-dem-fest/) returned a verification challenge; search text establishes no detailed category timetable.
+
+Source revision dates, schedule precedence and calendar acquisition/reuse permission remain unknown. Public reading supplies no import clearance. Seven primary text open attempts and two queries were used, with no media, downloads, accounts, spending or production operations. Further retries stopped at the access challenge. This packet does not supersede prior producers or add completed objectives. All canonical IDs remain null and all promotion gates false.

@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "batch": "70-ibm-audience",
+  "proposalId": "NEXT36-27",
+  "asOf": "2026-12-17T21:33:24.085Z",
+  "status": "partial_source_access_hold_pending_independent_qa",
+  "result": "2026_method_partly_verified_no_following_rows_acquired",
+  "completed": false,
+  "estimatedPointsEarned": 0,
+  "completedObjectivesAdded": 0,
+  "canonicalEntityIds": null,
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "inputInventory": [
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "asOf": "2026-12-17T21:33:24.085Z"
+    },
+    {
+      "file": "docs/atlas-audience-research-28.json",
+      "sha256": "8033b40e26a96c179feda66f310f5fcec7485f95d50f2bde25e7885b8e9ed198",
+      "asOf": "2026-12-17T21:33:24.085Z"
+    },
+    {
+      "file": "docs/atlas-audience-validation-28.json",
+      "sha256": "fc5d482abae2723ac2eaca433b9ebf1b1af3688f691d61122be6d114bb5a708e",
+      "asOf": "2026-12-17T21:33:24.085Z"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "884518a932742a8a0e6cf105e74c8a9526c7b9ca106963a143799a6721d16cdc",
+      "asOf": "2026-12-17T21:33:24.085Z"
+    }
+  ],
+  "proposalPointer": "/definitions/26",
+  "indexSnapshotNote": "Snapshot at generation; concurrent index work may change its hash. Index not edited or rebuilt by this producer.",
+  "sources": [
+    {
+      "url": "https://newsroom.ibm.com/2026-08-24-ibm-study-sports-fans-want-streamlined-digital-experiences-as-platform-choices-expand",
+      "status": "readable_primary_release",
+      "evidenceRefs": [
+        "turn770view0"
+      ],
+      "locators": [
+        "lines13: publication date",
+        "lines33: publisher report link",
+        "lines35-37: method"
+      ],
+      "role": "method_not_following_table",
+      "normalizedUrl": "https://newsroom.ibm.com/2026-08-24-ibm-study-sports-fans-want-streamlined-digital-experiences-as-platform-choices-expand",
+      "stagingSourceId": "atlas-url-fa1ef500be65295d0dc5",
+      "sourceIdOrigin": "current_index_reuse",
+      "originalSourceIds": [],
+      "canonicalEntityIds": null,
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "url": "https://newsroom.ibm.com/image/IBM+Sports+Intelligence+Report+August+2026.pdf",
+      "status": "tool_inaccessible",
+      "evidenceRefs": [
+        "turn771view0",
+        "turn775view0"
+      ],
+      "locators": [],
+      "attemptedToolUrl": "https://newsroom.ibm.com/image/IBM%2BSports%2BIntelligence%2BReport%2BAugust%2B2026.pdf",
+      "role": "held_following_table",
+      "note": "Two publisher-link routes resolve to the same inaccessible tool URL; not two studies and not proof of source absence.",
+      "normalizedUrl": "https://newsroom.ibm.com/image/IBM+Sports+Intelligence+Report+August+2026.pdf",
+      "stagingSourceId": "atlas-url-4cfe2ee9f52feab358f3",
+      "sourceIdOrigin": "current_index_reuse",
+      "originalSourceIds": [],
+      "canonicalEntityIds": null,
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "url": "https://china.newsroom.ibm.com/2026-08-24-IBM-,",
+      "requestedUrl": "https://china.newsroom.ibm.com/2026-08-24-IBM-%2C",
+      "status": "readable_primary_release_link_route",
+      "evidenceRefs": [
+        "turn773view0"
+      ],
+      "locators": [
+        "lines33-35: full-report link"
+      ],
+      "role": "alternate_publisher_route_same_report",
+      "note": "No translated numerical observations acquired; no new wave.",
+      "normalizedUrl": "https://china.newsroom.ibm.com/2026-08-24-IBM-,",
+      "stagingSourceId": "atlas-url-f28daf31a8b61d511f92",
+      "sourceIdOrigin": "shared_normalized_url_derivation_not_canonical",
+      "originalSourceIds": [],
+      "canonicalEntityIds": null,
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    }
+  ],
+  "method2026": {
+    "sourcePointer": "/sources/0",
+    "fieldworkMonth": "2026-06",
+    "fieldworkStart": null,
+    "fieldworkEnd": null,
+    "commissioner": "IBM",
+    "researcher": "Morning Consult",
+    "mode": "online",
+    "weighting": "unweighted",
+    "population": "Adults 18+, at least average sports fans, following at least one of 12 named screening options.",
+    "totalStudySample": 20589,
+    "markets": [
+      "US",
+      "CA",
+      "GB",
+      "FR",
+      "DE",
+      "IT",
+      "ES",
+      "IN",
+      "AE",
+      "SA",
+      "MX",
+      "BR"
+    ],
+    "approximateMarketSamples": {
+      "US": 2000,
+      "CA": 2000,
+      "GB": 2000,
+      "FR": 2000,
+      "DE": 2000,
+      "IT": 2000,
+      "ES": 2000,
+      "IN": 2000,
+      "AE": 1000,
+      "SA": 1000,
+      "MX": 1000,
+      "BR": 1000
+    },
+    "exactUKSample": null,
+    "screeningOptionCount": 12,
+    "samplingRecruitment": null,
+    "exactFollowingQuestion": null,
+    "questionCode": null,
+    "followingResponseOptions": null,
+    "followingMetricDefinition": null,
+    "followingRows": null,
+    "marginOfError": null,
+    "statisticalSignificanceTested": false,
+    "releasePublicationDate": "2026-08-24",
+    "reportEditionMonth": "2026-08"
+  },
+  "comparisonWithAudience28": {
+    "priorFile": "docs/atlas-audience-research-28.json",
+    "priorMethodPointer": "/method",
+    "priorSelectedRowsPointer": "/observations",
+    "priorIndependentQA": "docs/atlas-audience-validation-28.json",
+    "priorUKSample": 2046,
+    "priorTotalSample": 20864,
+    "priorWave": "2025-06-23/2025-06-30",
+    "priorQuestionCode": "IBMdem3",
+    "priorMetric": "self_reported_multiple_selection_following",
+    "sameResearcher": true,
+    "sameMode": true,
+    "sameWeighting": true,
+    "sameNamedMarkets": true,
+    "sameBroadScreeningDescription": true,
+    "sameExactQuestion": null,
+    "sameExactUKDenominator": null,
+    "exactUKDenominatorComparison": "2026 unknown; 2025 exact 2046 cannot be transferred",
+    "sameResponseOptions": null,
+    "sameRecruitment": null,
+    "sameQuestionOrder": null,
+    "comparable2026Rows": 0,
+    "decision": "insufficient_evidence_for_row_comparison_or_trend",
+    "note": "Broad method similarity does not establish matching question wording, instrument, denominator or recruitment. Prior six selected UK rows stay historical; no 2026 values inferred."
+  },
+  "observations": [],
+  "entityMapping": {
+    "status": "not_performed_no_new_following_rows",
+    "sportToLeagueInference": false,
+    "priorCautions": [
+      "Rugby code unspecified in prior packet",
+      "F1 is series-specific; no expansion to all motorsport",
+      "Other sport labels do not identify individual league audiences"
+    ],
+    "taxonomy745LookupNeeded": false,
+    "reason": "No new entity observations; all canonical IDs remain null."
+  },
+  "safeguards": {
+    "worldRanking": false,
+    "leastPopularClaim": false,
+    "missingRowsAreZero": false,
+    "populationFanTotals": false,
+    "measuredViewership": false,
+    "participationMetric": false,
+    "currentEventAudienceForecast": false,
+    "crossMetricComparison": false,
+    "pooledMarketsRepresentativeOfWorld": false,
+    "uncertainty": "Screened unweighted online respondents cannot be projected to general or world populations; significance untested."
+  },
+  "rights": {
+    "commercialDatasetReuse": "unknown_hold",
+    "automatedExtraction": "not_cleared",
+    "republication": "not_cleared",
+    "publicVisibilityIsLicense": false,
+    "prior2025RightsHoldPreserved": true,
+    "YouGovAcquired": false,
+    "activationHeld": true
+  },
+  "budget": {
+    "primaryTextOpens": 4,
+    "queries": 2,
+    "queryStrings": [
+      "site:newsroom.ibm.com \"Sports Intelligence Report\" \"2026\" pdf",
+      "\"IBM Sports Intelligence Report August 2026\" \"follow\""
+    ],
+    "limits": {
+      "primaryTextOpens": 8,
+      "queries": 2
+    },
+    "secondaryPagesOpened": 0,
+    "mediaFetches": 0,
+    "binaryFilesSaved": 0,
+    "spend": 0,
+    "accounts": 0,
+    "outreach": 0,
+    "uiChanges": 0,
+    "dbOperations": 0,
+    "imports": 0,
+    "publication": 0,
+    "jobs": 0
+  },
+  "holds": [
+    "Readable publisher-linked following table with exact market rows is still required",
+    "Exact 2026 question, response options, UK denominator and fieldwork dates unverified",
+    "Matching question and method needed before any trend decision",
+    "Commercial reuse and publication rights unresolved",
+    "Independent QA and lead acceptance required; this is not closure"
+  ],
+  "refresh": {
+    "trigger": "Changed readable publisher-linked report or rights clarification; do not repeat unchanged failed route as new evidence",
+    "nextReviewBy": "2027-03-17",
+    "pollingJobCreated": false
+  },
+  "review": {
+    "status": "independent_qa_required",
+    "producerSelfCheckOnly": true
+  }
+}

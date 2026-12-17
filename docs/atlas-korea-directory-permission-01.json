@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-12-17",
+  "scope": "Metadata/policy clarification only; outside frozen benchmark; no dataset download",
+  "original_source_id": "P3-SRC-0034",
+  "staging_source_id": "atlas-url-6f04884641b6ed644606",
+  "dataset_id": "15147713",
+  "dataset_url": "https://www.data.go.kr/data/15147713/fileData.do",
+  "publisher": "대한체육회 (Korean Sport and Olympic Committee)",
+  "metadata_observations": {
+    "format": "CSV",
+    "price_label": "free",
+    "reuse_label_original": "이용허락범위 제한 없음",
+    "reuse_label_translation": "No restriction on permission scope",
+    "metadata_registered": "2025-08-26",
+    "metadata_modified": "2026-09-10",
+    "update_label_original": "수시 (1회성 데이터)",
+    "update_interpretation": "Ad hoc / one-off; not proof of recurring refresh",
+    "described_organization_count": 84,
+    "membership_breakdown": {"full":64,"associate":7,"recognized":13},
+    "count_scope": "Publisher description; file rows not independently counted; not a count of sports, fixtures or new providers"
+  },
+  "permission_review": {
+    "status": "promising_metadata_explicit_label_full_policy_unresolved",
+    "linked_policy_url": "https://www.data.go.kr/ugs/selectPortalPolicyView.do",
+    "policy_result": "inaccessible_via_web_tool",
+    "commercial_service_reuse_confirmed": false,
+    "exact_attribution_and_redistribution_conditions_confirmed": false,
+    "automated_portal_scraping_permission_confirmed": false,
+    "third_party_media_permission_inferred": false,
+    "production_import_eligible": false,
+    "decision": "Do not substitute another dataset's license or a generic free label for this dataset's exact commercial/service conditions. No permission ledger update."
+  },
+  "access_process": {
+    "official_support_url": "https://www.data.go.kr/data/15076332/fileData.do",
+    "official_documented_general_process": "Interior Ministry portal-usage metadata says file data can be downloaded without login; Open API requires portal membership/login and application.",
+    "scope_limit": "General portal process, not successful execution of this directory's download",
+    "directory_download_control_or_resolved_file_url_verified": false,
+    "directory_file_downloaded": false,
+    "account_created": false,
+    "api_application_submitted": false,
+    "additional_metadata_attempt": {"url":"https://www.data.go.kr/catalog/15147713/fileData.json","result":"inaccessible_via_web_tool"}
+  },
+  "conditional_collection_proposal": {
+    "prerequisite": "Lead reviews accessible dataset-specific policy and documented public CSV download control before any acquisition",
+    "allowlist": ["organization Korean name","membership category","public organizational homepage"],
+    "excluded": ["officer/president/secretary names","all telephone/fax numbers","personal email/contact fields","office addresses","logos/photos","linked website or calendar content"],
+    "storage": "If later authorized: transient CSV processing, allowlist at ingestion boundary, no unsanitized raw-file persistence/logging; retain source URL, dataset ID, observed policy receipt, source modified date, retrieval date, file hash, parser version and sanitized row provenance.",
+    "dedup": "Join existing directory source ID; normalize homepage URL conservatively and compare existing organization/source candidates before proposing rows; retain aliases for review; no fuzzy auto-merge.",
+    "identity_limit": "A member body is not automatically a distinct sport, active event source or licensed calendar.",
+    "refresh": "Metadata check at most quarterly unless publisher announces a replacement; one-off labeling does not justify daily downloads. Homepage and membership currentness separately reviewed."
+  },
+  "operation_counts": {"primary_page_operations":5,"search_queries":3,"dataset_downloads":0,"outreach":0,"spend":0,"database_writes":0},
+  "benchmark_effect": "No frozen raw answer, benchmark score or new-provider count changed",
+  "acceptance": "Metadata/access documentation clarified; exact commercial/service policy and download execution unresolved"
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "scope": "Research-only observation policy holds; no inherited permission from public access or another source",
+  "observations": [
+    {
+      "id": "POLICY-ADESP-13B",
+      "sourceUrl": "https://calendario.adesp.es/federacion/pelota/",
+      "producerFile": "docs/atlas-global-expansion-13b.json",
+      "producerLeadId": "EXP13B-011",
+      "finding": "Primary footer claims protected database and prohibits mass extraction or reuse without authorization",
+      "permissionStatus": "bulk_extraction_and_reuse_held",
+      "observedBy": "independent reviewer",
+      "evidence": "docs/atlas-global-validation-13.json",
+      "scopeLimit": "Two individually inspected date facts do not authorize scraping, storing or republishing the database. Federation authority and organizer confirmation remain separate.",
+      "allowedAutomatedUses": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "id": "POLICY-CHESSRESULTS-18A",
+      "sourceUrl": "https://chess-results.com/fed.aspx/download/elolisten/Download/Download/Impressum.aspx?lan=1",
+      "finding": "Terms section3 prohibits copying tournament data and games onto other websites, with own-event organizer exception; no exception inferred for Silbo",
+      "permissionStatus": "tournament_data_republication_held",
+      "evidence": "docs/atlas-global-validation-18.json",
+      "allowedAutomatedUses": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "id": "POLICY-CDAG-52",
+      "sourceUrl": "https://cdag.com.gt/terminos-y-condiciones/",
+      "finding": "Publisher USO terms require prior written permission for commercial/profit use; sports-culture credit permission is not treated as Silbo commercial clearance",
+      "permissionStatus": "commercial_use_permission_required",
+      "evidence": "docs/atlas-guatemala-calendar-validation-52.json",
+      "nativeAcquisition": "not_performed",
+      "allowedAutomatedUses": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    }
+  ],
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false
+}

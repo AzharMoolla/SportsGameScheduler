@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "completedAt": "2026-12-17T10:44:13.736Z",
+  "reviewRound": 3,
+  "intakeSchemaVersion": 2,
+  "status": "accepted_bounded_offline_projection_after_fix",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "inputHashes": [
+    {
+      "file": "scripts/atlas/build-research-intake.mjs",
+      "sha256": "ee4080d0eec06ac7c90357c8730e045aac03bf3898ab570af2c0d16a7ce8e98c"
+    },
+    {
+      "file": "scripts/atlas/research-intake.mjs",
+      "sha256": "c01350b45867422743703feab89e27ecccf4068dba39642297f9e7a4c9e7365d"
+    },
+    {
+      "file": "scripts/atlas/research-intake.node-test.mjs",
+      "sha256": "ea616fe1471fa87fc0901c873a56c136fef4ea71aaf68609bbc2622a4f4e2c1d"
+    },
+    {
+      "file": "docs/atlas-research-intake-v2.schema.json",
+      "sha256": "00b61d7c12970bf297656b33e4189fc5f136c9e15a7f342d102e35e92b72fda1"
+    },
+    {
+      "file": "docs/data/atlas-research-leads-v2-receipt.json",
+      "sha256": "d35a6054fa801d00021f76524459e0b5f13146587b4d05330230d06ea8eb758e"
+    }
+  ],
+  "validation": {
+    "focusedTestsPassed": 11,
+    "whitelistSnapshots": 24,
+    "projectedObservations": 460,
+    "urlGroups": 458,
+    "primaryLeadRows": 434,
+    "supplementalRows": 26,
+    "schemaValid": true,
+    "reverseInputReplayIdentical": true,
+    "receiptOutputShaMatches": true,
+    "implementationIdentityHashesMatch": true,
+    "rawAndGitFilteredHashesMatch": 30,
+    "snapshotHashesMatch": 24,
+    "builderExecuted": false
+  },
+  "builderReview": {
+    "networkCalls": false,
+    "productionImports": false,
+    "writesOnly": [
+      "docs/data/atlas-research-leads-v2.json",
+      "docs/data/atlas-research-leads-v2-receipt.json"
+    ],
+    "subprocess": "git hash-object read-only; validates bytes before output writes",
+    "aliasMatching": "explicit exact marker map; no substring heuristics",
+    "permissionHoldTier": "unknown with raw evidence marker preserved"
+  },
+  "findings": [
+    {
+      "id": "INTAKE-R3-01",
+      "severity": "medium",
+      "location": "scripts/atlas/research-intake.mjs permission.claims selector",
+      "reproduction": "EXP12A-001 has top-level rights string but resulting permission.claims is empty. Same for other12/13 rights rows;10a gates.permission_scope also omitted.",
+      "impact": "All allowedUses empty and promotionfalse, so no importpermission leak. Raw snapshot pointer preserves original but typed permission provenance loses restrictions.",
+      "requestedFix": "Retain top-level rights and nested gates.permission_scope with exact pointers; add actual snapshot and synthetic explicit-prohibition tests without grantingpermission."
+    }
+  ],
+  "limits": [
+    "No source permission independently verified",
+    "24snapshot whitelist intentionally excludes laterunaccepted14-16",
+    "No builder or data writer executed inreview"
+  ],
+  "resolution": {
+    "completedAt": "2026-12-17T10:44:44.152Z",
+    "finding": "INTAKE-R3-01 resolved",
+    "focusedTestsPassed": 12,
+    "schemaValid": true,
+    "reverseReplayIdentical": true,
+    "receiptHashFailures": [],
+    "inputsChecked": 30,
+    "snapshots": 24,
+    "counts": {
+      "observations": 460,
+      "urlGroups": 458,
+      "primaryLeadRows": 434,
+      "supplementalPathways": 26
+    },
+    "actualProhibitionRetained": true,
+    "actual12RightsRetained": true,
+    "permissionUnknownAndAllowedUsesEmpty": true,
+    "inputHashes": [
+      {
+        "file": "scripts/atlas/build-research-intake.mjs",
+        "sha256": "ee4080d0eec06ac7c90357c8730e045aac03bf3898ab570af2c0d16a7ce8e98c"
+      },
+      {
+        "file": "scripts/atlas/research-intake.mjs",
+        "sha256": "c01350b45867422743703feab89e27ecccf4068dba39642297f9e7a4c9e7365d"
+      },
+      {
+        "file": "scripts/atlas/research-intake.node-test.mjs",
+        "sha256": "ea616fe1471fa87fc0901c873a56c136fef4ea71aaf68609bbc2622a4f4e2c1d"
+      },
+      {
+        "file": "docs/atlas-research-intake-v2.schema.json",
+        "sha256": "00b61d7c12970bf297656b33e4189fc5f136c9e15a7f342d102e35e92b72fda1"
+      },
+      {
+        "file": "docs/data/atlas-research-leads-v2-receipt.json",
+        "sha256": "d35a6054fa801d00021f76524459e0b5f13146587b4d05330230d06ea8eb758e"
+      }
+    ]
+  }
+}

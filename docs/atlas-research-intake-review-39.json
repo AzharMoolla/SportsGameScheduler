@@ -1,0 +1,527 @@
+{
+  "schemaVersion": 1,
+  "batch": "atlas-research-intake-review-39",
+  "reviewedAtUtc": "2026-12-17T11:57:42.007Z",
+  "decision": "accepted_bounded_offline_intake_admission",
+  "scope": "Schema2 research-lead projection including reviewed GGY/Fiji33 snapshots; no event importer, source clearance or country completion",
+  "independentChecks": {
+    "focusedTestCommand": "node --test scripts/atlas/research-intake.node-test.mjs",
+    "focusedTests": 13,
+    "passed": 13,
+    "failed": 0,
+    "schemaValidation": true,
+    "pureProjectionEqualsSaved": true,
+    "reverseInputReplayIdentical": true,
+    "outputSha256MatchesReceipt": true,
+    "rawGitAndFilteredHashFiles": 48,
+    "rawGitHashAssertionsMatched": 48,
+    "filteredGitHashAssertionsMatched": 48,
+    "implementationAndIdentitySha256Matched": 6,
+    "rawClaimPointersChecked": 4731,
+    "rawClaimPointerErrors": 0,
+    "builderNotExecuted": true,
+    "networkOperations": 0
+  },
+  "inputScope": {
+    "whitelistedSnapshots": 42,
+    "regionalSnapshots": 39,
+    "bhutanSnapshots": 1,
+    "newCountrySnapshots": 2,
+    "allExplicitNoGlob": true,
+    "checkedInputsStructure": "42 snapshots +4 implementation/schema files +2 identity registries",
+    "checkedInputs": [
+      {
+        "file": "docs/atlas-global-expansion-04a.json",
+        "rawGitBlobHash": "ea572bfb527475c790aafe03a6d72ed38e90b6f6",
+        "filteredGitBlobHash": "ea572bfb527475c790aafe03a6d72ed38e90b6f6"
+      },
+      {
+        "file": "docs/atlas-global-expansion-04b.json",
+        "rawGitBlobHash": "efa271602b4be1a84b033a8eec510eae99ee5ca5",
+        "filteredGitBlobHash": "efa271602b4be1a84b033a8eec510eae99ee5ca5"
+      },
+      {
+        "file": "docs/atlas-global-expansion-04c.json",
+        "rawGitBlobHash": "a8b041b8b1ae209b753a1513ecef3f7e387d9c2e",
+        "filteredGitBlobHash": "a8b041b8b1ae209b753a1513ecef3f7e387d9c2e"
+      },
+      {
+        "file": "docs/atlas-global-expansion-05a.json",
+        "rawGitBlobHash": "633f7bf1905e384913eed595a94c657bb0388ed8",
+        "filteredGitBlobHash": "633f7bf1905e384913eed595a94c657bb0388ed8"
+      },
+      {
+        "file": "docs/atlas-global-expansion-05b.json",
+        "rawGitBlobHash": "2d2959e047b9f343332fd43f910c1984b08c789a",
+        "filteredGitBlobHash": "2d2959e047b9f343332fd43f910c1984b08c789a"
+      },
+      {
+        "file": "docs/atlas-global-expansion-05c.json",
+        "rawGitBlobHash": "10cf60c94cb7013e3434d258e965c05e260e31a3",
+        "filteredGitBlobHash": "10cf60c94cb7013e3434d258e965c05e260e31a3"
+      },
+      {
+        "file": "docs/atlas-global-expansion-06a.json",
+        "rawGitBlobHash": "1e1d7206819a06998e59af8f25f2cabb7069d35d",
+        "filteredGitBlobHash": "1e1d7206819a06998e59af8f25f2cabb7069d35d"
+      },
+      {
+        "file": "docs/atlas-global-expansion-06b.json",
+        "rawGitBlobHash": "0705775d8c11ed3cde5b46dcde634267adbfdf86",
+        "filteredGitBlobHash": "0705775d8c11ed3cde5b46dcde634267adbfdf86"
+      },
+      {
+        "file": "docs/atlas-global-expansion-06c.json",
+        "rawGitBlobHash": "4cb93bb73971b61fd4b681a9640a9f10017d647a",
+        "filteredGitBlobHash": "4cb93bb73971b61fd4b681a9640a9f10017d647a"
+      },
+      {
+        "file": "docs/atlas-global-expansion-07a.json",
+        "rawGitBlobHash": "40b0f0f86afded801e6ace35396f7b8c96a49480",
+        "filteredGitBlobHash": "40b0f0f86afded801e6ace35396f7b8c96a49480"
+      },
+      {
+        "file": "docs/atlas-global-expansion-07b.json",
+        "rawGitBlobHash": "24033ef6d3b6edf84774194b48febcf01d51ae5a",
+        "filteredGitBlobHash": "24033ef6d3b6edf84774194b48febcf01d51ae5a"
+      },
+      {
+        "file": "docs/atlas-global-expansion-07c.json",
+        "rawGitBlobHash": "abd74031f5dc116b96282c6d7edf56442f61b4f4",
+        "filteredGitBlobHash": "abd74031f5dc116b96282c6d7edf56442f61b4f4"
+      },
+      {
+        "file": "docs/atlas-global-expansion-08a.json",
+        "rawGitBlobHash": "d7fce3eb86dbadbd2ef26f62f376b181a6dd0a96",
+        "filteredGitBlobHash": "d7fce3eb86dbadbd2ef26f62f376b181a6dd0a96"
+      },
+      {
+        "file": "docs/atlas-global-expansion-08b.json",
+        "rawGitBlobHash": "dbd371f13a9000cf4cb89959a159e25799012253",
+        "filteredGitBlobHash": "dbd371f13a9000cf4cb89959a159e25799012253"
+      },
+      {
+        "file": "docs/atlas-global-expansion-09a.json",
+        "rawGitBlobHash": "0fd0ce5513092f6b246de8f1a76f13176671ab2d",
+        "filteredGitBlobHash": "0fd0ce5513092f6b246de8f1a76f13176671ab2d"
+      },
+      {
+        "file": "docs/atlas-global-expansion-09b.json",
+        "rawGitBlobHash": "df1320523a8c58f5b65900ae85d7b5c2a94b93a9",
+        "filteredGitBlobHash": "df1320523a8c58f5b65900ae85d7b5c2a94b93a9"
+      },
+      {
+        "file": "docs/atlas-global-expansion-10a.json",
+        "rawGitBlobHash": "0278e547d949b326cd6d834c47870b85840fbafb",
+        "filteredGitBlobHash": "0278e547d949b326cd6d834c47870b85840fbafb"
+      },
+      {
+        "file": "docs/atlas-global-expansion-10b.json",
+        "rawGitBlobHash": "55c4d5930e4fcc73faf32cd629a741f3957e44a3",
+        "filteredGitBlobHash": "55c4d5930e4fcc73faf32cd629a741f3957e44a3"
+      },
+      {
+        "file": "docs/atlas-global-expansion-11c.json",
+        "rawGitBlobHash": "72381771a495cd222fef6cf8f6cdf8d5f66a1c4f",
+        "filteredGitBlobHash": "72381771a495cd222fef6cf8f6cdf8d5f66a1c4f"
+      },
+      {
+        "file": "docs/atlas-global-expansion-12a.json",
+        "rawGitBlobHash": "04c9da7dc5eab2331d6be1433df0d467c5fcdf43",
+        "filteredGitBlobHash": "04c9da7dc5eab2331d6be1433df0d467c5fcdf43"
+      },
+      {
+        "file": "docs/atlas-global-expansion-12b.json",
+        "rawGitBlobHash": "9a56c48290f8f2596b98b3f01f0b35f533809e8e",
+        "filteredGitBlobHash": "9a56c48290f8f2596b98b3f01f0b35f533809e8e"
+      },
+      {
+        "file": "docs/atlas-global-expansion-13a.json",
+        "rawGitBlobHash": "ebdaca8a3d08fc6b2de0c82b06bb5033de6e7f1e",
+        "filteredGitBlobHash": "ebdaca8a3d08fc6b2de0c82b06bb5033de6e7f1e"
+      },
+      {
+        "file": "docs/atlas-global-expansion-13b.json",
+        "rawGitBlobHash": "8f345e7309f1c050751ec579bc7a1339349c6064",
+        "filteredGitBlobHash": "8f345e7309f1c050751ec579bc7a1339349c6064"
+      },
+      {
+        "file": "docs/atlas-global-expansion-14a.json",
+        "rawGitBlobHash": "b76175d69487c86207e985dac95482c94e3e2cfa",
+        "filteredGitBlobHash": "b76175d69487c86207e985dac95482c94e3e2cfa"
+      },
+      {
+        "file": "docs/atlas-global-expansion-14b.json",
+        "rawGitBlobHash": "e4007ce680e889dcfe96352bde2f1bf9b5ff7575",
+        "filteredGitBlobHash": "e4007ce680e889dcfe96352bde2f1bf9b5ff7575"
+      },
+      {
+        "file": "docs/atlas-global-expansion-15a.json",
+        "rawGitBlobHash": "4b10b507f762ee20d35f424764a7634576a3752a",
+        "filteredGitBlobHash": "4b10b507f762ee20d35f424764a7634576a3752a"
+      },
+      {
+        "file": "docs/atlas-global-expansion-15b.json",
+        "rawGitBlobHash": "83f07ee898bafbc826df1e59780f2b927334df63",
+        "filteredGitBlobHash": "83f07ee898bafbc826df1e59780f2b927334df63"
+      },
+      {
+        "file": "docs/atlas-global-expansion-16a.json",
+        "rawGitBlobHash": "10981d1e65a10d4dfadc7a3b667adacef4deee7b",
+        "filteredGitBlobHash": "10981d1e65a10d4dfadc7a3b667adacef4deee7b"
+      },
+      {
+        "file": "docs/atlas-global-expansion-16b.json",
+        "rawGitBlobHash": "b71852a96f2d01f817a0f66f3ed7df1e70766f03",
+        "filteredGitBlobHash": "b71852a96f2d01f817a0f66f3ed7df1e70766f03"
+      },
+      {
+        "file": "docs/atlas-global-expansion-17a.json",
+        "rawGitBlobHash": "8e0249b834522da95c97938794a73dd5286cd7f3",
+        "filteredGitBlobHash": "8e0249b834522da95c97938794a73dd5286cd7f3"
+      },
+      {
+        "file": "docs/atlas-global-expansion-17b.json",
+        "rawGitBlobHash": "1759ef531f35f3223e0d70f42ecc776596a21930",
+        "filteredGitBlobHash": "1759ef531f35f3223e0d70f42ecc776596a21930"
+      },
+      {
+        "file": "docs/atlas-global-expansion-18a.json",
+        "rawGitBlobHash": "3ab2c2e3eb16044ffb74439c9282bf4a3dbd31ac",
+        "filteredGitBlobHash": "3ab2c2e3eb16044ffb74439c9282bf4a3dbd31ac"
+      },
+      {
+        "file": "docs/atlas-global-expansion-18b.json",
+        "rawGitBlobHash": "586c6857b0917daacb74cc49010771f144157b14",
+        "filteredGitBlobHash": "586c6857b0917daacb74cc49010771f144157b14"
+      },
+      {
+        "file": "docs/atlas-global-expansion-19a.json",
+        "rawGitBlobHash": "9fbbf4bc8f2168dce4a56511e96456965b235d81",
+        "filteredGitBlobHash": "9fbbf4bc8f2168dce4a56511e96456965b235d81"
+      },
+      {
+        "file": "docs/atlas-global-expansion-19b.json",
+        "rawGitBlobHash": "999e550c2753146eb0e6f70ab1e2dd3221737563",
+        "filteredGitBlobHash": "999e550c2753146eb0e6f70ab1e2dd3221737563"
+      },
+      {
+        "file": "docs/atlas-global-expansion-20a.json",
+        "rawGitBlobHash": "3c57cd8197bd79c86625d7fb41381a6ff5bdf220",
+        "filteredGitBlobHash": "3c57cd8197bd79c86625d7fb41381a6ff5bdf220"
+      },
+      {
+        "file": "docs/atlas-global-expansion-20b.json",
+        "rawGitBlobHash": "c9c31be37868591e0a24fb28ba1fe9d7686bbeb9",
+        "filteredGitBlobHash": "c9c31be37868591e0a24fb28ba1fe9d7686bbeb9"
+      },
+      {
+        "file": "docs/atlas-global-expansion-21a.json",
+        "rawGitBlobHash": "a3f2f22da88a32318482643fad0dcbcdc369dde0",
+        "filteredGitBlobHash": "a3f2f22da88a32318482643fad0dcbcdc369dde0"
+      },
+      {
+        "file": "docs/atlas-global-expansion-21b.json",
+        "rawGitBlobHash": "6227c8eee31f11c250b9128ddd36135585b6cc23",
+        "filteredGitBlobHash": "6227c8eee31f11c250b9128ddd36135585b6cc23"
+      },
+      {
+        "file": "docs/atlas-country-bhutan-08c.json",
+        "rawGitBlobHash": "1b47124f7188e71415f48a3e71062eeccd86c2c2",
+        "filteredGitBlobHash": "1b47124f7188e71415f48a3e71062eeccd86c2c2"
+      },
+      {
+        "file": "docs/atlas-country-guernsey-33.json",
+        "rawGitBlobHash": "f6f0e756f22ff1803342033dd466caa53a545646",
+        "filteredGitBlobHash": "f6f0e756f22ff1803342033dd466caa53a545646"
+      },
+      {
+        "file": "docs/atlas-country-fiji-33.json",
+        "rawGitBlobHash": "00e9a7d368574ff995d5966678368e9884b3edfb",
+        "filteredGitBlobHash": "00e9a7d368574ff995d5966678368e9884b3edfb"
+      },
+      {
+        "file": "scripts/atlas/research-intake.mjs",
+        "rawGitBlobHash": "03d9d16d31a112e5ce9ea2401347fb5a71732162",
+        "filteredGitBlobHash": "03d9d16d31a112e5ce9ea2401347fb5a71732162"
+      },
+      {
+        "file": "scripts/atlas/build-research-intake.mjs",
+        "rawGitBlobHash": "f434f68b6873b7fbd64ca5161b8f78e22e47d559",
+        "filteredGitBlobHash": "f434f68b6873b7fbd64ca5161b8f78e22e47d559"
+      },
+      {
+        "file": "docs/atlas-research-intake-v2.schema.json",
+        "rawGitBlobHash": "64c18111cdc879c38f914ce434df7061739e053f",
+        "filteredGitBlobHash": "64c18111cdc879c38f914ce434df7061739e053f"
+      },
+      {
+        "file": "scripts/atlas/reconcile-sources.mjs",
+        "rawGitBlobHash": "5cc87a097822f22f767e6adae54fcc3a90c5e434",
+        "filteredGitBlobHash": "5cc87a097822f22f767e6adae54fcc3a90c5e434"
+      },
+      {
+        "file": "docs/data/atlas-research-source-index.json",
+        "rawGitBlobHash": "e5bc85c7e0de8ee25e953aa673041b23fe063dbe",
+        "filteredGitBlobHash": "e5bc85c7e0de8ee25e953aa673041b23fe063dbe"
+      },
+      {
+        "file": "docs/data/atlas-sources-reconciled.json",
+        "rawGitBlobHash": "5b824ac91911a2a25eec10566f1ea0aa0057668c",
+        "filteredGitBlobHash": "5b824ac91911a2a25eec10566f1ea0aa0057668c"
+      }
+    ],
+    "implementationFiles": [
+      {
+        "file": "scripts/atlas/research-intake.mjs",
+        "sha256": "84f9e1c7d9a28294ae9a669c88670d7199c8c7fb2c59ba4a1139083ff2a097b2"
+      },
+      {
+        "file": "scripts/atlas/build-research-intake.mjs",
+        "sha256": "ee4080d0eec06ac7c90357c8730e045aac03bf3898ab570af2c0d16a7ce8e98c"
+      },
+      {
+        "file": "docs/atlas-research-intake-v2.schema.json",
+        "sha256": "00b61d7c12970bf297656b33e4189fc5f136c9e15a7f342d102e35e92b72fda1"
+      },
+      {
+        "file": "scripts/atlas/reconcile-sources.mjs",
+        "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e"
+      }
+    ],
+    "identityInputs": [
+      {
+        "file": "docs/data/atlas-research-source-index.json",
+        "sha256": "ab7f3f16b5ca71255f86940348d5d368344b02b5299d27edf99c584cd4789e96"
+      },
+      {
+        "file": "docs/data/atlas-sources-reconciled.json",
+        "sha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a"
+      }
+    ],
+    "receiptPath": "docs/data/atlas-research-leads-v2-receipt.json",
+    "receiptSha256": "1b0dbd535d92947f9765f08be599551daf52e3b9b7035112dcd33ae2c9cc8dbd",
+    "outputPath": "docs/data/atlas-research-leads-v2.json",
+    "outputSha256": "18e646ed0133e06b6be108d02e97ffcbe4db9ece121be5ab817240340bb6fef5"
+  },
+  "counts": {
+    "observations": 853,
+    "urlGroups": 848,
+    "primaryLeadRows": 827,
+    "supplementalPathways": 26
+  },
+  "newProfileChecks": {
+    "rows": 60,
+    "guernseyRows": 30,
+    "fijiRows": 30,
+    "documentCountryNotInherited": true,
+    "noProfileEventLocationClaims": true,
+    "allVerifiedEventLocationsNull": true,
+    "fijiPublisherJurisdictionClaims": 30,
+    "fijiPermissionsClaims": 30,
+    "guernseyRightsClaims": 30,
+    "rawPointersAndValuesExact": true,
+    "unknownEvidenceRows": 14,
+    "distinctUnmappedMarkerStrings": [
+      "failed_open_search_excerpt_only",
+      "readable_stale_mixed",
+      "readable_redirect",
+      "readable_iframe_only",
+      "zero_line_shell",
+      "readable_year_unspecified",
+      "readable_past_placeholder_times",
+      "readable_reobservation",
+      "readable_pdf_text"
+    ],
+    "unknownRows": [
+      {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/1",
+        "originalLeadId": "FJ33-02",
+        "rawClaims": [
+          {
+            "pointer": "/sources/1/status",
+            "value": "failed_open_search_excerpt_only"
+          }
+        ]
+      },
+      {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/13",
+        "originalLeadId": "FJ33-14",
+        "rawClaims": [
+          {
+            "pointer": "/sources/13/status",
+            "value": "readable_stale_mixed"
+          }
+        ]
+      },
+      {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/15",
+        "originalLeadId": "FJ33-16",
+        "rawClaims": [
+          {
+            "pointer": "/sources/15/status",
+            "value": "readable_redirect"
+          }
+        ]
+      },
+      {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/17",
+        "originalLeadId": "FJ33-18",
+        "rawClaims": [
+          {
+            "pointer": "/sources/17/status",
+            "value": "readable_stale_mixed"
+          }
+        ]
+      },
+      {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/18",
+        "originalLeadId": "FJ33-19",
+        "rawClaims": [
+          {
+            "pointer": "/sources/18/status",
+            "value": "readable_stale_mixed"
+          }
+        ]
+      },
+      {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/20",
+        "originalLeadId": "FJ33-21",
+        "rawClaims": [
+          {
+            "pointer": "/sources/20/status",
+            "value": "readable_redirect"
+          }
+        ]
+      },
+      {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/25",
+        "originalLeadId": "FJ33-26",
+        "rawClaims": [
+          {
+            "pointer": "/sources/25/status",
+            "value": "readable_iframe_only"
+          }
+        ]
+      },
+      {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/26",
+        "originalLeadId": "FJ33-27",
+        "rawClaims": [
+          {
+            "pointer": "/sources/26/status",
+            "value": "zero_line_shell"
+          }
+        ]
+      },
+      {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/27",
+        "originalLeadId": "FJ33-28",
+        "rawClaims": [
+          {
+            "pointer": "/sources/27/status",
+            "value": "readable_year_unspecified"
+          }
+        ]
+      },
+      {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/28",
+        "originalLeadId": "FJ33-29",
+        "rawClaims": [
+          {
+            "pointer": "/sources/28/status",
+            "value": "readable_past_placeholder_times"
+          }
+        ]
+      },
+      {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/4",
+        "originalLeadId": "FJ33-05",
+        "rawClaims": [
+          {
+            "pointer": "/sources/4/status",
+            "value": "readable_redirect"
+          }
+        ]
+      },
+      {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/5",
+        "originalLeadId": "FJ33-06",
+        "rawClaims": [
+          {
+            "pointer": "/sources/5/status",
+            "value": "readable_redirect"
+          }
+        ]
+      },
+      {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/7",
+        "originalLeadId": "FJ33-08",
+        "rawClaims": [
+          {
+            "pointer": "/sources/7/status",
+            "value": "readable_reobservation"
+          }
+        ]
+      },
+      {
+        "file": "docs/atlas-country-fiji-33.json",
+        "pointer": "/sources/8",
+        "originalLeadId": "FJ33-09",
+        "rawClaims": [
+          {
+            "pointer": "/sources/8/status",
+            "value": "readable_pdf_text"
+          }
+        ]
+      }
+    ],
+    "unknownMarkerLimit": "14 new rows, nine distinct raw status strings; none guessed from readable/failed substrings or upgraded by this review"
+  },
+  "gates": {
+    "all853AuthorityUnverified": true,
+    "all853PermissionStatusUnknown": true,
+    "all853AllowedUsesEmpty": true,
+    "all853ProductionImportPublicationFalse": true,
+    "all853VerifiedEventLocationNull": true
+  },
+  "builderReview": {
+    "networkClientOrFetchPresent": false,
+    "databaseImporterPresent": false,
+    "productionWriterPresent": false,
+    "writes": [
+      "docs/data/atlas-research-leads-v2.json",
+      "docs/data/atlas-research-leads-v2-receipt.json"
+    ],
+    "gitSubprocess": "git hash-object only, read-only",
+    "rootResolution": "Repository root resolved relative to module; no dynamically discovered input files",
+    "scope": "Static inspection, focused tests and pure in-memory probes; writer entrypoint not run"
+  },
+  "defects": [],
+  "acceptanceLimits": [
+    "publisherJurisdiction is retained as a source claim, never promoted to event location",
+    "Country profile document metadata is not inherited by each source row",
+    "Lead-only projection intentionally does not ingest profile eventObservations or country coverage matrices",
+    "Exact raw rights claims retained at /permissions or /rights pointers; no license scope inferred",
+    "Nine unmapped status labels remain in14rows as unknown, with original claims/pointers preserved",
+    "853 observations and848URL groups do not imply853 objective completions or848 providers",
+    "No new country baseline, production source/event integration, canonical merge, social activation or permission-cleared connector accepted"
+  ],
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "canonicalEventId": null
+}

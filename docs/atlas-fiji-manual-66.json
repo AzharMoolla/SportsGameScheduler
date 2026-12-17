@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "batch": "66",
+  "proposalId": "NEXT36-12",
+  "status": "partial_source_availability_unresolved",
+  "scope": "Public bibliographic/manual text trace only; no full pages or taxonomy copied.",
+  "firstRetainedClockUtc": "2026-12-17T21:24:08.066Z",
+  "clockNote": "First retained shell clock was16:24:08.066-05:00. Earlier initial reading is excluded; task-start timestamp unavailable. End time and exact retained-clock interval appended during local validation; not active effort.",
+  "inputSnapshots": [
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5"
+    },
+    {
+      "file": "docs/atlas-country-fiji-33.json",
+      "sha256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+    },
+    {
+      "file": "docs/atlas-country-fiji-validation-33.json",
+      "sha256": "9598b801a4c7e472932281e105c83c406c08f0549c527659dcbf616a56101dcc"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "793d3adb048986b5828327ade73c43a7ebe41614ac1a0b7478a5da2576f5dd64"
+    },
+    {
+      "file": "docs/data/atlas-sources-reconciled.json",
+      "sha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a"
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e"
+    }
+  ],
+  "evidenceLineage": {
+    "proposal": "docs/atlas-next-research-batches-36.json#/definitions/11",
+    "producer": "docs/atlas-country-fiji-33.json#/sources/8",
+    "independentPriorQa": "docs/atlas-country-fiji-validation-33.json#/operations/4",
+    "priorQaDecision": "Bounded incomplete Fiji33; preparation report does not establish manual completion.",
+    "currentIndexReferencesReadBeforeDiscovery": [
+      "docs/atlas-country-fiji-33.json#/sources/8/url",
+      "docs/atlas-country-fiji-33.json#/sources/8/normalizedUrl",
+      "docs/atlas-country-fiji-validation-33.json#/operations/4/url",
+      "docs/atlas-next-research-batches-36.json#/definitions/11/evidence/sourceUrl"
+    ],
+    "identityMethod": "Shared normalizeUrl from scripts/atlas/reconcile-sources.mjs; SHA256 normalized URL first20. Exact index absence is never canonical novelty.",
+    "currentIndexCount": 1707
+  },
+  "budget": {
+    "maximumPrimaryTextOpens": 8,
+    "maximumQueries": 3,
+    "primaryTextOpens": 6,
+    "uniqueDestinations": 4,
+    "readableOpens": 4,
+    "failedOpens": 2,
+    "queries": 3,
+    "textFindCalls": 0,
+    "binaryDownloads": 0,
+    "mediaRequests": 0,
+    "outreach": 0,
+    "accounts": 0,
+    "spend": 0,
+    "cost": "unknown",
+    "underlyingHttpRequests": "unknown"
+  },
+  "queries": [
+    "Fiji \"traditional games\" manual completed Qito Vakaviti",
+    "site.gov.fj \"traditional games\" \"manual\"",
+    "site.itaukeiaffairs.gov.fj \"qito\" manual"
+  ],
+  "operations": [
+    {
+      "n": 1,
+      "source": "FJ66-01",
+      "kind": "text_open",
+      "result": "readable initial PDF text"
+    },
+    {
+      "n": 2,
+      "source": "FJ66-01",
+      "kind": "text_open",
+      "result": "readable targeted lines4335–4370"
+    },
+    {
+      "n": 3,
+      "source": "FJ66-02",
+      "kind": "text_open",
+      "result": "tool inaccessible; no HTTP status verified"
+    },
+    {
+      "n": 4,
+      "source": "FJ66-03",
+      "kind": "text_open",
+      "result": "readable title/introduction"
+    },
+    {
+      "n": 5,
+      "source": "FJ66-04",
+      "kind": "text_open",
+      "result": "tool inaccessible; no alias or HTTP status verified"
+    },
+    {
+      "n": 6,
+      "source": "FJ66-03",
+      "kind": "text_open",
+      "result": "readable targeted PDF indices19–21"
+    }
+  ],
+  "sources": [
+    {
+      "id": "FJ66-01",
+      "url": "https://www.parliament.gov.fj/wp-content/uploads/2023/09/Ministry-of-Education-Heritage-and-Arts-Annual-Report-2019%E2%80%932020.pdf",
+      "authority": "Fiji government historical report hosted by Parliament",
+      "date": "2019–2020 reporting period",
+      "version": "Report, not a manual edition;2023/09 path is upload metadata",
+      "locator": "Printed76; zero-based PDF index76; lines4335–4370",
+      "finding": "23March2020 workshop included teachers preparing a games manual; further workshops depended on lifting COVID restrictions. No completed title, edition or game inventory supplied.",
+      "rights": "Public text access; reuse license unknown.",
+      "normalizedUrl": "https://www.parliament.gov.fj/wp-content/uploads/2023/09/Ministry-of-Education-Heritage-and-Arts-Annual-Report-2019%E2%80%932020.pdf",
+      "stagingSourceId": "atlas-url-2ca7359818744dbb30e7",
+      "exactIndexMatches": [
+        {
+          "sourceId": "atlas-url-2ca7359818744dbb30e7",
+          "url": "https://www.parliament.gov.fj/wp-content/uploads/2023/09/Ministry-of-Education-Heritage-and-Arts-Annual-Report-2019%E2%80%932020.pdf",
+          "originalSourceIds": [],
+          "newToOriginalRegistry": true,
+          "references": [
+            {
+              "file": "docs/atlas-country-fiji-33.json",
+              "pointer": "/sources/8/url",
+              "role": "research_reference"
+            },
+            {
+              "file": "docs/atlas-country-fiji-33.json",
+              "pointer": "/sources/8/normalizedUrl",
+              "role": "research_reference"
+            },
+            {
+              "file": "docs/atlas-country-fiji-validation-33.json",
+              "pointer": "/operations/4/url",
+              "role": "research_reference"
+            },
+            {
+              "file": "docs/atlas-next-research-batches-36.json",
+              "pointer": "/definitions/11/evidence/sourceUrl",
+              "role": "research_reference"
+            }
+          ],
+          "productionEligible": false
+        }
+      ],
+      "originalSourceIds": [],
+      "canonicalSourceId": null,
+      "canonicalNovelty": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "id": "FJ66-02",
+      "url": "https://elibrary.itaukei.org/en_FJ",
+      "authority": "Search-discovered iTaukei eLibrary pathway; ownership not freshly verified",
+      "date": null,
+      "version": null,
+      "locator": null,
+      "finding": "Tool inaccessible. Search excerpt identifies a library route; catalog/manual absence not established.",
+      "rights": "Unknown.",
+      "normalizedUrl": "https://elibrary.itaukei.org/en_FJ",
+      "stagingSourceId": "atlas-url-3452f9f5c01c8751c707",
+      "exactIndexMatches": [],
+      "originalSourceIds": [],
+      "canonicalSourceId": null,
+      "canonicalNovelty": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "id": "FJ66-03",
+      "url": "https://www.wipo.int/documents/d/traditional-knowledge/creative-heritage-en-fiji_manual.pdf",
+      "authority": "Institute of Fijian Language and Culture/ministry document hosted by WIPO",
+      "date": "2005-05",
+      "version": "Sipiriano Nemani, Training Workshop on Field Research Methodology Designed for Cultural Mapping Field Officers: Training Manual",
+      "locator": "Cover PDF index0; games category index19/printed20; locality index20/printed21; access protocol index21/printed22",
+      "finding": "Distinct2005field-research training manual, not the2020games-manual project. Games is a cultural-mapping category, not a rules inventory.",
+      "culturalAuthority": "Historical protocol ties records to locality and communal custodians, requiring consultation/consent for public access. Not a determination of current law or permissions.",
+      "rights": "Public hosting grants no reuse license or custodian consent; current permission unknown.",
+      "normalizedUrl": "https://www.wipo.int/documents/d/traditional-knowledge/creative-heritage-en-fiji_manual.pdf",
+      "stagingSourceId": "atlas-url-457d6b9f6e68e993b666",
+      "exactIndexMatches": [],
+      "originalSourceIds": [],
+      "canonicalSourceId": null,
+      "canonicalNovelty": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "id": "FJ66-04",
+      "url": "https://elibrary.itaukei.org/",
+      "authority": "Root retry of discovered library route; alias not verified",
+      "date": null,
+      "version": null,
+      "locator": null,
+      "finding": "Root also inaccessible through tool; publication/completion remains unknown.",
+      "rights": "Unknown.",
+      "normalizedUrl": "https://elibrary.itaukei.org/",
+      "stagingSourceId": "atlas-url-e1fd008d847cb6d77561",
+      "exactIndexMatches": [],
+      "originalSourceIds": [],
+      "canonicalSourceId": null,
+      "canonicalNovelty": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    }
+  ],
+  "outcome": {
+    "completedManualVerified": false,
+    "completedManualTitle": null,
+    "completedManualEdition": null,
+    "completedManualAvailability": "unresolved",
+    "pageLevelGameInventory": [],
+    "gameCandidatesSelected": [],
+    "country33RemainsIncomplete": true,
+    "searchOnlyDisposition": "Secondary news and third-party education-guide mirror snippets not accepted as project completion or game-rule authority. No games selected from snippets.",
+    "stopReason": "Three-query ceiling reached; library routes inaccessible; readable WIPO false match resolved. Remaining two opens conserved without an evidenced exact-publication link.",
+    "nextTrigger": "Publisher-linked completed manual/catalog record or accessible education/iTaukei publication endpoint; then at most three named games with page pointers and community/language review."
+  },
+  "holds": [
+    "Independent QA required.",
+    "Local community/custodian authority and iTaukei language review unresolved.",
+    "No universal rules, slogan-derived event title, or canonical novelty.",
+    "No nonexistence inferred from access failure, search absence or absent index labels."
+  ],
+  "canonicalEntityIds": null,
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEventId": null,
+  "canonicalNovelty": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "automaticAcquisitionApproved": false,
+  "canonicalCreationApproved": false,
+  "pollingApproved": false,
+  "countryComplete": false,
+  "baselineSurveyed": false,
+  "independentReviewComplete": false,
+  "completed": false,
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "endedAtUtc": "2026-12-17T21:26:53.780Z",
+  "measuredWallTimeSecondsFromFirstRetainedClock": 165.714
+}

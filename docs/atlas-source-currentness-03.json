@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-17T08:11:23Z",
+  "scope": "Ten previously unreviewed P3 schedule candidates; brief manual factual currentness only",
+  "counts": {"scheduleLeadsReviewed": 10, "candidatePagesReadable": 9, "candidatePagesFailed": 1, "smallDetailPages": 3, "retainedFutureObservations": 4, "permissionClearedConnectors": 0},
+  "triageInput": "docs/data/atlas-source-triage.json",
+  "selectionEvidence": "all ten selected records had schedule_lead=true and reviewed_at=null before this batch",
+  "urlEvidenceLimit": "finalUrl is viewer-reported document URL, not a verified HTTP redirect chain; null after retrieval failure",
+  "sourcePolicyStatus": "unknown_not_cleared_for_automation_or_republication",
+  "productionEligible": false, "importEligible": false, "publicationEligible": false,
+  "leads": [
+    {
+      "originalSourceId": "P3-SRC-0012", "stagingSourceId": "atlas-url-04c0c24ea65020266767", "sportCandidateId": "SP-0731", "sport": "Jukskei", "registryRegion": "Africa / international",
+      "currentUrl": "https://jukskei-international.co.za/events.html", "finalUrl": "https://jukskei-international.co.za/events.html", "format": "html",
+      "authorityEvidence": "page names International Jukskei Federation and separates member countries",
+      "currentness": "mixed_past_and_future_month_only", "datePrecision": "month_or_month_range",
+      "futureEventYield": {"retained": 0, "monthOnlyExamples": 2},
+      "finding": "Academic tournament February2027; senior championship March–April2027. Rules feedback, fees and meetings coexist; no days inferred.",
+      "contactLead": null, "rulesLead": "rules-change administrative notices only, no rule document inspected", "watchLead": null,
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0029", "stagingSourceId": "atlas-url-c7370763340b07aa921c", "sportCandidateId": "SP-0732", "sport": "Jukendo source lead; retained future event is Tankendo", "registryRegion": "Asia / Japan",
+      "currentUrl": "https://jukendo.info/2026-2027/", "finalUrl": "https://jukendo.info/2026-2027/", "format": "html",
+      "authorityEvidence": "page/site identify 全日本銃剣道連盟 and annual major-event programme",
+      "currentness": "fiscal_2026_2027_mixed_competition_and_courses", "datePrecision": "day_and_ranges_in_Japanese_era",
+      "futureEventYield": {"retained": 1, "taxonomyHeld": 1},
+      "finding": "Reiwa9 February14 is2027-02-14; event explicitly 短剣道. Reiwa9 January29–30 is referee training, not tournament.",
+      "contactLead": "お問い合わせ navigation visible", "rulesLead": null, "watchLead": null,
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0033", "stagingSourceId": "atlas-url-73cd3766a412d3db5e49", "sportCandidateId": "SP-0734", "sport": "Taekkyeon", "registryRegion": "Asia / South Korea",
+      "currentUrl": "https://koreataekkyon.com/schedule.html", "finalUrl": "https://koreataekkyon.com/schedule.html", "format": "html_javascript_shell",
+      "authorityEvidence": "대한택견회 branding and Korea Taekkyon Federation footer with public office contact",
+      "currentness": "calendar_data_not_visible", "datePrecision": "unknown", "futureEventYield": {"retained": 0},
+      "finding": "loading message plus JavaScript-required notice; no hidden endpoints attempted",
+      "contactLead": "public office contact visible on inspected page; no contact made", "rulesLead": "경기·심판 규칙 navigation visible, not followed", "watchLead": null,
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0061", "stagingSourceId": "atlas-url-ed852420cd52e5950985", "sportCandidateId": "SP-0524", "sport": "Highland games", "registryRegion": "Europe / Scotland",
+      "currentUrl": "https://rshga.org/events/", "finalUrl": "https://rshga.org/events/", "format": "html_interactive_calendar_plus_download_link",
+      "authorityEvidence": "Royal Scottish Highland Games Association branding and member-event instructions",
+      "currentness": "2026_print_list_2027_registration_notice_only", "datePrecision": "unknown_for_future_games", "futureEventYield": {"retained": 0},
+      "finding": "2027 registration reopening is administrative. Interactive event contents not established; no print list downloaded.",
+      "contactLead": "Contact navigation visible", "rulesLead": null, "watchLead": null,
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0062", "stagingSourceId": "atlas-url-6016aad9228b2c0ebe46", "sportCandidateId": "SP-0735", "sport": "Hornussen", "registryRegion": "Europe / Switzerland",
+      "currentUrl": "https://ehv.ch/spielplaner/", "finalUrl": "https://ehv.ch/spielplaner/", "format": "html_table",
+      "authorityEvidence": "Eidgenössischer Hornusserverband title with championship/rules federation navigation",
+      "currentness": "future_2027_to_2031_planner", "datePrecision": "local_day_and_clock_unknown_timezone", "futureEventYield": {"retained": 2, "coverageCount": "not_bulk_counted"},
+      "finding": "class-specific columns carry separate dates/clocks, not start/end pairs. Multi-class federal festival must remain a parent with reviewed sessions.",
+      "contactLead": "Kontakt navigation", "rulesLead": "Reglemente navigation", "watchLead": "Livestreams Asport navigation; no event or territory assurance",
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0093", "stagingSourceId": "atlas-url-82f95c565a2fe969b873", "sportCandidateId": "SP-0111", "sport": "Kin-ball", "registryRegion": "North America / Québec",
+      "currentUrl": "https://www.kin-ball.qc.ca/championnats", "finalUrl": "https://www.kin-ball.qc.ca/championnats", "format": "html_directory",
+      "authorityEvidence": "page describes Fédération québécoise de Kin-Ball championship programmes",
+      "currentness": "directory_with_historic_or_tbd_details", "datePrecision": "historic_day_range_or_unknown", "futureEventYield": {"retained": 0},
+      "detailUrls": ["https://www.kin-ball.qc.ca/championnat/defi-kin-ball-quebec-hiver", "https://www.kin-ball.qc.ca/autres-championnats/championnat-quebecois"],
+      "finding": "winter detail14–15March2026; provincial dates/place information forthcoming; not a2027 calendar",
+      "contactLead": "general organization contact on provincial detail", "rulesLead": null, "watchLead": null,
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0136", "stagingSourceId": "atlas-url-ad3c1ac792d73f8748ea", "sportCandidateId": "SP-0634", "sport": "Pato", "registryRegion": "South America / Argentina",
+      "currentUrl": "https://pato.org.ar/calendario-de-pato/", "finalUrl": null, "format": "unknown",
+      "authorityEvidence": "registry claims Federación Argentina de Pato; live authority unverified after failure",
+      "currentness": "retrieval_failed_not_assumed_restricted_or_stale", "datePrecision": "unknown", "futureEventYield": {"retained": 0},
+      "finding": "viewer inaccessible; no repeated fetch, alternate host or access bypass",
+      "contactLead": null, "rulesLead": null, "watchLead": null,
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0139", "stagingSourceId": "atlas-url-0197ee3bc6c6bf48d89e", "sportCandidateId": "SP-0719", "sport": "Tejo", "registryRegion": "South America / Colombia",
+      "currentUrl": "https://www.federacioncolombianadetejo.com/competiciones/campeonatos-nacionales", "finalUrl": "https://www.federacioncolombianadetejo.com/competiciones/campeonatos-nacionales", "format": "html_google_sites_directory",
+      "authorityEvidence": "page explicitly identifies Federación Colombiana de Tejo, with federated championship categories",
+      "currentness": "undated_competition_directory", "datePrecision": "unknown", "futureEventYield": {"retained": 0},
+      "finding": "named category pages and images, no explicit dated schedule text; image-only dates not investigated",
+      "contactLead": null, "rulesLead": null, "watchLead": null,
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0143", "stagingSourceId": "atlas-url-641abd3830b94e7e6a45", "sportCandidateId": "SP-0720", "sport": "Paleta frontón", "registryRegion": "South America / Peru",
+      "currentUrl": "https://www.clubterrazas.com.pe/deportes/fronton/calendario/", "finalUrl": "https://www.clubterrazas.com.pe/deportes/fronton/calendario/", "format": "html_table",
+      "authorityEvidence": "Club Tennis Las Terrazas Miraflores page; national calendar mentions FDPPF but is not itself federation publication",
+      "currentness": "event_year_unresolved", "datePrecision": "month_day_without_year", "futureEventYield": {"retained": 0},
+      "finding": "day/month ranges and championship dinner mixed; footer2026 cannot date rows; HORARIO column sometimes contains a venue rather than clock",
+      "contactLead": "club Contacto navigation; not treated as federation authority", "rulesLead": null, "watchLead": null,
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0159", "stagingSourceId": "atlas-url-e9ce2ebb1ab3f407fc74", "sportCandidateId": "SP-0024", "sport": "Wheelchair rugby", "registryRegion": "Oceania / Australia",
+      "currentUrl": "https://www.wheelchairrugby.com.au/events?category=National+League", "finalUrl": "https://www.wheelchairrugby.com.au/events?category=National+League", "format": "html_event_listing_with_calendar_links",
+      "authorityEvidence": "Wheelchair Rugby Australia branding/governance and official national-team navigation",
+      "currentness": "past2026_league_filter_distinct_future_worldcup_detail", "datePrecision": "past_day_clock_ranges_and_future_parent_date_range", "futureEventYield": {"retained": 1, "fromOriginalNationalLeagueFilter": 0},
+      "detailUrls": ["https://www.wheelchairrugby.com.au/world-cup"],
+      "finding": "World Cup25–29October2027 atNissanArenaBrisbane; initial viewer cache older than refreshed listing, so only current inspected facts retained",
+      "contactLead": "media enquiry pointer on World Cup page, no outreach", "rulesLead": null, "watchLead": "World Cup page says broadcast arrangements to be confirmed; no broadcaster named",
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    }
+  ],
+  "observations": [
+    {
+      "observationKey": "currentness03-hornussen-fruehling-2027", "sourceRef": "P3-SRC-0062", "originalSourceId": "P3-SRC-0062", "sportCandidateId": "SP-0735", "sport": "Hornussen",
+      "eventName": "Frühlingshornussen", "organizerText": "Wangenried-Wanzwil", "sourceEventUrl": "https://ehv.ch/spielplaner/", "sourceEventUid": null,
+      "dateEvidence": "20.03.2027 10:00", "evidenceLocator": "2027 planner row, first class column",
+      "startDate": "2027-03-20", "endDate": "2027-03-20", "datePrecision": "date", "timePrecision": "source_local_unknown_zone", "endDateInclusive": true, "kind": "parent_meeting",
+      "venueText": "Wangenried-Wanzwil", "cityText": null, "countryText": null,
+      "category": {"sourceLabels": ["1. Stkl."], "gender": null, "age": null, "paraClassification": null},
+      "timezone": null, "localStartTime": "10:00", "startsAtUtc": null, "participants": null, "canonicalEventId": null,
+      "observationKind": "new_to_inspected_research", "priorObservation": null, "cautions": ["place label retained, no geocoding", "clock is parent/class source time, not individual fixture kickoff"],
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    },
+    {
+      "observationKey": "currentness03-hornussen-wangenried125-2027", "sourceRef": "P3-SRC-0062", "originalSourceId": "P3-SRC-0062", "sportCandidateId": "SP-0735", "sport": "Hornussen",
+      "eventName": "125 Jahr Jubiläum HG Wangenried", "organizerText": "Wangenried-Wanzwil", "sourceEventUrl": "https://ehv.ch/spielplaner/", "sourceEventUid": null,
+      "dateEvidence": "27.03.2027 10:00", "evidenceLocator": "2027 planner named anniversary row, first class column",
+      "startDate": "2027-03-27", "endDate": "2027-03-27", "datePrecision": "date", "timePrecision": "source_local_unknown_zone", "endDateInclusive": true, "kind": "parent_meeting",
+      "venueText": "Wangenried-Wanzwil", "cityText": null, "countryText": null,
+      "category": {"sourceLabels": ["1. Stkl."], "gender": null, "age": null, "paraClassification": null},
+      "timezone": null, "localStartTime": "10:00", "startsAtUtc": null, "participants": null, "canonicalEventId": null,
+      "observationKind": "new_to_inspected_research", "priorObservation": null, "cautions": ["anniversary meeting is parent, no invented matches", "timezone unknown"],
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    },
+    {
+      "observationKey": "currentness03-tankendo-alljapan26-2027", "sourceRef": "P3-SRC-0029", "originalSourceId": "P3-SRC-0029", "sportCandidateId": null, "sourceLeadSportCandidateId": "SP-0732", "sport": "Tankendo; taxonomy review required",
+      "eventName": "第26回全日本短剣道大会", "organizerText": "全日本銃剣道連盟", "sourceEventUrl": "https://jukendo.info/2026-2027/", "sourceEventUid": null,
+      "dateEvidence": "令和９年２月１４日（日）", "evidenceLocator": "26th All Japan short-sword competition row, separate from Jukendo competitions and training",
+      "startDate": "2027-02-14", "endDate": "2027-02-14", "datePrecision": "date", "endDateInclusive": true, "kind": "parent_tournament",
+      "venueText": "日本武道館", "cityText": "東京都千代田区", "countryText": null,
+      "category": {"sourceLabels": [], "gender": null, "age": null, "paraClassification": null},
+      "timezone": null, "localStartTime": null, "startsAtUtc": null, "participants": null, "canonicalEventId": null,
+      "observationKind": "new_to_inspected_research_taxonomy_held", "priorObservation": null, "cautions": ["do not map Tankendo event to Jukendo candidateSP0732", "Reiwa9 converted to2027; normalized place remains verbatim ward text"],
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    },
+    {
+      "observationKey": "currentness03-wra-worldcup-2027", "sourceRef": "P3-SRC-0159", "originalSourceId": "P3-SRC-0159", "sportCandidateId": "SP-0024", "sport": "Wheelchair rugby",
+      "eventName": "World Wheelchair Rugby Cup", "organizerText": "Wheelchair Rugby Australia official event page", "sourceEventUrl": "https://www.wheelchairrugby.com.au/world-cup", "sourceEventUid": null,
+      "dateEvidence": "25–29 October 2027", "evidenceLocator": "event header and Event Details; linked from candidate's navigation",
+      "startDate": "2027-10-25", "endDate": "2027-10-29", "datePrecision": "range", "endDateInclusive": true, "kind": "parent_tournament",
+      "venueText": "Nissan Arena", "cityText": "Brisbane, Queensland", "countryText": null,
+      "category": {"sourceLabels": [], "gender": null, "age": null, "paraClassification": null},
+      "timezone": null, "localStartTime": null, "startsAtUtc": null, "participants": null, "canonicalEventId": null,
+      "observationKind": "new_to_inspected_research", "priorObservation": null, "cautions": ["eight teams claimed but participant identities not listed here", "World Cup is distinct from stale National League filter", "broadcast and sessions unconfirmed"],
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    }
+  ],
+  "comparison": {
+    "inputs": ["immutable phase_1 regional Markdown", "phase_2/data/SILBO_V02_EVENT_OBSERVATIONS.csv", "phase_3/data/SILBO_V03_EVENT_OBSERVATIONS.csv", "docs/atlas-event-research-01.json", "docs/atlas-event-research-02.json", "docs/atlas-korfball-research.json"],
+    "method": "exact names of retained four events searched across listed inputs; no matches",
+    "limit": "no semantic/global uniqueness proof; production event snapshot not queried; no newcanonical entities inferred"
+  },
+  "formatCompatibility": "Research envelope follows batch02; Hornussen additionally retains raw local clock with unknown-zone precision. No observation-schema/preflight promotion adapter; Tankendo sport mapping unresolved.",
+  "measurements": {"webToolCalls": 4, "searchQueries": 0, "candidateUrls": 10, "smallDetailUrls": 3, "underlyingNetworkRequests": "unmeasured", "billedTokens": "unmeasured"},
+  "boundaries": {"knownRestrictedSourcesFetched": 0, "apiCalls": 0, "scriptedPolling": 0, "bulkExtraction": 0, "mediaDownloads": 0, "sourceArchiveDownloads": 0, "productionWrites": 0, "accounts": 0, "spend": 0, "outreach": 0},
+  "imageReferences": []
+}

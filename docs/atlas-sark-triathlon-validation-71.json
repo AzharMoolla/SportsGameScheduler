@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "batch": "atlas-sark-triathlon-validation-71",
+  "producer": "docs/atlas-sark-triathlon-71.json",
+  "producerSha256": "f61f45b2638993faca63ffc9c0cf15fa9a413a45112ee561155a59e3cd133ce9",
+  "producerMarkdownSha256": "66ea022e621d47684ddaae4d459289368d365b3f830c2d418a3c0a6cf2910b30",
+  "asOf": "2026-12-17T21:37:50.519Z",
+  "producerObservedAtUtc": "2026-12-17T21:33:52.983Z",
+  "proposalId": "NEXT36-24",
+  "verdict": "partial_hold_current_detail_not_independently_reproduced",
+  "completed": false,
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "newEventsClaimed": 0,
+  "knownParentEvent": "GG33-E02",
+  "canonicalEntityIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "budget": {
+    "primaryTextOpenAttempts": 3,
+    "successfulTextOpens": 2,
+    "failedTextOpens": 1,
+    "queries": 0,
+    "mediaFetches": 0,
+    "downloads": 0,
+    "spend": 0
+  },
+  "checks": {
+    "current2027FreshlyVerified": false,
+    "current2027ProducerOnly": true,
+    "historical2026FreshlyVerified": true,
+    "historical2025FreshlyVerified": true,
+    "editionSeparationPreserved": true,
+    "noCurrentCourseClassesOrCoordinatesInferred": true,
+    "noTimezoneOrUtcInferred": true,
+    "noNewEventCount": true,
+    "inputHashesMatchSnapshot": true,
+    "currentIndexCount": 1717,
+    "actualCurrentIndexSources": 1717,
+    "sharedNormalizerIdentitiesMatch": true,
+    "indexReferencesMatch": true,
+    "allSourceGatesFalse": true,
+    "allTopLevelGatesFalse": true,
+    "allEventGatesFalse": true,
+    "allSourceCanonicalsNull": true,
+    "allCurrentEventCanonicalsNull": true,
+    "canonicalSportId": null
+  },
+  "claimChecks": [
+    {
+      "claim": "2027 event-card 10 April,10:00-14:00,Sark island only",
+      "verdict": "not_independently_reproduced",
+      "url": "https://www.guernseytriathlon.com/events-1/sark-triathlon-4",
+      "evidenceRef": "turn780view0",
+      "finding": "Tool returned inaccessible. Producer records readable recovery via calendar; QA did not reopen calendar under three-attempt cap. No contradiction established and no fresh confirmation claimed."
+    },
+    {
+      "claim": "2026 organiser venue, window and visible classes",
+      "verdict": "verified_bounded_text",
+      "url": "https://www.guernseytriathlon.com/events-1/sark-triathlon-2026",
+      "evidenceRef": "turn780view1",
+      "lines": "29-47",
+      "finding": "11 April2026 11:30-14:30, Maseline Harbour. Visible16+ standard triathlon/team relay:200m swim,4.2mile run,8.2mile bike; duathlon omits swim. Read More collapsed, so complete programme unknown."
+    },
+    {
+      "claim": "2025 tourism historical distances/options remain separate",
+      "verdict": "verified_historical_context",
+      "url": "https://www.visitguernsey.com/articles/2025/your-guide-to-running-in-sark/",
+      "evidenceRef": "turn780view2",
+      "lines": "150,198-205",
+      "finding": "Dated27May2025 guide describes250m/8km/14km plus relay/tandem/duathlon; does not establish2027 course, eligibility or route change."
+    }
+  ],
+  "currentEditionHold": {
+    "date": "2027-04-10",
+    "sourceLocalStart": "10:00",
+    "sourceLocalEnd": "14:00",
+    "status": "producer_observation_only_in_this_qa",
+    "venue": null,
+    "coordinates": null,
+    "course": null,
+    "participantClasses": null,
+    "ageLimits": null,
+    "timezone": null,
+    "utcStart": null,
+    "utcEnd": null,
+    "registrationState": "Producer reports tickets not on sale; not freshly verified by QA; no cancellation inferred."
+  },
+  "inputInventoryChecks": [
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "snapshotAtUtc": "2026-12-17T21:33:52.983Z",
+      "currentSha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "matchesSnapshot": true
+    },
+    {
+      "file": "docs/atlas-country-guernsey-33.json",
+      "sha256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f",
+      "snapshotAtUtc": "2026-12-17T21:33:52.983Z",
+      "currentSha256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f",
+      "matchesSnapshot": true
+    },
+    {
+      "file": "docs/atlas-country-guernsey-validation-33.json",
+      "sha256": "ce5b6beacea7d94316903003e8aff7be6778737c8fb27b2292b433b1113dd19a",
+      "snapshotAtUtc": "2026-12-17T21:33:52.983Z",
+      "currentSha256": "ce5b6beacea7d94316903003e8aff7be6778737c8fb27b2292b433b1113dd19a",
+      "matchesSnapshot": true
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "884518a932742a8a0e6cf105e74c8a9526c7b9ca106963a143799a6721d16cdc",
+      "snapshotAtUtc": "2026-12-17T21:33:52.983Z",
+      "currentSha256": "884518a932742a8a0e6cf105e74c8a9526c7b9ca106963a143799a6721d16cdc",
+      "matchesSnapshot": true
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "snapshotAtUtc": "2026-12-17T21:33:52.983Z",
+      "currentSha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "matchesSnapshot": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "snapshotAtUtc": "2026-12-17T21:33:52.983Z",
+      "currentSha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "matchesSnapshot": true
+    }
+  ],
+  "sourceIdentityChecks": [
+    {
+      "id": "S71-01",
+      "normalizedUrl": "https://www.guernseytriathlon.com/events-1/sark-triathlon-4",
+      "stagingSourceId": "atlas-url-0a6cb8a3907bbb7c4b10",
+      "producerIdentityMatches": true,
+      "currentIndexMatch": true,
+      "indexIdentityMatches": true,
+      "producerIndexReferencesMatch": true,
+      "pointersValid": true,
+      "canonicalsNull": true,
+      "gatesFalse": true
+    },
+    {
+      "id": "S71-02",
+      "normalizedUrl": "https://www.guernseytriathlon.com/events",
+      "stagingSourceId": "atlas-url-47a58bc18b30aea6dbf8",
+      "producerIdentityMatches": true,
+      "currentIndexMatch": true,
+      "indexIdentityMatches": true,
+      "producerIndexReferencesMatch": true,
+      "pointersValid": true,
+      "canonicalsNull": true,
+      "gatesFalse": true
+    },
+    {
+      "id": "S71-03",
+      "normalizedUrl": "https://www.guernseytriathlon.com/",
+      "stagingSourceId": "atlas-url-bc912b6dc6f862360a81",
+      "producerIdentityMatches": true,
+      "currentIndexMatch": false,
+      "indexIdentityMatches": null,
+      "producerIndexReferencesMatch": true,
+      "pointersValid": true,
+      "canonicalsNull": true,
+      "gatesFalse": true
+    },
+    {
+      "id": "S71-04",
+      "normalizedUrl": "https://simplysark.co.uk/en/sark-triathlon",
+      "stagingSourceId": "atlas-url-6b6c3e062b1d88f585e0",
+      "producerIdentityMatches": true,
+      "currentIndexMatch": false,
+      "indexIdentityMatches": null,
+      "producerIndexReferencesMatch": true,
+      "pointersValid": true,
+      "canonicalsNull": true,
+      "gatesFalse": true
+    },
+    {
+      "id": "S71-05",
+      "normalizedUrl": "https://www.visitguernsey.com/articles/2025/your-guide-to-running-in-sark/",
+      "stagingSourceId": "atlas-url-b2c70adbe6328a572f08",
+      "producerIdentityMatches": true,
+      "currentIndexMatch": false,
+      "indexIdentityMatches": null,
+      "producerIndexReferencesMatch": true,
+      "pointersValid": true,
+      "canonicalsNull": true,
+      "gatesFalse": true
+    },
+    {
+      "id": "S71-06",
+      "normalizedUrl": "https://www.guernseytriathlon.com/events-1/sark-triathlon-2026",
+      "stagingSourceId": "atlas-url-afacc98a901318377dc3",
+      "producerIdentityMatches": true,
+      "currentIndexMatch": false,
+      "indexIdentityMatches": null,
+      "producerIndexReferencesMatch": true,
+      "pointersValid": true,
+      "canonicalsNull": true,
+      "gatesFalse": true
+    }
+  ],
+  "limitations": [
+    "Current2027 detail failed this QA open; current calendar/home not freshly opened. Community-to-organiser link and08:00-12:00 community window were not rerun.",
+    "No missing detail treated as absent. Current precise venue, course, classes and registration await fresh organiser detail.",
+    "1717-source index is a provenance snapshot, not entity uniqueness or rights clearance; four URLs absent from it establish no novelty.",
+    "Producer immutable; partial hold,zero earned points,no objective or whole-batch closure.",
+    "No UI,media,accounts,outreach,imports,publication or spending."
+  ],
+  "followUp": "Recheck organiser2027 course/registration notice within a separately authorized bounded research pass."
+}

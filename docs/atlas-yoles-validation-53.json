@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "batch": "53-independent-review",
+  "startedAtUtc": "2026-12-17T21:01:46Z",
+  "endedAtUtc": "2026-12-17T21:02:28.388Z",
+  "reviewedProducerFiles": [
+    {
+      "file": "docs/atlas-yoles-research-53.json",
+      "sha256": "f9d85c5c64d734dea643b275121c99618f49bd157e39ce75b5275c538947ce23"
+    },
+    {
+      "file": "docs/atlas-yoles-research-53.md",
+      "sha256": "d0e0db08c5d6a88ea10c2edbfe4778be6261812c4b3cff3c144fd98b977857d9"
+    }
+  ],
+  "result": "pass_as_partial_held_research_with_access_variation_limits",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "promotionEligible": false,
+  "canonicalEntityIds": null,
+  "objectiveFullyResolved": false,
+  "earnedPoints": 0,
+  "budget": {
+    "maxPrimaryTextOpens": 3,
+    "actualPrimaryTextOpenAttempts": 3,
+    "readableResponses": 1,
+    "failedResponses": 2,
+    "maxQueries": 1,
+    "queries": 0,
+    "underlyingHttpRequestCount": null,
+    "media": 0,
+    "pdfCopies": 0,
+    "outreach": 0,
+    "spend": 0
+  },
+  "webChecks": [
+    {
+      "url": "https://www.federationdesyolesrondes.org/",
+      "evidenceRef": "turn694view0",
+      "lines": "42–46,99–109",
+      "status": "supported",
+      "assessment": "Official homepage retains2025/26 header while embedded federation social-link text announces25July–1August2027 Tour and13December2026 season launch. This is publisher-hosted announcement text; original social post, timestamp, class, locations, clocks and race programme remain unverified."
+    },
+    {
+      "url": "https://www.federationdesyolesrondes.org/calendrier/",
+      "evidenceRef": "turn694view1",
+      "status": "access_variation_internal_error",
+      "assessment": "Calendar failed independently; producer2025/26 category-day details remain attributed, without confidence upgrade."
+    },
+    {
+      "url": "https://www.federationdesyolesrondes.org/documents/",
+      "evidenceRef": "turn694view2",
+      "status": "access_variation_internal_error",
+      "assessment": "Document landing failed independently. Producer2013 rules/2014 amendment/2025–26 points observations remain attributed. No current2026/27 adoption follows from upload paths or link presence."
+    }
+  ],
+  "rowChecks": [
+    {
+      "id": "YO53-S1",
+      "url": "https://www.federationdesyolesrondes.org/calendrier/",
+      "normalizedUrlMatches": true,
+      "hashIdMatches": true,
+      "actualIndexSourceIds": [
+        "atlas-url-551609653f55b0830a1c"
+      ],
+      "declaredIndexPointers": [
+        {
+          "pointer": "/sources/1077",
+          "pointerMatches": true
+        }
+      ],
+      "canonicalIdsNull": true,
+      "gatesFalse": true
+    },
+    {
+      "id": "YO53-S2",
+      "url": "https://www.federationdesyolesrondes.org/documents/",
+      "normalizedUrlMatches": true,
+      "hashIdMatches": true,
+      "actualIndexSourceIds": [],
+      "declaredIndexPointers": [],
+      "canonicalIdsNull": true,
+      "gatesFalse": true
+    },
+    {
+      "id": "YO53-S3",
+      "url": "https://www.federationdesyolesrondes.org/grandes-yoles/",
+      "normalizedUrlMatches": true,
+      "hashIdMatches": true,
+      "actualIndexSourceIds": [],
+      "declaredIndexPointers": [],
+      "canonicalIdsNull": true,
+      "gatesFalse": true
+    },
+    {
+      "id": "YO53-S4",
+      "url": "https://www.federationdesyolesrondes.org/bebe-yoles/",
+      "normalizedUrlMatches": true,
+      "hashIdMatches": true,
+      "actualIndexSourceIds": [],
+      "declaredIndexPointers": [],
+      "canonicalIdsNull": true,
+      "gatesFalse": true
+    },
+    {
+      "id": "YO53-S5",
+      "url": "https://www.federationdesyolesrondes.org/notre-histoire/",
+      "normalizedUrlMatches": true,
+      "hashIdMatches": true,
+      "actualIndexSourceIds": [
+        "atlas-url-358a43f9e97a94a57051"
+      ],
+      "declaredIndexPointers": [
+        {
+          "pointer": "/sources/1078",
+          "pointerMatches": true
+        }
+      ],
+      "canonicalIdsNull": true,
+      "gatesFalse": true
+    },
+    {
+      "id": "YO53-S6",
+      "url": "https://www.federationdesyolesrondes.org/wp-content/uploads/2025/10/REGLES-DE-COURSE_NOVEMBRE-2013.pdf",
+      "normalizedUrlMatches": true,
+      "hashIdMatches": true,
+      "actualIndexSourceIds": [],
+      "declaredIndexPointers": [],
+      "canonicalIdsNull": true,
+      "gatesFalse": true
+    },
+    {
+      "id": "YO53-S7",
+      "url": "https://www.federationdesyolesrondes.org/wp-content/uploads/2025/11/SYSTEME-ATTRIBUTION-POINTS.pdf",
+      "normalizedUrlMatches": true,
+      "hashIdMatches": true,
+      "actualIndexSourceIds": [],
+      "declaredIndexPointers": [],
+      "canonicalIdsNull": true,
+      "gatesFalse": true
+    },
+    {
+      "id": "YO53-S8",
+      "url": "https://www.federationdesyolesrondes.org/wp-content/uploads/2025/10/avenant_rparation_nov_2014.pdf",
+      "normalizedUrlMatches": true,
+      "hashIdMatches": true,
+      "actualIndexSourceIds": [],
+      "declaredIndexPointers": [],
+      "canonicalIdsNull": true,
+      "gatesFalse": true
+    },
+    {
+      "id": "YO53-S9",
+      "url": "https://www.federationdesyolesrondes.org/le-tour/",
+      "normalizedUrlMatches": true,
+      "hashIdMatches": true,
+      "actualIndexSourceIds": [],
+      "declaredIndexPointers": [],
+      "canonicalIdsNull": true,
+      "gatesFalse": true
+    },
+    {
+      "id": "YO53-S10",
+      "url": "https://www.federationdesyolesrondes.org/",
+      "normalizedUrlMatches": true,
+      "hashIdMatches": true,
+      "actualIndexSourceIds": [],
+      "declaredIndexPointers": [],
+      "canonicalIdsNull": true,
+      "gatesFalse": true
+    }
+  ],
+  "inputHashChecks": [
+    {
+      "file": "AGENTS.md",
+      "sha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3",
+      "actualSha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-next-session.md",
+      "sha256": "c253eaf6fbaddf47276f2bf3155c97d00aa32850ae27718d5ee45720812c7ab2",
+      "actualSha256": "c253eaf6fbaddf47276f2bf3155c97d00aa32850ae27718d5ee45720812c7ab2",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "actualSha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-next-research-batches-36.md",
+      "sha256": "7ee6f1955e6a31909a8d379de418debf3cc07ddec39d06fdcebfd67e9e7e4ecb",
+      "actualSha256": "7ee6f1955e6a31909a8d379de418debf3cc07ddec39d06fdcebfd67e9e7e4ecb",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-global-expansion-14b.json",
+      "sha256": "a3bb81a3868609ff953b9a09322db6d593ea01c6f88f8c9e92df5919c91ba187",
+      "actualSha256": "a3bb81a3868609ff953b9a09322db6d593ea01c6f88f8c9e92df5919c91ba187",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-global-expansion-14b.md",
+      "sha256": "4690f319468ad9c08b1baec2b09381f63f260aaf7aec803ace43183b0cdd0889",
+      "actualSha256": "4690f319468ad9c08b1baec2b09381f63f260aaf7aec803ace43183b0cdd0889",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-global-validation-14.json",
+      "sha256": "f28e1dc4083cb29d4ad1cb54d5be02a70ad190f121dda38d838ea804c18f51a7",
+      "actualSha256": "f28e1dc4083cb29d4ad1cb54d5be02a70ad190f121dda38d838ea804c18f51a7",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-global-validation-14.md",
+      "sha256": "346c67165526d52180c8c752b45579246c853feac8f8a962e13a8f7bf4611e8c",
+      "actualSha256": "346c67165526d52180c8c752b45579246c853feac8f8a962e13a8f7bf4611e8c",
+      "matches": true
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "83a7bd2d582ef99d1754ac56292caea2107da382aa12cb578935db4919a8bf54",
+      "actualSha256": "83a7bd2d582ef99d1754ac56292caea2107da382aa12cb578935db4919a8bf54",
+      "matches": true
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "actualSha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "matches": true
+    }
+  ],
+  "priorPointerChecks": [
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "pointer": "/definitions/17",
+      "role": "NEXT36-18 scope and acceptance",
+      "resolves": true,
+      "resolvedId": "NEXT36-18",
+      "resolvedUrl": "https://www.federationdesyolesrondes.org/calendrier/"
+    },
+    {
+      "file": "docs/atlas-global-expansion-14b.json",
+      "pointer": "/leads/3",
+      "role": "calendar source identity reused",
+      "resolves": true,
+      "resolvedId": "EXP14B-004",
+      "resolvedUrl": "https://www.federationdesyolesrondes.org/calendrier/"
+    },
+    {
+      "file": "docs/atlas-global-expansion-14b.json",
+      "pointer": "/leads/17",
+      "role": "prior history landing only; body read here",
+      "resolves": true,
+      "resolvedId": "EXP14B-018",
+      "resolvedUrl": "https://www.federationdesyolesrondes.org/notre-histoire/"
+    },
+    {
+      "file": "docs/atlas-global-expansion-14b.json",
+      "pointer": "/leads/12",
+      "role": "secondary RCI search-only claim not reopened or upgraded",
+      "resolves": true,
+      "resolvedId": "EXP14B-013",
+      "resolvedUrl": "https://rci.fm/martinique/infos/Sport/Yoles-rondes-le-Tour-de-Martinique-2027-se-deroulera-du-25-juillet-au-1er-aout"
+    }
+  ],
+  "summary": {
+    "sourceRows": 10,
+    "allNormalizedIdsCorrect": true,
+    "indexReused": 2,
+    "indexAbsent": 8,
+    "allDeclaredIndexPointersCorrect": true,
+    "allInputHashesMatch": true,
+    "allPriorPointersResolve": true,
+    "allCanonicalIdsNull": true,
+    "allSourceGatesFalse": true,
+    "topLevelGatesFalse": true,
+    "parentUnknownFieldsRetained": true,
+    "classIsNewCanonicalSport": false,
+    "current2027RulesAdoptionEstablished": false
+  },
+  "limits": [
+    "Detailed class pages, PDF bodies, history and Tour archive were not independently opened under the three-open cap.",
+    "Calendar and documents access failures do not refute historical producer observations; no repeated requests made.",
+    "Producer counts remain declared tool receipts; not independently reconstructed transport totals.",
+    "No original social-post publication time or class/location/programme precision established.",
+    "Grandes/Bébé distinctions are source categories, not accepted new canonical sports or age eligibility.",
+    "2013/2014/2025–26 material remains historical/version-specific; no2027 adoption or full points-table reconstruction accepted."
+  ],
+  "sideEffects": {
+    "producerEdits": 0,
+    "code": 0,
+    "database": 0,
+    "jobs": 0,
+    "pdfCopies": 0,
+    "media": 0,
+    "spend": 0,
+    "outreach": 0
+  }
+}

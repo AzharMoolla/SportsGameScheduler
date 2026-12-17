@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "packetId": "atlas-gateball-83",
+  "preDiscoveryAt": "2026-12-17T22:07:48.041Z",
+  "inputHashes": [
+    {
+      "file": "AGENTS.md",
+      "sha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3"
+    },
+    {
+      "file": "docs/BENCHMARKS.md",
+      "sha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4"
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "fd11b64323728a43c49c23539b8b75ea17a39f56f633eef181dad813ffdc17a9"
+    },
+    {
+      "file": "docs/data/atlas-sources-reconciled.json",
+      "sha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a"
+    },
+    {
+      "file": "docs/atlas-global-expansion-10b.json",
+      "sha256": "27a6b03e9da1b3cb31bf048430619f71c7b1b1ea3a2ac814158061a52ebbf5fd"
+    },
+    {
+      "file": "docs/atlas-global-validation-10-11.json",
+      "sha256": "ef778af1b8f8991c469d9e45f64d7f74ddecdb0353620d821198cf1f8f17f762"
+    },
+    {
+      "file": "src/domain/sports.ts",
+      "sha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35"
+    },
+    {
+      "file": "src/pages/OtherSports.tsx",
+      "sha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+      "sha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+      "sha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+      "sha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_SOURCE_REGISTRY.csv",
+      "sha256": "b8e68cafc2446af0aeea4b57a5edd399a3c0c8e8b95bef492cc203d9a5709e5b"
+    }
+  ],
+  "indexCounts": {
+    "originalUrlGroups": 457,
+    "totalUrlGroups": 1753,
+    "newResearchUrls": 1296,
+    "referencedExistingUrls": 64
+  },
+  "preflight": {
+    "masterCandidateId": "SP-0292",
+    "masterLabel": "Gateball",
+    "archivedMasterLabels": 745,
+    "aliasRows": 26,
+    "currentLabelMatches": [],
+    "absenceImpliesNovelty": false,
+    "priorProducer": "docs/atlas-global-expansion-10b.json#/leads/19",
+    "priorQa": "docs/atlas-global-validation-10-11.json",
+    "originalSourceIds": [
+      "P2-ASI-010",
+      "P2-ASI-011"
+    ],
+    "distinctNeighbors": [
+      {
+        "candidateId": "SP-0290",
+        "label": "Croquet association"
+      },
+      {
+        "candidateId": "SP-0291",
+        "label": "Croquet golf"
+      }
+    ],
+    "identityPolicy": "Family resemblance is no universal alias equivalence. Source country is not event location. Index/current-label absence implies no canonical novelty.",
+    "priorWorldGateballUnionReferencesFound": [],
+    "priorProducerQaScope": "EXP10B-020 and paired QA are a workplace-directory Gateball mention, not WGU rule or event validation.",
+    "originalRegistryStatus": "P2-ASI-010/011 search-evidence-only; rights unreviewed. Neither fetched."
+  },
+  "asOf": "2026-12-17T22:09:05.704Z",
+  "status": "partial_pending_independent_qa",
+  "scope": "Bounded official Gateball HTML family depth",
+  "independentQaRequired": true,
+  "independentQaStatus": "pending",
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "countryCoverageComplete": false,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "automaticAliasMerge": false,
+  "canonicalSportId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "canonicalNovelty": null,
+  "budget": {
+    "primaryTextOpenCap": 4,
+    "primaryTextOpenOperations": 4,
+    "readablePrimaryPages": 4,
+    "failedPrimaryPages": 0,
+    "queryCap": 1,
+    "searchQueries": 1,
+    "overrun": false,
+    "mediaFetches": 0,
+    "binaryDownloads": 0,
+    "screenshots": 0,
+    "accounts": 0,
+    "spend": 0,
+    "outreach": 0,
+    "dbWrites": 0,
+    "imports": 0,
+    "jobs": 0,
+    "billedCost": null
+  },
+  "sources": [
+    {
+      "ref": "rules",
+      "url": "https://gateball.or.jp/wgu/play/play_05.html",
+      "normalizedUrl": "https://gateball.or.jp/wgu/play/play_05.html",
+      "stagingSourceId": "atlas-url-c078b799b869b63beee6",
+      "evidenceRef": "turn817view0",
+      "lines": "94-117",
+      "evidenceMode": "readable_html",
+      "newToCurrentIndex": true,
+      "existingIndexSourceId": null,
+      "canonicalProviderId": null,
+      "rightsStatus": "unreviewed",
+      "allowedUses": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false
+    },
+    {
+      "ref": "intro",
+      "url": "https://gateball.or.jp/wgu/play/play_01.html",
+      "normalizedUrl": "https://gateball.or.jp/wgu/play/play_01.html",
+      "stagingSourceId": "atlas-url-39d5eb6789b3e668e07c",
+      "evidenceRef": "turn817view1",
+      "lines": "94-119",
+      "evidenceMode": "readable_html",
+      "newToCurrentIndex": true,
+      "existingIndexSourceId": null,
+      "canonicalProviderId": null,
+      "rightsStatus": "unreviewed",
+      "allowedUses": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false
+    },
+    {
+      "ref": "world2027",
+      "url": "https://gateball.or.jp/wgu/game/world/news/detail/?pid=17724",
+      "normalizedUrl": "https://gateball.or.jp/wgu/game/world/news/detail/?pid=17724",
+      "stagingSourceId": "atlas-url-85491c82e561ad5d09f7",
+      "evidenceRef": "turn817view2",
+      "lines": "61-105",
+      "evidenceMode": "readable_html",
+      "newToCurrentIndex": true,
+      "existingIndexSourceId": null,
+      "canonicalProviderId": null,
+      "rightsStatus": "unreviewed",
+      "allowedUses": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false
+    },
+    {
+      "ref": "news",
+      "url": "https://gateball.or.jp/wgu/news/",
+      "normalizedUrl": "https://gateball.or.jp/wgu/news/",
+      "stagingSourceId": "atlas-url-e6f45fa0a3999238f631",
+      "evidenceRef": "turn817view3",
+      "lines": "93-117",
+      "evidenceMode": "readable_html",
+      "newToCurrentIndex": true,
+      "existingIndexSourceId": null,
+      "canonicalProviderId": null,
+      "rightsStatus": "unreviewed",
+      "allowedUses": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false
+    }
+  ],
+  "ruleEdition": {
+    "sourceRef": "rules",
+    "edition": "2025",
+    "effectiveDate": "2025-04-01",
+    "scope": "WGU states applicability to World and Asia championships; local adoption and event special rules may differ.",
+    "translationCaution": "English translation correction listed, explicitly not a rule change. Correction and PDFs unopened.",
+    "fullRulebookInspected": false,
+    "competitionSpecificAdoptionConfirmed": false
+  },
+  "basicFacts": [
+    {
+      "sourceRef": "intro",
+      "fact": "Team sport"
+    },
+    {
+      "sourceRef": "intro",
+      "fact": "Play includes stroking a ball"
+    },
+    {
+      "sourceRef": "intro",
+      "fact": "Introduction describes ten balls"
+    },
+    {
+      "sourceRef": "intro",
+      "fact": "A touch involves contact between balls"
+    }
+  ],
+  "calendarPath": {
+    "sourceRefs": [
+      "rules",
+      "news"
+    ],
+    "path": "WGU navigation: Matches > Information of Gateball Tournaments; news lists a 2026 international-open PDF update.",
+    "attachmentInspected": false,
+    "nextSeasonOpenCalendarVerified": false,
+    "calendarCoverageComplete": false
+  },
+  "parentEvents": [
+    {
+      "label": "13th World Gateball Championship",
+      "sourceRef": "world2027",
+      "sourcePublishedDate": "2026-06-05",
+      "startDate": "2027-03-12",
+      "endDate": "2027-03-14",
+      "datePrecision": "day",
+      "eventLocation": {
+        "venue": "Supachalasai National Stadium",
+        "city": "Bangkok",
+        "country": "Thailand",
+        "surface": "natural grass"
+      },
+      "classLabel": "World championship",
+      "participantPairs": [],
+      "participantsConfirmed": false,
+      "startTime": null,
+      "timeZone": null,
+      "startUtc": null,
+      "canonicalEventId": null,
+      "canonicalSportId": null,
+      "canonicalProviderId": null,
+      "canonicalNovelty": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false,
+      "caution": "Outline navigation says 2026; body explicitly gives 2027. Expected team count is no confirmed participant list."
+    }
+  ],
+  "textMediaReferences": [
+    {
+      "sourceRef": "world2027",
+      "kind": "photo_caption",
+      "observation": "Venue caption credits Lehrmon / CC BY-SA 4.0 / Wikimedia Commons; underlying license and image not inspected.",
+      "reuseCleared": false
+    },
+    {
+      "sourceRef": "world2027",
+      "kind": "promotional_video",
+      "observation": "TGU promotional-video link encountered only as text; no live viewing entitlement established.",
+      "reuseCleared": false
+    }
+  ],
+  "holds": [
+    "Independent QA",
+    "Full rulebook and translation correction unopened",
+    "Competition-specific rules/entries unverified",
+    "2027 international-open calendar unestablished",
+    "Rights unreviewed",
+    "Canonical novelty unknown"
+  ],
+  "stopReason": "At cap: four primary HTML opens, one query; no media acquisition."
+}

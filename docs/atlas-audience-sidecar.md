@@ -1,0 +1,23 @@
+# Offline audience comparison sidecar
+
+17 December 2026. P12 preparation only. No live selection changes, network request, database access, publisher call or ledger mutation. This pure module is not seven-day acceptance.
+
+`scripts/atlas/audience-sidecar.mjs` computes the existing `scoreNewsworthiness` alongside a separately labelled audience-cohort comparison. It never adds audience values into that score and never reorders a selected list. The baseline call uses the same default event kind derivation as the roundup selector, or an explicitly supplied announcement kind.
+
+Each comparison requires a named study, metric, denominator, market, geographic scope, dated measurement window, review timestamp and expiry. Permission must be explicitly approved with commercial-use approval and evidence. An HTTP(S) source without embedded credentials is required. The competition audience join must also be explicitly approved, with no sport conflict. The current research join proposals are not upgraded by this module.
+
+Only percentage cohorts are supported. A cohort rank is relative to measured entities in that cohort, not a global ranking or prediction for a fixture. Ties retain the same competition rank. A source/metric/population/market/period cannot be duplicated under another cohort ID to bypass contradictory-fact checks. Duplicate entity facts block a cohort even if their values happen to agree.
+
+Provider aliases resolve through the proposed logical competition map. Two NBA provider rows may receive comparisons to the same single NBA audience entity; they do not create two audience measurements or add their fan counts. Event deduplication and canonical saved-event identity remain separate upstream gates. Unknown ICC identity returns null with reasons; no fallback assigns IPL or a generic World Cup.
+
+The normalizer reads the existing review JSON shapes without adding permission, study or date approval. Aggregated survey labels (e.g. NBA plus NCAA) are not converted to an NBA-only measurement. A sport-interest figure is never inherited by a competition or event. The proposed earlier weighted blend is unused; momentum remains unknown.
+
+For GB requests, default geographic scope is national. England-only results require an explicit England-only request and must never silently become a UK-wide score. Expired, future or old reviews are held; default maximum review age is 180 days, independently of measurement dates and explicit validity.
+
+## Verification
+
+`node --test scripts/atlas/audience-sidecar.node-test.mjs` uses an explicitly synthetic approved cohort for positive cases. It checks tied ranks, two-provider alias identity, baseline score preservation, permissions, market/geographic mismatch, expiry, duplicate/conflicting cohort facts, and sport mismatch.
+
+The actual six research cohorts from the two audience review files yield **only null ranks**, as intended: their missing approvals, canonical audience joins, complete study dates or source metadata remain visible reasons. The module does not silently approve them because they have URLs or known numbers.
+
+To prepare a first real dry run, the lead must review and approve an appropriately scoped cohort and competition joins, save a public fixture snapshot with code/config version, then inspect baseline results beside the audience evidence. Seven dated dry runs, regression review and an explicit selection-policy decision still precede activation.
