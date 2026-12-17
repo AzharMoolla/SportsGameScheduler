@@ -8,7 +8,7 @@ await mkdir(dir,{recursive:true})
 const mark={approved:true,credit:'Silbo • layout demonstration only',bytes:await sharp(await readFile(new URL('../../public/assets/brand/silbo-whistle-trace.svg',import.meta.url))).png().toBuffer()}
 const base={proof:true, url:'https://silbosports.com/explore', timeZone:'America/Toronto', startsAt:'2027-03-14T04:30:00Z'}
 const titles=['Tennis · Doubles','Basketball · Semifinal','Cycling · Stage 3','Rugby · Round 4','Cricket · Day 2','Track · Relay','Football · Final','Golf · Round 1','Swimming · Heats','Hockey · Game 4']
-const rows=titles.map((title,i)=>({title,sport:['tennis','basketball','cycling','rugby','cricket','track','soccer','golf','swimming','hockey'][i],startsAt:new Date(Date.parse(base.startsAt)+i*3600000).toISOString()}))
+const rows=titles.map((title,i)=>({title,competition:['ATP','NBA','UCI','Six Nations','ICC','','EPL','PGA Tour','','NHL'][i],sport:['tennis','basketball','cycling','rugby','cricket','track','soccer','golf','swimming','hockey'][i],startsAt:new Date(Date.parse(base.startsAt)+i*3600000).toISOString()}))
 const examples=[
  {kind:'matchup',title:'Club fixture',sides:[{name:'Club A'},{name:'Club B'}],competition:'Basketball · Round 1',sport:'basketball',competitionMark:mark},
  {kind:'matchup',title:'Singles · Quarterfinal',sides:[{name:'Player A'},null],sport:'tennis',dateOnly:'2027-05-24'},

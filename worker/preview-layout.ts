@@ -5,6 +5,7 @@ export type PosterData = {
   sport: string
   title: string
   competition?: string | null
+  game?: string
   kind: 'events' | 'leagues' | 'teams'
   start?: string | null
   tbd?: boolean | null
@@ -26,7 +27,9 @@ const clean = (value: string) => value.normalize('NFC').slice(0, 400).replace(/[
 export function posterText(data: PosterData, widths: Record<string, number>) {
   const [sport, color] = sportPosters[data.sport] ?? ['Silbo Sports', '#ffd074']
   const title = clean(data.title).toUpperCase()
+  const game = data.sport === 'esports' ? data.game : undefined
   const kicker = clean(data.competition || sport).toUpperCase()
+  const context = clean(game || sport).toUpperCase()
   const width = (s: string, size: number) => Array.from(s).reduce((n, c) => n + (widths[c] ?? 1), 0) * size
   const fit = (s: string, size: number, max: number) => {
     if (width(s, size) <= max) return s
@@ -60,7 +63,11 @@ export function posterText(data: PosterData, widths: Record<string, number>) {
   }
   if (lines.length > 5) lines = [...lines.slice(0, 4), lines.slice(4).join(' ')]
   const first = 302 + size * .35 - (lines.length - 1) * size / 2
-  return text(fit(kicker, 27, 570), 174, 27, color) +
+  const combined = context === kicker ? kicker : context + ' · ' + kicker
+  const heading = width(combined, 24) <= 570
+    ? text(combined, 174, Math.min(27, Math.floor(570 / width(combined, 1))), color)
+    : text(fit(context, 21, 570), 144, 21, '#fff2d7') + text(fit(kicker, 24, 570), 175, 24, color)
+  return heading +
     lines.map((l, i) => text(fit(l, size, 550), Math.round(first + size * i), size, '#fff2d7')).join('') +
     text(posterDate(data), 470, 31, color)
 }

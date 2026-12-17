@@ -1,3 +1,5 @@
+import { leagueCode, sportKey, sportLabel } from './labels.mjs'
+export { leagueCode, sportLabel } from './labels.mjs'
 import sharp from 'sharp'
 import TextToSVG from 'text-to-svg'
 import { readdirSync, readFileSync } from 'node:fs'
@@ -15,17 +17,6 @@ const fonts = ['ArchivoBlack-Regular','SpaceGrotesk-Bold','IBMPlexMono-Bold','Bu
 const logo = readFileSync(base+'brand/silbo-whistle-trace.svg','utf8').match(/<path\s+d="([^"]+)"/)[1]
 const stripes = ['#ffd074','#fd926a','#ffe6ad','#96d8d7','#79c7a1']
 const accentBySport = { track:'#ffdc38', athletics:'#ffdc38', baseball:'#ff5935', basketball:'#ffab54', hockey:'#86c9e5', soccer:'#82dba3', tennis:'#c7e778', esports:'#c2a8ef' }
-const sportAliases = new Map(Object.entries({
-  american_football:'football', combat_sports:'combat', athletics:'track', olympic_sports:'olympic',
-  nba:'basketball', wnba:'basketball', nhl:'hockey', cfl:'football', mlb:'baseball', f1:'motorsport', ufc:'combat'
-}))
-const sportKey = sport => sportAliases.get(sport) ?? sport
-const labels = new Map(Object.entries({ football:'American football', track:'Track & field', combat:'Combat sports', olympic:'Olympic sports' }))
-export function sportLabel(sport) {
-  const key=sportKey(sport)
-  if(typeof key!=='string' || !/^[a-z]+(?:[-_][a-z]+)*$/.test(key) || ['custom','other','unknown','multi'].includes(key)) return ''
-  return labels.get(key) ?? key[0].toUpperCase()+key.slice(1).replace(/[-_]/g,' ')
-}
 const clean = value => String(value ?? '').normalize('NFC').trim().replace(/\s+/g,' ')
 const kinds = { matchup:'Head to head', announcement:'On the calendar', programme:'Event programme', daily:'Daily roundup', weekly:'Weekly roundup', monthly:'Monthly roundup', correction:'Correction', time:'Time change', venue:'Venue change', participant:'Lineup change', watch:'Viewing update', postponed:'Postponed', cancelled:'Cancelled', season:'Schedule release', community:'Community league' }
 export function stamp(item, zone='UTC') {
@@ -125,7 +116,7 @@ export async function renderProgramme(input,{format='landscape',theme='broadcast
       const header=wide?100:144
       draw(input.title,M,y+header/2,full,wide?58:73,29,1)
       y+=header
-      const columns=(wide && items.length>4) || (format==="square" && items.length>6) ? 2 : 1
+      const columns=wide && items.length>4 ? 2 : 1
       const n=Math.ceil(items.length/columns), gap=wide?9:14
       const w=(full-gap*(columns-1))/columns, h=(end-y-gap*(n-1))/n
       for (const [i,row] of items.entries()) {
@@ -136,25 +127,62 @@ export async function renderProgramme(input,{format='landscape',theme='broadcast
         const nameSize=Math.min(76,Math.floor(h*(h>=136 ? .25 : .34)))
         const tw=Math.min(h*1.48,wide?220:280)
         const sport=sportLabel(row.sport??input.sport)
-        const details=[sport,stamp(row,row.timeZone??zone)].filter(Boolean).join(' · ')
-        const drawRow=width=>{
-          draw(row.title,x+pad,t+h*.35,width,nameSize,23,h>=136?2:1,0)
-          draw(details,x+pad,t+h*.74,width,Math.max(20,Math.min(40,Math.floor(h*.27))),20,1,1,secondary)
-        }
-        const before=svg
-        if(columns===1 && await poster(row.sport??input.sport,x+w-tw-6,t+Math.max(6,(h-tw*.75)/2),tw,Math.min(h-12,tw*.75))) {
-          try { drawRow(w-2*pad-tw); continue }
-          catch(error) {
-            if(!error.message.startsWith('Needs shorter')) throw error
-            svg=before
+        const game=row.sport==='esports' ? clean(row.gameName) : ''
+        const competition=clean(row.competition)
+        const code=leagueCode(competition)
+        const time=stamp(row,row.timeZone??zone)
+        const ink=accentBySport[row.sport]??accent
+        const beforeArt=svg
+        const artHeight=Math.min(h-12,tw*.75)
+        const art=columns===1 && await poster(row.sport??input.sport,x+w-tw-6,t+(h-artHeight)/2,tw,artHeight)
+        const withPoster=svg
+        const rail=code && columns===1 && h>=code.length*20+12
+        const titleLines=h>=136?2:1
+        const line=[sport,game,rail?'':code||competition,time].filter(Boolean).join(' · ')
+        const fallback=[sport,game,time].filter(Boolean).join(' · ')
+        const plain=[sport,time].filter(Boolean).join(' · ')
+        const choices=[...new Set([line,fallback,plain])].map(details=>({details,strip:rail}))
+        if(rail) choices.push({details:plain,strip:false})
+        for(const {details,strip} of choices) {
+          let fitted=false
+          for(const showArt of art?[true,false]:[false]) {
+            svg=showArt?withPoster:beforeArt
+            const inset=strip?48:0
+            const width=w-2*pad-inset-(showArt?tw:0)
+            try {
+              draw(row.title,x+pad+inset,t+h*.35,width,nameSize,23,titleLines,0)
+              draw(details,x+pad+inset,t+h*.74,width,Math.max(20,Math.min(40,Math.floor(h*.27))),20,1,1,secondary)
+              if(strip) {
+                const size=Math.min(29,Math.floor((h-14)/code.length))
+                rect(x+2,t+5,55,h-10,12,ink)
+                for(let j=0;j<code.length;j++) {
+                  draw(code[j],x+29.5,t+h/2+(j-(code.length-1)/2)*size,44,size,size,1,3,'#10241e','center')
+                }
+              }
+              fitted=true
+              break
+            } catch(error) {
+              if(!/^(Needs shorter|Missing glyph)/.test(error.message) || (!showArt && details===plain && !strip)) throw error
+            }
           }
+          if(fitted) break
         }
-        drawRow(w-2*pad)
       }
     } else {
-      const competition=input.competition || (input.kind==='matchup' ? input.title : kinds[input.kind])
+      const sport=sportLabel(input.sport)
+      const game=input.sport==='esports'?clean(input.gameName):''
+      const league=clean(input.competition)
+      const code=leagueCode(league)
+      const context=(...parts)=>[...new Set(parts.filter(Boolean))].join(' · ')
+      const choices=[context(sport,game,league),code && context(sport,game,code),context(game,league),game,league,sport]
+      const preferred=wide?31:39
+      const competition=choices.find(label=>{
+        if(!label)return false
+        try {layout(label,2,full,preferred,22,1);return true}
+        catch{return false}
+      }) || (input.kind==='matchup'?input.title:kinds[input.kind])
       const heroEnd=end-(wide?122:210)
-      draw(competition,M,y+(wide?40:62),full,wide?31:39,22,1,2,secondary)
+      draw(competition,M,y+(wide?40:62),full,preferred,22,1,2,secondary)
       y+=wide?76:126
       const hero=heroEnd-y
       if (input.kind==='matchup') {

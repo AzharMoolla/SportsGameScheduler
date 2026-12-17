@@ -1,3 +1,4 @@
+import { eventLabels, sportLabel } from '../../design/social-templates/labels.mjs'
 // Zero-LLM deterministic caption composer for X, Bluesky, Threads/Instagram, and schedule roundups.
 
 const ORIGIN = 'https://silbosports.com'
@@ -119,7 +120,8 @@ export function buildAnnouncementCaptions(candidate) {
     ? `CORRECTION · ${String(ev.status === 'cancelled' ? 'CANCELLED' : ev.status === 'postponed' ? 'POSTPONED' : 'UPDATED')}`
     : KIND_HEADERS[candidate.kind] ?? 'SCHEDULE SIGNAL'
 
-  const leagueTag = ev.leagueName ? `${header} — ${ev.leagueName}` : header
+  const context = eventLabels(ev) || sportLabel(ev.sportKey)
+  const leagueTag = context ? [header, context].join(' — ') : header
   const timeLine = ev.status === 'cancelled' ? 'Event cancelled.' : ev.status === 'postponed' ? 'New date and time unconfirmed.' : formatZoneStrip(ev.startsAt, candidate.timeTbd)
   const venueLine = ev.venue ? `Venue: ${ev.venue}` : null
   const correctionLine = candidate.isCorrection && candidate.changeSummary ? `Change: ${candidate.changeSummary}` : null
@@ -214,7 +216,9 @@ function roundupTeaser(period, events, windowLabel, url, maxChars, measure) {
   const blocks = events.slice(0, 2).map(event => {
     const dateOnly = event.timeTbd || event.startsAtTbd || event.startsAtPrecision === 'date'
     const when = event.startsAt ? `${formatShortDate(event.startsAt, dateOnly ? 'UTC' : 'America/New_York')} · ${dateOnly ? 'Time TBD' : `${formatZoneClock(event.startsAt, 'America/New_York')} ET`}` : 'Date and time TBD'
-    return `${SPORT_EMOJI[event.sportKey] ?? '•'} ${event.title}\n${when}`
+    const context = eventLabels(event, true)
+    const marker = SPORT_EMOJI[event.sportKey] ?? sportLabel(event.sportKey) ?? ''
+    return [marker, context ? context + ' · ' + event.title : event.title].filter(Boolean).join(' ') + '\n' + when
   })
   const cta = `Find your games in local time:\n${url}`
   const compose = (fan = false) => [title, ...blocks, ...(fan ? ['Silbo Fan adds reminders.'] : []), cta].join('\n\n')
@@ -234,7 +238,8 @@ export function buildRoundupCaptions(period, events, windowLabel) {
   const blueskyText = roundupTeaser(period, events, windowLabel, bskyUrl, 298, text => [...text].length)
 
   const fullLines = events.slice(0, 8).map((e) => {
-    const league = e.leagueName ? `[${e.leagueName}] ` : ''
+    const context = [sportLabel(e.sportKey),eventLabels(e)].filter(Boolean).join(' · ')
+    const league = context ? '[' + context + '] ' : ''
     const when = e.startsAt
       ? e.timeTbd
         ? `${formatShortDate(e.startsAt, 'UTC')} · Time TBD`
@@ -253,7 +258,7 @@ export function buildRoundupCaptions(period, events, windowLabel) {
   ].join('\n')
 
   const altText = `${header}. ${events
-    .map((e) => e.title)
+    .map((e) => [sportLabel(e.sportKey),eventLabels(e),e.title].filter(Boolean).join(' · '))
     .join('; ')}. Multi-sport schedule poster by Silbo Sports.`
 
   return {

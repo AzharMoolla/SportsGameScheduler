@@ -32,7 +32,7 @@ Each page has png (Buffer), svg (standalone string), url, rows, page and pageCou
 | dateOnly, window | YYYY-MM-DD in source calendar, no zone conversion, always shown with Time TBD. Omit startsAt when uncertain. Missing both yields Date and time TBD. For a season or tournament use a verified display range in window. |
 | venue, viewing | Omit unknown venues. Only {verified:true, region, provider} can replace the venue with regional viewing details. A watch change requires verified viewing. Keep other regions in the caption. |
 | shell, subtitle | Set shell true for a tournament listing with no confirmed fixtures. Use announcement and competition-level dates only. Sides, subtitle and rows are disallowed. Otherwise subtitle is an optional second line for single announcements. |
-| rows | Ordered array of {title, sport?, startsAt?, dateOnly?, timeZone?}. Pass all deduplicated rows before the legacy roundupRows slice. Keep period and competition in title for lists. List rows supply their own dates. |
+| rows | Ordered array of {title, sport?, competition?, gameName?, startsAt?, dateOnly?, timeZone?}. Pass all deduplicated rows before the legacy roundupRows slice. Keep period and competition in title for lists. List rows supply their own dates. |
 | cta, proof | Short action, defaults to View schedule or View update for cancellations. proof true replaces the action with a sample warning. |
 
 Map fixture_confirmed to matchup only with validated sides, otherwise announcement. Use race_schedule or fight_announcement as programme when published sessions exist. Use season for schedule_drop. Map rescheduled to time, venue or correction according to the verified change. For updates, supply the corrected fact and current event name, and put superseded details in the caption. Cancelled and postponed suppress stale time information.
@@ -40,7 +40,7 @@ Map fixture_confirmed to matchup only with validated sides, otherwise announceme
 ## Composition and limits
 
 - Landscape 1200×675 uses 52 px margins. Square 1080×1080 and portrait 1080×1350 use 64 px. Story 1080×1920 keeps the top and bottom 256 px clear. Render each target directly. Use contain for previews, never crop landscape into vertical.
-- One to eight rows share a page. Dense landscape pages and seven or eight square entries read down the left column first. Nine or more split across balanced numbered pages. Preserve all pages and their order. If a platform cannot accept them together, hold for editorial review.
+- One to eight rows share a page. Dense landscape pages read down the left column first. Nine or more split across balanced numbered pages. Preserve all pages and their order. If a platform cannot accept them together, hold for editorial review.
 - Automation can pass `maxRowsPerPage` (1–8, default 8). Its landscape adapter uses 4 so real long fixture names get full-width rows; all selected fixtures remain in the numbered image set.
 - The default 950,000 byte budget is a conservative local delivery target. The caller enforces current platform limits. Sharp retries oversized PNGs with an indexed palette. A second overrun rejects the render.
 - Archivo Black headlines, Space Grotesk details, IBM Plex Mono labels, Bungee wordmark. Fonts and OFL files live in public/assets/brand/fonts and licenses beneath it. Silbo owns the supplied whistle trace. Colours and dimensions are exported as inks and sizes. Paper and broadcast share the same geometry.
@@ -50,3 +50,5 @@ Map fixture_confirmed to matchup only with validated sides, otherwise announceme
 ## Programme illustrations
 
 The bundled sport key selects a decorative poster for announcements, a muted background for matchups and thumbnails for single-column lists. When a thumbnail crowds the copy, the row uses its full width. Unknown sports retain the vector treatments. See [the art register](../PROGRAMME-ART.md).
+
+Short league codes use stacked letters when the row is tall enough. Longer competition names share the date line when space allows. Preserve the full competition name in alt text. Esports games come from the source video game name only.

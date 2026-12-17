@@ -1,6 +1,9 @@
 import assert from 'node:assert/strict'
-import { renderProgramme, sizes, sportLabel } from './render.mjs'
+import { renderProgramme, sizes, sportLabel, leagueCode } from './render.mjs'
 import sharp from 'sharp'
+assert.equal(leagueCode('IESF World Championship'),'IESF')
+assert.equal(leagueCode('NBA'),'NBA')
+assert.equal(leagueCode('Regional Open'),'')
 assert.equal(sportLabel('american_football'),'American football')
 assert.equal(sportLabel('esports'),'Esports')
 assert.equal(sportLabel('ice_canoe'),'Ice canoe')

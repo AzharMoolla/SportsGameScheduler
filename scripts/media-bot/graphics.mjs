@@ -23,9 +23,10 @@ async function output(input, options = {}) {
   const format = options.format ?? 'landscape'
   const rendered = await renderProgramme(input, { format, theme: options.theme ?? 'broadcast', maxRowsPerPage: format === 'landscape' ? 4 : 8 })
   if (rendered.length > 4) throw new Error('This graphic needs more than four images; hold for review instead of publishing a partial carousel')
+  const context = [sportLabel(input.sport),input.gameName,input.competition].filter(Boolean).join(' · ')
   const pages = rendered.map(page => ({ buffer: page.png, svg: page.svg, rows: page.rows, page: page.page, pageCount: page.pageCount,
-    altText: `${input.title}${page.pageCount > 1 ? ` · page ${page.page}/${page.pageCount}` : ''}. ${page.rows.length
-      ? page.rows.map(row => `${[sportLabel(row.sport),row.title].filter(Boolean).join(' · ')}: ${stamp(row, row.timeZone ?? input.timeZone)}`).join('; ')
+    altText: `${context ? context + '. ' : ''}${input.title}${page.pageCount > 1 ? ` · page ${page.page}/${page.pageCount}` : ''}. ${page.rows.length
+      ? page.rows.map(row => `${[sportLabel(row.sport),row.gameName,row.competition,row.title].filter(Boolean).join(' · ')}: ${stamp(row, row.timeZone ?? input.timeZone)}`).join('; ')
       : `${input.kind === 'matchup' ? input.sides.map(side => side?.name ?? 'TBD').join(' vs ') : input.title}. ${['cancelled', 'postponed'].includes(input.kind) ? input.kind : stamp(input, input.timeZone)}`}. Silbo Sports.` }))
   if (options.outputPath) {
     await fs.mkdir(path.dirname(options.outputPath), { recursive: true })
@@ -41,7 +42,7 @@ export async function renderAnnouncementCard(candidate, options = {}) {
   const matchup = candidate.kind === 'fixture_confirmed' && sides.length === 2
   const kind = ['cancelled', 'postponed'].includes(event.status) ? event.status : candidate.isCorrection ? 'correction'
     : candidate.kind === 'schedule_drop' ? 'season' : candidate.kind === 'rescheduled' ? 'time' : matchup ? 'matchup' : 'announcement'
-  const input = { kind, title: event.title, competition: event.leagueName || undefined, sport: event.sportKey,
+  const input = { kind, title: event.title, gameName: event.sportKey === 'esports' ? event.gameName : undefined, competition: event.leagueName || undefined, sport: event.sportKey,
     url: buildEntityUrl(candidate).split('?')[0], timeZone: 'America/Toronto', ...timing(event, candidate.timeTbd), venue: event.venue || undefined }
   if (kind === 'matchup') {
     input.sides = await Promise.all(sides.map(async side => ({ name: side.name, mark: await clearedMark(side.name, options.offlineAssetsOnly) })))
@@ -55,5 +56,6 @@ export async function renderRoundupCard({ period, events }, options = {}) {
   if (!events.length) throw new Error('No fixtures supplied for a roundup')
   const titles = { daily: 'Next 24 hours', weekly: 'This week', monthly: 'This month' }
   return output({ kind: period, title: titles[period], timeZone: 'America/Toronto', url: 'https://silbosports.com/explore',
-    rows: events.map(event => ({ id: event.id, title: event.title, sport: event.sportKey, timeZone: 'America/Toronto', ...timing(event) })) }, options)
+    rows: events.map(event => ({ id: event.id, title: event.title, sport: event.sportKey, competition: event.leagueName,
+      gameName: event.sportKey === 'esports' ? event.gameName : undefined, timeZone: 'America/Toronto', ...timing(event) })) }, options)
 }

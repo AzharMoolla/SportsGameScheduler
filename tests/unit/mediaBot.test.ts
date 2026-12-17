@@ -44,6 +44,18 @@ describe('media-bot detector, deduplication, bulk protection, and budgets', () =
     expect(long.bluesky).toContain('utm_source=bluesky')
   })
 
+  it('names the sourced esport and competition without guessing missing titles', async () => {
+    const events = [
+      { id: '1', title: 'Blue vs Gold', sportKey: 'esports', gameName: 'Counter-Strike', leagueName: 'IESF World Championship', startsAt: '2026-12-17T07:30:00Z' },
+      { id: '2', title: 'Red vs Green', sportKey: 'esports', leagueName: 'Open Finals', startsAt: '2026-12-17T09:30:00Z' },
+    ]
+    const card = await renderRoundupCard({ period: 'daily', events }, { format: 'portrait' })
+    expect(card.pages[0].altText).toContain('Esports · Counter-Strike · IESF World Championship · Blue vs Gold')
+    expect(card.pages[0].altText).toContain('Esports · Open Finals · Red vs Green')
+    const captions = buildRoundupCaptions('daily', events, 'Thu, Dec 17, 2026')
+    for (const text of [captions.x, captions.bluesky]) expect(text).toContain('Counter-Strike · IESF · Blue vs Gold')
+  })
+
   it('fits the complete seven-game daily roundup into one portrait instead of a cropped multi-image grid', async () => {
     const events = Array.from({ length: 7 }, (_, i) => ({ id: String(i), title: i === 0 ? 'Ottawa Senators vs Buffalo Sabres' : `Home team ${i} vs Away team ${i}`, startsAt: '2026-12-14T19:00:00Z', sportKey: 'hockey' }))
     const card = await renderRoundupCard({ period: 'daily', events }, { format: 'portrait' })

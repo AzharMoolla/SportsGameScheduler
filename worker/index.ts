@@ -410,6 +410,7 @@ function sportHubLink(canonicalKey: string | null | undefined): string {
 }
 
 type EventRow = {
+  game_name?: string | null
   id: string
   canonical_event_id: string | null
   custom_league_id: string | null
@@ -432,8 +433,13 @@ function eventStructuredData(row: EventRow, performers: Array<{ name: string; ki
   if(!row.starts_at)return undefined
   return sportsEventSchema({id:row.id,title:row.title,startsAt:row.starts_at,startsAtTbd:row.starts_at_tbd,status:row.status,leagueId:row.league_id,leagueName:row.leagues?.name,venue:row.venues?.name,venueCity:row.venues?.city,venueCountry:row.venues?.country,competitors:performers}) ?? undefined
 }
+function eventGame(row: EventRow) {
+  return row.sports?.key === 'esports' && typeof row.game_name === 'string'
+    ? row.game_name.trim().replace(/\s+/g, ' ') : ''
+}
+
 async function eventRevision(row: EventRow) {
-  const source = JSON.stringify([row.title, row.leagues?.name, row.sports?.key, row.starts_at, row.starts_at_tbd, row.status, row.venues?.name])
+  const source = JSON.stringify([row.title, row.leagues?.name, row.sports?.key, eventGame(row), row.starts_at, row.starts_at_tbd, row.status, row.venues?.name])
   const hash = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(source))
   return Array.from(new Uint8Array(hash).slice(0, 8), n => n.toString(16).padStart(2, '0')).join('')
 }
@@ -441,7 +447,7 @@ async function eventRevision(row: EventRow) {
 async function eventMeta(env: Env, id: string): Promise<Meta | null> {
   const rows = await supabaseSelect<EventRow>(
     env,
-    `events?id=eq.${encodeURIComponent(id)}&visibility=eq.public&select=id,canonical_event_id,custom_league_id,title,starts_at,starts_at_tbd,status,kind,league_id,leagues(name),sports(key),venues(name,city,country)&limit=1`,
+    `events?id=eq.${encodeURIComponent(id)}&visibility=eq.public&select=id,canonical_event_id,custom_league_id,title,game_name:metadata->>videogame_name,starts_at,starts_at_tbd,status,kind,league_id,leagues(name),sports(key),venues(name,city,country)&limit=1`,
   )
   const row = rows?.[0]
   if (!row?.title) return null
@@ -459,7 +465,8 @@ async function eventMeta(env: Env, id: string): Promise<Meta | null> {
   const venue = row.venues?.name ?? null
   const status = ({ cancelled: 'Cancelled', canceled: 'Cancelled', postponed: 'Postponed', finished: 'Finished' } as Record<string,string>)[row.status ?? '']
   const when = status ? null : formatWhen(row.starts_at, row.starts_at_tbd)
-  const leaguePart = league ? ` (${league})` : ''
+  const context = [eventGame(row), league].filter(Boolean).join(' · ')
+  const leaguePart = context ? ` (${context})` : ''
   const wherePart = venue ? ` at ${venue}` : ''
 
   const description = when
@@ -689,12 +696,12 @@ async function entityPoster(request: Request, env: Env, path: string, ctx?: { wa
     let revision = ''
     if (kind === 'events') {
       const [row] = await supabaseSelect<EventRow>(env,
-        `events?id=eq.${id}&visibility=eq.public&canonical_event_id=is.null&select=title,starts_at,starts_at_tbd,status,custom_league_id,leagues(name),sports(key),venues(name)&limit=1`) ?? []
+        `events?id=eq.${id}&visibility=eq.public&canonical_event_id=is.null&select=title,game_name:metadata->>videogame_name,starts_at,starts_at_tbd,status,custom_league_id,leagues(name),sports(key),venues(name)&limit=1`) ?? []
       if (row?.custom_league_id) return result(await asset(previewRoot + '/community.jpg'))
       if (row?.title) revision = await eventRevision(row)
       if (row?.title) data = {
         kind, sport: CANON_TO_ROUTE[row.sports?.key ?? ''] ?? 'home', title: row.title,
-        competition: row.leagues?.name, start: row.starts_at, tbd: row.starts_at_tbd, status: row.status,
+        competition: row.leagues?.name, game: eventGame(row), start: row.starts_at, tbd: row.starts_at_tbd, status: row.status,
       }
     } else {
       const query = kind === 'teams'

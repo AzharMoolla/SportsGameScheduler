@@ -24,6 +24,13 @@ describe('programme link previews', () => {
     expect(posterDate({ ...fixture, status: 'cancelled' })).toBe('Cancelled')
     expect(posterDate({ ...fixture, status: 'postponed' })).toBe('Postponed')
   })
+  it('names both game and competition on esports links', () => {
+    const data = { ...fixture, competition: 'IESF World Championship', game: 'Counter-Strike' }
+    const poster = posterText({ ...data, sport: 'esports' }, {})
+    expect(poster).toContain('COUNTER-STRIKE')
+    expect(poster).toContain('IESF WORLD CHAMPIONSHIP')
+    expect(posterText({ ...data, sport: 'soccer' }, {})).not.toContain('COUNTER-STRIKE')
+  })
   it('escapes artwork text and bounds long fields', () => {
     const svg = posterText({ ...fixture, competition: 'Ligue <test> & Cup' }, {})
     expect(svg).toContain('MONTRÉAL')
