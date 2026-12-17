@@ -49,7 +49,7 @@ describe('media-bot detector, deduplication, bulk protection, and budgets', () =
     const card = await renderRoundupCard({ period: 'daily', events }, { format: 'portrait' })
     expect(card.pages).toHaveLength(1)
     expect(card.rows.map(row => row.id)).toEqual(events.map(row => row.id))
-    expect(card.pages[0].altText).toContain(events[6].title)
+    for (const event of events) expect(card.pages[0].altText).toContain('Hockey · ' + event.title)
     const metadata = await sharp(card.buffer).metadata()
     expect([metadata.width, metadata.height]).toEqual([1080, 1350])
     expect(card.buffer.length).toBeLessThan(950000)

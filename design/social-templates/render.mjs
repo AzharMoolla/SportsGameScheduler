@@ -15,6 +15,17 @@ const fonts = ['ArchivoBlack-Regular','SpaceGrotesk-Bold','IBMPlexMono-Bold','Bu
 const logo = readFileSync(base+'brand/silbo-whistle-trace.svg','utf8').match(/<path\s+d="([^"]+)"/)[1]
 const stripes = ['#ffd074','#fd926a','#ffe6ad','#96d8d7','#79c7a1']
 const accentBySport = { track:'#ffdc38', athletics:'#ffdc38', baseball:'#ff5935', basketball:'#ffab54', hockey:'#86c9e5', soccer:'#82dba3', tennis:'#c7e778', esports:'#c2a8ef' }
+const sportAliases = new Map(Object.entries({
+  american_football:'football', combat_sports:'combat', athletics:'track', olympic_sports:'olympic',
+  nba:'basketball', wnba:'basketball', nhl:'hockey', cfl:'football', mlb:'baseball', f1:'motorsport', ufc:'combat'
+}))
+const sportKey = sport => sportAliases.get(sport) ?? sport
+const labels = new Map(Object.entries({ football:'American football', track:'Track & field', combat:'Combat sports', olympic:'Olympic sports' }))
+export function sportLabel(sport) {
+  const key=sportKey(sport)
+  if(typeof key!=='string' || !/^[a-z]+(?:[-_][a-z]+)*$/.test(key) || ['custom','other','unknown','multi'].includes(key)) return ''
+  return labels.get(key) ?? key[0].toUpperCase()+key.slice(1).replace(/[-_]/g,' ')
+}
 const clean = value => String(value ?? '').normalize('NFC').trim().replace(/\s+/g,' ')
 const kinds = { matchup:'Head to head', announcement:'On the calendar', programme:'Event programme', daily:'Daily roundup', weekly:'Weekly roundup', monthly:'Monthly roundup', correction:'Correction', time:'Time change', venue:'Venue change', participant:'Lineup change', watch:'Viewing update', postponed:'Postponed', cancelled:'Cancelled', season:'Schedule release', community:'Community league' }
 export function stamp(item, zone='UTC') {
@@ -82,7 +93,7 @@ export async function renderProgramme(input,{format='landscape',theme='broadcast
     // Use only bundled illustrations, never a supplied path or remote event image.
     let serial=0
     async function poster(sport,x,y,w,h,opacity=1) {
-      const file=(sport==='athletics'?'track':sport)+'.webp'
+      const file=sportKey(sport)+'.webp'
       if(!posters.has(file)) return false
       const id='art'+serial++
       const data=await sharp(base+'programme/'+file).resize(Math.ceil(w),Math.ceil(h)).jpeg({quality:90}).toBuffer()
@@ -124,7 +135,8 @@ export async function renderProgramme(input,{format='landscape',theme='broadcast
         const pad=columns===2?22:30
         const nameSize=Math.min(76,Math.floor(h*(h>=136 ? .25 : .34)))
         const tw=Math.min(h*1.48,wide?220:280)
-        const details=stamp(row,row.timeZone??zone)
+        const sport=sportLabel(row.sport??input.sport)
+        const details=[sport,stamp(row,row.timeZone??zone)].filter(Boolean).join(' · ')
         const drawRow=width=>{
           draw(row.title,x+pad,t+h*.35,width,nameSize,23,h>=136?2:1,0)
           draw(details,x+pad,t+h*.74,width,Math.max(20,Math.min(40,Math.floor(h*.27))),20,1,1,secondary)

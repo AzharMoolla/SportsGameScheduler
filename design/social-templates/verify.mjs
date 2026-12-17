@@ -1,6 +1,10 @@
 import assert from 'node:assert/strict'
-import { renderProgramme, sizes } from './render.mjs'
+import { renderProgramme, sizes, sportLabel } from './render.mjs'
 import sharp from 'sharp'
+assert.equal(sportLabel('american_football'),'American football')
+assert.equal(sportLabel('esports'),'Esports')
+assert.equal(sportLabel('ice_canoe'),'Ice canoe')
+assert.equal(sportLabel(undefined),'')
 const base={sport:'soccer',title:'Fútbol · Montréal',url:'https://silbosports.com/explore',proof:true}
 const rows=Array.from({length:17},(_,i)=>({title:'Session '+(i+1),startsAt:'2027-03-14T04:30:00Z'}))
 let total=0

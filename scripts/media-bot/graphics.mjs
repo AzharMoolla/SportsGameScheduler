@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises'
 import path from 'node:path'
-import { renderProgramme, sizes, stamp } from '../../design/social-templates/render.mjs'
+import { renderProgramme, sizes, stamp, sportLabel } from '../../design/social-templates/render.mjs'
 import { buildEntityUrl } from './captions.mjs'
 import { findVerifiedAsset, resolveCachedVerifiedBadge } from './media-cache.mjs'
 
@@ -25,7 +25,7 @@ async function output(input, options = {}) {
   if (rendered.length > 4) throw new Error('This graphic needs more than four images; hold for review instead of publishing a partial carousel')
   const pages = rendered.map(page => ({ buffer: page.png, svg: page.svg, rows: page.rows, page: page.page, pageCount: page.pageCount,
     altText: `${input.title}${page.pageCount > 1 ? ` · page ${page.page}/${page.pageCount}` : ''}. ${page.rows.length
-      ? page.rows.map(row => `${row.title}: ${stamp(row, row.timeZone ?? input.timeZone)}`).join('; ')
+      ? page.rows.map(row => `${[sportLabel(row.sport),row.title].filter(Boolean).join(' · ')}: ${stamp(row, row.timeZone ?? input.timeZone)}`).join('; ')
       : `${input.kind === 'matchup' ? input.sides.map(side => side?.name ?? 'TBD').join(' vs ') : input.title}. ${['cancelled', 'postponed'].includes(input.kind) ? input.kind : stamp(input, input.timeZone)}`}. Silbo Sports.` }))
   if (options.outputPath) {
     await fs.mkdir(path.dirname(options.outputPath), { recursive: true })
