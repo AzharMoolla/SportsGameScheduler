@@ -1,0 +1,16 @@
+# Cross-ledger research source index
+
+The original Phase1–3 source ledger remains immutable. New audience, policy, event, photo and guide evidence is indexed separately by scripts/atlas/build-research-index.mjs, producing [atlas-research-source-index.json](data/atlas-research-source-index.json). The index reuses the original deterministic source ID whenever a URL already exists and attaches file/JSON-pointer provenance rather than another source row.
+
+At this revision,457 original URL groups plus85 newly referenced URLs produce542 unique URL groups. The new links include photo file pages, license documents, policy pages and audience references; **they are not85 new fixture feeds, leagues or approved connectors**. Seven original URL groups receive additional research references. Counts change as the approved input-file list grows.
+
+Every index row remains productionEligible=false. Per-file image permissions do not authorize extracting a federation calendar. A license link is typed as a license reference; it is not a sporting event source. The index deliberately does not transfer rights, merge competition identities or fetch any URL.
+
+Run:
+
+```powershell
+node scripts/atlas/build-research-index.mjs
+node --test scripts/atlas/research-index.node-test.mjs
+```
+
+The tests verify repeated references share one source ID, original IDs survive, media/license links confer no schedule permission, and rebuilding cannot append a second copy. Source policy decisions and event canonical reconciliation remain separate ledgers and gates.
