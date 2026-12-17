@@ -112,7 +112,7 @@ td:nth-child(7){max-width:185px}td button{height:36px}#empty{padding:16px}
 <div class="sectionhead"><h2>Workstreams</h2><span class="note">Select a workstream to filter the register.</span></div>
 <section class="grid">
 <div class="panel"><h3>Progress by workstream</h3><div class="groupgrid" id="groups"></div><div class="legend"><span>Verified</span><span>In progress</span><span>Blocked</span><span>Planned</span></div></div>
-<div class="panel"><h3>Priority allocation</h3><div id="priority"></div><div class="legend">Bar length shows the share of objectives. Points estimate effort.</div><h3 class="nexthead">Next up</h3><div id="next"></div><details><summary>Research benchmark</summary><div id="benchmark" class="emptybench">No timed batches yet. The first comparison measures accepted facts per hour and corrections across ten sources.</div></details></div>
+<div class="panel"><h3>Priority allocation</h3><div id="priority"></div><div class="legend">Bar length shows the share of objectives. Points estimate effort.</div><h3 class="nexthead">Next up</h3><div id="next"></div><details><summary>Research benchmark</summary><div id="benchmark" class="emptybench">No verified active-hour benchmark yet. The ten-source trial measured elapsed time only. A rate requires verified points and recorded active hours.</div></details></div>
 </section>
 <!--SURVEYS-->
 <div class="sectionhead" id="register" tabindex="-1"><h2>Objective register</h2><span class="note" id="result-count" aria-live="polite">__COUNT__ shown</span></div>
@@ -129,6 +129,7 @@ td:nth-child(7){max-width:185px}td button{height:36px}#empty{padding:16px}
 </main>
 <dialog id="edit-dialog"><form method="dialog" id="edit-form"><h3 id="dialog-title">Update objective</h3><p id="dialog-objective" class="note"></p><label>Status<select id="edit-status"><option value="planned">Planned</option><option value="in_progress">In progress</option><option value="blocked">Blocked</option><option value="verified">Verified</option></select></label><label>Evidence URL or local reference<input id="edit-evidence" type="text" placeholder="Required for verified status"></label><label>Note<input id="edit-note" type="text" placeholder="What changed or what blocks it?"></label><div id="dialog-error" role="alert"></div><div class="actions"><button class="btn secondary" value="cancel">Cancel</button><button class="btn" id="save" value="save">Save update</button></div></form></dialog>
 <script>
+const emptyBenchmark = document.getElementById('benchmark').textContent
 const DATA = /*__ATLAS_DATA__*/;
 const KEY='silbo-atlas-ledger-v1';
 const allowed=new Set(['planned','in_progress','blocked','verified']);
@@ -175,7 +176,7 @@ function render(){
   const hours=timed.reduce((n,b)=>n+(Number(b.activeHours)||0),0);
   const earned=timed.reduce((n,b)=>n+(Number(b.verifiedPoints)||0),0);
   $('k-rate').textContent=hours>0?(earned/hours).toFixed(1):'—';
-  if(!timed.length) $('benchmark').textContent='No active hours recorded. The rate will appear after the first timed batch.'
+  if(!timed.length) $('benchmark').textContent=emptyBenchmark
   else $('benchmark').textContent=`${timed.length} measured batch${timed.length===1?'':'es'} · ${earned} verified points in ${hours.toFixed(1)} active hours. Review accepted evidence and correction rate in the ledger.`;
   const groups=[...new Set(rows.map(row=>row.group))];
   $('groups').replaceChildren(...groups.map(group=>{
