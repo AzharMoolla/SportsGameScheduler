@@ -10,7 +10,7 @@ The request window is a finite number from one hour to 30 days. Each marker/list
 
 A scheduled event is never promoted to live by wall-clock arithmetic. A live marker requires an exact-time event, a separate source live-state observation within 15 minutes, at most five minutes clock tolerance, a start that is not in the future, and a bounded seven-day maximum live span in this prototype. Long-duration multi-day competitions need a reviewed source-specific live-span policy instead of relaxing this guard globally.
 
-The prototype validates strict dates/ISO timestamps, supported precision, range ordering, timezone existence, local-date consistency and safe source links. It does not convert an unproven local clock to UTC: upstream observation validation owns that, including DST folds/gaps and offset evidence.
+The prototype validates strict dates/ISO timestamps, supported precision, range ordering, timezone existence, local-date consistency and safe source links. Identical repeated canonical rows collapse to one; conflicting facts hold the entire ID group in either arrival order. A privacy conflict also redacts that group's rejection identifiers. It does not convert an unproven local clock to UTC: upstream observation validation owns that, including DST folds/gaps and offset evidence.
 
 Run `node --test scripts/atlas/globe-payload.node-test.mjs` for private/stale/repeated eligibility, date-only/live distinction, invalid dates/timezones/windows, unknown location, safe links, withheld internal notes and deterministic caps. Fixtures are synthetic and marked as such; the real 17 December venue snapshot has no verified points ready for this map.
 

@@ -4,11 +4,25 @@ export function globePayload(events,{now=Date.now(),windowHours=24,limit=500}={}
   const validDate=value=>typeof value==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(value)&&Number.isFinite(Date.parse(value))&&new Date(value).toISOString().slice(0,10)===value
   const validTimestamp=value=>typeof value==='string'&&/^\d{4}-\d{2}-\d{2}T([01]\d|2[0-3]):[0-5]\d:[0-5]\d(?:\.\d{1,3})?(?:Z|[+-]([01]\d|2[0-3]):[0-5]\d)$/.test(value)&&validDate(value.slice(0,10))&&Number.isFinite(Date.parse(value))
   const markers=[],listOnly=[],rejected=[]
+  // A conflicting repeated canonical ID must not publish whichever row happened
+  // to arrive first. Identical repeats collapse; conflicting facts hold the group.
+  const groups=new Map()
+  const fields=['visibility','customLeagueId','privateVenue','sensitiveVenue','permissionStatus','identityStatus','observedAt','sourceUrl','status','precision','startsAt','timezone','localStartDate','localEndDate','liveStateObservedAt','sportRef','title','placeLabel','placePrecision','coordinateStatus','latitude','longitude']
+  for(const event of events){
+    if(!event.canonicalId)continue
+    const signature=JSON.stringify([...fields.map(key=>event[key]??null),Boolean(event.coordinateEvidence)])
+    const group=groups.get(event.canonicalId)||{signatures:new Set(),allPublic:true}
+    group.signatures.add(signature)
+    group.allPublic&&=event.visibility==='public'&&!event.customLeagueId&&!event.privateVenue&&!event.sensitiveVenue
+    groups.set(event.canonicalId,group)
+  }
   const seen=new Set()
   for(const event of events){
     let reason=null
     const publicScope=event.visibility==='public'&&!event.customLeagueId&&!event.privateVenue&&!event.sensitiveVenue
+    const group=groups.get(event.canonicalId)
     if(!publicScope)reason='non_public'
+    if(!reason&&group?.signatures.size>1)reason='conflicting_canonical_group'
     if(!reason&&(!event.canonicalId||seen.has(event.canonicalId)))reason='missing_or_repeated_canonical_id'
     else if(!reason)seen.add(event.canonicalId)
     if(!reason&&(event.permissionStatus!=='permitted'||event.identityStatus!=='verified'))reason='unreviewed'
@@ -31,7 +45,7 @@ export function globePayload(events,{now=Date.now(),windowHours=24,limit=500}={}
     const liveObserved=Date.parse(event.liveStateObservedAt)
     const live=event.status==='live'&&timed&&start<=now+5*60_000&&start>=now-7*86400_000&&validTimestamp(event.liveStateObservedAt)&&liveObserved<=now+5*60_000&&now-liveObserved<=15*60_000
     if(!reason&&event.status==='live'&&!live)reason='unverified_live_state'
-    if(reason){rejected.push({canonicalId:publicScope?event.canonicalId||null:null,reason});continue}
+    if(reason){rejected.push({canonicalId:publicScope&&group?.allPublic?event.canonicalId||null:null,reason});continue}
     const output={canonicalId:event.canonicalId,sportRef:event.sportRef,title:event.title,status:live?'live':'scheduled',precision:event.precision,startsAt:timed?event.startsAt:null,localStartDate,localEndDate:event.localEndDate||null,timezone:timed?event.timezone:null,observedAt:event.observedAt,sourceAgeSeconds:Math.max(0,Math.floor((now-observed)/1000)),sourceUrl:event.sourceUrl,eventPath:'/events/'+encodeURIComponent(event.canonicalId),placeLabel:event.placeLabel||'Location unconfirmed',placePrecision:event.placePrecision||'unknown',sortAt:start}
     const located=['venue','city'].includes(event.placePrecision)&&event.coordinateStatus==='verified'&&typeof event.latitude==='number'&&event.latitude>=-90&&event.latitude<=90&&typeof event.longitude==='number'&&event.longitude>=-180&&event.longitude<=180&&event.coordinateEvidence
     if(located)markers.push({...output,latitude:event.latitude,longitude:event.longitude,coordinateStatus:'verified'})
