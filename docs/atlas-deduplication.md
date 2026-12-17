@@ -9,7 +9,7 @@ The input registries contain 104 Pass 1 records, 147 Pass 2 records and 240 Pass
 Reproduce with:
 
 ```powershell
-node --test scripts/atlas/reconcile-sources.test.mjs
+node --test scripts/atlas/reconcile-sources.node-test.mjs
 node scripts/atlas/reconcile-sources.mjs 'C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS'
 ```
 
@@ -24,6 +24,8 @@ Read-only index inspection on 17 December confirmed unique provider/external-ID 
 Existing helpers in supabase/functions/_shared/provider-reconcile.ts retain external identities. Its generic candidate scorer considers nearby times and normalized names. Atlas promotion must not treat that heuristic alone as permission to merge traditional-sport variants, reversed participants, same-day doubleheaders, TBD brackets, sessions or parent tournaments. The current ICS importer namespaces source UIDs by target; adding another target for the same original calendar requires explicit identity reconciliation.
 
 A read-only next-30-day probe returned zero groups sharing sport, league, exact start, whitespace-normalized title and ordered participant IDs among public, non-custom canonical scheduled/live rows. This is a narrow candidate detector; it does not prove zero semantic duplicates across providers, changed titles or start times.
+
+Further hosted inspection found the prepared private.canonical_league_id(uuid) function absent and both provider NBA/NFL catalog rows public, despite reviewed aliases existing in application code. The corresponding repository migration is not proof of hosted deployment. These are provider catalog identities, not automatically duplicate events; research mappings must use the reviewed alias layer and never count their audience twice. No migration or account/follow update was performed in this research run.
 
 ## Required promotion decisions
 

@@ -18,7 +18,7 @@ Each row below is one **objective batch** with an observable output. Priority: *
 | --- | --- |
 | Programme scope | 133 objective batches across 16 workstreams |
 | Planned size | 350 points: 42 P0, 66 P1, 23 P2, 2 P3 objectives; these are estimates, not earned points |
-| Verified in this programme | 0/133; existing product features are inputs, not newly scored |
+| Starting baseline | 0/133 at programme creation; current accepted status lives in atlas-status.json and the generated dashboard |
 | Ready research leads | Pass 3 registry, calendar leads, directory pairs and guide drafts |
 | First benchmark | A01–A04 plus S01–S03 on a capped sample; measure elapsed time, source calls, accepted records and correction rate |
 | Design owner | Silbo Design chat for globe, pages, controls, posters, icons and motion |

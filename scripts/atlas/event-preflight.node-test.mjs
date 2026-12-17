@@ -16,7 +16,7 @@ test('parent tournament, bouts, reversed teams and doubleheaders remain distinct
   for(const change of [{kind:'bout'},{participantIds:['away','home']},{roundId:'round-2'},{rulesetId:'different-rules'}]){
     assert.equal(preflight([{...base,...change}],existing)[0].reason,'source_uid_identity_conflict')
   }
-  assert.equal(preflight([{...base,sourceId:'source-b',participantIds:['away','home']}],existing)[0].action,'propose_new')
+  assert.equal(preflight([{...base,sourceId:'source-b',participantIds:['away','home']}],existing)[0].reason,'possible_cross_source_duplicate')
   assert.equal(preflight([{...base,sourceId:'source-b',roundId:'round-2'}],existing)[0].action,'propose_new')
 })
 test('no invented time, participants, live state or public scope',()=>{
@@ -25,4 +25,20 @@ test('no invented time, participants, live state or public scope',()=>{
 test('conflicting identity on exact UID fails and replay is deterministic',()=>{
   assert.equal(preflight([{...base,sportId:'different'}],[{...base,canonicalId:'saved'}])[0].reason,'source_uid_identity_conflict')
   assert.deepEqual(preflight([base]),preflight([base]))
+})
+test('cross-provider reschedule is a review candidate and bad time/range data fails',()=>{
+  assert.equal(preflight([{...base,sourceId:'source-b',localDate:'2027-01-02'}],[{...base,canonicalId:'saved'}])[0].reason,'possible_cross_source_duplicate')
+  for(const change of [{precision:'range'},{precision:'time',originalTime:'invented',timezone:'Not/AZone',startsAt:'2027-01-01'},{status:'live',liveStateObservedAt:'not-a-date'},{participantIds:['home','home']},{status:'invalid'}])assert.equal(preflight([{...base,...change}])[0].action,'review')
+  const time={...base,precision:'time',originalTime:'19:00',timezone:'Asia/Tokyo',startsAt:'2027-01-01T10:00:00Z'}
+  assert.equal(preflight([time])[0].action,'propose_new')
+  assert.equal(preflight([{...time,timezone:'Not/AZone'}])[0].action,'review')
+  assert.equal(preflight([{...time,originalTime:'18:00'}])[0].action,'review')
+})
+test('live observations expire and malformed ISO calendar dates cannot normalize into a valid date',()=>{
+  const now=Date.parse('2027-03-02T12:00:00Z')
+  for(const liveStateObservedAt of ['2000-01-01T00:00:00Z','2099-01-01T00:00:00Z'])assert.equal(preflight([{...base,status:'live',liveStateObservedAt}],[],{now})[0].action,'review')
+  assert.equal(preflight([{...base,precision:'time',localDate:'2027-03-02',originalTime:'12:00',timezone:'UTC',startsAt:'2027-02-30T12:00:00Z'}])[0].action,'review')
+  const fold={...base,precision:'time',localDate:'2026-11-01',originalTime:'01:30',timezone:'America/New_York',startsAt:'2026-11-01T05:30:00Z'}
+  assert.equal(preflight([fold])[0].reason,'ambiguous_local_time')
+  assert.equal(preflight([{...fold,offsetDisambiguationEvidence:'Source explicitly specifies EDT UTC-04:00'}])[0].action,'propose_new')
 })

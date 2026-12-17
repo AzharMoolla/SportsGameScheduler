@@ -31,4 +31,3 @@ if(records.length!==240||rows.filter(r=>r.schedule_lead).length!==147||new Set(r
 const output={schemaVersion:1,asOf:'2026-12-17',inputSha256:createHash('sha256').update(readFileSync(input)).digest('hex'),counts:{allSources:rows.length,scheduleLeads:147,manuallyInspectedSources:Object.keys(reviews).length,sourceClass:Object.fromEntries([...new Set(rows.map(r=>r.source_class))].map(k=>[k,rows.filter(r=>r.source_class===k).length]))},limits:'Research staging only. Classes and most currentness states are inherited kind/year heuristics, not live-source verification. No production writes, automatic merges, licensed media or approved connectors.',robots:robotReceipts,scheduleRanking:rows.filter(r=>r.schedule_lead).sort((a,b)=>b.priority_score-a.priority_score||a.source_id.localeCompare(b.source_id)).map(r=>r.source_id),records:rows}
 writeFileSync(destination,JSON.stringify(output,null,2)+'\n')
 console.log(JSON.stringify(output.counts))
-
