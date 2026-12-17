@@ -9,3 +9,5 @@ Research owns the factual contracts; product pages, globe, buttons and artwork r
 - `atlas-viewing-research-27.json` contains a platform announcement with 140 unknown event/market cells. A channel, account destination or country of publication must not be shown as confirmed local viewing access. Audience research 28 is a historical UK cohort with activation held, not a global popularity ordering.
 
 All research promotion flags remain false. Keep the existing live product and services intact; implementation requires a separately reviewed factual revision and the owner's existing release rules.
+
+Closeout update: queue36 and execution overlay43 now provide28 source-linked child proposals with four partial deliveries and zero whole-question closures. Frozen49 and results report contain the final research counts. Caption46 changes plain-text composition only; graphics/CLI/per-page alt remain untouched and need actual delivery checks before release. No new artwork or UI implementation is requested by this data handoff.
