@@ -5,10 +5,10 @@ export function withSurveys(html, queue) {
   const { batches, batchStates, sportFamilySearchLenses: families, activeRegionalBatches } = queue
   if (queue.counts.countryOrAreaSurveyBatches !== batches.length || new Set(batches.map(b=>b.m49)).size !== batches.length ||
       batches.some(b=>!batchStates.includes(b.status) || !Array.isArray(b.unsearchedFamilyLenses) ||
-        b.unsearchedFamilyLenses.some(f=>!families.includes(f)))) throw Error('Review country survey data')
+        [...b.unsearchedFamilyLenses,...(b.unverifiedFamilyLenses??[]),...(b.initialFamilySearchOutcomes??[]).map(o=>o.family)].some(f=>!families.includes(f)))) throw Error('Review country survey data')
   const payload = JSON.stringify({
-    rows:batches.map(({name,isoAlpha3,region,status,newExpansionReceipts,unsearchedFamilyLenses})=>
-      ({name,isoAlpha3,region,status,passes:newExpansionReceipts.length,gaps:unsearchedFamilyLenses})),
+    rows:batches.map(({name,isoAlpha3,region,status,newExpansionReceipts,unsearchedFamilyLenses,unverifiedFamilyLenses,initialFamilySearchOutcomes})=>
+      ({name,isoAlpha3,region,status,passes:newExpansionReceipts.length,gaps:unsearchedFamilyLenses,unverified:unverifiedFamilyLenses,outcomes:initialFamilySearchOutcomes})),
     batchStates, families, active:activeRegionalBatches.filter(b=>b.status==='in_progress').map(b=>b.scope)
   }).replaceAll('<','\\u003c')
   return html.replace('/*__SURVEY_STYLES__*/',()=>styles).replace(target,()=>section+
@@ -22,8 +22,9 @@ const section = `
 <div class="geoTop"><div><h3>Baseline surveys</h3><strong id="geoTotal"></strong></div><div id="geoActive"></div></div>
 <div id="geoStates"></div>
 <div class="geoGrid"><div><h3>Gaps by region</h3><p class="note">Unsearched areas out of each region’s total. Select a region to filter.</p><div id="geoRegions"></div></div>
-<div><h3>Sport family gaps</h3><p class="note">Choose a family to find areas still awaiting that search.</p>
+<div><h3>Sport family gaps</h3><p class="note">An initial search can leave evidence gaps. Verification counts include only areas with recorded gaps.</p>
 <label>Region<select id="geoRegion"></select></label>
+<label>Work remaining<select id="geoStage"><option value="gaps">Initial searches</option><option value="unverified">Deeper verification</option></select></label>
 <label>Sport family<select id="geoFamily"></select></label>
 <label>Survey state<select id="geoState"></select></label>
 <label>Country or area<input type="search" id="geoName" placeholder="Name or three-letter code"></label></div></div>
@@ -84,22 +85,34 @@ function mount({rows,batchStates,families,active}) {
     for(const b of el('Regions').children)b.setAttribute('aria-pressed',String(b.dataset.region===region.value))
     const base=rows.filter(r=>(!region.value||region.value===r.region)&&(!state.value||state.value===r.status)&&
       normalize(r.name+' '+r.isoAlpha3).includes(normalize(search.value.trim())))
-    const selected=family.value
+    const selected=family.value,stage=el('Stage').value
+    const pending=r=>r[stage]??[]
     family.replaceChildren(new Option('All families',''))
-    for(const f of families)family.add(new Option(label(f)+' · '+base.filter(r=>r.gaps.includes(f)).length+' unsearched',f))
+    for(const f of families)family.add(new Option(label(f)+' · '+base.filter(r=>pending(r).includes(f)).length+' pending',f))
     family.value=selected
-    const matches=base.filter(r=>!selected||r.gaps.includes(selected))
-    el('Count').textContent='Survey register · '+matches.length+' of '+rows.length+' areas'+(selected?' awaiting '+label(selected):'')
+    const matches=base.filter(r=>selected?pending(r).includes(selected):stage==='gaps'||pending(r).length>0)
+    el('Count').textContent='Survey register · '+matches.length+' of '+rows.length+' areas'+(stage==='unverified'?' with verification gaps':'')+(selected?' · '+label(selected):'')
     const list=el('List')
     list.replaceChildren()
     if(!matches.length)add(list,'p','No matching surveys. Try clearing a filter.')
     for(const r of matches){
       const item=add(list,'details')
-      add(item,'summary',r.name+' · '+label(r.status)+' · '+r.gaps.length+' unsearched families')
+      add(item,'summary',r.name+' · '+label(r.status)+' · '+r.gaps.length+' awaiting initial search'+(r.unverified?' · '+r.unverified.length+' awaiting verification':''))
       add(item,'p',r.region+' · Discovery records · '+r.passes)
-      add(item,'p',r.gaps.length?r.gaps.map(label).join(', '):'No outstanding family searches listed.')
+      add(item,'p',r.gaps.length?'Awaiting initial search · '+r.gaps.map(label).join(', '):'All sport families have had an initial search.')
+      if(!r.unverified) add(item,'p','Deeper verification status unavailable.')
+      else if(r.unverified.length) add(item,'p','Awaiting deeper verification · '+r.unverified.map(label).join(', '))
+      if(r.outcomes?.length){
+        const notes=add(item,'ul')
+        for(const outcome of r.outcomes) {
+          if(selected && outcome.family!==selected)continue
+          const line=add(notes,'li')
+          add(line,'strong',label(outcome.family)+' · '+label(outcome.status))
+          if(outcome.gap)add(line,'div',outcome.gap)
+        }
+      }
     }
   }
-  for(const control of [region,family,state,search])control.oninput=update
+  for(const control of [region,family,state,search,el('Stage')])control.oninput=update
   update()
 }
