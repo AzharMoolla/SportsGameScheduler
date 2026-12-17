@@ -16,9 +16,9 @@ Each row below is one **objective batch** with an observable output. Priority: *
 
 | Dashboard, 17 Dec | State |
 | --- | --- |
-| Programme scope | 128 objective batches across 16 workstreams |
-| Planned size | 335 points: 42 P0, 62 P1, 22 P2, 2 P3 objectives; these are estimates, not earned points |
-| Verified in this programme | 0/128; existing product features are inputs, not newly scored |
+| Programme scope | 129 objective batches across 16 workstreams |
+| Planned size | 338 points: 42 P0, 63 P1, 22 P2, 2 P3 objectives; these are estimates, not earned points |
+| Verified in this programme | 0/129; existing product features are inputs, not newly scored |
 | Ready research leads | Pass 3 registry, calendar leads, directory pairs and guide drafts |
 | First benchmark | A01–A04 plus S01–S03 on a capped sample; measure elapsed time, source calls, accepted records and correction rate |
 | Design owner | Silbo Design chat for globe, pages, controls, posters, icons and motion |
@@ -147,6 +147,7 @@ Notation: `ID [priority/size] outcome`. Within each workstream, lower IDs genera
 6. P06 [2/3] Create weekly world itinerary, regional weekend and first-time spectator editorial formats.
 7. P07 [2/3] Create calendar-change, debut, championship and season-opening posts from material revisions only.
 8. P08 [2/3] Define original long-form sport/region/league articles with human factual and image review.
+9. P09 [1/3] Rework social caption sport markers: keep familiar emoji only where unambiguous, use the sport's real name or reviewed short label for others, and use a consistent plain-text fallback across X and Bluesky. Test lesser-known sports, mixed roundups, Unicode rendering, character limits, screen-reader wording and alt text; never imply an unrelated sport with a convenient emoji.
 
 ### O. Automation, budgets and monitoring
 
