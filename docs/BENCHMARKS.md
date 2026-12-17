@@ -39,6 +39,7 @@ vs best).
 | 2026-12-15 | Baseline: live-site recovery | 13 | not measured | 876K | not measured | — | 14.8 | 1 (CI red across 3 commits) | Schedule query (5), search (2), watch badges (3), chip spacing (1), backup run + twice-daily (2). Hydration cursor fix deployed but its goal (data health passing) not yet verified, so 0 until it is. One giant session; do not repeat. |
 | 2026-12-15/16 | Data pipeline "leave it alone" | 17 | ~4 active (spread over 7 h) | 273K | 83% → 92% | ~4.3 | 62 | 0 | Queue rotation for partial/failing targets (5), hourly cadence + cap 30/day migration (3), stale-league quarantine + media-bot 48 h guard (3), skip settled archive rewrites (3), docs/OPERATIONS.md (2), AGENTS/scratch cleanup (1). Stale upcoming fixtures 454 → 3 of 1,810; manual ops run passed. Not yet scored: two consecutive *scheduled* ops passes and scheduled backups (GitHub cron skipped slots). |
 | 2026-12-16 | Programme hand corrections | 6 | ~0.25 | unavailable | unavailable | ~24 | — | 0 | Retrospective estimate, 2 each for snooker, cricket and baseball. Verified 9 live poster and preview assets, CI 49733199726 passed. |
+| 2026-12-17 | Programme illustration refresh | 23 | ~0.47 | unavailable | unavailable | ~49 | — | 0 | 20 posters plus social integration and profile headers. CI 49983469363 passed, 176 social layouts, both public banners and all 71 live images verified for cd7b4b7. Includes a session interruption. |
 
 ## Queued batches
 
