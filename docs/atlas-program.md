@@ -235,6 +235,10 @@ Actual per-source cadence must be adjusted using measured change frequency, righ
 
 Benchmark batches by **accepted objectives per active hour**, **verified source records per source call**, **correction rate**, **fresh near-term event yield**, **rights-cleared image yield** and **coverage gain by sport/region**. Report median and worst case, not only best case. Compare a deterministic directory extraction, a human-led ten-source pass and one bounded simple-agent pass on equivalent sources. The agent wins only if review-adjusted accuracy and time improve. No token estimate is reported unless an actual measured meter exists. Add rows to the existing `docs/BENCHMARKS.md` ledger after acceptance, not at planning time.
 
+For that pilot, freeze the source sample, model, prompt, tool access and review rubric before comparing methods. Keep separate familiar examples and unseen holdout sources, score the latter independently, and count fabricated citations, permission mistakes, rejected records and human correction time. A small sample is a workflow smoke test, not statistical proof of agent superiority. This controlled-comparison idea is adapted from the owner's cross-project `PlanGTA_Master_Reels_2026-12-16_v4.md` technical reference, not from a tested Silbo agent result.
+
+Local Docker is available as an optional reproducibility aid for a rights-cleared PDF extraction or parser trial: pin the image and tool versions, use a read-only input mount and bounded CPU/memory/network access, and compare extracted records against manually checked pages. Ordinary HTML/ICS source review and this dashboard need no container. Do not introduce a persistent container service or new paid dependency solely because Docker is available.
+
 ## Current reference checks
 
 - [World Athletics watch hub](https://worldathletics.org/watch/live) says streams may be geo-restricted and directs viewers to event-specific watch pages.
