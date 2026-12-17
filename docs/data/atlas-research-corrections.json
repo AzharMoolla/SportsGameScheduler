@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T08:51:05.596Z",
+  "updatedAt": "2026-12-17T21:22:59.540Z",
   "scope": "Append-only research proposal errata; original producer receipts preserved. Not live source IDs or event mappings.",
   "corrections": [
     {
@@ -15,6 +15,38 @@
       "evidence": "docs/atlas-global-validation-07.json",
       "appliesTo": "Staging source proposal only; no canonical/provider/event identity change",
       "productionImportEligible": false
+    },
+    {
+      "id": "CORR-64-DESERT-PROGRAMME",
+      "producerFile": "docs/atlas-bahrain-heritage-64.json",
+      "producerLeadId": "desert",
+      "jsonPointer": "/records/1/nativeProgramme",
+      "field": "nativeProgramme",
+      "rawProducerClaim": "مسابقة ناصر بن حمد للصقور والصيد",
+      "resolvedValue": null,
+      "reason": "Homepage places Shadeed Al Arab beside falcon/hunting heading; no parent programme relationship established.",
+      "evidence": "docs/atlas-bahrain-heritage-validation-64.json",
+      "appliesTo": "Staged research interpretation only; source-native competition label retained, no canonical identity changes",
+      "productionImportEligible": false
+    },
+    {
+      "id": "CORR-64-DESERT-COUNTRY",
+      "producerFile": "docs/atlas-bahrain-heritage-64.json",
+      "producerLeadId": "desert",
+      "jsonPointer": "/records/1/country",
+      "field": "country",
+      "rawProducerClaim": "Bahrain",
+      "resolvedValue": null,
+      "reason": "Committee Bahrain remit is organizational context, insufficient evidence of this undated competition event country.",
+      "evidence": "docs/atlas-bahrain-heritage-validation-64.json",
+      "appliesTo": "Staged research interpretation only; source-native competition label retained, no canonical identity changes",
+      "productionImportEligible": false,
+      "relatedFieldCorrections": [
+        {
+          "jsonPointer": "/records/1/countryBasis",
+          "resolvedValue": "Committee remit is organizational/source context only; event country and venue remain unresolved."
+        }
+      ]
     }
   ],
   "freshnessAddendum": "See independent07QA Grenada observation; newer readable news does not rewrite producer retrieval history.",

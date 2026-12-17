@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "reviewBatch": "52",
+  "reviewType": "independent_bounded_primary_text_and_offline_identity_review",
+  "startedAt": "2026-12-17T21:00:04Z",
+  "endedAt": "2026-12-17T21:00:41.931Z",
+  "scope": "Review existing producer claims and holds; do not rewrite publisher facts or follow export action.",
+  "result": "pass_with_existing_permission_and_native_contract_holds",
+  "producerFiles": [
+    {
+      "file": "docs/atlas-guatemala-calendar-52.json",
+      "sha256": "ff61d916f9a07a3563b755029260e3a7f1878168bc11c0b25976710a854a9ee3"
+    },
+    {
+      "file": "docs/atlas-guatemala-calendar-52.md",
+      "sha256": "aa6456efba46fc6c8eeb586d7ad279ad865a011b51d2c0ee9406b817d0b7c673"
+    }
+  ],
+  "registryInputs": [
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "83a7bd2d582ef99d1754ac56292caea2107da382aa12cb578935db4919a8bf54"
+    },
+    {
+      "file": "docs/data/atlas-sources-reconciled.json",
+      "sha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a"
+    }
+  ],
+  "budget": {
+    "maximumPrimaryTextOpens": 2,
+    "actualPrimaryTextOpens": 2,
+    "maximumQueries": 0,
+    "actualQueries": 0,
+    "feedRequests": 0,
+    "mediaFetches": 0,
+    "downloads": 0,
+    "previews": 0,
+    "outreach": 0,
+    "spend": 0,
+    "underlyingWebHttpRequests": null
+  },
+  "primaryTextChecks": [
+    {
+      "url": "https://www.cdag.com.gt/prensa/agenda/",
+      "evidence": "turn686view0",
+      "pointers": "lines95,147,191–302,311",
+      "assessment": "Agenda supports the producer’s current-month/concluded-record distinction and displays an iCal action. The export action was not followed; its label is not reuse clearance."
+    },
+    {
+      "url": "https://cdag.com.gt/terminos-y-condiciones/",
+      "evidence": "turn686view1",
+      "pointers": "lines96–97,135–142,170–173",
+      "assessment": "USO distinguishes credited sports-culture promotion from commercial/profit use requiring prior written authorization. Existing hold is supported; automated acquisition permission is not established. Both displayed policy-date markers are retained without adjudicating version."
+    }
+  ],
+  "checks": {
+    "producerParse": true,
+    "twoSources": true,
+    "indexGroupCount": 1630,
+    "indexHashMatches": true,
+    "indexReuseCountMatches": true,
+    "indexAbsentCountMatches": true,
+    "sourceChecks": [
+      {
+        "url": "https://www.cdag.com.gt/prensa/agenda/",
+        "normalizedUrlMatches": true,
+        "derivedId": "atlas-url-f29436597838f5612df2",
+        "producerId": "atlas-url-f29436597838f5612df2",
+        "idMatches": true,
+        "indexMatch": true,
+        "indexId": "atlas-url-f29436597838f5612df2",
+        "indexIdMatches": true,
+        "coreMatch": false,
+        "canonicalIdsNull": true,
+        "eligibilityFalse": true
+      },
+      {
+        "url": "https://cdag.com.gt/terminos-y-condiciones/",
+        "normalizedUrlMatches": true,
+        "derivedId": "atlas-url-20bda70d9b067ed7ff46",
+        "producerId": "atlas-url-20bda70d9b067ed7ff46",
+        "idMatches": true,
+        "indexMatch": false,
+        "indexId": null,
+        "indexIdMatches": null,
+        "coreMatch": false,
+        "canonicalIdsNull": true,
+        "eligibilityFalse": true
+      }
+    ],
+    "canonicalAndEligibilityViolations": [],
+    "noEndpoint": true,
+    "zeroFilteredNativeEntries": true,
+    "nativeSemanticsUnknown": true,
+    "zeroNativeFeedRequests": true
+  },
+  "findings": [],
+  "limitations": [
+    "No feed or export target fetched; no independent native entry, UID, timezone, recurrence, revision or cancellation validation occurred.",
+    "Permission assessment is a source-specific research gate, not a new authorization or public legal determination.",
+    "Frozen index hash verified for this review; exact URL matching does not establish semantic provider identity or event location."
+  ],
+  "wholeQueueQuestionClosed": false,
+  "earnedPoints": 0,
+  "independentReviewCompleted": true,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "canonicalProviderId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEventId": null
+}

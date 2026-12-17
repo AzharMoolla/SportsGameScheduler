@@ -1,0 +1,452 @@
+{
+  "schemaVersion": 1,
+  "batch": "53",
+  "proposalExecuted": "NEXT36-18",
+  "startedAt": "2026-12-17T20:57:37Z",
+  "endedAt": "2026-12-17T21:01:03.332Z",
+  "result": "partial_current_class_rules_and_complete_current_calendar_unresolved",
+  "objectiveFullyResolved": false,
+  "independentReviewRequired": true,
+  "budget": {
+    "primaryTextOpens": 10,
+    "maximumPrimaryOpens": 10,
+    "searchQueries": 2,
+    "maximumQueries": 3,
+    "textFindOperations": 9,
+    "uniqueOpenedUrls": 10,
+    "mediaFetches": 0,
+    "downloads": 0,
+    "spend": 0,
+    "dbWrites": 0,
+    "jobChanges": 0
+  },
+  "counterMethod": "Each open/click URL counts once including PDF text; finds reuse already opened pages. Tool operations are not HTTP-request or active-labour counts.",
+  "queries": [
+    "site:federationdesyolesrondes.org \"2027\" calendrier",
+    "site:federationdesyolesrondes.org \"2026-2027\" règles"
+  ],
+  "sources": [
+    {
+      "key": "calendar",
+      "url": "https://www.federationdesyolesrondes.org/calendrier/",
+      "webRef": "turn678view0",
+      "locator": "HTML lines 28–177",
+      "finding": "Still 2025/26; separate categories and day-only dates. The Tour row is one 26 July 2026 date, not an observed end date or individual races. No 2027 row observed.",
+      "id": "YO53-S1",
+      "normalizedUrl": "https://www.federationdesyolesrondes.org/calendrier/",
+      "stagingSourceId": "atlas-url-551609653f55b0830a1c",
+      "rightsStatus": "unknown",
+      "canonicalEntityIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "exactIndexMatches": [
+        {
+          "file": "docs/data/atlas-research-source-index.json",
+          "pointer": "/sources/1077",
+          "sourceId": "atlas-url-551609653f55b0830a1c",
+          "originalSourceIds": [],
+          "references": [
+            {
+              "file": "docs/atlas-global-expansion-14b.json",
+              "pointer": "/leads/3/url",
+              "role": "research_reference"
+            },
+            {
+              "file": "docs/atlas-global-expansion-14b.json",
+              "pointer": "/leads/3/normalizedUrl",
+              "role": "research_reference"
+            },
+            {
+              "file": "docs/atlas-global-validation-14.json",
+              "pointer": "/rowReconciliation/27/url",
+              "role": "research_reference"
+            },
+            {
+              "file": "docs/atlas-next-research-batches-36.json",
+              "pointer": "/definitions/17/evidence/sourceUrl",
+              "role": "research_reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "documents",
+      "url": "https://www.federationdesyolesrondes.org/documents/",
+      "webRef": "turn681view0",
+      "locator": "HTML lines 34–59",
+      "finding": "Publisher links race rules, amendment and points expressly labeled 2025/26. Linkage establishes provenance, not current 2026/27 adoption or exhaustive class rules.",
+      "id": "YO53-S2",
+      "normalizedUrl": "https://www.federationdesyolesrondes.org/documents/",
+      "stagingSourceId": "atlas-url-3d15bece06de4453105e",
+      "rightsStatus": "unknown",
+      "canonicalEntityIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "exactIndexMatches": []
+    },
+    {
+      "key": "grandes",
+      "url": "https://www.federationdesyolesrondes.org/grandes-yoles/",
+      "webRef": "turn681view1",
+      "locator": "HTML lines 42–49,69–149",
+      "finding": "Page calls Grandes Yoles a category, with 2025 Mapipis context. Nine numbered 2025/26 championship days: first 30 November 2025, final 21 June 2026. Category is not a new canonical sport.",
+      "id": "YO53-S3",
+      "normalizedUrl": "https://www.federationdesyolesrondes.org/grandes-yoles/",
+      "stagingSourceId": "atlas-url-50eb3a3b0999c5edcf11",
+      "rightsStatus": "unknown",
+      "canonicalEntityIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "exactIndexMatches": []
+    },
+    {
+      "key": "bebe",
+      "url": "https://www.federationdesyolesrondes.org/bebe-yoles/",
+      "webRef": "turn681view2",
+      "locator": "HTML lines 40–42,61–120",
+      "finding": "Page calls Bébés Yoles a category. Eight numbered championship days: first 7 December 2025, final 3 May 2026. Cup displays 8 May after final in page order. No age eligibility inferred from class name.",
+      "id": "YO53-S4",
+      "normalizedUrl": "https://www.federationdesyolesrondes.org/bebe-yoles/",
+      "stagingSourceId": "atlas-url-8926dae71cc3fa0c8624",
+      "rightsStatus": "unknown",
+      "canonicalEntityIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "exactIndexMatches": []
+    },
+    {
+      "key": "history",
+      "url": "https://www.federationdesyolesrondes.org/notre-histoire/",
+      "webRef": "turn681view3",
+      "locator": "HTML lines 44–63,79–118",
+      "finding": "Federation attributes modern boat around 1940 to Jean Lafontaine at François after fishing/transport origins. It dates association formation to 27 December 1972, separation from gommiers to 1984, modern Tour to 1985 and federation name to 2010. Attributed narrative, not independent archival verification.",
+      "id": "YO53-S5",
+      "normalizedUrl": "https://www.federationdesyolesrondes.org/notre-histoire/",
+      "stagingSourceId": "atlas-url-358a43f9e97a94a57051",
+      "rightsStatus": "unknown",
+      "canonicalEntityIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "exactIndexMatches": [
+        {
+          "file": "docs/data/atlas-research-source-index.json",
+          "pointer": "/sources/1078",
+          "sourceId": "atlas-url-358a43f9e97a94a57051",
+          "originalSourceIds": [],
+          "references": [
+            {
+              "file": "docs/atlas-global-expansion-14b.json",
+              "pointer": "/leads/17/url",
+              "role": "research_reference"
+            },
+            {
+              "file": "docs/atlas-global-expansion-14b.json",
+              "pointer": "/leads/17/normalizedUrl",
+              "role": "research_reference"
+            },
+            {
+              "file": "docs/atlas-global-validation-14.json",
+              "pointer": "/rowReconciliation/41/url",
+              "role": "research_reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "url": "https://www.federationdesyolesrondes.org/wp-content/uploads/2025/10/REGLES-DE-COURSE_NOVEMBRE-2013.pdf",
+      "webRef": "turn683view0",
+      "locator": "PDF zero-based pages 0,3,12,16,18,34; rules 25.2.a,32.3,37.2.a",
+      "finding": "Body edition November 2013; upload folder is 2025/10. General chapters concern all yoles, while class rules are separately referenced. Boats must complete the whole course. Crew must be licensed on an accepted federation list. Patron or representative signs attendance before and after racing. Text extraction has missing phrases: do not reconstruct provisions or complete crew roles.",
+      "id": "YO53-S6",
+      "normalizedUrl": "https://www.federationdesyolesrondes.org/wp-content/uploads/2025/10/REGLES-DE-COURSE_NOVEMBRE-2013.pdf",
+      "stagingSourceId": "atlas-url-91623c792d8b67285b45",
+      "rightsStatus": "unknown",
+      "canonicalEntityIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "exactIndexMatches": []
+    },
+    {
+      "key": "points",
+      "url": "https://www.federationdesyolesrondes.org/wp-content/uploads/2025/11/SYSTEME-ATTRIBUTION-POINTS.pdf",
+      "webRef": "turn683view1",
+      "locator": "PDF zero-based page 0 lines 0–35",
+      "finding": "Body identifies 2025/26 and both GRANDE YOLE and BBYOLE. Tie-break compares heat scores best to worst then applicable finishing order. Flattened columns lose reliable points/place pairing; no complete table, entry cap or 2026/27 applicability derived.",
+      "id": "YO53-S7",
+      "normalizedUrl": "https://www.federationdesyolesrondes.org/wp-content/uploads/2025/11/SYSTEME-ATTRIBUTION-POINTS.pdf",
+      "stagingSourceId": "atlas-url-2f7b15c8395ce586c5af",
+      "rightsStatus": "unknown",
+      "canonicalEntityIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "exactIndexMatches": []
+    },
+    {
+      "key": "amendment",
+      "url": "https://www.federationdesyolesrondes.org/wp-content/uploads/2025/10/avenant_rparation_nov_2014.pdf",
+      "webRef": "turn683view2",
+      "locator": "PDF zero-based page 0 lines 2–24",
+      "finding": "Expressly effective 30 November 2014; concerns redress, including 48-hour submission after racing. Linked beside 2013 rules but does not establish exhaustive current season rules.",
+      "id": "YO53-S8",
+      "normalizedUrl": "https://www.federationdesyolesrondes.org/wp-content/uploads/2025/10/avenant_rparation_nov_2014.pdf",
+      "stagingSourceId": "atlas-url-71db7b56b963f741813c",
+      "rightsStatus": "unknown",
+      "canonicalEntityIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "exactIndexMatches": []
+    },
+    {
+      "key": "tour",
+      "url": "https://www.federationdesyolesrondes.org/le-tour/",
+      "webRef": "turn683view3",
+      "locator": "HTML lines 95–105,395–401; literal finds 2026 and 2027",
+      "finding": "Historical winners name a patron with each boat; latest visible winner 2025. Neither 2026 nor 2027 matched literal text finds. This does not prove no future announcement elsewhere. Historical departure towns must not become 2027 locations.",
+      "id": "YO53-S9",
+      "normalizedUrl": "https://www.federationdesyolesrondes.org/le-tour/",
+      "stagingSourceId": "atlas-url-4ec5a017bf99e5c970c1",
+      "rightsStatus": "unknown",
+      "canonicalEntityIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "exactIndexMatches": []
+    },
+    {
+      "key": "home",
+      "url": "https://www.federationdesyolesrondes.org/",
+      "webRef": "turn684view0",
+      "locator": "HTML lines 42–46,99–109",
+      "finding": "Main header stays 2025/26. Embedded federation Instagram link text announces Tour 25 July–1 August 2027 and season launch 13 December 2026. Publisher-hosted embedded announcement, not an inspected social post, complete calendar, class schedule or individual programme. Publication timestamp and class scope not observed.",
+      "id": "YO53-S10",
+      "normalizedUrl": "https://www.federationdesyolesrondes.org/",
+      "stagingSourceId": "atlas-url-29f5128e465b79cee34e",
+      "rightsStatus": "unknown",
+      "canonicalEntityIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "exactIndexMatches": []
+    }
+  ],
+  "priorEvidence": [
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "pointer": "/definitions/17",
+      "role": "NEXT36-18 scope and acceptance"
+    },
+    {
+      "file": "docs/atlas-global-expansion-14b.json",
+      "pointer": "/leads/3",
+      "role": "calendar source identity reused"
+    },
+    {
+      "file": "docs/atlas-global-expansion-14b.json",
+      "pointer": "/leads/17",
+      "role": "prior history landing only; body read here"
+    },
+    {
+      "file": "docs/atlas-global-expansion-14b.json",
+      "pointer": "/leads/12",
+      "role": "secondary RCI search-only claim not reopened or upgraded"
+    }
+  ],
+  "classMapping": [
+    {
+      "sourceNativeLabel": "Grandes Yoles",
+      "calendarLabel": "Grandes yoles",
+      "workingTranslation": "large yoles; explanatory gloss only",
+      "kind": "publisher_category_not_new_sport",
+      "sourcePointers": [
+        "/sources/0",
+        "/sources/2"
+      ],
+      "edition": "2025-2026",
+      "firstChampionshipDay": "2025-11-30",
+      "finalChampionshipDay": "2026-06-21",
+      "numberedDays": 9,
+      "datePrecision": "day_only",
+      "startTime": null,
+      "canonicalEntityIds": null
+    },
+    {
+      "sourceNativeLabel": "Bébé Yoles",
+      "categoryBodyVariant": "Bébés Yoles",
+      "calendarLabel": "Bébé yoles",
+      "workingTranslation": "baby yoles; no age eligibility inference",
+      "kind": "publisher_category_not_new_sport",
+      "sourcePointers": [
+        "/sources/0",
+        "/sources/3"
+      ],
+      "edition": "2025-2026",
+      "firstChampionshipDay": "2025-12-07",
+      "finalChampionshipDay": "2026-05-03",
+      "numberedDays": 8,
+      "datePrecision": "day_only",
+      "startTime": null,
+      "canonicalEntityIds": null
+    }
+  ],
+  "versions": [
+    {
+      "sourcePointer": "/sources/5",
+      "edition": "November 2013",
+      "uploadPathMonth": "2025-10",
+      "scope": "general race rules; separate class-rule references",
+      "currentSeasonApplicability": "unconfirmed"
+    },
+    {
+      "sourcePointer": "/sources/7",
+      "effectiveFrom": "2014-11-30",
+      "scope": "redress amendment",
+      "currentSeasonApplicability": "unconfirmed"
+    },
+    {
+      "sourcePointer": "/sources/6",
+      "edition": "2025-2026",
+      "rawClassLabels": [
+        "GRANDE YOLE",
+        "BBYOLE"
+      ],
+      "scope": "season points",
+      "currentSeasonApplicability": "not established for 2026-2027"
+    }
+  ],
+  "parentObservations": [
+    {
+      "sourcePointer": "/sources/9",
+      "kind": "Tour_parent_announcement_embedded_social_text",
+      "editionYear": 2027,
+      "startDate": "2027-07-25",
+      "endDate": "2027-08-01",
+      "datePrecision": "date_range",
+      "timezone": null,
+      "startTime": null,
+      "endTime": null,
+      "classScope": null,
+      "location": null,
+      "individualRaceCount": null,
+      "publishedAt": null,
+      "status": "announcement_observed_not_programme_verified",
+      "canonicalEntityIds": null
+    },
+    {
+      "sourcePointer": "/sources/9",
+      "kind": "season_launch_announcement",
+      "date": "2026-12-13",
+      "datePrecision": "day_only",
+      "classScope": null,
+      "startTime": null,
+      "location": null,
+      "canonicalEntityIds": null
+    }
+  ],
+  "beginnerFacts": [
+    {
+      "topic": "objective",
+      "sourcePointer": "/sources/5",
+      "locator": "rule 37.2.a",
+      "fact": "Complete the whole course.",
+      "currentness": "2013 linked rule only"
+    },
+    {
+      "topic": "roles",
+      "sourcePointer": "/sources/5",
+      "locator": "rules 25.2.a,32.3",
+      "fact": "Licensed listed crew; patron or representative signs attendance.",
+      "workingTranslation": "patron approximately skipper; functional gloss only; full onboard roles unresolved"
+    },
+    {
+      "topic": "scoring",
+      "sourcePointer": "/sources/6",
+      "fact": "Tie-break provisions observed; complete points explanation withheld due flattened table.",
+      "complete": false
+    },
+    {
+      "topic": "history",
+      "sourcePointer": "/sources/4",
+      "fact": "Federation connects modern racing to fishing boats and dates modern Tour to 1985.",
+      "independentlyVerified": false
+    }
+  ],
+  "unresolved": [
+    "Current 2026/27 adoption, all amendments and class-specific rules unverified.",
+    "No class dimensions, crew counts, age/gender eligibility or complete onboard roles established.",
+    "No complete current-season class calendar or individual 2027 race programme acquired.",
+    "Points columns need separately authorized reliable review; no invented pairing.",
+    "Embedded announcement timestamp and original social post body uninspected.",
+    "Text access grants no republication, image or data reuse rights."
+  ],
+  "canonicalEntityIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "promotionEligible": false,
+  "completed": false,
+  "earnedPoints": 0,
+  "normalization": {
+    "method": "Imported exact normalizeUrl from scripts/atlas/reconcile-sources.mjs; SHA256 URL first20 hex; no host/protocol/slash aliases",
+    "indexFile": "docs/data/atlas-research-source-index.json",
+    "indexCount": 1630,
+    "reusedUrlCount": 2,
+    "absentUrlCount": 8,
+    "newProviderCount": null,
+    "newCanonicalSportCount": 0,
+    "newCanonicalEventCount": 0
+  },
+  "inputs": [
+    {
+      "file": "AGENTS.md",
+      "sha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3"
+    },
+    {
+      "file": "docs/atlas-next-session.md",
+      "sha256": "c253eaf6fbaddf47276f2bf3155c97d00aa32850ae27718d5ee45720812c7ab2"
+    },
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5"
+    },
+    {
+      "file": "docs/atlas-next-research-batches-36.md",
+      "sha256": "7ee6f1955e6a31909a8d379de418debf3cc07ddec39d06fdcebfd67e9e7e4ecb"
+    },
+    {
+      "file": "docs/atlas-global-expansion-14b.json",
+      "sha256": "a3bb81a3868609ff953b9a09322db6d593ea01c6f88f8c9e92df5919c91ba187"
+    },
+    {
+      "file": "docs/atlas-global-expansion-14b.md",
+      "sha256": "4690f319468ad9c08b1baec2b09381f63f260aaf7aec803ace43183b0cdd0889"
+    },
+    {
+      "file": "docs/atlas-global-validation-14.json",
+      "sha256": "f28e1dc4083cb29d4ad1cb54d5be02a70ad190f121dda38d838ea804c18f51a7"
+    },
+    {
+      "file": "docs/atlas-global-validation-14.md",
+      "sha256": "346c67165526d52180c8c752b45579246c853feac8f8a962e13a8f7bf4611e8c"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "83a7bd2d582ef99d1754ac56292caea2107da382aa12cb578935db4919a8bf54"
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e"
+    }
+  ]
+}
