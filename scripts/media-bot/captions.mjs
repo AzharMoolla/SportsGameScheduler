@@ -1,5 +1,6 @@
 import { eventLabels, sportLabel } from '../../design/social-templates/labels.mjs'
 // Zero-LLM deterministic caption composer for X, Bluesky, Threads/Instagram, and schedule roundups.
+import { sportMarker } from './sport-markers.mjs'
 
 const ORIGIN = 'https://silbosports.com'
 
@@ -91,8 +92,10 @@ export function buildEntityUrl(candidate, platform = 'x') {
 
 // X counts any URL as 23 characters via t.co wrapping.
 export function estimateXLength(text) {
-  const withoutUrls = String(text).replace(/https?:\/\/\S+/g, 'X'.repeat(23))
-  return [...withoutUrls].length
+  const withoutUrls = String(text).normalize('NFC').replace(/https?:\/\/\S+/g, 'X'.repeat(23))
+  // X's single-weight ranges; conservatively count each other code point as 2.
+  // Multi-codepoint emoji can be overcounted, keeping output safely below limit.
+  return [...withoutUrls].reduce((length,char)=>{const n=char.codePointAt(0);return length+(n<=0x10ff||(n>=0x2000&&n<=0x200d)||(n>=0x2010&&n<=0x201f)||(n>=0x2032&&n<=0x2037)?1:2)},0)
 }
 
 function clampToMaxChars(lines, urlLine, maxChars, xUrlCounting = false) {
@@ -110,8 +113,11 @@ function clampToMaxChars(lines, urlLine, maxChars, xUrlCounting = false) {
   // Truncate headline line cleanly if extraordinarily long
   const budget = maxChars - measure(`\n${urlLine}`) - 2
   const joined = active.join('\n')
-  const chars = [...joined]
-  return `${chars.slice(0, Math.max(20, budget)).join('').trimEnd()}…\n${urlLine}`
+  const chars = [...joined].slice(0,Math.max(0,budget))
+  // Weighted scripts may use two X units per code point. Keep the destination
+  // intact while reducing only the exceptional long headline.
+  while(chars.length&&measure(`${chars.join('').trimEnd()}…\n${urlLine}`)>maxChars)chars.pop()
+  return `${chars.join('').trimEnd()}…\n${urlLine}`
 }
 
 export function buildAnnouncementCaptions(candidate) {
@@ -122,7 +128,7 @@ export function buildAnnouncementCaptions(candidate) {
 
   const context = eventLabels(ev) || sportLabel(ev.sportKey)
   const leagueTag = context ? [header, context].join(' — ') : header
-  const timeLine = ev.status === 'cancelled' ? 'Event cancelled.' : ev.status === 'postponed' ? 'New date and time unconfirmed.' : formatZoneStrip(ev.startsAt, candidate.timeTbd)
+  const timeLine = ev.status === 'cancelled' ? 'Event cancelled.' : ev.status === 'postponed' ? 'New date and time unconfirmed.' : formatZoneStrip(ev.startsAt, candidate.timeTbd || ev.timeTbd || ev.startsAtTbd || ev.startsAtPrecision === 'date')
   const venueLine = ev.venue ? `Venue: ${ev.venue}` : null
   const correctionLine = candidate.isCorrection && candidate.changeSummary ? `Change: ${candidate.changeSummary}` : null
 
@@ -186,7 +192,7 @@ export function buildAnnouncementCaptions(candidate) {
     .filter((line) => line !== null)
     .join('\n')
 
-  const altText = `${leagueTag}: ${headline}. ${timeLine}${ev.venue ? ` at ${ev.venue}` : ''}. Schedule card from Silbo Sports.`
+  const altText = `${sportMarker(ev).label}. ${leagueTag}: ${headline}. ${timeLine}${ev.venue ? ` at ${ev.venue}` : ''}. Schedule card from Silbo Sports.`
 
   return {
     x: xText,
@@ -204,21 +210,16 @@ const PERIOD_HEADERS = {
   monthly: 'MONTHLY MAJOR SCHEDULE',
 }
 
-const SPORT_EMOJI = {
-  soccer: '⚽', basketball: '🏀', american_football: '🏈', hockey: '🏒', baseball: '⚾',
-  tennis: '🎾', golf: '⛳', motorsport: '🏁', combat_sports: '🥊', athletics: '🏃',
-  olympic_sports: '🏅', cricket: '🏏', rugby: '🏉', volleyball: '🏐', handball: '🤾',
-  cycling: '🚴', snooker: '🎱', darts: '🎯', esports: '🎮',
-}
-
 function roundupTeaser(period, events, windowLabel, url, maxChars, measure) {
   const title = { daily: 'Your next 24 hours in sports', weekly: 'This week in sports', monthly: 'This month in sports' }[period] ?? 'Your sports schedule'
   const blocks = events.slice(0, 2).map(event => {
     const dateOnly = event.timeTbd || event.startsAtTbd || event.startsAtPrecision === 'date'
     const when = event.startsAt ? `${formatShortDate(event.startsAt, dateOnly ? 'UTC' : 'America/New_York')} · ${dateOnly ? 'Time TBD' : `${formatZoneClock(event.startsAt, 'America/New_York')} ET`}` : 'Date and time TBD'
     const context = eventLabels(event, true)
-    const marker = SPORT_EMOJI[event.sportKey] ?? sportLabel(event.sportKey) ?? ''
-    return [marker, context ? context + ' · ' + event.title : event.title].filter(Boolean).join(' ') + '\n' + when
+    const marker=sportMarker(event)
+    // Legacy records with no sport identity cannot supply a factual label.
+    const prefix=!event.sportKey&&!event.sportName&&!event.sportLabel?'• ':marker.text+(marker.emoji?' ':' · ')
+    return `${prefix}${context ? context+' · ' : ''}${event.title}\n${when}`
   })
   const cta = `Find your games in local time:\n${url}`
   const compose = (fan = false) => [title, ...blocks, ...(fan ? ['Silbo Fan adds reminders.'] : []), cta].join('\n\n')
@@ -238,10 +239,10 @@ export function buildRoundupCaptions(period, events, windowLabel) {
   const blueskyText = roundupTeaser(period, events, windowLabel, bskyUrl, 298, text => [...text].length)
 
   const fullLines = events.slice(0, 8).map((e) => {
-    const context = [sportLabel(e.sportKey),eventLabels(e)].filter(Boolean).join(' · ')
+    const context = [sportMarker(e).label,eventLabels(e)].filter(Boolean).join(' · ')
     const league = context ? '[' + context + '] ' : ''
     const when = e.startsAt
-      ? e.timeTbd
+      ? e.timeTbd || e.startsAtTbd || e.startsAtPrecision === 'date'
         ? `${formatShortDate(e.startsAt, 'UTC')} · Time TBD`
         : `${formatShortDate(e.startsAt, 'America/New_York')} · ${formatZoneClock(e.startsAt, 'America/New_York')} ET / ${formatZoneClock(e.startsAt, 'Europe/London', 'America/New_York')} UK`
       : 'Date TBD'
@@ -258,7 +259,7 @@ export function buildRoundupCaptions(period, events, windowLabel) {
   ].join('\n')
 
   const altText = `${header}. ${events
-    .map((e) => [sportLabel(e.sportKey),eventLabels(e),e.title].filter(Boolean).join(' · '))
+    .map((e) => [sportMarker(e).label,eventLabels(e),e.title].filter(Boolean).join(' · '))
     .join('; ')}. Multi-sport schedule poster by Silbo Sports.`
 
   return {
