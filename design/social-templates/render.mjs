@@ -1,6 +1,6 @@
 import sharp from 'sharp'
 import TextToSVG from 'text-to-svg'
-import { readFileSync } from 'node:fs'
+import { readdirSync, readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 
 export const sizes = { landscape:[1200,675], square:[1080,1080], portrait:[1080,1350], story:[1080,1920] }
@@ -9,6 +9,7 @@ export const inks = {
   broadcast:{ page:'#10241e', type:'#fff2d7', secondary:'#b7d7c9', panel:'#19362e' },
 }
 const base = fileURLToPath(new URL('../../public/assets/', import.meta.url))
+const posters = new Set(readdirSync(base+'programme').filter(f=>f.endsWith('.webp')))
 const fonts = ['ArchivoBlack-Regular','SpaceGrotesk-Bold','IBMPlexMono-Bold','Bungee-Regular']
   .map(name => TextToSVG.loadSync(base+'brand/fonts/'+name+'.ttf'))
 const logo = readFileSync(base+'brand/silbo-whistle-trace.svg','utf8').match(/<path\s+d="([^"]+)"/)[1]
@@ -78,6 +79,17 @@ export async function renderProgramme(input,{format='landscape',theme='broadcast
         svg+='<path fill="'+color+'" d="'+d+'"/>'
       })
     }
+    // Use only bundled illustrations, never a supplied path or remote event image.
+    let serial=0
+    async function poster(sport,x,y,w,h,opacity=1) {
+      const file=(sport==='athletics'?'track':sport)+'.webp'
+      if(!posters.has(file)) return false
+      const id='art'+serial++
+      const data=await sharp(base+'programme/'+file).resize(Math.ceil(w),Math.ceil(h)).jpeg({quality:90}).toBuffer()
+      svg+='<clipPath id="'+id+'"><rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="13"/></clipPath>'
+      svg+='<image clip-path="url(#'+id+')" opacity="'+opacity+'" x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" preserveAspectRatio="none" xlink:href="data:image/jpeg;base64,'+data.toString('base64')+'"/>'
+      return true
+    }
     async function mark(asset,x,y,size) {
       if (!asset) return
       if (asset.approved!==true || !Buffer.isBuffer(asset.bytes) || !asset.credit) throw Error('Unreviewed mark')
@@ -105,15 +117,28 @@ export async function renderProgramme(input,{format='landscape',theme='broadcast
       const columns=(wide && items.length>4) || (format==="square" && items.length>6) ? 2 : 1
       const n=Math.ceil(items.length/columns), gap=wide?9:14
       const w=(full-gap*(columns-1))/columns, h=(end-y-gap*(n-1))/n
-      items.forEach((row,i)=>{
+      for (const [i,row] of items.entries()) {
         const x=M+Math.floor(i/n)*(w+gap), t=y+(i%n)*(h+gap)
         rect(x,t,w,h,16,panel)
         rect(x+2,t+12,6,h-24,3,accentBySport[row.sport]??accent)
         const pad=columns===2?22:30
         const nameSize=Math.min(76,Math.floor(h*(h>=136 ? .25 : .34)))
-        draw(row.title,x+pad,t+h*.35,w-2*pad,nameSize,23,h>=136?2:1,0)
-        draw(stamp(row,row.timeZone??zone),x+pad,t+h*.74,w-2*pad,Math.max(20,Math.min(40,Math.floor(h*.27))),20,1,1,secondary)
-      })
+        const tw=Math.min(h*1.48,wide?220:280)
+        const details=stamp(row,row.timeZone??zone)
+        const drawRow=width=>{
+          draw(row.title,x+pad,t+h*.35,width,nameSize,23,h>=136?2:1,0)
+          draw(details,x+pad,t+h*.74,width,Math.max(20,Math.min(40,Math.floor(h*.27))),20,1,1,secondary)
+        }
+        const before=svg
+        if(columns===1 && await poster(row.sport??input.sport,x+w-tw-6,t+Math.max(6,(h-tw*.75)/2),tw,Math.min(h-12,tw*.75))) {
+          try { drawRow(w-2*pad-tw); continue }
+          catch(error) {
+            if(!error.message.startsWith('Needs shorter')) throw error
+            svg=before
+          }
+        }
+        drawRow(w-2*pad)
+      }
     } else {
       const competition=input.competition || (input.kind==='matchup' ? input.title : kinds[input.kind])
       const heroEnd=end-(wide?122:210)
@@ -122,6 +147,7 @@ export async function renderProgramme(input,{format='landscape',theme='broadcast
       const hero=heroEnd-y
       if (input.kind==='matchup') {
         const cy=y+hero/2
+        await poster(input.sport,M,y,full,hero,.13)
         svg+='<g stroke="'+secondary+'" stroke-width="2" opacity=".17" fill="none">'
         for(const r of [32,40,48]) {
           svg+='<rect x="'+(M+r-31)+'" y="'+(y+r-31)+'" width="'+(full-2*(r-31))+'" height="'+(hero-2*(r-31))+'" rx="'+r+'"/>'
@@ -151,12 +177,14 @@ export async function renderProgramme(input,{format='landscape',theme='broadcast
         const available=wide?hero:hero-artHeight-12
         draw(heading,M,y+available*(sub ? .35 : .5),w,Math.min(wide?68:90,Math.floor(available*(sub ? .28 : .43))),34,2)
         if(sub) draw(sub,M,y+available*.8,w,Math.min(wide?33:46,Math.floor(available*.15)),22,2,1,secondary)
-        const radius=Math.min(artHeight*.49,artWidth*.37)
-        const sx=artX+artWidth-radius, sy=artY+artHeight/2
-        svg+='<clipPath id="sun"><circle cx="'+sx+'" cy="'+sy+'" r="'+radius+'"/><rect x="'+artX+'" y="'+sy+'" width="'+(artWidth-radius)+'" height="'+radius+'"/></clipPath><g clip-path="url(#sun)">'
-        rect(artX,sy-radius,artWidth,radius,0,accent)
-        stripes.slice(1).forEach((c,i)=>rect(artX,sy+i*radius/4+4,artWidth,radius/4-4,0,c))
-        svg+='</g>'
+        if(!await poster(input.sport,artX,artY,artWidth,artHeight)) {
+          const radius=Math.min(artHeight*.49,artWidth*.37)
+          const sx=artX+artWidth-radius, sy=artY+artHeight/2
+          svg+='<clipPath id="sun"><circle cx="'+sx+'" cy="'+sy+'" r="'+radius+'"/><rect x="'+artX+'" y="'+sy+'" width="'+(artWidth-radius)+'" height="'+radius+'"/></clipPath><g clip-path="url(#sun)">'
+          rect(artX,sy-radius,artWidth,radius,0,accent)
+          stripes.slice(1).forEach((c,i)=>rect(artX,sy+i*radius/4+4,artWidth,radius/4-4,0,c))
+          svg+='</g>'
+        }
       }
       const infoY=heroEnd+12, box=end-infoY
       rect(M,infoY,full,box,17,panel)

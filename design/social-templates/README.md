@@ -46,3 +46,7 @@ Map fixture_confirmed to matchup only with validated sides, otherwise announceme
 - Archivo Black headlines, Space Grotesk details, IBM Plex Mono labels, Bungee wordmark. Fonts and OFL files live in public/assets/brand/fonts and licenses beneath it. Silbo owns the supplied whistle trace. Colours and dimensions are exported as inks and sizes. Paper and broadcast share the same geometry.
 - Text is NFC normalized and measured in font outlines, with a fallback face for missing characters. Headings and names wrap within their allotted slots. A missing glyph or overlong name requires a reviewed short form or translation. Preserve original spelling in alt text. This kit does not shape complex scripts. Dates, scores and identities are never truncated.
 - Use the lockfile and matching Node, ICU and Sharp builds for reproducible raster output. The examples exercise date-only and missing times, accented names, marks, both palettes and daylight saving. Verification covers every format and theme, 1–9 and 17 rows, ordering, pixel size, file budget and repeated output.
+
+## Programme illustrations
+
+The bundled sport key selects a decorative poster for announcements, a muted background for matchups and thumbnails for single-column lists. When a thumbnail crowds the copy, the row uses its full width. Unknown sports retain the vector treatments. See [the art register](../PROGRAMME-ART.md).
