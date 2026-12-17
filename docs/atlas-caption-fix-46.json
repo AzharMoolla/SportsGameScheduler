@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "batch": "atlas-caption-fix-46",
+  "completedAtUtc": "2026-12-17T12:19:59.279Z",
+  "scope": "Bounded remediation of offline44 announcement identity/control defects and date/output hazards; no release or activation",
+  "baseline": {
+    "file": "docs/atlas-caption-research-44.json",
+    "sha256": "3926f85217d5f5dc84d32db716107d2630a9cd53107c6b639ef54bfbe5400629",
+    "frozenPreFixHashes": true,
+    "originalFindingsUnchanged": true
+  },
+  "files": [
+    {
+      "file": "scripts/media-bot/captions.mjs",
+      "beforeSha256": "ed53f867e4a657d464fead2bcf08f73e0dd7584b35ae17e53444306378c193f9",
+      "afterSha256": "dd20a89ab58d1f644606f602b36e2dbd19851abba10f24726c65e578877da711"
+    },
+    {
+      "file": "scripts/media-bot/sport-markers.mjs",
+      "beforeSha256": "44d64c1a63176fb4090004106c0a28a779e01b1f265a298b991cc778f06f9b94",
+      "afterSha256": "9372c504b9eff2d01826d79cfd75be4a346791ae17e7e322691ceebf6b6164af"
+    },
+    {
+      "file": "tests/unit/captionSportMarkers.test.ts",
+      "beforeSha256": "15feea50fd1f52e17558ac310c480f4091e168ee52e0201fb42520a098d2a842",
+      "afterSha256": "a247f3a6915a9fb449321be1b03f8c3050061939a9216400bd4ebd1fd8b2002b"
+    }
+  ],
+  "changes": [
+    {
+      "finding": "CAP44-01",
+      "resolution": "Announcement context includes plain-text unfamiliar/narrow/broad sport marker alongside league; familiar emoji-backed major-sport header presentation preserved."
+    },
+    {
+      "finding": "CAP44-02",
+      "resolution": "Shared NFC/plain-text source-field sanitizer covers league, game, title, venue, correction summary, sample titles and roundup window label; strips line/bidi controls while preserving ordinary joiners/local scripts/emoji; input copies only."
+    },
+    {
+      "finding": "CAP44-R1",
+      "resolution": "BareYYYY-MM-DD treated as civil date: no zone clocks, no timezone day shift, explicit TimeTBD. Invalid civil dates and absent dates remain TBD."
+    },
+    {
+      "finding": "CAP44-R2",
+      "resolution": "Instagram capped at2000codepoints and alt at900 under named conservative INTERNAL budgets; no assertion these are platform maxima. Destination links preserved; truncation keeps grapheme clusters intact."
+    },
+    {
+      "finding": "selected_alt_scope",
+      "resolution": "Summary alt considers all selected events within900budget, including short ninth/tenth monthly names. Body remains eight-row preview; graphics/CLI/Buffer per-page alt unchanged."
+    }
+  ],
+  "verification": {
+    "focusedCommand": "node node_modules/vitest/vitest.mjs run tests/unit/captionSportMarkers.test.ts -t \"^(?!actual rendered page)\"",
+    "focusedPassed": 12,
+    "focusedSkipped": 1,
+    "focusedFailed": 0,
+    "skipReason": "Actual graphics rendering test omitted in this no-media task; root release gates remain pending.",
+    "newRegressionTests": 5,
+    "lintCommand": "node node_modules/eslint/bin/eslint.js scripts/media-bot/captions.mjs scripts/media-bot/sport-markers.mjs tests/unit/captionSportMarkers.test.ts",
+    "lintExitCode": 0,
+    "pure44ReplayCaptionCalls": 88,
+    "all44AnnouncementNamesRetained": true,
+    "all88BudgetAndUncertaintyChecksPass": true,
+    "sourceLabels": 11,
+    "explicitUncertaintyModes": 3,
+    "missingDateMode": true,
+    "inputImmutabilityRegression": true,
+    "bareDateCivilDayRegression": true,
+    "joinedEmojiTruncationRegression": true,
+    "longSyntheticOutputLengths": {
+      "xWeighted": 276,
+      "blueskyCodePoints": 296,
+      "threadsCodePoints": 496,
+      "mastodonCodePoints": 496,
+      "instagramCodePoints": 1998,
+      "altTextCodePoints": 900
+    },
+    "networkOperations": 0,
+    "graphicsOrMediaGenerated": 0,
+    "postingApiCalls": 0,
+    "externalSpecPagesOpened": 0,
+    "monthlyTenSelectedAltEntriesRetained": true,
+    "bodyEightRowPreviewUnchanged": true
+  },
+  "internalBudgets": {
+    "instagram": 2000,
+    "altText": 900,
+    "measure": "Unicode code points; grapheme-safe truncation",
+    "authority": "Explicit project-internal conservative output policy introduced for this patch; not an externally verified platform/API specification"
+  },
+  "limits": [
+    "No Design shared-label helper, product UI, source dataset or identity registry edited",
+    "No source research activated, post sent, job changed or deployment performed",
+    "Root still needs full release gates/live acceptance; P09 stays in_progress",
+    "Internal budgets do not replace downstream platform/API validation",
+    "Source captions may deliberately omit trailing complete rows to preserve a bounded destination link",
+    "No real event date, UTC time or participant invented in synthetic regression fixtures"
+  ],
+  "productionDeployed": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "p09CompletionClaimed": false,
+  "correctedAtUtc": "2026-12-17T12:27:32.791Z",
+  "correctionHistory": [
+    {
+      "atUtc": "2026-12-17T12:27:32.791Z",
+      "supersededAssumption": "Initial root-requested first8 summary scope wrongly treated9/10monthly selections as hidden.",
+      "evidence": "Independent QA46 established CLI selects10 and renders all pages; Buffer already supplies per-page alt.",
+      "resolution": "Removed slice8 from summary alt, added selected-event count, updated ten-entry regression. No missing-page accessibility incident claimed."
+    }
+  ]
+}

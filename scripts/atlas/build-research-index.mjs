@@ -144,7 +144,19 @@ if(process.argv[1]&&resolve(process.argv[1])===import.meta.filename){
       "docs/atlas-research-refresh-37.json",
       "docs/atlas-research-refresh-validation-37.json",
       "docs/atlas-takraw-research-38.json",
-      "docs/atlas-takraw-validation-38.json"
+      "docs/atlas-takraw-validation-38.json",
+      "docs/atlas-abula-research-40.json",
+      "docs/atlas-abula-validation-40.json",
+      "docs/atlas-khuru-research-41.json",
+      "docs/atlas-khuru-validation-41.json",
+      "docs/atlas-moringue-research-42.json",
+      "docs/atlas-moringue-validation-42.json",
+      "docs/atlas-research-child-status-43.json",
+      "docs/atlas-research-child-status-validation-43.json",
+      "docs/atlas-traditional-game-compilation-45.json",
+      "docs/atlas-traditional-game-compilation-validation-45.json",
+      "docs/atlas-ringo-photo-reference-47.json",
+      "docs/atlas-ringo-photo-reference-validation-47.json"
   ]
   const docs=files.filter(file=>existsSync(resolve(root,file))).map(file=>({file,data:JSON.parse(readFileSync(resolve(root,file),'utf8'))}))
   const report=researchIndex(JSON.parse(readFileSync(resolve(root,'docs/data/atlas-sources-reconciled.json'),'utf8')),docs)

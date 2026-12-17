@@ -1,8 +1,33 @@
 import { eventLabels, sportLabel } from '../../design/social-templates/labels.mjs'
 // Zero-LLM deterministic caption composer for X, Bluesky, Threads/Instagram, and schedule roundups.
-import { sportMarker } from './sport-markers.mjs'
+import { cleanSourceText, sportMarker } from './sport-markers.mjs'
 
 const ORIGIN = 'https://silbosports.com'
+// Conservative internal delivery budgets, not claims about platform/API maxima.
+export const CAPTION_INTERNAL_BUDGETS = Object.freeze({ instagram: 2000, altText: 900 })
+const isDateOnly = value => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value)
+const cleanEventFields = event => ({ ...event, ...Object.fromEntries(
+  ['title','leagueName','gameName','venue'].map(key => [key,cleanSourceText(event[key])]),
+) })
+
+function truncateText(text, limit, measure = value => [...value].length) {
+  if (measure(text) <= limit) return text
+  // Keep combining marks and joined emoji together when clipping text.
+  const parts = [...new Intl.Segmenter(undefined,{granularity:'grapheme'}).segment(text)].map(part => part.segment)
+  let low = 0, high = parts.length
+  while (low < high) {
+    const mid = Math.ceil((low + high) / 2)
+    if (measure(parts.slice(0,mid).join('').trimEnd()+'…') <= limit) low = mid
+    else high = mid - 1
+  }
+  return parts.slice(0,low).join('').trimEnd()+'…'
+}
+
+function boundedRoundup(header, rows, footer, limit) {
+  const visible = [...rows]
+  while (visible.length && [...[header,...visible,footer].join('\n')].length > limit) visible.pop()
+  return clampToMaxChars([header,...visible],footer,limit)
+}
 
 const KIND_HEADERS = {
   fixture_confirmed: 'FIXTURE CONFIRMED',
@@ -44,6 +69,7 @@ export const WORLD_ZONES = [
 ]
 
 export function formatZoneClock(iso, tz, dayZone = null) {
+  if (!iso || isDateOnly(iso)) return 'TBD'
   const date = new Date(iso)
   if (Number.isNaN(date.getTime())) return 'TBD'
   const clock = new Intl.DateTimeFormat('en-US', {
@@ -58,8 +84,13 @@ export function formatZoneClock(iso, tz, dayZone = null) {
 }
 
 export function formatShortDate(iso, tz = 'America/New_York') {
+  if (!iso) return 'Date TBD'
   const date = new Date(iso)
   if (Number.isNaN(date.getTime())) return 'Date TBD'
+  if (isDateOnly(iso)) {
+    if (date.toISOString().slice(0,10) !== iso) return 'Date TBD'
+    tz = 'UTC' // A civil date cannot move to the preceding day in another zone.
+  }
   return new Intl.DateTimeFormat('en-US', {
     weekday: 'short',
     month: 'short',
@@ -70,7 +101,7 @@ export function formatShortDate(iso, tz = 'America/New_York') {
 
 export function formatZoneStrip(iso, timeTbd = false) {
   if (!iso) return 'Date & start time TBD'
-  if (timeTbd) return `${formatShortDate(iso, 'UTC')} · Start time TBD`
+  if (timeTbd || isDateOnly(iso)) return `${formatShortDate(iso, 'UTC')} · Start time TBD`
   const day = formatShortDate(iso, 'America/New_York')
   const clocks = WORLD_ZONES.map((z) => `${formatZoneClock(iso, z.tz, 'America/New_York')} ${z.label}`).join(' · ')
   return `${day} · ${clocks}`
@@ -113,24 +144,25 @@ function clampToMaxChars(lines, urlLine, maxChars, xUrlCounting = false) {
   // Truncate headline line cleanly if extraordinarily long
   const budget = maxChars - measure(`\n${urlLine}`) - 2
   const joined = active.join('\n')
-  const chars = [...joined].slice(0,Math.max(0,budget))
-  // Weighted scripts may use two X units per code point. Keep the destination
-  // intact while reducing only the exceptional long headline.
-  while(chars.length&&measure(`${chars.join('').trimEnd()}…\n${urlLine}`)>maxChars)chars.pop()
-  return `${chars.join('').trimEnd()}…\n${urlLine}`
+  const headline = truncateText(joined,Math.max(1,budget),measure)
+  return `${headline}\n${urlLine}`
 }
 
 export function buildAnnouncementCaptions(candidate) {
-  const ev = candidate.event
+  const ev = cleanEventFields(candidate.event)
   const header = candidate.isCorrection
     ? `CORRECTION · ${String(ev.status === 'cancelled' ? 'CANCELLED' : ev.status === 'postponed' ? 'POSTPONED' : 'UPDATED')}`
     : KIND_HEADERS[candidate.kind] ?? 'SCHEDULE SIGNAL'
 
-  const context = eventLabels(ev) || sportLabel(ev.sportKey)
+  const marker = sportMarker(ev)
+  const hasSportIdentity = Boolean(ev.sportKey || ev.sportName || ev.sportLabel)
+  // Familiar major-sport captions keep their presentation. Plain-text markers
+  // supply the unfamiliar/narrow/broad sport identity alongside the league.
+  const context = [...new Set([hasSportIdentity && !marker.emoji ? marker.label : '',eventLabels(ev)].filter(Boolean))].join(' · ') || sportLabel(ev.sportKey)
   const leagueTag = context ? [header, context].join(' — ') : header
   const timeLine = ev.status === 'cancelled' ? 'Event cancelled.' : ev.status === 'postponed' ? 'New date and time unconfirmed.' : formatZoneStrip(ev.startsAt, candidate.timeTbd || ev.timeTbd || ev.startsAtTbd || ev.startsAtPrecision === 'date')
   const venueLine = ev.venue ? `Venue: ${ev.venue}` : null
-  const correctionLine = candidate.isCorrection && candidate.changeSummary ? `Change: ${candidate.changeSummary}` : null
+  const correctionLine = candidate.isCorrection && candidate.changeSummary ? `Change: ${cleanSourceText(candidate.changeSummary)}` : null
 
   let headline = ev.title
   if (candidate.isBulkDrop && candidate.bulkCount) {
@@ -173,7 +205,7 @@ export function buildAnnouncementCaptions(candidate) {
     candidate.isBulkDrop && Array.isArray(candidate.sampleEvents) && candidate.sampleEvents.length
       ? candidate.sampleEvents
           .slice(0, 4)
-          .map((s) => `• ${s.title} (${formatShortDate(s.startsAt, 'UTC')})`)
+          .map((s) => `• ${cleanSourceText(s.title)} (${formatShortDate(s.startsAt, 'UTC')})`)
           .join('\n')
       : null
 
@@ -199,8 +231,8 @@ export function buildAnnouncementCaptions(candidate) {
     bluesky: blueskyText,
     threads: clampToMaxChars(longForm.split('\n').filter(Boolean).slice(0, -1), threadsUrl, 498),
     mastodon: clampToMaxChars(longForm.split('\n').filter(Boolean).slice(0, -1), buildEntityUrl(candidate, 'mastodon'), 498),
-    instagram: longForm,
-    altText,
+    instagram: clampToMaxChars(longForm.split('\n').filter(Boolean).slice(0,-1), threadsUrl, CAPTION_INTERNAL_BUDGETS.instagram),
+    altText: truncateText(altText,CAPTION_INTERNAL_BUDGETS.altText),
   }
 }
 
@@ -213,7 +245,7 @@ const PERIOD_HEADERS = {
 function roundupTeaser(period, events, windowLabel, url, maxChars, measure) {
   const title = { daily: 'Your next 24 hours in sports', weekly: 'This week in sports', monthly: 'This month in sports' }[period] ?? 'Your sports schedule'
   const blocks = events.slice(0, 2).map(event => {
-    const dateOnly = event.timeTbd || event.startsAtTbd || event.startsAtPrecision === 'date'
+    const dateOnly = event.timeTbd || event.startsAtTbd || event.startsAtPrecision === 'date' || isDateOnly(event.startsAt)
     const when = event.startsAt ? `${formatShortDate(event.startsAt, dateOnly ? 'UTC' : 'America/New_York')} · ${dateOnly ? 'Time TBD' : `${formatZoneClock(event.startsAt, 'America/New_York')} ET`}` : 'Date and time TBD'
     const context = eventLabels(event, true)
     const marker=sportMarker(event)
@@ -230,6 +262,8 @@ function roundupTeaser(period, events, windowLabel, url, maxChars, measure) {
 }
 
 export function buildRoundupCaptions(period, events, windowLabel) {
+  events = events.map(cleanEventFields)
+  windowLabel = cleanSourceText(windowLabel)
   const header = `${PERIOD_HEADERS[period] ?? 'SPORTS SCHEDULE ROUNDUP'} · ${windowLabel}`
   const xUrl = `${ORIGIN}/explore?utm_source=x&utm_medium=social_bot&utm_campaign=${encodeURIComponent(`${period}_roundup`)}`
   const bskyUrl = `${ORIGIN}/explore?utm_source=bluesky&utm_medium=social_bot&utm_campaign=${encodeURIComponent(`${period}_roundup`)}`
@@ -242,23 +276,16 @@ export function buildRoundupCaptions(period, events, windowLabel) {
     const context = [sportMarker(e).label,eventLabels(e)].filter(Boolean).join(' · ')
     const league = context ? '[' + context + '] ' : ''
     const when = e.startsAt
-      ? e.timeTbd || e.startsAtTbd || e.startsAtPrecision === 'date'
+      ? e.timeTbd || e.startsAtTbd || e.startsAtPrecision === 'date' || isDateOnly(e.startsAt)
         ? `${formatShortDate(e.startsAt, 'UTC')} · Time TBD`
         : `${formatShortDate(e.startsAt, 'America/New_York')} · ${formatZoneClock(e.startsAt, 'America/New_York')} ET / ${formatZoneClock(e.startsAt, 'Europe/London', 'America/New_York')} UK`
       : 'Date TBD'
     return `• ${league}${e.title} — ${when}`
   })
 
-  const longForm = [
-    header,
-    '',
-    ...fullLines,
-    '',
-    'Build your free local-time schedule. Silbo Fan adds managed reminders and live calendar sync:',
-    webUrl,
-  ].join('\n')
-
-  const altText = `${header}. ${events
+  // The caption body previews eight rows, but monthly selections can span more
+  // rendered pages. Summarize the whole selection; delivery keeps per-page alt.
+  const altText = `${header}. ${events.length} selected events. ${events
     .map((e) => [sportMarker(e).label,eventLabels(e),e.title].filter(Boolean).join(' · '))
     .join('; ')}. Multi-sport schedule poster by Silbo Sports.`
 
@@ -267,7 +294,7 @@ export function buildRoundupCaptions(period, events, windowLabel) {
     bluesky: blueskyText,
     threads: clampToMaxChars([header, ...fullLines], `Free schedules. Fan adds reminders.\n${webUrl}`, 498),
     mastodon: clampToMaxChars([header, ...fullLines], `Free schedules. Fan adds reminders.\n${webUrl}`, 498),
-    instagram: longForm,
-    altText,
+    instagram: boundedRoundup(header,fullLines,`Build your free local-time schedule. Silbo Fan adds managed reminders and live calendar sync:\n${webUrl}`,CAPTION_INTERNAL_BUDGETS.instagram),
+    altText: truncateText(altText,CAPTION_INTERNAL_BUDGETS.altText),
   }
 }

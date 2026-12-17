@@ -1,6 +1,6 @@
 import {expect,test} from 'vitest'
 import {sportMarker,cleanSportLabel} from '../../scripts/media-bot/sport-markers.mjs'
-import {buildRoundupCaptions,buildAnnouncementCaptions,estimateXLength} from '../../scripts/media-bot/captions.mjs'
+import {buildRoundupCaptions,buildAnnouncementCaptions,estimateXLength,formatShortDate,formatZoneClock,formatZoneStrip,CAPTION_INTERNAL_BUDGETS} from '../../scripts/media-bot/captions.mjs'
 import {renderRoundupCard,renderAnnouncementCard} from '../../scripts/media-bot/graphics.mjs'
 
 const event={id:'sample',sportKey:'hornussen',sportName:'Hornussen',title:'Club A vs Club B',startsAt:'2027-01-09T18:00:00Z',leagueName:'Local competition',status:'scheduled'}
@@ -73,4 +73,75 @@ test('sport markers retain verified esports game and competition context',()=>{
   const result=buildRoundupCaptions('daily',[row],'Sat, Jan 9, 2027')
   expect(result.x).toContain('🎮 Dota 2 · CIS Battle · Club A vs Club B')
   expect(result.altText).toContain('Esports · Dota 2 · CIS Battle · Club A vs Club B')
+})
+
+// Synthetic transport payloads: names/dates below do not assert real fixtures.
+const transport={id:'synthetic-transport',sportKey:'other',sportName:'Novuss',leagueName:'Synthetic series',title:'Synthetic programme',startsAt:'2030-02-03',status:'scheduled'}
+
+test('announcements retain unfamiliar, narrow and broad plain-text sport identities',()=>{
+  for(const sport of [{sportKey:'other',sportName:'Novuss'},{sportKey:'other',sportName:'ཁུ་རུ་'},{sportKey:'hockey',sportName:'Field hockey'},{sportKey:'combat_sports',sportName:'Combat sports'}]){
+    const captions=buildAnnouncementCaptions({kind:'schedule_drop',event:{...transport,...sport}})
+    for(const platform of ['x','bluesky','threads','mastodon','instagram','altText'])expect(captions[platform]).toContain(sport.sportName)
+    expect(captions.x).toContain('Synthetic series')
+    expect(captions.x).not.toMatch(/[🏒🥊]/u)
+  }
+  const familiar=buildAnnouncementCaptions({kind:'schedule_drop',event:{...transport,sportKey:'soccer',sportName:'Soccer'}})
+  expect(familiar.x.startsWith('SCHEDULE DROP — Synthetic series\n')).toBe(true)
+})
+
+test('source text cannot inject caption lines or bidi controls outside the sport label',()=>{
+  const row={...transport,title:'Programme\nSafe',leagueName:'Series\u202e\nSafe',venue:'Hall\u2066\nOne'}
+  const result=buildAnnouncementCaptions({kind:'schedule_drop',event:row,isCorrection:true,changeSummary:'Date\u202e\nunknown'})
+  for(const text of Object.values(result)){
+    expect(text).not.toMatch(/[\u202e\u2066]/u)
+    expect(text).not.toContain('Programme\nSafe')
+  }
+  expect(result.instagram).toContain('Programme Safe')
+  expect(result.instagram).toContain('Hall One')
+  expect(result.instagram).toContain('Change: Date unknown')
+  const bulk=buildAnnouncementCaptions({kind:'schedule_drop',event:row,isBulkDrop:true,bulkCount:2,sampleEvents:[{title:'Example\u202e\nSafe',startsAt:'2030-02-03'}]})
+  expect(bulk.instagram).toContain('Example Safe')
+  const roundup=buildRoundupCaptions('daily',[row],'Window\u202e\nSafe')
+  expect(roundup.instagram).toContain('Window Safe')
+  expect(roundup.altText).not.toMatch(/[\u202e\u2066]/u)
+})
+
+test('bare civil dates preserve their day in every zone and never invent clocks',()=>{
+  expect(formatShortDate('2030-02-03','America/New_York')).toBe('Sun, Feb 3')
+  expect(formatShortDate('2030-02-31','America/New_York')).toBe('Date TBD')
+  expect(formatZoneClock('2030-02-03','America/New_York')).toBe('TBD')
+  expect(formatZoneClock(null,'America/New_York')).toBe('TBD')
+  expect(formatShortDate(null)).toBe('Date TBD')
+  expect(formatZoneStrip('2030-02-03')).toBe('Sun, Feb 3 · Start time TBD')
+  const announcement=buildAnnouncementCaptions({kind:'schedule_drop',event:transport})
+  const roundup=buildRoundupCaptions('daily',[transport],'Synthetic window')
+  expect(announcement.altText).toContain('Sun, Feb 3 · Start time TBD')
+  expect(roundup.instagram).toContain('Sun, Feb 3 · Time TBD')
+  for(const text of [...Object.values(announcement),...Object.values(roundup)])expect(text).not.toMatch(/\d:\d\d\s*(?:AM|PM)/)
+})
+
+test('long Unicode captions use internal budgets, keep destination links and complete joined emoji',()=>{
+  const result=buildAnnouncementCaptions({kind:'schedule_drop',event:{...transport,title:'👩‍👩‍👧‍👦'.repeat(1000)}})
+  expect(estimateXLength(result.x)).toBeLessThanOrEqual(278)
+  expect([...result.bluesky].length).toBeLessThanOrEqual(298)
+  expect([...result.threads].length).toBeLessThanOrEqual(498)
+  expect([...result.mastodon].length).toBeLessThanOrEqual(498)
+  expect([...result.instagram].length).toBeLessThanOrEqual(CAPTION_INTERNAL_BUDGETS.instagram)
+  expect([...result.altText].length).toBeLessThanOrEqual(CAPTION_INTERNAL_BUDGETS.altText)
+  for(const platform of ['x','bluesky','threads','mastodon','instagram'])expect(result[platform]).toMatch(/https:\/\/silbosports\.com\/events\/synthetic-transport\?[^\s]+$/)
+  for(const text of Object.values(result))expect(text).not.toMatch(/\u200d…/u)
+})
+
+test('monthly summary alt includes all ten selected events and composition leaves inputs untouched',()=>{
+  const rows=Object.freeze(Array.from({length:10},(_,i)=>Object.freeze({...transport,title:'Selected '+(i+1)})))
+  const original=JSON.stringify(rows)
+  const result=buildRoundupCaptions('monthly',rows,'Synthetic window')
+  expect(result.altText).toContain('10 selected events')
+  expect(result.altText).toContain('Selected 9')
+  expect(result.altText).toContain('Selected 10')
+  expect(result.instagram).not.toContain('Selected 9') // Body remains an eight-row preview.
+  expect([...result.altText].length).toBeLessThanOrEqual(CAPTION_INTERNAL_BUDGETS.altText)
+  expect([...result.instagram].length).toBeLessThanOrEqual(CAPTION_INTERNAL_BUDGETS.instagram)
+  buildAnnouncementCaptions({kind:'schedule_drop',event:rows[0]})
+  expect(JSON.stringify(rows)).toBe(original)
 })

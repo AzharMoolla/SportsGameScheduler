@@ -7,11 +7,14 @@ const SPORTS = {
   volleyball: ['Volleyball','🏐'], handball: ['Handball','🤾'], cycling: ['Cycling','🚴'],
   snooker: ['Snooker',''], darts: ['Darts','🎯'], esports: ['Esports','🎮'], boxing: ['Boxing','🥊'],
 }
-export function cleanSportLabel(value) {
+export function cleanSourceText(value) {
   if(typeof value!=='string')return ''
   // Remove line injection and directional controls while preserving local script,
   // accents, case and ordinary joiners. Labels are plain text, never markup.
-  return [...value.replace(/[\p{Cc}\p{Zl}\p{Zp}\u061c\u200e\u200f\u202a-\u202e\u2066-\u2069]/gu,' ').replace(/\s+/g,' ').trim()].slice(0,80).join('')
+  return value.normalize('NFC').replace(/[\p{Cc}\p{Zl}\p{Zp}\u061c\u200e\u200f\u202a-\u202e\u2066-\u2069]/gu,' ').replace(/\s+/g,' ').trim()
+}
+export function cleanSportLabel(value) {
+  return [...cleanSourceText(value)].slice(0,80).join('')
 }
 export function sportMarker(event={}) {
   const known=SPORTS[event.sportKey]

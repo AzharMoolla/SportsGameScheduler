@@ -1,0 +1,501 @@
+{
+  "schemaVersion": 1,
+  "batch": "atlas-frozen-benchmark-49",
+  "asOfUtc": "2026-12-17T12:34:07.650Z",
+  "snapshotPath": "docs/data/atlas-metric-snapshot-49.json",
+  "snapshotSha256": "23a9de85f5405c72a9cb74847033889b20f405afe3a6960f169925ee3e9d5f78",
+  "snapshotBytes": 793418,
+  "metricComputation": "Every metric derived only from parsed frozen snapshot rows/fields, never from later live input reads.",
+  "rawInputSha256": [
+    {
+      "path": "docs/atlas-status.json",
+      "sha256": "51eaa36cc79e719c06ca75bd9b64d211b5941f23154c6011352c91733b3635ae"
+    },
+    {
+      "path": "docs/atlas-program.md",
+      "sha256": "2394ead34ab452460e4bdd6f9fc30af610a73444ed2a82bf67ef3eacce9c8157"
+    },
+    {
+      "path": "docs/data/atlas-global-expansion-queue.json",
+      "sha256": "521d5a1d6627c9f06afa4224d9374ac8027386c56434fa4fce0a3b5b4013821f"
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "sha256": "83a7bd2d582ef99d1754ac56292caea2107da382aa12cb578935db4919a8bf54"
+    },
+    {
+      "path": "docs/data/atlas-research-leads-v2.json",
+      "sha256": "18e646ed0133e06b6be108d02e97ffcbe4db9ece121be5ab817240340bb6fef5"
+    },
+    {
+      "path": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e"
+    },
+    {
+      "path": "docs/atlas-batch-001.md",
+      "sha256": "3c04b52d6a47282a4f212a96dcd8f36687e5f36a89fc0c5f534ded65ec062464"
+    }
+  ],
+  "doubleReadDriftCheckPassed": true,
+  "metrics": {
+    "programme": {
+      "plannedObjectives": 133,
+      "plannedSizePoints": 350,
+      "ledgerRecordedObjectives": 63,
+      "recordedStatusCounts": {
+        "verified": 38,
+        "in_progress": 23,
+        "blocked": 2
+      },
+      "programmeObjectivesWithoutLedgerStatus": 70,
+      "acceptedObjectiveIds": [
+        "A01",
+        "A02",
+        "A03",
+        "A05",
+        "A06",
+        "A07",
+        "S01",
+        "S02",
+        "S03",
+        "S05",
+        "T03",
+        "T05",
+        "T06",
+        "T07",
+        "C01",
+        "C02",
+        "E01",
+        "E02",
+        "E06",
+        "G01",
+        "G03",
+        "G04",
+        "G05",
+        "R01",
+        "R05",
+        "R07",
+        "V01",
+        "V02",
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06",
+        "H07",
+        "H08",
+        "Q01",
+        "Q02"
+      ],
+      "acceptedObjectives": 38,
+      "acceptedPoints": 96,
+      "acceptedRows": [
+        {
+          "objectiveId": "A01",
+          "priority": 0,
+          "sizePoints": 2,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-batch-001.md",
+          "ledgerUpdatedAt": "2026-12-17T07:00:18.076Z"
+        },
+        {
+          "objectiveId": "A02",
+          "priority": 0,
+          "sizePoints": 2,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-taxonomy-review.md",
+          "ledgerUpdatedAt": "2026-12-17T07:10:25.745Z"
+        },
+        {
+          "objectiveId": "A03",
+          "priority": 0,
+          "sizePoints": 3,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-deduplication.md",
+          "ledgerUpdatedAt": "2026-12-17T07:08:01.908Z"
+        },
+        {
+          "objectiveId": "A05",
+          "priority": 1,
+          "sizePoints": 2,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-combat-media-baseline.md",
+          "ledgerUpdatedAt": "2026-12-17T07:22:43.342Z"
+        },
+        {
+          "objectiveId": "A06",
+          "priority": 1,
+          "sizePoints": 2,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-batch-001.md",
+          "ledgerUpdatedAt": "2026-12-17T07:00:18.076Z"
+        },
+        {
+          "objectiveId": "A07",
+          "priority": 1,
+          "sizePoints": 2,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-combat-media-baseline.md",
+          "ledgerUpdatedAt": "2026-12-17T07:22:43.342Z"
+        },
+        {
+          "objectiveId": "S01",
+          "priority": 0,
+          "sizePoints": 2,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-source-triage.md",
+          "ledgerUpdatedAt": "2026-12-17T07:10:25.745Z"
+        },
+        {
+          "objectiveId": "S02",
+          "priority": 0,
+          "sizePoints": 2,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-source-triage.md",
+          "ledgerUpdatedAt": "2026-12-17T07:10:25.745Z"
+        },
+        {
+          "objectiveId": "S03",
+          "priority": 0,
+          "sizePoints": 2,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-source-permissions-01.md",
+          "ledgerUpdatedAt": "2026-12-17T07:22:43.342Z"
+        },
+        {
+          "objectiveId": "S05",
+          "priority": 1,
+          "sizePoints": 3,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-source-event-identity-validation-22.md",
+          "ledgerUpdatedAt": "2026-12-17T11:23:31.877Z"
+        },
+        {
+          "objectiveId": "T03",
+          "priority": 0,
+          "sizePoints": 3,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-entity-hierarchy.md",
+          "ledgerUpdatedAt": "2026-12-17T07:22:43.342Z"
+        },
+        {
+          "objectiveId": "T05",
+          "priority": 1,
+          "sizePoints": 3,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-geography-contract.md",
+          "ledgerUpdatedAt": "2026-12-17T07:22:43.342Z"
+        },
+        {
+          "objectiveId": "T06",
+          "priority": 1,
+          "sizePoints": 3,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-geography-contract.md",
+          "ledgerUpdatedAt": "2026-12-17T07:22:43.342Z"
+        },
+        {
+          "objectiveId": "T07",
+          "priority": 1,
+          "sizePoints": 2,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-geography-contract.md",
+          "ledgerUpdatedAt": "2026-12-17T07:22:43.342Z"
+        },
+        {
+          "objectiveId": "C01",
+          "priority": 0,
+          "sizePoints": 3,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-noc-html-fixture-01.md",
+          "ledgerUpdatedAt": "2026-12-17T08:32:03.447Z"
+        },
+        {
+          "objectiveId": "C02",
+          "priority": 0,
+          "sizePoints": 3,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-iberian-ics-validation-11.md",
+          "ledgerUpdatedAt": "2026-12-17T09:49:55.061Z"
+        },
+        {
+          "objectiveId": "E01",
+          "priority": 0,
+          "sizePoints": 3,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-source-event-contract.md",
+          "ledgerUpdatedAt": "2026-12-17T07:22:43.342Z"
+        },
+        {
+          "objectiveId": "E02",
+          "priority": 0,
+          "sizePoints": 3,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-source-event-contract.md",
+          "ledgerUpdatedAt": "2026-12-17T07:22:43.342Z"
+        },
+        {
+          "objectiveId": "E06",
+          "priority": 0,
+          "sizePoints": 3,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-source-event-contract.md",
+          "ledgerUpdatedAt": "2026-12-17T07:22:43.342Z"
+        },
+        {
+          "objectiveId": "G01",
+          "priority": 0,
+          "sizePoints": 3,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-globe-data-contract.md",
+          "ledgerUpdatedAt": "2026-12-17T07:22:43.342Z"
+        },
+        {
+          "objectiveId": "G03",
+          "priority": 1,
+          "sizePoints": 3,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-geography-groups.md",
+          "ledgerUpdatedAt": "2026-12-17T08:07:18.394Z"
+        },
+        {
+          "objectiveId": "G04",
+          "priority": 1,
+          "sizePoints": 2,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-geography-groups.md",
+          "ledgerUpdatedAt": "2026-12-17T08:07:18.394Z"
+        },
+        {
+          "objectiveId": "G05",
+          "priority": 1,
+          "sizePoints": 2,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-geography-groups.md",
+          "ledgerUpdatedAt": "2026-12-17T08:07:18.394Z"
+        },
+        {
+          "objectiveId": "R01",
+          "priority": 0,
+          "sizePoints": 2,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-random-discovery.md",
+          "ledgerUpdatedAt": "2026-12-17T07:46:36.389Z"
+        },
+        {
+          "objectiveId": "R05",
+          "priority": 1,
+          "sizePoints": 2,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-random-discovery.md",
+          "ledgerUpdatedAt": "2026-12-17T07:46:36.389Z"
+        },
+        {
+          "objectiveId": "R07",
+          "priority": 2,
+          "sizePoints": 2,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-random-discovery.md",
+          "ledgerUpdatedAt": "2026-12-17T07:46:36.389Z"
+        },
+        {
+          "objectiveId": "V01",
+          "priority": 0,
+          "sizePoints": 3,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-viewing-contract.md",
+          "ledgerUpdatedAt": "2026-12-17T07:22:43.342Z"
+        },
+        {
+          "objectiveId": "V02",
+          "priority": 0,
+          "sizePoints": 3,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-viewing-contract.md",
+          "ledgerUpdatedAt": "2026-12-17T07:22:43.342Z"
+        },
+        {
+          "objectiveId": "H01",
+          "priority": 0,
+          "sizePoints": 2,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-guide-template.md",
+          "ledgerUpdatedAt": "2026-12-17T07:22:43.342Z"
+        },
+        {
+          "objectiveId": "H02",
+          "priority": 1,
+          "sizePoints": 3,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-korfball-research-validation-11.md",
+          "ledgerUpdatedAt": "2026-12-17T09:30:26.502Z"
+        },
+        {
+          "objectiveId": "H03",
+          "priority": 1,
+          "sizePoints": 3,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-korfball-research-validation-11.md",
+          "ledgerUpdatedAt": "2026-12-17T09:30:26.502Z"
+        },
+        {
+          "objectiveId": "H04",
+          "priority": 1,
+          "sizePoints": 3,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-korfball-research-validation-11.md",
+          "ledgerUpdatedAt": "2026-12-17T09:30:26.502Z"
+        },
+        {
+          "objectiveId": "H05",
+          "priority": 1,
+          "sizePoints": 3,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-korfball-variants-validation-23.md",
+          "ledgerUpdatedAt": "2026-12-17T11:23:31.877Z"
+        },
+        {
+          "objectiveId": "H06",
+          "priority": 1,
+          "sizePoints": 2,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-korfball-research-validation-11.md",
+          "ledgerUpdatedAt": "2026-12-17T09:30:26.502Z"
+        },
+        {
+          "objectiveId": "H07",
+          "priority": 1,
+          "sizePoints": 3,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-korfball-notables-validation-22.md",
+          "ledgerUpdatedAt": "2026-12-17T11:13:22.082Z"
+        },
+        {
+          "objectiveId": "H08",
+          "priority": 2,
+          "sizePoints": 3,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-guide-versioning-validation-25.md",
+          "ledgerUpdatedAt": "2026-12-17T11:27:00.203Z"
+        },
+        {
+          "objectiveId": "Q01",
+          "priority": 0,
+          "sizePoints": 2,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-research-intake-v2.md",
+          "ledgerUpdatedAt": "2026-12-17T07:00:18.076Z"
+        },
+        {
+          "objectiveId": "Q02",
+          "priority": 0,
+          "sizePoints": 2,
+          "ledgerStatus": "verified",
+          "evidence": "docs/atlas-batch-001.md",
+          "ledgerUpdatedAt": "2026-12-17T07:00:18.076Z"
+        }
+      ]
+    },
+    "baseline": {
+      "acceptedObjectives": 4,
+      "acceptedPoints": 8,
+      "objectiveIds": [
+        "A01",
+        "A06",
+        "Q01",
+        "Q02"
+      ],
+      "receiptPointer": "docs/atlas-status.json#/batchReceipts/0",
+      "evidence": "docs/atlas-batch-001.md"
+    },
+    "runDelta": {
+      "acceptedObjectives": 34,
+      "acceptedPoints": 88
+    },
+    "countryQueue": {
+      "targets": 248,
+      "uniqueM49Targets": 248,
+      "statusCounts": {
+        "in_progress": 248
+      },
+      "initialSurveyStatusCounts": {
+        "initial_discovery_receipt_recorded": 248
+      },
+      "deepSurveyStatusCounts": {
+        "not_recorded": 245,
+        "incomplete_reviewed_pilot": 3
+      },
+      "areasWithReceiptReferences": 248,
+      "baselineSurveyedRows": 0,
+      "sportingJurisdictionExtensions": 2,
+      "allCountryImportGatesFalse": true,
+      "declaredCounts": {
+        "countryOrAreaSurveyBatches": 248,
+        "areasWithDiscoveryPass": 248,
+        "unsearchedAreas": 0,
+        "sportingJurisdictionExtensions": 2,
+        "completedRegionalDiscoveryReceipts": 39,
+        "deepCountryPilotsReviewedIncomplete": 3,
+        "regionalDiscoveryBatchesInProgress": 0,
+        "confidentlySurveyedAreas": 0
+      },
+      "uniqueReceiptReferences": 42,
+      "regionalReceiptReferences": 39,
+      "deepCountryReceiptReferences": 3
+    },
+    "sourceIndex": {
+      "rows": 1630,
+      "uniqueNormalizedUrls": 1630,
+      "uniqueStagingIds": 1630,
+      "originalGroups": 457,
+      "notOriginalGroups": 1173
+    },
+    "projection": {
+      "snapshots": 42,
+      "observations": 853,
+      "uniqueObservationIds": 853,
+      "sourceIdGroups": 848,
+      "recordTypeCounts": {
+        "primary_lead": 827,
+        "supplemental_check": 26
+      },
+      "evidenceTiers": {
+        "inspected": 163,
+        "partial": 148,
+        "search_only": 50,
+        "readable": 277,
+        "unknown": 15,
+        "failed": 168,
+        "unopened": 13,
+        "integrityheld": 19
+      },
+      "allPromotionGatesFalse": true,
+      "allAuthoritiesUnverified": true,
+      "allPermissionsUnknown": true,
+      "allAllowedUsesEmpty": true,
+      "allVerifiedLocationsNull": true
+    }
+  },
+  "unknownMeasurements": {
+    "activeHours": null,
+    "billedTokens": null,
+    "billedCost": null,
+    "underlyingHttpRequests": null,
+    "humanBaseline": null
+  },
+  "limits": [
+    "Compact extracted metric snapshot is not a full immutable raw-source archive; raw inputSHA provenance cannot reconstruct omitted bytes",
+    "Programme size points are estimates, earned only at distinct verified IDs; no new milestone/point credited for49",
+    "38accepted includes scoped contracts/fixtures/research, not38deployed features",
+    "Index URL groups are not providers, sports, accepted objectives or canonical events",
+    "Queue receipt references show recorded initial discovery, not exhaustive country/family/language coverage; zero baseline rows remain surveyed",
+    "Country initial-state tracking correction is metadata only; prior stale162/85/1counts preserved in frozen trackingCorrection",
+    "No active-time, token, cost, HTTP-request or human-efficiency inference; overlapping agent intervals not summed",
+    "Snapshot is as-of extraction before run hardstop, not a claim the full six-hour window elapsed",
+    "All projection source/permission/location claims remain held; no production import or publication approved"
+  ],
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false
+}
