@@ -35,7 +35,10 @@ type ExistingEvent = {
 
 function due(target: SourceTarget, now: number) {
   if (!target.last_checked_at) return true
-  return now - new Date(target.last_checked_at).getTime() >= target.cadence_minutes * 60_000
+  // Daily cron starts can differ by seconds; allow a small early window so
+  // a due official feed does not lose its slot to dry-run targets.
+  const grace = target.cadence_minutes >= 1440 ? 2 * 60_000 : 0
+  return now - new Date(target.last_checked_at).getTime() >= target.cadence_minutes * 60_000 - grace
 }
 
 function fetchUrl(url: string) {

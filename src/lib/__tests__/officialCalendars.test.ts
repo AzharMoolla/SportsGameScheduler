@@ -43,4 +43,8 @@ test('World Athletics indoor structured calendar preserves IDs and date ranges w
   expect(event).toMatchObject({allDay:true,startsAt:'2027-01-09T00:00:00.000Z',endsAt:'2027-01-11T00:00:00.000Z'})
   expect(() => parseIndoorCalendar(html('2025/26'))).toThrow()
   expect(() => parseIndoorCalendar(html('2026/27',[...results.slice(1),results[1]]))).toThrow()
+  const flight=(season:string, rows=results) => '<script>self.__next_f.push('+JSON.stringify([1,'0:{"initialData":'+JSON.stringify({requestParameters:{season,competitionGroupId:3677},items:rows.map(row=>({...row,ISOStartDate:row.startDate,ISOEndDate:row.endDate,venue:{displayName:row.venue}}))})+'}'])+')</script>'
+  expect(parseIndoorCalendar(flight('2026/27'))).toHaveLength(75)
+  expect(() => parseIndoorCalendar(flight('2025/26'))).toThrow()
+  expect(() => parseIndoorCalendar(flight('2026/27',results.slice(0,5)))).toThrow()
 })

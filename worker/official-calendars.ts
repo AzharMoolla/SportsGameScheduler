@@ -76,13 +76,41 @@ export function parseWtaCalendar(html: string): CalendarEvent[] {
 }
 export function parseIndoorCalendar(html: string): CalendarEvent[] {
   const raw = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/)?.[1]
-  if (!raw) throw new Error('World Athletics calendar missing structured data')
-  const calendar = JSON.parse(raw).props?.pageProps?.calendarEvents
+  let calendar: {parameters?: {season?: string; competitionGroupId?: number}; results?: unknown[]} | undefined
+  let current = false
+  if (raw) calendar = JSON.parse(raw).props?.pageProps?.calendarEvents
+  else {
+    // The current World Athletics site embeds the calendar in a Next flight script.
+    for (const script of html.matchAll(/<script>self\.__next_f\.push\((\[[\s\S]*?\])\)<\/script>/g)) {
+      const flight = JSON.parse(script[1]) as [number, string]
+      if (typeof flight[1] !== 'string') continue
+      const marker = '"initialData":'
+      const start = flight[1].indexOf(marker)
+      if (start < 0) continue
+      const source = flight[1].slice(start + marker.length)
+      let depth = 0, quoted = false, escaped = false, end = 0
+      for (; end < source.length; end++) {
+        const char = source[end]
+        if (quoted) { if (escaped) escaped = false; else if (char === '\\') escaped = true; else if (char === '"') quoted = false }
+        else if (char === '"') quoted = true
+        else if (char === '{') depth++
+        else if (char === '}' && --depth === 0) { end++; break }
+      }
+      if (depth !== 0) throw new Error('Indoor calendar payload truncated')
+      const data = JSON.parse(source.slice(0,end))
+      if (data.requestParameters?.competitionGroupId === 3677) {
+        calendar = {parameters:data.requestParameters,results:data.items}
+        current = true
+        break
+      }
+    }
+  }
   if (calendar?.parameters?.season !== '2026/27' || calendar.parameters.competitionGroupId !== 3677 || !Array.isArray(calendar.results) || calendar.results.length<70 || calendar.results.length>150) throw new Error('Indoor calendar season/shape needs review')
-  const events: CalendarEvent[] = calendar.results.map((row: {id:number;name:string;venue:string;startDate:string;endDate:string}) => {
-    const start=exactDate(row.startDate),end=exactDate(row.endDate)
-    if (!Number.isSafeInteger(row.id) || !row.name || !row.venue || start<'2026-12-01' || start>'2027-04-01' || end<start || Date.parse(end)-Date.parse(start)>7*86400_000) throw new Error('Indoor event identity/dates need review')
-    return {uid:'wa-indoor:'+row.id,title:text(row.name)+' · meeting dates',start,end:nextDay(end),location:text(row.venue),url:'https://worldathletics.org/competition/calendar-results/results/'+row.id}
+  const events: CalendarEvent[] = calendar.results.map((row: any) => {
+    const start=exactDate(current ? row.ISOStartDate : row.startDate),end=exactDate(current ? row.ISOEndDate : row.endDate)
+    const venue = current ? row.venue?.displayName : row.venue
+    if (!Number.isSafeInteger(row.id) || !row.name || !venue || start<'2026-12-01' || start>'2027-04-01' || end<start || Date.parse(end)-Date.parse(start)>7*86400_000) throw new Error('Indoor event identity/dates need review')
+    return {uid:'wa-indoor:'+row.id,title:text(row.name)+' · meeting dates',start,end:nextDay(end),location:text(venue),url:'https://worldathletics.org/competition/calendar-results/results/'+row.id}
   })
   if (new Set(events.map(event=>event.uid)).size !== events.length) throw new Error('Indoor source contains duplicate identities')
   return events
@@ -103,7 +131,7 @@ export function officialCalendarIcs(events: CalendarEvent[], title: string, now 
 export async function officialCalendarResponse(pathname: string, request: Request, ctx?: {waitUntil: (promise: Promise<unknown>) => void}): Promise<Response | null> {
   const configs = {
     '/calendars/wta-2027.ics': {url:'https://www.wtatennis.com/tournaments?status=all&year=2027',title:'WTA tournament dates 2027',parse:parseWtaCalendar},
-    '/calendars/world-athletics-indoor-2027.ics': {url:'https://worldathletics.org/competitions/world-athletics-indoor-tour',title:'World Athletics Indoor Tour dates 2026/27',parse:parseIndoorCalendar},
+    '/calendars/world-athletics-indoor-2027.ics': {url:'https://worldathletics.org/competitions/world-athletics-indoor-tour/calendar-results/index',title:'World Athletics Indoor Tour dates 2026/27',parse:parseIndoorCalendar},
     '/calendars/diamond-league.ics': {url:'https://www.diamondleague.com/calendar/',title:'Diamond League dates',parse:parseDiamondCalendar},
     '/calendars/australian-tennis-2027.ics': {url:'https://ausopen.com/articles/news/australian-summer-tennis-calendar-locked-2027',title:'Australian summer tennis dates 2027',parse:parseAustralianSummer},
   }
