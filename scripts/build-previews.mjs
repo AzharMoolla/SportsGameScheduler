@@ -40,7 +40,7 @@ async function collage(keys) {
     const { width, height } = await sharp(data).metadata()
     const w = Math.ceil(630 * width / height)
     const focus = keys.length === 1 ? sportPosters[key]?.[2] ?? .5
-      : ({ football: .4, basketball: .38, tennis: .32, baseball: .23, hockey: .55, track: .63, combat: .7, soccer: .29 })[key]
+      : ({ football: .4, basketball: .38, tennis: .32, baseball: .23, hockey: .55, track: .63, combat: .7, soccer: .415 })[key]
     const left = boundary + i * step
     const x = Math.round(Math.min(left - 128, Math.max(left + step - w, left + step / 2 - 50 - focus * w)))
     const image = await sharp(data).resize(w, 630).png().toBuffer()

@@ -1,6 +1,6 @@
 export const previewRoot = '/previews/programme-1'
 export const sportPosters: Record<string, [string, string, number]> = {
-  soccer: ['Soccer', '#83cdaf', .38],
+  soccer: ['Soccer', '#83cdaf', .45],
   basketball: ['Basketball', '#ffa94d', .36],
   football: ['American Football', '#ff8a5b', .41],
   hockey: ['Hockey', '#70e2ff', .57],
