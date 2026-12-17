@@ -130,3 +130,41 @@ Hardstop13:05:38UTC unchanged; sameheartbeat now10mincadence. Atdeadline deletea
 Independent10–11QA accepted normalization/identity of71URLs (69absent997baseline,2reuses), selecteddates supported, otherclaims producer-only. Root integrated20newM49 targets:106/248areas have discoverypasses,142unsearched,2separatesportingjurisdictions,0baseline-surveyed. Currentindex1078URLgroups(457original+621newreferences;43originalgroupsgainreferences), includesnativeformat sourcepolicy URLs. URLgroups are notfeeds/providers. Intakeprojection deliberately remains17reviewedsnapshots through09+Bhutan:315observations/313URLgroups; regeneratedreceipt/schema/reversedreplay and22Git-vsrawhashchecks pass with currentindex.
 
 Focused dashboard at360/1320 passes expected34verified/84points,106discoveryareas,0/248baseline, nooverflow/pageerrors. Returned12a/12b notyetintegrated; /root/global12_review independentlyreviews them now. Nativeformatworker separatelyauthorized one≤512KiBfullJSONprobe undernewyield13 (1feedGET+4officialchecksmaximum); yield12honestzero retained. Nootheractivewriters except thesetwo. Next useful step review12, integrateclaims conservatively, checkpoint03 explicitownedcommit/push (allrequiredgates already run withfocusedflakeretry); inspectDesign/newworkers beforestaging.
+
+## Pushed checkpoint03 — 2026-12-17 10:06 UTC
+
+Owned research committed/pushed35f98fe6398a9510e5f3c9da62ad58b411657e61; PR13 updated via ghbodyfile. Snapshot120/248M49discoveryareas+2sportingjurisdictions,0baselinecomplete,1118URLgroups(457+661),34verified84points. ExactnewheadCI notyetlisted; do notreuse84df74eCI asproof. Allrequiredchecks recordedcheckpoint03; tests328+96pass, e2etransient2focusedretryspass.
+
+Active /root/global12a on13aAfrica, /root/global12b on13bEurope, /root/global12_review reviewingyield13. Theirnewfiles were excludedfromcommit. Sourceformatworker completedyield13 with3officiallycorroboratedfuturecompetitivecandidates, full409816bytesparsed,377objects/301datefilter (notcompetitioncount); awaitreviewbeforeacceptance. LiveDB untouched. Remainingtrackedstatusentries mostlyLFnormalization undernewattributes withnoGitsemanticdiff; preservehashcontract, do notrestoretoCRLF. Nextcheckpointreview13, continuegaps/depth, checkexactnewCI.
+
+## Quiet review continuation — 2026-12-17 10:18 UTC
+
+Exact checkpoint03head35f98fe CI50027019317 PASSED; PR13body updated. Yield13 independent3pagecheck supports threecompetitive date/placeobservations; rootaccepted stagedresearch only,noextraobjectivepoints. Bulk377/301statistics anddiscardedrawhash remaincollectorclaims; nofullclassification/productiondedup.
+
+13a/13b returned butnotyetintegrated:7African+7Europeantargets,44URLs, expected40newindexrefs. /root/global12_review finishing13QA; reviewrequest erroneouslyexpandedMOCasMozambique; actualdirectoryMalawimoc.org.mw, preservedproducer. ImportantnewADESPfooterpolicy explicitlyprohibitsmassextraction/reusewithoutauthorization; twoindividualpelotadateobservationssupported butnoautomaticfeedreuse. Reviewwillpreserveevidencehold.
+
+Active /root/global12a now14a sevenunsearchedAsianareas; /root/global12b now14b sevenunsearchedAmericas/Caribbeanareas. Bothmustavoidallreturnedreceipts becausequeue stillstops12. Continueafteryield: integrate13QA, captureADESPpolicyhold separatefromsourceIDerrata, thenresearch14review. Rootcurrentlyowns dirtyhandoff andyield13acceptanceparagraph; preserveconcurrent14andreviewfiles. Hardstop13:05:38UTC unchanged.
+
+## Intake expansion and next review — 2026-12-17 10:28 UTC
+
+Rootintegrated reviewed13a/13b intoqueue/index:134M49discoveryareas,114unsearched,23regionalreceipts,2sportjurisdictions,0baselinecomplete. Index1158URLgroups(457+701),49originalgroupsreferenced. ADESPbulkextraction/reusehold captured docs/data/atlas-source-policy-overrides.json; notsourceIDerrata andnoimpliedindividualredistributiongrant.
+
+Intakeexplicitwhitelist now24snapshots through13+Bhutan; newofflinebuilder scripts/atlas/build-research-intake.mjs savesreproducibleprojection/receipt afterschema+replay+Git/rawhashchecks.460observations/458URLgroups,434primary+26supplemental;102unknownmarkers deliberatelynotguessedreadable.10focusedtests pass; newbuilder needslint/tsc+normalgatesbeforepush. No newobjectivepoints.
+
+14a/14b independentlyreviewed42URLs allIDs/geopairs pass andall42newvs1158index; NOTYETintegrated. 14b1188baseline was message-onlytypo, artifact1118correct. ReviewTTLsource nowexactcircuitrows butproducerseasonwindowpreserved; no automaticnewobservations. BVIparentincludesregistration/layday, Guadeloupeathletictriathlon notendurance, Cayman2027TBC. Active15aAfrica /root/global12a and15bEurope /root/global12b;reviewercompleted14andavailable. Nextintegrate14 thenreview15; considerdeep/sourceidentity/guide/watchbatchesalongsidebreadth. Hardstop13:05:38UTC; checkpoint03remote35f98feCI50027019317passed. Preserveallowned/concurrentfiles.
+
+## Quiet14–15 integration — 2026-12-17 10:38 UTC
+
+Reviewed14and15 integrated:162/248M49areas discoverypasses,86unsearched,27regionalreceipts,2sportjurisdictions,0baseline-surveyed. Index1240URLgroups(457+783),51originalgroupsgainrefs. No newobjectivepoints;ledger34/84. Review15 confirmsparkedZimbabwedomain/GreekGoogleredirectholds,Angola19heritagedeclarationnot19canonical sports orinspectedannex, olderRingo/nohejbalrulesnot2027current, Bulgarian2027calendarDRAFTnotapproved.
+
+Intake24snapshots460observations remains through13only; builderreceipt refreshedwith1240identityindex/schema/reversedreplay/rawGitchecks, later14–15indexedseparately. Dashboardfocusedtest148snapshotat360/1320passed34/84and2active;162snapshotregenerated. Active16aAsian/Gulf and16bAmericasresearch. Reviewercompleted15andfree. Newbuilderneedslint/tsc/gatesnextpush; remote35f98feCI50027019317passed; local13–15/sourcehold/builder notpushed. Continue16QA thenadditionalunsearchedregions anddeeperselectedsources. NoDB/account/service/spend/mediachanges; hardstop13:05:38UTC.
+
+## Quiet16 integration and intake QA — 2026-12-17 10:50 UTC
+
+Reviewed16 integrated:176/248M49discoveryareas,72unsearched,29regionalreceipts,2sportjurisdictions,0baselinecomplete. Index1281URLgroups(457+824),52originalgroupsreferenced; typedprojectionstill24snapshots460/458through13. Newexactaccessmarker mappings reduceunknown102to1(permission_hold intentionallyunknown), allsourceauthorityunverified/allowedusesempty. IndependentintakeR3foundtop-levelrights/nestedgates.permission_scopeomission; rootfixedandactualnegativefixturesadded.12focusedtests+schema/replay/all30rawGit+24snapshot/outputhashes independentlypass; rootacceptedofflineonly,nopoints. Originalfindingandresolutionpreserved.
+
+Checkpoint04gates underway:tscpassed,npmtest328+96passedbeforeadded2focusedtests(laterNodetotal98expected). Lintinitialparallelrun racedPlaywrighttest-resultscleanupENOENT; rerunafterfullbrowserrunPASSED. Full desktop120passed/1skip/3fail(route-recovery/guttergeometry/motorsportheadingnavigationtiming); focusedlast-failedserialretryACTIVEsession98748, logatlas-checkpoint04-e2e-retry.log. Mustcollectandinspect, notassumepass; restoretestgeneratedPNGsoncefinished. Do notrunlintparallelwithPlaywrightcleanupagain.
+
+17a/17b returned45URLs+14areas awaitingindependentQA /root/global12_review nowactive. Active18a remainingAsianareas /root/global12a,18bOceania /root/global12b. Queueactive17isbehindactualreturnedstate; updatewithreview, notcountrycompletion. Rootnewbuilder/rightsfix/uncommitted13–16receipts+policyholdawaitnextgatedpush; remote35f98feCI50027019317passed. Hardstop13:05:38UTC unchanged.
+
+Retryresolution: session98748collected—all3focuseddesktopretryspassed(12.9sec); generatedQAimagesrestored. All98AtlasNodetestspassafterrightsfix/addedtests. Noexecutionsessionsrunning. Readyforcheckpoint04reviewedownedcommitafter17/18integrationorboundedcurrentstate.

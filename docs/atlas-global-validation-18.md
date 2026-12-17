@@ -1,0 +1,12 @@
+# Independent global research review18a/18b
+
+42distinct URL leads pass conservative normalization and SHA-256 staging-ID checks. Current index advanced through17 to1326groups:41new references and one reused18b URL; producer novelty claims agree. All13ISO/M49 pairs match saved reference, six18a plus seven18b. No artificial seventh Asian target. All inspected promotion/completeness flags false; producer snapshots preserved. Exact hashes and row comparisons in companion JSON.
+
+Four primary opens, zero queries and zero tournament-page acquisition:
+
+- [Chess-Results terms](https://chess-results.com/fed.aspx/download/elolisten/Download/Download/Impressum.aspx?lan=1): section3 explicitly prohibits copying tournament data/games and publishing on other sites, with organizer-own-event exception. Independently confirms publication-rights blocker. Policy inspection only; no tournament acquisition or eligibility accepted. Alternate organizer sources required.
+- [Manatai organizer](https://manatai.malo.wf/index.php/manatai-2023/inscriptions/): visible2027edition14–21August at Wallis supported despite2023URL path. Parent includes competition/noncompetition activities; do not label every day a race. No transaction or registration performed.
+- [Athletics Fiji calendar](https://athleticsfiji.com/competition-calendar/):9/23January2027 Suva summer meetings and26–27March nationals supported. Dates explicitly subject to venue availability, not guaranteed approval.7–10January Brisbane combined events explicitly Australia, not Fiji. No additional rows promoted by review.
+- [TSSSA Kī o Rahi](https://www.tsssa.org.nz/tsssa-events-1/ki-o-rahi): **freshness discrepancy QA18-FRESHNESS-01**. Current primary now displays24August2027, rain26August2027, TSB Hub Fields Hāwera. Collector recorded25August2026/rain27August. Preserve historical collector observation; current-source overlay retains fresh dates with canonical ID null and all promotion flags false.2027division guidance and2026results/video labels coexist and must not determine event date. No assertion that the earlier observation was fabricated or that a new canonical event is established.
+
+No source-wide accuracy, country baseline, canonical novelty or production/import/publication approval. Chess-Results rights remain blocked. Other unselected rows remain collector observations; local rules format, clocks/UTC, photo/media and supported-market viewing remain unresolved. [Machine receipt](atlas-global-validation-18.json) includes dated finding overlay and evidence.

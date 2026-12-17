@@ -107,7 +107,7 @@ test('malformed/unread inputs fail explicitly; malformed observations are held a
   assert.deepEqual(project({leads:[null,{url:'ftp://a.test'},{}]}).issues.map(issue => issue.code).sort(),['invalid_source_url','missing_or_invalid_url','missing_or_invalid_url'])
   assert.equal(project({newProducerRows:[]}).issues[0].code,'unsupported_snapshot_shape')
   assert.throws(() => loadCompletedInputs([]),/explicit/)
-  assert.throws(() => loadCompletedInputs(['docs/atlas-global-expansion-10a.json']),/whitelist/)
+  assert.throws(() => loadCompletedInputs(['docs/atlas-global-expansion-19a.json']),/whitelist/)
   assert.throws(() => loadCompletedInputs(['../docs/atlas-global-expansion-04a.json']),/whitelist/)
 })
 
@@ -141,4 +141,35 @@ test('reviewed 09 readable and 404 claims retain distinct access semantics witho
   assert.ok(missing);assert.equal(missing.evidence.tier,'failed')
   assert.equal(validateProjection(report),true,JSON.stringify(validateProjection.errors))
   assert.equal(project({leads:[{url:'https://unknown.test',status:'unreadable_or_maybe_readable'}]}).observations[0].evidence.tier,'unknown')
+});
+
+test('reviewed 10 permission and access failures never become usable feed authority',()=>{
+  const report=researchIntake({documents:[archived('docs/atlas-global-expansion-10a.json')]})
+  const permissionHold=report.observations.find(row=>row.evidence.claims.some(c=>c.value==='permission_hold'))
+  assert.ok(permissionHold)
+  assert.equal(permissionHold.evidence.tier,'unknown')
+  assert.ok(permissionHold.permission.claims.some(c=>c.pointer.endsWith('/gates/permission_scope')&&c.value.includes('prohibition')))
+  const failures=report.observations.filter(row=>row.evidence.claims.some(c=>['failed','challenge'].includes(c.value)))
+  assert.ok(failures.length>0)
+  assert.ok(failures.every(row=>row.evidence.tier==='failed'))
+  for(const row of report.observations){
+    assert.equal(row.authority.status,'unverified')
+    assert.equal(row.permission.status,'unknown')
+    assert.deepEqual(row.permission.allowedUses,[])
+    assert.equal(row.importEligible,false)
+  }
+  assert.equal(validateProjection(report),true,JSON.stringify(validateProjection.errors))
+});
+
+test('actual later rights claims remain visible without granting allowed uses',()=>{
+  const report=researchIntake({documents:[archived('docs/atlas-global-expansion-12a.json')]})
+  const rows=report.observations.filter(row=>row.permission.claims.some(c=>c.pointer.endsWith('/rights')))
+  assert.ok(rows.length>0)
+  for(const row of rows){
+    assert.equal(row.permission.status,'unknown')
+    assert.deepEqual(row.permission.allowedUses,[])
+    assert.equal(row.importEligible,false)
+    assert.ok(row.permission.claims.every(c=>typeof c.pointer==='string'))
+  }
+  assert.equal(validateProjection(report),true,JSON.stringify(validateProjection.errors))
 });

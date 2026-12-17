@@ -80,7 +80,27 @@ if(process.argv[1]&&resolve(process.argv[1])===import.meta.filename){
       "docs/atlas-global-expansion-12b.json",
       "docs/atlas-global-validation-12.json",
       "docs/atlas-licensed-calendar-yield-12.json",
-      "docs/atlas-licensed-calendar-yield-13.json"
+      "docs/atlas-licensed-calendar-yield-13.json",
+      "docs/atlas-licensed-calendar-validation-13.json",
+      "docs/atlas-global-expansion-13a.json",
+      "docs/atlas-global-expansion-13b.json",
+      "docs/atlas-global-validation-13.json",
+      "docs/data/atlas-source-policy-overrides.json",
+      "docs/atlas-global-expansion-14a.json",
+      "docs/atlas-global-expansion-14b.json",
+      "docs/atlas-global-validation-14.json",
+      "docs/atlas-global-expansion-15a.json",
+      "docs/atlas-global-expansion-15b.json",
+      "docs/atlas-global-validation-15.json",
+      "docs/atlas-global-expansion-16a.json",
+      "docs/atlas-global-expansion-16b.json",
+      "docs/atlas-global-validation-16.json",
+      "docs/atlas-global-expansion-17a.json",
+      "docs/atlas-global-expansion-17b.json",
+      "docs/atlas-global-validation-17.json",
+      "docs/atlas-global-expansion-18a.json",
+      "docs/atlas-global-expansion-18b.json",
+      "docs/atlas-global-validation-18.json"
   ]
   const docs=files.filter(file=>existsSync(resolve(root,file))).map(file=>({file,data:JSON.parse(readFileSync(resolve(root,file),'utf8'))}))
   const report=researchIndex(JSON.parse(readFileSync(resolve(root,'docs/data/atlas-sources-reconciled.json'),'utf8')),docs)
