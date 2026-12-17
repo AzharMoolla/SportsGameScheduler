@@ -2,6 +2,8 @@
 
 Owner direction, 17 December 2026. **Sports Atlas** is the broad programme; “World Athletics Indoor Tour calendar” names one existing official date feed. This document is a backlog, not a claim that the research, rights, globe or guides have shipped. Visual and interaction work belongs to the **Silbo Design chat**. This team owns source evidence, data, rights, operations, editorial research and acceptance contracts.
 
+**Scope clarification:** the owner's research Parts1–3 are starter material, not the research boundary. The133 milestones below are supported by an expanding worldwide research queue, initially248 country/area surveys plus independently discovered sporting jurisdictions and deeper sport/competition work. See [worldwide expansion method](atlas-global-expansion-method.md) and [country/area queue](data/atlas-global-expansion-queue.json). Exhausting the starter sources is not global coverage.
+
 ## North star and truth rules
 
 Show a real, timely sporting event anywhere in the world, including sports with small audiences. A person can browse from Earth → region → place → competition → event, or ask for a genuinely random eligible event, then learn the sport and find a verified local way to watch. “Live” means an observed event state, not a calendar date inferred to be in progress. A dot represents a known place at the precision actually supplied; unknown venue stays in a non-map list. A tournament date is never represented as a specific heat, match or bout.

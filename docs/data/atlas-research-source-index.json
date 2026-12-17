@@ -3,11 +3,44 @@
   "scope": "URL/provenance dependency index only; not entity deduplication, permission clearance or approved fetch targets",
   "counts": {
     "originalUrlGroups": 457,
-    "totalUrlGroups": 577,
-    "newResearchUrls": 120,
-    "referencedExistingUrls": 7
+    "totalUrlGroups": 819,
+    "newResearchUrls": 362,
+    "referencedExistingUrls": 40
   },
   "sources": [
+    {
+      "sourceId": "atlas-url-32a0f2d9102e3a5571c3",
+      "url": "http://cookislandsaquatics.com/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06b.json",
+          "pointer": "/leads/15/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-b6f5653cd3a3ea4a18bd",
+      "url": "http://www.theaircanadacentre.com/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/data/atlas-venue-footprint-01.json",
+          "pointer": "/rows/1/osm_tags/website",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-venue-footprint-01.json",
+          "pointer": "/osm_geometry/0/tags/website",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
     {
       "sourceId": "atlas-url-909ad29dc44c85488954",
       "url": "http://www.wikidata.org/entity/Q2",
@@ -63,6 +96,69 @@
           "file": "docs/data/atlas-venue-coordinates-01.json",
           "pointer": "/rows/9/coordinate/globe",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-venue-validation-01.json",
+          "pointer": "/rows/0/coordinate/globe",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-venue-validation-01.json",
+          "pointer": "/rows/1/coordinate/globe",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-venue-validation-01.json",
+          "pointer": "/rows/2/coordinate/globe",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-venue-footprint-01.json",
+          "pointer": "/rows/0/cc0_coordinate/globe",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-venue-footprint-01.json",
+          "pointer": "/rows/1/cc0_coordinate/globe",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-venue-footprint-01.json",
+          "pointer": "/rows/2/cc0_coordinate/globe",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-f15ea19069fadf6c261f",
+      "url": "https://3x3quest.guyanabasketball.com/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/leads/8/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/leads/8/normalized_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-12ac762c6d7ee5614393",
+      "url": "https://aaf.aw/records/calendar/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04c.json",
+          "pointer": "/leads/8/url",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -88,6 +184,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-3d06f13c538a3977a957",
+      "url": "https://afcnovasanoc.wixsite.com/vasanoc/national-federations",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06b.json",
+          "pointer": "/leads/4/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-93fb2d01651f0c6c3227",
       "url": "https://africa.wfdf.sport/events",
       "originalSourceIds": [
@@ -104,7 +214,18 @@
         "P3-SRC-0005"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/0/currentUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/0/finalUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -149,6 +270,34 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-56f68a63afb880b00559",
+      "url": "https://api.github.com/repos/euanwm/OpenWeightlifting/contents/event_data?ref=development",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-02.json",
+          "pointer": "/leads/1/endpoint",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-f8ebaf1926134c7db7c3",
+      "url": "https://api.openligadb.de/getmatchdata/bl1",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-01.json",
+          "pointer": "/leads/1/sampleUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-0af3fe4f935e11d2166f",
       "url": "https://api.oztag.com.au/wp-content/uploads/2025/06/Pools-Snrs.pdf#page=5",
       "originalSourceIds": [
@@ -179,6 +328,48 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-96b61cac085e33a2de6c",
+      "url": "https://armnoc.am/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/countries/4/attempted_urls/0",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-aa7cdb242607238e3254",
+      "url": "https://arubaaquatics.org/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04c.json",
+          "pointer": "/leads/10/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-8fe9f3b2cf0bea35bb58",
+      "url": "https://arubaaquatics.org/wp-content/uploads/2024/11/AAF-2023-Statuten-Engels.pdf#page=2",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04c.json",
+          "pointer": "/leads/15/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-981bd397cc2c7774815d",
       "url": "https://assets.publishing.service.gov.uk/media/6a7c8f63764399f224d83239/community_and_engagement_2025_26_live_sports_and_gambling_data_tables.ods",
       "originalSourceIds": [],
@@ -203,6 +394,25 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-971b655a46b5050fa16f",
+      "url": "https://aula.cou.org.uy/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/leads/9/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/leads/9/normalized_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-60ac1540a6ebfadd1875",
       "url": "https://avagrappling.smoothcomp.com/",
       "originalSourceIds": [
@@ -210,6 +420,20 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-418c42fe05e6f076d55b",
+      "url": "https://badmintoncookislands.org/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06b.json",
+          "pointer": "/leads/3/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -250,6 +474,62 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-de33dd1f8ea8cc8cabaf",
+      "url": "https://bhutanolympiccommittee.org/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05c.json",
+          "pointer": "/leads/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-d686ecc3acc3c20f2cf1",
+      "url": "https://bhutanolympiccommittee.org/18th-national-school-games/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05c.json",
+          "pointer": "/leads/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-0d5d1d10d961cda67b4c",
+      "url": "https://bhutanolympiccommittee.org/resource-hub/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05c.json",
+          "pointer": "/leads/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-7dae831151a15cd54545",
+      "url": "https://bhutanolympiccommittee.org/wp-content/uploads/2026/10/infrastructure-guidelines.pdf#page=2",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05c.json",
+          "pointer": "/leads/4/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -422,7 +702,23 @@
         "P3-SRC-0094"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/3/currentUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/3/finalUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/heldConflicts/0/listingUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -439,6 +735,25 @@
         {
           "file": "docs/atlas-event-research-01.json",
           "pointer": "/observations/4/sourceEventUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-7266a338df4e761d9523",
+      "url": "https://canotaglace.com/project/course-de-la-banquise-de-portneuf/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/3/detailUrls/0",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/heldConflicts/0/detailUrl",
           "role": "research_reference"
         }
       ],
@@ -602,6 +917,39 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-be1b0842d3280112b3cb",
+      "url": "https://cestoball.ar/descargas/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/2/rule_version/official_index",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/2/learning_leads/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-8fb769546654b8b982d4",
+      "url": "https://cestoball.ar/el-cestoball/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/2/history/0/source",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-dbe7bd565127180edcdc",
       "url": "https://cestoball.ar/eventos/",
       "originalSourceIds": [
@@ -647,13 +995,43 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-22209f793ccbcce94297",
+      "url": "https://cestoball.ar/wp-content/uploads/2026/11/Reglamento-Oficial-de-Cestoball-Julio-2026.pdf",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/2/rule_version/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/2/facts/0/source",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/2/roles_and_terms/source",
+          "role": "policy_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-42aa48f4310161f3b800",
       "url": "https://cestoball.ar/wp-content/uploads/2026/11/Reglamento-Oficial-de-Cestoball-Julio-2026.pdf#page=2",
       "originalSourceIds": [
         "P3-SRC-0225"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/2/existing_source_links/0/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -688,6 +1066,73 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-500812f2e44e5e4322c2",
+      "url": "https://cnosben.org/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/0/normalized_url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/1/discovered_from",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/2/discovered_from",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-c6dc84b286a9ab4e58ab",
+      "url": "https://cnosben.org/category/actualite-federations/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/2/normalized_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-a31f53da2885cc915fc4",
+      "url": "https://cnosben.org/les-federations-affiliees-au-comite-national-olympique-et-sportif-beninois/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/1/normalized_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-83f03b4c61d830893ec3",
       "url": "https://cnoss.sn/federations-sportives/",
       "originalSourceIds": [
@@ -718,6 +1163,105 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-8c710b8640f65bb5a1b4",
+      "url": "https://cok.me/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06c.json",
+          "pointer": "/leads/6/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-2574de0c0740d01b38a2",
+      "url": "https://cok.me/clanstvo/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06c.json",
+          "pointer": "/leads/7/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-611a0d9cd2619c9c3596",
+      "url": "https://cok.me/statut/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06c.json",
+          "pointer": "/leads/10/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-b256969ba45bbc421839",
+      "url": "https://comiteolimpicoboliviano.org.bo/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/leads/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/leads/0/normalized_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-23767fb5e55b8f2be902",
+      "url": "https://comiteolimpicoboliviano.org.bo/directorio/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/leads/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/leads/2/normalized_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-5eb7a69aa87f8bf46e0d",
+      "url": "https://comiteolimpicoboliviano.org.bo/familia-olimpica/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/leads/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/leads/1/normalized_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-925a7547024d9546f1df",
       "url": "https://comiteolimpicoboliviano.org.bo/federaciones/",
       "originalSourceIds": [
@@ -725,6 +1269,152 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-896650bc8daa00f3b775",
+      "url": "https://comiteolimpicostp.st/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/8/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/8/normalized_url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/failed_destination_checks/1/discovered_from",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/failed_destination_checks/2/discovered_from",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/failed_destination_checks/3/discovered_from",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-bfb03ac30a7f81ecdd5c",
+      "url": "https://comiteolimpicostp.st/federacao-de-canoagem/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/failed_destination_checks/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-bf7f1808a75059b82bd5",
+      "url": "https://comiteolimpicostp.st/federacao-de-wushu/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/failed_destination_checks/3/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-e762a3f1e42dc19d66c2",
+      "url": "https://comiteolimpicostp.st/wdt_mega_menus/lista-das-federacoes/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/failed_destination_checks/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-7ff67dd5e461b8fe89a3",
+      "url": "https://comiteolympiquehaitien.com/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04c.json",
+          "pointer": "/leads/3/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-20dd061bae6b2cbe4486",
+      "url": "https://comiteolympiquehaitien.com/directory/bowling-point",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04c.json",
+          "pointer": "/leads/6/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-23a2ddc74bf481860a1d",
+      "url": "https://comiteolympiquehaitien.com/events",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04c.json",
+          "pointer": "/leads/5/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-e223dbf2b07180073851",
+      "url": "https://comiteolympiquehaitien.com/people/federations-et-associations",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04c.json",
+          "pointer": "/leads/4/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-c81794cf063c658ada71",
+      "url": "https://comiteolympiquehaitien.com/statuts",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04c.json",
+          "pointer": "/leads/7/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -1012,6 +1702,101 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-6ffa3f331f6ae4f63e24",
+      "url": "https://cosic-km.org/public/federations",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/9/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/9/normalized_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-f5f992a81c1e58c4d09d",
+      "url": "https://cou.org.uy/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/held_or_failed_checks/6/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-ddd04eaff67fce94124f",
+      "url": "https://cou.org.uy/futsal-este-fin-de-semana-se-disputa-el-campeonato-nacional-de-selecciones/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/leads/5/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/leads/5/normalized_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-5ebaaccb8c9faf11a3bc",
+      "url": "https://cou.org.uy/handball-uruguay-ya-conoce-a-sus-rivales-para-el-mundial-de-2027/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/leads/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/leads/4/normalized_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-af90a792adeed294bd2c",
+      "url": "https://cou.org.uy/institucional/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/leads/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/leads/3/normalized_url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/leads/9/discovered_from",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-6ff83e5a2efbca1b4d0f",
       "url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "originalSourceIds": [],
@@ -1108,6 +1893,100 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-54895d592300bdd22f51",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-validation-04.json",
+          "pointer": "/sourcePolicy/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/data/atlas-noc-html-fixture-01.json",
+          "pointer": "/provenance/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/data/atlas-noc-html-fixture-01.json",
+          "pointer": "/attempts/0/provenance/licenseUrl",
+          "role": "license_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-ec1f7f6f06615a642291",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode.en",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-01.json",
+          "pointer": "/sharedLicenseEvidence/0",
+          "role": "license_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-e1fc3c6cbdf00bd37de0",
+      "url": "https://cricsheet.org/downloads/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-02.json",
+          "pointer": "/leads/2/endpointDiscoveryUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-3b3dc17f2c95882cf5c6",
+      "url": "https://cricsheet.org/downloads/recently_added_2_json.zip",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-02.json",
+          "pointer": "/leads/2/endpoint",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-cd5b9e6d3139531b93ea",
+      "url": "https://cricsheet.org/licensing/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-02.json",
+          "pointer": "/leads/2/policyUrl",
+          "role": "policy_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-8b53ed559a6c9036b63b",
+      "url": "https://cricsheet.org/matches/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-02.json",
+          "pointer": "/leads/2/documentationUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-220f32435c5bcd877757",
       "url": "https://crl.pe/deportes/paleta-fronton",
       "originalSourceIds": [
@@ -1138,6 +2017,48 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-dce2693656c38e1364d5",
+      "url": "https://database.lichess.org/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-02.json",
+          "pointer": "/leads/4/policyUrl",
+          "role": "policy_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-468771b67c56a64c2968",
+      "url": "https://database.lichess.org/antichess/lichess_db_antichess_rated_2026-11.pgn.zst",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-02.json",
+          "pointer": "/leads/4/endpoint",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-b44d5e618a27d2f259e3",
+      "url": "https://dev.overpass-api.de/overpass-doc/en/preface/commons.html",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/data/atlas-venue-footprint-01.json",
+          "pointer": "/policies_reviewed/1",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-057059a6359c700e2da9",
       "url": "https://dhx.tdtt.gov.vn/Portals/0/files/So%20tay%20tuyen%20truyen_final.pdf?ver=A-qHyLm6QfIwUaKl_ZrreQ%3D%3D#page=145",
       "originalSourceIds": [
@@ -1154,7 +2075,18 @@
         "P3-SRC-0008"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/7/currentUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/7/finalUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -1168,6 +2100,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-b054c7ab15bab10c8825",
+      "url": "https://drive.google.com/file/d/1bO3E-2NYltoCcIldHL6e77kqq8i4NeXs/view?usp=sharing",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04c.json",
+          "pointer": "/leads/11/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-df1d3ff5ffb7225e5cbe",
       "url": "https://e-billet.gov.kg/ru/events/f67ae92e-3016-4c85-a0ef-96a6f931ce85",
       "originalSourceIds": [
@@ -1175,6 +2121,20 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-9659407d9e85ee86a165",
+      "url": "https://edu.gov.md/ro/content/republica-moldova-va-gazdui-premiera-campionatul-european-de-tranta-rezervat-seniorilor",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06c.json",
+          "pointer": "/leads/5/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -1204,7 +2164,28 @@
         "P3-SRC-0062"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/leads/4/currentUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/leads/4/finalUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/observations/0/sourceEventUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/observations/1/sourceEventUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -1235,6 +2216,34 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-4a4cce6f839078164702",
+      "url": "https://en.tatoli.tl/2025/01/06/cpntl-organizes-national-paralympic-sports-festival/17/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05c.json",
+          "pointer": "/leads/16/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-c4b00bee7199cb7e419e",
+      "url": "https://en.tatoli.tl/2026/01/08/38-paralympians-to-represent-timor-leste-at-2026-asean-para-games-in-thailand/14/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05c.json",
+          "pointer": "/leads/17/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -1275,7 +2284,18 @@
         "EUR-SRC-022"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-event-research-02.json",
+          "pointer": "/sources/4/discoveryRegistryUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-event-research-02.json",
+          "pointer": "/excludedCandidates/3/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -1451,6 +2471,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-0900f6c66023cbd15c01",
+      "url": "https://fft.tj/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/leads/12/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-27841dd5466a3dd59cba",
       "url": "https://fie.org/events",
       "originalSourceIds": [
@@ -1601,6 +2635,151 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-e755147f3ddc2dc53dd7",
+      "url": "https://gif.gl/en/forbund-forening-en-translation/tilskud-og-puljer-en-translation/parasport-en-translation/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05b.json",
+          "pointer": "/leads/5/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-61fa53dd2af92bf23af0",
+      "url": "https://gif.gl/en/who-are-we/forbund-og-klubber-uden-forbund-en-translation/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05b.json",
+          "pointer": "/leads/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-cac23915b3beec5a5d58",
+      "url": "https://gif.gl/en/who-are-we/forbund-og-klubber-uden-forbund-en-translation/specialforbund-en-translation/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05b.json",
+          "pointer": "/leads/4/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-d3f31ad159ecdf8b853f",
+      "url": "https://github.com/euanwm/OpenWeightlifting#data-licensing",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-02.json",
+          "pointer": "/leads/1/policyUrl",
+          "role": "policy_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-e5beeaa250b40650c549",
+      "url": "https://github.com/openfootball/football.json",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-01.json",
+          "pointer": "/leads/0/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-openfootball-fixture-01.json",
+          "pointer": "/provenance/repository",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-e98805fb7b9934591be9",
+      "url": "https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/LICENSE.md",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/data/atlas-openfootball-fixture-01.json",
+          "pointer": "/provenance/licenseUrl",
+          "role": "license_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-1ecc0c1626d57defaff1",
+      "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-01.json",
+          "pointer": "/leads/0/sampleDiscoveryUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-0a83e87c7998a226f577",
+      "url": "https://github.com/openfootball/football.json/blob/master/LICENSE.md",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-01.json",
+          "pointer": "/leads/0/licenseUrl",
+          "role": "license_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-11af37203b18f263e63d",
+      "url": "https://github.com/openfootball/football.json/raw/refs/heads/master/2026-27/en.1.json",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-01.json",
+          "pointer": "/leads/0/sampleUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-ad0fde856b92fb5cebc8",
+      "url": "https://github.com/OpenLigaDB/OpenLigaDB-Samples/blob/master/README.md",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-01.json",
+          "pointer": "/leads/1/documentationUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-3e067c4056e8f424bccd",
       "url": "https://glorykickboxing.com/en/events",
       "originalSourceIds": [
@@ -1635,13 +2814,95 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-5df7b4f6c8257658939b",
+      "url": "https://guyanabasketball.com/gy/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/leads/6/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/leads/6/normalized_url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/leads/8/discovered_from",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-126b081c4c5ed9b68818",
+      "url": "https://guyanabasketball.com/gy/events/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/leads/7/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/leads/7/normalized_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-7801c38f14a7ffddd1ff",
+      "url": "https://guyanaolympicassociation.org/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/held_or_failed_checks/4/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-2424d36700686d67ca23",
       "url": "https://gwndragonboat.com/event-calendar/",
       "originalSourceIds": [
         "P3-SRC-0102"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-event-research-02.json",
+          "pointer": "/sources/2/discoveryRegistryUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-3a76e500aece84055461",
+      "url": "https://gwndragonboat.com/festivals/toronto-internationaldragon-boat-race-festival/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-event-research-02.json",
+          "pointer": "/sources/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-event-research-02.json",
+          "pointer": "/observations/2/sourceEventUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -1687,6 +2948,34 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-ffbb335f2954ab4e89cc",
+      "url": "https://ibjjf.com/news/official-ibjjf-rules-update",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-taxonomy-rules-review-02.json",
+          "pointer": "/reviews/2/sources/1",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-3c5f4e866837d9acf2df",
+      "url": "https://ibjjf.com/uniform",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-taxonomy-rules-review-02.json",
+          "pointer": "/reviews/2/sources/0",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-315c14584502deaef5a8",
       "url": "https://ibsasport.org/events/",
       "originalSourceIds": [
@@ -1707,13 +2996,104 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-17d42ea7b0c7ed785aaf",
+      "url": "https://ifa.fistball.sport/downloads/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/0/rule_version/official_index",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-60c4acf839392d60a649",
+      "url": "https://ifa.fistball.sport/education/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/0/roles_and_terms/source",
+          "role": "policy_reference"
+        },
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/0/learning_leads/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-4084c9a72428f633c4fa",
       "url": "https://ifa.fistball.sport/events/",
       "originalSourceIds": [
         "EUR-SRC-017"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/0/existing_source_links/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-fbcdb0946f7e5bd99fd7",
+      "url": "https://ifa.fistball.sport/fistball-tv/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-viewing-research-01.json",
+          "pointer": "/rows/1/sourceUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-17c83b9f0e7f9046b9b7",
+      "url": "https://ifa.fistball.sport/history/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/0/history/0/source",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/0/history/1/source",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/0/history/2/source",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-2145a65cb601757455ab",
+      "url": "https://ifafistball.sharepoint.com/%3Af%3A/s/public/EnnK9Vx8xutKjmClEkHnZ1sBO6i4kBWdP7xYLbvbaMxAmw?e=0hszbn",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/0/rule_version/official_target",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -1724,6 +3104,72 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-120a6791a099d1c9b9fd",
+      "url": "https://ijf.org/events/masters_2026",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-validation-04.json",
+          "pointer": "/eventCheck/sourceUrls/1",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-noc-html-fixture-01.json",
+          "pointer": "/provenance/organizerCorroboration/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-noc-html-fixture-01.json",
+          "pointer": "/attempts/0/provenance/organizerCorroboration/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-8bceecda394863244105",
+      "url": "https://ikfkabaddi.org/images/new-IKF_Rules.pdf?v=20261208",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-taxonomy-rules-review-02.json",
+          "pointer": "/reviews/3/sources/1",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-7fd94def9c89d3086ba0",
+      "url": "https://ikfkabaddi.org/rules.html",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-taxonomy-rules-review-02.json",
+          "pointer": "/reviews/3/sources/0",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-873d8bdb45b6af8b09b4",
+      "url": "https://images.icc-cricket.com/image/upload/prd/bsxcho7ufe2pjban0wjp.pdf",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-taxonomy-rules-review-02.json",
+          "pointer": "/reviews/4/sources/1",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -1757,6 +3203,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-7d35191c368f737efbe8",
+      "url": "https://internationaltouch.org/what-is-touch/the-rules/rules-of-the-game/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-taxonomy-rules-review-02.json",
+          "pointer": "/reviews/1/sources/2",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-6d2782d91d2540ebb168",
       "url": "https://ipdj.gov.pt/desporto/desporto-federado",
       "originalSourceIds": [
@@ -1764,6 +3224,20 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-4685ac8d06d580b343f8",
+      "url": "https://isf.fo/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05b.json",
+          "pointer": "/leads/2/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -1818,13 +3292,77 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-7c7686d62f0e8e246591",
+      "url": "https://jsta.or.jp/event/72nd_all_japan_indoor/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/8/detailUrls/0",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/8/policyEvidenceUrl",
+          "role": "policy_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-5920086c99cb635044ba",
+      "url": "https://jsta.or.jp/event/7th_peace_cup_hiroshima/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/8/detailUrls/1",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/heldConflicts/1/detailUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-2cf4a9e33a3553f28587",
       "url": "https://jsta.or.jp/events/",
       "originalSourceIds": [
         "P3-SRC-0027"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/8/currentUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/8/finalUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/observations/0/sourceEventUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/observations/1/sourceEventUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/heldConflicts/1/listingUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -1835,6 +3373,34 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-38cc8f4125ed7dc40fb4",
+      "url": "https://judo.tj/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/leads/7/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-2d58c0668c499d22e92a",
+      "url": "https://judotv.com/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-validation-04.json",
+          "pointer": "/eventCheck/watchDirectoryUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -1854,7 +3420,23 @@
         "P3-SRC-0029"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/leads/1/currentUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/leads/1/finalUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/observations/2/sourceEventUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -1874,7 +3456,32 @@
         "P3-SRC-0012"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/leads/0/currentUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/leads/0/finalUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-1f3c7ebd1b9fe8b5e247",
+      "url": "https://khokhobangladesh.com/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05c.json",
+          "pointer": "/leads/12/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -1895,6 +3502,44 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-d32492c910b969f51bc4",
+      "url": "https://kiribatimarathon.org/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04b.json",
+          "pointer": "/leads/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-04b.json",
+          "pointer": "/futureObservations/0/sourceEventUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-04b.json",
+          "pointer": "/futureObservations/1/sourceEventUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-6ef92b7325f331625696",
+      "url": "https://kiribatimarathon.org/about-us/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04b.json",
+          "pointer": "/leads/14/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -1924,7 +3569,18 @@
         "P3-SRC-0033"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/leads/2/currentUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/leads/2/finalUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -1997,6 +3653,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-fe7e3576b0bc92097c98",
+      "url": "https://korfball.sport/events/ikf-world-korfball-championship-2027",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-viewing-research-01.json",
+          "pointer": "/rows/0/sourceUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-c03afb6537317a3bbd93",
       "url": "https://korfball.sport/news/ikf-world-korfball-championship-2027-host-cities-and-logo-unveiled",
       "originalSourceIds": [],
@@ -2053,13 +3723,52 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-4764eb7b3c2cbf81a4ff",
+      "url": "https://kosovaparalympics.com/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06c.json",
+          "pointer": "/leads/12/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-c4be3ddee202bffd2e01",
+      "url": "https://kosovaparalympics.com/federata-e-boccias-e-kosoves/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06c.json",
+          "pointer": "/leads/13/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-224aef91c89a80c96727",
       "url": "https://kurash-ika.org/2026/01/19/ika-calendar-2026/",
       "originalSourceIds": [
         "P3-SRC-0178"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/6/currentUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/6/finalUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -2093,6 +3802,34 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-8123b45a213cd6ee9635",
+      "url": "https://leagues.teamlinkt.com/2027u20nationalbroomballchampionships",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-viewing-research-01.json",
+          "pointer": "/rows/5/resolvedUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-5e01f25314b3e42d99d4",
+      "url": "https://leagues.teamlinkt.com/2027u20nationalbroomballchampionships/WatchItLive",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-viewing-research-01.json",
+          "pointer": "/rows/5/sourceUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-70300ffd2582371f1ea8",
       "url": "https://lifesaving.co.za/events/",
       "originalSourceIds": [
@@ -2120,6 +3857,34 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-02e0108447fde611a98f",
+      "url": "https://lnado.moes.edu.la/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05c.json",
+          "pointer": "/leads/13/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-5356f139dc29cfa41448",
+      "url": "https://lnado.moes.edu.la/images/pdf/Lao%20Anti%20Doping%20Rules.pdf#page=1",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05c.json",
+          "pointer": "/leads/14/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -2314,13 +4079,118 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-1449b8991d5d16430684",
+      "url": "https://noc-kosovo.org/fed/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06c.json",
+          "pointer": "/leads/11/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-dc7654d1d1323ac1034c",
+      "url": "https://nocalbania.org.al/anetaret-e-koksh/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06c.json",
+          "pointer": "/leads/15/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-c604f75f91b1c6455d24",
+      "url": "https://nocsalone.org/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/6/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/6/normalized_url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/7/discovered_from",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-3f94562eae07b309e3de",
+      "url": "https://nocsalone.org/?page_id=1543",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/7/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/7/normalized_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-e3e363ae47489b63256c",
+      "url": "https://nsc.gov.sb/events",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06b.json",
+          "pointer": "/leads/13/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-ae0ef4244e5b7e647d8e",
       "url": "https://nsc.gov.sb/federations",
       "originalSourceIds": [
         "P3-SRC-0176"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06b.json",
+          "pointer": "/leads/9/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-9c6ef58aa36b0d8a4902",
+      "url": "https://nsc.gov.sb/federations/solomon-islands-volleyball-federation",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06b.json",
+          "pointer": "/leads/10/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -2384,6 +4254,34 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-fa17c24cac579b2f84d3",
+      "url": "https://oina.md/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06c.json",
+          "pointer": "/leads/3/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-6f1d85e54888234fcee1",
+      "url": "https://oina.md/category/competitii/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06c.json",
+          "pointer": "/leads/4/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-e24cde425425af416998",
       "url": "https://oktagonmma.com/en/events/",
       "originalSourceIds": [
@@ -2402,6 +4300,134 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-22800ef428bbb2f4ec05",
+      "url": "https://olympic.kz/robots.txt",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-validation-04.json",
+          "pointer": "/sourcePolicy/robotsUrl",
+          "role": "policy_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-d89b2ec5f39575e3318c",
+      "url": "https://olympic.kz/ru/event/kubok-mira-po-pryzhkam-na-lyzhakh-s-tramplina",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/leads/3/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-8c7129f25b584d634980",
+      "url": "https://olympic.kz/ru/event/world-judo-masters-2026",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/leads/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-validation-04.json",
+          "pointer": "/eventCheck/sourceUrls/0",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-noc-html-fixture-01.json",
+          "pointer": "/provenance/requestedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-noc-html-fixture-01.json",
+          "pointer": "/provenance/resolvedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-noc-html-fixture-01.json",
+          "pointer": "/attempts/0/provenance/requestedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-noc-html-fixture-01.json",
+          "pointer": "/attempts/0/provenance/resolvedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-noc-html-fixture-01.json",
+          "pointer": "/researchSourceReference/sourceUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-70feb02395fdb956e08d",
+      "url": "https://olympic.kz/ru/events",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/leads/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-60750177774707deec29",
+      "url": "https://olympic.kz/ru/federations",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/leads/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-d5351c3574d00eafb42f",
+      "url": "https://olympic.md/olimpism/comitetul-paralimpic/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06c.json",
+          "pointer": "/leads/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-4cef4fbb461df8c9ce69",
+      "url": "https://olympic.om/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/countries/5/attempted_urls/0",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -2425,6 +4451,196 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-5f093df479658ffe8bd9",
+      "url": "https://olympic.tj/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/leads/5/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/leads/6/discovered_from",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/leads/7/discovered_from",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/leads/10/discovered_from",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/leads/11/discovered_from",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/leads/12/discovered_from",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/leads/13/discovered_from",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-b086d8593aff43bb2aa6",
+      "url": "https://olympic.uz/ru/sports-federations",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/leads/4/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-342e376c689cc6336891",
+      "url": "https://opendatacommons.org/licenses/by/1-0/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-02.json",
+          "pointer": "/leads/2/licenseLegalUrl",
+          "role": "license_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-359d176d4c56e072e3a7",
+      "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/data/atlas-venue-footprint-01.json",
+          "pointer": "/osm_geometry_license/license_url",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-open-calendar-sources-01.json",
+          "pointer": "/sharedLicenseEvidence/1",
+          "role": "license_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-7d24df1fc0812205a69d",
+      "url": "https://openpowerlifting.gitlab.io/opl-csv/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-02.json",
+          "pointer": "/leads/0/policyUrl",
+          "role": "policy_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-d16b7a6fc1b9cb75c426",
+      "url": "https://openpowerlifting.gitlab.io/opl-csv/bulk-csv.html",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-02.json",
+          "pointer": "/leads/0/documentationUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-0ca47a1211082f34e651",
+      "url": "https://openpowerlifting.gitlab.io/opl-csv/files/openpowerlifting-latest.zip",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-02.json",
+          "pointer": "/leads/0/endpoint",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-2f12a6c6a13e64d7339a",
+      "url": "https://operations.osmfoundation.org/policies/api/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/data/atlas-venue-validation-01.json",
+          "pointer": "/license_review/osm_api_policy_url",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/data/atlas-venue-footprint-01.json",
+          "pointer": "/policies_reviewed/0",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-ebe4f2d8962391f89dfc",
+      "url": "https://orienteering.sport/live/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-event-research-02.json",
+          "pointer": "/sources/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-event-research-02.json",
+          "pointer": "/observations/5/sourceEventUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-event-research-02.json",
+          "pointer": "/observations/6/sourceEventUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-6f07e84e413c13a852f9",
+      "url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A20%5D%5Bmaxsize%3A16777216%5D%3Bway(id%3A526548805%2C19882585%2C579646390)%3Bout%20meta%20geom%3B",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/data/atlas-venue-footprint-01.json",
+          "pointer": "/api_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-9f0ce3c684bdf8916c7f",
       "url": "https://paddle.org.au/2026/07/16/paddle-australia-unveils-2026-27-national-events-calendar/",
       "originalSourceIds": [
@@ -2445,13 +4661,33 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-d3b9b96296abd8c58586",
+      "url": "https://paralympic.org.np/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05c.json",
+          "pointer": "/leads/5/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-ad3c1ac792d73f8748ea",
       "url": "https://pato.org.ar/calendario-de-pato/",
       "originalSourceIds": [
         "P3-SRC-0136"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/leads/6/currentUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -2471,7 +4707,18 @@
         "P3-SRC-0123"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/4/currentUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/4/finalUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -2552,6 +4799,34 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-f8f93cd983edb4f16773",
+      "url": "https://raw.githubusercontent.com/euanwm/OpenWeightlifting/development/event_data/IWF/99.csv",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-02.json",
+          "pointer": "/leads/1/exampleFileUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-aa320f75d32c234ef075",
+      "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2026-27/en.1.json",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/data/atlas-openfootball-fixture-01.json",
+          "pointer": "/provenance/sourceUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -2721,13 +4996,38 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-bf728076dbfdfd54b384",
+      "url": "https://rmi.soccer/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04b.json",
+          "pointer": "/leads/13/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-ed852420cd52e5950985",
       "url": "https://rshga.org/events/",
       "originalSourceIds": [
         "P3-SRC-0061"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/leads/3/currentUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/leads/3/finalUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -2757,7 +5057,13 @@
         "P2-AFR-010"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-event-research-02.json",
+          "pointer": "/excludedCandidates/2/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -2787,7 +5093,13 @@
         "P2-ASI-016"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-event-research-02.json",
+          "pointer": "/excludedCandidates/0/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -2838,6 +5150,25 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-23b05b90ae692f147452",
+      "url": "https://sports.gouv.tg/domaine/sports/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/3/normalized_url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -2907,7 +5238,13 @@
         "P3-SRC-0152"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04c.json",
+          "pointer": "/leads/16/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -2941,6 +5278,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-b96c1824420ef08f4006",
+      "url": "https://tajikistanhandball.com/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/leads/13/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-33133de1e0bdd8d5de17",
       "url": "https://tas.netball.com.au/annual-calendar",
       "originalSourceIds": [
@@ -2951,6 +5302,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-d554c455d05092f922a7",
+      "url": "https://teamtuvalu.tv/volleyball",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04b.json",
+          "pointer": "/leads/11/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-556b8a0ce1fc26fc914d",
       "url": "https://tenis-integrado-prod.s3.amazonaws.com/sync-prod/id22798/anexos/anexo_1772475178.pdf#page=11",
       "originalSourceIds": [
@@ -2958,6 +5323,20 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-b3e5f8670a15dc65a9e7",
+      "url": "https://tfa-cms.nrl.digital/media/4424/tfa-8th-edition-rulebook-a5-v6.pdf",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-taxonomy-rules-review-02.json",
+          "pointer": "/reviews/1/sources/1",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -2978,6 +5357,20 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-79389da5a65cbca03e16",
+      "url": "https://touchfootball.com.au/about-touch-football/rules/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-taxonomy-rules-review-02.json",
+          "pointer": "/reviews/1/sources/0",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -3069,7 +5462,42 @@
         "P2-OCE-006"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-event-research-02.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-event-research-02.json",
+          "pointer": "/observations/1/sourceEventUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-0cbf8b8be1c35fb802f1",
+      "url": "https://underwaterhockeyaustralia.org.au/events/nationals-2027",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-event-research-02.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-event-research-02.json",
+          "pointer": "/observations/0/sourceEventUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-event-research-02.json",
+          "pointer": "/observations/0/watchReference/evidenceUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -3141,6 +5569,20 @@
         {
           "file": "docs/data/atlas-audience-review-02.json",
           "pointer": "/cohorts/0/numericSource",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-a9c91320adfc9f773ce8",
+      "url": "https://vanuatuparalympiccommittee.com/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06b.json",
+          "pointer": "/leads/6/url",
           "role": "research_reference"
         }
       ],
@@ -3319,6 +5761,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-333102e9bcdff3124367",
+      "url": "https://worldkorfball.sport/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-viewing-research-01.json",
+          "pointer": "/rows/0/platforms/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-768d0b45e2ab7ed0532a",
       "url": "https://worldlacrosse.sport/events/",
       "originalSourceIds": [
@@ -3359,6 +5815,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-498dd7e3c837b6424d58",
+      "url": "https://worldringette.com/wrc/watch-live/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-viewing-research-01.json",
+          "pointer": "/rows/2/sourceUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-4f7263ef7497bcfa5668",
       "url": "https://worldrowing.com/events/calendar/",
       "originalSourceIds": [
@@ -3378,6 +5848,16 @@
         {
           "file": "docs/data/atlas-venue-coordinates-01.json",
           "pointer": "/rows/6/official_identity_url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-venue-footprint-01.json",
+          "pointer": "/rows/0/osm_tags/website",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-venue-footprint-01.json",
+          "pointer": "/osm_geometry/1/tags/website",
           "role": "research_reference"
         }
       ],
@@ -3435,6 +5915,34 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-1cb197d168f6aa2de558",
+      "url": "https://www.armnoc.am/eng/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/countries/4/attempted_urls/1",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-1305cdb9d00e217b4055",
+      "url": "https://www.ascg.co.me/kalendar/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06c.json",
+          "pointer": "/leads/9/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -3512,6 +6020,34 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-bcd9ff8bc3445575a02c",
+      "url": "https://www.belizeolympic.org/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04c.json",
+          "pointer": "/leads/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-31ced1b2664dd321718a",
+      "url": "https://www.belizeolympic.org/national-federations/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04c.json",
+          "pointer": "/leads/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-e30f0e7241ca559e501e",
       "url": "https://www.bkfc.com/events",
       "originalSourceIds": [
@@ -3519,6 +6055,48 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-8d3df88a42b4c1d2745e",
+      "url": "https://www.bmks-bd.com/about-us/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05c.json",
+          "pointer": "/leads/9/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-2c79b8ab5aecc46660f0",
+      "url": "https://www.bmks-bd.com/notice-board/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05c.json",
+          "pointer": "/leads/10/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-5f7aed59b34204746b78",
+      "url": "https://www.bmks-bd.com/sports-category/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05c.json",
+          "pointer": "/leads/11/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -3688,6 +6266,25 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-bfc777faaddccae60bfe",
+      "url": "https://www.chasecenter.com/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/data/atlas-venue-footprint-01.json",
+          "pointer": "/rows/2/osm_tags/website",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-venue-footprint-01.json",
+          "pointer": "/osm_geometry/2/tags/website",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-fd736cd5f1f9806d745f",
       "url": "https://www.chasecenter.com/plan-your-visit/transportation/",
       "originalSourceIds": [],
@@ -3696,6 +6293,20 @@
         {
           "file": "docs/data/atlas-venue-coordinates-01.json",
           "pointer": "/rows/8/official_identity_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-39d20dc59f54ab5af9b4",
+      "url": "https://www.cica.org.ck/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06b.json",
+          "pointer": "/leads/1/url",
           "role": "research_reference"
         }
       ],
@@ -3718,7 +6329,18 @@
         "P3-SRC-0143"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/leads/8/currentUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/leads/8/finalUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -3752,6 +6374,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-ea714f93c714a6ceae97",
+      "url": "https://www.cnotogo.tg/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/failed_destination_checks/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-514f891536877ee8d9bc",
       "url": "https://www.coarg.org.ar/institucional/federaciones-afiliadas",
       "originalSourceIds": [
@@ -3773,6 +6409,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-1730cc04e089babc2a9a",
+      "url": "https://www.coe.org.ec/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/held_or_failed_checks/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-8a590e67a9b9ecf78a99",
       "url": "https://www.confederacaodecapoeiradobrasil.com/eventos",
       "originalSourceIds": [
@@ -3780,6 +6430,76 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-4d9de0b8d35475bbcfb1",
+      "url": "https://www.cookislandsbowls.com/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06b.json",
+          "pointer": "/leads/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-d6c4305c9df423dc21d3",
+      "url": "https://www.cookislandssports.org/federation",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06b.json",
+          "pointer": "/leads/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-c2a9af2658d729555ede",
+      "url": "https://www.cop.org.py/federaciones",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/held_or_failed_checks/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-a0ea8fbecae4b4e8d13f",
+      "url": "https://www.crc-ccr.ca/schedules-results",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-viewing-research-01.json",
+          "pointer": "/rows/3/sourceUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-3859c830498e324d64a5",
+      "url": "https://www.crosguyane.fr/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/held_or_failed_checks/5/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -3817,13 +6537,61 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-90799aee735213cf0df2",
+      "url": "https://www.data.go.kr/catalog/15147713/fileData.json",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-korea-directory-permission-01.json",
+          "pointer": "/access_process/additional_metadata_attempt/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-c0679f9bcc2ef2f6ab2d",
+      "url": "https://www.data.go.kr/data/15076332/fileData.do",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-korea-directory-permission-01.json",
+          "pointer": "/access_process/official_support_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-6f04884641b6ed644606",
       "url": "https://www.data.go.kr/data/15147713/fileData.do",
       "originalSourceIds": [
         "P3-SRC-0034"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-korea-directory-permission-01.json",
+          "pointer": "/dataset_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-789e40c0c8755b78e3fa",
+      "url": "https://www.data.go.kr/ugs/selectPortalPolicyView.do",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-korea-directory-permission-01.json",
+          "pointer": "/permission_review/linked_policy_url",
+          "role": "policy_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -3887,7 +6655,18 @@
         "P3-SRC-0059"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/9/currentUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/9/finalUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -3979,7 +6758,18 @@
         "P3-SRC-0139"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/leads/7/currentUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/leads/7/finalUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -4079,7 +6869,23 @@
         "P3-SRC-0078"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-event-research-02.json",
+          "pointer": "/sources/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-event-research-02.json",
+          "pointer": "/observations/3/sourceEventUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-event-research-02.json",
+          "pointer": "/observations/4/sourceEventUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -4123,6 +6929,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-9103d76bf0f90e8d9d81",
+      "url": "https://www.fipjp.org/images/pdf/nations/laos.pdf#page=1",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05c.json",
+          "pointer": "/leads/15/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-75c02c9b4a69d457f116",
       "url": "https://www.fipv.net/en/noticias",
       "originalSourceIds": [
@@ -4151,6 +6971,20 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-4a726f6d0ab65da71a19",
+      "url": "https://www.fsmoc.fm/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04b.json",
+          "pointer": "/leads/10/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -4215,6 +7049,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-b59bd5ef8f70bcea43f8",
+      "url": "https://www.gha.gi/public-health/physical-activity-guidelines/where-to-exercise/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05b.json",
+          "pointer": "/leads/9/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-2253f2b5ec964f35dadc",
       "url": "https://www.gob.pe/institucion/ipd/normas-legales/6642587-0227-2025-renade-dnctd-ipd",
       "originalSourceIds": [
@@ -4222,6 +7070,20 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-232eb977bb34be1b49c6",
+      "url": "https://www.gobierno.aw/en/nominations-for-strea-deportivo-aruba-2025-officially-open",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04c.json",
+          "pointer": "/leads/14/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -4284,6 +7146,34 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-7e8af0bccde5362d0dc7",
+      "url": "https://www.gsla.gi/events/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05b.json",
+          "pointer": "/leads/7/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-6c6060ee7afc7e67a916",
+      "url": "https://www.gsla.gi/sports-leisure-directory/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05b.json",
+          "pointer": "/leads/3/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -4397,6 +7287,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-e5b36f4dc6206663b9ba",
+      "url": "https://www.icc-cricket.com/about/cricket/rules-and-regulations/playing-conditions?appview=true",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-taxonomy-rules-review-02.json",
+          "pointer": "/reviews/4/sources/0",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-fa62c1ff863df82ad97c",
       "url": "https://www.icc-cricket.com/media-releases/biggest-cricket-world-cup-ever-smashes-broadcast-and-digital-records",
       "originalSourceIds": [],
@@ -4461,6 +7365,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-e1ef096f9c26b2c7666a",
+      "url": "https://www.iombowls.com/festival/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05b.json",
+          "pointer": "/leads/8/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-7845766691aede88d875",
       "url": "https://www.ipsos.com/en-us/americans-show-increased-concerns-about-sports-betting",
       "originalSourceIds": [],
@@ -4509,6 +7427,34 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-9f8aa79b7e16825e967d",
+      "url": "https://www.isleofmansport.com/clubs-and-governing-bodies/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05b.json",
+          "pointer": "/leads/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-c2bf7070e31875521154",
+      "url": "https://www.isleofmansport.com/clubs-and-governing-bodies/governing-bodies-of-sport/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05b.json",
+          "pointer": "/leads/6/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-0fd650b27dd1a2344b9c",
       "url": "https://www.iwuf.org/",
       "originalSourceIds": [
@@ -4526,6 +7472,34 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-3cdad6952d950a7632b8",
+      "url": "https://www.joc.jo/en",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/leads/8/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-67a0d38f34f7371fd231",
+      "url": "https://www.joc.jo/en/federations/jordanian-committee-for-camel-sport/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/leads/9/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -4579,6 +7553,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-60747234add9dfd63acb",
+      "url": "https://www.karate.tj/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/failed_destination_checks/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-d99066aa73567162d9ba",
       "url": "https://www.kendo.or.jp/competition/",
       "originalSourceIds": [
@@ -4616,7 +7604,46 @@
         "P3-SRC-0058"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/2/currentUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/2/finalUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-d41760f2b8f5ada41105",
+      "url": "https://www.kin-ball.qc.ca/autres-championnats/championnat-quebecois",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/leads/5/detailUrls/1",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-fcd835ebdbdf4bd9a635",
+      "url": "https://www.kin-ball.qc.ca/championnat/defi-kin-ball-quebec-hiver",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/leads/5/detailUrls/0",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -4626,7 +7653,18 @@
         "P3-SRC-0093"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/leads/5/currentUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/leads/5/finalUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -4697,6 +7735,20 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-ba1d7286ff552fc050ad",
+      "url": "https://www.kuvendikosoves.org/Uploads/Data/Documents/Ligjinr.08-L-277_yJK9KaAJYB.pdf#page=11",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06c.json",
+          "pointer": "/leads/14/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -4782,6 +7834,49 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-1db8966319021db8dba1",
+      "url": "https://www.liberianoc.org/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/4/normalized_url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/5/discovered_from",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-e247a9ba0e2e7893214e",
+      "url": "https://www.liberianoc.org/lnoc-events/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/5/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-05a.json",
+          "pointer": "/leads/5/normalized_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-64848e8bf645e85e3272",
       "url": "https://www.losferisterio.it/wp-content/uploads/2026/02/01Regolamenti2026-Norme-per-tutti-i-campionati.pdf#page=1",
       "originalSourceIds": [
@@ -4809,6 +7904,48 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-3da4e08e6384600f34ed",
+      "url": "https://www.mecc.gov.md/sites/default/files/calendarul_actiunilor_sportive_2026_0.pdf#page=3",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06c.json",
+          "pointer": "/leads/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-cc69dd02353ccf6e38b9",
+      "url": "https://www.mesc.gov.ws/sports/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06b.json",
+          "pointer": "/leads/7/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-724e0b5481c3117322f6",
+      "url": "https://www.mfa.gov.bt/regional-engagements/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05c.json",
+          "pointer": "/leads/3/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -4852,13 +7989,38 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-1b7881cce700bc7798de",
+      "url": "https://www.mts.gov.md/sites/default/files/registru_de_date_al_federatiilor_sportive_national1.pdf#page=10",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06c.json",
+          "pointer": "/leads/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-e5c10edcd2783d72cf8a",
       "url": "https://www.mybeach.com.au/events/category/surf-sports/list/",
       "originalSourceIds": [
         "P3-SRC-0153"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/5/currentUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/5/finalUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -4878,7 +8040,18 @@
         "P3-SRC-0026"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/1/currentUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-04.json",
+          "pointer": "/leads/1/finalUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -4889,6 +8062,25 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-bbade88d23f496564c11",
+      "url": "https://www.nba.com/warriors/contests-and-promotions/kia-drive-and-score",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/data/atlas-venue-validation-01.json",
+          "pointer": "/rows/2/official_url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-venue-footprint-01.json",
+          "pointer": "/rows/2/official_identity_url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -4922,6 +8114,58 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-d8bf614f388717d44f89",
+      "url": "https://www.nfdn.org.np/disability-resources/sports/Paralympic-Sports",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05c.json",
+          "pointer": "/leads/7/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-7dc3d6e93da6804b20e9",
+      "url": "https://www.nhl.com/info/nhl-affiliates-member-clubs",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/data/atlas-venue-validation-01.json",
+          "pointer": "/rows/1/official_url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-venue-footprint-01.json",
+          "pointer": "/rows/1/official_identity_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-da395836ecc9b0bebd18",
+      "url": "https://www.nhl.com/redwings/arena/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/data/atlas-venue-validation-01.json",
+          "pointer": "/rows/0/official_url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-venue-footprint-01.json",
+          "pointer": "/rows/0/official_identity_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-5a52a8824b35d4a0a5e1",
       "url": "https://www.nielsen.com/insights/2025/global-sports-report-2025/",
       "originalSourceIds": [],
@@ -4936,6 +8180,48 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-26ce18464ccf714223e9",
+      "url": "https://www.nocban.org/index.php/about/affiliated-organizations",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05c.json",
+          "pointer": "/leads/8/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-0309d4bf06a638f8037a",
+      "url": "https://www.nocnepal.org.np/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05c.json",
+          "pointer": "/leads/6/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-9557b04c790ad9abc928",
+      "url": "https://www.nocrmi.com/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04b.json",
+          "pointer": "/leads/12/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-72764a0db9317008fcce",
       "url": "https://www.nocsi.org.sb/members",
       "originalSourceIds": [
@@ -4943,6 +8229,34 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-5fe11dbfcf2c983a143d",
+      "url": "https://www.nocsi.org.sb/membership/netball",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06b.json",
+          "pointer": "/leads/11/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-a7cc54b82538fa7ad2df",
+      "url": "https://www.nocsi.org.sb/membership/volleyball",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06b.json",
+          "pointer": "/leads/12/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -5036,6 +8350,90 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-006dc17a8290f1615a73",
+      "url": "https://www.oceanianoc.org/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04b.json",
+          "pointer": "/leads/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-e2fa9315ea1af66df75f",
+      "url": "https://www.oceanianoc.org/membership/federated-states-of-micronesia",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04b.json",
+          "pointer": "/leads/3/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-072807157031a6fede35",
+      "url": "https://www.oceanianoc.org/membership/kiribati",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04b.json",
+          "pointer": "/leads/4/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-eb07354da2be653a4ed9",
+      "url": "https://www.oceanianoc.org/membership/marshall-islands",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04b.json",
+          "pointer": "/leads/5/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-fb7e36fbd229ddfc73c7",
+      "url": "https://www.oceanianoc.org/membership/nauru",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04b.json",
+          "pointer": "/leads/6/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-080ef8e1116755f9fc60",
+      "url": "https://www.oceanianoc.org/membership/palau",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04b.json",
+          "pointer": "/leads/7/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-136af88bc0118d41dd34",
       "url": "https://www.oceanianoc.org/membership/samoa",
       "originalSourceIds": [
@@ -5043,6 +8441,20 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-b5d6483446022e140205",
+      "url": "https://www.oceanianoc.org/membership/tuvalu",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04b.json",
+          "pointer": "/leads/8/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -5076,6 +8488,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-3bfbce4a6c8464b2a9cb",
+      "url": "https://www.olympic.jo/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/failed_destination_checks/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-7e432dc512d5c19a7973",
       "url": "https://www.olympic.ph/regular-members",
       "originalSourceIds": [
@@ -5083,6 +8509,34 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-5647bc03eeec2f83bd73",
+      "url": "https://www.olympicaruba.com/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04c.json",
+          "pointer": "/leads/9/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-c29119352c582429cdb2",
+      "url": "https://www.olympics.com/ioc/aruba",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04c.json",
+          "pointer": "/leads/13/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -5191,6 +8645,157 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-c2f7407ac49ffb157076",
+      "url": "https://www.openligadb.de/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-01.json",
+          "pointer": "/leads/1/sourceUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-5bbcfee878ab0634778a",
+      "url": "https://www.openligadb.de/lizenz",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-01.json",
+          "pointer": "/leads/1/licenseUrl",
+          "role": "license_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-f7fec776923322f82a25",
+      "url": "https://www.openligadb.de/nutzungsbedingungen",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-01.json",
+          "pointer": "/leads/1/termsUrl",
+          "role": "policy_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-18a5f04e778a1af0034f",
+      "url": "https://www.openstreetmap.org/copyright",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/data/atlas-venue-validation-01.json",
+          "pointer": "/license_review/osm_license_url",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/data/atlas-venue-footprint-01.json",
+          "pointer": "/policies_reviewed/2",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-venue-footprint-01.json",
+          "pointer": "/osm_geometry_license/copyright_url",
+          "role": "license_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-23420d368cea86bd6b9d",
+      "url": "https://www.openstreetmap.org/way/19882585",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/data/atlas-venue-validation-01.json",
+          "pointer": "/rows/1/osm_object_url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-venue-footprint-01.json",
+          "pointer": "/rows/1/osm_object_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-d5759f96790c48c519e2",
+      "url": "https://www.openstreetmap.org/way/526548805",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/data/atlas-venue-validation-01.json",
+          "pointer": "/rows/0/osm_object_url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-venue-footprint-01.json",
+          "pointer": "/rows/0/osm_object_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-4012f2be2479aeac0e72",
+      "url": "https://www.openstreetmap.org/way/579646390",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/data/atlas-venue-validation-01.json",
+          "pointer": "/rows/2/osm_object_url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-venue-footprint-01.json",
+          "pointer": "/rows/2/osm_object_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-0d3eb0a7e8c23783a301",
+      "url": "https://www.paamoa.com/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05b.json",
+          "pointer": "/leads/10/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-6eed7c4e5586bf2e350a",
+      "url": "https://www.palaunoc.org/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04b.json",
+          "pointer": "/leads/9/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-fac2629ab7140024ca21",
       "url": "https://www.panamsports.org/en/news-sport/official-sports-schedule-for-the-lima-2027-pan-american-games-confirmed/",
       "originalSourceIds": [
@@ -5213,6 +8818,34 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-8751362231854a6f48cd",
+      "url": "https://www.panamsports.org/en/olympic-committees/belize-olympic-and-commonwealth-games-association/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04c.json",
+          "pointer": "/leads/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-409c8e98ab70883b64a2",
+      "url": "https://www.panamsports.org/en/olympic-committees/comite-olimpico-arubano/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04c.json",
+          "pointer": "/leads/12/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-31d36c54d1a7cc50fab9",
       "url": "https://www.pancrase.co.jp/rls/2026/schedule.html",
       "originalSourceIds": [
@@ -5220,6 +8853,34 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-b2acd76084a563d9ecd4",
+      "url": "https://www.paralimpicoecuador.org/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/held_or_failed_checks/3/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-679270b5985f13606127",
+      "url": "https://www.paralympic.org/paris-2024/feature/paris-2024-introduction-boccia",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/1/history/0/source",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -5273,6 +8934,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-8230e098de16a6dff8fc",
+      "url": "https://www.pokcg.com/index.php",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06c.json",
+          "pointer": "/leads/8/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-500db92d89c3b141a1e3",
       "url": "https://www.prokabaddi.com/schedule-fixtures-results",
       "originalSourceIds": [
@@ -5280,6 +8955,48 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-c2b99cde8a28418bb0e2",
+      "url": "https://www.retrosheet.org/notice.txt",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-02.json",
+          "pointer": "/leads/3/policyUrl",
+          "role": "policy_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-f3a3084b678a2bd172c4",
+      "url": "https://www.retrosheet.org/schedule/2026SKED.zip",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-02.json",
+          "pointer": "/leads/3/endpoint",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-f24a341f103de83773aa",
+      "url": "https://www.retrosheet.org/schedule/index.html",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-02.json",
+          "pointer": "/leads/3/documentationUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -5335,6 +9052,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-5d84770d0465675c76e3",
+      "url": "https://www.ringette.ca/events/world-ringette-championships/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-viewing-research-01.json",
+          "pointer": "/rows/2/supportingSourceUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-764ebc00ef0ae1d12d49",
       "url": "https://www.ringettecanadaevents.ca/",
       "originalSourceIds": [
@@ -5376,6 +9107,20 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-66522e5b043b7c60b2b2",
+      "url": "https://www.samoanetball.com/competition",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06b.json",
+          "pointer": "/leads/8/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -5453,6 +9198,34 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-3b84b3814cfdf7f71b75",
+      "url": "https://www.sif.fo/samband",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-05b.json",
+          "pointer": "/leads/11/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-6aff99fda35141c83df0",
+      "url": "https://www.snd.gov.py/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06a.json",
+          "pointer": "/held_or_failed_checks/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-cbea5385fb8b3c00b8af",
       "url": "https://www.snd.gov.py/federaciones/",
       "originalSourceIds": [
@@ -5479,7 +9252,13 @@
         "P3-SRC-0181"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-event-research-02.json",
+          "pointer": "/excludedCandidates/1/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -5689,6 +9468,34 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-0196e36e85da1c95ac0b",
+      "url": "https://www.swim.tj/tg/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/leads/6/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-a708421b65a4df318ea4",
+      "url": "https://www.swissfaustball.ch/service/downloads/spielbetrieb.html?cid=6852&file=files%2Fcontent%2FDokumente%2FSpielbetrieb%2FDownloads%2FSpielregeln%2FIFA-Spielregeln-2025.pdf",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/0/rule_version/candidate_pointer",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-28da01d1e30634db19b0",
       "url": "https://www.tamburellotrentino.it/",
       "originalSourceIds": [
@@ -5709,6 +9516,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-3c915c2061d20a426a2b",
+      "url": "https://www.tcf.tj/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/leads/11/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-a912fb52f62ff4e41607",
       "url": "https://www.tdgarden.com/plan-your-visit/directions-parking",
       "originalSourceIds": [],
@@ -5723,6 +9544,34 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-5579d635b50a979646e6",
+      "url": "https://www.teamtuvalu.tv/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04b.json",
+          "pointer": "/leads/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-6da2ddc78d8940cce2e7",
+      "url": "https://www.tennis.org.ck/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06b.json",
+          "pointer": "/leads/14/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-07c782e050d484878ab9",
       "url": "https://www.thestrategiccounsel.com/experience/segment-intelligence-reports/",
       "originalSourceIds": [],
@@ -5731,6 +9580,34 @@
         {
           "file": "docs/data/atlas-audience-review-02.json",
           "pointer": "/cohorts/0/primaryMethod",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-a1b989bc1139734511df",
+      "url": "https://www.theworldgames.org/sports/Fistball-15",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/0/facts/0/source",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-8a18aeefdad4f9188bd3",
+      "url": "https://www.tjkathletics.tj/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-04a.json",
+          "pointer": "/leads/10/url",
           "role": "research_reference"
         }
       ],
@@ -5807,6 +9684,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-40af2ed6cc2bc10a3d52",
+      "url": "https://www.vasanoc.vu/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-global-expansion-06b.json",
+          "pointer": "/leads/5/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-bbc34abb5c94a55ecf01",
       "url": "https://www.vfh-muecheln.de/2026/Ergebnisse/Deutschland/Meisterschaft/TerminkalenderRadballRadpolo_NEU_2026.pdf#page=5",
       "originalSourceIds": [
@@ -5875,6 +9766,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-98b20a55b60243fea2a5",
+      "url": "https://www.watchgrandsumo.com/where-to-watch",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-viewing-research-01.json",
+          "pointer": "/rows/4/sourceUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-4d92d3e9831d2230afa8",
       "url": "https://www.wheelchairbasketball.ca/",
       "originalSourceIds": [],
@@ -5933,7 +9838,18 @@
         "P3-SRC-0159"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/leads/9/currentUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/leads/9/finalUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -5944,6 +9860,39 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-d4504dfef7a9d7f40d89",
+      "url": "https://www.wheelchairrugby.com.au/world-cup",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/leads/9/detailUrls/0",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "pointer": "/observations/3/sourceEventUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-d5e7b7675f084f360a4a",
+      "url": "https://www.wikidata.org/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-01.json",
+          "pointer": "/leads/2/sourceUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -6034,6 +9983,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-1865013077a16150690a",
+      "url": "https://www.wikidata.org/wiki/Q1451505",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-01.json",
+          "pointer": "/leads/2/sampleDiscoveryUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-95802e0325d7078a1ed0",
       "url": "https://www.wikidata.org/wiki/Q15262098#P625",
       "originalSourceIds": [],
@@ -6042,6 +10005,11 @@
         {
           "file": "docs/data/atlas-venue-coordinates-01.json",
           "pointer": "/rows/8/coordinate_source_url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-venue-validation-01.json",
+          "pointer": "/rows/2/wikidata_coordinate_source_url",
           "role": "research_reference"
         }
       ],
@@ -6056,6 +10024,11 @@
         {
           "file": "docs/data/atlas-venue-coordinates-01.json",
           "pointer": "/rows/6/coordinate_source_url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-venue-validation-01.json",
+          "pointer": "/rows/0/wikidata_coordinate_source_url",
           "role": "research_reference"
         }
       ],
@@ -6098,6 +10071,11 @@
         {
           "file": "docs/data/atlas-venue-coordinates-01.json",
           "pointer": "/rows/1/coordinate_source_url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/data/atlas-venue-validation-01.json",
+          "pointer": "/rows/1/wikidata_coordinate_source_url",
           "role": "research_reference"
         }
       ],
@@ -6168,6 +10146,20 @@
         {
           "file": "docs/data/atlas-venue-coordinates-01.json",
           "pointer": "/rows/9/entity_retrieval_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-9621daf1a8fd41509d51",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1451505.json",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-01.json",
+          "pointer": "/leads/2/sampleUrl",
           "role": "research_reference"
         }
       ],
@@ -6300,6 +10292,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-947cab80b60d4805457c",
+      "url": "https://www.wikidata.org/wiki/Wikidata:Copyright",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-01.json",
+          "pointer": "/leads/2/licenseUrl",
+          "role": "license_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-9acfa8f06200d35a4ff7",
       "url": "https://www.wikidata.org/wiki/Wikidata:Data_access",
       "originalSourceIds": [],
@@ -6309,6 +10315,25 @@
           "file": "docs/data/atlas-venue-coordinates-01.json",
           "pointer": "/policy_urls/1",
           "role": "policy_reference"
+        },
+        {
+          "file": "docs/atlas-open-calendar-sources-01.json",
+          "pointer": "/leads/2/documentationUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-3cccc93ce43b791ee95c",
+      "url": "https://www.wikidata.org/wiki/Wikidata:For_developers/Best_practices",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-01.json",
+          "pointer": "/leads/2/accessGuidanceUrl",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -6409,13 +10434,76 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-93c09347c40f8b493c2a",
+      "url": "https://www.worldboccia.com/about-boccia/rules/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/1/rule_version/official_index",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-108835fa477d734cae44",
+      "url": "https://www.worldboccia.com/about-boccia/the-sport/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/1/facts/1/source",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/1/learning_leads/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-352dacbf1f0a6bec7738",
       "url": "https://www.worldboccia.com/events/list/?tribe-bar-date=2026-06-01",
       "originalSourceIds": [
         "P3-SRC-0185"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/1/existing_source_links/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-5a8c48d8fc6004938a11",
+      "url": "https://www.worldboccia.com/wp-content/uploads/2026/04/World-Boccia-Rules-2025-2028-v1.2.1.pdf",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/1/rule_version/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/1/facts/0/source",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/1/roles_and_terms/source",
+          "role": "policy_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -6430,6 +10518,90 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-84113e47e7384a2f8360",
+      "url": "https://www.worldcubeassociation.org/api/v0/export/public",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-02.json",
+          "pointer": "/heldCandidates/0/documentedEndpoint",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-f628bf4193567aa668eb",
+      "url": "https://www.worldcubeassociation.org/export/results",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-calendar-sources-02.json",
+          "pointer": "/heldCandidates/0/policyUrl",
+          "role": "policy_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-16ec0be3bebd9bd2dbd8",
+      "url": "https://www.worldskate.org/inline-hockey/about/regulations.html",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-taxonomy-rules-review-02.json",
+          "pointer": "/reviews/0/sources/1",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-9470df5e3e88b1ded28f",
+      "url": "https://www.worldskate.org/rink-hockey/about/regulations.html",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-taxonomy-rules-review-02.json",
+          "pointer": "/reviews/0/sources/0",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-3cb737b0c7329524ba78",
+      "url": "https://www.worldskate.org/rink-hockey/about/regulations.html?download=8268:clarifications-rink-hockey-rulebook",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-taxonomy-rules-review-02.json",
+          "pointer": "/reviews/0/sources/2",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-2cb52040ed9f462e1616",
+      "url": "https://www.youtube.com/ikfchannel",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-viewing-research-01.json",
+          "pointer": "/rows/0/platforms/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-21ea981ca66c9237465a",
       "url": "https://www.zimbabwehandballfederation.org/competitions.html",
       "originalSourceIds": [
@@ -6437,6 +10609,20 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-241c59d51642b1f37733",
+      "url": "https://www3.nhk.or.jp/nhkworld/en/shows/sumo/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-viewing-research-01.json",
+          "pointer": "/failedChecks/0/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -6545,12 +10731,35 @@
     "docs/atlas-image-research-01.json",
     "docs/atlas-image-research-02.json",
     "docs/atlas-event-research-01.json",
+    "docs/atlas-event-research-02.json",
+    "docs/atlas-source-currentness-03.json",
     "docs/atlas-audience-identity-join.json",
     "docs/data/atlas-popularity.json",
     "docs/data/atlas-audience-review.json",
     "docs/data/atlas-audience-review-02.json",
     "docs/data/atlas-source-permissions-01.json",
     "docs/data/atlas-directory-yield-01.json",
-    "docs/data/atlas-venue-coordinates-01.json"
+    "docs/data/atlas-venue-coordinates-01.json",
+    "docs/data/atlas-venue-validation-01.json",
+    "docs/data/atlas-venue-footprint-01.json",
+    "docs/atlas-open-calendar-sources-01.json",
+    "docs/atlas-open-calendar-sources-02.json",
+    "docs/data/atlas-openfootball-fixture-01.json",
+    "docs/atlas-taxonomy-rules-review-02.json",
+    "docs/atlas-guide-research-02.json",
+    "docs/atlas-viewing-research-01.json",
+    "docs/atlas-source-currentness-04.json",
+    "docs/atlas-global-expansion-04a.json",
+    "docs/atlas-global-expansion-04b.json",
+    "docs/atlas-global-expansion-04c.json",
+    "docs/atlas-global-expansion-05a.json",
+    "docs/atlas-global-expansion-05b.json",
+    "docs/atlas-global-expansion-05c.json",
+    "docs/atlas-global-validation-04.json",
+    "docs/atlas-korea-directory-permission-01.json",
+    "docs/data/atlas-noc-html-fixture-01.json",
+    "docs/atlas-global-expansion-06a.json",
+    "docs/atlas-global-expansion-06b.json",
+    "docs/atlas-global-expansion-06c.json"
   ]
 }

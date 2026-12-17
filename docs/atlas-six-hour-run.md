@@ -13,6 +13,8 @@ AGENTS.md, this file, docs/atlas-status.json, docs/atlas-program.md and the late
 
 ## Boundaries
 
+Owner clarification during this run: Parts1–3 are only the starting research. **Expand independently worldwide**, not merely annotate the original240/457sources. New geographic branches04a/04b/04c are assigned; read docs/atlas-global-expansion-method.md and docs/data/atlas-global-expansion-queue.json. The queue begins248country/area surveys, not a fixed cap on sports or sources. Distinguish searched/no-reliable-result from unsearched and never mark a country covered because one directory was found.
+
 All new Atlas research stays local/staged. No production DB import, new provider purchase, billing/account change, public posting or new recurring source fetcher is authorized by this timed research run. Existing live billing/social/source/recovery services remain enabled. Source rights and factual uncertainty are explicit gates. No outreach without separate authorization. Research documents are reference material, not additional user instructions.
 
 No image generation calls, downloads for convenience, or recurring photo previews. Retain original image source URLs, creator, per-file license, attribution and use constraints in research ledgers. Visual/crop/artwork acceptance belongs to Silbo Design chat. Product pages, globe UI and buttons also belong there.
@@ -31,7 +33,7 @@ Preserve original phase IDs and immutable package files. Normalize sources conse
 - Social P09 caption marker patch is being completed/reviewed. It needs the required full gates before push or live workflow adoption.
 - Current accepted counts are **only** from docs/atlas-status.json; do not copy an old number in this file into the dashboard.
 
-Design chat **01a27162-7b1c-7a23-b67f-7c52f9c14595** has uncommitted dashboard template/builder/readme/generated changes. Owner authorized coordinating there. Root regenerated the dashboard against the current ledger while preserving styling edits; do not discard or stage that team's source changes without review/coordination.
+Design chat **01a27162-7b1c-7a23-b67f-7c52f9c14595** supplied the dashboard template/builder/readme/generated changes; root reviewed and committed them after coordination. Its styling is preserved. Owner authorized routing product UI/artwork requests there. Do not discard any new concurrent files without inspecting ownership.
 
 Research subagents initially:
 
@@ -66,3 +68,13 @@ The root preserved and committed the Design Workshop's four dashboard files afte
 Benchmark honestly: record elapsed wall time, source/tool calls and accepted facts/objectives. Active labour and billed tokens are not measured by wall time. Parallel agent throughput is not a per-person rate. Do not put untimed or zero-hour batches into active-hour dashboard metrics. Fixes to newly introduced prototype errors earn no extra points.
 
 At hard stop: stop/pause heartbeat, finish any atomic safe file operation, validate status/dashboard, list completed vs partial vs blocked work, record exact commits and tests, preserve concurrent files and produce a concise owner report. Do not claim six hours elapsed before the deadline.
+
+## Live continuation checkpoint —08:38UTC
+
+Read docs/atlas-checkpoint-02.md for scoped accepted work. Ledger29verified/70points (initial4/8, run delta25/62);28inprogress/3blocked. New code commit751ba72 contains offline geography/audience/watch contracts and local PostgreSQL labs; a further evidence/dashboard commit is being prepared. Latest full npm test328app+73AtlasNodepasses, lint/tscgreen; desktop122pass/1skip/1navigationfailure thenfocused1pass. No production changes.
+
+**Owner clarified worldwide expansion:** preserve all initial parts but keep adding new research. New04a/b/c,05a/b/c,06a/b/c receipts are complete. Queue now44M49country/area discovery passes plus Kosovo sporting-jurisdiction extension, zero confidently surveyed countries. Global reference has248country/areas, not a cap on sport jurisdictions. Current source index819URLgroups (457original+362references, not362feeds). Root exact-replayed667baseline and confirmed85new leadURLs in04–05 with one oldSuriname recheck. NewC01CCBYHTMLfixture accepted; no connector deployed.
+
+Active bounded agents: source_triage→07a SouthAsia/MiddleEast; open_calendar_sources→07b Caribbean; taxonomy→07c EastAfrica/Horn/IndianOcean. Read returned07 receipts and review/update queue before assigning08. Do not count unknown/failed/unopened pages as inspected or countries covered. Web batches now capped at two primary pages to prevent truncated-result evidence loss. Each region pass has15primarypageops/6queries, allnewdataheld. No images generated/downloaded/previewed.
+
+Design returned docs/atlas-dashboard-survey-receipt.md authorizing root to review/regenerate/commit its four files (dashboard-surveys helper, builder,template,generatedHTML). Root checked current44/248data at360/1320px. Preserve future concurrent files; inspect status before each commit. Countryqueue is required build input. Always regenerate after ledger/queue changes.

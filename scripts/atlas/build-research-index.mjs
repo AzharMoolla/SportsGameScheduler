@@ -24,7 +24,42 @@ export function researchIndex(core,documents){
 }
 if(process.argv[1]&&resolve(process.argv[1])===import.meta.filename){
   const root=resolve(import.meta.dirname,'../..')
-  const files=['docs/atlas-korfball-research.json','docs/atlas-image-research-01.json','docs/atlas-image-research-02.json','docs/atlas-event-research-01.json','docs/atlas-audience-identity-join.json','docs/data/atlas-popularity.json','docs/data/atlas-audience-review.json','docs/data/atlas-audience-review-02.json','docs/data/atlas-source-permissions-01.json','docs/data/atlas-directory-yield-01.json','docs/data/atlas-venue-coordinates-01.json']
+  const files=[
+      "docs/atlas-korfball-research.json",
+      "docs/atlas-image-research-01.json",
+      "docs/atlas-image-research-02.json",
+      "docs/atlas-event-research-01.json",
+      "docs/atlas-event-research-02.json",
+      "docs/atlas-source-currentness-03.json",
+      "docs/atlas-audience-identity-join.json",
+      "docs/data/atlas-popularity.json",
+      "docs/data/atlas-audience-review.json",
+      "docs/data/atlas-audience-review-02.json",
+      "docs/data/atlas-source-permissions-01.json",
+      "docs/data/atlas-directory-yield-01.json",
+      "docs/data/atlas-venue-coordinates-01.json",
+      "docs/data/atlas-venue-validation-01.json",
+      "docs/data/atlas-venue-footprint-01.json",
+      "docs/atlas-open-calendar-sources-01.json",
+      "docs/atlas-open-calendar-sources-02.json",
+      "docs/data/atlas-openfootball-fixture-01.json",
+      "docs/atlas-taxonomy-rules-review-02.json",
+      "docs/atlas-guide-research-02.json",
+      "docs/atlas-viewing-research-01.json",
+      "docs/atlas-source-currentness-04.json",
+      "docs/atlas-global-expansion-04a.json",
+      "docs/atlas-global-expansion-04b.json",
+      "docs/atlas-global-expansion-04c.json",
+      "docs/atlas-global-expansion-05a.json",
+      "docs/atlas-global-expansion-05b.json",
+      "docs/atlas-global-expansion-05c.json",
+      "docs/atlas-global-validation-04.json",
+      "docs/atlas-korea-directory-permission-01.json",
+      "docs/data/atlas-noc-html-fixture-01.json",
+      "docs/atlas-global-expansion-06a.json",
+      "docs/atlas-global-expansion-06b.json",
+      "docs/atlas-global-expansion-06c.json"
+  ]
   const docs=files.filter(file=>existsSync(resolve(root,file))).map(file=>({file,data:JSON.parse(readFileSync(resolve(root,file),'utf8'))}))
   const report=researchIndex(JSON.parse(readFileSync(resolve(root,'docs/data/atlas-sources-reconciled.json'),'utf8')),docs)
   report.indexedFiles=docs.map(doc=>doc.file)

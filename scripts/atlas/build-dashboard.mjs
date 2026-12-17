@@ -1,10 +1,12 @@
+import { withSurveys } from './dashboard-surveys.mjs'
 import { readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 
 const root = resolve(import.meta.dirname, '../..')
 const roadmap = readFileSync(resolve(root, 'docs/atlas-program.md'), 'utf8')
 const ledger = JSON.parse(readFileSync(resolve(root, 'docs/atlas-status.json'), 'utf8'))
-const template = readFileSync(resolve(root, 'scripts/atlas/dashboard.template.html'), 'utf8')
+const queue = JSON.parse(readFileSync(resolve(root, 'docs/data/atlas-global-expansion-queue.json'), 'utf8'))
+const template = withSurveys(readFileSync(resolve(root, 'scripts/atlas/dashboard.template.html'), 'utf8'), queue)
 // Keep the local dashboard portable, including type licenses.
 const asset = file => readFileSync(resolve(root, 'public/assets/brand', file))
 const faces = [['Display','ArchivoBlack-Regular','archivoblack'],['Body','SpaceGrotesk-Bold','spacegrotesk'],['Mono','IBMPlexMono-Bold','ibmplexmono']]
