@@ -1,0 +1,9 @@
+# Cook Islands bowls depth127 independent validation
+
+Bounded integrity PASS; fresh source-truth HOLD. Accept partial staged research only, zero earned credit. [QA receipt](atlas-cook-bowls-depth-validation-127.json) records exact producer hashes, ten matching input hashes plus one concurrent run-log drift, seven resolving lineage pointers and five correct URL/staging IDs. One existing index URL is reused; four URLs are absent, without new entity credit. All 28 canonical fields are null and 35 activation flags false.
+
+Three independent official text opens—[overview](https://www.kindredbowls.com/event-overview), [organizer host-club branch](https://www.kindredbowls.com/rarotonga-bowling-club), [packages](https://www.kindredbowls.com/event-packages)—all failed Internal Error. No retries or programme/media/download requests. Producer-only page facts and locators remain unverified by fresh QA; failure does not disprove them.
+
+Prior58 and producer127 agree on the same past advertised 13–20 September 2026 Kindred week at Rarotonga Bowling Club, Avarua. New domain/host welcome does not prove new entity, canonical redirect, independent club publication or national endorsement. Aitutaki remains optional tourism; other-island competition, current calendar, rules version and format remain unknown. No completed status, annual recurrence or 2027 rollforward.
+
+All 19 policy markets match exactly: 57 live/replay/highlights cells unknown, with service, provider, package and entitlement unresolved. Producer records internally reconcile to two queries, five opens, four readable and one failed; historical tool counters were not independently replayed. Narrow facts/URLs only; no restricted corpus, contacts, prices, source bodies or media retained. Mutable run-log drift is recorded without treating it as a source-fact defect. No producer/index/code/git/UI/database/jobs/spend changes. Lead must run the actual staged export guard before push.

@@ -1,0 +1,761 @@
+{
+  "schemaVersion": 1,
+  "batch": 136,
+  "asOf": "2026-12-20T11:42:50.989Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "status": "staged_historical_announcement_leads_consumer_rights_unresolved_independent_qa_required",
+  "plannedSizePoints": 3,
+  "earnedPoints": 0,
+  "newCanonicalIdentities": 0,
+  "canonicalIds": null,
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1"
+    },
+    {
+      "path": "AGENT_PROJECT_PLAYBOOK.md",
+      "sha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae"
+    },
+    {
+      "path": "docs/BENCHMARKS.md",
+      "sha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4"
+    },
+    {
+      "path": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "aa2682a9ab63b86daede791c5b7f93ffb598c523e4f87226aac6b5828bb9583e"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "sha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07"
+    },
+    {
+      "path": "docs/data/schedule-sources.json",
+      "sha256": "cca934a386dea3739dd63adbc9f03ebbfd701d49cbf804f0036a7e91b9c076ed"
+    },
+    {
+      "path": "docs/data/atlas-taxonomy-review.json",
+      "sha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b"
+    },
+    {
+      "path": "docs/other-sports-source-map.md",
+      "sha256": "b9ca6017cad5669b401b4dccd6165f0a5a4757f8b383feb3ec6b5eab604539c9"
+    }
+  ],
+  "lineage": {
+    "existingParentOnly": true,
+    "archiveCandidateSportId": "SP-0069",
+    "archiveCandidateIsCanonical": false,
+    "taxonomyLocator": "docs/data/atlas-taxonomy-review.json#/communityLabels/0",
+    "seedReferences": [
+      {
+        "file": "docs/data/schedule-sources.json",
+        "pointer": "/sources/32",
+        "id": "src_7aece2b2a7e3",
+        "url": "https://bwfworldtour.bwfbadminton.com/calendar/"
+      },
+      {
+        "file": "docs/data/schedule-sources.json",
+        "pointer": "/sources/33",
+        "id": "src_c1918601552a",
+        "url": "https://corporate.bwfbadminton.com/events/calendar/"
+      }
+    ],
+    "noNewSportProviderEventOrEditionCredit": true
+  },
+  "subject": {
+    "sport": "Badminton",
+    "name": "HSBC BWF World Tour Finals 2026",
+    "edition": 2026,
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-13",
+    "datePrecision": "parent_date_only",
+    "proof": "BWF136-S2 lines21,27,30",
+    "temporalStatus": "historical_live_window_elapsed",
+    "eventDatesNotViewerRights": true
+  },
+  "sources": [
+    {
+      "id": "BWF136-S1",
+      "url": "https://bwfworldtourfinals.bwfbadminton.com/",
+      "status": "inaccessible_no_retry",
+      "observedAt": "2026-12-20T11:42:50.989Z",
+      "urlSha256": "85f38ed048605c9e3ead5c7000daad2b665a1471f47f5ca110d71877234bc656",
+      "stagingSourceId": "atlas-url-85f38ed048605c9e3ead",
+      "canonicalSourceId": null,
+      "exactSourceIndexMatches": [],
+      "locator": null,
+      "rawBodySha256": null
+    },
+    {
+      "id": "BWF136-S2",
+      "url": "https://www.ffbad.org/en/actualites/actualites/2026/comment-suivre-les-hsbc-bwf-world-tour-finals",
+      "status": "readable_official_text",
+      "observedAt": "2026-12-20T11:42:50.989Z",
+      "urlSha256": "127fedf8115e28fe98322463423cdddd05d10c719c07bbf5955f8901e300f6c8",
+      "stagingSourceId": "atlas-url-127fedf8115e28fe9832",
+      "canonicalSourceId": null,
+      "exactSourceIndexMatches": [],
+      "locator": "lines21,27,30,33-38,42",
+      "rawBodySha256": null
+    },
+    {
+      "id": "BWF136-S3",
+      "url": "https://corporate.bwfbadminton.com/events/bwf-tv/",
+      "status": "inaccessible_no_retry",
+      "observedAt": "2026-12-20T11:42:50.989Z",
+      "urlSha256": "595e6662932b0db6d3513f3d6b6055e7ab2a0d4e40f21f121c0d065cb4feda94",
+      "stagingSourceId": "atlas-url-595e6662932b0db6d351",
+      "canonicalSourceId": null,
+      "exactSourceIndexMatches": [],
+      "locator": null,
+      "rawBodySha256": null
+    },
+    {
+      "id": "BWF136-S4",
+      "url": "https://www.lequipe.fr/tv/",
+      "status": "inaccessible_no_retry",
+      "observedAt": "2026-12-20T11:42:50.989Z",
+      "urlSha256": "55e4742b1c7a1f6a8cbb807d9050af8c05de98e595f03f9a0899684555965f9f",
+      "stagingSourceId": "atlas-url-55e4742b1c7a1f6a8cbb",
+      "canonicalSourceId": null,
+      "exactSourceIndexMatches": [],
+      "locator": null,
+      "rawBodySha256": null
+    },
+    {
+      "id": "BWF136-S5",
+      "url": "https://bwfworldtourfinals.bwfbadminton.com/results/5602/hsbc-bwf-world-tour-finals-2026/draw/",
+      "status": "inaccessible_no_retry",
+      "observedAt": "2026-12-20T11:42:50.989Z",
+      "urlSha256": "196624cf19b42c7fc0a7464e42eaf39e6b137d86c0d09d68e2d55717b614b611",
+      "stagingSourceId": "atlas-url-196624cf19b42c7fc0a7",
+      "canonicalSourceId": null,
+      "exactSourceIndexMatches": [],
+      "locator": null,
+      "rawBodySha256": null
+    },
+    {
+      "id": "BWF136-S6",
+      "url": "https://www.youtube.com/watch?v=ugCJYEHd4JQ",
+      "status": "official_channel_search_metadata_only",
+      "observedAt": "2026-12-20T11:42:50.989Z",
+      "urlSha256": "65ac8702462bf49d2a39a1a3d9e26a9e6c539ed991812eb2a1173c0f52754f58",
+      "stagingSourceId": "atlas-url-65ac8702462bf49d2a39",
+      "canonicalSourceId": null,
+      "exactSourceIndexMatches": [],
+      "locator": "search title/byline/publication/Description only",
+      "rawBodySha256": null
+    }
+  ],
+  "budget": {
+    "maxSearchQueries": 2,
+    "usedSearchQueries": 2,
+    "maxOfficialPublicTextOpens": 5,
+    "usedOfficialPublicTextOpens": 5,
+    "readableOfficialOpens": 1,
+    "inaccessibleOfficialOpens": 4,
+    "failedRetries": 0,
+    "searchOnlyOfficialMetadata": 1,
+    "mediaRequests": 0,
+    "playerRequests": 0,
+    "downloads": 0,
+    "logins": 0,
+    "contacts": 0,
+    "nativeRequests": 0
+  },
+  "observations": [
+    {
+      "id": "BWF136-O1",
+      "sourceId": "BWF136-S2",
+      "locator": "lines33-35",
+      "kind": "historical_live_announcement",
+      "provider": "L’Équipe Live",
+      "announcedDestinationUrl": "https://www.lequipe.fr/tv/",
+      "matchScope": "All French participants’ matches; no all-tournament inference.",
+      "explicitCountrySet": null,
+      "countryContext": "FR national federation editorial context; not an explicit territorial entitlement.",
+      "validity": {
+        "from": "2026-12-09",
+        "through": "2026-12-13"
+      },
+      "currentPlaybackVerified": false,
+      "serviceAvailability": null,
+      "package": null,
+      "account": null,
+      "blackouts": null,
+      "replay": null,
+      "highlights": null
+    },
+    {
+      "id": "BWF136-O2",
+      "sourceId": "BWF136-S6",
+      "locator": "search title/byline/publication/Description only",
+      "kind": "official_channel_announced_lead_not_playback",
+      "provider": "BWF TV",
+      "announcedDestinationUrl": "https://www.youtube.com/watch?v=ugCJYEHd4JQ",
+      "publicationDate": "2026-12-13",
+      "exactMatchLead": "Men’s singles final: Alwi Farhan versus Anders Antonsen",
+      "explicitCountrySet": null,
+      "territorialCaveat": "Search metadata says live streams can be geoblocked where tournament rights sold locally.",
+      "currentPlaybackVerified": false,
+      "completeMatchInventory": null,
+      "replayAvailability": null,
+      "highlightsAvailability": null
+    }
+  ],
+  "countryCoverage": [
+    {
+      "country": "AR",
+      "allocationStatus": "unknown",
+      "explicitCountryAllocation": null,
+      "live": {
+        "historicalAnnouncement": null,
+        "verifiedEntitlement": false,
+        "currentAvailability": null
+      },
+      "replay": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "highlights": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "sharedGlobalChannelLead": "BWF136-O2",
+      "providerDestination": null,
+      "serviceAvailability": null,
+      "account": null,
+      "package": null,
+      "blackouts": null,
+      "exactMatchInventory": null,
+      "consumerRightsConclusion": "held_unknown_does_not_mean_unavailable",
+      "publicationEligible": false
+    },
+    {
+      "country": "AU",
+      "allocationStatus": "unknown",
+      "explicitCountryAllocation": null,
+      "live": {
+        "historicalAnnouncement": null,
+        "verifiedEntitlement": false,
+        "currentAvailability": null
+      },
+      "replay": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "highlights": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "sharedGlobalChannelLead": "BWF136-O2",
+      "providerDestination": null,
+      "serviceAvailability": null,
+      "account": null,
+      "package": null,
+      "blackouts": null,
+      "exactMatchInventory": null,
+      "consumerRightsConclusion": "held_unknown_does_not_mean_unavailable",
+      "publicationEligible": false
+    },
+    {
+      "country": "BR",
+      "allocationStatus": "unknown",
+      "explicitCountryAllocation": null,
+      "live": {
+        "historicalAnnouncement": null,
+        "verifiedEntitlement": false,
+        "currentAvailability": null
+      },
+      "replay": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "highlights": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "sharedGlobalChannelLead": "BWF136-O2",
+      "providerDestination": null,
+      "serviceAvailability": null,
+      "account": null,
+      "package": null,
+      "blackouts": null,
+      "exactMatchInventory": null,
+      "consumerRightsConclusion": "held_unknown_does_not_mean_unavailable",
+      "publicationEligible": false
+    },
+    {
+      "country": "CA",
+      "allocationStatus": "unknown",
+      "explicitCountryAllocation": null,
+      "live": {
+        "historicalAnnouncement": null,
+        "verifiedEntitlement": false,
+        "currentAvailability": null
+      },
+      "replay": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "highlights": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "sharedGlobalChannelLead": "BWF136-O2",
+      "providerDestination": null,
+      "serviceAvailability": null,
+      "account": null,
+      "package": null,
+      "blackouts": null,
+      "exactMatchInventory": null,
+      "consumerRightsConclusion": "held_unknown_does_not_mean_unavailable",
+      "publicationEligible": false
+    },
+    {
+      "country": "CN",
+      "allocationStatus": "unknown",
+      "explicitCountryAllocation": null,
+      "live": {
+        "historicalAnnouncement": null,
+        "verifiedEntitlement": false,
+        "currentAvailability": null
+      },
+      "replay": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "highlights": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "sharedGlobalChannelLead": "BWF136-O2",
+      "providerDestination": null,
+      "serviceAvailability": null,
+      "account": null,
+      "package": null,
+      "blackouts": null,
+      "exactMatchInventory": null,
+      "consumerRightsConclusion": "held_unknown_does_not_mean_unavailable",
+      "publicationEligible": false
+    },
+    {
+      "country": "FR",
+      "allocationStatus": "unknown",
+      "explicitCountryAllocation": null,
+      "live": {
+        "historicalAnnouncement": "BWF136-O1 editorial-context lead only",
+        "verifiedEntitlement": false,
+        "currentAvailability": null
+      },
+      "replay": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "highlights": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "sharedGlobalChannelLead": "BWF136-O2",
+      "providerDestination": "https://www.lequipe.fr/tv/",
+      "serviceAvailability": null,
+      "account": null,
+      "package": null,
+      "blackouts": null,
+      "exactMatchInventory": null,
+      "consumerRightsConclusion": "held_unknown_does_not_mean_unavailable",
+      "publicationEligible": false
+    },
+    {
+      "country": "DE",
+      "allocationStatus": "unknown",
+      "explicitCountryAllocation": null,
+      "live": {
+        "historicalAnnouncement": null,
+        "verifiedEntitlement": false,
+        "currentAvailability": null
+      },
+      "replay": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "highlights": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "sharedGlobalChannelLead": "BWF136-O2",
+      "providerDestination": null,
+      "serviceAvailability": null,
+      "account": null,
+      "package": null,
+      "blackouts": null,
+      "exactMatchInventory": null,
+      "consumerRightsConclusion": "held_unknown_does_not_mean_unavailable",
+      "publicationEligible": false
+    },
+    {
+      "country": "IN",
+      "allocationStatus": "unknown",
+      "explicitCountryAllocation": null,
+      "live": {
+        "historicalAnnouncement": null,
+        "verifiedEntitlement": false,
+        "currentAvailability": null
+      },
+      "replay": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "highlights": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "sharedGlobalChannelLead": "BWF136-O2",
+      "providerDestination": null,
+      "serviceAvailability": null,
+      "account": null,
+      "package": null,
+      "blackouts": null,
+      "exactMatchInventory": null,
+      "consumerRightsConclusion": "held_unknown_does_not_mean_unavailable",
+      "publicationEligible": false
+    },
+    {
+      "country": "ID",
+      "allocationStatus": "unknown",
+      "explicitCountryAllocation": null,
+      "live": {
+        "historicalAnnouncement": null,
+        "verifiedEntitlement": false,
+        "currentAvailability": null
+      },
+      "replay": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "highlights": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "sharedGlobalChannelLead": "BWF136-O2",
+      "providerDestination": null,
+      "serviceAvailability": null,
+      "account": null,
+      "package": null,
+      "blackouts": null,
+      "exactMatchInventory": null,
+      "consumerRightsConclusion": "held_unknown_does_not_mean_unavailable",
+      "publicationEligible": false
+    },
+    {
+      "country": "IT",
+      "allocationStatus": "unknown",
+      "explicitCountryAllocation": null,
+      "live": {
+        "historicalAnnouncement": null,
+        "verifiedEntitlement": false,
+        "currentAvailability": null
+      },
+      "replay": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "highlights": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "sharedGlobalChannelLead": "BWF136-O2",
+      "providerDestination": null,
+      "serviceAvailability": null,
+      "account": null,
+      "package": null,
+      "blackouts": null,
+      "exactMatchInventory": null,
+      "consumerRightsConclusion": "held_unknown_does_not_mean_unavailable",
+      "publicationEligible": false
+    },
+    {
+      "country": "JP",
+      "allocationStatus": "unknown",
+      "explicitCountryAllocation": null,
+      "live": {
+        "historicalAnnouncement": null,
+        "verifiedEntitlement": false,
+        "currentAvailability": null
+      },
+      "replay": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "highlights": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "sharedGlobalChannelLead": "BWF136-O2",
+      "providerDestination": null,
+      "serviceAvailability": null,
+      "account": null,
+      "package": null,
+      "blackouts": null,
+      "exactMatchInventory": null,
+      "consumerRightsConclusion": "held_unknown_does_not_mean_unavailable",
+      "publicationEligible": false
+    },
+    {
+      "country": "MX",
+      "allocationStatus": "unknown",
+      "explicitCountryAllocation": null,
+      "live": {
+        "historicalAnnouncement": null,
+        "verifiedEntitlement": false,
+        "currentAvailability": null
+      },
+      "replay": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "highlights": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "sharedGlobalChannelLead": "BWF136-O2",
+      "providerDestination": null,
+      "serviceAvailability": null,
+      "account": null,
+      "package": null,
+      "blackouts": null,
+      "exactMatchInventory": null,
+      "consumerRightsConclusion": "held_unknown_does_not_mean_unavailable",
+      "publicationEligible": false
+    },
+    {
+      "country": "KR",
+      "allocationStatus": "unknown",
+      "explicitCountryAllocation": null,
+      "live": {
+        "historicalAnnouncement": null,
+        "verifiedEntitlement": false,
+        "currentAvailability": null
+      },
+      "replay": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "highlights": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "sharedGlobalChannelLead": "BWF136-O2",
+      "providerDestination": null,
+      "serviceAvailability": null,
+      "account": null,
+      "package": null,
+      "blackouts": null,
+      "exactMatchInventory": null,
+      "consumerRightsConclusion": "held_unknown_does_not_mean_unavailable",
+      "publicationEligible": false
+    },
+    {
+      "country": "RU",
+      "allocationStatus": "unknown",
+      "explicitCountryAllocation": null,
+      "live": {
+        "historicalAnnouncement": null,
+        "verifiedEntitlement": false,
+        "currentAvailability": null
+      },
+      "replay": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "highlights": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "sharedGlobalChannelLead": "BWF136-O2",
+      "providerDestination": null,
+      "serviceAvailability": null,
+      "account": null,
+      "package": null,
+      "blackouts": null,
+      "exactMatchInventory": null,
+      "consumerRightsConclusion": "held_unknown_does_not_mean_unavailable",
+      "publicationEligible": false
+    },
+    {
+      "country": "SA",
+      "allocationStatus": "unknown",
+      "explicitCountryAllocation": null,
+      "live": {
+        "historicalAnnouncement": null,
+        "verifiedEntitlement": false,
+        "currentAvailability": null
+      },
+      "replay": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "highlights": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "sharedGlobalChannelLead": "BWF136-O2",
+      "providerDestination": null,
+      "serviceAvailability": null,
+      "account": null,
+      "package": null,
+      "blackouts": null,
+      "exactMatchInventory": null,
+      "consumerRightsConclusion": "held_unknown_does_not_mean_unavailable",
+      "publicationEligible": false
+    },
+    {
+      "country": "ZA",
+      "allocationStatus": "unknown",
+      "explicitCountryAllocation": null,
+      "live": {
+        "historicalAnnouncement": null,
+        "verifiedEntitlement": false,
+        "currentAvailability": null
+      },
+      "replay": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "highlights": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "sharedGlobalChannelLead": "BWF136-O2",
+      "providerDestination": null,
+      "serviceAvailability": null,
+      "account": null,
+      "package": null,
+      "blackouts": null,
+      "exactMatchInventory": null,
+      "consumerRightsConclusion": "held_unknown_does_not_mean_unavailable",
+      "publicationEligible": false
+    },
+    {
+      "country": "TR",
+      "allocationStatus": "unknown",
+      "explicitCountryAllocation": null,
+      "live": {
+        "historicalAnnouncement": null,
+        "verifiedEntitlement": false,
+        "currentAvailability": null
+      },
+      "replay": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "highlights": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "sharedGlobalChannelLead": "BWF136-O2",
+      "providerDestination": null,
+      "serviceAvailability": null,
+      "account": null,
+      "package": null,
+      "blackouts": null,
+      "exactMatchInventory": null,
+      "consumerRightsConclusion": "held_unknown_does_not_mean_unavailable",
+      "publicationEligible": false
+    },
+    {
+      "country": "GB",
+      "allocationStatus": "unknown",
+      "explicitCountryAllocation": null,
+      "live": {
+        "historicalAnnouncement": null,
+        "verifiedEntitlement": false,
+        "currentAvailability": null
+      },
+      "replay": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "highlights": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "sharedGlobalChannelLead": "BWF136-O2",
+      "providerDestination": null,
+      "serviceAvailability": null,
+      "account": null,
+      "package": null,
+      "blackouts": null,
+      "exactMatchInventory": null,
+      "consumerRightsConclusion": "held_unknown_does_not_mean_unavailable",
+      "publicationEligible": false
+    },
+    {
+      "country": "US",
+      "allocationStatus": "unknown",
+      "explicitCountryAllocation": null,
+      "live": {
+        "historicalAnnouncement": null,
+        "verifiedEntitlement": false,
+        "currentAvailability": null
+      },
+      "replay": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "highlights": {
+        "allocation": null,
+        "currentAvailability": null
+      },
+      "sharedGlobalChannelLead": "BWF136-O2",
+      "providerDestination": null,
+      "serviceAvailability": null,
+      "account": null,
+      "package": null,
+      "blackouts": null,
+      "exactMatchInventory": null,
+      "consumerRightsConclusion": "held_unknown_does_not_mean_unavailable",
+      "publicationEligible": false
+    }
+  ],
+  "conclusions": {
+    "officialBulkCountryAllocationsEstablished": 0,
+    "completedConsumerCountryConclusions": 0,
+    "registeredCountries": 19,
+    "globalChannelIsNotGlobalEntitlement": true,
+    "regionalOrUnionInferencesMade": false,
+    "officialGuideFailureNotAbsenceProof": true,
+    "no2025Or2027Rollforward": true
+  },
+  "privateEvidenceReceipt": {
+    "path": "C:/Users/azhar/.codex/private-research/silbo-20261220/badminton136/bounded-evidence-notes.json",
+    "sha256": "12617000a06265735ad34e38585feccf13eea08896aacbbd1e90fdab708141b6",
+    "rawBodiesArchived": false,
+    "publicExport": "narrow_paraphrases_urls_and_proof_locators_only"
+  },
+  "refreshTriggers": [
+    "A readable exact-2026 BWF official broadcaster matrix enumerating country allocations and exceptions becomes available.",
+    "An official provider supplies exact event/match inventory plus country, package, account and blackout terms.",
+    "A current official replay/highlights catalogue and territorial terms are available; do not carry elapsed live rights forward.",
+    "Each later edition requires separate evidence; never roll 2025 or 2027 allocations into 2026."
+  ],
+  "activation": {
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "promotionEligible": false,
+    "automatedFetchApproved": false,
+    "newPollingJobsApproved": false,
+    "mediaReuseApproved": false,
+    "canonicalActivationApproved": false
+  },
+  "nonActions": [
+    "No code, index, Git operations, UI, database, jobs, spending or canonical identity changes.",
+    "No media or player opened. No failed retry."
+  ]
+}

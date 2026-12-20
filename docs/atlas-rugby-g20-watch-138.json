@@ -1,0 +1,744 @@
+{
+  "schemaVersion": 1,
+  "batch": 138,
+  "sizeEstimate": 3,
+  "status": "bounded_partial_pending_independent_qa",
+  "checkedAt": "2026-12-20T11:42:56.471Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "scope": {
+    "sport": "rugby_union",
+    "competition": "Gallagher PREM Rugby / English Premiership",
+    "season": "2026/27",
+    "internationalCompetitionFallbackUsed": false,
+    "otherRugbyFormsIncluded": false,
+    "consumerCountryNotTeamCountry": true
+  },
+  "questionClosed": false,
+  "canonicalIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "newPollingJobsApproved": false,
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "newCanonicalEntities": 0,
+  "newEventCredit": 0,
+  "newSourceCredit": 0,
+  "inputs": [
+    {
+      "file": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1"
+    },
+    {
+      "file": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "aa2682a9ab63b86daede791c5b7f93ffb598c523e4f87226aac6b5828bb9583e"
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07"
+    },
+    {
+      "file": "docs/atlas-research-source-index.md",
+      "sha256": "e8d23d34348876ae287396edab96da493660523e32dc91528c743ce618c8d3e3"
+    },
+    {
+      "file": "docs/where-to-watch-rights-truth.md",
+      "sha256": "9daa20362c3e288e48cea6437a999cf456e20286ca4854c7f2c22d0afe6cbb31"
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e"
+    }
+  ],
+  "sourceIndexObservedCounts": {
+    "originalUrlGroups": 457,
+    "totalUrlGroups": 1913,
+    "newResearchUrls": 1456,
+    "referencedExistingUrls": 72
+  },
+  "sources": [
+    {
+      "receipt": "prem-watch",
+      "url": "https://www.premiershiprugby.com/watch",
+      "normalizedUrl": "https://www.premiershiprugby.com/watch",
+      "redirectObserved": "https://www.premrugby.com/watch",
+      "sourceId": "atlas-url-f94dfd821206d2c140ae",
+      "indexPointer": null,
+      "indexReuse": "not_in_observed_index_candidate_only",
+      "evidenceRef": "turn987view0",
+      "locator": "L0–58",
+      "status": "navigation_only",
+      "finding": "Official watch route redirected; readable response contains navigation rather than a season international rights guide.",
+      "officialPublisherOrProvider": true,
+      "canonicalId": null,
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    },
+    {
+      "receipt": "prem-international-attempt",
+      "url": "https://www.premiershiprugby.com/international",
+      "normalizedUrl": "https://www.premiershiprugby.com/international",
+      "redirectObserved": null,
+      "sourceId": "atlas-url-0559f9b2c3a962dc457d",
+      "indexPointer": null,
+      "indexReuse": "not_in_observed_index_candidate_only",
+      "evidenceRef": "turn987view1",
+      "locator": "tool internal-error response",
+      "status": "inaccessible_no_retry",
+      "finding": "No readable evidence; no absence conclusion.",
+      "officialPublisherOrProvider": true,
+      "canonicalId": null,
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    },
+    {
+      "receipt": "flo-season-us",
+      "url": "https://www.florugby.com/articles/16184402-when-does-the-gallagher-prem-rugby-2026-27-season-start",
+      "normalizedUrl": "https://www.florugby.com/articles/16184402-when-does-the-gallagher-prem-rugby-2026-27-season-start",
+      "redirectObserved": null,
+      "sourceId": "atlas-url-162a14cb9c57cb217362",
+      "indexPointer": null,
+      "indexReuse": "not_in_observed_index_candidate_only",
+      "evidenceRef": "turn987view2",
+      "locator": "L30–34,80–105",
+      "status": "readable",
+      "finding": "Provider announces all 2026/27 PREM regular-season/playoff/final matches live for US subscribers. General replay and highlights descriptions do not specify exact inventory or retention.",
+      "officialPublisherOrProvider": true,
+      "canonicalId": null,
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    },
+    {
+      "receipt": "stan-prem",
+      "url": "https://www.stan.com.au/watch/sport/rugby/prem-rugby",
+      "normalizedUrl": "https://www.stan.com.au/watch/sport/rugby/prem-rugby",
+      "redirectObserved": null,
+      "sourceId": "atlas-url-5495d763909155c886bc",
+      "indexPointer": null,
+      "indexReuse": "not_in_observed_index_candidate_only",
+      "evidenceRef": "turn987view3",
+      "locator": "L9–26,147–151",
+      "status": "readable_service_lead",
+      "finding": "PREM page promotes live/on-demand with Stan Sport package and replay/highlights sections; opened body has no exact-season country allocation.",
+      "officialPublisherOrProvider": true,
+      "canonicalId": null,
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    },
+    {
+      "receipt": "prem-international-broadcasters",
+      "url": "https://www.premrugby.com/international-broadcasters",
+      "normalizedUrl": "https://www.premrugby.com/international-broadcasters",
+      "redirectObserved": null,
+      "sourceId": "atlas-url-d77560717a5e44c26001",
+      "indexPointer": null,
+      "indexReuse": "not_in_observed_index_candidate_only",
+      "evidenceRef": "turn989view0",
+      "locator": "L0–58",
+      "status": "navigation_only",
+      "finding": "Readable response is navigation only; no country table established.",
+      "officialPublisherOrProvider": true,
+      "canonicalId": null,
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    }
+  ],
+  "searchReceipts": [
+    {
+      "query": "site.premiershiprugby.com \"2026/27\" \"international\" watch",
+      "resultRefs": [
+        "turn986search0",
+        "turn986search1",
+        "turn986search4"
+      ],
+      "note": "Official-domain international guide not surfaced. Unofficial results not accepted as rights evidence."
+    },
+    {
+      "query": "site.premiershiprugby.com \"international broadcasters\"",
+      "resultRef": "turn986search5",
+      "note": "Different competition result not merged or used; exact PREM provider evidence available."
+    }
+  ],
+  "sharedEvidence": {
+    "officialBulkInternationalGuide": "not_established_within_budget",
+    "regionalContracts": [],
+    "regionalExceptions": [],
+    "worldwideMarketingAcceptedAsRights": false,
+    "legacy2025RightsCarriedForward": false,
+    "existingBroadRugbyPassFallback": "docs/where-to-watch-rights-truth.md line75 is historical broad guidance; not entitlement to this season"
+  },
+  "announcedAllocations": [
+    {
+      "id": "prem2627-flo-us-provider-announcement",
+      "provider": "FloRugby / FloSports",
+      "coveredCountries": [
+        "US"
+      ],
+      "territoryEvidence": "explicit_country_named_by_provider",
+      "sourceReceipt": "flo-season-us",
+      "live": "announced_all_regular_season_playoffs_final",
+      "serviceAvailability": "provider_promotes_US_subscription_access; independent_terms_not_reviewed",
+      "package": "FloSports subscription; exact current product tier and price unknown",
+      "accountRequirement": "subscription access announced; signup/login links visible; account flow not tested",
+      "destinationUrl": "https://www.florugby.com/articles/16184402-when-does-the-gallagher-prem-rugby-2026-27-season-start",
+      "exactPlayerUrl": null,
+      "matchInventory": "season_scope_claim_only; no individual match inventory checked",
+      "replay": "general_provider_replay_statement; exact season matches and retention unknown",
+      "highlights": "general_provider_highlights_statement; exact season inventory unknown",
+      "legalWindow": {
+        "startsAt": null,
+        "endsAt": null
+      },
+      "publishedDate": "2026-09-15",
+      "playbackVerified": false,
+      "consumerConclusion": "unknown",
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    }
+  ],
+  "serviceLeads": [
+    {
+      "provider": "Stan Sport",
+      "destinationUrl": "https://www.stan.com.au/watch/sport/rugby/prem-rugby",
+      "sourceReceipt": "stan-prem",
+      "candidateMarket": "AU",
+      "explicitCountryAllocation": null,
+      "seasonScope": "opened_body_not_edition_bound",
+      "package": "Stan Sport addition promoted; base-plan/account/price requirements unknown",
+      "live": "service_promotion_only",
+      "replay": "section_only_no_verified_inventory",
+      "highlights": "section_only_no_verified_inventory",
+      "legalWindow": {
+        "startsAt": null,
+        "endsAt": null
+      },
+      "consumerConclusion": "unknown",
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    }
+  ],
+  "countryTargets": [
+    {
+      "country": "AR",
+      "announcedAllocationRefs": [],
+      "serviceLeadReceipts": [],
+      "consumerConclusion": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "accountPackage": "unknown",
+      "matchInventory": "unknown",
+      "destinationValidUntil": null,
+      "legalWindow": {
+        "startsAt": null,
+        "endsAt": null
+      },
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    },
+    {
+      "country": "AU",
+      "announcedAllocationRefs": [],
+      "serviceLeadReceipts": [
+        "stan-prem"
+      ],
+      "consumerConclusion": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "accountPackage": "unknown",
+      "matchInventory": "unknown",
+      "destinationValidUntil": null,
+      "legalWindow": {
+        "startsAt": null,
+        "endsAt": null
+      },
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    },
+    {
+      "country": "BR",
+      "announcedAllocationRefs": [],
+      "serviceLeadReceipts": [],
+      "consumerConclusion": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "accountPackage": "unknown",
+      "matchInventory": "unknown",
+      "destinationValidUntil": null,
+      "legalWindow": {
+        "startsAt": null,
+        "endsAt": null
+      },
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    },
+    {
+      "country": "CA",
+      "announcedAllocationRefs": [],
+      "serviceLeadReceipts": [],
+      "consumerConclusion": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "accountPackage": "unknown",
+      "matchInventory": "unknown",
+      "destinationValidUntil": null,
+      "legalWindow": {
+        "startsAt": null,
+        "endsAt": null
+      },
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    },
+    {
+      "country": "CN",
+      "announcedAllocationRefs": [],
+      "serviceLeadReceipts": [],
+      "consumerConclusion": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "accountPackage": "unknown",
+      "matchInventory": "unknown",
+      "destinationValidUntil": null,
+      "legalWindow": {
+        "startsAt": null,
+        "endsAt": null
+      },
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    },
+    {
+      "country": "FR",
+      "announcedAllocationRefs": [],
+      "serviceLeadReceipts": [],
+      "consumerConclusion": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "accountPackage": "unknown",
+      "matchInventory": "unknown",
+      "destinationValidUntil": null,
+      "legalWindow": {
+        "startsAt": null,
+        "endsAt": null
+      },
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    },
+    {
+      "country": "DE",
+      "announcedAllocationRefs": [],
+      "serviceLeadReceipts": [],
+      "consumerConclusion": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "accountPackage": "unknown",
+      "matchInventory": "unknown",
+      "destinationValidUntil": null,
+      "legalWindow": {
+        "startsAt": null,
+        "endsAt": null
+      },
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    },
+    {
+      "country": "IN",
+      "announcedAllocationRefs": [],
+      "serviceLeadReceipts": [],
+      "consumerConclusion": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "accountPackage": "unknown",
+      "matchInventory": "unknown",
+      "destinationValidUntil": null,
+      "legalWindow": {
+        "startsAt": null,
+        "endsAt": null
+      },
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    },
+    {
+      "country": "ID",
+      "announcedAllocationRefs": [],
+      "serviceLeadReceipts": [],
+      "consumerConclusion": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "accountPackage": "unknown",
+      "matchInventory": "unknown",
+      "destinationValidUntil": null,
+      "legalWindow": {
+        "startsAt": null,
+        "endsAt": null
+      },
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    },
+    {
+      "country": "IT",
+      "announcedAllocationRefs": [],
+      "serviceLeadReceipts": [],
+      "consumerConclusion": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "accountPackage": "unknown",
+      "matchInventory": "unknown",
+      "destinationValidUntil": null,
+      "legalWindow": {
+        "startsAt": null,
+        "endsAt": null
+      },
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    },
+    {
+      "country": "JP",
+      "announcedAllocationRefs": [],
+      "serviceLeadReceipts": [],
+      "consumerConclusion": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "accountPackage": "unknown",
+      "matchInventory": "unknown",
+      "destinationValidUntil": null,
+      "legalWindow": {
+        "startsAt": null,
+        "endsAt": null
+      },
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    },
+    {
+      "country": "MX",
+      "announcedAllocationRefs": [],
+      "serviceLeadReceipts": [],
+      "consumerConclusion": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "accountPackage": "unknown",
+      "matchInventory": "unknown",
+      "destinationValidUntil": null,
+      "legalWindow": {
+        "startsAt": null,
+        "endsAt": null
+      },
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    },
+    {
+      "country": "KR",
+      "announcedAllocationRefs": [],
+      "serviceLeadReceipts": [],
+      "consumerConclusion": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "accountPackage": "unknown",
+      "matchInventory": "unknown",
+      "destinationValidUntil": null,
+      "legalWindow": {
+        "startsAt": null,
+        "endsAt": null
+      },
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    },
+    {
+      "country": "RU",
+      "announcedAllocationRefs": [],
+      "serviceLeadReceipts": [],
+      "consumerConclusion": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "accountPackage": "unknown",
+      "matchInventory": "unknown",
+      "destinationValidUntil": null,
+      "legalWindow": {
+        "startsAt": null,
+        "endsAt": null
+      },
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    },
+    {
+      "country": "SA",
+      "announcedAllocationRefs": [],
+      "serviceLeadReceipts": [],
+      "consumerConclusion": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "accountPackage": "unknown",
+      "matchInventory": "unknown",
+      "destinationValidUntil": null,
+      "legalWindow": {
+        "startsAt": null,
+        "endsAt": null
+      },
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    },
+    {
+      "country": "ZA",
+      "announcedAllocationRefs": [],
+      "serviceLeadReceipts": [],
+      "consumerConclusion": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "accountPackage": "unknown",
+      "matchInventory": "unknown",
+      "destinationValidUntil": null,
+      "legalWindow": {
+        "startsAt": null,
+        "endsAt": null
+      },
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    },
+    {
+      "country": "TR",
+      "announcedAllocationRefs": [],
+      "serviceLeadReceipts": [],
+      "consumerConclusion": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "accountPackage": "unknown",
+      "matchInventory": "unknown",
+      "destinationValidUntil": null,
+      "legalWindow": {
+        "startsAt": null,
+        "endsAt": null
+      },
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    },
+    {
+      "country": "GB",
+      "announcedAllocationRefs": [],
+      "serviceLeadReceipts": [],
+      "consumerConclusion": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "accountPackage": "unknown",
+      "matchInventory": "unknown",
+      "destinationValidUntil": null,
+      "legalWindow": {
+        "startsAt": null,
+        "endsAt": null
+      },
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    },
+    {
+      "country": "US",
+      "announcedAllocationRefs": [
+        "prem2627-flo-us-provider-announcement"
+      ],
+      "serviceLeadReceipts": [],
+      "consumerConclusion": "unknown",
+      "live": "provider_announced_not_playback_verified",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "provider_announcement_only",
+      "accountPackage": "subscription_announced_exact_tier_unknown",
+      "matchInventory": "unknown",
+      "destinationValidUntil": null,
+      "legalWindow": {
+        "startsAt": null,
+        "endsAt": null
+      },
+      "canonicalIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "newPollingJobsApproved": false
+    }
+  ],
+  "counts": {
+    "targetCountries": 19,
+    "explicitCountryAllocations": 1,
+    "verifiedConsumerConclusions": 0,
+    "completeCountryBaselines": 0
+  },
+  "limits": [
+    "No international rights directory established, not a claim it does not exist.",
+    "No territorial entitlement inferred from host, club nationality, regional membership or domain.",
+    "Provider announcement is distinct from verified consumer access and match inventory.",
+    "No competition fallback needed: exact-season official provider evidence retained; no league/sevens merging.",
+    "No excerpt corpus, table reproduction, media or restricted payload stored in public Git. Narrow factual summaries and URLs only."
+  ],
+  "budget": {
+    "queriesUsed": 2,
+    "queriesLimit": 2,
+    "officialTextOpenAttempts": 5,
+    "officialTextOpenLimit": 5,
+    "readableResponses": 4,
+    "inaccessibleResponses": 1,
+    "retries": 0,
+    "media": 0,
+    "downloads": 0,
+    "players": 0,
+    "logins": 0,
+    "contact": 0,
+    "purchases": 0
+  },
+  "refreshTriggers": [
+    "Official exact-season international directory becomes readable or broadcaster allocations change.",
+    "Source explicitly enumerates regional countries/exclusions.",
+    "Independent service country restrictions, subscription tier or exact event inventory evidence becomes available.",
+    "Before any consumer publication; recheck destination, live/replay/highlights inventory and entitlement separately.",
+    "New season requires separate evidence; no dates inferred from season fixture endpoints."
+  ],
+  "mutations": {
+    "code": false,
+    "index": false,
+    "gitOperations": false,
+    "ui": false,
+    "database": false,
+    "jobs": false,
+    "spend": false
+  },
+  "privatePayload": {
+    "created": false,
+    "reason": "Only narrow public facts/URLs recorded; no restricted corpus retained."
+  }
+}

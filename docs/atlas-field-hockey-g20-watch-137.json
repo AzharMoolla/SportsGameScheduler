@@ -1,0 +1,822 @@
+{
+  "schemaVersion": 1,
+  "batch": 137,
+  "sizeEstimate": 3,
+  "status": "bounded_partial_research_pending_independent_qa",
+  "questionClosed": false,
+  "checkedAt": "2026-12-20T11:43:52.768Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "scope": "Field hockey; FIH Hockey Pro League Season 8 2026-27 only; men and women separate; 19 G20 sovereign markets",
+  "identity": {
+    "existingSeedId": "src_37f9bb4055ad",
+    "seedLocator": "docs/data/schedule-sources.json FIH Pro League schedule",
+    "taxonomyLocator": "docs/data/atlas-taxonomy-review.json Field Hockey proposal",
+    "resolution": "Existing field-hockey research seed; canonical identity unresolved; no merge or novelty claim. Ice hockey excluded."
+  },
+  "canonicalIds": null,
+  "canonicalEntityIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "newPollingJobsApproved": false,
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "newCanonicalEntities": 0,
+  "newEventCredit": 0,
+  "newSourceCredit": 0,
+  "inputs": [
+    {
+      "file": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1"
+    },
+    {
+      "file": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "aa2682a9ab63b86daede791c5b7f93ffb598c523e4f87226aac6b5828bb9583e"
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07"
+    },
+    {
+      "file": "docs/other-sports-source-map.md",
+      "sha256": "b9ca6017cad5669b401b4dccd6165f0a5a4757f8b383feb3ec6b5eab604539c9"
+    },
+    {
+      "file": "docs/data/schedule-sources.json",
+      "sha256": "cca934a386dea3739dd63adbc9f03ebbfd701d49cbf804f0036a7e91b9c076ed"
+    },
+    {
+      "file": "docs/data/atlas-taxonomy-review.json",
+      "sha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b"
+    }
+  ],
+  "sourceIndexObservedCounts": {
+    "originalUrlGroups": 457,
+    "totalUrlGroups": 1913,
+    "newResearchUrls": 1456,
+    "referencedExistingUrls": 72
+  },
+  "sources": [
+    {
+      "receipt": 1,
+      "url": "https://www.fih.hockey/events/fih-pro-league/news/one-month-to-go-the-fih-hockey-pro-league-returns-for-another-thrilling-season",
+      "sourceId": "atlas-url-b71f9857a0575dce41f3",
+      "indexReuse": "deterministic_candidate_only_not_registered",
+      "indexPointer": null,
+      "evidenceRef": "turn985view0",
+      "locator": "lines 89-97,112-123",
+      "finding": "Exact 2026-27 announcement dated 9 November identifies 144 aggregate matches; live and on-demand Watch.Hockey offer is expressly subject to local broadcast agreements. No country-level or gender-specific rights table.",
+      "official": true,
+      "textOpen": true,
+      "productionEligible": false
+    },
+    {
+      "receipt": 2,
+      "url": "https://www.fih.hockey/events/fih-pro-league/about",
+      "sourceId": "atlas-url-a9a88a0522a9d580b781",
+      "indexReuse": "deterministic_candidate_only_not_registered",
+      "indexPointer": null,
+      "evidenceRef": "turn985view1",
+      "locator": "lines 87-109,118-142; section 7 surfaced in turn983search2",
+      "finding": "Season 8 (2026-27) explicitly includes men and women, nine teams each and 144 aggregate matches. General section 7 promotes highlights; exact-edition country highlight inventory unverified.",
+      "official": true,
+      "textOpen": true,
+      "productionEligible": false
+    },
+    {
+      "receipt": 3,
+      "url": "https://www.fih.hockey/terms",
+      "sourceId": "atlas-url-fbf9d3b82ece59b28410",
+      "indexReuse": "deterministic_candidate_only_not_registered",
+      "indexPointer": null,
+      "evidenceRef": "turn985view2",
+      "locator": "sections 1-6/8/10; lines 64-160,176-185",
+      "finding": "Policy-only receipt; detailed restricted interpretation outside Git. No automated Watch.Hockey access, player or content extraction.",
+      "official": true,
+      "textOpen": true,
+      "productionEligible": false
+    },
+    {
+      "receipt": 4,
+      "url": "https://www.fih.hockey/events/fih-pro-league/where-to-watch",
+      "sourceId": "atlas-url-0429c64942d5964722ac",
+      "indexReuse": "deterministic_candidate_only_not_registered",
+      "indexPointer": null,
+      "evidenceRef": "turn985view3",
+      "locator": "lines 85-130",
+      "finding": "Current undated guide names AU 7plus, CN Shanghai TV and DE MagentaSport for national-team matches. Exact season, gender, destinations, packages and inventory not exposed; provisional leads only. Other table provider cells absent from returned text.",
+      "official": true,
+      "textOpen": true,
+      "productionEligible": false
+    },
+    {
+      "receipt": 5,
+      "url": "https://www.fih.hockey/events/fih-pro-league/schedule-fixtures-results",
+      "sourceId": "atlas-url-37f9bb4055adbcd30d21",
+      "indexReuse": "deterministic_candidate_only_not_registered",
+      "indexPointer": null,
+      "evidenceRef": "turn988view0",
+      "locator": "lines 85-129",
+      "finding": "Existing seed schedule has men/women filters and season label 2026; no fixture rows exposed in returned text. Exact match inventory not verified.",
+      "official": true,
+      "textOpen": true,
+      "productionEligible": false
+    }
+  ],
+  "sharedOffer": {
+    "provider": "Watch.Hockey",
+    "destinationUrl": "https://watch.hockey",
+    "live": "Publisher aggregate season offer subject to local broadcast agreements.",
+    "replay": "Publisher aggregate on-demand offer subject to local broadcast agreements; retention and country inventory unknown.",
+    "highlights": "General competition/platform claim only; exact-season country inventory unknown.",
+    "countryAvailability": "unknown for all 19; global wording not country proof",
+    "seasonPass": "Search-only FIH media-kit lead; not opened or verified; no package entitlement accepted.",
+    "sourceReceipts": [
+      1,
+      2,
+      3
+    ]
+  },
+  "countryRows": [
+    {
+      "country": "AR",
+      "men": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "women": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "serviceAvailability": "unknown",
+      "accountRequirement": "unknown_for_country_and_edition",
+      "packageRequirement": "unknown_for_country_and_edition",
+      "blackouts": "unknown",
+      "subnationalRestrictions": "unknown",
+      "provisionalGuideLead": null,
+      "guideLeadScope": null,
+      "regionalContext": null,
+      "evidenceReceipts": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptedRightsAllocation": false,
+      "productionEligible": false
+    },
+    {
+      "country": "AU",
+      "men": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "women": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "serviceAvailability": "unknown",
+      "accountRequirement": "unknown_for_country_and_edition",
+      "packageRequirement": "unknown_for_country_and_edition",
+      "blackouts": "unknown",
+      "subnationalRestrictions": "unknown",
+      "provisionalGuideLead": "7plus",
+      "guideLeadScope": "national-team matches; exact edition and gender unresolved",
+      "regionalContext": null,
+      "evidenceReceipts": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptedRightsAllocation": false,
+      "productionEligible": false
+    },
+    {
+      "country": "BR",
+      "men": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "women": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "serviceAvailability": "unknown",
+      "accountRequirement": "unknown_for_country_and_edition",
+      "packageRequirement": "unknown_for_country_and_edition",
+      "blackouts": "unknown",
+      "subnationalRestrictions": "unknown",
+      "provisionalGuideLead": null,
+      "guideLeadScope": null,
+      "regionalContext": null,
+      "evidenceReceipts": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptedRightsAllocation": false,
+      "productionEligible": false
+    },
+    {
+      "country": "CA",
+      "men": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "women": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "serviceAvailability": "unknown",
+      "accountRequirement": "unknown_for_country_and_edition",
+      "packageRequirement": "unknown_for_country_and_edition",
+      "blackouts": "unknown",
+      "subnationalRestrictions": "unknown",
+      "provisionalGuideLead": null,
+      "guideLeadScope": null,
+      "regionalContext": null,
+      "evidenceReceipts": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptedRightsAllocation": false,
+      "productionEligible": false
+    },
+    {
+      "country": "CN",
+      "men": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "women": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "serviceAvailability": "unknown",
+      "accountRequirement": "unknown_for_country_and_edition",
+      "packageRequirement": "unknown_for_country_and_edition",
+      "blackouts": "unknown",
+      "subnationalRestrictions": "unknown",
+      "provisionalGuideLead": "Shanghai TV",
+      "guideLeadScope": "national-team matches; exact edition and gender unresolved",
+      "regionalContext": null,
+      "evidenceReceipts": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptedRightsAllocation": false,
+      "productionEligible": false
+    },
+    {
+      "country": "FR",
+      "men": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "women": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "serviceAvailability": "unknown",
+      "accountRequirement": "unknown_for_country_and_edition",
+      "packageRequirement": "unknown_for_country_and_edition",
+      "blackouts": "unknown",
+      "subnationalRestrictions": "unknown",
+      "provisionalGuideLead": null,
+      "guideLeadScope": null,
+      "regionalContext": null,
+      "evidenceReceipts": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptedRightsAllocation": false,
+      "productionEligible": false
+    },
+    {
+      "country": "DE",
+      "men": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "women": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "serviceAvailability": "unknown",
+      "accountRequirement": "unknown_for_country_and_edition",
+      "packageRequirement": "unknown_for_country_and_edition",
+      "blackouts": "unknown",
+      "subnationalRestrictions": "unknown",
+      "provisionalGuideLead": "MagentaSport",
+      "guideLeadScope": "national-team matches; exact edition and gender unresolved",
+      "regionalContext": null,
+      "evidenceReceipts": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptedRightsAllocation": false,
+      "productionEligible": false
+    },
+    {
+      "country": "IN",
+      "men": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "women": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "serviceAvailability": "unknown",
+      "accountRequirement": "unknown_for_country_and_edition",
+      "packageRequirement": "unknown_for_country_and_edition",
+      "blackouts": "unknown",
+      "subnationalRestrictions": "unknown",
+      "provisionalGuideLead": null,
+      "guideLeadScope": null,
+      "regionalContext": null,
+      "evidenceReceipts": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptedRightsAllocation": false,
+      "productionEligible": false
+    },
+    {
+      "country": "ID",
+      "men": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "women": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "serviceAvailability": "unknown",
+      "accountRequirement": "unknown_for_country_and_edition",
+      "packageRequirement": "unknown_for_country_and_edition",
+      "blackouts": "unknown",
+      "subnationalRestrictions": "unknown",
+      "provisionalGuideLead": null,
+      "guideLeadScope": null,
+      "regionalContext": null,
+      "evidenceReceipts": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptedRightsAllocation": false,
+      "productionEligible": false
+    },
+    {
+      "country": "IT",
+      "men": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "women": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "serviceAvailability": "unknown",
+      "accountRequirement": "unknown_for_country_and_edition",
+      "packageRequirement": "unknown_for_country_and_edition",
+      "blackouts": "unknown",
+      "subnationalRestrictions": "unknown",
+      "provisionalGuideLead": null,
+      "guideLeadScope": null,
+      "regionalContext": null,
+      "evidenceReceipts": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptedRightsAllocation": false,
+      "productionEligible": false
+    },
+    {
+      "country": "JP",
+      "men": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "women": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "serviceAvailability": "unknown",
+      "accountRequirement": "unknown_for_country_and_edition",
+      "packageRequirement": "unknown_for_country_and_edition",
+      "blackouts": "unknown",
+      "subnationalRestrictions": "unknown",
+      "provisionalGuideLead": null,
+      "guideLeadScope": null,
+      "regionalContext": null,
+      "evidenceReceipts": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptedRightsAllocation": false,
+      "productionEligible": false
+    },
+    {
+      "country": "MX",
+      "men": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "women": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "serviceAvailability": "unknown",
+      "accountRequirement": "unknown_for_country_and_edition",
+      "packageRequirement": "unknown_for_country_and_edition",
+      "blackouts": "unknown",
+      "subnationalRestrictions": "unknown",
+      "provisionalGuideLead": null,
+      "guideLeadScope": null,
+      "regionalContext": "Named in a multi-country guide group; provider cell absent from returned text.",
+      "evidenceReceipts": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptedRightsAllocation": false,
+      "productionEligible": false
+    },
+    {
+      "country": "KR",
+      "men": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "women": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "serviceAvailability": "unknown",
+      "accountRequirement": "unknown_for_country_and_edition",
+      "packageRequirement": "unknown_for_country_and_edition",
+      "blackouts": "unknown",
+      "subnationalRestrictions": "unknown",
+      "provisionalGuideLead": null,
+      "guideLeadScope": null,
+      "regionalContext": null,
+      "evidenceReceipts": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptedRightsAllocation": false,
+      "productionEligible": false
+    },
+    {
+      "country": "RU",
+      "men": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "women": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "serviceAvailability": "unknown",
+      "accountRequirement": "unknown_for_country_and_edition",
+      "packageRequirement": "unknown_for_country_and_edition",
+      "blackouts": "unknown",
+      "subnationalRestrictions": "unknown",
+      "provisionalGuideLead": null,
+      "guideLeadScope": null,
+      "regionalContext": null,
+      "evidenceReceipts": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptedRightsAllocation": false,
+      "productionEligible": false
+    },
+    {
+      "country": "SA",
+      "men": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "women": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "serviceAvailability": "unknown",
+      "accountRequirement": "unknown_for_country_and_edition",
+      "packageRequirement": "unknown_for_country_and_edition",
+      "blackouts": "unknown",
+      "subnationalRestrictions": "unknown",
+      "provisionalGuideLead": null,
+      "guideLeadScope": null,
+      "regionalContext": "Named in a multi-country guide group; provider cell absent from returned text.",
+      "evidenceReceipts": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptedRightsAllocation": false,
+      "productionEligible": false
+    },
+    {
+      "country": "ZA",
+      "men": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "women": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "serviceAvailability": "unknown",
+      "accountRequirement": "unknown_for_country_and_edition",
+      "packageRequirement": "unknown_for_country_and_edition",
+      "blackouts": "unknown",
+      "subnationalRestrictions": "unknown",
+      "provisionalGuideLead": null,
+      "guideLeadScope": null,
+      "regionalContext": null,
+      "evidenceReceipts": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptedRightsAllocation": false,
+      "productionEligible": false
+    },
+    {
+      "country": "TR",
+      "men": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "women": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "serviceAvailability": "unknown",
+      "accountRequirement": "unknown_for_country_and_edition",
+      "packageRequirement": "unknown_for_country_and_edition",
+      "blackouts": "unknown",
+      "subnationalRestrictions": "unknown",
+      "provisionalGuideLead": null,
+      "guideLeadScope": null,
+      "regionalContext": null,
+      "evidenceReceipts": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptedRightsAllocation": false,
+      "productionEligible": false
+    },
+    {
+      "country": "GB",
+      "men": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "women": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "serviceAvailability": "unknown",
+      "accountRequirement": "unknown_for_country_and_edition",
+      "packageRequirement": "unknown_for_country_and_edition",
+      "blackouts": "unknown",
+      "subnationalRestrictions": "unknown",
+      "provisionalGuideLead": null,
+      "guideLeadScope": null,
+      "regionalContext": null,
+      "evidenceReceipts": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptedRightsAllocation": false,
+      "productionEligible": false
+    },
+    {
+      "country": "US",
+      "men": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "women": {
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destinationUrl": null
+      },
+      "serviceAvailability": "unknown",
+      "accountRequirement": "unknown_for_country_and_edition",
+      "packageRequirement": "unknown_for_country_and_edition",
+      "blackouts": "unknown",
+      "subnationalRestrictions": "unknown",
+      "provisionalGuideLead": null,
+      "guideLeadScope": null,
+      "regionalContext": null,
+      "evidenceReceipts": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptedRightsAllocation": false,
+      "productionEligible": false
+    }
+  ],
+  "summaryCounts": {
+    "countries": 19,
+    "genderCountryCells": 38,
+    "acceptedRightsAllocations": 0,
+    "completeConsumerConclusions": 0,
+    "provisionalCountryProviderLeads": 3,
+    "verifiedMatchInventoryRows": 0
+  },
+  "budget": {
+    "maxQueries": 2,
+    "actualQueries": 2,
+    "queryBatches": 1,
+    "maxOfficialTextOpens": 5,
+    "actualOfficialTextOpens": 5,
+    "failedOpens": 0,
+    "retries": 0,
+    "mediaDownloads": 0,
+    "platformRequests": 0,
+    "login": 0,
+    "contacts": 0,
+    "spend": 0,
+    "queries": [
+      "site.fih.hockey \"2026-27\" \"where to watch\"",
+      "site.fih.hockey \"2026-27\" \"broadcast\" \"Watch.Hockey\""
+    ]
+  },
+  "privateArchive": {
+    "path": "C:/Users/azhar/.codex/private-research/silbo-20261220/hockey137/policy-receipt.json",
+    "sha256": "77452153dbbc81195896f4842d8565637b710905244956fc26c9e172257783dc",
+    "kind": "agent-written restricted policy interpretation; no full-page corpus copied",
+    "publicPayload": "narrow facts, URLs and sanitized metadata only"
+  },
+  "refreshTriggers": [
+    "Official guide gains explicit 2026-27 scope, gender allocation and text-accessible provider destinations.",
+    "Publisher specifies per-country live/replay/highlight exceptions and exact match inventory.",
+    "Separately authorized service/package/account verification with access/reuse policy resolved; no prohibited platform automation.",
+    "Before stage or rights/package changes; manual research proposal only, no polling job."
+  ],
+  "limitations": [
+    "Host country and national-team participation do not grant viewer entitlement.",
+    "Missing provider cells are not evidence of absence.",
+    "No 72-per-gender count inferred from aggregate 144.",
+    "Unopened PDF search snippets are leads only; no media kit downloaded.",
+    "Detailed terms interpretation private; no platform testing.",
+    "No exact-edition men/women broadcaster allocation or consumer entitlement accepted."
+  ],
+  "publicGitPublicationEligible": true,
+  "publicGitScope": "Narrow FIH public competition/guide facts, source metadata, aggregate unknown counts and opaque private policy receipt only; detailed platform policy interpretation excluded."
+}

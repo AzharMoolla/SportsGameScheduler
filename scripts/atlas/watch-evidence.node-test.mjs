@@ -46,6 +46,7 @@ test('six actual research observations remain future announcements or held',()=>
   assert(states.every(r=>r.destinations.length===0&&r.productionImportEligible===false))
   assert.equal(states[0].state,'announcement')
   assert(states[0].observations.some(o=>o.state==='announcement_future'))
+  assert.deepEqual(states.map(r=>r.observations[0]?.state||r.state),['announcement_future','directory','unknown','expired','expired','held'])
   console.log('Actual research states:',states.map(r=>r.observations[0]?.state||r.state).join(', '))
 })
 
@@ -358,5 +359,98 @@ test('optional legal bounds retain null absence ordering and exclusive end seman
       assert.equal(out.observations[0].reason,reason)
       assert.equal(out.destinations.length,1)
     }
+  }
+})
+
+test('contract140 retains current announcement routes and preserves all other audit139 outputs',()=>{
+  const audit=JSON.parse(readFileSync(new URL('../../docs/atlas-announced-route-audit-139.json',import.meta.url)))
+  const changed=new Set(['current-announcement-no-playback','current-announcement-stale-playback'])
+  for(const c of audit.cases){
+    const out=resolveWatchEvidence(c.input.rows,c.input.query,c.input.options),expected=structuredClone(c.output)
+    if(changed.has(c.id))expected.observations[0].platforms=c.input.rows[0].platforms.map(p=>({name:p.name,url:p.url}))
+    assert.deepEqual(out,expected,c.id)
+    assert.deepEqual(out.destinations,[],c.id)
+    for(const observation of out.observations){
+      assert.notEqual(observation.playbackVerified,true,c.id)
+      assert(!Object.hasOwn(observation,'accessCost'),c.id)
+      assert(!Object.hasOwn(observation,'loginRequired'),c.id)
+    }
+  }
+})
+
+test('contract140 exact-offer blackouts remove renamed current routes in either order while alternatives survive',()=>{
+  const audit=JSON.parse(readFileSync(new URL('../../docs/atlas-announced-route-audit-139.json',import.meta.url)))
+  const fixture=audit.cases.find(c=>c.id==='current-announcement-no-playback').input
+  for(const alternativeKind of ['none','package','destination']){
+    const announced=structuredClone(fixture.rows[0]),black=structuredClone(announced)
+    black.observationId='synthetic-blackout-140';black.blackoutStatus='blocked';black.blackoutContentKind='live'
+    announced.platforms[0].name='Renamed same offer'
+    if(alternativeKind!=='none'){
+      const alternative=structuredClone(announced.platforms[0]);alternative.name='Independent alternative'
+      if(alternativeKind==='package')alternative.serviceEvidence.packageRef='synthetic-alternate-package-140'
+      else{alternative.url='https://example.org/synthetic-140/alternate';alternative.serviceEvidence.destinationUrl=alternative.url}
+      announced.platforms.push(alternative)
+    }
+    for(const rows of [[announced,black],[black,announced]]){
+      const out=resolveWatchEvidence(rows,fixture.query,fixture.options)
+      const observation=out.observations.find(o=>o.observationId===announced.observationId)
+      assert.equal(out.state,'announcement');assert.deepEqual(out.destinations,[])
+      assert.equal(observation.playbackVerified,false)
+      assert.equal(observation.sourceUrl,announced.sourceUrl)
+      assert.deepEqual(observation.platforms,announced.platforms.slice(1).map(p=>({name:p.name,url:p.url})),alternativeKind)
+      assert(!Object.hasOwn(observation,'accessCost'));assert(!Object.hasOwn(observation,'loginRequired'))
+    }
+  }
+})
+
+test('contract140 announcement retention keeps service identity, legal, content, freshness and URL gates',()=>{
+  const audit=JSON.parse(readFileSync(new URL('../../docs/atlas-announced-route-audit-139.json',import.meta.url)))
+  const fixture=audit.cases.find(c=>c.id==='current-announcement-no-playback').input
+  const mutations=[
+    r=>r.platforms[0].serviceEvidence.subject.researchRef='different-event',
+    r=>r.platforms[0].serviceEvidence.contentKinds=['replay'],
+    r=>r.platforms[0].serviceEvidence.packageRef=null,
+    r=>r.platforms[0].serviceEvidence.providerRef='',
+    r=>r.platforms[0].serviceEvidence.serviceRef='',
+    r=>r.platforms[0].serviceEvidence.destinationUrl='https://example.org/different',
+    r=>r.platforms[0].serviceEvidence.validUntil='2026-12-20T12:00:00Z',
+    r=>r.platforms[0].serviceEvidence.sourceCheckStatus='failed',
+    r=>r.platforms[0].serviceEvidence.sourceUrl='https://example.org/?token=synthetic',
+    r=>r.platforms[0].url='https://example.org/?session=synthetic',
+    r=>r.sourceUrl='https://example.org/?token=synthetic',
+    r=>r.legalRightsStart='invalid',
+    r=>r.legalRightsEnd='2026-12-20T12:00:00Z',
+    r=>r.contentKinds=['replay'],
+    r=>r.validLocalStartDate='2026-12-18',
+  ]
+  for(const [index,mutate] of mutations.entries()){
+    const changed=structuredClone(fixture);mutate(changed.rows[0])
+    const out=resolveWatchEvidence(changed.rows,changed.query,changed.options)
+    assert.deepEqual(out.destinations,[],String(index))
+    assert(out.observations.every(o=>!o.platforms?.length),String(index))
+    assert(out.observations.every(o=>o.playbackVerified!==true),String(index))
+  }
+  const verified=structuredClone(fixture),p=verified.rows[0].platforms[0]
+  p.playbackEvidence={...structuredClone(p.serviceEvidence),status:'successful_test',verifiedAt:'2026-12-20T11:30:00Z'}
+  const out=resolveWatchEvidence(verified.rows,verified.query,verified.options)
+  assert.equal(out.state,'verified_destination');assert.equal(out.destinations.length,1)
+  assert.equal(out.destinations[0].playbackVerified,true)
+  // Existing early held-date behavior is unchanged by this contract decision.
+  const invalid=structuredClone(fixture);invalid.rows[0].eventLocalEndDateInclusive='invalid'
+  const held=resolveWatchEvidence(invalid.rows,invalid.query,invalid.options)
+  assert.equal(held.observations[0].state,'held')
+  assert.equal(held.observations[0].reason,'invalid_edition_dates')
+  assert.deepEqual(held.observations[0].platforms,fixture.rows[0].platforms.map(p=>({name:p.name,url:p.url})))
+  assert.deepEqual(held.destinations,[]);assert.equal(held.observations[0].playbackVerified,false)
+})
+
+test('contract140 preserves all seventeen source105 exact replay outputs',()=>{
+  const source=JSON.parse(readFileSync(new URL('../../docs/atlas-watch-offer-scope-105.json',import.meta.url)))
+  const cases=JSON.parse(readFileSync(new URL('../../docs/atlas-watch-blackout-scope-103.json',import.meta.url))).cases
+  assert.equal(source.qa103Replays.length,17)
+  for(const replay of source.qa103Replays){
+    const c=cases.find(c=>c.id===replay.inputReference.caseId)
+    assert(c,replay.id)
+    assert.deepEqual(resolveWatchEvidence(c.input.rows,c.input.query,c.input.options),replay.output,replay.id)
   }
 })

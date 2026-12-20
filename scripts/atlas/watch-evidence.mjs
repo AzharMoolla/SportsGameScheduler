@@ -118,7 +118,9 @@ export function resolveWatchEvidence(rows,query,options={}){
     if(!services.length){hold(candidates.length&&candidates.every(p=>serviceState(p,query,now,maxObservationAgeHours)==='excluded')?'unavailable':'unknown','service_availability_not_evidenced_for_context');continue}
     const verified=services.filter(p=>playbackMatches(p,query,now))
     unresolvedOffers=unresolvedOffers||services.some(p=>!playbackMatches(p,query,now))
-    result.platforms=links(verified)
+    // Official announcement routes remain scoped information, not playback proof.
+    // Ordinary unknown rows still expose only recently verified playback links.
+    result.platforms=links(!verified.length&&row.announcementStatus==='official_announcement_verified'?services:verified)
     if(!verified.length){hold(row.announcementStatus==='official_announcement_verified'?'announcement':'unknown','playback_not_recently_verified_for_content');continue}
     Object.assign(result,{playbackVerified:true,accessCost:['free','subscription','ppv'].includes(row.accessCost)?row.accessCost:'unknown',loginRequired:['yes','no'].includes(row.loginRequired)?row.loginRequired:'unknown'})
     hold('verified_destination','reviewed_evidence_not_an_entitlement_guarantee')

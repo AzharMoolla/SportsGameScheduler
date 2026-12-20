@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "batch": 144,
+  "status": "bounded_independent_qa_pass_source_access_hold",
+  "checkedAt": "2026-12-20T11:58:23.453Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "verdict": {
+    "receiptIntegrity": "PASS",
+    "narrowAppListingClaims": "PASS",
+    "exactEditionAndConsumerRights": "HOLD",
+    "fullSourceTruth": "HOLD",
+    "reason": "One independent official developer-listing text open confirms narrow app marketing only. Failed homepage observations and historical search activity were not independently replayed; exact PSA2026/27 guide and consumer entitlements remain unestablished."
+  },
+  "canonicalIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "newPollingJobsApproved": false,
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "newCanonicalEntities": 0,
+  "newEventCredit": 0,
+  "newSourceCredit": 0,
+  "inputs": [
+    {
+      "file": "docs/atlas-squash-g20-watch-144.md",
+      "sha256": "b2898863b0a223e4ebc216e7af1d0cc1cb45b4b43fe204f92277c6b82223b59e"
+    },
+    {
+      "file": "docs/atlas-squash-g20-watch-144.json",
+      "sha256": "87a65eaa9c89abd2043ddf3b77ab99deaf2ce132d7fab3811cabbfb03555482c"
+    },
+    {
+      "file": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1"
+    },
+    {
+      "file": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "93cfc2d062bfc9ba106586987143d0ddcb59e06fdeb6987542392234614f4585"
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07"
+    },
+    {
+      "file": "docs/atlas-research-source-index.md",
+      "sha256": "e8d23d34348876ae287396edab96da493660523e32dc91528c743ce618c8d3e3"
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f"
+    }
+  ],
+  "receiptHashCheck": {
+    "method": "SHA256 UTF-8 JSON.stringify before receiptContentSha256 and receiptHashMethod fields appended",
+    "expected": "8b75fab01f47eb57e59d3c3eade217319c7c038ee2bd2d4d583c4ff53dc532f3",
+    "actual": "8b75fab01f47eb57e59d3c3eade217319c7c038ee2bd2d4d583c4ff53dc532f3",
+    "pass": true
+  },
+  "inputHashChecks": {
+    "count": 7,
+    "allMatch": true,
+    "asOfDrift": false
+  },
+  "seedLineage": {
+    "existingSeedSportId": "SP-0071",
+    "label": "Squash",
+    "seedStatus": "CANDIDATE",
+    "locator": "master taxonomy L146",
+    "verified": true,
+    "canonicalIds": null,
+    "noveltyCredit": 0
+  },
+  "sourceChecks": [
+    {
+      "receipt": "psa-home",
+      "url": "https://www.psasquashtour.com/",
+      "sourceId": "atlas-url-058ea45a06d943765b0b",
+      "recomputedSourceId": "atlas-url-058ea45a06d943765b0b",
+      "indexPointer": null,
+      "indexAbsentAtReview": true,
+      "indexReuse": "candidate_not_in_observed_index_no_new_source_credit",
+      "producerEvidenceRef": "turn1007view0",
+      "producerLocator": "tool error: inaccessible",
+      "independentReopen": false,
+      "qaEvidenceRef": null,
+      "qaLocator": null
+    },
+    {
+      "receipt": "squashtv-home",
+      "url": "https://www.squash.tv/",
+      "sourceId": "atlas-url-403ac76d83ca24cde07f",
+      "recomputedSourceId": "atlas-url-403ac76d83ca24cde07f",
+      "indexPointer": null,
+      "indexAbsentAtReview": true,
+      "indexReuse": "candidate_not_in_observed_index_no_new_source_credit",
+      "producerEvidenceRef": "turn1007view1",
+      "producerLocator": "tool error: inaccessible",
+      "independentReopen": false,
+      "qaEvidenceRef": null,
+      "qaLocator": null
+    },
+    {
+      "receipt": "official-developer-app",
+      "url": "https://play.google.com/store/apps/details?id=com.publisherstoolbox.squashtv",
+      "sourceId": "atlas-url-836de9d0b2e33d3bbde7",
+      "recomputedSourceId": "atlas-url-836de9d0b2e33d3bbde7",
+      "indexPointer": null,
+      "indexAbsentAtReview": true,
+      "indexReuse": "candidate_not_in_observed_index_no_new_source_credit",
+      "producerEvidenceRef": "turn1008view0",
+      "producerLocator": "L15–17,83–103,227–243",
+      "independentReopen": true,
+      "qaEvidenceRef": "turn1010view0",
+      "qaLocator": "L15-17,83-103,227-243,289"
+    }
+  ],
+  "sourceIndexObservedCounts": {
+    "originalUrlGroups": 457,
+    "totalUrlGroups": 1913,
+    "newResearchUrls": 1456,
+    "referencedExistingUrls": 72
+  },
+  "appListingClaims": {
+    "developerIdentity": "PSA Squash Tour; About the developer identifies PROFESSIONAL SQUASH ASSOCIATION",
+    "updatedDate": "2026-12-07",
+    "dateMeaning": "app update, not rights-validity date",
+    "live": "general advertised feature",
+    "fullMatchReplays": "general advertised feature",
+    "highlights": "general advertised feature",
+    "account": "SQUASHTV sign-in advertised",
+    "premium": "some videos require premium access; exact package unknown",
+    "exact2026_27Inventory": "unknown",
+    "countryRights": "unknown",
+    "consumerPlayback": "unknown",
+    "expiry": "unknown",
+    "usStorefrontNotEntitlement": true,
+    "olympicMentionNotRights": true
+  },
+  "countryReview": {
+    "expected": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "count": 19,
+    "uniqueCount": 19,
+    "policySetMatches": true,
+    "allEventRightsAndViewingDimensionsUnknown": true,
+    "allCompleteFalse": true,
+    "allCanonicalNull": true,
+    "allActivationFalse": true,
+    "unknownIsNotUnavailable": true,
+    "explicitG20Allocations": 0,
+    "consumerRightsConclusionsComplete": 0
+  },
+  "claimBoundary": {
+    "thirdPartyUSClaimsPromoted": false,
+    "mycoClaimsPromoted": false,
+    "otherCompetitionClaimsPromoted": false,
+    "seasonWideEventClaims": false,
+    "playbackVerified": false
+  },
+  "producerCounters": {
+    "queries": 2,
+    "queryBudget": 2,
+    "officialPublicTextOpenAttempts": 3,
+    "textOpenBudget": 5,
+    "officialReadableUniquePages": 1,
+    "inaccessibleOpens": 2,
+    "failedRetries": 0,
+    "mediaOpens": 0,
+    "downloads": 0,
+    "playerOpens": 0,
+    "logins": 0,
+    "contacts": 0,
+    "countriesReviewedForUnknowns": 19,
+    "explicitG20Allocations": 0,
+    "announcedExactEditionRoutes": 0,
+    "consumerRightsConclusionsComplete": 0,
+    "imports": 0,
+    "jobsCreated": 0,
+    "spend": 0,
+    "verificationMeaning": "Copied and checked for receipt consistency; historical queries and inaccessible opens not independently replayed."
+  },
+  "qaCounters": {
+    "queries": 0,
+    "officialPublicTextOpenAttempts": 1,
+    "officialReadableUniquePages": 1,
+    "inaccessibleOpens": 0,
+    "failedRetries": 0,
+    "mediaOpens": 0,
+    "playerOpens": 0,
+    "downloads": 0,
+    "logins": 0,
+    "contacts": 0,
+    "jobsCreated": 0,
+    "imports": 0,
+    "spend": 0
+  },
+  "checks": [
+    {
+      "name": "JSON receipt hash recomputed",
+      "pass": true
+    },
+    {
+      "name": "Seven producer input hashes match current bytes",
+      "pass": true
+    },
+    {
+      "name": "Three normalized URL-derived source IDs recomputed and match",
+      "pass": true
+    },
+    {
+      "name": "All three URLs absent from observed 1913-group index; null pointers accurate",
+      "pass": true
+    },
+    {
+      "name": "Existing SP-0071 Squash CANDIDATE seed confirmed at L146",
+      "pass": true
+    },
+    {
+      "name": "19 unique countries exactly match watch policy; every country remains unknown and inactive",
+      "pass": true
+    },
+    {
+      "name": "Developer identity/update/features/account/premium claims independently corroborated",
+      "pass": true
+    },
+    {
+      "name": "No third-party US/myco assertion promoted to rights or consumer access",
+      "pass": true
+    },
+    {
+      "name": "Producer counters preserve 2 queries/3 opens/2 inaccessible; QA separate",
+      "pass": true
+    }
+  ],
+  "publicationBoundary": {
+    "repository": "PUBLIC",
+    "retained": "narrow factual paraphrases, public URLs, input hashes, evidence locators and QA verdict only",
+    "rawPageRetained": false,
+    "restrictedPayloadStored": false,
+    "privatePIIRetained": false,
+    "permissionClearance": false
+  },
+  "limitations": [
+    "PASS covers bounded receipt integrity and narrow listing claims, not full season/source-truth acceptance.",
+    "Historical producer tool counters are receipt assertions; no additional search or failed endpoint retry was used to replay them.",
+    "No reliable exact-edition event guide, dated territorial allocations, package inventory or consumer access evidence established."
+  ],
+  "refreshTriggers": [
+    "Fresh separately authorized bounded pass: obtain a readable official PSA2026/27 exact-edition event watch guide; no silent failed-endpoint retry within this batch.",
+    "For a named event separately verify exact inventory, destinations, explicit countries/exceptions, live/replay/highlights and retention dates.",
+    "Verify SQUASHTV service-country/account/package rules separately from tournament rights before consumer routing.",
+    "New official regional agreement or changed service terms; no automatic season or Olympic rights rollover."
+  ],
+  "receiptContentSha256": "723a27d9cc5c5d2e32e3347fad493b9e9982d2c5b7f27643b32c05c172806425",
+  "receiptHashMethod": "SHA256 UTF-8 JSON.stringify before receiptContentSha256 and receiptHashMethod fields appended"
+}
