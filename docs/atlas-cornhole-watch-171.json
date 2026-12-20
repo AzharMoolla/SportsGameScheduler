@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "batch": 171,
+  "queueSlice": "W167-04",
+  "status": "bounded_partial_hold_pending_independent_QA",
+  "questionClosed": false,
+  "checkedAt": "2026-12-20T13:08:31.994Z",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1"
+    },
+    {
+      "path": "docs/atlas-cornhole-watch-129.md",
+      "sha256": "85d3717f87e3e1d6a455dd7974a1a0b0f9c5436f46d2e3ca001d0b99c0868f99"
+    },
+    {
+      "path": "docs/atlas-cornhole-watch-129.json",
+      "sha256": "c6280382abe1b249f299aa6361c1c5e8d272b4123c526daa1ba4ac2f7b7bafbb"
+    },
+    {
+      "path": "docs/atlas-cornhole-watch-validation-129.md",
+      "sha256": "ff2d0505744fdde0244875acea3ab44a733fd7c9fb40d736d850cf92c7b89a3c"
+    },
+    {
+      "path": "docs/atlas-cornhole-watch-validation-129.json",
+      "sha256": "eeb8b5bc142f32fccb0a786d430472d7b3970935b14a311bb02d7b763ee54f4e"
+    },
+    {
+      "path": "docs/atlas-watch-rollout-methodology-167.md",
+      "sha256": "51b458bcdb30e9bbadb2f081e7bc2a26361d79cf51f1c9938e73cce55543a0db"
+    },
+    {
+      "path": "docs/atlas-watch-rollout-methodology-167.json",
+      "sha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76"
+    },
+    {
+      "path": "docs/atlas-watch-rollout-methodology-validation-167.md",
+      "sha256": "c9bb32602773784c8a3f81eb8d695d07ed88d4c0cf0c5f171076b1a3dd25333d"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    },
+    {
+      "path": "docs/data/atlas-public-export-policy.json",
+      "sha256": "cb981fcc4f1425f2dde0d0d8a1ef6f6e0a0729c8b4bb75a2669e5a61074d36a7"
+    }
+  ],
+  "subject": {
+    "stagingReference": "docs/atlas-cornhole-watch-129.json#/subject",
+    "originalSportSeed": "SP-0284",
+    "originalSeedStatus": "CANDIDATE",
+    "organization": "American Cornhole League",
+    "competitionLevel": "Open Series",
+    "eventName": "2027 ACL Myrtle Beach Open",
+    "startDate": "2027-01-01",
+    "endDate": "2027-01-03",
+    "datePrecision": "day",
+    "eventStartTimestamp": null,
+    "occurrenceVerified": false,
+    "canonicalPromotion": false,
+    "exclusions": [
+      "ACO",
+      "Pro Signature",
+      "CCMF June 2027",
+      "historical collegiate championships"
+    ]
+  },
+  "reuse": {
+    "priorWatchPointer": "docs/atlas-cornhole-watch-129.json#/watch",
+    "priorLabels": [
+      "ESPN+",
+      "ACL Facebook",
+      "ACL YouTube"
+    ],
+    "freshness": "Prior129 facts remain as-of129; this observation does not refresh calendar/event-page facts",
+    "priorFailedSourcesParked": [
+      "https://www.iplaycornhole.com/2027-myrtle-beach-open",
+      "https://www.iplaycornhole.com/pro-guide"
+    ]
+  },
+  "attempts": [
+    {
+      "kind": "search",
+      "query": "site.iplaycornhole.com \"2027\" \"Myrtle Beach\" \"broadcast\"",
+      "evidenceRef": "turn1105search1",
+      "outcome": "Broad results; no exact broadcast destination established"
+    },
+    {
+      "kind": "search",
+      "query": "site.espn.com \"cornhole\" \"Myrtle Beach\" \"2027\"",
+      "evidenceRef": "turn1105search0–13 combined results",
+      "outcome": "No exact ESPN event destination established; no missing-inventory inference"
+    },
+    {
+      "kind": "official_public_text_open",
+      "url": "https://www.tourismworksforthegrandstrand.com/tourism-news/live-sports-bring-wintertime-thrills-across-myrtle-beach-area/",
+      "evidenceRef": "turn1106view0",
+      "locator": "L12–14 publication; L27 event; L49 publisher",
+      "outcome": "success; local tourism announcement only"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.tourismworksforthegrandstrand.com/tourism-news/live-sports-bring-wintertime-thrills-across-myrtle-beach-area/",
+      "sourceId": "atlas-url-919453a38332a145c04a",
+      "urlSha256": "919453a38332a145c04a7c5c748d7b1dc2be7102adfc5ed05b31bed53531617f",
+      "finding": "Local tourism publication names the existing January 1–3 2027 Myrtle Beach Open and intended ESPN+ live coverage. No exact destination, broadcast start, territory or service/package conditions established.",
+      "findingSha256": "5307d1d3aa9de107259e20741cdbb39570e37c778735a19383386d66591350a8",
+      "bodySha256": null,
+      "sourcePublicationDate": "2026-12-03",
+      "sourceRevisionDate": null,
+      "evidenceRef": "turn1106view0",
+      "locator": "L12–14,27,49",
+      "authorityScope": "Myrtle Beach area chamber tourism publication, not ACL/broadcaster territorial authority",
+      "bodyRedistributionPermission": "unknown",
+      "exportClass": "reviewed narrow original metadata only"
+    }
+  ],
+  "watchQuestion": {
+    "question": "Exact broadcast destination/start and territorial/service/package evidence for existing edition?",
+    "answer": "Not established in this bounded pass",
+    "exactBroadcastDestination": null,
+    "broadcastStart": null,
+    "rightsAward": null,
+    "servicePolicy": null,
+    "accountPackageEvidence": null,
+    "sourceDefinedCountries": null,
+    "sourceDefinedExceptions": null,
+    "legalInterval": null,
+    "exactMatchInventoryAssessed": false,
+    "playbackAssessed": false,
+    "playbackObservedAt": null,
+    "stopReason": "No exact destination/rights/service source established; stop without unchanged calendar reopen, generic provider sweep or failed-source retry"
+  },
+  "coverage": {
+    "targetSetRef": "G20-SOVEREIGN-19",
+    "requirementRef": "WATCH100-REQUIRED",
+    "countryTargetsPointer": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase",
+    "methodPointer": "docs/atlas-watch-rollout-methodology-167.json#/countryTargets",
+    "targetCount": 19,
+    "commonDefaults": {
+      "rights": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "accountRequirement": "unknown",
+      "packageRequirement": "unknown",
+      "subnationalRestrictions": "unknown",
+      "sourceDefinedCountries": null,
+      "sourceDefinedExceptions": null,
+      "destination": null,
+      "provider": null,
+      "validFrom": null,
+      "validThrough": null,
+      "consumerApproved": false
+    },
+    "targetOverrides": {},
+    "guard": "US venue, platform branding and local live intention do not confer country entitlement. Unknown is not unavailable."
+  },
+  "refreshTriggers": [
+    "New ACL/broadcaster exact-edition guide or destination with broadcast start and content scope",
+    "Applicable territory award or country-product service/account/package policy with version and exceptions",
+    "Meaningful exact-edition correction or source change; unchanged calendar or failed source is not a trigger"
+  ],
+  "sourceExport": {
+    "publicGitPublicationEligible": true,
+    "scope": "Narrow original summaries, URL/hash pointers only; no source bodies/tables/media",
+    "privateCorpusRetained": false,
+    "privateCorpusLocation": null
+  },
+  "counters": {
+    "searchEntries": 2,
+    "officialPublicTextOpenAttempts": 1,
+    "successfulTextOpens": 1,
+    "failedTextOpens": 0,
+    "retries": 0,
+    "finds": 0,
+    "calendarReopens": 0,
+    "media": 0,
+    "players": 0,
+    "downloads": 0,
+    "logins": 0,
+    "contacts": 0,
+    "spend": 0,
+    "posts": 0,
+    "jobs": 0,
+    "gitActions": 0,
+    "codeChanges": 0,
+    "uiChanges": 0,
+    "dbWrites": 0,
+    "imports": 0,
+    "deploys": 0,
+    "exactMatchInventoryAssertions": 0,
+    "playbackAssertions": 0
+  },
+  "canonicalIds": null,
+  "canonicalEntityIds": null,
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "rightsActivationEligible": false,
+  "viewingActivationEligible": false,
+  "socialActivationEligible": false,
+  "promotionEligible": false,
+  "newPollingJobsApproved": false,
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "completeCountryBaselinesAdded": 0,
+  "newEventCredit": 0,
+  "newSourceCredit": 0,
+  "newCanonicalEntities": 0,
+  "independentQaRequired": true,
+  "authorChecks": [
+    "JSON parses; nineteen referenced policy targets; URL/summary hashes recomputed; no publisher-body hash claim"
+  ]
+}

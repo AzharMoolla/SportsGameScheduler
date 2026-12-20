@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T11:09:50.486Z",
+  "updatedAt": "2026-12-20T13:27:46.794Z",
   "scope": "Append-only research proposal errata; original producer receipts preserved. Not live source IDs or event mappings.",
   "corrections": [
     {
@@ -129,6 +129,19 @@
       "reason": "Public repository export boundary: original restricted research and QA hash-preserved in private archive; current files are sanitized metadata receipts. This is an explicit redaction/export correction, not a revised observation or semantic dataset change.",
       "privateArchiveKey": "silbo-20261220/audience91",
       "evidence": "docs/atlas-public-export-audit-123.json",
+      "historicalGitErasure": false,
+      "productionImportEligible": false
+    },
+    {
+      "id": "CORR-114-PUBLIC-EXPORT-BOUNDARY",
+      "producerFile": "docs/atlas-gb-sport-audience-114.json",
+      "validationFile": "docs/atlas-gb-sport-audience-validation-114.json",
+      "reason": "Private-marked audience research payloads were in public Git paths; current four-path copies sanitized, exact originals retained outsideGit, independent audit and guard extension pending",
+      "privateArchiveKey": "silbo-20261220/audience114",
+      "evidence": [
+        "docs/atlas-public-export-audit-180.json",
+        "docs/atlas-public-export-guard-extension-181.json"
+      ],
       "historicalGitErasure": false,
       "productionImportEligible": false
     }

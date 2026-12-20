@@ -1,0 +1,13 @@
+# Independent curling research QA175
+
+PASS for bounded research metadata only. Six input SHA-256 values match and all eleven pointers resolve; the shared policy and methodology contain the same nineteen distinct targets. [Structured QA](atlas-curling-calendar-watch-validation-175.json) pins the producer receipt and audit details. Zero objectives, country baselines, imports, canonical IDs or earned credit. All product gates remain closed.
+
+The [18December correction](https://worldcurling.org/2026/12/wwcc2027-host-update/) supersedes the affected March13–21 entry in the [September calendar](https://worldcurling.org/2026/09/2026-2027-calendar/). It concerns the same 2027 women’s championship. Replacement dates and venue remain unknown; a late-April/early-May North American window is under discussion. Expected early-January information is a refresh trigger, not a fixture or scheduled job. Neither cancellation of this championship nor cancellation of all future competitions is established. No stale calendar or live-score date is inherited.
+
+The [season-pass announcement](https://worldcurling.org/curlingchannel/) lists Women’s2027 with live/on-demand access, USD99.99 pricing, prior-season archives and October1–May31 validity. A listing does not establish country rights, local service availability, exact inventory, account entitlement or playback. The rescheduling effect remains unknown. All nineteen markets retain shared unknown live/replay/highlights/audio defaults and no overrides; other categories inherit no rights.
+
+Existing local mentions concern membership/directories or historical informal games. No exact producer authority/destination URL appears in the pinned source index; identity remains held for separate review. This limited snapshot check is not a global production identity audit.
+
+Independent QA used three official text opens: three successes, no searches, failures, players or media. The producer’s two searches and five opens remain recorded, including its earlier failed guessed privacy path; QA did not retry it. Combined: eight opens, seven readable representations, one failure. The actual-footer privacy review is inherited and was not freshly reopened. Only original minimal facts and locators are accepted for Git; source bodies/tables/media remain uncleared and no restricted corpus was opened or raw remote-byte hash claimed.
+
+Resume on an official schedule revision, exact-event country guide/service policy, permission change or fresh inventory/playback check needed for a recommendation. Only this QA Markdown/JSON pair was written; no Git, code, UI, database, import, deployment, spending, login, posts or jobs.

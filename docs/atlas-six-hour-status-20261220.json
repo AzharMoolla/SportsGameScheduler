@@ -781,22 +781,105 @@
     {
       "batch": 174,
       "type": "offline_source_reference_snapshot_pinning",
-      "status": "fresh_agent_in_progress",
+      "status": "accepted_offline_pinning_helper_no_production_integration",
       "plannedSizePoints": 2,
-      "earnedPoints": 0
+      "earnedPoints": 0,
+      "producer": "docs/atlas-source-reference-pinning-174.json",
+      "qa": "docs/atlas-source-reference-pinning-validation-174.json"
     },
     {
       "batch": 175,
       "type": "curling_official_calendar_watch_scope",
-      "status": "fresh_agent_in_progress",
+      "status": "accepted_official_Women_Curling2027_date_withdrawal_replacement_unknown",
       "plannedSizePoints": 3,
-      "earnedPoints": 0
+      "earnedPoints": 0,
+      "producer": "docs/atlas-curling-calendar-watch-175.json",
+      "qa": "docs/atlas-curling-calendar-watch-validation-175.json"
     },
     {
       "batch": 176,
       "type": "gaelic_sports_current_service_watch_scope",
-      "status": "fresh_agent_in_progress",
+      "status": "accepted_GAAplus_service_2027_metadata_GB_FAQ_independent_hold",
       "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "producer": "docs/atlas-gaelic-watch-176.json",
+      "qa": "docs/atlas-gaelic-watch-validation-176.json",
+      "qaBudgetNote": "4attempts_3readable_1failure_task_cap_phrased_successful_opens_not_a3attempt_benchmark"
+    },
+    {
+      "batch": 177,
+      "type": "offline_research_acquisition_hold_registry",
+      "status": "accepted_bounded_future_research_hold_registry",
+      "earnedPoints": 0,
+      "producer": "docs/atlas-acquisition-holds-177.json",
+      "qa": "docs/atlas-acquisition-holds-validation-177.json"
+    },
+    {
+      "batch": 178,
+      "type": "audience_interest_proxy_eligibility",
+      "status": "accepted_method_only_interest_proxy_hold_no_sample",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "qa": "docs/atlas-wikimedia-interest-proxy-validation-178.json",
+      "producer": "docs/atlas-wikimedia-interest-proxy-178.json"
+    },
+    {
+      "batch": 179,
+      "type": "boccia_official_calendar_watch_scope",
+      "status": "accepted_boccia_2027_regional_window_all_watch_unknown",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "qa": "docs/atlas-boccia-calendar-watch-validation-179.json",
+      "producer": "docs/atlas-boccia-calendar-watch-179.json"
+    },
+    {
+      "batch": 180,
+      "type": "bounded_audience114_public_export_audit",
+      "status": "accepted_bounded114_archive_and_current_stub_audit",
+      "earnedPoints": 0,
+      "producer": "docs/atlas-public-export-audit-180.json"
+    },
+    {
+      "batch": 181,
+      "type": "public_export_guard_private_marker_extension",
+      "status": "accepted_independently_reviewed_export_guard_extension",
+      "earnedPoints": 0,
+      "producer": "docs/atlas-public-export-guard-extension-181.json",
+      "qa": "docs/atlas-public-export-guard-extension-validation-182.json"
+    },
+    {
+      "batch": 182,
+      "type": "independent_export_guard_extension_QA",
+      "status": "accepted_independent_guard_extension_QA_final_index_required",
+      "earnedPoints": 0,
+      "producer": "docs/atlas-public-export-guard-extension-validation-182.json"
+    },
+    {
+      "batch": 184,
+      "type": "readonly_current_athletics_calendar_diagnostic",
+      "status": "accepted_offline_diagnostic_existing_repair_live_and_whitespace_limits_held",
+      "earnedPoints": 0,
+      "producer": "docs/atlas-athletics-calendar-diagnostic-184.json",
+      "qa": "docs/atlas-athletics-calendar-diagnostic-validation-184.json"
+    },
+    {
+      "batch": 185,
+      "type": "orienteering_existing_parent_watch_scope",
+      "status": "fresh_independent_review_in_progress",
+      "producer": "docs/atlas-orienteering-calendar-watch-185.json",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 186,
+      "type": "dodgeball_2027_regional_parent_watch_scope",
+      "status": "fresh_independent_review_in_progress",
+      "producer": "docs/atlas-dodgeball-calendar-watch-186.json",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 188,
+      "type": "offline_calendar_normalized_identity_validation",
+      "status": "implementation_waiting_root_gates_complete",
       "earnedPoints": 0
     }
   ],
@@ -805,20 +888,20 @@
   "importEligible": false,
   "publicationEligible": false,
   "current": {
-    "updatedAt": "2026-12-20T13:13:44.634Z",
+    "updatedAt": "2026-12-20T13:40:40.993Z",
     "acceptedObjectives": 39,
     "earnedPoints": 98,
     "deltaObjectives": 0,
     "deltaPoints": 0,
     "ci": {
-      "head": "07650fd54ddecd8c0b5f373434c2fdce367245ca",
-      "runId": 50627023337,
+      "head": "5bec37c21f1023d6a64ec53a50196e307c4221c8",
+      "runId": 50629812778,
       "status": "completed",
       "conclusion": "success"
     },
     "canonicalImports": 0,
-    "localHead": "07650fd54ddecd8c0b5f373434c2fdce367245ca",
-    "sourceUrlGroups": 2086,
+    "localHead": "5bec37c21f1023d6a64ec53a50196e307c4221c8",
+    "sourceUrlGroups": 2102,
     "completeCountryBaselines": 0,
     "g20TargetsRegistered": 171,
     "verifiedConsumerWatchLinks": 0,
@@ -867,10 +950,12 @@
       "furtherPushPausedForExportReview": false,
       "historyRewritten": false,
       "historicalPublicCopiesRemain": true,
-      "guardIndependentQa": "bounded_PASS_revision2",
+      "guardIndependentQa": "bounded_PASS181_13focused_74fresh182_assertions",
       "currentCorrectionReadyForReviewedPush": false,
       "currentRemoteBranch91SanitizedVerified": true,
-      "checkpoint5Blocked": false
+      "checkpoint5Blocked": false,
+      "checkpoint7Blocked": true,
+      "audience114Review": "180_audit_and181_182_guard_review_pass_final_full_gates_index_push_pending"
     },
     "checkpoint3": {
       "lint": "pass",
@@ -905,6 +990,12 @@
         "kind": "public_research_export_boundary",
         "count": 1,
         "description": "Repository visibility checked after held India91 notes were pushed; sanitized current receipts and export guard shipped in d4eb883, while older public commits remain reachable.",
+        "earnedPoints": 0
+      },
+      {
+        "kind": "private_marked_public_research_export114",
+        "count": 1,
+        "description": "Private-marked114audiencequartetpublicplacement discoveredby178QA;currentworkingcopies sanitized/private originals preserved;independentaudit180andguard181pending, publichistoryunchanged",
         "earnedPoints": 0
       }
     ],
@@ -961,8 +1052,8 @@
     },
     "checkpoint6": {
       "scope": "reviewed161_to170_excluding_previously_pushed166",
-      "status": "local_gates_pass_final_staging_pending",
-      "pushed": false,
+      "status": "pushed_local_gates_pass_ci_pending",
+      "pushed": true,
       "lint": "pass",
       "typescript": "pass",
       "vitest": 335,
@@ -975,7 +1066,45 @@
         "failed": 0,
         "workers": 1
       },
+      "testPngsRestored": 30,
+      "commit": "5bec37c21f1023d6a64ec53a50196e307c4221c8",
+      "stagedExportGuard": "pass",
+      "ci": "success"
+    },
+    "checkpoint7": {
+      "scope": "reviewed171_to181_plus182_guardQA_and114_sanitization",
+      "status": "all_local_gates_pass_final_staging_pending",
+      "pushed": false,
+      "lint": "pass",
+      "typescript": "pass",
+      "vitest": 335,
+      "atlas": 154,
+      "workingExportGuard": "pass",
+      "desktop": {
+        "status": "pass",
+        "passed": 128,
+        "skipped": 1,
+        "failed": 0,
+        "workers": 1
+      },
       "testPngsRestored": 30
+    },
+    "operationsReadOnly": {
+      "checkedAt": "2026-12-20T13:40:40.993Z",
+      "social": {
+        "workflowState": "active",
+        "lastSuccessRun": 50518721554,
+        "createdAt": "2026-12-19T17:41:04Z",
+        "currentDayRunNotYetObserved": true
+      },
+      "backup": {
+        "workflowState": "active",
+        "lastSuccessRun": 50552077562,
+        "createdAt": "2026-12-19T23:10:23Z",
+        "overdue26h": false
+      },
+      "dispatches": 0,
+      "configurationChanges": 0
     }
   }
 }

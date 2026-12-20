@@ -1,5 +1,5 @@
-# UK sports audience114 — bounded hold
+# Audience114 research — sanitized public receipt
 
-The [official2026 edition](https://www.ofcom.org.uk/media-use-and-attitudes/media-habits-adults/media-nations-2026) is available. [Packet](atlas-gb-sport-audience-114.json) retains one event average privately; zero comparative sport/league or following observations are eligible. No daily-selection score, league inference, population total, cross-metric comparison or global ranking is supported.
+Original producer Markdown and JSON are hash-preserved outside Git under private archive key silbo-20261220/audience114. This public pair contains only opaque integrity metadata. No audience values, copied question or source-method payload is retained here.
 
-[Reproduction conditions](https://www.ofcom.org.uk/about-ofcom/our-website/copyright) require accurate context and acknowledgement; licensed underlying data and dataset reuse remain held. Independent QA and lead acceptance are required. All canonical IDs null, all activation gates false, zero points/objectives. Five official text opens across four documents, two queries; no binaries saved, media, accounts, spend, contacts, jobs, imports, production or UI changes. Only this pair written.
+Original research was held for private use and underlying dataset-reuse review. Metadata publication establishes no source permission, ranking, viewing entitlement or product approval. Observations are empty; canonical IDs null; zero credit, imports and completed baselines; all product gates false. Historical public commits remain reachable; no history erasure or visibility change is claimed.

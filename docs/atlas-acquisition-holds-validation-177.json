@@ -1,0 +1,1274 @@
+{
+  "schemaVersion": 1,
+  "batch": 177,
+  "scope": "Independent offline QA of future-research acquisition-hold metadata only",
+  "asOf": "2026-12-20T13:25:19.276Z",
+  "status": "PASS_bounded_offline_control_registry_only",
+  "producer": {
+    "json": {
+      "path": "docs/atlas-acquisition-holds-177.json",
+      "sha256": "550ce9529ea422126cc4fd825ca3c71d571fed1238cb07ea50024ff7b44f4155"
+    },
+    "markdown": {
+      "path": "docs/atlas-acquisition-holds-177.md",
+      "sha256": "6a211403649719157bbf967e77dc007559c8a10e7cf045e93198033a41f12d78"
+    },
+    "unchanged": true
+  },
+  "counts": {
+    "declaredInputHashes": 50,
+    "matchingInputHashes": 50,
+    "packetPins": 64,
+    "resolvedPacketPins": 64,
+    "matchingPacketPinHashes": 64,
+    "uniquePinnedPacketFiles": 24,
+    "registryEntries": 6,
+    "sourceIdentityChecks": 15,
+    "counterchecks": 5
+  },
+  "checks": [
+    {
+      "name": "input bytes",
+      "status": "pass",
+      "detail": "50 producer-declared inputs hashed from locally retained buffers; no nested input recursion."
+    },
+    {
+      "name": "packet hash and pointer pairing",
+      "status": "pass",
+      "detail": "64 registry packet refs parsed and hashed from the same retained file buffer; empty root pointers count."
+    },
+    {
+      "name": "six unique bounded entries",
+      "status": "pass",
+      "detail": "169/172/137/168/144/PDC mapping only; these are not six new research groups or country baselines."
+    },
+    {
+      "name": "packet source identities",
+      "status": "pass",
+      "detail": "14 declared sourceRefs and one CMAS URL digest identity reconcile. Eleven retained URL strings independently hash to declared IDs; three IJF refs and one CMAS opaque digest have explicit limits."
+    },
+    {
+      "name": "historical172 snapshot",
+      "status": "pass",
+      "detail": "Three historical ID/pointer/snapshot tuples agree with sanitized172 and public174 QA as-of. Source-index payload not read."
+    },
+    {
+      "name": "inherit120 without expansion",
+      "status": "pass",
+      "detail": "Six accepted planning groups and retained manual FIM targets remain in120; PDC adds a mapping, not a seventh group. No new manual date, cadence or timer in177."
+    },
+    {
+      "name": "inherit165 without country duplication",
+      "status": "pass",
+      "detail": "Nineteen G20 cases and separate Nigeria supplement remain by reference. CN/KR/MX/RU/GB pointers resolve. Six non-ledger deepening-plan input differences and historical correction limits remain held in QA165; not revalidated or cleared here."
+    },
+    {
+      "name": "policy and failure boundaries",
+      "status": "pass",
+      "detail": "CMAS underwater-hockey parent excludes Gateball; IJF excludes IBSA/para/other styles. FIH platform handling is separate from public competition facts; men/women distinct. WTT and PSA holds apply to named failed/shell representations. No organization/host/sport/market ban inferred."
+    },
+    {
+      "name": "clock separation",
+      "status": "pass",
+      "detail": "Packet/batch times are not individual success or failure clocks. PDC Sky time matches producer direct-readable context only;97 completion records an empty render and cannot refresh it. FIH QA readable context remains attributed to its own receipt; null is unestablished, not zero.48h source/24h playback rules unchanged."
+    },
+    {
+      "name": "resume controls",
+      "status": "pass",
+      "detail": "Permission/review plus exact applicable new evidence permits consideration of separately bounded research. Inventory, country service/package, legal interval and authorized playback remain separate. Unchanged failures stay parked; no alternate-route clearance or new polling jobs."
+    },
+    {
+      "name": "174 scope",
+      "status": "pass",
+      "detail": "Optional helper is accepted only as-of its offline receipt; no execution, integration or source/body/reuse clearance inferred."
+    },
+    {
+      "name": "zero credit and closed product gates",
+      "status": "pass",
+      "detail": "Estimated size2 is planning only. Metadata public-Git eligibility is separate from all product/publication/import/rights/playback gates; future push still needs actual-index guard."
+    },
+    {
+      "name": "operations remain unchanged",
+      "status": "pass",
+      "detail": "Receipt review changes no live service or operational permission; paid/enabled jobs are preserved by no operational actions, not independently observed."
+    }
+  ],
+  "counterchecks": [
+    {
+      "name": "absent pointer rejected",
+      "pass": true
+    },
+    {
+      "name": "one-byte changed snapshot rejected by exact SHA equality",
+      "pass": true
+    },
+    {
+      "name": "adjacent positional packet identity rejected",
+      "pass": true
+    },
+    {
+      "name": "root pointer resolves exact parsed packet",
+      "pass": true
+    },
+    {
+      "name": "empty render not treated as readable proof",
+      "pass": true
+    }
+  ],
+  "inputs": [
+    {
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "expectedSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+      "actualSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+      "byteLength": 50545,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-95.md",
+      "expectedSha256": "77901bf3b31391529c5ba2952c1f2505931f65ee8708054f8885c64202b0f1d7",
+      "actualSha256": "77901bf3b31391529c5ba2952c1f2505931f65ee8708054f8885c64202b0f1d7",
+      "byteLength": 4839,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-validation-95.json",
+      "expectedSha256": "c4d05cffa0a36b510f2d87d800c5459cc93ddfee8cb1a896eec6ff1a3d9f9e9d",
+      "actualSha256": "c4d05cffa0a36b510f2d87d800c5459cc93ddfee8cb1a896eec6ff1a3d9f9e9d",
+      "byteLength": 29077,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-validation-95.md",
+      "expectedSha256": "23897d53c74b7cee27fb6a9d47d3212cded374020770e73d0ebc721be6acf33b",
+      "actualSha256": "23897d53c74b7cee27fb6a9d47d3212cded374020770e73d0ebc721be6acf33b",
+      "byteLength": 4355,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-pdc-rendered-source-97.json",
+      "expectedSha256": "76a536b1131e7aaf326f621c15364e4916d9a3e30c5919845ce83ebf6efb6fca",
+      "actualSha256": "76a536b1131e7aaf326f621c15364e4916d9a3e30c5919845ce83ebf6efb6fca",
+      "byteLength": 3249,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-pdc-rendered-source-97.md",
+      "expectedSha256": "2ab3002de313c7aecacfeb7d1e5d759dfa1bc4f000e1fcece56c9d7c428893e0",
+      "actualSha256": "2ab3002de313c7aecacfeb7d1e5d759dfa1bc4f000e1fcece56c9d7c428893e0",
+      "byteLength": 948,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-pdc-rendered-source-validation-97.json",
+      "expectedSha256": "5ee22f90edff802bada75b031d26e5c9e3909eb342770b904111e4237f975330",
+      "actualSha256": "5ee22f90edff802bada75b031d26e5c9e3909eb342770b904111e4237f975330",
+      "byteLength": 7431,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-pdc-rendered-source-validation-97.md",
+      "expectedSha256": "9fb7b0434e044aac253d4c286ceb4cc64267955964d3d9ee520b1813e4e8ddcb",
+      "actualSha256": "9fb7b0434e044aac253d4c286ceb4cc64267955964d3d9ee520b1813e4e8ddcb",
+      "byteLength": 3336,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-watch-refresh-plan-120.json",
+      "expectedSha256": "79bef5b6ddfcf54ce51c697d7cbacb6852ff54ad99950c49ddfdeb31202d1920",
+      "actualSha256": "79bef5b6ddfcf54ce51c697d7cbacb6852ff54ad99950c49ddfdeb31202d1920",
+      "byteLength": 9085,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-watch-refresh-plan-120.md",
+      "expectedSha256": "df514cc2f00feea36a6f7a775e7b7f1a4f5a607775876e4eee7d56a8e515af26",
+      "actualSha256": "df514cc2f00feea36a6f7a775e7b7f1a4f5a607775876e4eee7d56a8e515af26",
+      "byteLength": 1964,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-watch-refresh-plan-validation-120.json",
+      "expectedSha256": "8b5a55b8021e373a8ef354ca1f406704d6007b04b045ee6607c7dd15ea9a3a3a",
+      "actualSha256": "8b5a55b8021e373a8ef354ca1f406704d6007b04b045ee6607c7dd15ea9a3a3a",
+      "byteLength": 11566,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-watch-refresh-plan-validation-120.md",
+      "expectedSha256": "ad6f88c89f295333c5f5b018a31656e502cbb6f269287be91c1d2267c89f29a0",
+      "actualSha256": "ad6f88c89f295333c5f5b018a31656e502cbb6f269287be91c1d2267c89f29a0",
+      "byteLength": 2301,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-field-hockey-g20-watch-137.json",
+      "expectedSha256": "7c06b98cd47ca8affbf1f541652d086abf5e08311b96bf3c74aa2cab5bb84453",
+      "actualSha256": "7c06b98cd47ca8affbf1f541652d086abf5e08311b96bf3c74aa2cab5bb84453",
+      "byteLength": 25265,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-field-hockey-g20-watch-137.md",
+      "expectedSha256": "496515af69b8d0a89ac39ae3def22f459d9c55f5cfd32f1e50f9ff9bc0823a06",
+      "actualSha256": "496515af69b8d0a89ac39ae3def22f459d9c55f5cfd32f1e50f9ff9bc0823a06",
+      "byteLength": 3193,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-field-hockey-g20-watch-validation-137.json",
+      "expectedSha256": "120fdb1ab0e58dadf5453be01bbcf65c606883ca6045084903fce57fab2dced8",
+      "actualSha256": "120fdb1ab0e58dadf5453be01bbcf65c606883ca6045084903fce57fab2dced8",
+      "byteLength": 5013,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-field-hockey-g20-watch-validation-137.md",
+      "expectedSha256": "e81a2cdf2f0aaaeaa19a5cf4f58e0979834ecf7fa202a6de57c202550af55479",
+      "actualSha256": "e81a2cdf2f0aaaeaa19a5cf4f58e0979834ecf7fa202a6de57c202550af55479",
+      "byteLength": 2056,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-squash-g20-watch-144.json",
+      "expectedSha256": "87a65eaa9c89abd2043ddf3b77ab99deaf2ce132d7fab3811cabbfb03555482c",
+      "actualSha256": "87a65eaa9c89abd2043ddf3b77ab99deaf2ce132d7fab3811cabbfb03555482c",
+      "byteLength": 20472,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-squash-g20-watch-144.md",
+      "expectedSha256": "b2898863b0a223e4ebc216e7af1d0cc1cb45b4b43fe204f92277c6b82223b59e",
+      "actualSha256": "b2898863b0a223e4ebc216e7af1d0cc1cb45b4b43fe204f92277c6b82223b59e",
+      "byteLength": 2192,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-squash-g20-watch-validation-144.json",
+      "expectedSha256": "40ef110c31f56611f16191250b5a89a7a24c586ed96c71c49833f982b16d7a01",
+      "actualSha256": "40ef110c31f56611f16191250b5a89a7a24c586ed96c71c49833f982b16d7a01",
+      "byteLength": 9966,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-squash-g20-watch-validation-144.md",
+      "expectedSha256": "1eee1db4ac98afad6e688daa55314b6c125f57013cae56330449cad389abf72b",
+      "actualSha256": "1eee1db4ac98afad6e688daa55314b6c125f57013cae56330449cad389abf72b",
+      "byteLength": 2434,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-ucl-pilot-reconciliation-165.json",
+      "expectedSha256": "5724a0c6a5c0660eda2087dc8e4f378a6469402749258dee2175c731c412b5ed",
+      "actualSha256": "5724a0c6a5c0660eda2087dc8e4f378a6469402749258dee2175c731c412b5ed",
+      "byteLength": 244844,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-ucl-pilot-reconciliation-165.md",
+      "expectedSha256": "91b5b64368901a2ccea474e307c446978f2369cb09d918e6cca41bd37980bd12",
+      "actualSha256": "91b5b64368901a2ccea474e307c446978f2369cb09d918e6cca41bd37980bd12",
+      "byteLength": 30837,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-ucl-pilot-reconciliation-validation-165.json",
+      "expectedSha256": "667f22bce4d9b93cd0658a9ae911532e4a01561d8831088e41b4151970da1379",
+      "actualSha256": "667f22bce4d9b93cd0658a9ae911532e4a01561d8831088e41b4151970da1379",
+      "byteLength": 56364,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-ucl-pilot-reconciliation-validation-165.md",
+      "expectedSha256": "0ca06c72d539e242c14e4a363bd0f980ad48c05c6ec1cac5e10aaf081e72b840",
+      "actualSha256": "0ca06c72d539e242c14e4a363bd0f980ad48c05c6ec1cac5e10aaf081e72b840",
+      "byteLength": 5943,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-watch-rollout-methodology-167.json",
+      "expectedSha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76",
+      "actualSha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76",
+      "byteLength": 30777,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-watch-rollout-methodology-167.md",
+      "expectedSha256": "51b458bcdb30e9bbadb2f081e7bc2a26361d79cf51f1c9938e73cce55543a0db",
+      "actualSha256": "51b458bcdb30e9bbadb2f081e7bc2a26361d79cf51f1c9938e73cce55543a0db",
+      "byteLength": 7828,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-watch-rollout-methodology-validation-167.json",
+      "expectedSha256": "e818775cc1def385673fae9743cf606cdb27a30229f59d50fdac42fdef3f0079",
+      "actualSha256": "e818775cc1def385673fae9743cf606cdb27a30229f59d50fdac42fdef3f0079",
+      "byteLength": 26512,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-watch-rollout-methodology-validation-167.md",
+      "expectedSha256": "c9bb32602773784c8a3f81eb8d695d07ed88d4c0cf0c5f171076b1a3dd25333d",
+      "actualSha256": "c9bb32602773784c8a3f81eb8d695d07ed88d4c0cf0c5f171076b1a3dd25333d",
+      "byteLength": 4228,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-table-tennis-watch-168.json",
+      "expectedSha256": "43d276b6d1597fe264310190fd42b5640eba74f3b8a0fa0595b5351af8ca05ea",
+      "actualSha256": "43d276b6d1597fe264310190fd42b5640eba74f3b8a0fa0595b5351af8ca05ea",
+      "byteLength": 13217,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-table-tennis-watch-168.md",
+      "expectedSha256": "d74a47a2ec27dda19fc33b3e426ecb260f879d6ea34449855e88067f677873ca",
+      "actualSha256": "d74a47a2ec27dda19fc33b3e426ecb260f879d6ea34449855e88067f677873ca",
+      "byteLength": 1304,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-table-tennis-watch-validation-168.json",
+      "expectedSha256": "410a88b018272e2fb0b8525a32226ad39b2cf0148eddf6a72206566e00539b95",
+      "actualSha256": "410a88b018272e2fb0b8525a32226ad39b2cf0148eddf6a72206566e00539b95",
+      "byteLength": 6437,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-table-tennis-watch-validation-168.md",
+      "expectedSha256": "027b87092198449497cd9de8192158c09771bca174c5a2cce19647a225d1d8fe",
+      "actualSha256": "027b87092198449497cd9de8192158c09771bca174c5a2cce19647a225d1d8fe",
+      "byteLength": 1818,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-underwater-hockey-watch-169.json",
+      "expectedSha256": "d58a4c2993f65ee864168658912b5ea8d83bb3a999d25204dfff26f6cb46f249",
+      "actualSha256": "d58a4c2993f65ee864168658912b5ea8d83bb3a999d25204dfff26f6cb46f249",
+      "byteLength": 20207,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-underwater-hockey-watch-169.md",
+      "expectedSha256": "0d01f243ca3211ba82850cf2d8472d40cb31ec7b209d77ccafafea605c63935b",
+      "actualSha256": "0d01f243ca3211ba82850cf2d8472d40cb31ec7b209d77ccafafea605c63935b",
+      "byteLength": 2092,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-underwater-hockey-watch-validation-169.json",
+      "expectedSha256": "5616efd2542bbd38c79e9fc4794bd57556f24893d2a0895424b2aeacf4dea9ec",
+      "actualSha256": "5616efd2542bbd38c79e9fc4794bd57556f24893d2a0895424b2aeacf4dea9ec",
+      "byteLength": 9338,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-underwater-hockey-watch-validation-169.md",
+      "expectedSha256": "29b957b342876a501f219c37e9b35806276db279640d0c62850af8509688f91e",
+      "actualSha256": "29b957b342876a501f219c37e9b35806276db279640d0c62850af8509688f91e",
+      "byteLength": 2849,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-judo-calendar-watch-172.json",
+      "expectedSha256": "861d9f85bb64163e12210db56c65f0359054cb18df6c9eaabe233f6f22833dc2",
+      "actualSha256": "861d9f85bb64163e12210db56c65f0359054cb18df6c9eaabe233f6f22833dc2",
+      "byteLength": 7305,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-judo-calendar-watch-172.md",
+      "expectedSha256": "6cadbcbc2cdee2a504f815474239d0e4e4a8742c95d5f55ae29250ce48faafc0",
+      "actualSha256": "6cadbcbc2cdee2a504f815474239d0e4e4a8742c95d5f55ae29250ce48faafc0",
+      "byteLength": 2400,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-judo-calendar-watch-validation-172.json",
+      "expectedSha256": "da1a1b81a8ef7496a9bb632b71477d2b1692c8cadec2a6ae0665697a03e9e4a6",
+      "actualSha256": "da1a1b81a8ef7496a9bb632b71477d2b1692c8cadec2a6ae0665697a03e9e4a6",
+      "byteLength": 12900,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-judo-calendar-watch-validation-172.md",
+      "expectedSha256": "c4710db28401df3e137df25476c44a525cc4b7a51ffff9f65c425050d69e1417",
+      "actualSha256": "c4710db28401df3e137df25476c44a525cc4b7a51ffff9f65c425050d69e1417",
+      "byteLength": 2564,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-source-reference-pinning-174.json",
+      "expectedSha256": "a8ce4f7953e6c2b94aa8e2a5346a017d55a1f13a0466855cf36861ecd1085943",
+      "actualSha256": "a8ce4f7953e6c2b94aa8e2a5346a017d55a1f13a0466855cf36861ecd1085943",
+      "byteLength": 1666,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-source-reference-pinning-174.md",
+      "expectedSha256": "71069257443bd9c5b195ca98f8eb6f5205e481674fae6e84c8389a3a61a21a90",
+      "actualSha256": "71069257443bd9c5b195ca98f8eb6f5205e481674fae6e84c8389a3a61a21a90",
+      "byteLength": 3071,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-source-reference-pinning-validation-174.json",
+      "expectedSha256": "ecddfaae2ff7285f80b31b2c8e153fa03c9986216ed9ac456cc895be4f80c653",
+      "actualSha256": "ecddfaae2ff7285f80b31b2c8e153fa03c9986216ed9ac456cc895be4f80c653",
+      "byteLength": 3379,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-source-reference-pinning-validation-174.md",
+      "expectedSha256": "10b62b0ae7775805b04f43a1a2082b468210230aeb9a584fa5e9b1ce1cb2e4f9",
+      "actualSha256": "10b62b0ae7775805b04f43a1a2082b468210230aeb9a584fa5e9b1ce1cb2e4f9",
+      "byteLength": 2008,
+      "match": true
+    },
+    {
+      "path": "AGENTS.md",
+      "expectedSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "actualSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "byteLength": 6257,
+      "match": true
+    },
+    {
+      "path": "AGENT_PROJECT_PLAYBOOK.md",
+      "expectedSha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae",
+      "actualSha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae",
+      "byteLength": 32917,
+      "match": true
+    },
+    {
+      "path": "docs/BENCHMARKS.md",
+      "expectedSha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4",
+      "actualSha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4",
+      "byteLength": 5533,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-watch-service-evidence-96.md",
+      "expectedSha256": "b3b14fdcbbae8bca99bd8f63a5a8df04d8d3218b141077f9c8881dbd5c64277d",
+      "actualSha256": "b3b14fdcbbae8bca99bd8f63a5a8df04d8d3218b141077f9c8881dbd5c64277d",
+      "byteLength": 6674,
+      "match": true
+    },
+    {
+      "path": "docs/data/atlas-reviewed-event-capsules-84.json",
+      "expectedSha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c",
+      "actualSha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c",
+      "byteLength": 15751,
+      "match": true
+    },
+    {
+      "path": "docs/atlas-watch-passport-registration-100.json",
+      "expectedSha256": "d8aaec7b8be02b1b43a5e0fa478b82135d9abd8df1a6e6f67cd1f049eb0c1b76",
+      "actualSha256": "d8aaec7b8be02b1b43a5e0fa478b82135d9abd8df1a6e6f67cd1f049eb0c1b76",
+      "byteLength": 41705,
+      "match": true
+    }
+  ],
+  "packetPins": [
+    {
+      "registryPointer": "/inheritedControls/0/ref",
+      "path": "docs/atlas-watch-refresh-plan-120.json",
+      "pointer": "/existingSourceGroups",
+      "expectedSha256": "79bef5b6ddfcf54ce51c697d7cbacb6852ff54ad99950c49ddfdeb31202d1920",
+      "actualSha256": "79bef5b6ddfcf54ce51c697d7cbacb6852ff54ad99950c49ddfdeb31202d1920",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/inheritedControls/0/qaRef",
+      "path": "docs/atlas-watch-refresh-plan-validation-120.json",
+      "pointer": "",
+      "expectedSha256": "8b5a55b8021e373a8ef354ca1f406704d6007b04b045ee6607c7dd15ea9a3a3a",
+      "actualSha256": "8b5a55b8021e373a8ef354ca1f406704d6007b04b045ee6607c7dd15ea9a3a3a",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/inheritedControls/1/ref",
+      "path": "docs/atlas-watch-rollout-methodology-167.json",
+      "pointer": "/freshness",
+      "expectedSha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76",
+      "actualSha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/inheritedControls/1/qaRef",
+      "path": "docs/atlas-watch-rollout-methodology-validation-167.json",
+      "pointer": "",
+      "expectedSha256": "e818775cc1def385673fae9743cf606cdb27a30229f59d50fdac42fdef3f0079",
+      "actualSha256": "e818775cc1def385673fae9743cf606cdb27a30229f59d50fdac42fdef3f0079",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/inheritedControls/2/ref",
+      "path": "docs/atlas-ucl-pilot-reconciliation-165.json",
+      "pointer": "/g20Cases",
+      "expectedSha256": "5724a0c6a5c0660eda2087dc8e4f378a6469402749258dee2175c731c412b5ed",
+      "actualSha256": "5724a0c6a5c0660eda2087dc8e4f378a6469402749258dee2175c731c412b5ed",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/inheritedControls/2/qaRef",
+      "path": "docs/atlas-ucl-pilot-reconciliation-validation-165.json",
+      "pointer": "",
+      "expectedSha256": "667f22bce4d9b93cd0658a9ae911532e4a01561d8831088e41b4151970da1379",
+      "actualSha256": "667f22bce4d9b93cd0658a9ae911532e4a01561d8831088e41b4151970da1379",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/inheritedControls/2/targetedHoldRefs/0",
+      "path": "docs/atlas-ucl-pilot-reconciliation-165.json",
+      "pointer": "/g20Cases/9",
+      "expectedSha256": "5724a0c6a5c0660eda2087dc8e4f378a6469402749258dee2175c731c412b5ed",
+      "actualSha256": "5724a0c6a5c0660eda2087dc8e4f378a6469402749258dee2175c731c412b5ed",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/inheritedControls/2/targetedHoldRefs/1",
+      "path": "docs/atlas-ucl-pilot-reconciliation-165.json",
+      "pointer": "/g20Cases/12",
+      "expectedSha256": "5724a0c6a5c0660eda2087dc8e4f378a6469402749258dee2175c731c412b5ed",
+      "actualSha256": "5724a0c6a5c0660eda2087dc8e4f378a6469402749258dee2175c731c412b5ed",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/inheritedControls/2/targetedHoldRefs/2",
+      "path": "docs/atlas-ucl-pilot-reconciliation-165.json",
+      "pointer": "/g20Cases/13",
+      "expectedSha256": "5724a0c6a5c0660eda2087dc8e4f378a6469402749258dee2175c731c412b5ed",
+      "actualSha256": "5724a0c6a5c0660eda2087dc8e4f378a6469402749258dee2175c731c412b5ed",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/inheritedControls/2/targetedHoldRefs/3",
+      "path": "docs/atlas-ucl-pilot-reconciliation-165.json",
+      "pointer": "/g20Cases/16",
+      "expectedSha256": "5724a0c6a5c0660eda2087dc8e4f378a6469402749258dee2175c731c412b5ed",
+      "actualSha256": "5724a0c6a5c0660eda2087dc8e4f378a6469402749258dee2175c731c412b5ed",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/inheritedControls/2/targetedHoldRefs/4",
+      "path": "docs/atlas-ucl-pilot-reconciliation-165.json",
+      "pointer": "/g20Cases/18",
+      "expectedSha256": "5724a0c6a5c0660eda2087dc8e4f378a6469402749258dee2175c731c412b5ed",
+      "actualSha256": "5724a0c6a5c0660eda2087dc8e4f378a6469402749258dee2175c731c412b5ed",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/0/subjectRefs/0",
+      "path": "docs/data/atlas-reviewed-event-capsules-84.json",
+      "pointer": "/observations/4",
+      "expectedSha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c",
+      "actualSha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/0/subjectRefs/1",
+      "path": "docs/atlas-watch-passport-registration-100.json",
+      "pointer": "/parents/4",
+      "expectedSha256": "d8aaec7b8be02b1b43a5e0fa478b82135d9abd8df1a6e6f67cd1f049eb0c1b76",
+      "actualSha256": "d8aaec7b8be02b1b43a5e0fa478b82135d9abd8df1a6e6f67cd1f049eb0c1b76",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/0/subjectRefs/2",
+      "path": "docs/atlas-underwater-hockey-watch-169.json",
+      "pointer": "/subject",
+      "expectedSha256": "d58a4c2993f65ee864168658912b5ea8d83bb3a999d25204dfff26f6cb46f249",
+      "actualSha256": "d58a4c2993f65ee864168658912b5ea8d83bb3a999d25204dfff26f6cb46f249",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/0/attemptsRef",
+      "path": "docs/atlas-underwater-hockey-watch-169.json",
+      "pointer": "/attempts",
+      "expectedSha256": "d58a4c2993f65ee864168658912b5ea8d83bb3a999d25204dfff26f6cb46f249",
+      "actualSha256": "d58a4c2993f65ee864168658912b5ea8d83bb3a999d25204dfff26f6cb46f249",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/0/opaqueEvidenceRef",
+      "path": "docs/atlas-underwater-hockey-watch-169.json",
+      "pointer": "/privateArchive",
+      "expectedSha256": "d58a4c2993f65ee864168658912b5ea8d83bb3a999d25204dfff26f6cb46f249",
+      "actualSha256": "d58a4c2993f65ee864168658912b5ea8d83bb3a999d25204dfff26f6cb46f249",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/0/qaRef",
+      "path": "docs/atlas-underwater-hockey-watch-validation-169.json",
+      "pointer": "",
+      "expectedSha256": "5616efd2542bbd38c79e9fc4794bd57556f24893d2a0895424b2aeacf4dea9ec",
+      "actualSha256": "5616efd2542bbd38c79e9fc4794bd57556f24893d2a0895424b2aeacf4dea9ec",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/0/clocks/packetClockRef",
+      "path": "docs/atlas-underwater-hockey-watch-169.json",
+      "pointer": "/asOf",
+      "expectedSha256": "d58a4c2993f65ee864168658912b5ea8d83bb3a999d25204dfff26f6cb46f249",
+      "actualSha256": "d58a4c2993f65ee864168658912b5ea8d83bb3a999d25204dfff26f6cb46f249",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/0/clocks/producerObservationClockRef",
+      "path": "docs/atlas-underwater-hockey-watch-169.json",
+      "pointer": "/clocks",
+      "expectedSha256": "d58a4c2993f65ee864168658912b5ea8d83bb3a999d25204dfff26f6cb46f249",
+      "actualSha256": "d58a4c2993f65ee864168658912b5ea8d83bb3a999d25204dfff26f6cb46f249",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/1/subjectRefs/0",
+      "path": "docs/atlas-judo-calendar-watch-172.json",
+      "pointer": "/identityPreflight/taxonomy",
+      "expectedSha256": "861d9f85bb64163e12210db56c65f0359054cb18df6c9eaabe233f6f22833dc2",
+      "actualSha256": "861d9f85bb64163e12210db56c65f0359054cb18df6c9eaabe233f6f22833dc2",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/1/subjectRefs/1",
+      "path": "docs/atlas-judo-calendar-watch-172.json",
+      "pointer": "/sourceAcceptance",
+      "expectedSha256": "861d9f85bb64163e12210db56c65f0359054cb18df6c9eaabe233f6f22833dc2",
+      "actualSha256": "861d9f85bb64163e12210db56c65f0359054cb18df6c9eaabe233f6f22833dc2",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/1/sourceRefs/0/packetIdentityRef",
+      "path": "docs/atlas-judo-calendar-watch-172.json",
+      "pointer": "/identityPreflight/sourceIdentityReuse/0",
+      "expectedSha256": "861d9f85bb64163e12210db56c65f0359054cb18df6c9eaabe233f6f22833dc2",
+      "actualSha256": "861d9f85bb64163e12210db56c65f0359054cb18df6c9eaabe233f6f22833dc2",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/1/sourceRefs/1/packetIdentityRef",
+      "path": "docs/atlas-judo-calendar-watch-172.json",
+      "pointer": "/identityPreflight/sourceIdentityReuse/1",
+      "expectedSha256": "861d9f85bb64163e12210db56c65f0359054cb18df6c9eaabe233f6f22833dc2",
+      "actualSha256": "861d9f85bb64163e12210db56c65f0359054cb18df6c9eaabe233f6f22833dc2",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/1/sourceRefs/2/packetIdentityRef",
+      "path": "docs/atlas-judo-calendar-watch-172.json",
+      "pointer": "/identityPreflight/sourceIdentityReuse/2",
+      "expectedSha256": "861d9f85bb64163e12210db56c65f0359054cb18df6c9eaabe233f6f22833dc2",
+      "actualSha256": "861d9f85bb64163e12210db56c65f0359054cb18df6c9eaabe233f6f22833dc2",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/1/opaqueEvidenceRef",
+      "path": "docs/atlas-judo-calendar-watch-172.json",
+      "pointer": "/privateEvidence",
+      "expectedSha256": "861d9f85bb64163e12210db56c65f0359054cb18df6c9eaabe233f6f22833dc2",
+      "actualSha256": "861d9f85bb64163e12210db56c65f0359054cb18df6c9eaabe233f6f22833dc2",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/1/qaRef",
+      "path": "docs/atlas-judo-calendar-watch-validation-172.json",
+      "pointer": "",
+      "expectedSha256": "da1a1b81a8ef7496a9bb632b71477d2b1692c8cadec2a6ae0665697a03e9e4a6",
+      "actualSha256": "da1a1b81a8ef7496a9bb632b71477d2b1692c8cadec2a6ae0665697a03e9e4a6",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/1/clocks/packetClockRef",
+      "path": "docs/atlas-judo-calendar-watch-172.json",
+      "pointer": "/checkedAt",
+      "expectedSha256": "861d9f85bb64163e12210db56c65f0359054cb18df6c9eaabe233f6f22833dc2",
+      "actualSha256": "861d9f85bb64163e12210db56c65f0359054cb18df6c9eaabe233f6f22833dc2",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/2/subjectRefs/0",
+      "path": "docs/atlas-field-hockey-g20-watch-137.json",
+      "pointer": "/identity",
+      "expectedSha256": "7c06b98cd47ca8affbf1f541652d086abf5e08311b96bf3c74aa2cab5bb84453",
+      "actualSha256": "7c06b98cd47ca8affbf1f541652d086abf5e08311b96bf3c74aa2cab5bb84453",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/2/subjectRefs/1",
+      "path": "docs/atlas-field-hockey-g20-watch-137.json",
+      "pointer": "/scope",
+      "expectedSha256": "7c06b98cd47ca8affbf1f541652d086abf5e08311b96bf3c74aa2cab5bb84453",
+      "actualSha256": "7c06b98cd47ca8affbf1f541652d086abf5e08311b96bf3c74aa2cab5bb84453",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/2/sourceRefs/0/packetSourceRef",
+      "path": "docs/atlas-field-hockey-g20-watch-137.json",
+      "pointer": "/sources/2",
+      "expectedSha256": "7c06b98cd47ca8affbf1f541652d086abf5e08311b96bf3c74aa2cab5bb84453",
+      "actualSha256": "7c06b98cd47ca8affbf1f541652d086abf5e08311b96bf3c74aa2cab5bb84453",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/2/sourceRefs/1/packetSourceRef",
+      "path": "docs/atlas-field-hockey-g20-watch-137.json",
+      "pointer": "/sources/3",
+      "expectedSha256": "7c06b98cd47ca8affbf1f541652d086abf5e08311b96bf3c74aa2cab5bb84453",
+      "actualSha256": "7c06b98cd47ca8affbf1f541652d086abf5e08311b96bf3c74aa2cab5bb84453",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/2/sourceRefs/2/packetSourceRef",
+      "path": "docs/atlas-field-hockey-g20-watch-137.json",
+      "pointer": "/sources/4",
+      "expectedSha256": "7c06b98cd47ca8affbf1f541652d086abf5e08311b96bf3c74aa2cab5bb84453",
+      "actualSha256": "7c06b98cd47ca8affbf1f541652d086abf5e08311b96bf3c74aa2cab5bb84453",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/2/opaqueEvidenceRef",
+      "path": "docs/atlas-field-hockey-g20-watch-137.json",
+      "pointer": "/privateArchive",
+      "expectedSha256": "7c06b98cd47ca8affbf1f541652d086abf5e08311b96bf3c74aa2cab5bb84453",
+      "actualSha256": "7c06b98cd47ca8affbf1f541652d086abf5e08311b96bf3c74aa2cab5bb84453",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/2/qaRef",
+      "path": "docs/atlas-field-hockey-g20-watch-validation-137.json",
+      "pointer": "",
+      "expectedSha256": "120fdb1ab0e58dadf5453be01bbcf65c606883ca6045084903fce57fab2dced8",
+      "actualSha256": "120fdb1ab0e58dadf5453be01bbcf65c606883ca6045084903fce57fab2dced8",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/2/clocks/packetClockRef",
+      "path": "docs/atlas-field-hockey-g20-watch-137.json",
+      "pointer": "/checkedAt",
+      "expectedSha256": "7c06b98cd47ca8affbf1f541652d086abf5e08311b96bf3c74aa2cab5bb84453",
+      "actualSha256": "7c06b98cd47ca8affbf1f541652d086abf5e08311b96bf3c74aa2cab5bb84453",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/2/clocks/successfulReadableContextProofRef",
+      "path": "docs/atlas-field-hockey-g20-watch-validation-137.json",
+      "pointer": "",
+      "expectedSha256": "120fdb1ab0e58dadf5453be01bbcf65c606883ca6045084903fce57fab2dced8",
+      "actualSha256": "120fdb1ab0e58dadf5453be01bbcf65c606883ca6045084903fce57fab2dced8",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/3/subjectRefs/0",
+      "path": "docs/atlas-table-tennis-watch-168.json",
+      "pointer": "/subject",
+      "expectedSha256": "43d276b6d1597fe264310190fd42b5640eba74f3b8a0fa0595b5351af8ca05ea",
+      "actualSha256": "43d276b6d1597fe264310190fd42b5640eba74f3b8a0fa0595b5351af8ca05ea",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/3/subjectRefs/1",
+      "path": "docs/atlas-table-tennis-watch-168.json",
+      "pointer": "/existingIdentityReuse",
+      "expectedSha256": "43d276b6d1597fe264310190fd42b5640eba74f3b8a0fa0595b5351af8ca05ea",
+      "actualSha256": "43d276b6d1597fe264310190fd42b5640eba74f3b8a0fa0595b5351af8ca05ea",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/3/sourceRefs/0/packetSourceRef",
+      "path": "docs/atlas-table-tennis-watch-168.json",
+      "pointer": "/sources/0",
+      "expectedSha256": "43d276b6d1597fe264310190fd42b5640eba74f3b8a0fa0595b5351af8ca05ea",
+      "actualSha256": "43d276b6d1597fe264310190fd42b5640eba74f3b8a0fa0595b5351af8ca05ea",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/3/sourceRefs/1/packetSourceRef",
+      "path": "docs/atlas-table-tennis-watch-168.json",
+      "pointer": "/sources/3",
+      "expectedSha256": "43d276b6d1597fe264310190fd42b5640eba74f3b8a0fa0595b5351af8ca05ea",
+      "actualSha256": "43d276b6d1597fe264310190fd42b5640eba74f3b8a0fa0595b5351af8ca05ea",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/3/qaRef",
+      "path": "docs/atlas-table-tennis-watch-validation-168.json",
+      "pointer": "",
+      "expectedSha256": "410a88b018272e2fb0b8525a32226ad39b2cf0148eddf6a72206566e00539b95",
+      "actualSha256": "410a88b018272e2fb0b8525a32226ad39b2cf0148eddf6a72206566e00539b95",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/3/clocks/packetClockRef",
+      "path": "docs/atlas-table-tennis-watch-168.json",
+      "pointer": "/asOf",
+      "expectedSha256": "43d276b6d1597fe264310190fd42b5640eba74f3b8a0fa0595b5351af8ca05ea",
+      "actualSha256": "43d276b6d1597fe264310190fd42b5640eba74f3b8a0fa0595b5351af8ca05ea",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/4/subjectRefs/0",
+      "path": "docs/atlas-squash-g20-watch-144.json",
+      "pointer": "/seedLineage",
+      "expectedSha256": "87a65eaa9c89abd2043ddf3b77ab99deaf2ce132d7fab3811cabbfb03555482c",
+      "actualSha256": "87a65eaa9c89abd2043ddf3b77ab99deaf2ce132d7fab3811cabbfb03555482c",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/4/subjectRefs/1",
+      "path": "docs/atlas-squash-g20-watch-144.json",
+      "pointer": "/scope",
+      "expectedSha256": "87a65eaa9c89abd2043ddf3b77ab99deaf2ce132d7fab3811cabbfb03555482c",
+      "actualSha256": "87a65eaa9c89abd2043ddf3b77ab99deaf2ce132d7fab3811cabbfb03555482c",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/4/sourceRefs/0/packetSourceRef",
+      "path": "docs/atlas-squash-g20-watch-144.json",
+      "pointer": "/sources/0",
+      "expectedSha256": "87a65eaa9c89abd2043ddf3b77ab99deaf2ce132d7fab3811cabbfb03555482c",
+      "actualSha256": "87a65eaa9c89abd2043ddf3b77ab99deaf2ce132d7fab3811cabbfb03555482c",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/4/sourceRefs/1/packetSourceRef",
+      "path": "docs/atlas-squash-g20-watch-144.json",
+      "pointer": "/sources/1",
+      "expectedSha256": "87a65eaa9c89abd2043ddf3b77ab99deaf2ce132d7fab3811cabbfb03555482c",
+      "actualSha256": "87a65eaa9c89abd2043ddf3b77ab99deaf2ce132d7fab3811cabbfb03555482c",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/4/qaRef",
+      "path": "docs/atlas-squash-g20-watch-validation-144.json",
+      "pointer": "",
+      "expectedSha256": "40ef110c31f56611f16191250b5a89a7a24c586ed96c71c49833f982b16d7a01",
+      "actualSha256": "40ef110c31f56611f16191250b5a89a7a24c586ed96c71c49833f982b16d7a01",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/4/clocks/packetClockRef",
+      "path": "docs/atlas-squash-g20-watch-144.json",
+      "pointer": "/checkedAt",
+      "expectedSha256": "87a65eaa9c89abd2043ddf3b77ab99deaf2ce132d7fab3811cabbfb03555482c",
+      "actualSha256": "87a65eaa9c89abd2043ddf3b77ab99deaf2ce132d7fab3811cabbfb03555482c",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/5/subjectRefs/0",
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "pointer": "/subject",
+      "expectedSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+      "actualSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/5/subjectRefs/1",
+      "path": "docs/atlas-watch-refresh-plan-120.json",
+      "pointer": "/existingSourceGroups/0",
+      "expectedSha256": "79bef5b6ddfcf54ce51c697d7cbacb6852ff54ad99950c49ddfdeb31202d1920",
+      "actualSha256": "79bef5b6ddfcf54ce51c697d7cbacb6852ff54ad99950c49ddfdeb31202d1920",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/5/sourceRefs/0/packetSourceRef",
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "pointer": "/sources/0",
+      "expectedSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+      "actualSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/5/sourceRefs/1/packetSourceRef",
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "pointer": "/sources/1",
+      "expectedSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+      "actualSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/5/sourceRefs/2/packetSourceRef",
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "pointer": "/sources/2",
+      "expectedSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+      "actualSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/5/sourceRefs/3/packetSourceRef",
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "pointer": "/sources/3",
+      "expectedSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+      "actualSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/5/attemptsRefs/0",
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "pointer": "/openAttempts",
+      "expectedSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+      "actualSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/5/attemptsRefs/1",
+      "path": "docs/atlas-pdc-rendered-source-97.json",
+      "pointer": "/representation",
+      "expectedSha256": "76a536b1131e7aaf326f621c15364e4916d9a3e30c5919845ce83ebf6efb6fca",
+      "actualSha256": "76a536b1131e7aaf326f621c15364e4916d9a3e30c5919845ce83ebf6efb6fca",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/5/attemptsRefs/2",
+      "path": "docs/atlas-pdc-rendered-source-97.json",
+      "pointer": "/dom",
+      "expectedSha256": "76a536b1131e7aaf326f621c15364e4916d9a3e30c5919845ce83ebf6efb6fca",
+      "actualSha256": "76a536b1131e7aaf326f621c15364e4916d9a3e30c5919845ce83ebf6efb6fca",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/5/qaRefs/0",
+      "path": "docs/atlas-darts-g20-watch-validation-95.json",
+      "pointer": "",
+      "expectedSha256": "c4d05cffa0a36b510f2d87d800c5459cc93ddfee8cb1a896eec6ff1a3d9f9e9d",
+      "actualSha256": "c4d05cffa0a36b510f2d87d800c5459cc93ddfee8cb1a896eec6ff1a3d9f9e9d",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/5/qaRefs/1",
+      "path": "docs/atlas-pdc-rendered-source-validation-97.json",
+      "pointer": "",
+      "expectedSha256": "5ee22f90edff802bada75b031d26e5c9e3909eb342770b904111e4237f975330",
+      "actualSha256": "5ee22f90edff802bada75b031d26e5c9e3909eb342770b904111e4237f975330",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/5/clocks/packetClockRef",
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "pointer": "/asOf",
+      "expectedSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+      "actualSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/5/clocks/failedAttemptClockRef",
+      "path": "docs/atlas-pdc-rendered-source-97.json",
+      "pointer": "/completedAt",
+      "expectedSha256": "76a536b1131e7aaf326f621c15364e4916d9a3e30c5919845ce83ebf6efb6fca",
+      "actualSha256": "76a536b1131e7aaf326f621c15364e4916d9a3e30c5919845ce83ebf6efb6fca",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/entries/5/clocks/lastSuccessfulReadableSourceProofRef",
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "pointer": "/sources/4",
+      "expectedSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+      "actualSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/provenanceRule/optionalHelperRef",
+      "path": "docs/atlas-source-reference-pinning-174.json",
+      "pointer": "",
+      "expectedSha256": "a8ce4f7953e6c2b94aa8e2a5346a017d55a1f13a0466855cf36861ecd1085943",
+      "actualSha256": "a8ce4f7953e6c2b94aa8e2a5346a017d55a1f13a0466855cf36861ecd1085943",
+      "hashMatches": true,
+      "pointerResolves": true
+    },
+    {
+      "registryPointer": "/provenanceRule/optionalHelperQaRef",
+      "path": "docs/atlas-source-reference-pinning-validation-174.json",
+      "pointer": "",
+      "expectedSha256": "ecddfaae2ff7285f80b31b2c8e153fa03c9986216ed9ac456cc895be4f80c653",
+      "actualSha256": "ecddfaae2ff7285f80b31b2c8e153fa03c9986216ed9ac456cc895be4f80c653",
+      "hashMatches": true,
+      "pointerResolves": true
+    }
+  ],
+  "sourceIdentityChecks": [
+    {
+      "entryId": "H177-IJF",
+      "sourceId": "atlas-url-cad6f50e48de5e734c78",
+      "packetPath": "docs/atlas-judo-calendar-watch-172.json",
+      "packetPointer": "/identityPreflight/sourceIdentityReuse/0",
+      "packetIdentityMatches": true,
+      "normalizedUrlHashMatches": null,
+      "limit": "Historical source index identity copied from sanitized172 only; no index read."
+    },
+    {
+      "entryId": "H177-IJF",
+      "sourceId": "atlas-url-1178cabd92058e92c840",
+      "packetPath": "docs/atlas-judo-calendar-watch-172.json",
+      "packetPointer": "/identityPreflight/sourceIdentityReuse/1",
+      "packetIdentityMatches": true,
+      "normalizedUrlHashMatches": null,
+      "limit": "Historical source index identity copied from sanitized172 only; no index read."
+    },
+    {
+      "entryId": "H177-IJF",
+      "sourceId": "atlas-url-2d58c0668c499d22e92a",
+      "packetPath": "docs/atlas-judo-calendar-watch-172.json",
+      "packetPointer": "/identityPreflight/sourceIdentityReuse/2",
+      "packetIdentityMatches": true,
+      "normalizedUrlHashMatches": null,
+      "limit": "Historical source index identity copied from sanitized172 only; no index read."
+    },
+    {
+      "entryId": "H177-FIH-PLATFORM",
+      "sourceId": "atlas-url-fbf9d3b82ece59b28410",
+      "packetPath": "docs/atlas-field-hockey-g20-watch-137.json",
+      "packetPointer": "/sources/2",
+      "packetIdentityMatches": true,
+      "normalizedUrlHashMatches": true,
+      "limit": "Checks retained URL/normalized URL bytes only; does not re-run normalization or fetch source."
+    },
+    {
+      "entryId": "H177-FIH-PLATFORM",
+      "sourceId": "atlas-url-0429c64942d5964722ac",
+      "packetPath": "docs/atlas-field-hockey-g20-watch-137.json",
+      "packetPointer": "/sources/3",
+      "packetIdentityMatches": true,
+      "normalizedUrlHashMatches": true,
+      "limit": "Checks retained URL/normalized URL bytes only; does not re-run normalization or fetch source."
+    },
+    {
+      "entryId": "H177-FIH-PLATFORM",
+      "sourceId": "atlas-url-37f9bb4055adbcd30d21",
+      "packetPath": "docs/atlas-field-hockey-g20-watch-137.json",
+      "packetPointer": "/sources/4",
+      "packetIdentityMatches": true,
+      "normalizedUrlHashMatches": true,
+      "limit": "Checks retained URL/normalized URL bytes only; does not re-run normalization or fetch source."
+    },
+    {
+      "entryId": "H177-WTT-FAILED-REPRESENTATIONS",
+      "sourceId": "atlas-url-024e324e79df039b8fb5",
+      "packetPath": "docs/atlas-table-tennis-watch-168.json",
+      "packetPointer": "/sources/0",
+      "packetIdentityMatches": true,
+      "normalizedUrlHashMatches": true,
+      "limit": "Checks retained URL/normalized URL bytes only; does not re-run normalization or fetch source."
+    },
+    {
+      "entryId": "H177-WTT-FAILED-REPRESENTATIONS",
+      "sourceId": "atlas-url-76afc789f70796249ed9",
+      "packetPath": "docs/atlas-table-tennis-watch-168.json",
+      "packetPointer": "/sources/3",
+      "packetIdentityMatches": true,
+      "normalizedUrlHashMatches": true,
+      "limit": "Checks retained URL/normalized URL bytes only; does not re-run normalization or fetch source."
+    },
+    {
+      "entryId": "H177-PSA-FAILED-HOMEPAGES",
+      "sourceId": "atlas-url-058ea45a06d943765b0b",
+      "packetPath": "docs/atlas-squash-g20-watch-144.json",
+      "packetPointer": "/sources/0",
+      "packetIdentityMatches": true,
+      "normalizedUrlHashMatches": true,
+      "limit": "Checks retained URL/normalized URL bytes only; does not re-run normalization or fetch source."
+    },
+    {
+      "entryId": "H177-PSA-FAILED-HOMEPAGES",
+      "sourceId": "atlas-url-403ac76d83ca24cde07f",
+      "packetPath": "docs/atlas-squash-g20-watch-144.json",
+      "packetPointer": "/sources/1",
+      "packetIdentityMatches": true,
+      "normalizedUrlHashMatches": true,
+      "limit": "Checks retained URL/normalized URL bytes only; does not re-run normalization or fetch source."
+    },
+    {
+      "entryId": "H177-PDC-PARK-MAPPING",
+      "sourceId": "atlas-url-e23e5d800d2372bb173a",
+      "packetPath": "docs/atlas-darts-g20-watch-95.json",
+      "packetPointer": "/sources/0",
+      "packetIdentityMatches": true,
+      "normalizedUrlHashMatches": true,
+      "limit": "Checks retained URL/normalized URL bytes only; does not re-run normalization or fetch source."
+    },
+    {
+      "entryId": "H177-PDC-PARK-MAPPING",
+      "sourceId": "atlas-url-55117b52b6ae020dac3d",
+      "packetPath": "docs/atlas-darts-g20-watch-95.json",
+      "packetPointer": "/sources/1",
+      "packetIdentityMatches": true,
+      "normalizedUrlHashMatches": true,
+      "limit": "Checks retained URL/normalized URL bytes only; does not re-run normalization or fetch source."
+    },
+    {
+      "entryId": "H177-PDC-PARK-MAPPING",
+      "sourceId": "atlas-url-f887c47d5f073524dacf",
+      "packetPath": "docs/atlas-darts-g20-watch-95.json",
+      "packetPointer": "/sources/2",
+      "packetIdentityMatches": true,
+      "normalizedUrlHashMatches": true,
+      "limit": "Checks retained URL/normalized URL bytes only; does not re-run normalization or fetch source."
+    },
+    {
+      "entryId": "H177-PDC-PARK-MAPPING",
+      "sourceId": "atlas-url-082f5cbfbce1f8369144",
+      "packetPath": "docs/atlas-darts-g20-watch-95.json",
+      "packetPointer": "/sources/3",
+      "packetIdentityMatches": true,
+      "normalizedUrlHashMatches": true,
+      "limit": "Checks retained URL/normalized URL bytes only; does not re-run normalization or fetch source."
+    },
+    {
+      "entryId": "H177-CMAS-UWH",
+      "sourceId": "atlas-url-0017c049a90cef2f802d",
+      "packetPath": "docs/atlas-underwater-hockey-watch-169.json",
+      "packetPointer": "/attempts/0/urlSha256",
+      "packetIdentityMatches": true,
+      "normalizedUrlHashMatches": null,
+      "limit": "Matches opaque URL digest prefix; URL/body not reconstructed."
+    }
+  ],
+  "historical172": [
+    {
+      "sourceId": "atlas-url-cad6f50e48de5e734c78",
+      "pointer": "/sources/1536",
+      "snapshotSha256": "2069c225d345fe7c820def4d6d9d343d549f873aa6480158de1f83bc4f870ca4",
+      "matches172": true,
+      "matchesPublic174AsOf": true
+    },
+    {
+      "sourceId": "atlas-url-1178cabd92058e92c840",
+      "pointer": "/sources/589",
+      "snapshotSha256": "2069c225d345fe7c820def4d6d9d343d549f873aa6480158de1f83bc4f870ca4",
+      "matches172": true,
+      "matchesPublic174AsOf": true
+    },
+    {
+      "sourceId": "atlas-url-2d58c0668c499d22e92a",
+      "pointer": "/sources/627",
+      "snapshotSha256": "2069c225d345fe7c820def4d6d9d343d549f873aa6480158de1f83bc4f870ca4",
+      "matches172": true,
+      "matchesPublic174AsOf": true
+    }
+  ],
+  "asOfDrift": {
+    "observed": false,
+    "files": [],
+    "producer177SilentlyRewritten": false,
+    "judo172Markdown": "No172 Markdown drift observed; current actual SHA equals producer177 expected SHA. Historical172 pointer correction remains lineage, not index/body clearance."
+  },
+  "inherited165Holds": [
+    "Six non-ledger deepening-plan input differences remain unresolved for immutable-input equality",
+    "Historical166 original-vs-corrected field equality relies on sanitized public receipt; private originals deliberately not read",
+    "Competent language/contract interpretation where held, country/service/package/event windows, rights/reuse and separate authorized playback/publication/import/canonical acceptance remain required",
+    "Mutable ledger hash is as-of only and may continue changing"
+  ],
+  "limits": [
+    "No external facts, source authority, legal interpretation, country entitlement, exact inventory, playback or source reuse were independently verified.",
+    "Reviewed only producer177 and its declared public local inputs; nested payload/archive/index/source-body references were not dereferenced. Opaque receipt hash presence does not prove private archive existence, integrity or contents.",
+    "Historical producer/QA acquisition counters and runtime outcomes are attributed, not replayed. No current live-job status or full repository release checks are claimed.",
+    "Mutable file hashes/pointers are as-of only. Re-pin changed bytes; missing/duplicate stable identities or unresolved pointers must remain held.174 checks were not rerun here.",
+    "In-memory integrity counterchecks exercised only local hash/pointer/identity comparisons; no helper code, test suite, canonical IDs or production data were accessed."
+  ],
+  "earnedPoints": 0,
+  "completedObjectives": 0,
+  "completeCountryBaselines": 0,
+  "newSourceCredit": 0,
+  "newEventCredit": 0,
+  "canonicalIds": null,
+  "publicGitPublicationEligible": true,
+  "publicGitEligibilityMeaning": "Sanitized original QA metadata only; no source/body/reuse clearance and no product publication. Future push requires actual-index export guard.",
+  "activation": {
+    "production": false,
+    "import": false,
+    "publication": false,
+    "promotion": false,
+    "social": false,
+    "rights": false,
+    "viewing": false,
+    "playback": false,
+    "media": false,
+    "polling": false,
+    "spending": false,
+    "canonicalMapping": false
+  },
+  "operations": {
+    "localPublicFilesOnly": true,
+    "privateArchiveDereferences": 0,
+    "sourceIndexPayloadReads": 0,
+    "sourceBodyDereferences": 0,
+    "network": 0,
+    "git": 0,
+    "codeOrUIChanges": 0,
+    "database": 0,
+    "imports": 0,
+    "deployments": 0,
+    "spend": 0,
+    "media": 0,
+    "posts": 0,
+    "jobChanges": 0,
+    "newPolling": false,
+    "newCadence": false,
+    "operationalPermissionChanges": 0,
+    "existingPaidJobs": "unchanged; no live-state verification",
+    "onlyWrittenPaths": [
+      "docs/atlas-acquisition-holds-validation-177.md",
+      "docs/atlas-acquisition-holds-validation-177.json"
+    ]
+  },
+  "localInspectionFailure": "Python executable unavailable for first read-only check; no files changed; reran using installed Node."
+}

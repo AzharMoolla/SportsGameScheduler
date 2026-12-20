@@ -9,7 +9,8 @@ import { checkPublicExport, runCli } from './public-export.mjs';
 
 const syntheticBytes = Buffer.from('SYNTHETIC restricted fixture; no research content.');
 const syntheticHash = createHash('sha256').update(syntheticBytes).digest('hex');
-const bases = ['docs/atlas-india-audience-91', 'docs/atlas-india-audience-validation-91', 'docs/atlas-us-sport-audience-122'];
+const bases = ['docs/atlas-india-audience-91', 'docs/atlas-india-audience-validation-91', 'docs/atlas-us-sport-audience-122',
+  'docs/atlas-gb-sport-audience-114', 'docs/atlas-gb-sport-audience-validation-114'];
 function removeFixture(cwd) {
   assert.equal(dirname(resolve(cwd)), resolve(tmpdir()));
   assert.match(basename(cwd), /^silbo-public-export-/);
@@ -52,15 +53,19 @@ test('malformed receipts, extra root/nested data, nonempty observations and acti
 });
 
 test('missing critical paths and extra Markdown text fail even if not selected', () => {
-  for (const path of [`${bases[0]}.json`, `${bases[2]}.md`]) {
+  for (const path of bases.flatMap(base => [`${base}.json`, `${base}.md`])) {
     const f = fixture(); f.files.delete(path); assert.equal(f.check([]).ok, false);
   }
-  const f = fixture(); f.files.set(`${bases[0]}.md`, '# Synthetic receipt\nExtra synthetic value\n'); assert.equal(f.check([]).ok, false);
+  for (const base of bases) {
+    const f = fixture(); f.files.set(`${base}.md`, '# Synthetic receipt\nExtra synthetic value\n'); assert.equal(f.check([]).ok, false);
+  }
 });
 
 test('critical path omission/substitution in policy fails closed', () => {
   const f = fixture(); f.policy.criticalReceipts[0].jsonPath = 'docs/substitute.json';
   assert.equal(f.check([]).ok, false);
+  const omitted = fixture(); omitted.policy.criticalReceipts.pop();
+  assert.equal(omitted.check([]).ok, false);
 });
 
 test('explicit receipt keys reject extra values even if the policy template contains them', () => {
@@ -76,10 +81,34 @@ test('root private publication marker blocks selected JSON only', () => {
   assert.equal(f.check([]).ok, true);
 });
 
+test('root positive private marker blocks selected JSON even with positive public eligibility', () => {
+  const f = fixture();
+  for (const publicGitPublicationEligible of [undefined, true, false]) {
+    f.files.set('docs/private.json', JSON.stringify({ privateResearchOnly: true, publicGitPublicationEligible }));
+    const result = f.check(['docs/private.json']);
+    assert.equal(result.ok, false);
+    assert.ok(result.errors.includes('docs/private.json: private_research_only'));
+  }
+  assert.equal(f.check([]).ok, true);
+  for (const privateResearchOnly of [false, null, 'true', 1]) {
+    f.files.set('docs/private.json', JSON.stringify({ privateResearchOnly }));
+    assert.equal(f.check(['docs/private.json']).ok, true);
+  }
+});
+
+test('sanitized critical receipts cannot acquire a positive private marker, including policy edits', () => {
+  const f = fixture(); const entry = f.policy.criticalReceipts[0];
+  entry.receipt.privateResearchOnly = true;
+  f.files.set(entry.jsonPath, JSON.stringify(entry.receipt));
+  assert.equal(f.check([]).ok, false);
+});
+
 test('existing root TypeScript JSONC configs are parsed and still enforce the marker', () => {
   const f = fixture(); f.files.set('tsconfig.app.json', '{ /* config comment */ "compilerOptions": {}, }');
   assert.equal(f.check(['tsconfig.app.json']).ok, true);
   f.files.set('tsconfig.app.json', '{ /* config comment */ "publicGitPublicationEligible": false, }');
+  assert.equal(f.check(['tsconfig.app.json']).ok, false);
+  f.files.set('tsconfig.app.json', '{ /* config comment */ "privateResearchOnly": true, }');
   assert.equal(f.check(['tsconfig.app.json']).ok, false);
 });
 
@@ -144,5 +173,31 @@ test('staged CLI reads large research JSON and still rejects its private marker'
     const result = runCli(['--staged'], cwd);
     assert.equal(result.ok, false);
     assert.deepEqual(result.errors, ['docs/large.json: public_git_publication_ineligible']);
+  } finally { removeFixture(cwd); }
+});
+
+test('CLI root private marker follows the actual working or staged JSON view', () => {
+  const cwd = mkdtempSync(join(tmpdir(), 'silbo-public-export-'));
+  const git = args => execFileSync('git', args, { cwd, stdio: 'pipe' });
+  const write = (path, value) => { mkdirSync(dirname(join(cwd, path)), { recursive: true }); writeFileSync(join(cwd, path), value); };
+  try {
+    const f = fixture(); git(['init', '--quiet']);
+    for (const [path, value] of f.files) write(path, value);
+    write('docs/data/atlas-public-export-policy.json', JSON.stringify(f.policy));
+    write('docs/selected.json', '{"privateResearchOnly":true,"publicGitPublicationEligible":true}');
+    git(['add', '--all']);
+    write('docs/selected.json', '{"publicGitPublicationEligible":true}');
+    const before = git(['status', '--porcelain=v1']).toString();
+    assert.deepEqual(runCli(['--staged'], cwd).errors, ['docs/selected.json: private_research_only']);
+    assert.equal(runCli([], cwd).ok, true);
+    assert.equal(git(['status', '--porcelain=v1']).toString(), before);
+    git(['add', 'docs/selected.json']);
+    write('docs/selected.json', '{"privateResearchOnly":true}');
+    assert.equal(runCli(['--staged'], cwd).ok, true);
+    assert.deepEqual(runCli([], cwd).errors, ['docs/selected.json: private_research_only']);
+    write('docs/selected.json', '{"publicGitPublicationEligible":false}');
+    git(['add', 'docs/selected.json']);
+    assert.deepEqual(runCli(['--staged'], cwd).errors, ['docs/selected.json: public_git_publication_ineligible']);
+    assert.deepEqual(runCli([], cwd).errors, ['docs/selected.json: public_git_publication_ineligible']);
   } finally { removeFixture(cwd); }
 });

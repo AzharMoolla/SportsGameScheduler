@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "batch": 171,
+  "role": "independent_validation",
+  "queueSlice": "W167-04",
+  "status": "bounded_pass_receipt_and_announcement_hold_exact_watch_gap",
+  "questionClosed": false,
+  "checkedAt": "2026-12-20T13:10:20.891Z",
+  "producerCheckedAt": "2026-12-20T13:08:31.994Z",
+  "producerFiles": [
+    {
+      "path": "docs/atlas-cornhole-watch-171.md",
+      "sha256": "42540fc826909d3a41c474ff24206311cd090ba76f39617fcbea5a121516af8c"
+    },
+    {
+      "path": "docs/atlas-cornhole-watch-171.json",
+      "sha256": "979262687cf0db63cf0d98bb1fcb206d204136895aa8393bba07a4b78f6fc51b"
+    }
+  ],
+  "inputChecks": [
+    {
+      "path": "AGENTS.md",
+      "expectedSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "actualSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-cornhole-watch-129.md",
+      "expectedSha256": "85d3717f87e3e1d6a455dd7974a1a0b0f9c5436f46d2e3ca001d0b99c0868f99",
+      "actualSha256": "85d3717f87e3e1d6a455dd7974a1a0b0f9c5436f46d2e3ca001d0b99c0868f99",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-cornhole-watch-129.json",
+      "expectedSha256": "c6280382abe1b249f299aa6361c1c5e8d272b4123c526daa1ba4ac2f7b7bafbb",
+      "actualSha256": "c6280382abe1b249f299aa6361c1c5e8d272b4123c526daa1ba4ac2f7b7bafbb",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-cornhole-watch-validation-129.md",
+      "expectedSha256": "ff2d0505744fdde0244875acea3ab44a733fd7c9fb40d736d850cf92c7b89a3c",
+      "actualSha256": "ff2d0505744fdde0244875acea3ab44a733fd7c9fb40d736d850cf92c7b89a3c",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-cornhole-watch-validation-129.json",
+      "expectedSha256": "eeb8b5bc142f32fccb0a786d430472d7b3970935b14a311bb02d7b763ee54f4e",
+      "actualSha256": "eeb8b5bc142f32fccb0a786d430472d7b3970935b14a311bb02d7b763ee54f4e",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-watch-rollout-methodology-167.md",
+      "expectedSha256": "51b458bcdb30e9bbadb2f081e7bc2a26361d79cf51f1c9938e73cce55543a0db",
+      "actualSha256": "51b458bcdb30e9bbadb2f081e7bc2a26361d79cf51f1c9938e73cce55543a0db",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-watch-rollout-methodology-167.json",
+      "expectedSha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76",
+      "actualSha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-watch-rollout-methodology-validation-167.md",
+      "expectedSha256": "c9bb32602773784c8a3f81eb8d695d07ed88d4c0cf0c5f171076b1a3dd25333d",
+      "actualSha256": "c9bb32602773784c8a3f81eb8d695d07ed88d4c0cf0c5f171076b1a3dd25333d",
+      "matches": true
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "expectedSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "actualSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "matches": true
+    },
+    {
+      "path": "docs/data/atlas-public-export-policy.json",
+      "expectedSha256": "cb981fcc4f1425f2dde0d0d8a1ef6f6e0a0729c8b4bb75a2669e5a61074d36a7",
+      "actualSha256": "cb981fcc4f1425f2dde0d0d8a1ef6f6e0a0729c8b4bb75a2669e5a61074d36a7",
+      "matches": true
+    }
+  ],
+  "pointerChecks": [
+    {
+      "ref": "docs/atlas-cornhole-watch-129.json#/subject",
+      "resolves": true
+    },
+    {
+      "ref": "docs/atlas-cornhole-watch-129.json#/watch",
+      "resolves": true
+    },
+    {
+      "ref": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase",
+      "resolves": true
+    },
+    {
+      "ref": "docs/atlas-watch-rollout-methodology-167.json#/countryTargets",
+      "resolves": true
+    }
+  ],
+  "checks": {
+    "inputHashes": true,
+    "pointers": true,
+    "exactIdentity": true,
+    "openSeries": true,
+    "canonicalIdsNull": true,
+    "sharedCountrySet": true,
+    "noOverrides": true,
+    "allUnknownDefaults": true,
+    "gatesClosed": true,
+    "zeroCredit": true,
+    "sourceHashes": true,
+    "producerCounters": true,
+    "publicMetadataSeparate": true
+  },
+  "sourceObservation": {
+    "url": "https://www.tourismworksforthegrandstrand.com/tourism-news/live-sports-bring-wintertime-thrills-across-myrtle-beach-area/",
+    "urlSha256": "919453a38332a145c04a7c5c748d7b1dc2be7102adfc5ed05b31bed53531617f",
+    "sourceId": "atlas-url-919453a38332a145c04a",
+    "evidenceRef": "turn1112view0",
+    "locator": "L12 publication date; L27 exact event/date/live label; L49 publisher",
+    "sourcePublicationDate": "2026-12-03",
+    "sourceRevisionDate": null,
+    "observedAt": "2026-12-20T13:10:20.891Z",
+    "finding": "Official local tourism announcement independently names the retained January 1–3 2027 ACL Myrtle Beach Open and announced ESPN+ live coverage; exact destination, broadcast start, territory, account/package and validity are not established.",
+    "findingSha256": "1b42a2a60e53b11e3783a42fbe809ab76956d33cce2e24792e0d6f87cfe55a9d",
+    "bodySha256": null,
+    "authorityScope": "Myrtle Beach Area Chamber of Commerce tourism publication: local event announcement authority, not ACL/broadcaster rights authority",
+    "bodyRedistributionPermission": "unknown"
+  },
+  "identity": {
+    "subjectRef": "docs/atlas-cornhole-watch-129.json#/subject",
+    "originalSportSeed": "SP-0284",
+    "originalSeedStatus": "CANDIDATE",
+    "eventName": "2027 ACL Myrtle Beach Open",
+    "startDate": "2027-01-01",
+    "endDate": "2027-01-03",
+    "datePrecision": "day",
+    "competitionLevel": "Open Series",
+    "newIdentity": false,
+    "canonicalPromotion": false,
+    "occurrenceVerified": false,
+    "notAsserted": [
+      "Pro Signature",
+      "ACO"
+    ]
+  },
+  "assessment": {
+    "announcementAccepted": true,
+    "exactDestinationEstablished": false,
+    "broadcastStartEstablished": false,
+    "territorialRightsEstablished": false,
+    "serviceAccountPackageEstablished": false,
+    "playbackAssessed": false,
+    "exactMatchInventoryAssessed": false,
+    "completeMarketClaim": false,
+    "fullSearchClaim": false,
+    "searchNonDiscoveryMeansMissingInventory": false,
+    "unknownMeansUnavailable": false,
+    "usVenueConfersEntitlement": false,
+    "tourismChampionshipWordingReclassifiesParent": false
+  },
+  "coverage": {
+    "targetSetRef": "G20-SOVEREIGN-19",
+    "requirementRef": "WATCH100-REQUIRED",
+    "countryTargetsPointer": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase",
+    "countryTargets": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "targetCount": 19,
+    "commonDefaults": {
+      "rights": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "accountRequirement": "unknown",
+      "packageRequirement": "unknown",
+      "subnationalRestrictions": "unknown",
+      "sourceDefinedCountries": null,
+      "sourceDefinedExceptions": null,
+      "destination": null,
+      "provider": null,
+      "validFrom": null,
+      "validThrough": null,
+      "consumerApproved": false
+    },
+    "targetOverrides": {},
+    "completeCountryBaselinesAdded": 0
+  },
+  "asOf": {
+    "inputHashDrift": [],
+    "producerPairPinnedAt": "2026-12-20T13:10:20.891Z",
+    "prior129FactsRemainAsOf129": true,
+    "priorCalendarNotReopened": true,
+    "failedAclPagesNotRetried": true,
+    "priorLabelsNotRefreshed": true,
+    "sourceObservationDoesNotRefreshRightsValidityOrPlayback": true,
+    "clockDistinctions": [
+      "publication/revision",
+      "successful source observation",
+      "legal interval",
+      "event occurrence/status",
+      "playback observation"
+    ],
+    "freshnessPolicyUnchanged": {
+      "sourceHours": 48,
+      "playbackHours": 24
+    },
+    "limits": "One QA tourism-text open supports only this announcement observation; earlier calendar/event/guide and search receipts were not replayed."
+  },
+  "counters": {
+    "producer": {
+      "searchEntries": 2,
+      "officialPublicTextOpenAttempts": 1,
+      "successfulTextOpens": 1,
+      "failedTextOpens": 0
+    },
+    "qa": {
+      "searchEntries": 0,
+      "officialPublicTextOpenAttempts": 1,
+      "successfulTextOpens": 1,
+      "failedTextOpens": 0,
+      "retries": 0,
+      "finds": 0,
+      "calendarReopens": 0
+    },
+    "combinedCurrent171": {
+      "searchEntries": 2,
+      "officialPublicTextOpenAttempts": 2,
+      "successfulTextOpens": 2,
+      "failedTextOpens": 0
+    },
+    "historical129ExcludedFromCombined": true,
+    "media": 0,
+    "players": 0,
+    "downloads": 0,
+    "logins": 0,
+    "contacts": 0,
+    "spend": 0,
+    "posts": 0,
+    "jobs": 0,
+    "gitActions": 0,
+    "codeChanges": 0,
+    "uiChanges": 0,
+    "dbWrites": 0,
+    "imports": 0,
+    "deploys": 0
+  },
+  "sourceExport": {
+    "publicGitPublicationEligible": true,
+    "scope": "Narrow original metadata and URL/hash pointers only; no publisher body/table/media",
+    "privateCorpusRetained": false,
+    "productPublicationDistinct": true,
+    "stagedIndexGuardStillRequiredBeforeFuturePush": true
+  },
+  "canonicalIds": null,
+  "canonicalEntityIds": null,
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "rightsActivationEligible": false,
+  "viewingActivationEligible": false,
+  "socialActivationEligible": false,
+  "promotionEligible": false,
+  "newPollingJobsApproved": false,
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "completeCountryBaselinesAdded": 0,
+  "newEventCredit": 0,
+  "newSourceCredit": 0,
+  "newCanonicalEntities": 0,
+  "refreshTriggers": [
+    "New ACL/broadcaster exact-edition guide or destination with broadcast start and content scope",
+    "Applicable territory award or country-product service/account/package policy with version and exceptions",
+    "Meaningful exact-edition correction or source change; unchanged calendar or failed source is not a trigger"
+  ],
+  "operations": "Only docs/atlas-cornhole-watch-validation-171.md/json written. No corpus retained, Git/code/UI/DB/import/deploy/media/login/contact/spend/posts/jobs or canonical IDs. Python unavailable during local verification; equivalent Node checks succeeded."
+}

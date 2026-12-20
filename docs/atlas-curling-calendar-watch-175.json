@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "batch": 175,
+  "title": "Curling official calendar and nineteen-market watch research",
+  "status": "bounded_research_pending_independent_QA",
+  "observedAt": "2026-12-20T13:13:32Z",
+  "scope": "World Curling 2026–2027 season calendar authority, one exact championship correction and separate service announcement; no staged/canonical identity created.",
+  "inputs": [
+    {
+      "path": "docs/data/atlas-taxonomy-review.json",
+      "sha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+      "pointers": [
+        "/routes",
+        "/additions"
+      ],
+      "identityMethod": "Snapshot hash plus semantic key/root; no inherited mutable array position.",
+      "curlingLiteralMatches": 0
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "sha256": "2069c225d345fe7c820def4d6d9d343d549f873aa6480158de1f83bc4f870ca4",
+      "pointers": [
+        "/sources"
+      ],
+      "identityMethod": "Snapshot hash plus semantic key/root; no inherited mutable array position.",
+      "curlingLiteralMatches": 0
+    },
+    {
+      "path": "docs/data/bridge-provider-candidates.json",
+      "sha256": "ee5cdd3cde9365811ebf712d4c5f566b4fc03d28db076612f6ad1865c8ecb95a",
+      "pointers": [
+        ""
+      ],
+      "identityMethod": "Snapshot hash plus semantic key/root; no inherited mutable array position.",
+      "curlingLiteralMatches": 0
+    },
+    {
+      "path": "docs/data/schedule-sources.json",
+      "sha256": "cca934a386dea3739dd63adbc9f03ebbfd701d49cbf804f0036a7e91b9c076ed",
+      "pointers": [
+        "/supportedOrPlannedSports",
+        "/sources"
+      ],
+      "identityMethod": "Snapshot hash plus semantic key/root; no inherited mutable array position.",
+      "curlingLiteralMatches": 0
+    },
+    {
+      "path": "docs/atlas-watch-rollout-methodology-167.json",
+      "sha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76",
+      "pointers": [
+        "/countryTargets",
+        "/registryInvariant",
+        "/exportClasses"
+      ],
+      "identityMethod": "Snapshot hash plus semantic key/root; no inherited mutable array position.",
+      "curlingLiteralMatches": 0
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "pointers": [
+        "/countryMarketBase",
+        "/guards"
+      ],
+      "identityMethod": "Snapshot hash plus semantic key/root; no inherited mutable array position.",
+      "curlingLiteralMatches": 0
+    }
+  ],
+  "preflight": {
+    "taxonomy": "No curling literal in taxonomy snapshot; absence is not a global taxonomy audit.",
+    "sourceIndex": "No curling/worldcurling literal in source-index snapshot; no existing indexed source ID available to reuse.",
+    "providerCandidates": "No curling literal in bridge-provider-candidates snapshot; no provider row created.",
+    "scheduleSources": "No curling literal in supported/planned schedule-source snapshot.",
+    "otherLocalMentions": "Earlier country-directory/community activity observations concern federation membership or historical informal games; no event/rights identity inherited.",
+    "identityHold": "Existing event passport/canonical mapping unresolved. Stable authority URLs below identify research subjects only; separate mapping review required before any import."
+  },
+  "network": {
+    "limits": {
+      "searchEntries": 2,
+      "officialTextOpenAttempts": 5
+    },
+    "actual": {
+      "searchEntries": 2,
+      "officialTextOpenAttempts": 5,
+      "readableOfficialRepresentations": 4,
+      "failedOfficialOpenAttempts": 1,
+      "players": 0,
+      "media": 0
+    },
+    "attempts": [
+      {
+        "kind": "search",
+        "query": "site.worldcurling.org 2026 2027 calendar championships The Curling Channel how to watch",
+        "result": "Discovery only; snippets not accepted as exact-event or country proof."
+      },
+      {
+        "kind": "open",
+        "url": "https://worldcurling.org/2026/09/2026-2027-calendar/",
+        "result": "Readable calendar, published 2026-09-30",
+        "locator": "lines43–76"
+      },
+      {
+        "kind": "open",
+        "url": "https://worldcurling.org/curlingchannel/",
+        "result": "Readable season-pass announcement",
+        "locator": "lines37–52"
+      },
+      {
+        "kind": "open",
+        "url": "https://worldcurling.org/2026/12/wwcc2027-host-update/",
+        "result": "Readable championship correction, published 2026-12-18",
+        "locator": "lines43–49"
+      },
+      {
+        "kind": "search",
+        "query": "site:worldcurling.org \"2027\" \"Women\" \"watch\" \"broadcast\"",
+        "result": "No results; not proof of no guide or no coverage."
+      },
+      {
+        "kind": "open",
+        "url": "https://worldcurling.org/privacy-policy/",
+        "result": "Tool inaccessible/internal error; guessed path failed; no retry of that URL."
+      },
+      {
+        "kind": "open",
+        "url": "https://worldcurling.org/privacy/",
+        "discovery": "Actual footer link44 on championship correction",
+        "result": "Readable privacy policy",
+        "locator": "lines36–105; no acquisition/extraction prohibition observed in reviewed text."
+      }
+    ],
+    "stoppedAtCap": true
+  },
+  "calendar": {
+    "authorityUrl": "https://worldcurling.org/2026/09/2026-2027-calendar/",
+    "published": "2026-09-30",
+    "scope": "2026–2027 season; date-only calendar, not draw/session times",
+    "currentAndFuture": "Season calendar contains December 2026 and 2027 entries. No full calendar table copied, no recurring annual dates generated, no new event inventory.",
+    "correctionRule": "Later event-specific official correction supersedes the affected calendar entry only; unchanged entries are not freshly certified by this receipt."
+  },
+  "subject": {
+    "stableResearchLocator": "https://worldcurling.org/2026/12/wwcc2027-host-update/",
+    "name": "World Women’s Curling Championship 2027",
+    "category": "women",
+    "edition": 2027,
+    "canonicalId": null,
+    "oldCalendar": {
+      "dates": "2027-03-13/2027-03-21",
+      "venue": null,
+      "status": "superseded; original March window withdrawn"
+    },
+    "current": {
+      "exactStartDate": null,
+      "exactEndDate": null,
+      "venue": null,
+      "status": "rescheduling; not cancelled",
+      "proposedWindow": "late April or early May 2027",
+      "proposedRegion": "North America",
+      "proposalIsConfirmed": false
+    },
+    "correctionUrl": "https://worldcurling.org/2026/12/wwcc2027-host-update/",
+    "correctionPublished": "2026-12-18",
+    "locator": "lines43–49",
+    "nextOfficialInformation": "early January, as stated by source; no job scheduled"
+  },
+  "serviceAnnouncement": {
+    "stableResearchLocator": "https://worldcurling.org/curlingchannel/",
+    "brand": "The Curling Channel",
+    "destinationReference": "https://curlingchannel.tv",
+    "destinationFetched": false,
+    "package": "Season Pass 2026–2027",
+    "displayPrice": {
+      "currency": "USD",
+      "amount": 99.99,
+      "label": "pay-per-view",
+      "purchasePerformed": false
+    },
+    "advertisedContent": {
+      "live": "Season-pass page lists Women’s Championship 2027 among included major events.",
+      "replay": "Page advertises video-on-demand for included events and 2025–2026 archives.",
+      "highlights": "unknown",
+      "audio": "unknown"
+    },
+    "advertisedPassValidity": {
+      "start": "2026-10-01",
+      "end": "2027-05-31",
+      "notProven": "Exact per-event playback availability, retention after pass expiry and effect of rescheduling remain unknown."
+    },
+    "accountRequirements": "unknown; destination/account terms not opened",
+    "countryProductAvailability": "unknown",
+    "countryList": "not established",
+    "regionalAndSubnationalExceptions": "unknown",
+    "exactEventGuide": "not located within bounded searches",
+    "exactEventInventory": "unknown; no event page/player opened",
+    "playbackAcceptance": false,
+    "categoryGuard": "Men, women, mixed doubles, mixed, wheelchair, junior and qualifiers retain separate scope. No rights inherited from brand/season/calendar or related championships."
+  },
+  "countryCoverage": {
+    "sharedTargetRef": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase",
+    "methodologyRef": "docs/atlas-watch-rollout-methodology-167.json#/registryInvariant",
+    "obligation": "WATCH100-REQUIRED",
+    "countryCount": 19,
+    "defaults": {
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "accountPackageApplicability": "unknown",
+      "regionalExceptions": "unknown"
+    },
+    "sourceProvenOverrides": [],
+    "completeCountryBaselines": 0,
+    "reason": "Brand and season package do not establish country entitlement; no territory list, exact-event guide or local service-policy proof accepted. Unknown does not mean unavailable."
+  },
+  "export": {
+    "safeOriginalMetadataGit": true,
+    "sourceBodiesStored": false,
+    "remoteSourceBodyHashes": null,
+    "remoteHashReason": "Only rendered tool observations reviewed; no raw source-body byte snapshot was acquired or claimed.",
+    "permission": "Readable official sources; redistribution permission for bodies/tables/media unknown. Original minimal research metadata and locators only.",
+    "policyReview": "Readable privacy policy addresses personal information; no acquisition/extraction restriction observed in reviewed representations. Copyright footer is retained as a reuse caution, not treated as permission.",
+    "restrictedObservationCreated": false,
+    "privateArchive": null
+  },
+  "refreshTriggers": [
+    "Official early-January women’s championship dates/venue correction; re-evaluate only affected calendar and package overlap.",
+    "Exact 2027 women’s watch guide or country list with regional exceptions.",
+    "Service/account/package/territory amendment or qualified permission review.",
+    "Before any current recommendation, exact-event inventory, legal expiry and separate playback freshness checks; source policy reuse cannot refresh playback."
+  ],
+  "validation": {
+    "author": "JSON parse; all six input hashes and eleven pointers derived/resolved from each same read buffer; 19-market shared target has 19 distinct entries; no country copies or overrides; only scoped pair written.",
+    "independentQA": "required"
+  },
+  "counters": {
+    "objectivesCompleted": 0,
+    "countryBaselinesCompleted": 0,
+    "imports": 0,
+    "newCanonicalIds": 0,
+    "earnedCredit": 0
+  },
+  "canonicalIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "newPollingJobsApproved": false,
+  "operations": {
+    "code": false,
+    "UI": false,
+    "database": false,
+    "Git": false,
+    "import": false,
+    "deploy": false,
+    "media": false,
+    "login": false,
+    "spending": false,
+    "posts": false,
+    "jobs": false
+  }
+}

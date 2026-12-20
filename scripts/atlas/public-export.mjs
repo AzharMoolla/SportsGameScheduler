@@ -7,7 +7,8 @@ import { isDeepStrictEqual } from 'node:util';
 import ts from 'typescript';
 
 const POLICY_PATH = 'docs/data/atlas-public-export-policy.json';
-const CRITICAL_BASES = ['docs/atlas-india-audience-91', 'docs/atlas-india-audience-validation-91', 'docs/atlas-us-sport-audience-122'];
+const CRITICAL_BASES = ['docs/atlas-india-audience-91', 'docs/atlas-india-audience-validation-91', 'docs/atlas-us-sport-audience-122',
+  'docs/atlas-gb-sport-audience-114', 'docs/atlas-gb-sport-audience-validation-114'];
 const plain = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 const normalizeMarkdown = text => text.replace(/\r\n/g, '\n');
@@ -22,6 +23,7 @@ const archiveKey = value => typeof value === 'string' && /^[A-Za-z0-9][A-Za-z0-9
 export function validateReceipt(receipt, expected) {
   if (!plain(receipt) || Object.keys(receipt).some(key => !RECEIPT_KEYS.has(key)) || !isDeepStrictEqual(receipt, expected)) return false;
   return receipt.recordKind === 'sanitized_private_research_receipt'
+    && receipt.privateResearchOnly !== true
     && receipt.publicGitPublicationEligible === true
     && receipt.archiveIntegrity === 'hash_verified_local_only'
     && archiveKey(receipt.privateArchiveKey)
@@ -54,7 +56,7 @@ export function checkPublicExport({ selectedPaths, readBytes, policy }) {
   const errors = [];
   const hashes = new Set();
   if (policy?.schemaVersion !== 1 || !Array.isArray(policy.criticalReceipts)
-    || policy.criticalReceipts.length !== 3
+    || policy.criticalReceipts.length !== 5
     || !isDeepStrictEqual(policy.criticalReceipts.map(entry => entry.jsonPath).sort(), CRITICAL_BASES.map(base => `${base}.json`).sort())
     || policy.criticalReceipts.some(entry => entry.markdownPath !== entry.jsonPath.replace(/\.json$/, '.md') || typeof entry.markdown !== 'string')) {
     return { ok: false, errors: ['invalid_export_policy'] };
@@ -83,6 +85,7 @@ export function checkPublicExport({ selectedPaths, readBytes, policy }) {
     }
     catch { errors.push(`${path}: missing_or_malformed_selected_json`); continue; }
     if (value?.publicGitPublicationEligible === false) errors.push(`${path}: public_git_publication_ineligible`);
+    if (value?.privateResearchOnly === true) errors.push(`${path}: private_research_only`);
     if (archiveContainsRestrictedBytes(value, hashes)) errors.push(`${path}: unsafe_text_byte_archive`);
   }
   return { ok: errors.length === 0, errors };
