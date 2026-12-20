@@ -36,7 +36,7 @@ export function renderActivity(data) {
   <div class="sectionhead"><h2 id="researchTitle">Research activity</h2><span class="note">Research log · ${runAsOf}</span></div>
   <div class="panel">
     <div class="activityBand">
-      <div><b>${batches}</b> Batches logged<small>${accepted} marked accepted · ${reviewing} under review</small></div>
+      <div><b>${batches}</b> Batches logged<small>${accepted} marked accepted · ${reviewing} in progress</small></div>
       <div><b>${research+reviews}</b> Records reviewed<small>${research} research records · ${reviews} independent reviews</small></div>
       <div><b>${urls.toLocaleString('en-US')}</b> Source URL groups<small>Tracks sources only. Multiple URLs can refer to one source.</small></div>
     </div>
