@@ -441,6 +441,10 @@ if(process.argv[1]&&resolve(process.argv[1])===import.meta.filename){
       "docs/data/atlas-run-status-corrections-195.json",
       "docs/atlas-au-watch-contract-pilot-199.json",
       "docs/atlas-au-watch-contract-pilot-validation-200.json",
+      "docs/atlas-f1-g20-watch-201.json",
+      "docs/atlas-f1-g20-watch-validation-202.json",
+      "docs/atlas-ultimate-history-terms-203.json",
+      "docs/atlas-ultimate-history-terms-validation-204.json",
       "docs/data/atlas-watch-coverage-policy-20261220.json"
   ]
   const docs=files.filter(file=>existsSync(resolve(root,file))).map(file=>({file,data:JSON.parse(readFileSync(resolve(root,file),'utf8'))}))

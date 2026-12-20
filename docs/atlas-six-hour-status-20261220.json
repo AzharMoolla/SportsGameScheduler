@@ -990,6 +990,22 @@
       "status": "accepted_independent_F1_guide_and_US_award_metadata",
       "producer": "docs/atlas-f1-g20-watch-validation-202.json",
       "earnedPoints": 0
+    },
+    {
+      "batch": 203,
+      "type": "Ultimate_secondary_history_tactical_terms",
+      "status": "accepted_four_secondary_facts_licence_metadata_independently_checked",
+      "producer": "docs/atlas-ultimate-history-terms-203.json",
+      "qa": "docs/atlas-ultimate-history-terms-validation-204.json",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 204,
+      "type": "independent_Ultimate_context_factcheck",
+      "status": "accepted_independent_four_fact_and_licence_metadata_checks",
+      "producer": "docs/atlas-ultimate-history-terms-validation-204.json",
+      "earnedPoints": 0,
+      "qaBudgetNote": "initial2opens_plus_authorized1targetedopen_plus1licenceFIND_actual3opens1find"
     }
   ],
   "watchPriorityPolicy": "docs/data/atlas-watch-coverage-policy-20261220.json",
@@ -997,20 +1013,20 @@
   "importEligible": false,
   "publicationEligible": false,
   "current": {
-    "updatedAt": "2026-12-20T14:24:50.052Z",
+    "updatedAt": "2026-12-20T14:52:00.181Z",
     "acceptedObjectives": 39,
     "earnedPoints": 98,
     "deltaObjectives": 0,
     "deltaPoints": 0,
     "ci": {
-      "head": "75f24c3b1a2dc69e4cc460d4712fdfb724ec2a36",
-      "runId": 50632582679,
+      "head": "185276a50bd059dc9b9fa2dfe5051676b582f673",
+      "runId": 50637416632,
       "status": "completed",
       "conclusion": "success"
     },
     "canonicalImports": 0,
-    "localHead": "75f24c3b1a2dc69e4cc460d4712fdfb724ec2a36",
-    "sourceUrlGroups": 2119,
+    "localHead": "185276a50bd059dc9b9fa2dfe5051676b582f673",
+    "sourceUrlGroups": 2126,
     "completeCountryBaselines": 0,
     "g20TargetsRegistered": 171,
     "verifiedConsumerWatchLinks": 0,
@@ -1222,10 +1238,31 @@
       "configurationChanges": 0
     },
     "checksScope": "checkpoint1_historical_not_current_dirty_worktree",
-    "currentRuntimeReleaseStatus": "188_full_local_gates_pass_not_deployed",
+    "currentRuntimeReleaseStatus": "188_committed_full_local_gates_pass_not_deployed",
     "checkpoint8": {
       "scope": "reviewed184_to200_selected_packets_plus188_normalized_identity_fix",
-      "status": "all_local_gates_pass_final_staging_pending",
+      "status": "pushed_ci_success",
+      "pushed": true,
+      "lint": "pass",
+      "typescript": "pass",
+      "vitest": 337,
+      "atlas": 154,
+      "workingExportGuard": "pass",
+      "desktop": {
+        "status": "pass",
+        "passed": 128,
+        "skipped": 1,
+        "failed": 0,
+        "workers": 1
+      },
+      "testPngsRestored": 30,
+      "commit": "185276a50bd059dc9b9fa2dfe5051676b582f673",
+      "stagedExportGuard": "pass",
+      "ci": "success"
+    },
+    "checkpoint9": {
+      "scope": "closing_F1_country_leads_Ultimate_context_and_handoff",
+      "status": "all_local_gates_and_actual_index_pass_ready_to_commit",
       "pushed": false,
       "lint": "pass",
       "typescript": "pass",
@@ -1239,7 +1276,8 @@
         "failed": 0,
         "workers": 1
       },
-      "testPngsRestored": 30
+      "testPngsRestored": 30,
+      "stagedExportGuard": "pass"
     }
   }
 }

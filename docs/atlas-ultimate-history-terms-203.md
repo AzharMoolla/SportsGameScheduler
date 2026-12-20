@@ -1,0 +1,15 @@
+# Ultimate history and tactical terminology supplement 203
+
+**Four short original facts retained; independent QA204 pending. All product and publication gates remain closed.** [Machine receipt](atlas-ultimate-history-terms-203.json) contains all statements and section/line locators: 65 words total.
+
+Source: [Ultimate frisbee, English Wikipedia, revision1390064759](https://en.wikipedia.org/w/index.php?title=Ultimate_frisbee&oldid=1390064759), Wikipedia contributors; [contributor history](https://en.wikipedia.org/w/index.php?title=Ultimate_frisbee&action=history); [CC BY-SA4.0](https://creativecommons.org/licenses/by-sa/4.0/). Footer lines744-746 declare the license and edit date,7 December2026 at07:27UTC; line720 supplies the revision. Legal code and Terms of Use were not opened. Silbo selected and paraphrased four facts; no article or license body was stored. The redirect title and introduction identify the same Ultimate team disc sport, distinct from disc golf and freestyle.
+
+This fills only one secondary historical development account plus handler/cutter vocabulary and team-dependent overlap from193. It establishes no official WFDF mandate, formal required positions, fixed role count, exhaustive origin, primary corroboration, universal adoption or event adoption. No Beach, indoor, youth or other-discipline inheritance follows. Detailed Spirit remains unknown.197/198 media, rights and Design holds remain unchanged.
+
+The four paraphrases are conservatively offered as adapted text under CC BY-SA4.0: retain attribution, source/history/license links and change identification; share applicable adaptations under the same or a compatible license. That narrow text scope does not automatically license independent code, the whole repository, WFDF documents, linked sources or media. No legal clearance is claimed.
+
+Budget: **0/1 searches;3/3 text open attempts**, all readable, one article, no failures or retries. Opened history, tactics, and revision/license footer only. Crawl labels yesterday/today do not establish live-origin state. No calendar/barrier retry, workaround, image query, pixels, preview, asset URL open, download, generated or sent image.
+
+Current same-byte-buffer index: **2119 sources**, SHA-256 **a02289c16869adb0a45d7e92184fe866fe91588a87bb79604dfcbb6bb8c0c927**. It changed since193; the receipt preserves its prior2102-source/hash snapshot and re-resolves the same three stable-ID/original-ID pins to current pointers. The index was not edited. The article has a staging URL hash only; all canonical/guide/sport IDs remain null with no novelty claim.
+
+Only these two files written. Zero points, objectives, country baselines, spend, Git commands/mutations, product code/UI/DB, imports, deployment, jobs or posts. Token and throughput metrics unavailable; no release tests for this documentation-only task. Minimal licensed text/original metadata may undergo public Git review, with the staged export guard required before any later push. IndependentQA204 is required before checkpoint closure.

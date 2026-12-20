@@ -3,8 +3,8 @@
   "scope": "URL/provenance dependency index only; not entity deduplication, permission clearance or approved fetch targets",
   "counts": {
     "originalUrlGroups": 457,
-    "totalUrlGroups": 2119,
-    "newResearchUrls": 1662,
+    "totalUrlGroups": 2126,
+    "newResearchUrls": 1669,
     "referencedExistingUrls": 77
   },
   "sources": [
@@ -619,6 +619,20 @@
           "file": "docs/atlas-global-validation-16.json",
           "pointer": "/rowReconciliation/37/url",
           "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-8a57c4235519fd506b90",
+      "url": "https://account.formula1.com/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-f1-g20-watch-201.json",
+          "pointer": "/sourcePolicy/termsAttempt/resolvedUrl",
+          "role": "policy_reference"
         }
       ],
       "productionEligible": false
@@ -6984,6 +6998,16 @@
           "file": "docs/atlas-photo-metadata-validation-115.json",
           "pointer": "/evidence/1/url",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ultimate-history-terms-203.json",
+          "pointer": "/source/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-ultimate-history-terms-validation-204.json",
+          "pointer": "/source/licenseUrl",
+          "role": "license_reference"
         }
       ],
       "productionEligible": false
@@ -8584,6 +8608,127 @@
         {
           "file": "docs/atlas-source-event-identity-validation-22.json",
           "pointer": "/rowAudit/9/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-6d5d5c618e38387c5d4d",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390064759&title=Ultimate_frisbee",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-ultimate-history-terms-validation-204.json",
+          "pointer": "/source/returnedUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-22ac318cca5bbff98055",
+      "url": "https://en.wikipedia.org/w/index.php?title=Ultimate_frisbee&action=history",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-ultimate-history-terms-203.json",
+          "pointer": "/source/articleHistoryUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ultimate-history-terms-validation-204.json",
+          "pointer": "/source/articleHistoryUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-9088f8c651efc006fe4e",
+      "url": "https://en.wikipedia.org/w/index.php?title=Ultimate_frisbee&oldid=1390064759",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-ultimate-history-terms-203.json",
+          "pointer": "/source/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ultimate-history-terms-validation-204.json",
+          "pointer": "/source/requestedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ultimate-history-terms-validation-204.json",
+          "pointer": "/independentQaAttempts/attempts/0/requestedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ultimate-history-terms-validation-204.json",
+          "pointer": "/independentQaAttempts/attempts/2/requestedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ultimate-history-terms-validation-204.json",
+          "pointer": "/independentQaAttempts/attempts/3/requestedUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-de9e4cfd2a470316b450",
+      "url": "https://en.wikipedia.org/wiki/Ultimate_(sport)",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-ultimate-history-terms-203.json",
+          "pointer": "/source/requestedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ultimate-history-terms-203.json",
+          "pointer": "/source/returnedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ultimate-history-terms-203.json",
+          "pointer": "/identity/stagingSource/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ultimate-history-terms-203.json",
+          "pointer": "/identity/stagingSource/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ultimate-history-terms-203.json",
+          "pointer": "/researchBudget/attempts/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ultimate-history-terms-203.json",
+          "pointer": "/researchBudget/attempts/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ultimate-history-terms-203.json",
+          "pointer": "/researchBudget/attempts/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ultimate-history-terms-validation-204.json",
+          "pointer": "/identity/stagingUrlHashOnly/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ultimate-history-terms-validation-204.json",
+          "pointer": "/identity/stagingUrlHashOnly/normalizedUrl",
           "role": "research_reference"
         }
       ],
@@ -46612,6 +46757,44 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-3b174fed2794402a2545",
+      "url": "https://www.formula1.com/en/information/f1-broadcast-information.45y3LNsT1D6VoK0ZmX8ciJ",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-f1-g20-watch-201.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-f1-g20-watch-validation-202.json",
+          "pointer": "/officialProofReplay/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-efec465bab6eb0fe7347",
+      "url": "https://www.formula1.com/en/latest/article/apple-becomes-broadcast-partner-for-formula-1-in-the-united-states.gtHt80hxS64ZMYxi36wAB.gtHt80hxS64ZMYxi36wAB",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-f1-g20-watch-201.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-f1-g20-watch-validation-202.json",
+          "pointer": "/officialProofReplay/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-9a35961bd101d257ebaf",
       "url": "https://www.foxone.mx/",
       "originalSourceIds": [],
@@ -60605,6 +60788,10 @@
     "docs/data/atlas-run-status-corrections-195.json",
     "docs/atlas-au-watch-contract-pilot-199.json",
     "docs/atlas-au-watch-contract-pilot-validation-200.json",
+    "docs/atlas-f1-g20-watch-201.json",
+    "docs/atlas-f1-g20-watch-validation-202.json",
+    "docs/atlas-ultimate-history-terms-203.json",
+    "docs/atlas-ultimate-history-terms-validation-204.json",
     "docs/data/atlas-watch-coverage-policy-20261220.json"
   ]
 }
