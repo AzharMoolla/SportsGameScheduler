@@ -1,0 +1,3507 @@
+{
+  "review": "103",
+  "asOf": "2026-12-20T10:08:55.271Z",
+  "status": "HOLD",
+  "purpose": "Next data-quality proposal after revision2 QA96; no implementation or programme credit.",
+  "points": 0,
+  "newProgrammeCredit": 0,
+  "gates": {
+    "production": false,
+    "import": false,
+    "publication": false,
+    "promotion": false,
+    "social": false
+  },
+  "bounds": {
+    "networkRequests": 0,
+    "ui": false,
+    "git": false,
+    "database": false,
+    "spending": false,
+    "media": false,
+    "jobs": false,
+    "persistentTestScript": false,
+    "onlyWrittenPaths": [
+      "docs/atlas-watch-blackout-scope-103.md",
+      "docs/atlas-watch-blackout-scope-103.json"
+    ],
+    "runtime": "stdin-only node module; no test suite rerun while browser tests run concurrently",
+    "externalClaims": "None; all hosts and evidence are synthetic; references are local staging strings, not canonical accepted IDs."
+  },
+  "codeHashes": {
+    "resolver": {
+      "path": "scripts/atlas/watch-evidence.mjs",
+      "sha256": "febf1e6f0d250425e8bd16ef0eb12f48fb49cd2f6911f18747ad214649457112"
+    },
+    "tests": {
+      "path": "scripts/atlas/watch-evidence.node-test.mjs",
+      "sha256": "4b0de8b67440ca82e5851db22e543a86ef55e9defc1641dbc9351dba5173a238"
+    }
+  },
+  "priorReceiptHashes": [
+    {
+      "path": "docs/atlas-watch-service-evidence-validation-96.md",
+      "sha256": "b4b5fa5936c0be8d88f6f1366e268c39a663e522de3da4bac34006ca4c277597"
+    },
+    {
+      "path": "docs/atlas-watch-service-evidence-validation-96.json",
+      "sha256": "57c82e568f5336b7224d3413b1cfbaeb730679bacc3f6b1712a6c69a58e116d9"
+    }
+  ],
+  "cases": [
+    {
+      "id": "equal-name-distinct-offer",
+      "classification": "counterexample",
+      "input": {
+        "rows": [
+          {
+            "observationId": "blocked-a",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "blocked",
+            "blackoutContentKind": "live"
+          },
+          {
+            "observationId": "clear-b",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-b.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-b.example/live",
+                  "providerRef": "provider-offer-b",
+                  "serviceRef": "service-offer-b",
+                  "packageRef": "package-offer-b",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-b.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-b.example/live",
+                  "providerRef": "provider-offer-b",
+                  "serviceRef": "service-offer-b",
+                  "packageRef": "package-offer-b",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear"
+          }
+        ],
+        "query": {
+          "eventRef": "event-103",
+          "market": "CA",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-17"
+        },
+        "options": {
+          "now": 1797508800000
+        }
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "unavailable",
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "blocked-a",
+            "state": "unavailable",
+            "reason": "verified_blackout",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "clear-b",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-b.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      },
+      "expectedScopedBehavior": "Retain verified offer-b: all three references and destination differ from blocked offer-a."
+    },
+    {
+      "id": "renamed-same-offer",
+      "classification": "counterexample",
+      "input": {
+        "rows": [
+          {
+            "observationId": "blocked-a",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "blocked",
+            "blackoutContentKind": "live"
+          },
+          {
+            "observationId": "renamed-a",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Renamed display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear"
+          }
+        ],
+        "query": {
+          "eventRef": "event-103",
+          "market": "CA",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-17"
+        },
+        "options": {
+          "now": 1797508800000
+        }
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "verified_destination",
+        "destinations": [
+          {
+            "observationId": "renamed-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Renamed display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "observations": [
+          {
+            "observationId": "blocked-a",
+            "state": "unavailable",
+            "reason": "verified_blackout",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "renamed-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Renamed display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      },
+      "expectedScopedBehavior": "Suppress same known offer-a despite display-name change; preserve its scoped unavailable observation."
+    },
+    {
+      "id": "mixed-country-blocked-row",
+      "classification": "scope_ambiguity_reproduced_not_proven_foreign_leak",
+      "input": {
+        "rows": [
+          {
+            "observationId": "mixed-blackout",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "GB",
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "GB only",
+                "url": "https://offer-gb.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-gb.example/live",
+                  "providerRef": "provider-offer-gb",
+                  "serviceRef": "service-offer-gb",
+                  "packageRef": "package-offer-gb",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-gb.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-gb.example/live",
+                  "providerRef": "provider-offer-gb",
+                  "serviceRef": "service-offer-gb",
+                  "packageRef": "package-offer-gb",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              },
+              {
+                "name": "CA independent",
+                "url": "https://offer-ca.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-ca.example/live",
+                  "providerRef": "provider-offer-ca",
+                  "serviceRef": "service-offer-ca",
+                  "packageRef": "package-offer-ca",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-ca.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-ca.example/live",
+                  "providerRef": "provider-offer-ca",
+                  "serviceRef": "service-offer-ca",
+                  "packageRef": "package-offer-ca",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "blocked",
+            "blackoutContentKind": "live"
+          },
+          {
+            "observationId": "ca-clear",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "CA independent",
+                "url": "https://offer-ca.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-ca.example/live",
+                  "providerRef": "provider-offer-ca",
+                  "serviceRef": "service-offer-ca",
+                  "packageRef": "package-offer-ca",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-ca.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-ca.example/live",
+                  "providerRef": "provider-offer-ca",
+                  "serviceRef": "service-offer-ca",
+                  "packageRef": "package-offer-ca",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear"
+          }
+        ],
+        "query": {
+          "eventRef": "event-103",
+          "market": "CA",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-17"
+        },
+        "options": {
+          "now": 1797508800000
+        }
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "unavailable",
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "mixed-blackout",
+            "state": "unavailable",
+            "reason": "verified_blackout",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "ca-clear",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "CA independent",
+                "url": "https://offer-ca.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      },
+      "expectedScopedBehavior": "Current row schema marks the whole mixed-country row blocked and cannot state which offer was intended. Both names enter the blackout list before service scope filtering. If this is an offer-specific GB notice, CA must survive; if a reviewed row-wide CA+GB notice, CA may legitimately block. Without an explicit reviewed blackout subject/offer scope, hold ambiguity instead of guessing. This input alone cannot prove a foreign-market blackout leak."
+    },
+    {
+      "id": "one-blackout-plus-unknown",
+      "classification": "counterexample",
+      "input": {
+        "rows": [
+          {
+            "observationId": "blocked-a",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "blocked",
+            "blackoutContentKind": "live"
+          },
+          {
+            "observationId": "unknown-b",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Alternative unknown",
+                "url": "https://unknown.example/live"
+              }
+            ],
+            "blackoutStatus": "clear"
+          }
+        ],
+        "query": {
+          "eventRef": "event-103",
+          "market": "CA",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-17"
+        },
+        "options": {
+          "now": 1797508800000
+        }
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "unavailable",
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "blocked-a",
+            "state": "unavailable",
+            "reason": "verified_blackout",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "unknown-b",
+            "state": "unknown",
+            "reason": "service_availability_not_evidenced_for_context",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      },
+      "expectedScopedBehavior": "Report offer-a unavailable and offer-b unknown; aggregate unknown/partial, never market-wide unavailable."
+    },
+    {
+      "id": "one-exclusion-plus-unknown",
+      "classification": "counterexample",
+      "input": {
+        "rows": [
+          {
+            "observationId": "excluded-a",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none",
+                    "excludedMarkets": [
+                      "CA"
+                    ]
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear"
+          },
+          {
+            "observationId": "unknown-b",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Alternative unknown",
+                "url": "https://unknown.example/live"
+              }
+            ],
+            "blackoutStatus": "clear"
+          }
+        ],
+        "query": {
+          "eventRef": "event-103",
+          "market": "CA",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-17"
+        },
+        "options": {
+          "now": 1797508800000
+        }
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "unavailable",
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "excluded-a",
+            "state": "unavailable",
+            "reason": "service_availability_not_evidenced_for_context",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "unknown-b",
+            "state": "unknown",
+            "reason": "service_availability_not_evidenced_for_context",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      },
+      "expectedScopedBehavior": "Keep scoped excluded offer-a and unknown offer-b; aggregate unknown/partial rather than global unavailable."
+    },
+    {
+      "id": "missing-identity-blackout",
+      "classification": "counterexample",
+      "input": {
+        "rows": [
+          {
+            "observationId": "ambiguous-blackout",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "blackoutStatus": "blocked",
+            "blackoutContentKind": "live"
+          },
+          {
+            "observationId": "clear-b",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-b.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-b.example/live",
+                  "providerRef": "provider-offer-b",
+                  "serviceRef": "service-offer-b",
+                  "packageRef": "package-offer-b",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-b.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-b.example/live",
+                  "providerRef": "provider-offer-b",
+                  "serviceRef": "service-offer-b",
+                  "packageRef": "package-offer-b",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear"
+          }
+        ],
+        "query": {
+          "eventRef": "event-103",
+          "market": "CA",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-17"
+        },
+        "options": {
+          "now": 1797508800000
+        }
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "unavailable",
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "ambiguous-blackout",
+            "state": "unavailable",
+            "reason": "verified_blackout",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "clear-b",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-b.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      },
+      "expectedScopedBehavior": "Hold unresolved blackout identity; display name alone must not suppress separately evidenced offer-b."
+    },
+    {
+      "id": "exact-offer-block",
+      "classification": "preservation_control",
+      "input": {
+        "rows": [
+          {
+            "observationId": "blocked-a",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "blocked",
+            "blackoutContentKind": "live"
+          },
+          {
+            "observationId": "clear-a",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear"
+          }
+        ],
+        "query": {
+          "eventRef": "event-103",
+          "market": "CA",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-17"
+        },
+        "options": {
+          "now": 1797508800000
+        }
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "unavailable",
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "blocked-a",
+            "state": "unavailable",
+            "reason": "verified_blackout",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "clear-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      },
+      "expectedScopedBehavior": "Same precisely identified offer remains suppressed in CA/live."
+    },
+    {
+      "id": "distinct-display-alternative",
+      "classification": "preservation_control",
+      "input": {
+        "rows": [
+          {
+            "observationId": "blocked-a",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "blocked",
+            "blackoutContentKind": "live"
+          },
+          {
+            "observationId": "other",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Other broadcaster",
+                "url": "https://offer-c.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-c.example/live",
+                  "providerRef": "provider-offer-c",
+                  "serviceRef": "service-offer-c",
+                  "packageRef": "package-offer-c",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-c.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-c.example/live",
+                  "providerRef": "provider-offer-c",
+                  "serviceRef": "service-offer-c",
+                  "packageRef": "package-offer-c",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear"
+          }
+        ],
+        "query": {
+          "eventRef": "event-103",
+          "market": "CA",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-17"
+        },
+        "options": {
+          "now": 1797508800000
+        }
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "verified_destination",
+        "destinations": [
+          {
+            "observationId": "other",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Other broadcaster",
+                "url": "https://offer-c.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "observations": [
+          {
+            "observationId": "blocked-a",
+            "state": "unavailable",
+            "reason": "verified_blackout",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "other",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Other broadcaster",
+                "url": "https://offer-c.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      },
+      "expectedScopedBehavior": "A separately evidenced broadcaster survives."
+    },
+    {
+      "id": "stale-blackout",
+      "classification": "preservation_control",
+      "input": {
+        "rows": [
+          {
+            "observationId": "blocked-a",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-01T00:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "blocked",
+            "blackoutContentKind": "live"
+          },
+          {
+            "observationId": "clear-a",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear"
+          }
+        ],
+        "query": {
+          "eventRef": "event-103",
+          "market": "CA",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-17"
+        },
+        "options": {
+          "now": 1797508800000
+        }
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "verified_destination",
+        "destinations": [
+          {
+            "observationId": "clear-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "observations": [
+          {
+            "observationId": "blocked-a",
+            "state": "unknown",
+            "reason": "stale_or_invalid_source_observation",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "clear-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      },
+      "expectedScopedBehavior": "Stale source cannot block otherwise verified offer-a."
+    },
+    {
+      "id": "expired-blackout",
+      "classification": "preservation_control",
+      "input": {
+        "rows": [
+          {
+            "observationId": "blocked-a",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "blocked",
+            "blackoutContentKind": "live",
+            "legalRightsEnd": "2026-12-17T12:00:00Z"
+          },
+          {
+            "observationId": "clear-a",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear"
+          }
+        ],
+        "query": {
+          "eventRef": "event-103",
+          "market": "CA",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-17"
+        },
+        "options": {
+          "now": 1797508800000
+        }
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "verified_destination",
+        "destinations": [
+          {
+            "observationId": "clear-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "observations": [
+          {
+            "observationId": "blocked-a",
+            "state": "expired",
+            "reason": "rights_expired",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "clear-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      },
+      "expectedScopedBehavior": "Exclusive-ended rights prevent blackout from blocking current verified offer-a."
+    },
+    {
+      "id": "live-blackout-not-replay",
+      "classification": "preservation_control",
+      "input": {
+        "rows": [
+          {
+            "observationId": "blocked-a",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "blocked",
+            "blackoutContentKind": "live"
+          },
+          {
+            "observationId": "replay-a",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "replay"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "replay"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "replay"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear"
+          }
+        ],
+        "query": {
+          "eventRef": "event-103",
+          "market": "CA",
+          "contentKind": "replay",
+          "asOfLocalDate": "2026-12-17"
+        },
+        "options": {
+          "now": 1797508800000
+        }
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "replay",
+        "state": "verified_destination",
+        "destinations": [
+          {
+            "observationId": "replay-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "observations": [
+          {
+            "observationId": "blocked-a",
+            "state": "unknown",
+            "reason": "content_kind_not_evidenced",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "replay-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      },
+      "expectedScopedBehavior": "Live blackout must not block independently proven replay."
+    },
+    {
+      "id": "GB-ENG-no-context",
+      "classification": "preservation_control",
+      "input": {
+        "rows": [
+          {
+            "observationId": "england-blackout",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "blocked",
+            "blackoutContentKind": "live"
+          },
+          {
+            "observationId": "gb-clear",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear"
+          }
+        ],
+        "query": {
+          "eventRef": "event-103",
+          "market": "GB",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-17"
+        },
+        "options": {
+          "now": 1797508800000
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "verified_destination",
+        "destinations": [
+          {
+            "observationId": "gb-clear",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "observations": [
+          {
+            "observationId": "england-blackout",
+            "state": "unknown",
+            "reason": "subnational_context_required",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "gb-clear",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      },
+      "expectedScopedBehavior": "Missing GB-ENG context keeps regional blackout unknown; independently all-GB offer may remain verified."
+    },
+    {
+      "id": "GB-ENG-matching-context",
+      "classification": "preservation_control",
+      "input": {
+        "rows": [
+          {
+            "observationId": "england-blackout",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "blocked",
+            "blackoutContentKind": "live"
+          },
+          {
+            "observationId": "gb-clear",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear"
+          }
+        ],
+        "query": {
+          "eventRef": "event-103",
+          "market": "GB",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-17",
+          "subnationalRegion": "GB-ENG"
+        },
+        "options": {
+          "now": 1797508800000
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "unavailable",
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "england-blackout",
+            "state": "unavailable",
+            "reason": "verified_blackout",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "gb-clear",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      },
+      "expectedScopedBehavior": "Explicit matching GB-ENG blackout suppresses same offer."
+    },
+    {
+      "id": "GB-ENG-other-context",
+      "classification": "preservation_control",
+      "input": {
+        "rows": [
+          {
+            "observationId": "england-blackout",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "blocked",
+            "blackoutContentKind": "live"
+          },
+          {
+            "observationId": "gb-clear",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear"
+          }
+        ],
+        "query": {
+          "eventRef": "event-103",
+          "market": "GB",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-17",
+          "subnationalRegion": "GB-SCT"
+        },
+        "options": {
+          "now": 1797508800000
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "verified_destination",
+        "destinations": [
+          {
+            "observationId": "gb-clear",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "observations": [
+          {
+            "observationId": "england-blackout",
+            "state": "unknown",
+            "reason": "subnational_not_evidenced",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "gb-clear",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      },
+      "expectedScopedBehavior": "England-only blackout must not block same service in Scotland."
+    },
+    {
+      "id": "failed-source-blackout",
+      "classification": "preservation_control",
+      "input": {
+        "rows": [
+          {
+            "observationId": "blocked-a",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "blocked",
+            "blackoutContentKind": "live",
+            "sourceCheckStatus": "failed"
+          },
+          {
+            "observationId": "clear-a",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear"
+          }
+        ],
+        "query": {
+          "eventRef": "event-103",
+          "market": "CA",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-17"
+        },
+        "options": {
+          "now": 1797508800000
+        }
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "verified_destination",
+        "destinations": [
+          {
+            "observationId": "clear-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "observations": [
+          {
+            "observationId": "blocked-a",
+            "state": "unknown",
+            "reason": "source_check_failed",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "clear-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      },
+      "expectedScopedBehavior": "A failed source check must not block the independent clear offer."
+    },
+    {
+      "id": "private-blackout",
+      "classification": "preservation_control",
+      "input": {
+        "rows": [
+          {
+            "observationId": "blocked-a",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "blocked",
+            "blackoutContentKind": "live",
+            "visibility": "private"
+          },
+          {
+            "observationId": "clear-a",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear"
+          }
+        ],
+        "query": {
+          "eventRef": "event-103",
+          "market": "CA",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-17"
+        },
+        "options": {
+          "now": 1797508800000
+        }
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "verified_destination",
+        "destinations": [
+          {
+            "observationId": "clear-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "observations": [
+          {
+            "observationId": null,
+            "state": "held",
+            "reason": "non_public_or_invalid"
+          },
+          {
+            "observationId": "clear-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      },
+      "expectedScopedBehavior": "Private blackout evidence must not block the independent clear offer."
+    },
+    {
+      "id": "foreign-country-row-blackout",
+      "classification": "preservation_control",
+      "input": {
+        "rows": [
+          {
+            "observationId": "blocked-a",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "US"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "blocked",
+            "blackoutContentKind": "live"
+          },
+          {
+            "observationId": "clear-a",
+            "subject": {
+              "kind": "event",
+              "researchRef": "event-103"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://event.example/watch",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "territory": {
+              "includedMarkets": [
+                "CA"
+              ],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://offer-a.example/terms",
+                  "observedAt": "2026-12-17T11:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "event-103"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "subnationalRestrictions": "none"
+                  },
+                  "destinationUrl": "https://offer-a.example/live",
+                  "providerRef": "provider-offer-a",
+                  "serviceRef": "service-offer-a",
+                  "packageRef": "package-offer-a",
+                  "status": "successful_test",
+                  "verifiedAt": "2026-12-17T11:30:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear"
+          }
+        ],
+        "query": {
+          "eventRef": "event-103",
+          "market": "CA",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-17"
+        },
+        "options": {
+          "now": 1797508800000
+        }
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "verified_destination",
+        "destinations": [
+          {
+            "observationId": "clear-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "observations": [
+          {
+            "observationId": "blocked-a",
+            "state": "unknown",
+            "reason": "territory_unknown_or_not_evidenced",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "clear-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      },
+      "expectedScopedBehavior": "A US-only row must not block the CA offer."
+    }
+  ],
+  "summary": {
+    "concreteCounterexamples": 5,
+    "scopeAmbiguityCases": 1,
+    "preservationControls": 11,
+    "preservationControlUnexpectedFailures": 0,
+    "notReproduced": [
+      "Foreign-market row blackout overriding explicit row country exclusion",
+      "Stale, failed-source, private or expired blackout overriding fresh clear offer",
+      "Live blackout overriding independent replay",
+      "GB-ENG-only blackout overriding GB-SCT or missing regional context"
+    ],
+    "remainingHold": "Normalized scoped blackout identity and truthful aggregate uncertainty"
+  },
+  "proposedMinimalFix": [
+    "Use an explicit reviewed blackout offer scope keyed by stable providerRef/serviceRef/packageRef, plus subject/content/market/subnational context; carry destination binding separately and preserve validated aliases only through reviewed mapping. No display-name matching or guessed normalization.",
+    "Run existing row source/privacy/freshness/rights/context gates before adding any blackout; then validate per-offer context. An unresolved/multi-offer blackout scope becomes held rather than a guessed market-wide prohibition. Preserve scoped known blocks.",
+    "Resolve each offer independently; retain per-offer unavailable/unknown states. Aggregate any verified surviving offer first, otherwise retain unknown/partial when alternatives are unresolved. A row unavailable must not assert market-wide unavailability; require explicit reviewed market-wide coverage or label the result unavailable only among reviewed offers."
+  ],
+  "proposedTests": [
+    {
+      "case": "equal-name-distinct-offer",
+      "expectation": "Retain verified offer-b: all three references and destination differ from blocked offer-a."
+    },
+    {
+      "case": "renamed-same-offer",
+      "expectation": "Suppress same known offer-a despite display-name change; preserve its scoped unavailable observation."
+    },
+    {
+      "case": "mixed-country-blocked-row",
+      "expectation": "Current row schema marks the whole mixed-country row blocked and cannot state which offer was intended. Both names enter the blackout list before service scope filtering. If this is an offer-specific GB notice, CA must survive; if a reviewed row-wide CA+GB notice, CA may legitimately block. Without an explicit reviewed blackout subject/offer scope, hold ambiguity instead of guessing. This input alone cannot prove a foreign-market blackout leak."
+    },
+    {
+      "case": "one-blackout-plus-unknown",
+      "expectation": "Report offer-a unavailable and offer-b unknown; aggregate unknown/partial, never market-wide unavailable."
+    },
+    {
+      "case": "one-exclusion-plus-unknown",
+      "expectation": "Keep scoped excluded offer-a and unknown offer-b; aggregate unknown/partial rather than global unavailable."
+    },
+    {
+      "case": "missing-identity-blackout",
+      "expectation": "Hold unresolved blackout identity; display name alone must not suppress separately evidenced offer-b."
+    },
+    {
+      "case": "exact-offer-block",
+      "expectation": "Same precisely identified offer remains suppressed in CA/live."
+    },
+    {
+      "case": "distinct-display-alternative",
+      "expectation": "A separately evidenced broadcaster survives."
+    },
+    {
+      "case": "stale-blackout",
+      "expectation": "Stale source cannot block otherwise verified offer-a."
+    },
+    {
+      "case": "expired-blackout",
+      "expectation": "Exclusive-ended rights prevent blackout from blocking current verified offer-a."
+    },
+    {
+      "case": "live-blackout-not-replay",
+      "expectation": "Live blackout must not block independently proven replay."
+    },
+    {
+      "case": "GB-ENG-no-context",
+      "expectation": "Missing GB-ENG context keeps regional blackout unknown; independently all-GB offer may remain verified."
+    },
+    {
+      "case": "GB-ENG-matching-context",
+      "expectation": "Explicit matching GB-ENG blackout suppresses same offer."
+    },
+    {
+      "case": "GB-ENG-other-context",
+      "expectation": "England-only blackout must not block same service in Scotland."
+    },
+    {
+      "case": "failed-source-blackout",
+      "expectation": "A failed source check must not block the independent clear offer."
+    },
+    {
+      "case": "private-blackout",
+      "expectation": "Private blackout evidence must not block the independent clear offer."
+    },
+    {
+      "case": "foreign-country-row-blackout",
+      "expectation": "A US-only row must not block the CA offer."
+    }
+  ]
+}

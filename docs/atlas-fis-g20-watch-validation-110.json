@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "batch": 110,
+  "asOf": "2026-12-20T10:36:27.967Z",
+  "status": "PASS_bounded_Alpine_season_guidelines_ONLY; exact_race_rights_activation_HOLD",
+  "earnedPoints": 0,
+  "newSourceCredit": 0,
+  "newEventCredit": 0,
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEditionId": null,
+  "canonicalSeasonId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "gates": {
+    "researchComplete": false,
+    "rightsApproved": false,
+    "canonicalApproved": false,
+    "viewingApproved": false,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "promotionEligible": false,
+    "socialActivationEligible": false
+  },
+  "inputs": [
+    {
+      "path": "docs/atlas-fis-g20-watch-110.md",
+      "sha256": "cb39838394e3dbba88f440bf75d98feb6acafb98f602369e654bcc20d4d2e624",
+      "observedAt": "2026-12-20T10:36:27.967Z"
+    },
+    {
+      "path": "docs/atlas-fis-g20-watch-110.json",
+      "sha256": "53c4784932eeb25f9dafd21d2777b8221cb25d280a54567a93e9ac13629c1890",
+      "observedAt": "2026-12-20T10:36:27.967Z"
+    },
+    {
+      "path": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "observedAt": "2026-12-20T10:36:27.967Z"
+    }
+  ],
+  "producerInputComparisons": [
+    {
+      "path": "AGENTS.md",
+      "producerSha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3",
+      "currentSha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3",
+      "matches": true,
+      "observedAt": "2026-12-20T10:36:27.967Z"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "producerSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "currentSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "matches": true,
+      "observedAt": "2026-12-20T10:36:27.967Z"
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "producerSha256": "deb6b5b2160c59e3e5c0fb1661de2f6bb1a6b8308bfcfe107e219df46a209b9b",
+      "currentSha256": "b6c747264129c9e1c2245f9917ae85573ea7f8399a35c62bf64b7abc421bf358",
+      "matches": false,
+      "observedAt": "2026-12-20T10:36:27.967Z"
+    }
+  ],
+  "sourceChecks": [
+    {
+      "producerPointer": "/sources/0",
+      "url": "https://www.fis-ski.com/DB/general/event-details.html?eventid=63024&racecodex=0003&seasoncode=2027&sectorcode=JP",
+      "normalizedUrl": "https://www.fis-ski.com/DB/general/event-details.html?eventid=63024&racecodex=0003&seasoncode=2027&sectorcode=JP",
+      "normalizedUrlSha256": "15353e03867e7ab77325e542f23966210044d905121645c7f0d3322dd6869c04",
+      "sourceId": "atlas-url-15353e03867e7ab77325",
+      "summaryHashMatches": true,
+      "indexMatches": [],
+      "independentlyOpened": false,
+      "publisherBodySha256": null
+    },
+    {
+      "producerPointer": "/sources/1",
+      "url": "https://assets.fis-ski.com/f/252177/x/2506c72074/26_27-howtocovertheworldcup.pdf",
+      "normalizedUrl": "https://assets.fis-ski.com/f/252177/x/2506c72074/26_27-howtocovertheworldcup.pdf",
+      "normalizedUrlSha256": "5b9d49e43510b979c5c6cc5ee13db41c34f5d723504f68d2ea54be64e5619224",
+      "sourceId": "atlas-url-5b9d49e43510b979c5c6",
+      "summaryHashMatches": true,
+      "indexMatches": [],
+      "independentlyOpened": true,
+      "publisherBodySha256": null
+    },
+    {
+      "producerPointer": "/sources/2",
+      "url": "https://watch.fis-ski.com/en/home",
+      "normalizedUrl": "https://watch.fis-ski.com/en/home",
+      "normalizedUrlSha256": "e4d4008a4c7c3aa6d648d7f36263186fe1912a3ee31907d195747d1cccd6427a",
+      "sourceId": "atlas-url-e4d4008a4c7c3aa6d648",
+      "summaryHashMatches": true,
+      "indexMatches": [],
+      "independentlyOpened": false,
+      "publisherBodySha256": null
+    },
+    {
+      "producerPointer": "/sources/3",
+      "url": "https://watch.fis-ski.com/en/event/ott_event/Hp4WtTfaBwdc6RCTplPQW",
+      "normalizedUrl": "https://watch.fis-ski.com/en/event/ott_event/Hp4WtTfaBwdc6RCTplPQW",
+      "normalizedUrlSha256": "9d5d85908cc686c9fd2eb3ba2b01914da182810206d3aba801ae765511e845bb",
+      "sourceId": "atlas-url-9d5d85908cc686c9fd2e",
+      "summaryHashMatches": true,
+      "indexMatches": [],
+      "independentlyOpened": true,
+      "publisherBodySha256": null
+    }
+  ],
+  "network": {
+    "maxOfficialOpens": 2,
+    "opensUsed": 2,
+    "queries": 0,
+    "retries": 0,
+    "observedAt": "2026-12-20T10:36:27.967Z",
+    "timePrecision": "batch_end",
+    "receipts": [
+      {
+        "sourceRef": "FIS110-S2",
+        "proof": "turn887view0 PDFP0 L0-L31;PDFP3 L103-L143",
+        "format": "official PDF text parser only; no screenshots/localdownloads",
+        "publicationDate": null,
+        "publisherRevisionAt": null
+      },
+      {
+        "sourceRef": "FIS110-S4",
+        "proof": "turn887view1 L10-L12,L18-L27",
+        "format": "public HTML text",
+        "publicationDate": null,
+        "publisherRevisionAt": null
+      }
+    ]
+  },
+  "checks": {
+    "namedG20Guidelines": 9,
+    "regionalEntriesUnexpanded": 3,
+    "uniqueG20Targets": 19,
+    "consumerUnknowns": 19,
+    "verifiedConsumerLinks": 0,
+    "guidelineRefLinksResolved": 9,
+    "inputMatches": 2,
+    "inputTotal": 3,
+    "urlSummaryIndexChecksPassed": 4,
+    "canonicalEligibilityAuditPass": true,
+    "markets": [
+      {
+        "market": "AR",
+        "producerPointer": "/countryTargets/0",
+        "unknownsPreserved": true,
+        "refsResolve": true
+      },
+      {
+        "market": "AU",
+        "producerPointer": "/countryTargets/1",
+        "unknownsPreserved": true,
+        "refsResolve": true
+      },
+      {
+        "market": "BR",
+        "producerPointer": "/countryTargets/2",
+        "unknownsPreserved": true,
+        "refsResolve": true
+      },
+      {
+        "market": "CA",
+        "producerPointer": "/countryTargets/3",
+        "unknownsPreserved": true,
+        "refsResolve": true
+      },
+      {
+        "market": "CN",
+        "producerPointer": "/countryTargets/4",
+        "unknownsPreserved": true,
+        "refsResolve": true
+      },
+      {
+        "market": "FR",
+        "producerPointer": "/countryTargets/5",
+        "unknownsPreserved": true,
+        "refsResolve": true
+      },
+      {
+        "market": "DE",
+        "producerPointer": "/countryTargets/6",
+        "unknownsPreserved": true,
+        "refsResolve": true
+      },
+      {
+        "market": "IN",
+        "producerPointer": "/countryTargets/7",
+        "unknownsPreserved": true,
+        "refsResolve": true
+      },
+      {
+        "market": "ID",
+        "producerPointer": "/countryTargets/8",
+        "unknownsPreserved": true,
+        "refsResolve": true
+      },
+      {
+        "market": "IT",
+        "producerPointer": "/countryTargets/9",
+        "unknownsPreserved": true,
+        "refsResolve": true
+      },
+      {
+        "market": "JP",
+        "producerPointer": "/countryTargets/10",
+        "unknownsPreserved": true,
+        "refsResolve": true
+      },
+      {
+        "market": "MX",
+        "producerPointer": "/countryTargets/11",
+        "unknownsPreserved": true,
+        "refsResolve": true
+      },
+      {
+        "market": "KR",
+        "producerPointer": "/countryTargets/12",
+        "unknownsPreserved": true,
+        "refsResolve": true
+      },
+      {
+        "market": "RU",
+        "producerPointer": "/countryTargets/13",
+        "unknownsPreserved": true,
+        "refsResolve": true
+      },
+      {
+        "market": "SA",
+        "producerPointer": "/countryTargets/14",
+        "unknownsPreserved": true,
+        "refsResolve": true
+      },
+      {
+        "market": "ZA",
+        "producerPointer": "/countryTargets/15",
+        "unknownsPreserved": true,
+        "refsResolve": true
+      },
+      {
+        "market": "TR",
+        "producerPointer": "/countryTargets/16",
+        "unknownsPreserved": true,
+        "refsResolve": true
+      },
+      {
+        "market": "GB",
+        "producerPointer": "/countryTargets/17",
+        "unknownsPreserved": true,
+        "refsResolve": true
+      },
+      {
+        "market": "US",
+        "producerPointer": "/countryTargets/18",
+        "unknownsPreserved": true,
+        "refsResolve": true
+      }
+    ]
+  },
+  "assessment": {
+    "scope": "Guide is Alpine-specific. Season inferred from filename and internal26/27reference, not a verified publication/expiry date; cannot roll forward or transfer to otherFISdisciplines.",
+    "allocation": "Nine country label/site pairs match source; USA provides website only and no separate rights-holder label. Three regional entries have no expanded country sets. UKoverseas wording establishes no enumerated overseas entitlement.",
+    "caveat": "Useful announced partner guideline explicitly subject to change and not every race; exact broadcaster schedule/service/package proof still required.",
+    "overlap": "Countries may occur in named and regional concepts; no inferred membership, duplicated deals or suppression of alternate provider.",
+    "listing": "Date-only StMoritzwomenGiantSlalomfirst-run listing verified; no current occurrence/status/startclock or viewer-country entitlement inferred. ReWatch/highlights navigation is not scoped playback proof.",
+    "rights": "Host-country rights contacts concern acquisition, not consumer territory. Footage permission distinct; no media rights inferred.",
+    "freshness": "Successful guide/listing text observation only; raw publisher hashes and revision dates unknown, current package/blackout/account/playback unknown."
+  },
+  "limitations": [
+    "Other discovery/home sources remain producer-attributed; no SkiJumpingwatchtable corroboration.",
+    "No exact race live/replay/highlights/audio entitlement accepted.",
+    "Hashes prove retained research strings and local byte identity only."
+  ],
+  "operations": {
+    "onlyWrittenPaths": [
+      "docs/atlas-fis-g20-watch-validation-110.md",
+      "docs/atlas-fis-g20-watch-validation-110.json"
+    ],
+    "producerEdits": false,
+    "indexWrites": false,
+    "codeEdits": false,
+    "git": false,
+    "media": false,
+    "downloads": false,
+    "ui": false,
+    "database": false,
+    "jobs": false,
+    "accounts": false,
+    "playback": false,
+    "spend": 0
+  },
+  "inputDriftAssessment": "2/3producer inputs match. Shared source-index SHA changed from deb6b5b2160c59e3e5c0fb1661de2f6bb1a6b8308bfcfe107e219df46a209b9b to b6c747264129c9e1c2245f9917ae85573ea7f8399a35c62bf64b7abc421bf358. This is concurrent as-of drift; all4exact URL index-match lists still match. No historical snapshot is rewritten."
+}

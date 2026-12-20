@@ -2,7 +2,7 @@
 
 The original Phase1–3 source ledger remains immutable. New audience, policy, event, photo and guide evidence is indexed separately by scripts/atlas/build-research-index.mjs, producing [atlas-research-source-index.json](data/atlas-research-source-index.json). The index reuses the original deterministic source ID whenever a URL already exists and attaches file/JSON-pointer provenance rather than another source row.
 
-At this revision, 457 original URL groups plus 1,383 later references produce 1,840 unique URL groups. Links include policy, failed pages, knowledge entities, media metadata, guides and other evidence references; they are not 1,383 fixture feeds or approved connectors. 72 original groups gain references. Counts change as the independently reviewed input-file list grows.
+At this revision, 457 original URL groups plus 1,437 later references produce 1,894 unique URL groups. Links include policy, failed pages, knowledge entities, media metadata, guides and other evidence references; they are not 1,437 fixture feeds or approved connectors. 72 original groups gain references. Counts change as the independently reviewed input-file list grows.
 
 Research proposal corrections are explicit overlays in [atlas-research-corrections.json](data/atlas-research-corrections.json). The first corrects a producer's raw-root-URL hash to the shared normalized URL identity; its original receipt is retained. Such errata never rewrite live canonical event/provider IDs or transfer permission between observations.
 

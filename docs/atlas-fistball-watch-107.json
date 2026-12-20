@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "batch": 107,
+  "title": "Fistball viewing-source migration and pending 2027 destination",
+  "asOf": "2026-12-20T10:25:36.142Z",
+  "status": "staged_pending_independent_QA",
+  "plannedSizePoints": 3,
+  "earnedPoints": 0,
+  "newEventCredit": 0,
+  "newSourceCredit": 0,
+  "canonicalIds": null,
+  "inputs": [
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    },
+    {
+      "path": "docs/data/atlas-reviewed-event-capsules-84.json",
+      "sha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c"
+    },
+    {
+      "path": "docs/atlas-fistball-78.json",
+      "sha256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e"
+    },
+    {
+      "path": "docs/atlas-fistball-validation-78.json",
+      "sha256": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d"
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "sha256": "deb6b5b2160c59e3e5c0fb1661de2f6bb1a6b8308bfcfe107e219df46a209b9b"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S107-MIGRATION",
+      "url": "https://ifa.fistball.sport/fistball-tv/",
+      "locator": "lines44-54",
+      "status": "readable_official",
+      "summary": "IFA describes the usual Fistball.TV service as under construction and a replacement in development. No publication or revision date is shown; current operational status remains unresolved.",
+      "observedAt": "2026-12-20T10:25:36.142Z",
+      "urlSha256": "fbcdb0946f7e5bd99fd7c498dc0540c90bdff399a757919a3d74599f2c33a94c",
+      "summarySha256": "002da7708c773c8b4261dd9178ee67e014fd7f4e437509467f7d602782e42d25",
+      "rawBodySha256": null
+    },
+    {
+      "id": "S107-DESTINATION",
+      "url": "https://fistball.tv/",
+      "locator": "lines0-4",
+      "status": "unsupported_browser_text_shell",
+      "summary": "Direct tool open returned browser-support text only. Search text lists 2026 Club World Cup replays, but no playable inventory or country entitlement was established.",
+      "observedAt": "2026-12-20T10:25:36.142Z",
+      "urlSha256": "366908e110f9ba5771303c1595f803b759fba4d30f62647c0fe4750d73d1ab98",
+      "summarySha256": "d36753d4a5bd33fba5ad20d695781eb6bee2bba7db5fc0c867ffc51ce7f5ac49",
+      "rawBodySha256": null
+    },
+    {
+      "id": "S107-REGULATIONS",
+      "url": "https://ifa.sport/wp-content/uploads/2025/06/21_IFA-Regulations-World-Championships_2025.pdf",
+      "locator": "search result page7 section9; direct open inaccessible",
+      "status": "search_excerpt_only_open_failed",
+      "summary": "Indexed 2025 regulation excerpt describes a Fistball.TV distribution arrangement with domestic-rights geoblocking. Full clause and applicable current edition were not independently readable; do not infer universal availability.",
+      "observedAt": "2026-12-20T10:25:36.142Z",
+      "urlSha256": "3184488cf1023b7103128a1e947a45489d45dcf00d23172edf584b291b735b8e",
+      "summarySha256": "e704e3cbf5259de45e54b7f7b508aaf4db12c750fd9a341342a5bc3ba27f8710",
+      "rawBodySha256": null
+    },
+    {
+      "id": "S107-EVENT",
+      "url": "https://ifa.fistball.sport/novo-hamburgo-2027/",
+      "locator": "lines46-65,90-110,119-129",
+      "status": "readable_official",
+      "summary": "Organizer announces men national-team World Championship 12–17 October2027 at Sociedade Ginástica Novo Hamburgo. Livestream details are deferred. Separate Masters event21–24October is not the same edition.",
+      "observedAt": "2026-12-20T10:25:36.142Z",
+      "urlSha256": "8b713e094ea1e484f75b7553b78d5ebc3a37243cdd2ae639621f5873dba01556",
+      "summarySha256": "5f22a3dfbd71833dc441bcd7a8195488c66458ebe47810fb218a297669df5974",
+      "rawBodySha256": null
+    }
+  ],
+  "counters": {
+    "searchQueries": 2,
+    "opens": 4,
+    "readableOfficialOpens": 2,
+    "textShells": 1,
+    "failedOpens": 1,
+    "retries": 0,
+    "mediaRequests": 0
+  },
+  "subject": {
+    "sport": "Fistball",
+    "competition": "IFA Men’s World Championship",
+    "edition": "2027",
+    "startDate": "2027-10-12",
+    "endDate": "2027-10-17",
+    "datePrecision": "announced_parent_window_only",
+    "venueText": "Sociedade Ginástica Novo Hamburgo",
+    "countryOfEvent": "BR",
+    "canonicalEventId": null,
+    "identityStatus": "existing_held_parent_referenced_not_new_event",
+    "existingParents": [
+      {
+        "observationKey": "FISTBALL78-01",
+        "title": "EFA Men’s & Women’s Champions Cup indoor"
+      },
+      {
+        "observationKey": "FISTBALL78-02",
+        "title": "IFA World Tour Finals 2027"
+      },
+      {
+        "observationKey": "FISTBALL78-03",
+        "title": "IFA 2027 Men’s World Championship"
+      },
+      {
+        "observationKey": "FISTBALL78-04",
+        "title": "IFA Masters World Cup 2027"
+      }
+    ],
+    "sourceRef": "S107-EVENT",
+    "existingParent": {
+      "file": "docs/data/atlas-reviewed-event-capsules-84.json",
+      "pointer": "/observations/2",
+      "observationKey": "FISTBALL78-03",
+      "title": "IFA 2027 Men’s World Championship",
+      "startDate": "2027-10-12",
+      "endDate": "2027-10-17",
+      "comparison": {
+        "sameAnnouncedStart": true,
+        "sameAnnouncedEnd": true
+      },
+      "meaning": "Research cross-reference to existing held parent, not canonical identity acceptance"
+    }
+  },
+  "watch": {
+    "announcement": "organizer_intends_live_coverage_destination_not_yet_announced",
+    "destinationUrl": null,
+    "informationUrl": "https://ifa.fistball.sport/novo-hamburgo-2027/",
+    "globalMarketingIsNotExplicitCountryEntitlement": true,
+    "regionalContract": null,
+    "contentKinds": {
+      "live": "future_announcement_destination_unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown"
+    },
+    "countryTargets": [
+      {
+        "market": "AR",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "package": "unknown",
+        "account": "unknown",
+        "liveDestination": null,
+        "replayDestination": null,
+        "playbackVerified": false
+      },
+      {
+        "market": "AU",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "package": "unknown",
+        "account": "unknown",
+        "liveDestination": null,
+        "replayDestination": null,
+        "playbackVerified": false
+      },
+      {
+        "market": "BR",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "package": "unknown",
+        "account": "unknown",
+        "liveDestination": null,
+        "replayDestination": null,
+        "playbackVerified": false
+      },
+      {
+        "market": "CA",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "package": "unknown",
+        "account": "unknown",
+        "liveDestination": null,
+        "replayDestination": null,
+        "playbackVerified": false
+      },
+      {
+        "market": "CN",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "package": "unknown",
+        "account": "unknown",
+        "liveDestination": null,
+        "replayDestination": null,
+        "playbackVerified": false
+      },
+      {
+        "market": "FR",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "package": "unknown",
+        "account": "unknown",
+        "liveDestination": null,
+        "replayDestination": null,
+        "playbackVerified": false
+      },
+      {
+        "market": "DE",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "package": "unknown",
+        "account": "unknown",
+        "liveDestination": null,
+        "replayDestination": null,
+        "playbackVerified": false
+      },
+      {
+        "market": "IN",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "package": "unknown",
+        "account": "unknown",
+        "liveDestination": null,
+        "replayDestination": null,
+        "playbackVerified": false
+      },
+      {
+        "market": "ID",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "package": "unknown",
+        "account": "unknown",
+        "liveDestination": null,
+        "replayDestination": null,
+        "playbackVerified": false
+      },
+      {
+        "market": "IT",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "package": "unknown",
+        "account": "unknown",
+        "liveDestination": null,
+        "replayDestination": null,
+        "playbackVerified": false
+      },
+      {
+        "market": "JP",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "package": "unknown",
+        "account": "unknown",
+        "liveDestination": null,
+        "replayDestination": null,
+        "playbackVerified": false
+      },
+      {
+        "market": "MX",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "package": "unknown",
+        "account": "unknown",
+        "liveDestination": null,
+        "replayDestination": null,
+        "playbackVerified": false
+      },
+      {
+        "market": "KR",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "package": "unknown",
+        "account": "unknown",
+        "liveDestination": null,
+        "replayDestination": null,
+        "playbackVerified": false
+      },
+      {
+        "market": "RU",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "package": "unknown",
+        "account": "unknown",
+        "liveDestination": null,
+        "replayDestination": null,
+        "playbackVerified": false
+      },
+      {
+        "market": "SA",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "package": "unknown",
+        "account": "unknown",
+        "liveDestination": null,
+        "replayDestination": null,
+        "playbackVerified": false
+      },
+      {
+        "market": "ZA",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "package": "unknown",
+        "account": "unknown",
+        "liveDestination": null,
+        "replayDestination": null,
+        "playbackVerified": false
+      },
+      {
+        "market": "TR",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "package": "unknown",
+        "account": "unknown",
+        "liveDestination": null,
+        "replayDestination": null,
+        "playbackVerified": false
+      },
+      {
+        "market": "GB",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "package": "unknown",
+        "account": "unknown",
+        "liveDestination": null,
+        "replayDestination": null,
+        "playbackVerified": false
+      },
+      {
+        "market": "US",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "package": "unknown",
+        "account": "unknown",
+        "liveDestination": null,
+        "replayDestination": null,
+        "playbackVerified": false
+      }
+    ],
+    "conflict": "Undated migration notice and search-index replay catalogue are not sufficient to choose a current service state.",
+    "verifiedLinks": 0
+  },
+  "methodology": {
+    "refreshTriggers": [
+      "Fresh official event livestream announcement",
+      "Official migration notice changed or service endpoint replacement announced",
+      "Applicable event-specific territorial exceptions published"
+    ],
+    "proposedManualChecks": [
+      "Review source once on future event broadcast announcement",
+      "If still pending, one event preparation check about30days before announced window; no polling job approved",
+      "Validate shared service terms once per version, then country/package exceptions; avoid19identical fetches"
+    ],
+    "boundedAccessStop": "No retry of PDF failure or direct unsupported browser shell; no rendering workaround used."
+  },
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "independentReviewRequired": true
+}

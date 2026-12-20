@@ -35,18 +35,33 @@ function playbackMatches(platform,query,now){
   const e=platform.playbackEvidence,s=platform.serviceEvidence
   return e?.status==='successful_test'&&e.private!==true&&e.visibility!=='private'&&publicUrl(e.destinationUrl)===publicUrl(platform.url)&&['providerRef','serviceRef','packageRef'].every(k=>e[k]===s[k])&&scopeState(e,query)==='included'&&recent(e.verifiedAt,now,24)&&validEvidenceWindow(e,now)
 }
+function announcementWindow(row,query){
+  if(row.announcementStatus!=='official_announcement_verified')return null
+  if(row.eventLocalStartDate!=null||row.eventLocalEndDateInclusive!=null){
+    if(!date(row.eventLocalStartDate)||!date(row.eventLocalEndDateInclusive)||row.eventLocalEndDateInclusive<row.eventLocalStartDate)return ['held','invalid_edition_dates']
+    if(query.contentKind==='live'){
+      if(!query.asOfLocalDate)return ['announcement','date_only_edition_no_local_context']
+      if(query.asOfLocalDate<row.eventLocalStartDate)return ['announcement_future','official_future_announcement']
+      if(query.asOfLocalDate>row.eventLocalEndDateInclusive)return ['expired','live_edition_ended']
+    }
+  }
+  return null
+}
 export function resolveWatchEvidence(rows,query,options={}){
   const {now=Date.now(),sourceObservedAt=null,maxObservationAgeHours=48}=options
   if(!Array.isArray(rows)||rows.length>1000||!query||!Number.isFinite(now)||!Number.isFinite(maxObservationAgeHours)||maxObservationAgeHours<1||maxObservationAgeHours>2160)throw Error('Invalid bounded watch request')
   if(!['live','replay','highlights','audio'].includes(query.contentKind)||!(/^[A-Z]{2}$/.test(query.market||'')))throw Error('Explicit market and content kind required')
   if(query.asOfLocalDate!=null&&!date(query.asOfLocalDate))throw Error('Invalid local calendar date')
   if(query.subnationalRegion!=null&&(typeof query.subnationalRegion!=='string'||query.subnationalRegion.length>100||!query.subnationalRegion.startsWith(query.market+'-')))throw Error('Invalid subnational region')
-  const observations=[],blackouts=[]
+  const observations=[],blackouts=new Set(),linkOffers=new WeakMap(),uncertainObservations=new WeakSet()
+  const offerKey=p=>JSON.stringify(['providerRef','serviceRef','packageRef'].map(k=>p.serviceEvidence[k]).concat(publicUrl(p.url)))
+  const links=platforms=>platforms.map(p=>{const link={name:p.name,url:publicUrl(p.url)};linkOffers.set(link,offerKey(p));return link})
   for(const row of rows){
     if(!row||typeof row!=='object'||row.visibility==='private'||row.private===true){observations.push({observationId:null,state:'held',reason:'non_public_or_invalid'});continue}
     if(!matchSubject(row.subject,query))continue
     const result={observationId:typeof row.observationId==='string'?row.observationId:null,state:'held',reason:null,playbackVerified:false,productionImportEligible:false,sourceUrl:null,platforms:[]}
-    const hold=(state,reason)=>{observations.push({...result,state,reason})}
+    let unresolvedOffers=false
+    const hold=(state,reason)=>{const observation={...result,state,reason};if(unresolvedOffers)uncertainObservations.add(observation);observations.push(observation)}
     const source=publicUrl(row.sourceUrl)
     if(!source){hold('held','unsafe_source_url');continue}
     result.sourceUrl=source
@@ -66,10 +81,10 @@ export function resolveWatchEvidence(rows,query,options={}){
     if(hasRegionalRules&&!query.subnationalRegion){hold('unknown','subnational_context_required');continue}
     if(Array.isArray(countries)&&countries.length&&!countries.includes(query.subnationalRegion)){hold('unknown','subnational_not_evidenced');continue}
     if(row.legalRightsStart!=null||row.legalRightsEnd!=null){
-      if(row.legalRightsStart&&!timestamp(row.legalRightsStart)||row.legalRightsEnd&&!timestamp(row.legalRightsEnd)){hold('held','invalid_rights_window');continue}
-      if(row.legalRightsStart&&row.legalRightsEnd&&Date.parse(row.legalRightsEnd)<=Date.parse(row.legalRightsStart)){hold('held','reversed_rights_window');continue}
-      if(row.legalRightsStart&&now<Date.parse(row.legalRightsStart)){hold('announcement_future','rights_not_started');continue}
-      if(row.legalRightsEnd&&now>=Date.parse(row.legalRightsEnd)){hold('expired','rights_expired');continue}
+      if(row.legalRightsStart!=null&&!timestamp(row.legalRightsStart)||row.legalRightsEnd!=null&&!timestamp(row.legalRightsEnd)){hold('held','invalid_rights_window');continue}
+      if(row.legalRightsStart!=null&&row.legalRightsEnd!=null&&Date.parse(row.legalRightsEnd)<=Date.parse(row.legalRightsStart)){hold('held','reversed_rights_window');continue}
+      if(row.legalRightsStart!=null&&now<Date.parse(row.legalRightsStart)){hold('announcement_future','rights_not_started');continue}
+      if(row.legalRightsEnd!=null&&now>=Date.parse(row.legalRightsEnd)){hold('expired','rights_expired');continue}
     }
     if(row.validLocalStartDate!=null||row.validLocalEndDateInclusive!=null){
       if(!date(row.validLocalStartDate)||!date(row.validLocalEndDateInclusive)||row.validLocalEndDateInclusive<row.validLocalStartDate){hold('held','invalid_local_validity');continue}
@@ -77,36 +92,49 @@ export function resolveWatchEvidence(rows,query,options={}){
       if(query.asOfLocalDate>row.validLocalEndDateInclusive){hold('expired','local_date_window_ended');continue}
       if(query.asOfLocalDate<row.validLocalStartDate){hold('announcement_future','local_date_window_not_started');continue}
     }
-    if(row.blackoutStatus==='blocked'&&row.blackoutContentKind===query.contentKind){
-      // League Pass blackout does not imply a different broadcaster is blocked.
-      const names=(row.platforms||[]).filter(p=>publicUrl(p.url)&&typeof p.name==='string').map(p=>p.name)
-      if(!names.length){hold('held','blackout_platform_scope_unknown');continue}
-      blackouts.push(...names)
-      hold('unavailable','verified_blackout');continue
-    }
     if(!Array.isArray(row.contentKinds)||!row.contentKinds.includes(query.contentKind)){hold('unknown','content_kind_not_evidenced');continue}
     const candidates=(row.platforms||[]).filter(p=>typeof p.name==='string'&&p.name&&publicUrl(p.url))
+    if(row.blackoutStatus==='blocked'&&row.blackoutContentKind===query.contentKind){
+      const editionGate=announcementWindow(row,query)
+      if(editionGate){hold(...editionGate);continue}
+      // A reviewed single-offer row supplies identity via its nested service
+      // proof. Multi-offer notices need a reviewed adapter, never guessed scope.
+      if(row.platforms?.length!==1||candidates.length!==1||!['none','reviewed'].includes(territory.subnationalRestrictions)||serviceState(candidates[0],query,now,maxObservationAgeHours)!=='included'){
+        hold('held','blackout_offer_scope_unresolved');continue
+      }
+      blackouts.add(offerKey(candidates[0]))
+      hold('unavailable','verified_blackout');continue
+    }
     // Observations also expose links: apply country/service scope before every
     // directory or announcement return, not just the verified destination gate.
     const services=candidates.filter(p=>serviceState(p,query,now,maxObservationAgeHours)==='included')
-    result.platforms=services.map(p=>({name:p.name,url:publicUrl(p.url)}))
+    unresolvedOffers=candidates.some(p=>serviceState(p,query,now,maxObservationAgeHours)==='unknown')
+    result.platforms=links(services)
     if(row.subject.kind==='directory'){hold('directory','official_destination_only');continue}
-    if(row.announcementStatus==='official_announcement_verified'){
-      if(row.eventLocalStartDate&&(!date(row.eventLocalStartDate)||!date(row.eventLocalEndDateInclusive)||row.eventLocalEndDateInclusive<row.eventLocalStartDate)){hold('held','invalid_edition_dates');continue}
-      if(query.contentKind==='live'&&row.eventLocalStartDate){
-        if(!query.asOfLocalDate){hold('announcement','date_only_edition_no_local_context');continue}
-        if(query.asOfLocalDate<row.eventLocalStartDate){hold('announcement_future','official_future_announcement');continue}
-        if(query.asOfLocalDate>row.eventLocalEndDateInclusive){hold('expired','live_edition_ended');continue}
-      }
-    }
+    const editionGate=announcementWindow(row,query)
+    if(editionGate){hold(...editionGate);continue}
     const regionalUnknown=!['none','reviewed'].includes(territory.subnationalRestrictions)
     if(regionalUnknown||row.blackoutStatus!=='clear'){hold(row.announcementStatus==='official_announcement_verified'?'announcement':'unknown','local_restrictions_or_blackout_unverified');continue}
     if(!services.length){hold(candidates.length&&candidates.every(p=>serviceState(p,query,now,maxObservationAgeHours)==='excluded')?'unavailable':'unknown','service_availability_not_evidenced_for_context');continue}
     const verified=services.filter(p=>playbackMatches(p,query,now))
-    result.platforms=verified.map(p=>({name:p.name,url:publicUrl(p.url)}))
+    unresolvedOffers=unresolvedOffers||services.some(p=>!playbackMatches(p,query,now))
+    result.platforms=links(verified)
     if(!verified.length){hold(row.announcementStatus==='official_announcement_verified'?'announcement':'unknown','playback_not_recently_verified_for_content');continue}
-    observations.push({...result,state:'verified_destination',reason:'reviewed_evidence_not_an_entitlement_guarantee',playbackVerified:true,accessCost:['free','subscription','ppv'].includes(row.accessCost)?row.accessCost:'unknown',loginRequired:['yes','no'].includes(row.loginRequired)?row.loginRequired:'unknown'})
+    Object.assign(result,{playbackVerified:true,accessCost:['free','subscription','ppv'].includes(row.accessCost)?row.accessCost:'unknown',loginRequired:['yes','no'].includes(row.loginRequired)?row.loginRequired:'unknown'})
+    hold('verified_destination','reviewed_evidence_not_an_entitlement_guarantee')
   }
-  const available=observations.filter(o=>o.state==='verified_destination').map(o=>({...o,platforms:o.platforms.filter(p=>!blackouts.includes(p.name))})).filter(o=>o.platforms.length)
-  return {market:query.market,contentKind:query.contentKind,state:available.length?'verified_destination':observations.some(o=>o.state.startsWith('announcement'))?'announcement':observations.some(o=>o.state==='directory')?'directory':observations.some(o=>o.state==='unavailable')?'unavailable':'unknown',destinations:available,observations,productionImportEligible:false}
+  // Every link gets the same effective decision, including early observations.
+  // Internal exact identity is deliberately absent from the public output.
+  for(const observation of observations){
+    const before=observation.platforms?.length||0
+    if(before)observation.platforms=observation.platforms.filter(p=>!blackouts.has(linkOffers.get(p)))
+    if(before&&!observation.platforms.length&&observation.state==='verified_destination'){
+      observation.state=uncertainObservations.has(observation)?'unknown':'unavailable'
+      observation.reason=uncertainObservations.has(observation)?'other_offer_availability_unknown':'verified_blackout'
+      observation.playbackVerified=false
+    }
+  }
+  const available=observations.filter(o=>o.state==='verified_destination')
+  const unknown=observations.some(o=>['unknown','held'].includes(o.state)||uncertainObservations.has(o))
+  return {market:query.market,contentKind:query.contentKind,state:available.length?'verified_destination':observations.some(o=>o.state.startsWith('announcement'))?'announcement':observations.some(o=>o.state==='directory')?'directory':unknown?'unknown':observations.some(o=>o.state==='unavailable')?'unavailable':'unknown',availabilityScope:'reviewed_offers_only',marketWideUnavailable:false,destinations:available,observations,productionImportEligible:false}
 }

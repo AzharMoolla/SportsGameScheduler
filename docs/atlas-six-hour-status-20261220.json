@@ -153,15 +153,86 @@
     {
       "batch": 102,
       "type": "australia_service_policy",
-      "status": "independent_review_in_progress",
+      "status": "accepted_bounded_service_policy_exact_event_rights_held",
       "producer": "docs/atlas-australia-darts-watch-102.json",
-      "earnedPoints": 0
+      "earnedPoints": 0,
+      "qa": "docs/atlas-australia-darts-watch-validation-102.json"
     },
     {
       "batch": 103,
       "type": "offline_blackout_scope_audit",
-      "status": "independent_review_in_progress_known_holds",
+      "status": "accepted_reproduction_only_identity_fix_required",
       "producer": "docs/atlas-watch-blackout-scope-103.json",
+      "earnedPoints": 0,
+      "qa": "docs/atlas-watch-blackout-scope-validation-103.json"
+    },
+    {
+      "batch": 104,
+      "type": "uefa_g20_official_broadcaster_research",
+      "status": "accepted_partner_compilation_consumer_rights_unknown",
+      "earnedPoints": 0,
+      "producer": "docs/atlas-uefa-g20-watch-104.json",
+      "qa": "docs/atlas-uefa-g20-watch-validation-104.json"
+    },
+    {
+      "batch": 105,
+      "type": "offline_offer_identity_repair",
+      "status": "accepted_bounded_offline_revision3_external_integration_held",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "producer": "docs/atlas-watch-offer-scope-105.json",
+      "qa": "docs/atlas-watch-offer-scope-validation-105.json"
+    },
+    {
+      "batch": 106,
+      "type": "world_games_historical_broadcast_compilation",
+      "status": "accepted_historical_allocation_receipt_current_rights_unknown",
+      "producer": "docs/atlas-world-games-watch-106.json",
+      "earnedPoints": 0,
+      "qa": "docs/atlas-world-games-watch-validation-106.json"
+    },
+    {
+      "batch": 107,
+      "type": "fistball_service_migration_and_existing_parent_watch",
+      "status": "accepted_source_currentness_receipt_consumer_rights_unknown",
+      "producer": "docs/atlas-fistball-watch-107.json",
+      "qa": "docs/atlas-fistball-watch-validation-107.json",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 108,
+      "type": "icc_g20_official_broadcaster_compilation",
+      "status": "accepted_historical_allocation_receipt_current_rights_unknown",
+      "earnedPoints": 0,
+      "producer": "docs/atlas-icc-g20-watch-108.json",
+      "qa": "docs/atlas-icc-g20-watch-validation-108.json"
+    },
+    {
+      "batch": 109,
+      "type": "existing_senegal_wrestling_watch_followup",
+      "status": "accepted_partial_guide_research_38_unknown_cells",
+      "producer": "docs/atlas-senegal-wrestling-watch-109.json",
+      "qa": "docs/atlas-senegal-wrestling-watch-validation-109.json",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 110,
+      "type": "fis_current_season_g20_watch_research",
+      "status": "accepted_alpine_guideline_only_consumer_rights_unknown",
+      "earnedPoints": 0,
+      "producer": "docs/atlas-fis-g20-watch-110.json",
+      "qa": "docs/atlas-fis-g20-watch-validation-110.json"
+    },
+    {
+      "batch": 111,
+      "type": "abula_rules_depth",
+      "status": "producer_returning_independent_QA_required",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 112,
+      "type": "shinty_fixture_revision_authority",
+      "status": "producer_returning_independent_QA_required",
       "earnedPoints": 0
     }
   ],
@@ -170,21 +241,22 @@
   "importEligible": false,
   "publicationEligible": false,
   "current": {
-    "updatedAt": "2026-12-20T10:21:53.683Z",
+    "updatedAt": "2026-12-20T10:44:42.831Z",
     "acceptedObjectives": 39,
     "earnedPoints": 98,
     "deltaObjectives": 0,
     "deltaPoints": 0,
     "ci": {
-      "runId": 50173173443,
+      "runId": 50612853942,
       "attempt": 2,
-      "conclusion": "failure",
-      "reason": "soccer broadcast/program TEL color contrast",
-      "designHandoffSent": true
+      "conclusion": "success",
+      "attempt1": "Chromiumcontextcrash",
+      "head": "a57a4e52ba8e8b6947b0020c3eeb25f45c74342d",
+      "coversCurrentUncommitted105": false
     },
     "canonicalImports": 0,
-    "localHead": "2a7651c4e83cdd9e136df1fffbf6c4d645e54942",
-    "sourceUrlGroups": 1840,
+    "localHead": "9a03ea2",
+    "sourceUrlGroups": 1894,
     "completeCountryBaselines": 0,
     "g20TargetsRegistered": 171,
     "verifiedConsumerWatchLinks": 0,
@@ -205,7 +277,23 @@
         "note": "Alerts label timeout and motorsport data readiness missing; focused 2/2 and full serial rerun passed unchanged. No root cause asserted."
       }
     },
-    "pushed": false,
-    "productionDeployed": false
+    "pushed": true,
+    "productionDeployed": false,
+    "checkpointCommit": "a57a4e52ba8e8b6947b0020c3eeb25f45c74342d",
+    "checkpoint2": {
+      "lint": "pass",
+      "typescript": "pass",
+      "vitest": 335,
+      "atlas": 129,
+      "desktop": {
+        "status": "pass",
+        "passed": 128,
+        "skipped": 1,
+        "failed": 0,
+        "workers": 1
+      },
+      "independent105": "bounded_PASS_revision3",
+      "pushed": false
+    }
   }
 }

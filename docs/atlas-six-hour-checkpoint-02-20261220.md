@@ -1,0 +1,11 @@
+# Six-hour Atlas pass: checkpoint2 preparation
+
+Ongoing authorized window ends20December2026at15:07:59UTC. No extension, imports, deployment or spending.
+
+Reviewed batches102–104 and106–110 add bounded service, allocation and rules for major-country viewing research. UEFA2026/27 has17explicitG20 country partner listings plus2regional-only leads. Historical ICCwomen2026 has14explicitcountryallocations. WorldGames2025 retains6historicalG20 partner groupings. Alpine2026/27 supplies9namedcountryguidelines and3unexpandedregions, with an explicit not-every-race caveat. These are different subjects and cannot be summed into unique country coverage. Current consumer playback/package remains unknown. Fistball source migration/currentness is unresolved; existing84parent reused. Senegal guide stops before selectedeventday, which proves no cancellation or unavailability.
+
+Offline105 repairs scoped offer identity and uncertainty handling; independentQA found and recorded an announcement-window bypass, then malformed legal timestamp truthiness. Revision3awaits independentreview. Historical96/103 and priorHOLD findings remain retained. Design9a03ea2distinguishes unknown-territoryguides from country listings; preserve Design ownership.
+
+CI50612853942attempt2passed forpusheda57a4e5afterfirstattempt Chromiumcontextcrash. It does not cover these uncommitted changes. Local checkpoint2lint/tsc and335Vitest+129Atlas pass; fullserialdesktop is running. No additionalpoints awarded: programme39accepted/98points,0canonicalimports,0completecountrybaselines. Sourceindex1893URLgroups=457original+1436laterreferences,72originalreferenced; URLs are not events/providers/verifiedlinks. Typed42snapshots/853observations/848URLgroups unchanged.
+
+Final local gates: lint/TypeScript pass,335Vitest+129Atlas pass,128desktop pass/1intentional skip.105revision3passes independent boundedQA with priorHOLDhistory and a checkerfixture correction retained. All externalintegration gates remain closed. Index after105review is1894URLgroups(457original+1437laterreferences);72originalgroupsreferenced. Thirty generatedtrackedPNGs restored only inisolatedworktree. RawCRLFtestcode representation saved incheckpoint02textarchive beforeGitLFfiltering.111/112remain outside thischeckpoint pendingindependentQA.

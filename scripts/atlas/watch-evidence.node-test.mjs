@@ -190,3 +190,173 @@ test('live expiry never grants replay; independently scoped replay evidence can 
   replay.platforms[0].playbackEvidence.contentKinds=['replay']
   assert.equal(resolveWatchEvidence([expiredLive,replay],{...query,contentKind:'replay'},{now}).state,'verified_destination')
 })
+
+test('QA103 exact cases repair identity/aggregate failures and retain eleven controls',()=>{
+  const packet=JSON.parse(readFileSync(new URL('../../docs/atlas-watch-blackout-scope-103.json',import.meta.url)))
+  for(const c of packet.cases){
+    const actual=resolveWatchEvidence(c.input.rows,c.input.query,c.input.options)
+    const urls=actual.destinations.flatMap(o=>o.platforms.map(p=>p.url))
+    assert.equal(actual.availabilityScope,'reviewed_offers_only',c.id)
+    assert.equal(actual.marketWideUnavailable,false,c.id)
+    if(c.classification==='preservation_control'){
+      assert.equal(actual.state,c.output.state,c.id)
+      assert.equal(actual.destinations.length,c.output.destinations.length,c.id)
+    }else if(['equal-name-distinct-offer','missing-identity-blackout'].includes(c.id)){
+      assert.equal(actual.state,'verified_destination',c.id)
+      assert.deepEqual(urls,['https://offer-b.example/live'],c.id)
+    }else if(c.id==='renamed-same-offer'){
+      assert.equal(actual.state,'unavailable');assert.deepEqual(urls,[])
+      assert(!actual.observations.some(o=>o.state==='verified_destination'))
+    }else if(c.id==='mixed-country-blocked-row'){
+      assert.equal(actual.state,'verified_destination')
+      assert.equal(actual.observations[0].reason,'blackout_offer_scope_unresolved')
+      assert.deepEqual(urls,['https://offer-ca.example/live'])
+    }else{
+      assert.equal(actual.state,'unknown',c.id);assert.deepEqual(urls,[],c.id)
+    }
+  }
+})
+
+test('offer identity binds provider service package and destination, never display label',()=>{
+  const a=platform('Shared','https://shared.example/live'),blackout={...row,platforms:[a],blackoutStatus:'blocked',blackoutContentKind:'live'}
+  for(const field of ['providerRef','serviceRef','packageRef','destinationUrl']){
+    const b=structuredClone(a)
+    if(field==='destinationUrl')b.url='https://shared.example/other'
+    for(const proof of [b.serviceEvidence,b.playbackEvidence])proof[field]=field==='destinationUrl'?b.url:'distinct-'+field
+    const out=resolveWatchEvidence([blackout,{...row,platforms:[b]}],query,{now})
+    assert.equal(out.state,'verified_destination',field)
+    assert.equal(out.destinations[0].platforms[0].url,b.url,field)
+  }
+  const renamed=structuredClone(a);renamed.name='Another label'
+  for(const rows of [[blackout,{...row,platforms:[renamed]}],[{...row,platforms:[renamed]},blackout]]){
+    const out=resolveWatchEvidence(rows,query,{now})
+    assert.equal(out.state,'unavailable');assert.equal(out.destinations.length,0)
+    assert(out.observations.every(o=>!o.platforms.length))
+  }
+})
+
+test('blackout requires current official single-offer subject content and country proof',()=>{
+  const black={...structuredClone(row),blackoutStatus:'blocked',blackoutContentKind:'live'}
+  const mutations=[
+    r=>delete r.platforms[0].serviceEvidence,
+    r=>r.platforms.push(platform('Ambiguous second','https://second.example/live')),
+    r=>r.platforms[0].serviceEvidence.sourceType='community',
+    r=>r.platforms[0].serviceEvidence.sourceCheckStatus='failed',
+    r=>r.platforms[0].serviceEvidence.observedAt='2026-12-01T00:00:00Z',
+    r=>r.platforms[0].serviceEvidence.validUntil='2026-12-17T12:00:00Z',
+    r=>r.platforms[0].serviceEvidence.subject={kind:'event',researchRef:'other'},
+    r=>r.platforms[0].serviceEvidence.contentKinds=['replay'],
+    r=>r.platforms[0].serviceEvidence.territory.includedMarkets=['US'],
+    r=>r.platforms[0].serviceEvidence.territory.includedSubnationalRegions=['CA-ON'],
+    r=>r.territory.subnationalRestrictions='unknown',
+  ]
+  for(const mutate of mutations){const changed=structuredClone(black);mutate(changed)
+    const out=resolveWatchEvidence([changed,row],query,{now})
+    assert.equal(out.state,'verified_destination')
+    assert.equal(out.observations[0].reason,'blackout_offer_scope_unresolved')
+  }
+  const noContent=structuredClone(black);noContent.contentKinds=['replay']
+  assert.equal(resolveWatchEvidence([noContent,row],query,{now}).state,'verified_destination')
+})
+
+test('blackout removes announcement and directory links with source provenance intact',()=>{
+  for(const kind of ['event','directory']){
+    const subject={kind,researchRef:kind==='event'?'event-1':'guide-105'}
+    const a=platform('Display A','https://same.example/live'),b=platform('Display A','https://other.example/live')
+    for(const p of [a,b]){p.serviceEvidence.subject=subject;p.playbackEvidence.subject=subject}
+    // Same offer with a different label in a source-backed early observation.
+    const renamed=structuredClone(a);renamed.name='Renamed A'
+    const early={...row,subject,platforms:[renamed,b],announcementStatus:'official_announcement_verified',eventLocalStartDate:'2026-12-18',eventLocalEndDateInclusive:'2026-12-18'}
+    const black={...row,subject,platforms:[a],blackoutStatus:'blocked',blackoutContentKind:'live'}
+    const q={...query,directoryRef:'guide-105'}
+    for(const rows of [[early,black],[black,early]]){
+      const out=resolveWatchEvidence(rows,q,{now}),observation=out.observations.find(o=>o.observationId===early.observationId&&o.state!=='unavailable')
+      assert.equal(out.destinations.length,0)
+      assert.equal(observation.state,kind==='event'?'announcement_future':'directory')
+      assert.deepEqual(observation.platforms,[{name:b.name,url:b.url}])
+      assert.equal(observation.sourceUrl,row.sourceUrl)
+      assert.equal(observation.playbackVerified,false)
+    }
+    const onlyBlocked=resolveWatchEvidence([{...early,platforms:[renamed]},black],q,{now})
+    assert(onlyBlocked.observations.every(o=>!o.platforms.length))
+    assert.equal(onlyBlocked.destinations.length,0)
+  }
+})
+
+test('blocked verified offer plus unresolved sibling never becomes blanket unavailable',()=>{
+  const a=platform(),black={...row,blackoutStatus:'blocked',blackoutContentKind:'live'}
+  const unknown={name:'Unknown sibling',url:'https://unknown.example/live'}
+  const untested=platform('Untested','https://untested.example/live');delete untested.playbackEvidence
+  for(const sibling of [unknown,untested]){
+    const out=resolveWatchEvidence([black,{...row,platforms:[a,sibling]}],query,{now})
+    assert.equal(out.state,'unknown');assert.equal(out.destinations.length,0)
+    assert.equal(out.observations[1].state,'unknown')
+    assert.equal(out.observations[1].playbackVerified,false)
+    assert.equal(out.marketWideUnavailable,false)
+  }
+})
+
+test('QA105 exact edition-window failures cannot become current live blackouts',()=>{
+  const qa=JSON.parse(readFileSync(new URL('../../docs/atlas-watch-offer-scope-validation-105.json',import.meta.url)))
+  for(const f of qa.findings){
+    const {rows,query,options}=f.input,out=resolveWatchEvidence(rows,query,options)
+    assert.equal(out.state,'verified_destination',f.id)
+    assert.deepEqual(out.destinations,f.clearOnly.destinations,f.id)
+    assert(!out.observations.some(o=>o.reason==='verified_blackout'),f.id)
+    const gated=out.observations.find(o=>o.observationId==='blocked-a')
+    assert.equal(gated.state,f.normalAnnouncement.observations[0].state,f.id)
+    assert.equal(gated.reason,f.normalAnnouncement.observations[0].reason,f.id)
+    assert.equal(gated.sourceUrl,rows[0].sourceUrl)
+  }
+})
+
+test('date-only blackout edition requires local context and valid complete dates',()=>{
+  const black={...structuredClone(row),blackoutStatus:'blocked',blackoutContentKind:'live',announcementStatus:'official_announcement_verified',eventLocalStartDate:'2026-12-17',eventLocalEndDateInclusive:'2026-12-17'}
+  assert.equal(resolveWatchEvidence([black,row],query,{now}).state,'unavailable')
+  const noContext={...query};delete noContext.asOfLocalDate
+  const out=resolveWatchEvidence([black,row],noContext,{now})
+  assert.equal(out.state,'verified_destination')
+  assert.equal(out.observations[0].reason,'date_only_edition_no_local_context')
+  assert.equal(out.destinations[0].platforms[0].url,row.platforms[0].url)
+  for(const change of [{eventLocalStartDate:null},{eventLocalEndDateInclusive:null},{eventLocalStartDate:'2026-12-18',eventLocalEndDateInclusive:'2026-12-17'}]){
+    const actual=resolveWatchEvidence([{...black,...change},row],query,{now})
+    assert.equal(actual.state,'verified_destination')
+    assert.equal(actual.observations[0].reason,'invalid_edition_dates')
+  }
+})
+
+test('supplied nonnull legal bounds reject malformed types on clear and blackout rows',()=>{
+  for(const field of ['legalRightsStart','legalRightsEnd']){
+    for(const value of ['',0,false,NaN,[],{},true,1]){
+      for(const blocked of [false,true]){
+        const changed={...row,[field]:value,blackoutStatus:blocked?'blocked':'clear',blackoutContentKind:'live'}
+        const alone=resolveWatchEvidence([changed],query,{now})
+        assert.equal(alone.observations[0].reason,'invalid_rights_window',`${field} ${String(value)} ${blocked}`)
+        assert.equal(alone.destinations.length,0)
+        const withClear=resolveWatchEvidence([changed,row],query,{now})
+        assert.equal(withClear.state,'verified_destination')
+        assert.equal(withClear.destinations.length,1)
+      }
+    }
+  }
+})
+
+test('optional legal bounds retain null absence ordering and exclusive end semantics',()=>{
+  const black={...row,blackoutStatus:'blocked',blackoutContentKind:'live'}
+  for(const values of [{},{legalRightsStart:null},{legalRightsEnd:null},{legalRightsStart:null,legalRightsEnd:null},{legalRightsStart:'2026-12-17T12:00:00Z'},{legalRightsEnd:'2026-12-17T12:00:01Z'}]){
+    assert.equal(resolveWatchEvidence([{...black,...values},row],query,{now}).state,'unavailable')
+    assert.equal(resolveWatchEvidence([{...row,...values}],query,{now}).state,'verified_destination')
+  }
+  for(const [values,reason] of [
+    [{legalRightsStart:'2026-12-17T12:00:01Z'},'rights_not_started'],
+    [{legalRightsEnd:'2026-12-17T12:00:00Z'},'rights_expired'],
+    [{legalRightsStart:'2026-12-17T12:00:00Z',legalRightsEnd:'2026-12-17T12:00:00Z'},'reversed_rights_window'],
+    [{legalRightsStart:'2026-12-18T12:00:00Z',legalRightsEnd:'2026-12-17T12:00:00Z'},'reversed_rights_window'],
+  ]){
+    for(const base of [row,black]){
+      const out=resolveWatchEvidence([{...base,...values},row],query,{now})
+      assert.equal(out.observations[0].reason,reason)
+      assert.equal(out.destinations.length,1)
+    }
+  }
+})
