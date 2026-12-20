@@ -3,9 +3,9 @@
   "scope": "URL/provenance dependency index only; not entity deduplication, permission clearance or approved fetch targets",
   "counts": {
     "originalUrlGroups": 457,
-    "totalUrlGroups": 2250,
-    "newResearchUrls": 1793,
-    "referencedExistingUrls": 77
+    "totalUrlGroups": 2266,
+    "newResearchUrls": 1809,
+    "referencedExistingUrls": 81
   },
   "sources": [
     {
@@ -5642,6 +5642,39 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-6d013587b4cdde6da0fc",
+      "url": "https://commons.wikimedia.org/w/index.php?title=File:Naginata_shiai.jpg&oldid=1228060992",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-naginata-photo-metadata-300.json",
+          "pointer": "/candidates/0/permanentPageUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ringball-naginata-validation-301.json",
+          "pointer": "/requestLedger/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-085229abcb836f16c48f",
+      "url": "https://commons.wikimedia.org/w/index.php?title=File:Vietnam_and_Laos_in_King%27s_Cup_Sepak_Takraw.jpg&oldid=1173884323",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-sepaktakraw-photo-metadata-292.json",
+          "pointer": "/candidates/0/permanentPageUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-c4b04600aefec2332968",
       "url": "https://commons.wikimedia.org/wiki/Category:Ringo_(sport)",
       "originalSourceIds": [],
@@ -6145,6 +6178,35 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-89824de11bbf25bd694f",
+      "url": "https://commons.wikimedia.org/wiki/File:Naginata_shiai.jpg",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-naginata-photo-metadata-300.json",
+          "pointer": "/candidates/0/filePageUrl",
+          "role": "media_file_reference"
+        },
+        {
+          "file": "docs/atlas-naginata-photo-metadata-300.json",
+          "pointer": "/requestLedger/opens/0",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ringball-naginata-validation-301.json",
+          "pointer": "/naginata/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ringball-naginata-validation-301.json",
+          "pointer": "/requestLedger/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-927b618ea8ebdd8b06f3",
       "url": "https://commons.wikimedia.org/wiki/File:Nohejbal.jpg",
       "originalSourceIds": [],
@@ -6483,6 +6545,30 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-4406f2e1f52e5fd85837",
+      "url": "https://commons.wikimedia.org/wiki/File:Vietnam_and_Laos_in_King%27s_Cup_Sepak_Takraw.jpg",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-sepaktakraw-photo-metadata-292.json",
+          "pointer": "/candidates/0/filePageUrl",
+          "role": "media_file_reference"
+        },
+        {
+          "file": "docs/atlas-sepaktakraw-photo-metadata-292.json",
+          "pointer": "/requestLedger/opens/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-calendar-photo-validation-293.json",
+          "pointer": "/requestLedger/attempts/2/target",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-6a1f45685f1d9349dac4",
       "url": "https://commons.wikimedia.org/wiki/File:W%C5%82odzimierz_Strzy%C5%BCewski_Pola_Esperantisto_05-1972.jpg",
       "originalSourceIds": [],
@@ -6530,6 +6616,34 @@
         {
           "file": "docs/atlas-ringo-photo-reference-validation-47.json",
           "pointer": "/primaryReview/notOpened/1",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-ae374109a67e4338af59",
+      "url": "https://commons.wikimedia.org/wiki/User:B20180",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-sepaktakraw-photo-metadata-292.json",
+          "pointer": "/candidates/0/authorPageUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-dbb52f3484391f75ffeb",
+      "url": "https://commons.wikimedia.org/wiki/User:Jaimelopezchile",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-naginata-photo-metadata-300.json",
+          "pointer": "/candidates/0/authorPageUrl",
           "role": "research_reference"
         }
       ],
@@ -7086,6 +7200,11 @@
           "file": "docs/atlas-tchoukball-photo-metadata-277.json",
           "pointer": "/candidates/0/licenceUrl",
           "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-sepaktakraw-photo-metadata-292.json",
+          "pointer": "/candidates/0/licenceUrl",
+          "role": "license_reference"
         }
       ],
       "productionEligible": false
@@ -7209,6 +7328,16 @@
           "file": "docs/atlas-sepaktakraw-guide-facts-283.json",
           "pointer": "/sources/0/licenceUrl",
           "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-naginata-guide-facts-294.json",
+          "pointer": "/sources/0/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-ringball-guide-facts-299.json",
+          "pointer": "/source/licenseUrl",
+          "role": "license_reference"
         }
       ],
       "productionEligible": false
@@ -7319,6 +7448,11 @@
         {
           "file": "docs/atlas-open-interest-proxy-220.json",
           "pointer": "/licence/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-naginata-photo-metadata-300.json",
+          "pointer": "/candidates/0/licenceUrl",
           "role": "license_reference"
         }
       ],
@@ -9152,6 +9286,107 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-5838f938e3f9afdce49f",
+      "url": "https://en.wikipedia.org/w/index.php?title=Naginatajutsu&action=history",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-naginata-guide-facts-294.json",
+          "pointer": "/sources/0/attributionHistoryUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-naginata-guide-validation-295.json",
+          "pointer": "/source/attributionHistoryUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-3b9cd0eccfad37f3c385",
+      "url": "https://en.wikipedia.org/w/index.php?title=Naginatajutsu&oldid=1391797824",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-naginata-guide-facts-294.json",
+          "pointer": "/sources/0/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-naginata-guide-facts-294.json",
+          "pointer": "/requestLedger/openAttempts/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-naginata-guide-facts-294.json",
+          "pointer": "/requestLedger/openAttempts/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-naginata-guide-validation-295.json",
+          "pointer": "/source/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-naginata-guide-validation-295.json",
+          "pointer": "/requestLedger/opens/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-naginata-guide-validation-295.json",
+          "pointer": "/requestLedger/opens/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-1fd2156cae0854937d03",
+      "url": "https://en.wikipedia.org/w/index.php?title=Ringball&action=history",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-ringball-guide-facts-299.json",
+          "pointer": "/source/historyUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ringball-guide-facts-299.json",
+          "pointer": "/requestLedger/2/request",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-fb7a02488d438ea4d4bb",
+      "url": "https://en.wikipedia.org/w/index.php?title=Ringball&oldid=1380039480",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-ringball-guide-facts-299.json",
+          "pointer": "/source/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ringball-naginata-validation-301.json",
+          "pointer": "/ringball/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ringball-naginata-validation-301.json",
+          "pointer": "/requestLedger/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-e7a647cb479c61dee35b",
       "url": "https://en.wikipedia.org/w/index.php?title=Sepak_takraw&action=history",
       "originalSourceIds": [],
@@ -9275,6 +9510,58 @@
         {
           "file": "docs/atlas-ultimate-history-terms-validation-204.json",
           "pointer": "/independentQaAttempts/attempts/3/requestedUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-948dba744e98d9d80943",
+      "url": "https://en.wikipedia.org/wiki/Atarashii_naginata",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-naginata-guide-facts-294.json",
+          "pointer": "/sources/0/requestedEntryUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-naginata-guide-facts-294.json",
+          "pointer": "/requestLedger/openAttempts/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-naginata-guide-facts-294.json",
+          "pointer": "/requestLedger/openAttempts/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-f31f56c38d2c2f1588c2",
+      "url": "https://en.wikipedia.org/wiki/Naginatajutsu",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-naginata-guide-facts-294.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-78b374efe21a667f4362",
+      "url": "https://en.wikipedia.org/wiki/Ringball",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-ringball-guide-facts-299.json",
+          "pointer": "/requestLedger/1/request",
           "role": "research_reference"
         }
       ],
@@ -25415,7 +25702,28 @@
         "P3-SRC-0232"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-naginata-calendar-delta-291.json",
+          "pointer": "/overlap/originalRows/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-naginata-calendar-delta-291.json",
+          "pointer": "/observations/0/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-naginata-calendar-delta-291.json",
+          "pointer": "/observations/1/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-calendar-photo-validation-293.json",
+          "pointer": "/requestLedger/attempts/0/target",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -25425,7 +25733,18 @@
         "P3-SRC-0240"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-naginata-calendar-delta-291.json",
+          "pointer": "/overlap/originalRows/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-calendar-photo-validation-293.json",
+          "pointer": "/requestLedger/attempts/1/target",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -35910,7 +36229,13 @@
         "P3-SRC-0011"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-ringball-guide-facts-299.json",
+          "pointer": "/overlapReview/existingRulesLocator",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -39723,7 +40048,23 @@
         "P3-SRC-0001"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-uganda-woodball-calendar-296.json",
+          "pointer": "/overlap/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-uganda-woodball-calendar-296.json",
+          "pointer": "/attemptLedger/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-uganda-woodball-validation-298.json",
+          "pointer": "/retrieval/attemptLedger/0/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -39736,6 +40077,11 @@
           "file": "docs/data/atlas-source-permissions-01.json",
           "pointer": "/records/0/policy_url",
           "role": "policy_reference"
+        },
+        {
+          "file": "docs/atlas-uganda-woodball-calendar-296.json",
+          "pointer": "/attemptLedger/1/url",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -53514,6 +53860,11 @@
           "file": "docs/atlas-source-currentness-04.json",
           "pointer": "/leads/1/finalUrl",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-naginata-calendar-delta-291.json",
+          "pointer": "/overlap/separatePriorReview/url",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -61393,6 +61744,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-89343377824267530a00",
+      "url": "https://www.wikidata.org/w/index.php?search=Caorle&title=Special%3ASearch&ns0=1",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-twif-place-metadata-302.json",
+          "pointer": "/requestLedger/requests/3/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-6cb92e04d23c0317d245",
       "url": "https://www.wikidata.org/wiki/Help:Data_type#Globe_coordinate",
       "originalSourceIds": [],
@@ -61635,6 +62000,55 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-902dcf1bc5c761f394b2",
+      "url": "https://www.wikidata.org/wiki/Q40094",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-twif-place-metadata-302.json",
+          "pointer": "/requestLedger/requests/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-twif-place-metadata-302.json",
+          "pointer": "/places/0/identity/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-twif-place-metadata-302.json",
+          "pointer": "/places/0/entityKind/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-twif-place-metadata-302.json",
+          "pointer": "/places/0/country/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-twif-place-metadata-302.json",
+          "pointer": "/places/0/administrativeParent/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-twif-place-metadata-302.json",
+          "pointer": "/places/0/representativeCoordinate/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-place-contract-validation-303.json",
+          "pointer": "/place302/morbegno/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-place-contract-validation-303.json",
+          "pointer": "/requestLedger/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-86bf9e07cf021bb7f5a8",
       "url": "https://www.wikidata.org/wiki/Q406972#P625",
       "originalSourceIds": [],
@@ -61864,6 +62278,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-1ec5119e437d0fd1cb67",
+      "url": "https://www.wikidata.org/wiki/Special:ItemByTitle/enwiki/Caorle",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-twif-place-metadata-302.json",
+          "pointer": "/requestLedger/requests/5/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-947cab80b60d4805457c",
       "url": "https://www.wikidata.org/wiki/Wikidata:Copyright",
       "originalSourceIds": [],
@@ -61955,6 +62383,26 @@
           "file": "docs/data/atlas-venue-coordinates-01.json",
           "pointer": "/policy_urls/0",
           "role": "policy_reference"
+        },
+        {
+          "file": "docs/atlas-twif-place-metadata-302.json",
+          "pointer": "/licence/sourceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-twif-place-metadata-302.json",
+          "pointer": "/requestLedger/requests/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-place-contract-validation-303.json",
+          "pointer": "/place302/licence/sourceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-place-contract-validation-303.json",
+          "pointer": "/requestLedger/1/url",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -63726,6 +64174,23 @@
     "docs/atlas-staged-storage-manifest-288.json",
     "docs/atlas-staged-storage-288.json",
     "docs/atlas-icecanoe-calendar-delta-289.json",
-    "docs/atlas-loaded-contrast-validation-290.json"
+    "docs/atlas-loaded-contrast-validation-290.json",
+    "docs/atlas-naginata-calendar-delta-291.json",
+    "docs/atlas-sepaktakraw-photo-metadata-292.json",
+    "docs/atlas-calendar-photo-validation-293.json",
+    "docs/atlas-naginata-guide-facts-294.json",
+    "docs/atlas-naginata-guide-validation-295.json",
+    "docs/atlas-uganda-woodball-calendar-296.json",
+    "docs/atlas-staged-storage-manifest-297.json",
+    "docs/atlas-staged-storage-297.json",
+    "docs/atlas-uganda-woodball-validation-298.json",
+    "docs/atlas-ringball-guide-facts-299.json",
+    "docs/atlas-naginata-photo-metadata-300.json",
+    "docs/atlas-ringball-naginata-validation-301.json",
+    "docs/atlas-twif-place-metadata-302.json",
+    "docs/atlas-place-contract-validation-303.json",
+    "docs/atlas-research-contract-correction-304.json",
+    "docs/atlas-staged-storage-manifest-305.json",
+    "docs/atlas-staged-storage-305.json"
   ]
 }

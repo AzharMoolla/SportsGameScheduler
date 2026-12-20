@@ -489,12 +489,87 @@
       "batch": 290,
       "status": "accepted_independent_static_contrast_fixture_QA_runtime_pending",
       "earnedPoints": 0
+    },
+    {
+      "batch": 291,
+      "status": "held_search_index_only_parents_QA293_direct_opens_failed",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 292,
+      "status": "accepted_one_additional_Sepak_file_specific_metadata_candidate_QA293",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 293,
+      "status": "accepted_bounded_calendar_hold_and_file_metadata_QA",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 294,
+      "status": "accepted_six_secondary_Naginata_notes_QA295_rendering_reconciliation_held",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 295,
+      "status": "accepted_independent_exact_revision_note_and_licence_QA",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 296,
+      "status": "bounded_negative_no_future_parent_retained_QA298_live_listing_unverified",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 297,
+      "status": "verified_three_document_archive_expansion_replay_zero",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 298,
+      "status": "accepted_local_consistency_QA_live_listing_open_failed",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 299,
+      "status": "accepted_five61word_secondary_notes_QA301_root_key_corrected304_QA303",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 300,
+      "status": "accepted_one_Naginata_CC0_file_metadata_QA301",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 301,
+      "status": "accepted_bounded_guide_and_file_specific_metadata_QA_pre_correction_snapshot",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 302,
+      "status": "accepted_one_municipality_representative_point_Caorle_unknown_QA303",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 303,
+      "status": "accepted_14_place_and_exact_contract_reconstruction_controls",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 304,
+      "status": "root_corrected_one_producer_contract_key_without_fact_change_QA303",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 305,
+      "status": "verified_three_document_archive_expansion_replay_zero_envelope_holds_distinct",
+      "earnedPoints": 0
     }
   ],
   "database": {
     "projectId": "bgbkqxdsjnbsizwkslsr",
     "schemaWrites": 2,
-    "stagedRows": 26,
+    "stagedRows": 32,
     "canonicalImports": 0,
     "migrationVersion": "20261220200235",
     "table": "private.atlas_research_documents",
@@ -509,7 +584,7 @@
       "backupRoleAssumptionDenial": 1,
       "correctionRef": "docs/atlas-backup-reader-correction-272.json"
     },
-    "contentBytes": 164328,
+    "contentBytes": 199599,
     "exactReplayInsertedRows": 0,
     "expansion226": {
       "insertedRows": 4,
@@ -583,6 +658,33 @@
       "allHashesMatch": true,
       "allHeld": true,
       "editorialOverlay284": true
+    },
+    "expansion297": {
+      "insertedRows": 3,
+      "contentBytes": 16048,
+      "replayInsertedRows": 0,
+      "totalRows": 29,
+      "totalContentBytes": 180376,
+      "allHashesMatch": true,
+      "allHeld": true,
+      "qaOverlays": [
+        293,
+        295
+      ]
+    },
+    "expansion305": {
+      "insertedRows": 3,
+      "contentBytes": 19223,
+      "replayInsertedRows": 0,
+      "totalRows": 32,
+      "totalContentBytes": 199599,
+      "allHashesMatch": true,
+      "allStorageRowsHeld": true,
+      "sourceRootFlags": {
+        "false": 28,
+        "true": 0,
+        "missing": 4
+      }
     }
   },
   "billedTokens": null,
@@ -594,20 +696,20 @@
     "taskAttributable": false,
     "billedCost": null
   },
-  "researchActivityDelta": 86,
+  "researchActivityDelta": 101,
   "sourceIndex": {
-    "urlGroups": 2250,
+    "urlGroups": 2266,
     "baseline": 2126,
-    "delta": 124,
-    "previousCheckpoint": 2240,
-    "checkpointDelta": 10,
+    "delta": 140,
+    "previousCheckpoint": 2250,
+    "checkpointDelta": 16,
     "original": 457,
-    "later": 1793,
-    "referencedOriginal": 77,
-    "selectedInputs": 494,
-    "meaning": "URL/provenance groups including failed targets/policies/licences; not events/providers/approved feeds"
+    "later": 1809,
+    "referencedOriginal": 81,
+    "selectedInputs": 511,
+    "meaning": "URL/provenance groups incl failed targets/licence policies; not providers/events/approved feeds"
   },
-  "nextBatchNumber": 291,
+  "nextBatchNumber": 306,
   "checkpoint01": {
     "status": "pushed_local_and_CI_success",
     "lint": "pass",
@@ -665,7 +767,7 @@
       "restoreVerified": false
     }
   },
-  "totalResearchActivitiesIncludingPriorBaseline": 200,
+  "totalResearchActivitiesIncludingPriorBaseline": 215,
   "usageCheckpointAfterPush": {
     "observedAt": "2026-12-20T20:21:27Z",
     "weeklyUsedPercent": 62,
@@ -675,10 +777,10 @@
     "billedCost": null
   },
   "nextWork": [
-    "Checkpoint05exactownedselection/actual-indexguard/pushCI",
-    "Next291InternationalNaginata2027candidate actualindexunreferenced; nationalnaginata.jp04is separate andalreadyreviewed",
-    "No newresearchafter23:35UTC; observe23:10scheduledbackup",
-    "Actualhardstop23:59:25UTC/deleteheartbeat/noextension"
+    "Checkpoint06fullrequiredgates withALLrepositorywritesfrozen; thenknownPNGrestore/actualindexguard/pushCI",
+    "Next306onlynonredundantboundedresearch afterchecks; no newstartsafter23:35UTC",
+    "Observeexisting23:10backup metadata; no manualdispatch/restoreclaim",
+    "Atactual23:59:25UTCstop/deleteheartbeat/saveactualtimestamp/noextension"
   ],
   "skillSteering": {
     "observedAt": "2026-12-20T20:26:00Z",
@@ -733,14 +835,14 @@
     }
   },
   "usageCheckpointLatest": {
-    "observedAt": "2026-12-20T21:38:46Z",
-    "weeklyUsedPercent": 75,
+    "observedAt": "2026-12-20T22:31:02.720Z",
+    "weeklyUsedPercent": 84,
     "ordinaryUsageAllowed": true,
     "taskAttributable": false,
     "billedTokens": null,
     "billedCost": null
   },
-  "closedResearchActivityDelta": 86,
+  "closedResearchActivityDelta": 101,
   "runningResearchActivities": 0,
   "agentBriefExperiment": {
     "startedAtBatch": 263,
@@ -848,7 +950,7 @@
     }
   },
   "checkpoint05": {
-    "status": "local_gates_pass_ready_for_actual_index_guard",
+    "status": "pushed_local_and_CI_success",
     "scope": "281–290boundedresearch/storage and deterministic loaded-contrast test fixture287",
     "expectedVitest": 337,
     "expectedAtlas": 172,
@@ -871,6 +973,54 @@
       "finishedAt": "2026-12-20T22:18:10.9872341Z",
       "attempt": 1,
       "testPngsRestored": 30
+    },
+    "commit": "90517144d7851b92c09a0687ef09ed71e863d3e1",
+    "ownedPaths": 31,
+    "actualIndexGuard": "pass",
+    "normalizationProof": {
+      "comparedPaths": 30,
+      "reversibleMappings": 7,
+      "metadataOnly": true,
+      "mixedNewlineExactInverse": true,
+      "path": "docs/data/atlas-index-normalization-20261220-checkpoint05.json"
+    },
+    "ci": {
+      "runId": 50687784770,
+      "head": "90517144d7851b92c09a0687ef09ed71e863d3e1",
+      "status": "completed",
+      "conclusion": "success",
+      "observedAt": "2026-12-20T22:29:06.106Z"
     }
+  },
+  "sourceSelectionControl": "Source-index empty references alone does not establish no prior review. Targeted domain/sport/edition checks must include historical currentness, permission and benchmark packets; zero-request overlap stops preserve prior evidence.",
+  "checkpoint06": {
+    "status": "local_gates_pass_ready_for_actual_index_guard",
+    "scope": "291–305bounded research/QA, root one-key source contract correction, two private archive expansions",
+    "expectedVitest": 337,
+    "expectedAtlas": 172,
+    "allRepoWritesMustFreezeDuringDesktop": true,
+    "verification": {
+      "lintSeconds": 15.48,
+      "tscSeconds": 10.79,
+      "vitestPassed": 337,
+      "vitestSeconds": 6.91,
+      "atlasPassed": 172,
+      "atlasSeconds": 12.34,
+      "workingExportGuard": "pass",
+      "desktopPassed": 128,
+      "desktopIntentionalSkip": 1,
+      "desktopSeconds": 182.54,
+      "totalGateSeconds": 228.09,
+      "finishedAt": "2026-12-20T22:40:21.7427917Z",
+      "attempt": 1,
+      "testPngsRestored": 30
+    }
+  },
+  "localGateBenchmark": {
+    "thisRunSeconds": 228.09,
+    "previousRunSeconds": 277.36,
+    "bestCleanSinglePassSeconds": 228.09,
+    "scope": "Full local lint/tsc/Vitest/Atlas/serial desktop gate; not research throughput or billed-token efficiency",
+    "causalSpeedupClaim": false
   }
 }

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "batch": 298,
+  "producerBatch": 296,
+  "observedAtUtc": "2026-12-20T22:27:16Z",
+  "estimatedSizePoints": 1,
+  "earnedPoints": 0,
+  "newSourceOrEventCredit": 0,
+  "status": "local_consistency_pass_current_listing_unverified",
+  "overlayOnly": true,
+  "inputs": [
+    {"path": "docs/atlas-uganda-woodball-calendar-296.json", "sha256": "09588d6dda1bb98f1de57b3ca031832eefebc1d51c5431e69fd705f954b2fab9"},
+    {"path": "docs/atlas-uganda-woodball-calendar-296.md", "sha256": "74417da5647315772b1d1e86c0128d6864448d232eb7ab0c86929f2e5d048ea6"}
+  ],
+  "checks": {
+    "producerInputHashesMatchCurrentFiles": true,
+    "producerInputHashesChecked": 3,
+    "producerLedgerConsistent": true,
+    "producerLedger": {"attempts": 3, "queries": 1, "textOpens": 2},
+    "observationsEmpty": true,
+    "futureCompetitionCountZero": true,
+    "pointsAndSourceCreditZero": true,
+    "allFourEligibilityGatesFalse": true,
+    "permissionRemainsUnknown": true,
+    "reuseClearanceFalse": true,
+    "viewingStatusAllUnknown": true,
+    "viewingFieldsAssessed": 19,
+    "viewingUnknownFields": 19,
+    "viewingVerifiedFields": 0,
+    "viewingRightsOrTerritoryInferred": false,
+    "countryLevelEvidenceLimit": "Producer supplies aggregate counts only; no per-country enumeration or independent country rights verification claimed.",
+    "noInvented2027Observation": true,
+    "noComprehensiveAbsenceClaim": true,
+    "noGlobalCoverageClaim": true,
+    "noCurrentReuseAuthorizationClaim": true
+  },
+  "currentness": {
+    "independentlyVerified": false,
+    "producerReported": "Official events listing labels October-November 2026 entries Upcoming Events; those dates precede the 20 December 2026 review date.",
+    "assessment": "Date logic is sound if the producer's reported labels and dates are accurate. QA could not independently re-read the live listing.",
+    "absenceLimit": "Zero eligible future observations in this bounded review does not establish absence of 2027 competitions."
+  },
+  "retrieval": {
+    "queries": 0,
+    "textOpens": 1,
+    "capQueries": 0,
+    "capTextOpens": 1,
+    "attemptLedger": [
+      {"kind": "text_open", "url": "https://ugandawoodball.org/events/", "result": "tool_internal_error_url_not_accessible", "reference": "turn1344view0", "usablePageTextReceived": false}
+    ],
+    "policyHunt": false,
+    "fullBodyOrTableArchived": false,
+    "pdfOrMediaAcquired": false
+  },
+  "permission": {
+    "priorRecord": "docs/data/atlas-source-permissions-01.json#/records/0",
+    "priorDecision": "unclear",
+    "status": "unknown",
+    "reuseClearance": false,
+    "policyFreshnessIndependentlyVerified": false,
+    "productionActivation": false
+  },
+  "observations": [],
+  "importEligible": false,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "consumerEligible": false,
+  "operations": {"databaseWrites": false, "gitOperations": false, "indexMutation": false, "tests": false, "uiChanges": false, "media": false, "spend": false, "outreach": false, "jobs": false, "producerEdits": false},
+  "limits": "Local consistency validation plus one unsuccessful targeted official-page open. No new current listing, policy, coverage, absence, authorization, viewing or eligibility evidence. Writes limited to the two batch298 validation overlays."
+}
