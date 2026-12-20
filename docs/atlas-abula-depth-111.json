@@ -1,0 +1,568 @@
+{
+  "schemaVersion": 1,
+  "batch": 111,
+  "proposalExecuted": "NEXT36-01",
+  "asOf": "2026-12-20T10:40:26.235Z",
+  "status": "partial_depth_capsule_pending_independent_QA_current_authority_HOLD",
+  "plannedSizePoints": 3,
+  "earnedPoints": 0,
+  "newSourceCredit": 0,
+  "newEventCredit": 0,
+  "canonicalSportId": null,
+  "canonicalRulesetId": null,
+  "canonicalCompetitionId": null,
+  "canonicalSeasonId": null,
+  "canonicalEditionId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "gates": {
+    "researchComplete": false,
+    "independentQaAccepted": false,
+    "rulesCurrentApproved": false,
+    "canonicalApproved": false,
+    "viewingApproved": false,
+    "publicationEligible": false,
+    "importEligible": false,
+    "productionEligible": false,
+    "promotionEligible": false,
+    "socialActivationEligible": false
+  },
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3",
+      "observedAt": "2026-12-20T10:40:26.235Z"
+    },
+    {
+      "path": "docs/BENCHMARKS.md",
+      "sha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4",
+      "observedAt": "2026-12-20T10:40:26.235Z"
+    },
+    {
+      "path": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "observedAt": "2026-12-20T10:40:26.235Z"
+    },
+    {
+      "path": "docs/atlas-global-expansion-15a.json",
+      "sha256": "598841f715c912babc0b43a74c35fbf80b6a07ace4d5c8edc5f614f17645f985",
+      "observedAt": "2026-12-20T10:40:26.235Z"
+    },
+    {
+      "path": "docs/atlas-abula-research-40.md",
+      "sha256": "32194cc77572c9ea468f069f41936ab2d70b58005fd35ba1f998cce881a940ee",
+      "observedAt": "2026-12-20T10:40:26.235Z"
+    },
+    {
+      "path": "docs/atlas-abula-research-40.json",
+      "sha256": "70aa995e1b31b81c638db5c74b5082e1ec51271a4686a282fd69e88e75b4f8b5",
+      "observedAt": "2026-12-20T10:40:26.235Z"
+    },
+    {
+      "path": "docs/atlas-abula-validation-40.md",
+      "sha256": "c512559ebbf343cf28fa6043092bb2b4d5bafabbf1e3bb75327ebe2780ae57e5",
+      "observedAt": "2026-12-20T10:40:26.235Z"
+    },
+    {
+      "path": "docs/atlas-abula-validation-40.json",
+      "sha256": "0cc3a49bb4f64c01fedce65ceb868a45f2a2953ee91ffc68e1e2f5e321392597",
+      "observedAt": "2026-12-20T10:40:26.235Z"
+    },
+    {
+      "path": "docs/atlas-viewer-watch-markets-94.json",
+      "sha256": "43e6d23d67004a8c4066471c05aa8072e8d1c5fefe8d68fa011f619f6237214c",
+      "observedAt": "2026-12-20T10:40:26.235Z"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "observedAt": "2026-12-20T10:40:26.235Z"
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "sha256": "3a36bc7591e93de958ea60d5e325af8c086a88b61d78d5b56cc7ea148aa5357a",
+      "observedAt": "2026-12-20T10:40:26.235Z"
+    },
+    {
+      "path": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "observedAt": "2026-12-20T10:40:26.235Z"
+    }
+  ],
+  "priorPointers": [
+    {
+      "path": "docs/atlas-next-research-batches-36.json",
+      "pointer": "/definitions/0",
+      "id": "NEXT36-01"
+    },
+    {
+      "path": "docs/atlas-global-expansion-15a.json",
+      "pointer": "/leads/3",
+      "id": "EXP15A-004"
+    },
+    {
+      "path": "docs/atlas-abula-research-40.json",
+      "pointer": "/facts",
+      "role": "partial40capsules retained; no repeatdiscovery credit"
+    },
+    {
+      "path": "docs/atlas-abula-validation-40.json",
+      "pointer": "whole review",
+      "role": "QA40holds retained"
+    }
+  ],
+  "sources": [
+    {
+      "id": "A111-ADMIN",
+      "url": "https://afrotradosports.wordpress.com/administrative-rules-and-regulations/",
+      "normalizedUrl": "https://afrotradosports.wordpress.com/administrative-rules-and-regulations/",
+      "normalizedUrlSha256": "dcbbf932e62cc3f88709f9bed9d90bf91e9a4a472423b22cf6b52fad710cda06",
+      "sourceId": "atlas-url-dcbbf932e62cc3f88709",
+      "indexMatches": [
+        "atlas-url-dcbbf932e62cc3f88709"
+      ],
+      "prior40SourceRef": "A40-S1",
+      "role": "undated specialist reproduction",
+      "proofPointer": "turn888view0 L12-L40;turn893view0 L103-L117,L204-L210",
+      "displayedDate": null,
+      "effectiveDate": null,
+      "currentAdoption": null,
+      "observedAt": "2026-12-20T10:40:26.235Z",
+      "lastSuccessfulTextObservationAt": "2026-12-20T10:40:26.235Z",
+      "timePrecision": "batch_end",
+      "publisherBodySha256": null,
+      "license": "UNKNOWN; no open reuse/media license verified",
+      "canonicalSourceId": null,
+      "productionEligible": false
+    },
+    {
+      "id": "A111-SPECIALIST",
+      "url": "https://afrotradosports.wordpress.com/2022/02/08/abula-game-write-up-in-line-with/",
+      "normalizedUrl": "https://afrotradosports.wordpress.com/2022/02/08/abula-game-write-up-in-line-with/",
+      "normalizedUrlSha256": "a346eb011f62ab09a17c6a348099b11e9f6b8b65923b77298e691e476c9140d0",
+      "sourceId": "atlas-url-a346eb011f62ab09a17c",
+      "indexMatches": [
+        "atlas-url-a346eb011f62ab09a17c"
+      ],
+      "prior40SourceRef": "A40-S2",
+      "role": "specialist first-party account; governing adoption unverified",
+      "proofPointer": "turn889view0 L9-L23,L31-L137",
+      "displayedDate": "2022-02-08 and2022-09-03 displayed; roles unknown",
+      "effectiveDate": null,
+      "currentAdoption": null,
+      "observedAt": "2026-12-20T10:40:26.235Z",
+      "lastSuccessfulTextObservationAt": "2026-12-20T10:40:26.235Z",
+      "timePrecision": "batch_end",
+      "publisherBodySha256": null,
+      "license": "UNKNOWN; no open reuse/media license verified",
+      "canonicalSourceId": null,
+      "productionEligible": false
+    },
+    {
+      "id": "A111-NOUN",
+      "url": "https://nou.edu.ng/coursewarecontent/KHE%20333%20.pdf",
+      "normalizedUrl": "https://nou.edu.ng/coursewarecontent/KHE%20333%20.pdf",
+      "normalizedUrlSha256": "d799292cbcf5e8c414978a1d3446e638fa8a8d84ce8b67eb92e43ccbb57f920b",
+      "sourceId": "atlas-url-d799292cbcf5e8c41497",
+      "indexMatches": [
+        "atlas-url-d799292cbcf5e8c41497"
+      ],
+      "prior40SourceRef": "A40-S3",
+      "role": "official educational course, not governing rulebook",
+      "proofPointer": "turn889view1 PDFP1 L15-L28;turn891view0 PDFP29 L885-L896/P22 L716-L719",
+      "displayedDate": "2021copyright only",
+      "effectiveDate": null,
+      "currentAdoption": null,
+      "observedAt": "2026-12-20T10:40:26.235Z",
+      "lastSuccessfulTextObservationAt": "2026-12-20T10:40:26.235Z",
+      "timePrecision": "batch_end",
+      "publisherBodySha256": null,
+      "license": "UNKNOWN; no open reuse/media license verified",
+      "canonicalSourceId": null,
+      "productionEligible": false
+    }
+  ],
+  "facts": [
+    {
+      "id": "IDENTITY",
+      "text": "Abula is a net/bat/ball game, distinct from Aarin/AfricanBilliards,Ayo,Dambe,Kokawa/Kokowa,Langa and the food homonym. Similarity to volleyball does not merge rules.",
+      "sourceRefs": [
+        "A111-ADMIN",
+        "A111-NOUN"
+      ],
+      "pointer": "admin preamble1;NOUNP29",
+      "summarySha256": "647d5a3cd8516311d421baaa4761abebcdeadac42eee441feb943e08b813b6a8"
+    },
+    {
+      "id": "HISTORY",
+      "text": "Both attribute1984Lagos origin to EliasYusuf; school/job differs: NOUNBolade/viceprincipal versus specialistIdiAraba/sportsmaster. BroadNOUNpreBritish list conflicts; exactday specialist-only.",
+      "sourceRefs": [
+        "A111-NOUN",
+        "A111-SPECIALIST"
+      ],
+      "pointer": "NOUNP22/P29;specialistL20",
+      "summarySha256": "22a9fbc0ed01970b8a38f3758f35d6518b0fbdc70f44e3479d349224c6bc7ef1"
+    },
+    {
+      "id": "BASIC",
+      "text": "Educational capsule:16×8m court,2.44m net,fouraside,tennisball and woodenbat;16point game. Specialist agrees.",
+      "sourceRefs": [
+        "A111-NOUN",
+        "A111-SPECIALIST"
+      ],
+      "pointer": "NOUNP29L888-L896;specialistrules1-3,6",
+      "summarySha256": "cfa90586f6e3ef0b2d8c2ff72327b4a4341b59b2fa333413964bdeddad6c5495"
+    },
+    {
+      "id": "PLAY",
+      "text": "Specialist objective:bat into opposing court;three team touches,no successive player touch. Points on serve/receive;four serves before deuce;15all→first20;bestof3or5sets.",
+      "sourceRefs": [
+        "A111-SPECIALIST"
+      ],
+      "pointer": "rules5-8",
+      "summarySha256": "9cf73af1538a5f0fd86dfd133d77257ca9ae999d2369529f2968a3bda4bead6e"
+    },
+    {
+      "id": "CATEGORIES",
+      "text": "Admin claims junior11–15,youth16–18,senior19+; male/female Abula. Specialist mixedfour:2boys+2girls. No universal/current eligibility accepted.",
+      "sourceRefs": [
+        "A111-ADMIN",
+        "A111-SPECIALIST"
+      ],
+      "pointer": "preamble2;rule3",
+      "summarySha256": "f0f24638ea861d0798fadf70ad021dcb2ba37099c7d72604ab579c7d2c81fbd2"
+    },
+    {
+      "id": "SUBSTITUTION",
+      "text": "Specialist prose says twice/set;rule10 says2substitutions/encountergame. Do not reconcile units by guess.",
+      "sourceRefs": [
+        "A111-SPECIALIST"
+      ],
+      "pointer": "L31 versusL95-L96",
+      "summarySha256": "52bad915df83cdc63c71acf07d6ab5460546a1e95bf7345fe7dd8b324634f020"
+    },
+    {
+      "id": "SANCTIONS",
+      "text": "Admin general suspension from competition conflicts with Abula-specific match+next2matches;specialist says remaining tournament. Replacement keeps4on court;supersession unproved.",
+      "sourceRefs": [
+        "A111-ADMIN",
+        "A111-SPECIALIST"
+      ],
+      "pointer": "adminL115-L117,L204-L210;specialistL136",
+      "summarySha256": "220febb04ba2df79e5bb96c21d517c3da57b577e5dfbeeec9384d19e7b054b04"
+    },
+    {
+      "id": "FORMAT",
+      "text": "Admin league bestof3or5,knockout5unless3agreed beforehand;specialist genericbestof3or5. No current competition format inferred.",
+      "sourceRefs": [
+        "A111-ADMIN",
+        "A111-SPECIALIST"
+      ],
+      "pointer": "admin5(e-f);specialistrule6",
+      "summarySha256": "d082b08addef9ac5a7ab374173310f5b894f60cc205aa8c5f178240e8905058b"
+    }
+  ],
+  "ruleVersionComparison": {
+    "currentRulebook": null,
+    "currentAuthority": "UNKNOWN; selfclaimedATSGCalignment is not independentTSFNadoption",
+    "effectiveDate": null,
+    "adminVersion": "undated",
+    "specialistVersion": "displayed2022dates,not effectiveversion",
+    "educationalVersion": "NOUN2021copyright,not competitionadoption",
+    "substitutionConflict": "SUBSTITUTION",
+    "sanctionConflict": "SANCTIONS",
+    "formatContext": "FORMAT",
+    "categoryApplicability": "CATEGORIES",
+    "resolution": "No precedence or supersession evidence; source-attributed components only"
+  },
+  "historyStatus": "HISTORY conflict retained; no antiquity/exact foundingday accepted",
+  "datedParents": [],
+  "datedParentReason": "No newly inspected official datedcompetitionparent; informal leagueplan not event/date proof",
+  "watchRights": {
+    "researchRef": "ABULA-SPORT-111",
+    "scope": "sportdirectory research only; no sportwide grant",
+    "canonicalSportId": null,
+    "rightsHolder": null,
+    "broadcaster": null,
+    "platform": null,
+    "agreementRefs": [],
+    "approvedDestinationUrl": null,
+    "feedLanguage": "UNKNOWN",
+    "sessionCoverage": "UNKNOWN",
+    "legalWindow": null,
+    "playbackWindow": null,
+    "replayWindow": null,
+    "package": null,
+    "account": "UNKNOWN",
+    "cost": "UNKNOWN",
+    "blackouts": "UNKNOWN",
+    "sourceFreshness": "Rules/source text observed now; no current country rights guide",
+    "consumerFreshness": "UNKNOWN",
+    "countryTargets": [
+      {
+        "viewerCountry": "AR",
+        "live": "UNKNOWN",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "serviceAvailability": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "playbackVerified": false
+      },
+      {
+        "viewerCountry": "AU",
+        "live": "UNKNOWN",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "serviceAvailability": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "playbackVerified": false
+      },
+      {
+        "viewerCountry": "BR",
+        "live": "UNKNOWN",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "serviceAvailability": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "playbackVerified": false
+      },
+      {
+        "viewerCountry": "CA",
+        "live": "UNKNOWN",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "serviceAvailability": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "playbackVerified": false
+      },
+      {
+        "viewerCountry": "CN",
+        "live": "UNKNOWN",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "serviceAvailability": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "playbackVerified": false
+      },
+      {
+        "viewerCountry": "FR",
+        "live": "UNKNOWN",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "serviceAvailability": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "playbackVerified": false
+      },
+      {
+        "viewerCountry": "DE",
+        "live": "UNKNOWN",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "serviceAvailability": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "playbackVerified": false
+      },
+      {
+        "viewerCountry": "IN",
+        "live": "UNKNOWN",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "serviceAvailability": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "playbackVerified": false
+      },
+      {
+        "viewerCountry": "ID",
+        "live": "UNKNOWN",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "serviceAvailability": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "playbackVerified": false
+      },
+      {
+        "viewerCountry": "IT",
+        "live": "UNKNOWN",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "serviceAvailability": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "playbackVerified": false
+      },
+      {
+        "viewerCountry": "JP",
+        "live": "UNKNOWN",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "serviceAvailability": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "playbackVerified": false
+      },
+      {
+        "viewerCountry": "MX",
+        "live": "UNKNOWN",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "serviceAvailability": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "playbackVerified": false
+      },
+      {
+        "viewerCountry": "KR",
+        "live": "UNKNOWN",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "serviceAvailability": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "playbackVerified": false
+      },
+      {
+        "viewerCountry": "RU",
+        "live": "UNKNOWN",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "serviceAvailability": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "playbackVerified": false
+      },
+      {
+        "viewerCountry": "SA",
+        "live": "UNKNOWN",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "serviceAvailability": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "playbackVerified": false
+      },
+      {
+        "viewerCountry": "ZA",
+        "live": "UNKNOWN",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "serviceAvailability": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "playbackVerified": false
+      },
+      {
+        "viewerCountry": "TR",
+        "live": "UNKNOWN",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "serviceAvailability": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "playbackVerified": false
+      },
+      {
+        "viewerCountry": "GB",
+        "live": "UNKNOWN",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "serviceAvailability": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "playbackVerified": false
+      },
+      {
+        "viewerCountry": "US",
+        "live": "UNKNOWN",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "serviceAvailability": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "playbackVerified": false
+      }
+    ],
+    "viewingResearch": {
+      "query": "Abula Nigeria traditional sport watch broadcast rules federation",
+      "result": "Editorial BBCNewsAfrica video indexed; not opened/played and noteventrightsproof",
+      "searchReceipt": "turn888youtube12",
+      "reportUrl": "https://www.youtube.com/watch?v=99W7DvrrS5M",
+      "state": "editorial discovery only,no country availability inference"
+    },
+    "unknownMeaning": "No approved evidence for scope; not unavailable",
+    "nextReviewTrigger": "Official adoptedrules/newedition and exactcompetition guide plus service/territory/contentwindow evidence; no timer created"
+  },
+  "imageMetadata": {
+    "candidatePage": "https://afrotradosports.wordpress.com/2022/02/08/abula-game-write-up-in-line-with/",
+    "proof": "turn889view0 L17 genericImage",
+    "candidateRole": "Image slot in game-description page; realgame scene unverified",
+    "imageUrl": null,
+    "visualInspected": false,
+    "creator": null,
+    "license": null,
+    "licenseTextFound": false,
+    "approved": false,
+    "downloaded": false,
+    "limitation": "No image request; generic alt cannot verify realgame subject. Metadata candidate only,not mediaready."
+  },
+  "budget": {
+    "maxQueries": 2,
+    "queriesUsed": 2,
+    "maxPrimaryOpens": 5,
+    "primaryOpenOperations": 5,
+    "uniquePages": 3,
+    "lineWindowReopens": 2,
+    "failedOpens": 0,
+    "retries": 0,
+    "queries": [
+      "Abula sport rules federation court scoring 16 8 2026 official",
+      "Abula Nigeria traditional sport watch broadcast rules federation"
+    ],
+    "mediaRequests": 0,
+    "downloads": 0
+  },
+  "limits": [
+    "No independent current governing authority/effectiveversion located within allowance.",
+    "History/age/eligibility not universalized;labels remain distinct;Kokowa taxonomy not reclassified.",
+    "Publisher-body bytes not retained;summary hashes label attributed paraphrases only.",
+    "NOUNallrightsreserved;no source/media republication approval.",
+    "Search crawl/publication labels not verified rule revision dates."
+  ],
+  "qaRequired": [
+    "Check source/input/facthashes and exact40/36pointers.",
+    "Confirm sanction/substitution/format conflicts remain unresolved.",
+    "Check19unknownwatchpassport,no absencebasedunavailability.",
+    "Hold genericimage metadata and allrights/currentadoption gates."
+  ],
+  "operations": {
+    "onlyWrittenPaths": [
+      "docs/atlas-abula-depth-111.md",
+      "docs/atlas-abula-depth-111.json"
+    ],
+    "git": false,
+    "indexWrites": false,
+    "code": false,
+    "ui": false,
+    "database": false,
+    "jobs": false,
+    "accounts": false,
+    "playback": false,
+    "media": false,
+    "downloads": false,
+    "spend": 0,
+    "contact": false
+  }
+}

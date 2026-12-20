@@ -1,7 +1,5 @@
-# India audience91 — historical viewing reach held
+# India audience91: sanitized producer receipt
 
-Zero following/interest observations; three separate audience estimates from the [Ormax2024 primary summary](https://www.ormaxmedia.com/insights/stories/678-million-sports-audiences-in-india-game-on.html): Cricket612m, Football305m, Kabaddi280m. Metric: annual TV/OTT viewing reach, minimum30 minutes. These overlapping estimates must never be summed into population or labeled followers. Sampling/weighting, exact question and uncertainty remain unknown.
+Original research and validation are hash-preserved in a local private archive outside this public repository. This replacement contains no observation values, copied question/method text or source-body extracts. Archive keys and original hashes are in the JSON; the original scoped QA history remains private.
 
-The [older definition](https://ormaxmedia.com/stories/we-the-sports-fans-of-india.html) has a different window. The [2025 tracker](https://www.ormaxmedia.com/insights/stories/product-launch-ormax-sports-track.html) measures tournaments with conditioned denominators. [Current services](https://www.ormaxmedia.com/insights/services/sports.html) references2024; no globally-latest claim. [Terms](https://www.ormaxmedia.com/legal-disclaimer.html) reserve copyright and restrict copying to personal noncommercial use; commercial dataset/publication rights held. Fetching stopped after terms.
-
-[Packet](atlas-india-audience-91.json): five primary text opens, two queries, exact URLs, source IDs and input hashes. Canonical IDs null; all gates false. No public ranking/social activation, media, downloads, accounts, spending, outreach, UI, DB, imports or jobs. Independent QA/lead acceptance required; zero points/objectives, cost unknown. Refresh only on comparable primary evidence and rights clarification.
+This corrects the current export surface. Earlier public Git history has not been rewritten or removed, so this is not a claim of historical erasure. Source permissions, dataset reuse and all product/publication activation remain held. No rank or score is approved; zero earned credit.

@@ -3,8 +3,8 @@
   "scope": "URL/provenance dependency index only; not entity deduplication, permission clearance or approved fetch targets",
   "counts": {
     "originalUrlGroups": 457,
-    "totalUrlGroups": 1894,
-    "newResearchUrls": 1437,
+    "totalUrlGroups": 1913,
+    "newResearchUrls": 1456,
     "referencedExistingUrls": 72
   },
   "sources": [
@@ -728,6 +728,36 @@
           "file": "docs/atlas-research-child-status-43.json",
           "pointer": "/executionMappings/1/sourceIdentityContext/1/sourceUrl",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-abula-depth-111.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-abula-depth-111.json",
+          "pointer": "/sources/1/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-abula-depth-111.json",
+          "pointer": "/imageMetadata/candidatePage",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-abula-depth-validation-111.json",
+          "pointer": "/sourceReplay/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-abula-depth-validation-111.json",
+          "pointer": "/sourceReplay/1/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-abula-depth-validation-111.json",
+          "pointer": "/publicChecks/1/url",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -771,6 +801,31 @@
         {
           "file": "docs/atlas-research-child-status-43.json",
           "pointer": "/executionMappings/1/sourceIdentityContext/0/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-abula-depth-111.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-abula-depth-111.json",
+          "pointer": "/sources/0/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-abula-depth-validation-111.json",
+          "pointer": "/sourceReplay/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-abula-depth-validation-111.json",
+          "pointer": "/sourceReplay/0/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-abula-depth-validation-111.json",
+          "pointer": "/publicChecks/0/url",
           "role": "research_reference"
         }
       ],
@@ -1241,6 +1296,36 @@
         {
           "file": "docs/atlas-gulesh-validation-93.json",
           "pointer": "/networkReceipt/operations/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-photo-metadata-115.json",
+          "pointer": "/priorReconciliation/existingPrimarySourceReused",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-photo-metadata-115.json",
+          "pointer": "/sources/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-photo-metadata-115.json",
+          "pointer": "/sources/2/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-photo-metadata-115.json",
+          "pointer": "/networkReceipt/operations/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-photo-metadata-validation-115.json",
+          "pointer": "/sourceReconciliation/sources/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-photo-metadata-validation-115.json",
+          "pointer": "/sourceReconciliation/sources/2/normalizedUrl",
           "role": "research_reference"
         }
       ],
@@ -1834,6 +1919,11 @@
         {
           "file": "docs/atlas-fis-g20-watch-validation-110.json",
           "pointer": "/sourceChecks/1/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/4/sourceUrls/1",
           "role": "research_reference"
         }
       ],
@@ -5334,6 +5424,50 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-4c0238783652f4afcd17",
+      "url": "https://commons.wikimedia.org/wiki/File:Gulesh_during_Victory_Sports_Festival_2022_in_Baku.jpg",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-photo-metadata-115.json",
+          "pointer": "/profiles/0/candidate/filePageUrl",
+          "role": "media_file_reference"
+        },
+        {
+          "file": "docs/atlas-photo-metadata-115.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-photo-metadata-115.json",
+          "pointer": "/sources/0/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-photo-metadata-115.json",
+          "pointer": "/networkReceipt/operations/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-photo-metadata-validation-115.json",
+          "pointer": "/sourceReconciliation/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-photo-metadata-validation-115.json",
+          "pointer": "/sourceReconciliation/sources/0/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-photo-metadata-validation-115.json",
+          "pointer": "/evidence/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-bbee4387a52c98424a44",
       "url": "https://commons.wikimedia.org/wiki/File:Hornussen_hitting.jpg",
       "originalSourceIds": [],
@@ -5726,6 +5860,45 @@
           "file": "docs/atlas-image-research-02.json",
           "pointer": "/entries/4/filePageUrl",
           "role": "media_file_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-2ca2ecbbff87c3ae290c",
+      "url": "https://commons.wikimedia.org/wiki/File:St%C3%A5ngst%C3%B6rtning_01.jpg",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-photo-metadata-115.json",
+          "pointer": "/profiles/2/searchOnlyLead/filePageUrl",
+          "role": "media_file_reference"
+        },
+        {
+          "file": "docs/atlas-photo-metadata-115.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-photo-metadata-115.json",
+          "pointer": "/sources/1/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-photo-metadata-115.json",
+          "pointer": "/networkReceipt/operations/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-photo-metadata-validation-115.json",
+          "pointer": "/sourceReconciliation/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-photo-metadata-validation-115.json",
+          "pointer": "/sourceReconciliation/sources/1/normalizedUrl",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -6196,6 +6369,21 @@
           "file": "docs/atlas-guide-novuss-29.json",
           "pointer": "/photoReference/licenseUrl",
           "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-photo-metadata-115.json",
+          "pointer": "/profiles/0/candidate/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-photo-metadata-validation-115.json",
+          "pointer": "/metadataChecks/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-photo-metadata-validation-115.json",
+          "pointer": "/evidence/1/url",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -7282,6 +7470,44 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-19e1e79aca251eaa5e5b",
+      "url": "https://ehv.ch/hallenhornussen-winter-2026-2027/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-hornussen-depth-113.json",
+          "pointer": "/sources/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-hornussen-depth-validation-113.json",
+          "pointer": "/primaryEvidence/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-bd50877685ce7e85738a",
+      "url": "https://ehv.ch/livestreams-asport/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-hornussen-depth-113.json",
+          "pointer": "/sources/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-hornussen-depth-validation-113.json",
+          "pointer": "/primaryEvidence/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-95956020e0178df1fce5",
       "url": "https://ehv.ch/nachwuchs-anlaesse/",
       "originalSourceIds": [],
@@ -7425,6 +7651,16 @@
         {
           "file": "docs/atlas-refresh-followups-69.json",
           "pointer": "/rows/6/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-hornussen-depth-113.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-hornussen-depth-validation-113.json",
+          "pointer": "/primaryEvidence/0/url",
           "role": "research_reference"
         }
       ],
@@ -11047,6 +11283,41 @@
           "file": "docs/atlas-fim-viewing-72.json",
           "pointer": "/sources/3/normalizedUrl",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-117.json",
+          "pointer": "/sources/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-117.json",
+          "pointer": "/events/0/seasonCatalogueDestination",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-117.json",
+          "pointer": "/events/1/seasonCatalogueDestination",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-validation-117.json",
+          "pointer": "/checks/sources/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-validation-117.json",
+          "pointer": "/checks/sources/3/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-validation-117.json",
+          "pointer": "/findings/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/5/sourceUrls/3",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -11109,6 +11380,31 @@
         {
           "file": "docs/atlas-viewer-watch-markets-94.json",
           "pointer": "/batches/1/urls/1",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-117.json",
+          "pointer": "/sources/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-validation-117.json",
+          "pointer": "/checks/sources/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-validation-117.json",
+          "pointer": "/checks/sources/2/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-validation-117.json",
+          "pointer": "/findings/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/5/sourceUrls/2",
           "role": "research_reference"
         }
       ],
@@ -11174,6 +11470,41 @@
           "file": "docs/atlas-viewer-watch-markets-94.json",
           "pointer": "/batches/1/urls/0",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-117.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-117.json",
+          "pointer": "/events/0/watchDestination",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-117.json",
+          "pointer": "/events/1/watchDestination",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-validation-117.json",
+          "pointer": "/checks/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-validation-117.json",
+          "pointer": "/checks/sources/0/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-validation-117.json",
+          "pointer": "/findings/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/5/sourceUrls/0",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -11202,6 +11533,75 @@
         {
           "file": "docs/atlas-viewer-watch-markets-94.json",
           "pointer": "/batches/1/urls/3",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-117.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-117.json",
+          "pointer": "/events/1/eventDestination",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-validation-117.json",
+          "pointer": "/checks/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-validation-117.json",
+          "pointer": "/checks/sources/1/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-validation-117.json",
+          "pointer": "/findings/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/5/sourceUrls/1",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-8143f55fcc9fdf9b53f8",
+      "url": "https://fim-xtrial.com/en/calendar/pamplona",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-fim-g20-watch-117.json",
+          "pointer": "/sources/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-117.json",
+          "pointer": "/events/0/eventDestination",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-validation-117.json",
+          "pointer": "/checks/sources/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-validation-117.json",
+          "pointer": "/checks/sources/4/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-validation-117.json",
+          "pointer": "/findings/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/5/sourceUrls/4",
           "role": "research_reference"
         }
       ],
@@ -11712,6 +12112,21 @@
           "file": "docs/atlas-gateball-validation-83.json",
           "pointer": "/primaryChecks/1/url",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-venue-granularity-116.json",
+          "pointer": "/sources/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-venue-granularity-validation-116.json",
+          "pointer": "/sourceIdentityChecks/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-venue-granularity-validation-116.json",
+          "pointer": "/sourceIdentityChecks/2/normalizedUrl",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -11773,6 +12188,30 @@
         {
           "file": "docs/atlas-gateball-validation-83.json",
           "pointer": "/primaryChecks/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-ad0a5842da35521d2f57",
+      "url": "https://gateball.or.jp/wp/wp-content/uploads/2000/11/26Thai_Particulars.pdf",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-venue-granularity-116.json",
+          "pointer": "/sources/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-venue-granularity-validation-116.json",
+          "pointer": "/sourceIdentityChecks/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-venue-granularity-validation-116.json",
+          "pointer": "/sourceIdentityChecks/3/normalizedUrl",
           "role": "research_reference"
         }
       ],
@@ -12789,6 +13228,11 @@
           "file": "docs/atlas-darts-g20-watch-validation-95.json",
           "pointer": "/sourceChecks/1/url",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/0/sourceUrls/1",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -12842,6 +13286,20 @@
         {
           "file": "docs/atlas-global-validation-14.json",
           "pointer": "/rowReconciliation/5/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-16a5b181e5ce563dcda7",
+      "url": "https://hornussen.asport.tv/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-hornussen-depth-113.json",
+          "pointer": "/watchPassport/destinationLead",
           "role": "research_reference"
         }
       ],
@@ -13795,6 +14253,21 @@
         {
           "file": "docs/atlas-fistball-watch-validation-107.json",
           "pointer": "/independentSourceChecks/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-venue-granularity-116.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-venue-granularity-validation-116.json",
+          "pointer": "/sourceIdentityChecks/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-venue-granularity-validation-116.json",
+          "pointer": "/sourceIdentityChecks/1/normalizedUrl",
           "role": "research_reference"
         }
       ],
@@ -16399,6 +16872,21 @@
           "file": "docs/atlas-refresh-followups-69.json",
           "pointer": "/rows/9/sources/0/url",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-shinty-depth-112.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-shinty-depth-112.json",
+          "pointer": "/sources/0/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-shinty-depth-validation-112.json",
+          "pointer": "/freshEvidence/2/url",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -18178,6 +18666,31 @@
         {
           "file": "docs/atlas-research-child-status-43.json",
           "pointer": "/executionMappings/1/sourceIdentityContext/2/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-abula-depth-111.json",
+          "pointer": "/sources/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-abula-depth-111.json",
+          "pointer": "/sources/2/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-abula-depth-validation-111.json",
+          "pointer": "/sourceReplay/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-abula-depth-validation-111.json",
+          "pointer": "/sourceReplay/2/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-abula-depth-validation-111.json",
+          "pointer": "/publicChecks/2/url",
           "role": "research_reference"
         }
       ],
@@ -21896,35 +22409,6 @@
       "productionEligible": false
     },
     {
-      "sourceId": "atlas-url-b5103dd10fe2ace6f587",
-      "url": "https://ormaxmedia.com/stories/we-the-sports-fans-of-india.html",
-      "originalSourceIds": [],
-      "newToOriginalRegistry": true,
-      "references": [
-        {
-          "file": "docs/atlas-india-audience-91.json",
-          "pointer": "/sources/3/url",
-          "role": "research_reference"
-        },
-        {
-          "file": "docs/atlas-india-audience-91.json",
-          "pointer": "/sources/3/normalizedUrl",
-          "role": "research_reference"
-        },
-        {
-          "file": "docs/atlas-india-audience-validation-91.json",
-          "pointer": "/sourceIdAudit/3/url",
-          "role": "research_reference"
-        },
-        {
-          "file": "docs/atlas-india-audience-validation-91.json",
-          "pointer": "/sourceIdAudit/3/normalizedUrl",
-          "role": "research_reference"
-        }
-      ],
-      "productionEligible": false
-    },
-    {
       "sourceId": "atlas-url-6f07e84e413c13a852f9",
       "url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A20%5D%5Bmaxsize%3A16777216%5D%3Bway(id%3A526548805%2C19882585%2C579646390)%3Bout%20meta%20geom%3B",
       "originalSourceIds": [],
@@ -24003,6 +24487,30 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-abf962d2bfcd5f316670",
+      "url": "https://sgnh.com.br/contato/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-venue-granularity-116.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-venue-granularity-validation-116.json",
+          "pointer": "/sourceIdentityChecks/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-venue-granularity-validation-116.json",
+          "pointer": "/sourceIdentityChecks/0/normalizedUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-1a6c5332e179da795ce7",
       "url": "https://shinty.com/",
       "originalSourceIds": [],
@@ -24036,6 +24544,16 @@
         {
           "file": "docs/atlas-shinty-season-validation-67.json",
           "pointer": "/sourceIdentityChecks/1/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-shinty-depth-112.json",
+          "pointer": "/sources/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-shinty-depth-112.json",
+          "pointer": "/sources/4/normalizedUrl",
           "role": "research_reference"
         }
       ],
@@ -24076,6 +24594,16 @@
           "file": "docs/atlas-shinty-season-validation-67.json",
           "pointer": "/sourceIdentityChecks/6/normalizedUrl",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-shinty-depth-112.json",
+          "pointer": "/sources/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-shinty-depth-112.json",
+          "pointer": "/sources/3/normalizedUrl",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -24104,6 +24632,30 @@
         {
           "file": "docs/atlas-refresh-followups-69.json",
           "pointer": "/rows/9/sources/3/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-faa3029047051e0fd56b",
+      "url": "https://shinty.com/shinty-results-fixtures/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-shinty-depth-112.json",
+          "pointer": "/sources/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-shinty-depth-112.json",
+          "pointer": "/sources/2/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-shinty-depth-validation-112.json",
+          "pointer": "/freshEvidence/1/url",
           "role": "research_reference"
         }
       ],
@@ -24152,6 +24704,21 @@
         {
           "file": "docs/atlas-global-validation-19.json",
           "pointer": "/rowReconciliation/37/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-shinty-depth-112.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-shinty-depth-112.json",
+          "pointer": "/sources/1/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-shinty-depth-validation-112.json",
+          "pointer": "/freshEvidence/0/url",
           "role": "research_reference"
         }
       ],
@@ -24607,6 +25174,16 @@
           "file": "docs/atlas-next-research-batches-36.json",
           "pointer": "/definitions/13/evidence/sourceUrl",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-maori-game-depth-118.json",
+          "pointer": "/lineage/originalExactUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-maori-game-depth-validation-118.json",
+          "pointer": "/lineageReplay/originalExactUrl",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -24656,6 +25233,25 @@
         {
           "file": "docs/atlas-maori-sport-validation-59.json",
           "pointer": "/localChecks/sourceIdChecks/0/normalizedUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-f9178e9c1cfdbbdf83ec",
+      "url": "https://sportnz.org.nz/play/takaro-maori/about-takaro-maori/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-maori-game-depth-118.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-maori-game-depth-validation-118.json",
+          "pointer": "/sourceReplay/0/url",
           "role": "research_reference"
         }
       ],
@@ -25094,6 +25690,31 @@
           "file": "docs/atlas-stir-wingfoil-validation-54.json",
           "pointer": "/urlAudits/3/normalizedUrl",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-119.json",
+          "pointer": "/sources/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-119.json",
+          "pointer": "/sources/3/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-validation-119.json",
+          "pointer": "/primaryChecks/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-validation-119.json",
+          "pointer": "/urlAudits/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-validation-119.json",
+          "pointer": "/urlAudits/3/normalizedUrl",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -25173,6 +25794,26 @@
           "file": "docs/atlas-refresh-followups-69.json",
           "pointer": "/rows/5/sources/0/url",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-119.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-119.json",
+          "pointer": "/sources/0/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-validation-119.json",
+          "pointer": "/urlAudits/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-validation-119.json",
+          "pointer": "/urlAudits/0/normalizedUrl",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -25201,6 +25842,26 @@
         {
           "file": "docs/atlas-stir-wingfoil-validation-54.json",
           "pointer": "/urlAudits/2/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-119.json",
+          "pointer": "/sources/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-119.json",
+          "pointer": "/sources/4/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-validation-119.json",
+          "pointer": "/urlAudits/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-validation-119.json",
+          "pointer": "/urlAudits/4/normalizedUrl",
           "role": "research_reference"
         }
       ],
@@ -25245,6 +25906,31 @@
         {
           "file": "docs/atlas-content-opportunities-81.json",
           "pointer": "/briefs/2/evidence/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-119.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-119.json",
+          "pointer": "/sources/1/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-validation-119.json",
+          "pointer": "/primaryChecks/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-validation-119.json",
+          "pointer": "/urlAudits/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-validation-119.json",
+          "pointer": "/urlAudits/1/normalizedUrl",
           "role": "research_reference"
         }
       ],
@@ -25319,6 +26005,55 @@
           "file": "docs/atlas-content-opportunities-81.json",
           "pointer": "/briefs/2/evidence/1/url",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-119.json",
+          "pointer": "/sources/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-119.json",
+          "pointer": "/sources/2/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-validation-119.json",
+          "pointer": "/primaryChecks/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-validation-119.json",
+          "pointer": "/urlAudits/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-validation-119.json",
+          "pointer": "/urlAudits/2/normalizedUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-3d7ba32153ebbb19c7af",
+      "url": "https://subscribe.volleyballworld.com/volleyball-tv1",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-volleyball-g20-watch-121.json",
+          "pointer": "/sources/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-volleyball-g20-watch-121.json",
+          "pointer": "/event/serviceLeadUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-volleyball-g20-watch-validation-121.json",
+          "pointer": "/sourceIdentityChecks/2/url",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -25386,6 +26121,54 @@
         {
           "file": "docs/atlas-senegal-wrestling-watch-validation-109.json",
           "pointer": "/sourceChecks/2/normalizedUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-5bbb54db8840db3476c5",
+      "url": "https://support.volleyballworld.com/hc/en-us/articles/26331550093980-VBTV-Availability-Update-in-Southeast-Asia",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-volleyball-g20-watch-121.json",
+          "pointer": "/sources/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-volleyball-g20-watch-validation-121.json",
+          "pointer": "/sourceIdentityChecks/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-volleyball-g20-watch-validation-121.json",
+          "pointer": "/officialReceipts/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-d6d9740ecca50de2068b",
+      "url": "https://support.volleyballworld.com/hc/en-us/articles/30760435436572-What-types-of-content-or-events-do-I-get-access-to",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-volleyball-g20-watch-121.json",
+          "pointer": "/sources/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-volleyball-g20-watch-validation-121.json",
+          "pointer": "/sourceIdentityChecks/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-volleyball-g20-watch-validation-121.json",
+          "pointer": "/officialReceipts/1/url",
           "role": "research_reference"
         }
       ],
@@ -25673,6 +26456,25 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-01213d2987b7f821f744",
+      "url": "https://teara.govt.nz/en/interactive/39364/how-to-play-ki-o-rahi",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-maori-game-depth-118.json",
+          "pointer": "/sources/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-maori-game-depth-validation-118.json",
+          "pointer": "/sourceReplay/4/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-556b8a0ce1fc26fc914d",
       "url": "https://tenis-integrado-prod.s3.amazonaws.com/sync-prod/id22798/anexos/anexo_1772475178.pdf#page=11",
       "originalSourceIds": [
@@ -25774,6 +26576,11 @@
         {
           "file": "docs/atlas-darts-g20-watch-validation-95.json",
           "pointer": "/sourceChecks/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/0/sourceUrls/0",
           "role": "research_reference"
         }
       ],
@@ -25963,6 +26770,21 @@
         {
           "file": "docs/atlas-refresh-followups-69.json",
           "pointer": "/rows/13/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-maori-game-depth-118.json",
+          "pointer": "/sources/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-maori-game-depth-validation-118.json",
+          "pointer": "/sourceReplay/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-maori-game-depth-validation-118.json",
+          "pointer": "/sourceChecks/0/url",
           "role": "research_reference"
         }
       ],
@@ -26528,6 +27350,11 @@
           "file": "docs/atlas-fis-g20-watch-validation-110.json",
           "pointer": "/sourceChecks/3/normalizedUrl",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/4/sourceUrls/3",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -26551,6 +27378,11 @@
         {
           "file": "docs/atlas-fis-g20-watch-validation-110.json",
           "pointer": "/sourceChecks/2/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/4/sourceUrls/2",
           "role": "research_reference"
         }
       ],
@@ -26581,6 +27413,11 @@
           "file": "docs/atlas-darts-g20-watch-validation-95.json",
           "pointer": "/sourceChecks/2/url",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/0/sourceUrls/2",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -26594,6 +27431,11 @@
         {
           "file": "docs/atlas-europe-olympic-rights-98.json",
           "pointer": "/sources/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/1/sourceUrls/2",
           "role": "research_reference"
         }
       ],
@@ -28263,6 +29105,11 @@
         {
           "file": "docs/atlas-uefa-g20-watch-validation-104.json",
           "pointer": "/sourceReconciliation/2/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/2/sourceUrls/2",
           "role": "research_reference"
         }
       ],
@@ -30623,6 +31470,11 @@
           "file": "docs/atlas-uefa-g20-watch-validation-104.json",
           "pointer": "/sourceReconciliation/3/normalizedUrl",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/2/sourceUrls/3",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -30851,6 +31703,11 @@
           "file": "docs/atlas-europe-olympic-rights-validation-98.json",
           "pointer": "/sources/1/url",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/1/sourceUrls/1",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -30869,6 +31726,11 @@
         {
           "file": "docs/atlas-europe-olympic-rights-validation-98.json",
           "pointer": "/sources/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/1/sourceUrls/3",
           "role": "research_reference"
         }
       ],
@@ -32847,6 +33709,11 @@
           "file": "docs/atlas-fis-g20-watch-validation-110.json",
           "pointer": "/sourceChecks/0/normalizedUrl",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/4/sourceUrls/0",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -32870,6 +33737,25 @@
         {
           "file": "docs/atlas-global-validation-13.json",
           "pointer": "/rowReconciliation/31/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-3e22337540ffaebe7eb7",
+      "url": "https://www.fivb.com/stellar-squads-announced-for-2026-womens-club-world-championship/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-volleyball-g20-watch-121.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-volleyball-g20-watch-validation-121.json",
+          "pointer": "/sourceIdentityChecks/0/url",
           "role": "research_reference"
         }
       ],
@@ -34394,6 +35280,25 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-56cf405adfe50f6702bd",
+      "url": "https://www.hgdieboldshausen.ch/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-hornussen-depth-113.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-hornussen-depth-113.json",
+          "pointer": "/organizerConflictLead/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-c179bd5ad00f21d46416",
       "url": "https://www.hkolympic.org/about-us/national-sports-association/",
       "originalSourceIds": [],
@@ -34491,6 +35396,11 @@
           "file": "docs/atlas-refresh-followups-69.json",
           "pointer": "/rows/6/sources/2/url",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-hornussen-depth-113.json",
+          "pointer": "/sources/2/url",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -34576,6 +35486,11 @@
           "file": "docs/atlas-icc-g20-watch-validation-108.json",
           "pointer": "/sourceChecks/2/url",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/3/sourceUrls/2",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -34594,6 +35509,11 @@
         {
           "file": "docs/atlas-icc-g20-watch-validation-108.json",
           "pointer": "/sourceChecks/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/3/sourceUrls/4",
           "role": "research_reference"
         }
       ],
@@ -34614,6 +35534,11 @@
           "file": "docs/atlas-icc-g20-watch-validation-108.json",
           "pointer": "/sourceChecks/1/url",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/3/sourceUrls/1",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -34633,6 +35558,11 @@
           "file": "docs/atlas-icc-g20-watch-validation-108.json",
           "pointer": "/sourceChecks/3/url",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/3/sourceUrls/3",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -34651,6 +35581,11 @@
         {
           "file": "docs/atlas-icc-g20-watch-validation-108.json",
           "pointer": "/sourceChecks/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/3/sourceUrls/0",
           "role": "research_reference"
         }
       ],
@@ -35680,6 +36615,21 @@
           "file": "docs/atlas-refresh-followups-69.json",
           "pointer": "/rows/13/sources/0/url",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-maori-game-depth-118.json",
+          "pointer": "/sources/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-maori-game-depth-validation-118.json",
+          "pointer": "/sourceReplay/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-maori-game-depth-validation-118.json",
+          "pointer": "/sourceChecks/2/url",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -36552,6 +37502,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-fb1b210e1c8787e9af15",
+      "url": "https://www.monomax.me/volleyballworld",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-volleyball-g20-watch-121.json",
+          "pointer": "/sharedEvidence/outsideG20ServiceException/announcedDestinationUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-3ebb54f38b49242241e2",
       "url": "https://www.motorsport.co.za/events-calendar-download/",
       "originalSourceIds": [
@@ -37134,11 +38098,6 @@
         {
           "file": "docs/atlas-audience-research-28.json",
           "pointer": "/sourceGaps/2/url",
-          "role": "research_reference"
-        },
-        {
-          "file": "docs/atlas-india-audience-91.json",
-          "pointer": "/priorEvidence/nielsen/url",
           "role": "research_reference"
         }
       ],
@@ -37760,6 +38719,122 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-8b0ac757f44cd6f3527b",
+      "url": "https://www.ofcom.org.uk/about-ofcom/our-website/copyright",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-gb-sport-audience-114.json",
+          "pointer": "/sources/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-gb-sport-audience-114.json",
+          "pointer": "/sources/3/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-gb-sport-audience-validation-114.json",
+          "pointer": "/sourceHashAudit/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-gb-sport-audience-validation-114.json",
+          "pointer": "/sourceHashAudit/3/normalizedUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-23d077b21220cf2b6a82",
+      "url": "https://www.ofcom.org.uk/media-use-and-attitudes/media-habits-adults/media-nations-2026",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-gb-sport-audience-114.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-gb-sport-audience-114.json",
+          "pointer": "/sources/0/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-gb-sport-audience-validation-114.json",
+          "pointer": "/sourceHashAudit/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-gb-sport-audience-validation-114.json",
+          "pointer": "/sourceHashAudit/0/normalizedUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-23d6d4158e37a64f299d",
+      "url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/multi-sector/media-nations/2026/annex-methodologies.pdf?v=423148",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-gb-sport-audience-114.json",
+          "pointer": "/sources/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-gb-sport-audience-114.json",
+          "pointer": "/sources/2/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-gb-sport-audience-validation-114.json",
+          "pointer": "/sourceHashAudit/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-gb-sport-audience-validation-114.json",
+          "pointer": "/sourceHashAudit/2/normalizedUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-148783b090875773320a",
+      "url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/multi-sector/media-nations/2026/media-nations-2026-uk-report.pdf?v=423157",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-gb-sport-audience-114.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-gb-sport-audience-114.json",
+          "pointer": "/sources/1/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-gb-sport-audience-validation-114.json",
+          "pointer": "/sourceHashAudit/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-gb-sport-audience-validation-114.json",
+          "pointer": "/sourceHashAudit/1/normalizedUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-f45a87e67d41273c649c",
       "url": "https://www.ofcproleague.com/media/ljdjrir2/ofc-pro-league-2027-fixtures.pdf",
       "originalSourceIds": [],
@@ -38032,6 +39107,11 @@
         {
           "file": "docs/atlas-europe-olympic-rights-validation-98.json",
           "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/1/sourceUrls/0",
           "role": "research_reference"
         }
       ],
@@ -38318,137 +39398,6 @@
         {
           "file": "docs/data/atlas-venue-footprint-01.json",
           "pointer": "/rows/2/osm_object_url",
-          "role": "research_reference"
-        }
-      ],
-      "productionEligible": false
-    },
-    {
-      "sourceId": "atlas-url-7a213352edabfcccc883",
-      "url": "https://www.ormaxmedia.com/insights/services/sports.html",
-      "originalSourceIds": [],
-      "newToOriginalRegistry": true,
-      "references": [
-        {
-          "file": "docs/atlas-india-audience-91.json",
-          "pointer": "/sources/1/url",
-          "role": "research_reference"
-        },
-        {
-          "file": "docs/atlas-india-audience-91.json",
-          "pointer": "/sources/1/normalizedUrl",
-          "role": "research_reference"
-        },
-        {
-          "file": "docs/atlas-india-audience-validation-91.json",
-          "pointer": "/sourceIdAudit/1/url",
-          "role": "research_reference"
-        },
-        {
-          "file": "docs/atlas-india-audience-validation-91.json",
-          "pointer": "/sourceIdAudit/1/normalizedUrl",
-          "role": "research_reference"
-        }
-      ],
-      "productionEligible": false
-    },
-    {
-      "sourceId": "atlas-url-1eef54d5f97cfa1656b0",
-      "url": "https://www.ormaxmedia.com/insights/stories/678-million-sports-audiences-in-india-game-on.html",
-      "originalSourceIds": [],
-      "newToOriginalRegistry": true,
-      "references": [
-        {
-          "file": "docs/atlas-india-audience-91.json",
-          "pointer": "/sources/0/url",
-          "role": "research_reference"
-        },
-        {
-          "file": "docs/atlas-india-audience-91.json",
-          "pointer": "/sources/0/normalizedUrl",
-          "role": "research_reference"
-        },
-        {
-          "file": "docs/atlas-india-audience-validation-91.json",
-          "pointer": "/sourceIdAudit/0/url",
-          "role": "research_reference"
-        },
-        {
-          "file": "docs/atlas-india-audience-validation-91.json",
-          "pointer": "/sourceIdAudit/0/normalizedUrl",
-          "role": "research_reference"
-        },
-        {
-          "file": "docs/atlas-india-audience-validation-91.json",
-          "pointer": "/primaryChecks/0/url",
-          "role": "research_reference"
-        }
-      ],
-      "productionEligible": false
-    },
-    {
-      "sourceId": "atlas-url-133d8d9d666ba99076c6",
-      "url": "https://www.ormaxmedia.com/insights/stories/product-launch-ormax-sports-track.html",
-      "originalSourceIds": [],
-      "newToOriginalRegistry": true,
-      "references": [
-        {
-          "file": "docs/atlas-india-audience-91.json",
-          "pointer": "/sources/2/url",
-          "role": "research_reference"
-        },
-        {
-          "file": "docs/atlas-india-audience-91.json",
-          "pointer": "/sources/2/normalizedUrl",
-          "role": "research_reference"
-        },
-        {
-          "file": "docs/atlas-india-audience-validation-91.json",
-          "pointer": "/sourceIdAudit/2/url",
-          "role": "research_reference"
-        },
-        {
-          "file": "docs/atlas-india-audience-validation-91.json",
-          "pointer": "/sourceIdAudit/2/normalizedUrl",
-          "role": "research_reference"
-        }
-      ],
-      "productionEligible": false
-    },
-    {
-      "sourceId": "atlas-url-164d2fe8bd8530460c41",
-      "url": "https://www.ormaxmedia.com/legal-disclaimer.html",
-      "originalSourceIds": [],
-      "newToOriginalRegistry": true,
-      "references": [
-        {
-          "file": "docs/atlas-india-audience-91.json",
-          "pointer": "/sources/4/url",
-          "role": "research_reference"
-        },
-        {
-          "file": "docs/atlas-india-audience-91.json",
-          "pointer": "/sources/4/normalizedUrl",
-          "role": "research_reference"
-        },
-        {
-          "file": "docs/atlas-india-audience-91.json",
-          "pointer": "/rights/exactHref",
-          "role": "research_reference"
-        },
-        {
-          "file": "docs/atlas-india-audience-validation-91.json",
-          "pointer": "/sourceIdAudit/4/url",
-          "role": "research_reference"
-        },
-        {
-          "file": "docs/atlas-india-audience-validation-91.json",
-          "pointer": "/sourceIdAudit/4/normalizedUrl",
-          "role": "research_reference"
-        },
-        {
-          "file": "docs/atlas-india-audience-validation-91.json",
-          "pointer": "/primaryChecks/1/url",
           "role": "research_reference"
         }
       ],
@@ -38928,6 +39877,11 @@
         {
           "file": "docs/atlas-darts-g20-watch-validation-95.json",
           "pointer": "/sourceChecks/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/0/sourceUrls/3",
           "role": "research_reference"
         }
       ],
@@ -39477,6 +40431,21 @@
         {
           "file": "docs/atlas-refresh-followups-69.json",
           "pointer": "/rows/13/sources/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-maori-game-depth-118.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-maori-game-depth-validation-118.json",
+          "pointer": "/sourceReplay/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-maori-game-depth-validation-118.json",
+          "pointer": "/sourceChecks/1/url",
           "role": "research_reference"
         }
       ],
@@ -40283,6 +41252,11 @@
           "file": "docs/atlas-darts-g20-watch-validation-95.json",
           "pointer": "/sourceChecks/4/url",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/0/sourceUrls/4",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -40345,6 +41319,11 @@
         {
           "file": "docs/atlas-uefa-g20-watch-validation-104.json",
           "pointer": "/sourceReconciliation/5/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/2/sourceUrls/5",
           "role": "research_reference"
         }
       ],
@@ -40910,6 +41889,11 @@
         {
           "file": "docs/atlas-uefa-g20-watch-validation-104.json",
           "pointer": "/sourceReconciliation/4/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/2/sourceUrls/4",
           "role": "research_reference"
         }
       ],
@@ -42126,6 +43110,11 @@
           "file": "docs/atlas-uefa-g20-watch-validation-104.json",
           "pointer": "/sourceReconciliation/1/normalizedUrl",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/2/sourceUrls/1",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -42328,6 +43317,11 @@
         {
           "file": "docs/atlas-uefa-g20-watch-validation-104.json",
           "pointer": "/network/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-watch-refresh-plan-validation-120.json",
+          "pointer": "/sourceGroups/2/sourceUrls/0",
           "role": "research_reference"
         }
       ],
@@ -42657,6 +43651,35 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-22574d64f544972b45d0",
+      "url": "https://www.volleyballworld.com/volleyball/competitions/club-world-championship-women/news/osasco-and-vakifbank-meet-in-club-worlds-semis-again-after-15-years",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-volleyball-g20-watch-121.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-volleyball-g20-watch-121.json",
+          "pointer": "/event/eventGuideUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-volleyball-g20-watch-validation-121.json",
+          "pointer": "/sourceIdentityChecks/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-volleyball-g20-watch-validation-121.json",
+          "pointer": "/officialReceipts/0/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -43116,6 +44139,30 @@
         {
           "file": "docs/data/atlas-venue-coordinates-01.json",
           "pointer": "/rows/9/coordinate_source_url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-ef33b00e2f94878dbdcd",
+      "url": "https://www.wikidata.org/wiki/Q122834533",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-venue-granularity-116.json",
+          "pointer": "/sources/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-venue-granularity-validation-116.json",
+          "pointer": "/sourceIdentityChecks/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-venue-granularity-validation-116.json",
+          "pointer": "/sourceIdentityChecks/4/normalizedUrl",
           "role": "research_reference"
         }
       ],
@@ -44060,6 +45107,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-a0bd31a729e04811ffe3",
+      "url": "https://www.youtube.com/watch?v=99W7DvrrS5M",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-abula-depth-111.json",
+          "pointer": "/watchRights/viewingResearch/reportUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-97f2603a9482a815cd93",
       "url": "https://www.youtube.com/watch?v=X1j47op7_3M",
       "originalSourceIds": [],
@@ -44598,6 +45659,33 @@
     "docs/atlas-senegal-wrestling-watch-validation-109.json",
     "docs/atlas-fis-g20-watch-110.json",
     "docs/atlas-fis-g20-watch-validation-110.json",
+    "docs/atlas-abula-depth-111.json",
+    "docs/atlas-abula-depth-validation-111.json",
+    "docs/atlas-shinty-depth-112.json",
+    "docs/atlas-shinty-depth-validation-112.json",
+    "docs/atlas-hornussen-depth-113.json",
+    "docs/atlas-hornussen-depth-validation-113.json",
+    "docs/atlas-gb-sport-audience-114.json",
+    "docs/atlas-gb-sport-audience-validation-114.json",
+    "docs/atlas-photo-metadata-115.json",
+    "docs/atlas-photo-metadata-validation-115.json",
+    "docs/atlas-venue-granularity-116.json",
+    "docs/atlas-venue-granularity-validation-116.json",
+    "docs/atlas-fim-g20-watch-117.json",
+    "docs/atlas-fim-g20-watch-validation-117.json",
+    "docs/atlas-maori-game-depth-118.json",
+    "docs/atlas-maori-game-depth-validation-118.json",
+    "docs/atlas-stir-wingfoil-depth-119.json",
+    "docs/atlas-stir-wingfoil-depth-validation-119.json",
+    "docs/atlas-watch-refresh-plan-120.json",
+    "docs/atlas-watch-refresh-plan-validation-120.json",
+    "docs/atlas-volleyball-g20-watch-121.json",
+    "docs/atlas-volleyball-g20-watch-validation-121.json",
+    "docs/atlas-us-sport-audience-122.json",
+    "docs/atlas-public-export-audit-123.json",
+    "docs/atlas-public-export-guard-124.json",
+    "docs/atlas-public-export-guard-validation-124.json",
+    "docs/data/atlas-public-export-policy.json",
     "docs/data/atlas-watch-coverage-policy-20261220.json"
   ]
 }

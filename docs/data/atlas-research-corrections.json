@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T09:58:57Z",
+  "updatedAt": "2026-12-20T11:09:50.486Z",
   "scope": "Append-only research proposal errata; original producer receipts preserved. Not live source IDs or event mappings.",
   "corrections": [
     {
@@ -120,6 +120,16 @@
       "resolvedValue": 5,
       "reason": "Independent enumeration finds five indexed source pointers; the separate pointerChecks count of five was already correct. The Markdown self-check claim of six has the same correction.",
       "evidence": "docs/atlas-bulk-seed-reconciliation-validation-89.json",
+      "productionImportEligible": false
+    },
+    {
+      "id": "CORR-91-PUBLIC-EXPORT-BOUNDARY",
+      "producerFile": "docs/atlas-india-audience-91.json",
+      "validationFile": "docs/atlas-india-audience-validation-91.json",
+      "reason": "Public repository export boundary: original restricted research and QA hash-preserved in private archive; current files are sanitized metadata receipts. This is an explicit redaction/export correction, not a revised observation or semantic dataset change.",
+      "privateArchiveKey": "silbo-20261220/audience91",
+      "evidence": "docs/atlas-public-export-audit-123.json",
+      "historicalGitErasure": false,
       "productionImportEligible": false
     }
   ],

@@ -1,0 +1,436 @@
+{
+  "batch": 112,
+  "proposalId": "NEXT36-22",
+  "asOf": "2026-12-20T10:40:30.298Z",
+  "status": "PARTIAL_CURRENT_PUBLIC_REVISION_AUTHORITY_UNRESOLVED_PENDING_INDEPENDENT_QA",
+  "plannedSize": 3,
+  "earnedPoints": 0,
+  "newProgrammeCredit": 0,
+  "newSourceCredit": 0,
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEditionId": null,
+  "canonicalSeasonId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "canonicalContractId": null,
+  "completed": false,
+  "gates": {
+    "independentQaAccepted": false,
+    "rightsApproved": false,
+    "canonicalApproved": false,
+    "viewingApproved": false,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "promotionEligible": false,
+    "socialActivationEligible": false
+  },
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3"
+    },
+    {
+      "path": "AGENT_PROJECT_PLAYBOOK.md",
+      "sha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae"
+    },
+    {
+      "path": "docs/BENCHMARKS.md",
+      "sha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4"
+    },
+    {
+      "path": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5"
+    },
+    {
+      "path": "docs/atlas-global-expansion-19b.json",
+      "sha256": "b1e12626c48dcfab7fdd7526e2126326cba982557736a6712419244f7c41b3f4"
+    },
+    {
+      "path": "docs/atlas-shinty-season-67.md",
+      "sha256": "e1edc9bb70497abdbbfe073c6b8bffe4f229f19cc5dfb63fba23750317140427"
+    },
+    {
+      "path": "docs/atlas-shinty-season-67.json",
+      "sha256": "4a784e13681095c21a10d4f81421bb33c90f2049a1c451dfff80cff11639cf87"
+    },
+    {
+      "path": "docs/atlas-shinty-season-validation-67.md",
+      "sha256": "bbd7dfd973a04e671499f3b876e2823344cd57768cf48a089e328fd436163355"
+    },
+    {
+      "path": "docs/atlas-shinty-season-validation-67.json",
+      "sha256": "b5c0265f91fd57a7645d4a4e6f76fb585d948a6956660351a2ac2fdf8102d0c1"
+    }
+  ],
+  "scope": {
+    "competitionResearchName": "Mowi Premiership",
+    "seasonLabel": "2026 retained67 context; not canonical",
+    "country": "GB",
+    "subnationalScope": "GB-SCT Scottish evidence; no GB-ENG or whole-GB fixture/service inference",
+    "parentStartDate": null,
+    "parentEndDate": null,
+    "parentDateReason": "Annual member-publication deadline is not actual season start/end; third-party season-start snippet not accepted."
+  },
+  "sources": [
+    {
+      "ref": "hub",
+      "url": "https://matches.shinty.com/",
+      "normalizedUrl": "https://matches.shinty.com/",
+      "normalizedUrlSha256": "65bc4ea177ea139f9be2064d60d06cf4fadeabaeb2cc345e87a2171f533de948",
+      "stagingSourceId": "atlas-url-65bc4ea177ea139f9be2",
+      "canonicalProviderId": null,
+      "receipt": "turn890view0",
+      "locator": "L4",
+      "access": "readable",
+      "factSummary": "Website may lag; distributed season list and later weekly manager updates take precedence. No public authoritative list URL/version found.",
+      "factSummarySha256": "efbfd2cdefe6ee24a40568c43efe44a86e24deb01dac39bae4434c2f5cce0d81",
+      "sourceBodySha256": null,
+      "publisherUpdatedAt": null,
+      "sourceBodyHashReason": "Tool-extracted text only, no raw body or local PDF saved.",
+      "reuseRights": "UNKNOWN; public access is not redistribution permission",
+      "productionEligible": false
+    },
+    {
+      "ref": "byelaws",
+      "url": "https://shinty.com/wp-content/uploads/2026/03/2026-BYELAWS-.pdf",
+      "normalizedUrl": "https://shinty.com/wp-content/uploads/2026/03/2026-BYELAWS-.pdf",
+      "normalizedUrlSha256": "952745ce7badeb31be8949918c80d184c7597a8fda9a09c0c8b5d4cea791dadb",
+      "stagingSourceId": "atlas-url-952745ce7badeb31be89",
+      "canonicalProviderId": null,
+      "receipt": "turn892view0 / turn894view0 / turn894view2",
+      "locator": "PDF printed pp4,10,23–24; clauses1.2.1,1.8.1,3.1.7,3.2",
+      "access": "readable_pdf_text",
+      "factSummary": "2026 rules dated27February: annual calendar goes to Members by31January; gap-week/home-away changes need seven days notice. Club agreement plus authorized confirmation permits five days earlier/six later. Pitch unplayability has alternative/reversal procedures. Standard teams have up to12 players; normal duration is two45-minute periods with rule exceptions.",
+      "factSummarySha256": "e2d56cb6b37f333a80e34f2f6e193499b411a137a91c26bcf97ac887065c0d0a",
+      "sourceBodySha256": null,
+      "publisherUpdatedAt": null,
+      "sourceBodyHashReason": "Tool-extracted text only, no raw body or local PDF saved.",
+      "reuseRights": "UNKNOWN; public access is not redistribution permission",
+      "productionEligible": false
+    },
+    {
+      "ref": "fallback",
+      "url": "https://shinty.com/shinty-results-fixtures/",
+      "normalizedUrl": "https://shinty.com/shinty-results-fixtures/",
+      "normalizedUrlSha256": "faa3029047051e0fd56b6bdb05bf42ce10b6dd8b7154589131dcba0239e4ff48",
+      "stagingSourceId": "atlas-url-faa3029047051e0fd56b",
+      "canonicalProviderId": null,
+      "receipt": "turn892view1",
+      "locator": "L9–25,L52–54,L98",
+      "access": "readable",
+      "factSummary": "Dated3October2026 outage notice supplies that day fixtures: Kinlochshiel–Kingussie P-P Unplayable Field; Lochaber–Strathglass P-P with team-raising failure and points to Lochaber. This historical fallback is not a complete current season revision. Footer reserves rights.",
+      "factSummarySha256": "436c683be20f3b33932ebca67a78b9b153e5ec6f1bc58e213c7d84eea33bf5e6",
+      "sourceBodySha256": null,
+      "publisherUpdatedAt": null,
+      "sourceBodyHashReason": "Tool-extracted text only, no raw body or local PDF saved.",
+      "reuseRights": "UNKNOWN; public access is not redistribution permission",
+      "productionEligible": false
+    },
+    {
+      "ref": "governance",
+      "url": "https://shinty.com/about-us/",
+      "normalizedUrl": "https://shinty.com/about-us/",
+      "normalizedUrlSha256": "6cd177d91def8cb482c12e4f9e781fee87f1a1edc940bc9ab8e8330b356cd269",
+      "stagingSourceId": "atlas-url-6cd177d91def8cb482c1",
+      "canonicalProviderId": null,
+      "receipt": "turn892view2",
+      "locator": "L15–20,L263–265",
+      "access": "readable_partial",
+      "factSummary": "Association governance/rules page identifies senior-fixture coordination. Page includes future January2027 appointment text, so no current-officeholder claim adopted.",
+      "factSummarySha256": "6260907aff3cd56f720b80b5967cf2adc0bee9c9635aa89662eb2a84811494df",
+      "sourceBodySha256": null,
+      "publisherUpdatedAt": null,
+      "sourceBodyHashReason": "Tool-extracted text only, no raw body or local PDF saved.",
+      "reuseRights": "UNKNOWN; public access is not redistribution permission",
+      "productionEligible": false
+    },
+    {
+      "ref": "root",
+      "url": "https://shinty.com/",
+      "normalizedUrl": "https://shinty.com/",
+      "normalizedUrlSha256": "1a6c5332e179da795ce7fb95711cafb85c4c817760dcd15f2afc50f009ba50d1",
+      "stagingSourceId": "atlas-url-1a6c5332e179da795ce7",
+      "canonicalProviderId": null,
+      "receipt": "turn892view3",
+      "locator": "L0",
+      "access": "challenge",
+      "factSummary": "Verification interstitial only; no body, broadcast or photo-license proof accepted; no retry.",
+      "factSummarySha256": "c9d9bc7f477c68a22d7bb2a017bd1ce4e618478415e0174711a83b3924afad46",
+      "sourceBodySha256": null,
+      "publisherUpdatedAt": null,
+      "sourceBodyHashReason": "Tool-extracted text only, no raw body or local PDF saved.",
+      "reuseRights": "UNKNOWN; public access is not redistribution permission",
+      "productionEligible": false
+    }
+  ],
+  "authority": {
+    "precedence": [
+      "Distributed beginning-season fixture list",
+      "Subsequent weekly Events/Competition manager updates",
+      "Potentially lagging public match hub"
+    ],
+    "currentSeasonListPublicUrl": null,
+    "currentAmendmentPublicUrl": null,
+    "currentVersion": null,
+    "governingRules": "2026 publisher-hosted byelaws are procedural evidence, not fixture calendar or final current revision authority.",
+    "closure": "Still open; cannot prove document absence from bounded retrieval; no private outreach."
+  },
+  "discrepancyLedger": [
+    {
+      "kind": "historical_status_specificity",
+      "sourceRef": "fallback",
+      "applicabilityDate": "2026-10-03",
+      "competition": "Mowi Premiership",
+      "pairing": "Kinlochshiel–Kingussie",
+      "rawStatus": "P-P; Unplayable Field",
+      "inference": "Not played/score unknown; no next date inferred."
+    },
+    {
+      "kind": "historical_other_competition_control",
+      "sourceRef": "fallback",
+      "applicabilityDate": "2026-10-03",
+      "competition": "Mowi North Division2",
+      "pairing": "Lochaber–Strathglass",
+      "rawStatus": "P-P; Strathglass unable to Field a Team, Points to Lochaber",
+      "inference": "Preserve cause and points award; not generic postponement or scored draw. Outside one-competition sample, no new match promoted."
+    },
+    {
+      "kind": "retained67_not_freshly_reopened",
+      "sourcePath": "docs/atlas-shinty-season-67.json",
+      "pairings": [
+        "Skye–Kyles Athletic 24Oct/28Nov2026",
+        "Skye–Fort William 10Oct/21Nov2026"
+      ],
+      "inference": "Prior unplayable-field/Points Shared rows retained; no authoritative amendment, identity join or reschedule chain established."
+    }
+  ],
+  "dataSourceEligibility": {
+    "state": "HOLD",
+    "technical": "Public HTML/PDF readable except root challenge, but no stable machine feed/full current fixture calendar/revision identifier established.",
+    "rights": "Reuse/collection license not established; official reading does not approve import.",
+    "refreshRationale": "Proposed manual trigger on publisher season list or public weekly amendment; keep last successful version/cause text, compare explicit competition/date/identity before supersession. January31 is a member calendar-publication deadline, not an invented live job or actual fixture season.",
+    "proposedCadence": null,
+    "jobsEnabled": false
+  },
+  "guide": {
+    "status": "PARTIAL_SOURCE_SUPPORTED_ONLY",
+    "sourceRef": "byelaws",
+    "basicRules": [
+      "Standard team maximum12, including goalkeeper.",
+      "Normal match two45-minute halves, subject to stated exceptions."
+    ],
+    "terms": [
+      {
+        "term": "P-P",
+        "explanation": "Observed alongside explicit causes/administrative outcomes; preserve notes rather than forcing one normalized result.",
+        "sourceRef": "fallback"
+      },
+      {
+        "term": "caman",
+        "explanation": "Equipment term in rule1.4.2; no broader historical etymology claimed.",
+        "sourceRef": "byelaws"
+      }
+    ],
+    "notComplete": true
+  },
+  "watchRights": {
+    "state": "UNKNOWN",
+    "subject": "Mowi Premiership2026 research context",
+    "rightsHolder": null,
+    "providerRefs": [],
+    "destinationRefs": [],
+    "agreementRefs": [],
+    "coverageRefs": [],
+    "approvedDestinationUrl": null,
+    "live": "UNKNOWN",
+    "replay": "UNKNOWN",
+    "highlights": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "language": "UNKNOWN",
+    "package": "UNKNOWN",
+    "cost": "UNKNOWN",
+    "login": "UNKNOWN",
+    "legalRightsTerm": "UNKNOWN",
+    "consumerFreshness": "UNKNOWN",
+    "playbackVerified": false,
+    "viewerCountryConclusions": [
+      {
+        "country": "AR",
+        "state": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "reason": "No exact current competition/service/package/country evidence collected in112."
+      },
+      {
+        "country": "AU",
+        "state": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "reason": "No exact current competition/service/package/country evidence collected in112."
+      },
+      {
+        "country": "BR",
+        "state": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "reason": "No exact current competition/service/package/country evidence collected in112."
+      },
+      {
+        "country": "CA",
+        "state": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "reason": "No exact current competition/service/package/country evidence collected in112."
+      },
+      {
+        "country": "CN",
+        "state": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "reason": "No exact current competition/service/package/country evidence collected in112."
+      },
+      {
+        "country": "FR",
+        "state": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "reason": "No exact current competition/service/package/country evidence collected in112."
+      },
+      {
+        "country": "DE",
+        "state": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "reason": "No exact current competition/service/package/country evidence collected in112."
+      },
+      {
+        "country": "IN",
+        "state": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "reason": "No exact current competition/service/package/country evidence collected in112."
+      },
+      {
+        "country": "ID",
+        "state": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "reason": "No exact current competition/service/package/country evidence collected in112."
+      },
+      {
+        "country": "IT",
+        "state": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "reason": "No exact current competition/service/package/country evidence collected in112."
+      },
+      {
+        "country": "JP",
+        "state": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "reason": "No exact current competition/service/package/country evidence collected in112."
+      },
+      {
+        "country": "MX",
+        "state": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "reason": "No exact current competition/service/package/country evidence collected in112."
+      },
+      {
+        "country": "RU",
+        "state": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "reason": "No exact current competition/service/package/country evidence collected in112."
+      },
+      {
+        "country": "SA",
+        "state": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "reason": "No exact current competition/service/package/country evidence collected in112."
+      },
+      {
+        "country": "ZA",
+        "state": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "reason": "No exact current competition/service/package/country evidence collected in112."
+      },
+      {
+        "country": "KR",
+        "state": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "reason": "No exact current competition/service/package/country evidence collected in112."
+      },
+      {
+        "country": "TR",
+        "state": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "reason": "No exact current competition/service/package/country evidence collected in112."
+      },
+      {
+        "country": "GB",
+        "state": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "reason": "No exact current competition/service/package/country evidence collected in112."
+      },
+      {
+        "country": "US",
+        "state": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "reason": "No exact current competition/service/package/country evidence collected in112."
+      }
+    ],
+    "subnationalConclusions": [
+      {
+        "region": "GB-SCT",
+        "state": "UNKNOWN"
+      },
+      {
+        "region": "GB-ENG",
+        "state": "UNKNOWN"
+      }
+    ],
+    "scopeWarning": "A Scottish governing source proves neither all-GB nor England streaming rights. No BBC/other broadcaster assumed from sport geography."
+  },
+  "photo": {
+    "pageUrl": null,
+    "licenseUrl": null,
+    "status": "No photo-license reference established within allowance; no image fetched."
+  },
+  "budget": {
+    "maxQueries": 2,
+    "queriesUsed": 2,
+    "maxOfficialTextOpens": 5,
+    "officialTextOpensUsed": 5,
+    "readableTextOpens": 4,
+    "challengeOpens": 1,
+    "failedOpens": 0,
+    "retries": 0,
+    "queries": [
+      "site.shinty.com \"2026\" \"fixtures\" season list",
+      "site.shinty.com \"2027\" \"fixtures\" season"
+    ],
+    "additionalFindLookupsOnAlreadyOpenedSources": 5,
+    "findLookupResults": "Four PDF text locator lookups; one About Us find returned access error. No new URL opens or retries.",
+    "nativeGets": 0,
+    "mediaFetches": 0,
+    "localDownloads": 0,
+    "stopReason": "Query/open allowance exhausted; no authoritative public full season list or current amendment selected."
+  },
+  "limitations": [
+    "Search returned third-party/proxy results; none opened or used as official fixture/rights proof.",
+    "Search-index annual-report PDF not opened; not current season list evidence.",
+    "No current broadcast article found within allowance; UNKNOWN never unavailable.",
+    "Temporal anomaly in mutable governance page is retained, not used to date officeholder/season.",
+    "Text-only publisher PDF parsing used; no screenshot, media or local binary download."
+  ],
+  "operations": {
+    "onlyWrittenFiles": [
+      "docs/atlas-shinty-depth-112.md",
+      "docs/atlas-shinty-depth-112.json"
+    ],
+    "git": false,
+    "index": false,
+    "code": false,
+    "ui": false,
+    "database": false,
+    "jobs": false,
+    "outreach": false,
+    "accounts": false,
+    "spend": 0,
+    "media": false,
+    "downloads": false,
+    "totalTokenCost": "unknown"
+  }
+}

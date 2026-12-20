@@ -31,6 +31,12 @@ alongside Silbo's Channel S broadcast/programme identity.
 
 ## Working efficiently (owner 2026-12-15)
 
+The repository is public. Keep explicitly private or restricted research payloads outside Git;
+closed product-publication gates alone do not prevent public Git export. Before each push, run
+`node scripts/atlas/public-export.mjs --staged` against the actual index. Preserve the reviewed
+sanitized receipts and private archive hashes. This is a selected-path guard, not a claim that
+historical commits were erased or that every source has reuse clearance.
+
 Follow `docs/BENCHMARKS.md`: one batch per fresh session (hand off or `/compact` past 40% context),
 plan in the lead session and delegate whole tasks to `.claude/agents/implementer` (Sonnet) and
 `.claude/agents/checker` (Haiku), keep tool output small, run lint + tsc + vitest + desktop e2e

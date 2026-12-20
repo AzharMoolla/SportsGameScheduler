@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "batch": 120,
+  "title": "Watch research refresh dependency plan for six existing source groups",
+  "asOf": "2026-12-20T10:55:19.741Z",
+  "status": "offline_proposal_pending_independent_QA",
+  "plannedSizePoints": 2,
+  "earnedPoints": 0,
+  "networkRequests": 0,
+  "inputs": [
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    },
+    {
+      "path": "docs/atlas-source-event-contract.md",
+      "sha256": "403540e6a15940250cae89f8c153edd81589a2cd5ff15cc66aca703f0a004f40"
+    },
+    {
+      "path": "docs/atlas-watch-offer-scope-105.json",
+      "sha256": "de56ee03b120f3525479d15585b2d96a7bc3204ab8003269d2364a4298891aa4"
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "sha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb"
+    },
+    {
+      "path": "docs/atlas-europe-olympic-rights-98.json",
+      "sha256": "2086996d9941ee799d60dfeaeaa3e50ed1ac4668dbcaad44f7f43b760bc0bb53"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.json",
+      "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731"
+    },
+    {
+      "path": "docs/atlas-icc-g20-watch-108.json",
+      "sha256": "4f9ff872f7b2197f084b4dee559c6a941599e39760786d542a4e1da554c1b38a"
+    },
+    {
+      "path": "docs/atlas-fis-g20-watch-110.json",
+      "sha256": "53c4784932eeb25f9dafd21d2777b8221cb25d280a54567a93e9ac13629c1890"
+    },
+    {
+      "path": "docs/atlas-fim-g20-watch-117.json",
+      "sha256": "3b4e16d3f9eb81d71543902240598ac18b4fce1733b10aa13739137548f121e3"
+    }
+  ],
+  "countryTargets": [
+    "AR",
+    "AU",
+    "BR",
+    "CA",
+    "CN",
+    "FR",
+    "DE",
+    "IN",
+    "ID",
+    "IT",
+    "JP",
+    "MX",
+    "KR",
+    "RU",
+    "SA",
+    "ZA",
+    "TR",
+    "GB",
+    "US"
+  ],
+  "existingSourceGroups": [
+    {
+      "key": "pdc_current_edition",
+      "input": "docs/atlas-darts-g20-watch-95.json",
+      "priority": "blocked_source_body",
+      "action": "Park repeat PDC shell/render attempts; resume only on a new readable official article or edition-specific broadcaster body",
+      "trigger": "Readable primary update or resolved Canada/Poland contradiction",
+      "manualReviewDate": null,
+      "noAutomaticRetry": true,
+      "evidencePointer": "/sources",
+      "status": "planning_only_no_current_consumer_approval",
+      "estimatedSizePoints": 1,
+      "earnedPoints": 0
+    },
+    {
+      "key": "olympic_regional_award",
+      "input": "docs/atlas-europe-olympic-rights-98.json",
+      "priority": "future_edition_allocation_reference",
+      "action": "Reuse49-territory award record; refresh on amendment or next-edition broadcast/service announcement, without checking49identical pages",
+      "trigger": "IOC/EBU/WBD allocation amendment or actual LA2028service announcement",
+      "manualReviewDate": null,
+      "noHistoricalLiveToReplay": true,
+      "evidencePointer": "/sources",
+      "status": "planning_only_no_current_consumer_approval",
+      "estimatedSizePoints": 1,
+      "earnedPoints": 0
+    },
+    {
+      "key": "ucl_2026_27",
+      "input": "docs/atlas-uefa-g20-watch-104.json",
+      "priority": "current_season_partner_directory",
+      "action": "Reuse one guide version across19targets; review explicit country/service exceptions for exact chosen match before current recommendation",
+      "trigger": "Guide update, chosen fixture broadcast listing or country package change",
+      "manualReviewDate": null,
+      "directoryNotExactMatchCoverage": true,
+      "evidencePointer": "/sources",
+      "status": "planning_only_no_current_consumer_approval",
+      "estimatedSizePoints": 1,
+      "earnedPoints": 0
+    },
+    {
+      "key": "icc_women_2026_archive",
+      "input": "docs/atlas-icc-g20-watch-108.json",
+      "priority": "historical_no_active_live_recheck",
+      "action": "Retain historical allocation; do not poll elapsed live coverage. Research replay only when an archive use is requested",
+      "trigger": "New explicit replay availability/expiry notice or authorized archive request",
+      "manualReviewDate": null,
+      "noRollForward": true,
+      "evidencePointer": "/sources",
+      "status": "planning_only_no_current_consumer_approval",
+      "estimatedSizePoints": 1,
+      "earnedPoints": 0
+    },
+    {
+      "key": "alpine_2026_27",
+      "input": "docs/atlas-fis-g20-watch-110.json",
+      "priority": "current_race_inventory_needed",
+      "action": "Season guide does not prove every race. Match the exact race/session to current broadcaster schedule; use date-only event limits until actual clock/status is evidenced",
+      "trigger": "Exact race listing, amendment/cancellation or broadcaster schedule change",
+      "manualReviewDate": null,
+      "noEveryRaceInheritance": true,
+      "evidencePointer": "/sources",
+      "status": "planning_only_no_current_consumer_approval",
+      "estimatedSizePoints": 1,
+      "earnedPoints": 0
+    },
+    {
+      "key": "fim_xtrial_selected_parents",
+      "input": "docs/atlas-fim-g20-watch-117.json",
+      "priority": "existing_pre_event_review_targets",
+      "action": "Reuse one2027platform/pass/terms snapshot; separately inspect event-country exceptions for each parent",
+      "trigger": "Event-territory/platform/terms change or retained pre-event review target",
+      "manualReviewDate": null,
+      "retainedPriorTargets": [
+        {
+          "event": "Pamplona",
+          "eventLocalDate": "2026-12-27",
+          "reviewDate": "2026-12-25"
+        },
+        {
+          "event": "Leeds",
+          "eventLocalDate": "2027-01-23",
+          "reviewDate": "2027-01-21"
+        }
+      ],
+      "targetsAreNotScheduledJobs": true,
+      "evidencePointer": "/sources",
+      "status": "planning_only_no_current_consumer_approval",
+      "estimatedSizePoints": 1,
+      "earnedPoints": 0
+    }
+  ],
+  "scope": "Operational research planning extension of existingE06, not a new scheduler or replacement of source policy",
+  "requestDeduplication": {
+    "keyFields": [
+      "normalizedUrl",
+      "exactRequestedRepresentationVersion",
+      "explicitCountryContextIfRepresentationVaries",
+      "language",
+      "publicRequestContext"
+    ],
+    "sameUrlDifferentCountryMayDiffer": true,
+    "doNotMergeCountryVariantsOnSharedHost": true,
+    "oneSharedGuideCanSupportManyCountryRows": true,
+    "linkReuseDoesNotExpandRights": true,
+    "sourceURLIsNotProviderOrEventIdentity": true,
+    "semanticQueryParametersMustBePreserved": true
+  },
+  "proofLayers": [
+    {
+      "layer": "agreement_allocation",
+      "purpose": "Which subject/content/territory grant is actually announced; source publication/update and legal validity separate"
+    },
+    {
+      "layer": "destination_and_service",
+      "purpose": "Which exact provider/service/package and country/subdivision context can use destination; version shared terms without inheriting country rights"
+    },
+    {
+      "layer": "event_inventory",
+      "purpose": "Which actual race/match/session and content type is carried; season directory insufficient"
+    },
+    {
+      "layer": "playback_observation",
+      "purpose": "Optional separately scoped successful test, never inferred from a directory, HTTP200 or allocation announcement"
+    }
+  ],
+  "stalenessRules": [
+    "A source attempt or model restatement never refreshes fact observation time",
+    "A cached representation requires its own as-of age; no API revision currentness inferred from rendered oldid",
+    "No automatic extension of legal window, season, free window or replay licence",
+    "Do not weaken existing105offline default observation/playback freshness gates; this plan changes no resolver settings",
+    "A fresh agreement source cannot refresh stale package, exact-event inventory or playback evidence",
+    "Empty or failed page cannot establish unavailability or cancellation; retain last observation with failure age",
+    "When live window ends, retire live framing; independently evidenced replay remains a different content assertion"
+  ],
+  "boundedFailureRules": [
+    "No repeated PDC shell work absent meaningful trigger",
+    "Respect source policy/access blocks; manual plans do not authorize alternate bypass endpoints",
+    "On unsupported or bounded failure, save attempt provenance and unknowns, then continue a different eligible research objective"
+  ],
+  "acceptanceChecks": [
+    "6unique existing group keys resolve exact source pointers",
+    "19unique country targets exactly equalG20policy",
+    "No automated job, cadence change, purchase, country coverage completion or playback approval",
+    "Historical groups cannot become active live routes",
+    "Prior FIM review targets preserved without inventing a new due date"
+  ],
+  "canonicalIds": null,
+  "newEvents": 0,
+  "newProviders": 0,
+  "newCanonicalSources": 0,
+  "completeCountryBaselines": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "newPollingJobsApproved": false
+}
