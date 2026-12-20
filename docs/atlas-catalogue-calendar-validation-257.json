@@ -1,0 +1,33 @@
+{
+  "schemaVersion":1,
+  "batch":257,
+  "status":"pass_bounded_catalogue_metadata_and_dated_announcement",
+  "reviewedAtUtc":"2026-12-20T21:02:54Z",
+  "estimatedSizePoints":2,
+  "earnedPoints":0,
+  "productionEligible":false,
+  "producerUnchanged":true,
+  "inputs":[
+    {"path":"docs/atlas-ausplay-catalogue-licence-253.json","sha256":"322c6ff3fc82b5b1e1e0f723403e079105670e10e1c0c1cf74b9264c26079df1"},
+    {"path":"docs/atlas-ausplay-catalogue-licence-253.md","sha256":"9e47f86dd6de2d91b7614e4519af52f36b68b4ef957f21d38c746794c0b62c1c"},
+    {"path":"docs/atlas-futnet-calendar-delta-255.json","sha256":"b33eab684c7b6454b84f707f034d3b04e765d4914f73cce15990ab7fe7670458"},
+    {"path":"docs/atlas-futnet-calendar-delta-255.md","sha256":"1c8b5519294ebfc1f8deeb4d7f59bec2d4b5d4a342486d2e1a8f1acf8a9a6105"}
+  ],
+  "checks":[
+    {"producer":253,"result":"Official catalogue and linked JSON metadata confirm ASC publisher, Creative Commons Attribution label/cc-by identifier and2019metadata dates. Exactly one resource is an external Website Link with null version/last_modified and empty hash. No current table artifact, licence version or dataset-specific exception is established. Existing ASC park remains; zero participation values acquired."},
+    {"producer":255,"result":"Official federation article4802 confirms publication15December2026 and dated heading for Pohar CNS D3 Modrice30January2027. One announcement only; D3 remains unexpanded, with no division/age/sex/team-format assumption. Venue, timezone, participants, event ID and final programme remain unknown. Article ID is a page locator, not native event identity."},
+    {"producer":"both","result":"Four selected producer files retain minimal metadata/locators and permission/precision holds; no source bodies, assets or explicit private payload markers found. This is selected-file review, not all-repository DLP, legal licence clearance or semantic deduplication. Producer request-array counts agree with declarations; historical execution not replayed."}
+  ],
+  "qaRequests":[
+    {"url":"https://data.nsw.gov.au/data/dataset/ausplay-survey","result":"readable_catalogue_only","locators":"162–173,190–215"},
+    {"url":"https://www.nohejbal.org/aktualita/4802-propozice-pohar-cns-d3-modrice-30-1-2027","result":"readable_short_announcement","locators":"6–10,18–20"},
+    {"url":"https://data.nsw.gov.au/data/api/3/action/package_show?id=95a73175-c2c5-40d7-b158-5de1ae814fa4","result":"readable_catalogue_metadata_only","locators":"licence/version/resources fields"}
+  ],
+  "requestCounts":{"officialOpens":3,"searchQueries":0,"resourceOrAttachmentOpens":0,"retries":0,"maximumOpens":3,"meaning":"Declared tool opens, not HTTP counts, tokens or cost"},
+  "remainingHolds":["Exact ASC resource/licence mapping and applicable permission","Futnet D3 category/translation, venue/native event identity and final programme","Reuse/publication and all19G20viewing cases"],
+  "retainedParticipationValues":0,
+  "canonicalImports":0,
+  "verifiedConsumerWatchLinks":0,
+  "completeCountryBaselines":0,
+  "mediaFetches":0
+}

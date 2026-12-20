@@ -34,6 +34,12 @@ Outstanding decisions: actual hosting regions and cross-border flows; retention 
 
 20December20:32UTC expansion226: four further reviewed held documents bring that archive to10documents/87,274content bytes; repeat insertion added zero. No permission or consumer-release gate was cleared by storage. See `docs/atlas-staged-storage-226.md` for exact selection and verification.
 
+20December20:56UTC expansion248: four further reviewed research documents bring the archive to14documents/106,399bytes; repeat insertion again added zero. Date-grain, current-rule, translation, source-policy and consumer-release holds remain explicit. See `docs/atlas-staged-storage-248.md`.
+
+20December21:06UTC expansion260: the archive now holds18documents/123,704bytes; exact replay added zero. New content includes four public-domain, dated U.S. participation observations and one file-licence photo metadata candidate, with no image bytes or respondent microdata. These are not current audience rankings or approved consumer records. See `docs/atlas-staged-storage-260.md`.
+
+20December21:10UTC expansion264:20documents/131,551bytes are now archived; exact replay again added zero. New records are Goalball photo metadata and conflicting Boccia date-window candidates. No media bytes or consumer/canonical records were added. See `docs/atlas-staged-storage-264.md`.
+
 Community leagues now include optional permission-confirmed league/team/player thumbnails in the owner's JSON payload. Inputs are resized to 256 pixels, encoded under 100 KB and stripped of original metadata in the browser; original files are not sent. Share-enabled leagues expose these thumbnails through the gated share resolver. The owner calendar feed may include private community notes; its URL must be treated as a bearer capability. Tokens are hashed in the database and new live tokens are shown only in the creating session. Calendars retain up to 30 days of history; this is feed selection behaviour, not a database retention policy.
 
 2026-10-09: OAuth sign-in is prepared for Google, Apple and Microsoft. Public Auth settings expose only availability flags; provider selection initiates identity exchange with Supabase. No new profile fields, trackers or identity scopes are added. Auth SMTP and provider credentials are not yet configured. Message templates use first-party brand images and system fonts; no font-provider request. Notifications remain paused. See docs/auth-and-messages-2026-10-09.md.

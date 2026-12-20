@@ -1,0 +1,36 @@
+{
+  "schemaVersion":1,
+  "batch":236,
+  "producerBatch":235,
+  "status":"pass_bounded_organizer_competition_days_parent_interval_still_held",
+  "reviewedAtUtc":"2026-12-20T20:48:05Z",
+  "estimatedSizePoints":2,
+  "earnedPoints":0,
+  "productionEligible":false,
+  "producerUnchanged":true,
+  "inputs":[
+    {"path":"docs/atlas-goalball-date-correction-235.json","sha256":"b259cdf2d502741973cd7ea474c956b7e5efea2875cd36b0ae9a02442cf95aa3"},
+    {"path":"docs/atlas-goalball-date-correction-235.md","sha256":"42e63a659e7a165e389f1b926525ef55ce59df74fec3d0b0ef509d14dcb07641"}
+  ],
+  "checks":[
+    {"area":"competition_days","result":"Organizer day schedule explicitly names2027 IBSA Goalball European Championship C and lists10–14March2027. The host-province body independently gives the same inclusive dates in Oss and links the official event site. Accepted only as date-only competition-day coverage."},
+    {"area":"edition_location","result":"Organizer information body identifies Netherlands2027 edition and Rusheuvel in Oss. No native durable edition ID, timezone, match opponents or kickoff times verified. Schedule says individual match programme is forthcoming."},
+    {"area":"parent_interval","result":"No opened source explicitly corrects the broader IBSA8–15March parent interval or conflicting2026prose. Those historical216/217 observations remain unresolved and terminally parked until explicit chronology/correction. Competition-day evidence is not silently substituted for the parent interval; no travel-day explanation inferred."},
+    {"area":"policy_and_viewing","result":"Selected producer packet retains minimal original factual metadata and URLs, not source bodies, contacts or assets. Disclaimer was not independently reopened within this budget. No reuse licence, bulk acquisition or consumer publication clearance follows. All19G20service/package/inventory/playback cases remain unknown; no viewing source tested."},
+    {"area":"accounting","result":"Producer declares1search/4opens; arrays agree. QA made3officialopens, all readable, zero searches/retries/FINDs. Historical producer requests not independently replayed. Counts are tool operations, not HTTP, unique-source efficiency, tokens or cost."}
+  ],
+  "qaRequests":[
+    {"url":"https://goalball2027.com/en/event/schedule","result":"readable","locators":"28–29,37,45,53,61,69"},
+    {"url":"https://brabant.nl/plus/nieuws/100-dagen-start-ek-goalball/","result":"readable","locators":"5,13,17,20"},
+    {"url":"https://goalball2027.com/en/event/event-info","result":"readable","locators":"29–31,52"}
+  ],
+  "requestCounts":{"openAttempts":3,"readableOpens":3,"failedOpens":0,"searchQueries":0,"findRequests":0,"maximumOpens":3},
+  "acceptedScope":"2027 competition-day window and organizer/province location metadata only",
+  "remainingHolds":["Broader parent-interval chronology/correction","Native identity and canonical deduplication","Source reuse and rules adoption","All19G20viewing eligibility and playback","Consumer publication"],
+  "canonicalImports":0,
+  "newCanonicalIdentities":0,
+  "verifiedConsumerWatchLinks":0,
+  "completeCountryBaselines":0,
+  "mediaFetches":0,
+  "wholeQuestionClosure":false
+}

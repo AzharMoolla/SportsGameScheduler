@@ -3,8 +3,8 @@
   "scope": "URL/provenance dependency index only; not entity deduplication, permission clearance or approved fetch targets",
   "counts": {
     "originalUrlGroups": 457,
-    "totalUrlGroups": 2168,
-    "newResearchUrls": 1711,
+    "totalUrlGroups": 2219,
+    "newResearchUrls": 1762,
     "referencedExistingUrls": 77
   },
   "sources": [
@@ -80,6 +80,20 @@
           "file": "docs/data/atlas-research-corrections.json",
           "pointer": "/corrections/0/normalizedUrl",
           "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-7f9f3cd05ae50f2832fa",
+      "url": "http://www.opendefinition.org/licenses/cc-by",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-ausplay-catalogue-licence-253.json",
+          "pointer": "/catalogue/licenceUrl",
+          "role": "license_reference"
         }
       ],
       "productionEligible": false
@@ -3112,6 +3126,25 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-b27d8eb971ff6f7c8301",
+      "url": "https://brabant.nl/plus/nieuws/100-dagen-start-ek-goalball/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-goalball-date-correction-235.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-goalball-date-validation-236.json",
+          "pointer": "/qaRequests/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-12bb776b5414b9bfc9c1",
       "url": "https://bridgemaroc.net/",
       "originalSourceIds": [],
@@ -5752,6 +5785,49 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-80eae5dfeade05693895",
+      "url": "https://commons.wikimedia.org/wiki/File:Goalball-2020_Tokyo_Paralympics_BRA_M_throw_to_JPN.jpg",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-goalball-photo-metadata-261.json",
+          "pointer": "/candidates/0/filePageUrl",
+          "role": "media_file_reference"
+        },
+        {
+          "file": "docs/atlas-goalball-photo-metadata-261.json",
+          "pointer": "/requests/opens/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-photo-boccia-validation-263.json",
+          "pointer": "/photo261/filePageUrl",
+          "role": "media_file_reference"
+        },
+        {
+          "file": "docs/atlas-photo-boccia-validation-263.json",
+          "pointer": "/requests/opens/0",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-0bb725481100bc7061fa",
+      "url": "https://commons.wikimedia.org/wiki/File:Goalball.jpg",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-goalball-shogi-photo-metadata-249.json",
+          "pointer": "/requests/opens/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-850baeeedd3f7d41fcf3",
       "url": "https://commons.wikimedia.org/wiki/File:GroundGolf(Playing).jpg",
       "originalSourceIds": [],
@@ -6214,6 +6290,30 @@
         {
           "file": "docs/atlas-photo-metadata-validation-194.json",
           "pointer": "/networkReceipt/independent/attempts/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-75e42c598afdce28ac1d",
+      "url": "https://commons.wikimedia.org/wiki/File:Playingshogiinuenopark-april11-2014.jpg",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-goalball-shogi-photo-metadata-249.json",
+          "pointer": "/candidates/0/filePageUrl",
+          "role": "media_file_reference"
+        },
+        {
+          "file": "docs/atlas-goalball-shogi-photo-metadata-249.json",
+          "pointer": "/requests/opens/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-goalball-shogi-photo-validation-252.json",
+          "pointer": "/qaRequests/0/url",
           "role": "research_reference"
         }
       ],
@@ -7050,6 +7150,16 @@
           "file": "docs/atlas-ultimate-history-terms-validation-204.json",
           "pointer": "/source/licenseUrl",
           "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-goalball-photo-metadata-261.json",
+          "pointer": "/candidates/0/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-photo-boccia-validation-263.json",
+          "pointer": "/photo261/acceptedDeclaredMetadata/licenceUrl",
+          "role": "license_reference"
         }
       ],
       "productionEligible": false
@@ -7131,6 +7241,11 @@
         {
           "file": "docs/atlas-ultimate-guide-facts-193.json",
           "pointer": "/source/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-goalball-shogi-photo-metadata-249.json",
+          "pointer": "/candidates/0/licenceUrl",
           "role": "license_reference"
         }
       ],
@@ -7446,6 +7561,11 @@
           "file": "docs/atlas-source-holds-validation-231.json",
           "pointer": "/qaRequests/3/url",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-permission-clarification-drafts-245.json",
+          "pointer": "/drafts/1/policyUrl",
+          "role": "policy_reference"
         }
       ],
       "productionEligible": false
@@ -7479,6 +7599,54 @@
         {
           "file": "docs/atlas-global-validation-20.json",
           "pointer": "/rowReconciliation/5/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-8e936c6d7c63c2fc36a0",
+      "url": "https://data.nsw.gov.au/data/api/3/action/package_show?id=95a73175-c2c5-40d7-b158-5de1ae814fa4",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-ausplay-catalogue-licence-253.json",
+          "pointer": "/requests/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-catalogue-calendar-validation-257.json",
+          "pointer": "/qaRequests/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-6b68769982bee2e9e994",
+      "url": "https://data.nsw.gov.au/data/dataset/ausplay-survey",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-ausplay-participation-proxy-242.json",
+          "pointer": "/catalogueLead/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ausplay-catalogue-licence-253.json",
+          "pointer": "/catalogue/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ausplay-catalogue-licence-253.json",
+          "pointer": "/requests/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-catalogue-calendar-validation-257.json",
+          "pointer": "/qaRequests/0/url",
           "role": "research_reference"
         }
       ],
@@ -7584,6 +7752,83 @@
         {
           "file": "docs/atlas-ucl-pilot-reconciliation-165.json",
           "pointer": "/g20Cases/3/sourcePointers/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-2d7ebc6fcca193b91002",
+      "url": "https://defisportif.com/en/athletes-en/competitive-sports/international-sports/boccia-world-open-tournament/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-boccia-calendar-delta-262.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-boccia-calendar-delta-262.json",
+          "pointer": "/requests/openAttempts/0",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-photo-boccia-validation-263.json",
+          "pointer": "/boccia262/organizerCompetitionCandidate/source",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-photo-boccia-validation-263.json",
+          "pointer": "/requests/opens/2",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-03ff2e1b1316e40b4cb6",
+      "url": "https://defisportif.com/en/the-event/competition-sites/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-boccia-calendar-delta-262.json",
+          "pointer": "/sources/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-boccia-calendar-delta-262.json",
+          "pointer": "/requests/openAttempts/3",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-photo-boccia-validation-263.json",
+          "pointer": "/boccia262/venueDirectorySource",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-photo-boccia-validation-263.json",
+          "pointer": "/requests/opens/3",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-bb779e51ad226cc212bd",
+      "url": "https://defisportif.com/en/the-organization/privacy-policy-and-information-security/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-boccia-calendar-delta-262.json",
+          "pointer": "/sources/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-boccia-calendar-delta-262.json",
+          "pointer": "/requests/openAttempts/2",
           "role": "research_reference"
         }
       ],
@@ -21967,6 +22212,49 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-c58ba1a2e76c13ef5915",
+      "url": "https://github.com/wikimedia/analytics-aqs",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-interest-endpoint-semantics-233.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-interest-endpoint-semantics-233.json",
+          "pointer": "/requestLedger/opens/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-terminal-research-validation-237.json",
+          "pointer": "/qaRequests/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-92f962bd9928beb24437",
+      "url": "https://github.com/wikimedia/analytics-aqs/tree/master/v1",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-interest-endpoint-semantics-233.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-interest-endpoint-semantics-233.json",
+          "pointer": "/requestLedger/opens/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-6ad0eee54c85e0ed7757",
       "url": "https://glima.is/",
       "originalSourceIds": [],
@@ -22032,6 +22320,78 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-49df9c6b48088aced720",
+      "url": "https://goalball2027.com/en/disclaimer",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-goalball-date-correction-235.json",
+          "pointer": "/sources/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-goalball-date-correction-235.json",
+          "pointer": "/requests/openAttempts/3",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-3cbc1c9b7e977f56f98e",
+      "url": "https://goalball2027.com/en/event/event-info",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-goalball-date-correction-235.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-goalball-date-correction-235.json",
+          "pointer": "/requests/openAttempts/0",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-goalball-date-validation-236.json",
+          "pointer": "/qaRequests/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-428b8844f9f242c93adc",
+      "url": "https://goalball2027.com/en/event/schedule",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-goalball-date-correction-235.json",
+          "pointer": "/sources/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-goalball-date-correction-235.json",
+          "pointer": "/requests/openAttempts/2",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-goalball-date-validation-236.json",
+          "pointer": "/qaRequests/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-goalball-guide-facts-240.json",
+          "pointer": "/eventLink/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -23314,6 +23674,91 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-21276fe338a2d2f3f919",
+      "url": "https://iau-ultramarathon.org/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-ultrarunning-calendar-delta-238.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-87059dd23a84f3ceff2c",
+      "url": "https://iau-ultramarathon.org/cape-town-confirmed-as-host-of-the-2027-world-mountain-and-trail-running-championships.html",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-ultrarunning-calendar-delta-238.json",
+          "pointer": "/edition/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ultrarunning-calendar-delta-238.json",
+          "pointer": "/sources/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-calendar-precision-validation-243.json",
+          "pointer": "/qaRequests/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-14573017509f7b567e61",
+      "url": "https://iau-ultramarathon.org/championships-listing.html",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-ultrarunning-calendar-delta-238.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-calendar-precision-validation-243.json",
+          "pointer": "/qaRequests/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-8125db0016f2ad5e9a1e",
+      "url": "https://iau-ultramarathon.org/discipline/trail/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-ultrarunning-calendar-delta-238.json",
+          "pointer": "/sources/4/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-68b5a9787b3c08ce66d0",
+      "url": "https://iau-ultramarathon.org/iau-championships/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-ultrarunning-calendar-delta-238.json",
+          "pointer": "/sources/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-708d3efc2f70fb063039",
       "url": "https://iberianapex.com/api/eventos.json",
       "originalSourceIds": [],
@@ -23717,6 +24162,30 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-c6c105d104e0a91a8bb8",
+      "url": "https://ibsasport.org/goalball",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-goalball-guide-facts-240.json",
+          "pointer": "/source/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-goalball-guide-facts-240.json",
+          "pointer": "/requestLedger/openAttempts/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-guide-policy-validation-244.json",
+          "pointer": "/qaRequests/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-81e492c6a5351b83cffa",
       "url": "https://ibsasport.org/goalball/calendar",
       "originalSourceIds": [],
@@ -23755,6 +24224,21 @@
           "file": "docs/atlas-para-calendar-validation-217.json",
           "pointer": "/qaRequests/1/url",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-goalball-guide-facts-240.json",
+          "pointer": "/currentRulebookGate/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-goalball-guide-facts-240.json",
+          "pointer": "/requestLedger/openAttempts/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-guide-policy-validation-244.json",
+          "pointer": "/qaRequests/1/url",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -23778,6 +24262,16 @@
         {
           "file": "docs/atlas-para-calendar-validation-217.json",
           "pointer": "/qaRequests/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-goalball-guide-facts-240.json",
+          "pointer": "/sourcePolicy/url",
+          "role": "policy_reference"
+        },
+        {
+          "file": "docs/atlas-goalball-guide-facts-240.json",
+          "pointer": "/requestLedger/openAttempts/1/url",
           "role": "research_reference"
         }
       ],
@@ -28206,6 +28700,11 @@
       "newToOriginalRegistry": true,
       "references": [
         {
+          "file": "docs/data/atlas-source-policy-overrides.json",
+          "pointer": "/observations/4/sourceUrl",
+          "role": "research_reference"
+        },
+        {
           "file": "docs/atlas-audience-baseline-delta-213.json",
           "pointer": "/policyUrl",
           "role": "policy_reference"
@@ -28219,6 +28718,11 @@
           "file": "docs/atlas-watch-policy-validation-214.json",
           "pointer": "/qaRequests/2/url",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-permission-clarification-drafts-245.json",
+          "pointer": "/drafts/0/policyUrl",
+          "role": "policy_reference"
         }
       ],
       "productionEligible": false
@@ -34161,6 +34665,30 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-921424123b3d71777d3b",
+      "url": "https://pato.org.ar/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-americas-calendar-delta-258.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-americas-calendar-delta-258.json",
+          "pointer": "/requestLedger/openAttempts/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-americas-calendar-validation-259.json",
+          "pointer": "/qaRequests/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-ad3c1ac792d73f8748ea",
       "url": "https://pato.org.ar/calendario-de-pato/",
       "originalSourceIds": [
@@ -34171,6 +34699,54 @@
         {
           "file": "docs/atlas-source-currentness-03.json",
           "pointer": "/leads/6/currentUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-012d657784c505ee385d",
+      "url": "https://pato.org.ar/san-patricio-vs-el-parque-la-gran-final-84o-abierto-argentino-de-pato/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-americas-calendar-delta-258.json",
+          "pointer": "/sources/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-americas-calendar-delta-258.json",
+          "pointer": "/requestLedger/openAttempts/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-americas-calendar-validation-259.json",
+          "pointer": "/qaRequests/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-b76700ed1ed2c4099fb0",
+      "url": "https://pato.org.ar/traslado-de-sede-final-84o-abierto-argentino-de-pato-se-jugara-en-el-complejo-alfredo-lalor-en-pilar/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-americas-calendar-delta-258.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-americas-calendar-delta-258.json",
+          "pointer": "/requestLedger/openAttempts/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-americas-calendar-validation-259.json",
+          "pointer": "/qaRequests/0/url",
           "role": "research_reference"
         }
       ],
@@ -34523,6 +35099,25 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-27cca7607d3551a6bf07",
+      "url": "https://premierpadel.com/en/wheretowatch",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-padel-watch-delta-241.json",
+          "pointer": "/routes/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-padel-watch-delta-241.json",
+          "pointer": "/requests/openAttempts/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-4fd1da972462bc54f931",
       "url": "https://prensa.gob.gt/comunicado/panajachel-albergo-la-copa-mundial-juvenil-de-pelota-maya-2026",
       "originalSourceIds": [],
@@ -34552,6 +35147,40 @@
           "file": "docs/atlas-global-validation-08-09.json",
           "pointer": "/rowReconciliation/92/normalized_url",
           "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-c3c172702b579195475e",
+      "url": "https://press.viaplaygroup.dk/terms-and-conditions-viaplaygroup",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/data/atlas-source-policy-overrides.json",
+          "pointer": "/observations/5/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-handball-watch-delta-234.json",
+          "pointer": "/providerPolicyPark/policyUrl",
+          "role": "policy_reference"
+        },
+        {
+          "file": "docs/atlas-handball-watch-delta-234.json",
+          "pointer": "/requestLedger/opens/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-terminal-research-validation-237.json",
+          "pointer": "/qaRequests/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-permission-clarification-drafts-245.json",
+          "pointer": "/drafts/2/policyUrl",
+          "role": "policy_reference"
         }
       ],
       "productionEligible": false
@@ -40923,6 +41552,59 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-70b7c743db2d5bc51779",
+      "url": "https://www.alsok.co.jp/info/alsokhai-oushousen/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-shogi-calendar-delta-239.json",
+          "pointer": "/calendarObservation/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-shogi-calendar-delta-239.json",
+          "pointer": "/requestLedger/opens/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-shogi-calendar-delta-239.json",
+          "pointer": "/requestLedger/opens/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-calendar-precision-validation-243.json",
+          "pointer": "/qaRequests/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-bcb40cc7aea90069d508",
+      "url": "https://www.alsok.co.jp/policy/site.html",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-shogi-calendar-delta-239.json",
+          "pointer": "/sourcePolicy/url",
+          "role": "policy_reference"
+        },
+        {
+          "file": "docs/atlas-shogi-calendar-delta-239.json",
+          "pointer": "/requestLedger/opens/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-calendar-precision-validation-243.json",
+          "pointer": "/qaRequests/3/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-088d38145b3759637178",
       "url": "https://www.amazon.de/",
       "originalSourceIds": [],
@@ -41206,6 +41888,54 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-117015f975cdab012365",
+      "url": "https://www.ausport.gov.au/clearinghouse/copyright",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/data/atlas-source-policy-overrides.json",
+          "pointer": "/observations/7/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ausplay-participation-proxy-242.json",
+          "pointer": "/policySources/0/url",
+          "role": "policy_reference"
+        },
+        {
+          "file": "docs/atlas-ausplay-participation-proxy-242.json",
+          "pointer": "/requestLedger/openAttempts/0",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-permission-clarification-drafts-245.json",
+          "pointer": "/drafts/4/policyUrl",
+          "role": "policy_reference"
+        },
+        {
+          "file": "docs/atlas-ausplay-policy-validation-246.json",
+          "pointer": "/qaRequests/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-88f55063da5fdcbd32c7",
+      "url": "https://www.ausport.gov.au/clearinghouse/research/ausplay",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-ausplay-participation-proxy-242.json",
+          "pointer": "/sourceUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-717d878dcda9bd39f7d9",
       "url": "https://www.ausport.gov.au/legal_information/copyright",
       "originalSourceIds": [],
@@ -41219,6 +41949,31 @@
         {
           "file": "docs/atlas-traditional-game-compilation-validation-45.json",
           "pointer": "/primaryChecks/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-ausplay-participation-proxy-242.json",
+          "pointer": "/policySources/1/url",
+          "role": "policy_reference"
+        },
+        {
+          "file": "docs/atlas-ausplay-participation-proxy-242.json",
+          "pointer": "/localOverlap/existingPolicyUrl",
+          "role": "policy_reference"
+        },
+        {
+          "file": "docs/atlas-ausplay-participation-proxy-242.json",
+          "pointer": "/requestLedger/openAttempts/1",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-permission-clarification-drafts-245.json",
+          "pointer": "/drafts/4/additionalPolicyUrls/0",
+          "role": "policy_reference"
+        },
+        {
+          "file": "docs/atlas-ausplay-policy-validation-246.json",
+          "pointer": "/qaRequests/1/url",
           "role": "research_reference"
         }
       ],
@@ -41949,6 +42704,78 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-c36920a5ed1b7d3ac86f",
+      "url": "https://www.bls.gov/opub/copyright-information.htm",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-bls-sport-timeuse-proxy-254.json",
+          "pointer": "/reuse/policyUrl",
+          "role": "policy_reference"
+        },
+        {
+          "file": "docs/atlas-bls-sport-timeuse-proxy-254.json",
+          "pointer": "/requests/openAttempts/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-bls-proxy-validation-256.json",
+          "pointer": "/qaRequests/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-b955b8c127103eb51aab",
+      "url": "https://www.bls.gov/opub/ted/2024/watching-the-olympics-many-common-sports-and-exercise-activities-are-part-of-the-competition.htm",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-bls-sport-timeuse-proxy-254.json",
+          "pointer": "/source/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-bls-sport-timeuse-proxy-254.json",
+          "pointer": "/requests/openAttempts/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-bls-sport-timeuse-proxy-254.json",
+          "pointer": "/requests/openAttempts/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-bls-proxy-validation-256.json",
+          "pointer": "/qaRequests/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-98946aaefa062b034491",
+      "url": "https://www.bls.gov/tus/tables.htm",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-bls-sport-timeuse-proxy-254.json",
+          "pointer": "/newerResourceLead/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-bls-sport-timeuse-proxy-254.json",
+          "pointer": "/requests/openAttempts/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-8d3df88a42b4c1d2745e",
       "url": "https://www.bmks-bd.com/about-us/",
       "originalSourceIds": [],
@@ -42251,6 +43078,25 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-a24769801d3c896186ed",
+      "url": "https://www.brabant.nl/plus/nieuws/100-dagen-start-ek-goalball/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-goalball-date-correction-235.json",
+          "pointer": "/sources/1/requestedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-goalball-date-correction-235.json",
+          "pointer": "/requests/openAttempts/1",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -42886,6 +43732,20 @@
         {
           "file": "docs/atlas-global-expansion-06b.json",
           "pointer": "/leads/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-4a76f42476e1fad7ed6f",
+      "url": "https://www.clearinghouseforsport.gov.au/research/smi/ausplay",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-ausplay-catalogue-licence-253.json",
+          "pointer": "/catalogue/resources/0/url",
           "role": "research_reference"
         }
       ],
@@ -44536,6 +45396,102 @@
         {
           "file": "docs/atlas-global-validation-16.json",
           "pointer": "/rowReconciliation/26/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-5b412a503deb392fb5d8",
+      "url": "https://www.dragonboat.sport/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-dragonboat-calendar-delta-247.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-dragonboat-calendar-delta-247.json",
+          "pointer": "/requestLedger/openAttempts/0",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-31fcde9547cee8e54364",
+      "url": "https://www.dragonboat.sport/events/idbf-championships-ccwc-wdbrc/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-dragonboat-calendar-delta-247.json",
+          "pointer": "/sources/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-dragonboat-calendar-delta-247.json",
+          "pointer": "/requestLedger/openAttempts/3",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-dragonboat-calendar-validation-250.json",
+          "pointer": "/qaRequests/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-0f23c96277edc65f76be",
+      "url": "https://www.dragonboat.sport/news/official-invitation-2027-18th-idbf-world-dragon-boat-racing-championships-hong-kong-china/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-dragonboat-calendar-delta-247.json",
+          "pointer": "/edition/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-dragonboat-calendar-delta-247.json",
+          "pointer": "/sources/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-dragonboat-calendar-delta-247.json",
+          "pointer": "/requestLedger/openAttempts/2",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-dragonboat-calendar-validation-250.json",
+          "pointer": "/qaRequests/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-69bc7e784e56f2b1b918",
+      "url": "https://www.dragonboat.sport/privacy-policy/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-dragonboat-calendar-delta-247.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-dragonboat-calendar-delta-247.json",
+          "pointer": "/requestLedger/openAttempts/1",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-dragonboat-calendar-validation-250.json",
+          "pointer": "/qaRequests/2/url",
           "role": "research_reference"
         }
       ],
@@ -47633,6 +48589,30 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-8447c420b3b9da986cf9",
+      "url": "https://www.futnetworld.com/events/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-futnet-calendar-delta-255.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-futnet-calendar-delta-255.json",
+          "pointer": "/requestLedger/openAttempts/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-futnet-calendar-delta-255.json",
+          "pointer": "/requestLedger/openAttempts/4/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-a6df912a72a2157a3075",
       "url": "https://www.futnetworld.com/futnet.html",
       "originalSourceIds": [],
@@ -49537,6 +50517,68 @@
         {
           "file": "docs/atlas-global-validation-19.json",
           "pointer": "/rowReconciliation/23/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-1f1b75c8c1fc227d09de",
+      "url": "https://www.ihf.info/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-handball-watch-delta-234.json",
+          "pointer": "/requestLedger/opens/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-0b2afae436f49c8a4a49",
+      "url": "https://www.ihf.info/media-center/news/how-watch-draw-2027-ihf-mens-world-championship",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-handball-watch-delta-234.json",
+          "pointer": "/championship/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-handball-watch-delta-234.json",
+          "pointer": "/drawScopeExclusion/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-handball-watch-delta-234.json",
+          "pointer": "/requestLedger/opens/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-terminal-research-validation-237.json",
+          "pointer": "/qaRequests/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-876dd7046f537080c2c6",
+      "url": "https://www.ihf.info/terms-of-use",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-handball-watch-delta-234.json",
+          "pointer": "/ihfPolicy/url",
+          "role": "policy_reference"
+        },
+        {
+          "file": "docs/atlas-handball-watch-delta-234.json",
+          "pointer": "/requestLedger/opens/1/url",
           "role": "research_reference"
         }
       ],
@@ -52543,6 +53585,30 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-018b77266410bd6ec759",
+      "url": "https://www.nohejbal.org/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-futnet-calendar-delta-255.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-futnet-calendar-delta-255.json",
+          "pointer": "/requestLedger/openAttempts/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-futnet-calendar-delta-255.json",
+          "pointer": "/requestLedger/openAttempts/3/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-aa7c51d37fd73e2ff2dc",
       "url": "https://www.nohejbal.org/aktualita/1534-rozpis-dlouhodobych-soutezi-a-terminovy-kalendar-2026",
       "originalSourceIds": [
@@ -52550,6 +53616,35 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-1011161c04ba0c58d0c0",
+      "url": "https://www.nohejbal.org/aktualita/4802-propozice-pohar-cns-d3-modrice-30-1-2027",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-futnet-calendar-delta-255.json",
+          "pointer": "/candidate/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-futnet-calendar-delta-255.json",
+          "pointer": "/sources/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-futnet-calendar-delta-255.json",
+          "pointer": "/requestLedger/openAttempts/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-catalogue-calendar-validation-257.json",
+          "pointer": "/qaRequests/1/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -53544,6 +54639,73 @@
           "file": "docs/atlas-global-expansion-05b.json",
           "pointer": "/leads/10/url",
           "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-37a569bae5361b41f012",
+      "url": "https://www.padelfip.com/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-padel-watch-delta-241.json",
+          "pointer": "/sourcePolicy/sourceOrigin",
+          "role": "policy_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-8f2542f62a5e4a291aa4",
+      "url": "https://www.padelfip.com/2026/12/premier-padel-steering-committees-celebrate-a-record-2026-and-set-out-ambitious-plans-for-2027/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-padel-watch-delta-241.json",
+          "pointer": "/routes/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-padel-watch-delta-241.json",
+          "pointer": "/requests/openAttempts/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-5b494750ef2b4a031132",
+      "url": "https://www.padelfip.com/legal/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/data/atlas-source-policy-overrides.json",
+          "pointer": "/observations/6/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-padel-watch-delta-241.json",
+          "pointer": "/sourcePolicy/sourceUrl",
+          "role": "policy_reference"
+        },
+        {
+          "file": "docs/atlas-padel-watch-delta-241.json",
+          "pointer": "/requests/openAttempts/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-guide-policy-validation-244.json",
+          "pointer": "/qaRequests/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-permission-clarification-drafts-245.json",
+          "pointer": "/drafts/3/policyUrl",
+          "role": "policy_reference"
         }
       ],
       "productionEligible": false
@@ -54925,6 +56087,25 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-2238ed69b3304ac59440",
+      "url": "https://www.redbull.com/eu-en/events/premier-padel-barcelona-finals",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-padel-watch-delta-241.json",
+          "pointer": "/routes/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-padel-watch-delta-241.json",
+          "pointer": "/requests/openAttempts/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-a8830dbb9a1992a7c8d8",
       "url": "https://www.redsea-online.com/hibf/2012/DhaxalreebJune2012HIBF12.pdf",
       "originalSourceIds": [],
@@ -55677,6 +56858,30 @@
         {
           "file": "docs/atlas-global-expansion-21a.json",
           "pointer": "/leads/0/normalizedUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-91c70e0eb484aa1a08cc",
+      "url": "https://www.shogi.or.jp/match/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-shogi-calendar-delta-239.json",
+          "pointer": "/corroboration/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-shogi-calendar-delta-239.json",
+          "pointer": "/requestLedger/opens/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-shogi-calendar-delta-239.json",
+          "pointer": "/requestLedger/opens/3/url",
           "role": "research_reference"
         }
       ],
@@ -58954,6 +60159,25 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-e2a072819fbbe9d642ae",
+      "url": "https://www.viaplaygroup.com/en/newsroom/press-releases/viaplay-be-streaming-home-ihf-handball-10-countries-until-2031-2073375",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-handball-watch-delta-234.json",
+          "pointer": "/providerPolicyPark/sourceUrl",
+          "role": "policy_reference"
+        },
+        {
+          "file": "docs/atlas-handball-watch-delta-234.json",
+          "pointer": "/requestLedger/opens/3/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-2e0ddc84988fabb0227b",
       "url": "https://www.visitalderney.com/explore/sports/",
       "originalSourceIds": [],
@@ -60339,6 +61563,26 @@
         {
           "file": "docs/atlas-boccia-calendar-watch-179.json",
           "pointer": "/competitionWindow/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-boccia-calendar-delta-262.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-boccia-calendar-delta-262.json",
+          "pointer": "/requests/openAttempts/1",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-photo-boccia-validation-263.json",
+          "pointer": "/boccia262/federationWindow/source",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-photo-boccia-validation-263.json",
+          "pointer": "/requests/opens/1",
           "role": "research_reference"
         }
       ],
@@ -61729,6 +62973,35 @@
     "docs/atlas-interest-identity-interval-223.json",
     "docs/atlas-curling-watch-delta-224.json",
     "docs/atlas-oceania-calendar-delta-225.json",
-    "docs/atlas-source-holds-validation-231.json"
+    "docs/atlas-source-holds-validation-231.json",
+    "docs/atlas-interest-endpoint-semantics-233.json",
+    "docs/atlas-handball-watch-delta-234.json",
+    "docs/atlas-goalball-date-correction-235.json",
+    "docs/atlas-goalball-date-validation-236.json",
+    "docs/atlas-terminal-research-validation-237.json",
+    "docs/atlas-ultrarunning-calendar-delta-238.json",
+    "docs/atlas-shogi-calendar-delta-239.json",
+    "docs/atlas-goalball-guide-facts-240.json",
+    "docs/atlas-padel-watch-delta-241.json",
+    "docs/atlas-ausplay-participation-proxy-242.json",
+    "docs/atlas-calendar-precision-validation-243.json",
+    "docs/atlas-guide-policy-validation-244.json",
+    "docs/atlas-permission-clarification-drafts-245.json",
+    "docs/atlas-ausplay-policy-validation-246.json",
+    "docs/atlas-dragonboat-calendar-delta-247.json",
+    "docs/atlas-goalball-shogi-photo-metadata-249.json",
+    "docs/atlas-dragonboat-calendar-validation-250.json",
+    "docs/atlas-permission-drafts-validation-251.json",
+    "docs/atlas-goalball-shogi-photo-validation-252.json",
+    "docs/atlas-ausplay-catalogue-licence-253.json",
+    "docs/atlas-bls-sport-timeuse-proxy-254.json",
+    "docs/atlas-futnet-calendar-delta-255.json",
+    "docs/atlas-bls-proxy-validation-256.json",
+    "docs/atlas-catalogue-calendar-validation-257.json",
+    "docs/atlas-americas-calendar-delta-258.json",
+    "docs/atlas-americas-calendar-validation-259.json",
+    "docs/atlas-goalball-photo-metadata-261.json",
+    "docs/atlas-boccia-calendar-delta-262.json",
+    "docs/atlas-photo-boccia-validation-263.json"
   ]
 }

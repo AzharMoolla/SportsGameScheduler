@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "batch": 240,
+  "status": "partial_unversioned_official_overview_candidates_current_rulebook_and_permission_held",
+  "estimatedSizePoints": 2,
+  "earnedPoints": 0,
+  "observedAtUtc": "2026-12-20T20:50:57.905Z",
+  "scope": "Six minimal original spectator-fact candidates from the official overview; not validated 2025-v2 rulebook claims or an approved guide",
+  "source": {
+    "url": "https://ibsasport.org/goalball",
+    "authority": "IBSA official sport overview",
+    "version": null,
+    "effectiveDate": null,
+    "language": "English rendered text",
+    "translationReview": "Page shows AI-translation notice; no independent language review",
+    "locators": "49,52–55,63",
+    "sourceBodyStored": false
+  },
+  "facts": [
+    {
+      "id": "GB240-01",
+      "text": "A goal earns one point after the entire ball passes the goal line.",
+      "locator": "63"
+    },
+    {
+      "id": "GB240-02",
+      "text": "The overview describes three players on each team.",
+      "locator": "55"
+    },
+    {
+      "id": "GB240-03",
+      "text": "Players use eyeshades during play.",
+      "locator": "52"
+    },
+    {
+      "id": "GB240-04",
+      "text": "Bells inside the ball provide an audible location cue.",
+      "locator": "52"
+    },
+    {
+      "id": "GB240-05",
+      "text": "Raised court markings help players orient themselves by touch.",
+      "locator": "52"
+    },
+    {
+      "id": "GB240-06",
+      "text": "Spectators keep quiet while play is underway so players can listen.",
+      "locator": "53"
+    }
+  ],
+  "currentRulebookGate": {
+    "url": "https://ibsasport.org/goalball/rules-and-downloads",
+    "priorMetadata": "216/217 already retain current landing label; not credited again",
+    "bodyInspected": false,
+    "effectiveDateVerified": false,
+    "currentRulebookFactVerification": false,
+    "competitionAdoptionVerified": false,
+    "reason": "No versioned rule text or reuse permission established within this bounded pass; overview cannot substitute for current rules"
+  },
+  "sourcePolicy": {
+    "url": "https://ibsasport.org/privacy-policy",
+    "result": "Personal-data notice, not a content reuse licence; copyright footer reserved. One targeted terms/copyright query yielded no results.",
+    "reusePermission": "unknown",
+    "clearPermittedReuseEstablished": false,
+    "retention": "Minimal original factual candidates and locators only; no copied paragraphs, rules body, tables, personal contacts or assets",
+    "bulkOrConsumerClearance": false
+  },
+  "eventLink": {
+    "url": "https://goalball2027.com/en/event/schedule",
+    "localEvidence": "docs/atlas-goalball-date-correction-235.json",
+    "qaEvidence": "docs/atlas-goalball-date-validation-236.json",
+    "scope": "Reuse independently reviewed competition-day window only; not freshly fetched or current rule adoption proof",
+    "dateOnlyStart": "2027-03-10",
+    "dateOnlyEndInclusive": "2027-03-14",
+    "parentIntervalHeld": true
+  },
+  "requestLedger": {
+    "searchQueries": [
+      "site:ibsasport.org \"terms\" \"copyright\" goalball"
+    ],
+    "openAttempts": [
+      {
+        "url": "https://ibsasport.org/goalball/rules-and-downloads",
+        "result": "readable_version_landing_only"
+      },
+      {
+        "url": "https://ibsasport.org/privacy-policy",
+        "result": "readable_privacy_not_reuse_licence"
+      },
+      {
+        "url": "https://ibsasport.org/goalball",
+        "result": "readable_unversioned_overview"
+      }
+    ],
+    "searchCount": 1,
+    "openCount": 3,
+    "maxSearchQueries": 2,
+    "maxOpens": 4,
+    "meaning": "Declared tool requests, not HTTP requests, tokens or billed costs"
+  },
+  "remainingHolds": [
+    "Current versioned-rule fact verification and effective date",
+    "Applicable reuse permission",
+    "Independent factual and language QA",
+    "Edition-specific adoption and any classification/format exceptions",
+    "Guide editorial approval and all viewing-country research"
+  ],
+  "nextObjective": "Validate these six candidates against an authorized current rule source before guide or consumer publication; do not treat an overview as versioned rule evidence",
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "independentQaPending": true,
+  "verifiedRuleFacts": 0,
+  "canonicalImports": 0,
+  "mediaFetches": 0,
+  "databaseWrites": 0,
+  "jobsCreated": 0,
+  "inputs": [
+    {
+      "path": "docs/atlas-para-calendar-delta-216.json",
+      "sha256": "d3745556aeec385c4b37893f1889bee112f74d4fb927420634fc51453882ca36"
+    },
+    {
+      "path": "docs/atlas-para-calendar-validation-217.json",
+      "sha256": "81a8b455c28522afeb4ee01a0acc714ebad5e590018be2a02d8dab7fd5187bc4"
+    },
+    {
+      "path": "docs/atlas-goalball-date-correction-235.json",
+      "sha256": "b259cdf2d502741973cd7ea474c956b7e5efea2875cd36b0ae9a02442cf95aa3"
+    },
+    {
+      "path": "docs/atlas-goalball-date-validation-236.json",
+      "sha256": "70b4c9541df47be011559b04579196cf92936f64d07041fb8252bb52ec06e185"
+    }
+  ],
+  "candidateWordCount": 55
+}

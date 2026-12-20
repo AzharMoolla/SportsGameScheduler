@@ -1,0 +1,33 @@
+{
+  "schemaVersion":1,
+  "batch":238,
+  "status":"bounded_calendar_metadata_pending_independent_QA",
+  "estimatedSizePoints":3,
+  "earnedPoints":0,
+  "observedAtUtc":"2026-12-20T20:50:08Z",
+  "observationTimeMeaning":"Receipt assembly period, not source revision or live event state",
+  "productionEligible":false,
+  "importEligible":false,
+  "publicationEligible":false,
+  "localOverlap":{"scope":"Targeted current source index and atlas JSON text searches for IAU origin, WMTRC and Cape Town; no exact matches returned. Initial PowerShell glob form failed and was corrected to rg -g. Not exhaustive identity deduplication.","newSportClaimed":false},
+  "edition":{"name":"2027 World Mountain and Trail Running Championships","researchLens":"IAU calendar; mountain/trail athletics disciplines, not an invented new sport or a claim every component is ultradistance","sourceUrl":"https://iau-ultramarathon.org/cape-town-confirmed-as-host-of-the-2027-world-mountain-and-trail-running-championships.html","startDate":"2027-10-06","endDateInclusive":"2027-10-10","datePrecision":"date_only_parent_championship","city":"Cape Town","countryCode":"ZA","venue":null,"timezone":null,"utcStart":null,"nativeEventId":null,"canonicalId":null,"componentsExpanded":false},
+  "sources":[
+    {"url":"https://iau-ultramarathon.org/","result":"readable","locators":"177–178","use":"Publisher footer reserves copyright; no open reuse licence established"},
+    {"url":"https://iau-ultramarathon.org/championships-listing.html","result":"readable","locators":"36–39,49–52,129–130","use":"Selected parent edition/date/city metadata agrees with notice. Page labels13January2026 and current status October2026; neither is a verified last revision timestamp. No full calendar retained."},
+    {"url":"https://iau-ultramarathon.org/iau-championships/","result":"readable","locators":"38–39,116–123","use":"Cape Town parent dates agree; unrelated24H prose still says dates/location forthcoming while listing supplies them. Do not infer whole-calendar freshness from this one agreement."},
+    {"url":"https://iau-ultramarathon.org/cape-town-confirmed-as-host-of-the-2027-world-mountain-and-trail-running-championships.html","result":"readable","locators":"34,39–46,92–93","publishedDateLabel":"2026-06-18","use":"Official preliminary notice agrees on Cape Town and6–10October2027. Linked course/quota attachment not opened; no event-specific start times, course details or rules adoption accepted."},
+    {"url":"https://iau-ultramarathon.org/discipline/trail/","result":"failed_unverified_exploratory_path_no_retry","use":"Rules-format body unavailable; exploratory path was not established as the homepage's actual Trail href"}
+  ],
+  "policy":{"permissionStatus":"reuse_unknown_copyright_reserved","retention":"Minimal original parent-edition notes and source locators only; no tables, bodies, contacts, attachments or assets","bulkAcquisitionEligible":false,"consumerPublicationEligible":false},
+  "watch":{"countryTargets":["AR","AU","BR","CA","CN","FR","DE","IN","ID","IT","JP","MX","KR","RU","SA","ZA","TR","GB","US"],"allTargetStatus":"unknown","countryRightsSearchCompleted":false,"destinations":[],"playbackVerified":false,"note":"Calendar authority does not confer viewing rights; host country is not a viewer entitlement"},
+  "requestLedger":{"queries":["site.iau-ultramarathon.org 2027 championships calendar","site.iau-ultramarathon.org terms copyright","2027 World Mountain Trail Running Championships Cape Town official 6 10 October"],"searchCount":3,"openAttemptCount":5,"readableOpens":4,"failedOpens":1,"maxQueries":3,"maxOpens":5,"meaning":"Declared tool operations, not HTTP, unique-document efficiency, tokens or billed cost"},
+  "excludedSearchLeads":"Host website/World Athletics and other2027editions surfaced in search but were not directly opened or promoted. No preview=true route followed.",
+  "nextObjective":{"estimatedSizePoints":2,"scope":"Independent selected-source date/grain QA, then durable edition identity and final organizer schedule/course authority; separately research exact-edition viewing announcement and country service/package/inventory evidence","refreshTrigger":"Official final timetable, venue/course revision or viewing announcement; no polling job"},
+  "canonicalImports":0,
+  "newCanonicalIdentities":0,
+  "completeCountryBaselines":0,
+  "verifiedConsumerWatchLinks":0,
+  "mediaFetches":0,
+  "databaseWrites":0,
+  "independentQaPending":true
+}

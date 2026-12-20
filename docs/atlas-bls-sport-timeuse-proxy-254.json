@@ -1,0 +1,33 @@
+{
+  "schemaVersion":1,
+  "batch":254,
+  "status":"producer_complete_independent_QA_required_dated_participation_proxy",
+  "estimatedSizePoints":2,
+  "earnedPoints":0,
+  "observedAtUtc":"2026-12-20T21:01:00Z",
+  "observationTimeMeaning":"Receipt preparation window, not publication or measurement date",
+  "source":{"url":"https://www.bls.gov/opub/ted/2024/watching-the-olympics-many-common-sports-and-exercise-activities-are-part-of-the-competition.htm","title":"Watching the Olympics? Many common sports and exercise activities are part of the competition","publishedAt":"2024-07-26","locators":"table lines177–202; denominator note205","authority":"U.S. Bureau of Labor Statistics, American Time Use Survey compiled article"},
+  "reuse":{"policyUrl":"https://www.bls.gov/opub/copyright-information.htm","locator":"164–171","declaration":"BLS declares its publications public domain except previously copyrighted photographs and illustrations; asks citation. Emblem is separately protected.","scope":"Four numerical compiled-table observations and original factual metadata only; no images, emblem, article-body archive or raw respondent data","attribution":"Bureau of Labor Statistics, U.S. Department of Labor, The Economics Daily; source title, URL and retrieval date"},
+  "cohort":{"country":"US","period":"2021–2023","age":"15 and older","populationScope":"United States people age15+ participating in any sport or exercise on an average day, as the article defines","metric":"Percent of sport/exercise participants on an average day engaging in the named activity","unit":"percent","denominator":"People age15+ who participated in any sport or exercise on an average day; NOT all U.S. residents","denominatorContext":"Article separately reports this participating group as approximately20.3percent of people15+; no derived all-population estimate calculated","weightingMethod":"Published ATUS estimates; exact weighting/design derivation not independently inspected in this bounded pass","sampleSize":null,"standardErrors":null,"confidenceIntervals":null,"mutuallyExclusiveCategoriesVerified":false},
+  "observations":[
+    {"sourceLabel":"Golfing","value":6.5,"unit":"percent","sourceLocator":"table183"},
+    {"sourceLabel":"Running","value":3.9,"unit":"percent","sourceLocator":"table186"},
+    {"sourceLabel":"Cycling","value":2.9,"unit":"percent","sourceLocator":"table187"},
+    {"sourceLabel":"Basketball","value":2.4,"unit":"percent","sourceLocator":"table188"}
+  ],
+  "interpretation":{"selectedRows":4,"notExhaustiveTable":true,"groupedActivitiesExcluded":true,"canonicalMapping":"unreviewed source activity labels; running/cycling may span multiple sporting disciplines","audienceOrViewership":false,"uniqueAnnualParticipants":false,"current2026Popularity":false,"globalFollowing":false,"rankingCreated":false,"sumsTo100Expected":false,"missing":"Unknown, never zero"},
+  "localOverlap":{"scope":"Targeted BLS-domain/AmericanTimeUse/time-use text search of current source index","result":"No match returned; not exhaustive repository/entity novelty"},
+  "newerResourceLead":{"url":"https://www.bls.gov/tus/tables.htm","observation":"Current table index lists2025 detailed annual tables; individual-sport rows in those resources were not inspected. This selected2021–23 article is not asserted to be the newest available sport breakdown."},
+  "requests":{"searchQueries":["site.bls.gov sports exercise activities basketball golf running 2024 American Time Use participation","site.bls.gov copyright public domain information freely reproduced"],"openAttempts":[{"url":"https://www.bls.gov/opub/copyright-information.htm","result":"readable_reuse_declaration"},{"url":"https://www.bls.gov/opub/ted/2024/watching-the-olympics-many-common-sports-and-exercise-activities-are-part-of-the-competition.htm","result":"readable_compiled_table"},{"url":"https://www.bls.gov/tus/tables.htm","result":"readable_newer_table_index_only"},{"url":"https://www.bls.gov/opub/ted/2024/watching-the-olympics-many-common-sports-and-exercise-activities-are-part-of-the-competition.htm","method":"reposition to table/denominator note","result":"readable_full_selected_table_and_denominator_note"}],"searchCount":2,"openCount":4,"maximumQueries":2,"maximumOpens":4,"meaning":"Declared tool requests, not HTTP calls, tokens, billed cost or unique sources"},
+  "nextObjective":"Independent four-row/denominator/reuse QA, then a separately scoped method review before any comparable historical cohort use. No automatic score or current rank follows.",
+  "refreshTrigger":"New BLS sport-specific compiled release or correction; no job created",
+  "remainingHolds":["Independent QA","Weight/design and uncertainty review","Canonical activity-to-sport mapping","Historical cohort interpretation and editorial approval"],
+  "productionEligible":false,
+  "baselinePublicationEligible":false,
+  "scoringEligible":false,
+  "socialActivationEligible":false,
+  "canonicalImports":0,
+  "databaseWrites":0,
+  "mediaFetches":0,
+  "rawRespondentDataAcquired":false
+}
