@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "task": 184,
+  "kind": "read-only-current-code-diagnostic",
+  "observedAt": "2026-12-20T13:34:47.320Z",
+  "head": "5bec37c21f1023d6a64ec53a50196e307c4221c8",
+  "existingFixCommit": "76b28d4cee59156528ebd117b1755e091c1572f4",
+  "status": "local-fixes-present-live-acceptance-held",
+  "earnedPoints": 0,
+  "wholeQuestionClosure": false,
+  "networkRequests": 0,
+  "sourceBodiesSaved": 0,
+  "mediaAcquired": 0,
+  "newCanonicalIds": [],
+  "productionChanges": false,
+  "jobsChanged": false,
+  "spend": 0,
+  "baselineChanges": 0,
+  "inputHashes": [
+    {
+      "path": "worker/official-calendars.ts",
+      "sha256": "1d07eba0c790d7e574f3fdcdccd0c2038c992f6112b5639118490cca2250e1e3"
+    },
+    {
+      "path": "supabase/functions/ics-feed-ingest/index.ts",
+      "sha256": "5c8470c715b980a6e04babc26230b3e05677c8f985b02880f98d4d1b6959f300"
+    },
+    {
+      "path": "supabase/functions/_shared/ics-feed.ts",
+      "sha256": "6e653afd87f4dbd63251d0861020e6c1090c45b74a5fe4bd952e28197f466c9c"
+    },
+    {
+      "path": "src/lib/__tests__/officialCalendars.test.ts",
+      "sha256": "17eb8a496876eaefadaed2f9a7242e5cd1bb2bff505f215eeb750a831fa46f91"
+    },
+    {
+      "path": "src/lib/__tests__/icsFeed.test.ts",
+      "sha256": "aff724ba9d276433585fdf6cefb324eed07460b0ab9a340aaf978acbc36e6c23"
+    },
+    {
+      "path": "supabase/migrations/20261213211524_activate_official_date_calendars.sql",
+      "sha256": "afe6b54c570038347edd17de3fcf3cc961d9dc2109cbdb191425c62070bfdbe4"
+    },
+    {
+      "path": "supabase/migrations/20261213212856_expand_official_tennis_indoor_calendars.sql",
+      "sha256": "12ab2a8a1c38c6f7870181afa278abc3cda96276c3fc9703b83c0b453981ff20"
+    },
+    {
+      "path": "docs/atlas-athletics-source-contract-75.md",
+      "sha256": "1424daa9aa2286e452c329b5cb53b25c3be5387c4944bf6717744cbe19c13e01"
+    },
+    {
+      "path": "docs/atlas-athletics-source-contract-validation-75.md",
+      "sha256": "d904809ef055212f8b9b661feb1c01667f226ddb727db6a1048f6ade5bdb238c"
+    }
+  ],
+  "checks": {
+    "focusedVitest": {
+      "passed": true,
+      "files": 2,
+      "tests": 6,
+      "command": "npx --no-install vitest run src/lib/__tests__/officialCalendars.test.ts src/lib/__tests__/icsFeed.test.ts"
+    },
+    "ephemeralSyntheticAssertions": {
+      "passed": true,
+      "count": 7,
+      "method": "exact due function body extracted in memory, synthetic targets only",
+      "persistedTestFiles": false
+    },
+    "fullReleaseGatesRun": false,
+    "independentQaRun": false
+  },
+  "findings": {
+    "flightFallbackAlreadyPresent": true,
+    "dailyGraceMs": 120000,
+    "dailyThresholdMs": 86280000,
+    "graceAppliesAtCadenceMinutes": ">=1440",
+    "fourFeedSelection": "conditional on due status and priority; no reserved capacity",
+    "queryWindow": 50,
+    "configuredBatchLimit": 4,
+    "configuredOfficialPriorities": [
+      20,
+      21,
+      22,
+      23
+    ],
+    "sort": "priority ascending; no explicit tie ordering",
+    "failureUpdatesTargetCheck": true,
+    "failureDoesNotRefreshEventObservation": true,
+    "datePrecision": "meeting-date-only; no sessions, clocks or timezone established",
+    "identity": "native safe-integer id, wa-indoor:<id> UID, no guessed merge"
+  },
+  "held": [
+    "current official payload/compatibility",
+    "collection/reuse gate for new research acquisition",
+    "deployed Worker/function versions",
+    "current target rows/priorities",
+    "two consecutive scheduled four-feed receipts",
+    "live fixture freshness",
+    "full response completeness/pagination and identity continuity"
+  ],
+  "gates": {
+    "import": false,
+    "publication": false,
+    "promotion": false,
+    "deploy": false,
+    "newCanonical": false
+  },
+  "nextContract": [
+    "bounded authorized observation of configured official source; no endpoint fishing",
+    "retain minimal structural metadata publicly and restricted corpus privately",
+    "verify stable IDs, season/group, full count/page meaning and date-only precision",
+    "preserve fail-closed guards, source minimum intervals and existing caps",
+    "coordinate any demonstrated fix with lead and independent QA/full release gates"
+  ],
+  "ownedFiles": [
+    "docs/atlas-athletics-calendar-diagnostic-184.md",
+    "docs/atlas-athletics-calendar-diagnostic-184.json"
+  ]
+}

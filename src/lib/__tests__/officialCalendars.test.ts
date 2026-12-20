@@ -48,3 +48,29 @@ test('World Athletics indoor structured calendar preserves IDs and date ranges w
   expect(() => parseIndoorCalendar(flight('2025/26'))).toThrow()
   expect(() => parseIndoorCalendar(flight('2026/27',results.slice(0,5)))).toThrow()
 })
+
+test.each(['legacy', 'Flight'] as const)('World Athletics %s rejects identities empty after normalization and nonstring identities', format => {
+  const rows = Array.from({length:70}, (_,i) => ({id:7000000+i,name:'Meeting '+i,venue:'Arena',startDate:'2027-01-09',endDate:'2027-01-10'}))
+  const html = (name: unknown, venue: unknown) => {
+    const results = [{...rows[0], name, venue}, ...rows.slice(1)]
+    return format === 'legacy'
+      ? '<script id="__NEXT_DATA__">'+JSON.stringify({props:{pageProps:{calendarEvents:{parameters:{season:'2026/27',competitionGroupId:3677},results}}}})+'</script>'
+      : '<script>self.__next_f.push('+JSON.stringify([1,'0:{"initialData":'+JSON.stringify({requestParameters:{season:'2026/27',competitionGroupId:3677},items:results.map(row=>({...row,ISOStartDate:row.startDate,ISOEndDate:row.endDate,venue:{displayName:row.venue}}))})+'}'])+')</script>'
+  }
+  for (const empty of [' \t\r\n\u00a0 ', '&nbsp;&#160;&#xA0;', '<em> </em>']) {
+    expect(() => parseIndoorCalendar(html(empty, empty))).toThrow('Indoor event identity/dates need review')
+    expect(() => parseIndoorCalendar(html(empty, 'Arena'))).toThrow('Indoor event identity/dates need review')
+    expect(() => parseIndoorCalendar(html('Meeting', empty))).toThrow('Indoor event identity/dates need review')
+  }
+  for (const nonstring of [true, 42, {}, ['Meeting']]) {
+    expect(() => parseIndoorCalendar(html(nonstring, 'Arena'))).toThrow('Indoor event identity/dates need review')
+    expect(() => parseIndoorCalendar(html('Meeting', nonstring))).toThrow('Indoor event identity/dates need review')
+  }
+  const events = parseIndoorCalendar(html(' \t<em>Élite 東京</em>\r\n Meet &amp; Tour ', '\u00a0 Zürich\tArena\n '))
+  expect(events).toHaveLength(70)
+  expect(events[0]).toMatchObject({uid:'wa-indoor:7000000',title:'Élite 東京 Meet & Tour · meeting dates',location:'Zürich Arena',start:'2027-01-09',end:'2027-01-11'})
+  const first = parseIcsFeed(officialCalendarIcs(events, 'Indoor', new Date('2026-12-20T00:00:00Z'))).events[0]
+  const second = parseIcsFeed(officialCalendarIcs(events, 'Indoor', new Date('2026-12-21T00:00:00Z'))).events[0]
+  expect(first).toMatchObject({allDay:true,startsAt:'2027-01-09T00:00:00.000Z',endsAt:'2027-01-11T00:00:00.000Z'})
+  expect(second.uid).toBe(first.uid)
+})

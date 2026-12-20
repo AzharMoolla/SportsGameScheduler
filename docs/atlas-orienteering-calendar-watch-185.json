@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "batch": 185,
+  "title": "IOF 2027 calendar and bounded watch reconciliation",
+  "status": "research_pending_independent_QA",
+  "observedAt": "2026-12-20T13:38:43.155Z",
+  "scope": "One existing SkiO parent reobservation; shared service-policy leads; no global calendar completeness claim",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1"
+    },
+    {
+      "path": "docs/BENCHMARKS.md",
+      "sha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4"
+    },
+    {
+      "path": "docs/atlas-watch-rollout-methodology-167.json",
+      "sha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76"
+    },
+    {
+      "path": "docs/atlas-watch-rollout-methodology-167.md",
+      "sha256": "51b458bcdb30e9bbadb2f081e7bc2a26361d79cf51f1c9938e73cce55543a0db"
+    },
+    {
+      "path": "docs/atlas-source-reference-pinning-174.md",
+      "sha256": "71069257443bd9c5b195ca98f8eb6f5205e481674fae6e84c8389a3a61a21a90"
+    },
+    {
+      "path": "docs/atlas-event-research-02.json",
+      "sha256": "cd562656b6216ffc2fcf5e44fd361b92329afb7410e2fe6ccf7b26f9faac5c61"
+    },
+    {
+      "path": "docs/atlas-event-validation-02.md",
+      "sha256": "f879b4a7a189d98444bd455f1d6d5684726b091a980e78fb880f299dde88a929"
+    },
+    {
+      "path": "docs/atlas-guide-research-02.json",
+      "sha256": "e7736a3ad503d7a16187a7e4324203bf92066e3719798966a397e23cd84a4dd2"
+    },
+    {
+      "path": "docs/data/atlas-taxonomy-review.json",
+      "sha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b"
+    },
+    {
+      "path": "docs/data/atlas-research-leads-v2.json",
+      "sha256": "18e646ed0133e06b6be108d02e97ffcbe4db9ece121be5ab817240340bb6fef5"
+    },
+    {
+      "path": "docs/atlas-watch-passport-registration-100.json",
+      "sha256": "d8aaec7b8be02b1b43a5e0fa478b82135d9abd8df1a6e6f67cd1f049eb0c1b76"
+    },
+    {
+      "path": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f"
+    },
+    {
+      "path": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_EVENT_OBSERVATIONS.csv",
+      "sha256": "561a3dc4d0b214d90e51e54914938494442b0b639585b0f4d2d8b9571ef54464"
+    },
+    {
+      "path": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_EVENT_OBSERVATIONS.csv",
+      "sha256": "22c0000e1753fe046bbcc173b276f01dca077d82d9826d7d095cc8a733c7252e"
+    }
+  ],
+  "sourceIndexPins": {
+    "path": "docs/data/atlas-research-source-index.json",
+    "schemaVersion": 1,
+    "sourceIndexSha256": "ef6340d5ce073c0144551c38eb51789b64bc0d4b10b0b62c59ec47be12465a9f",
+    "references": [
+      {
+        "sourceId": "atlas-url-4d352f5518e53a7ca90d",
+        "pointer": "/sources/385"
+      },
+      {
+        "sourceId": "atlas-url-ebe4f2d8962391f89dfc",
+        "pointer": "/sources/869"
+      }
+    ]
+  },
+  "preflight": {
+    "priorEventRef": "docs/atlas-event-research-02.json#/observations/5",
+    "priorValidationRef": "docs/atlas-event-validation-02.md",
+    "guideCheck": "docs/atlas-guide-research-02.json contains no orienteering capsule; no guide created",
+    "researchLeadsCheck": "No matching orienteering payload found in current observation collection; existing source-index identities and batch02 remain authoritative staging pointers.",
+    "archivedSchedulesCheck": "No orienteering match in inspected Phase2/Phase3 event CSVs; batch02 selected parent already exists and earns no novelty.",
+    "taxonomy": [
+      {
+        "candidateId": "SP-0326",
+        "label": "Orienteering foot"
+      },
+      {
+        "candidateId": "SP-0327",
+        "label": "Orienteering sprint"
+      },
+      {
+        "candidateId": "SP-0328",
+        "label": "Mountain bike orienteering"
+      },
+      {
+        "candidateId": "SP-0329",
+        "label": "Ski orienteering"
+      },
+      {
+        "candidateId": "SP-0330",
+        "label": "Trail orienteering"
+      }
+    ],
+    "scopeBoundary": "Foot/sprint, MTBO, SkiO and TrailO remain distinct; underwater orienteering SP-0383 excluded. No canonical mapping or cross-discipline watch inheritance."
+  },
+  "searches": [
+    {
+      "entry": 1,
+      "query": "site:orienteering.sport 2027 IOF TV World Ski Orienteering Championships live",
+      "role": "discovery_only; unrelated returned event details not promoted"
+    }
+  ],
+  "sourceAttempts": [
+    {
+      "attempt": 1,
+      "url": "https://orienteering.sport/live/",
+      "stableSourceId": "atlas-url-ebe4f2d8962391f89dfc",
+      "result": "readable_official_text",
+      "locator": "lines32–40 discipline filters;54–57 upcoming SkiO card",
+      "observation": "Four separate discipline filters exist; exact selected SkiO parent repeats the prior dated window.",
+      "sourcePublicationDate": null,
+      "attemptedAt": "2026-12-20T13:38:43.155Z",
+      "sourceBodyHash": null,
+      "sourceBodyHashReason": "Text viewer observation only; no source payload archived or synthetic body hash claimed."
+    },
+    {
+      "attempt": 2,
+      "url": "https://eventor.orienteering.sport/events",
+      "stableSourceId": "atlas-url-4d352f5518e53a7ca90d",
+      "result": "tool_retrieval_failed",
+      "locator": null,
+      "observation": "No successful fresh Eventor observation; search snippet is discovery only and does not refresh source success.",
+      "sourcePublicationDate": null,
+      "attemptedAt": "2026-12-20T13:38:43.155Z",
+      "sourceBodyHash": null,
+      "sourceBodyHashReason": "Text viewer observation only; no source payload archived or synthetic body hash claimed."
+    },
+    {
+      "attempt": 3,
+      "url": "https://orienteering.sport/event/world-ski-orienteering-championships-2027/welcome-2/",
+      "stableSourceId": null,
+      "result": "readable_official_text",
+      "locator": "lines17–24 parent header;40–61 programme;63–98 results section",
+      "observation": "Exact SkiO parent and dates match retained observation. Retrieved text supplies programme/results rather than an exact video offer. No watch absence or cancellation conclusion.",
+      "sourcePublicationDate": null,
+      "attemptedAt": "2026-12-20T13:38:43.155Z",
+      "sourceBodyHash": null,
+      "sourceBodyHashReason": "Text viewer observation only; no source payload archived or synthetic body hash claimed."
+    },
+    {
+      "attempt": 4,
+      "url": "https://orienteering.sport/live-orienteering-faq/",
+      "stableSourceId": null,
+      "result": "readable_official_text",
+      "locator": "lines123–126 general payment distinction;148–163 account purchase and concurrency",
+      "observation": "General high-quality streams use pay per view. Purchase attaches to login; account permits one simultaneous device. This policy does not establish a selected event offer or market entitlement.",
+      "sourcePublicationDate": null,
+      "attemptedAt": "2026-12-20T13:38:43.155Z",
+      "sourceBodyHash": null,
+      "sourceBodyHashReason": "Text viewer observation only; no source payload archived or synthetic body hash claimed."
+    },
+    {
+      "attempt": 5,
+      "url": "https://orienteering.sport/experience-the-best-of-international-orienteering-in-2027-with-the-iof-tv-vip-pass/",
+      "stableSourceId": null,
+      "result": "readable_official_text",
+      "locator": "lines122–146 package announcement;150 publication date",
+      "observation": "2027 VIP Pass advertised at EUR199 for IOF TV broadcasts in2027 including Finnish Relay League. Named examples concern foot events; the selected SkiO parent is not named. Omission does not prove exclusion. No territorially scoped offer or replay/highlights duration verified.",
+      "sourcePublicationDate": "2026-12-07",
+      "attemptedAt": "2026-12-20T13:38:43.155Z",
+      "sourceBodyHash": null,
+      "sourceBodyHashReason": "Text viewer observation only; no source payload archived or synthetic body hash claimed."
+    }
+  ],
+  "selectedParent": {
+    "existingObservationKey": "research02-iof-wskioc-2027",
+    "existingRef": "docs/atlas-event-research-02.json#/observations/5",
+    "sportCandidateId": "SP-0329",
+    "name": "World Ski Orienteering Championships 2027",
+    "startDate": "2027-02-09",
+    "endDate": "2027-02-14",
+    "endDateInclusive": true,
+    "datePrecision": "parent_window",
+    "city": "Lillehammer",
+    "country": "Norway",
+    "venue": null,
+    "timeZone": null,
+    "startsAtUtc": null,
+    "sourceEventUid": null,
+    "canonicalEventId": null,
+    "dateChange": false,
+    "newParent": false,
+    "programmeBoundary": "Individual race rows/clocks deliberately not extracted. City descriptive references do not establish a race venue. No coordinates/geocoding."
+  },
+  "watch": {
+    "targetSetRef": "docs/atlas-watch-passport-registration-100.json#/targetSets/0",
+    "targetSetId": "G20-SOVEREIGN-19",
+    "requiredContractRef": "docs/atlas-watch-passport-registration-100.json#/requiredContracts/0",
+    "methodologyRef": "docs/atlas-watch-rollout-methodology-167.json",
+    "countryCount": 19,
+    "countryDefaults": {
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "accountPackage": "unknown",
+      "territoryExceptions": "unknown",
+      "subnationalBlackouts": "unknown",
+      "legalRightsStart": null,
+      "legalRightsEnd": null,
+      "playbackWindow": null,
+      "exactEventInventory": "unknown",
+      "destinationUrl": null,
+      "playbackVerified": false,
+      "playbackVerifiedAt": null
+    },
+    "countryOverrides": [],
+    "policyLeads": [
+      {
+        "attemptRef": "/sourceAttempts/3",
+        "role": "general_account_payment_policy_only",
+        "selectedEventApplicability": "unproven"
+      },
+      {
+        "attemptRef": "/sourceAttempts/4",
+        "role": "2027_package_announcement_only",
+        "selectedEventApplicability": "unproven"
+      }
+    ],
+    "separateAcceptance": {
+      "source": "four readable official text observations; Eventor failed",
+      "rightsAccess": "no selected-event territory/service/package conclusion",
+      "playback": "not attempted; no player opened"
+    },
+    "completedCountryBaselines": 0,
+    "unknownIsUnavailable": false
+  },
+  "sourceExport": {
+    "classification": "narrow_original_public_metadata",
+    "publicGitEligible": true,
+    "productPublicationEligible": false,
+    "automationPermission": "unknown",
+    "sourceReusePermission": "unknown; no body/table/screenshot/media redistributed",
+    "restrictionObserved": false,
+    "privateRestrictedArchive": null,
+    "bodyPayloadsRetained": 0,
+    "imageReferences": [],
+    "imageLicense": "not evaluated; no image opened"
+  },
+  "nextMeaningfulTrigger": "New or revised exact2027 SkiO broadcast guide or IOF TV event inventory plus territory/service/package/window proof; Eventor retry only on a changed access/source trigger. Recheck legal expiry and fresh playback separately before any recommendation.",
+  "counts": {
+    "searchEntries": 1,
+    "searchLimit": 2,
+    "officialTextOpenAttempts": 5,
+    "officialTextOpenLimit": 5,
+    "successfulTextOpens": 4,
+    "failedTextOpens": 1,
+    "actualEventWindowsRetained": 1,
+    "newEvents": 0,
+    "newSourceIds": 0,
+    "newProviders": 0,
+    "newCanonicalMappings": 0,
+    "newCountryBaselines": 0,
+    "earnedPoints": 0,
+    "completedObjectives": 0,
+    "mediaFetches": 0,
+    "mapsCoursesGpxGpsTrackFetches": 0,
+    "spend": 0
+  },
+  "gates": {
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "promotionEligible": false,
+    "publicGitEligible": true
+  },
+  "validation": {
+    "local": "JSON parse and scope/count/pointer assertions; no code changed",
+    "independentQA": "pending",
+    "sourceBodyHashes": "unavailable; input SHA256 and exact viewer locators retained",
+    "allOtherBaselineChanges": 0
+  },
+  "prohibitedActionsPerformed": []
+}
