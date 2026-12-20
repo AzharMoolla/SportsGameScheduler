@@ -175,8 +175,44 @@ export function currentSnapshot(s) {
   }
 }
 
+const tasks = [
+  ['Define each sport and format','Keep leagues, disciplines and rule variants distinct.'],
+  ['Record the evidence','Track the source, edition, permissions and review date for each claim.'],
+  ['Choose comparable traits','Define how to compare play, scoring and pace using published rules.'],
+  ['Baseball and cricket','Compare batting, fielding and scoring across formats. Test each direction separately.'],
+  ['Rugby and American football','Compare rugby union and rugby league separately against a named American football ruleset.'],
+  ['Polo and water polo','Investigate team play and goals alongside differences in movement, equipment and playing conditions.'],
+  ['Include lesser-known sports','Apply the same evidence standard beyond the three pilots.'],
+  ['Explain each suggestion','Use only explicit follows or preferences. Show shared traits and meaningful differences.'],
+  ['Test discovery boundaries','Keep recommendations separate from random draws, event scheduling and viewing rights.'],
+  ['Evaluate offline','Measure which suggestions reviewers can justify and when evidence is insufficient.'],
+  ['Handle feedback','Plan how dismissals and corrections affect later suggestions. Never follow a sport automatically.'],
+  ['Review before release','Check sources, versions and permissions before any product integration.']
+]
+
+export function renderPlan(plan) {
+  const rows=plan.subbatches
+  if(rows.length!==tasks.length||rows.some((row,i)=>row.id!=='REC310-'+String(i+1).padStart(2,'0')||
+    row.status!=='planned_not_executed'||row.earnedPoints!==0||
+    row.dependencies.some(id=>!rows.slice(0,i).some(prev=>prev.id===id))))throw Error('Review changed sport discovery plan')
+  const blocks=['Research foundations','Three comparisons to test','Discovery design','Evaluation and review']
+  return `<details id="sportDiscovery"><summary>Planned research · sport recommendations · ${rows.length} tasks</summary>
+    <p>Could following one sport help someone discover another? All three pairings are open questions. No matches have been approved and this plan earns zero programme points.</p>
+    <p class="note">A shared name, popularity or geography alone cannot establish a match. Each direction needs its own evidence. A link between two sports does not extend automatically to a third.</p>
+    <div class="activityMap">${blocks.map((heading,i)=>`<article>
+      <strong>${heading}</strong>
+      ${rows.slice(i*3,i*3+3).map((r,j)=>{
+        const [title,description]=tasks[i*3+j]
+        return `<div class="planItem"><span class="note">${r.id}</span><br><strong>${title}</strong><p>${description}</p></div>`
+      }).join('')}</article>`).join('')}</div>
+  </details>`
+}
+
 function readCurrent(root, objectives) {
   const path=resolve(root,'docs/data/atlas-current-activity-summary-20261220.json')
   if(!existsSync(path))throw Error('Missing reviewed activity summary. Keep the existing dashboard until the summary is available.')
-  return renderCurrent(currentSnapshot(JSON.parse(readFileSync(path,'utf8'))),objectives)
+  const current=renderCurrent(currentSnapshot(JSON.parse(readFileSync(path,'utf8'))),objectives)
+  const plan=resolve(root,'docs/atlas-sport-affinity-plan-310.json')
+  if(existsSync(plan))current.body+=renderPlan(JSON.parse(readFileSync(plan,'utf8')))
+  return current
 }

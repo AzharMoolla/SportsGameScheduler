@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { existsSync, readFileSync } from 'node:fs'
-import { activitySnapshot, renderActivity, renderCurrent, currentSnapshot } from './dashboard-activity.mjs'
+import { activitySnapshot, renderActivity, renderCurrent, currentSnapshot, renderPlan } from './dashboard-activity.mjs'
 
 const path = new URL('../../docs/atlas-next-research-reconciliation-133.json',import.meta.url)
 test('unreviewed input cannot reach the dashboard',()=>{
@@ -56,4 +56,14 @@ test('current summary exposes only reviewed counts, mapped IDs and local copy',(
   assert.throws(()=>currentSnapshot({...fixture,reviewPending:[{id:206}]}),/duplicate/)
   assert.throws(()=>currentSnapshot({...fixture,groups:[]}),/incomplete/)
   assert.throws(()=>currentSnapshot({...fixture,groups:[{...fixture.groups[0],activityIds:[205,205]}]}),/duplicate/)
+})
+
+test('sport discovery planning stays separate from earned milestones',()=>{
+  const subbatches=Array.from({length:12},(_,i)=>({id:'REC310-'+String(i+1).padStart(2,'0'),
+    status:'planned_not_executed',earnedPoints:0,dependencies:[],title:'hidden-marker'}))
+  const html=renderPlan({subbatches})
+  assert.equal(html.match(/class="planItem"/g).length,12)
+  assert.doesNotMatch(html,/hidden-marker|data-milestone/)
+  subbatches[0].earnedPoints=1
+  assert.throws(()=>renderPlan({subbatches}),/Review changed/)
 })
