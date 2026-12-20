@@ -1,3 +1,4 @@
+import { useWatchTerritory } from '../lib/watchTerritory'
 import { ExternalLink } from 'lucide-react'
 import { useWatchOptions } from '../data/watchLinks'
 import { watchBrandStyle } from '../lib/watchBrand'
@@ -42,13 +43,13 @@ export function WatchOptionsPanel({
   compact = false,
   variant = 'default',
 }: WatchOptionsPanelProps) {
-  const region = (regionCode ?? 'US').toUpperCase()
-  const { links } = useWatchOptions({ eventId, leagueId, leagueName, sportKey, regionCode: region, limit })
+  const { territory: region } = useWatchTerritory(regionCode)
+  const { links, loading } = useWatchOptions({ eventId, leagueId, leagueName, sportKey, regionCode: region, limit })
   const styles = VARIANTS[variant]
 
   return (
     <div className={compact ? 'space-y-2' : 'space-y-2.5'}>
-      {!compact && (
+      {!compact && !links.some(link => link.scope === 'event') && (
         <p className={`text-sm ${variant === 'paper' ? 'text-paper-muted' : 'text-muted'}`}>
           {t('event.watchNoBroadcast', undefined, locale)}
         </p>
@@ -78,7 +79,9 @@ export function WatchOptionsPanel({
         ))}
       </div>
       <p className={`font-mono text-[10px] uppercase tracking-wide ${styles.note}`}>
-        {region} viewing options · check event coverage and local blackout restrictions
+        {region} · {loading ? 'Checking listings…' : links.some(link => link.scope === 'event')
+          ? 'Event listing · check subscription and local restrictions'
+          : links.length ? 'Provider directory · event coverage unconfirmed' : 'Coverage unknown for this area'}
       </p>
     </div>
   )

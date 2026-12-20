@@ -1,3 +1,4 @@
+import { coversViewer } from '../lib/watchTerritory'
 import { useEffect, useState } from 'react'
 import { WATCH_PROVIDERS, safeWatchUrl, watchLinkFor } from '../lib/watchProviders'
 import { getSupabaseClient } from '../lib/supabase'
@@ -28,6 +29,7 @@ type WatchLinkRow = {
   event_id: string | null
   league_id: string | null
   country_codes: string[]
+  excluded_country_codes?: string[]
   sport_keys: string[]
   link_kind: 'official' | 'affiliate' | 'sponsored' | 'free'
   url: string | null
@@ -300,7 +302,7 @@ function sportAliases(sportKey: string | null | undefined) {
 function includesOrGlobal(values: string[] | null | undefined, value: string | null | undefined) {
   if (!values?.length) return true
   if (!value) return false
-  return values.includes(value.toUpperCase()) || values.includes(value.toLowerCase())
+  return coversViewer(value.toUpperCase(), values.map(code => code.toUpperCase()))
 }
 
 function includesSportOrGlobal(values: string[] | null | undefined, sportKey: string | null | undefined) {
@@ -309,7 +311,7 @@ function includesSportOrGlobal(values: string[] | null | undefined, sportKey: st
 }
 
 function catalogWatchOptions(query: WatchQuery, limit: number): WatchOption[] {
-  const region = (query.regionCode ?? 'US').toUpperCase()
+  const region = (query.regionCode ?? '').toUpperCase()
   const leagueName = query.leagueName?.trim() ?? ''
   const seen = new Set<string>()
 
@@ -344,13 +346,14 @@ function catalogWatchOptions(query: WatchQuery, limit: number): WatchOption[] {
 }
 
 export function fallbackWatchOptions(regionCode?: string | null, sportKey?: string | null, limit = 5, leagueName?: string | null): WatchOption[] {
+  if (!regionCode?.trim()) return []
   const catalog = catalogWatchOptions({ regionCode, sportKey, leagueName }, limit)
   if (catalog.length) return catalog
 
-  const region = (regionCode ?? 'US').toUpperCase()
+  const region = (regionCode ?? '').toUpperCase()
   const exact = WATCH_PROVIDERS.filter(
     (p) =>
-      p.regions.includes(region) &&
+      coversViewer(region, p.regions) &&
       includesSportOrGlobal(p.sports, sportKey),
   )
   const global = WATCH_PROVIDERS.filter(p => !p.regions.length && includesSportOrGlobal(p.sports, sportKey))
@@ -373,7 +376,7 @@ export function fallbackWatchOptions(regionCode?: string | null, sportKey?: stri
 }
 
 export function mapWatchRows(rows: WatchLinkRow[], query: WatchQuery): WatchOption[] {
-  const region = (query.regionCode ?? 'US').toUpperCase()
+  const region = (query.regionCode ?? '').toUpperCase()
   const leagueName = query.leagueName?.trim() ?? ''
   const wantsWorldCup = WORLD_CUP_2026.test(leagueName)
   const seen = new Set<string>()
@@ -381,14 +384,17 @@ export function mapWatchRows(rows: WatchLinkRow[], query: WatchQuery): WatchOpti
   return rows
     .filter((row) => {
       if (!row.watch_providers || row.watch_providers.is_active === false) return false
-      if (row.starts_at && Date.parse(row.starts_at) > Date.now()) return false
-      if (row.ends_at && Date.parse(row.ends_at) <= Date.now()) return false
+      if (row.starts_at && !(Date.parse(row.starts_at) <= Date.now())) return false
+      if (row.ends_at && !(Date.parse(row.ends_at) > Date.now())) return false
       if (row.event_id && row.event_id !== query.eventId) return false
       if (row.league_id && row.league_id !== query.leagueId) {
         const isWorldCupLeague = wantsWorldCup && row.sport_keys.includes('world_cup')
         if (!isWorldCupLeague) return false
       }
-      if (!includesOrGlobal(row.country_codes, region)) return false
+      if (!region) return false
+      if (row.country_codes?.length) {
+        if (!coversViewer(region, row.country_codes.map(c => c.toUpperCase()), row.excluded_country_codes?.map(c => c.toUpperCase()))) return false
+      } else if (row.excluded_country_codes?.length) return false
       if (!includesSportOrGlobal(row.sport_keys, query.sportKey)) return false
       if (wantsWorldCup && !row.event_id && !row.sport_keys.includes('world_cup')) return false
       return true
@@ -410,7 +416,8 @@ export function mapWatchRows(rows: WatchLinkRow[], query: WatchQuery): WatchOpti
         network: undefined,
         source: 'db' as const,
         priority: row.priority + provider.priority + exactBoost,
-        scope: row.event_id ? 'event' as const : row.league_id ? 'league' as const : 'directory' as const,
+        scope: row.event_id && row.country_codes?.length && row.url && row.link_kind !== 'affiliate' && row.link_kind !== 'sponsored'
+          ? 'event' as const : row.league_id ? 'league' as const : 'directory' as const,
       }]
     })
     .sort((a, b) => a.priority - b.priority || a.name.localeCompare(b.name))

@@ -1,3 +1,4 @@
+import { useWatchTerritory } from '../lib/watchTerritory'
 import { ExternalLink } from 'lucide-react'
 import { useWatchOptions } from '../data/watchLinks'
 import { watchBrandStyle } from '../lib/watchBrand'
@@ -26,7 +27,7 @@ export function WatchProviderBadges({
   variant = 'paper',
   className = '',
 }: WatchProviderBadgesProps) {
-  const region = (regionCode ?? 'US').toUpperCase()
+  const { territory: region } = useWatchTerritory(regionCode)
   const { links } = useWatchOptions({ eventId, leagueId, leagueName, sportKey, regionCode: region, limit })
   const visible = links.slice(0, maxVisible)
   const hidden = links.slice(visible.length)

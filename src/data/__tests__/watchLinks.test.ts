@@ -1,3 +1,4 @@
+import { coversViewer, listingLabel } from '../../lib/watchTerritory'
 import { describe, expect, it } from 'vitest'
 import { fallbackWatchOptions, mapWatchRows } from '../watchLinks'
 
@@ -110,6 +111,11 @@ describe('fallbackWatchOptions league-specific rights', () => {
       watch_providers: { key: 'test', name: 'Test', network: '', direct_url: 'https://example.com', priority: 1, is_active: true } }
     const query = { eventId: 'event', regionCode: 'CA', sportKey: 'hockey' }
     expect(mapWatchRows([base], query)[0]?.scope).toBe('event')
+    expect(mapWatchRows([{ ...base, country_codes: [] }], query)[0]?.scope).toBe('directory')
+    expect(mapWatchRows([{ ...base, ends_at: 'invalid' }], query)).toEqual([])
+    expect(mapWatchRows([{ ...base, starts_at: 'invalid' }], query)).toEqual([])
+    expect(mapWatchRows([{ ...base, country_codes: ['CA', 'US'], excluded_country_codes: ['CA'] }], query)).toEqual([])
+    expect(mapWatchRows([{ ...base, country_codes: ['CA', 'US'], excluded_country_codes: ['CA'] }], { ...query, regionCode: 'US' })).toHaveLength(1)
     expect(mapWatchRows([{ ...base, ends_at: '2020-01-01' }], query)).toEqual([])
     expect(mapWatchRows([{ ...base, url: 'javascript:alert(1)' }], query)).toEqual([])
     expect(mapWatchRows([{ ...base, watch_providers: { ...base.watch_providers, is_active: false } }], query)).toEqual([])
@@ -131,5 +137,25 @@ describe('fallbackWatchOptions league-specific rights', () => {
   it('applies English Premier League routing to English, not Scottish, Premier League', () => {
     expect(sourceOf('US', 'soccer', 'English Premier League', 'NBC Sports')).toBe('catalog')
     expect(sourceOf('US', 'soccer', 'Scottish Premier League', 'NBC Sports')).not.toBe('catalog')
+  })
+})
+
+describe('viewer territory', () => {
+  it('respects country and subdivision scope and explicit exclusions', () => {
+    expect(coversViewer('GB-ENG', ['GB', 'IE'])).toBe(true)
+    expect(coversViewer('GB', ['GB-ENG'])).toBe(false)
+    expect(coversViewer('GB-ENG', ['GB'], ['GB-ENG'])).toBe(false)
+    expect(coversViewer('GB', ['GB'], ['GB-ENG'])).toBe(false)
+    expect(coversViewer('GB-ENG', ['GB-ENG'], ['GB'])).toBe(false)
+    expect(coversViewer('NG', ['AU'])).toBe(false)
+    expect(coversViewer('DE', ['EU'])).toBe(false)
+    expect(coversViewer('NG', [])).toBe(false)
+    expect(fallbackWatchOptions(null,'soccer')).toEqual([])
+  })
+  it('does not promote announcements or listings into verified playback', () => {
+    expect(listingLabel('announcement')).toContain('unconfirmed')
+    expect(listingLabel('live')).toBe('Live broadcast listed')
+    expect(listingLabel('replay')).toBe('Replay listed')
+    expect(listingLabel('unknown')).toBe('Channel listing')
   })
 })
