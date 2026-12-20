@@ -380,6 +380,17 @@ td:nth-child(7){max-width:185px}td button{height:36px}#empty{padding:16px}
 #surveys summary:hover{text-decoration:underline}
 @media(max-width:740px){.geoGrid{grid-template-columns:minmax(0,1fr)}#surveys label{grid-template-columns:1fr}#surveys .panel{padding:12px}}
 
+.activityBand{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--pine);color:var(--paper);border-radius:10px;overflow:hidden}
+.activityBand div{padding:16px 18px;border-top:5px solid var(--mint)}
+.activityBand div:nth-child(2){border-color:var(--gold)}.activityBand div:last-child{border-color:var(--coral)}
+.activityBand b{font:26px Display;margin-right:7px}.activityBand small{display:block;color:#d1ecdd;line-height:1.5;margin-top:5px}
+#research summary{padding:9px 0;line-height:1.45}#research summary span{font:12px Mono;margin-right:8px}
+.activityFilters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+.activityFilters :is(input,select){height:44px;padding:0 12px;max-width:100%;min-width:0;background:#fffdf6;border:1px solid #abc0b1;color:var(--ink);border-radius:10px}
+.activityFilters input{flex:1 1 280px}.activityList{max-height:420px;overflow:auto;overflow-wrap:anywhere}
+.activityList details{margin:0;padding:4px 10px;border-top:1px solid var(--rule)}.activityList details[open]{background:#edf6e9}
+.activityList p{line-height:1.5;margin:0 0 10px;max-width:85ch}
+@media(max-width:780px){.activityBand{grid-template-columns:1fr}.activityBand div{border-top:0;border-left:5px solid var(--mint);padding:10px 14px}.activityBand b{font-size:21px}}
 </style>
 </head>
 <body>
@@ -417,6 +428,152 @@ td:nth-child(7){max-width:185px}td button{height:36px}#empty{padding:16px}
 <div class="panel"><h3>Progress by workstream</h3><div class="groupgrid" id="groups"></div><div class="legend"><span>Verified</span><span>In progress</span><span>Blocked</span><span>Planned</span></div></div>
 <div class="panel"><h3>Priority allocation</h3><div id="priority"></div><div class="legend">Bar length shows the share of objectives. Points estimate effort.</div><h3 class="nexthead">Next up</h3><div id="next"></div><details><summary>Research benchmark</summary><div id="benchmark" class="emptybench">No verified active-hour benchmark yet. The ten-source trial measured elapsed time only. A rate requires verified points and recorded active hours.</div></details></div>
 </section>
+<section id="research" aria-labelledby="researchTitle">
+  <div class="sectionhead"><h2 id="researchTitle">Research activity</h2><span class="note">Research log · 2026-12-20 11:38 UTC</span></div>
+  <div class="panel">
+    <div class="activityBand">
+      <div><b>48</b> Batches logged<small>43 marked accepted · 3 under review</small></div>
+      <div><b>54</b> Records reviewed<small>27 research records · 27 independent reviews</small></div>
+      <div><b>1,913</b> Source URL groups<small>Tracks sources only. Multiple URLs can refer to one source.</small></div>
+    </div>
+    <p>All 28 follow-up objectives remain open. These records added <strong>0 milestones, 0 points and 0 country baselines</strong>.</p>
+    <details id="researchHolds"><summary>Open questions and reasons to revisit · 28</summary>
+      <p class="note">Review snapshot · 2026-12-20 11:37 UTC · 26 objectives with related records · 2 without</p>
+      <div class="activityFilters">
+        <input type="search" aria-label="Search research questions" placeholder="Search a sport, place or question">
+        <select aria-label="Related research records"><option value="">All open questions</option><option value="yes">With records</option><option value="no">Without records</option></select>
+        <span role="status">28 shown</span>
+      </div>
+      <div class="activityList"><details data-records="yes">
+        <summary><span>NEXT36-01</span> Abula current rules and category identity</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>Which named authority currently adopts which Abula edition, and how do its sanction/substitution and age/category clauses resolve the recorded conflicts?</p><p><strong>Revisit when</strong> · A federation adoption/effective-edition notice or substantive rules revision; quarterly manual review only if it can test this gap.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-02</span> Kunama Andada ruleset depth</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>Does authorized Pankhurst page170 or a culturally accountable Kunama publication resolve the terminal objective and opening, with translation/version provenance?</p><p><strong>Revisit when</strong> · New readable authorized historical passage or Kunama-language/community review availability.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-03</span> Djibouti named game disambiguation beyond Shax</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>What readable authorized local rules and Somali/Afar community evidence establish whether each named pair is alias, variant or unrelated label?</p><p><strong>Revisit when</strong> · Readable local manual/policy rule text plus qualified Somali/Afar review, rather than another report listing names.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-04</span> Cabo Verde Uril educational rules</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>Does an accessible ministry manual or authorized local rule text define an actual school ruleset, edition and regional context?</p><p><strong>Revisit when</strong> · Readable publisher-linked curriculum/local rules body or substantive curriculum edition change.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-05</span> Senegal wrestling event-market viewing evidence</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>Which exact event guide, covered-country set, consumer service/package and rights window support each retained wrestling parent?</p><p><strong>Revisit when</strong> · Primary event-day guide, enumerated territory/package notice, rights change or official date correction.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-06</span> Moringue practice versus competition guide</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>Can the CKMT body and named event adoption/effective notice establish the local practice/competition distinctions without combining academic42 and technical codes?</p><p><strong>Revisit when</strong> · Readable publisher booklet or revised adopted technical edition/event detail; avoid replaying a failed body without change.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-07</span> Thai Takraw League fixture and round identity</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>Which newly published2027 main-league rows identify actual pairs under a dated revision, and what delay amendment completes this edition's rule authority?</p><p><strong>Revisit when</strong> · Main-league named-pair fixture release, dated round/calendar revision or readable delay amendment.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-08</span> Khuru rulebook body and distance conflict</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>What publisher-provided rulebook body and effective/adoption notice determine the applicable distances, scoring and competition context?</p><p><strong>Revisit when</strong> · New publisher-provided body/link, official adoption notice or qualified Dzongkha/community review.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-09</span> Philippine Indigenous Games community-specific identity</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>Which applicable community/PSC rule edition and explicit mandate substantiate the named community/game context and its technical rules?</p><p><strong>Revisit when</strong> · Readable PSC/community technical publication and competent naming/cultural/language review.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-10</span> Bahrain heritage challenge season granularity</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>Which current desert edition, event location and classes have explicit organizer evidence, and what dates/categories apply to the maritime report?</p><p><strong>Revisit when</strong> · Dated heritage-season calendar or competition-specific rule/registration notice with explicit edition and location.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-11</span> Turkish wrestling finals post-event result reconciliation</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>After27December, do official exact-season results preserve the existing GR/WW session and weight relationships, or does an organizer revision change them?</p><p><strong>Revisit when</strong> · Official results after27December2026 or organizer schedule revision.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-12</span> Fiji completed traditional-games manual trace</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>Is there a publisher-linked completed games manual/catalog record for the2020 project, and what authorized page-level games/rules does it contain?</p><p><strong>Revisit when</strong> · New publisher catalog/manual link, accessible education/iTaukei endpoint or curriculum publication.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-13</span> Fiji Va'a/Bilibili tentative edition and viewing claims</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>Has the organizer corrected the tentative2027 Va'a race/eligibility/deadline claims, and is there an exact platform with enumerated territories? Bilibili still needs its own evidence.</p><p><strong>Revisit when</strong> · Organizer correction, Notice of Race or platform announcement.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-14</span> Kaupapa Māori sport authority and rules pathway</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>What named community mandate, adopted edition and qualified language/cultural review support the retained Ki-o-rahi context?</p><p><strong>Revisit when</strong> · Named community edition/adoption notice or competent community/language review.</p>
+      </details><details data-records="no">
+        <summary><span>NEXT36-15</span> Christmas Island marathon announced-date refresh</summary>
+        <p class="note">No later record in this snapshot</p>
+        <p>Have the explicitly pending2027 dates and public start venue been published for the existing marathon/component context?</p><p><strong>Revisit when</strong> · Date-announcement change or quarterly review.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-16</span> Cook Islands bowls organizer and island coverage</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>Can an accessible organizer/host source substantiate a current island-specific competition calendar, applicable programme/rules and independent host/national relationship?</p><p><strong>Revisit when</strong> · New current calendar/programme publication or meaningful source-access change; qualified island-specific organizer evidence.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-17</span> Guatemala agenda iCal semantics and permitted use</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>Is applicable written commercial-use permission or a material policy change available before metadata-first resolution and any justified native calendar inspection?</p><p><strong>Revisit when</strong> · Applicable written permission or material permission-statement change.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-18</span> Martinique Grandes/Bébé Yoles rules and calendar editions</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>What explicit current-season adoption, class-specific Grandes/Bebe technical rules and current calendar revision can be read?</p><p><strong>Revisit when</strong> · New season calendar, adopted class-rule revision or changed primary access.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-19</span> STIR2027 wing-foiling class Notice of Race</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>Which current2027 class NOR/amendment supplies wingfoil eligibility, equipment, authority and exact race identity/window?</p><p><strong>Revisit when</strong> · Official2027 class NOR/amendment or corrected schedule; manual pre-recommendation/within14days race review retained.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-20</span> El Salvador Lima Lama ruleset and adapted-sport separation</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>Which Salvadoran technical rule edition/adoption defines local formats, scoring and eligibility, with cultural/language review?</p><p><strong>Revisit when</strong> · Published local technical rules/adoption or a new local edition with exact organizer evidence.</p>
+      </details><details data-records="no">
+        <summary><span>NEXT36-21</span> Native calendar PDF source eligibility after access change</summary>
+        <p class="note">No later record in this snapshot</p>
+        <p>Can a readable publisher-linked native calendar and document-specific applicable reuse statement both be inspected under the original32/root review gate?</p><p><strong>Revisit when</strong> · Readable publisher calendar plus applicable permission candidate.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-22</span> Shinty public season-list revision authority</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>Which current public full-season list and amendment identifier has precedence over lagging match-hub entries?</p><p><strong>Revisit when</strong> · Public authoritative season-list publication or dated weekly public amendment.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-23</span> Hornussen header-aware youth/women/veteran schedule mapping</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>What current planner revision and organizer authority resolve the veteran clock discrepancy and establish each edition/category mapping without a full-season claim?</p><p><strong>Revisit when</strong> · Dated schedule revision, primary organizer clarification or exact indoor replacement announcement.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-24</span> Sark Triathlon public course and schedule precision</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>Does a new organizer2027 course/registration notice give precise venue, course, classes and whether10:00-14:00 is only an event window?</p><p><strong>Revisit when</strong> · Course or registration publication.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-25</span> Novuss Latvian summary language review</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>Does competent Latvian review confirm working glosses, normal-win summary and exceptions against the applicable current rulebook/amendment?</p><p><strong>Revisit when</strong> · Qualified reviewer available or rulebook amendment.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-26</span> Existing five media references Design visual acceptance</summary>
+        <p class="note">2 research · 2 independent review</p>
+        <p>When Design takes the original five references and related metadata, which exact intended-sport scene is visually suitable and independently cleared for intended use?</p><p><strong>Revisit when</strong> · Design takes visual review with rights context; any new asset-specific permission or exact-form evidence.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-27</span> 2026 IBM following-table and method comparison</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>Can a readable primary2026 report lawfully expose exact same-question market rows and denominator/method needed for comparison with historical2025 rows?</p><p><strong>Revisit when</strong> · Readable2026 primary report or applicable permission clarification.</p>
+      </details><details data-records="yes">
+        <summary><span>NEXT36-28</span> FIM X-Trial2027 public event-market availability evidence</summary>
+        <p class="note">1 research · 1 independent review</p>
+        <p>What exact event-country entitlement, service availability, package, blackout and live/replay/highlights validity evidence applies to each retained round?</p><p><strong>Revisit when</strong> · Official event-territory/blackout notice, platform/terms change; retained manual dates25December2026 and21January2027.</p>
+      </details></div>
+    </details>
+  </div>
+  </section>
+  <script>(function filterQuestions() {
+  const panel=document.getElementById('researchHolds')
+  const key=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
+  const input=panel.querySelector('input'), select=panel.querySelector('select')
+  function filter(){
+    let count=0
+    for(const row of panel.querySelectorAll('[data-records]')){
+      row.hidden=Boolean(select.value && row.dataset.records!==select.value) || !key(row.textContent).includes(key(input.value.trim()))
+      if(!row.hidden)count++
+    }
+    panel.querySelector('[role=status]').textContent=count ? count+' shown' : 'No matches'
+  }
+  input.oninput=select.onchange=filter
+})()</script>
 
 <section id="surveys" aria-labelledby="survey-title">
 <div class="sectionhead"><h2 id="survey-title">Geographic research</h2><span class="note">Country and area surveys are separate from programme points.</span></div>

@@ -79,6 +79,17 @@ td:nth-child(7){max-width:185px}td button{height:36px}#empty{padding:16px}
 @media(max-height:580px){.controls{position:static}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;transform:none!important}}
 /*__SURVEY_STYLES__*/
+.activityBand{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--pine);color:var(--paper);border-radius:10px;overflow:hidden}
+.activityBand div{padding:16px 18px;border-top:5px solid var(--mint)}
+.activityBand div:nth-child(2){border-color:var(--gold)}.activityBand div:last-child{border-color:var(--coral)}
+.activityBand b{font:26px Display;margin-right:7px}.activityBand small{display:block;color:#d1ecdd;line-height:1.5;margin-top:5px}
+#research summary{padding:9px 0;line-height:1.45}#research summary span{font:12px Mono;margin-right:8px}
+.activityFilters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+.activityFilters :is(input,select){height:44px;padding:0 12px;max-width:100%;min-width:0;background:#fffdf6;border:1px solid #abc0b1;color:var(--ink);border-radius:10px}
+.activityFilters input{flex:1 1 280px}.activityList{max-height:420px;overflow:auto;overflow-wrap:anywhere}
+.activityList details{margin:0;padding:4px 10px;border-top:1px solid var(--rule)}.activityList details[open]{background:#edf6e9}
+.activityList p{line-height:1.5;margin:0 0 10px;max-width:85ch}
+@media(max-width:780px){.activityBand{grid-template-columns:1fr}.activityBand div{border-top:0;border-left:5px solid var(--mint);padding:10px 14px}.activityBand b{font-size:21px}}
 </style>
 </head>
 <body>
@@ -114,6 +125,7 @@ td:nth-child(7){max-width:185px}td button{height:36px}#empty{padding:16px}
 <div class="panel"><h3>Progress by workstream</h3><div class="groupgrid" id="groups"></div><div class="legend"><span>Verified</span><span>In progress</span><span>Blocked</span><span>Planned</span></div></div>
 <div class="panel"><h3>Priority allocation</h3><div id="priority"></div><div class="legend">Bar length shows the share of objectives. Points estimate effort.</div><h3 class="nexthead">Next up</h3><div id="next"></div><details><summary>Research benchmark</summary><div id="benchmark" class="emptybench">No verified active-hour benchmark yet. The ten-source trial measured elapsed time only. A rate requires verified points and recorded active hours.</div></details></div>
 </section>
+<!--RESEARCH-->
 <!--SURVEYS-->
 <div class="sectionhead" id="register" tabindex="-1"><h2>Objective register</h2><span class="note" id="result-count" aria-live="polite">__COUNT__ shown</span></div>
 <div class="controls">
