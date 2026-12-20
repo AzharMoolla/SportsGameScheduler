@@ -83,7 +83,15 @@ td:nth-child(7){max-width:185px}td button{height:36px}#empty{padding:16px}
 .activityBand div{padding:16px 18px;border-top:5px solid var(--mint)}
 .activityBand div:nth-child(2){border-color:var(--gold)}.activityBand div:last-child{border-color:var(--coral)}
 .activityBand b{font:26px Display;margin-right:7px}.activityBand small{display:block;color:#d1ecdd;line-height:1.5;margin-top:5px}
-#research summary{padding:9px 0;line-height:1.45}#research summary span{font:12px Mono;margin-right:8px}
+#research .activityFacts{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:14px;line-height:1.5;padding:14px 0;border-bottom:1px solid var(--rule)}
+#research .activityFacts b{font:15px Mono}
+#research .activityMap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:10px;margin:10px 0}
+#research .activityMap article{border:1px solid var(--rule);border-radius:10px;padding:14px;line-height:1.4}
+.activityNumber{display:inline-block;font:15px Mono;padding:3px 8px;margin-right:7px;background:var(--pine);color:var(--paper);border-radius:6px}
+#research .activityMap article p{margin:6px 0;font-size:14px}
+#research .activityMap button{font:13px Mono;background:#edf6e9;color:var(--pine);border:1px solid #a9c3ae;border-radius:7px;min-height:38px;margin:4px 4px 0 0;padding:0 9px}
+#research .activityMap button:hover{background:#b5eac8}
+#research details{margin-top:4px}#research summary{padding:9px 0;line-height:1.45}#research summary span{font:12px Mono;margin-right:8px}
 .activityFilters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
 .activityFilters :is(input,select){height:44px;padding:0 12px;max-width:100%;min-width:0;background:#fffdf6;border:1px solid #abc0b1;color:var(--ink);border-radius:10px}
 .activityFilters input{flex:1 1 280px}.activityList{max-height:420px;overflow:auto;overflow-wrap:anywhere}
@@ -120,12 +128,12 @@ td:nth-child(7){max-width:185px}td button{height:36px}#empty{padding:16px}
 <div class="card"><div class="label">Blocked</div><div class="value" id="k-blocked">0</div><div class="detail">awaiting resolution</div></div>
 <div class="card"><div class="label">Research benchmark</div><div class="value" id="k-rate">—</div><div class="detail">verified points per active hour</div></div>
 </section>
+<!--RESEARCH-->
 <div class="sectionhead"><h2>Workstreams</h2><span class="note">Select a workstream to filter the register.</span></div>
 <section class="grid">
 <div class="panel"><h3>Progress by workstream</h3><div class="groupgrid" id="groups"></div><div class="legend"><span>Verified</span><span>In progress</span><span>Blocked</span><span>Planned</span></div></div>
 <div class="panel"><h3>Priority allocation</h3><div id="priority"></div><div class="legend">Bar length shows the share of objectives. Points estimate effort.</div><h3 class="nexthead">Next up</h3><div id="next"></div><details><summary>Research benchmark</summary><div id="benchmark" class="emptybench">No verified active-hour benchmark yet. The ten-source trial measured elapsed time only. A rate requires verified points and recorded active hours.</div></details></div>
 </section>
-<!--RESEARCH-->
 <!--SURVEYS-->
 <div class="sectionhead" id="register" tabindex="-1"><h2>Objective register</h2><span class="note" id="result-count" aria-live="polite">__COUNT__ shown</span></div>
 <div class="controls">

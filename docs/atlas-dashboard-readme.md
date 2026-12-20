@@ -9,3 +9,11 @@ In the dashboard, filter or search, choose **Update**, and set `planned`, `in_pr
 Benchmark entries in the JSON ledger use `{ "batchId": "Q04", "activeHours": 1.5, "verifiedPoints": 2, "acceptedRecords": 8, "reviewCorrections": 1, "evidence": "docs/..." }`. Enter measured values only. The dashboard shows points per active hour when at least one real timed batch exists. The first research comparison is defined in Q04–Q07 of the roadmap.
 
 The visual structure follows [Microsoft's Power BI dashboard guidance](https://learn.microsoft.com/en-gb/power-BI/create-reports/service-dashboards-design-tips): monitoring KPIs first, detail in a drill-down register. [Awesome Dataviz](https://awesomedataviz.com/) was used as a tool and chart-pattern reference, not installed as an app dependency. The dashboard uses the existing Silbo cream, pine and sunset stripes. Next up lists blocked work first, then active work, then planned objectives in priority order. Select a suggestion to review or update it. The generator validates 133 objectives and 350 estimated points.
+
+## Current activity
+
+[Research activity](atlas-dashboard.html#research) sits below the programme overview. Each closed activity has one primary group. Open **Where the work goes** and choose an objective ID to filter the register. Multiple groups can support one objective. Only the programme ledger awards points.
+
+Refresh the reviewed public summary in `docs/data/atlas-current-activity-summary-20261220.json` after each accepted checkpoint, then run `node scripts/atlas/build-dashboard.mjs`. The dashboard is a generated file. Its update time comes from that summary. Activity IDs must cover the current closed range exactly once. Pending and in-progress work must be separate. Review any new group keys and write display copy in the adapter. The dashboard does not render arbitrary labels, private source bodies or storage records.
+
+The dated 28-question review remains a separate historical snapshot. A source URL group may include policies, failed requests or licences. Document counts measure archived versions. Neither is an event or rights count.

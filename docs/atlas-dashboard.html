@@ -384,7 +384,15 @@ td:nth-child(7){max-width:185px}td button{height:36px}#empty{padding:16px}
 .activityBand div{padding:16px 18px;border-top:5px solid var(--mint)}
 .activityBand div:nth-child(2){border-color:var(--gold)}.activityBand div:last-child{border-color:var(--coral)}
 .activityBand b{font:26px Display;margin-right:7px}.activityBand small{display:block;color:#d1ecdd;line-height:1.5;margin-top:5px}
-#research summary{padding:9px 0;line-height:1.45}#research summary span{font:12px Mono;margin-right:8px}
+#research .activityFacts{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:14px;line-height:1.5;padding:14px 0;border-bottom:1px solid var(--rule)}
+#research .activityFacts b{font:15px Mono}
+#research .activityMap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:10px;margin:10px 0}
+#research .activityMap article{border:1px solid var(--rule);border-radius:10px;padding:14px;line-height:1.4}
+.activityNumber{display:inline-block;font:15px Mono;padding:3px 8px;margin-right:7px;background:var(--pine);color:var(--paper);border-radius:6px}
+#research .activityMap article p{margin:6px 0;font-size:14px}
+#research .activityMap button{font:13px Mono;background:#edf6e9;color:var(--pine);border:1px solid #a9c3ae;border-radius:7px;min-height:38px;margin:4px 4px 0 0;padding:0 9px}
+#research .activityMap button:hover{background:#b5eac8}
+#research details{margin-top:4px}#research summary{padding:9px 0;line-height:1.45}#research summary span{font:12px Mono;margin-right:8px}
 .activityFilters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
 .activityFilters :is(input,select){height:44px;padding:0 12px;max-width:100%;min-width:0;background:#fffdf6;border:1px solid #abc0b1;color:var(--ink);border-radius:10px}
 .activityFilters input{flex:1 1 280px}.activityList{max-height:420px;overflow:auto;overflow-wrap:anywhere}
@@ -423,21 +431,33 @@ td:nth-child(7){max-width:185px}td button{height:36px}#empty{padding:16px}
 <div class="card"><div class="label">Blocked</div><div class="value" id="k-blocked">0</div><div class="detail">awaiting resolution</div></div>
 <div class="card"><div class="label">Research benchmark</div><div class="value" id="k-rate">—</div><div class="detail">verified points per active hour</div></div>
 </section>
-<div class="sectionhead"><h2>Workstreams</h2><span class="note">Select a workstream to filter the register.</span></div>
-<section class="grid">
-<div class="panel"><h3>Progress by workstream</h3><div class="groupgrid" id="groups"></div><div class="legend"><span>Verified</span><span>In progress</span><span>Blocked</span><span>Planned</span></div></div>
-<div class="panel"><h3>Priority allocation</h3><div id="priority"></div><div class="legend">Bar length shows the share of objectives. Points estimate effort.</div><h3 class="nexthead">Next up</h3><div id="next"></div><details><summary>Research benchmark</summary><div id="benchmark" class="emptybench">No verified active-hour benchmark yet. The ten-source trial measured elapsed time only. A rate requires verified points and recorded active hours.</div></details></div>
-</section>
 <section id="research" aria-labelledby="researchTitle">
-  <div class="sectionhead"><h2 id="researchTitle">Research activity</h2><span class="note">Research log · 2026-12-20 14:44 UTC</span></div>
+  <div class="sectionhead"><h2 id="researchTitle">Research activity</h2><span class="note">Updated 2026-12-20 22:48 UTC</span></div>
   <div class="panel">
     <div class="activityBand">
-      <div><b>114</b> Batches logged<small>112 marked accepted · 0 in progress</small></div>
-      <div><b>54</b> Records reviewed<small>27 research records · 27 independent reviews</small></div>
-      <div><b>2,126</b> Source URL groups<small>Tracks sources only. Multiple URLs can refer to one source.</small></div>
-    </div>
-    <p>All 28 follow-up objectives remain open. These records added <strong>0 milestones, 0 points and 0 country baselines</strong>.</p>
-    <details id="researchHolds"><summary>Open questions and reasons to revisit · 28</summary>
+    <div><b>215</b> Closed activities<small>114 earlier + 101 this run · research, review, storage and engineering</small></div>
+    <div><b>2,266</b> Source URL groups<small>511 selected inputs · 140 groups added this run</small></div>
+    <div><b>32</b> Archived documents<small>199,599 bytes · 0 duplicates added on replay</small></div>
+  </div>
+  <div class="activityFacts">
+    <span><b>0</b> imports into the event catalogue</span><span><b>0</b> approved viewing links</span><span><b>0</b> country baselines complete</span>
+  </div>
+  <p>These activities support the programme. Only verified objectives earn points. URL groups include research leads and policy pages.</p>
+  <p class="note">Awaiting acceptance · 306 Trugo fixtures, 307 Trugo guide, 308 Trugo review, 309 Trugo photo metadata</p><p class="note">In progress · 310 Sport affinity planning</p>
+  <details id="researchCurrent"><summary>Where the work goes · 101 activities across 8 groups</summary>
+    <p class="note">Select an objective number to see its status and evidence in the register.</p>
+    <div class="activityMap"><article><b class="activityNumber">27</b><strong>Calendars and dates</strong>
+      <p>Goalball, dragon boat and shogi. Tournament dates can still lack individual fixture times.</p><p class="note">Activities · 206, 210, 215, 216, 217, 218, 235, 236, 238, 239, 243, 247, 250, 255, 257, 258, 259, 262, 266, 269, 275, 282, 286, 289, 291, 296, 298</p><button type="button" data-milestone="E02" title="Define staged event with source ID, edition, original local value, precision and timezone confidence.">E02</button><button type="button" data-milestone="E04" title="Reject inferred kickoffs, invented participants, bracket guesses and meeting-to-heat expansion.">E04</button><button type="button" data-milestone="E06" title="Separate observed-at, published-at, imported-at and event start to avoid fake freshness.">E06</button><button type="button" data-milestone="E07" title="Stage parent event and match/bout/session containment without copied start times.">E07</button><button type="button" data-milestone="S04" title="Find federation or organizer directories with many verified competition links; measure actual yield.">S04</button><button type="button" data-milestone="S05" title="Build a per-source redirect/canonical and edition identity ledger.">S05</button></article><article><b class="activityNumber">11</b><strong>Where to watch</strong>
+      <p>F1, indoor bowls and French table tennis. A broadcast announcement alone cannot confirm playback.</p><p class="note">Activities · 205, 209, 212, 214, 219, 221, 234, 265, 270, 273, 281</p><button type="button" data-milestone="V02" title="Separate rights holder, broadcaster, platform, free official stream and replay.">V02</button><button type="button" data-milestone="V03" title="Capture event/season scope, territory, start/end validity, package caveats and source URL.">V03</button><button type="button" data-milestone="V04" title="Use “availability unknown” whenever an official guide is absent or expired.">V04</button><button type="button" data-milestone="V05" title="Review official watch pages for first connector sports in each supported market.">V05</button><button type="button" data-milestone="V06" title="Verify destination reachability and redirect/geo messaging without bypassing access controls.">V06</button></article><article><b class="activityNumber">9</b><strong>Guides and rules</strong>
+      <p>Goalball, tchoukball and naginata. Check which rules apply to each edition.</p><p class="note">Activities · 240, 244, 267, 268, 276, 283, 294, 295, 299</p><button type="button" data-milestone="H02" title="Research objective, scoring, format and typical duration for first approved sport.">H02</button><button type="button" data-milestone="H03" title="Research roles/positions, phases, common tactics and terms fans will hear.">H03</button><button type="button" data-milestone="H04" title="Research origin and development with dated primary or credible secondary sources.">H04</button><button type="button" data-milestone="H05" title="Document regional rulesets and competition formats without stereotypes.">H05</button><button type="button" data-milestone="H06" title="Link one real future event, or explicitly say no confirmed upcoming event.">H06</button><button type="button" data-milestone="H08" title="Version guides by ruleset and effective date; queue corrections and retired facts.">H08</button></article><article><b class="activityNumber">7</b><strong>Photo references</strong>
+      <p>Creator and licence research only. Images still need visual and rights review.</p><p class="note">Activities · 249, 252, 261, 263, 277, 292, 300</p><button type="button" data-milestone="M01" title="For each candidate sport, seek one real action photo with photographer, original page, license and context.">M01</button><button type="button" data-milestone="M03" title="Record separate rights for site crop, social graphic, derivative treatment, duration and attribution.">M03</button><button type="button" data-milestone="M04" title="Flag NC/ND, uncertain uploader ownership, trademarks and identifiable-person endorsement concerns.">M04</button><button type="button" data-milestone="M05" title="Find image sets or Commons categories with proven per-file licenses; never infer rights from collection membership.">M05</button></article><article><b class="activityNumber">11</b><strong>Audience and participation</strong>
+      <p>Participation surveys and page views measure different things. Audience size can remain unknown.</p><p class="note">Activities · 213, 220, 222, 223, 233, 237, 242, 246, 253, 254, 256</p><button type="button" data-milestone="P10" title="Maintain sourced sport-interest baselines by study and market, with approximate/unknown values and review dates; see atlas-popularity.md.">P10</button><button type="button" data-milestone="P11" title="Maintain competition audience cohorts within sports, with separate league/tournament/series identities and metric, territory and period definitions.">P11</button><button type="button" data-milestone="Q03" title="Require one reproducible original source pointer per claimed fact; keep uncertainty notes.">Q03</button></article><article><b class="activityNumber">12</b><strong>Source permissions</strong>
+      <p>Source terms, access restrictions and questions about reuse.</p><p class="note">Activities · 224, 225, 231, 241, 245, 251, 278, 279, 280, 284, 293, 301</p><button type="button" data-milestone="S03" title="Review the first ten candidate source terms, robots and redistribution/caching limits; record evidence.">S03</button><button type="button" data-milestone="S06" title="Seek written reuse clarification when terms are unclear; record response and allowed fields.">S06</button><button type="button" data-milestone="S07" title="Record official corrections/contact paths without adding private contacts to public content.">S07</button><button type="button" data-milestone="Q03" title="Require one reproducible original source pointer per claimed fact; keep uncertainty notes.">Q03</button></article><article><b class="activityNumber">22</b><strong>Storage and engineering</strong>
+      <p>Document versions, duplicate checks, backups and interface testing.</p><p class="note">Activities · 207, 208, 211, 226, 227, 228, 229, 230, 232, 248, 260, 264, 271, 272, 274, 285, 287, 288, 290, 297, 304, 305</p><button type="button" data-milestone="E01" title="Define source record with URL, organizer, terms, parser, cadence, last observation and rights status.">E01</button><button type="button" data-milestone="E03" title="Preserve canonical IDs and old URLs when aliases or duplicate providers are reconciled.">E03</button><button type="button" data-milestone="O04" title="Use deterministic diff and hashes; no model call for every daily refresh.">O04</button><button type="button" data-milestone="Q02" title="Require URL, access date, source type, jurisdiction, sport ID, event evidence and permission evidence.">Q02</button><button type="button" data-milestone="Q08" title="Cap concurrent fetches, model calls and output size; never delegate production activation.">Q08</button></article><article><b class="activityNumber">2</b><strong>Globe locations</strong>
+      <p>Municipality research for Morbegno and Caorle. A town centre cannot locate an event.</p><p class="note">Activities · 302, 303</p><button type="button" data-milestone="G01" title="Define a public map-event payload: canonical ID, status, start precision, place precision, coordinates, source age and link.">G01</button><button type="button" data-milestone="G02" title="Exclude private leagues, unconfirmed places, stale events and sensitive/private venues.">G02</button><button type="button" data-milestone="G03" title="Build deterministic zoom aggregation from country to region/city/venue; return counts and IDs.">G03</button></article></div>
+  </details>
+    <details id="researchHolds"><summary>Earlier review · 2026-12-20 11:37 UTC · 54 records · 28 questions</summary>
+      <p>All 28 follow-up objectives were open at review. These records added <strong>0 milestones, 0 points and 0 country baselines</strong>.</p>
       <p class="note">Review snapshot · 2026-12-20 11:37 UTC · 26 objectives with related records · 2 without</p>
       <div class="activityFilters">
         <input type="search" aria-label="Search research questions" placeholder="Search a sport, place or question">
@@ -561,6 +581,16 @@ td:nth-child(7){max-width:185px}td button{height:36px}#empty{padding:16px}
   </div>
   </section>
   <script>(function filterQuestions() {
+  for(const button of document.querySelectorAll('#research [data-milestone]')){
+    button.onclick=()=>{
+      document.getElementById('reset').click()
+      const field=document.getElementById('search')
+      field.value=button.dataset.milestone
+      field.dispatchEvent(new Event('input'))
+      document.getElementById('register').scrollIntoView()
+      field.focus({preventScroll:true})
+    }
+  }
   const panel=document.getElementById('researchHolds')
   const key=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
   const input=panel.querySelector('input'), select=panel.querySelector('select')
@@ -574,6 +604,11 @@ td:nth-child(7){max-width:185px}td button{height:36px}#empty{padding:16px}
   }
   input.oninput=select.onchange=filter
 })()</script>
+<div class="sectionhead"><h2>Workstreams</h2><span class="note">Select a workstream to filter the register.</span></div>
+<section class="grid">
+<div class="panel"><h3>Progress by workstream</h3><div class="groupgrid" id="groups"></div><div class="legend"><span>Verified</span><span>In progress</span><span>Blocked</span><span>Planned</span></div></div>
+<div class="panel"><h3>Priority allocation</h3><div id="priority"></div><div class="legend">Bar length shows the share of objectives. Points estimate effort.</div><h3 class="nexthead">Next up</h3><div id="next"></div><details><summary>Research benchmark</summary><div id="benchmark" class="emptybench">No verified active-hour benchmark yet. The ten-source trial measured elapsed time only. A rate requires verified points and recorded active hours.</div></details></div>
+</section>
 
 <section id="surveys" aria-labelledby="survey-title">
 <div class="sectionhead"><h2 id="survey-title">Geographic research</h2><span class="note">Country and area surveys are separate from programme points.</span></div>

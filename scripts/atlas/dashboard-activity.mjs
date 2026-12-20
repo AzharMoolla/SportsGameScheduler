@@ -29,19 +29,55 @@ export function activitySnapshot(raw, run) {
   }
 }
 
-export function renderActivity(data) {
+const count = value => {
+  if(value == null) return 'Unknown'
+  if(!Number.isSafeInteger(value) || value < 0) throw Error('Invalid research total')
+  return value.toLocaleString('en-US')
+}
+
+export function renderCurrent(data, objectives) {
+  const {time, prior, closed, total, sources, inputs, delta, documents, bytes, duplicates,
+    imports, links, countries, groups, pending} = data
+  if(![prior,closed,total].every(n=>Number.isSafeInteger(n)&&n>=0)||total !== prior + closed) throw Error('Research activity total does not reconcile')
+  const map = groups.map(group=>{
+    const controls = group.ids.map(id=>{
+      if(typeof id!=='string'||!/^[A-Z]\d\d$/.test(id))throw Error('Invalid milestone')
+      const row = objectives.find(r=>r.id===id)
+      if(!row)throw Error('Unknown milestone')
+      return `<button type="button" data-milestone="${id}" title="${escape(row.title).replaceAll('"','&quot;')}">${id}</button>`
+    }).join('')
+    return `<article><b class="activityNumber">${count(group.activities?.length)}</b><strong>${escape(group.name)}</strong>
+      <p>${escape(group.note)}</p><p class="note">Activities · ${group.activities?.join(", ")}</p>${controls}</article>`
+  }).join('')
+  return {time:stamp(time),body:`<div class="activityBand">
+    <div><b>${count(total)}</b> Closed activities<small>${count(prior)} earlier + ${count(closed)} this run · research, review, storage and engineering</small></div>
+    <div><b>${count(sources)}</b> Source URL groups<small>${count(inputs)} selected inputs · ${count(delta)} groups added this run</small></div>
+    <div><b>${count(documents)}</b> Archived documents<small>${count(bytes)} bytes · ${count(duplicates)} duplicates added on replay</small></div>
+  </div>
+  <div class="activityFacts">
+    <span><b>${count(imports)}</b> imports into the event catalogue</span><span><b>${count(links)}</b> approved viewing links</span><span><b>${count(countries)}</b> country baselines complete</span>
+  </div>
+  <p>These activities support the programme. Only verified objectives earn points. URL groups include research leads and policy pages.</p>
+  ${(pending??[]).map(line=>'<p class="note">'+escape(line)+'</p>').join('')}
+  <details id="researchCurrent"><summary>Where the work goes · ${closed} activities across ${groups.length} groups</summary>
+    <p class="note">Select an objective number to see its status and evidence in the register.</p>
+    <div class="activityMap">${map}</div>
+  </details>`}
+}
+
+export function renderActivity(data, current) {
   const {rows, research, reviews, urls, batches, accepted, reviewing, asOf, runAsOf} = data
   const without = rows.filter(r=>!r.research&&!r.reviews).length
   return `<section id="research" aria-labelledby="researchTitle">
-  <div class="sectionhead"><h2 id="researchTitle">Research activity</h2><span class="note">Research log · ${runAsOf}</span></div>
+  <div class="sectionhead"><h2 id="researchTitle">Research activity</h2><span class="note">${current ? 'Updated ' + current.time : 'Earlier run · ' + runAsOf}</span></div>
   <div class="panel">
-    <div class="activityBand">
+    ${current ? current.body : `<div class="activityBand">
       <div><b>${batches}</b> Batches logged<small>${accepted} marked accepted · ${reviewing} in progress</small></div>
       <div><b>${research+reviews}</b> Records reviewed<small>${research} research records · ${reviews} independent reviews</small></div>
       <div><b>${urls.toLocaleString('en-US')}</b> Source URL groups<small>Tracks sources only. Multiple URLs can refer to one source.</small></div>
-    </div>
-    <p>All ${rows.length} follow-up objectives remain open. These records added <strong>0 milestones, 0 points and 0 country baselines</strong>.</p>
-    <details id="researchHolds"><summary>Open questions and reasons to revisit · ${rows.length}</summary>
+    </div>`}
+    <details id="researchHolds"><summary>Earlier review · ${asOf} · ${research+reviews} records · ${rows.length} questions</summary>
+      <p>All ${rows.length} follow-up objectives were open at review. These records added <strong>0 milestones, 0 points and 0 country baselines</strong>.</p>
       <p class="note">Review snapshot · ${asOf} · ${rows.length-without} objectives with related records · ${without} without</p>
       <div class="activityFilters">
         <input type="search" aria-label="Search research questions" placeholder="Search a sport, place or question">
@@ -60,6 +96,16 @@ export function renderActivity(data) {
 }
 
 function filterQuestions() {
+  for(const button of document.querySelectorAll('#research [data-milestone]')){
+    button.onclick=()=>{
+      document.getElementById('reset').click()
+      const field=document.getElementById('search')
+      field.value=button.dataset.milestone
+      field.dispatchEvent(new Event('input'))
+      document.getElementById('register').scrollIntoView()
+      field.focus({preventScroll:true})
+    }
+  }
   const panel=document.getElementById('researchHolds')
   const key=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
   const input=panel.querySelector('input'), select=panel.querySelector('select')
@@ -74,10 +120,63 @@ function filterQuestions() {
   input.oninput=select.onchange=filter
 }
 
-export function withActivity(template, root) {
+export function withActivity(template, root, objectives) {
   const snapshot=resolve(root,'docs/atlas-next-research-reconciliation-133.json')
   if(!existsSync(snapshot)) return template.replace('<!--RESEARCH-->','')
   const run=JSON.parse(readFileSync(resolve(root,'docs/atlas-six-hour-status-20261220.json'),'utf8'))
   const data=activitySnapshot(readFileSync(snapshot,'utf8'),run)
-  return template.replace('<!--RESEARCH-->',()=>renderActivity(data))
+  const current=readCurrent(root, objectives)
+  return template.replace('<!--RESEARCH-->',()=>renderActivity(data,current))
+}
+
+// Display copy is local. Free text, paths and raw research records never enter this view.
+const topics = new Map([
+  ['calendars',['Calendars and dates','Goalball, dragon boat and shogi. Tournament dates can still lack individual fixture times.']],
+  ['viewing',['Where to watch','F1, indoor bowls and French table tennis. A broadcast announcement alone cannot confirm playback.']],
+  ['guides',['Guides and rules','Goalball, tchoukball and naginata. Check which rules apply to each edition.']],
+  ['photos',['Photo references','Creator and licence research only. Images still need visual and rights review.']],
+  ['audience',['Audience and participation','Participation surveys and page views measure different things. Audience size can remain unknown.']],
+  ['source-review',['Source permissions','Source terms, access restrictions and questions about reuse.']],
+  ['storage-quality',['Storage and engineering','Document versions, duplicate checks, backups and interface testing.']],
+  ['geography',['Globe locations','Municipality research for Morbegno and Caorle. A town centre cannot locate an event.']]
+])
+const labels = new Map([[306,'Trugo fixtures'],[307,'Trugo guide'],[308,'Trugo review'],[309,'Trugo photo metadata'],[310,'Sport affinity planning']])
+
+export function currentSnapshot(s) {
+  if(s.schemaVersion!==1 || s.publicGitPublicationEligible!==true || s.privateArchive?.allStorageRowsResearchOnly!==true)
+    throw Error('Expected reviewed public research summary')
+  const {activities:a,sourceIndex:index,privateArchive:db,countryViewing:view}=s
+  const seen=new Set(), category=new Set()
+  function add(id){
+    if(!Number.isSafeInteger(id)||id<1||seen.has(id)) throw Error('Invalid or duplicate activity ID')
+    seen.add(id)
+    return id
+  }
+  const groups=s.groups.map(g=>{
+    if(!topics.has(g.id)||category.has(g.id))throw Error('Review changed research group')
+    category.add(g.id)
+    const [name,note]=topics.get(g.id)
+    return {name,note,ids:g.objectives,activities:g.activityIds.map(add)}
+  })
+  const last=s.checkpoint.closedThroughActivity
+  if(!Number.isSafeInteger(last)||seen.size!==a.currentPassClosed||[...seen].some(n=>n>last||n<=last-seen.size))
+    throw Error('Closed activity mapping is incomplete')
+  const describe=(name,items)=>{
+    if(items==null)return name+' · Unknown'
+    if(!items.length)return ''
+    return name+' · '+items.map(({id})=>[add(id),labels.get(id)].filter(Boolean).join(' ')).join(', ')
+  }
+  const pending=[describe('Awaiting acceptance',s.reviewPending),describe('In progress',s.inProgress)].filter(Boolean)
+  return {
+    time:s.generatedAt, prior:a.priorPassClosed, closed:a.currentPassClosed, total:a.combinedClosed,
+    sources:index.urlGroups, inputs:index.selectedInputs, delta:index.deltaThisPass, documents:db.documents,
+    bytes:db.contentBytes, duplicates:db.exactReplayInsertedRows, imports:db.canonicalImports,
+    countries:view.completeBaselines, links:view.verifiedConsumerWatchLinks, groups, pending
+  }
+}
+
+function readCurrent(root, objectives) {
+  const path=resolve(root,'docs/data/atlas-current-activity-summary-20261220.json')
+  if(!existsSync(path))throw Error('Missing reviewed activity summary. Keep the existing dashboard until the summary is available.')
+  return renderCurrent(currentSnapshot(JSON.parse(readFileSync(path,'utf8'))),objectives)
 }

@@ -7,7 +7,7 @@ const root = resolve(import.meta.dirname, '../..')
 const roadmap = readFileSync(resolve(root, 'docs/atlas-program.md'), 'utf8')
 const ledger = JSON.parse(readFileSync(resolve(root, 'docs/atlas-status.json'), 'utf8'))
 const queue = JSON.parse(readFileSync(resolve(root, 'docs/data/atlas-global-expansion-queue.json'), 'utf8'))
-const template = withActivity(withSurveys(readFileSync(resolve(root, 'scripts/atlas/dashboard.template.html'), 'utf8'), queue), root)
+const baseTemplate = withSurveys(readFileSync(resolve(root, 'scripts/atlas/dashboard.template.html'), 'utf8'), queue)
 // Keep the local dashboard portable, including type licenses.
 const asset = file => readFileSync(resolve(root, 'public/assets/brand', file))
 const faces = [['Display','ArchivoBlack-Regular','archivoblack'],['Body','SpaceGrotesk-Bold','spacegrotesk'],['Mono','IBMPlexMono-Bold','ibmplexmono']]
@@ -30,6 +30,7 @@ for (const [id, state] of Object.entries(ledger.objectives)) {
   if (!['planned','in_progress','blocked','verified'].includes(state.status)) throw new Error(`Invalid status for ${id}`)
   if (state.status === 'verified' && !state.evidence) throw new Error(`Verified objective ${id} needs evidence`)
 }
+const template = withActivity(baseTemplate, root, rows)
 const payload = JSON.stringify({ rows, ledger }).replaceAll('<', '\\u003c')
 writeFileSync(resolve(root, 'docs/atlas-dashboard.html'), template.replaceAll('__COUNT__',String(rows.length)).replaceAll('__POINTS__',String(points)).replace('/*__FONTS__*/',()=>embedded).replace('<!--WHISTLE-->',()=>asset('silbo-whistle-trace.svg').toString()).replace('/*__ATLAS_DATA__*/',()=>payload))
 console.log(`Atlas dashboard: ${rows.length} objectives, ${rows.reduce((sum,row)=>sum+row.points,0)} planned points`)
