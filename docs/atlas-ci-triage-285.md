@@ -1,0 +1,17 @@
+# CI triage 285 — loaded contrast readiness
+
+Checkpoint `44cfce1921674cb69d8eeda7893fac3cdf3c92f8`; [CI 50685637997](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/50685637997) ended with **127 passed, one intentional skip, one failure** in 3.7 minutes. The log timestamps are 20 December UTC.
+
+The soccer/broadcast case failed at `loaded-contrast.spec.ts:13`: its first **Expand details** button did not exist within 7,500 ms. Axe had not run for that case. This establishes a fixture-readiness failure, not a color-contrast violation or the earlier run's Chromium GPU crash. The sibling contrast cases passed.
+
+The demonstrated harness problem is live dependency: this spec sets only onboarding/theme preferences, then navigates with no fixed clock, intercepted schedule response or seeded schedule cache. CI uses the live Supabase endpoint, three workers and a local Vite server. The default Playwright page context does not inherit another test's cached schedule.
+
+`useSportSchedule` awaits leagues, upcoming/recent events, then participants before publishing loaded state (`src/data/liveSport.ts:151`). `retryRead` allows three attempts with backoff; the helper supplies no request deadline (`src/lib/resilience.ts:22`). A cold live read can therefore outlast the readiness assertion. Both league/event failures without cache leave loading active; an events failure with a successful league read can resolve to no fixture rows. Neither state renders the required button. In contrast, `EventTicket` still unconditionally supplies the matching Expand action whenever a row is rendered (`src/pages/SportPage.tsx:1587`), so a selector rename is not demonstrated.
+
+The most plausible cause is transient live read latency/failure, with a transient empty fixture response also possible. A route/app loading failure cannot be excluded. **The exact response/state is unproven:** GitHub reports zero run artifacts. Although the runner retained a trace and error-context file, `ci.yml` has no upload step, so neither can be inspected from this run's artifact list. The local `.last-run.json` records a pass; the parent's full-suite receipt reports 128 passes/one skip before push.
+
+The smallest evidence-supported follow-up is a **test-only deterministic schedule harness** in `loaded-contrast.spec.ts`: fixed time; public league/event fixtures for soccer and motorsport; optional REST reads intercepted; upcoming/recent query semantics respected. Existing `programme.spec.ts` demonstrates fixed-time/test-local REST interception. Keep both themes, real loaded rows, the visibility requirement and full-page Axe color-contrast assertions. This removes a demonstrated test dependency; it is not a demonstrated production fix. Do not change UI, increase an arbitrary timeout, skip the assertion or conflate this with the earlier GPU crash.
+
+No implementation or validation run was performed. If the lead proceeds, run focused loaded-contrast desktop cases with three workers, then the required verification batch before push. Optional later CI diagnostics could retain sanitized failure artifacts, but that is outside this minimal test fix and this read-only investigation.
+
+Bounded work: eight focused local read calls, two GitHub requests (artifact metadata and filtered failed log), only these two documentation files written. No tests, reruns, data/production access, credentials, media or Git mutations. Existing dirty receipts and concurrent research files were preserved.

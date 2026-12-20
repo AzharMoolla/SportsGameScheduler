@@ -435,12 +435,66 @@
       "batch": 280,
       "status": "root_prepared_one_unsent_Archery_permission_draft",
       "earnedPoints": 0
+    },
+    {
+      "batch": 281,
+      "status": "accepted_specific_CA_source_policy_park_zero_values",
+      "qa": 284,
+      "earnedPoints": 0
+    },
+    {
+      "batch": 282,
+      "status": "accepted_two_TWIF_parent_candidates_indoor_month_precision",
+      "qa": 284,
+      "earnedPoints": 0
+    },
+    {
+      "batch": 283,
+      "status": "four_supported_secondary_notes_fact3_editorial_qualification_hold",
+      "qa": 284,
+      "earnedPoints": 0
+    },
+    {
+      "batch": 284,
+      "status": "accepted_bounded_policy_parent_guide_QA_with_editorial_overlay",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 285,
+      "status": "accepted_CI_live_fixture_dependency_triage_exact_transient_cause_unknown",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 286,
+      "status": "accepted_offline_exact_overlap_existing_CMAS_park_no_requests",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 287,
+      "status": "verified_deterministic_test_fixture_independent_QA290_focused6_and_full128_pass",
+      "qa": 290,
+      "earnedPoints": 0
+    },
+    {
+      "batch": 288,
+      "status": "verified_four_document_archive_expansion_replay_zero",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 289,
+      "status": "accepted_offline_exact_icecanoe_overlap_zero_requests",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 290,
+      "status": "accepted_independent_static_contrast_fixture_QA_runtime_pending",
+      "earnedPoints": 0
     }
   ],
   "database": {
     "projectId": "bgbkqxdsjnbsizwkslsr",
     "schemaWrites": 2,
-    "stagedRows": 22,
+    "stagedRows": 26,
     "canonicalImports": 0,
     "migrationVersion": "20261220200235",
     "table": "private.atlas_research_documents",
@@ -455,7 +509,7 @@
       "backupRoleAssumptionDenial": 1,
       "correctionRef": "docs/atlas-backup-reader-correction-272.json"
     },
-    "contentBytes": 144398,
+    "contentBytes": 164328,
     "exactReplayInsertedRows": 0,
     "expansion226": {
       "insertedRows": 4,
@@ -519,7 +573,17 @@
     "currentReadPrincipals": [
       "administrative owner",
       "existing dedicated backup reader"
-    ]
+    ],
+    "expansion288": {
+      "insertedRows": 4,
+      "contentBytes": 19930,
+      "replayInsertedRows": 0,
+      "totalRows": 26,
+      "totalContentBytes": 164328,
+      "allHashesMatch": true,
+      "allHeld": true,
+      "editorialOverlay284": true
+    }
   },
   "billedTokens": null,
   "billedCost": null,
@@ -530,20 +594,20 @@
     "taskAttributable": false,
     "billedCost": null
   },
-  "researchActivityDelta": 76,
+  "researchActivityDelta": 86,
   "sourceIndex": {
-    "urlGroups": 2240,
+    "urlGroups": 2250,
     "baseline": 2126,
-    "delta": 114,
-    "previousCheckpoint": 2219,
-    "checkpointDelta": 21,
+    "delta": 124,
+    "previousCheckpoint": 2240,
+    "checkpointDelta": 10,
     "original": 457,
-    "later": 1783,
+    "later": 1793,
     "referencedOriginal": 77,
-    "selectedInputs": 482,
+    "selectedInputs": 494,
     "meaning": "URL/provenance groups including failed targets/policies/licences; not events/providers/approved feeds"
   },
-  "nextBatchNumber": 281,
+  "nextBatchNumber": 291,
   "checkpoint01": {
     "status": "pushed_local_and_CI_success",
     "lint": "pass",
@@ -601,7 +665,7 @@
       "restoreVerified": false
     }
   },
-  "totalResearchActivitiesIncludingPriorBaseline": 190,
+  "totalResearchActivitiesIncludingPriorBaseline": 200,
   "usageCheckpointAfterPush": {
     "observedAt": "2026-12-20T20:21:27Z",
     "weeklyUsedPercent": 62,
@@ -611,10 +675,10 @@
     "billedCost": null
   },
   "nextWork": [
-    "Checkpoint04 local gates with ALLrepo writes frozen; no other agents before return",
-    "Then knownPNGrestore/exactownedselection/actualindexguard/pushCI",
-    "Aftercheckpointnext281minimalnohistoryresearch, stopnewstarts23:35UTC, hardstop23:59:25UTC",
-    "Checkexisting23:10scheduledbackup metadata after correction ifobserved; no manualdispatch/restoreclaim"
+    "Checkpoint05exactownedselection/actual-indexguard/pushCI",
+    "Next291InternationalNaginata2027candidate actualindexunreferenced; nationalnaginata.jp04is separate andalreadyreviewed",
+    "No newresearchafter23:35UTC; observe23:10scheduledbackup",
+    "Actualhardstop23:59:25UTC/deleteheartbeat/noextension"
   ],
   "skillSteering": {
     "observedAt": "2026-12-20T20:26:00Z",
@@ -676,7 +740,7 @@
     "billedTokens": null,
     "billedCost": null
   },
-  "closedResearchActivityDelta": 76,
+  "closedResearchActivityDelta": 86,
   "runningResearchActivities": 0,
   "agentBriefExperiment": {
     "startedAtBatch": 263,
@@ -745,7 +809,7 @@
     }
   ],
   "checkpoint04": {
-    "status": "all_local_gates_pass_ready_for_actual_index",
+    "status": "pushed_local_gates_pass_CI_failure_triage285",
     "scope": "Backup-reader correction272 plus reviewed265–280metadata, inventory consolidation and registry data",
     "expectedVitest": 337,
     "expectedAtlas": 172,
@@ -763,6 +827,49 @@
       "totalSeconds": 259.97,
       "attempt": 1,
       "finishedAt": "2026-12-20T21:56:56Z",
+      "testPngsRestored": 30
+    },
+    "commit": "44cfce1921674cb69d8eeda7893fac3cdf3c92f8",
+    "ownedPaths": 44,
+    "actualIndexGuard": "pass",
+    "normalizationProof": {
+      "comparedPaths": 43,
+      "reversibleMappings": 2,
+      "payloadCopies": 0,
+      "path": "docs/data/atlas-index-normalization-20261220-checkpoint04.json"
+    },
+    "ci": {
+      "runId": 50685637997,
+      "head": "44cfce1921674cb69d8eeda7893fac3cdf3c92f8",
+      "status": "completed",
+      "conclusion": "failure",
+      "failure": "soccer broadcast loaded contrast: expand-details locator absent after7500ms;127pass1skip1fail",
+      "triage": 285
+    }
+  },
+  "checkpoint05": {
+    "status": "local_gates_pass_ready_for_actual_index_guard",
+    "scope": "281–290boundedresearch/storage and deterministic loaded-contrast test fixture287",
+    "expectedVitest": 337,
+    "expectedAtlas": 172,
+    "allRepoWritesMustFreezeDuringDesktop": true,
+    "verification": {
+      "focusedDesktopPassed": 6,
+      "focusedWorkers": 3,
+      "focusedSeconds": 29.9,
+      "lintSeconds": 15.28,
+      "tscSeconds": 11.63,
+      "vitestPassed": 337,
+      "vitestSeconds": 6.56,
+      "atlasPassed": 172,
+      "atlasSeconds": 13.63,
+      "workingExportGuard": "pass",
+      "desktopPassed": 128,
+      "desktopIntentionalSkip": 1,
+      "desktopSeconds": 230.23,
+      "totalGateSeconds": 277.36,
+      "finishedAt": "2026-12-20T22:18:10.9872341Z",
+      "attempt": 1,
       "testPngsRestored": 30
     }
   }
