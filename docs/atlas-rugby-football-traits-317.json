@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "batch": 317,
+  "recordVersion": "317.1",
+  "status": "preliminary_two_source_article_evidence_identity_and_ruleset_held",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "earnedPoints": 0,
+  "newProgrammePoints": 0,
+  "acceptedAffinityEdges": 0,
+  "observedAtUtc": "2026-12-20T22:59:12Z",
+  "observationClockQualification": "Clock sampled immediately after bounded text retrieval; not a source edit or database transaction time.",
+  "hardStopUtc": "2026-12-20T23:59:25Z",
+  "rec31005Accepted": false,
+  "dependencies": {
+    "REC310-01": "incomplete: union canonical binding and chosen American football ruleset unresolved",
+    "REC310-02": "incomplete: this local capsule does not accept the reusable provenance contract",
+    "REC310-03": "incomplete: candidate operational definitions below are not an accepted trait dictionary"
+  },
+  "identities": {
+    "rugbyUnion": {
+      "researchLabel": "Rugby union article, ordinary gameplay passages only",
+      "canonicalSportId": null,
+      "reviewStatus": "manual_identity_hold",
+      "excluded": ["rugby league", "rugby sevens"],
+      "genericRugbyIdNotBound": "aaafe6b2-e562-4fac-8e63-9e47f969e6bf"
+    },
+    "americanFootball": {
+      "researchLabel": "American football article, general gameplay passages only",
+      "existingKey": "american_football",
+      "canonicalSportId": "811bc3ed-2c3d-459a-bb64-397c4e9c3b2b",
+      "identityReceipt": "atlas-affinity-canonical-identity-313.json",
+      "chosenRuleset": null,
+      "reviewStatus": "database_membership_only_not_ruleset_acceptance",
+      "excluded": ["Canadian football", "flag football", "other variations"]
+    }
+  },
+  "localOverlap": {
+    "method": "Targeted local Atlas affinity/taxonomy and rugby-union/American-football text search before source retrieval; reused 310, 311 and 313.",
+    "finding": "Inspected local matches provide contracts, identity cautions and audience labels, not an accepted two-source trait comparison. This is a scoped search finding, not exhaustive absence."
+  },
+  "sources": [
+    {
+      "id": "RU",
+      "title": "Rugby union",
+      "authorAttribution": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Rugby_union",
+      "exactRevisionUrl": "https://en.wikipedia.org/w/index.php?title=Rugby_union&oldid=1391912323",
+      "revisionId": "1391912323",
+      "sourceEditClockUtc": "2026-12-16T17:53:00Z",
+      "revisionEvidence": "Retrieved-from footer, rendered line 1079; last-edited footer line 1112",
+      "textLicence": "CC BY-SA 4.0; additional terms may apply",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenceEvidence": "Article footer rendered line 1114 explicitly identifies Creative Commons Attribution-ShareAlike 4.0 License",
+      "permissionScope": "Article-text paraphrase only; no media rights or primary-rule adoption clearance inferred",
+      "confidence": "High confidence that these passages and footer metadata were observed; secondary overview only, article carries a more-citations notice."
+    },
+    {
+      "id": "AF",
+      "title": "American football",
+      "authorAttribution": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/American_football",
+      "exactRevisionUrl": "https://en.wikipedia.org/w/index.php?title=American_football&oldid=1390426718",
+      "revisionId": "1390426718",
+      "sourceEditClockUtc": "2026-12-09T08:13:00Z",
+      "revisionEvidence": "Retrieved-from footer, rendered line 805; last-edited footer line 839",
+      "textLicence": "CC BY-SA 4.0; additional terms may apply",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenceEvidence": "Article footer rendered line 841 explicitly identifies Creative Commons Attribution-ShareAlike 4.0 License",
+      "permissionScope": "Article-text paraphrase only; no media rights or primary-rule adoption clearance inferred",
+      "confidence": "High confidence that these passages and footer metadata were observed; general secondary overview does not select an NFL, NCAA or other governing ruleset."
+    }
+  ],
+  "claimEvidenceContract": "Each evidence entry resolves its sourceId to the exact revision URL, edit clock, attribution, licence and confidence in sources. Native section/paragraph locators below refer to that exact revision, not an unversioned page. No article body is archived.",
+  "sharedTraitCandidates": [
+    {
+      "id": "317-T1",
+      "recordVersion": "317.1",
+      "status": "preliminary_not_accepted",
+      "dimension": "ball_carrying",
+      "operationalDefinition": "The selected passage explicitly permits a player to run while holding the ball.",
+      "paraphrase": "Both article descriptions include running with the ball in hand.",
+      "evidence": [
+        {"sourceId": "RU", "nativeExactRevisionLocator": "Lead, first paragraph, sentence describing running with ball in hand; rendered line 262", "url": "https://en.wikipedia.org/w/index.php?title=Rugby_union&oldid=1391912323", "evidenceConfidence": "high for narrow article-level carrying observation; not primary-rule verification"},
+        {"sourceId": "AF", "nativeExactRevisionLocator": "Lead, second paragraph, offense advancing by running or throwing; rendered line 268", "url": "https://en.wikipedia.org/w/index.php?title=American_football&oldid=1390426718", "evidenceConfidence": "high for narrow article-level carrying observation; chosen governing ruleset unresolved"}
+      ]
+    }
+  ],
+  "materialDifferences": [
+    {
+      "id": "317-D1",
+      "recordVersion": "317.1",
+      "status": "preliminary_not_accepted",
+      "dimension": "ball_destination_scoring_action",
+      "paraphrase": "The rugby union article describes a try by grounding the ball in-goal; the American football article describes a touchdown by advancing it into the opposing end zone.",
+      "evidence": [
+        {"sourceId": "RU", "nativeExactRevisionLocator": "Laws and gameplay > Scoring, first paragraph, try definition; rendered line 374", "url": "https://en.wikipedia.org/w/index.php?title=Rugby_union&oldid=1391912323#Scoring", "evidenceConfidence": "high for quoted passage meaning; no claim of current governing rule adoption"},
+        {"sourceId": "AF", "nativeExactRevisionLocator": "Lead, third paragraph, touchdown definition; rendered line 269", "url": "https://en.wikipedia.org/w/index.php?title=American_football&oldid=1390426718", "evidenceConfidence": "high for quoted passage meaning; not a complete touchdown eligibility rule"}
+      ],
+      "qualification": "Narrow contrast in the actions described by these passages; neither passage supplies a complete scoring rule. No negative claim about all other scoring actions."
+    }
+  ],
+  "sourceDerivedParaphraseWordCount": 37,
+  "editorialCandidateRationale": {
+    "status": "editorial_only_unranked_research_candidate",
+    "rationale": "Carrying offers one concrete explanation topic for later review. The scoring-action contrast should remain visible if this pair is subsequently reviewed. This does not predict any fan's interest.",
+    "weights": null,
+    "score": null,
+    "directedEdges": [],
+    "automaticReverseEdge": false,
+    "automaticTransitiveEdge": false
+  },
+  "omissionsAndHolds": [
+    "No second shared trait is asserted.",
+    "Passing difference omitted: selected text windows did not establish both sides; no additional retrieval authorized in this capsule.",
+    "No pace, duration, format-equivalence, popularity, worth, interest or predictability inference.",
+    "No current primary rules, current adoption, event, rights or viewing claim.",
+    "Union canonical identity and one chosen American football ruleset require manual review before REC310-05 execution/acceptance. Rugby league comparison remains unexecuted.",
+    "REC310-01 through REC310-03 remain incomplete; this capsule closes none of them and does not accept REC310-05."
+  ],
+  "retrievalBudget": {"searchQueries": 0, "textOpens": 4, "targetedFooterFinds": 2, "articleBodyArchived": false, "mediaOpenedOrArchived": false},
+  "sideEffects": {"databaseWrites": 0, "gitOrIndexActions": 0, "tests": 0, "uiChanges": 0, "spend": 0, "outreach": 0, "jobs": 0},
+  "reviewStatus": "awaiting_independent_review_and_dependency_completion"
+}

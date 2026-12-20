@@ -1,0 +1,400 @@
+{
+  "schemaVersion": "1.0.0",
+  "task": "310",
+  "planVersion": "310.1",
+  "preparedDate": "2026-12-20",
+  "title": "Explainable sport affinity: offline research/data plan",
+  "evidenceState": "Existing local contracts inspected only. No sport rules freshly verified; no accepted trait or affinity edge in this plan.",
+  "controls": {
+    "production": false,
+    "import": false,
+    "publication": false,
+    "earnedPoints": 0,
+    "programmeMilestonesUnchanged": 133,
+    "programmePointsUnchanged": 350,
+    "queue": "Open-ended research queue; sizes are estimates, not new programme points or earned milestones.",
+    "hardStop": "2026-12-20T23:59:25Z",
+    "extendsHardStop": false,
+    "designOwner": "Silbo Design chat",
+    "prohibitedActions": [
+      "network/source calls for this plan",
+      "new polling jobs",
+      "DB or Git/index changes",
+      "UI/media",
+      "outreach/spend",
+      "new models",
+      "covert tracking",
+      "auto-follow"
+    ]
+  },
+  "reconciledLocalContracts": [
+    [
+      "AGENTS.md",
+      "Public repository and scope precautions."
+    ],
+    [
+      "docs/BENCHMARKS.md",
+      "Size before work; verified points only."
+    ],
+    [
+      "docs/atlas-global-expansion-method.md",
+      "Open-ended queue and conservative reconciliation."
+    ],
+    [
+      "docs/atlas-taxonomy-review.md",
+      "Routes/families/discipline/formats and unresolved aliases."
+    ],
+    [
+      "docs/atlas-geography-contract.md",
+      "Sporting jurisdiction distinct from geography; no name-based joins."
+    ],
+    [
+      "docs/atlas-random-discovery.md",
+      "Preserve true_random and disclosed sport_balanced_surprise."
+    ],
+    [
+      "docs/atlas-audience-identity-join.md",
+      "Separate audience cohorts, editorial scores and unknown facts."
+    ]
+  ],
+  "ownerHypotheses": [
+    {
+      "example": "cricket ↔ baseball",
+      "status": "unverified_hypothesis",
+      "requiredResolution": "Resolve cricket formats and baseball ruleset; independent directional comparisons; no factual similarity asserted here."
+    },
+    {
+      "example": "rugby ↔ American football",
+      "status": "unverified_hypothesis",
+      "requiredResolution": "Separate rugby union, rugby league and other variants; resolve American football ruleset; no umbrella-family inference."
+    },
+    {
+      "example": "polo ↔ water polo",
+      "status": "unverified_hypothesis",
+      "requiredResolution": "Independent rules evidence required. Lexical overlap is insufficient and a negative-control risk."
+    }
+  ],
+  "evidenceContract": {
+    "requiredOnEveryTraitAndEdgeClaim": [
+      "claimId",
+      "subjectCanonicalId",
+      "predicate",
+      "value",
+      "sourceUrl",
+      "sourceNativePointer",
+      "sourceRevisionOrEffectiveVersion",
+      "licensingStatus",
+      "licensingEvidencePointer",
+      "observedAt",
+      "confidence",
+      "claimVersion",
+      "reviewStatus"
+    ],
+    "nativePointer": "Native document/page/section/rule or stable source record ID. URL alone insufficient. Missing required fields remain unknown with reason and block the relevant acceptance gate.",
+    "revision": "Separate publication/effective date, source revision/hash when permitted, observedAt and internal version; local write date is not source observation.",
+    "licensing": "Separate inspection, retention, paraphrase and publication permission. Reachability does not imply reuse. Restricted payloads remain outside public Git; only permitted pointers/summaries here.",
+    "confidence": "unknown/low/medium/high plus rationale, contradiction status and reviewer; evidence confidence is separate from predicted interest. Source count alone is insufficient.",
+    "versioning": "Immutable versions with supersedes/retracts links, effective interval, reviewer and correction reason. Retired claims leave active recommendations and remain auditable."
+  },
+  "graphContract": {
+    "node": {
+      "identity": "Reviewed canonical sport, discipline or format ID and namespace; no new IDs assigned by this plan.",
+      "fields": [
+        "canonicalId",
+        "identityLevel",
+        "parentCanonicalId",
+        "rulesetVersionScope",
+        "sourceNativeIdentities",
+        "labelsWithLanguage",
+        "aliasDecisions",
+        "identityReviewStatus",
+        "claimRefs"
+      ],
+      "boundary": "Routes, leagues, families and multisport containers cannot silently stand in for fine sport identity. Ambiguous candidates remain quarantined."
+    },
+    "trait": {
+      "dimensions": [
+        "skills",
+        "scoring",
+        "tactics",
+        "pace",
+        "equipment",
+        "environment"
+      ],
+      "fields": [
+        "traitId",
+        "dimension",
+        "operationalDefinition",
+        "valueOrUnknown",
+        "applicableRulesetAndFormat",
+        "evidenceClaimRefs"
+      ],
+      "boundary": "Each trait assertion independently evidenced; pace operationally defined, not excitement; format traits never automatically generalized."
+    },
+    "edge": {
+      "fields": [
+        "edgeId",
+        "fromCanonicalId",
+        "toCanonicalId",
+        "direction",
+        "relationKind",
+        "sharedTraitClaimRefs",
+        "differenceClaimRefs",
+        "rationale",
+        "evidenceClaimRefs",
+        "manualReviewStatus",
+        "edgeVersion",
+        "validityScope",
+        "supersedes",
+        "retiredReason"
+      ],
+      "relationKinds": [
+        "shared_skills",
+        "shared_scoring_structure",
+        "shared_tactical_structure",
+        "shared_pace_preference",
+        "shared_equipment",
+        "shared_environment",
+        "mixed_evidenced_affinity"
+      ],
+      "boundary": "Affinity is a separately labeled editorial inference grounded in cited factual traits and material differences. Review both directions; no automatic reverse or transitive edge. No claim of federation endorsement."
+    },
+    "dedup": "Reviewed ruleset/native identity evidence required; names, geography or popularity alone cannot merge nodes or establish strong affinity. Repeated copies of one source are not independent evidence."
+  },
+  "recommendationContract": {
+    "coldStart": "Only explicit follows/likes and optional declared preferences supplied to the trial. No covert observation, private event export or auto-follow. No signals yields abstention or separately disclosed unpersonalized discovery; a family follow does not imply every discipline.",
+    "candidateGeneration": "Union reviewed outgoing neighbors of explicit liked identities with per-like reasons, differences and conflicts; unsupported multi-hop inference prohibited.",
+    "scoreFields": {
+      "affinityScore": "Optional versioned offline trial value based on explicit preferences and evidenced traits/differences; trace each raw-scale contribution. No production formula chosen.",
+      "evidenceConfidence": "Separate evidence quality and coverage mask.",
+      "popularityAudience": "Optional dated valid cohort; no synthetic global total or default tiebreak.",
+      "eventEligibility": "Independent existing reviewed event pool contract; graph affinity does not create eligibility.",
+      "watchRights": "Independent current event/season/market scoped evidence; channel access does not mean global rights.",
+      "unknowns": "Null with reason and known-weight coverage, never zero. No silent weight renormalization or ranking incompatible coverage; abstain/unranked when evidence minimum fails.",
+      "composites": "Future blending requires explicit formula, denominator, missingness policy, version and held-out evaluation; none authorized here."
+    },
+    "diversity": "Bound repeated families and preserve opportunities for reviewed lesser represented identities; raw affinity and disclosed slate adjustments separate. Popularity must not always win. Never fill a diversity quota with unsupported affinity.",
+    "explanation": "Return explicit interests, cited shared traits, material differences, observation dates, inference/review status and uncertainty; no promise that a person will like a sport.",
+    "noEvent": "Guide recommendations can stand alone. eventState=no_confirmed_event scoped to reviewed snapshot/window differs from source_unavailable and not_checked. No invented fixture; watch link null absent current market-specific evidence.",
+    "randomSeparation": "Affinity is a separate route. Do not modify true_random eligible-event pool/probabilities. Existing sport_balanced_surprise remains explicitly sport-weighted and is not unbiased global-sport coverage.",
+    "feedback": "Optional explicit interested/not_for_me/wrong_reason concept for future Design-owned flow; synthetic or voluntarily supplied trial inputs only. Rejection suppresses candidate within explicit personal/trial scope, never factual graph/global sport rank; wrong reason opens evidence review. No new persistence or telemetry.",
+    "implementationBoundary": "No runtime LLM, embedding service, paid dependency or new model is required or proposed as required; this is an evidence-led offline data plan."
+  },
+  "refreshPolicy": {
+    "identity": "Ruleset/native ID dispute or merger/split: freeze affected join.",
+    "trait": "Rule revision/effective date, format change, contradiction or documented source-dependent review-due date; no arbitrary universal cadence.",
+    "edge": "Referenced claim revision/retirement, reviewer disagreement or explicit wrong-reason feedback: suspend and reassess dependent directed edges.",
+    "events": "Existing freshness/precision/status contract only; graph review does not refresh fixtures.",
+    "rights": "Event/season/provider/market change or expiry blocks stale links independently.",
+    "licensing": "Terms/permission notice or uncertainty suspends affected reuse/export.",
+    "execution": "Trigger definitions only, no polling jobs or new API/feed authorization."
+  },
+  "offlineBenchmark": {
+    "dataset": "Frozen stratified explicit-like profiles: single/multiple/conflicting/none; reviewed/insufficient edges and negative controls; no account data.",
+    "review": "Two future independent reviewers label identity, factual support, explanation utility, meaningful differences and discovery fit; blind labels plus adjudication. Taste judgments are not factual preference predictions.",
+    "metrics": [
+      "precision@3 with adjudicated denominator and unknown count",
+      "profile coverage and abstention",
+      "distinct canonical family and long-tail exposure at comparable evidence coverage",
+      "confidence consistency and unsupported-strong-edge rate",
+      "directional disagreement and explanation accuracy",
+      "guide availability separately from event/watch availability"
+    ],
+    "negativeControls": [
+      "lexical-only similarity",
+      "geography-only similarity",
+      "popularity-only similarity",
+      "wrong rugby variant",
+      "unsupported transitive match"
+    ],
+    "acceptance": "Predeclare sample size, split, rubric, baseline and numeric relevance/diversity thresholds after pilot evidence and before experiments. Mandatory zero identity conflations, unsupported strong control edges and invented fixture/rights claims. No metric achieved by this plan.",
+    "baselines": "Name-only/popularity-only failure controls and reviewed same-family candidates; compare diversity with/without disclosed policy; never present personalized results as unbiased random draws.",
+    "replay": "Freeze permitted source pointers/revisions, graph/config version, canonical mapping, snapshot/window, preference vector, coverage mask, exclusions and reviewer labels. Record corrections and benchmark leakage."
+  },
+  "subbatches": [
+    {
+      "id": "REC310-01",
+      "title": "Canonical identity boundary",
+      "size": 2,
+      "effort": "S",
+      "deliverable": "Node and alias candidate table for owner examples and variants.",
+      "acceptance": "Every candidate has sport/discipline/format scope, parent and native identity evidence or unresolved status; union/league separate; no invented IDs.",
+      "dependencies": [],
+      "refreshTrigger": "New native identifier, identity dispute or ruleset split/merge.",
+      "status": "planned_not_executed",
+      "earnedPoints": 0
+    },
+    {
+      "id": "REC310-02",
+      "title": "Claim provenance schema",
+      "size": 3,
+      "effort": "M",
+      "deliverable": "Reusable claim ledger schema plus synthetic complete, unknown and contradictory examples.",
+      "acceptance": "Every trait/edge has URL, native pointer, revision, licensing, observedAt, confidence and version; required missing evidence blocks acceptance; synthetic records never factual.",
+      "dependencies": [
+        "REC310-01"
+      ],
+      "refreshTrigger": "Source, licence or provenance-contract change.",
+      "status": "planned_not_executed",
+      "earnedPoints": 0
+    },
+    {
+      "id": "REC310-03",
+      "title": "Operational trait dictionary",
+      "size": 3,
+      "effort": "M",
+      "deliverable": "Definitions for skills/scoring/tactics/pace/equipment/environment, scope and exclusions.",
+      "acceptance": "Each dimension reproducible and format-scoped; pace operationally defined; unknown explicit; no sport-specific assertion without proof.",
+      "dependencies": [
+        "REC310-02"
+      ],
+      "refreshTrigger": "Ambiguity or new dimension found during pilot review.",
+      "status": "planned_not_executed",
+      "earnedPoints": 0
+    },
+    {
+      "id": "REC310-04",
+      "title": "Cricket/baseball pilot",
+      "size": 3,
+      "effort": "M",
+      "deliverable": "Bounded rules-source capsule and two directed edge candidates or abstentions.",
+      "acceptance": "At most two chosen cricket formats and one defined baseball ruleset; cite every asserted shared trait and difference; review both directions independently.",
+      "dependencies": [
+        "REC310-01",
+        "REC310-02",
+        "REC310-03"
+      ],
+      "refreshTrigger": "Format rules revision, contradiction or missing source availability.",
+      "status": "planned_not_executed",
+      "earnedPoints": 0
+    },
+    {
+      "id": "REC310-05",
+      "title": "Rugby/American football variant pilot",
+      "size": 5,
+      "effort": "L",
+      "deliverable": "Separate union and league comparisons with one chosen American football ruleset.",
+      "acceptance": "At most four directed candidates; no umbrella rugby edge; variant evidence, differences and editorial inference recorded; unresolved scope abstains.",
+      "dependencies": [
+        "REC310-01",
+        "REC310-02",
+        "REC310-03"
+      ],
+      "refreshTrigger": "Code-specific revision or identity correction.",
+      "status": "planned_not_executed",
+      "earnedPoints": 0
+    },
+    {
+      "id": "REC310-06",
+      "title": "Polo/water polo lexical-risk pilot",
+      "size": 3,
+      "effort": "M",
+      "deliverable": "Independent comparison with accepted/rejected/insufficient decisions.",
+      "acceptance": "Name overlap cannot support a strong edge; each trait/difference sourced; rejection is a valid outcome; directions separately reviewed.",
+      "dependencies": [
+        "REC310-01",
+        "REC310-02",
+        "REC310-03"
+      ],
+      "refreshTrigger": "New rules evidence or challenge to name-driven inference.",
+      "status": "planned_not_executed",
+      "earnedPoints": 0
+    },
+    {
+      "id": "REC310-07",
+      "title": "Evidence-backed long-tail expansion",
+      "size": 3,
+      "effort": "M",
+      "deliverable": "Up to four additional pairs from existing reviewed Atlas capsules.",
+      "acceptance": "At least two family search lenses; reuse prior evidence first; no popularity/geography-only selection, repeated owner pair or unreviewed identity merge; no-match allowed.",
+      "dependencies": [
+        "REC310-02",
+        "REC310-03",
+        "REC310-04",
+        "REC310-05",
+        "REC310-06"
+      ],
+      "refreshTrigger": "Coverage audit identifies a supported underrepresented comparison.",
+      "status": "planned_not_executed",
+      "earnedPoints": 0
+    },
+    {
+      "id": "REC310-08",
+      "title": "Explicit preference and score contract",
+      "size": 3,
+      "effort": "M",
+      "deliverable": "Offline score specification and synthetic traces for single/multiple/conflicting/no likes.",
+      "acceptance": "Affinity/confidence/audience/eligibility/rights separate; null and coverage explicit; no hidden renormalization; no signals means no fabricated personalization.",
+      "dependencies": [
+        "REC310-04",
+        "REC310-05",
+        "REC310-06"
+      ],
+      "refreshTrigger": "Preference dimension, missing-data issue or graph version changes.",
+      "status": "planned_not_executed",
+      "earnedPoints": 0
+    },
+    {
+      "id": "REC310-09",
+      "title": "Discovery/event/rights boundary fixtures",
+      "size": 2,
+      "effort": "S",
+      "deliverable": "Synthetic guide-only, eligible-event, outage, date-only and rights-unknown records.",
+      "acceptance": "No-confirmed-event scoped to snapshot/window; no invented kickoff/fixture; regional current rights required; existing random modes unchanged; no UI/runtime.",
+      "dependencies": [
+        "REC310-08"
+      ],
+      "refreshTrigger": "Existing random eligibility, timing or viewing contract changes.",
+      "status": "planned_not_executed",
+      "earnedPoints": 0
+    },
+    {
+      "id": "REC310-10",
+      "title": "Independent offline benchmark",
+      "size": 5,
+      "effort": "L",
+      "deliverable": "Frozen human-review set and replay protocol with negative controls.",
+      "acceptance": "Blind labels and adjudication; precision@3 denominators, abstention, evidence coverage, family/long-tail diversity and confidence consistency; lexical/geography/popularity-only, wrong-variant and transitive controls cannot become strong edges. No achieved performance claim.",
+      "dependencies": [
+        "REC310-07",
+        "REC310-08",
+        "REC310-09"
+      ],
+      "refreshTrigger": "Scoring revision, claim correction, leakage or new families.",
+      "status": "planned_not_executed",
+      "earnedPoints": 0
+    },
+    {
+      "id": "REC310-11",
+      "title": "Feedback and correction lifecycle",
+      "size": 2,
+      "effort": "S",
+      "deliverable": "Explicit feedback/rejection/correction/retirement decision table and synthetic receipts.",
+      "acceptance": "Rejection stays personal; wrong reason opens review; retired claims suspend dependent edges; immutable versions auditable and corrections reversible; no telemetry/storage added.",
+      "dependencies": [
+        "REC310-02",
+        "REC310-08"
+      ],
+      "refreshTrigger": "Explicit wrong-reason feedback, source correction or retirement.",
+      "status": "planned_not_executed",
+      "earnedPoints": 0
+    },
+    {
+      "id": "REC310-12",
+      "title": "Reviewable data handoff gates",
+      "size": 2,
+      "effort": "S",
+      "deliverable": "Research handoff manifest for Design and future separately authorized integration.",
+      "acceptance": "Evidence/licence coverage, benchmark limitations, graph/config versions and reviewer decisions recorded; activation gates false; 0 earned points, unchanged 133/350; no UI implementation.",
+      "dependencies": [
+        "REC310-09",
+        "REC310-10",
+        "REC310-11"
+      ],
+      "refreshTrigger": "Activation proposal, graph candidate release or unresolved gate change.",
+      "status": "planned_not_executed",
+      "earnedPoints": 0
+    }
+  ],
+  "scopeBoundary": "Future research requires bounded official-source verification and independent review. This plan performs no acquisition, integration, activation or release."
+}

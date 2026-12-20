@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "atlas-affinity-ledger-cases-validation-323",
+  "recordedAtUtc": "2026-12-20T23:11:30.001Z",
+  "status": "bounded_offline_qa_two_confidence_locator_defects",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "affinityAccepted": false,
+  "acceptedEdgeCount": 0,
+  "earnedPoints": 0,
+  "newProgrammePoints": 0,
+  "extendsHardStop": false,
+  "hardStopUtc": "2026-12-20T23:59:25Z",
+  "inputHashesSha256": {
+    "docs/atlas-sport-affinity-plan-310.json": "fb7499e88c68863dcdf713ce7d489705f74d618019c34b7db5e357eebee03e87",
+    "docs/atlas-affinity-canonical-identity-313.json": "abca01d12b24aabb23d3a497b19a2c258f96190936ddac3ec25047f6e90b7c12",
+    "docs/atlas-baseball-cricket-traits-314.json": "e0bc6d03b7889e1813cd03239b0eda9c0ff0953366ecdf8e0e3637e39c6ff991",
+    "docs/atlas-affinity-pilot-validation-315.json": "575dacc91caa2a4b5434bafcf4955545b8583424ef903c53baaf7f3e18b41aa2",
+    "docs/atlas-rugby-football-traits-317.json": "e713c2d613b103c31c7c078b33b2e9be81be510412467fc03167c15ac7992ff6",
+    "docs/atlas-polo-waterpolo-traits-318.json": "78c817c152ead77612c0e9177e3932ef787ca2eed286c15202b24370e1e79c8e",
+    "docs/atlas-affinity-pairs-validation-319.json": "5ff447927b95a261438b6076fcd26fee3fc76714eb43ea5e632869a5652f8028",
+    "docs/atlas-affinity-evaluation-cases-321.json": "0244861300f5d3402c0033216ae7b5c075e99381ef0c5f0a47feab1924c60ffa",
+    "docs/atlas-affinity-evaluation-cases-321.md": "662ef659b6a05b92096392ac16e166e7bca171835a211f0d11f856827458417c",
+    "docs/atlas-affinity-claim-ledger-322.json": "4b7650e790bd0f009e359758a1a3a1a55a8517c8210224ba173172320d0a673f",
+    "docs/atlas-affinity-claim-ledger-322.md": "d5d9e0c79cb505fa4a82d2d451d0eca0417da204c30e96e6ce2864e3e6654196"
+  },
+  "validation": {
+    "method": "Native Node JSON parse/hash/pointer/assertion self-check; no executable validation script or test file added.",
+    "assertionCount": 301,
+    "passedCount": 299,
+    "failedCount": 2,
+    "ledgerRecords": 8,
+    "uniqueStableIds": 8,
+    "sourceEvidenceItemsPerRecord": 2,
+    "corroboratedSecondaryDescriptions": 7,
+    "heldIndependentBodyUnverified": 1,
+    "syntheticCases": 10,
+    "uniqueSyntheticCaseIds": 10,
+    "allStableIdsAndSourceQaHashesMatch": true,
+    "originalParaphrasesEvidenceMetadataAndQaOverlaysUnchanged": true,
+    "markdownRowsAndCaseConstraintParity": true,
+    "referencePathsExist": true,
+    "qaRecordedInputHashesMatch": true
+  },
+  "defects": [
+    {
+      "id": "323-D1",
+      "record": "317-T1",
+      "path": "docs/atlas-affinity-claim-ledger-322.json#/records/3/sourceEvidenceConfidencePointer",
+      "actual": "docs/atlas-rugby-football-traits-317.json#/sharedTraitCandidates/0/evidence",
+      "issue": "The pointer resolves to an evidence array, while sourceEvidenceConfidence is null. Original 317 has no per-claim confidence field. This is a confidence-field locator mismatch, not an invented confidence score.",
+      "hold": "Keep null confidence; do not treat this evidence-array pointer as a confidence value."
+    },
+    {
+      "id": "323-D2",
+      "record": "317-D1",
+      "path": "docs/atlas-affinity-claim-ledger-322.json#/records/4/sourceEvidenceConfidencePointer",
+      "actual": "docs/atlas-rugby-football-traits-317.json#/materialDifferences/0/evidence",
+      "issue": "The pointer resolves to an evidence array, while sourceEvidenceConfidence is null. Original 317 has no per-claim confidence field. This is a confidence-field locator mismatch, not an invented confidence score.",
+      "hold": "Keep null confidence; do not treat this evidence-array pointer as a confidence value."
+    }
+  ],
+  "preservedHolds": [
+    "317-T1 remains independent_body_unverified; metadata verification is not body corroboration.",
+    "Seven corroborated records mean bounded secondary descriptions, not independent publisher diversity, primary rules, affinity, or fan-fit confidence.",
+    "All format bindings remain held; 313 membership supports only explicitly matched baseball, cricket and american_football IDs. Rugby union and both polo identities remain null.",
+    "REC310-01/02/03 and REC310-09/10 are not completed by these documents. No accepted edge or benchmark/weights selected.",
+    "321 databaseStorageEligible=false excludes the synthetic casepack from research DB storage; inert syn:event tokens are not real fixture rows."
+  ],
+  "contractReview": {
+    "privacy": "Consistent with 310 explicit-only trial signals: no actual user data, URLs or canonical UUID inputs; no covert observation or telemetry authorized. This casepack does not execute a privacy test.",
+    "unknowns": "321-05 preserves null/reason/coverage; no zero fill or silent renormalization.",
+    "diversity": "321-09 keeps popularity, affinity evidence and disclosed slate adjustments separate; no unsupported quota fill.",
+    "random": "321-10 keeps true_random pool/probabilities independent of preferences; separate sport_balanced_surprise is not globally unbiased.",
+    "programme": "Zero earned/new points and no change to programme totals.",
+    "gates": "Production/import/product publication/affinity acceptance remain false; 321 publicGitPublicationEligible=true is explicitly scoped synthetic Git eligibility, not DB or product eligibility.",
+    "syntheticTruth": "Ten clearly synthetic contract fixtures supply expected constraints, not psychological ranking truth, completed evaluation, or real source proof."
+  },
+  "actions": {
+    "network": 0,
+    "database": 0,
+    "gitOrIndex": 0,
+    "testSuites": 0,
+    "newCode": 0,
+    "newDependencies": 0,
+    "sourceBodyOrMedia": 0,
+    "ui": 0,
+    "spend": 0,
+    "outreach": 0,
+    "jobs": 0,
+    "subagents": 0
+  },
+  "onlyWrittenFiles": [
+    "docs/atlas-affinity-ledger-cases-validation-323.json",
+    "docs/atlas-affinity-ledger-cases-validation-323.md"
+  ],
+  "writesFrozenAfterVerification": true
+}

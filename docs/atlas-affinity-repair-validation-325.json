@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "atlas-affinity-repair-validation-325",
+  "recordedAtUtc": "2026-12-20T23:14:31.971Z",
+  "status": "bounded_offline_two_pointer_repair_verified",
+  "scope": "324 repair verification only; no renewed original-source audit, complete normalization, global QA or runtime evaluation claim.",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "affinityAccepted": false,
+  "acceptedEdgeCount": 0,
+  "earnedPoints": 0,
+  "newProgrammePoints": 0,
+  "extendsHardStop": false,
+  "hardStopUtc": "2026-12-20T23:59:25Z",
+  "inputHashesSha256": {
+    "docs/atlas-affinity-pointer-correction-324.json": "79a066bb662747c5374f47f65250e359b82578d100a9dd6ee9b8920c4ebe0326",
+    "docs/atlas-affinity-pointer-correction-324.md": "59c5af9dfd4ec9ee1c28385427629c8c53341dff70c1b64a6d1a151bfaea3bf0",
+    "docs/atlas-affinity-claim-ledger-322.json": "960e27eb079724aff326f2df27447590f0bfd9e9f207dd08f71f39ff9e305bc2",
+    "docs/atlas-affinity-claim-ledger-322.md": "d5d9e0c79cb505fa4a82d2d451d0eca0417da204c30e96e6ce2864e3e6654196",
+    "docs/atlas-affinity-ledger-cases-validation-323.json": "77fb1aa7107159e2f608278981ab14494482ab43cc5e3089a7fba8cda9c92c34",
+    "docs/atlas-affinity-ledger-cases-validation-323.md": "2a4952d45ba83acb6a6eb708c86f7eebb3bf2f1a4456dad4315e36809074b9c5"
+  },
+  "validation": {
+    "method": "Native Node inline parse/hash/assertions; no runtime code or test file written.",
+    "assertionCount": 286,
+    "passedCount": 286,
+    "failedCount": 0,
+    "currentLedgerBytes": 87362,
+    "currentLedgerSha256": "960e27eb079724aff326f2df27447590f0bfd9e9f207dd08f71f39ff9e305bc2",
+    "reconstructedHistoricalBytes": 87506,
+    "reconstructedHistoricalSha256": "4b7650e790bd0f009e359758a1a3a1a55a8517c8210224ba173172320d0a673f",
+    "recordedUtf16TokenInversesVerified": 2,
+    "exactJsonChanges": [
+      {
+        "path": "/records/3/sourceEvidenceConfidencePointer",
+        "before": "docs/atlas-rugby-football-traits-317.json#/sharedTraitCandidates/0/evidence",
+        "after": null
+      },
+      {
+        "path": "/records/4/sourceEvidenceConfidencePointer",
+        "before": "docs/atlas-rugby-football-traits-317.json#/materialDifferences/0/evidence",
+        "after": null
+      }
+    ],
+    "allOtherParsedValuesUnchanged": true,
+    "ledgerRecords": 8,
+    "uniqueStableIds": 8,
+    "sourceEvidenceItemsPerRecord": 2,
+    "corroboratedSecondaryDescriptions": 7,
+    "heldIndependentBodyUnverified": 1,
+    "heldClaimId": "317-T1",
+    "aggregateConfidenceRemainsNullForRepairedRecords": true,
+    "perSourceConfidenceEvidenceOriginalFactsIdsAndQaOverlaysUnchanged": true,
+    "sourceAuditNotRepeated": true
+  },
+  "historical323": {
+    "status": "Historical pre-correction snapshot; unchanged",
+    "assertionCount": 301,
+    "passedCount": 299,
+    "failedCount": 2,
+    "defects": [
+      "323-D1",
+      "323-D2"
+    ],
+    "current325DoesNotRewriteHistoricalResult": true
+  },
+  "preservedHolds": [
+    "317-T1 remains independent_body_unverified.",
+    "Seven corroborated secondary descriptions do not prove primary rules, independent publisher diversity, fan-fit or affinity confidence.",
+    "Format identity remains held. REC310-01/02/03 and REC310-09/10 are not completed.",
+    "322 DB storage was not verified or performed; archive decision belongs to lead."
+  ],
+  "actions": {
+    "network": 0,
+    "database": 0,
+    "gitOrIndex": 0,
+    "testSuites": 0,
+    "newCode": 0,
+    "newDependencies": 0,
+    "sourceBodyOrMedia": 0,
+    "ui": 0,
+    "spend": 0,
+    "outreach": 0,
+    "jobs": 0,
+    "subagents": 0
+  },
+  "onlyWrittenFiles": [
+    "docs/atlas-affinity-repair-validation-325.json",
+    "docs/atlas-affinity-repair-validation-325.md"
+  ],
+  "writesFrozenAfterVerification": true
+}

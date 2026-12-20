@@ -3,8 +3,8 @@
   "scope": "URL/provenance dependency index only; not entity deduplication, permission clearance or approved fetch targets",
   "counts": {
     "originalUrlGroups": 457,
-    "totalUrlGroups": 2266,
-    "newResearchUrls": 1809,
+    "totalUrlGroups": 2291,
+    "newResearchUrls": 1834,
     "referencedExistingUrls": 81
   },
   "sources": [
@@ -5642,6 +5642,53 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-60256c111c575bbe2745",
+      "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AGrandFinal22.jpg&prop=revisions%7Cimageinfo&rvprop=ids%7Ctimestamp&iiprop=size%7Cextmetadata",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-trugo-validation-308.json",
+          "pointer": "/requestLedger/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-photo-metadata-309.json",
+          "pointer": "/requestLedger/opens/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-922149075dec81868821",
+      "url": "https://commons.wikimedia.org/w/index.php?title=File:GrandFinal22.jpg&action=info",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-trugo-photo-metadata-309.json",
+          "pointer": "/requestLedger/opens/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-28ec7d3e9a5a1c4fac5d",
+      "url": "https://commons.wikimedia.org/w/index.php?title=File:GrandFinal22.jpg&oldid=976871201",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-trugo-photo-metadata-309.json",
+          "pointer": "/candidates/0/permanentPageUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-6d013587b4cdde6da0fc",
       "url": "https://commons.wikimedia.org/w/index.php?title=File:Naginata_shiai.jpg&oldid=1228060992",
       "originalSourceIds": [],
@@ -5860,6 +5907,25 @@
         {
           "file": "docs/atlas-goalball-shogi-photo-metadata-249.json",
           "pointer": "/requests/opens/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-5df60a3d30f7ac1f997d",
+      "url": "https://commons.wikimedia.org/wiki/File:GrandFinal22.jpg",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-trugo-photo-metadata-309.json",
+          "pointer": "/candidates/0/filePageUrl",
+          "role": "media_file_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-photo-metadata-309.json",
+          "pointer": "/requestLedger/opens/0/url",
           "role": "research_reference"
         }
       ],
@@ -6622,6 +6688,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-d6563653527ce7475fc3",
+      "url": "https://commons.wikimedia.org/wiki/User:Astaga100",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-trugo-photo-metadata-309.json",
+          "pointer": "/candidates/0/authorPageUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-ae374109a67e4338af59",
       "url": "https://commons.wikimedia.org/wiki/User:B20180",
       "originalSourceIds": [],
@@ -7244,6 +7324,16 @@
           "file": "docs/atlas-photo-metadata-validation-194.json",
           "pointer": "/candidates/1/licenseUrl",
           "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-validation-308.json",
+          "pointer": "/photo/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-photo-metadata-309.json",
+          "pointer": "/candidates/0/licenceUrl",
+          "role": "license_reference"
         }
       ],
       "productionEligible": false
@@ -7337,6 +7427,196 @@
         {
           "file": "docs/atlas-ringball-guide-facts-299.json",
           "pointer": "/source/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-guide-facts-307.json",
+          "pointer": "/sources/0/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-validation-308.json",
+          "pointer": "/guide/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-baseball-cricket-traits-314.json",
+          "pointer": "/sources/0/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-baseball-cricket-traits-314.json",
+          "pointer": "/sources/1/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-rugby-football-traits-317.json",
+          "pointer": "/sources/0/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-rugby-football-traits-317.json",
+          "pointer": "/sources/1/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-polo-waterpolo-traits-318.json",
+          "pointer": "/sources/0/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-polo-waterpolo-traits-318.json",
+          "pointer": "/sources/1/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-pairs-validation-319.json",
+          "pointer": "/sources/0/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-pairs-validation-319.json",
+          "pointer": "/sources/1/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-pairs-validation-319.json",
+          "pointer": "/sources/2/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-pairs-validation-319.json",
+          "pointer": "/sources/3/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/0/sourceEvidence/0/originalSourceMetadata/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/0/sourceEvidence/1/originalSourceMetadata/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/1/sourceEvidence/0/originalSourceMetadata/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/1/sourceEvidence/1/originalSourceMetadata/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/2/sourceEvidence/0/originalSourceMetadata/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/2/sourceEvidence/1/originalSourceMetadata/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/3/sourceEvidence/0/originalSourceMetadata/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/3/sourceEvidence/0/qaSourceMetadataOverlay/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/3/sourceEvidence/1/originalSourceMetadata/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/3/sourceEvidence/1/qaSourceMetadataOverlay/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/4/sourceEvidence/0/originalSourceMetadata/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/4/sourceEvidence/0/qaSourceMetadataOverlay/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/4/sourceEvidence/1/originalSourceMetadata/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/4/sourceEvidence/1/qaSourceMetadataOverlay/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/5/sourceEvidence/0/originalSourceMetadata/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/5/sourceEvidence/0/qaSourceMetadataOverlay/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/5/sourceEvidence/1/originalSourceMetadata/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/5/sourceEvidence/1/qaSourceMetadataOverlay/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/6/sourceEvidence/0/originalSourceMetadata/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/6/sourceEvidence/0/qaSourceMetadataOverlay/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/6/sourceEvidence/1/originalSourceMetadata/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/6/sourceEvidence/1/qaSourceMetadataOverlay/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/7/sourceEvidence/0/originalSourceMetadata/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/7/sourceEvidence/0/qaSourceMetadataOverlay/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/7/sourceEvidence/1/originalSourceMetadata/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/7/sourceEvidence/1/qaSourceMetadataOverlay/licenceUrl",
           "role": "license_reference"
         }
       ],
@@ -9286,6 +9566,163 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-6ece4500a9e8f5a157a8",
+      "url": "https://en.wikipedia.org/w/index.php?title=American_football&oldid=1390426718",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-rugby-football-traits-317.json",
+          "pointer": "/sources/1/exactRevisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-rugby-football-traits-317.json",
+          "pointer": "/sharedTraitCandidates/0/evidence/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-rugby-football-traits-317.json",
+          "pointer": "/materialDifferences/0/evidence/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-pairs-validation-319.json",
+          "pointer": "/sources/1/exactRevisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/3/sourceEvidence/1/originalEvidence/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/3/sourceEvidence/1/originalSourceMetadata/exactRevisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/3/sourceEvidence/1/qaSourceMetadataOverlay/exactRevisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/4/sourceEvidence/1/originalEvidence/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/4/sourceEvidence/1/originalSourceMetadata/exactRevisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/4/sourceEvidence/1/qaSourceMetadataOverlay/exactRevisionUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-e4802eb1717ff5ad71fa",
+      "url": "https://en.wikipedia.org/w/index.php?title=Baseball&oldid=1392576564",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-baseball-cricket-traits-314.json",
+          "pointer": "/sources/0/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-pilot-validation-315.json",
+          "pointer": "/sources/0/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/0/sourceEvidence/0/originalSourceMetadata/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/0/sourceEvidence/0/qaSourceMetadataOverlay/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/1/sourceEvidence/0/originalSourceMetadata/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/1/sourceEvidence/0/qaSourceMetadataOverlay/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/2/sourceEvidence/0/originalSourceMetadata/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/2/sourceEvidence/0/qaSourceMetadataOverlay/revisionUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-19897f3cbd7716d14515",
+      "url": "https://en.wikipedia.org/w/index.php?title=Cricket&oldid=1390137534",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-baseball-cricket-traits-314.json",
+          "pointer": "/sources/1/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-pilot-validation-315.json",
+          "pointer": "/sources/1/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/0/sourceEvidence/1/originalSourceMetadata/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/0/sourceEvidence/1/qaSourceMetadataOverlay/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/1/sourceEvidence/1/originalSourceMetadata/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/1/sourceEvidence/1/qaSourceMetadataOverlay/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/2/sourceEvidence/1/originalSourceMetadata/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/2/sourceEvidence/1/qaSourceMetadataOverlay/revisionUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-5838f938e3f9afdce49f",
       "url": "https://en.wikipedia.org/w/index.php?title=Naginatajutsu&action=history",
       "originalSourceIds": [],
@@ -9344,6 +9781,55 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-81e00e72f4210b1b7d5f",
+      "url": "https://en.wikipedia.org/w/index.php?title=Polo&oldid=1390526252",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-polo-waterpolo-traits-318.json",
+          "pointer": "/sources/0/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-pairs-validation-319.json",
+          "pointer": "/sources/2/exactRevisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/5/sourceEvidence/0/originalSourceMetadata/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/5/sourceEvidence/0/qaSourceMetadataOverlay/exactRevisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/6/sourceEvidence/0/originalSourceMetadata/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/6/sourceEvidence/0/qaSourceMetadataOverlay/exactRevisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/7/sourceEvidence/0/originalSourceMetadata/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/7/sourceEvidence/0/qaSourceMetadataOverlay/exactRevisionUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-1fd2156cae0854937d03",
       "url": "https://en.wikipedia.org/w/index.php?title=Ringball&action=history",
       "originalSourceIds": [],
@@ -9381,6 +9867,74 @@
         {
           "file": "docs/atlas-ringball-naginata-validation-301.json",
           "pointer": "/requestLedger/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-bb286acf12be0a963a39",
+      "url": "https://en.wikipedia.org/w/index.php?title=Rugby_union&oldid=1391912323",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-rugby-football-traits-317.json",
+          "pointer": "/sources/0/exactRevisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-rugby-football-traits-317.json",
+          "pointer": "/sharedTraitCandidates/0/evidence/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-pairs-validation-319.json",
+          "pointer": "/sources/0/exactRevisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/3/sourceEvidence/0/originalEvidence/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/3/sourceEvidence/0/originalSourceMetadata/exactRevisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/3/sourceEvidence/0/qaSourceMetadataOverlay/exactRevisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/4/sourceEvidence/0/originalSourceMetadata/exactRevisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/4/sourceEvidence/0/qaSourceMetadataOverlay/exactRevisionUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-8296f385c00aebeb290c",
+      "url": "https://en.wikipedia.org/w/index.php?title=Rugby_union&oldid=1391912323#Scoring",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-rugby-football-traits-317.json",
+          "pointer": "/materialDifferences/0/evidence/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/4/sourceEvidence/0/originalEvidence/url",
           "role": "research_reference"
         }
       ],
@@ -9463,6 +10017,84 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-b912595d1afea956a2cb",
+      "url": "https://en.wikipedia.org/w/index.php?title=Trugo&action=history",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-trugo-guide-facts-307.json",
+          "pointer": "/sources/0/historyUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-guide-facts-307.json",
+          "pointer": "/requestLedger/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-54024acf81a46c713406",
+      "url": "https://en.wikipedia.org/w/index.php?title=Trugo&oldid=1387631084",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-trugo-guide-facts-307.json",
+          "pointer": "/sources/0/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-guide-facts-307.json",
+          "pointer": "/facts/0/factLocators/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-guide-facts-307.json",
+          "pointer": "/facts/1/factLocators/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-guide-facts-307.json",
+          "pointer": "/facts/2/factLocators/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-guide-facts-307.json",
+          "pointer": "/facts/3/factLocators/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-guide-facts-307.json",
+          "pointer": "/facts/4/factLocators/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-guide-facts-307.json",
+          "pointer": "/facts/5/factLocators/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-guide-facts-307.json",
+          "pointer": "/requestLedger/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-validation-308.json",
+          "pointer": "/requestLedger/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-validation-308.json",
+          "pointer": "/guide/revisionUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-22ac318cca5bbff98055",
       "url": "https://en.wikipedia.org/w/index.php?title=Ultimate_frisbee&action=history",
       "originalSourceIds": [],
@@ -9516,6 +10148,79 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-947e107b8e5e0e9b6684",
+      "url": "https://en.wikipedia.org/w/index.php?title=Water_polo&oldid=1391079954",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-polo-waterpolo-traits-318.json",
+          "pointer": "/sources/1/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-pairs-validation-319.json",
+          "pointer": "/sources/3/exactRevisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/5/sourceEvidence/1/originalSourceMetadata/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/5/sourceEvidence/1/qaSourceMetadataOverlay/exactRevisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/6/sourceEvidence/1/originalSourceMetadata/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/6/sourceEvidence/1/qaSourceMetadataOverlay/exactRevisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/7/sourceEvidence/1/originalSourceMetadata/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/7/sourceEvidence/1/qaSourceMetadataOverlay/exactRevisionUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-70b6b7956bc301195b64",
+      "url": "https://en.wikipedia.org/wiki/American_football",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-rugby-football-traits-317.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/3/sourceEvidence/1/originalSourceMetadata/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/4/sourceEvidence/1/originalSourceMetadata/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-948dba744e98d9d80943",
       "url": "https://en.wikipedia.org/wiki/Atarashii_naginata",
       "originalSourceIds": [],
@@ -9540,6 +10245,94 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-7b419b2bec432c23a064",
+      "url": "https://en.wikipedia.org/wiki/Baseball",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-baseball-cricket-traits-314.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-baseball-cricket-traits-314.json",
+          "pointer": "/acquisition/requests/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-baseball-cricket-traits-314.json",
+          "pointer": "/acquisition/requests/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-baseball-cricket-traits-314.json",
+          "pointer": "/acquisition/requests/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/0/sourceEvidence/0/originalSourceMetadata/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/1/sourceEvidence/0/originalSourceMetadata/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/2/sourceEvidence/0/originalSourceMetadata/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-9757679eb1ea94a3a367",
+      "url": "https://en.wikipedia.org/wiki/Cricket",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-baseball-cricket-traits-314.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-baseball-cricket-traits-314.json",
+          "pointer": "/acquisition/requests/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-baseball-cricket-traits-314.json",
+          "pointer": "/acquisition/requests/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-baseball-cricket-traits-314.json",
+          "pointer": "/acquisition/requests/5/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/0/sourceEvidence/1/originalSourceMetadata/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/1/sourceEvidence/1/originalSourceMetadata/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/2/sourceEvidence/1/originalSourceMetadata/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-f31f56c38d2c2f1588c2",
       "url": "https://en.wikipedia.org/wiki/Naginatajutsu",
       "originalSourceIds": [],
@@ -9554,6 +10347,35 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-d0ad77b002168047d7a7",
+      "url": "https://en.wikipedia.org/wiki/Polo",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-polo-waterpolo-traits-318.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/5/sourceEvidence/0/originalSourceMetadata/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/6/sourceEvidence/0/originalSourceMetadata/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/7/sourceEvidence/0/originalSourceMetadata/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-78b374efe21a667f4362",
       "url": "https://en.wikipedia.org/wiki/Ringball",
       "originalSourceIds": [],
@@ -9562,6 +10384,30 @@
         {
           "file": "docs/atlas-ringball-guide-facts-299.json",
           "pointer": "/requestLedger/1/request",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-069ff6b435fd835e4446",
+      "url": "https://en.wikipedia.org/wiki/Rugby_union",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-rugby-football-traits-317.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/3/sourceEvidence/0/originalSourceMetadata/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/4/sourceEvidence/0/originalSourceMetadata/url",
           "role": "research_reference"
         }
       ],
@@ -9600,6 +10446,25 @@
         {
           "file": "docs/atlas-tchoukball-guide-facts-267.json",
           "pointer": "/requestLedger/openAttempts/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-a7e028e3bda0500264ce",
+      "url": "https://en.wikipedia.org/wiki/Trugo",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-trugo-guide-facts-307.json",
+          "pointer": "/requestLedger/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-guide-facts-307.json",
+          "pointer": "/requestLedger/4/url",
           "role": "research_reference"
         }
       ],
@@ -9654,6 +10519,35 @@
         {
           "file": "docs/atlas-ultimate-history-terms-validation-204.json",
           "pointer": "/identity/stagingUrlHashOnly/normalizedUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-6048d1b2eec96cbcd4f4",
+      "url": "https://en.wikipedia.org/wiki/Water_polo",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-polo-waterpolo-traits-318.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/5/sourceEvidence/1/originalSourceMetadata/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/6/sourceEvidence/1/originalSourceMetadata/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-affinity-claim-ledger-322.json",
+          "pointer": "/records/7/sourceEvidence/1/originalSourceMetadata/url",
           "role": "research_reference"
         }
       ],
@@ -27657,6 +28551,25 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-080808db6435a8ef3854",
+      "url": "https://linktr.ee/southmelbournetrugo",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-trugo-calendar-delta-306.json",
+          "pointer": "/attemptLedger/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-calendar-delta-306.json",
+          "pointer": "/sourceAssessment/clubEndorsementUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-3a7ce12fb9bbfce32e7a",
       "url": "https://live.theworldgames.org/",
       "originalSourceIds": [],
@@ -37506,6 +38419,25 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-03b2b161b293369e6fe8",
+      "url": "https://sites.google.com/view/victoriantrugo/play-trugo",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-trugo-calendar-delta-306.json",
+          "pointer": "/attemptLedger/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-calendar-delta-306.json",
+          "pointer": "/sourceAssessment/associationUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-8e2dbe3130c57ecf2ca0",
       "url": "https://skak.dk/",
       "originalSourceIds": [],
@@ -39634,6 +40566,69 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-0113cbcb130b005a2d70",
+      "url": "https://trugo.app/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-trugo-calendar-delta-306.json",
+          "pointer": "/attemptLedger/3/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-5dd78268434c541e92b5",
+      "url": "https://trugo.app/fixture",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-trugo-calendar-delta-306.json",
+          "pointer": "/attemptLedger/5/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-calendar-delta-306.json",
+          "pointer": "/sourceAssessment/fixtureUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-calendar-delta-306.json",
+          "pointer": "/observations/0/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-calendar-delta-306.json",
+          "pointer": "/observations/1/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-calendar-delta-306.json",
+          "pointer": "/observations/2/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-validation-308.json",
+          "pointer": "/requestLedger/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-validation-308.json",
+          "pointer": "/requestLedger/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-trugo-validation-308.json",
+          "pointer": "/calendar/sourceUrl",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -64191,6 +65186,29 @@
     "docs/atlas-place-contract-validation-303.json",
     "docs/atlas-research-contract-correction-304.json",
     "docs/atlas-staged-storage-manifest-305.json",
-    "docs/atlas-staged-storage-305.json"
+    "docs/atlas-staged-storage-305.json",
+    "docs/atlas-trugo-calendar-delta-306.json",
+    "docs/atlas-trugo-guide-facts-307.json",
+    "docs/atlas-trugo-validation-308.json",
+    "docs/atlas-trugo-photo-metadata-309.json",
+    "docs/atlas-sport-affinity-plan-310.json",
+    "docs/atlas-sport-affinity-validation-311.json",
+    "docs/atlas-staged-storage-manifest-312.json",
+    "docs/atlas-staged-storage-312.json",
+    "docs/atlas-affinity-canonical-identity-313.json",
+    "docs/atlas-baseball-cricket-traits-314.json",
+    "docs/atlas-affinity-pilot-validation-315.json",
+    "docs/atlas-staged-storage-manifest-316.json",
+    "docs/atlas-staged-storage-316.json",
+    "docs/atlas-rugby-football-traits-317.json",
+    "docs/atlas-polo-waterpolo-traits-318.json",
+    "docs/atlas-affinity-pairs-validation-319.json",
+    "docs/atlas-staged-storage-manifest-320.json",
+    "docs/atlas-staged-storage-320.json",
+    "docs/atlas-affinity-evaluation-cases-321.json",
+    "docs/atlas-affinity-claim-ledger-322.json",
+    "docs/atlas-affinity-ledger-cases-validation-323.json",
+    "docs/atlas-affinity-pointer-correction-324.json",
+    "docs/atlas-affinity-repair-validation-325.json"
   ]
 }

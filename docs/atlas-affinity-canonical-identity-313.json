@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "batch": 313,
+  "status": "bounded_read_only_canonical_key_lookup_not_semantic_variant_acceptance",
+  "recordedAtUtc": "2026-12-20T22:55:16.929Z",
+  "queryObservedAtUtc": null,
+  "clockQualification": "Database tool did not return a transaction timestamp; receipt recordedAt is not asserted as query time.",
+  "source": {
+    "kind": "existing Silbo public.sports read-only lookup",
+    "query": "select id,key from public.sports where key ilike '%baseball%' or key ilike '%cricket%' or key ilike '%rugby%' or key ilike '%football%' or key ilike '%polo%' order by key;"
+  },
+  "rows": [
+    {
+      "id": "811bc3ed-2c3d-459a-bb64-397c4e9c3b2b",
+      "key": "american_football"
+    },
+    {
+      "id": "cfc8be56-7b93-4be2-bdf2-4fa27b090467",
+      "key": "baseball"
+    },
+    {
+      "id": "f3653874-2796-4d7d-b01b-6624c3179a86",
+      "key": "cricket"
+    },
+    {
+      "id": "aaafe6b2-e562-4fac-8e63-9e47f969e6bf",
+      "key": "rugby"
+    }
+  ],
+  "qualification": [
+    "Existing IDs only; no canonical IDs created or modified.",
+    "Key matches establish database membership, not native ruleset, format or semantic identity.",
+    "Generic rugby does not prove rugby union/league separation or alias equivalence.",
+    "No polo substring rows returned; this is not proof no related sport/alias exists anywhere.",
+    "REC310-01 remains incomplete pending native identity and variant evidence; all sport-affinity edges remain candidates only."
+  ],
+  "earnedPoints": 0,
+  "databaseWrites": 0,
+  "canonicalImports": 0,
+  "acceptedAffinityEdges": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false
+}
