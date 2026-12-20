@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "batch": 166,
+  "asOf": "2026-12-20T12:39:17.388Z",
+  "recordKind": "independent_offline_export_classification_review",
+  "status": "RECOMMEND_documented_metadata_only_classification_correction_NOT_APPLIED",
+  "publicGitPublicationEligible": true,
+  "scope": "All bytes of the four producer/QA MD+JSON pairs for batches155 and157; selected-path export guard and pinned policy inspected without edits. No linked research corpus, historical HTTP source or legal clearance assessed.",
+  "conclusion": {
+    "classification": "narrow_public_factual_research_metadata",
+    "rootFlagsMeaning": "Likely mistaken conflation with product/publication activation; deliberate restricted-corpus designation not substantiated by the reviewed contents or explicit exportBoundary descriptions.",
+    "reason": "The four false root flags conflict with positive public-representation declarations, producer privateArchiveRequired:false and QA statements that no private corpus or source bodies are stored. No separate restriction, restricted values or withheld source payload is identified in these eight files. The guard correctly blocks the existing false flags; this review recommends correcting the classification rather than weakening the guard.",
+    "intentCertainty": "Inferred from internal evidence; author intent cannot be proved offline."
+  },
+  "payloadInspection": {
+    "allEightFilesRead": true,
+    "rawSourceBodiesFound": false,
+    "encodedSourceArchivesFound": false,
+    "restrictedDatasetObservationValuesFound": false,
+    "credentialsOrPersonalDataFound": false,
+    "sourcePolicyTextFound": false,
+    "sourceReusePermissionEstablished": false,
+    "findings": [
+      {
+        "batch": 155,
+        "assessment": "Original access-observation summaries, source URLs, receipt and input hashes, baseline references, territorial unknowns and an original Chinese brief. One shortSourceExtract is a normalized country/provider row label, not a copied source-body passage. Two unreadable-page receipts do not establish consumer access."
+      },
+      {
+        "batch": 157,
+        "assessment": "Original concise announcement-count, package/device-route and conflict summaries; public provider/package labels, URLs, locators, hashes and an original Italian brief. No full announcement, help article, fixture list, contract or policy body retained. Announced aggregate counts are factual metadata, not an exact consumer entitlement dataset."
+      }
+    ],
+    "boundary": "This is a project export-content classification, not a categorical legal conclusion, publisher reuse license, source-truth revalidation, contractual interpretation or product publication approval."
+  },
+  "recommendedCorrection": {
+    "applied": false,
+    "changes": [
+      {
+        "path": "docs/atlas-ucl-china-watch-155.json",
+        "pointer": "/publicGitPublicationEligible",
+        "from": false,
+        "to": true
+      },
+      {
+        "path": "docs/atlas-ucl-china-watch-validation-155.json",
+        "pointer": "/publicGitPublicationEligible",
+        "from": false,
+        "to": true
+      },
+      {
+        "path": "docs/atlas-ucl-italy-watch-157.json",
+        "pointer": "/publicGitPublicationEligible",
+        "from": false,
+        "to": true
+      },
+      {
+        "path": "docs/atlas-ucl-italy-watch-validation-157.json",
+        "pointer": "/publicGitPublicationEligible",
+        "from": false,
+        "to": true
+      }
+    ],
+    "otherFieldsOrGatesToChange": [],
+    "documentationRequired": "Record review166 as the reason for the four root metadata-export classifications. Keep all product, import, publication, promotion, social, playback, consumer approval and canonical identity gates unchanged. Keep zero credits and all source/territorial/language unknowns and holds."
+  },
+  "historicalQaPreservation": {
+    "required": true,
+    "originalsVerified": true,
+    "privateArchiveKey": "silbo-20261220/export155157",
+    "manifestSha256": "2565e921c4bbca3eafd9ceecf316ee6b63ee750a0676b8c026fc1499ae92b0e6",
+    "files": [
+      {
+        "path": "docs/atlas-ucl-china-watch-155.json",
+        "sha256": "5b49d0d20d695a013047bcb88ea676f09753e6cde081290b91e150a047b783f1",
+        "bytes": 9335,
+        "archiveHashMatches": true,
+        "archiveSizeMatches": true,
+        "workingOriginalMatches": true
+      },
+      {
+        "path": "docs/atlas-ucl-china-watch-155.md",
+        "sha256": "3922535decba919f60fa1c56d783154168db2d1fdd556aa2b81416ab9ba6d7d7",
+        "bytes": 1679,
+        "archiveHashMatches": true,
+        "archiveSizeMatches": true,
+        "workingOriginalMatches": true
+      },
+      {
+        "path": "docs/atlas-ucl-china-watch-validation-155.json",
+        "sha256": "c1fb2486278c4988726d4d078b3c884d194b771bab3b46b632798e36c3ff9ec3",
+        "bytes": 9540,
+        "archiveHashMatches": true,
+        "archiveSizeMatches": true,
+        "workingOriginalMatches": true
+      },
+      {
+        "path": "docs/atlas-ucl-china-watch-validation-155.md",
+        "sha256": "32c6da366857f1e21f9d1a12b2579577345c23b3ef8a644eca8482a3dee3418e",
+        "bytes": 2038,
+        "archiveHashMatches": true,
+        "archiveSizeMatches": true,
+        "workingOriginalMatches": true
+      },
+      {
+        "path": "docs/atlas-ucl-italy-watch-157.json",
+        "sha256": "4097e2d9f90bf8e6d3871cdf4b18e1bd0a2a7b2f0d02db0dfabe33eb68db0e08",
+        "bytes": 13325,
+        "archiveHashMatches": true,
+        "archiveSizeMatches": true,
+        "workingOriginalMatches": true
+      },
+      {
+        "path": "docs/atlas-ucl-italy-watch-157.md",
+        "sha256": "9da90a5856c72b43a3d14dbab7bb452da63b764b2c78f15a672cb057dcc0f349",
+        "bytes": 2655,
+        "archiveHashMatches": true,
+        "archiveSizeMatches": true,
+        "workingOriginalMatches": true
+      },
+      {
+        "path": "docs/atlas-ucl-italy-watch-validation-157.json",
+        "sha256": "20a2e0a273df0b1bd48938a3231ec3ae2d3a35b5341dabacf932d707ae076bcf",
+        "bytes": 12009,
+        "archiveHashMatches": true,
+        "archiveSizeMatches": true,
+        "workingOriginalMatches": true
+      },
+      {
+        "path": "docs/atlas-ucl-italy-watch-validation-157.md",
+        "sha256": "b9dd322edd9a0e7d0d0039bd2d3fd3f61a0036a5f53f64314ad6c3339110b0a8",
+        "bytes": 2720,
+        "archiveHashMatches": true,
+        "archiveSizeMatches": true,
+        "workingOriginalMatches": true
+      }
+    ],
+    "handling": "Preserve the exact archived originals and their historical producer-input QA hashes. A later classification edit changes producer JSON bytes; do not silently replace historical QA input hashes or claim they validate edited bytes. Add a separate correction receipt with old/new hashes or an explicitly labeled current-byte comparison; retain the original scoped QA findings and their as-of semantics."
+  },
+  "alternative": "If any additional restriction or source-body/restricted payload is later identified, retain that material outside public Git and use sanitized stubs; this review does not authorize exporting unreviewed linked files.",
+  "verification": {
+    "archiveFilesVerified": 8,
+    "workingOriginalsMatchArchive": 8,
+    "guardAndPolicyEdited": false,
+    "targetPayloadsEdited": false,
+    "reviewJsonParses": true,
+    "guardExecuted": false,
+    "reasonGuardNotExecuted": "CLI invokes Git; this task prohibits Git. Its source was inspected offline and its four false-root failures are deterministic."
+  },
+  "earnedPoints": 0,
+  "newSourceCredit": 0,
+  "newEventCredit": 0,
+  "completedCountryBaselines": 0,
+  "canonicalIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "playbackEligible": false,
+  "operations": {
+    "networkCalls": 0,
+    "mediaActions": 0,
+    "gitActions": 0,
+    "codeEdits": 0,
+    "policyEdits": 0,
+    "uiActions": 0,
+    "databaseActions": 0,
+    "spend": 0,
+    "onlyWrittenPaths": [
+      "docs/atlas-export-classification-review-166.md",
+      "docs/atlas-export-classification-review-166.json"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+# Independent Brazil UCL QA150
+
+**PASS for the bounded official allocation receipt; consumer rights activation HOLD.** Zero credit, canonical IDs null and all activation gates false. The [validation JSON](atlas-ucl-brazil-watch-validation-150.json) records hashes, references and independent checks.
+
+[UEFA's exact guide](https://www.uefa.com/uefachampionsleague/news/0253-0d82037aaedd-f371c464f919-1000--where-to-watch-the-uefa-champions-league-tv-broadcast-partners-streams/) confirms2026/27, a9December2026 guide date and Brazil partners TNT Sports and SBT. The regional ESPN exclusion does not suppress Brazil's separate listing. [SBT's announcement](https://sports.sbt.com.br/noticia/sbt-sports-na-tv/269640-sbt-renova-direitos-de-transmissao-da-uefa-champions-league-ate-2027) confirms Brazil free-to-air rights for2024/25,2025/26 and2026/27 and describes live games. Neither establishes current individual match selection, free streaming, service availability, accounts, packages, replay, highlights or playback. No Caze allocation was established. Season labels and publication dates do not establish exact legal windows.
+
+All19baseline markets remain consumer UNKNOWN. Other18rows match104 exactly; BR changes only through additive followup150. Inherited references resolve against the hashed104 baseline. Exact legal windows and approved destinations stay null. Six of seven producer input hashes match; the mutable run ledger has as-of drift, recorded without alleging producer falsity.
+
+The producer's two queries and five counted attempts reconcile: three successful text opens include one duplicate UEFA text-window open; two attempts failed. The guessed sports path is excluded from accepted evidence. The exact HBO Max URL is producer-attributed link information only; independent QA saw UEFA link70's host without following it and did not verify its full href or failed outcome. Neither failed URL was retried.
+
+Independent QA used2of2official text opens, zero queries/retries and no media, players, downloads, login or spend. Only this validation pair was written; no producer, index, code, Git, UI, database or jobs changed. Country completeness and production acceptance remain unclaimed.

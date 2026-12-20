@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 1,
+  "batch": 157,
+  "sizeEstimate": 3,
+  "title": "UEFA Champions League2026/27 Italy country deepening",
+  "asOf": "2026-12-20T12:31:40.827Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "status": "bounded_announced_inventory_package_receipt_pending_independent_QA",
+  "earnedPoints": 0,
+  "newSourceCredit": 0,
+  "newEventCredit": 0,
+  "completedObjectivesAdded": 0,
+  "completedCountryBaselines": 0,
+  "canonicalIds": null,
+  "independentReviewRequired": true,
+  "independentReviewStatus": "pending",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "observedAt": "2026-12-20T12:31:40.827Z"
+    },
+    {
+      "path": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "b2c43e525c5e3d21e8147b1a47dcb271803968520bbe23a6c92ed673c48aedca",
+      "observedAt": "2026-12-20T12:31:40.827Z"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "observedAt": "2026-12-20T12:31:40.827Z"
+    },
+    {
+      "path": "docs/data/atlas-ucl-g20-deepening-plan-20261220.json",
+      "sha256": "0e6317948f89861fdba8f68bff0a8d60d620920330b38341ca289c73849812f3",
+      "observedAt": "2026-12-20T12:31:40.827Z"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.json",
+      "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+      "observedAt": "2026-12-20T12:31:40.827Z"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-validation-104.json",
+      "sha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8",
+      "observedAt": "2026-12-20T12:31:40.827Z"
+    }
+  ],
+  "subject": {
+    "name": "UEFA Champions League",
+    "edition": "2026/27",
+    "canonicalId": null
+  },
+  "baseline": {
+    "file": "docs/atlas-uefa-g20-watch-104.json",
+    "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+    "targetPointer": "/markets/9",
+    "targetCountry": "IT",
+    "countryCodes": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "marketCount": 19,
+    "providerRefs": [
+      "P104-IT-1",
+      "P104-IT-2"
+    ],
+    "destinationRefs": [
+      "D104-IT-1",
+      "D104-IT-2"
+    ],
+    "sourceRefs": [
+      "S104-GUIDE"
+    ],
+    "guideLocator": "line39; links36/37",
+    "guideProofReuse": "Fresh104 and independentQA104 retained; country partner labels Sky andAmazonPrime reused without reopening guide. Exact guide hrefs remain null; official research URLs below are not silently substituted."
+  },
+  "sources": [
+    {
+      "id": "S157-SKY-SEASON",
+      "publisher": "Sky Italia",
+      "url": "https://programmi.sky.it/sport/coppe-europee/uefa-champions-league",
+      "openReceipt": "turn1060view0",
+      "locator": "lines58-64",
+      "fact": "Exact2026/27 page announces185of203 matches onSkySport and SkyGo mobile streaming. Separately announces184of203 for2027/31.",
+      "role": "exact_season_inventory_announcement",
+      "observedAt": "2026-12-20T12:31:40.827Z",
+      "rawPageSha256": null,
+      "provesPlayback": false
+    },
+    {
+      "id": "S157-SKY-ACCESS",
+      "publisher": "Sky Italia",
+      "url": "https://assistenza.sky.it/programmazione/guida-champions-league-sky-q-sky-glass-amazon-prime",
+      "openReceipt": "turn1060view1",
+      "locator": "lines27-29;51-62;41",
+      "fact": "SkySport package is required for its185matches. Prime subscription separately supplies18Wednesday matches through PrimeVideo app onSkyQ/Stream/Glass; Amazon credentials are required. Generic185through2031 wording conflicts with the season page for future years.",
+      "role": "package_and_device_route_instructions",
+      "observedAt": "2026-12-20T12:31:40.827Z",
+      "rawPageSha256": null,
+      "provesPlayback": false
+    },
+    {
+      "id": "S157-SKY-SPLIT",
+      "publisher": "Sky Italia",
+      "url": "https://assistenza.sky.it/programmazione/faq-sky-sport?faq=cosa-significa-che-sky-non-trasmettera-una-partita-di-uefa-champions-league-del-mercoledi",
+      "openReceipt": "turn1060view2",
+      "findReceipt": "turn1061view2",
+      "locator": "latestfind representation lines133-138; initialopen153lines, latestfind141lines",
+      "fact": "SkySport subscribers are offered live matches except18Wednesday selections, one per matchday, unavailable for Sky selection. Teams rotate playing days; no team is guaranteed always onSky.",
+      "role": "announced_live_split",
+      "observedAt": "2026-12-20T12:31:40.827Z",
+      "rawPageSha256": null,
+      "provesPlayback": false
+    },
+    {
+      "id": "S157-PRIME-CYCLE",
+      "publisher": "About Amazon Italia",
+      "url": "https://www.aboutamazon.it/notizie/entertainment/prime-video-rinnova-laccordo-partita-mercoledi-uefa-champions-league-fino-2031",
+      "openReceipt": "turn1060view3",
+      "findReceipt": "turn1061view0",
+      "locator": "lines369;389-391;401",
+      "publishedAt": "2025-11-21",
+      "fact": "Announcement explicitly includes2026/27 in the existing cycle forPrime customers. New2027/28cycle adds firstLeaguePhaseThursday choice to18Wednesday choices, making19; that addition does not apply to2026/27. Italy is expressly named in renewal geography and historical service context, not new current-cycle service terms.",
+      "role": "current_cycle_continuity_and_future_cycle_boundary",
+      "observedAt": "2026-12-20T12:31:40.827Z",
+      "rawPageSha256": null,
+      "provesPlayback": false
+    },
+    {
+      "id": "S157-SKY-NOW",
+      "publisher": "Sky Sport Italia",
+      "url": "https://sport.sky.it/calcio/2026/08/10/serie-a-champions-league-premier-league-bundesliga-programmazione-sky-2026-2027",
+      "openReceipt": "turn1060view4",
+      "findReceipt": "turn1061view3",
+      "locator": "latestfind lines196-198; initialopen287lines, latestfind285lines;NOWlink140",
+      "publishedAt": "2026-08-10",
+      "fact": "Season2026/27 article namesSky andNOW for185of203 exclusiveUCL matches. NOW is a Sky-associated announced route, not a third104provider. NoNOW package or country terms were opened.",
+      "role": "announced_streaming_route_only",
+      "observedAt": "2026-12-20T12:31:40.827Z",
+      "rawPageSha256": null,
+      "provesPlayback": false
+    }
+  ],
+  "targetPatch": {
+    "country": "IT",
+    "baselinePointer": "/markets/9",
+    "rightsAnnouncementState": "official_current_edition_country_partner_listing_reused_104",
+    "availabilityState": "UNKNOWN",
+    "countryAllocationProofAdvanced": false,
+    "announcedInventoryAdvanced": true,
+    "serviceAvailableInCountry": "UNKNOWN",
+    "live": "UNKNOWN",
+    "replay": "UNKNOWN",
+    "highlights": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "accountRequired": "UNKNOWN",
+    "packageName": null,
+    "costModel": "UNKNOWN",
+    "price": null,
+    "approvedDestinationUrl": null,
+    "playbackObservedAt": null,
+    "exactLegalStart": null,
+    "exactLegalEnd": null,
+    "exactMatchInventory": "UNKNOWN",
+    "subnationalRestrictions": "UNKNOWN",
+    "nationalTerritorialRestrictions": "UNKNOWN",
+    "blackouts": "UNKNOWN",
+    "coverageCompleteness": "not_established",
+    "providerEvidence": [
+      {
+        "providerRef": "P104-IT-1",
+        "sourceRefs": [
+          "S157-SKY-SEASON",
+          "S157-SKY-ACCESS",
+          "S157-SKY-SPLIT",
+          "S157-SKY-NOW"
+        ],
+        "announcedSeasonMatches": 185,
+        "totalSeasonMatches": 203,
+        "announcedLive": true,
+        "packageName": "Sky Sport",
+        "subscriptionRequired": true,
+        "accountTerms": "UNKNOWN_beyond_existing_subscriber_instructions",
+        "streamingRouteLabels": [
+          "Sky Go",
+          "NOW"
+        ],
+        "nowPackageName": null,
+        "exactMatchInventory": "UNKNOWN",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "serviceCountryTerms": "UNKNOWN"
+      },
+      {
+        "providerRef": "P104-IT-2",
+        "sourceRefs": [
+          "S157-SKY-ACCESS",
+          "S157-SKY-SPLIT",
+          "S157-PRIME-CYCLE"
+        ],
+        "announcedSeasonMatches": 18,
+        "announcedScope": "Wednesday exclusive selection; one per matchday excluded fromSky",
+        "subscriptionRequired": true,
+        "packageName": "Amazon Prime",
+        "accountRequired": true,
+        "accountProofScope": "Prime credentials for documented Sky-device app route only",
+        "exactMatchInventory": "UNKNOWN",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "serviceCountryTerms": "UNKNOWN"
+      }
+    ],
+    "reason": "Announcement-level split and subscription/device instructions advanced; no exact current inventory, full territorial/service rules or playback demonstrated."
+  },
+  "otherMarkets": {
+    "codes": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "researchState": "not_researched_in157",
+    "patches": [],
+    "factsChanged": false
+  },
+  "conflictsAndLimits": [
+    {
+      "id": "C157-FUTURE-COUNT",
+      "sourceRefs": [
+        "S157-SKY-ACCESS",
+        "S157-SKY-SEASON",
+        "S157-PRIME-CYCLE"
+      ],
+      "finding": "Generic Sky help185through2031 versus season page184from2027/28; Prime19from2027/28 is future only. Current2026/27 Sky185/Prime18 remains consistent. Future rights require separate reconciliation.",
+      "affects202627PartnerListing": false
+    },
+    {
+      "id": "L157-TERRITORY",
+      "finding": "Italian language, currency, domains, named Italian clubs and domestic league rights do not establish country service terms. Italy current partner naming rests on104; no SanMarino/Vatican, travel, residency, national-team or subnational rule established."
+    },
+    {
+      "id": "L157-INVENTORY",
+      "finding": "Club participation/rotation and aggregate totals do not identify a future exact match; no team alwaysSky guarantee, no replay/highlights/audio entitlement or expiry derived."
+    }
+  ],
+  "languageReview": {
+    "sourceLanguage": "Italian",
+    "nativeBrief": "Per il2026/27 resta la ripartizione annunciata185partiteSky e18del mercoledìPrime. Abbonamenti, territorio e singoli incontri richiedono prove distinte; le19partitePrime riguardano il ciclo successivo.",
+    "competentIndependentLanguageReview": "UNKNOWN_pending",
+    "fullBodyTranslation": false,
+    "hold": "Competent independent Italian review before consumer wording or fine contractual interpretation."
+  },
+  "queries": [
+    "site.sport.sky.it champions league 2026 2027 185 partite Prime mercoledì Sky NOW",
+    "site.primevideo.com Italia Champions League 2026 2027 mercoledì Italia San Marino Vaticano"
+  ],
+  "budget": {
+    "maximumQueries": 2,
+    "queriesUsed": 2,
+    "maximumOfficialTextOpens": 5,
+    "officialTextOpensUsed": 5,
+    "withinDocumentFinds": 4,
+    "failedTransportOpens": 0,
+    "retries": 0,
+    "guideReopens": 0,
+    "mediaOpens": 0,
+    "playerTests": 0,
+    "loginActions": 0,
+    "downloads": 0,
+    "contacts": 0,
+    "locationSpoofing": 0,
+    "spend": 0,
+    "totalTokenCost": "UNKNOWN"
+  },
+  "exportBoundary": {
+    "publicRepository": true,
+    "representation": "Narrow original factual summaries andURLs only",
+    "fullSourceBodiesStored": false,
+    "restrictedPolicyPayloadStoredInRepo": false,
+    "privateArchiveRequired": false,
+    "reason": "No raw body or restricted policy payload stored; no policy-page research performed."
+  },
+  "refreshTriggers": [
+    "Resolve exact guide hrefs and approved destination independently.",
+    "Obtain explicit currentItaly service/residency/travel/exclusions; language/domain/currency are insufficient.",
+    "ObtainNOW package/account terms and verify applicability to exact2026/27 inventory.",
+    "Refresh exact live match selections before event; prove replay/highlights and expiry separately.",
+    "Reconcile futureSky184versus generic185 wording before2027/28; do not roll current18Prime forward.",
+    "On official guide/provider contradiction or new official rights notice, refresh bounded evidence; competent Italian review remains pending."
+  ],
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "playbackEligible": false,
+  "publicGitPublicationEligible": true,
+  "gates": {
+    "consumerApproval": false,
+    "production": false,
+    "import": false,
+    "publication": false,
+    "promotion": false,
+    "socialActivation": false,
+    "canonicalIdentityCreation": false
+  },
+  "validation": {
+    "marketCount": 19,
+    "uniqueCountries": 19,
+    "targetPatchCount": 1,
+    "other18Unresearched": true,
+    "other18Unchanged": true,
+    "providerObjectCopies": 0,
+    "destinationObjectCopies": 0,
+    "consumerApprovals": 0,
+    "approvedDestinations": 0,
+    "allActivationFalse": true,
+    "noCodeIndexGitUiDbJobsChanges": true
+  },
+  "ownedPaths": [
+    "docs/atlas-ucl-italy-watch-157.md",
+    "docs/atlas-ucl-italy-watch-157.json"
+  ]
+}

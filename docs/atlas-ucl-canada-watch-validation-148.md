@@ -1,0 +1,13 @@
+# Independent Canada UCL QA148
+
+PASS for bounded country evidence only; consumer rights and every activation gate remain HOLD/false. Zero points, new source/event credit or completed country baselines. Exact subject is mens UEFA Champions League 2026/27, Canada.
+
+Three official public-text reopens confirm [DAZNs January 2024 Canadian rights cycle](https://dazngroup.com/press-room/dazn-canada-retains-exclusive-rights-to-uefa-club-competitions/) through 2026/27 (lines53-57), the [current UEFA guide](https://www.uefa.com/uefachampionsleague/news/0253-0d82037aaedd-f371c464f919-1000--where-to-watch-the-uefa-champions-league-tv-broadcast-partners-streams/) naming DAZN and OneSoccer (line77), and [Canada Soccer migration help](https://www.dazn.com/en-CA/help/articles/37275032815261-why-is-the-dazn-soccer-plan-no-longer-available) closing new Soccer subscriptions while describing legacy continuation until June 1, 2027 and DAZN+ UCL inclusion (lines3-19). Historical exclusivity is not a current exclusion of OneSoccer. Plan migration is not legal-rights expiry.
+
+DAZN/DAZN+ plan-tier and travel-page details were checked against producer IDs, locators and conservative conclusions but were not independently reopened within the three-open cap. Their source truth is inherited, not freshly verified. Different plan contexts do not establish minimum package, price or specific-match entitlement. Womens UCL global portability cannot be inherited by mens UCL. Blackouts, individual access, playback and exact event live/replay/highlights/audio remain unknown.
+
+All19 baseline market rows deep-equal hashed104 JSON; the other18 were not researched. All19 consumer availability states stay UNKNOWN, with null legal windows, viewing destinations and playback timestamps. Existing UK highlights allocation remains exactly inherited. Canada deepening also retains null exact legal windows and viewing destination. Canonical IDs remain null, activation flags false and counters zero. All local/inherited references resolve against148 and hashed104; source-published dates are separate from observation times.
+
+Producer counters are2queries/5official text opens, consistent with its arrays and limits; historical execution was not replayed. QA used0queries/3official public-text opens and did not retry the failed104 Canada homepage. No media, player, downloads, login, purchases, location changes, Git operations, code/index/UI/DB/jobs edits or spending. Only this validation pair was written. Input hashes and source receipt locators are in JSON. The mutable run-ledger hash has concurrent as-of drift; all other producer input hashes match.
+
+QA observed 2026-12-20T12:13:03.091Z. No complete country baseline or public viewing recommendation follows from this PASS.

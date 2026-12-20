@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "batch": 152,
+  "title": "US-only UCL2026/27 consumer watch follow-up",
+  "asOf": "2026-12-20T12:20:21.2772162Z",
+  "status": "bounded_research_pending_independent_QA",
+  "subjectRef": "UEFA-UCL-2026-27-104",
+  "country": "US",
+  "edition": "2026/27",
+  "baselineReference": {
+    "subjectPointer": "/subject",
+    "destinationRefs": [
+      "D104-US-1",
+      "D104-US-2",
+      "D104-US-3"
+    ],
+    "reuseMode": "reference_only_no_baseline_objects_copied",
+    "path": "docs/atlas-uefa-g20-watch-104.json",
+    "countryCodes": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "marketPointer": "/markets/18",
+    "locator": "line85",
+    "sourceRef": "S104-GUIDE",
+    "providerRefs": [
+      "P104-US-1",
+      "P104-US-2",
+      "P104-US-3"
+    ],
+    "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+    "other18Countries": "unresearched_unchanged"
+  },
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1"
+    },
+    {
+      "path": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "3919e344fb4b7277151cfa80516c8c2d6d8b5e616c1664b2cfd0c1d7bff7df16"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-validation-104.json",
+      "sha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8"
+    }
+  ],
+  "sources": [
+    {
+      "locator": "lines7-20,31,86-90,159-163",
+      "publishedAt": "2026-12-14",
+      "url": "https://www.paramountplus.com/sneak-peak/uefa-champions-league-schedule/",
+      "id": "S152-SEASON",
+      "fact": "Current2026/27 article advertises all matches live/on demand; any subscription plan for app viewing; replay shortly after conclusion."
+    },
+    {
+      "locator": "lines27-30,50-57,59-65",
+      "url": "https://cbsi.my.salesforce-sites.com/CBSi/articles/en_US/Knowledge/PD-How-do-I-find-UEFA-Champions-League-and-Europa-League-schedules-and-watch-matches-live?data=&popup=false&template=ottShoTemplate",
+      "id": "S152-HELP",
+      "fact": "All subscribers live/on demand; exact UCL route; Match Replays carousel with delay; highlights channel Essential/Premium. Legacy SHOWTIME footer not US Paramount+ territorial terms."
+    },
+    {
+      "locator": "tool access result",
+      "url": "https://www.paramountplus.com/shows/uefa-champions-league/",
+      "id": "S152-ROUTE",
+      "fact": "Direct text open failed, no retry."
+    },
+    {
+      "locator": "tool access result",
+      "url": "https://help.paramountplus.com/s/article/PD-Where-is-Paramount-available",
+      "id": "S152-COUNTRY",
+      "fact": "Text open failed, no retry; separate service-country verification unknown."
+    },
+    {
+      "locator": "redirect;lines8-17,84,99-104",
+      "fact": "Brazil redirect only, no US service or pricing inference.",
+      "url": "https://www.paramountplus.com/",
+      "id": "S152-HOME",
+      "finalUrl": "https://www.paramountplus.com/br/"
+    }
+  ],
+  "patch": {
+    "rightsAllocation": "baseline explicit US current-edition naming retained",
+    "coverageCompleteness": "not_established",
+    "country": "US",
+    "availabilityState": "UNKNOWN",
+    "providerPatches": [
+      {
+        "blackouts": "UNKNOWN",
+        "evidenceRefs": [
+          "S152-SEASON",
+          "S152-HELP"
+        ],
+        "contentWindowStart": null,
+        "highlights": "official_help_highlights_channel_advertised",
+        "accountRequired": "subscription_required_account_implied_separate_registration_terms_unverified",
+        "replayDelay": "Short delay after conclusion, no guaranteed immediacy",
+        "highlightsRetention": null,
+        "language": "UNKNOWN_in_opened_evidence",
+        "approvedDestinationUrl": null,
+        "serviceAvailableInCountry": "UNKNOWN_separate_US_service_terms_not_recovered",
+        "destinationRef": "D104-US-1",
+        "replay": "official_current_edition_on_demand_advertised",
+        "contentWindowEnd": null,
+        "live": "official_current_edition_all_matches_advertised",
+        "name": "Paramount+",
+        "route": "https://www.paramountplus.com/shows/uefa-champions-league/",
+        "providerRef": "P104-US-1",
+        "freeEntitlement": null,
+        "matchSelection": "All matches advertised; live UCL page, replay carousel, app Shows > Sports > UEFA Champions League; no individual inventory verified",
+        "legalRightsStart": null,
+        "replayRetention": null,
+        "costModel": "subscription_no_free_entitlement_verified",
+        "legalRightsEnd": null,
+        "packageRequirement": "any subscription plan per current-edition article; Essential/Premium for highlights channel per help",
+        "price": null,
+        "playbackObservedAt": null,
+        "subnationalRestrictions": "UNKNOWN",
+        "routeState": "official_help_supplied_direct_open_failed"
+      },
+      {
+        "highlights": "UNKNOWN",
+        "name": "TUDN",
+        "providerRef": "P104-US-2",
+        "package": null,
+        "followup": "unresearched_unchanged",
+        "live": "UNKNOWN",
+        "language": "UNKNOWN_no_inference",
+        "serviceAvailableInCountry": "UNKNOWN",
+        "replay": "UNKNOWN"
+      },
+      {
+        "highlights": "UNKNOWN",
+        "name": "DAZN",
+        "providerRef": "P104-US-3",
+        "package": null,
+        "followup": "unresearched_unchanged",
+        "live": "UNKNOWN",
+        "language": "UNKNOWN_no_inference",
+        "serviceAvailableInCountry": "UNKNOWN",
+        "replay": "UNKNOWN"
+      }
+    ]
+  },
+  "inferenceGuards": [
+    "Canada platform presence grants no Canadian UCL rights.",
+    "CBS linear availability is not all-match streaming proof.",
+    "No Spanish language attribution without opened official evidence.",
+    "Future2027/28 deals not rolled into2026/27.",
+    "Prices/trials are not free entitlement.",
+    "Brazil redirect is not US evidence."
+  ],
+  "refreshTriggers": [
+    "Before activation obtain official US service/territorial/account/package terms.",
+    "Separate fresh review needed for destination access and event inventory; no retry in this batch.",
+    "Before next match recheck blackouts, replay delay/retention and highlights windows.",
+    "Season transition or amended rights invalidates assumptions.",
+    "Baseline hash changes require reconciliation."
+  ],
+  "budget": {
+    "failedRetries": 0,
+    "spend": 0,
+    "accounts": 0,
+    "mediaRequests": 0,
+    "failedOpens": 2,
+    "opensUsed": 5,
+    "officialTextOpenLimit": 5,
+    "queriesUsed": 2,
+    "queryLimit": 2,
+    "redirects": 1
+  },
+  "queries": [
+    "site.paramountplus.com UEFA Champions League United States 2026 2027 every match Essential replay",
+    "site.paramountpressexpress.com UEFA Champions League 2026 2027 United States rights 2030"
+  ],
+  "privateReceipt": {
+    "sha256": "a6d30ea882a979a8230c70594414b522de31163abd235ac7bb2404a8fc1746ed",
+    "kind": "observation metadata only; no raw corpus captured",
+    "path": "C:/Users/azhar/.codex/private-research/silbo-20261220/ucl152/observation-receipt.json"
+  },
+  "earnedPoints": 0,
+  "newSourceCredit": 0,
+  "newEventCredit": 0,
+  "completeCountryBaselines": 0,
+  "approvedDestinations": 0,
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalSeasonId": null,
+  "canonicalEditionId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "gates": {
+    "canonicalApproved": false,
+    "socialActivationEligible": false,
+    "independentQaAccepted": false,
+    "importEligible": false,
+    "researchComplete": false,
+    "publicationEligible": false,
+    "viewingApproved": false,
+    "rightsApproved": false,
+    "promotionEligible": false,
+    "productionEligible": false
+  },
+  "independentReviewRequired": true,
+  "independentReviewStatus": "pending",
+  "ownedPaths": [
+    "docs/atlas-ucl-us-watch-152.md",
+    "docs/atlas-ucl-us-watch-152.json"
+  ]
+}

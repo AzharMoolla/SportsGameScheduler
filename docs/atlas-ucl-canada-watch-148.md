@@ -1,0 +1,11 @@
+# Canada UCL country deepening148
+
+Bounded research; zero earned points and no complete country baseline. Exact subject: mens UEFA Champions League2026/27, Canada. JSON copies all19 original104 market rows unchanged; other18 were not researched. Every consumer conclusion stays UNKNOWN; activation gates remain false.
+
+The [current UEFA guide](https://www.uefa.com/uefachampionsleague/news/0253-0d82037aaedd-f371c464f919-1000--where-to-watch-the-uefa-champions-league-tv-broadcast-partners-streams/) names DAZN and OneSoccer for Canada. [DAZNs16January2024 announcement](https://dazngroup.com/press-room/dazn-canada-retains-exclusive-rights-to-uefa-club-competitions/) explicitly includes Canada and2024/25 through2026/27. Historic exclusivity wording does not exclude the currently listed OneSoccer; its inventory/sublicensing was not researched.
+
+[Canada plans help](https://www.dazn.com/en-CA/help/articles/16184063399709-dazn-plans-and-pricing) includes Champions League in DAZN and describes DAZN+ as including that tier. [Soccer migration help](https://www.dazn.com/en-CA/help/articles/37275032815261-why-is-the-dazn-soccer-plan-no-longer-available) explicitly names UCL under DAZN+, closes Soccer to new subscribers and gives2027-06-01 for legacy continuation. That is a plan-transition date, not a legal-rights expiry. Different plan contexts require event-level confirmation; no minimum package or price is approved.
+
+[Travel help](https://www.dazn.com/en-CA/help/articles/16194764447517-enjoy-dazn-content-while-traveling-understanding-our-new-portability-features) distinguishes destination free/global content from local paid content. Its UCL example is the womens competition; mens UCL portability remains unproven. Blackouts, specific-match live/replay/highlights, individual entitlement and playback remain unknown. Exact legal timestamps and approved viewing destination stay null.
+
+Used2queries/5official public-text opens;104failed DAZN Canada homepage was not retried. No media, login, contact, purchase, location spoofing or playback. Only this pair was written, with no code/index/Git/UI/DB/jobs changes, HTML generation, browser tests or lint. JSON includes source IDs/locators, input hashes and refresh triggers. Narrow public facts only; no raw help/policy corpus stored. Independent QA pending.

@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 1,
+  "batch": 154,
+  "sizeEstimate": 3,
+  "title": "UEFA Champions League2026/27 France CANAL+ country deepening",
+  "asOf": "2026-12-20T12:26:36.632Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "status": "bounded_target_patch_pending_independent_QA",
+  "earnedPoints": 0,
+  "newSourceCredit": 0,
+  "newEventCredit": 0,
+  "completedObjectivesAdded": 0,
+  "completedCountryBaselines": 0,
+  "independentReviewRequired": true,
+  "independentReviewStatus": "pending",
+  "canonicalIds": null,
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalSeasonId": null,
+  "canonicalEditionId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "newPollingJobsApproved": false,
+  "gates": {
+    "independentQaAccepted": false,
+    "rightsApproved": false,
+    "viewingApproved": false,
+    "playbackApproved": false,
+    "canonicalApproved": false,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "promotionEligible": false,
+    "socialActivationEligible": false,
+    "researchComplete": false
+  },
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "observedAt": "2026-12-20T12:26:36.632Z"
+    },
+    {
+      "path": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "a8523eaf93e6b3aebc74f1adf02fb04822f601e9572a05a2576f0729d3f5a566",
+      "observedAt": "2026-12-20T12:26:36.632Z"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "observedAt": "2026-12-20T12:26:36.632Z"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.json",
+      "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+      "observedAt": "2026-12-20T12:26:36.632Z"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-validation-104.json",
+      "sha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8",
+      "observedAt": "2026-12-20T12:26:36.632Z"
+    },
+    {
+      "path": "docs/data/atlas-ucl-g20-deepening-plan-20261220.json",
+      "sha256": "0e6317948f89861fdba8f68bff0a8d60d620920330b38341ca289c73849812f3",
+      "observedAt": "2026-12-20T12:26:36.632Z"
+    },
+    {
+      "path": "AGENT_PROJECT_PLAYBOOK.md",
+      "sha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae",
+      "observedAt": "2026-12-20T12:26:36.632Z"
+    },
+    {
+      "path": "docs/BENCHMARKS.md",
+      "sha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4",
+      "observedAt": "2026-12-20T12:26:36.632Z"
+    }
+  ],
+  "scope": {
+    "competition": "UEFA Champions League",
+    "edition": "2026/27",
+    "subjectRef": "UEFA-UCL-2026-27-104",
+    "deepCountry": "FR",
+    "countryMarketBase": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "other18": "not researched in154;104 baseline only, provider/destination objects not copied",
+    "completeCountryBaseline": false,
+    "rollForwardApproved": false
+  },
+  "baselineReference": {
+    "path": "docs/atlas-uefa-g20-watch-104.json",
+    "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+    "marketPointer": "/markets/5",
+    "providerPointer": "/providers/8",
+    "destinationPointer": "/destinations/8",
+    "sourcePointer": "/sources/0",
+    "sourceId": "S104-GUIDE",
+    "sourceLocator": "line31",
+    "providerRef": "P104-FR-1",
+    "destinationRef": "D104-FR-1",
+    "countryProof": "Official2026/27 France partner Canal+; guide updated2026-12-09; reused reviewed104/QA104 without another UEFA open",
+    "baselineMutated": false
+  },
+  "sources": [
+    {
+      "id": "S154-OFFER",
+      "url": "https://boutique.canalplus.com/offres/champions-league/",
+      "locator": "lines14,20,28,33,51,54-72",
+      "webReceipt": "turn1051view0",
+      "fact": "The body/FAQ explicitly identifies2026/27 and all-match live UCL through SPORT or LA TOTALE. Offers/content are metropolitan-France only; administrative prohibitions and offer changes remain possible. Replay is mentioned for named French clubs. Exact inventory and expiry are absent.",
+      "publisher": "CANAL+",
+      "observedAt": "2026-12-20T12:26:36.632Z",
+      "publishedAt": null,
+      "updatedAt": null,
+      "urlSha256": "0b759c110d83085d855d443234ae11323cfed19d3c9998d5d34229f1d12d6731",
+      "summarySha256": "06ff597db83af2bee963a441a333c989befd0d30a62400955a2d67e7ccc1460e",
+      "rawPageSha256": null,
+      "representation": "narrow factual paraphrase; no raw body retained",
+      "provesPlayback": false
+    },
+    {
+      "id": "S154-CLIENT",
+      "url": "https://client.canalplus.com/articles/canal-vous-accompagne/vivez-la-uefa-champions-league-sur-canal-plus",
+      "locator": "lines11,22,25-34",
+      "webReceipt": "turn1051view1",
+      "fact": "The2026/27 client guide states France coverage and subscriber live/on-demand app access, subject to administrative prohibitions. It lists legacy/current packages and distinguishes selected-match offers and the SPORT channel from the SPORT subscription.",
+      "publisher": "CANAL+",
+      "observedAt": "2026-12-20T12:26:36.632Z",
+      "publishedAt": null,
+      "updatedAt": null,
+      "urlSha256": "029e49952f59c6d602a772cde9374c422212cbbb9bc3c0026afca184867825c4",
+      "summarySha256": "c84e68f94e0fa9af637d9a036b89138df72e3574d6929bee696a362dc6b497e3",
+      "rawPageSha256": null,
+      "representation": "narrow factual paraphrase; no raw body retained",
+      "provesPlayback": false
+    },
+    {
+      "id": "S154-ASSIST",
+      "requestedUrl": "https://canal-assistance.canalplus.com/fr/articles/contrat/lintgralit-des-coupes-de-luefa-seulement-avec-canal/67167446c5a7ab5d3091ba7c",
+      "url": "https://canal-assistance.canalplus.com/fr/articles/contrat/lintgralit-des-coupes-deurope-de-luefa-avec-canal/67167446c5a7ab5d3091ba7c",
+      "locator": "lines15-17,37-43,54-60,68-77",
+      "webReceipt": "turn1051view2",
+      "fact": "Current assistance retains all UCL on CANAL+ while separately changing Europa/Conference carriage in January2027. The basic offer includes a Wednesday UCL match and multiplexes; account offer details are checked in the customer space. Relative update wording supplies no exact date.",
+      "publisher": "CANAL+",
+      "observedAt": "2026-12-20T12:26:36.632Z",
+      "publishedAt": null,
+      "updatedAt": null,
+      "urlSha256": "3920557888fd466ad9b774b41482d0b7a495c4b50c9f0a87ffe4f09e7c1fc5e7",
+      "summarySha256": "dc3b1b25f7279127bf9896d115cd5cda021d24e7633423539de75c39b5215ef0",
+      "rawPageSha256": null,
+      "representation": "narrow factual paraphrase; no raw body retained",
+      "provesPlayback": false
+    },
+    {
+      "id": "S154-FOOT",
+      "url": "https://boutique.canalplus.com/experience-canal-plus/chaines/canal-plus-foot/",
+      "locator": "turn1052view0 lines693-703; initial turn1051view3 lines11-19",
+      "webReceipt": "turn1052view0",
+      "fact": "The channel is included in SPORT/LA TOTALE. Subscriber content is offered at canalplus.com and the CANAL+ app on compatible devices; commitment subscriptions also permit decoder/operator reception. Offers/content are metropolitan-France only. This generic rule proves no exact UCL match inventory or replay expiry.",
+      "publisher": "CANAL+",
+      "observedAt": "2026-12-20T12:26:36.632Z",
+      "publishedAt": null,
+      "updatedAt": null,
+      "urlSha256": "4958a38fce03e1f9fa44469f49c8b47bf60bb2abaf85bea3a655d40306479a9a",
+      "summarySha256": "08aab0bab006477478634b9694dc134055116feabd5bdfbb66230a6e389fc67d",
+      "rawPageSha256": null,
+      "representation": "narrow factual paraphrase; no raw body retained",
+      "provesPlayback": false
+    }
+  ],
+  "targetPatch": {
+    "country": "FR",
+    "territorialScope": "France metropolitaine only for new service/package proof",
+    "notExtendedTo": [
+      "DOM-TOM",
+      "Canal+ Afrique markets",
+      "other French-speaking countries",
+      "other countries",
+      "temporary travel abroad"
+    ],
+    "territorialReason": "Explicit metropolitan-France restriction controls consumer service proof. Baseline France label is not expanded to overseas territories. French publisher language proves no country grant.",
+    "rightsAnnouncementState": "official2026_27_country_partner_plus_provider_live_offer",
+    "availabilityState": "UNKNOWN_CONSUMER_ENTITLEMENT",
+    "serviceAvailableInCountry": "official_offer_available_in_metropolitan_France_only",
+    "providerRef": "P104-FR-1",
+    "destinationRef": "D104-FR-1",
+    "officialDestination": {
+      "url": "https://boutique.canalplus.com/offres/champions-league/",
+      "kind": "official_subscription_information_not_playback",
+      "sourceRef": "S154-OFFER",
+      "baselineGuideHrefResolved": false
+    },
+    "serviceDestination": {
+      "url": "https://www.canalplus.com/",
+      "kind": "provider_stated_content_site_not_opened",
+      "sourceRef": "S154-FOOT",
+      "appLabel": "App CANAL+",
+      "exactMatchDestinationUrl": null,
+      "approvedDestinationUrl": null
+    },
+    "access": {
+      "subscriptionRequired": "officially_stated",
+      "accountRequired": "UNKNOWN_exact_login_or_registration_rules_not_verified",
+      "packageNames": [
+        "CANAL+ SPORT",
+        "CANAL+ LA TOTALE"
+      ],
+      "packageScope": "all-match exact2026/27 UCL subscription offers; SPORT channel alone insufficient",
+      "costModel": "paid_subscription",
+      "price": null,
+      "accountCreationOrLoginObserved": false,
+      "legacyPackageDetails": {
+        "sourceRef": "S154-CLIENT",
+        "preSeptember2021": [
+          "Pack Sport",
+          "Integrale",
+          "Integrale+"
+        ],
+        "fromSeptember2021": [
+          "CANAL+ SPORT",
+          "CANAL+ FRIENDS & FAMILY",
+          "CANAL+ LA TOTALE",
+          "Option Pass Coupes d Europe"
+        ],
+        "status": "attributed guide list; no individual entitlement verified"
+      },
+      "deviceRuleSourceRef": "S154-FOOT"
+    },
+    "live": {
+      "state": "provider_announced_all_match_live_exact2026_27_offer",
+      "sourceRefs": [
+        "S154-OFFER",
+        "S154-CLIENT"
+      ],
+      "conditions": [
+        "subscription package applies",
+        "administrative prohibition possible",
+        "channels/services may change"
+      ],
+      "exactMatchInventory": "UNKNOWN",
+      "playbackObservedAt": null
+    },
+    "replay": {
+      "state": "provider_announced_on_demand_not_complete_inventory",
+      "sourceRefs": [
+        "S154-CLIENT",
+        "S154-OFFER"
+      ],
+      "exactMatchInventory": "UNKNOWN",
+      "allMatchReplayGuaranteed": false,
+      "availabilityStart": null,
+      "expiry": null,
+      "reason": "Client guide says on-demand; boutique names French-club replay. No exact match or duration supplied."
+    },
+    "highlights": {
+      "state": "UNKNOWN",
+      "exactInventory": null,
+      "expiry": null,
+      "reason": "No exact2026/27 UCL highlights grant established; generic football listings/magazines prove none."
+    },
+    "audio": "UNKNOWN",
+    "blackouts": "administrative_prohibitions_possible_other_details_UNKNOWN",
+    "subnationalContext": "metropolitan France explicit; overseas entitlement UNKNOWN",
+    "exactLegalStart": null,
+    "exactLegalEnd": null,
+    "announcedHorizon": "boutique marketing says until2031; no legal timestamp or later-edition inheritance",
+    "coverageCompleteness": "not_established",
+    "productionEligible": false
+  },
+  "contradictionsAndLimits": [
+    "Boutique title says2025-2026 but body/FAQ explicitly2026-2027; stale title retained.",
+    "Client all-UEFA wording is contextual; current assistance and boutique separately distinguish January2027 Europa/Conference changes. No other UEFA competition/sport inheritance.",
+    "Foot is a generic page with dynamic schedule; used only for service/device/location rules, never UCL event inventory.",
+    "Fifth open reread same successful Foot URL at requested line610; tool returned revised full representation721 vs731 lines. Locators pin receipt version; no byte equality claimed.",
+    "No match destination, login, player, replay expiry, exact highlights inventory or overseas/travel entitlement verified."
+  ],
+  "budget": {
+    "maxQueries": 2,
+    "queriesUsed": 2,
+    "maxOfficialTextOpens": 5,
+    "officialTextOpensUsed": 5,
+    "uniqueOpenedUrls": 4,
+    "successfulRedirects": 1,
+    "failedOpens": 0,
+    "failedRetries": 0,
+    "successfulUrlRereads": 1,
+    "uefaOpens": 0,
+    "mediaRequests": 0,
+    "downloads": 0,
+    "playerRequests": 0,
+    "loginActions": 0,
+    "spoofingActions": 0,
+    "contactActions": 0,
+    "spendingActions": 0,
+    "totalTokenCost": "unknown"
+  },
+  "queries": [
+    "site.canalplusgroup.com Ligue Champions 2027 France 2024 2027 intégralité",
+    "site.canalplus.com Ligue Champions 2026 2027 CANAL+ SPORT France métropolitaine abonnement"
+  ],
+  "permission": {
+    "informationRoleOnly": true,
+    "republicationLicense": "unknown",
+    "automatedCollectionPermission": "not_established",
+    "mediaUseApproved": false,
+    "rawBodiesRetained": false,
+    "restrictedPolicyEncountered": false,
+    "privateArchiveRequired": false
+  },
+  "refreshTriggers": [
+    "Exact offer/client/assistance or package eligibility change",
+    "Reconcile stale title and broad old all-UEFA wording using current exact UCL evidence",
+    "Separate bounded exact match destination, live/replay/highlights inventory and expiry proof",
+    "Separate account rules, overseas/travel and subnational restrictions before entitlement",
+    "Guide edition changes require fresh research, no roll-forward",
+    "Stop on policy restriction; restricted payload outside Git only"
+  ],
+  "validation": {
+    "targetsReferenced": 19,
+    "targetsResearched": 1,
+    "otherTargetsResearched": 0,
+    "verifiedPlaybackDestinations": 0,
+    "completedCountryBaselines": 0,
+    "localReceiptChecksOnly": true,
+    "fullSuiteOrProductionAcceptanceClaimed": false
+  },
+  "ownedPaths": [
+    "docs/atlas-ucl-france-watch-154.md",
+    "docs/atlas-ucl-france-watch-154.json"
+  ]
+}

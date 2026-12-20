@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "batch": 155,
+  "sizeEstimate": 3,
+  "title": "UEFA Champions League 2026/27 China country deepening",
+  "asOf": "2026-12-20T12:28:51.656Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "status": "bounded_text_access_receipt_no_consumer_upgrade_pending_independent_QA",
+  "earnedPoints": 0,
+  "newSourceCredit": 0,
+  "newEventCredit": 0,
+  "completedObjectivesAdded": 0,
+  "completedCountryBaselines": 0,
+  "canonicalIds": null,
+  "independentReviewRequired": true,
+  "independentReviewStatus": "pending",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "observedAt": "2026-12-20T12:28:51.656Z"
+    },
+    {
+      "path": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "a8523eaf93e6b3aebc74f1adf02fb04822f601e9572a05a2576f0729d3f5a566",
+      "observedAt": "2026-12-20T12:28:51.656Z"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "observedAt": "2026-12-20T12:28:51.656Z"
+    },
+    {
+      "path": "docs/data/atlas-ucl-g20-deepening-plan-20261220.json",
+      "sha256": "0e6317948f89861fdba8f68bff0a8d60d620920330b38341ca289c73849812f3",
+      "observedAt": "2026-12-20T12:28:51.656Z"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.json",
+      "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+      "observedAt": "2026-12-20T12:28:51.656Z"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-validation-104.json",
+      "sha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8",
+      "observedAt": "2026-12-20T12:28:51.656Z"
+    }
+  ],
+  "subject": {
+    "name": "UEFA Champions League",
+    "edition": "2026/27",
+    "canonicalId": null
+  },
+  "baseline": {
+    "file": "docs/atlas-uefa-g20-watch-104.json",
+    "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+    "targetPointer": "/markets/4",
+    "targetCountry": "CN",
+    "countryCodes": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "marketCount": 19,
+    "providerRefs": [
+      "P104-CN-1"
+    ],
+    "destinationRefs": [
+      "D104-CN-1"
+    ],
+    "sourceRefs": [
+      "S104-GUIDE"
+    ],
+    "guideLocator": "line91; guideLinkNumber77",
+    "guideProofReuse": "Fresh104and independentQA104 reused; no guide reopen. Exact2026/27 partner listing is iQIYI only. No CCTV or second provider added.",
+    "shortSourceExtract": "China: iQIYI",
+    "extractOrigin": "104 /providers/P104-CN-1 label and /markets/4 country; normalized row label, not new verbatim page capture",
+    "destinationLimit": "104 observed iqiyisports.com hostname only; exact href remains null. Newly opened sports.iqiyi.com is a separate provider-family research lead, not a resolved104href or approved canonical destination."
+  },
+  "sources": [
+    {
+      "id": "S155-IQIYI-RESOURCES",
+      "publisher": "iQIYI",
+      "url": "https://pages.iqiyi.com/m/zbs/iqiyiijoyyldcyty2026.html?qyc-pr=1",
+      "searchReceipt": "turn1054search0",
+      "openReceipt": "turn1055view0",
+      "locator": "opened representation: Total lines0",
+      "observedAt": "2026-12-20T12:28:51.656Z",
+      "status": "no_readable_lines_no_retry",
+      "fact": "Provider-domain marketing search result exists; opened page supplies no readable text. Search snippet is a lead only and establishes no exact-season package, country grant or inventory.",
+      "rawPageSha256": null,
+      "provesPlayback": false
+    },
+    {
+      "id": "S155-IQIYI-SPORTS",
+      "publisher": "iQIYI Sports",
+      "url": "https://sports.iqiyi.com/",
+      "searchReceipt": "turn1054search4",
+      "openReceipt": "turn1055view1",
+      "locator": "opened representation: Total lines0",
+      "observedAt": "2026-12-20T12:28:51.656Z",
+      "status": "no_readable_lines_no_retry",
+      "fact": "Provider sports homepage open supplies no readable text; no live/replay/highlights, account or service-country conclusion accepted.",
+      "rawPageSha256": null,
+      "provesPlayback": false
+    }
+  ],
+  "targetPatch": {
+    "country": "CN",
+    "baselinePointer": "/markets/4",
+    "rightsAnnouncementState": "official_current_edition_country_partner_listing_reused_104",
+    "countryAllocationProofAdvanced": false,
+    "providerFactsChanged": false,
+    "availabilityState": "UNKNOWN",
+    "live": "UNKNOWN",
+    "replay": "UNKNOWN",
+    "highlights": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "serviceAvailableInCountry": "UNKNOWN",
+    "accountRequired": "UNKNOWN",
+    "packageName": null,
+    "costModel": "UNKNOWN",
+    "price": null,
+    "exactMatchInventory": "UNKNOWN",
+    "subnationalRestrictions": "UNKNOWN",
+    "blackouts": "UNKNOWN",
+    "approvedDestinationUrl": null,
+    "playbackObservedAt": null,
+    "exactLegalStart": null,
+    "exactLegalEnd": null,
+    "coverageCompleteness": "not_established",
+    "reason": "Official guide country partner naming survives unchanged; bounded provider text access produced no readable proof for further layers."
+  },
+  "otherMarkets": {
+    "codes": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "researchState": "not_researched_in155",
+    "patches": [],
+    "factsChanged": false
+  },
+  "territorialGuards": {
+    "mainlandHongKongMacaoTaiwanNotMerged": true,
+    "greaterChinaNotExpanded": true,
+    "chineseLanguageOrUrlDoesNotGrantCountryRights": true,
+    "noYoutubeBlockAssumed": true,
+    "noBeinAsiaExpansion": true,
+    "source146Reused": false,
+    "scope": "104CN listing retained exactly; no newly verified Mainland/HK/Macao/Taiwan-specific allocation or exclusion. Do not expand a China label into separately licensed markets."
+  },
+  "languageReview": {
+    "sourceLanguage": "Chinese",
+    "nativeBrief": "据UEFA第104批名录，CN项列出iQIYI。爱奇艺官方页面本次未返回可读正文，尚未确认套餐、账户、地域服务或具体比赛权益。",
+    "attribution": "UEFA104 directory for partner naming; S155 official iQIYI URLs for access observations only.",
+    "competentIndependentLanguageReview": "UNKNOWN_pending",
+    "fullBodyTranslation": false,
+    "hold": "Independent competent Chinese review required before consumer copy or interpretation of future Chinese contract/package wording. No search-result body translated or copied."
+  },
+  "queries": [
+    "site.iqiyi.com 2026 2027 欧冠 爱奇艺 体育 版权 中国",
+    "site.sports.iqiyi.com 欧冠 2026 2027 会员"
+  ],
+  "budget": {
+    "maximumQueries": 2,
+    "queriesUsed": 2,
+    "maximumOfficialTextOpens": 5,
+    "officialTextOpensUsed": 2,
+    "unreadableOpens": 2,
+    "failedTransportOpens": 0,
+    "retries": 0,
+    "guideReopens": 0,
+    "mediaOpens": 0,
+    "playerTests": 0,
+    "loginActions": 0,
+    "downloads": 0,
+    "contacts": 0,
+    "locationSpoofing": 0,
+    "spend": 0,
+    "totalTokenCost": "UNKNOWN"
+  },
+  "exportBoundary": {
+    "publicRepository": true,
+    "representation": "Narrow original factual summaries and URLs only",
+    "fullSourceBodiesStored": false,
+    "restrictedPolicyPayloadStoredInRepo": false,
+    "privateArchiveRequired": false,
+    "reason": "No raw source body or restricted payload retained. Nonofficial search results remain unaccepted leads and are not reproduced."
+  },
+  "refreshTriggers": [
+    "New readable official iQIYI exact2026/27 package/service text; no retry of current unreadable URLs in this batch.",
+    "Official provider season/country announcement with explicit covered markets and exceptions.",
+    "Resolve exact guide-linked destination href before destination approval; do not equate provider-family domains automatically.",
+    "Establish account/package and exact match live/replay/highlights inventory separately, including expiry and subnational restrictions.",
+    "Review on guide/provider contradiction, announced term changes, or before2027/28; no rollover.",
+    "Competent independent Chinese review before consumer copy or fine contractual interpretation."
+  ],
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "playbackEligible": false,
+  "publicGitPublicationEligible": true,
+  "gates": {
+    "consumerApproval": false,
+    "production": false,
+    "import": false,
+    "publication": false,
+    "promotion": false,
+    "socialActivation": false,
+    "canonicalIdentityCreation": false
+  },
+  "validation": {
+    "marketCount": 19,
+    "uniqueCountries": 19,
+    "targetPatchCount": 1,
+    "other18Unresearched": true,
+    "other18Unchanged": true,
+    "providerObjectCopies": 0,
+    "destinationObjectCopies": 0,
+    "consumerApprovals": 0,
+    "approvedDestinations": 0,
+    "allActivationFalse": true,
+    "noCodeIndexGitUiDbJobsChanges": true
+  },
+  "ownedPaths": [
+    "docs/atlas-ucl-china-watch-155.md",
+    "docs/atlas-ucl-china-watch-155.json"
+  ]
+}
