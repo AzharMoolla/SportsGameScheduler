@@ -111,7 +111,12 @@ describe('fallbackWatchOptions league-specific rights', () => {
       watch_providers: { key: 'test', name: 'Test', network: '', direct_url: 'https://example.com', priority: 1, is_active: true } }
     const query = { eventId: 'event', regionCode: 'CA', sportKey: 'hockey' }
     expect(mapWatchRows([base], query)[0]?.scope).toBe('event')
-    expect(mapWatchRows([{ ...base, country_codes: [] }], query)[0]?.scope).toBe('directory')
+    const generic = { ...base, country_codes: [] }
+    expect(mapWatchRows([generic], query)[0]).toMatchObject({ scope: 'directory', countryMatched: false })
+    expect(mapWatchRows([generic, base], query)).toMatchObject([{ scope: 'event', countryMatched: true }])
+    expect(mapWatchRows([{ ...generic, event_id: null, league_id: 'league' }], { ...query, leagueId: 'league' })[0])
+      .toMatchObject({ scope: 'league', countryMatched: false })
+    expect(fallbackWatchOptions('CA', 'motorsport', 5, 'Formula 1').find(link => link.name === 'F1 TV')?.countryMatched).toBe(false)
     expect(mapWatchRows([{ ...base, ends_at: 'invalid' }], query)).toEqual([])
     expect(mapWatchRows([{ ...base, starts_at: 'invalid' }], query)).toEqual([])
     expect(mapWatchRows([{ ...base, country_codes: ['CA', 'US'], excluded_country_codes: ['CA'] }], query)).toEqual([])

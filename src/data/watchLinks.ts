@@ -4,6 +4,8 @@ import { WATCH_PROVIDERS, safeWatchUrl, watchLinkFor } from '../lib/watchProvide
 import { getSupabaseClient } from '../lib/supabase'
 
 export type WatchOption = {
+  // A routing match alone does not establish playback rights.
+  countryMatched: boolean
   key: string
   name: string
   href: string
@@ -327,6 +329,7 @@ function catalogWatchOptions(query: WatchQuery, limit: number): WatchOption[] {
       if (!link) return []
       return [{
         key: rule.ruleKey,
+        countryMatched: rule.countryCodes.length > 0,
         name: rule.label || link.name,
         href: link.href,
         affiliate: link.affiliate,
@@ -364,6 +367,7 @@ export function fallbackWatchOptions(regionCode?: string | null, sportKey?: stri
     if (!link) return []
     return [{
       key: provider.key,
+      countryMatched: provider.regions.length > 0,
       name: link.name,
       href: link.href,
       affiliate: link.affiliate,
@@ -410,6 +414,7 @@ export function mapWatchRows(rows: WatchLinkRow[], query: WatchQuery): WatchOpti
       const affiliate = false
       return [{
         key: `${row.provider_key}:${href}`,
+        countryMatched: Boolean(row.country_codes?.length),
         name: row.label ?? provider.name,
         href,
         affiliate,
@@ -420,7 +425,7 @@ export function mapWatchRows(rows: WatchLinkRow[], query: WatchQuery): WatchOpti
           ? 'event' as const : row.league_id ? 'league' as const : 'directory' as const,
       }]
     })
-    .sort((a, b) => a.priority - b.priority || a.name.localeCompare(b.name))
+    .sort((a, b) => Number(b.countryMatched) - Number(a.countryMatched) || a.priority - b.priority || a.name.localeCompare(b.name))
     .filter((option) => {
       const dedupeKey = `${option.name}:${option.href}`
       if (seen.has(dedupeKey)) return false

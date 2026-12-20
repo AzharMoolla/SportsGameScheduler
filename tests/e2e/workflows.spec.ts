@@ -97,3 +97,22 @@ test('DAZN stays readable in light and dark modes',async ({page})=>{
   await page.getByRole('button',{name:'Switch to Broadcast Dark'}).click()
   await expect(badge).toHaveCSS('color','rgb(255, 250, 240)')
 })
+
+test('a general league guide remains visibly unverified beside a country-specific event', async ({ page }) => {
+  const base = { provider_key:'guide', sport_keys:['soccer'], link_kind:'official', priority:1,
+    watch_providers:{ key:'guide', name:'Guide', network:'', priority:1, direct_url:'https://example.org/' } }
+  await page.route('**/rest/v1/watch_links?*', route => {
+    const event = new URL(route.request().url()).searchParams.get('event_id')?.startsWith('in.')
+    return route.fulfill({ json: [event
+      ? { ...base, label:'Local feed', url:'https://example.org/game', country_codes:['CA'], event_id:'11111111-1111-4111-8111-111111111111', league_id:null }
+      : { ...base, label:'League guide', url:'https://example.org/league', country_codes:[], event_id:null, league_id:'44444444-4444-4444-8444-444444444444' }
+    ] })
+  })
+  await page.goto('/sports/soccer')
+  const guide = page.getByTitle('Check coverage on League guide · general guide · country unverified').first()
+  await expect(guide).toContainText('Guide')
+  await expect(page.getByTitle(/Event listing on Local feed for CA/).first()).toBeVisible()
+  await page.getByRole('button',{name:/Expand details for/}).first().click()
+  await expect(page.getByRole('link',{name:/League guide Guide · country unverified/i}).first()).toBeVisible()
+  await expect(page.getByRole('link',{name:/Local feed Event listing/i}).first()).toBeVisible()
+})

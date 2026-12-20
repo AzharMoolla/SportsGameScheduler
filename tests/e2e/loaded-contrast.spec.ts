@@ -27,7 +27,7 @@ for (const themeMode of ['broadcast', 'program']) {
       localStorage.setItem('mp.onboarded', '1')
       localStorage.setItem('mp.prefs', JSON.stringify({ themeMode: mode }))
     }, themeMode)
-    const badge = watchBrandStyle({ key: 'telemundo', name: 'Telemundo Deportes', href: '', affiliate: false, source: 'catalog', priority: 2 })
+    const badge = watchBrandStyle({ countryMatched: true, key: 'telemundo', name: 'Telemundo Deportes', href: '', affiliate: false, source: 'catalog', priority: 2 })
     await page.goto('/')
     await expect(page.getByRole('banner')).toBeVisible()
     await page.evaluate(({ label, className }) => {
