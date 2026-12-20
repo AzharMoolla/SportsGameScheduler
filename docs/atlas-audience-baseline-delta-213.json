@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "batch": 213,
+  "title": "Netball audience report lead — source-policy stop",
+  "status": "parked_source_policy_review_required",
+  "observedAtUtc": "2026-12-20T20:04:19Z",
+  "estimatedSizePoints": 3,
+  "earnedPoints": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "scope": "One official organizer report lead. No audience-value payload retained; no sport or league ranking updated.",
+  "sourceUrl": "https://netball.sport/new-report-shows-netball-world-cup-2023-live-tv-audience-doubled-that-of-the-netball-world-cup-2019/",
+  "policyUrl": "https://netball.sport/terms-of-use/",
+  "sourceStatus": "readable_official_report_announcement_then_policy_stop",
+  "policyStatus": "commercial_use_licence_and_deep_linking_review_required",
+  "policyLocator": "How you may use material on our sites; Rules about linking to our sites",
+  "audienceObservations": [],
+  "retainedAudienceValues": 0,
+  "reportBodyStored": false,
+  "comparabilityCohort": null,
+  "methodology": null,
+  "territoryMeasurement": null,
+  "reasonUnknown": "Metric definitions, measurement values, territories and intervals are deliberately not retained after the source-policy stop. Discovery does not establish acquisition or publication permission.",
+  "localOverlapReview": {
+    "scope": "Bounded local text searches for organizer/audience associations and exact report URL, excluding byte archives and metric snapshot exports from exact-URL novelty check.",
+    "targetedResult": "No exact report URL match returned in the targeted JSON search. This is not all-repository novelty, a new sport identity or evidence of a small audience.",
+    "inputGuidance": ["AGENTS.md", "docs/BENCHMARKS.md", "docs/atlas-popularity.md", "docs/data/atlas-source-policy-overrides.json", "docs/atlas-acquisition-holds-177.json"]
+  },
+  "requestLedger": {
+    "searchQueries": [{"query":"site.netball.sport Netball World Cup 2023 global audience broadcast viewers report"}],
+    "openAttempts": [
+      {"url":"https://netball.sport/new-report-shows-netball-world-cup-2023-live-tv-audience-doubled-that-of-the-netball-world-cup-2019/", "result":"readable"},
+      {"url":"https://netball.sport/terms-of-use/", "method":"clicked visible Terms of Use link", "result":"readable_policy_stop"}
+    ],
+    "searchCount": 1,
+    "openAttemptCount": 2,
+    "maximumSearches": 3,
+    "maximumOpenAttempts": 5,
+    "meaning": "Declared tool requests, not HTTP requests, unique documents, tokens, billed cost or efficiency. Local searches are not counted as web requests."
+  },
+  "refreshTrigger": "Applicable permission or qualified source-policy review resolves storage and use; then a separately authorized bounded pass may assess exact metric definitions, territory, interval and methodology. No retries, alternative route or scheduled refresh created.",
+  "remainingQuestions": ["Applicable acquisition/storage/publication permission", "Comparable metric definition and underlying methodology", "Territory and measurement-period boundaries", "Independent factual QA after permission is resolved"],
+  "canonicalImports": 0,
+  "newCanonicalIdentities": 0,
+  "rankingsChanged": 0,
+  "mediaFetches": 0,
+  "databaseWrites": 0,
+  "jobsCreated": 0,
+  "consumerPublication": "held",
+  "independentQaPending": true
+}

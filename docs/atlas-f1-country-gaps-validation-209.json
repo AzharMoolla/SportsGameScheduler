@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "batch": 209,
+  "reviewedAt": "2026-12-20T20:02:24Z",
+  "status": "pass_bounded_award_and_service_evidence_only",
+  "estimatedSizePoints": 2,
+  "earnedPoints": 0,
+  "objectivesCompleted": 0,
+  "inputs": [
+    {"path":"docs/atlas-f1-country-gaps-205.json","sha256":"53734774307751532d16ff4d694eeb1d2bedba1302f0a69c019422f1f5c5967f"},
+    {"path":"docs/atlas-f1-country-gaps-205.md","sha256":"a008efd622ef4353be5280b3c20987278513d74fc459aacea34d3e9b6b8aa6ee"},
+    {"path":"docs/atlas-f1-g20-watch-201.json","sha256":"4019f793b748830309408545561694025cc0a63a55efed206ed94ff9b63e655d"}
+  ],
+  "checks": [
+    {"country":"AR","result":"pass","scope":"Official24February2026 award expressly names Argentina/Fox Sports and ends2028; all-session inventory announced. Regional ESPN/Disney+ wording is not Argentine package proof. QA independently read award paragraphs30–32. No destination or playback approved."},
+    {"country":"ZA","result":"pass_bounded","scope":"DStv en-za Premium guide states F1 races/package and subscription streaming options; country channel directory identifies Motorsport215 and links dstv.stream. Directory target not opened. These do not establish2027 award/legal interval or event playback. SuperSport season article was not independently reopened within four-open QA cap."},
+    {"country":"SA","result":"pass_hold","scope":"beIN release20–24 supports2024–2033 regional allocation/TOD and live-session announcement but does not enumerate Saudi viewer coverage. Saudi GP location is not country entitlement. TOD failure not retried."},
+    {"country":"RU","result":"pass_unknown","scope":"Producer excludes historical2023-ending award from current rights; historical page not independently reopened. No current unavailability inferred from absent evidence."}
+  ],
+  "reuseAccounting": {
+    "comparisonScope":"Exact URL strings against parent201 JSON only; not all-repository novelty",
+    "producerSourceUrls":7,
+    "exactUrlsAlreadyIn201":0,
+    "notIn201":["espn-award","bein-award","supersport-season","tod-route","dstv-package","dstv-channel","ru-historical"],
+    "reusedContext":"Four unresolved country cases, existing Formula1 research identity and publication/source-policy holds",
+    "notClaimed":"Seven new providers, new approved sources or globally novel URLs"
+  },
+  "requestAccounting": {
+    "producerDeclaredQueries":6,
+    "producerDeclaredOpens":7,
+    "producerLedgerArithmetic":"pass:6query entries/7ordered source IDs,6readable+1failed; within6/8 caps. Historical tool execution not independently replayed.",
+    "qaSearchQueries":0,
+    "qaOpenAttempts":4,
+    "qaReadableOpens":4,
+    "qaFindRequests":1,
+    "qaOpenIds":["espn-award","dstv-package","dstv-channel","bein-award"],
+    "qaFind":"SS Motorsport in already-open country directory",
+    "meaning":"Tool operation declarations, not HTTP requests, billing, cost or unique-source efficiency"
+  },
+  "remainingQuestions": [
+    "AR: applicable destination/package, country account eligibility, exact inventory and revisions",
+    "ZA:2027 award/current event inventory, exact player route, eligibility and F1-specific replay/highlights",
+    "SA: enumerated country inclusion and readable country product/package policy; no barrier retries",
+    "RU: current official country allocation/service statement",
+    "All: source reuse permission and publication/import gates; no legal or playback clearance"
+  ],
+  "completeCountryBaselines":0,
+  "verifiedConsumerWatchLinks":0,
+  "canonicalImports":0,
+  "productionEligible":false,
+  "publicationEligible":false,
+  "sourceBodiesStored":false,
+  "mediaFetched":false
+}

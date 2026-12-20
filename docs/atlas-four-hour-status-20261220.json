@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "runId": "atlas-four-hours-20261220",
+  "startedAt": "2026-12-20T19:59:25Z",
+  "hardStop": "2026-12-20T23:59:25Z",
+  "stoppedAt": null,
+  "status": "in_progress",
+  "heartbeatId": "2251ca02-a1b0-4255-b6ec-7723648f2cc0",
+  "heartbeatDeleted": false,
+  "baselineCommit": "0be3cb0b37067ed0c46e16280404d5aaeca69f11",
+  "ownerAuthorizedStagedDatabaseStorage": true,
+  "programme": {
+    "verifiedObjectives": 39,
+    "earnedPoints": 98,
+    "plannedObjectives": 133,
+    "plannedPoints": 350
+  },
+  "baselineResearchActivities": 114,
+  "baselineSourceUrlGroups": 2126,
+  "batches": [
+    {
+      "batch": 205,
+      "status": "accepted_bounded_award_service_evidence",
+      "qa": 209,
+      "earnedPoints": 0
+    },
+    {
+      "batch": 206,
+      "status": "accepted_bounded_metadata_QA_calendar_overlay",
+      "qa": 210,
+      "earnedPoints": 0
+    },
+    {
+      "batch": 207,
+      "status": "verified_private_document_storage_pilot",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 208,
+      "status": "accepted_offline_exporter_with_211_QA",
+      "qa": 211,
+      "earnedPoints": 0
+    },
+    {
+      "batch": 209,
+      "status": "accepted_independent_QA205",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 210,
+      "status": "accepted_independent_QA206_with_overlay",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 211,
+      "status": "accepted_independent_offline_exporter_QA",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 212,
+      "status": "accepted_bounded_shared_announcement_with_214_QA",
+      "earnedPoints": 0,
+      "qa": 214
+    },
+    {
+      "batch": 213,
+      "status": "policy_hold_no_metrics_retained",
+      "earnedPoints": 0,
+      "qa": 214
+    },
+    {
+      "batch": 214,
+      "status": "accepted_bounded_watch_and_safe_park_QA",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 215,
+      "status": "held_fixture_details_independent_PDF_QA_unavailable",
+      "earnedPoints": 0,
+      "qa": 218
+    },
+    {
+      "batch": 216,
+      "status": "accepted_metadata_date_conflict_held",
+      "qa": 217,
+      "earnedPoints": 0
+    },
+    {
+      "batch": 217,
+      "status": "accepted_independent_QA216_conflict_held",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 218,
+      "status": "accepted_partial_landing_metadata_PDF_unavailable",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 219,
+      "status": "research_in_progress",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 220,
+      "status": "research_in_progress",
+      "earnedPoints": 0
+    }
+  ],
+  "database": {
+    "projectId": "bgbkqxdsjnbsizwkslsr",
+    "schemaWrites": 1,
+    "stagedRows": 6,
+    "canonicalImports": 0,
+    "migrationVersion": "20261220200235",
+    "table": "private.atlas_research_documents",
+    "verification": {
+      "rls": true,
+      "forceRls": true,
+      "clientPolicies": 0,
+      "actualReadDenials": 4,
+      "transactionalRejectionControls": 6,
+      "stagedRows": 6
+    },
+    "contentBytes": 66010,
+    "exactReplayInsertedRows": 0
+  },
+  "billedTokens": null,
+  "billedCost": null,
+  "usageCheckpoint": {
+    "observedAt": "2026-12-20T20:07:45Z",
+    "weeklyUsedPercent": 55,
+    "ordinaryUsageAllowed": true,
+    "taskAttributable": false,
+    "billedCost": null
+  },
+  "researchActivityDelta": 14,
+  "sourceIndex": {
+    "urlGroups": 2144,
+    "baseline": 2126,
+    "delta": 18,
+    "meaning": "URL/provenance groups, not providers, events or approved feeds"
+  },
+  "nextBatchNumber": 221,
+  "checkpoint01": {
+    "status": "all_gates_pass_ready_for_actual_index_guard",
+    "lint": "pass",
+    "tsc": "pass",
+    "vitestPassed": 337,
+    "atlasPassed": 164,
+    "workingExportGuard": "pass",
+    "desktopFirstAttempt": {
+      "passed": 127,
+      "skipped": 1,
+      "failed": 1,
+      "seconds": 244.33,
+      "failure": "smoke.spec.ts:175 navigation interrupted by navigation to same URL",
+      "cause": "unconfirmed; concurrent file writes possible"
+    },
+    "totalFirstGateSeconds": 298.09,
+    "desktopRetry": {
+      "passed": 128,
+      "skipped": 1,
+      "failed": 0,
+      "seconds": 325.54,
+      "fileWritesFrozen": true
+    },
+    "testPngsRestored": 30
+  },
+  "operationsMetadata": {
+    "observedAt": "2026-12-20T20:17:07Z",
+    "githubReadCalls": 3,
+    "social": {
+      "runId": 50659157925,
+      "conclusion": "success",
+      "createdAt": "2026-12-20T17:50:27Z",
+      "publicDeliveryVerified": false
+    },
+    "sourceWatch": {
+      "runId": 50643795568,
+      "conclusion": "success",
+      "createdAt": "2026-12-20T15:27:06Z",
+      "individualSourceHealthVerified": false
+    },
+    "backup": {
+      "runId": 50638736214,
+      "conclusion": "success",
+      "createdAt": "2026-12-20T14:40:03Z",
+      "restoreVerified": false
+    }
+  }
+}
