@@ -453,6 +453,18 @@
       "notAdditionalProgrammePoints": true,
       "producer": "docs/atlas-wikidata-seed-pilot-85.json",
       "independentQA": "docs/atlas-wikidata-seed-pilot-validation-85.json"
+    },
+    {
+      "batch": "86",
+      "label": "Historical source byte representation preservation",
+      "recordType": "storage_provenance_extension",
+      "status": "verified_in_memory_roundtrip_and_git_normalization",
+      "artifact": "docs/data/atlas-byte-snapshots-86.json",
+      "plannedSizePoints": 2,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "notAdditionalProgrammePoints": true,
+      "byteVariants": 2
     }
   ],
   "usageBaseline": {
@@ -466,19 +478,19 @@
   "importEligible": false,
   "publicationEligible": false,
   "current": {
-    "updatedAt": "2026-12-17T22:28:10.787Z",
+    "updatedAt": "2026-12-17T22:31:28.970Z",
     "acceptedObjectives": 39,
     "earnedPoints": 98,
     "deltaObjectives": 1,
     "deltaPoints": 2,
     "sourceUrlGroups": 1763,
-    "sharedWeeklyUsedPercent": 98,
+    "sharedWeeklyUsedPercent": 100,
     "usageAttributableToThisRun": false,
     "ci": {
-      "runId": 50165926693,
-      "head": "e13cd1b3d21e5acbf9c3cb54fe3c346d07e9d89c",
-      "conclusion": "success",
-      "status": "completed"
+      "runId": 50173173443,
+      "head": "fd9fbdb367787345cf0b5c84cc556e5509a1f3cb",
+      "status": "in_progress_at_last_read",
+      "conclusion": null
     },
     "pendingGate": null,
     "localChecks": {
@@ -495,6 +507,7 @@
       "newEventsCredited": 0,
       "novelty": "unassessed",
       "separateFromTyped42": true
-    }
+    },
+    "ordinaryUsageAllowedAtLastRead": true
   }
 }

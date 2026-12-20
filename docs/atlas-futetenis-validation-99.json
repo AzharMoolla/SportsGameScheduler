@@ -1,0 +1,901 @@
+{
+  "schemaVersion": 1,
+  "batch": "99-QA",
+  "independent": true,
+  "reviewedAt": "2026-12-20T09:56:10.107Z",
+  "recommendation": "accepted_bounded_historical_research_only_identity_rules_and_watch_held",
+  "producer": {
+    "file": "docs/atlas-futetenis-99.json",
+    "sha256": "1f58a4644d7004e9f3876902670fe5b0a484d997b1d4c8d355271cd131ce82f5",
+    "asOfUtc": "2026-12-20T09:49:20.603Z",
+    "asOfParses": true,
+    "unchanged": true,
+    "responseDigestReconstructed": false
+  },
+  "inputHashChecks": [
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "current": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "matches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+      "sha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+      "current": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+      "matches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+      "sha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+      "current": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+      "matches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+      "sha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+      "current": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+      "matches": true
+    },
+    {
+      "file": "src/domain/sports.ts",
+      "sha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35",
+      "current": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35",
+      "matches": true
+    },
+    {
+      "file": "src/pages/OtherSports.tsx",
+      "sha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc",
+      "current": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc",
+      "matches": true
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "7f800dc49891fa3aff41a84929003b7fb437996e4265155be9c43495297afdbe",
+      "current": "7f800dc49891fa3aff41a84929003b7fb437996e4265155be9c43495297afdbe",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-wikidata-seed-pilot-88.json",
+      "sha256": "1ed4170f60b39bc318c817572f94dff70b50c4cd59856314d16c92a7f425e16e",
+      "current": "1ed4170f60b39bc318c817572f94dff70b50c4cd59856314d16c92a7f425e16e",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-wikidata-seed-validation-88.json",
+      "sha256": "09898cce3bdf2bba6769f27162ceaa663f17453aa6adbcb09c6d571a68d113e6",
+      "current": "09898cce3bdf2bba6769f27162ceaa663f17453aa6adbcb09c6d571a68d113e6",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-bulk-seed-reconciliation-89.json",
+      "sha256": "faa01af0f81a89119758de318452d9bd6c6e98ced01927bba57dad307e4b849c",
+      "current": "faa01af0f81a89119758de318452d9bd6c6e98ced01927bba57dad307e4b849c",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-bulk-seed-reconciliation-validation-89.json",
+      "sha256": "85758b0f900780ef7054fc2f7d1caee9e50a78118bb0969e2d1f31208d59f1a0",
+      "current": "85758b0f900780ef7054fc2f7d1caee9e50a78118bb0969e2d1f31208d59f1a0",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-wikidata-seed-pilot-validation-85.json",
+      "sha256": "aaf15d02372cbe96e56183c674c7226f51bbe50bc11109f1a4f51def167d24ee",
+      "current": "aaf15d02372cbe96e56183c674c7226f51bbe50bc11109f1a4f51def167d24ee",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-native-labels-92.json",
+      "sha256": "1eb667f029e14570af78dc79b1bb5c794b6d8d6c8e38804cfb4937f5b2015932",
+      "current": "1eb667f029e14570af78dc79b1bb5c794b6d8d6c8e38804cfb4937f5b2015932",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-native-labels-validation-92.json",
+      "sha256": "0f183f17e14a7635c0ea25e74a97355a6b556187e1ff20ea5d706187e3e57ae0",
+      "current": "0f183f17e14a7635c0ea25e74a97355a6b556187e1ff20ea5d706187e3e57ae0",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-new-sport-identity-24.json",
+      "sha256": "bd7aad5b33aebe7867dad42bee6f555ab947e5733ee55576f23a84bf955f04a8",
+      "current": "bd7aad5b33aebe7867dad42bee6f555ab947e5733ee55576f23a84bf955f04a8",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-new-sport-identity-validation-24.json",
+      "sha256": "bea01bc146c518d095ceac437d0ad93787c11c75af93d6b7a7cebe45e88ffe3e",
+      "current": "bea01bc146c518d095ceac437d0ad93787c11c75af93d6b7a7cebe45e88ffe3e",
+      "matches": true
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "current": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "matches": true
+    }
+  ],
+  "sourceIdentityChecks": [
+    {
+      "key": "santos",
+      "pointer": "/sources/0",
+      "normalizedUrl": "https://www.santos.sp.gov.br/?q=node/42866",
+      "urlSha256": "1e3f1be65dcd75b3fc44b3a6662677060bddf130b91f09964973f862bae5747e",
+      "stagingSourceId": "atlas-url-1e3f1be65dcd75b3fc44",
+      "normalizationMatches": true,
+      "hashMatches": true,
+      "idMatches": true,
+      "indexMatches": true,
+      "indexReferences": [],
+      "sourcePointerResolves": true,
+      "responseDigestReconstructed": false
+    },
+    {
+      "key": "fifta",
+      "pointer": "/sources/1",
+      "normalizedUrl": "https://fifta.net/en/pages/main/statutes.html",
+      "urlSha256": "a6d1ca129a758b866d7a2e48d264348cdadc1a1954be9d0c0b4331c952f41e43",
+      "stagingSourceId": "atlas-url-a6d1ca129a758b866d7a",
+      "normalizationMatches": true,
+      "hashMatches": true,
+      "idMatches": true,
+      "indexMatches": true,
+      "indexReferences": [],
+      "sourcePointerResolves": true,
+      "responseDigestReconstructed": false
+    },
+    {
+      "key": "unif",
+      "pointer": "/sources/2",
+      "normalizedUrl": "https://futnetworld.com/",
+      "urlSha256": "3ee558d2bcc8cdaa295e7e6061e06063e4b5c837c5a48ae1d81b1ea2d0d02960",
+      "stagingSourceId": "atlas-url-3ee558d2bcc8cdaa295e",
+      "normalizationMatches": true,
+      "hashMatches": true,
+      "idMatches": true,
+      "indexMatches": true,
+      "indexReferences": [],
+      "sourcePointerResolves": true,
+      "responseDigestReconstructed": false
+    },
+    {
+      "key": "prague",
+      "pointer": "/sources/3",
+      "normalizedUrl": "https://msnohejbal.cz/en/",
+      "urlSha256": "143311610efa5dd1050779fc7fae820dd4d12a2ec715e1c3a83e73dc2e7df72a",
+      "stagingSourceId": "atlas-url-143311610efa5dd10507",
+      "normalizationMatches": true,
+      "hashMatches": true,
+      "idMatches": true,
+      "indexMatches": true,
+      "indexReferences": [],
+      "sourcePointerResolves": true,
+      "responseDigestReconstructed": false
+    },
+    {
+      "key": "stream",
+      "pointer": "/sources/4",
+      "normalizedUrl": "https://www.futnetworld.tv/en",
+      "urlSha256": "61b983d9135402212cb21c4f5181f650f597b88d91d0e30346cd52ecf1f9c5be",
+      "stagingSourceId": "atlas-url-61b983d9135402212cb2",
+      "normalizationMatches": true,
+      "hashMatches": true,
+      "idMatches": true,
+      "indexMatches": true,
+      "indexReferences": [],
+      "sourcePointerResolves": true,
+      "responseDigestReconstructed": false
+    },
+    {
+      "key": "futnet",
+      "pointer": "/sources/5",
+      "normalizedUrl": "https://www.futnetworld.com/futnet.html",
+      "urlSha256": "a6df912a72a2157a3075779aabf3d200eded9487fa06b24426ec7f7aa6a49bac",
+      "stagingSourceId": "atlas-url-a6df912a72a2157a3075",
+      "normalizationMatches": true,
+      "hashMatches": true,
+      "idMatches": true,
+      "indexMatches": true,
+      "indexReferences": [],
+      "sourcePointerResolves": true,
+      "responseDigestReconstructed": false
+    }
+  ],
+  "evidencePointerChecks": [
+    {
+      "pointer": "/sources/0/sourcePointer",
+      "target": "/sources/0",
+      "resolves": true
+    },
+    {
+      "pointer": "/sources/1/sourcePointer",
+      "target": "/sources/1",
+      "resolves": true
+    },
+    {
+      "pointer": "/sources/2/sourcePointer",
+      "target": "/sources/2",
+      "resolves": true
+    },
+    {
+      "pointer": "/sources/3/sourcePointer",
+      "target": "/sources/3",
+      "resolves": true
+    },
+    {
+      "pointer": "/sources/4/sourcePointer",
+      "target": "/sources/4",
+      "resolves": true
+    },
+    {
+      "pointer": "/sources/5/sourcePointer",
+      "target": "/sources/5",
+      "resolves": true
+    },
+    {
+      "pointer": "/definingFacts/0/sourcePointer",
+      "target": "/sources/0",
+      "resolves": true
+    },
+    {
+      "pointer": "/definingFacts/1/sourcePointer",
+      "target": "/sources/5",
+      "resolves": true
+    },
+    {
+      "pointer": "/definingFacts/2/sourcePointer",
+      "target": "/sources/1",
+      "resolves": true
+    },
+    {
+      "pointer": "/calendar/sourcePointer",
+      "target": "/sources/2",
+      "resolves": true
+    },
+    {
+      "pointer": "/datedParent/sourcePointer",
+      "target": "/sources/3",
+      "resolves": true
+    },
+    {
+      "pointer": "/watchPassport/relatedOfficialWatchReference/sourcePointer",
+      "target": "/sources/3",
+      "resolves": true
+    },
+    {
+      "pointer": "/watchPassport/relatedOfficialWatchReference/destinationSourcePointer",
+      "target": "/sources/4",
+      "resolves": true
+    }
+  ],
+  "priorPointerChecks": {
+    "native92Label": {
+      "language": "pt",
+      "value": "Futetênis",
+      "responsePointer": "/entities/Q10286812/labels/pt",
+      "description": null,
+      "descriptionPointer": null,
+      "comparison": {
+        "asciiNormalized": "futetenis",
+        "asciiComparisonStatus": "compared_nonempty",
+        "unicodeNormalized": "futetênis",
+        "unicodeNormalizer": "NFC lowercase whitespace (casefold not claimed)",
+        "groups": {
+          "master": {
+            "exactNonemptyAsciiMatches": [],
+            "exactNonemptyUnicodeMatches": []
+          },
+          "aliases": {
+            "exactNonemptyAsciiMatches": [],
+            "exactNonemptyUnicodeMatches": []
+          },
+          "currentRoutes": {
+            "exactNonemptyAsciiMatches": [],
+            "exactNonemptyUnicodeMatches": []
+          },
+          "communityProposals": {
+            "exactNonemptyAsciiMatches": [],
+            "exactNonemptyUnicodeMatches": []
+          }
+        },
+        "novelty": "unassessed"
+      }
+    },
+    "native92LabelMatches": true,
+    "nohejbalRecordResolves": true,
+    "footvolleyLine": {
+      "id": "SP-0103",
+      "label": "Footvolley",
+      "line": 178
+    }
+  },
+  "comparisonInventory": {
+    "masterRows": 745,
+    "aliasRows": 26,
+    "aliasLabelFields": 52,
+    "currentRouteLabels": 20,
+    "communityLabels": 9,
+    "exactMatches": {
+      "master": [],
+      "aliases": [],
+      "routes": [],
+      "community": []
+    }
+  },
+  "comparisonLimit": "Nonempty ASCII NFKD/mark-removal and NFC lowercase exact comparisons only; zero matches prove neither novelty nor identity.",
+  "primaryObservations": [
+    {
+      "url": "https://www.santos.sp.gov.br/?q=node/42866",
+      "toolReference": "turn855view0",
+      "locator": "L105–119",
+      "finding": "Historical sand-doubles selection and institutional use; article distinguishes an invited futevolei pair beginning futetenis.",
+      "published": "2002-02-28",
+      "updated": "2019-07-16",
+      "qidRulesetMapped": false
+    },
+    {
+      "url": "https://futnetworld.com/",
+      "toolReference": "turn856view0",
+      "locator": "L24–40",
+      "finding": "UNIF Futnet governance context; Prague listing 2–6 December 2026 explicitly Past.",
+      "qidRulesetMapped": false
+    },
+    {
+      "url": "https://msnohejbal.cz/en/",
+      "toolReference": "turn857view0",
+      "locator": "L7; L11–15; L43–48",
+      "finding": "Host states 3–6 December 2026 and related live-site reference only; no territorial entitlement.",
+      "qidRulesetMapped": false
+    }
+  ],
+  "identityDecision": {
+    "knowledgeId": "Q10286812",
+    "knowledgeIdIsCanonical": false,
+    "portugueseLabel": "Futetênis",
+    "englishLabel": null,
+    "qualifiedLanguageReviewRequired": true,
+    "rulesEditionReviewRequired": true,
+    "mergeEligible": false,
+    "contextsKeptSeparate": [
+      "historical Santos sand-doubles Futetênis",
+      "invited futevôlei pair / archive Footvolley SP-0103",
+      "UNIF Futnet / Nohejbal archive SP-0742",
+      "FIFTA footballtennis",
+      "Oscar de Oliveira / FEBRAFUT / CBFT secondary lead"
+    ],
+    "fiftaAndFutnetOverview": "Producer evidence inspected locally; not independently reopened within three-open budget. No edition or equivalence approval."
+  },
+  "dateHold": {
+    "unifDirectoryDates": "2026-12-02/2026-12-06",
+    "hostDates": "2026-12-03/2026-12-06",
+    "discrepancyUnresolved": true,
+    "temporalStatus": "past",
+    "futureFixtureEligible": false,
+    "replayRightsInferred": false
+  },
+  "watchPassport": {
+    "policyFile": "docs/data/atlas-watch-coverage-policy-20261220.json",
+    "policyScope": "G20 sovereign base is a starting obligation, not complete coverage",
+    "countrySetMatches": true,
+    "targetCells": 19,
+    "countryChecks": [
+      {
+        "country": "AR",
+        "pointer": "/watchPassport/countryTargets/0",
+        "allContentUnknown": true,
+        "territorialRightsUnknown": true,
+        "serviceAvailabilityUnknown": true,
+        "noTerritorialEvidence": true,
+        "canonicalProviderId": null,
+        "canonicalAgreementId": null,
+        "verifiedCountryLink": false,
+        "publicationEligible": false,
+        "nextPrimaryEvidenceNeeded": "Exact Futetênis organizer/provider directory and edition-specific rights statement for this country; separately service availability, destination validity, replay/highlights and account/package terms"
+      },
+      {
+        "country": "AU",
+        "pointer": "/watchPassport/countryTargets/1",
+        "allContentUnknown": true,
+        "territorialRightsUnknown": true,
+        "serviceAvailabilityUnknown": true,
+        "noTerritorialEvidence": true,
+        "canonicalProviderId": null,
+        "canonicalAgreementId": null,
+        "verifiedCountryLink": false,
+        "publicationEligible": false,
+        "nextPrimaryEvidenceNeeded": "Exact Futetênis organizer/provider directory and edition-specific rights statement for this country; separately service availability, destination validity, replay/highlights and account/package terms"
+      },
+      {
+        "country": "BR",
+        "pointer": "/watchPassport/countryTargets/2",
+        "allContentUnknown": true,
+        "territorialRightsUnknown": true,
+        "serviceAvailabilityUnknown": true,
+        "noTerritorialEvidence": true,
+        "canonicalProviderId": null,
+        "canonicalAgreementId": null,
+        "verifiedCountryLink": false,
+        "publicationEligible": false,
+        "nextPrimaryEvidenceNeeded": "Exact Futetênis organizer/provider directory and edition-specific rights statement for this country; separately service availability, destination validity, replay/highlights and account/package terms"
+      },
+      {
+        "country": "CA",
+        "pointer": "/watchPassport/countryTargets/3",
+        "allContentUnknown": true,
+        "territorialRightsUnknown": true,
+        "serviceAvailabilityUnknown": true,
+        "noTerritorialEvidence": true,
+        "canonicalProviderId": null,
+        "canonicalAgreementId": null,
+        "verifiedCountryLink": false,
+        "publicationEligible": false,
+        "nextPrimaryEvidenceNeeded": "Exact Futetênis organizer/provider directory and edition-specific rights statement for this country; separately service availability, destination validity, replay/highlights and account/package terms"
+      },
+      {
+        "country": "CN",
+        "pointer": "/watchPassport/countryTargets/4",
+        "allContentUnknown": true,
+        "territorialRightsUnknown": true,
+        "serviceAvailabilityUnknown": true,
+        "noTerritorialEvidence": true,
+        "canonicalProviderId": null,
+        "canonicalAgreementId": null,
+        "verifiedCountryLink": false,
+        "publicationEligible": false,
+        "nextPrimaryEvidenceNeeded": "Exact Futetênis organizer/provider directory and edition-specific rights statement for this country; separately service availability, destination validity, replay/highlights and account/package terms"
+      },
+      {
+        "country": "FR",
+        "pointer": "/watchPassport/countryTargets/5",
+        "allContentUnknown": true,
+        "territorialRightsUnknown": true,
+        "serviceAvailabilityUnknown": true,
+        "noTerritorialEvidence": true,
+        "canonicalProviderId": null,
+        "canonicalAgreementId": null,
+        "verifiedCountryLink": false,
+        "publicationEligible": false,
+        "nextPrimaryEvidenceNeeded": "Exact Futetênis organizer/provider directory and edition-specific rights statement for this country; separately service availability, destination validity, replay/highlights and account/package terms"
+      },
+      {
+        "country": "DE",
+        "pointer": "/watchPassport/countryTargets/6",
+        "allContentUnknown": true,
+        "territorialRightsUnknown": true,
+        "serviceAvailabilityUnknown": true,
+        "noTerritorialEvidence": true,
+        "canonicalProviderId": null,
+        "canonicalAgreementId": null,
+        "verifiedCountryLink": false,
+        "publicationEligible": false,
+        "nextPrimaryEvidenceNeeded": "Exact Futetênis organizer/provider directory and edition-specific rights statement for this country; separately service availability, destination validity, replay/highlights and account/package terms"
+      },
+      {
+        "country": "IN",
+        "pointer": "/watchPassport/countryTargets/7",
+        "allContentUnknown": true,
+        "territorialRightsUnknown": true,
+        "serviceAvailabilityUnknown": true,
+        "noTerritorialEvidence": true,
+        "canonicalProviderId": null,
+        "canonicalAgreementId": null,
+        "verifiedCountryLink": false,
+        "publicationEligible": false,
+        "nextPrimaryEvidenceNeeded": "Exact Futetênis organizer/provider directory and edition-specific rights statement for this country; separately service availability, destination validity, replay/highlights and account/package terms"
+      },
+      {
+        "country": "ID",
+        "pointer": "/watchPassport/countryTargets/8",
+        "allContentUnknown": true,
+        "territorialRightsUnknown": true,
+        "serviceAvailabilityUnknown": true,
+        "noTerritorialEvidence": true,
+        "canonicalProviderId": null,
+        "canonicalAgreementId": null,
+        "verifiedCountryLink": false,
+        "publicationEligible": false,
+        "nextPrimaryEvidenceNeeded": "Exact Futetênis organizer/provider directory and edition-specific rights statement for this country; separately service availability, destination validity, replay/highlights and account/package terms"
+      },
+      {
+        "country": "IT",
+        "pointer": "/watchPassport/countryTargets/9",
+        "allContentUnknown": true,
+        "territorialRightsUnknown": true,
+        "serviceAvailabilityUnknown": true,
+        "noTerritorialEvidence": true,
+        "canonicalProviderId": null,
+        "canonicalAgreementId": null,
+        "verifiedCountryLink": false,
+        "publicationEligible": false,
+        "nextPrimaryEvidenceNeeded": "Exact Futetênis organizer/provider directory and edition-specific rights statement for this country; separately service availability, destination validity, replay/highlights and account/package terms"
+      },
+      {
+        "country": "JP",
+        "pointer": "/watchPassport/countryTargets/10",
+        "allContentUnknown": true,
+        "territorialRightsUnknown": true,
+        "serviceAvailabilityUnknown": true,
+        "noTerritorialEvidence": true,
+        "canonicalProviderId": null,
+        "canonicalAgreementId": null,
+        "verifiedCountryLink": false,
+        "publicationEligible": false,
+        "nextPrimaryEvidenceNeeded": "Exact Futetênis organizer/provider directory and edition-specific rights statement for this country; separately service availability, destination validity, replay/highlights and account/package terms"
+      },
+      {
+        "country": "MX",
+        "pointer": "/watchPassport/countryTargets/11",
+        "allContentUnknown": true,
+        "territorialRightsUnknown": true,
+        "serviceAvailabilityUnknown": true,
+        "noTerritorialEvidence": true,
+        "canonicalProviderId": null,
+        "canonicalAgreementId": null,
+        "verifiedCountryLink": false,
+        "publicationEligible": false,
+        "nextPrimaryEvidenceNeeded": "Exact Futetênis organizer/provider directory and edition-specific rights statement for this country; separately service availability, destination validity, replay/highlights and account/package terms"
+      },
+      {
+        "country": "KR",
+        "pointer": "/watchPassport/countryTargets/12",
+        "allContentUnknown": true,
+        "territorialRightsUnknown": true,
+        "serviceAvailabilityUnknown": true,
+        "noTerritorialEvidence": true,
+        "canonicalProviderId": null,
+        "canonicalAgreementId": null,
+        "verifiedCountryLink": false,
+        "publicationEligible": false,
+        "nextPrimaryEvidenceNeeded": "Exact Futetênis organizer/provider directory and edition-specific rights statement for this country; separately service availability, destination validity, replay/highlights and account/package terms"
+      },
+      {
+        "country": "RU",
+        "pointer": "/watchPassport/countryTargets/13",
+        "allContentUnknown": true,
+        "territorialRightsUnknown": true,
+        "serviceAvailabilityUnknown": true,
+        "noTerritorialEvidence": true,
+        "canonicalProviderId": null,
+        "canonicalAgreementId": null,
+        "verifiedCountryLink": false,
+        "publicationEligible": false,
+        "nextPrimaryEvidenceNeeded": "Exact Futetênis organizer/provider directory and edition-specific rights statement for this country; separately service availability, destination validity, replay/highlights and account/package terms"
+      },
+      {
+        "country": "SA",
+        "pointer": "/watchPassport/countryTargets/14",
+        "allContentUnknown": true,
+        "territorialRightsUnknown": true,
+        "serviceAvailabilityUnknown": true,
+        "noTerritorialEvidence": true,
+        "canonicalProviderId": null,
+        "canonicalAgreementId": null,
+        "verifiedCountryLink": false,
+        "publicationEligible": false,
+        "nextPrimaryEvidenceNeeded": "Exact Futetênis organizer/provider directory and edition-specific rights statement for this country; separately service availability, destination validity, replay/highlights and account/package terms"
+      },
+      {
+        "country": "ZA",
+        "pointer": "/watchPassport/countryTargets/15",
+        "allContentUnknown": true,
+        "territorialRightsUnknown": true,
+        "serviceAvailabilityUnknown": true,
+        "noTerritorialEvidence": true,
+        "canonicalProviderId": null,
+        "canonicalAgreementId": null,
+        "verifiedCountryLink": false,
+        "publicationEligible": false,
+        "nextPrimaryEvidenceNeeded": "Exact Futetênis organizer/provider directory and edition-specific rights statement for this country; separately service availability, destination validity, replay/highlights and account/package terms"
+      },
+      {
+        "country": "TR",
+        "pointer": "/watchPassport/countryTargets/16",
+        "allContentUnknown": true,
+        "territorialRightsUnknown": true,
+        "serviceAvailabilityUnknown": true,
+        "noTerritorialEvidence": true,
+        "canonicalProviderId": null,
+        "canonicalAgreementId": null,
+        "verifiedCountryLink": false,
+        "publicationEligible": false,
+        "nextPrimaryEvidenceNeeded": "Exact Futetênis organizer/provider directory and edition-specific rights statement for this country; separately service availability, destination validity, replay/highlights and account/package terms"
+      },
+      {
+        "country": "GB",
+        "pointer": "/watchPassport/countryTargets/17",
+        "allContentUnknown": true,
+        "territorialRightsUnknown": true,
+        "serviceAvailabilityUnknown": true,
+        "noTerritorialEvidence": true,
+        "canonicalProviderId": null,
+        "canonicalAgreementId": null,
+        "verifiedCountryLink": false,
+        "publicationEligible": false,
+        "nextPrimaryEvidenceNeeded": "Exact Futetênis organizer/provider directory and edition-specific rights statement for this country; separately service availability, destination validity, replay/highlights and account/package terms"
+      },
+      {
+        "country": "US",
+        "pointer": "/watchPassport/countryTargets/18",
+        "allContentUnknown": true,
+        "territorialRightsUnknown": true,
+        "serviceAvailabilityUnknown": true,
+        "noTerritorialEvidence": true,
+        "canonicalProviderId": null,
+        "canonicalAgreementId": null,
+        "verifiedCountryLink": false,
+        "publicationEligible": false,
+        "nextPrimaryEvidenceNeeded": "Exact Futetênis organizer/provider directory and edition-specific rights statement for this country; separately service availability, destination validity, replay/highlights and account/package terms"
+      }
+    ],
+    "verifiedCountryLinks": 0,
+    "coverageComplete": false,
+    "uniqueRelatedHostReferences": 1,
+    "readableWatchDestinations": 0,
+    "streamFailure": {
+      "producerPointer": "/sources/4",
+      "recordedStatus": "tool_error_inaccessible",
+      "producerRetries": 0,
+      "qaAttempts": 0,
+      "retried": false,
+      "entitlementEstablished": false
+    },
+    "noCountryInferredFromLanguageVenuePublisherOrParticipants": true,
+    "noDirectoryOrWorldwidePlatformEntitlement": true,
+    "unknownDoesNotMeanUnavailable": true
+  },
+  "canonicalChecks": [
+    {
+      "pointer": "/canonicalSportId",
+      "isNull": true
+    },
+    {
+      "pointer": "/canonicalEventId",
+      "isNull": true
+    },
+    {
+      "pointer": "/canonicalCompetitionId",
+      "isNull": true
+    },
+    {
+      "pointer": "/identity/archiveCandidates/0/canonicalSportId",
+      "isNull": true
+    },
+    {
+      "pointer": "/identity/archiveCandidates/1/canonicalSportId",
+      "isNull": true
+    },
+    {
+      "pointer": "/sources/0/canonicalSourceId",
+      "isNull": true
+    },
+    {
+      "pointer": "/sources/1/canonicalSourceId",
+      "isNull": true
+    },
+    {
+      "pointer": "/sources/2/canonicalSourceId",
+      "isNull": true
+    },
+    {
+      "pointer": "/sources/3/canonicalSourceId",
+      "isNull": true
+    },
+    {
+      "pointer": "/sources/4/canonicalSourceId",
+      "isNull": true
+    },
+    {
+      "pointer": "/sources/5/canonicalSourceId",
+      "isNull": true
+    },
+    {
+      "pointer": "/datedParent/canonicalEventId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/0/canonicalProviderId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/0/canonicalAgreementId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/1/canonicalProviderId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/1/canonicalAgreementId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/2/canonicalProviderId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/2/canonicalAgreementId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/3/canonicalProviderId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/3/canonicalAgreementId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/4/canonicalProviderId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/4/canonicalAgreementId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/5/canonicalProviderId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/5/canonicalAgreementId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/6/canonicalProviderId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/6/canonicalAgreementId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/7/canonicalProviderId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/7/canonicalAgreementId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/8/canonicalProviderId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/8/canonicalAgreementId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/9/canonicalProviderId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/9/canonicalAgreementId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/10/canonicalProviderId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/10/canonicalAgreementId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/11/canonicalProviderId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/11/canonicalAgreementId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/12/canonicalProviderId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/12/canonicalAgreementId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/13/canonicalProviderId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/13/canonicalAgreementId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/14/canonicalProviderId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/14/canonicalAgreementId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/15/canonicalProviderId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/15/canonicalAgreementId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/16/canonicalProviderId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/16/canonicalAgreementId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/17/canonicalProviderId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/17/canonicalAgreementId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/18/canonicalProviderId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/countryTargets/18/canonicalAgreementId",
+      "isNull": true
+    }
+  ],
+  "gatesChecks": [
+    {
+      "pointer": "/gates",
+      "allFalse": true
+    }
+  ],
+  "earnedPoints": 0,
+  "newSportsCredited": 0,
+  "canonicalSportId": null,
+  "canonicalEventId": null,
+  "canonicalCompetitionId": null,
+  "gates": {
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "canonicalPromotionEligible": false,
+    "sportValidated": false,
+    "authorityValidated": false,
+    "fixtureValidated": false,
+    "popularityValidated": false,
+    "rightsTransferEligible": false,
+    "mergeEligible": false
+  },
+  "budget": {
+    "primaryTextOpenCap": 3,
+    "primaryTextOpens": 3,
+    "searchQueries": 0,
+    "retries": 0,
+    "streamAttempts": 0,
+    "downloads": 0,
+    "mediaRequests": 0,
+    "spend": 0
+  },
+  "permissions": {
+    "explicitRestrictiveCopyTermsObserved": false,
+    "licenceOrReusePermissionEstablished": false,
+    "acquisitionStoppedAtCap": true
+  },
+  "limitations": [
+    "Three independent text observations do not reconstruct producer HTTP responses or validate unvisited sources.",
+    "FIFTA and UNIF current rule editions remain unknown; historical reported governance is not current authority proof.",
+    "Producer date discrepancy and past-event status retained; no fixture extraction or replay entitlement.",
+    "All 19 market cells remain UNKNOWN; no approved exact Futetenis destination, territory, package or current validity."
+  ],
+  "writes": [
+    "docs/atlas-futetenis-validation-99.md",
+    "docs/atlas-futetenis-validation-99.json"
+  ],
+  "constraints": {
+    "producerImmutable": true,
+    "noIndexArchiveStatusGitUiDbJobsAccountsOutreachMediaSpendChanges": true
+  }
+}

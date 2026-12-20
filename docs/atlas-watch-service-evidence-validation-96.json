@@ -1,0 +1,822 @@
+{
+  "schemaVersion": 1,
+  "batch": 96,
+  "role": "independent offline QA",
+  "checkedAt": "2026-12-20T09:43:09.239Z",
+  "result": "PASS for bounded staging service/playback gate only; production integration remains held",
+  "producerReviewStatusPreserved": "pending",
+  "earnedPoints": 0,
+  "newProgrammeCredit": 0,
+  "networkRequests": 0,
+  "incrementalSpend": 0,
+  "totalTokenCost": "unknown",
+  "externalRightsVerified": false,
+  "currentPlaybackTested": false,
+  "currentLoginTested": false,
+  "uiTested": false,
+  "databaseTested": false,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "ownedPaths": [
+    "docs/atlas-watch-service-evidence-validation-96.md",
+    "docs/atlas-watch-service-evidence-validation-96.json"
+  ],
+  "producerSnapshots": [
+    {
+      "path": "docs/atlas-watch-service-evidence-96.md",
+      "sha256": "72d011061c7d7b4d57bf94c5aa7bff88274b49c59311858324f0dbab664dc001"
+    },
+    {
+      "path": "docs/atlas-watch-service-evidence-96.json",
+      "sha256": "a528b732138def2fdced6f53c24aa411b734ab7b7bf9b54ab9976853306f6b5a"
+    },
+    {
+      "path": "scripts/atlas/watch-evidence.mjs",
+      "sha256": "044c88ca8d52e6a00364c6cf55a9bed2f162bb376413a8afc9829fe9bcd9fd89"
+    },
+    {
+      "path": "scripts/atlas/watch-evidence.node-test.mjs",
+      "sha256": "f0e262a284c7d198bd48e53d6f115d7e92181ebb2db33a723d70f1df203509d8"
+    },
+    {
+      "path": "docs/atlas-viewer-watch-markets-94.json",
+      "sha256": "43e6d23d67004a8c4066471c05aa8072e8d1c5fefe8d68fa011f619f6237214c"
+    },
+    {
+      "path": "docs/atlas-viewer-watch-markets-validation-94.json",
+      "sha256": "eefd4c1412cb49cfb47520d451ea88df5ba8d7cc0e17abc34837809543bd0554"
+    }
+  ],
+  "producerImplementationAndHistoricalHashes": [
+    {
+      "path": "scripts/atlas/watch-evidence.mjs",
+      "sha256": "044c88ca8d52e6a00364c6cf55a9bed2f162bb376413a8afc9829fe9bcd9fd89",
+      "actualSha256": "044c88ca8d52e6a00364c6cf55a9bed2f162bb376413a8afc9829fe9bcd9fd89",
+      "matches": true
+    },
+    {
+      "path": "scripts/atlas/watch-evidence.node-test.mjs",
+      "sha256": "f0e262a284c7d198bd48e53d6f115d7e92181ebb2db33a723d70f1df203509d8",
+      "actualSha256": "f0e262a284c7d198bd48e53d6f115d7e92181ebb2db33a723d70f1df203509d8",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-viewer-watch-markets-94.json",
+      "sha256": "43e6d23d67004a8c4066471c05aa8072e8d1c5fefe8d68fa011f619f6237214c",
+      "meaning": "Immutable producer94 planning contract; no source refresh",
+      "actualSha256": "43e6d23d67004a8c4066471c05aa8072e8d1c5fefe8d68fa011f619f6237214c",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-viewer-watch-markets-validation-94.json",
+      "sha256": "eefd4c1412cb49cfb47520d451ea88df5ba8d7cc0e17abc34837809543bd0554",
+      "pointer": "integrationCounterexample",
+      "meaning": "Immutable exact input and historical pre-fix output/code hashes; test reads it directly",
+      "actualSha256": "eefd4c1412cb49cfb47520d451ea88df5ba8d7cc0e17abc34837809543bd0554",
+      "matches": true
+    }
+  ],
+  "inputHashAudit": {
+    "reference": "immutable94 as-of, not a current96 inventory claim",
+    "count": 24,
+    "matched": 18,
+    "inputs": [
+      {
+        "path": "AGENTS.md",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3",
+        "actualSha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3",
+        "matches": true
+      },
+      {
+        "path": "AGENT_PROJECT_PLAYBOOK.md",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae",
+        "actualSha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae",
+        "matches": true
+      },
+      {
+        "path": "docs/BENCHMARKS.md",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4",
+        "actualSha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-program.md",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "2394ead34ab452460e4bdd6f9fc30af610a73444ed2a82bf67ef3eacce9c8157",
+        "actualSha256": "2394ead34ab452460e4bdd6f9fc30af610a73444ed2a82bf67ef3eacce9c8157",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-viewing-contract.md",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "b609a4b8dc5b28ba4d003baac849574142a1928d93f459165b4a64cb2542ab26",
+        "actualSha256": "b609a4b8dc5b28ba4d003baac849574142a1928d93f459165b4a64cb2542ab26",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-watch-evidence.md",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "013bb330ac6c5890033dde868e2b762b46384878a55fa108069cc8a3a4d4b919",
+        "actualSha256": "013bb330ac6c5890033dde868e2b762b46384878a55fa108069cc8a3a4d4b919",
+        "matches": true
+      },
+      {
+        "path": "docs/data/atlas-market-inventory.json",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "946413e0951c360031ead9507c4626ebf7f34c02060c3e29bce21dff6c360d4a",
+        "actualSha256": "946413e0951c360031ead9507c4626ebf7f34c02060c3e29bce21dff6c360d4a",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-viewing-research-27.json",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "45af7f7ac4461e974fbb5d7fe25a0137ee39e6a75a5b37d4cf61a4d2fd082772",
+        "actualSha256": "45af7f7ac4461e974fbb5d7fe25a0137ee39e6a75a5b37d4cf61a4d2fd082772",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-viewing-validation-27.json",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "68663a84bfabeab508b9ab41fff0d8fff692db4126f1b393216a9461014f3d74",
+        "actualSha256": "68663a84bfabeab508b9ab41fff0d8fff692db4126f1b393216a9461014f3d74",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-research-refresh-37.json",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "1b888223de3837e066b35598814857bfcb59d1fbee2cff94ac98b00f679c7360",
+        "actualSha256": "1b888223de3837e066b35598814857bfcb59d1fbee2cff94ac98b00f679c7360",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-research-refresh-validation-37.json",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "a23251925a81346d029df75d2d5bb2ab4400222aeb668ea80602485f161576cb",
+        "actualSha256": "a23251925a81346d029df75d2d5bb2ab4400222aeb668ea80602485f161576cb",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-senegal-watch-62.json",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "abada07888d2bab7a1f81e85ad0136a90fdaaeaef21b6618309e57e8e8ad2b5e",
+        "actualSha256": "abada07888d2bab7a1f81e85ad0136a90fdaaeaef21b6618309e57e8e8ad2b5e",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-senegal-watch-validation-62.json",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "b996d8490013163a79230264fddcf681b33bee4a157adf4c7c2d8dea42817a6f",
+        "actualSha256": "b996d8490013163a79230264fddcf681b33bee4a157adf4c7c2d8dea42817a6f",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-fim-viewing-72.json",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "9c783b3fce592586c0b77fcae71b8dbf1aba266d9c6e2a10c8ef5beaf0ca8936",
+        "actualSha256": "9c783b3fce592586c0b77fcae71b8dbf1aba266d9c6e2a10c8ef5beaf0ca8936",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-fim-viewing-validation-72.json",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "f888314c9e80f40a4bcfdb4277b3de07be9d032f51d0a58cf018fe38a16d2dfa",
+        "actualSha256": "f888314c9e80f40a4bcfdb4277b3de07be9d032f51d0a58cf018fe38a16d2dfa",
+        "matches": true
+      },
+      {
+        "path": "src/lib/i18n.ts",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "1837a4ff707d2efd87582a33241ac28f19f028b1ba240317250807d7041eafda",
+        "actualSha256": "1837a4ff707d2efd87582a33241ac28f19f028b1ba240317250807d7041eafda",
+        "matches": true
+      },
+      {
+        "path": "src/lib/broadcastCountry.ts",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "1535963de8fa5e73f1b00bbae9a1b727a710f93585b857c8d9a84d6ae5a7cb43",
+        "actualSha256": "1535963de8fa5e73f1b00bbae9a1b727a710f93585b857c8d9a84d6ae5a7cb43",
+        "matches": true
+      },
+      {
+        "path": "src/lib/watchProviders.ts",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "a674aeaf55d072ea24048a08ceefa9c541ca914bdbd996d665b587cad2fee881",
+        "actualSha256": "a674aeaf55d072ea24048a08ceefa9c541ca914bdbd996d665b587cad2fee881",
+        "matches": true
+      },
+      {
+        "path": "src/data/watchLinks.ts",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "8ab2815fce08ea4640c7e49703e21982996ea9b168e1af6db1757efd1e9f066a",
+        "actualSha256": "6f5a909fd585309921c725f32112e55c05bc90a28b29282fafdf429e016526c8",
+        "matches": false
+      },
+      {
+        "path": "src/data/__tests__/watchLinks.test.ts",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "f246455aed2985973d82271981cd3b7a83d15e92e264c569d755d91a56b22ce2",
+        "actualSha256": "8c16db6ea8af99fb0087d1e436d25a44d15c7dc02b79fac2d91d8b9a336c40d7",
+        "matches": false
+      },
+      {
+        "path": "tests/e2e/watch-region.spec.ts",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "4836f1cfac4ab382c91607d4a57655ccbbe620d7061477e7d08655728b5071a9",
+        "actualSha256": "07794439f26335983a24abfa7e6d66da3d97b7d2a1d5ca73fcf0b42e48b384d4",
+        "matches": false
+      },
+      {
+        "path": "scripts/atlas/watch-evidence.mjs",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "65bce401d7488f556fd70eee69b68238d11a7efdad290c466b4eaea9e66479d1",
+        "actualSha256": "044c88ca8d52e6a00364c6cf55a9bed2f162bb376413a8afc9829fe9bcd9fd89",
+        "matches": false
+      },
+      {
+        "path": "scripts/atlas/watch-evidence.node-test.mjs",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "494ac71ed844a65b343e595bc8879e48540473c9b6c356971c0fee88dfa93e04",
+        "actualSha256": "f0e262a284c7d198bd48e53d6f115d7e92181ebb2db33a723d70f1df203509d8",
+        "matches": false
+      },
+      {
+        "path": "src/components/WatchOptionsPanel.tsx",
+        "snapshotAsOf": "2026-12-20T09:23:40.692Z",
+        "snapshotSha256": "cda13a9a3b04045b2b9a2e5af00bad80eb5b15c4b758fa993022f6d26ea2327f",
+        "actualSha256": "1bb958725dc4d80fcf1930b49bd759c1e2c4d1682525ce1bb690f7db60d251c2",
+        "matches": false
+      }
+    ],
+    "driftMeaning": "Two resolver files intentionally changed in96; four source/UI/routing files have concurrent Design changes. Historical94 receipts remain accurate only at their pinned snapshot."
+  },
+  "additionalLocalSnapshots": [
+    {
+      "path": "src/lib/watchTerritory.ts",
+      "sha256": "4b0f0a5d9a1d277fcfc36bd25ad0a9056ac0acae996be0b599bb7ce3cd4b1ffb"
+    },
+    {
+      "path": "src/lib/__tests__/broadcastCountry.test.ts",
+      "sha256": "c9edd1c416f8b5430e9ef8a273b77ffb9b72eeb6309b33fb4402852757b59f8c"
+    }
+  ],
+  "tests": [
+    {
+      "command": "node --test scripts/atlas/watch-evidence.node-test.mjs scripts/atlas/observation-schema.node-test.mjs scripts/atlas/research-intake.node-test.mjs scripts/atlas/refresh-plan.node-test.mjs",
+      "passed": 38,
+      "failed": 0,
+      "watchTests": 14,
+      "adjacentTests": 24
+    },
+    {
+      "command": "node node_modules/vitest/vitest.mjs run src/data/__tests__/watchLinks.test.ts src/lib/__tests__/broadcastCountry.test.ts",
+      "passed": 22,
+      "failed": 0,
+      "testFiles": 2,
+      "producerHistoricalPassed": 20,
+      "meaning": "Current local focused routing files include two concurrent Design tests; no retrospective rewrite of producer20-test result."
+    },
+    {
+      "command": "stdin-only independent synthetic mutation matrix using resolveWatchEvidence",
+      "passed": 49,
+      "failed": 0,
+      "details": {
+        "query": {
+          "eventRef": "independent96",
+          "market": "CA",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "now": "2026-12-20T12:00:00Z",
+        "positiveControls": 3,
+        "zeroDestinationCases": 46,
+        "mutationsBothAssertions": [
+          "private=true",
+          "visibility=private",
+          "destination URL mismatch",
+          "wrong event subject",
+          "replay-only content",
+          "US-only country",
+          "validFrom one second future",
+          "validUntil exactly now",
+          "validFrom next day",
+          "invalid validUntil",
+          "providerRef mismatch",
+          "serviceRef mismatch",
+          "packageRef mismatch",
+          "country exclusion overrides inclusion",
+          "coarse region absent",
+          "subnational exclusion overrides inclusion",
+          "subnationalRestrictions unknown"
+        ],
+        "additionalChecks": [
+          "service older than48hours",
+          "playback older than24hours",
+          "service more than5minutes future",
+          "playback more than5minutes future",
+          "service exactly48hours accepted",
+          "playback exactly24hours accepted",
+          "old row flags alone rejected",
+          "directory never verifies",
+          "historical announcement never verifies",
+          "worldwide rights do not fill service country CN/ID/KR/RU/TR"
+        ],
+        "resultSemantics": "Service explicit exclusion => unavailable; playback exclusion => unknown. Neither verifies playback."
+      }
+    }
+  ],
+  "exactCounterexample": {
+    "input": "docs/atlas-viewer-watch-markets-validation-94.json#integrationCounterexample",
+    "pinnedHistoricalActual": {
+      "state": "verified_destination",
+      "destinationCount": 1
+    },
+    "currentActual": {
+      "state": "unknown",
+      "destinationCount": 0,
+      "reason": "service_availability_not_evidenced_for_context"
+    },
+    "syntheticOnly": true
+  },
+  "contractChecks": {
+    "serviceAvailabilitySeparateFromRights": true,
+    "perDestinationFiltering": "Sky GB only and DAZN DE only in same rights row",
+    "sharedRegionalUrl": "CA/US share exact URL; explicit FR exception rejects FR",
+    "identityBinding": "Exact safe destination URL plus nonempty provider/service/package refs, matching nested playback refs",
+    "subjectContentCountrySubnational": "Each assertion must independently match query context",
+    "freshness": "Service default48hours; playback24hours; five-minute future skew; explicit validity exclusive end",
+    "exclusionPriority": "Row/service/playback country/subnational exclusions block verification; missing coarse context remains unknown",
+    "blackoutScope": "CA/US and live/replay separated; independent broadcaster survives; display-name matching remains known integration hold",
+    "expiredLiveNeverGrantsReplay": true,
+    "historicalAndDirectoryRowsNeverProvePlayback": true,
+    "originalResearchStates": [
+      "announcement_future",
+      "directory",
+      "unknown",
+      "expired",
+      "expired",
+      "held"
+    ],
+    "originalResearchDestinations": 0
+  },
+  "marketReconciliation": {
+    "historical94G20MissingStatic": [
+      "CN",
+      "ID",
+      "KR",
+      "RU",
+      "TR"
+    ],
+    "historical94G20MissingUi": [
+      "AR",
+      "AU",
+      "CN",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR"
+    ],
+    "currentSyntheticServiceUnknown": [
+      "CN",
+      "ID",
+      "KR",
+      "RU",
+      "TR"
+    ],
+    "currentConcurrentDesignSource": "src/lib/watchTerritory.ts declares40country codes plus optionalGB-ENG, including all19 historicalG20country codes. Read-only source inspection; no UI acceptance, deployment or entitlement inferred.",
+    "staticProviderDirectoryGaps": "Registry snapshot unchanged from94; missing static country destinations remain separate from new selectable source options.",
+    "membershipReceipt": "Lead-attributed94 receipt only, not independently refreshed or browsed."
+  },
+  "remainingHolds": [
+    "Full shared passport/agreement/coverage and package/language adapter",
+    "Reviewed collection/provenance for all assertions",
+    "Normalized provider/agreement blackout identity; existing comparison remains by display name",
+    "Production integration and external/browser acceptance",
+    "Missing G20/static/UI and wider-market research"
+  ],
+  "findings": [
+    {
+      "severity": "integration_hold_known",
+      "finding": "Blackout matching compares platform display names rather than normalized provider/service/package/agreement identity.",
+      "meaning": "Renamed aliases can evade matching, and equal names may overblock. Existing documented hold, not acceptance for production."
+    },
+    {
+      "severity": "integration_hold_known",
+      "finding": "Synthetic assertion labels rely on reviewed caller collection/provenance; fixtures do not establish real service or package availability, login or successful playback."
+    }
+  ],
+  "scope": {
+    "implementationEdited": false,
+    "producer96Edited": false,
+    "historical94Edited": false,
+    "concurrentDesignFilesEdited": false,
+    "gitOperations": 0,
+    "uiDbMediaAccountsJobsDependencies": "none",
+    "publicReleaseBuildFullSuiteClaimed": false
+  },
+  "addendum": {
+    "checkedAt": "2026-12-20T09:52:32.182Z",
+    "priorSnapshot": {
+      "checkedAt": "2026-12-20T09:43:09.239Z",
+      "result": "PASS for bounded staging service/playback gate only; production integration remains held",
+      "jsonSha256": "0a501d1f1a1ae04a3b568c5e30bc7e810b2aa4a13e5726f38cd336591962d6a9",
+      "meaning": "Prior bounded verified-destination PASS retained above; addendum expands acceptance to announced presentation."
+    },
+    "currentAcceptance": "HOLD: mixed-market observation links in future announcement; requires root fix and focused regression before overall per-destination country-link acceptance",
+    "severity": "country_link_presentation_acceptance_blocker",
+    "syntheticOnly": true,
+    "networkRequests": 0,
+    "earnedPoints": 0,
+    "cost": "unknown",
+    "implementationSha256": "044c88ca8d52e6a00364c6cf55a9bed2f162bb376413a8afc9829fe9bcd9fd89",
+    "reproduction": {
+      "command": "resolveWatchEvidence(rows,query,options)",
+      "rows": [
+        {
+          "observationId": "QA96-future",
+          "subject": {
+            "kind": "event",
+            "researchRef": "QA96-future"
+          },
+          "sourceType": "official_event",
+          "sourceUrl": "https://example.org/announcement",
+          "observedAt": "2026-12-20T11:00:00Z",
+          "territory": {
+            "scope": "worldwide_explicit_announcement",
+            "subnationalRestrictions": "none"
+          },
+          "announcementStatus": "official_announcement_verified",
+          "eventLocalStartDate": "2026-12-21",
+          "eventLocalEndDateInclusive": "2026-12-22",
+          "contentKinds": [
+            "live"
+          ],
+          "blackoutStatus": "clear",
+          "platforms": [
+            {
+              "name": "Sky",
+              "url": "https://sky.example/live",
+              "serviceEvidence": {
+                "destinationUrl": "https://sky.example/live",
+                "providerRef": "Sky",
+                "serviceRef": "Sky-service",
+                "packageRef": "Sky-package",
+                "subject": {
+                  "kind": "event",
+                  "researchRef": "QA96-future"
+                },
+                "contentKinds": [
+                  "live"
+                ],
+                "territory": {
+                  "includedMarkets": [
+                    "GB"
+                  ],
+                  "subnationalRestrictions": "none"
+                },
+                "status": "reviewed_available",
+                "sourceType": "official_broadcaster",
+                "sourceUrl": "https://example.org/Sky/terms",
+                "observedAt": "2026-12-20T11:00:00Z"
+              },
+              "playbackEvidence": {
+                "destinationUrl": "https://sky.example/live",
+                "providerRef": "Sky",
+                "serviceRef": "Sky-service",
+                "packageRef": "Sky-package",
+                "subject": {
+                  "kind": "event",
+                  "researchRef": "QA96-future"
+                },
+                "contentKinds": [
+                  "live"
+                ],
+                "territory": {
+                  "includedMarkets": [
+                    "GB"
+                  ],
+                  "subnationalRestrictions": "none"
+                },
+                "status": "successful_test",
+                "verifiedAt": "2026-12-20T11:00:00Z"
+              }
+            },
+            {
+              "name": "DAZN",
+              "url": "https://dazn.example/live",
+              "serviceEvidence": {
+                "destinationUrl": "https://dazn.example/live",
+                "providerRef": "DAZN",
+                "serviceRef": "DAZN-service",
+                "packageRef": "DAZN-package",
+                "subject": {
+                  "kind": "event",
+                  "researchRef": "QA96-future"
+                },
+                "contentKinds": [
+                  "live"
+                ],
+                "territory": {
+                  "includedMarkets": [
+                    "DE"
+                  ],
+                  "subnationalRestrictions": "none"
+                },
+                "status": "reviewed_available",
+                "sourceType": "official_broadcaster",
+                "sourceUrl": "https://example.org/DAZN/terms",
+                "observedAt": "2026-12-20T11:00:00Z"
+              },
+              "playbackEvidence": {
+                "destinationUrl": "https://dazn.example/live",
+                "providerRef": "DAZN",
+                "serviceRef": "DAZN-service",
+                "packageRef": "DAZN-package",
+                "subject": {
+                  "kind": "event",
+                  "researchRef": "QA96-future"
+                },
+                "contentKinds": [
+                  "live"
+                ],
+                "territory": {
+                  "includedMarkets": [
+                    "DE"
+                  ],
+                  "subnationalRestrictions": "none"
+                },
+                "status": "successful_test",
+                "verifiedAt": "2026-12-20T11:00:00Z"
+              }
+            }
+          ]
+        }
+      ],
+      "query": {
+        "eventRef": "QA96-future",
+        "market": "GB",
+        "contentKind": "live",
+        "asOfLocalDate": "2026-12-20"
+      },
+      "options": {
+        "now": 1797768000000
+      },
+      "actual": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "announcement",
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "QA96-future",
+            "state": "announcement_future",
+            "reason": "official_future_announcement",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/announcement",
+            "platforms": [
+              {
+                "name": "Sky",
+                "url": "https://sky.example/live"
+              },
+              {
+                "name": "DAZN",
+                "url": "https://dazn.example/live"
+              }
+            ]
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    "expected": "Zero verified destinations remains correct. Announcement observation must omit DAZN DE from GB-targeted platforms; retain only independently GB-applicable links or an empty list if no applicable announced-link evidence is accepted. Do not turn announcement into verified playback.",
+    "codePath": {
+      "candidates": "scripts/atlas/watch-evidence.mjs:88-90 assigns all safe candidate links to result.platforms",
+      "directoryReturn": "line91 returns directory before per-destination filter; inspected same structural exposure, not separately executed",
+      "futureReturn": "line96 hold(announcement_future,official_future_announcement) copies result and continues",
+      "serviceFilter": "lines102-103 runs only after earlier returns"
+    },
+    "classification": "Real mixed-market observation output leak, not merely safely labeled unscoped metadata: query country is GB and observation.platforms contains an explicit DE-only destination without country labels. playbackVerified=false and destinations=[] prevent false playback verification but do not protect a consumer displaying announced links.",
+    "scope": "Only companion QA96 pair updated. Prior producer and test receipts immutable. No production integration, network, UI, DB, Git, accounts, jobs, media or spending."
+  },
+  "revision2Review": {
+    "checkedAt": "2026-12-20T09:55:50.701Z",
+    "result": "PASS for bounded offline per-destination service/playback and announced-link staging behavior; earlier observation-link HOLD resolved; production gates remain closed",
+    "previousQaJsonSha256": "b94dc2762decab11dde4fd3b84dd0cc8d972f10ca1901e7fa43b63bd894de79e",
+    "producerAsOf": "2026-12-20T09:53:40Z",
+    "hashes": [
+      {
+        "path": "scripts/atlas/watch-evidence.mjs",
+        "sha256": "febf1e6f0d250425e8bd16ef0eb12f48fb49cd2f6911f18747ad214649457112",
+        "matches": true
+      },
+      {
+        "path": "scripts/atlas/watch-evidence.node-test.mjs",
+        "sha256": "4b0de8b67440ca82e5851db22e543a86ef55e9defc1641dbc9351dba5173a238",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-watch-service-evidence-96.json",
+        "sha256": "d6412d0a86dcc23b8bf601f38c9c23c70ecd291e6719eaa90f49e6101a9f6ac4",
+        "matches": true
+      }
+    ],
+    "additionalProducerMarkdown": {
+      "path": "docs/atlas-watch-service-evidence-96.md",
+      "sha256": "b3b14fdcbbae8bca99bd8f63a5a8df04d8d3218b141077f9c8881dbd5c64277d"
+    },
+    "priorReceiptsPreserved": true,
+    "producerIndependentReviewStatusPreserved": "pending",
+    "tests": {
+      "nodePassed": 41,
+      "nodeFailed": 0,
+      "focusedVitestPassed": 22,
+      "focusedVitestFailed": 0,
+      "priorIndependentMutationsRerun": 49,
+      "priorIndependentMutationsFailed": 0,
+      "independentEarlyReturnCases": 6,
+      "independentEarlyReturnFailed": 0
+    },
+    "earlyReturnResults": [
+      {
+        "label": "exact prior future GB case",
+        "actual": {
+          "market": "GB",
+          "contentKind": "live",
+          "state": "announcement",
+          "destinations": [],
+          "observations": [
+            {
+              "observationId": "QA96-future",
+              "state": "announcement_future",
+              "reason": "official_future_announcement",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://example.org/announcement",
+              "platforms": [
+                {
+                  "name": "Sky",
+                  "url": "https://sky.example/live"
+                }
+              ]
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "label": "directory GB filters DE and retains official provenance",
+        "actual": {
+          "market": "GB",
+          "contentKind": "live",
+          "state": "directory",
+          "destinations": [],
+          "observations": [
+            {
+              "observationId": "QA96-future",
+              "state": "directory",
+              "reason": "official_destination_only",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://example.org/announcement",
+              "platforms": [
+                {
+                  "name": "Sky",
+                  "url": "https://sky.example/live"
+                }
+              ]
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "label": "future missing GB-ENG context withholds every platform",
+        "actual": {
+          "market": "GB",
+          "contentKind": "live",
+          "state": "announcement",
+          "destinations": [],
+          "observations": [
+            {
+              "observationId": "QA96-future",
+              "state": "announcement_future",
+              "reason": "official_future_announcement",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://example.org/announcement",
+              "platforms": []
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "label": "future explicit GB-ENG context retains Sky only",
+        "actual": {
+          "market": "GB",
+          "contentKind": "live",
+          "state": "announcement",
+          "destinations": [],
+          "observations": [
+            {
+              "observationId": "QA96-future",
+              "state": "announcement_future",
+              "reason": "official_future_announcement",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://example.org/announcement",
+              "platforms": [
+                {
+                  "name": "Sky",
+                  "url": "https://sky.example/live"
+                }
+              ]
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "label": "directory missing GB-ENG context withholds every platform",
+        "actual": {
+          "market": "GB",
+          "contentKind": "live",
+          "state": "directory",
+          "destinations": [],
+          "observations": [
+            {
+              "observationId": "QA96-future",
+              "state": "directory",
+              "reason": "official_destination_only",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://example.org/announcement",
+              "platforms": []
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "label": "directory explicit GB-ENG context retains Sky only",
+        "actual": {
+          "market": "GB",
+          "contentKind": "live",
+          "state": "directory",
+          "destinations": [],
+          "observations": [
+            {
+              "observationId": "QA96-future",
+              "state": "directory",
+              "reason": "official_destination_only",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://example.org/announcement",
+              "platforms": [
+                {
+                  "name": "Sky",
+                  "url": "https://sky.example/live"
+                }
+              ]
+            }
+          ],
+          "productionImportEligible": false
+        }
+      }
+    ],
+    "originalResearchStates": [
+      "announcement_future",
+      "directory",
+      "unknown",
+      "expired",
+      "expired",
+      "held"
+    ],
+    "originalResearchDestinations": 0,
+    "resolution": "Country/service filtering now runs before result.platforms assignment and directory/future announcement early returns. Exact prior SkyGB/DAZNDE GB reproduction emits only Sky. Missing GB-ENG context emits no platform links; sourceUrl remains the official provenance URL. Explicit GB-ENG context restores only Sky without playback verification.",
+    "remainingHolds": [
+      "Full shared passport/agreement/coverage and package/language adapter",
+      "Reviewed collection/provenance for all assertions",
+      "Normalized provider/agreement blackout identity; existing comparison remains by display name",
+      "Production integration and external/browser acceptance",
+      "Missing G20/static/UI and wider-market research"
+    ],
+    "earnedPoints": 0,
+    "newProgrammeCredit": 0,
+    "networkRequests": 0,
+    "totalTokenCost": "unknown",
+    "scope": "Only QA96 companion pair updated; no implementation, producer, Design, Git, network, UI, DB, accounts, jobs, media or spending actions."
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "batch": 93,
+  "scope": "Bounded primary-language identity validation for community candidate Q10379715; no canonical decision",
+  "asOf": "2026-12-20T09:22:52.208Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "status": "held_identity_candidate_pending_independent_qa",
+  "seed": {
+    "file": "docs/atlas-wikidata-seed-pilot-88.json",
+    "pointer": "/rows/14",
+    "knowledgeId": "Q10379715",
+    "producerReturnedLabel": "Gulesh",
+    "labelLanguage": "en",
+    "sourceObservedAt": "2026-12-17T22:36:22.802Z",
+    "classification": "Community metadata only; primary sources do not assert this QID"
+  },
+  "priorReconciliation": {
+    "file": "docs/atlas-bulk-seed-reconciliation-89.json",
+    "pointer": "/rows/14",
+    "qa": "docs/atlas-bulk-seed-reconciliation-validation-89.json",
+    "finding": "No exact normalized archive/alias/route/proposal label match; neither novelty nor absence established"
+  },
+  "localPreflight": {
+    "archiveRows": 745,
+    "aliasRows": 26,
+    "currentRoutes": 20,
+    "communityProposals": 9,
+    "sourceIndexScope": "All Gulesh/güləş/Azerbaijan wrestling references and their producer/QA read before queries. AMINA about and sport-list reuse EXP16A-001/019; QA16 reconciled references but did not independently open AMINA. NOC and Baku directory context retained, not fetched. Turkish65/QA distinguish Olympic session evidence from traditional wrestling.",
+    "relatedArchiveResearchIds": [
+      "SP-0171",
+      "SP-0172",
+      "SP-0174",
+      "SP-0197",
+      "SP-0199"
+    ],
+    "relatedIdsAreNotJoins": true,
+    "parsedArchiveRows": 745,
+    "parsedAliases": 26,
+    "currentSourceIndexGroups": 1763
+  },
+  "normalizer": {
+    "urlModule": "scripts/atlas/reconcile-sources.mjs",
+    "urlFunction": "normalizeUrl",
+    "sourceIdRule": "atlas-url- plus first20 lowercase hex SHA256 of normalized URL",
+    "labelNormalizerId": "atlas-taxonomy-review-nfkd-ascii-v1",
+    "labelModule": "scripts/atlas/taxonomy-review.mjs",
+    "caveat": "ASCII normalization is a comparison aid, not Azerbaijani transliteration or identity proof; original-script labels preserved"
+  },
+  "inputs": [
+    {
+      "file": "docs/atlas-wikidata-seed-pilot-88.json",
+      "sha256": "1ed4170f60b39bc318c817572f94dff70b50c4cd59856314d16c92a7f425e16e"
+    },
+    {
+      "file": "docs/atlas-wikidata-seed-validation-88.json",
+      "sha256": "09898cce3bdf2bba6769f27162ceaa663f17453aa6adbcb09c6d571a68d113e6"
+    },
+    {
+      "file": "docs/atlas-bulk-seed-reconciliation-89.json",
+      "sha256": "faa01af0f81a89119758de318452d9bd6c6e98ced01927bba57dad307e4b849c"
+    },
+    {
+      "file": "docs/atlas-bulk-seed-reconciliation-validation-89.json",
+      "sha256": "85758b0f900780ef7054fc2f7d1caee9e50a78118bb0969e2d1f31208d59f1a0"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "7f800dc49891fa3aff41a84929003b7fb437996e4265155be9c43495297afdbe"
+    },
+    {
+      "file": "docs/atlas-global-expansion-16a.json",
+      "sha256": "c24c26cfc885db5207b4bbc312821a82d990d3874588cd8b85e6035a84e6b017"
+    },
+    {
+      "file": "docs/atlas-global-validation-16.json",
+      "sha256": "e8893a23189b3fcca659327a9dc0f46a6c31ec3852138123371bde8c3b9afab1"
+    },
+    {
+      "file": "docs/atlas-turkish-wrestling-65.json",
+      "sha256": "885c41fe2346041ae272164b7f9d1140132051c66b6ada06505a322aa6b5676b"
+    },
+    {
+      "file": "docs/atlas-turkish-wrestling-validation-65.json",
+      "sha256": "971528518ae8ae7dbf60047a78ce91a94fa52f35d93290d4d17e96ae85096bb0"
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e"
+    },
+    {
+      "file": "scripts/atlas/taxonomy-review.mjs",
+      "sha256": "12c0f7a126273860bd9042344897663264639fedc137b4d97ae817f5a3ecc65a"
+    },
+    {
+      "file": "src/domain/sports.ts",
+      "sha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35"
+    },
+    {
+      "file": "src/pages/OtherSports.tsx",
+      "sha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+      "sha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+      "sha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+      "sha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://amina-azif.az/idman-novleri",
+      "sourceId": "atlas-url-69052046efbde1f70800",
+      "existingIndexPointer": "/sources/30",
+      "producerPointer": "docs/atlas-global-expansion-16a.json#/leads/18",
+      "qaPointer": "docs/atlas-global-validation-16.json#/rowReconciliation/18",
+      "evidenceRef": "turn833view0",
+      "locators": [
+        "lines46-72 category and distinct entries"
+      ],
+      "originalSourceIds": [],
+      "role": "Association category list; separate traditional forms, not equivalence",
+      "normalizedUrl": "https://amina-azif.az/idman-novleri"
+    },
+    {
+      "url": "https://amina-azif.az/haqqimizda",
+      "sourceId": "atlas-url-8e2e55e8490d9ce80be5",
+      "existingIndexPointer": "/sources/29",
+      "producerPointer": "docs/atlas-global-expansion-16a.json#/leads/0",
+      "qaPointer": "docs/atlas-global-validation-16.json#/rowReconciliation/0",
+      "evidenceRef": "turn833view1",
+      "locators": [
+        "lines69-102 self-identification and claimed umbrella status",
+        "lines168-194 rule/competition functions"
+      ],
+      "originalSourceIds": [],
+      "role": "Accountable association's own scope statement; accreditation self-claim not independently corroborated",
+      "normalizedUrl": "https://amina-azif.az/haqqimizda"
+    },
+    {
+      "url": "https://amina-azif.az/idman-novleri/milli-gules",
+      "sourceId": "atlas-url-8d6ab0f6cd4446cc3fc4",
+      "existingIndexPointer": null,
+      "evidenceRef": "turn834view0;turn835view0",
+      "locators": [
+        "lines46-58 named entry and overview",
+        "line74 separates two Azerbaijani forms",
+        "lines80-85 technique and clothing"
+      ],
+      "role": "Association's named traditional entry; public explanatory text, no dated rule edition established",
+      "originalSourceIds": [],
+      "normalizedUrl": "https://amina-azif.az/idman-novleri/milli-gules"
+    },
+    {
+      "url": "https://awf.az/",
+      "sourceId": "atlas-url-aa055868e3592688e80d",
+      "existingIndexPointer": null,
+      "evidenceRef": "turn835view1",
+      "locators": [
+        "lines15-19 generic umbrella and four styles",
+        "lines96-129 style cards",
+        "lines177-179 calendar heading"
+      ],
+      "role": "Azerbaijan Wrestling Federation's own generic usage; no traditional-form/QID identity assertion",
+      "originalSourceIds": [],
+      "normalizedUrl": "https://awf.az/"
+    }
+  ],
+  "identityAssessment": {
+    "genericUsage": {
+      "original": "Güləş",
+      "qualifiedEnglishGloss": "wrestling",
+      "sourceIndex": 3,
+      "locator": "lines15-19",
+      "status": "working translation held for language review",
+      "boundary": "AWF uses this as an umbrella above Greco-Roman, freestyle, women and beach styles; word alone cannot identify the traditional candidate"
+    },
+    "namedTraditionalCandidate": {
+      "original": "Milli güləş",
+      "qualifiedEnglishGloss": "national/traditional Azerbaijani wrestling in this association entry",
+      "sourceIndex": 2,
+      "locator": "heading line46 and context lines53-58",
+      "status": "candidate referent for English Gulesh, direct QID relationship unverified",
+      "additionalOriginalLabel": "Azərbaycan milli güləşi",
+      "separateSourceNamedForm": "Zorxana və pəhlivan güləşi",
+      "distinctionLocator": "line74; source0 lines57-68",
+      "boundary": "Distinct source listings support preserving scope, not globally standardizing names or equating belt techniques with any other belt-wrestling code"
+    },
+    "conclusion": "Primary text supports a named traditional form alongside generic word usage. Retain candidate mapping and original spelling; no automatic alias or new canonical sport.",
+    "unresolved": [
+      "Direct evidence tying external Q10379715/English Gulesh to this exact named form",
+      "Current approved rules, edition, age/weight/category scope and organizer authority corroboration",
+      "Qualified Azerbaijani translation review and comparison against archive Pahlavani/belt/Olympic styles"
+    ]
+  },
+  "definingFacts": [
+    {
+      "fact": "The entry describes techniques initiated by grasping the waist belt and permits gripping legs and trousers.",
+      "sourceIndex": 2,
+      "locator": "line80",
+      "status": "source-described, unversioned; not a current competition instruction"
+    },
+    {
+      "fact": "It describes required trousers, a contrasting waist belt and special soft-soled footwear.",
+      "sourceIndex": 2,
+      "locator": "lines81-85",
+      "status": "source-described, unversioned"
+    },
+    {
+      "fact": "The entry describes wrestling accompanied by cəngi music.",
+      "sourceIndex": 2,
+      "locator": "line57",
+      "status": "source-described feature; no cultural narrative reproduced"
+    }
+  ],
+  "rulesAndCalendar": {
+    "publicRulesPageSourceIndex": 2,
+    "ruleEdition": null,
+    "ruleApprovalDate": null,
+    "fullRulebookCopied": false,
+    "calendarReference": {
+      "sourceIndex": 2,
+      "locator": "line51 events tab",
+      "targetUrl": null,
+      "followed": false
+    },
+    "searchOnlyLead": {
+      "url": "https://awf.az/wp-content/uploads/2026/11/AGF_Texniki_Reqlament.pdf#page=2",
+      "evidenceRef": "turn834search12",
+      "status": "search-only draft technical regulation; PDF not opened or downloaded; applicability to exact traditional form unverified"
+    },
+    "limitation": "Generic AWF calendar heading and registration search results are not traditional-form fixtures or a verified calendar path. No rule edition inferred from URL month."
+  },
+  "parentWindows": [],
+  "parentLimit": 1,
+  "photoReferences": [
+    {
+      "sourceIndex": 0,
+      "locator": "lines87-97",
+      "type": "text-only Commons attribution references",
+      "targetUrl": null,
+      "assetsRequested": false,
+      "rightsVerified": false,
+      "note": "Category page lists several photographers/licenses without a reviewed exact image-to-sport mapping; no photo-ready asset or license clearance"
+    }
+  ],
+  "rights": {
+    "textReuse": "unreviewed",
+    "scheduleReuse": "unreviewed",
+    "photoReuse": "unreviewed",
+    "watchRights": "unreviewed",
+    "cc0Scope": "Community seed structured metadata only; no primary text/media rights transfer",
+    "termsOpened": 0
+  },
+  "networkReceipt": {
+    "primaryTextOpenCap": 5,
+    "primaryTextOpenOperations": 5,
+    "distinctPrimaryPages": 4,
+    "successfulTextOpenOperations": 5,
+    "failedTextOpenOperations": 0,
+    "cachedTextRereads": 1,
+    "searchQueryCap": 2,
+    "searchQueries": [
+      "site.awf.az \"güləş\"",
+      "site:azerbaijan.az \"Milli güləş\""
+    ],
+    "queriesUsed": 2,
+    "queryLimitation": "First query has literal site.awf.az spelling; retain exact submitted query, not an asserted strict site filter. Second yielded no separately useful result in returned combined output.",
+    "operations": [
+      {
+        "operation": "open",
+        "url": "https://amina-azif.az/idman-novleri",
+        "evidenceRef": "turn833view0",
+        "cacheLabel": "2 days ago"
+      },
+      {
+        "operation": "open",
+        "url": "https://amina-azif.az/haqqimizda",
+        "evidenceRef": "turn833view1",
+        "cacheLabel": "2 days ago"
+      },
+      {
+        "operation": "click33",
+        "url": "https://amina-azif.az/idman-novleri/milli-gules",
+        "evidenceRef": "turn834view0",
+        "cacheLabel": "last week"
+      },
+      {
+        "operation": "open existing reference at line45",
+        "url": "https://amina-azif.az/idman-novleri/milli-gules",
+        "evidenceRef": "turn835view0",
+        "cacheLabel": "today",
+        "note": "same-page text reread conservatively counted toward cap; tool cache labels differ, no revision inference"
+      },
+      {
+        "operation": "open",
+        "url": "https://awf.az/",
+        "evidenceRef": "turn835view1",
+        "cacheLabel": "today"
+      }
+    ],
+    "attemptTimestamps": null,
+    "originHttpStatus": null,
+    "originBodySha256": null,
+    "rawResponseRetained": false,
+    "noLiveRevisionProven": true,
+    "retries": 0,
+    "mediaRequests": 0,
+    "binaryDownloads": 0,
+    "apiRequests": 0,
+    "purchases": 0,
+    "actualTokens": null,
+    "actualCost": null
+  },
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEventId": null,
+  "gates": {
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "canonicalPromotionEligible": false,
+    "sportIdentityVerified": false,
+    "authorityVerified": false,
+    "fixtureVerified": false,
+    "rightsVerified": false,
+    "watchVerified": false,
+    "photoReady": false,
+    "mergeEligible": false,
+    "pollingEligible": false
+  },
+  "earnedPoints": 0,
+  "newSportsCredited": 0,
+  "newEventsCredited": 0,
+  "independentQARequired": true,
+  "nextStep": "Independent QA of bounded primary text and candidate identity; no further network in producer93.",
+  "ownedFiles": [
+    "docs/atlas-gulesh-93.md",
+    "docs/atlas-gulesh-93.json"
+  ],
+  "timingNote": "Assembly timestamp only; exact network attempt times and full-task start were not instrumented."
+}

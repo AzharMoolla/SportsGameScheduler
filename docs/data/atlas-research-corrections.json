@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T22:08:06.588Z",
+  "updatedAt": "2026-12-20T09:58:57Z",
   "scope": "Append-only research proposal errata; original producer receipts preserved. Not live source IDs or event mappings.",
   "corrections": [
     {
@@ -100,6 +100,26 @@
       "reason": "Ten omitted source end timestamps/start qualifiers restored as separate exact-value overlay after independent full mapping audit; producer immutable and no full-effort or throughput claim.",
       "evidence": "docs/atlas-run-benchmark-validation-80.json",
       "appliesTo": "Benchmark timing metadata only; counter arithmetic already verified, no added programme credit",
+      "productionImportEligible": false
+    },
+    {
+      "id": "CORR-88-LABEL-FALLBACKS",
+      "producerFile": "docs/atlas-wikidata-seed-pilot-88.json",
+      "field": "rows[].englishLabel",
+      "resolvedOverlay": "docs/atlas-bulk-seed-reconciliation-89.json",
+      "supplementalNativeEvidence": "docs/atlas-native-labels-92.json",
+      "reason": "Three QID fallback strings are not English names. The reconciliation retains the returned string separately and sets missing English labels to null. Native labels are later evidence, not a retroactive source refresh.",
+      "evidence": "docs/atlas-bulk-seed-reconciliation-validation-89.json",
+      "productionImportEligible": false
+    },
+    {
+      "id": "CORR-89-INDEXED-POINTER-COUNT",
+      "producerFile": "docs/atlas-bulk-seed-reconciliation-89.json",
+      "jsonPointer": "/selfCheck/indexedSourcePointersChecked",
+      "rawProducerClaim": 6,
+      "resolvedValue": 5,
+      "reason": "Independent enumeration finds five indexed source pointers; the separate pointerChecks count of five was already correct. The Markdown self-check claim of six has the same correction.",
+      "evidence": "docs/atlas-bulk-seed-reconciliation-validation-89.json",
       "productionImportEligible": false
     }
   ],

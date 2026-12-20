@@ -1,0 +1,579 @@
+{
+  "schemaVersion": 1,
+  "batch": "101-QA",
+  "independent": true,
+  "reviewedAt": "2026-12-20T09:55:28.944Z",
+  "recommendation": "accepted_bounded_research_only_with_reopen_limit",
+  "producer": [
+    {
+      "file": "docs/atlas-gutniska-games-101.md",
+      "sha256": "5556ce1cde0b4056bc4e5a5800fbfb960edac210aa2c0e46c3890c69f1ec42cd",
+      "unchanged": true
+    },
+    {
+      "file": "docs/atlas-gutniska-games-101.json",
+      "sha256": "3a0f62b32987272e312defd53e9e1ad46b69605d2ec4ce981573bfd89a15fe5b",
+      "unchanged": true
+    }
+  ],
+  "inputHashChecks": [
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "recorded": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "current": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "matches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+      "recorded": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+      "current": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+      "matches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+      "recorded": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+      "current": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+      "matches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+      "recorded": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+      "current": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+      "matches": true
+    },
+    {
+      "file": "src/domain/sports.ts",
+      "recorded": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35",
+      "current": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35",
+      "matches": true
+    },
+    {
+      "file": "src/pages/OtherSports.tsx",
+      "recorded": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc",
+      "current": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-native-labels-92.json",
+      "recorded": "1eb667f029e14570af78dc79b1bb5c794b6d8d6c8e38804cfb4937f5b2015932",
+      "current": "1eb667f029e14570af78dc79b1bb5c794b6d8d6c8e38804cfb4937f5b2015932",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-native-labels-validation-92.json",
+      "recorded": "0f183f17e14a7635c0ea25e74a97355a6b556187e1ff20ea5d706187e3e57ae0",
+      "current": "0f183f17e14a7635c0ea25e74a97355a6b556187e1ff20ea5d706187e3e57ae0",
+      "matches": true
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "recorded": "7f800dc49891fa3aff41a84929003b7fb437996e4265155be9c43495297afdbe",
+      "current": "7f800dc49891fa3aff41a84929003b7fb437996e4265155be9c43495297afdbe",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-viewer-watch-markets-94.json",
+      "recorded": "43e6d23d67004a8c4066471c05aa8072e8d1c5fefe8d68fa011f619f6237214c",
+      "current": "43e6d23d67004a8c4066471c05aa8072e8d1c5fefe8d68fa011f619f6237214c",
+      "matches": true
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "recorded": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "current": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "matches": true
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "recorded": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "current": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "matches": true
+    }
+  ],
+  "sourceChecks": [
+    {
+      "researchSourceRef": "G101-S1",
+      "sourceId": "atlas-url-298a52ef5552451674f2",
+      "normalizedUrl": "https://www.gutniskidrott.org/stangaspelen/",
+      "normalizedUrlMatches": true,
+      "sourceIdMatches": true,
+      "excerptSha256": "493b39d39914daca12b49152849f372f3c4bebac1ac441e50fd36e2b6f1d1c26",
+      "excerptHashMatches": true,
+      "hashScope": "Retained exact UTF-8 excerpt only; no origin/full response hash reconstruction",
+      "producerToolRef": "turn853view0",
+      "producerLocator": "L26–55",
+      "independentlyReopened": false
+    },
+    {
+      "researchSourceRef": "G101-S2",
+      "sourceId": "atlas-url-4903ea78693df90d861d",
+      "normalizedUrl": "https://www.gutniskidrott.org/",
+      "normalizedUrlMatches": true,
+      "sourceIdMatches": true,
+      "excerptSha256": "2c5d6ac84ea8555b96fe4c16f72593a240954a0ecc9aa0c38a127a665e181b6c",
+      "excerptHashMatches": true,
+      "hashScope": "Retained exact UTF-8 excerpt only; no origin/full response hash reconstruction",
+      "producerToolRef": "turn853view1",
+      "producerLocator": "L26–50",
+      "independentlyReopened": false
+    },
+    {
+      "researchSourceRef": "G101-S3",
+      "sourceId": "atlas-url-53b52170312d89f454e1",
+      "normalizedUrl": "https://www.gutniskidrott.org/dokument/",
+      "normalizedUrlMatches": true,
+      "sourceIdMatches": true,
+      "excerptSha256": "accaf15d539b99518704627a59240833f99e6c45ad662c2678e77c000ed5a73f",
+      "excerptHashMatches": true,
+      "hashScope": "Retained exact UTF-8 excerpt only; no origin/full response hash reconstruction",
+      "producerToolRef": "turn853view2",
+      "producerLocator": "L26–40",
+      "independentlyReopened": false
+    },
+    {
+      "researchSourceRef": "G101-S4",
+      "sourceId": "atlas-url-bb35275c0f2494bf9a1a",
+      "normalizedUrl": "https://gotland.com/stangaspelen/",
+      "normalizedUrlMatches": true,
+      "sourceIdMatches": true,
+      "excerptSha256": "81577640b4b7e6344624db966582c4f0ac00fa725302e6dbc48f51db3b0ecc34",
+      "excerptHashMatches": true,
+      "hashScope": "Retained exact UTF-8 excerpt only; no origin/full response hash reconstruction",
+      "producerToolRef": "turn853view3",
+      "producerLocator": "L64–95; L181",
+      "independentlyReopened": true
+    },
+    {
+      "researchSourceRef": "G101-S5",
+      "sourceId": "atlas-url-a0549c73d751b131e965",
+      "normalizedUrl": "https://www.bungemuseet.se/lekplats/",
+      "normalizedUrlMatches": true,
+      "sourceIdMatches": true,
+      "excerptSha256": "cfc4c092ff6f51bbe7885515bfb20432ed5fbc4a0bd0e8d68f1d522aa2f6fb84",
+      "excerptHashMatches": true,
+      "hashScope": "Retained exact UTF-8 excerpt only; no origin/full response hash reconstruction",
+      "producerToolRef": "turn853view4",
+      "producerLocator": "L0–5; L20",
+      "independentlyReopened": false
+    }
+  ],
+  "comparisonInventory": {
+    "masterPhase1": 717,
+    "phase2": 11,
+    "phase3": 17,
+    "masterTotal": 745,
+    "aliasRows": 26,
+    "aliasLabelFields": 52,
+    "routeLabels": 20,
+    "communityProposals": 9
+  },
+  "sourceIndex": {
+    "groupCount": 1763,
+    "relatedLexicalMatches": [],
+    "unchanged": true,
+    "noveltyEstablished": false
+  },
+  "identity": {
+    "collectionNotSingleRuleset": true,
+    "programmeCategoryNotEntireCollection": true,
+    "knowledgeId": "Q10511221",
+    "native92Pointer": "/rows/2",
+    "seed88Pointer": "/rows/23",
+    "pointersResolve": true,
+    "qidMappingApproved": false,
+    "englishLabel": null,
+    "workingGlossNotAttestedName": true,
+    "noRulesCopied": true,
+    "disciplineCandidates": [
+      {
+        "researchRef": "G101-D1",
+        "label": "Varpa",
+        "proof": [
+          "G101-S1:L51–53",
+          "G101-S3:L36–38",
+          "G101-S4:L74–76"
+        ],
+        "status": "source-context candidate only; no new canonical"
+      },
+      {
+        "researchRef": "G101-D2",
+        "label": "Pärk",
+        "proof": [
+          "G101-S1:L42–49",
+          "G101-S3:L32–34",
+          "G101-S4:L79–81"
+        ],
+        "status": "source-context candidate only; no new canonical"
+      },
+      {
+        "researchRef": "G101-D3",
+        "label": "Gutnisk femkamp",
+        "proof": [
+          "G101-S4:L84–86"
+        ],
+        "status": "source-context candidate only; no new canonical"
+      },
+      {
+        "researchRef": "G101-D4",
+        "label": "Stanggstörtningg",
+        "proof": [
+          "G101-S3:L40",
+          "G101-S4:L89–91"
+        ],
+        "status": "source-context candidate only; no new canonical"
+      }
+    ],
+    "parKVariantsUnresolved": true,
+    "scottishRulesEquivalenceInferred": false
+  },
+  "dateChecks": {
+    "independentSource": "https://gotland.com/stangaspelen/",
+    "qaToolRef": "turn858view1",
+    "locator": "L69; L71; L74–95",
+    "publishedStart": "2026-07-08",
+    "publishedEnd": "2026-07-12",
+    "datePrecision": "date_only",
+    "no2027Candidate": true,
+    "annualRollForward": false,
+    "derivedEditionNumber": null,
+    "undatedParentLeads": 1,
+    "newDatedEvents": 0
+  },
+  "watchChecks": {
+    "sharedPassportRef": "G101-WATCH-01",
+    "policyBaseMatches": true,
+    "marketCount": 19,
+    "markets": [
+      {
+        "country": "AR",
+        "allUnknown": true,
+        "coverageRefNull": true,
+        "approvedDestinationRefNull": true
+      },
+      {
+        "country": "AU",
+        "allUnknown": true,
+        "coverageRefNull": true,
+        "approvedDestinationRefNull": true
+      },
+      {
+        "country": "BR",
+        "allUnknown": true,
+        "coverageRefNull": true,
+        "approvedDestinationRefNull": true
+      },
+      {
+        "country": "CA",
+        "allUnknown": true,
+        "coverageRefNull": true,
+        "approvedDestinationRefNull": true
+      },
+      {
+        "country": "CN",
+        "allUnknown": true,
+        "coverageRefNull": true,
+        "approvedDestinationRefNull": true
+      },
+      {
+        "country": "FR",
+        "allUnknown": true,
+        "coverageRefNull": true,
+        "approvedDestinationRefNull": true
+      },
+      {
+        "country": "DE",
+        "allUnknown": true,
+        "coverageRefNull": true,
+        "approvedDestinationRefNull": true
+      },
+      {
+        "country": "IN",
+        "allUnknown": true,
+        "coverageRefNull": true,
+        "approvedDestinationRefNull": true
+      },
+      {
+        "country": "ID",
+        "allUnknown": true,
+        "coverageRefNull": true,
+        "approvedDestinationRefNull": true
+      },
+      {
+        "country": "IT",
+        "allUnknown": true,
+        "coverageRefNull": true,
+        "approvedDestinationRefNull": true
+      },
+      {
+        "country": "JP",
+        "allUnknown": true,
+        "coverageRefNull": true,
+        "approvedDestinationRefNull": true
+      },
+      {
+        "country": "MX",
+        "allUnknown": true,
+        "coverageRefNull": true,
+        "approvedDestinationRefNull": true
+      },
+      {
+        "country": "KR",
+        "allUnknown": true,
+        "coverageRefNull": true,
+        "approvedDestinationRefNull": true
+      },
+      {
+        "country": "RU",
+        "allUnknown": true,
+        "coverageRefNull": true,
+        "approvedDestinationRefNull": true
+      },
+      {
+        "country": "SA",
+        "allUnknown": true,
+        "coverageRefNull": true,
+        "approvedDestinationRefNull": true
+      },
+      {
+        "country": "ZA",
+        "allUnknown": true,
+        "coverageRefNull": true,
+        "approvedDestinationRefNull": true
+      },
+      {
+        "country": "TR",
+        "allUnknown": true,
+        "coverageRefNull": true,
+        "approvedDestinationRefNull": true
+      },
+      {
+        "country": "GB",
+        "allUnknown": true,
+        "coverageRefNull": true,
+        "approvedDestinationRefNull": true
+      },
+      {
+        "country": "US",
+        "allUnknown": true,
+        "coverageRefNull": true,
+        "approvedDestinationRefNull": true
+      }
+    ],
+    "directoriesOnly": true,
+    "approvedPlaybackDestinations": 0,
+    "rightsAllocationProved": false,
+    "serviceAvailabilityProved": false,
+    "sourceCountryOrLanguageImpliesEntitlement": false,
+    "unknownNotUnavailable": true,
+    "calendarProducerFailure": {
+      "url": "https://www.gutniskidrott.org/kalendarie-2/",
+      "toolRef": "turn854view0",
+      "retried": false,
+      "qaRetried": false
+    }
+  },
+  "gateChecks": [
+    {
+      "pointer": "/identityFinding/gates",
+      "allFalse": true,
+      "count": 12
+    },
+    {
+      "pointer": "/disciplineCandidates/0/gates",
+      "allFalse": true,
+      "count": 12
+    },
+    {
+      "pointer": "/disciplineCandidates/1/gates",
+      "allFalse": true,
+      "count": 12
+    },
+    {
+      "pointer": "/disciplineCandidates/2/gates",
+      "allFalse": true,
+      "count": 12
+    },
+    {
+      "pointer": "/disciplineCandidates/3/gates",
+      "allFalse": true,
+      "count": 12
+    },
+    {
+      "pointer": "/parentCompetitionLead/gates",
+      "allFalse": true,
+      "count": 12
+    },
+    {
+      "pointer": "/watchRights/gates",
+      "allFalse": true,
+      "count": 12
+    },
+    {
+      "pointer": "/gates",
+      "allFalse": true,
+      "count": 12
+    }
+  ],
+  "canonicalChecks": [
+    {
+      "pointer": "/identityFinding/canonicalSportId",
+      "isNull": true
+    },
+    {
+      "pointer": "/identityFinding/canonicalCompetitionId",
+      "isNull": true
+    },
+    {
+      "pointer": "/identityFinding/canonicalEventId",
+      "isNull": true
+    },
+    {
+      "pointer": "/disciplineCandidates/0/canonicalSportId",
+      "isNull": true
+    },
+    {
+      "pointer": "/disciplineCandidates/0/canonicalCompetitionId",
+      "isNull": true
+    },
+    {
+      "pointer": "/disciplineCandidates/0/canonicalEventId",
+      "isNull": true
+    },
+    {
+      "pointer": "/disciplineCandidates/1/canonicalSportId",
+      "isNull": true
+    },
+    {
+      "pointer": "/disciplineCandidates/1/canonicalCompetitionId",
+      "isNull": true
+    },
+    {
+      "pointer": "/disciplineCandidates/1/canonicalEventId",
+      "isNull": true
+    },
+    {
+      "pointer": "/disciplineCandidates/2/canonicalSportId",
+      "isNull": true
+    },
+    {
+      "pointer": "/disciplineCandidates/2/canonicalCompetitionId",
+      "isNull": true
+    },
+    {
+      "pointer": "/disciplineCandidates/2/canonicalEventId",
+      "isNull": true
+    },
+    {
+      "pointer": "/disciplineCandidates/3/canonicalSportId",
+      "isNull": true
+    },
+    {
+      "pointer": "/disciplineCandidates/3/canonicalCompetitionId",
+      "isNull": true
+    },
+    {
+      "pointer": "/disciplineCandidates/3/canonicalEventId",
+      "isNull": true
+    },
+    {
+      "pointer": "/parentCompetitionLead/canonicalSportId",
+      "isNull": true
+    },
+    {
+      "pointer": "/parentCompetitionLead/canonicalCompetitionId",
+      "isNull": true
+    },
+    {
+      "pointer": "/parentCompetitionLead/canonicalEventId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchRights/canonicalSportId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchRights/canonicalCompetitionId",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchRights/canonicalEventId",
+      "isNull": true
+    },
+    {
+      "pointer": "/canonicalSportId",
+      "isNull": true
+    },
+    {
+      "pointer": "/canonicalCompetitionId",
+      "isNull": true
+    },
+    {
+      "pointer": "/canonicalEventId",
+      "isNull": true
+    }
+  ],
+  "earnedPoints": 0,
+  "newSportsCredited": 0,
+  "newEventsCredited": 0,
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEventId": null,
+  "gates": {
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "canonicalPromotionEligible": false,
+    "sportIdentityVerified": false,
+    "authorityVerified": false,
+    "fixtureVerified": false,
+    "rightsVerified": false,
+    "watchVerified": false,
+    "photoReady": false,
+    "mergeEligible": false,
+    "pollingEligible": false
+  },
+  "budget": {
+    "primaryTextOpenCap": 2,
+    "primaryTextOpenAttempts": 2,
+    "successfulPrimaryTextOpens": 1,
+    "failedPrimaryTextOpens": 1,
+    "searchQueries": 0,
+    "retries": 0,
+    "alternateAfterError": 0,
+    "media": 0,
+    "downloads": 0,
+    "accounts": 0,
+    "spend": 0
+  },
+  "networkReceipt": [
+    {
+      "url": "https://www.gutniskidrott.org/stangaspelen/",
+      "toolRef": "turn858view0",
+      "status": "tool Internal Error; organizer producer claims not independently revalidated",
+      "retried": false
+    },
+    {
+      "url": "https://gotland.com/stangaspelen/",
+      "toolRef": "turn858view1",
+      "status": "readable official primary HTML; dates/four contexts independently corroborated",
+      "locator": "L69–95; L181"
+    }
+  ],
+  "limitations": [
+    "Organizer reopen failed; S1/S2/S3/S5 contents remain producer observations, not fresh QA observations. Their retained excerpt and deterministic source-ID hashes are verified only.",
+    "No restrictive copy policy was opened; general copyright footer confers no reuse permission. No rules, full source bodies or media retained.",
+    "Publisher updates, origin HTTP statuses/bytes and individual producer request times remain unknown.",
+    "Lexical archive/index nonmatches cannot establish absence, novelty or real-world identity.",
+    "No future fixture or rights/service conclusion established."
+  ],
+  "writes": [
+    "docs/atlas-gutniska-games-validation-101.md",
+    "docs/atlas-gutniska-games-validation-101.json"
+  ],
+  "constraints": {
+    "producerImmutable": true,
+    "sourceIndexImmutable": true,
+    "noUiDbImportsJobsGit": true,
+    "noMediaPlaybackAccountsOutreachSpending": true
+  }
+}

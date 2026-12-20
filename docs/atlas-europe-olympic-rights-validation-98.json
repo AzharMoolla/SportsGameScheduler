@@ -1,0 +1,364 @@
+{
+  "schemaVersion": 1,
+  "caseId": "98",
+  "review": "independent",
+  "asOf": "2026-12-20T09:45:35.379Z",
+  "verdict": "PASS_bounded_research_only",
+  "earnedCredit": 0,
+  "producerImmutable": true,
+  "producerQaField": "pending_independent_review retained historically",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3",
+      "pointer": "whole file"
+    },
+    {
+      "path": "AGENT_PROJECT_PLAYBOOK.md",
+      "sha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae",
+      "pointer": "whole file"
+    },
+    {
+      "path": "docs/BENCHMARKS.md",
+      "sha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4",
+      "pointer": "whole file"
+    },
+    {
+      "path": "docs/atlas-europe-olympic-rights-98.md",
+      "sha256": "c8644957c5364fb53f3980e82a161a55221885395be7573b1d3e2e4f605b916f",
+      "pointer": "whole file"
+    },
+    {
+      "path": "docs/atlas-europe-olympic-rights-98.json",
+      "sha256": "2086996d9941ee799d60dfeaeaa3e50ed1ac4668dbcaad44f7f43b760bc0bb53",
+      "pointer": "whole file"
+    },
+    {
+      "path": "docs/atlas-viewer-watch-markets-94.md",
+      "sha256": "5da7c4d8348a66025d2f3b2342d85091a8ca591c6ca90a26cb9958e147bd79d6",
+      "pointer": "whole file"
+    },
+    {
+      "path": "docs/atlas-viewer-watch-markets-94.json",
+      "sha256": "43e6d23d67004a8c4066471c05aa8072e8d1c5fefe8d68fa011f619f6237214c",
+      "pointer": "whole file"
+    },
+    {
+      "path": "docs/atlas-viewer-watch-markets-validation-94.md",
+      "sha256": "b2dc3f5cc884f87fde9c5600d847d83fd2c7b9adf15d44fdcf2b424310db4c53",
+      "pointer": "whole file"
+    },
+    {
+      "path": "docs/atlas-viewing-contract.md",
+      "sha256": "b609a4b8dc5b28ba4d003baac849574142a1928d93f459165b4a64cb2542ab26",
+      "pointer": "whole file"
+    }
+  ],
+  "producerInputHashChecks": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3",
+      "actualSha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-research-source-index.md",
+      "sha256": "776722649eed44d6f4a80bdc6a93779a733939005dcbbb90719f4c1621c17ae1",
+      "actualSha256": "776722649eed44d6f4a80bdc6a93779a733939005dcbbb90719f4c1621c17ae1",
+      "matches": true
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "sha256": "7f800dc49891fa3aff41a84929003b7fb437996e4265155be9c43495297afdbe",
+      "actualSha256": "7f800dc49891fa3aff41a84929003b7fb437996e4265155be9c43495297afdbe",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-viewer-watch-markets-94.md",
+      "sha256": "5da7c4d8348a66025d2f3b2342d85091a8ca591c6ca90a26cb9958e147bd79d6",
+      "actualSha256": "5da7c4d8348a66025d2f3b2342d85091a8ca591c6ca90a26cb9958e147bd79d6",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-viewer-watch-markets-94.json",
+      "sha256": "43e6d23d67004a8c4066471c05aa8072e8d1c5fefe8d68fa011f619f6237214c",
+      "actualSha256": "43e6d23d67004a8c4066471c05aa8072e8d1c5fefe8d68fa011f619f6237214c",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-viewer-watch-markets-validation-94.md",
+      "sha256": "b2dc3f5cc884f87fde9c5600d847d83fd2c7b9adf15d44fdcf2b424310db4c53",
+      "actualSha256": "b2dc3f5cc884f87fde9c5600d847d83fd2c7b9adf15d44fdcf2b424310db4c53",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-viewing-contract.md",
+      "sha256": "b609a4b8dc5b28ba4d003baac849574142a1928d93f459165b4a64cb2542ab26",
+      "actualSha256": "b609a4b8dc5b28ba4d003baac849574142a1928d93f459165b4a64cb2542ab26",
+      "matches": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "QA98-IOC",
+      "producerSourceRef": "98-IOC",
+      "url": "https://www.olympics.com/ioc/news/ioc-awards-exclusive-2026-2032-olympic-games-media-rights-in-europe",
+      "pointer": "39–40 award/editions/YOG;45–50 allocations;57 countries;58–59 exclusivity",
+      "publishedAt": null,
+      "checkedAt": "2026-12-20T09:45:35.379Z",
+      "rawPageSha256": null,
+      "receipt": "web text open; not raw bytes; cached/indexed text possible"
+    },
+    {
+      "id": "QA98-EBU",
+      "producerSourceRef": "98-EBU",
+      "url": "https://www.ebu.ch/news/2023/01/ioc-awards-exclusive-2026-2032-olympic-games-media-rights-in-europe-to-european-broadcasting-union-and-warner-bros-discovery",
+      "pointer": "75 publication;84–85 award;90–101 allocations;109 countries;110–111 exclusivity",
+      "publishedAt": "2023-01-16",
+      "checkedAt": "2026-12-20T09:45:35.379Z",
+      "rawPageSha256": null,
+      "receipt": "web text open; no body retained"
+    },
+    {
+      "id": "QA98-EBU-TERMS",
+      "producerSourceRef": "98-EBU-TERMS",
+      "url": "https://www.ebu.ch/terms-of-use",
+      "pointer": "67 update;69 site scope;77–78 reuse restriction",
+      "updatedAt": "2018-05-22",
+      "checkedAt": "2026-12-20T09:45:35.379Z",
+      "rawPageSha256": null,
+      "receipt": "third and final open; stopped acquisition when restrictive terms confirmed"
+    }
+  ],
+  "recomputedTerritory": {
+    "count": 49,
+    "uniqueCount": 49,
+    "source": "QA98-IOC line57; QA98-EBU line109 corroborates",
+    "countryCodes": [
+      "AL",
+      "AD",
+      "AM",
+      "AT",
+      "AZ",
+      "BE",
+      "BA",
+      "BG",
+      "HR",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "FI",
+      "FR",
+      "GE",
+      "DE",
+      "GR",
+      "HU",
+      "IS",
+      "IE",
+      "IL",
+      "IT",
+      "XK",
+      "LV",
+      "LI",
+      "LT",
+      "LU",
+      "MT",
+      "MD",
+      "MC",
+      "ME",
+      "NL",
+      "MK",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SM",
+      "RS",
+      "SK",
+      "SI",
+      "ES",
+      "SE",
+      "CH",
+      "TR",
+      "UA",
+      "GB",
+      "VA"
+    ],
+    "mappingNote": "Independent IOC country-name to code transcription. Czech Republic/Czechia and Turkey/Türkiye EBU aliases normalized; XK is research convention, not assigned ISO code. No full source body retained.",
+    "producerSetMatches": true,
+    "nonExclusiveEveryMomentCountries": [
+      "DK",
+      "FI",
+      "DE",
+      "HU",
+      "NO",
+      "SE"
+    ],
+    "exceptionCount": 6,
+    "DEException": true,
+    "exclusiveCountFromExplicitLine58": 43,
+    "excludedByAbsence": false
+  },
+  "marketChecks": [
+    {
+      "country": "GB",
+      "agreementRef": "research-98-agreement-1",
+      "proof": "QA98-IOC line57",
+      "result": "explicit_award_country",
+      "producerMatches": true,
+      "serviceAvailability": "unknown",
+      "currentBrand": null,
+      "consumerEndpoint": null,
+      "live": "unknown",
+      "replay": "unknown"
+    },
+    {
+      "country": "FR",
+      "agreementRef": "research-98-agreement-1",
+      "proof": "QA98-IOC line57",
+      "result": "explicit_award_country",
+      "producerMatches": true,
+      "serviceAvailability": "unknown",
+      "currentBrand": null,
+      "consumerEndpoint": null,
+      "live": "unknown",
+      "replay": "unknown"
+    },
+    {
+      "country": "DE",
+      "agreementRef": "research-98-agreement-1",
+      "proof": "QA98-IOC line57",
+      "result": "explicit_award_country",
+      "producerMatches": true,
+      "serviceAvailability": "unknown",
+      "currentBrand": null,
+      "consumerEndpoint": null,
+      "live": "unknown",
+      "replay": "unknown"
+    },
+    {
+      "country": "IT",
+      "agreementRef": "research-98-agreement-1",
+      "proof": "QA98-IOC line57",
+      "result": "explicit_award_country",
+      "producerMatches": true,
+      "serviceAvailability": "unknown",
+      "currentBrand": null,
+      "consumerEndpoint": null,
+      "live": "unknown",
+      "replay": "unknown"
+    },
+    {
+      "country": "TR",
+      "agreementRef": "research-98-agreement-1",
+      "proof": "QA98-IOC line57",
+      "result": "explicit_award_country",
+      "producerMatches": true,
+      "serviceAvailability": "unknown",
+      "currentBrand": null,
+      "consumerEndpoint": null,
+      "live": "unknown",
+      "replay": "unknown"
+    },
+    {
+      "country": "RU",
+      "agreementRef": "research-98-agreement-1",
+      "proof": "QA98-IOC line57",
+      "result": "unknown_not_listed",
+      "producerMatches": true,
+      "serviceAvailability": "unknown",
+      "currentBrand": null,
+      "consumerEndpoint": null,
+      "live": "unknown",
+      "replay": "unknown"
+    }
+  ],
+  "agreementChecks": {
+    "oneSharedAgreement": true,
+    "allSixMarketReferencesMatch": true,
+    "years": [
+      2026,
+      2032
+    ],
+    "exactLegalStart": null,
+    "exactLegalEnd": null,
+    "editionScope": [
+      "Milano Cortina 2026",
+      "Los Angeles 2028",
+      "Winter Olympics 2030 (announcement name)",
+      "Brisbane 2032"
+    ],
+    "youthOlympicGamesIncludedInTerm": true,
+    "youthExactEditions": null,
+    "noSportWideOrWorldChampionshipInheritance": true,
+    "noPoliticalEUOrEBUMembershipInference": true,
+    "oneSharedInformationUrlNotCountryClones": true,
+    "endpointsAreInformationOnly": true
+  },
+  "temporalChecks": {
+    "asOfYear": 2026,
+    "milano2026Live": "elapsed; no current live claim",
+    "losAngeles2028Live": "future; not available live today",
+    "replay": "unknown separately",
+    "todayPlaybackVerified": false,
+    "noInventedUtcBoundaries": true
+  },
+  "permission": {
+    "state": "hold",
+    "publicationPermission": false,
+    "sourceReusePermission": false,
+    "sourceBodyRetained": false,
+    "mediaRetained": false,
+    "acquisitionStopped": true,
+    "requestsAfterRestrictionConfirmation": 0,
+    "EBU": "Written-authorisation restriction and personal noncommercial exception independently observed, lines77–78; no clearance granted.",
+    "WBD": "Producer-reported press-room restriction retained; no independent open within QA budget.",
+    "IOC": "Reuse terms unreviewed; award does not grant content reuse permission."
+  },
+  "canonicalAudit": {
+    "checkedFields": 11,
+    "allNull": true
+  },
+  "gates": {
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "promotionEligible": false,
+    "socialEligible": false,
+    "playbackVerified": false
+  },
+  "budget": {
+    "queryCap": 0,
+    "queriesUsed": 0,
+    "textOpenCap": 3,
+    "textOpensUsed": 3,
+    "webToolCalls": 2,
+    "networkErrors": 0,
+    "rawNetworkRequestCount": "unknown tool internals; three explicit page opens",
+    "UI": 0,
+    "media": 0,
+    "binaries": 0,
+    "accounts": 0,
+    "database": 0,
+    "imports": 0,
+    "jobs": 0,
+    "git": 0,
+    "spend": 0
+  },
+  "failures": [],
+  "executionFailures": [
+    {
+      "kind": "local_tool_unavailable",
+      "detail": "Python launcher absent; initial stdin audit did not execute or write. Equivalent audit completed using existing Node, with no installation."
+    }
+  ],
+  "limitations": [
+    "PASS is bounded allocation research only, not consumer entitlement or completed G20 coverage.",
+    "No independent WBD page/press-room terms verification; producer restriction retained.",
+    "No raw-byte webpage hashes; local hashes establish byte identity only.",
+    "No current broadcaster, service-country, package, brand, event/session, replay-window or playback acceptance.",
+    "Source retrieval may be cached/indexed; checked-at does not establish absence of superseding awards."
+  ],
+  "nextGate": "Current exact subject/country/platform/package/window evidence and permission clearance before promotion; no fetching or job authorized."
+}

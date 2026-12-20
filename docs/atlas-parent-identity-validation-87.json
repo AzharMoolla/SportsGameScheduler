@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 1,
+  "batch": 87,
+  "status": "validated_offline_bounded_identity_review",
+  "reviewIndependence": "The root-authored prior report had not been independently reviewed before this task. This separate reviewer recomputed its bounded results from pinned local inputs; no live identity verification.",
+  "reviewedAtSystemClock": "2026-12-20T09:11:13.782Z",
+  "clock": {
+    "basis": "Local system UTC clock, not externally synchronized or independently verified",
+    "currentAuthorizedWindow": {
+      "start": "2026-12-20T09:07:59Z",
+      "end": "2026-12-20T15:07:59Z"
+    },
+    "cost": "unknown; no network calls or external purchases made by this review"
+  },
+  "inputSnapshots": [
+    {
+      "file": "docs/atlas-parent-identity-review-87.md",
+      "sha256": "88c78ec8567650f85066c985bf32ee1d8c8c97fb2f0f3b16d7e02cde937aab30"
+    },
+    {
+      "file": "docs/data/atlas-parent-identity-review-87.json",
+      "sha256": "fccdf8388617b56a92dd340ef904f440e1de40919e7e62b4eb2e644684a7ab06"
+    },
+    {
+      "file": "docs/data/atlas-reviewed-event-capsules-84.json",
+      "sha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c"
+    },
+    {
+      "file": "docs/data/atlas-research-leads-v2.json",
+      "sha256": "18e646ed0133e06b6be108d02e97ffcbe4db9ece121be5ab817240340bb6fef5"
+    },
+    {
+      "file": "docs/data/atlas-sources-reconciled.json",
+      "sha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_EVENT_OBSERVATIONS.csv",
+      "sha256": "561a3dc4d0b214d90e51e54914938494442b0b639585b0f4d2d8b9571ef54464"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_EVENT_OBSERVATIONS.csv",
+      "sha256": "22c0000e1753fe046bbcc173b276f01dca077d82d9826d7d095cc8a733c7252e"
+    },
+    {
+      "file": "docs/atlas-global-expansion-12b.json",
+      "sha256": "cf47cc4e09d2bc22569c11821cd5a18624eeaa3b556a07ef8a03ef31e6cc14f8"
+    },
+    {
+      "file": "docs/atlas-fistball-78.json",
+      "sha256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e"
+    },
+    {
+      "file": "docs/atlas-fistball-validation-78.json",
+      "sha256": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d"
+    },
+    {
+      "file": "docs/atlas-underwater-hockey-82.json",
+      "sha256": "37a5fcd08b0317a08a8733a8ccaf942b06eb135e17a0aa24bac749eb5157a026"
+    },
+    {
+      "file": "docs/atlas-underwater-hockey-validation-82.json",
+      "sha256": "1d383e1e77f098b57e25d9f2575e5e741e72cc357f74cbca530e4e4759bf3ce5"
+    }
+  ],
+  "indexConvention": "JSON pointers are zero-based. CSV dataRowIndex is zero-based excluding header; physicalLine is one-based including header; these CSVs contain no embedded newlines.",
+  "counts": {
+    "heldParents": 5,
+    "originalEventRows": 20,
+    "relatedLegacyRows": 3,
+    "pairComparisons": 6,
+    "exactDatedMatches": 0,
+    "typedSnapshots": 42,
+    "typedSourceObservations": 853,
+    "coreSources": 457,
+    "parentsReusingOriginalSource": 4,
+    "typedSameSourceHits": 0
+  },
+  "checks": [
+    {
+      "name": "Pinned producer input C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_EVENT_OBSERVATIONS.csv",
+      "pass": true
+    },
+    {
+      "name": "Pinned producer input C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_EVENT_OBSERVATIONS.csv",
+      "pass": true
+    },
+    {
+      "name": "Pinned producer input docs/data/atlas-reviewed-event-capsules-84.json",
+      "pass": true
+    },
+    {
+      "name": "Pinned producer input docs/data/atlas-research-leads-v2.json",
+      "pass": true
+    },
+    {
+      "name": "Pinned producer input docs/data/atlas-sources-reconciled.json",
+      "pass": true
+    },
+    {
+      "name": "20 originals / 5 held parents",
+      "pass": true
+    },
+    {
+      "name": "3 family rows / 6 pairs / 0 equal date windows",
+      "pass": true
+    },
+    {
+      "name": "42 typed snapshots / 853 observations / 457 core sources",
+      "pass": true
+    },
+    {
+      "name": "Four EUR-SRC-017 reuses / zero typed source hits",
+      "pass": true
+    },
+    {
+      "name": "Review rows equal independently recomputed comparisons",
+      "pass": true
+    },
+    {
+      "name": "Held parent root and row gates remain false",
+      "pass": true
+    },
+    {
+      "name": "Held canonical identities remain null",
+      "pass": true
+    },
+    {
+      "name": "Review gates false / canonicals null / no merges or new events",
+      "pass": true
+    },
+    {
+      "name": "Germany is withdrawal context only",
+      "pass": true
+    }
+  ],
+  "comparisons": [
+    {
+      "parentPointer": "/observations/0",
+      "observationKey": "FISTBALL78-01",
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_EVENT_OBSERVATIONS.csv",
+      "dataRowIndex": 3,
+      "physicalLine": 5,
+      "row": {
+        "sport": "Fistball",
+        "jurisdiction": "Brazil",
+        "event": "Campeonato Brasileiro Adulto de Punhobol",
+        "local_start_date": "2026-09-26",
+        "local_end_date": "2026-09-27",
+        "local_start_time": "",
+        "timezone": "",
+        "date_status": "PUBLISHED_DATE_OBSERVATION_NOT_PRODUCTION",
+        "source_url": "https://clubeduquedecaxias.com.br/evento/campeonato-brasileiro-adulto-de-punhobol-trofeu-fernando-tedesco/",
+        "validation_note": "Historical adult championship; organiser notice"
+      },
+      "dateWindowExactlyEqual": false
+    },
+    {
+      "parentPointer": "/observations/1",
+      "observationKey": "FISTBALL78-02",
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_EVENT_OBSERVATIONS.csv",
+      "dataRowIndex": 3,
+      "physicalLine": 5,
+      "row": {
+        "sport": "Fistball",
+        "jurisdiction": "Brazil",
+        "event": "Campeonato Brasileiro Adulto de Punhobol",
+        "local_start_date": "2026-09-26",
+        "local_end_date": "2026-09-27",
+        "local_start_time": "",
+        "timezone": "",
+        "date_status": "PUBLISHED_DATE_OBSERVATION_NOT_PRODUCTION",
+        "source_url": "https://clubeduquedecaxias.com.br/evento/campeonato-brasileiro-adulto-de-punhobol-trofeu-fernando-tedesco/",
+        "validation_note": "Historical adult championship; organiser notice"
+      },
+      "dateWindowExactlyEqual": false
+    },
+    {
+      "parentPointer": "/observations/2",
+      "observationKey": "FISTBALL78-03",
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_EVENT_OBSERVATIONS.csv",
+      "dataRowIndex": 3,
+      "physicalLine": 5,
+      "row": {
+        "sport": "Fistball",
+        "jurisdiction": "Brazil",
+        "event": "Campeonato Brasileiro Adulto de Punhobol",
+        "local_start_date": "2026-09-26",
+        "local_end_date": "2026-09-27",
+        "local_start_time": "",
+        "timezone": "",
+        "date_status": "PUBLISHED_DATE_OBSERVATION_NOT_PRODUCTION",
+        "source_url": "https://clubeduquedecaxias.com.br/evento/campeonato-brasileiro-adulto-de-punhobol-trofeu-fernando-tedesco/",
+        "validation_note": "Historical adult championship; organiser notice"
+      },
+      "dateWindowExactlyEqual": false
+    },
+    {
+      "parentPointer": "/observations/3",
+      "observationKey": "FISTBALL78-04",
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_EVENT_OBSERVATIONS.csv",
+      "dataRowIndex": 3,
+      "physicalLine": 5,
+      "row": {
+        "sport": "Fistball",
+        "jurisdiction": "Brazil",
+        "event": "Campeonato Brasileiro Adulto de Punhobol",
+        "local_start_date": "2026-09-26",
+        "local_end_date": "2026-09-27",
+        "local_start_time": "",
+        "timezone": "",
+        "date_status": "PUBLISHED_DATE_OBSERVATION_NOT_PRODUCTION",
+        "source_url": "https://clubeduquedecaxias.com.br/evento/campeonato-brasileiro-adulto-de-punhobol-trofeu-fernando-tedesco/",
+        "validation_note": "Historical adult championship; organiser notice"
+      },
+      "dateWindowExactlyEqual": false
+    },
+    {
+      "parentPointer": "/observations/4",
+      "observationKey": "research82-cmas-elite-2027",
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_EVENT_OBSERVATIONS.csv",
+      "dataRowIndex": 6,
+      "physicalLine": 8,
+      "row": {
+        "sport": "Underwater hockey",
+        "jurisdiction": "Australia",
+        "event": "Australian Underwater Hockey National Championships",
+        "local_start_date": "2027-01-05",
+        "local_end_date": "2027-01-13",
+        "date_status": "Announced event window",
+        "source_url": "https://underwaterhockeyaustralia.org.au/events",
+        "validation_note": "Tasmania; junior and senior sessions not separately timed in excerpt."
+      },
+      "dateWindowExactlyEqual": false
+    },
+    {
+      "parentPointer": "/observations/4",
+      "observationKey": "research82-cmas-elite-2027",
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_EVENT_OBSERVATIONS.csv",
+      "dataRowIndex": 7,
+      "physicalLine": 9,
+      "row": {
+        "sport": "Underwater hockey",
+        "jurisdiction": "Australia",
+        "event": "Kings Cup Club Championships",
+        "local_start_date": "2027-06-26",
+        "local_end_date": "2027-06-27",
+        "date_status": "Announcement / save the date",
+        "source_url": "https://underwaterhockeyaustralia.org.au/events",
+        "validation_note": "Open and women's division information exists; verify final schedule and session times."
+      },
+      "dateWindowExactlyEqual": false
+    }
+  ],
+  "sourceComparisons": [
+    {
+      "observationKey": "FISTBALL78-01",
+      "parentPointer": "/observations/0",
+      "sourceUrl": "https://ifa.fistball.sport/events/",
+      "corePointer": "/sources/113",
+      "coreOriginalReferences": [
+        {
+          "pointer": "/sources/113/observations/0",
+          "originalSourceId": "EUR-SRC-017"
+        }
+      ],
+      "typedReferences": []
+    },
+    {
+      "observationKey": "FISTBALL78-02",
+      "parentPointer": "/observations/1",
+      "sourceUrl": "https://ifa.fistball.sport/events/",
+      "corePointer": "/sources/113",
+      "coreOriginalReferences": [
+        {
+          "pointer": "/sources/113/observations/0",
+          "originalSourceId": "EUR-SRC-017"
+        }
+      ],
+      "typedReferences": []
+    },
+    {
+      "observationKey": "FISTBALL78-03",
+      "parentPointer": "/observations/2",
+      "sourceUrl": "https://ifa.fistball.sport/events/",
+      "corePointer": "/sources/113",
+      "coreOriginalReferences": [
+        {
+          "pointer": "/sources/113/observations/0",
+          "originalSourceId": "EUR-SRC-017"
+        }
+      ],
+      "typedReferences": []
+    },
+    {
+      "observationKey": "FISTBALL78-04",
+      "parentPointer": "/observations/3",
+      "sourceUrl": "https://ifa.fistball.sport/events/",
+      "corePointer": "/sources/113",
+      "coreOriginalReferences": [
+        {
+          "pointer": "/sources/113/observations/0",
+          "originalSourceId": "EUR-SRC-017"
+        }
+      ],
+      "typedReferences": []
+    },
+    {
+      "observationKey": "research82-cmas-elite-2027",
+      "parentPointer": "/observations/4",
+      "sourceUrl": "https://www.cmas.org/underwater-hockey-events/2027-cmas-world-championships-underwater-hockey-elite.html",
+      "corePointer": null,
+      "coreOriginalReferences": [],
+      "typedReferences": []
+    }
+  ],
+  "contextOnly": {
+    "typedFile": "docs/data/atlas-research-leads-v2.json",
+    "typedPointer": "/observations/464",
+    "producerFile": "docs/atlas-global-expansion-12b.json",
+    "producerPointer": "/leads/14",
+    "classification": "historical_host_withdrawal_context_not_cancellation_or_event_candidate",
+    "verifiedEventLocation": null
+  },
+  "limits": [
+    "Absence in the typed projection is not novelty, source absence globally, or new-provider evidence.",
+    "Family membership and source reuse do not establish event identity. No equal window does not establish novelty, absence, or five distinct events.",
+    "Original CSV country/jurisdiction labels and parent country labels are claims, not independently verified event locations. No canonical location clearance.",
+    "The Brazilian Fistball seed is a historical 2026 national championship; no automatic link to a 2027 international edition.",
+    "The two Australian underwater hockey windows remain unverified original seeds; no automatic link to the CMAS Elite parent. CMAS SOU-SRC-013 provenance is organization-only, not hockey-event identity.",
+    "Historical German hosting withdrawal is context, not event cancellation. No network source validation or production canonical reconciliation."
+  ],
+  "parentGateNames": [
+    "productionEligible",
+    "importEligible",
+    "publicationEligible",
+    "promotionEligible",
+    "socialEligible",
+    "editorialApproved",
+    "rightsApproved",
+    "mediaApproved",
+    "viewingApproved",
+    "canonicalApproved",
+    "automaticAliasMerge"
+  ],
+  "parentCanonicalFields": [
+    "canonicalSportId",
+    "canonicalEventId",
+    "canonicalProviderId",
+    "canonicalNovelty",
+    "sourceEventUid"
+  ],
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialEligible": false,
+  "editorialApproved": false,
+  "rightsApproved": false,
+  "mediaApproved": false,
+  "viewingApproved": false,
+  "canonicalApproved": false,
+  "automaticAliasMerge": false,
+  "canonicalSportId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "canonicalNovelty": null,
+  "sourceEventUid": null,
+  "automaticMerges": 0,
+  "newEventsCredited": 0,
+  "earnedPoints": 0,
+  "networkRequests": 0,
+  "producerInputsUnmodified": true
+}

@@ -1,0 +1,566 @@
+{
+  "schemaVersion": 1,
+  "batch": 100,
+  "role": "independent_offline_qa",
+  "checkedAt": "2026-12-20T09:53:17.577Z",
+  "result": "pass_local_registration_only",
+  "producerStatusPreserved": "STAGED_pending_independent_QA",
+  "producerIndependentQAStatusPreserved": "pending",
+  "networkRequests": 0,
+  "earnedPoints": 0,
+  "newEventCredit": 0,
+  "newSourceCredit": 0,
+  "billedCost": null,
+  "billedCostStatus": "unknown_not_reported_by_runtime",
+  "producerSnapshots": [
+    {
+      "path": "docs/atlas-watch-passport-registration-100.md",
+      "sha256": "285c72850c96f1c1484e4dc4d5f8cc26eb1c41cd23853c89507ae252121f20e7"
+    },
+    {
+      "path": "docs/atlas-watch-passport-registration-100.json",
+      "sha256": "d8aaec7b8be02b1b43a5e0fa478b82135d9abd8df1a6e6f67cd1f049eb0c1b76"
+    }
+  ],
+  "referenceAudit": {
+    "count": 46,
+    "matchedHashes": 46,
+    "resolvedPointers": 46,
+    "meaning": "Local byte/pointer identity only; not source freshness or external claim verification",
+    "references": [
+      {
+        "path": "docs/data/atlas-reviewed-event-capsules-84.json",
+        "pointer": "/observations/0",
+        "sha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c",
+        "actualSha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-fistball-78.json",
+        "pointer": "/calendar/rows/0",
+        "sha256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e",
+        "actualSha256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-fistball-78.json",
+        "pointer": "/sources/2",
+        "sha256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e",
+        "actualSha256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-fistball-validation-78.json",
+        "pointer": "/calendarChecks/0",
+        "sha256": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d",
+        "actualSha256": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-reviewed-event-capsules-validation-84.json",
+        "pointer": "/acceptedParents",
+        "sha256": "78d01483a50f34b2bf5deffa487b9c9fa113d63c4dec944ba686982dce49d90f",
+        "actualSha256": "78d01483a50f34b2bf5deffa487b9c9fa113d63c4dec944ba686982dce49d90f",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/data/atlas-reviewed-event-capsules-84.json",
+        "pointer": "/observations/1",
+        "sha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c",
+        "actualSha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-fistball-78.json",
+        "pointer": "/calendar/rows/1",
+        "sha256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e",
+        "actualSha256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-fistball-validation-78.json",
+        "pointer": "/calendarChecks/1",
+        "sha256": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d",
+        "actualSha256": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/data/atlas-reviewed-event-capsules-84.json",
+        "pointer": "/observations/2",
+        "sha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c",
+        "actualSha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-fistball-78.json",
+        "pointer": "/calendar/rows/2",
+        "sha256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e",
+        "actualSha256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-fistball-validation-78.json",
+        "pointer": "/calendarChecks/2",
+        "sha256": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d",
+        "actualSha256": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/data/atlas-reviewed-event-capsules-84.json",
+        "pointer": "/observations/3",
+        "sha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c",
+        "actualSha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-fistball-78.json",
+        "pointer": "/calendar/rows/3",
+        "sha256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e",
+        "actualSha256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-fistball-validation-78.json",
+        "pointer": "/calendarChecks/3",
+        "sha256": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d",
+        "actualSha256": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/data/atlas-reviewed-event-capsules-84.json",
+        "pointer": "/observations/4",
+        "sha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c",
+        "actualSha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-underwater-hockey-82.json",
+        "pointer": "/parentWindows/0",
+        "sha256": "37a5fcd08b0317a08a8733a8ccaf942b06eb135e17a0aa24bac749eb5157a026",
+        "actualSha256": "37a5fcd08b0317a08a8733a8ccaf942b06eb135e17a0aa24bac749eb5157a026",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-underwater-hockey-82.json",
+        "pointer": "/sources/3",
+        "sha256": "37a5fcd08b0317a08a8733a8ccaf942b06eb135e17a0aa24bac749eb5157a026",
+        "actualSha256": "37a5fcd08b0317a08a8733a8ccaf942b06eb135e17a0aa24bac749eb5157a026",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-underwater-hockey-validation-82.json",
+        "pointer": "/primaryChecks/0",
+        "sha256": "1d383e1e77f098b57e25d9f2575e5e741e72cc357f74cbca530e4e4759bf3ce5",
+        "actualSha256": "1d383e1e77f098b57e25d9f2575e5e741e72cc357f74cbca530e4e4759bf3ce5",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-robot-combat-90.json",
+        "pointer": "/parentWindows/0",
+        "sha256": "4193b28b4b7f4f59970e2d451abd354f6d821fc4824cc43136cccb47c4c61b44",
+        "actualSha256": "4193b28b4b7f4f59970e2d451abd354f6d821fc4824cc43136cccb47c4c61b44",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-robot-combat-90.json",
+        "pointer": "/sourceAttempts/1",
+        "sha256": "4193b28b4b7f4f59970e2d451abd354f6d821fc4824cc43136cccb47c4c61b44",
+        "actualSha256": "4193b28b4b7f4f59970e2d451abd354f6d821fc4824cc43136cccb47c4c61b44",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-robot-combat-validation-90.json",
+        "pointer": "/parentWindows/0",
+        "sha256": "37f6085b701009bb03fb07c85720e17e637a1a2d660541a83004b615d021feaf",
+        "actualSha256": "37f6085b701009bb03fb07c85720e17e637a1a2d660541a83004b615d021feaf",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-robot-combat-validation-90.json",
+        "pointer": "/sources/0",
+        "sha256": "37f6085b701009bb03fb07c85720e17e637a1a2d660541a83004b615d021feaf",
+        "actualSha256": "37f6085b701009bb03fb07c85720e17e637a1a2d660541a83004b615d021feaf",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-robot-combat-90.json",
+        "pointer": "/parentWindows/1",
+        "sha256": "4193b28b4b7f4f59970e2d451abd354f6d821fc4824cc43136cccb47c4c61b44",
+        "actualSha256": "4193b28b4b7f4f59970e2d451abd354f6d821fc4824cc43136cccb47c4c61b44",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-robot-combat-validation-90.json",
+        "pointer": "/parentWindows/1",
+        "sha256": "37f6085b701009bb03fb07c85720e17e637a1a2d660541a83004b615d021feaf",
+        "actualSha256": "37f6085b701009bb03fb07c85720e17e637a1a2d660541a83004b615d021feaf",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-gateball-83.json",
+        "pointer": "/parentEvents/0",
+        "sha256": "bf04309ac17c44b78124bcb107c544e5032b5201cc02c601fac7de18d3a3aa3c",
+        "actualSha256": "bf04309ac17c44b78124bcb107c544e5032b5201cc02c601fac7de18d3a3aa3c",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-gateball-83.json",
+        "pointer": "/sources/2",
+        "sha256": "bf04309ac17c44b78124bcb107c544e5032b5201cc02c601fac7de18d3a3aa3c",
+        "actualSha256": "bf04309ac17c44b78124bcb107c544e5032b5201cc02c601fac7de18d3a3aa3c",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-gateball-validation-83.json",
+        "pointer": "/primaryChecks/1",
+        "sha256": "f7a547d6d3fb2f516d27061171fefd3c2965df0c8ab1c8a77e8884855e8e4196",
+        "actualSha256": "f7a547d6d3fb2f516d27061171fefd3c2965df0c8ab1c8a77e8884855e8e4196",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-darts-g20-watch-95.json",
+        "pointer": "/subject",
+        "sha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+        "actualSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-darts-g20-watch-95.json",
+        "pointer": "/sources/0",
+        "sha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+        "actualSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-darts-g20-watch-95.json",
+        "pointer": "/sources/1",
+        "sha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+        "actualSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-darts-g20-watch-95.json",
+        "pointer": "/sources/2",
+        "sha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+        "actualSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-darts-g20-watch-95.json",
+        "pointer": "/sources/3",
+        "sha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+        "actualSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-darts-g20-watch-95.json",
+        "pointer": "/sources/4",
+        "sha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+        "actualSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-darts-g20-watch-validation-95.json",
+        "pointer": "/passport",
+        "sha256": "c4d05cffa0a36b510f2d87d800c5459cc93ddfee8cb1a896eec6ff1a3d9f9e9d",
+        "actualSha256": "c4d05cffa0a36b510f2d87d800c5459cc93ddfee8cb1a896eec6ff1a3d9f9e9d",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-darts-g20-watch-validation-95.json",
+        "pointer": "/edition",
+        "sha256": "c4d05cffa0a36b510f2d87d800c5459cc93ddfee8cb1a896eec6ff1a3d9f9e9d",
+        "actualSha256": "c4d05cffa0a36b510f2d87d800c5459cc93ddfee8cb1a896eec6ff1a3d9f9e9d",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-darts-g20-watch-validation-95.json",
+        "pointer": "/sourceChecks",
+        "sha256": "c4d05cffa0a36b510f2d87d800c5459cc93ddfee8cb1a896eec6ff1a3d9f9e9d",
+        "actualSha256": "c4d05cffa0a36b510f2d87d800c5459cc93ddfee8cb1a896eec6ff1a3d9f9e9d",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-darts-g20-watch-validation-95.json",
+        "pointer": "/findings",
+        "sha256": "c4d05cffa0a36b510f2d87d800c5459cc93ddfee8cb1a896eec6ff1a3d9f9e9d",
+        "actualSha256": "c4d05cffa0a36b510f2d87d800c5459cc93ddfee8cb1a896eec6ff1a3d9f9e9d",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-darts-g20-watch-95.json",
+        "pointer": "/providers",
+        "sha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+        "actualSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-darts-g20-watch-95.json",
+        "pointer": "/destinations",
+        "sha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+        "actualSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-darts-g20-watch-95.json",
+        "pointer": "/agreements",
+        "sha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+        "actualSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-darts-g20-watch-95.json",
+        "pointer": "/markets",
+        "sha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+        "actualSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-darts-g20-watch-validation-95.json",
+        "pointer": "/markets",
+        "sha256": "c4d05cffa0a36b510f2d87d800c5459cc93ddfee8cb1a896eec6ff1a3d9f9e9d",
+        "actualSha256": "c4d05cffa0a36b510f2d87d800c5459cc93ddfee8cb1a896eec6ff1a3d9f9e9d",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+        "pointer": "",
+        "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+        "actualSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-viewer-watch-markets-94.json",
+        "pointer": "/recordContract",
+        "sha256": "43e6d23d67004a8c4066471c05aa8072e8d1c5fefe8d68fa011f619f6237214c",
+        "actualSha256": "43e6d23d67004a8c4066471c05aa8072e8d1c5fefe8d68fa011f619f6237214c",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-viewer-watch-markets-validation-94.json",
+        "pointer": "/contractChecks",
+        "sha256": "eefd4c1412cb49cfb47520d451ea88df5ba8d7cc0e17abc34837809543bd0554",
+        "actualSha256": "eefd4c1412cb49cfb47520d451ea88df5ba8d7cc0e17abc34837809543bd0554",
+        "pointerResolves": true
+      },
+      {
+        "path": "docs/atlas-viewer-watch-markets-94.json",
+        "pointer": "/batches/4",
+        "sha256": "43e6d23d67004a8c4066471c05aa8072e8d1c5fefe8d68fa011f619f6237214c",
+        "actualSha256": "43e6d23d67004a8c4066471c05aa8072e8d1c5fefe8d68fa011f619f6237214c",
+        "pointerResolves": true
+      }
+    ]
+  },
+  "parentChecks": [
+    {
+      "observationIdentity": "FISTBALL78-01",
+      "parentRef": "docs/data/atlas-reviewed-event-capsules-84.json#/observations/0",
+      "existingIdentityMatches": true,
+      "exactSubjectDatesPreserved": true,
+      "registeredCountries": 19,
+      "researchState": "not_researched",
+      "consumerRightsState": "unknown"
+    },
+    {
+      "observationIdentity": "FISTBALL78-02",
+      "parentRef": "docs/data/atlas-reviewed-event-capsules-84.json#/observations/1",
+      "existingIdentityMatches": true,
+      "exactSubjectDatesPreserved": true,
+      "registeredCountries": 19,
+      "researchState": "not_researched",
+      "consumerRightsState": "unknown"
+    },
+    {
+      "observationIdentity": "FISTBALL78-03",
+      "parentRef": "docs/data/atlas-reviewed-event-capsules-84.json#/observations/2",
+      "existingIdentityMatches": true,
+      "exactSubjectDatesPreserved": true,
+      "registeredCountries": 19,
+      "researchState": "not_researched",
+      "consumerRightsState": "unknown"
+    },
+    {
+      "observationIdentity": "FISTBALL78-04",
+      "parentRef": "docs/data/atlas-reviewed-event-capsules-84.json#/observations/3",
+      "existingIdentityMatches": true,
+      "exactSubjectDatesPreserved": true,
+      "registeredCountries": 19,
+      "researchState": "not_researched",
+      "consumerRightsState": "unknown"
+    },
+    {
+      "observationIdentity": "research82-cmas-elite-2027",
+      "parentRef": "docs/data/atlas-reviewed-event-capsules-84.json#/observations/4",
+      "existingIdentityMatches": true,
+      "exactSubjectDatesPreserved": true,
+      "registeredCountries": 19,
+      "researchState": "not_researched",
+      "consumerRightsState": "unknown"
+    },
+    {
+      "observationIdentity": "docs/atlas-robot-combat-90.json#/parentWindows/0",
+      "parentRef": "docs/atlas-robot-combat-90.json#/parentWindows/0",
+      "existingIdentityMatches": true,
+      "exactSubjectDatesPreserved": true,
+      "registeredCountries": 19,
+      "researchState": "not_researched",
+      "consumerRightsState": "unknown"
+    },
+    {
+      "observationIdentity": "docs/atlas-robot-combat-90.json#/parentWindows/1",
+      "parentRef": "docs/atlas-robot-combat-90.json#/parentWindows/1",
+      "existingIdentityMatches": true,
+      "exactSubjectDatesPreserved": true,
+      "registeredCountries": 19,
+      "researchState": "not_researched",
+      "consumerRightsState": "unknown"
+    },
+    {
+      "observationIdentity": "docs/atlas-gateball-83.json#/parentEvents/0",
+      "parentRef": "docs/atlas-gateball-83.json#/parentEvents/0",
+      "existingIdentityMatches": true,
+      "exactSubjectDatesPreserved": true,
+      "registeredCountries": 19,
+      "researchState": "not_researched",
+      "consumerRightsState": "unknown"
+    },
+    {
+      "observationIdentity": "R95-PDC-WDC-2026-27",
+      "parentRef": "docs/atlas-darts-g20-watch-95.json#/subject",
+      "existingIdentityMatches": true,
+      "exactSubjectDatesPreserved": true,
+      "registeredCountries": 19,
+      "researchState": "provisional",
+      "consumerRightsState": "unknown"
+    }
+  ],
+  "counts": {
+    "existingParents": 9,
+    "batch84Parents": 5,
+    "batch90Parents": 2,
+    "batch83Parents": 1,
+    "batch95Parents": 1,
+    "distinctSovereignCountryTargets": 19,
+    "registeredParentCountryTargets": 171,
+    "notResearchedParents": 8,
+    "provisionalLeadParents": 1,
+    "completedCountryResearch": 0,
+    "verifiedCountryConclusions": 0,
+    "verifiedLinks": 0,
+    "newObservationIdentities": 0,
+    "newCanonicalEntities": 0,
+    "duplicateEventCredit": 0
+  },
+  "countries": [
+    "AR",
+    "AU",
+    "BR",
+    "CA",
+    "CN",
+    "FR",
+    "DE",
+    "IN",
+    "ID",
+    "IT",
+    "JP",
+    "MX",
+    "KR",
+    "RU",
+    "SA",
+    "ZA",
+    "TR",
+    "GB",
+    "US"
+  ],
+  "contractChecks": [
+    {
+      "id": "mandatory-unknowns",
+      "result": "pass",
+      "detail": "Every parent and inherited country default explicitly preserves unknown content, service, account/package, territory/exceptions/blackouts, legal/playback validity and proof. Null package/window values are unknown placeholders under94, never negative availability."
+    },
+    {
+      "id": "shared-set-not-rights",
+      "result": "pass",
+      "detail": "Shared19-country target set and WATCH100-REQUIRED contract are research obligations, not a shared rights agreement or entitlement grant. EU and African Union remain institutional groups, never consumer markets; AU means Australia. Worldwide rights alone cannot establish service availability."
+    },
+    {
+      "id": "provisional95-only",
+      "result": "pass",
+      "detail": "Darts95 references existing providers/destinations/agreements/markets and QA only as provisional leads. No confirmed agreement, link, country entitlement or source freshness inferred; Poland PDCTV exception and Canadian exact-event service/package remain unresolved."
+    },
+    {
+      "id": "historical-provenance",
+      "result": "pass",
+      "detail": "Source as-of dates, earlier QA hash observations and drift remain historical; registration does not refresh sources or overwrite historical producer/QA snapshots. Current46/46matches do not retroactively repair earlier input drift."
+    },
+    {
+      "id": "taxonomy-five-not-novelty",
+      "result": "pass",
+      "detail": "Fistball, underwater hockey, robot combat, gateball and darts remain five research/source families; taxonomy or parent registration is no canonical novelty, event creation, alias merge or source credit."
+    },
+    {
+      "id": "local-only",
+      "result": "pass",
+      "detail": "Local registration does not integrate the proposed94 contract into production, extend UI countries, make data available, verify playback, or authorize import/publication/promotion."
+    }
+  ],
+  "historicalQA95Drift": [
+    {
+      "path": "src/data/watchLinks.ts",
+      "expectedSha256": "8ab2815fce08ea4640c7e49703e21982996ea9b168e1af6db1757efd1e9f066a",
+      "finalSha256": "eece5d3f19767c7f2f513f2ad0ce07a720b456c4b9503305ab7a0efc964cbbb9",
+      "meaning": "Concurrent change after initial17/17check; no rebase or producer edit; source-specific static route observation is historical initial snapshot, not assertion of final current source"
+    }
+  ],
+  "remainingResearch": {
+    "status": "planned_only_not_earned",
+    "existingObjectiveRefs": [
+      "WM94-05",
+      "V03",
+      "V04",
+      "V05",
+      "V06",
+      "V07",
+      "V08"
+    ],
+    "estimateMinutes": [
+      60,
+      120
+    ],
+    "estimateMeaning": "Four groups sum60-120minutes inside existing94envelope, not additional cost, measured throughput or comprehensive completion",
+    "approvedNetworkBudget": null,
+    "newTimersApproved": false
+  },
+  "correctionsRequired": [],
+  "gates": {
+    "canonicalSportId": null,
+    "canonicalEventId": null,
+    "canonicalProviderId": null,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "promotionEligible": false,
+    "externalRightsVerified": false,
+    "currentPlaybackTested": false,
+    "uiTested": false,
+    "databaseTested": false
+  },
+  "operations": {
+    "writtenFiles": [
+      "docs/atlas-watch-passport-registration-validation-100.md",
+      "docs/atlas-watch-passport-registration-validation-100.json"
+    ],
+    "producerModified": false,
+    "sourceCopies": 0,
+    "newDatabaseIdentities": 0,
+    "canonicalMerges": 0,
+    "indexChanges": 0,
+    "statusChanges": 0,
+    "gitOperations": 0,
+    "uiOperations": 0,
+    "databaseOperations": 0,
+    "mediaOperations": 0,
+    "spend": 0
+  }
+}
