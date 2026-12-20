@@ -1,6 +1,9 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
-import {researchIndex} from './build-research-index.mjs'
+import {mkdtempSync,mkdirSync,writeFileSync,readFileSync,rmSync} from 'node:fs'
+import {tmpdir} from 'node:os'
+import {resolve,join,dirname} from 'node:path'
+import {researchIndex,loadResearchDocuments} from './build-research-index.mjs'
 const core={uniqueUrlCount:1,sources:[{normalized_url:'https://example.org/events',staging_source_id:'original-id',observations:[{original_source_id:'P3-001'}]}]}
 test('repeated research references share source identity and preserve original provenance',()=>{
   const result=researchIndex(core,[{file:'one',data:{source:'https://example.org/events'}},{file:'two',data:{url:'https://example.org/events?utm_source=x'}}])
@@ -11,7 +14,40 @@ test('media and license links never confer schedule import permission',()=>{
   assert.equal(result.counts.newResearchUrls,2);assert(result.sources.every(s=>s.productionEligible===false))
   assert.equal(result.sources.find(s=>s.url.endsWith('/license')).references[0].role,'license_reference')
 })
-test('rebuilding the same source index cannot append another source',()=>{
-  const docs=[{file:'one',data:{source:'https://example.org/new'}}]
-  assert.deepEqual(researchIndex(core,docs),researchIndex(core,docs))
+test('duplicate documents do not multiply sources or provenance references',()=>{
+  const doc={file:'one',data:{source:'https://example.org/new'}}
+  const result=researchIndex(core,[doc,doc,doc])
+  assert.equal(result.sources.length,2)
+  assert.equal(result.counts.newResearchUrls,1)
+  assert.deepEqual(result.sources.find(source=>source.newToOriginalRegistry).references,[{file:'one',pointer:'/source',role:'research_reference'}])
+})
+
+function withDocuments(run) {
+  const tempRoot=resolve(tmpdir())
+  const root=mkdtempSync(join(tempRoot,'atlas-index-'))
+  try {mkdirSync(join(root,'docs'));writeFileSync(join(root,'docs/valid.json'),'{}');run(root)}
+  finally {assert.equal(dirname(resolve(root)),tempRoot);rmSync(root,{recursive:true,force:true})}
+}
+test('selected missing input fails instead of silently reducing evidence',()=>withDocuments(root=>{
+  assert.throws(()=>loadResearchDocuments(root,['docs/valid.json','docs/missing.json']),/ENOENT/)
+}))
+test('invalid selected JSON fails before a report can be produced',()=>withDocuments(root=>{
+  writeFileSync(join(root,'docs/broken.json'),'{')
+  assert.throws(()=>loadResearchDocuments(root,['docs/valid.json','docs/broken.json']),SyntaxError)
+}))
+test('manifest rejects empty, duplicate, traversal, absolute and non-JSON selections',()=>withDocuments(root=>{
+  for(const selection of [null,{},[],['docs/valid.json','docs/valid.json'],['docs/../secret.json'],['/docs/valid.json'],['docs\\valid.json'],['docs/a.json\n'],['docs/a.md'],[42]]) assert.throws(()=>loadResearchDocuments(root,selection),/Invalid research index input manifest/)
+}))
+test('selected documents retain their path and parsed data',()=>withDocuments(root=>{
+  assert.deepEqual(loadResearchDocuments(root,['docs/valid.json']),[{file:'docs/valid.json',data:{}}])
+}))
+test('explicit real selection loads every reviewed input and retains held output',()=>{
+  const root=resolve(import.meta.dirname,'../..')
+  const files=JSON.parse(readFileSync(resolve(import.meta.dirname,'research-index-inputs.json'),'utf8'))
+  const docs=loadResearchDocuments(root,files)
+  const report=researchIndex(JSON.parse(readFileSync(resolve(root,'docs/data/atlas-sources-reconciled.json'),'utf8')),docs)
+  report.indexedFiles=docs.map(doc=>doc.file)
+  assert.deepEqual(report.indexedFiles,files)
+  assert(report.sources.every(source=>source.productionEligible===false))
+  assert.equal(new Set(report.sources.map(source=>source.sourceId)).size,report.sources.length)
 })

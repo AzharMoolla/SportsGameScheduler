@@ -1,0 +1,39 @@
+{
+  "schemaVersion":1,
+  "batch":217,
+  "producerBatch":216,
+  "status":"pass_bounded_metadata_with_unresolved_same_page_date_conflict",
+  "reviewedAtUtc":"2026-12-20T20:09:53Z",
+  "estimatedSizePoints":2,
+  "earnedPoints":0,
+  "productionEligible":false,
+  "producerImmutable":true,
+  "inputs":[
+    {"path":"docs/atlas-para-calendar-delta-216.json","sha256":"d3745556aeec385c4b37893f1889bee112f74d4fb927420634fc51453882ca36"},
+    {"path":"docs/atlas-para-calendar-delta-216.md","sha256":"eb111c4887c6c07e0b20de3f006b0d69d2937c4793f81d329085b08ca62bc390"}
+  ],
+  "checks":[
+    {"area":"edition_dates","result":"Direct detail page confirms title/structured date fields for European C2027, Oss, Netherlands,8–15March2027, while its own description gives a2026year and14March end. Conflict independently reproduced; no precedence or corrected dates accepted. Tournament grain only, native numeric ID/venue/timezone not established."},
+    {"area":"rules","result":"Official landing page lists2025v2 alongside older rules. This confirms version metadata only; no PDF or rules body fetched, no effective date or edition adoption inferred."},
+    {"area":"source_policy","result":"Footer-linked privacy notice addresses personal-data handling and does not supply a source-reuse licence in inspected text. Copyright footer remains present. Selected producer files retain minimal factual metadata and locators, no bodies, personal contact details or assets. No bulk-use or publication permission established; this is not legal clearance or repository-wide DLP."},
+    {"area":"viewing","result":"All19G20cases remain unknown, not unavailable. Calendar/detail/rules observations are not a country-rights study, and no consumer link is accepted."},
+    {"area":"budget_overlap","result":"Producer declared2searches/4opens/3FINDs matches its arrays. QA made3officialopens,zero searches/FINDs. Calendar duplicate-presentation claim and local overlap search were not independently rerun; no exhaustive novelty or event deduplication accepted."}
+  ],
+  "qaRequests":[
+    {"url":"https://ibsasport.org/events/2027-ibsa-goalball-european-c-championship","result":"readable_conflict_reproduced","locators":"42–56,73,94"},
+    {"url":"https://ibsasport.org/goalball/rules-and-downloads","result":"readable_version_metadata","locators":"44,54–60,146"},
+    {"url":"https://ibsasport.org/privacy-policy","result":"readable_privacy_not_reuse_licence","locators":"40–44,46–146,167"}
+  ],
+  "qaOpenAttempts":3,
+  "qaSearchQueries":0,
+  "qaFindRequests":0,
+  "qaBudgetMaxOpens":3,
+  "requestMeaning":"Tool requests, not HTTP requests, unique documents, billed tokens or cost",
+  "remainingHolds":["Authoritative date-conflict correction", "Native identity and venue certainty", "Current rules effective date and competition adoption", "Reuse/publication scope", "Current edition rights and country service/package/inventory/playback"],
+  "canonicalImports":0,
+  "newCanonicalIdentities":0,
+  "completeCountryBaselines":0,
+  "verifiedConsumerWatchLinks":0,
+  "mediaFetches":0,
+  "wholeQuestionClosure":false
+}

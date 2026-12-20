@@ -39,6 +39,25 @@
       "productionEligible": false,
       "importEligible": false,
       "publicationEligible": false
+    },
+    {
+      "id": "POLICY-CURLINGCHANNEL-224",
+      "sourceUrl": "https://curlingchannel.tv/terms-and-conditions",
+      "sourceOrigin": "https://curlingchannel.tv",
+      "producerFile": "docs/atlas-curling-watch-delta-224.json",
+      "finding": "Provider acquisition and retention permission held after terms review; URL/status and section locators only",
+      "policyLocators": [
+        "4.6.2",
+        "4.6.7"
+      ],
+      "permissionStatus": "provider_access_and_retention_permission_review_required",
+      "observedBy": "producer and independent bounded QA",
+      "evidence": "docs/atlas-source-holds-validation-231.json",
+      "scopeLimit": "Future provider-origin acquisition only; prior175 has a destination URL reference but no provider-origin open in its ledger. Separate worldcurling.org facts are not automatically invalidated. Conservative project hold, not retroactive legal conclusion or deployed fetch enforcement.",
+      "allowedAutomatedUses": [],
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
     }
   ],
   "productionEligible": false,

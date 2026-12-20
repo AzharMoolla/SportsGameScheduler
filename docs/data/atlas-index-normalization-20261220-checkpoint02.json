@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "scope": "Selected checkpoint02 actual-index line-ending provenance only; no source-payload copies",
+  "selectedPaths": 45,
+  "mismatchCount": 2,
+  "records": [
+    {
+      "path": "docs/DATA_INVENTORY.md",
+      "workingSha256": "1fd0f75427d70c5aec7e0e1c2567e6500aaf870629fb62f9db6df720f55aa5cb",
+      "stagedSha256": "82e1bbbfd2f0c4eaa9c59376c7e305aa489126bf7fcf34a2f3e378338cadd5cc",
+      "workingBytes": 9027,
+      "stagedBytes": 8988,
+      "transform": "CRLF_to_LF_only",
+      "reconstruction": "Replace every LF in the staged UTF8 text with CRLF",
+      "exactOriginalBytesReconstructable": true
+    },
+    {
+      "path": "docs/atlas-traditional-calendar-delta-215.json",
+      "workingSha256": "33e401c628c393396aeacaaaa3936b66217965a59d3cd0cf1591a72d8d91d636",
+      "stagedSha256": "4278dbd56bdc345c408fcff4a7ab36a9683d0ab75d33a196b9034d11fc58e8df",
+      "workingBytes": 6500,
+      "stagedBytes": 6348,
+      "transform": "CRLF_to_LF_only",
+      "reconstruction": "Replace every LF in the staged UTF8 text with CRLF",
+      "exactOriginalBytesReconstructable": true
+    }
+  ],
+  "producerAndQaUnchanged": true,
+  "limits": "Metadata proves exact reversible CRLF normalization for these two paths only. It does not permit accepting arbitrary hash mismatches."
+}

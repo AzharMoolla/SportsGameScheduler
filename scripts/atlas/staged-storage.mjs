@@ -2,6 +2,8 @@ import {createHash} from 'node:crypto'
 
 export const MAX_STAGED_DOCUMENT_BYTES = 256 * 1024
 export const MAX_STAGED_DOCUMENTS = 20
+// Leave headroom below the administrative connector's approximate 2 MB query ceiling.
+export const MAX_STAGED_SQL_BYTES = 1_800_000
 const fail = code => { throw new Error(`Staged storage rejected: ${code}`) }
 const object = value => value !== null && typeof value === 'object' && !Array.isArray(value)
 const safeText = value => typeof value === 'string' && !value.includes('\0') && value.isWellFormed()
@@ -61,5 +63,7 @@ export function prepareStagedDocuments(entries, buffers) {
 export function generateStagedStorageSql(entries, buffers) {
   const rows = prepareStagedDocuments(entries, buffers)
   const values = rows.map(row => '(' + [row.sourcePath,row.sourceSha256,row.batchLabel,row.content,JSON.stringify(row.qaReferences)].map(literal).join(', ') + "::jsonb, 'research_only', false)").join(',\n')
-  return 'insert into private.atlas_research_documents\n(source_path, source_sha256, batch_label, content, qa_references, storage_status, production_eligible)\nvalues\n' + values + '\non conflict (source_path, source_sha256) do nothing\nreturning source_path, source_sha256;\n'
+  const sql = 'insert into private.atlas_research_documents\n(source_path, source_sha256, batch_label, content, qa_references, storage_status, production_eligible)\nvalues\n' + values + '\non conflict (source_path, source_sha256) do nothing\nreturning source_path, source_sha256;\n'
+  if (Buffer.byteLength(sql, 'utf8') > MAX_STAGED_SQL_BYTES) fail('SQL_SIZE')
+  return sql
 }

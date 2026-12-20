@@ -97,19 +97,86 @@
     },
     {
       "batch": 219,
-      "status": "research_in_progress",
-      "earnedPoints": 0
+      "status": "accepted_bounded_France_edition_announcement",
+      "earnedPoints": 0,
+      "qa": 221
     },
     {
       "batch": 220,
-      "status": "research_in_progress",
+      "status": "accepted_CC0_returned_proxy_metadata_identity_interval_held",
+      "earnedPoints": 0,
+      "qa": 222
+    },
+    {
+      "batch": 221,
+      "status": "accepted_independent_QA219",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 222,
+      "status": "accepted_bounded_licence_and_returned_fields_QA",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 223,
+      "status": "accepted_current_identity_client_interval_only_REST_UTC_held",
+      "qa": 231,
+      "earnedPoints": 0
+    },
+    {
+      "batch": 224,
+      "status": "accepted_provider_policy_park_zero_payload",
+      "qa": 231,
+      "earnedPoints": 0
+    },
+    {
+      "batch": 225,
+      "status": "accepted_TEST_SITE_authority_hold",
+      "qa": 231,
+      "earnedPoints": 0
+    },
+    {
+      "batch": 226,
+      "status": "verified_private_archive_expansion_4_rows_replay_0",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 227,
+      "status": "accepted_bounded_structural_audit",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 228,
+      "status": "accepted_bounded_storage_structural_audit",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 229,
+      "status": "implemented_SQL_byte_bound_QA232_pass",
+      "qa": 232,
+      "earnedPoints": 0
+    },
+    {
+      "batch": 230,
+      "status": "implemented_manifest_refactor_QA232_pass_428_snapshot",
+      "qa": 232,
+      "earnedPoints": 0
+    },
+    {
+      "batch": 231,
+      "status": "accepted_bounded_identity_and_source_hold_QA",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 232,
+      "status": "accepted_21_focused_14_independent_controls",
       "earnedPoints": 0
     }
   ],
   "database": {
     "projectId": "bgbkqxdsjnbsizwkslsr",
     "schemaWrites": 1,
-    "stagedRows": 6,
+    "stagedRows": 10,
     "canonicalImports": 0,
     "migrationVersion": "20261220200235",
     "table": "private.atlas_research_documents",
@@ -121,8 +188,17 @@
       "transactionalRejectionControls": 6,
       "stagedRows": 6
     },
-    "contentBytes": 66010,
-    "exactReplayInsertedRows": 0
+    "contentBytes": 87274,
+    "exactReplayInsertedRows": 0,
+    "expansion226": {
+      "insertedRows": 4,
+      "insertedContentBytes": 21264,
+      "replayInsertedRows": 0,
+      "allHashesMatch": true,
+      "allHeld": true,
+      "syntheticRows": 0,
+      "verifiedAt": "2026-12-20T20:32:58Z"
+    }
   },
   "billedTokens": null,
   "billedCost": null,
@@ -133,16 +209,22 @@
     "taskAttributable": false,
     "billedCost": null
   },
-  "researchActivityDelta": 14,
+  "researchActivityDelta": 28,
   "sourceIndex": {
-    "urlGroups": 2144,
+    "urlGroups": 2168,
     "baseline": 2126,
-    "delta": 18,
-    "meaning": "URL/provenance groups, not providers, events or approved feeds"
+    "delta": 42,
+    "previousCheckpoint": 2144,
+    "checkpointDelta": 24,
+    "original": 457,
+    "later": 1711,
+    "referencedOriginal": 77,
+    "selectedInputs": 440,
+    "meaning": "URL/provenance groups, not events/providers/approved feeds"
   },
-  "nextBatchNumber": 221,
+  "nextBatchNumber": 233,
   "checkpoint01": {
-    "status": "all_gates_pass_ready_for_actual_index_guard",
+    "status": "pushed_local_and_CI_success",
     "lint": "pass",
     "tsc": "pass",
     "vitestPassed": 337,
@@ -164,7 +246,17 @@
       "seconds": 325.54,
       "fileWritesFrozen": true
     },
-    "testPngsRestored": 30
+    "testPngsRestored": 30,
+    "commit": "850ae8036b64425a23082582f617a036bb3fda15",
+    "ownedPaths": 27,
+    "actualIndexGuard": "pass",
+    "ci": {
+      "runId": 50675127292,
+      "status": "completed",
+      "head": "850ae8036b64425a23082582f617a036bb3fda15",
+      "conclusion": "success",
+      "observedAt": "2026-12-20T20:30:58Z"
+    }
   },
   "operationsMetadata": {
     "observedAt": "2026-12-20T20:17:07Z",
@@ -187,5 +279,66 @@
       "createdAt": "2026-12-20T14:40:03Z",
       "restoreVerified": false
     }
+  },
+  "totalResearchActivitiesIncludingPriorBaseline": 142,
+  "usageCheckpointAfterPush": {
+    "observedAt": "2026-12-20T20:21:27Z",
+    "weeklyUsedPercent": 62,
+    "ordinaryUsageAllowed": true,
+    "taskAttributable": false,
+    "billedTokens": null,
+    "billedCost": null
+  },
+  "nextWork": [
+    "Check CI50675127292 completion once",
+    "Reconcile215–222 into next source-index/checkpoint only after read all selected diffs; preserve QA holds",
+    "223: bounded official article-identity/monthly-UTC semantics resolution before any larger licensed interest sample; no global-audience rank",
+    "Continue nonredundant calendar and19G20country-rights research with protected smaller-sport capacity",
+    "Scale private archive only with explicit reviewed byte-pinned manifests, reject private/source-policy holds, query bytes under MCP2MB limit",
+    "No new UI/art/media/jobs/spend; original hardstop applies"
+  ],
+  "skillSteering": {
+    "observedAt": "2026-12-20T20:26:00Z",
+    "ponytail": "full",
+    "untangleScope": "Atlas research and offline storage tooling only; preserve owner UI boundary and timed stop",
+    "optionalComments": true,
+    "optionalTests": true,
+    "ownerChoiceReceived": true,
+    "audits": [
+      227,
+      228
+    ],
+    "implementationRequiresProblemDecisionLog": true
+  },
+  "currentHandoff": "docs/atlas-four-hour-next-20261220.md",
+  "checkpoint02": {
+    "status": "all_local_gates_pass_ready_for_actual_index_guard",
+    "codeScope": "229 SQL byte guard;230 explicit manifest loader;12 source registrations after independent428-entry refactor snapshot",
+    "independentQa": 232,
+    "focusedTests": 21,
+    "independentControls": 14,
+    "allRepoWritesMustFreezeDuringDesktop": true,
+    "verification": {
+      "lint": "pass",
+      "tsc": "pass",
+      "vitestPassed": 337,
+      "atlasPassed": 172,
+      "workingExportGuard": "pass",
+      "desktopPassed": 128,
+      "desktopIntentionalSkip": 1,
+      "desktopFailed": 0,
+      "attempt": 1,
+      "desktopSeconds": 189.07,
+      "totalGateSeconds": 231.1,
+      "testPngsRestored": 30
+    }
+  },
+  "usageCheckpointLatest": {
+    "observedAt": "2026-12-20T20:35:53Z",
+    "weeklyUsedPercent": 64,
+    "ordinaryUsageAllowed": true,
+    "taskAttributable": false,
+    "billedCost": null,
+    "billedTokens": null
   }
 }

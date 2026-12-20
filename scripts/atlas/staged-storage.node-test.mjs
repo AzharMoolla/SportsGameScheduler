@@ -1,7 +1,7 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {createHash} from 'node:crypto'
-import {prepareStagedDocuments,generateStagedStorageSql,MAX_STAGED_DOCUMENT_BYTES} from './staged-storage.mjs'
+import {prepareStagedDocuments,generateStagedStorageSql,MAX_STAGED_DOCUMENT_BYTES,MAX_STAGED_SQL_BYTES} from './staged-storage.mjs'
 
 const hash = bytes => createHash('sha256').update(bytes).digest('hex')
 function fixture(content = JSON.stringify({name:"Côte d'Ivoire",path:'a\\b',productionEligible:false})) {
@@ -57,4 +57,33 @@ test('duplicate selected path, duplicate QA and selfQA rejected',()=>{
 test('missing and shared mutable buffers rejected',()=>{
   const f=fixture();f.buffers.delete('docs/qa-1.json');assert.throws(()=>prep(f),/MISSING_OR_UNSAFE_BYTES/)
   f.buffers.set('docs/qa-1.json',new Uint8Array(new SharedArrayBuffer(2)));assert.throws(()=>prep(f),/MISSING_OR_UNSAFE_BYTES/)
+})
+
+function selection(count, value) {
+  const f=fixture(JSON.stringify({value}));const original=f.entries[0]
+  f.entries=Array.from({length:count},(_,i)=>({...original,path:`docs/sport-${i}.json`}))
+  const bytes=f.buffers.get(original.path)
+  for(const entry of f.entries) f.buffers.set(entry.path,bytes)
+  return f
+}
+test('valid multi-document selection must fit one connector query',()=>{
+  const small=selection(7,'a'.repeat(250000))
+  assert.equal(prep(small).length,7)
+  assert.ok(Buffer.byteLength(generateStagedStorageSql(small.entries,small.buffers),'utf8')<=MAX_STAGED_SQL_BYTES)
+  const large=selection(9,'a'.repeat(250000))
+  assert.equal(prep(large).length,9)
+  assert.throws(()=>generateStagedStorageSql(large.entries,large.buffers),/SQL_SIZE/)
+})
+test('query ceiling counts Unicode UTF8 bytes rather than characters',()=>{
+  const f=selection(8,'界'.repeat(75000))
+  const rows=prep(f)
+  assert.ok(rows.reduce((sum,row)=>sum+row.content.length,0)<MAX_STAGED_SQL_BYTES)
+  assert.ok(rows.every(row=>Buffer.byteLength(row.content,'utf8')<=MAX_STAGED_DOCUMENT_BYTES))
+  assert.throws(()=>generateStagedStorageSql(f.entries,f.buffers),/SQL_SIZE/)
+})
+test('SQL escaping expansion counts toward the final query ceiling',()=>{
+  const f=selection(5,"'".repeat(200000))
+  const rows=prep(f)
+  assert.ok(rows.reduce((sum,row)=>sum+Buffer.byteLength(row.content,'utf8'),0)<MAX_STAGED_SQL_BYTES)
+  assert.throws(()=>generateStagedStorageSql(f.entries,f.buffers),/SQL_SIZE/)
 })

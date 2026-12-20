@@ -1,0 +1,11 @@
+# Licensed article-attention sample220
+
+Pending independent QA. Estimated3points, earned0. This extends the existing[method-only178](atlas-wikimedia-interest-proxy-178.md), rather than claiming a new popularity method. A narrower local pageview search found178 after the first broad Wikimedia search was dominated by photo references.
+
+The current documentation's visible[Access policy](https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/documentation/access-policy.html) link was readable and explicitly declares Analytics API data CC0. That closes this pilot's dataset-licence uncertainty; documentation text has a separate licence. It also requires client identification and bounded sequential requests. The web tool's actual headers were not visible, so application-client compliance is not claimed.
+
+One[API request](https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Korfball/monthly/2026110100/2026113000) returned6272views for article`Korfball`, project`en.wikipedia`, monthly timestamp`2026110100`, access`all-access`, agent`user`. These are minimal returned fields, not exact raw response bytes or an approved November baseline. The rendered reference did not expose parameter/boundary definitions; article namespace, page ID, redirect binding and exact monthly UTC semantics remain unverified.
+
+The[official definition](https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/concepts/page-views.html) describes content requests, not unique people. Bot categories and alternate-title redirects matter. English Wikipedia attention is affected by language, repeat visits, news and encyclopedia discovery; it cannot be scaled into worldwide following or treated as sport/league viewership. No ranking, audience baseline or social selection changed. Missing data remains unknown, never an inferred zero.
+
+Used0searches and5opens, all readable; no more sampling or automated collection. The[structured receipt](atlas-open-interest-proxy-220.json) preserves the five-request ledger, identity/interval holds, minimal sample and next bounded objective. No article text, media, raw API body, database write, new canonical identity, job, spending or private audience original was acquired.

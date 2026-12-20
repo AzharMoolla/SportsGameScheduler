@@ -3,8 +3,8 @@
   "scope": "URL/provenance dependency index only; not entity deduplication, permission clearance or approved fetch targets",
   "counts": {
     "originalUrlGroups": 457,
-    "totalUrlGroups": 2144,
-    "newResearchUrls": 1687,
+    "totalUrlGroups": 2168,
+    "newResearchUrls": 1711,
     "referencedExistingUrls": 77
   },
   "sources": [
@@ -7151,6 +7151,11 @@
           "file": "docs/atlas-media-references-validation-26.json",
           "pointer": "/metadataReview/4/licenseUrl",
           "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-open-interest-proxy-220.json",
+          "pointer": "/licence/licenceUrl",
+          "role": "license_reference"
         }
       ],
       "productionEligible": false
@@ -7365,8 +7370,81 @@
       "newToOriginalRegistry": true,
       "references": [
         {
+          "file": "docs/data/atlas-source-policy-overrides.json",
+          "pointer": "/observations/3/sourceOrigin",
+          "role": "research_reference"
+        },
+        {
           "file": "docs/atlas-curling-calendar-watch-175.json",
           "pointer": "/serviceAnnouncement/destinationReference",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-curling-watch-delta-224.json",
+          "pointer": "/requestLedger/openAttempts/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-curling-watch-delta-224.json",
+          "pointer": "/targetedPriorOriginReferences/affectedOrigin",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-curling-watch-delta-224.json",
+          "pointer": "/targetedPriorOriginReferences/sameOrigin/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-f0ff7a6d692c06dc0ae9",
+      "url": "https://curlingchannel.tv/support",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-curling-watch-delta-224.json",
+          "pointer": "/discoveredRoutes/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-curling-watch-delta-224.json",
+          "pointer": "/requestLedger/openAttempts/3/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-e9e76e8ff37fa0472516",
+      "url": "https://curlingchannel.tv/terms-and-conditions",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/data/atlas-source-policy-overrides.json",
+          "pointer": "/observations/3/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-curling-watch-delta-224.json",
+          "pointer": "/sourcePolicy/sourceUrl",
+          "role": "policy_reference"
+        },
+        {
+          "file": "docs/atlas-curling-watch-delta-224.json",
+          "pointer": "/discoveredRoutes/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-curling-watch-delta-224.json",
+          "pointer": "/requestLedger/openAttempts/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-holds-validation-231.json",
+          "pointer": "/qaRequests/3/url",
           "role": "research_reference"
         }
       ],
@@ -7802,6 +7880,40 @@
           "file": "docs/atlas-wikimedia-interest-proxy-178.json",
           "pointer": "/attempts/1/url",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-open-interest-proxy-220.json",
+          "pointer": "/requests/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-open-interest-proxy-validation-222.json",
+          "pointer": "/qaRequests/3/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-10b31f7c6f9ab932e736",
+      "url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/documentation/access-policy.html",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-interest-proxy-220.json",
+          "pointer": "/licence/url",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-open-interest-proxy-220.json",
+          "pointer": "/requests/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-open-interest-proxy-validation-222.json",
+          "pointer": "/qaRequests/0/url",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -7815,6 +7927,16 @@
         {
           "file": "docs/atlas-wikimedia-interest-proxy-178.json",
           "pointer": "/attempts/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-open-interest-proxy-220.json",
+          "pointer": "/requests/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-open-interest-proxy-validation-222.json",
+          "pointer": "/qaRequests/1/url",
           "role": "research_reference"
         }
       ],
@@ -7963,6 +8085,20 @@
         {
           "file": "docs/atlas-global-validation-16.json",
           "pointer": "/rowReconciliation/6/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-7b5d6ee2dc978a85351d",
+      "url": "https://dumps.wikimedia.org/legal.html",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-interest-proxy-220.json",
+          "pointer": "/requests/1/url",
           "role": "research_reference"
         }
       ],
@@ -8664,6 +8800,30 @@
         {
           "file": "docs/atlas-source-event-identity-validation-22.json",
           "pointer": "/rowAudit/9/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-ddb894c65bb321232235",
+      "url": "https://en.wikipedia.org/w/api.php?action=query&titles=Korfball&prop=info&redirects=1&format=json",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-interest-identity-interval-223.json",
+          "pointer": "/articleIdentity/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-interest-identity-interval-223.json",
+          "pointer": "/requests/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-holds-validation-231.json",
+          "pointer": "/qaRequests/0/url",
           "role": "research_reference"
         }
       ],
@@ -20895,6 +21055,25 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-436be4e4f8c5b24fc65c",
+      "url": "https://fiptverona.it/indoor-2027",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-traditional-calendar-delta-215.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-traditional-calendar-delta-215.json",
+          "pointer": "/requestLedger/openAttempts/1",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-2a913a411d13cd55e217",
       "url": "https://fisav.sport/en/events?view=list",
       "originalSourceIds": [
@@ -23511,6 +23690,97 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-c0db6216df2bb234b00a",
+      "url": "https://ibsasport.org/events/2027-ibsa-goalball-european-c-championship",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-para-calendar-delta-216.json",
+          "pointer": "/edition/officialUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-para-calendar-delta-216.json",
+          "pointer": "/requestLedger/openAttempts/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-para-calendar-validation-217.json",
+          "pointer": "/qaRequests/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-81e492c6a5351b83cffa",
+      "url": "https://ibsasport.org/goalball/calendar",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-para-calendar-delta-216.json",
+          "pointer": "/calendarControl/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-para-calendar-delta-216.json",
+          "pointer": "/requestLedger/openAttempts/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-5ddcd17ba523da6fb709",
+      "url": "https://ibsasport.org/goalball/rules-and-downloads",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-para-calendar-delta-216.json",
+          "pointer": "/rulesMetadata/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-para-calendar-delta-216.json",
+          "pointer": "/requestLedger/openAttempts/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-para-calendar-validation-217.json",
+          "pointer": "/qaRequests/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-f1c7411acdf354e30631",
+      "url": "https://ibsasport.org/privacy-policy",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-para-calendar-delta-216.json",
+          "pointer": "/sourcePolicy/inspectedUrl",
+          "role": "policy_reference"
+        },
+        {
+          "file": "docs/atlas-para-calendar-delta-216.json",
+          "pointer": "/requestLedger/openAttempts/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-para-calendar-validation-217.json",
+          "pointer": "/qaRequests/2/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -39634,6 +39904,68 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-e46e86a2a156b668cc6f",
+      "url": "https://wikimedia.github.io/waxer/reference/wx_page_views.html",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-interest-identity-interval-223.json",
+          "pointer": "/interval/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-interest-identity-interval-223.json",
+          "pointer": "/requests/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-holds-validation-231.json",
+          "pointer": "/qaRequests/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-c6ca1edd1342768fc10e",
+      "url": "https://wikimedia.org/api/rest_v1/?spec",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-interest-identity-interval-223.json",
+          "pointer": "/requests/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-1d43b1ff7440ef8443b5",
+      "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Korfball/monthly/2026110100/2026113000",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-open-interest-proxy-220.json",
+          "pointer": "/sample/requestUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-open-interest-proxy-220.json",
+          "pointer": "/requests/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-open-interest-proxy-validation-222.json",
+          "pointer": "/qaRequests/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-4a4204030015362c7bf9",
       "url": "https://wikitech.wikimedia.org/wiki/Analytics/AQS/Pageviews",
       "originalSourceIds": [],
@@ -39642,6 +39974,11 @@
         {
           "file": "docs/atlas-wikimedia-interest-proxy-178.json",
           "pointer": "/attempts/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-interest-identity-interval-223.json",
+          "pointer": "/requests/1/url",
           "role": "research_reference"
         }
       ],
@@ -39845,6 +40182,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-8a8bec298a9268a9f1dd",
+      "url": "https://worldcurling.org/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-curling-watch-delta-224.json",
+          "pointer": "/targetedPriorOriginReferences/separateBroadcasterOrigin",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-41e36aa1ee826d41ef29",
       "url": "https://worldcurling.org/2026/09/2026-2027-calendar/",
       "originalSourceIds": [],
@@ -39863,6 +40214,20 @@
         {
           "file": "docs/atlas-curling-calendar-watch-validation-175.json",
           "pointer": "/officialChecks/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-740204557353592814d0",
+      "url": "https://worldcurling.org/2026/09/earlybird-launch-2026/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-curling-watch-delta-224.json",
+          "pointer": "/requestLedger/openAttempts/1/url",
           "role": "research_reference"
         }
       ],
@@ -39955,6 +40320,11 @@
           "file": "docs/atlas-curling-calendar-watch-validation-175.json",
           "pointer": "/network/producerPreserved/actualFooterPolicyPreviouslyRead",
           "role": "policy_reference"
+        },
+        {
+          "file": "docs/atlas-curling-watch-delta-224.json",
+          "pointer": "/requestLedger/openAttempts/2/url",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -46246,6 +46616,54 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-204822b94abc3c44a27b",
+      "url": "https://www.fftt.com/actualites/competitions/la-coupe-du-monde-individuelle-ittf-de-tennis-de-table-2027-se-jouera-a-montpellier/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-table-tennis-watch-delta-219.json",
+          "pointer": "/event/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-table-tennis-watch-delta-219.json",
+          "pointer": "/requestLedger/opens/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-table-tennis-watch-validation-221.json",
+          "pointer": "/qaRequests/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-9fe5f87f0bb8de975b44",
+      "url": "https://www.fftt.com/mentions-legales/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-table-tennis-watch-delta-219.json",
+          "pointer": "/sourcePolicy/url",
+          "role": "policy_reference"
+        },
+        {
+          "file": "docs/atlas-table-tennis-watch-delta-219.json",
+          "pointer": "/requestLedger/opens/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-table-tennis-watch-validation-221.json",
+          "pointer": "/qaRequests/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-3c1ff330ecd7120ad777",
       "url": "https://www.ffvoile.fr/ffv/sportif/CalendrierFiche.asp?id=148727",
       "originalSourceIds": [],
@@ -49499,6 +49917,25 @@
         {
           "file": "docs/atlas-table-tennis-watch-validation-168.json",
           "pointer": "/urlChecks/0/normalizedUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-c40ee43027533d62279c",
+      "url": "https://www.ittf.com/2025/12/23/new-broadcast-deals-expand-access-to-ittf-events-in-dach-and-the-united-states/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-table-tennis-watch-delta-219.json",
+          "pointer": "/excludedEvidence/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-table-tennis-watch-delta-219.json",
+          "pointer": "/requestLedger/opens/0/url",
           "role": "research_reference"
         }
       ],
@@ -57112,6 +57549,78 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-b5317a2f357bac71c744",
+      "url": "https://www.tamburellotrentino.it/indoor-2027/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-traditional-calendar-delta-215.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-traditional-calendar-delta-215.json",
+          "pointer": "/requestLedger/openAttempts/0",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-traditional-calendar-validation-218.json",
+          "pointer": "/qaRequests/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-35f29276a2867e969d43",
+      "url": "https://www.tamburellotrentino.it/wp-content/uploads/2026/11/Regolamento-provinciale-giovanile-indoor-2027.pdf",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-traditional-calendar-delta-215.json",
+          "pointer": "/sources/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-traditional-calendar-delta-215.json",
+          "pointer": "/requestLedger/openAttempts/3",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-traditional-calendar-validation-218.json",
+          "pointer": "/qaRequests/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-31895fd21cfde76d3ec0",
+      "url": "https://www.tamburellotrentino.it/wp-content/uploads/2026/12/CALENDARIO-GIOVANISSIMI-M.pdf",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-traditional-calendar-delta-215.json",
+          "pointer": "/sources/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-traditional-calendar-delta-215.json",
+          "pointer": "/requestLedger/openAttempts/2",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-traditional-calendar-validation-218.json",
+          "pointer": "/qaRequests/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-8c02455bbdf3cc93bff6",
       "url": "https://www.tanjungpinangkota.go.id/publikasi/berita/9243-hidupkan-kembali-permainan-rakyat-wali-kota-lis-buka-festival-olahraga-tradisional-kormi",
       "originalSourceIds": [],
@@ -58653,6 +59162,63 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-2ab83bde85cf28f49f6a",
+      "url": "https://www.wakaama.co.nz/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-oceania-calendar-delta-225.json",
+          "pointer": "/requestLedger/openAttempts/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-7be679432983f52f672d",
+      "url": "https://www.wakaama.co.nz/pages/read/1005147",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-oceania-calendar-delta-225.json",
+          "pointer": "/rulesMetadata/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-oceania-calendar-delta-225.json",
+          "pointer": "/requestLedger/openAttempts/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-b22182d39fbdf1cb8862",
+      "url": "https://www.wakaama.co.nz/racecalendar/lookup/2413",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-oceania-calendar-delta-225.json",
+          "pointer": "/calendarLead/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-oceania-calendar-delta-225.json",
+          "pointer": "/requestLedger/openAttempts/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-source-holds-validation-231.json",
+          "pointer": "/qaRequests/2/url",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -61151,6 +61717,18 @@
     "docs/atlas-regional-watch-delta-212.json",
     "docs/atlas-audience-baseline-delta-213.json",
     "docs/atlas-watch-policy-validation-214.json",
-    "docs/data/atlas-watch-coverage-policy-20261220.json"
+    "docs/data/atlas-watch-coverage-policy-20261220.json",
+    "docs/atlas-traditional-calendar-delta-215.json",
+    "docs/atlas-traditional-calendar-validation-218.json",
+    "docs/atlas-para-calendar-delta-216.json",
+    "docs/atlas-para-calendar-validation-217.json",
+    "docs/atlas-table-tennis-watch-delta-219.json",
+    "docs/atlas-table-tennis-watch-validation-221.json",
+    "docs/atlas-open-interest-proxy-220.json",
+    "docs/atlas-open-interest-proxy-validation-222.json",
+    "docs/atlas-interest-identity-interval-223.json",
+    "docs/atlas-curling-watch-delta-224.json",
+    "docs/atlas-oceania-calendar-delta-225.json",
+    "docs/atlas-source-holds-validation-231.json"
   ]
 }

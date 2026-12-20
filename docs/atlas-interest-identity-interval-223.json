@@ -1,0 +1,39 @@
+{
+  "schemaVersion":1,
+  "batch":223,
+  "title":"Korfball attention proxy: current article identity and partial interval documentation",
+  "status":"producer_complete_independent_QA_required_UTC_interval_hold",
+  "observedAtUtc":"2026-12-20T20:24:09Z",
+  "estimatedSizePoints":2,
+  "earnedPoints":0,
+  "inputs":[
+    {"path":"docs/atlas-open-interest-proxy-220.json","sha256":"754a19a5105a809ae95bda31ba0128d44ec772129281ac9b37fc0be8f635231e"},
+    {"path":"docs/atlas-open-interest-proxy-220.md","sha256":"a9f2d312f5305f43425ff1b00b3730aebf403822eec408c37c25a17771244b29"},
+    {"path":"docs/atlas-open-interest-proxy-validation-222.json","sha256":"afece8fba3e7ec66e2378183263b3b1860dd18c97eba6139ba8f5fb1ce96e2e6"},
+    {"path":"docs/atlas-open-interest-proxy-validation-222.md","sha256":"3e134a79fa5862c32a58e91f17cd6dd79e1cb2d9b0a4b2555673882e4659a88b"}
+  ],
+  "articleIdentity":{"project":"en.wikipedia","requestedTitle":"Korfball","returnedTitle":"Korfball","pageId":16824,"namespace":0,"language":"en","lastRevisionId":1390502813,"identityScope":"Current exact requested title at observation only. Redirect resolution was requested; no redirects mapping or page redirect marker was returned. No alternate-title enumeration, historical November identity or canonical sport mapping follows.","sourceUrl":"https://en.wikipedia.org/w/api.php?action=query&titles=Korfball&prop=info&redirects=1&format=json","currentExactTitleBound":true,"allRedirectsVerified":false,"historicalWindowIdentityVerified":false},
+  "interval":{"sourceUrl":"https://wikimedia.github.io/waxer/reference/wx_page_views.html","authorityScope":"Wikimedia-hosted R client documentation, not the exact REST endpoint specification","locators":"Arguments lines21–24; Value47; Redirects55–58","observation":"Client documentation describes first and last included dates, monthly returned dates as month beginnings, and redirect counts as separate. These support client-level inclusive date selection and bucket labels, but do not independently establish UTC boundaries or completeness of the exact REST monthly request in220.","clientInclusiveDateArgumentsDocumented":true,"clientMonthlyBeginningLabelDocumented":true,"exactRestMonthlyUtcSemanticsVerified":false,"exactRestCompletenessVerified":false},
+  "licenceScope":"Reuse220/222 API-data CC0 declaration; article text and media not requested. No raw response or documentation body archived.",
+  "requests":[
+    {"url":"https://en.wikipedia.org/w/api.php?action=query&titles=Korfball&prop=info&redirects=1&format=json","result":"readable_current_page_identity_metadata"},
+    {"url":"https://wikitech.wikimedia.org/wiki/Analytics/AQS/Pageviews","result":"readable_soft_redirect_to_current_docs_no_interval_definitions"},
+    {"url":"https://wikimedia.org/api/rest_v1/?spec","result":"readable_unrelated_Math_API_spec_not_used_for_pageviews_parameters"},
+    {"url":"https://wikimedia.github.io/waxer/reference/wx_page_views.html","result":"readable_client_parameter_bucket_and_redirect_documentation"}
+  ],
+  "searchQueries":["site.doc.wikimedia.org pageviews monthly start end inclusive UTC"],
+  "requestCounts":{"openAttempts":4,"readableOpens":4,"failedOpens":0,"searchQueries":1,"maximumOpens":4,"maximumSearchQueries":1,"sequence":"Four single-open calls; one search between third and fourth. Underlying HTTP headers/dispatch not visible.","meaning":"Declared tool requests, not HTTP requests, tokens or cost"},
+  "remainingHolds":["Independent QA","Exact REST monthly UTC bucket boundaries and completeness","Historical-window title identity and alternate redirects if a combined-title metric is proposed","Identified sequential application client before automation","Comparable cohort and scoring validation"],
+  "nextObjective":"Inspect an authoritative exact-endpoint parameter specification before expanding sampling. Do not use client documentation as proof of exact REST UTC semantics; if unavailable, leave the single sample held rather than repeat broad searches.",
+  "producer220Unchanged":true,
+  "qa222Unchanged":true,
+  "newPageviewSamples":0,
+  "productionEligible":false,
+  "baselineEligible":false,
+  "rankingEligible":false,
+  "socialActivationEligible":false,
+  "canonicalImports":0,
+  "databaseWrites":0,
+  "mediaFetches":0,
+  "jobsCreated":0
+}
