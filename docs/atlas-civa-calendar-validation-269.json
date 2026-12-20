@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "batch": "269",
+  "observedAt": "2026-12-20T21:26:40Z",
+  "status": "independent_qa_pass_bounded_parent_facts_only",
+  "estimatedSizePoints": 2,
+  "earnedPoints": 0,
+  "producerPins": [
+    {"path": "docs/atlas-calendar-compilation-delta-266.json", "sha256": "8fb209d249079e26cb59b64b0c982fa379b29c8eb4b7385485b54c5296697744"},
+    {"path": "docs/atlas-calendar-compilation-delta-266.md", "sha256": "3e420c0a796feda4b6f3f0ac597b7566945cfdc5a64b6bd3d1e460b155ddb9fb"}
+  ],
+  "requests": {
+    "searchQueries": 0,
+    "officialOpenAttempts": 3,
+    "calendarOpens": 1,
+    "detailSpotcheckOpens": 1,
+    "policyOpens": 1,
+    "retries": 0,
+    "urls": ["https://www.civanews.com/championship-calendar/", "https://www.civanews.com/events/28th-fai-world-glider-aerobatic-championships/", "https://www.civanews.com/disclaimer/"]
+  },
+  "checks": [
+    {"producerObservationId": "266-1", "result": "pass", "dates": "2027-08-04/2027-08-14", "type": "glider aerobatic parent championship", "place": "Jindřichův Hradec Airport (LKJH), Jindřichův Hradec, Czech Republic", "detailCheck": "Competition range confirmed; training begins earlier and is excluded."},
+    {"producerObservationId": "266-2", "result": "pass", "dates": "2027-09-03/2027-09-12", "type": "advanced powered aerobatic parent championship", "place": null, "detailCheck": "Not opened; type supported by title and separate glider category in calendar."},
+    {"producerObservationId": "266-3", "result": "pass", "dates": "2027-09-18/2027-09-25", "type": "open European aerobatic parent championship", "place": null, "detailCheck": "Not opened; powered classification is consistent with calendar separation, not a technical-rule verification."}
+  ],
+  "precision": {"explicitYear": 2027, "dateGrain": "date_only_parent_range", "raceOrSessionStarts": null, "timezone": null, "course": null, "eventRevisionClock": null, "calendarPageDisplayedUpdate": "2025-02-11", "pageUpdateIsEventRevisionClock": false},
+  "policy": {"url": "https://www.civanews.com/disclaimer/", "displayedUpdate": "2020-05-18", "specificCommercialDataRetentionRestrictionObserved": false, "finding": "Copyright claimed for words and some graphics; accuracy and liability disclaimers. No specific commercial data-retention prohibition identified in this read. This is no open licence or commercial clearance.", "retainedScope": "Minimal original factual checks and source locators; no table/body archive, media or contact/personnel payload."},
+  "yield": {"producerParentEntriesVerified": 3, "newEntriesAdded": 0, "detailSpotcheckedParents": 1, "explicitPlaces": 1, "acrossPlacesGoalMet": false, "providerFeedCredit": 0, "countryBaselinesCompleted": 0, "objectivesCompleted": 0},
+  "viewing": {"countryCount": 19, "status": "unknown_all_19", "territorialServicePlaybackBinding": false},
+  "gates": {"productionEligible": false, "importEligible": false, "publicationEligible": false, "canonicalIdsAssigned": false},
+  "selectedExportReview": {"paths": ["docs/atlas-civa-calendar-validation-269.json", "docs/atlas-civa-calendar-validation-269.md"], "guardResult": "pass", "scope": "Selected original QA notes only; no repository-wide DLP or legal clearance claim."},
+  "limits": ["No missing place inferred; across-place objective remains partial.", "No new data expansion, downloads, accounts, bypass, retries, DB, schema, code, UI, Git, outreach, spending or jobs.", "Producer overlap searches were read but not independently repeated. Event schedules can change."]
+}

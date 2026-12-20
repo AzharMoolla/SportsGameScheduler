@@ -3,8 +3,8 @@
   "scope": "URL/provenance dependency index only; not entity deduplication, permission clearance or approved fetch targets",
   "counts": {
     "originalUrlGroups": 457,
-    "totalUrlGroups": 2219,
-    "newResearchUrls": 1762,
+    "totalUrlGroups": 2240,
+    "newResearchUrls": 1783,
     "referencedExistingUrls": 77
   },
   "sources": [
@@ -6449,6 +6449,35 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-c94d9f47d77bb632860b",
+      "url": "https://commons.wikimedia.org/wiki/File:TchoukballMatchWinterthur.jpg",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-tchoukball-photo-metadata-277.json",
+          "pointer": "/candidates/0/filePageUrl",
+          "role": "media_file_reference"
+        },
+        {
+          "file": "docs/atlas-tchoukball-photo-metadata-277.json",
+          "pointer": "/requests/opens/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-rule-photo-policy-validation-279.json",
+          "pointer": "/findings/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-rule-photo-policy-validation-279.json",
+          "pointer": "/requestLedger/requests/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-6a1f45685f1d9349dac4",
       "url": "https://commons.wikimedia.org/wiki/File:W%C5%82odzimierz_Strzy%C5%BCewski_Pola_Esperantisto_05-1972.jpg",
       "originalSourceIds": [],
@@ -7047,6 +7076,11 @@
           "file": "docs/atlas-media-references-validation-26.json",
           "pointer": "/metadataReview/3/licenseUrl",
           "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-tchoukball-photo-metadata-277.json",
+          "pointer": "/candidates/0/licenceUrl",
+          "role": "license_reference"
         }
       ],
       "productionEligible": false
@@ -7159,6 +7193,11 @@
         {
           "file": "docs/atlas-photo-boccia-validation-263.json",
           "pointer": "/photo261/acceptedDeclaredMetadata/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-tchoukball-guide-facts-267.json",
+          "pointer": "/sources/0/licenceUrl",
           "role": "license_reference"
         }
       ],
@@ -9008,6 +9047,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-50422e92d7af93505f82",
+      "url": "https://ems.iwwf.sport/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-calendar-compilation-delta-266.json",
+          "pointer": "/attempts/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-4a4cce6f839078164702",
       "url": "https://en.tatoli.tl/2025/01/06/cpntl-organizes-national-paralympic-sports-festival/17/",
       "originalSourceIds": [],
@@ -9089,6 +9142,49 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-818627d0ffc2a6fda114",
+      "url": "https://en.wikipedia.org/w/index.php?title=Tchoukball&action=history",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-tchoukball-guide-facts-267.json",
+          "pointer": "/sources/0/attributionHistoryUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-1227492c584c7868563d",
+      "url": "https://en.wikipedia.org/w/index.php?title=Tchoukball&oldid=1385814457",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-tchoukball-guide-facts-267.json",
+          "pointer": "/sources/0/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-destination-guide-validation-268.json",
+          "pointer": "/tchoukballGuide/revisionUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-destination-guide-validation-268.json",
+          "pointer": "/requestLedger/opens/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-destination-guide-validation-268.json",
+          "pointer": "/requestLedger/opens/3/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-22ac318cca5bbff98055",
       "url": "https://en.wikipedia.org/w/index.php?title=Ultimate_frisbee&action=history",
       "originalSourceIds": [],
@@ -9136,6 +9232,30 @@
         {
           "file": "docs/atlas-ultimate-history-terms-validation-204.json",
           "pointer": "/independentQaAttempts/attempts/3/requestedUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-84692c5c5c804e0a014d",
+      "url": "https://en.wikipedia.org/wiki/Tchoukball",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-tchoukball-guide-facts-267.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-tchoukball-guide-facts-267.json",
+          "pointer": "/requestLedger/openAttempts/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-tchoukball-guide-facts-267.json",
+          "pointer": "/requestLedger/openAttempts/2/url",
           "role": "research_reference"
         }
       ],
@@ -21337,6 +21457,79 @@
         {
           "file": "docs/atlas-fistball-watch-107.json",
           "pointer": "/sources/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-d8d4bd261d7a0f1b6a8d",
+      "url": "https://fitb.org/rules/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-tchoukball-guide-facts-267.json",
+          "pointer": "/sources/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-tchoukball-guide-facts-267.json",
+          "pointer": "/requestLedger/openAttempts/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-destination-guide-validation-268.json",
+          "pointer": "/tchoukballGuide/officialLandingUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-destination-guide-validation-268.json",
+          "pointer": "/requestLedger/opens/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-tchoukball-rule-version-276.json",
+          "pointer": "/landing/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-tchoukball-rule-version-276.json",
+          "pointer": "/requestLedger/requests/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-tchoukball-rule-version-276.json",
+          "pointer": "/requestLedger/requests/1/fromUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-e300f9e28aee7b186c90",
+      "url": "https://fitb.org/wp-content/uploads/2026/04/rules-en.pdf",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-tchoukball-rule-version-276.json",
+          "pointer": "/document/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-tchoukball-rule-version-276.json",
+          "pointer": "/requestLedger/requests/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-rule-photo-policy-validation-279.json",
+          "pointer": "/findings/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-rule-photo-policy-validation-279.json",
+          "pointer": "/requestLedger/requests/0/url",
           "role": "research_reference"
         }
       ],
@@ -38994,6 +39187,11 @@
           "file": "docs/atlas-watch-refresh-plan-validation-120.json",
           "pointer": "/sourceGroups/0/sourceUrls/0",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-darts-watch-delta-270.json",
+          "pointer": "/observations/0/url",
+          "role": "research_reference"
         }
       ],
       "productionEligible": false
@@ -43738,6 +43936,88 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-f5bb38aefec5a5909f96",
+      "url": "https://www.civanews.com/championship-calendar/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-calendar-compilation-delta-266.json",
+          "pointer": "/source/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-calendar-compilation-delta-266.json",
+          "pointer": "/attempts/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-civa-calendar-validation-269.json",
+          "pointer": "/requests/urls/0",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-civa-source-authority-validation-275.json",
+          "pointer": "/authority/calendarUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-a2227a014916618141bc",
+      "url": "https://www.civanews.com/disclaimer/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-calendar-compilation-delta-266.json",
+          "pointer": "/source/policyUrl",
+          "role": "policy_reference"
+        },
+        {
+          "file": "docs/atlas-calendar-compilation-delta-266.json",
+          "pointer": "/attempts/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-civa-calendar-validation-269.json",
+          "pointer": "/requests/urls/2",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-civa-calendar-validation-269.json",
+          "pointer": "/policy/url",
+          "role": "policy_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-e4de3166b4dec7b889d4",
+      "url": "https://www.civanews.com/events/28th-fai-world-glider-aerobatic-championships/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-calendar-compilation-delta-266.json",
+          "pointer": "/observations/0/nativeLocator",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-calendar-compilation-delta-266.json",
+          "pointer": "/attempts/4/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-civa-calendar-validation-269.json",
+          "pointer": "/requests/urls/1",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-4a76f42476e1fad7ed6f",
       "url": "https://www.clearinghouseforsport.gov.au/research/smi/ausplay",
       "originalSourceIds": [],
@@ -46121,6 +46401,81 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-ef30a81f2aaa916d3357",
+      "url": "https://www.fai.org/civa-documents",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-civa-source-authority-validation-275.json",
+          "pointer": "/requests/opens/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-399f21494f1618fa6df7",
+      "url": "https://www.fai.org/commission/civa",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-civa-source-authority-validation-275.json",
+          "pointer": "/requests/opens/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-c89c20b5056163322b27",
+      "url": "https://www.fai.org/page/civa-about-us",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-civa-source-authority-validation-275.json",
+          "pointer": "/requests/opens/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-008e602afb96f97d0b0a",
+      "url": "https://www.fai.org/page/isc-events?display=list&f%5B0%5D=discipline_task_list_map_taxonomy_term_sport%3A35&f%5B1%5D=year%3A2027&upcoming=1",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-calendar-compilation-delta-266.json",
+          "pointer": "/attempts/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-df242a9463523b0837d6",
+      "url": "https://www.fai.org/sites/default/files/documents/2024_civa_plenary_meeting_minutes_v1.1.pdf",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-civa-source-authority-validation-275.json",
+          "pointer": "/requests/opens/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-civa-source-authority-validation-275.json",
+          "pointer": "/authority/unverifiedLead/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-019d03125eee91e0850c",
       "url": "https://www.fasanoc.org.fj/about/commissions",
       "originalSourceIds": [],
@@ -47590,6 +47945,31 @@
         {
           "file": "docs/atlas-table-tennis-watch-validation-221.json",
           "pointer": "/qaRequests/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-france-watch-destination-265.json",
+          "pointer": "/newObservations/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-france-watch-destination-265.json",
+          "pointer": "/requestLedger/opens/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-destination-guide-validation-268.json",
+          "pointer": "/franceDestination/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-destination-guide-validation-268.json",
+          "pointer": "/requestLedger/opens/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-destination-guide-validation-268.json",
+          "pointer": "/requestLedger/finds/0/url",
           "role": "research_reference"
         }
       ],
@@ -52237,6 +52617,35 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-8e0e6b58a1305db863d3",
+      "url": "https://www.lequipe.fr/mes-avantages",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-france-watch-destination-265.json",
+          "pointer": "/newObservations/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-france-watch-destination-265.json",
+          "pointer": "/destination/officialDirectoryCandidateUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-france-watch-destination-265.json",
+          "pointer": "/requestLedger/opens/1/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-destination-guide-validation-268.json",
+          "pointer": "/franceDestination/benefitsCandidate",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-55e4742b1c7a1f6a8cbb",
       "url": "https://www.lequipe.fr/tv/",
       "originalSourceIds": [],
@@ -53363,6 +53772,20 @@
         {
           "file": "docs/atlas-audience-research-28.json",
           "pointer": "/sourceGaps/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-6f43c9e09e3ac5e89546",
+      "url": "https://www.nimesarchery.com/en/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-archery-calendar-delta-278.json",
+          "pointer": "/sources/1/url",
           "role": "research_reference"
         }
       ],
@@ -55237,6 +55660,20 @@
         {
           "file": "docs/atlas-watch-refresh-plan-validation-120.json",
           "pointer": "/sourceGroups/0/sourceUrls/3",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-179c269678d13fc7e3e2",
+      "url": "https://www.pdc.tv/news/2025/december/10/where-watch-20252026-paddy-power-world-darts-championship/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-darts-watch-delta-270.json",
+          "pointer": "/observations/1/url",
           "role": "research_reference"
         }
       ],
@@ -61499,6 +61936,73 @@
           "file": "docs/atlas-bulk-seed-reconciliation-validation-89.json",
           "pointer": "/indexedSourcePointerChecks/2/url",
           "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-archery-calendar-delta-278.json",
+          "pointer": "/overlap/existingRootUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-8d75aa5747077e3cddb9",
+      "url": "https://www.worldarchery.sport/events/indoor/calendar",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-archery-calendar-delta-278.json",
+          "pointer": "/sources/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-65be2b4eef5f326abd13",
+      "url": "https://www.worldarchery.sport/news/202574/2027-hyundai-indoor-world-series-calendar-released-new-rules-confirmed",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-archery-calendar-delta-278.json",
+          "pointer": "/sources/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-b750444807f5902d629c",
+      "url": "https://www.worldarchery.sport/terms-and-conditions",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/data/atlas-source-policy-overrides.json",
+          "pointer": "/observations/8/sourceUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-archery-calendar-delta-278.json",
+          "pointer": "/sources/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-rule-photo-policy-validation-279.json",
+          "pointer": "/findings/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-rule-photo-policy-validation-279.json",
+          "pointer": "/requestLedger/requests/2/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-archery-permission-draft-280.json",
+          "pointer": "/policyUrl",
+          "role": "policy_reference"
         }
       ],
       "productionEligible": false
@@ -63002,6 +63506,19 @@
     "docs/atlas-americas-calendar-validation-259.json",
     "docs/atlas-goalball-photo-metadata-261.json",
     "docs/atlas-boccia-calendar-delta-262.json",
-    "docs/atlas-photo-boccia-validation-263.json"
+    "docs/atlas-photo-boccia-validation-263.json",
+    "docs/atlas-france-watch-destination-265.json",
+    "docs/atlas-calendar-compilation-delta-266.json",
+    "docs/atlas-tchoukball-guide-facts-267.json",
+    "docs/atlas-destination-guide-validation-268.json",
+    "docs/atlas-civa-calendar-validation-269.json",
+    "docs/atlas-darts-watch-delta-270.json",
+    "docs/atlas-darts-negative-validation-273.json",
+    "docs/atlas-civa-source-authority-validation-275.json",
+    "docs/atlas-tchoukball-rule-version-276.json",
+    "docs/atlas-tchoukball-photo-metadata-277.json",
+    "docs/atlas-archery-calendar-delta-278.json",
+    "docs/atlas-rule-photo-policy-validation-279.json",
+    "docs/atlas-archery-permission-draft-280.json"
   ]
 }

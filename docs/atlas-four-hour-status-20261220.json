@@ -348,12 +348,99 @@
       "batch": 264,
       "status": "verified_two_document_archive_expansion_replay_zero",
       "earnedPoints": 0
+    },
+    {
+      "batch": 265,
+      "status": "accepted_unverified_FR_destination_gap",
+      "qa": 268,
+      "earnedPoints": 0
+    },
+    {
+      "batch": 266,
+      "status": "accepted_three_CIVA_parent_dates_one_place_partial_goal",
+      "qa": 269,
+      "earnedPoints": 0
+    },
+    {
+      "batch": 267,
+      "status": "accepted_six_licensed_secondary_Tchoukball_descriptions",
+      "qa": 268,
+      "earnedPoints": 0
+    },
+    {
+      "batch": 268,
+      "status": "accepted_destination_and_licensed_guide_QA",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 269,
+      "status": "accepted_three_CIVA_parent_dates_QA",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 270,
+      "status": "accepted_bounded_negative_no_new_Darts_data",
+      "qa": 273,
+      "earnedPoints": 0
+    },
+    {
+      "batch": 271,
+      "status": "accepted_CI_crash_triage_rerun_success",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 272,
+      "status": "backup_read_grant_corrected_catalog_verified_scheduled_backup_pending",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 273,
+      "status": "accepted_24_offline_negative_receipt_controls",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 274,
+      "status": "verified_two_document_archive_expansion_with_authority_overlay",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 275,
+      "status": "accepted_CIVA_authority_hold_after_revised_budget",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 276,
+      "status": "accepted_linked_ER01_2009_metadata_not_current_adoption",
+      "qa": 279,
+      "earnedPoints": 0
+    },
+    {
+      "batch": 277,
+      "status": "accepted_CC_BY_SA3_photo_metadata_import_missing_held_by_QA",
+      "qa": 279,
+      "earnedPoints": 0
+    },
+    {
+      "batch": 278,
+      "status": "accepted_WorldArchery_source_policy_stop_zero_values",
+      "qa": 279,
+      "earnedPoints": 0
+    },
+    {
+      "batch": 279,
+      "status": "accepted_rule_photo_policy_metadata_QA",
+      "earnedPoints": 0
+    },
+    {
+      "batch": 280,
+      "status": "root_prepared_one_unsent_Archery_permission_draft",
+      "earnedPoints": 0
     }
   ],
   "database": {
     "projectId": "bgbkqxdsjnbsizwkslsr",
-    "schemaWrites": 1,
-    "stagedRows": 20,
+    "schemaWrites": 2,
+    "stagedRows": 22,
     "canonicalImports": 0,
     "migrationVersion": "20261220200235",
     "table": "private.atlas_research_documents",
@@ -361,11 +448,14 @@
       "rls": true,
       "forceRls": true,
       "clientPolicies": 0,
-      "actualReadDenials": 4,
+      "actualReadDenials": 3,
       "transactionalRejectionControls": 6,
-      "stagedRows": 6
+      "stagedRows": 6,
+      "initialHarnessReportedDenials": 4,
+      "backupRoleAssumptionDenial": 1,
+      "correctionRef": "docs/atlas-backup-reader-correction-272.json"
     },
-    "contentBytes": 131551,
+    "contentBytes": 144398,
     "exactReplayInsertedRows": 0,
     "expansion226": {
       "insertedRows": 4,
@@ -402,7 +492,34 @@
       "totalContentBytes": 131551,
       "allHashesMatch": true,
       "allHeld": true
-    }
+    },
+    "backupReaderCorrection": {
+      "batch": 272,
+      "migrationVersion": "20261220213413",
+      "selectGranted": true,
+      "writeGrants": false,
+      "existingBypassRlsUnchanged": true,
+      "clientSelect": false,
+      "actualApplicationTableReadDenials": 3,
+      "directBackupRoleTest": "connector SET ROLE denied; catalog verified only",
+      "scheduledBackupAfterCorrectionVerified": false,
+      "restoreVerified": false,
+      "repairCredit": 0
+    },
+    "expansion274": {
+      "insertedRows": 2,
+      "contentBytes": 12847,
+      "replayInsertedRows": 0,
+      "totalRows": 22,
+      "totalContentBytes": 144398,
+      "allHashesMatch": true,
+      "allHeld": true,
+      "civaAuthorityOverlay": 275
+    },
+    "currentReadPrincipals": [
+      "administrative owner",
+      "existing dedicated backup reader"
+    ]
   },
   "billedTokens": null,
   "billedCost": null,
@@ -413,20 +530,20 @@
     "taskAttributable": false,
     "billedCost": null
   },
-  "researchActivityDelta": 60,
+  "researchActivityDelta": 76,
   "sourceIndex": {
-    "urlGroups": 2219,
+    "urlGroups": 2240,
     "baseline": 2126,
-    "delta": 93,
-    "previousCheckpoint": 2168,
-    "checkpointDelta": 51,
+    "delta": 114,
+    "previousCheckpoint": 2219,
+    "checkpointDelta": 21,
     "original": 457,
-    "later": 1762,
+    "later": 1783,
     "referencedOriginal": 77,
-    "selectedInputs": 469,
-    "meaning": "URL/provenance groups including policies, failed targets and licences; not events/providers/approved feeds"
+    "selectedInputs": 482,
+    "meaning": "URL/provenance groups including failed targets/policies/licences; not events/providers/approved feeds"
   },
-  "nextBatchNumber": 265,
+  "nextBatchNumber": 281,
   "checkpoint01": {
     "status": "pushed_local_and_CI_success",
     "lint": "pass",
@@ -484,7 +601,7 @@
       "restoreVerified": false
     }
   },
-  "totalResearchActivitiesIncludingPriorBaseline": 174,
+  "totalResearchActivitiesIncludingPriorBaseline": 190,
   "usageCheckpointAfterPush": {
     "observedAt": "2026-12-20T20:21:27Z",
     "weeklyUsedPercent": 62,
@@ -494,9 +611,10 @@
     "billedCost": null
   },
   "nextWork": [
-    "Checkpoint03 full local gates with all repository writes frozen; no new research agents until checker done",
-    "Then restore only known30testPNGs, exact owned selection, reversible CRLF provenance if needed, final actual-index guard, push and CI",
-    "Next265 should use no-history self-contained brief; preserve all source-policy terminal holds and original hard stop"
+    "Checkpoint04 local gates with ALLrepo writes frozen; no other agents before return",
+    "Then knownPNGrestore/exactownedselection/actualindexguard/pushCI",
+    "Aftercheckpointnext281minimalnohistoryresearch, stopnewstarts23:35UTC, hardstop23:59:25UTC",
+    "Checkexisting23:10scheduledbackup metadata after correction ifobserved; no manualdispatch/restoreclaim"
   ],
   "skillSteering": {
     "observedAt": "2026-12-20T20:26:00Z",
@@ -551,14 +669,14 @@
     }
   },
   "usageCheckpointLatest": {
-    "observedAt": "2026-12-20T21:07:04Z",
-    "weeklyUsedPercent": 71,
+    "observedAt": "2026-12-20T21:38:46Z",
+    "weeklyUsedPercent": 75,
     "ordinaryUsageAllowed": true,
     "taskAttributable": false,
     "billedTokens": null,
     "billedCost": null
   },
-  "closedResearchActivityDelta": 60,
+  "closedResearchActivityDelta": 76,
   "runningResearchActivities": 0,
   "agentBriefExperiment": {
     "startedAtBatch": 263,
@@ -568,7 +686,7 @@
     "causalEfficiencyClaim": false
   },
   "checkpoint03": {
-    "status": "all_local_gates_pass_ready_for_actual_index",
+    "status": "pushed_local_and_CI_rerun_success",
     "scope": "Reviewed233–264research/QA/permission-drafts and archive expansions; data-only registrations",
     "expectedVitest": 337,
     "expectedAtlas": 172,
@@ -595,6 +713,57 @@
       "cause": "PowerShell local DateTime conversion",
       "recovery": "DateTimeOffset UTC comparison confirmed clock before deadline",
       "deadlineExtended": false
+    },
+    "commit": "55ef187c87d59c331c5a75a589a905326fe9a9c8",
+    "ownedPaths": 75,
+    "actualIndexGuard": "pass",
+    "normalizationProof": {
+      "comparedPaths": 74,
+      "reversibleMappings": 1,
+      "payloadCopies": 0,
+      "path": "docs/data/atlas-index-normalization-20261220-checkpoint03.json"
+    },
+    "ci": {
+      "runId": 50681579216,
+      "head": "55ef187c87d59c331c5a75a589a905326fe9a9c8",
+      "attempt1": "failure_Chromium_SEGV_before_assertion",
+      "failedJobRerunRequestedAt": "2026-12-20T21:30:59Z",
+      "attempt2ObservedStatus": "success",
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 2,
+      "observedAt": "2026-12-20T21:36:48Z"
+    },
+    "ciTriage": "docs/atlas-ci-triage-271.json"
+  },
+  "regressionsIntroducedThisPass": [
+    {
+      "batch": 272,
+      "kind": "backup-reader SELECT denied on new full-dump table",
+      "repairCredit": 0,
+      "status": "grant corrected; scheduled backup verification pending"
+    }
+  ],
+  "checkpoint04": {
+    "status": "all_local_gates_pass_ready_for_actual_index",
+    "scope": "Backup-reader correction272 plus reviewed265–280metadata, inventory consolidation and registry data",
+    "expectedVitest": 337,
+    "expectedAtlas": 172,
+    "verification": {
+      "lintSeconds": 11.7,
+      "tscSeconds": 8.25,
+      "vitestPassed": 337,
+      "vitestSeconds": 5.58,
+      "atlasPassed": 172,
+      "atlasSeconds": 12.22,
+      "workingExportGuard": "pass",
+      "desktopPassed": 128,
+      "desktopIntentionalSkip": 1,
+      "desktopSeconds": 222.17,
+      "totalSeconds": 259.97,
+      "attempt": 1,
+      "finishedAt": "2026-12-20T21:56:56Z",
+      "testPngsRestored": 30
     }
   }
 }

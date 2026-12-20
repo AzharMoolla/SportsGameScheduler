@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "batch": "266",
+  "observedAt": "2026-12-20T21:23:55Z",
+  "status": "bounded_research_independent_QA_required",
+  "estimatedSizePoints": 3,
+  "earnedPoints": 0,
+  "source": {
+    "url": "https://www.civanews.com/championship-calendar/",
+    "authority": "CIVA: FAI aerobatic commission, explicitly identified by its disclaimer page",
+    "locator": "International Aerobatic Championships sanctioned by CIVA / Upcoming Events",
+    "displayedLastUpdated": "2025-02-11",
+    "updateLimit": "Page-level displayed date; not an event revision clock. Observation time is separate.",
+    "policyUrl": "https://www.civanews.com/disclaimer/",
+    "policyDisplayedLastUpdated": "2020-05-18",
+    "reuseStatus": "unknown_open_licence_not_established",
+    "policyAssessment": "Generic copyright and accuracy disclaimers observed. No specific data-extraction/commercial restriction identified in read policy; no legal clearance asserted. Minimal original facts and locators only."
+  },
+  "overlap": {
+    "checked": ["docs/data/atlas-research-source-index.json", "docs/atlas-acquisition-holds-177.json", "docs/atlas-acquisition-holds-177.md", "docs/atlas*.json targeted text search"],
+    "terms": ["iwwf", "waterski", "water ski", "wakeboard", "uimpower", "fai.org", "civanews", "glider aerobatic", "advanced aerobatic", "intermediate aerobatic", "aerobatic championship"],
+    "result": "No matching CIVA source/event references located. Existing IOF/ICF URLs found in index and not revisited. No relevant targeted 177 park found. URL/text review only, not entity deduplication."
+  },
+  "requests": {"searchQueries": 3, "openAttemptsIncludingPolicy": 5, "detailSpotchecks": 1, "limits": {"searchQueries": 3, "openAttemptsIncludingPolicy": 5, "detailSpotchecks": 2}},
+  "observations": [
+    {
+      "localObservationId": "266-1",
+      "name": "28th FAI World Glider Aerobatic Championships 2027",
+      "rulesFamily": "aerial sports / glider aerobatics",
+      "startDate": "2027-08-04",
+      "endDate": "2027-08-14",
+      "dateGrain": "date_only_parent_competition_range",
+      "nativeEventId": null,
+      "nativeLocator": "https://www.civanews.com/events/28th-fai-world-glider-aerobatic-championships/",
+      "countryExplicit": "Czech Republic",
+      "cityExplicit": "Jindřichův Hradec",
+      "venueExplicit": "Jindřichův Hradec Airport (LKJH)",
+      "spotcheck": "Detail agrees with compilation and separately labels competition 4–14 August, training 1–4 August. Training excluded from competition dates.",
+      "sourceUpdatedAt": null
+    },
+    {
+      "localObservationId": "266-2",
+      "name": "17th FAI World Advanced Aerobatic Championships 2027",
+      "rulesFamily": "aerial sports / powered aerobatics / advanced category",
+      "startDate": "2027-09-03",
+      "endDate": "2027-09-12",
+      "dateGrain": "date_only_parent_event_range",
+      "nativeEventId": null,
+      "nativeLocator": "Compilation event heading matching name",
+      "countryExplicit": null,
+      "cityExplicit": null,
+      "venueExplicit": null,
+      "spotcheck": null,
+      "sourceUpdatedAt": null
+    },
+    {
+      "localObservationId": "266-3",
+      "name": "23rd FAI Open European Aerobatic Championship 2027",
+      "rulesFamily": "aerial sports / powered aerobatics / open European championship",
+      "startDate": "2027-09-18",
+      "endDate": "2027-09-25",
+      "dateGrain": "date_only_parent_event_range",
+      "nativeEventId": null,
+      "nativeLocator": "Compilation event heading matching name",
+      "countryExplicit": null,
+      "cityExplicit": null,
+      "venueExplicit": null,
+      "spotcheck": null,
+      "sourceUpdatedAt": null
+    }
+  ],
+  "attempts": [
+    {"url": "https://ems.iwwf.sport/", "status": "readable_shell_no_event_rows", "yield": 0, "limit": "Search preview rows not accepted as readable compilation observations; no retry or export."},
+    {"url": "https://www.fai.org/page/isc-events?display=list&f%5B0%5D=discipline_task_list_map_taxonomy_term_sport%3A35&f%5B1%5D=year%3A2027&upcoming=1", "status": "tool_inaccessible", "yield": 0, "limit": "No retry; no cancellation or worldwide block inferred."},
+    {"url": "https://www.civanews.com/championship-calendar/", "status": "readable_compilation", "yield": 3},
+    {"url": "https://www.civanews.com/disclaimer/", "status": "readable_policy", "yield": 0},
+    {"url": "https://www.civanews.com/events/28th-fai-world-glider-aerobatic-championships/", "status": "readable_detail_spotcheck", "yield": 0}
+  ],
+  "yield": {"readableCompilations": 1, "minimalParentObservations": 3, "detailSpotcheckedParents": 1, "explicitPlaces": 1, "acrossPlacesGoalMet": false, "newProviderOrFeedCredit": 0, "completedObjectives": 0, "completeCountryBaselines": 0},
+  "viewing": {"g20CountryCount": 19, "status": "unknown_all_19", "reason": "No same-edition territorial/service/playback binding observed; no global stream inference.", "canonicalIdsAssigned": false},
+  "limits": [
+    "Across-place objective incomplete at request cap: only one explicit place established; other locations remain null.",
+    "No start times, timezone, sessions, results, status guarantees or event-specific revision dates established.",
+    "No whole-calendar/table/body archive, PDF/media download, participant/contact retention, account, polling, code/DB/UI/Git/spend/job/outreach action.",
+    "Minimal observations do not establish ingestion or commercial reuse permission; no source/provider/feed coverage credit."
+  ]
+}

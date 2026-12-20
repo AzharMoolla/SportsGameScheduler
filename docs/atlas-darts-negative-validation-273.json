@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "batch": "273",
+  "reviewedBatch": "270",
+  "asOf": "2026-12-20T21:39:14.015Z",
+  "status": "accepted_bounded_negative_offline",
+  "estimatedSizePoints": 1,
+  "earnedPoints": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "consumerPromotionEligible": false,
+  "producerPins": [
+    {
+      "path": "docs/atlas-darts-watch-delta-270.json",
+      "sha256": "5326020c12054e677d07c4ae7e0d639d0e3867d78648bf25658703b210f5a8f2"
+    },
+    {
+      "path": "docs/atlas-darts-watch-delta-270.md",
+      "sha256": "77c0870a992b468d519fcb1ed7eda99a1aa10418eca5da2db2301835969d2681"
+    }
+  ],
+  "scope": "Only producer270 JSON/Markdown, bounded packet95 source0/subject/market-country set, packet97 empty-render facts, packet177 PDC hold and matching local source-index entry. Not an all-repository DLP or external execution audit.",
+  "checks": [
+    {
+      "id": "producer_json_parsed",
+      "pass": true,
+      "note": "Valid JSON."
+    },
+    {
+      "id": "three_declared_queries",
+      "pass": true,
+      "note": "Three strings and declared count agree; execution not independently replayed."
+    },
+    {
+      "id": "two_declared_search_calls",
+      "pass": true,
+      "note": "JSON and Markdown agree; provider execution logs not available in this bounded review."
+    },
+    {
+      "id": "zero_declared_opens",
+      "pass": true,
+      "note": "No live request made by QA."
+    },
+    {
+      "id": "underlying_http_unknown",
+      "pass": true,
+      "note": "No invented underlying HTTP total."
+    },
+    {
+      "id": "existing_index_identity",
+      "pass": true,
+      "note": "Current guide matches local source index."
+    },
+    {
+      "id": "packet95_identity_overlap",
+      "pass": true,
+      "note": "Reused guide matches packet95 source0."
+    },
+    {
+      "id": "packet95_search_only_failed",
+      "pass": true,
+      "note": "No fresh readable body inferred."
+    },
+    {
+      "id": "packet97_empty_render",
+      "pass": true,
+      "note": "Prior empty render remains negative evidence."
+    },
+    {
+      "id": "packet177_park_mapping",
+      "pass": true,
+      "note": "Parked acquisition trigger remains intact."
+    },
+    {
+      "id": "current_guide_search_only",
+      "pass": true,
+      "note": "Date/edition remain search-index attribution."
+    },
+    {
+      "id": "historical_guide_excluded",
+      "pass": true,
+      "note": "2025/26 excluded; no historic allocation promotion."
+    },
+    {
+      "id": "edition_dates_local",
+      "pass": true,
+      "note": "Inherited 2026 December / 2027 January; no UTC expiry invented."
+    },
+    {
+      "id": "zero_new_allocations",
+      "pass": true,
+      "note": "No new country facts."
+    },
+    {
+      "id": "zero_destination_hrefs",
+      "pass": true,
+      "note": "Article locators are not service destinations."
+    },
+    {
+      "id": "nineteen_unique_inherited_cases",
+      "pass": true,
+      "note": "Country set exactly matches packet95; no new country values."
+    },
+    {
+      "id": "unknown_not_unavailable",
+      "pass": true,
+      "note": "Failed acquisition does not establish unavailability."
+    },
+    {
+      "id": "no_new_source_credit",
+      "pass": true,
+      "note": "Existing identity reused."
+    },
+    {
+      "id": "gates_closed",
+      "pass": true,
+      "note": "No consumer or production acceptance."
+    },
+    {
+      "id": "separate_proof_gates",
+      "pass": true,
+      "note": "Service, package, entitlement and inventory stay separate."
+    },
+    {
+      "id": "no_body_or_table_retained",
+      "pass": true,
+      "note": "Manual review of the two producer files finds original status summaries/locators only; no publisher body/table/media/private/provider payload."
+    },
+    {
+      "id": "permission_unknown",
+      "pass": true,
+      "note": "No open licence or fresh policy clearance inferred."
+    },
+    {
+      "id": "no_paid_or_account_operations_declared",
+      "pass": true,
+      "note": "Declared counts only; QA made zero web requests."
+    },
+    {
+      "id": "markdown_consistent",
+      "pass": true,
+      "note": "Narrative and structured negative outcome agree."
+    }
+  ],
+  "counts": {
+    "offlineChecks": 24,
+    "passed": 24,
+    "failed": 0,
+    "qaWebRequests": 0,
+    "qaReprobes": 0,
+    "qaAlternateAcquisition": 0,
+    "qaNewCountryValues": 0,
+    "qaAccountsPurchasesDownloadsSpendJobs": 0
+  },
+  "defects": [],
+  "limitations": [
+    "Three queries, two search calls and zero opens are producer-declared counts reconciled across its two files; offline QA cannot independently establish historical tool execution or HTTP totals.",
+    "No source-body, policy, country service, entitlement, inventory, live/replay or playback verification; all19 cases remain UNKNOWN, not unavailable.",
+    "Selected-file content review only; no all-repository DLP, permission clearance, fresh provider/source credit or deployment claim."
+  ]
+}

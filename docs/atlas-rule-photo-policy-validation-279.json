@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "batch": 279,
+  "estimatedSizePoints": 2,
+  "earnedPoints": 0,
+  "observedAtUtc": "2026-12-20T21:45:21Z",
+  "hardStopUtc": "2026-12-20T23:59:25Z",
+  "status": "bounded_metadata_and_policy_acceptance_only",
+  "inputs": [
+    {"path":"docs/atlas-tchoukball-rule-version-276.json","sha256":"8720ed71f21212d79a805a1ca2a880b2791ae4fe40fa47f4c47e7a9896ed9807"},
+    {"path":"docs/atlas-tchoukball-rule-version-276.md","sha256":"5c1234fd6dcba728c0f310babdcd520573a3f5e1114e17ca4be7035b80e5f986"},
+    {"path":"docs/atlas-tchoukball-photo-metadata-277.json","sha256":"a6df5975e6a337de3e38534dee7c6be8906f72992c877051c144e0b2e3d22dac"},
+    {"path":"docs/atlas-tchoukball-photo-metadata-277.md","sha256":"58130b9e50a5a9c18036de4be98aff67607ad29ca086d5841701195d687d3aaa"},
+    {"path":"docs/atlas-archery-calendar-delta-278.json","sha256":"6460a664ff3a70b4095185a75e284b5df35a8fccbf93445dd20bf15c81208955"},
+    {"path":"docs/atlas-archery-calendar-delta-278.md","sha256":"cd73529d653d607b5382492897d976e9dfc8171687039b51e8d61d05ed735467"}
+  ],
+  "findings": [
+    {
+      "producer":276,
+      "result":"accept_document_identity_only",
+      "url":"https://fitb.org/wp-content/uploads/2026/04/rules-en.pdf",
+      "locator":"P0 lines 0–5; P1 lines 9–12",
+      "verifiedMetadata":{"issuer":"International Tchoukball Federation","title":"The Official Tchoukball Rules","code":"ER-01","printedDate":"26.09.2009","explicitVersionYear":2009},
+      "limits":"Printed date is not independently established publication/effective date. Linked identity does not establish latest edition, amendments or 2027 competition adoption. No reuse clearance.",
+      "newRuleFacts":0
+    },
+    {
+      "producer":277,
+      "result":"accept_file_specific_declarations_only",
+      "url":"https://commons.wikimedia.org/wiki/File:TchoukballMatchWinterthur.jpg",
+      "locator":"Lines 101–148, 157, 172–207, 214",
+      "verifiedMetadata":{"revision":1212190295,"authorDeclared":"Romina.bianchin","sourceDeclared":"Own work","licenceDeclared":"CC BY-SA 3.0 Unported","dateDeclared":"2013-12-17T19:33:47","timezone":null,"width":960,"height":639,"uploadClockDisplayed":"18:41, 17 December 2013"},
+      "limits":"File declarations agree; independent ownership and scene remain unverified. Capture/upload clock ordering has unresolved timezone or clock uncertainty; it does not establish fabrication, fraud or false ownership. No media accessed."
+    },
+    {
+      "producer":278,
+      "result":"accept_policy_hold_zero_event_or_rights_values",
+      "url":"https://www.worldarchery.sport/terms-and-conditions",
+      "locator":"Section 2 lines 20–25; sections 4 and 6; displayed update line 13",
+      "policyDateDisplayed":"2020-12-10",
+      "finding":"Explicit retrieval restriction covers compiling collections, databases or directories. Intended acquisition/reuse remains held; no calendar or fallback opened in QA.",
+      "eventValuesAccepted":0,
+      "rightsValuesAccepted":0,
+      "viewingCountriesUnknown":19,
+      "exactEditionCountryBindingEstablished":false,
+      "playbackChecked":false
+    }
+  ],
+  "defects":[
+    {"severity":"nonblocking_receipt_schema","producer":277,"finding":"JSON lacks an explicit importEligible property although Markdown says import remains false. QA explicitly holds import; no producer edit authorized here."}
+  ],
+  "requestLedger": {
+    "requests":[
+      {"operation":"open_text","url":"https://fitb.org/wp-content/uploads/2026/04/rules-en.pdf","result":"Readable PDF representation; retained only cover/version metadata"},
+      {"operation":"open_text","url":"https://commons.wikimedia.org/wiki/File:TchoukballMatchWinterthur.jpg","result":"Readable file-page metadata; no image links followed"},
+      {"operation":"open_text","url":"https://www.worldarchery.sport/terms-and-conditions","result":"Readable policy; restriction corroborated"}
+    ],
+    "officialMetadataOrTextOpens":3,
+    "maximumOpens":4,
+    "queries":0,
+    "maximumQueries":0,
+    "unusedOpenAllowance":1,
+    "terminalResult":"Scope satisfied; stop without using remaining allowance.",
+    "meaning":"Declared tool operations, not transport-level requests, tokens or billing. PDF text tool returned additional text; no body archive or new rule-fact extraction. Historical producer operations are reported by receipts, not independently replayed or proven."
+  },
+  "remainingGates":["Current rule edition, amendments, effective date and competition-specific 2027 adoption","Exact rule validation and FITB retention/reuse clearance","Photo visual scene/quality, ownership/personality rights and timestamp uncertainty","Intended-use attribution/ShareAlike assessment and Design approval","World Archery acquisition/reuse permission or qualified policy review before separately authorized exact-edition work","All 19 exact-edition country-viewing and playback checks","Editorial/publication approval"],
+  "productionEligible":false,
+  "importEligible":false,
+  "publicationEligible":false,
+  "consumerPromotionEligible":false,
+  "wholeQuestionClosure":false,
+  "canonicalImports":0,
+  "databaseWrites":0,
+  "schemaChanges":0,
+  "codeChanges":0,
+  "uiChanges":0,
+  "gitActions":0,
+  "mediaFetches":0,
+  "fileDownloads":0,
+  "bodyArchives":0,
+  "outreach":0,
+  "spend":0,
+  "jobsChanged":0,
+  "furtherAgents":0
+}

@@ -1,0 +1,9 @@
+# Backup-reader compatibility correction272
+
+Root's initial archive migration revoked access from the dedicated backup reader. Static inspection of the existing private recovery workflow showed its dump selects both application schemas, so the new unreadable table would block that dump. No completed backup failure after archive creation was observed; the incompatibility was identified before the next expected scheduled run. This repairs a regression introduced during this pass and earns zero points.
+
+Applied migration20261220213413 grants only `SELECT` on `private.atlas_research_documents` to the existing `silbo_backup_reader`. Existing role attributes were not changed. The table still has forced RLS and no consumer policies; anonymous, authenticated and service roles still lack SELECT. Root separately exercised three successful role assumptions followed by actual table-read denials. Catalog checks confirm backup schema usage/SELECT and existing BYPASSRLS, with no INSERT/UPDATE/DELETE grant.
+
+Direct backup-role execution could not be tested through this connector: `SET ROLE` is denied for that existing privileged reader. Root did not add role membership, change credentials or escalate privileges to make the test pass. This also corrects the interpretation of207's earlier four-denial harness: three were application table reads, while the fourth was a failed backup-role assumption. The creation-time catalog did independently establish that backup SELECT was absent.
+
+The archive is now included in the existing dump selection with the necessary read grant, but completion of a scheduled backup and restore remain unverified. No manual backup was dispatched, private backup code/body or user records copied, cryptographic settings changed, public clients enabled, or unrelated grants altered. Historical owner-only/backup-denied receipts describe the earlier state; this is the current authorization overlay.
