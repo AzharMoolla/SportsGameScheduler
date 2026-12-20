@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "batch": 164,
+  "asOf": "2026-12-20T12:52:47.1848485Z",
+  "timePrecision": "QA checkpoint, not individual producer request timestamps",
+  "status": "PASS_bounded_factual_research_ONLY; activation_HOLD",
+  "earnedPoints": 0,
+  "newSourceCredit": 0,
+  "newEventCredit": 0,
+  "completeCountryBaselines": 0,
+  "independentReviewScope": "Factual consistency and scope controls only; not native contract or activation acceptance",
+  "inputs": [
+    {
+      "path": "docs/atlas-ucl-uk-watch-164.md",
+      "sha256": "064b7bf43afa0ec78fb7e77e7b3333b426c6fbdda7ee2a25101e09a799db211d"
+    },
+    {
+      "path": "docs/atlas-ucl-uk-watch-164.json",
+      "sha256": "91d580ab134e8f667aa2ff59a092e18ce6bedf0a336ac27589becb3404eba003"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.json",
+      "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-validation-104.json",
+      "sha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    }
+  ],
+  "baselineChecks": {
+    "overlayCountries": [
+      "GB"
+    ],
+    "other18ResearchedByQA": false,
+    "all19PointersMatch": true,
+    "other18Unchanged": true,
+    "marketReferences": [
+      {
+        "country": "AR",
+        "jsonPointer": "/markets/0",
+        "overlayApplied": false
+      },
+      {
+        "country": "AU",
+        "jsonPointer": "/markets/1",
+        "overlayApplied": false
+      },
+      {
+        "country": "BR",
+        "jsonPointer": "/markets/2",
+        "overlayApplied": false
+      },
+      {
+        "country": "CA",
+        "jsonPointer": "/markets/3",
+        "overlayApplied": false
+      },
+      {
+        "country": "CN",
+        "jsonPointer": "/markets/4",
+        "overlayApplied": false
+      },
+      {
+        "country": "FR",
+        "jsonPointer": "/markets/5",
+        "overlayApplied": false
+      },
+      {
+        "country": "DE",
+        "jsonPointer": "/markets/6",
+        "overlayApplied": false
+      },
+      {
+        "country": "IN",
+        "jsonPointer": "/markets/7",
+        "overlayApplied": false
+      },
+      {
+        "country": "ID",
+        "jsonPointer": "/markets/8",
+        "overlayApplied": false
+      },
+      {
+        "country": "IT",
+        "jsonPointer": "/markets/9",
+        "overlayApplied": false
+      },
+      {
+        "country": "JP",
+        "jsonPointer": "/markets/10",
+        "overlayApplied": false
+      },
+      {
+        "country": "MX",
+        "jsonPointer": "/markets/11",
+        "overlayApplied": false
+      },
+      {
+        "country": "KR",
+        "jsonPointer": "/markets/12",
+        "overlayApplied": false
+      },
+      {
+        "country": "RU",
+        "jsonPointer": "/markets/13",
+        "overlayApplied": false
+      },
+      {
+        "country": "SA",
+        "jsonPointer": "/markets/14",
+        "overlayApplied": false
+      },
+      {
+        "country": "ZA",
+        "jsonPointer": "/markets/15",
+        "overlayApplied": false
+      },
+      {
+        "country": "TR",
+        "jsonPointer": "/markets/16",
+        "overlayApplied": false
+      },
+      {
+        "country": "GB",
+        "jsonPointer": "/markets/17",
+        "overlayApplied": true
+      },
+      {
+        "country": "US",
+        "jsonPointer": "/markets/18",
+        "overlayApplied": false
+      }
+    ],
+    "overlayPointer": "/markets/17",
+    "producerInputHashesMatch": true,
+    "marketCount": 19,
+    "uniqueCountries": 19,
+    "GB_ENG": "England subnational context under GB, not new country or independent entitlement",
+    "pointerChecks": [
+      {
+        "pointer": "/providers/27",
+        "id": "P104-GB-1",
+        "matches": true
+      },
+      {
+        "pointer": "/destinations/27",
+        "id": "D104-GB-1",
+        "matches": true
+      },
+      {
+        "pointer": "/providers/28",
+        "id": "P104-GB-2",
+        "matches": true
+      },
+      {
+        "pointer": "/destinations/28",
+        "id": "D104-GB-2",
+        "matches": true
+      },
+      {
+        "pointer": "/providers/29",
+        "id": "P104-GB-3",
+        "matches": true
+      },
+      {
+        "pointer": "/destinations/29",
+        "id": "D104-GB-3",
+        "matches": true
+      }
+    ],
+    "marketCodes": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "immutableBaselineSha256Matches": true
+  },
+  "officialTextObservations": [
+    {
+      "receipt": "turn1096view0",
+      "publisherBodySha256": null,
+      "locators": "lines8-10 dates;18-29 edition/selection;89-98 membership/add-ons",
+      "updatedAt": "2026-12-07",
+      "finding": "Explicit 2026/27 section; selected Tuesday match included with Prime. Other fixtures described as add-on access. Two dated examples do not establish full-season inventory, package identity, account entitlement or travel eligibility.",
+      "url": "https://www.aboutamazon.co.uk/news/entertainment/how-to-watch-the-champions-league-on-prime-video",
+      "publishedAt": "2024-08-19"
+    }
+  ],
+  "claimsAudit": {
+    "replayAndHighlightsExpiry": "UNKNOWN",
+    "legalWindows": "UNKNOWN",
+    "exactInventoryReconciled": false,
+    "guideEvidence": "Reused immutable104 and QA104; no fresh UEFA guide fetch",
+    "TNT": "Baseline partner listing only; exact selection, package, direct service and country eligibility UNKNOWN",
+    "BBC": "Baseline highlights-only allocation; no live or full-match replay inferred",
+    "playbackVerified": false,
+    "accountEligibility": "UNKNOWN",
+    "countryServiceEligibility": "UNKNOWN",
+    "future2027CycleExcluded": true,
+    "primeSelectedTuesdayIncluded": true,
+    "availabilityState": "UNKNOWN; does not mean unavailable",
+    "futureRenewalIndependentlyReopened": false,
+    "travelEligibility": "UNKNOWN",
+    "allFixturesIncludedWithPrimeInferred": false,
+    "exactEdition": "2026/27",
+    "otherFixturesRequireSeparateAddonStatement": true
+  },
+  "producerBudgetAudit": {
+    "retriesReported": 0,
+    "readableExactEditionSources": 1,
+    "officialPublisherAttempts": 4,
+    "openAttemptsUsed": 5,
+    "producerRequestOutcomesIndependentlyRerun": false,
+    "searchEntriesUsed": 2,
+    "fullReadableCoverageClaimAccepted": false,
+    "failedAccess": 1,
+    "shellOnly": 2,
+    "individualProducerRequestChronologyVerified": false,
+    "attemptOutcomes": [
+      {
+        "attempt": 1,
+        "sourceRef": "S164-AMAZON-UK",
+        "outcome": "readable_exact_edition"
+      },
+      {
+        "attempt": 2,
+        "sourceRef": "S164-PRIME-HELP",
+        "outcome": "javascript_shell_search_excerpt_excluded"
+      },
+      {
+        "attempt": 3,
+        "sourceRef": "S164-DISCOVERY",
+        "outcome": "tool_access_failure_no_retry"
+      },
+      {
+        "attempt": 4,
+        "sourceRef": "S164-FORUM",
+        "outcome": "CSS_shell_excluded_non_authoritative"
+      },
+      {
+        "attempt": 5,
+        "sourceRef": "S164-RENEWAL",
+        "outcome": "future_renewal_excluded_from2026_27_proof"
+      }
+    ],
+    "metricCaveat": "authoritativeReadableSources=2 includes irrelevant future-cycle publisher article; not two current-edition proofs. maximumOfficialTextOpens=5 acts as total-attempt ceiling including community shell. Explicit attempt ledger controls interpretation.",
+    "readableFutureCycleSources": 1,
+    "officialHostedCommunityAttempts": 1,
+    "allFiveAttemptsCounted": true
+  },
+  "network": {
+    "downloads": 0,
+    "failedOpens": 0,
+    "attemptedOfficialTextOpens": 1,
+    "findCalls": 0,
+    "guideOpens": 0,
+    "retries": 0,
+    "futureRenewalOpens": 0,
+    "playerTests": 0,
+    "maxSuccessfulOfficialTextOpens": 2,
+    "mediaOpens": 0,
+    "successfulOfficialTextOpens": 1,
+    "communityOpens": 0,
+    "shellOnlyOpens": 0,
+    "queries": 0
+  },
+  "publicGitPublicationEligible": true,
+  "productPublicationEligible": false,
+  "exportBoundary": {
+    "mediaStored": false,
+    "publicGitEligibilityDistinctFromProductPublication": true,
+    "privateCorpusAccessedOrStored": false,
+    "restrictedPayloadStored": false,
+    "fullSourceBodiesStored": false,
+    "representation": "Original narrow attributed metadata and URLs only"
+  },
+  "nativeContract": {
+    "passportAdapterComplete": false,
+    "canonicalMapping": false,
+    "status": "HOLD",
+    "eventInventory": false,
+    "consumerDestinationApproval": false,
+    "exactEditionRightsTimestamps": false,
+    "replayHighlightsWindows": false,
+    "countryServiceAccountPackageVerification": false,
+    "normalizedProviderServicePackageIdentities": false
+  },
+  "refreshConditions": [
+    "Separate bounded official current-edition TNT selection, direct service and retail package/country proof; preserve failed discovery observation.",
+    "Readable official Prime account/country and separate add-on terms; no JS/forum shell retries here.",
+    "Separate BBC highlights destination/account/window evidence; no live inference.",
+    "Resolve exact inventory, legal windows, expiry, restrictions and playback before activation; no future-cycle rollforward."
+  ],
+  "operations": {
+    "onlyWrittenPaths": [
+      "docs/atlas-ucl-uk-watch-validation-164.md",
+      "docs/atlas-ucl-uk-watch-validation-164.json"
+    ],
+    "database": false,
+    "indexWrites": false,
+    "code": false,
+    "git": false,
+    "accounts": false,
+    "posts": false,
+    "jobs": false,
+    "import": false,
+    "ui": false,
+    "spend": 0,
+    "deployment": false,
+    "producerEdits": false,
+    "contact": false
+  },
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalSeasonId": null,
+  "canonicalEditionId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "newPollingJobsApproved": false,
+  "gates": {
+    "researchComplete": false,
+    "independentQaAccepted": false,
+    "rightsApproved": false,
+    "canonicalApproved": false,
+    "viewingApproved": false,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "promotionEligible": false,
+    "socialActivationEligible": false,
+    "newPollingJobsApproved": false
+  }
+}

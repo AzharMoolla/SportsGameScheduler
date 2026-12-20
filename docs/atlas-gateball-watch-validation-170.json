@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 1,
+  "batch": 170,
+  "packetId": "atlas-gateball-watch-validation-170",
+  "producerPacket": "docs/atlas-gateball-watch-170.json",
+  "producerSha256": "0ae423936d3575e9c02c91037058ee33b14ebd6a33fb5239b50568941b939ddc",
+  "observedAt": "2026-12-20T13:07:27.957Z",
+  "status": "bounded_independent_qa_pass_partial_unknown_retained",
+  "producerUnchanged": true,
+  "producerStatusRetained": "partial_unknown_pending_independent_qa",
+  "scope": "Independent bounded text and local validation; no accepted viewing destination or complete country baseline.",
+  "primaryChecks": [
+    {
+      "url": "https://gateball.or.jp/wgu/game/world/news/detail/?pid=17724",
+      "evidenceRef": "turn1104view0",
+      "lines": "61-105",
+      "tier": "independently_opened_official_text",
+      "result": "Published 2026-06-05; exact 13th World Gateball Championship remains 2027-03-12 through 2027-03-14 at Supachalasai National Stadium, Bangkok, Thailand. Date-only parent; press-conference media attendance and promotional-video reference establish no championship watch entitlement. Navigation 2026 does not override explicit 2027 body."
+    },
+    {
+      "url": "https://gateball.or.jp/wgu/game/world/news/",
+      "evidenceRef": "turn1104view1",
+      "lines": "58-81",
+      "tier": "independently_opened_official_text",
+      "result": "Inspected competition news listing supplies no exact2027 watch guide, broadcaster award or service/package proof. Historical video/results links do not establish current-edition rights. This is bounded absence in inspected text, not search completeness or unavailability."
+    }
+  ],
+  "producerOnlyClaims": [
+    {
+      "ref": "A170-02",
+      "tier": "producer_only_unopened_by_this_qa",
+      "scope": "Competition landing inspection remains producer evidence; not independently reopened."
+    },
+    {
+      "ref": "Q170-01/Q170-02",
+      "tier": "producer_receipt_only_not_reexecuted",
+      "scope": "Search outcomes not independently rerun; no completeness conclusion."
+    }
+  ],
+  "localChecks": {
+    "inputHashes": [
+      {
+        "file": "AGENTS.md",
+        "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+        "currentSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+        "matches": true
+      },
+      {
+        "file": "docs/BENCHMARKS.md",
+        "sha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4",
+        "currentSha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4",
+        "matches": true
+      },
+      {
+        "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+        "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+        "currentSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+        "matches": true
+      },
+      {
+        "file": "docs/atlas-gateball-83.md",
+        "sha256": "957987902bc571903af3bb33abea3626a33a325ae4c04e8b55587430b6be48a2",
+        "currentSha256": "957987902bc571903af3bb33abea3626a33a325ae4c04e8b55587430b6be48a2",
+        "matches": true
+      },
+      {
+        "file": "docs/atlas-gateball-83.json",
+        "sha256": "bf04309ac17c44b78124bcb107c544e5032b5201cc02c601fac7de18d3a3aa3c",
+        "currentSha256": "bf04309ac17c44b78124bcb107c544e5032b5201cc02c601fac7de18d3a3aa3c",
+        "matches": true
+      },
+      {
+        "file": "docs/atlas-gateball-validation-83.md",
+        "sha256": "2ddeab6509a03396f10983e77ba8645be0bf3d2c07719ff1b028cf8ffc100d38",
+        "currentSha256": "2ddeab6509a03396f10983e77ba8645be0bf3d2c07719ff1b028cf8ffc100d38",
+        "matches": true
+      },
+      {
+        "file": "docs/atlas-gateball-validation-83.json",
+        "sha256": "f7a547d6d3fb2f516d27061171fefd3c2965df0c8ab1c8a77e8884855e8e4196",
+        "currentSha256": "f7a547d6d3fb2f516d27061171fefd3c2965df0c8ab1c8a77e8884855e8e4196",
+        "matches": true
+      },
+      {
+        "file": "docs/atlas-watch-passport-registration-100.json",
+        "sha256": "d8aaec7b8be02b1b43a5e0fa478b82135d9abd8df1a6e6f67cd1f049eb0c1b76",
+        "currentSha256": "d8aaec7b8be02b1b43a5e0fa478b82135d9abd8df1a6e6f67cd1f049eb0c1b76",
+        "matches": true
+      },
+      {
+        "file": "docs/atlas-watch-rollout-methodology-167.md",
+        "sha256": "51b458bcdb30e9bbadb2f081e7bc2a26361d79cf51f1c9938e73cce55543a0db",
+        "currentSha256": "51b458bcdb30e9bbadb2f081e7bc2a26361d79cf51f1c9938e73cce55543a0db",
+        "matches": true
+      },
+      {
+        "file": "docs/atlas-watch-rollout-methodology-167.json",
+        "sha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76",
+        "currentSha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76",
+        "matches": true
+      },
+      {
+        "file": "docs/atlas-watch-rollout-methodology-validation-167.md",
+        "sha256": "c9bb32602773784c8a3f81eb8d695d07ed88d4c0cf0c5f171076b1a3dd25333d",
+        "currentSha256": "c9bb32602773784c8a3f81eb8d695d07ed88d4c0cf0c5f171076b1a3dd25333d",
+        "matches": true
+      }
+    ],
+    "inputHashMatches": 11,
+    "inputHashTotal": 11,
+    "asOf": "2026-12-20T13:07:27.957Z",
+    "mutableHashCaveat": "Direct local hashes are an as-of comparison. Later concurrent changes to mutable inputs require fresh comparison; this receipt does not claim permanent hash stability.",
+    "pointerOccurrences": 27,
+    "uniquePointers": 25,
+    "allPointersResolve": true,
+    "pointerChecks": [
+      {
+        "path": "/scopeRef",
+        "ref": "docs/atlas-watch-rollout-methodology-167.json#/queue/2",
+        "resolves": true
+      },
+      {
+        "path": "/registrationRef",
+        "ref": "docs/atlas-watch-passport-registration-100.json#/parents/7",
+        "resolves": true
+      },
+      {
+        "path": "/parentRef",
+        "ref": "docs/atlas-gateball-83.json#/parentEvents/0",
+        "resolves": true
+      },
+      {
+        "path": "/existingObservationIdentity",
+        "ref": "docs/atlas-gateball-83.json#/parentEvents/0",
+        "resolves": true
+      },
+      {
+        "path": "/dateProducerRef",
+        "ref": "docs/atlas-gateball-83.json#/parentEvents/0",
+        "resolves": true
+      },
+      {
+        "path": "/dateQaRef",
+        "ref": "docs/atlas-gateball-validation-83.json#/primaryChecks/1",
+        "resolves": true
+      },
+      {
+        "path": "/sourceRef",
+        "ref": "docs/atlas-gateball-83.json#/sources/2",
+        "resolves": true
+      },
+      {
+        "path": "/targetPolicyRef",
+        "ref": "docs/data/atlas-watch-coverage-policy-20261220.json#",
+        "resolves": true
+      },
+      {
+        "path": "/markets/0/targetRef",
+        "ref": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase/0",
+        "resolves": true
+      },
+      {
+        "path": "/markets/1/targetRef",
+        "ref": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase/1",
+        "resolves": true
+      },
+      {
+        "path": "/markets/2/targetRef",
+        "ref": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase/2",
+        "resolves": true
+      },
+      {
+        "path": "/markets/3/targetRef",
+        "ref": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase/3",
+        "resolves": true
+      },
+      {
+        "path": "/markets/4/targetRef",
+        "ref": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase/4",
+        "resolves": true
+      },
+      {
+        "path": "/markets/5/targetRef",
+        "ref": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase/5",
+        "resolves": true
+      },
+      {
+        "path": "/markets/6/targetRef",
+        "ref": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase/6",
+        "resolves": true
+      },
+      {
+        "path": "/markets/7/targetRef",
+        "ref": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase/7",
+        "resolves": true
+      },
+      {
+        "path": "/markets/8/targetRef",
+        "ref": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase/8",
+        "resolves": true
+      },
+      {
+        "path": "/markets/9/targetRef",
+        "ref": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase/9",
+        "resolves": true
+      },
+      {
+        "path": "/markets/10/targetRef",
+        "ref": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase/10",
+        "resolves": true
+      },
+      {
+        "path": "/markets/11/targetRef",
+        "ref": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase/11",
+        "resolves": true
+      },
+      {
+        "path": "/markets/12/targetRef",
+        "ref": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase/12",
+        "resolves": true
+      },
+      {
+        "path": "/markets/13/targetRef",
+        "ref": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase/13",
+        "resolves": true
+      },
+      {
+        "path": "/markets/14/targetRef",
+        "ref": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase/14",
+        "resolves": true
+      },
+      {
+        "path": "/markets/15/targetRef",
+        "ref": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase/15",
+        "resolves": true
+      },
+      {
+        "path": "/markets/16/targetRef",
+        "ref": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase/16",
+        "resolves": true
+      },
+      {
+        "path": "/markets/17/targetRef",
+        "ref": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase/17",
+        "resolves": true
+      },
+      {
+        "path": "/markets/18/targetRef",
+        "ref": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase/18",
+        "resolves": true
+      }
+    ],
+    "existingParentRetained": true,
+    "registrationRetained": true,
+    "sourceIdentity": "atlas-url-85491c82e561ad5d09f7",
+    "sourceIdentityMatchesProducer83": true,
+    "countries": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "nineteenDistinctPolicyMarkets": true,
+    "allCountryAccessAndContentUnknown": true,
+    "allProductGatesClosed": true,
+    "producerBudgetWithinCaps": true
+  },
+  "guards": [
+    "No exact watch guide observed is bounded to inspected text; unknown never means unavailable.",
+    "Wrong2026 navigation, older2024 coverage and historical archives cannot transfer rights to exact13th2027. The2024 reference is an exclusion rule, not a newly independently observed archive.",
+    "Country allocation, service, package, exact inventory, live, replay, highlights and audio remain independently unknown; windows remain null.",
+    "CMAS169 policy is family-specific and is not transferred to Gateball.",
+    "No source48h/player24h acceptance clock refreshed; no playback observed.",
+    "No source body, table, translation, screenshot, image, video or restricted corpus stored; sanitized original metadata only."
+  ],
+  "budget": {
+    "officialTextOpenCap": 2,
+    "officialTextOpens": 2,
+    "successfulOfficialTextOpens": 2,
+    "failed": 0,
+    "queries": 0,
+    "retries": 0,
+    "mediaRequests": 0,
+    "playerOpens": 0,
+    "downloads": 0,
+    "logins": 0,
+    "spend": 0,
+    "posts": 0,
+    "jobs": 0,
+    "gitActions": 0,
+    "codeChanges": 0,
+    "uiChanges": 0,
+    "databaseWrites": 0,
+    "imports": 0,
+    "deployments": 0,
+    "contacts": 0,
+    "billedCost": null,
+    "billedTokens": null
+  },
+  "stopReason": "Two-open independent QA cap reached; calendar-only and missing territory/service proof keep W167-03 protected gap. Resume only on meaningful official exact-edition watch evidence and applicable service/package/window proof.",
+  "publicGitPublicationEligible": true,
+  "publicGitEligibilityScope": "Only sanitized original receipt metadata, hashes, links and proof locators. No source-content republication permission or product activation.",
+  "canonicalIds": null,
+  "canonicalSportId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "earnedPoints": 0,
+  "newEventsCredited": 0,
+  "newSourcesCredited": 0,
+  "completedObjectivesAdded": 0,
+  "completeCountryBaselines": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialEligible": false,
+  "rightsApproved": false,
+  "viewingApproved": false,
+  "playbackEligible": false,
+  "mediaApproved": false,
+  "newPollingJobsApproved": false
+}
