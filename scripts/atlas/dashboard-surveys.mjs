@@ -17,7 +17,7 @@ export function withSurveys(html, queue) {
 
 const section = `
 <section id="surveys" aria-labelledby="survey-title">
-<div class="sectionhead"><h2 id="survey-title">Geographic coverage</h2><span class="note">Country and area surveys are separate from programme points.</span></div>
+<div class="sectionhead"><h2 id="survey-title">Supporting geographic coverage</h2><span class="note">Country surveys support individual sport profiles.</span></div>
 <div class="panel">
 <div class="geoTop"><div><h3>Baseline surveys</h3><strong id="geoTotal"></strong></div><div id="geoActive"></div></div>
 <p><!--COVERAGE_NOTE--></p>

@@ -1,6 +1,14 @@
-# Atlas programme dashboard
+# Atlas release tracker
 
 Open [atlas-dashboard.html](atlas-dashboard.html) locally. It is a generated, standalone file with no external scripts, account, analytics or server dependency.
+
+## Release inventory · wiki-v1
+
+[Review batches](atlas-dashboard.html#batches) starts with the 20 existing app routes in WIKI-APP01. Search by batch ID, sport or category. Expand any row for the review instruction and names. The offline queue covers 128 batches across app routes, grouped entries, heading contexts and archive differences. The separate 448 provisional profile packs are blocked until identity and reuse checks establish which subjects qualify. Aliases can merge and multi-link entries can split. Exact labels help locate records. They do not establish identity, complete profiles or viewing rights.
+
+The builder reads the reviewed schema 1 files `docs/data/atlas-wiki-baseline.json`, `atlas-wiki-reconciliation.json` and `atlas-wiki-research-plan.json` in that directory. Include all three research-owned inputs when integrating. Only controlled copy, batch IDs, factual names, categories and aggregate counts reach the release view. The queue is read-only. Review adapter and test expectations when scope, approval states or the frozen revision change. Run `node scripts/atlas/build-dashboard.mjs` and `node --test scripts/atlas/dashboard-*.node-test.mjs` to rebuild and check.
+
+## Supporting programme
 
 The objective list comes from [atlas-program.md](atlas-program.md). The committed status and benchmark ledger is [atlas-status.json](atlas-status.json). Run `node scripts/atlas/build-dashboard.mjs` after either file changes. The builder rejects changed objective counts, duplicate IDs, unknown ledger IDs, invalid statuses and verified work without evidence.
 
@@ -12,8 +20,8 @@ The visual structure follows [Microsoft's Power BI dashboard guidance](https://l
 
 ## Research scope and history
 
-[Research scope](atlas-dashboard.html#research) starts with the 40 known definitions in `docs/data/atlas-research-work-register.json`. The accepted count and worldwide estimate remain unknown. The register references the existing geographic queue and programme IDs. [History](atlas-dashboard.html#history) covers two recent runs. Only the latest 121 activities have the eight-group breakdown. Choose an objective ID there to filter the register. Only the programme ledger awards points.
+[Earlier follow-ups](atlas-dashboard.html#research) preserves the 40 historical definitions in `docs/data/atlas-research-work-register.json`. The accepted count and worldwide estimate remain unknown. The register references the existing geographic queue and programme IDs. [History](atlas-dashboard.html#history) covers two recent runs. Only the latest 121 activities have the eight-group breakdown. Choose an objective ID there to filter the register. Only the programme ledger awards points.
 
-Refresh the reviewed public summary in `docs/data/atlas-current-activity-summary-20261220.json` after each accepted checkpoint, then run `node scripts/atlas/build-dashboard.mjs`. The dashboard is a generated file. The activity timestamp comes from that summary. The scope timestamp comes from the reviewed work register. Activity IDs must cover the current closed range exactly once. Pending and in-progress work must be separate. Review any new group keys and write display copy in the adapter. The dashboard does not render arbitrary labels, private source bodies or storage records.
+Refresh the reviewed public summary in `docs/data/atlas-current-activity-summary-20261220.json` after each accepted checkpoint, then run `node scripts/atlas/build-dashboard.mjs`. The dashboard is a generated file. The activity timestamp comes from that summary. The earlier register timestamp comes from the reviewed work register. Activity IDs must cover the current closed range exactly once. Pending and in-progress work must be separate. Review any new group keys and write display copy in the adapter. The dashboard does not render arbitrary labels, private source bodies or storage records.
 
 The dated 28-question review remains a separate historical snapshot. A source URL group may include policies, failed requests or licences. Document counts measure archived versions. Neither is an event or rights count.

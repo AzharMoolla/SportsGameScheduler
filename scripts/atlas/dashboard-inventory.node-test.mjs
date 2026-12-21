@@ -1,0 +1,44 @@
+import { fileURLToPath } from 'node:url'
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { inventoryView, withInventory } from './dashboard-inventory.mjs'
+
+const load=part=>JSON.parse(readFileSync(new URL('../../docs/data/atlas-wiki-'+part+'.json',import.meta.url),'utf8'))
+const plan=load('research-plan'), base=load('baseline'), recon=load('reconciliation')
+
+test('wiki-v1 counts review units separately from blocked profiles and preserves both match directions',()=>{
+  const v=inventoryView(plan,base,recon)
+  assert.deepEqual([v.occurrences,v.candidates,v.headings],[2605,2176,134])
+  assert.deepEqual([v.routes,v.archive,v.archiveHits,v.wikiHits,v.labels,v.sourceHits],[20,745,347,355,224,121])
+  assert.deepEqual([v.ready.length,v.blocked.length,v.requirements.length,v.markets],[128,448,12,40])
+  assert.deepEqual([...new Set(v.ready.map(r=>r.type))].map(t=>v.ready.filter(r=>r.type===t).length),[1,105,6,16])
+  const html=withInventory('<!--INVENTORY-->',fileURLToPath(new URL('../../',import.meta.url)))
+  assert.match(html,/Eligible sport total unknown/)
+  assert.match(html,/0 identity reviews accepted/)
+  assert.doesNotMatch(html,/576 equivalent|articleUrl|htmlSha256|docs\/data|canonicalSportId|rawHtmlInGit/)
+})
+
+test('a duplicate subject, a missing heading or a premature activation blocks rendering',()=>{
+  for(const change of [
+    p=>{p.reconciliationBatches[1].candidateIds[0]=p.reconciliationBatches[1].candidateIds[1]},
+    p=>p.reconciliationBatches.find(b=>b.headingIds).headingIds.pop(),
+    p=>{p.conditionalDossierBatches[0].state='ready_offline_review'},
+    p=>{p.progress.distinctEligibleSports=2176},
+    p=>{p.progress.fullyVerifiedDossiers=1},
+    p=>{p.publicGitPublicationEligible=false},
+  ]) {
+    const p=structuredClone(plan)
+    change(p)
+    assert.throws(()=>inventoryView(p,base,recon),/Review wiki-v1/)
+  }
+})
+
+test('batch export discards evidence text and rejects unsafe labels',()=>{
+  const p=structuredClone(plan)
+  p.reconciliationBatches[0].acceptance='private-marker'
+  p.requirements[0].required='private-marker'
+  assert.doesNotMatch(JSON.stringify(inventoryView(p,base,recon)),/private-marker/)
+  p.conditionalDossierBatches[0].category='</script>'
+  assert.throws(()=>inventoryView(p,base,recon),/Review wiki-v1/)
+})

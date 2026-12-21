@@ -95,8 +95,8 @@ export function researchScope(register, ids, total) {
   return {
     states, partial:new Set(workItems.filter(r=>r.existingActivityEvidence?.length).map(r=>r.id)), time:stamp(register.generatedAt),
     intro:`<div class="scopeLead"><div><b>${states.size}</b> named follow-ups</div>
-      <p><strong>How much is left worldwide? Unknown.</strong><br>Country surveys and newer findings still need a task breakdown. The number of accepted follow-ups is under review.</p></div>
-      <p>Check each item for readiness. Reviewing evidence, resolving a question and approving publication are separate decisions.</p>`,
+      <p><strong>Accepted total · Unknown</strong><br>Match earlier definitions to existing subjects before opening new work.</p></div>
+      <p>These earlier lists are separate from the wiki-v1 queue.</p>`,
     coverage:`${count(c.initialCountryReceipts)} of ${count(c.countryOrAreaTargets)} countries and areas have initial records. ${count(c.acceptedCountryBaselines)} baseline surveys are complete. Track ${count(c.sportingJurisdictionTargets)} sporting jurisdictions separately.`,
     history:`<p>Two recent runs recorded ${count(roles.producer_research)} research activities, ${count(roles.independent_qa)} independent reviews and ${count(other)} supporting activities. Reviews, retries and storage support the original work. They add no separate research completions.</p>
       <p><strong>Repeated work</strong> · Confirmed unnecessary fetch in activity ${confirmed||'—'}. Possible repeat in ${possible||'—'}. The full extent is unknown.</p>
@@ -109,7 +109,7 @@ export function renderActivity(data, current) {
   const scope=current?.scope
   const without = rows.filter(r=>!r.research&&!r.reviews).length
   return `<section id="research" aria-labelledby="researchTitle">
-  <div class="sectionhead"><h2 id="researchTitle">Research scope</h2><span class="note">${current ? 'Register · ' + (scope?.time ?? current.time) : 'Earlier run · ' + runAsOf}</span></div>
+  <div class="sectionhead"><h2 id="researchTitle">Earlier follow-ups</h2><span class="note">${current ? 'Register · ' + (scope?.time ?? current.time) : 'Earlier run · ' + runAsOf}</span></div>
   <div class="panel">
     ${scope?.intro ?? ''}
 ${current ? '' : `<div class="activityBand">
@@ -132,7 +132,6 @@ ${current ? '' : `<div class="activityBand">
       </details>`).join('')}</div>
     </details>
     ${current?.plan ?? ''}
-    <nav class="scopeNav" aria-label="Related records"><a href="#programme">Programme outcomes ↓</a><a href="#surveys">Geographic coverage ↓</a><a href="#history">Activity history ↓</a></nav>
   </div>
   </section>
   <script>document.addEventListener('DOMContentLoaded',${filterQuestions.toString()})</script>`

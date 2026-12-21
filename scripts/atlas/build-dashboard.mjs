@@ -1,3 +1,4 @@
+import { withInventory } from './dashboard-inventory.mjs'
 import { withActivity } from './dashboard-activity.mjs'
 import { withSurveys } from './dashboard-surveys.mjs'
 import { readFileSync, writeFileSync } from 'node:fs'
@@ -30,7 +31,7 @@ for (const [id, state] of Object.entries(ledger.objectives)) {
   if (!['planned','in_progress','blocked','verified'].includes(state.status)) throw new Error(`Invalid status for ${id}`)
   if (state.status === 'verified' && !state.evidence) throw new Error(`Verified objective ${id} needs evidence`)
 }
-const template = withActivity(baseTemplate, root, rows)
+const template = withInventory(withActivity(baseTemplate, root, rows), root)
 const payload = JSON.stringify({ rows, ledger }).replaceAll('<', '\\u003c')
 writeFileSync(resolve(root, 'docs/atlas-dashboard.html'), template.replaceAll('__COUNT__',String(rows.length)).replaceAll('__POINTS__',String(points)).replace('/*__FONTS__*/',()=>embedded).replace('<!--WHISTLE-->',()=>asset('silbo-whistle-trace.svg').toString()).replace('/*__ATLAS_DATA__*/',()=>payload))
 console.log(`Atlas dashboard: ${rows.length} objectives, ${rows.reduce((sum,row)=>sum+row.points,0)} planned points`)

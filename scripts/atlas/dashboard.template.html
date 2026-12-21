@@ -105,6 +105,34 @@ td:nth-child(7){max-width:185px}td button{height:36px}#empty{padding:16px}
 .activityList details{margin:0;padding:4px 10px;border-top:1px solid var(--rule)}.activityList details[open]{background:#edf6e9}
 .activityList p{line-height:1.5;margin:0 0 10px;max-width:85ch}
 @media(max-width:780px){.activityBand{grid-template-columns:1fr}.activityBand div{border-top:0;border-left:5px solid var(--mint);padding:10px 14px}.activityBand b{font-size:21px}}
+#inventory p,#inventory li{line-height:1.5}
+#inventory a{color:var(--pine)}
+#inventory summary{padding:9px 0;line-height:1.4}
+#inventory details{margin:0;border-bottom:1px solid var(--rule)}
+#inventory .facetList{columns:2}
+.queueSwitch{display:flex;flex-wrap:wrap;gap:5px;border-radius:13px;padding:5px;background:#ede9db}
+.queueSwitch button{flex:1 1 230px;padding:12px 8px;color:var(--pine);border:0;border-radius:9px;background:transparent}
+.queueSwitch button:hover{background:#d0e9d8}
+.queueSwitch button[aria-pressed=true]{background:var(--pine);color:var(--paper)}
+#inventory #batchRows summary{display:flex;align-items:center;gap:12px;padding:12px 6px}
+#batchRows summary span:first-child{color:var(--pine);font:13px Mono}
+#batchRows summary span:last-child{margin-left:auto;white-space:nowrap;color:var(--ink);font:12px Mono}
+#batchRows summary:after{content:'+';font:18px Mono}
+#batchRows details[open] summary:after{content:'−'}
+#batchRows details[open],#batchRows summary:hover{background:#edf6e9}
+#batchRows p{margin:0;padding:0 12px 10px;overflow-wrap:anywhere}
+#batchRows p:last-child{font-size:14px}
+.queuePages{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:15px}
+.queuePages span{margin-right:auto;font:13px Mono}
+.queuePages button:disabled{opacity:.55;cursor:default}
+@media(max-width:600px){
+#inventory .facetList{columns:1}
+#inventory #batchRows summary{display:grid;grid-template-columns:1fr auto auto;gap:4px 10px}
+#batchRows summary span:nth-child(2){grid-row:2;grid-column:1/4}
+#batchRows summary:after{grid-row:1;grid-column:3}
+#inventory .activityFilters select{flex:1;min-width:0}
+.queuePages span{width:100%}
+}
 </style>
 </head>
 <body>
@@ -121,14 +149,15 @@ td:nth-child(7){max-width:185px}td button{height:36px}#empty{padding:16px}
 <circle cx="466" cy="46" r="4" fill="#ffd074"/></svg>
 <div class="eyebrow"><!--WHISTLE--> Silbo Sports <span>/</span> Programme desk</div>
 <h1>Sports Atlas</h1>
-<div class="headmeta"><span>__COUNT__ objectives</span><span>16 workstreams</span><span id="ledger-date"></span></div>
-<a class="jump" href="#register">Objective register ↓</a>
+<div class="headmeta"><span>Release 1</span><span>Sport inventory and profiles</span></div>
+<a class="jump" href="#batches">Review batches ↓</a>
 </header>
 <div class="stripe"></div>
 <main>
 <div id="older" hidden><p>A newer ledger is available. Showing the shared version. Your previous browser edits are saved separately.</p><button class="btn secondary" id="download-old">Export previous edits</button></div>
+<!--INVENTORY-->
 <!--RESEARCH-->
-<div class="sectionhead" id="programme"><h2>Programme outcomes</h2><span class="note">Only verified objectives earn points.</span></div>
+<div class="sectionhead" id="programme"><h2>Programme outcomes</h2><span class="note"><span id="ledger-date"></span> · Only verified objectives earn points.</span></div>
 <section class="cards" aria-label="Programme metrics">
 <div class="card"><div class="label">Objectives verified</div><div class="value" id="k-verified">0</div><div class="detail" id="k-verified-sub">of __COUNT__</div></div>
 <div class="card"><div class="label">Points earned</div><div class="value" id="k-points">0</div><div class="detail">of __POINTS__ planned</div></div>

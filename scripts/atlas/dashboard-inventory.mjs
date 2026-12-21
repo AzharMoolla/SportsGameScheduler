@@ -1,0 +1,168 @@
+import { readFileSync } from 'node:fs'
+import { resolve } from 'node:path'
+
+const facets = {
+  identity:'Names, aliases and formats', overview_history:'Overview and history',
+  rules_regulations:'Rules and regulations', learning:'Terminology, positions and equipment',
+  competitions:'Competitions', calendars:'Schedules and dates', venues:'Venues',
+  people_trophies:'Athletes and trophies', viewing:'Regional viewing', popularity:'Popularity',
+  media:'Photo references and permissions', connections:'Related sports'
+}
+const kinds = {
+  app_family_and_container_crosswalk:['App routes','routeIds','Compare sport families and schedule containers. Preserve existing route IDs.'],
+  inventory_identity_and_reuse:['Candidate identities','candidateIds','Check every occurrence and linked subject. Flag aliases, splits and reusable evidence.'],
+  heading_only_scope_review:['Section headings','headingIds','Check whether a heading names a separate sport or groups other entries.'],
+  existing_archive_difference_review:['Archive differences','archiveIds','Check spelling, aliases and disciplines before proposing an extension.'],
+  dossier:['Provisional profiles','candidateIds','Wait for identity review, admission and evidence reuse checks. Merge duplicate subjects first.']
+}
+function check(ok) {
+  if(!ok)throw Error('Review wiki-v1 scope or changed acceptance states before rebuilding the tracker')
+}
+function label(value) {
+  check(typeof value==='string' && value.length>0 && value.length<=90 && !/[<>@:\\]|\/\/|www\.|[\u0000-\u001f]/i.test(value))
+  return value
+}
+export function inventoryView(plan,base,recon) {
+  const p=plan.progress, c=recon.counts
+  check([plan,base,recon].every(d=>d.schemaVersion===1 && d.scopeVersion==='wiki-v1' && d.publicGitPublicationEligible===true))
+  check(base.source.revision==='1392518512' && plan.source.revision===base.source.revision)
+  check(p.distinctEligibleSports===null && p.identityReviewsAccepted===0 && p.dossierReviewsAccepted===0 &&
+    p.fullyVerifiedDossiers===0 && p.completedBatchCount===0 && p.batchDefinitionsAreDistinctSports===false)
+  check(base.candidates.length===p.sourceReviewCandidates && base.candidates.reduce((n,r)=>n+r.occurrences.length,0)===p.sourceListOccurrences)
+  check(base.headings.length===plan.inventoryHeadings.length && plan.inventoryHeadings.length===p.headingContexts && base.headings.every((h,i)=>h.label===plan.inventoryHeadings[i]?.label) && base.headings.length===p.headingContexts)
+  const matches=rows=>rows.filter(r=>r.wikiCandidateIds.length).length
+  const archiveHits=matches(recon.archiveCandidates), sourceHits=matches(recon.sourceEvidenceLabels)
+  const wikiHits=base.candidates.filter(r=>r.existingArchiveIds.length).length
+  check(recon.appRoutes.length===c.appRoutes && recon.archiveCandidates.length===c.archiveCandidates &&
+    archiveHits===c.archiveWithExactWikiCandidate && c.archiveCandidates-archiveHits===c.archiveWithoutExactWikiCandidate &&
+    wikiHits===c.wikiCandidatesWithExactArchiveLabel && base.candidates.length-wikiHits===c.wikiCandidatesWithoutExactArchiveLabel &&
+    sourceHits===c.sourceRegistryLabelsWithExactWikiCandidate && recon.sourceEvidenceLabels.length===c.sourceRegistryLabels)
+  const markets=plan.viewingMarkets, codes=markets.initialCountryCodes
+  const union=new Set([...markets.g20CountryCodes,...markets.existingSupportedCatalogueCodes])
+  check(union.size===codes.length && new Set(codes).size===codes.length && codes.every(code=>union.has(code)&&/^[A-Z]{2}$/.test(code)))
+  const subjects=[recon.appRoutes,base.candidates,plan.inventoryHeadings,recon.archiveCandidates.filter(r=>!r.wikiCandidateIds.length),base.candidates]
+  const lookup=subjects.map(rows=>new Map(rows.map(r=>[r.id,label(r.label)])))
+  const used=lookup.map(()=>new Set()), ids=new Set()
+  function batch(row,blocked) {
+    const kind=blocked?'dossier':row.kind
+    const index=Object.keys(kinds).indexOf(kind)
+    check(index>=0 && typeof row.id==='string' && (blocked||index!==4) && /^WIKI-(APP\d{2}|(?:HR|I|X|D)\d{3})$/.test(row.id) && !ids.has(row.id))
+    ids.add(row.id)
+    check(row.state===(blocked?'blocked_identity_and_reuse_review':'ready_offline_review') && row.earnedPoints===0)
+    const [type,key,reason]=kinds[kind]
+    const names=row[key].map(id=>{
+      check(lookup[index].has(id)&&!used[index].has(id))
+      used[index].add(id)
+      return lookup[index].get(id)
+    })
+    check(names.length>0)
+    return {id:row.id,type,category:row.category?label(row.category):type,names,reason}
+  }
+  const ready=plan.reconciliationBatches.map(row=>batch(row,false))
+  const blocked=plan.conditionalDossierBatches.map(row=>batch(row,true))
+  check(ready.length===p.reconciliationBatchDefinitions && blocked.length===p.conditionalDossierBatchDefinitions)
+  check(used.every((s,i)=>s.size===subjects[i].length))
+  const requirements=plan.requirements.map(r=>facets[r.id])
+  check(requirements.length===12 && requirements.every(t=>typeof t==='string') && new Set(requirements).size===12)
+  return {ready,blocked,requirements,markets:codes.length,occurrences:p.sourceListOccurrences,
+    candidates:base.candidates.length,headings:base.headings.length,routes:recon.appRoutes.length,
+    archive:recon.archiveCandidates.length,archiveHits,sourceHits,labels:recon.sourceEvidenceLabels.length,wikiHits}
+}
+
+export function withInventory(template,root) {
+  const read=part=>JSON.parse(readFileSync(resolve(root,'docs/data/atlas-wiki-'+part+'.json'),'utf8'))
+  const view=inventoryView(read('research-plan'),read('baseline'),read('reconciliation'))
+  const num=n=>n.toLocaleString('en-US')
+  const {ready,blocked,requirements,markets,occurrences,candidates,headings,routes,archive,archiveHits,sourceHits,labels,wikiHits}=view
+  const payload=JSON.stringify([ready,blocked]).replaceAll('<','\\u003c')
+  const html=`<section id="inventory" aria-labelledby="inventoryTitle">
+  <div class="sectionhead"><h2 id="inventoryTitle">Release inventory</h2><span class="note">wiki-v1 · Frozen Wikipedia list · Revision 1392518512</span></div>
+  <div class="panel">
+    <div class="activityBand">
+      <div><b>${num(candidates)}</b> Candidates to review<small>${num(occurrences)} list entries grouped by article or context</small></div>
+      <div><b>${headings}</b> Headings to check<small>Some headings may name additional sports.</small></div>
+      <div><b>0</b> Verified sport profiles<small>Eligible sport total unknown until identities are resolved.</small></div>
+    </div>
+    <p>Start by matching the frozen list to Silbo’s existing records. Review aliases, formats and entries that link to multiple sports before counting distinct sports. Local additions outside this list stay in the extension backlog.</p>
+    <details><summary>Existing records · ${routes} app routes retained</summary>
+      <p>Exact names help locate evidence. A match cannot establish a complete profile, and a different spelling can hide an existing sport.</p>
+      <ul><li>Archive · ${archiveHits} of ${archive} labels match a candidate, ${archive-archiveHits} need further comparison.</li>
+      <li>List · ${wikiHits} of ${num(candidates)} candidates match an archive label, ${num(candidates-wikiHits)} have no exact match.</li>
+      <li>Source registry · ${sourceHits} of ${labels} labels match a candidate.</li></ul>
+    </details>
+    <details><summary>Profile requirements · ${requirements.length} topics · ${markets} initial viewing markets</summary>
+      <ul class="facetList">${requirements.map(t=>'<li>'+t+'</li>').join('')}</ul>
+      <p>The initial markets combine G20 countries and existing catalogue countries. Listing a provider does not verify viewing rights.</p>
+    </details>
+    <p class="note">Source · Wikipedia contributors, <a href="https://en.wikipedia.org/w/index.php?oldid=1392518512&amp;title=List_of_sports">List of sports</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Names grouped for review.</p>
+  </div>
+  <div class="sectionhead" id="batches"><h2>Work queue</h2><span class="note">0 batches completed · 0 identity reviews accepted · 0 profile reviews accepted</span></div>
+  <div class="panel">
+    <div class="queueSwitch"><button aria-pressed="true">Inventory review · ${ready.length} ready</button><button aria-pressed="false">Sport profiles · ${blocked.length} blocked</button></div>
+    <p id="queueHint"></p>
+    <div class="activityFilters"><input type="search" aria-label="Find a batch" placeholder="Sport, category or batch ID"><select aria-label="Filter batches"></select><button class="btn secondary" id="queueReset">Clear</button></div>
+    <div id="batchRows"></div>
+    <div class="queuePages"><span role="status"></span><button class="btn secondary">Previous</button><button class="btn secondary">Next</button></div>
+  </div>
+  <nav class="scopeNav" aria-label="Supporting records"><a href="#research">Earlier follow-ups ↓</a><a href="#programme">Programme ↓</a><a href="#surveys">Coverage ↓</a><a href="#history">Activity history ↓</a></nav>
+  </section><script>(${mountInventory.toString()})(${payload})</script>`
+  return template.replace('<!--INVENTORY-->',()=>html)
+}
+
+
+function mountInventory(queues) {
+  const panel=document.getElementById('inventory')
+  const [review,profiles]=panel.querySelectorAll('.queueSwitch button')
+  const [prev,next]=panel.querySelectorAll('.queuePages button')
+  const input=panel.querySelector('input'), filter=panel.querySelector('select')
+  const list=panel.querySelector('#batchRows'), pageSize=6
+  const key=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
+  let mode=0,page=0
+  function render() {
+    const query=key(input.value.trim())
+    const matches=queues[mode].filter(r=>(!filter.value||filter.value===(mode?r.category:r.type))&&
+      key([r.id,r.category,r.type,...r.names].join(' ')).includes(query))
+    const start=page*pageSize
+    list.replaceChildren()
+    for(const row of matches.slice(start,start+pageSize)){
+      const item=document.createElement('details')
+      const summary=document.createElement('summary')
+      for(const value of [row.id,row.category,row.names.length+' '+(row.names.length===1?'item':'items')]){
+        const span=document.createElement('span')
+        span.textContent=value
+        summary.append(span)
+      }
+      const instruction=document.createElement('p'),names=document.createElement('p')
+      instruction.textContent=row.reason
+      names.textContent=row.names.join(' · ')
+      item.append(summary,instruction,names)
+      list.append(item)
+    }
+    if(!matches.length)list.textContent='No matching batches. Try a shorter name or clear the filter.'
+    panel.querySelector('[role=status]').textContent=matches.length?
+      (start+1)+'–'+Math.min(start+pageSize,matches.length)+' of '+matches.length:'0 matches'
+    prev.disabled=page===0
+    next.disabled=start+pageSize>=matches.length
+  }
+  function reset(){page=0;render()}
+  function selectMode(i){
+    mode=i
+    review.setAttribute('aria-pressed',String(!i))
+    profiles.setAttribute('aria-pressed',String(Boolean(i)))
+    panel.querySelector('#queueHint').textContent=i?
+      'Provisional packs may merge. Profile work waits for identity, admission and evidence reuse checks.':
+      'Ready for offline review. Start with WIKI-APP01 to check the 20 existing routes. Open any batch to see its contents.'
+    const options=queues[i].map(r=>i?r.category:r.type)
+    filter.replaceChildren(new Option(i?'All categories':'All review types',''))
+    for(const name of new Set(options))filter.add(new Option(name+' ('+options.filter(n=>n===name).length+')',name))
+    input.value=''
+    reset()
+  }
+  review.onclick=()=>selectMode(0)
+  profiles.onclick=()=>selectMode(1)
+  input.oninput=filter.onchange=reset
+  panel.querySelector('#queueReset').onclick=()=>{input.value='';filter.value='';reset();input.focus()}
+  prev.onclick=()=>{page--;render()}
+  next.onclick=()=>{page++;render()}
+  selectMode(0)
+}
