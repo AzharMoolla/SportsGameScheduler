@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "auditKind": "bounded_offline_planning_layer_audit",
+  "createdAt": "2026-12-21T08:32:40.429Z",
+  "scope": "Planning accounting only. No new source collection, historical acceptance rewrite or substantive completion assessment.",
+  "inputs": [
+    {
+      "file": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1"
+    },
+    {
+      "file": "docs/BENCHMARKS.md",
+      "sha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4"
+    },
+    {
+      "file": "docs/atlas-program.md",
+      "sha256": "2394ead34ab452460e4bdd6f9fc30af610a73444ed2a82bf67ef3eacce9c8157"
+    },
+    {
+      "file": "docs/atlas-status.json",
+      "sha256": "c7ded85276b3bd7abf3579b067c4b8e53fb511c8ec13879aebba14ab91668b9d"
+    },
+    {
+      "file": "docs/data/atlas-global-expansion-queue.json",
+      "sha256": "521d5a1d6627c9f06afa4224d9374ac8027386c56434fa4fce0a3b5b4013821f"
+    },
+    {
+      "file": "docs/data/atlas-global-geography-reference.json",
+      "sha256": "5180d5cd9ab44329321841030257b06e65467bdcfa970b9becdbdba59a26d63e"
+    },
+    {
+      "file": "docs/atlas-global-expansion-method.md",
+      "sha256": "9113cac573b6f08746ea1e08de35c10f98780dd9f1ed2e8f3546a16cce7af740"
+    },
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5"
+    },
+    {
+      "file": "docs/atlas-next-research-reconciliation-133.json",
+      "sha256": "5189e07573090eac9704ce546aef90492b3e0e4d731ad43994205e7b2dd0243b"
+    },
+    {
+      "file": "docs/atlas-sport-affinity-plan-310.json",
+      "sha256": "fb7499e88c68863dcdf713ce7d489705f74d618019c34b7db5e357eebee03e87"
+    },
+    {
+      "file": "docs/atlas-sport-affinity-validation-311.json",
+      "sha256": "5ebaee1d28fdd6a7cba280420066d3772c547e784ad4ac47305f486e89e34240"
+    },
+    {
+      "file": "docs/data/atlas-current-activity-summary-20261220.json",
+      "sha256": "5ebd10c35d4ba5f2d3962acae887a8c56587ded41f59d3432f1a708e861fed9a"
+    }
+  ],
+  "computedFindings": {
+    "programme": {
+      "input": {
+        "file": "docs/atlas-program.md",
+        "pointer": "Batch backlog"
+      },
+      "objectives": 133,
+      "uniqueIds": 133,
+      "workstreams": 16,
+      "plannedPoints": 350,
+      "statusEntries": 64,
+      "statusCounts": {
+        "verified": 39,
+        "in_progress": 23,
+        "blocked": 2
+      },
+      "unlistedStatusObjectives": 69,
+      "unlistedMeaning": "No recorded status in atlas-status.json; do not infer completed, ready or blocked.",
+      "recordedVerifiedObjectives": 39,
+      "recordedEarnedPoints": 98,
+      "acceptanceLimit": "Existing status assertions preserved, not independently reverified by this audit."
+    },
+    "geographicQueue": {
+      "input": {
+        "file": "docs/data/atlas-global-expansion-queue.json",
+        "pointer": "/batches"
+      },
+      "countryAreaRows": 248,
+      "uniqueM49": 248,
+      "uniqueIsoAlpha3": 248,
+      "referenceRows": 248,
+      "membershipMatchesReference": true,
+      "statusCounts": {
+        "in_progress": 248
+      },
+      "initialReceiptFlags": {
+        "initial_discovery_receipt_recorded": 248
+      },
+      "deepSurveyStatus": {
+        "absent": 245,
+        "incomplete_reviewed_pilot": 3
+      },
+      "baselineComplete": 0,
+      "extensions": 2,
+      "regionalRows": 40,
+      "regionalDiscoveryRows": 39,
+      "deepPilotRegionalRows": 1,
+      "regionalStatusCounts": {
+        "research_returned_review_pending": 17,
+        "research_reviewed_partial": 23
+      },
+      "receiptFlagMeaning": "248/248 initial-receipt flags is receipt coverage only; all 248 remain in_progress and no baseline is confidently surveyed.",
+      "regionalMeaning": "39 discovery route records plus one deep-pilot route = 40 regional records. Routes are evidence groupings, not extra country baselines; queue summary completedRegionalDiscoveryReceipts does not establish independent acceptance while 17 row statuses still say review_pending."
+    },
+    "activities": {
+      "input": {
+        "file": "docs/data/atlas-current-activity-summary-20261220.json",
+        "pointer": "/activities"
+      },
+      "reportedPriorPassClosed": 114,
+      "reportedCurrentPassClosed": 121,
+      "reportedCombinedClosed": 235,
+      "enumeratedCurrentIds": 121,
+      "uniqueEnumeratedCurrentIds": 121,
+      "duplicateCurrentIds": [],
+      "coverageLimitation": "Only current 121 activities are enumerated in allowed summary. Prior 114 and cross-pass semantic overlap cannot be independently deduplicated from this input; 235 remains a reported historical activity count, not unique deliverables or completed research.",
+      "nonAdditive": "Independent QA, producer work, storage, plans and engineering may support one deliverable; do not add activity count to objective or survey totals."
+    },
+    "followups": {
+      "input": {
+        "file": "docs/atlas-next-research-batches-36.json",
+        "pointer": "/definitions"
+      },
+      "definitions": 28,
+      "uniqueIds": 28,
+      "originalStatusCounts": {
+        "research_ready": 20,
+        "waiting_for_refresh_trigger": 4,
+        "blocked_source_access_and_license": 1,
+        "blocked_language_review": 1,
+        "design_owned": 1,
+        "blocked_source_access_for_new_wave": 1
+      },
+      "reconciliationRows": 28,
+      "reconciliationCompleted": 0,
+      "allOriginalIncomplete": true,
+      "latestMeaning": "133 is a reconciliation receipt identifier, not 133 followups. Original36 is immutable; current remainingQuestion/meaningfulRefreshTrigger/stopCondition govern repeat-work avoidance."
+    },
+    "affinity": {
+      "input": {
+        "file": "docs/atlas-sport-affinity-plan-310.json",
+        "pointer": "/subbatches"
+      },
+      "tasks": 12,
+      "uniqueIds": 12,
+      "estimateTotal": 36,
+      "planStatusCounts": {
+        "planned_not_executed": 12
+      },
+      "qaOutcome": "PASS_PLANNING_WITH_FUTURE_EXECUTION_GATES",
+      "qaAcceptedTraits": 0,
+      "qaAcceptedEdges": 0,
+      "currentActivityEvidence": {
+        "plannedSubbatches": 12,
+        "estimatedSizeTotal": 36,
+        "earnedProgrammePoints": 0,
+        "acceptedAffinityEdges": 0,
+        "preliminaryClaimCandidates": 8,
+        "independentlyCorroboratedSecondaryDescriptions": 7,
+        "independentlyUnverifiedBodyClaims": 1,
+        "syntheticContractCases": 10,
+        "workedLedgerRecords": 8,
+        "implementedRuntimeFeature": false,
+        "actualBenchmarkExecuted": false
+      },
+      "statusDrift": "310/311 are frozen plan/plan-QA snapshots; activity summary reports later preliminary descriptions, worked records and synthetic cases. Neither proves acceptance of any REC310 task. Do not display planned_not_executed as live truth without per-task evidence review; no completion inferred here."
+    }
+  },
+  "duplicateCandidates": [
+    {
+      "subjects": [
+        "WORLD-SPORT-KOSOVO",
+        "WORLD-SPORT-CHINESE-TAIPEI",
+        "248 M49 survey rows"
+      ],
+      "confidence": "high for membership; no political-equivalence claim",
+      "finding": "Neither Kosovo nor Taiwan/Chinese Taipei is an exact named M49 member in this saved reference. Serbia, China, Hong Kong and Macao rows exist; extensions have null M49/ISO and explicitly different sports-body identity.",
+      "decision": "keep_separate",
+      "rationale": "No demonstrated duplicate survey identity. Link shared source evidence and federation scope; do not count as two extra countries, infer sovereign classification, or merge into Serbia/China by assumption."
+    },
+    {
+      "subjects": [
+        "248 country survey rows",
+        "40 regional route records",
+        "133 objectives"
+      ],
+      "confidence": "high",
+      "decision": "parent_child_or_evidence_routes",
+      "rationale": "Country surveys support programme outcomes; regional receipts group child evidence. They are different dimensions, never a summed denominator."
+    },
+    {
+      "subjects": [
+        "NEXT36-01..28",
+        "REC310-01..12"
+      ],
+      "confidence": "high on declared scope; medium on future shared evidence",
+      "finding": "No identical IDs or titles; no exact duplicate deliverable definition identified. NEXT36 targets named source/rule/event/media/audience gaps; REC310 adds identity, traits, directed editorial affinity, synthetic boundaries and benchmark contracts.",
+      "decision": "keep_separate_leaf_deliverables_reuse_evidence",
+      "rationale": "Reuse prior capsules and provenance; source reuse is not a second discovery or independent fact. REC310-07 explicitly excludes repeated owner pairs. Future pair choices remain unknown, so semantic duplication cannot be fully settled now."
+    },
+    {
+      "subjects": [
+        "REC310-01",
+        "T01/T02/T03",
+        "NEXT36 identity/rules capsules"
+      ],
+      "confidence": "medium",
+      "decision": "reuse_existing_identity_decisions_then_record_only_new_variant_gap",
+      "rationale": "Canonical boundary work may repeat taxonomy evidence; affinity-specific node scope is a separate output only when it adds explicit candidate scope. No new credit for copying aliases."
+    },
+    {
+      "subjects": [
+        "REC310-02",
+        "Q01/Q02/Q03/E01",
+        "REC310-09",
+        "E02/E04/R01/V03/V04"
+      ],
+      "confidence": "medium",
+      "decision": "extend_or_reference_existing_contracts",
+      "rationale": "Reusable provenance/event/rights contracts already exist. Count only new affinity claim schema fields or missing synthetic boundary cases once; do not recount copied truth rules."
+    },
+    {
+      "subjects": [
+        "NEXT36-26",
+        "M01/M03/M07/D03/D08"
+      ],
+      "confidence": "high",
+      "decision": "one_visual_decision_deliverable_many_parent_links",
+      "rationale": "Metadata review, visual acceptance, rights and Design handoff are distinct gates. Same five references must not be credited repeatedly as five newly sourced photos in each milestone."
+    },
+    {
+      "subjects": [
+        "NEXT36-05",
+        "NEXT36-28",
+        "V03/V05/V06"
+      ],
+      "confidence": "high",
+      "decision": "keep_separate_event_sport_scope_reuse_market_schema",
+      "rationale": "Senegal wrestling and FIM X-Trial have different event/rights evidence. Shared 38-unknown-cell pattern is not duplicate entitlement work; no new right count for preserving unknowns."
+    },
+    {
+      "subjects": [
+        "235 activities",
+        "producer/QA/storage receipts"
+      ],
+      "confidence": "high",
+      "decision": "supporting_evidence_not_execution_units",
+      "rationale": "121 enumerated current IDs are unique, but ID uniqueness does not prove unique substantive output. Collapse same deliverable evidence links rather than deleting accepted activity history."
+    }
+  ],
+  "statusAndAcceptanceFindings": [
+    {
+      "pointers": [
+        {
+          "file": "docs/atlas-next-research-batches-36.json",
+          "pointer": "/definitions"
+        },
+        {
+          "file": "docs/atlas-next-research-reconciliation-133.json",
+          "pointer": "/rows"
+        }
+      ],
+      "finding": "Bounded pack acceptance and substantive question resolution are conflated by one completed flag. NEXT36-01 allows unknown currentness,02 explicit unresolved outcome,04 unreadable rules,10 unresolved editions,21 retained hold,28 unknown market cells; reconciliation correctly retains all28 unresolved.",
+      "recommendation": "Keep historical completed=false. In future register separate outputAcceptance (not_assessed/review_pending/accepted_bounded/rejected) from questionState (resolved/partial/unknown), publication gate and execution eligibility. Never mark bounded output accepted merely because a receipt exists."
+    },
+    {
+      "pointers": [
+        {
+          "file": "docs/atlas-next-research-batches-36.json",
+          "pointer": "/counts/states"
+        },
+        {
+          "file": "docs/atlas-next-research-reconciliation-133.json",
+          "pointer": "/rows"
+        }
+      ],
+      "finding": "Original research_ready20 is not current permission to refetch. Several ready-labelled rows now stop at failed access, permission, missing current document or adoption/language gaps.",
+      "recommendation": "Execution readiness requires actionable remaining gap plus changed evidence/trigger and prerequisites; otherwise wait/blocked. Preserve four original refresh-wait rows11/13/15/24; source/license21, language25, Design26, new-wave27 stay separate."
+    },
+    {
+      "pointers": [
+        {
+          "file": "docs/atlas-sport-affinity-plan-310.json",
+          "pointer": "/subbatches/3"
+        },
+        {
+          "file": "docs/atlas-sport-affinity-validation-311.json",
+          "pointer": "/nonblockingExecutionNotes"
+        }
+      ],
+      "finding": "REC310-04 allows at most two cricket formats but only two directed candidates. One format-pair with both directions or explicit omissions is required; do not inflate pair coverage.",
+      "recommendation": "Freeze exact format pair and direction denominator before execution."
+    }
+  ],
+  "denominatorRecommendation": {
+    "globalTotal": null,
+    "reason": "Research scope is open-ended. Neither 248 surveys, 28 followups nor12 affinity tasks defines all future research; unknown future leaves must stay unestimated.",
+    "displaySeparately": [
+      {
+        "label": "Programme outcomes",
+        "accepted": 39,
+        "total": 133,
+        "unit": "objective",
+        "points": "98/350 recorded; not reaccepted here"
+      },
+      {
+        "label": "Country/area baseline surveys",
+        "accepted": 0,
+        "total": 248,
+        "unit": "M49 baseline survey",
+        "receiptCoverage": "248/248 initial receipts; not baseline completion"
+      },
+      {
+        "label": "Sporting-jurisdiction baseline extensions",
+        "accepted": 0,
+        "total": 2,
+        "unit": "separately scoped jurisdiction; not extra countries"
+      },
+      {
+        "label": "NEXT36 substantive questions",
+        "accepted": 0,
+        "total": 28,
+        "unit": "original defined followup question",
+        "note": "Bounded output acceptance needs separate review."
+      },
+      {
+        "label": "Affinity plan",
+        "accepted": null,
+        "total": 12,
+        "unit": "defined task",
+        "note": "No accepted task count established by permitted inputs; 0 accepted edges, runtime false, benchmark false."
+      },
+      {
+        "label": "Historical activity",
+        "closed": 235,
+        "total": null,
+        "unit": "reported closed activities",
+        "note": "121 enumerated once; no completion percentage or unique-deliverable assertion."
+      }
+    ],
+    "smallestSingleExecutionRegister": {
+      "unit": "one scoped deliverable with a distinct acceptance contract, counted once",
+      "fields": [
+        "existingStableId",
+        "scopeKey(entity/ruleset/edition/market/version)",
+        "deliverable",
+        "parentObjectiveIds[]",
+        "surveyOrJurisdictionRefs[]",
+        "evidenceRefs[]",
+        "outputAcceptance",
+        "questionState",
+        "executionState",
+        "blockedReasonOrTrigger",
+        "nextAction",
+        "acceptedByAndAt"
+      ],
+      "relations": "Objectives/workstreams are parent views; surveys are coverage views; activity and QA receipts are evidence. A leaf may support many parents without multiplication. Reuse existing NEXT36/REC310 IDs; no additional batch numbering.",
+      "countRule": "Only explicitly admitted actionable leaf deliverables enter a frozen execution-window denominator after overlap review. Merge exact scope+output+acceptance duplicates with aliases; keep differing editions, markets, identity levels or directed comparisons separate. Count accepted leaf once regardless of receipt count. Do not sum parent milestones, surveys and leaves.",
+      "currentKnownDefinitionInventory": "28 NEXT36 plus12 REC310 definitions =40 named planning definitions examined, not40 ready, unique accepted outputs or all remaining work. No forced merged global count is justified.",
+      "currentReadyDenominator": null,
+      "currentReadyReason": "Latest stop conditions and task-specific later acceptance are not fully represented in allowed snapshots. Select a bounded set after gap/trigger reconciliation; this audit starts none.",
+      "futureScope": "unknown_open_ended; discovery may add concrete leaves only when their scope and acceptance are defined.",
+      "completionRule": "Report accepted leaf outputs/explicit frozen-window total, separately unresolved questions and waiting/blocked scope. A held but accepted bounded pack may close its pack deliverable while its substantive question stays open; subsequent work needs a changed gap/trigger, not a duplicate pack."
+    }
+  },
+  "limitations": [
+    "No source facts independently reviewed, no old receipt bodies loaded, no QA acceptance upgraded.",
+    "Prior114 activity identities and later affinity task receipts are outside the permitted input set; semantic duplicate audit there remains unknown.",
+    "No network, DB, Git/index, UI, tests, spend, outreach or jobs; only this audit JSON written."
+  ]
+}

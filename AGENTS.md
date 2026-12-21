@@ -43,3 +43,15 @@ plan in the lead session and delegate whole tasks to `.claude/agents/implementer
 once before every push, deploy from a clean worktree of `origin/main`, and score each batch in the
 ledger. Data refresh should be sized to actually keep data fresh: the owner prefers a cheap side
 project but approves more frequent or smaller, smarter scans when the current budget cannot work.
+
+## Research accounting (owner 2026-12-21)
+
+Before new Atlas research, consult `docs/atlas-research-accounting.md` and the selected
+work item in `docs/data/atlas-research-work-register.json`. Reuse its stable deliverable ID.
+Link QA, retries, storage and repairs as evidence under that deliverable; do not count them
+as additional research completion. Coverage targets, programme outcomes and activity history
+are different units and must not be added into one progress total. The worldwide remaining
+total is unknown until scoped; version each approved execution denominator rather than
+inventing a percentage. Check existing evidence and a meaningful changed trigger before
+reopening parked work. Keep output acceptance, question resolution and execution readiness
+separate; copying an existing contract or finding an old URL earns no new discovery credit.
