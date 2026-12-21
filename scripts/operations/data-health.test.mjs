@@ -14,6 +14,14 @@ it('reviewed aliases remain counted as source rows without being separate fixtur
 const now = Date.parse('2026-12-13T17:00:00Z')
 const fixture = { id: 'a', title: 'Team A vs Team B', league_id: 'league', sports: { key: 'hockey' }, provider_key: 'thesportsdb', starts_at: '2026-12-14T00:00:00Z', starts_at_tbd: false, metadata: { starts_at_precision: 'exact' }, status: 'scheduled', last_checked_at: '2026-12-13T16:00:00Z' }
 describe('public fixture health', () => {
+  it('keeps unmanaged stale live flags as errors and exposes managed unknown results until retry stalls',()=>{
+    const old={...fixture,status:'live',starts_at:'2026-12-01T12:00:00Z'}
+    expect(assessEventHealth([old],now).ok).toBe(false)
+    const managed={...old,reconciliation:{state:'unconfirmed',last_attempt_at:'2026-12-13T12:00:00Z',next_attempt_at:'2026-12-20T12:00:00Z'}}
+    expect(assessEventHealth([managed],now).findings[0]).toMatchObject({code:'provider-result-unconfirmed',severity:'quarantined'})
+    expect(assessEventHealth([managed],now).ok).toBe(true)
+    expect(assessEventHealth([managed],Date.parse('2026-12-23T12:00:00Z')).ok).toBe(false)
+  })
   it('distinguishes unknown parallel bracket slots but still catches duplicate provider slot identities', () => {
     const slot = { ...fixture, sports: { key: 'esports' }, title: 'Round 2: TBD vs TBD', provider_key: 'pandascore', provider_event_id: 'match-1' }
     const separate = assessEventHealth([slot, { ...slot, id: 'b', provider_event_id: 'match-2' }], now)

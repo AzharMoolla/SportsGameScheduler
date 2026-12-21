@@ -1,6 +1,6 @@
 # Silbo operations: one place to look
 
-Updated 2026-12-15. Postgres + pg_cron + edge functions in Supabase project `bgbkqxdsjnbsizwkslsr` (free plan),
+Updated 2026-12-21. Postgres + pg_cron + edge functions in Supabase project `bgbkqxdsjnbsizwkslsr` (free plan),
 plus GitHub Actions for checks, social drafts and backups. No other platforms.
 
 ## Freshness SLO
@@ -29,9 +29,20 @@ The media bot refuses any fixture with `last_checked_at` older than 48 h, so sta
 | `cleanup-past-events`, retention jobs | daily 06:47–07:47 | | Housekeeping |
 | `silbo-operations` (GitHub) | `13 0,6,12,18 * * *` | | Crawl + data health + endpoint checks + dry-run drafts |
 | `Silbo social publishing` (GitHub `silbo-buffer-drafts`) | `23 13 * * *` | | Daily roundup to Buffer/X/Bluesky, gated on data health |
-| Recovery backup (`AzharMoolla/silbo-recovery`) | `17 8,20 * * *` | | Encrypted database + Auth archive |
+| Recovery backup (`AzharMoolla/silbo-recovery`) | `17 4,10,16,22 * * *` | One immutable daily dump; remaining jobs preflight/health only | Encrypted database + Auth archive, with retry opportunities |
 
 `private.enqueue_hydration` refuses overlapping batches (160 s across workers) and enforces the daily caps.
+
+API-Sports also reconciles up to four older unresolved game IDs per invocation, inside
+the existing endpoint request ledger. Confirmed outcomes update the original ID. Missing
+or inaccessible outcomes remain explicitly unconfirmed with bounded retries, not invented
+finals. Private queue access is service RPC-only; backup-reader SELECT is preserved.
+Managed unknowns remain quarantined; a stalled retry becomes a hard error. See the
+[21 December release](releases/2026-12-21-operations-reliability.md).
+
+Backup failures and staleness form one email incident with at most one reminder/day and
+one recovery message. The R2 monitor checks all listing pages. Every private workflow
+checks current freshness even when an immutable archive makes its upload unnecessary.
 
 ### Capacity maths (TheSportsDB)
 
