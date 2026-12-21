@@ -1,0 +1,136 @@
+# Atlas first-pass scope: Wikipedia sport inventory
+
+The owner's 21 December decision replaces open-ended country-by-country sport discovery
+with a fixed sport inventory, reconciled against Silbo's existing work. Country and
+regional data remain useful for competitions, venues, terminology and viewing access.
+Additional local/odd sports go into a separate extension backlog; they do not continually
+expand this first release's denominator. Existing research, subscriptions and jobs remain
+in place. This change performs no database import or product publication.
+
+## Frozen baseline and honest units
+
+The baseline is [Wikipedia List of sports, revision 1392518512](https://en.wikipedia.org/w/index.php?oldid=1392518512&title=List_of_sports).
+The factual-name extraction records source revision, byte hash, attribution and license;
+no article prose, media or raw HTML is committed. The local cached HTML supports replay.
+
+| Unit | Initial count | Meaning |
+|---|---:|---|
+| Source list occurrences | 2,605 | Includes repeated appearances across classifications. |
+| Grouped inventory review candidates | 2,176 | Leading article title, or context-qualified unlinked label; not 2,176 verified distinct sports. |
+| Heading contexts | 134 | Review separately for heading-only sports/families, including swimming/rowing/gymnastics. |
+| Existing Atlas taxonomy candidates | 745 | Original 717 + 11 + 17 provisional labels; not completed dossiers. |
+| Existing app routes | 20 | Preserve route semantics, families and Olympic/custom containers. |
+| Exact-label archive relationships | 347 of 745 | Candidate links only; 398 unmatched labels are not proven absent from Wikipedia. |
+| Initial viewing countries | 40 | G20 country set plus existing 35-market catalogue; selected regional rights scopes handled separately. |
+
+There are 355 wiki candidate groups with exact archive-label relationships and 1,821
+without. One label can map to several contexts. A leading link can represent a family;
+multi-link lines may contain separate sports or aliases. All occurrences and inline links
+are retained. Ordinary article tables are included; navigation, footnotes and galleries
+are excluded. The independent review caught table content being dropped in the draft;
+the extraction and regression test were corrected before publication.
+
+The first measurable milestone is **every source occurrence and heading accounted for**:
+sport, discipline, format, family, alias, contextual/non-sport entry, historical activity,
+or explicitly unresolved. Do not silently omit obscure entries or merge distinct rulesets.
+Admitted real-world subjects, including existing Silbo sports, receive stable dossier IDs.
+Historical/inactive sports can have profiles without invented current leagues or fixtures.
+The accepted distinct-sport denominator is frozen only after that identity review.
+
+## Reconciled execution plan
+
+[Versioned plan](data/atlas-wiki-research-plan.json) defines **128 offline reconciliation
+batches** covering candidate identity/evidence reuse, all heading contexts, app routes and
+unmatched archive labels. It also groups the candidate inventory into **448 conditional
+dossier packs**, normally up to five candidates each. Those packs are scheduling proposals,
+blocked until identities and reuse are reviewed. Aliases coalesce before activation;
+heading-only admitted subjects add a versioned amendment. Do not report 576 distinct
+research goals, 576 completed tasks or a percentage of all world sport from these counts.
+
+The [baseline](data/atlas-wiki-baseline.json) retains source occurrences and candidate IDs.
+The [two-sided reconciliation](data/atlas-wiki-reconciliation.json) links original SP IDs,
+current app routes and source-registry labels without canonical database merges. It
+includes 224 existing source labels, with 121 exact wiki candidate relationships. Later
+evidence remains available through the source/provenance index and the prior 40 follow-up
+IDs. Unmatched existing labels first get alias/heading/format review; genuine extras stay
+in the extension backlog. Reusing an old fact is useful, but earns no new discovery credit.
+
+Each admitted sport uses the same 12-facet dossier contract:
+
+1. Identity, aliases, disciplines, formats and para/adaptive relationships.
+2. What the sport is, origins, history and cultural context.
+3. Rules/regulations, authority, edition, scoring and important format differences.
+4. Terminology, positions/roles, equipment and a beginner viewing primer.
+5. Organizations, leagues, tours, championships, festivals and competition structure.
+6. Reliable calendars/endpoints, date/time precision, access/reuse and source health.
+7. Geographic context and key stadiums/arenas/courses/temporary venues where applicable.
+8. Trophies, records, notable athletes/teams, with dated significance and current/historical distinction.
+9. Viewing options by competition, edition, territory, validity, platform and access conditions.
+10. Popularity/audience evidence with dated, market-specific metrics and confidence.
+11. One suitable real-play photo reference with creator/license/attribution and reuse status.
+12. Related-sport discovery evidence and reusable guide/article/social/emoji material.
+
+Stars, stadiums, trophies or positions are not universal requirements to invent. Record
+reasoned not-applicable outcomes. Media work is source/reference collection only; no
+generation, downloads or ongoing image transmission. Design/illustration remains with
+the Silbo Design chat.
+
+## Coverage, acceptance and maintenance
+
+First-pass competition research identifies governing/organizing sources and the major
+active circuits, including reviewed women's/para/regional contexts and already researched
+competitions. Each dossier states its selected competition scope and known omissions.
+It does not promise every amateur league, stadium or athlete worldwide. New competitions
+and editions attach beneath the existing sport without duplicating the sport identity.
+
+Viewing starts with the plan's explicit 40-country set, which preserves Nigeria and all
+current catalogue markets as well as the G20 countries. The [G20 reference](https://www.g20.org.za/about-g20/g20-members/)
+distinguishes 19 countries from the EU/African Union. Neither union membership nor a
+generic provider homepage proves rights. Store shared regional evidence once, with
+explicit applicable/excluded territories and validity; local views project that evidence.
+For each selected competition, report verified access or explicit unknown/blocked status
+for each initial market. Never assume a universal stream or substitute Canada's links.
+
+Keep **bounded review completion**, **verified factual coverage**, **question resolution**
+and **publication eligibility** separate. An unknown-after-search field is a documented
+gap, not verified information. Record source URL/document pointer, observed date,
+validity, confidence, conflict/reuse status and next meaningful refresh trigger per claim.
+No generated shells, QA, retries, storage, repairs or negative searches count as new sport
+completion. No global all-sport percentage is claimed.
+
+History/introductory material normally gets annual or correction-driven review; rules on
+official changes; competitions and trophies by season; event calendars by source SLO and
+event proximity; broadcast rights by season/change and before relevant events. Use source
+hashes and existing evidence before fresh requests, back off broken sources, and keep
+stale/unknown visible. Identity, edition, venue and source IDs support duplicate checks
+before any future event or viewing import. Current production jobs are not changed here.
+
+Pilot three dossiers after identity/reuse review: one current app sport, one community
+proposal and one niche Atlas candidate (Baseball, Netball, Taekkyeon are proposed cases).
+Record active minutes, accepted subject/facet outputs, requests, reuse, blocked gaps and
+QA failures. Batch sizes/points are provisional planning estimates, not elapsed-time or
+token/cost promises. Compare equivalent small-agent work only after measuring the pilot.
+
+## Refactor decisions and verification
+
+The structural problems were overlapping country/sport/history units, implicit evidence
+reuse and a moving worldwide target. One frozen source inventory, explicit relationships,
+one dossier contract and a separate extension backlog address those links. Existing 133
+programme outcomes, 235 recent activities and prior 40 follow-ups remain historical or
+supporting views. They are not added to this release's sport denominator.
+
+Replay with `node scripts/atlas/wiki-inventory.mjs .cache/atlas-wiki/list-of-sports-1392518512.html`.
+The parser uses the installed browser only as an offline HTML parser; scripts and all
+requests are disabled. Changes to the pinned source or extraction require scope review,
+regression checks and a new plan version, not silently regenerated completion credit.
+
+Independent offline QA reproduced all 2,605 occurrences and 2,176 candidate groups,
+verified once-only batch membership for those groups, all 134 headings, 398 unmatched
+archive IDs and 20 app routes, and checked both plan input hashes. All batch IDs are
+unique and earn zero research credit from this refactor. Parser tests cover ordinary
+sport tables, nested variants, aliases, contextual plain labels and source/plan coverage.
+
+Integration checks passed: lint, TypeScript, 337 Vitest tests, 181 Atlas checks and
+129 desktop browser tests (one intentional skip), including the offline table parser
+regression. Design independently checked the tracker at mobile and desktop widths.
+The actual staged-index public-export check is required before pushing.

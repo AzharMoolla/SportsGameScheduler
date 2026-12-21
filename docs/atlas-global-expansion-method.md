@@ -1,5 +1,11 @@
 # Worldwide research expansion beyond Parts 1–3
 
+**Superseded execution goal — owner, 21 December 2026:** use the frozen sport
+inventory and dossier plan in [Atlas wiki-v1 scope](atlas-wiki-scope.md). Universal
+country-by-country discovery is no longer the initial goal. The methodology and
+queue below are preserved as historical evidence and optional coverage techniques;
+their old in-progress labels do not authorize resuming open-ended surveys.
+
 Owner clarification, 17 December 2026: the supplied three research parts are the starting package. They are not the extent of the research, a fixed source list, or evidence that the globe has been covered. Continue adding parts and focused follow-up batches wherever geography, sport, language, category, league or source gaps remain.
 
 ## Two independent queues

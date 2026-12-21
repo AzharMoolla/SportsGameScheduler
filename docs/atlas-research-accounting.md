@@ -1,5 +1,10 @@
 # Atlas research accounting and redundancy audit
 
+**Current execution scope:** the owner's subsequent decision makes the frozen Wikipedia
+inventory the first Atlas goal. See [wiki-v1 scope](atlas-wiki-scope.md) and its versioned
+research plan. The 40-definition register below remains historical/reusable context;
+country completeness is no longer a research execution objective.
+
 The old counters measure different units and must not be added or treated as one completion percentage. This is a bounded offline accounting audit of existing records, not a new research pass; it does not increase the 235 activity count, create research batches, change accepted history or write to the database.
 
 | Counter | What it actually measures | What it does not establish |
@@ -30,6 +35,6 @@ Keep separate fields for output acceptance, substantive-question state, executio
 
 ## Verification and limits
 
-Both planning/activity audits record their input hashes and exact limitations. Native checks confirmed 40 unique definition IDs and 250 unique input coverage IDs. A read-only private archive query confirmed 39 rows=39 paths=39 content hashes=39 versions, 254, 963 bytes, all research-only. No new sources, permissions, data imports, jobs, accounts, spending, media or publication were performed. Exact document uniqueness does not prove semantic event deduplication; no blanket claim of zero redundant effort is made.
+Both planning/activity audits record their input hashes and exact limitations. Native checks confirmed 40 unique definition IDs and 250 unique input coverage IDs. A read-only private archive query confirmed 39 rows=39 paths=39 content hashes=39 versions, 254,963 bytes, all research-only. That audit performed no new source collection, permissions, data imports, jobs, accounts, spending, media or product publication. Exact document uniqueness does not prove semantic event deduplication; no blanket claim of zero redundant effort is made.
 
 Detailed audits: [planning layers](data/atlas-planning-layer-audit.json) · [activity accounting](data/atlas-activity-accounting-audit.json).

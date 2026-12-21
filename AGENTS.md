@@ -46,6 +46,13 @@ project but approves more frequent or smaller, smarter scans when the current bu
 
 ## Research accounting (owner 2026-12-21)
 
+The current Atlas execution goal is `wiki-v1` in `docs/atlas-wiki-scope.md` and
+`docs/data/atlas-wiki-research-plan.json`: reconcile the frozen Wikipedia sport inventory,
+then complete sourced, gap-aware sport dossiers and competition/viewing research. The
+248 country targets are supporting coverage metadata; do not resume universal country
+sport-discovery surveys. Extra local sports are a separate extension backlog. The old
+40 follow-ups remain reusable evidence/work definitions, not the new goal denominator.
+
 Before new Atlas research, consult `docs/atlas-research-accounting.md` and the selected
 work item in `docs/data/atlas-research-work-register.json`. Reuse its stable deliverable ID.
 Link QA, retries, storage and repairs as evidence under that deliverable; do not count them
