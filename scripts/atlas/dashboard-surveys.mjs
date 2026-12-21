@@ -17,9 +17,10 @@ export function withSurveys(html, queue) {
 
 const section = `
 <section id="surveys" aria-labelledby="survey-title">
-<div class="sectionhead"><h2 id="survey-title">Geographic research</h2><span class="note">Country and area surveys are separate from programme points.</span></div>
+<div class="sectionhead"><h2 id="survey-title">Geographic coverage</h2><span class="note">Country and area surveys are separate from programme points.</span></div>
 <div class="panel">
 <div class="geoTop"><div><h3>Baseline surveys</h3><strong id="geoTotal"></strong></div><div id="geoActive"></div></div>
+<p><!--COVERAGE_NOTE--></p>
 <div id="geoStates"></div>
 <div class="geoGrid"><div><h3>Gaps by region</h3><p class="note">Unsearched areas out of each region’s total. Select a region to filter.</p><div id="geoRegions"></div></div>
 <div><h3>Sport family gaps</h3><p class="note">An initial search can leave evidence gaps. Verification counts include only areas with recorded gaps.</p>

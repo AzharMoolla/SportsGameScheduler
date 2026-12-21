@@ -50,53 +50,96 @@ export function renderCurrent(data, objectives) {
       <p>${escape(group.note)}</p><p class="note">Activities · ${group.activities?.join(", ")}</p>${controls}</article>`
   }).join('')
   return {time:stamp(time),body:`<div class="activityBand">
-    <div><b>${count(total)}</b> Closed activities<small>${count(prior)} earlier + ${count(closed)} this run · research, review, storage and engineering</small></div>
+    <div><b>${count(total)}</b> Activities logged<small>${count(prior)} earlier + ${count(closed)} this run · research, review, storage and engineering</small></div>
     <div><b>${count(sources)}</b> Source URL groups<small>${count(inputs)} selected inputs · ${count(delta)} groups added this run</small></div>
     <div><b>${count(documents)}</b> Archived documents<small>${count(bytes)} bytes · ${count(duplicates)} duplicates added on replay</small></div>
   </div>
   <div class="activityFacts">
     <span><b>${count(imports)}</b> imports into the event catalogue</span><span><b>${count(links)}</b> approved viewing links</span><span><b>${count(countries)}</b> country baselines complete</span>
   </div>
-  <p>These activities support the programme. Only verified objectives earn points. URL groups include research leads and policy pages.</p>
-  ${(pending??[]).map(line=>'<p class="note">'+escape(line)+'</p>').join('')}
-  <details id="researchCurrent"><summary>Where the work goes · ${closed} activities across ${groups.length} groups</summary>
+  <p>These two runs cover only part of the research history. Count each deliverable once, regardless of how many activities support it. URL groups include research leads and policy pages.</p>
+${(pending??[]).map(line=>'<p class="note">'+escape(line)+'</p>').join('')}
+  <details id="researchCurrent"><summary>Latest run only · ${closed} activities across ${groups.length} groups</summary>
     <p class="note">Select an objective number to see its status and evidence in the register.</p>
     <div class="activityMap">${map}</div>
   </details>`}
 }
 
+const readiness = new Map([
+  ['readiness_review_required','Readiness review needed'],
+  ['waiting_for_trigger','Waiting for new evidence'],
+  ['blocked','Blocked'],
+  ['external_design_review','Design review needed'],
+  ['prerequisite_acceptance_review_required','Prerequisites need review']
+])
+
+// Only project audited counts and controlled states. Never export register prose or references.
+export function researchScope(register, ids, total) {
+  const {progress:p, history:h, coverageSummary:c, workItems, storageVerification:db}=register
+  if(register.publicGitPublicationEligible!==true || register.inventoryCoverage?.complete!==false || p.acceptedCompleteFollowupCount!==null ||
+    p.allRemainingWorldwideResearchTotal!==null || p.worldwideCompletionPercent!==null ||
+    p.allRemainingWorldwideResearchEstimate!==null || !p.acceptanceReconciliationPending)
+    throw Error('Review changed research accounting before export')
+  const states=new Map(workItems.map(item=>[item.id,readiness.get(item.executionState)]))
+  if(states.size!==workItems.length || states.size!==p.knownNamedFollowupDefinitions ||
+    new Set(ids).size!==states.size || ids.some(id=>!states.get(id)) ||
+    workItems.some(r=>!r.countOnce || r.aliasOf || r.outputAcceptance!=='requires_contract_specific_review'))
+    throw Error('Reconcile changed follow-up definitions')
+  const roles=h.primaryRoleCounts
+  if(h.uniqueRecentIds!==total || h.recentActivityRows!==total ||
+    Object.values(roles).reduce((a,b)=>a+b,0)!==total)throw Error('Review activity history totals')
+  const other=total-roles.producer_research-roles.independent_qa
+  const repeats=register.repetitionFindings
+  const confirmed=repeats.confirmedUnnecessaryReacquisition.map(r=>count(r.activityId)).join(', ')
+  const possible=repeats.candidateAvoidableRepeat.map(r=>count(r.activityId)).join(', ')
+  return {
+    states, partial:new Set(workItems.filter(r=>r.existingActivityEvidence?.length).map(r=>r.id)), time:stamp(register.generatedAt),
+    intro:`<div class="scopeLead"><div><b>${states.size}</b> named follow-ups</div>
+      <p><strong>How much is left worldwide? Unknown.</strong><br>Country surveys and newer findings still need a task breakdown. The number of accepted follow-ups is under review.</p></div>
+      <p>Check each item for readiness. Reviewing evidence, resolving a question and approving publication are separate decisions.</p>`,
+    coverage:`${count(c.initialCountryReceipts)} of ${count(c.countryOrAreaTargets)} countries and areas have initial records. ${count(c.acceptedCountryBaselines)} baseline surveys are complete. Track ${count(c.sportingJurisdictionTargets)} sporting jurisdictions separately.`,
+    history:`<p>Two recent runs recorded ${count(roles.producer_research)} research activities, ${count(roles.independent_qa)} independent reviews and ${count(other)} supporting activities. Reviews, retries and storage support the original work. They add no separate research completions.</p>
+      <p><strong>Repeated work</strong> · Confirmed unnecessary fetch in activity ${confirmed||'—'}. Possible repeat in ${possible||'—'}. The full extent is unknown.</p>
+      <p>${count(db.exactDuplicateDocumentRows)} exact duplicate documents. Different documents can still contain the same facts.</p>`
+  }
+}
+
 export function renderActivity(data, current) {
   const {rows, research, reviews, urls, batches, accepted, reviewing, asOf, runAsOf} = data
+  const scope=current?.scope
   const without = rows.filter(r=>!r.research&&!r.reviews).length
   return `<section id="research" aria-labelledby="researchTitle">
-  <div class="sectionhead"><h2 id="researchTitle">Research activity</h2><span class="note">${current ? 'Updated ' + current.time : 'Earlier run · ' + runAsOf}</span></div>
+  <div class="sectionhead"><h2 id="researchTitle">Research scope</h2><span class="note">${current ? 'Register · ' + (scope?.time ?? current.time) : 'Earlier run · ' + runAsOf}</span></div>
   <div class="panel">
-    ${current ? current.body : `<div class="activityBand">
+    ${scope?.intro ?? ''}
+${current ? '' : `<div class="activityBand">
       <div><b>${batches}</b> Batches logged<small>${accepted} marked accepted · ${reviewing} in progress</small></div>
       <div><b>${research+reviews}</b> Records reviewed<small>${research} research records · ${reviews} independent reviews</small></div>
       <div><b>${urls.toLocaleString('en-US')}</b> Source URL groups<small>Tracks sources only. Multiple URLs can refer to one source.</small></div>
     </div>`}
-    <details id="researchHolds"><summary>Earlier review · ${asOf} · ${research+reviews} records · ${rows.length} questions</summary>
+    <details id="researchHolds"><summary>${rows.length} research questions · NEXT36</summary>
       <p>All ${rows.length} follow-up objectives were open at review. These records added <strong>0 milestones, 0 points and 0 country baselines</strong>.</p>
-      <p class="note">Review snapshot · ${asOf} · ${rows.length-without} objectives with related records · ${without} without</p>
+      <p class="note">Earlier review · ${asOf} · ${research+reviews} records · ${rows.length-without} objectives with related records · ${without} without</p>
       <div class="activityFilters">
         <input type="search" aria-label="Search research questions" placeholder="Search a sport, place or question">
-        <select aria-label="Related research records"><option value="">All open questions</option><option value="yes">With records</option><option value="no">Without records</option></select>
+        <select aria-label="Related research records"><option value="">All questions</option><option value="yes">With records</option><option value="no">Without records</option></select>
         <span role="status">${rows.length} shown</span>
       </div>
       <div class="activityList">${rows.map(r=>`<details data-records="${r.research+r.reviews?'yes':'no'}">
-        <summary><span>${r.id}</span> ${escape(r.title)}</summary>
+        <summary><span>${r.id}</span> ${escape(r.title)} <span>· ${scope?.states.get(r.id) ?? ''}</span></summary>
         <p class="note">${r.research+r.reviews ? r.research+' research · '+r.reviews+' independent review' : 'No later record in this snapshot'}</p>
         <p>${escape(r.question)}</p><p><strong>Revisit when</strong> · ${escape(r.trigger)}</p>
       </details>`).join('')}</div>
     </details>
+    ${current?.plan ?? ''}
+    <nav class="scopeNav" aria-label="Related records"><a href="#programme">Programme outcomes ↓</a><a href="#surveys">Geographic coverage ↓</a><a href="#history">Activity history ↓</a></nav>
   </div>
   </section>
-  <script>(${filterQuestions.toString()})()</script>`
+  <script>document.addEventListener('DOMContentLoaded',${filterQuestions.toString()})</script>`
 }
 
 function filterQuestions() {
-  for(const button of document.querySelectorAll('#research [data-milestone]')){
+  for(const button of document.querySelectorAll('#history [data-milestone]')){
     button.onclick=()=>{
       document.getElementById('reset').click()
       const field=document.getElementById('search')
@@ -125,8 +168,12 @@ export function withActivity(template, root, objectives) {
   if(!existsSync(snapshot)) return template.replace('<!--RESEARCH-->','')
   const run=JSON.parse(readFileSync(resolve(root,'docs/atlas-six-hour-status-20261220.json'),'utf8'))
   const data=activitySnapshot(readFileSync(snapshot,'utf8'),run)
-  const current=readCurrent(root, objectives)
+  const current=readCurrent(root, objectives, data.rows)
   return template.replace('<!--RESEARCH-->',()=>renderActivity(data,current))
+    .replace('<!--COVERAGE_NOTE-->',()=>current.scope.coverage)
+    .replace('<!--HISTORY-->',()=>`<section id="history">
+      <div class="sectionhead"><h2>Activity history</h2><span class="note">Two recent runs · ${current.time}</span></div>
+      <div class="panel">${current.body}${current.scope.history}</div></section>`)
 }
 
 // Display copy is local. Free text, paths and raw research records never enter this view.
@@ -190,29 +237,33 @@ const tasks = [
   ['Review before release','Check sources, versions and permissions before any product integration.']
 ]
 
-export function renderPlan(plan) {
+export function renderPlan(plan, states, partial) {
   const rows=plan.subbatches
   if(rows.length!==tasks.length||rows.some((row,i)=>row.id!=='REC310-'+String(i+1).padStart(2,'0')||
     row.status!=='planned_not_executed'||row.earnedPoints!==0||
     row.dependencies.some(id=>!rows.slice(0,i).some(prev=>prev.id===id))))throw Error('Review changed sport discovery plan')
   const blocks=['Research foundations','Three comparisons to test','Discovery design','Evaluation and review']
-  return `<details id="sportDiscovery"><summary>Planned research · sport recommendations · ${rows.length} tasks</summary>
-    <p>Could following one sport help someone discover another? All three pairings are open questions. No matches have been approved and this plan earns zero programme points.</p>
+  return `<details id="sportDiscovery"><summary>${rows.length} planned sport recommendation tasks · REC310</summary>
+    <p>Could following one sport help someone discover another? The three pairings remain open questions. Partial evidence does not establish a match or complete a task.</p>
     <p class="note">A shared name, popularity or geography alone cannot establish a match. Each direction needs its own evidence. A link between two sports does not extend automatically to a third.</p>
     <div class="activityMap">${blocks.map((heading,i)=>`<article>
       <strong>${heading}</strong>
       ${rows.slice(i*3,i*3+3).map((r,j)=>{
         const [title,description]=tasks[i*3+j]
-        return `<div class="planItem"><span class="note">${r.id}</span><br><strong>${title}</strong><p>${description}</p></div>`
+        return `<div class="planItem"><span class="note">${r.id} · ${states?.get(r.id) ?? 'Planned'}${partial?.has(r.id)?' · Partial evidence':''}</span><br><strong>${title}</strong><p>${description}</p></div>`
       }).join('')}</article>`).join('')}</div>
   </details>`
 }
 
-function readCurrent(root, objectives) {
+function readCurrent(root, objectives, questions) {
   const path=resolve(root,'docs/data/atlas-current-activity-summary-20261220.json')
   if(!existsSync(path))throw Error('Missing reviewed activity summary. Keep the existing dashboard until the summary is available.')
-  const current=renderCurrent(currentSnapshot(JSON.parse(readFileSync(path,'utf8'))),objectives)
+  const snapshot=currentSnapshot(JSON.parse(readFileSync(path,'utf8')))
+  const current=renderCurrent(snapshot,objectives)
   const plan=resolve(root,'docs/atlas-sport-affinity-plan-310.json')
-  if(existsSync(plan))current.body+=renderPlan(JSON.parse(readFileSync(plan,'utf8')))
+  const planning=JSON.parse(readFileSync(plan,'utf8'))
+  const register=JSON.parse(readFileSync(resolve(root,'docs/data/atlas-research-work-register.json'),'utf8'))
+  current.scope=researchScope(register,[...questions,...planning.subbatches].map(r=>r.id),snapshot.total)
+  current.plan=renderPlan(planning,current.scope.states,current.scope.partial)
   return current
 }

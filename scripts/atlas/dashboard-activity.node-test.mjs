@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { existsSync, readFileSync } from 'node:fs'
-import { activitySnapshot, renderActivity, renderCurrent, currentSnapshot, renderPlan } from './dashboard-activity.mjs'
+import { researchScope, activitySnapshot, renderActivity, renderCurrent, currentSnapshot, renderPlan } from './dashboard-activity.mjs'
 
 const path = new URL('../../docs/atlas-next-research-reconciliation-133.json',import.meta.url)
 test('unreviewed input cannot reach the dashboard',()=>{
@@ -66,4 +66,21 @@ test('sport discovery planning stays separate from earned milestones',()=>{
   assert.doesNotMatch(html,/hidden-marker|data-milestone/)
   subbatches[0].earnedPoints=1
   assert.throws(()=>renderPlan({subbatches}),/Review changed/)
+})
+
+const registerPath=new URL('../../docs/data/atlas-research-work-register.json',import.meta.url)
+test('known definitions, programme, geographic scope and history use separate units',{skip:!existsSync(registerPath)},()=>{
+  const register=JSON.parse(readFileSync(registerPath,'utf8'))
+  const ids=register.workItems.map(r=>r.id)
+  const scope=researchScope(register,ids,235)
+  assert.equal(scope.states.size,40)
+  assert.equal(scope.partial.size,8)
+  assert.match(scope.intro,/Unknown/)
+  assert.doesNotMatch(scope.intro,/0\s*\/\s*40|%/)
+  assert.match(scope.coverage,/248 of 248/)
+  assert.match(scope.history,/131 research activities, 49 independent reviews and 55 supporting/)
+  assert.throws(()=>researchScope(register,ids,236),/history/)
+  assert.throws(()=>researchScope(register,ids.slice(1),235),/follow-up/)
+  register.progress.acceptedCompleteFollowupCount=0
+  assert.throws(()=>researchScope(register,ids,235),/accounting/)
 })
