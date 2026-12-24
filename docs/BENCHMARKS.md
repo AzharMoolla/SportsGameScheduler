@@ -41,6 +41,7 @@ vs best).
 | 2026-12-16 | Programme hand corrections | 6 | ~0.25 | unavailable | unavailable | ~24 | — | 0 | Retrospective estimate, 2 each for snooker, cricket and baseball. Verified 9 live poster and preview assets, CI 49733199726 passed. |
 | 2026-12-17 | Programme illustration refresh | 23 | ~0.47 | unavailable | unavailable | ~49 | — | 0 | 20 posters plus social integration and profile headers. CI 49983469363 passed, 176 social layouts, both public banners and all 71 live images verified for cd7b4b7. Includes a session interruption. |
 | 2026-12-17 | Soccer follow-through | 2 | ~0.2 | unavailable | unavailable | ~10 | — | 0 | CI 49986815392 passed, 176 social layouts and 71 live images verified for e2caee8. |
+| 2026-12-24 | Pipeline resilience and plan limits | 0 until verified | not finished | unavailable | unavailable | — | — | 0 | Corrects the 15/16 December row: the 48 h guard did not cover the daily roundup, and free-plan egress had never been checked (it was over quota). Adds per-source scheduling, record isolation, edge-cached reads, game recovery (PR 14) and publishing rules for small leagues. Score after scheduled operations, social and a measured egress drop. |
 
 ## Queued batches
 
