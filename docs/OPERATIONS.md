@@ -111,7 +111,7 @@ If egress rises again, open Supabase Logs, group `edge_logs` by user agent, and 
 - Every upsert is idempotent and hash-compared (`payload_hash`); unchanged rows only bump `last_checked_at`.
 - A target that hits the 80-row cap (`partial_season`) or errors (`error`, see `last_error`) gets a later
   `next_due_at`, so one league can't block the others.
-- Data health quarantines a stale league instead of failing everything (see SLO table).
+- Data health quarantines a stale league instead of failing everything (see the rules above).
 
 ## Owner alerts and the one action for each
 
