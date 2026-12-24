@@ -1,5 +1,6 @@
 import { AxeBuilder } from '@axe-core/playwright'
 import { expect, test, type Locator } from '@playwright/test'
+import { fakeSchedule } from './fakeSchedule'
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 
@@ -112,6 +113,7 @@ test.describe('main sport route smoke', () => {
 
 test.describe('match card interactions', () => {
   test('a schedule card expands to show event details and the watch slot', async ({ page }) => {
+    await fakeSchedule(page)
     await page.goto('/sports/soccer')
 
     const firstDetailsToggle = page.getByRole('button', { name: /expand details for/i }).first()
