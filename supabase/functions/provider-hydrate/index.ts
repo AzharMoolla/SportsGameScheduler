@@ -5,13 +5,15 @@ import { theSportsDbStartsAt } from '../_shared/thesportsdb-time.ts'
 import { exactTeamFixture, type TeamFixtureIdentity } from '../_shared/team-fixture-identity.ts'
 import { expandLeagueIds } from '../_shared/league-identity.ts'
 import { prioritizeObservations } from '../_shared/refresh-priority.ts'
+import { followingSeason, refreshIntervalMs } from '../_shared/refresh-policy.ts'
 // Paced TheSportsDB hydrator (MP3 data-source work; plan Objective 4).
 //
 // Cron-driven, checkpointed, rate-limit-safe. Each invocation:
-//   1. Loads active provider_targets by priority.
+//   1. Loads active provider_targets that are due, most overdue first (see refresh-policy.ts).
 //   2. For each, performs the next needed step (verify -> teams -> season events ->
 //      next-events delta), spending a bounded API-call budget with fixed spacing.
-//   3. Advances that target's cursor columns and records a provider_sync_runs row.
+//   3. Advances that target's cursor columns, sets its next_due_at from how soon its next event
+//      is, and records a provider_sync_runs row.
 //   4. On HTTP 429 it stops cleanly and resumes on the next tick — never hammers.
 //
 // Security: the key is read from the THESPORTSDB_API_KEY secret. It never reaches the client.
@@ -553,6 +555,19 @@ type Target = {
   next_synced_at: string | null
   next_season: string | null
   next_season_synced_at: string | null
+  priority: number
+  failure_count: number
+}
+
+async function scheduleNext(target: Target, failures: number, extra: Record<string, unknown> = {}) {
+  const { data } = await supabase.from('events').select('starts_at, leagues!inner(provider_key, provider_league_id)')
+    .eq('leagues.provider_key', 'thesportsdb').eq('leagues.provider_league_id', target.provider_league_id)
+    .eq('visibility', 'public').eq('status', 'scheduled').gt('starts_at', new Date().toISOString())
+    .order('starts_at', { ascending: true }).limit(1)
+  const wait = refreshIntervalMs({ nextEventAt: data?.[0]?.starts_at ?? null, priority: target.priority, failures })
+  const { error } = await supabase.from('provider_targets')
+    .update({ ...extra, failure_count: failures, next_due_at: new Date(Date.now() + wait).toISOString() }).eq('id', target.id)
+  if (error) throw error
 }
 
 function stale(ts: string | null, ttl: number, now: number) {
@@ -580,13 +595,15 @@ Deno.serve(async (req) => {
 
   let targetQuery = supabase
     .from('provider_targets')
-    .select('id, provider_league_id, sport_key, expected_name, current_season, verified_at, teams_synced_at, events_synced_at, next_synced_at, next_season, next_season_synced_at')
+    .select('id, provider_league_id, sport_key, expected_name, current_season, verified_at, teams_synced_at, events_synced_at, next_synced_at, next_season, next_season_synced_at, priority, failure_count')
     .eq('provider_key', 'thesportsdb')
     .eq('is_active', true)
-    .order(body.future ? 'next_season_synced_at' : 'next_synced_at', { ascending: true, nullsFirst: true })
+    .order(body.future ? 'next_season_synced_at' : 'next_due_at', { ascending: true, nullsFirst: true })
     .order('priority', { ascending: true })
   if (body.sportKey) targetQuery = targetQuery.eq('sport_key', body.sportKey)
   if (body.providerLeagueId) targetQuery = targetQuery.eq('provider_league_id', body.providerLeagueId)
+  // A named league or sport is a manual request and runs now; the schedule only takes what is due.
+  if (!body.future && !body.sportKey && !body.providerLeagueId) targetQuery = targetQuery.or(`next_due_at.is.null,next_due_at.lte.${new Date(now).toISOString()}`)
   let stopped: 'budget' | 'rate_limited' | 'done' = 'done'
 
   try {
@@ -662,6 +679,21 @@ Deno.serve(async (req) => {
             .from('provider_targets')
             .update({ events_synced_at: syncedAt, next_synced_at: syncedAt, last_status: `season_synced:${events.length}` })
             .eq('id', target.id)
+          // Around a season change the next fixtures belong to the following season, which this call
+          // did not return. Fetch them too, and roll the target over once the old season is finished.
+          const today = new Date(now).toISOString().slice(0, 10)
+          const upcoming = events.filter(e => (e.dateEvent ?? '') >= today).length
+          if (upcoming < 15) {
+            const nextJson = await api(`eventsnextleague.php?id=${target.provider_league_id}`)
+            const nextEvents = (nextJson.events as RawEvent[] | null) ?? []
+            await upsertEvents(ctx, nextEvents, counters, now + 100_000)
+            if (!upcoming && target.next_season && nextEvents.some(e => e.strSeason === target.next_season)) {
+              await supabase.from('provider_targets').update({
+                current_season: target.next_season, next_season: followingSeason(target.next_season),
+                next_season_synced_at: null, events_synced_at: null, last_status: `season_rolled:${target.next_season}`,
+              }).eq('id', target.id)
+            }
+          }
         } else {
           // Season string empty/wrong — fall back to upcoming-events delta so the league
           // still gets data, and mark it so we don't loop on the empty season.
@@ -687,6 +719,7 @@ Deno.serve(async (req) => {
           .update({ next_synced_at: new Date().toISOString(), last_status: `next_synced:${events.length}` })
           .eq('id', target.id)
       }
+      await scheduleNext(target, 0, { last_error: null })
      } catch (targetError) {
        // One league's bad endpoint/data must not abort the whole batch — record and move on.
        // A partial or failing target moves to the back of the queue (events_synced_at stays
@@ -694,15 +727,12 @@ Deno.serve(async (req) => {
        // 80 rows every run from 2026-12-13 to 12-15 and starved the other 68 targets.
        if (targetError instanceof PartialTarget) {
          await supabase.from('provider_targets')
-           .update({ next_synced_at: new Date().toISOString(), last_status: 'partial_season' })
+           .update({ next_synced_at: new Date().toISOString(), next_due_at: new Date(Date.now() + 3600_000).toISOString(), last_status: 'partial_season' })
            .eq('id', target.id)
          throw targetError
        }
        if (targetError instanceof RateLimited || targetError instanceof BudgetSpent) throw targetError
-       await supabase
-         .from('provider_targets')
-         .update({ next_synced_at: new Date().toISOString(), last_status: 'error', last_error: safeError(targetError) })
-         .eq('id', target.id)
+       await scheduleNext(target, target.failure_count + 1, { last_status: 'error', last_error: safeError(targetError) })
      }
     }
   } catch (error) {

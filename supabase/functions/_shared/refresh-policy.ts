@@ -1,6 +1,6 @@
 // One answer to "how often should this source be checked?", shared by the hydrator, data health and
 // the social bot. Three inputs: how soon the next event is, how expensive/fragile the source format
-// is, and how many people care. Failures back off instead of retrying every run.
+// is, and how many people care. A failure is retried soon once, then four times later each time.
 const HOUR = 3600_000
 const DAY = 24 * HOUR
 
@@ -24,8 +24,14 @@ export function refreshIntervalMs({ format = 'api', nextEventAt = null, priority
   const byEvent = !Number.isFinite(until) ? (priority < MAJOR_PRIORITY ? 72 : 7 * 24)
     : until <= 2 * DAY ? 6 : until <= 30 * DAY ? 24 : until <= 90 * DAY ? 72 : 7 * 24
   const reach = priority >= NICHE_PRIORITY ? 2 : 1
-  const backoff = 2 ** Math.min(Math.max(failures, 0), 5)
-  return Math.min(MAX_HOURS, Math.max(FORMAT_FLOOR_HOURS[format], byEvent * reach) * backoff) * HOUR
+  // API: 1 h, 4 h, 16 h, 64 h... PDF: about 2 days, 9 days, 30 days.
+  if (failures > 0) return Math.min(MAX_HOURS, FORMAT_FLOOR_HOURS[format] / 6 * 4 ** Math.min(failures - 1, 6)) * HOUR
+  return Math.min(MAX_HOURS, Math.max(FORMAT_FLOOR_HOURS[format], byEvent * reach)) * HOUR
+}
+
+// "2026" -> "2027", "2026-2027" -> "2027-2028".
+export function followingSeason(season: string): string {
+  return season.replace(/\d{4}/g, year => String(Number(year) + 1))
 }
 
 export function formatForProvider(providerKey: string | null | undefined): SourceFormat {

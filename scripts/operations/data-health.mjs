@@ -21,7 +21,13 @@ export function assessEventHealth(events, now = Date.now()) {
     if (!Number.isFinite(start) && !event.starts_at_tbd) add('missing-or-invalid-confirmed-time', 'error', event)
     const dateOnly = isUnconfirmedMidnightPlaceholder({ startsAt: event.starts_at, startsAtTbd: event.starts_at_tbd, providerKey: event.provider_key, sportKey: event.sports?.key, precision: event.precision ?? event.metadata?.starts_at_precision })
     if (dateOnly && !event.starts_at_tbd) add('date-only-stored-as-exact', 'error', event)
-    if (event.status === 'live' && (!Number.isFinite(start) || start < now - 7 * DAY)) add('stale-live-status', 'error', event)
+    if (event.status === 'live' && (!Number.isFinite(start) || start < now - 7 * DAY)) {
+      const recovery=event.reconciliation ?? event.metadata?.reconciliation
+      const attempted=Date.parse(recovery?.last_attempt_at), next=Date.parse(recovery?.next_attempt_at)
+      const managed=recovery?.state==='unconfirmed' && Number.isFinite(attempted) && attempted<=now &&
+        Number.isFinite(next) && next>=now-48*3600_000 && next<=now+8*DAY
+      add(managed?'provider-result-unconfirmed':'stale-live-status',managed?'quarantined':'error',event)
+    }
     if (event.status === 'finished' && start > now + DAY) add('future-event-marked-finished', 'error', event)
     const overdue = upcoming && isOverdue({ startsAt: event.starts_at, lastCheckedAt: event.last_checked_at, providerKey: event.provider_key }, now)
     if (overdue) add('upcoming-event-overdue', 'error', event)
@@ -95,7 +101,7 @@ export async function runDataHealth(db, outDir) {
   // Bounded 30-day archive + 180-day future inventory, including abandoned live flags.
   for (let page = 0; page < maxPages; page++) {
     const { data, error } = await db.from('events')
-      .select('id,canonical_event_id,title,starts_at,starts_at_tbd,status,provider_key,provider_event_id,league_id,last_checked_at,precision:metadata->>starts_at_precision,sports(key)')
+      .select('id,canonical_event_id,title,starts_at,starts_at_tbd,status,provider_key,provider_event_id,league_id,last_checked_at,precision:metadata->>starts_at_precision,reconciliation:metadata->reconciliation,sports(key)')
       .eq('visibility', 'public')
       .or(`and(starts_at.gte.${new Date(now - 30 * DAY).toISOString()},starts_at.lte.${new Date(now + 180 * DAY).toISOString()}),status.eq.live,starts_at.is.null`)
       .order('id').range(page * pageSize, (page + 1) * pageSize - 1).abortSignal(AbortSignal.timeout(20_000))

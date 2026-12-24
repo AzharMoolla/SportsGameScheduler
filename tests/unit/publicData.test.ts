@@ -23,7 +23,7 @@ it('rounds "now" so visitors share one cached copy, and leaves other text alone'
 })
 
 it('serves allowed tables with the public key only and refuses the rest', async () => {
-  const upstream = vi.fn(async (_url: URL, _init: RequestInit) => Response.json([{ id: 1 }]))
+  const upstream = vi.fn<(url: URL, init: RequestInit) => Promise<Response>>(async () => Response.json([{ id: 1 }]))
   vi.stubGlobal('fetch', upstream)
   const ok = await worker.fetch(new Request('https://silbosports.com/api/data/events?select=id', { headers: { authorization: 'Bearer stolen' } }), env)
   expect(await ok.json()).toEqual([{ id: 1 }])

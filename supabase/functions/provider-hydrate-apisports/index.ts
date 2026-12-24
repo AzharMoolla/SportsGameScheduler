@@ -2,6 +2,7 @@ import { createClient } from 'npm:@supabase/supabase-js@2'
 import { authorizeMaintenance } from '../_shared/maintenance-auth.ts'
 import { normalizeText } from '../_shared/provider-reconcile.ts'
 import { ingestApiSportsGames } from '../_shared/apisports-ingest.ts'
+import { reconcileApiSportsEvents } from '../_shared/apisports-reconcile.ts'
 
 const endpoints = [
   ['baseball','https://v1.baseball.api-sports.io','baseball'],
@@ -22,6 +23,10 @@ Deno.serve(async req => {
   const body=await req.json().catch(()=>({}))
   const deadline=Date.now()+100000
   const output=[]
+  // Repairing old games must never stop today's schedule from refreshing.
+  const reconciliations=body.cached||body.sample?[]:await reconcileApiSportsEvents(db,key,deadline)
+    .catch(error=>[{outcome:'failed',error:String(error).replaceAll(key,'[redacted]').slice(0,300)}])
+  if(body.reconcile_only===true)return Response.json({ok:true,reconciliations})
   for(const [endpoint,host,sport] of endpoints){
     // The free plans permit yesterday/today/tomorrow. Never query outside that window.
     for(const offset of (body.sample ? [0] : [-1,0,1])){
@@ -87,5 +92,5 @@ Deno.serve(async req => {
       }catch(error){output.push({endpoint,date,status:'failed',error:String(error).replaceAll(key,'[redacted]').slice(0,500)});break}
     }
   }
-  return Response.json({ok:!output.some(x=>x.status==='failed'||x.status==='provider_rejected'),checked_at:new Date().toISOString(),batches:output})
+  return Response.json({ok:!output.some(x=>x.status==='failed'||x.status==='provider_rejected'),checked_at:new Date().toISOString(),reconciliations,batches:output})
 })

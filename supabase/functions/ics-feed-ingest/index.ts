@@ -3,6 +3,7 @@
 
 import { createClient } from 'npm:@supabase/supabase-js@2'
 import { authorizeMaintenance } from '../_shared/maintenance-auth.ts'
+import { refreshIntervalMs } from '../_shared/refresh-policy.ts'
 import { externalIcsId, hashIcsEvent, parseIcsFeed, sha256Hex, type IcsFeedEvent } from '../_shared/ics-feed.ts'
 
 const supabase = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!)
@@ -21,6 +22,9 @@ type SourceTarget = {
   payload_hash: string | null
   last_checked_at: string | null
   events_synced_at: string | null
+  next_due_at: string | null
+  failure_count: number
+  priority: number
 }
 
 type ExistingEvent = {
@@ -34,6 +38,8 @@ type ExistingEvent = {
 }
 
 function due(target: SourceTarget, now: number) {
+  // The cron runs once a day, so anything due within the hour goes now rather than a day late.
+  if (target.next_due_at) return Date.parse(target.next_due_at) <= now + 3600_000
   if (!target.last_checked_at) return true
   // Daily cron starts can differ by seconds; allow a small early window so
   // a due official feed does not lose its slot to dry-run targets.
@@ -217,11 +223,16 @@ Deno.serve(async (req) => {
   // weren't due yet, nothing ran even when others were overdue.
   let query = supabase
     .from('source_targets')
-    .select('id, target_key, source_type, url, sport_key, league_id, expected_name, source_confidence, dry_run, cadence_minutes, payload_hash, last_checked_at, events_synced_at')
+    .select('id, target_key, source_type, url, sport_key, league_id, expected_name, source_confidence, dry_run, cadence_minutes, payload_hash, last_checked_at, events_synced_at, next_due_at, failure_count, priority')
     .eq('is_active', true)
+    // HTML, PDF and manual sources can be registered but have no reader yet.
+    .in('source_type', ['ics', 'webcal'])
+    .order('next_due_at', { ascending: true, nullsFirst: true })
     .order('priority', { ascending: true })
     .limit(50)
   if (targetId) query = query.eq('id', targetId)
+  // Trial sources have their own weekly run and never take a slot from published ones.
+  else query = query.eq('dry_run', dryRunOverride)
 
   const { data: rows, error: targetError } = await query
   if (targetError) return Response.json({ ok: false, error: targetError.message }, { status: 500 })
@@ -233,6 +244,11 @@ Deno.serve(async (req) => {
 
   for (const target of targets) {
     const checkedAt = new Date().toISOString()
+    const nextDue = (events: IcsFeedEvent[], failures = 0) => {
+      const next = events.map(event => event.startsAt).filter((at): at is string => at !== null && at > checkedAt).sort()[0]
+      const wait = refreshIntervalMs({ format: target.source_type, nextEventAt: next, priority: target.priority, failures })
+      return { failure_count: failures, next_due_at: new Date(Date.now() + (failures ? wait : Math.max(wait, target.cadence_minutes * 60_000))).toISOString() }
+    }
     try {
       const response = await fetch(fetchUrl(target.url), {
         headers: { accept: 'text/calendar, text/plain;q=0.9, */*;q=0.5' },
@@ -255,7 +271,7 @@ Deno.serve(async (req) => {
         }
         await supabase
           .from('source_targets')
-          .update({ last_checked_at: checkedAt, last_status: `unchanged:${parsed.events.length}`, last_error: null })
+          .update({ last_checked_at: checkedAt, last_status: `unchanged:${parsed.events.length}`, last_error: null, ...nextDue(parsed.events) })
           .eq('id', target.id)
         results.push({ targetKey: target.target_key, status: 'unchanged', events: parsed.events.length })
         continue
@@ -270,6 +286,7 @@ Deno.serve(async (req) => {
             last_changed_at: target.payload_hash === feedHash ? null : checkedAt,
             last_status: `dry_run:${parsed.events.length}`,
             last_error: null,
+            ...nextDue(parsed.events),
           })
           .eq('id', target.id)
         results.push({ targetKey: target.target_key, status: 'dry_run', events: parsed.events.length, title: parsed.title })
@@ -296,6 +313,7 @@ Deno.serve(async (req) => {
           events_synced_at: checkedAt,
           last_status: `synced:${parsed.events.length}:changed:${changed}:skipped:${skipped}`,
           last_error: null,
+          ...nextDue(parsed.events),
         })
         .eq('id', target.id)
 
@@ -303,7 +321,7 @@ Deno.serve(async (req) => {
     } catch (error) {
       await supabase
         .from('source_targets')
-        .update({ last_checked_at: checkedAt, last_status: 'error', last_error: String(error) })
+        .update({ last_checked_at: checkedAt, last_status: 'error', last_error: String(error), ...nextDue([], target.failure_count + 1) })
         .eq('id', target.id)
       results.push({ targetKey: target.target_key, status: 'error', error: String(error) })
     }
