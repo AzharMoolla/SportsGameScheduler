@@ -3,7 +3,8 @@ name: Silbo operations
 on:
   workflow_dispatch:
   schedule:
-    - cron: '13 0,6,12,18 * * *'
+    # Twice a day is enough to notice an outage; a longer list only repeats the same failure email.
+    - cron: '13 6,18 * * *'
 
 permissions:
   contents: read

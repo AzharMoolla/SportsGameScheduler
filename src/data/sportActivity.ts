@@ -18,16 +18,16 @@ async function loadActivity(): Promise<ActivityEvent[]> {
     const now = Date.now()
     for (let offset = 0; offset < 3000; offset += 1000) {
       const { data, error } = await client.from('events')
-        .select('id,title,starts_at,starts_at_tbd,status,metadata,sports(key),leagues(name)')
+        .select('id,title,starts_at,starts_at_tbd,status,round:metadata->>round,sports(key),leagues(name)')
         .eq('visibility', 'public').is('canonical_event_id', null).not('status', 'in', '(finished,cancelled,postponed)')
         .gte('starts_at', new Date(now - 3 * 3600000).toISOString())
         .lte('starts_at', new Date(now + 28 * DAY).toISOString())
         .order('starts_at').order('id').range(offset, offset + 999)
       if (error) throw error
       for (const row of data ?? []) {
-        const r = row as unknown as { id: string; title: string; starts_at: string; starts_at_tbd: boolean; status: string; metadata: Record<string, unknown>; sports: { key: string } | null; leagues: { name: string } | null }
+        const r = row as unknown as { id: string; title: string; starts_at: string; starts_at_tbd: boolean; status: string; round: string | null; sports: { key: string } | null; leagues: { name: string } | null }
         if (!r.sports?.key || !Number.isFinite(Date.parse(r.starts_at))) continue
-        events.push({ id: r.id, title: r.title, startsAt: new Date(r.starts_at), startsAtTbd: r.starts_at_tbd, status: r.status, metadata: r.metadata ?? {}, sportKey: r.sports.key, leagueName: r.leagues?.name ?? '' })
+        events.push({ id: r.id, title: r.title, startsAt: new Date(r.starts_at), startsAtTbd: r.starts_at_tbd, status: r.status, metadata: r.round ? { round: r.round } : {}, sportKey: r.sports.key, leagueName: r.leagues?.name ?? '' })
       }
       if ((data?.length ?? 0) < 1000) break
     }

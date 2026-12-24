@@ -35,7 +35,8 @@ try {
   const health = await runDataHealth(db, outDir)
   checks.push({ name: 'fixture-data-health', ok: health.ok, eventsChecked: health.eventsChecked, counts: health.counts, quarantinedLeagues: health.quarantinedLeagues })
   // GitHub annotation: one owner-visible warning per run, without failing the job.
-  if (health.quarantinedLeagues.length) console.log(`::warning title=Stale leagues quarantined::${health.quarantinedLeagues.map(l => `${l.sport}/${l.provider} league ${l.leagueId}: ${l.stale} fixtures >48h`).join('; ')}`)
+  if (health.quarantinedLeagues.length) console.log(`::warning title=Stale leagues quarantined::${health.quarantinedLeagues.map(l => `${l.sport}/${l.provider} league ${l.leagueId}: ${l.stale} overdue fixtures`).join('; ')}`)
+  if (health.quarantinedRecords) console.log(`::warning title=Fixture records quarantined::${health.quarantinedRecords} record(s) need repair (run fails above ${health.recordLimit}): ${JSON.stringify(health.counts)}. See data-health.json.`)
   if (!seo.ok) throw new Error('Public crawl health failed; inspect seo-health.json before creating promotional drafts.')
   if (!health.ok) throw new Error('Fixture data health failed; inspect data-health.json before creating promotional drafts.')
   if (process.argv.includes('--health-only')) {
