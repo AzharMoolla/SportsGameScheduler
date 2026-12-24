@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test'
+import { fakeSchedule } from './fakeSchedule'
 
 test.beforeEach(async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('mp.onboarded', '1'))
@@ -26,6 +27,7 @@ test('home discovery links and keyboard search reach a sport', async ({ page }) 
 })
 
 test('ticker pauses and stays off the schedule screen', async ({ page }) => {
+  await fakeSchedule(page)
   await page.goto('/')
   const ticker = page.locator('[aria-label="This week\'s events ticker"]')
   await ticker.getByRole('button', { name: 'Pause event ticker' }).click()
@@ -40,6 +42,7 @@ test('ticker pauses and stays off the schedule screen', async ({ page }) => {
 })
 
 test('reduced motion keeps ticker static and removes duplicate links', async ({ page }) => {
+  await fakeSchedule(page)
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.goto('/')
   const ticker = page.locator('[aria-label="This week\'s events ticker"]')

@@ -9,6 +9,8 @@ export default defineConfig({
   use: {
     baseURL: 'http://127.0.0.1:5173',
     trace: 'retain-on-failure',
+    // Tests must fake their data: live reads cost thousands of database requests a run and vary by day.
+    launchOptions: { args: ['--host-resolver-rules=MAP *.supabase.co ~NOTFOUND'] },
   },
   webServer: {
     command: 'npm run dev -- --host 127.0.0.1',

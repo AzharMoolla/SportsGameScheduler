@@ -8,6 +8,7 @@ test('fight estimates show history, opt-in alerts, and reanchor after a real fin
   const fixture={id,title:'Timing Test Card',status:'scheduled',starts_at:start,starts_at_tbd:false,updated_at:new Date().toISOString(),version:1,
     league_id:null,kind:'card',sports:{key:'combat_sports'},leagues:{name:'UFC'},venues:null,metadata:{}}
   let finished=false
+  await page.route('**/rest/v1/**', route => route.fulfill({ json: [] }))
   await page.route('**/rest/v1/events?*',r=>r.fulfill({json:[fixture]}))
   await page.route('**/rest/v1/event_competitors?*',r=>r.fulfill({json:[]}))
   await page.route('**/rest/v1/competitors?*',r=>r.fulfill({json:[{id:a,name:'Fighter A',country:'CA',logo_url:null},{id:b,name:'Fighter B',country:'US',logo_url:null}]}))

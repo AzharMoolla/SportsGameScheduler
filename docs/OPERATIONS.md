@@ -93,6 +93,9 @@ database requests were logged in 24 hours: 61,645 from ExaSearchBot running the 
 - ExaSearchBot gets the complete HTML without the app's scripts, so it can still index every page.
 - Images and fonts skip the Worker. Entity pages are cached 30 minutes.
 
+- Browser tests can't reach Supabase: `playwright.config.ts` blocks it, and tests supply their own data. Before
+  2026-12-24 under two hours of test runs made over 10,000 live requests.
+
 If egress rises again, open Supabase Logs, group `edge_logs` by user agent, and look for a new crawler first.
 
 ### Capacity maths (TheSportsDB)

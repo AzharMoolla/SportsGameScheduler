@@ -9,6 +9,7 @@ test('recent final results remain in the schedule and on their event page', asyn
     league_id: null, leagues: { name: 'NFL' }, sports: { key: 'american_football' }, venues: null,
     metadata: { result: { home_score: 0, away_score: 14, home_team: 'Lifecycle A', away_team: 'Lifecycle B' } } }
   let includesCompletionWindow = false
+  await page.route('**/rest/v1/**', route => route.fulfill({ json: [] }))
   await page.route('**/rest/v1/events?*', async route => {
     const query = new URL(route.request().url()).searchParams
     if (query.has('or')) includesCompletionWindow = query.get('or')!.includes('completed_at.gte.')
@@ -27,6 +28,7 @@ test('date-only tournament pages keep the source dates without a fake local kick
     localStorage.setItem('mp.prefs', JSON.stringify({ timezone: 'America/Toronto', locale: 'en', hour12: true }))
   })
   const id = 'aaaaaaaa-2222-4444-8888-bbbbbbbbbbbb'
+  await page.route('**/rest/v1/**', route => route.fulfill({ json: [] }))
   await page.route('**/rest/v1/events?*', route => route.fulfill({ json: [{
     id, title: 'Australian Open — Tournament dates', status: 'scheduled', kind: 'tournament',
     starts_at: '2027-01-10T00:00:00Z', starts_at_tbd: true, version: 1,
@@ -57,6 +59,7 @@ test('an exact midnight UTC kickoff is shown once in local time and verified pen
     localStorage.setItem('mp.prefs', JSON.stringify({ timezone: 'America/Toronto', locale: 'en', hour12: true }))
   })
   const id = 'aaaaaaaa-3333-4444-8888-bbbbbbbbbbbb'
+  await page.route('**/rest/v1/**', route => route.fulfill({ json: [] }))
   await page.route('**/rest/v1/events?*', route => route.fulfill({ json: [{
     id, title: 'Final A vs Final B', status: 'finished', kind: 'match',
     starts_at: '2026-12-14T00:00:00Z', starts_at_tbd: false, version: 1,
