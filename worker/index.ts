@@ -22,7 +22,13 @@ import type { PosterData } from './preview-layout'
 import { canonicalLeagueId, expandLeagueIds } from '../supabase/functions/_shared/league-identity'
 import { sportsEventSchema } from '../supabase/functions/_shared/sports-event'
 import { officialCalendarResponse } from './official-calendars'
+import { PUBLIC_DATA_PREFIX, publicData } from './public-data'
 import { PUBLIC_STATIC_PATHS, PRIVATE_PATH, ENTITY_PATH, sitemapXml, readableSummary, articleHtml } from '../scripts/seo-policy'
+
+// Crawlers that run the whole app on every page. Our HTML already carries the facts, links and
+// JSON-LD they index, so they get it without the app's scripts and make no database reads.
+// ExaSearchBot alone made 61,645 of about 93,000 database requests on 23-24 December 2026.
+const NO_SCRIPT_CRAWLER = /ExaSearchBot/i
 
 interface Env {
   ASSETS: { fetch: (request: Request | string) => Promise<Response> }
@@ -99,6 +105,17 @@ const CANON_TO_ROUTE: Record<string, string> = Object.fromEntries(
 
 export default {
   async fetch(request: Request, env: Env, ctx?: { waitUntil: (promise: Promise<unknown>) => void }): Promise<Response> {
+    const response = await site.fetch(request, env, ctx)
+    if (!NO_SCRIPT_CRAWLER.test(request.headers.get('user-agent') ?? '') || !response.headers.get('content-type')?.includes('text/html')) return response
+    return new HTMLRewriter()
+      .on('script[type="module"]', { element: (el: { remove: () => void }) => { el.remove() } })
+      .on('link[rel="modulepreload"]', { element: (el: { remove: () => void }) => { el.remove() } })
+      .transform(response)
+  },
+}
+
+const site = {
+  async fetch(request: Request, env: Env, ctx?: { waitUntil: (promise: Promise<unknown>) => void }): Promise<Response> {
     const requestUrl = new URL(request.url)
     if (requestUrl.protocol !== 'https:' || requestUrl.hostname === 'www.silbosports.com') {
       requestUrl.protocol = 'https:'
@@ -108,6 +125,7 @@ export default {
 
     if (request.method === 'GET' || request.method === 'HEAD') {
       const { pathname } = requestUrl
+      if (pathname.startsWith(PUBLIC_DATA_PREFIX)) return publicData(request, env, requestUrl, ctx)
       if (pathname.startsWith('/calendars/')) {
         const calendar = await officialCalendarResponse(pathname,request,ctx)
         if (calendar) return calendar
@@ -241,7 +259,7 @@ async function rewriteMeta(request: Request, env: Env, meta: Meta): Promise<Resp
   const headers = new Headers(assetResponse.headers)
   // Edge-cache the rewritten shell briefly so scraper/AI bursts don't hammer Supabase, while
   // staying fresh enough during a live tournament where times and statuses move.
-  headers.set('cache-control', 'public, max-age=0, must-revalidate, s-maxage=120')
+  headers.set('cache-control', 'public, max-age=0, must-revalidate, s-maxage=1800')
   headers.delete('etag')
   headers.delete('content-length')
   if (meta.noindex) headers.set('X-Robots-Tag', 'noindex, follow')
@@ -719,7 +737,7 @@ async function entityPoster(request: Request, env: Env, path: string, ctx?: { wa
     const { renderPreview } = await import('./preview-render')
     const png = await renderPreview(data, asset)
     const response = new Response(new Uint8Array(png), { headers: {
-      'Content-Type': 'image/png', 'Cache-Control': 'public, max-age=120, s-maxage=300',
+      'Content-Type': 'image/png', 'Cache-Control': 'public, max-age=300, s-maxage=3600',
       'X-Content-Type-Options': 'nosniff',
     } })
     if (cache && ctx) ctx.waitUntil(cache.put(cacheKey, response.clone()))

@@ -9,7 +9,7 @@ export type BadgeStyle = {
 
 const STYLE_RULES: Array<{ pattern: RegExp; style: BadgeStyle }> = [
   { pattern: /fox/i, style: { label: 'FOX', className: 'border-[#244a8f]/35 bg-[#244a8f] text-white' } },
-  { pattern: /telemundo/i, style: { label: 'TEL', className: 'border-[#e41f35]/35 bg-[#e41f35] text-white' } },
+  { pattern: /telemundo/i, style: { label: 'TEL', className: 'border-[#ce192e]/35 bg-[#ce192e] text-white' } },
   { pattern: /tsn|ctv|rds/i, style: { label: 'TSN', className: 'border-[#d71920]/35 bg-[#d71920] text-white' } },
   { pattern: /espn/i, style: { label: 'ESPN', className: 'border-[#cc0000]/35 bg-[#cc0000] text-white' } },
   { pattern: /dazn/i, style: { label: 'DAZN', className: 'border-paper-ink/35 bg-paper-ink text-paper' } },

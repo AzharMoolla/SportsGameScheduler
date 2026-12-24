@@ -1,5 +1,6 @@
 import type { SupabaseClient } from '@supabase/supabase-js'
 import { getSignInProviders } from './authProviders'
+import { edgeCachedFetch } from './publicData'
 
 // Publishable key only; safe to ship to browsers. RLS enforces what the client can read.
 const url = import.meta.env.VITE_SUPABASE_URL as string | undefined
@@ -17,7 +18,7 @@ export async function getAvailableSignInProviders() {
 export function getSupabaseClient() {
   if (!isSupabaseConfigured) return Promise.resolve(null)
   clientPromise ??= import('@supabase/supabase-js').then(({ createClient }) =>
-    createClient(url as string, key as string),
+    createClient(url as string, key as string, { global: { fetch: edgeCachedFetch(url as string, key as string) } }),
   )
   return clientPromise
 }

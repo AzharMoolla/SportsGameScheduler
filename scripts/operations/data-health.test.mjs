@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { assessEventHealth } from './data-health.mjs'
+import { heldBackEventIds } from '../media-bot/cli.mjs'
 
 it('reviewed aliases remain counted as source rows without being separate fixture candidates', () => {
   const now = Date.parse('2026-12-13T12:00:00Z')
@@ -14,6 +15,14 @@ it('reviewed aliases remain counted as source rows without being separate fixtur
 const now = Date.parse('2026-12-13T17:00:00Z')
 const fixture = { id: 'a', title: 'Team A vs Team B', league_id: 'league', sports: { key: 'hockey' }, provider_key: 'thesportsdb', starts_at: '2026-12-14T00:00:00Z', starts_at_tbd: false, metadata: { starts_at_precision: 'exact' }, status: 'scheduled', last_checked_at: '2026-12-13T16:00:00Z' }
 describe('public fixture health', () => {
+  it('names managed unknown results and falls back to a stale flag when the retry stalls',()=>{
+    const old={...fixture,status:'live',starts_at:'2026-12-01T12:00:00Z'}
+    expect(assessEventHealth([old],now).findings[0].code).toBe('stale-live-status')
+    const managed={...old,reconciliation:{state:'unconfirmed',last_attempt_at:'2026-12-13T12:00:00Z',next_attempt_at:'2026-12-20T12:00:00Z'}}
+    expect(assessEventHealth([managed],now).findings[0]).toMatchObject({code:'provider-result-unconfirmed',severity:'quarantined'})
+    expect(assessEventHealth([managed],now).ok).toBe(true)
+    expect(assessEventHealth([managed],Date.parse('2026-12-23T12:00:00Z')).findings[0].code).toBe('stale-live-status')
+  })
   it('distinguishes unknown parallel bracket slots but still catches duplicate provider slot identities', () => {
     const slot = { ...fixture, sports: { key: 'esports' }, title: 'Round 2: TBD vs TBD', provider_key: 'pandascore', provider_event_id: 'match-1' }
     const separate = assessEventHealth([slot, { ...slot, id: 'b', provider_event_id: 'match-2' }], now)
@@ -29,8 +38,7 @@ describe('public fixture health', () => {
   })
   it('does not let one freshly checked event conceal stale provider records', () => {
     const report = assessEventHealth([fixture, { ...fixture, id: 'b', title: 'Other', last_checked_at: '2026-10-01T00:00:00Z' }], now)
-    expect(report.counts['upcoming-event-not-checked-in-12h']).toBe(1)
-    expect(report.counts['upcoming-event-not-checked-in-48h']).toBe(1)
+    expect(report.counts['upcoming-event-overdue']).toBe(1)
     expect(report.providers['hockey/thesportsdb']).toEqual({ upcoming: 2, stale: 1 })
     expect(report.ok).toBe(false)
   })
@@ -39,12 +47,16 @@ describe('public fixture health', () => {
     const report = assessEventHealth(rows, now)
     expect(report.counts['stale-live-status']).toBe(1)
     expect(report.duplicateGroups[0].eventIds).toEqual(['a', 'b'])
+    // One bad record is held back, not an outage (this is what silenced social 21-23 December 2026).
+    expect(report.ok).toBe(true)
+    expect(heldBackEventIds(report)).toEqual(new Set(['b', 'c']))
+    const broken = Array.from({ length: 21 }, (_, n) => ({ ...rows[2], id: 'x' + n, title: 'Stuck ' + n }))
+    expect(assessEventHealth([fixture, ...broken], now).ok).toBe(false)
     expect(rows).toHaveLength(3)
   })
-  it('reports a twelve-hour freshness warning separately from the failure threshold', () => {
+  it('does not warn about a fixture that is still inside its normal check interval', () => {
     const report = assessEventHealth([{ ...fixture, last_checked_at: '2026-12-12T16:00:00Z' }], now)
-    expect(report.counts['upcoming-event-not-checked-in-12h']).toBe(1)
-    expect(report.counts['upcoming-event-not-checked-in-48h']).toBeUndefined()
+    expect(report.counts).toEqual({})
     expect(report.ok).toBe(true)
   })
   it('quarantines one stale league instead of failing the pipeline, but fails a wide outage', () => {

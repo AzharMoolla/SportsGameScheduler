@@ -1,8 +1,30 @@
 import { describe,it,expect,vi,afterEach } from 'vitest'
-import gateway,{checkRecovery} from './recovery-gateway.mjs'
+import gateway,{checkRecovery,latestDailyArchive} from './recovery-gateway.mjs'
 const env={UPLOAD_TOKEN:'upload-only',RESTORE_TOKEN:'restore-only',ALERT_TOKEN:'alert-only'}
 afterEach(()=>vi.unstubAllGlobals())
 describe('private recovery gateway',()=>{
+ it('repairs an interrupted Monday archive set by copying ciphertext without overwriting',async()=>{
+  vi.useFakeTimers();vi.setSystemTime(new Date('2026-12-21T12:00:00Z'))
+  try{
+   const put=vi.fn().mockResolvedValue({size:100})
+   const bucket={head:vi.fn().mockResolvedValueOnce({size:100}).mockResolvedValueOnce(null),
+    get:vi.fn().mockResolvedValue({size:100,body:'ciphertext',customMetadata:{sha256:'a'.repeat(64)}}),put}
+   const request=new Request('https://test/repair-set',{method:'POST',headers:{Authorization:'Bearer upload-only'}})
+   expect((await gateway.fetch(request,{...env,RECOVERY:bucket})).status).toBe(200)
+   expect(put.mock.calls[0][0]).toBe('weekly/2026-12-21.slb')
+   expect(put.mock.calls[0][2].onlyIf).toEqual({etagDoesNotMatch:'*'})
+  }finally{vi.useRealTimers()}
+ })
+ it('checks every listing page before deciding that backups are overdue',async()=>{
+  const now=new Date(),old=new Date(now.getTime()-48*3600000)
+  const list=vi.fn().mockResolvedValueOnce({objects:[{key:'daily/old.slb',uploaded:old}],truncated:true,cursor:'next'})
+    .mockResolvedValueOnce({objects:[{key:'daily/new.slb',uploaded:now}],truncated:false})
+  expect((await latestDailyArchive({list})).uploaded).toEqual(now)
+  expect(list.mock.calls[1][0].cursor).toBe('next')
+ })
+ it('fails a broken listing instead of reporting a false stale archive',async()=>{
+  await expect(latestDailyArchive({list:async()=>({objects:[],truncated:true})})).rejects.toThrow('cursor')
+ })
  it('rejects unauthenticated reads and upload-token downloads',async()=>{
   expect((await gateway.fetch(new Request('https://test/daily/2026-12-13.slb'),env)).status).toBe(401)
   expect((await gateway.fetch(new Request('https://test/daily/2026-12-13.slb',{headers:{Authorization:'Bearer upload-only'}}),env)).status).toBe(405)

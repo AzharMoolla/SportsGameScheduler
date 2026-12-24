@@ -160,7 +160,7 @@ for (const sport of optionalSports) {
 }
 
 for (const row of criticalResults) {
-  const icon = row.ok ? 'ok' : 'fail'
+  const icon = row.ok ? 'ok' : 'low'
   console.log(`${icon.padEnd(4)} ${row.key.padEnd(18)} ${String(row.eventCount).padStart(6)} upcoming, ${row.leagueCount} leagues`)
   for (const failure of row.failures) console.log(`     ${failure}`)
 }
@@ -172,8 +172,14 @@ for (const row of optionalResults) {
 
 const failures = criticalResults.filter((row) => !row.ok)
 if (failures.length) {
-  console.error(`\n${failures.length} critical live data check${failures.length === 1 ? '' : 's'} failed.`)
-  process.exit(strict ? 1 : 0)
+  // One quiet sport is normal between tournaments (darts emptied on 2026-12-19 and failed three
+  // operations runs). Several empty at once means the pipeline or the database is broken.
+  const outage = failures.length >= 3
+  console.log(`::${outage ? 'error' : 'warning'} title=Sports below their usual fixture count::${failures.map(row => `${row.key}: ${row.failures.join(', ')}`).join('; ')}`)
+  if (outage) {
+    console.error(`\n${failures.length} critical live data checks failed.`)
+    process.exit(strict ? 1 : 0)
+  }
 }
 
 console.log('\nlive data verification passed')

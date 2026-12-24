@@ -1,0 +1,58 @@
+import {readFileSync} from 'node:fs'
+import {execFileSync} from 'node:child_process'
+const seed=`
+create schema private; create schema extensions;
+create extension pgcrypto with schema extensions;
+create role anon; create role authenticated; create role service_role;
+create role silbo_backup_reader bypassrls;
+grant usage on schema private to silbo_backup_reader;
+create table public.events(id uuid primary key default extensions.gen_random_uuid(), provider_key text,
+ provider_event_id text,visibility text default 'public',custom_league_id uuid,canonical_event_id uuid,
+ status text,starts_at timestamptz,metadata jsonb default '{}',version int default 1,last_checked_at timestamptz);
+create table public.provider_event_sources(provider_key text,external_id text,status text,last_seen_at timestamptz,raw_payload jsonb,metadata jsonb);
+create table public.recovery_alert_control(id boolean primary key,token_hash text,degraded boolean default false,
+ last_sent_reason text,last_sent_at timestamptz,pending_reason text,pending_id uuid,claimed_at timestamptz);
+insert into public.recovery_alert_control(id,token_hash)values(true,'testhash');
+insert into public.events(provider_key,provider_event_id,status,starts_at,last_checked_at)
+ values('apisports','baseball:42','live',now()-interval '8 days',now()-interval '7 days');
+`
+const checks=`
+do $$declare c record; second_count int; ok boolean; a uuid; b uuid;
+begin
+ assert not has_function_privilege('anon','public.claim_event_reconciliations()','execute');
+ assert not has_function_privilege('authenticated','public.finish_event_reconciliation(uuid,uuid,text,jsonb)','execute');
+ assert not has_table_privilege('service_role','private.event_reconciliation_queue','select');
+ assert has_table_privilege('silbo_backup_reader','private.event_reconciliation_queue','select');
+ select * into c from public.claim_event_reconciliations(); assert c.event_id is not null;
+ select count(*) into second_count from public.claim_event_reconciliations(); assert second_count=0;
+ begin
+  perform public.finish_event_reconciliation(c.event_id,c.lease,'confirmed','{"external_id":"baseball:wrong","status":"finished"}');
+  raise exception 'Wrong identity was accepted';
+ exception when raise_exception then assert sqlerrm='Unconfirmed result cannot close a fixture'; end;
+ ok:=public.finish_event_reconciliation(c.event_id,c.lease,'provider_rejected',null); assert ok;
+ assert (select status='live' and last_checked_at<now()-interval '6 days' and metadata->'reconciliation'->>'state'='unconfirmed' from public.events where id=c.event_id);
+ assert (select next_attempt_at>now()+interval '6 days' from private.event_reconciliation_queue where event_id=c.event_id);
+ update private.event_reconciliation_queue set next_attempt_at=now()-interval '1 minute';
+ select * into c from public.claim_event_reconciliations();
+ ok:=public.finish_event_reconciliation(c.event_id,c.lease,'confirmed',jsonb_build_object('external_id','baseball:42','status','finished','result',jsonb_build_object('home_score',8,'away_score',14)));
+ assert ok;
+ assert (select status='finished' and not metadata ? 'reconciliation' and version=2 from public.events where id=c.event_id);
+ assert not public.finish_event_reconciliation(c.event_id,c.lease,'unconfirmed',null);
+ assert not public.finish_event_reconciliation(c.event_id,null,'unconfirmed',null);
+ a:=public.claim_recovery_alert('testhash','backup_stale'); assert a is not null;
+ update public.recovery_alert_control set claimed_at=now()-interval '6 minutes';
+ b:=public.claim_recovery_alert('testhash','backup_failed'); assert a=b;
+ assert (select pending_reason='backup_stale' from public.recovery_alert_control);
+ update public.recovery_alert_control set last_sent_reason='backup_stale',last_sent_at=now(),pending_id=null,pending_reason=null,claimed_at=null;
+ assert public.claim_recovery_alert('testhash','backup_failed') is null;
+ assert public.claim_recovery_alert('testhash','backup_stale') is null;
+ a:=public.claim_recovery_alert('testhash','backup_recovered'); assert a is not null;
+ update public.recovery_alert_control set degraded=false,last_sent_reason='backup_recovered',pending_id=null,pending_reason=null,claimed_at=null;
+ assert public.claim_recovery_alert('testhash','backup_recovered') is null;
+ assert public.claim_recovery_alert('wronghash','backup_stale') is null;
+end $$;
+`
+const migrations=['20261221223000_reconcile_unresolved_provider_events.sql','20261221223500_group_recovery_alert_incidents.sql']
+const sql='begin;\n'+seed+migrations.map(p=>readFileSync(new URL('../../supabase/migrations/'+p,import.meta.url),'utf8')).join('\n')+checks+'\nrollback;'
+execFileSync('docker',['exec','-i','silbo-ops-qa-20261221','psql','-U','postgres','-v','ON_ERROR_STOP=1'],{input:sql,stdio:['pipe','pipe','pipe']})
+console.log('SQL recovery leases, identity gates, retry limits, permissions and incident deduplication passed')

@@ -15,6 +15,8 @@ on:
         default: both
   schedule:
     - cron: '23 13 * * *'
+    # Retry slot. The durable delivery ledger is keyed by Toronto date, so a day already posted is skipped.
+    - cron: '23 17 * * *'
 
 permissions:
   contents: read
@@ -54,7 +56,10 @@ jobs:
           SILBO_BUFFER_BLUESKY_CHANNEL_ID: ${{ vars.SILBO_BUFFER_BLUESKY_CHANNEL_ID }}
           SILBO_BUFFER_KEY_EXPIRES_AT: ${{ vars.SILBO_BUFFER_KEY_EXPIRES_AT }}
         run: node scripts/media-bot/buffer-account.mjs
+      # Writes the list of fixtures to hold back. A failing report must not silence the account: the bot
+      # skips flagged or stale fixtures itself, and the operations workflow raises the alert.
       - run: npm run data:health
+        continue-on-error: true
         env:
           SILBO_BOT_PUBLISH_MODE: dry-run
       - name: Render the complete Programme graphic and deliver with durable reservations

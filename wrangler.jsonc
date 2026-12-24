@@ -14,9 +14,10 @@
     "html_handling": "drop-trailing-slash",
     "not_found_handling": "single-page-application",
     "binding": "ASSETS",
-    // Run first for canonical HTTP/www redirects; non-entity HTTPS requests immediately fall
-    // through to the static asset binding.
-    "run_worker_first": true
+    // Run first for pages, redirects and cached data. Images and fonts go straight to free static
+    // hosting: the free Worker plan stops at 100,000 invocations a day. JS/CSS stay with the Worker,
+    // which turns a missing build file into a 404 instead of cached HTML.
+    "run_worker_first": ["/*", "!/assets/*.png", "!/assets/*.jpg", "!/assets/*.webp", "!/assets/*.avif", "!/assets/*.svg", "!/assets/*.woff2", "!/assets/*.woff"]
   },
   "observability": {
     "enabled": true,

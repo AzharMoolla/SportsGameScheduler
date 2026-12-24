@@ -9,6 +9,21 @@ it('labels abandoned live reports as unconfirmed without inventing a final statu
   expect(displayedEventStatus('finished', new Date('2026-10-10T22:00:00Z'), now)).toBe('finished')
 })
 
+it('shows reconciliation uncertainty before the seven-day cutoff and respects a provider final', () => {
+  const now = Date.parse('2026-12-13T17:00:00Z')
+  const start = new Date(now - 48 * 3600_000)
+  const metadata = { reconciliation: { state: 'unconfirmed', outcome: 'provider_rejected' },
+    result: { home_score: 2, away_score: 1 } }
+  for (const status of ['live', 'scheduled']) {
+    expect(displayedEventStatus(status, start, now, metadata)).toBe('Status unconfirmed')
+    expect(displayedEventStatus(status, start, now, { reconciliation: { state: 'resolved' } })).toBe(status)
+    expect(displayedEventStatus(status, start, now, null)).toBe(status)
+  }
+  expect(displayedEventStatus('finished', start, now, metadata)).toBe('finished')
+  expect(finalResultText('finished', metadata)).toBe('Final: 2 – 1')
+  expect(displayedEventStatus('cancelled', start, now, metadata)).toBe('cancelled')
+})
+
 describe('event lifecycle', () => {
   it('keeps live and recently completed events beyond their start, with a 48-hour completion cutoff', () => {
     const filter = scheduleVisibilityFilter(Date.parse('2026-10-08T12:00:00Z'))

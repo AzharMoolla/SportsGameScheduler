@@ -1,9 +1,19 @@
 // Opaque ciphertext only. No database credentials or encryption key belong here.
 const LIMIT=64*1024*1024
 const json=(value,status=200)=>Response.json(value,{status,headers:{'Cache-Control':'no-store'}})
+export async function latestDailyArchive(bucket){
+ let cursor,latest
+ for(let page=0;page<100;page++){
+  const list=await bucket.list({prefix:'daily/',limit:100,...(cursor?{cursor}:{})})
+  for(const item of list.objects)if(!latest||item.uploaded>latest.uploaded)latest=item
+  if(!list.truncated)return latest
+  if(!list.cursor||list.cursor===cursor)throw Error('Recovery listing cursor is invalid')
+  cursor=list.cursor
+ }
+ throw Error('Recovery listing exceeded its bounded page budget')
+}
 export async function checkRecovery(env,now=Date.now()){
- const list=await env.RECOVERY.list({prefix:'daily/',limit:100})
- const latest=list.objects.sort((a,b)=>b.uploaded-a.uploaded)[0]
+ const latest=await latestDailyArchive(env.RECOVERY)
  const ageHours=latest?(now-latest.uploaded.getTime())/3600000:null
  const healthy=ageHours!==null&&ageHours<26
  const response=await fetch('https://bgbkqxdsjnbsizwkslsr.supabase.co/functions/v1/recovery-alert',{method:'POST',headers:{Authorization:`Bearer ${env.ALERT_TOKEN}`,'Content-Type':'application/json'},body:JSON.stringify({reason:healthy?'backup_recovered':'backup_stale'})})
@@ -25,10 +35,22 @@ export default {
   if(!upload&&!restore)return json({error:'Unauthorized'},401)
   if(path==='/check'&&request.method==='POST'&&upload)return json(await checkRecovery(env))
   if(path==='/status'&&request.method==='GET'&&upload){
-   const list=await env.RECOVERY.list({prefix:'daily/',limit:100})
-   const latest=list.objects.sort((a,b)=>b.uploaded-a.uploaded)[0]
+   const latest=await latestDailyArchive(env.RECOVERY)
    const ageHours=latest?(Date.now()-latest.uploaded.getTime())/3600000:null
    return json({healthy:ageHours!==null&&ageHours<26,latest:latest?.key??null,ageHours})
+  }
+  if(path==='/repair-set'&&request.method==='POST'&&upload){
+   const now=new Date(),today=now.toISOString().slice(0,10)
+   if(now.getUTCDay()!==1)return json({error:'Weekly repair is restricted to Monday'},409)
+   const keys=[`daily/${today}.slb`,`weekly/${today}.slb`]
+   const present=await Promise.all(keys.map(key=>env.RECOVERY.head(key)))
+   if(present.every(Boolean)||present.every(item=>!item))return json({repaired:false})
+   const source=present[0]?0:1,target=1-source
+   const object=await env.RECOVERY.get(keys[source]),sha=object?.customMetadata?.sha256??''
+   if(!object||object.size<33||object.size>LIMIT||!/^[a-f0-9]{64}$/.test(sha))return json({error:'Invalid existing archive'},503)
+   const stored=await env.RECOVERY.put(keys[target],object.body,{onlyIf:{etagDoesNotMatch:'*'},sha256:sha,
+    customMetadata:{sha256:sha,format:'SLB2'},httpMetadata:{contentType:'application/octet-stream'}})
+   return json({repaired:!!stored})
   }
   const key=path.slice(1)
   if(!/^(daily|weekly)\/\d{4}-\d{2}-\d{2}\.slb$|^acceptance\/\d{13}\.slb$/.test(key))return json({error:'Invalid archive key'},400)

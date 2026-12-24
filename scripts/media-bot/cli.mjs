@@ -225,7 +225,23 @@ export async function fetchRecentAnnouncementItems(supabase, lookbackHours) {
   }))
 }
 
-async function fetchWindowEvents(supabase, horizonDays) {
+// Fixtures the health check flagged (duplicates, wrong precision, stuck status) are never posted.
+// The rest of the day still goes out, so one bad record cannot silence the account.
+export function heldBackEventIds(report) {
+  return new Set([
+    ...(report.findings ?? []).filter(f => f.severity !== 'warning').map(f => f.eventId),
+    ...(report.duplicateGroups ?? []).flatMap(group => group.eventIds.slice(1)),
+  ])
+}
+
+function readHeldBack(publishMode) {
+  const file = path.join(root, '.cache/operations/data-health.json')
+  if (existsSync(file)) return heldBackEventIds(JSON.parse(readFileSync(file, 'utf8')))
+  if (publishMode === 'dry-run') return new Set()
+  throw new Error('Run npm run data:health first; publishing needs its list of held-back fixtures.')
+}
+
+export async function fetchWindowEvents(supabase, horizonDays) {
   const now = new Date()
   const end = new Date(now.getTime() + horizonDays * 86_400_000)
   const EVENT_SELECT =
@@ -256,6 +272,8 @@ async function fetchWindowEvents(supabase, horizonDays) {
           .eq('status', 'scheduled')
           .gte('starts_at', now.toISOString())
           .lte('starts_at', end.toISOString())
+          // Never post a fixture the pipeline has not re-checked within 48 h.
+          .gte('last_checked_at', new Date(now.getTime() - 48 * 3600_000).toISOString())
           .order('starts_at', { ascending: true })
           .limit(120),
       ),
@@ -306,10 +324,15 @@ async function runUnlocked(argv) {
 
   if (['daily', 'weekly', 'monthly'].includes(opts.mode)) {
     const horizonMap = { daily: 1, weekly: 7, monthly: 31 }
-    const rawEvents = await fetchWindowEvents(supabase, horizonMap[opts.mode])
+    const heldBack = readHeldBack(opts.publishMode)
+    const rawEvents = (await fetchWindowEvents(supabase, horizonMap[opts.mode])).filter(event => !heldBack.has(event.id))
     const cardFormat = opts.format
     const selected = selectRoundupEvents(rawEvents, opts.mode)
-    if (!selected.length) throw new Error('No verified fixtures for roundup; refusing an empty announcement.')
+    if (!selected.length) {
+      // The operations run owns outage alerts; a day with nothing safe to post is a skip, not a failure.
+      console.log(`::warning title=No ${opts.mode} roundup::No recently verified fixtures; nothing was posted.`)
+      return { mode: opts.mode, skipped: 'no_verified_fixtures' }
+    }
     const windowLabel = formatRoundupWindowLabel(opts.mode)
     const captions = buildRoundupCaptions(opts.mode, selected, windowLabel)
     const pngPath = path.join(opts.outDir, `roundup-${opts.mode}-${cardFormat}.png`)

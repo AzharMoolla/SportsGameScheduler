@@ -1,23 +1,57 @@
 # Silbo operations: one place to look
 
-Updated 2026-12-15. Postgres + pg_cron + edge functions in Supabase project `bgbkqxdsjnbsizwkslsr` (free plan),
+Updated 2026-12-24. Postgres + pg_cron + edge functions in Supabase project `bgbkqxdsjnbsizwkslsr` (free plan),
 plus GitHub Actions for checks, social drafts and backups. No other platforms.
 
-## Freshness SLO
+## The rules
 
-| Tier | Rule | Effect |
+One policy, `supabase/functions/_shared/refresh-policy.ts`, decides how often every source is checked. Each source
+row stores its last check, `next_due_at` and `failure_count`; a run takes only what is due, most overdue first.
+See everything at once in the SQL editor: `select * from private.refresh_schedule;`
+
+| Next event | API source is checked | Why |
 | --- | --- | --- |
-| Warning | Upcoming fixture (next 30 days) not re-checked in 12 h | Listed in `data-health.json`; no action needed |
-| Quarantine | Not re-checked in 48 h, and at most 25% of upcoming fixtures affected | Job passes with a GitHub `Stale leagues quarantined` warning naming the leagues; those fixtures are never used in social drafts |
-| Outage | More than 25% of upcoming fixtures past 48 h | `silbo-operations` and social drafts fail |
+| Within 2 days | every 6 h | Times and postponements change late |
+| Within 30 days | every 24 h | Keeps every fixture inside the 48 h posting rule |
+| Within 90 days | every 3 days | Rarely changes |
+| Later | weekly | |
+| Nothing published | every 3 days (priority below 100), else weekly | Notice a new season |
 
-The media bot refuses any fixture with `last_checked_at` older than 48 h, so stale fixtures are never posted.
+Priority 500 or more ("niche") doubles these. The source format sets a floor that proximity can't override:
+calendar feed 24 h, web page 7 days, PDF 14 days, manual 30 days. After a failure an API is retried in 1 h, then
+4 h, 16 h, 64 h; slower formats scale the same way, up to 30 days.
+
+The design follows Azar, Horvitz et al., "Tractable near-optimal policies for crawling" (PNAS 2018): weigh importance
+and change together, then serve the earliest deadline first. The tiers are hand-set, not a computed optimum.
+
+### Adding a small or informal league
+
+1. Research stays in `private.atlas_research_documents`. Nothing there is public or polled.
+2. Register it in `source_targets` with `dry_run=true`. Trials run in the weekly review and never take a published source's slot.
+3. Publish with `dry_run=false`. The database refuses unless the source is official or a named provider, has a league,
+   has a rights note, and uses a format with a tested reader. Today that is calendar feeds only; HTML and PDF can be
+   registered but not published until a reader exists.
+
+The daily calendar run takes 4 sources. Raise its `limit` (maximum 10) before publishing more than 4 daily feeds.
+
+### What fails a run, and what doesn't
+
+| Situation | Effect |
+| --- | --- |
+| A few bad records (stuck game, duplicate, wrong precision), up to 20 or 1% | Warning; those fixtures are held back from social posts |
+| At most 25% of upcoming fixtures overdue (two missed checks, never under 48 h) | Warning naming the leagues |
+| One or two sports below their usual fixture count | Warning |
+| More than any of those limits, or the site/billing/notification endpoints down | `silbo-operations` fails |
+
+Social posting doesn't depend on that result. The bot itself refuses fixtures the health report flagged or that were not
+checked in 48 h, posts the rest, and skips the day if nothing is left. The second daily slot can't double-post: the
+delivery ledger is keyed by Toronto date.
 
 ## Scheduled jobs
 
 | Job | Schedule (UTC) | Budget | Purpose |
 | --- | --- | --- | --- |
-| `hydrate-current-schedules` (pg_cron) | `13 * * * *` | 20 TheSportsDB calls, 100 s, 80 changed rows per run; cap of 30 batches/day | Rotates the ~69 TheSportsDB targets, oldest cursor first: full season every 24 h, next fixtures every 6 h |
+| `hydrate-current-schedules` (pg_cron) | `13 * * * *` | 20 TheSportsDB calls, 100 s, 80 changed rows per run; cap of 30 batches/day | Takes the due TheSportsDB targets, most overdue first; full season at most every 24 h |
 | `hydrate-published-future-seasons` | `35 1,9,17 * * *` | Same batch cap | Next-season calendars, weekly per target |
 | `hydrate-apisports-near-term` | `57 0,6,12,18 * * *` | 8 batches/day | API-Sports near-term fixtures |
 | `hydrate-esports-matches` | `17 6,18 * * *` | 4 batches/day | PandaScore |
@@ -27,15 +61,43 @@ The media bot refuses any fixture with `last_checked_at` older than 48 h, so sta
 | `hydrate-official-date-calendars` | `31 5 * * *` | 4 feeds | Tennis/athletics ICS |
 | `notifications-dispatch` | `*/5 * * * *` | | Email/push alerts |
 | `cleanup-past-events`, retention jobs | daily 06:47–07:47 | | Housekeeping |
-| `silbo-operations` (GitHub) | `13 0,6,12,18 * * *` | | Crawl + data health + endpoint checks + dry-run drafts |
-| `Silbo social publishing` (GitHub `silbo-buffer-drafts`) | `23 13 * * *` | | Daily roundup to Buffer/X/Bluesky, gated on data health |
-| Recovery backup (`AzharMoolla/silbo-recovery`) | `17 8,20 * * *` | | Encrypted database + Auth archive |
+| `silbo-operations` (GitHub) | `13 6,18 * * *` | | Crawl + data health + endpoint checks + dry-run drafts |
+| `Silbo social publishing` (GitHub `silbo-buffer-drafts`) | `23 13,17 * * *` | One post per platform per day; second slot is a retry | Daily roundup to Buffer/X/Bluesky |
+| Recovery backup (`AzharMoolla/silbo-recovery`) | `17 4,10,16,22 * * *` | One immutable daily dump; remaining jobs preflight/health only | Encrypted database + Auth archive, with retry opportunities |
 
 `private.enqueue_hydration` refuses overlapping batches (160 s across workers) and enforces the daily caps.
 
+API-Sports also reconciles up to four older unresolved game IDs per invocation, inside
+the existing endpoint request ledger. Confirmed outcomes update the original ID. Missing
+or inaccessible outcomes remain explicitly unconfirmed with bounded retries, not invented
+finals. Private queue access is service RPC-only; backup-reader SELECT is preserved.
+Unknown results stay quarantined, and a failed recovery never stops the normal refresh. See the
+[21 December release](releases/2026-12-21-operations-reliability.md).
+
+Backup failures and staleness form one email incident with at most one reminder/day and
+one recovery message. The R2 monitor checks all listing pages. Every private workflow
+checks current freshness even when an immutable archive makes its upload unnecessary.
+
+### Plan limits: watch egress, not calls
+
+Limits checked 2026-12-24. Supabase Free: 5 GB egress and 1 GB log ingestion per month, 500 MB database. Workers Free:
+100,000 invocations per day. GitHub Actions is free for this public repository; the private backup repository uses the
+account's included minutes.
+
+The 6 December-6 January cycle passed 8.4 GB egress; restrictions start 20 January 2027 if that continues. About 93,000
+database requests were logged in 24 hours: 61,645 from ExaSearchBot running the whole app, 22,988 from our own Worker,
+7,127 from Supabase functions. So:
+
+- Anonymous public reads go through `/api/data/` on our Worker (`worker/public-data.ts`) and are cached 5-60 minutes.
+  Signed-in reads and writes go direct. If the cache fails, the browser falls back to Supabase.
+- ExaSearchBot gets the complete HTML without the app's scripts, so it can still index every page.
+- Images and fonts skip the Worker. Entity pages are cached 30 minutes.
+
+If egress rises again, open Supabase Logs, group `edge_logs` by user agent, and look for a new crawler first.
+
 ### Capacity maths (TheSportsDB)
 
-- Demand: 69 targets × (1 season + ≤3 "next" calls) per day ≤ 276 calls/day. Off-season leagues need fewer.
+- Demand: at most 5 calls/day for a league playing within 2 days, 1-2 within 30 days, under 1 beyond that.
 - Supply: 24 hourly batches × 20 calls = 480 calls/day (1.7× worst case); 1,920 changed rows/day.
   Four batches is the call-only ideal for a rotation. The80-change and100-second limits can require
   more batches when a season needs many repairs; monitor actual target ages and partial_season counts.
@@ -47,16 +109,17 @@ The media bot refuses any fixture with `last_checked_at` older than 48 h, so sta
 ### Failure isolation
 
 - Every upsert is idempotent and hash-compared (`payload_hash`); unchanged rows only bump `last_checked_at`.
-- A target that hits the 80-row cap (`partial_season`) or errors (`error`, see `last_error`) moves to the back of
-  the queue and resumes on its next turn, so one league can't block the others.
-- Data health quarantines a stale league instead of failing everything (see SLO table).
+- A target that hits the 80-row cap (`partial_season`) or errors (`error`, see `last_error`) gets a later
+  `next_due_at`, so one league can't block the others.
+- Data health quarantines a stale league instead of failing everything (see the rules above).
 
 ## Owner alerts and the one action for each
 
 | Alert | Meaning | Action |
 | --- | --- | --- |
-| GitHub warning "Stale leagues quarantined" | A few leagues are past 48 h; they are excluded from social posts | If it repeats for 24 h, check that league's row in `provider_targets` (`last_status`, `last_error`); fix or set `is_active=false` |
-| `silbo-operations` failed: "Fixture data health failed" | Pipeline-wide outage (>25% stale) or a data-integrity error | Run the freshness query below; check `provider_sync_runs` for the last runs' `error` |
+| GitHub warning "Stale leagues quarantined" | A few leagues missed two checks; they are excluded from social posts | If it repeats for 24 h, check that league's row in `private.refresh_schedule`; fix or set `is_active=false` |
+| GitHub warning "Fixture records quarantined" | A few bad records, held back from social | None unless the count keeps growing |
+| `silbo-operations` failed: "Fixture data health failed" | Pipeline-wide outage or a widespread import defect | Run the freshness query below; check `provider_sync_runs` for the last runs' `error` |
 | `silbo-operations` failed: crawl/endpoint | Site, sitemap, billing or notifications endpoint down | Open the failing URL; check the Cloudflare Worker and the function logs |
 | Email "Silbo backup job failed" | Backup workflow errored | Open the failed run in `AzharMoolla/silbo-recovery` and re-run it |
 | Email "Silbo backup is overdue" | No archive in 26 h (GitHub skipped scheduled runs) | Run the backup workflow manually (`gh workflow run -R AzharMoolla/silbo-recovery backup.yml`) |
@@ -74,9 +137,6 @@ where e.visibility = 'public' and e.canonical_event_id is null
 group by 1, 2 having count(*) filter (where e.last_checked_at < now() - interval '48 hours') > 0
 order by 3 desc;
 ```
-
-Queue state: `select expected_name, next_synced_at, events_synced_at, last_status, last_error from provider_targets
-where provider_key='thesportsdb' and is_active order by next_synced_at nulls first limit 10;`
 
 ## Known follow-ups
 

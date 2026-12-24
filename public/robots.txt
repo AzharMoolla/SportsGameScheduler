@@ -5,6 +5,11 @@
 User-agent: *
 Allow: /
 
+# Pages already contain the schedule facts; the raw data endpoint is not worth crawling.
+User-agent: ExaSearchBot
+Disallow: /api/
+Allow: /
+
 # Search + answer engines (explicit allow for clarity/intent)
 User-agent: Googlebot
 Allow: /

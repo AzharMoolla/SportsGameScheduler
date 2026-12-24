@@ -121,7 +121,7 @@ export function EventDetailPage() {
             </p>
             <h1 className="text-2xl font-extrabold text-primary">{event.title}</h1>
           </div>
-          <Badge className="shrink-0 whitespace-nowrap" tone={STATUS_TONE[event.status] ?? 'muted'}>{displayedEventStatus(event.status, event.startsAt)}</Badge>
+          <Badge className="shrink-0 whitespace-nowrap" tone={STATUS_TONE[event.status] ?? 'muted'}>{displayedEventStatus(event.status, event.startsAt, undefined, event.metadata)}</Badge>
         </div>
 
         <FinalResult status={event.status} metadata={event.metadata} />
