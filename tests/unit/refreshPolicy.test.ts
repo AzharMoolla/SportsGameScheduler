@@ -1,5 +1,6 @@
 import { expect, it } from 'vitest'
-import { followingSeason, isOverdue, refreshIntervalMs } from '../../supabase/functions/_shared/refresh-policy'
+import { followingSeason, futureSeasonRefreshMs, isOverdue, refreshIntervalMs } from '../../supabase/functions/_shared/refresh-policy'
+import { identicalProviderOpponents } from '../../supabase/functions/_shared/team-fixture-identity'
 
 const now = Date.parse('2026-12-24T12:00:00Z')
 const at = (days: number) => new Date(now + days * 86400_000).toISOString()
@@ -37,4 +38,19 @@ it('judges staleness by the source, and keeps the 48-hour rule for ordinary prov
 it('rolls both season formats', () => {
   expect(followingSeason('2026')).toBe('2027')
   expect(followingSeason('2026-2027')).toBe('2027-2028')
+})
+
+it('rechecks next-season forecasts as they enter the 30-day window', () => {
+  const hoursUntilCheck = (days: number | null) => futureSeasonRefreshMs(days === null ? null : at(days), 100, now) / 3600_000
+  expect(hoursUntilCheck(null)).toBe(168)
+  expect(hoursUntilCheck(150)).toBe(168)
+  expect(hoursUntilCheck(31)).toBe(24)
+  expect(hoursUntilCheck(20)).toBe(24)
+  expect(hoursUntilCheck(1)).toBe(8)
+})
+
+it('distinguishes identical provider teams from unassigned playoff slots', () => {
+  expect(identicalProviderOpponents('chargers', 'chargers')).toBe(true)
+  expect(identicalProviderOpponents('chargers', 'chiefs')).toBe(false)
+  expect(identicalProviderOpponents(null, null)).toBe(false)
 })

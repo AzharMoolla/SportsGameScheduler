@@ -1,0 +1,44 @@
+# 26 December stability follow-up
+
+The December 24 release was live at the start of this review. The previous baseball blocker
+had a confirmed final, all hydration crons had succeeded over the prior day, and the 69
+TheSportsDB targets had no due check more than 12 hours late. Both social destinations had
+confirmed December 25 delivery in the ledger. Published calendar sources checked their
+individual due dates. Four manual trial calendars had no weekly cron and remain manual.
+
+## Changes and production checks
+
+- [PR 17](https://github.com/AzharMoolla/SportsGameScheduler/pull/17) reuses a single,
+  posting-window health report per social slot. The [hosted dry run](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/51920000153)
+  read 385 public fixtures once and rendered seven eligible fixtures for both destinations.
+  A previous full scan read 22,196 rows. Confirmed Toronto-date deliveries skip Supabase
+  reads on the retry slot. The full operations audit retains its historical window.
+- The live API-Sports backlog was 81 pending records. The updated queue gives live events,
+  first attempts and recent games priority. An older scheduled listing stops using quota
+  after repeated unknown results or after 45 days. A production run used four lookups,
+  confirmed two results and kept two unconfirmed with retry state.
+- The verified Australian NBL provider ID is 4434. The existing EuroCup target retains ID
+  4547 and its data. The deployed worker v30 refreshed NBL with three provider calls,
+  resulting in 90 public records, 63 upcoming. See [NBL](https://www.thesportsdb.com/season/4434/2026-2027)
+  and [EuroCup](https://www.thesportsdb.com/league/4547-EuroCup-Basketball).
+- The first post-release operations check passed on 22,509 public source rows with zero
+  upcoming duplicate groups. Four stale listings remained: three next-season PGA rounds
+  and one impossible NFL pairing. The follow-up adds a separate due time for next-season
+  endpoints with faster checks when fixtures approach. A migration holds the NFL source
+  placeholder while preserving its ID. The worker can restore that same record if it gets
+  distinct, identified opponents from the provider. Existing venues skip redundant writes.
+- The latest encrypted [backup run](https://github.com/AzharMoolla/silbo-recovery/actions/runs/51883663895)
+  uploaded and checked the daily archive. The first local restore found missing search
+  extensions in its bootstrap. Private repo commit `65b37f6` added them, and a second
+  restore matched Auth contents, application counts, identity digests and authorized export
+  access in a network-isolated Docker container. No backup warning was open at review start.
+
+Supabase logged 9,107 edge requests for the day ending 26 December at 08:00 UTC.
+Request and scanned-row counts can track changes to operational load. Monthly egress needs
+the [Supabase usage report](https://supabase.com/docs/guides/platform/manage-your-usage/egress).
+The observed count does not establish billing savings.
+
+The follow-up passed lint, TypeScript, Deno, 340 unit checks and 125 desktop checks with
+one intentional skip. Both initial migrations and the next-season change also passed a
+rolled-back production validation before application. Hosted migration versions are
+recorded in the repository filenames.

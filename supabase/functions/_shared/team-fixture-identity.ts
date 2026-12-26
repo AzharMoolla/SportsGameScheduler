@@ -6,6 +6,10 @@ function normalizeText(value: string) {
 
 export type TeamFixtureIdentity = { id: string; title: string; starts_at: string | null; home_name: string; away_name: string }
 
+export function identicalProviderOpponents(home?: string | null, away?: string | null): boolean {
+  return Boolean(home && away && home === away)
+}
+
 // Before insertion only: an exact single known-team fixture can own multiple provider IDs.
 // Never infer identity from an unknown pairing, a nearby kickoff or just a shared title.
 export function exactTeamFixture(candidates: TeamFixtureIdentity[], incoming: { title: string; startsAt: string | null; home: string; away: string }) {

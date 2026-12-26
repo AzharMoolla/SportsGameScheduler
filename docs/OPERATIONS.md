@@ -29,7 +29,7 @@ and change together, then serve the earliest deadline first. The tiers are hand-
 ### Adding a small or informal league
 
 1. Research stays in `private.atlas_research_documents`. Nothing there is public or polled.
-2. Register it in `source_targets` with `dry_run=true`. Trials run in the weekly review and never take a published source's slot.
+2. Register it in `source_targets` with `dry_run=true`. Run a bounded trial after source review. There is no automatic trial schedule. Trials use a separate execution path from published sources.
 3. Publish with `dry_run=false`. The database refuses unless the source is official or a named provider, has a league,
    has a rights note, and uses a format with a tested reader. Today that is calendar feeds only; HTML and PDF can be
    registered but not published until a reader exists.
@@ -55,7 +55,7 @@ share one 26-hour fixture health report per slot, and its timestamp and coverage
 | Job | Schedule (UTC) | Budget | Purpose |
 | --- | --- | --- | --- |
 | `hydrate-current-schedules` (pg_cron) | `13 * * * *` | 20 TheSportsDB calls, 100 s, 80 changed rows per run; cap of 30 batches/day | Takes the due TheSportsDB targets, most overdue first; full season at most every 24 h |
-| `hydrate-published-future-seasons` | `35 1,9,17 * * *` | Same batch cap | Next-season calendars, weekly per target |
+| `hydrate-published-future-seasons` | `35 1,9,17 * * *` | Same batch cap | Separate next-season due time. Weekly for distant or unpublished seasons, faster as fixtures approach |
 | `hydrate-apisports-near-term` | `57 0,6,12,18 * * *` | 8 batches/day | API-Sports near-term fixtures |
 | `hydrate-esports-matches` | `17 6,18 * * *` | 4 batches/day | PandaScore |
 | `hydrate-f1-sessions` | `47 4 * * *` | 2/day | OpenF1 |
