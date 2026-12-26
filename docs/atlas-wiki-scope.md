@@ -58,6 +58,11 @@ The provisional [WIKI-I001 review](data/atlas-wiki-i001-first-review.json) and
 candidates across 56 list occurrences. Four records need more review, including a
 compound dragon/lion dance entry. Two organizer photo leads have unverified reuse
 rights. These records carry no identity, dossier, or batch completion credit.
+The provisional [WIKI-I003 review](data/atlas-wiki-i003-first-review.json) adds 25
+air-sports candidates across 44 more list occurrences. It distinguishes regulated
+disciplines, equipment classes, promoter-owned series, historical editions and record
+attempts. Across the three reviews, 61 candidate IDs and 100 source occurrences are
+unique, and four organizer photo leads await reuse verification.
 The [two-sided reconciliation](data/atlas-wiki-reconciliation.json) links original SP IDs,
 current app routes and source-registry labels without canonical database merges. It
 includes 224 existing source labels, with 121 exact wiki candidate relationships. Later
