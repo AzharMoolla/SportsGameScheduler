@@ -18,7 +18,7 @@ async function loadCoverage() {
   pending ??= (async () => {
     const client = await getSupabaseClient()
     if (!client) throw new Error('Schedule coverage unavailable')
-    const { data, error } = await client.rpc('public_sport_coverage')
+    const { data, error } = await client.rpc('public_sport_coverage', {}, { get: true })
     if (error) throw error
     const rows = (data ?? []) as SportCoverage[]
     cache = { at: Date.now(), rows }

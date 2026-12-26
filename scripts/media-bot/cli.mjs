@@ -226,8 +226,35 @@ export async function fetchRecentAnnouncementItems(supabase, lookbackHours) {
   }))
 }
 
-async function fetchWindowEvents(supabase, horizonDays) {
-  const now = new Date()
+// Fixtures the health check flagged (duplicates, wrong precision, stuck status) are never posted.
+// The rest of the day still goes out, so one bad record cannot silence the account.
+export function heldBackEventIds(report) {
+  return new Set([
+    ...(report.findings ?? []).filter(f => f.severity !== 'warning').map(f => f.eventId),
+    ...(report.duplicateGroups ?? []).flatMap(group => group.eventIds.slice(1)),
+  ])
+}
+
+function readHeldBack(publishMode, now) {
+  const file = path.join(root, '.cache/operations/data-health.json')
+  const requireSocialHealth = process.env.SILBO_BOT_REQUIRE_SOCIAL_HEALTH === 'true'
+  if (existsSync(file)) {
+    const report = JSON.parse(readFileSync(file, 'utf8'))
+    if (requireSocialHealth && !coversDailyRoundup(report, now)) throw new Error('The fixture health report does not cover the daily roundup window.')
+    return heldBackEventIds(report)
+  }
+  if (!requireSocialHealth && publishMode === 'dry-run') return new Set()
+  throw new Error('Run npm run data:health first; publishing needs its list of held-back fixtures.')
+}
+
+export function coversDailyRoundup(report, now) {
+  const from = Date.parse(report.socialWindow?.from)
+  const through = Date.parse(report.socialWindow?.through)
+  return Array.isArray(report.findings) && Array.isArray(report.duplicateGroups) &&
+    from <= now.getTime() && through >= now.getTime() + 86_400_000
+}
+
+export async function fetchWindowEvents(supabase, horizonDays, now = new Date()) {
   const end = new Date(now.getTime() + horizonDays * 86_400_000)
   const EVENT_SELECT =
     'id, title, starts_at, starts_at_tbd, home_competitor_id, away_competitor_id, status, kind, metadata, provider_key, league_id, updated_at, leagues(name), sports!inner(key,name), venues(name)'
@@ -257,6 +284,8 @@ async function fetchWindowEvents(supabase, horizonDays) {
           .eq('status', 'scheduled')
           .gte('starts_at', now.toISOString())
           .lte('starts_at', end.toISOString())
+          // Never post a fixture the pipeline has not re-checked within 48 h.
+          .gte('last_checked_at', new Date(now.getTime() - 48 * 3600_000).toISOString())
           .order('starts_at', { ascending: true })
           .limit(120),
       ),
@@ -307,11 +336,17 @@ async function runUnlocked(argv) {
 
   if (['daily', 'weekly', 'monthly'].includes(opts.mode)) {
     const horizonMap = { daily: 1, weekly: 7, monthly: 31 }
-    const rawEvents = await fetchWindowEvents(supabase, horizonMap[opts.mode])
+    const roundupAt = new Date()
+    const heldBack = readHeldBack(opts.publishMode, roundupAt)
+    const rawEvents = (await fetchWindowEvents(supabase, horizonMap[opts.mode], roundupAt)).filter(event => !heldBack.has(event.id))
     const cardFormat = opts.format
     const selected = selectRoundupEvents(rawEvents, opts.mode)
-    if (!selected.length) throw new Error('No verified fixtures for roundup; refusing an empty announcement.')
-    const windowLabel = formatRoundupWindowLabel(opts.mode)
+    if (!selected.length) {
+      // The operations run owns outage alerts; a day with nothing safe to post is a skip, not a failure.
+      console.log(`::warning title=No ${opts.mode} roundup::No recently verified fixtures; nothing was posted.`)
+      return { mode: opts.mode, skipped: 'no_verified_fixtures' }
+    }
+    const windowLabel = formatRoundupWindowLabel(opts.mode, roundupAt)
     const captions = buildRoundupCaptions(opts.mode, selected, windowLabel)
     const pngPath = path.join(opts.outDir, `roundup-${opts.mode}-${cardFormat}.png`)
     const rendered = await renderRoundupCard(
@@ -321,7 +356,7 @@ async function runUnlocked(argv) {
     if (rendered.pages.length > 1 && provider !== 'buffer' && opts.publishMode !== 'dry-run') throw new Error('This publisher cannot deliver the complete image set; hold for review')
     const targets = resolvePublishingTargets(captions, publisher)
     const candidate = {
-      fingerprint: roundupFingerprint(opts.mode),
+      fingerprint: roundupFingerprint(opts.mode, roundupAt),
       kind: `roundup_${opts.mode}`,
       event: { id: `roundup-${opts.mode}`, title: windowLabel, sportKey: 'multi' },
     }

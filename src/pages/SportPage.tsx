@@ -1481,6 +1481,7 @@ function EventTicket({
   const opts = { locale, hour12: hour12 ?? undefined }
   const parts = event.title.includes(' vs ') ? event.title.split(' vs ') : null
   const isFightCard = event.sportKey === 'combat_sports'
+  const statusLabel = displayedEventStatus(event.status, event.startsAt, undefined, event.metadata)
 
   return (
     <article
@@ -1535,9 +1536,9 @@ function EventTicket({
           </p>
           <ParticipantMarks participants={event.participants} title={event.title} />
           <FinalResult status={event.status} metadata={event.metadata} className="mt-2 text-sm font-semibold text-paper-ink" />
-          {event.status !== 'scheduled' && event.status !== 'finished' && (
+          {statusLabel !== 'scheduled' && event.status !== 'finished' && (
             <span className="mt-2 inline-flex">
-              <Badge tone="warning">{displayedEventStatus(event.status, event.startsAt)}</Badge>
+              <Badge tone="warning">{statusLabel}</Badge>
             </span>
           )}
           {isFightCard && (
@@ -1652,7 +1653,7 @@ function EventQuickDetails({ eventId }: { eventId: string }) {
           <p className="font-mono text-[10px] uppercase tracking-wide text-muted">Quick details</p>
           <h4 className="text-base font-bold text-primary">{event.title}</h4>
         </div>
-        <Badge tone={event.status === 'scheduled' ? 'secondary' : event.status === 'finished' ? 'muted' : 'warning'}>{displayedEventStatus(event.status, event.startsAt)}</Badge>
+        <Badge tone={event.status === 'scheduled' ? 'secondary' : event.status === 'finished' ? 'muted' : 'warning'}>{displayedEventStatus(event.status, event.startsAt, undefined, event.metadata)}</Badge>
       </div>
 
       <dl className="grid gap-2 sm:grid-cols-3">

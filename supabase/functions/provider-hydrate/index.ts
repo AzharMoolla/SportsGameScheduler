@@ -2,16 +2,18 @@ import { authorizeMaintenance } from '../_shared/maintenance-auth.ts'
 import { preserveFinalResult } from '../_shared/result-state.ts'
 import { mergeCombatEnrichment } from '../_shared/combat-enrichment.ts'
 import { theSportsDbStartsAt } from '../_shared/thesportsdb-time.ts'
-import { exactTeamFixture, type TeamFixtureIdentity } from '../_shared/team-fixture-identity.ts'
+import { exactTeamFixture, identicalProviderOpponents, type TeamFixtureIdentity } from '../_shared/team-fixture-identity.ts'
 import { expandLeagueIds } from '../_shared/league-identity.ts'
 import { prioritizeObservations } from '../_shared/refresh-priority.ts'
+import { followingSeason, futureSeasonRefreshMs, refreshIntervalMs } from '../_shared/refresh-policy.ts'
 // Paced TheSportsDB hydrator (MP3 data-source work; plan Objective 4).
 //
 // Cron-driven, checkpointed, rate-limit-safe. Each invocation:
-//   1. Loads active provider_targets by priority.
+//   1. Loads active provider_targets that are due, most overdue first (see refresh-policy.ts).
 //   2. For each, performs the next needed step (verify -> teams -> season events ->
 //      next-events delta), spending a bounded API-call budget with fixed spacing.
-//   3. Advances that target's cursor columns and records a provider_sync_runs row.
+//   3. Advances that target's cursor columns, sets its next_due_at from how soon its next event
+//      is, and records a provider_sync_runs row.
 //   4. On HTTP 429 it stops cleanly and resumes on the next tick — never hammers.
 //
 // Security: the key is read from the THESPORTSDB_API_KEY secret. It never reaches the client.
@@ -249,16 +251,31 @@ function inferCombatSeeds(ev: RawEvent): Array<CompetitorSeed & { corner: 'red' 
 async function ensureVenues(names: string[]): Promise<Map<string, string>> {
   const unique = [...new Set(names.filter(Boolean))]
   const map = new Map<string, string>()
-  if (!unique.length) return map
-  await supabase.from('venues').upsert(unique.map((name) => ({ name })), { onConflict: 'name' })
   for (let i = 0; i < unique.length; i += 200) {
-    const { data } = await supabase.from('venues').select('id, name').in('name', unique.slice(i, i + 200))
+    const batch = unique.slice(i, i + 200)
+    const { data, error } = await supabase.from('venues').select('id, name').in('name', batch)
+    if (error) throw error
     for (const v of data ?? []) map.set(v.name, v.id)
+    const missing = batch.filter(name => !map.has(name))
+    if (!missing.length) continue
+    const inserted = await supabase.from('venues').upsert(missing.map(name => ({ name })), {
+      onConflict: 'name', ignoreDuplicates: true,
+    }).select('id, name')
+    if (inserted.error) throw inserted.error
+    for (const v of inserted.data ?? []) map.set(v.name, v.id)
+    const conflicts = missing.filter(name => !map.has(name))
+    if (conflicts.length) {
+      const raced = await supabase.from('venues').select('id, name').in('name', conflicts)
+      if (raced.error) throw raced.error
+      for (const v of raced.data ?? []) map.set(v.name, v.id)
+    }
   }
   return map
 }
 
 async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadline = Infinity) {
+  const teamSport = ['soccer','basketball','hockey','american_football'].includes(ctx.sportKey)
+  if (teamSport) raw = raw.filter(event => !identicalProviderOpponents(event.idHomeTeam, event.idAwayTeam))
   if (!raw.length) return
 
   const teamRows = new Map<string, CompetitorSeed>()
@@ -300,7 +317,6 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
     if (error) throw error
     for (const row of data ?? []) linkedIds.set(row.external_id, row.event_id)
   }
-  const teamSport = ['soccer','basketball','hockey','american_football'].includes(ctx.sportKey)
   const starts = teamSport ? [...new Set(raw.filter(ev => ev.idEvent && !existing.has(ev.idEvent) && !linkedIds.has(ev.idEvent))
     .map(ev => startsAtFor(ev, ctx.sportKey)).filter(time => time.iso && !time.tbd).map(time => time.iso!))] : []
   const candidates: TeamFixtureIdentity[] = []
@@ -437,7 +453,8 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
       if (teamSport && iso && !tbd) candidates.push({ id: eventId, title, starts_at: iso, home_name: ev.strHomeTeam ?? '', away_name: ev.strAwayTeam ?? '' })
       counters.events += 1
     } else {
-      if (prior.payload_hash === hash && !participantChanged) {
+      const clearOpponentHold = prior.metadata?.provider_hold === 'identical_opponents' && homeId && awayId && homeId !== awayId
+      if (prior.payload_hash === hash && !participantChanged && !clearOpponentHold) {
         // Preserve unchanged participation/bouts and update freshness in bulk.
         // Full-season refreshes must fit the hosted function's wall-clock limit.
         unchangedIds.push(prior.id)
@@ -448,7 +465,7 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
       const enrichedCard = enrichment.enriched
       const effectiveStart = enrichment.startsAt
       const mergedMetadata = enrichment.metadata
-      const visibleChange = prior.title !== title || prior.status !== status || prior.starts_at !== iso || prior.payload_hash !== hash || participantChanged
+      const visibleChange = prior.title !== title || prior.status !== status || prior.starts_at !== iso || prior.payload_hash !== hash || participantChanged || clearOpponentHold
       if (!visibleChange) {
         await supabase
           .from('events')
@@ -481,6 +498,7 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
           payload_hash: hash,
           source_confidence: 'provider',
           metadata: mergedMetadata,
+          ...(clearOpponentHold ? { visibility: 'public' } : {}),
           ...(teamSport && !enrichedCard ? { home_competitor_id: homeId ?? null, away_competitor_id: awayId ?? null } : {}),
         })
         .eq('id', prior.id)
@@ -552,7 +570,24 @@ type Target = {
   events_synced_at: string | null
   next_synced_at: string | null
   next_season: string | null
-  next_season_synced_at: string | null
+  priority: number
+  failure_count: number
+}
+
+async function scheduleNext(target: Target, failures: number, extra: Record<string, unknown> = {}) {
+  let nextEventAt: string | null = null
+  if (!failures) {
+    const { data, error } = await supabase.from('events').select('starts_at, leagues!inner(provider_key, provider_league_id)')
+      .eq('leagues.provider_key', 'thesportsdb').eq('leagues.provider_league_id', target.provider_league_id)
+      .eq('visibility', 'public').is('canonical_event_id', null).eq('status', 'scheduled').gt('starts_at', new Date().toISOString())
+      .order('starts_at', { ascending: true }).limit(1)
+    if (error) throw error
+    nextEventAt = data?.[0]?.starts_at ?? null
+  }
+  const wait = refreshIntervalMs({ nextEventAt, priority: target.priority, failures })
+  const { error } = await supabase.from('provider_targets')
+    .update({ ...extra, failure_count: failures, next_due_at: new Date(Date.now() + wait).toISOString() }).eq('id', target.id)
+  if (error) throw error
 }
 
 function stale(ts: string | null, ttl: number, now: number) {
@@ -580,13 +615,17 @@ Deno.serve(async (req) => {
 
   let targetQuery = supabase
     .from('provider_targets')
-    .select('id, provider_league_id, sport_key, expected_name, current_season, verified_at, teams_synced_at, events_synced_at, next_synced_at, next_season, next_season_synced_at')
+    .select('id, provider_league_id, sport_key, expected_name, current_season, verified_at, teams_synced_at, events_synced_at, next_synced_at, next_season, priority, failure_count')
     .eq('provider_key', 'thesportsdb')
     .eq('is_active', true)
-    .order(body.future ? 'next_season_synced_at' : 'next_synced_at', { ascending: true, nullsFirst: true })
+    .order(body.future ? 'next_season_due_at' : 'next_due_at', { ascending: true, nullsFirst: true })
     .order('priority', { ascending: true })
   if (body.sportKey) targetQuery = targetQuery.eq('sport_key', body.sportKey)
   if (body.providerLeagueId) targetQuery = targetQuery.eq('provider_league_id', body.providerLeagueId)
+  if (body.future) targetQuery = targetQuery.not('next_season', 'is', null)
+    .or(`next_season_due_at.is.null,next_season_due_at.lte.${new Date(now).toISOString()}`)
+  // A named league or sport is a manual request and runs now; the schedule only takes what is due.
+  if (!body.future && !body.sportKey && !body.providerLeagueId) targetQuery = targetQuery.or(`next_due_at.is.null,next_due_at.lte.${new Date(now).toISOString()}`)
   let stopped: 'budget' | 'rate_limited' | 'done' = 'done'
 
   try {
@@ -595,7 +634,6 @@ Deno.serve(async (req) => {
     for (const target of (targets ?? []) as Target[]) {
      try {
       if (Date.now() - now > 100_000) throw new BudgetSpent()
-      if (body.future && (!target.next_season || !stale(target.next_season_synced_at, 7 * 24 * 3600_000, now))) continue
       // 1. Verify + upsert league.
       let ctx: Ctx | null
       if (stale(target.verified_at, VERIFY_TTL_MS, now)) {
@@ -614,8 +652,12 @@ Deno.serve(async (req) => {
         const json = await api(`eventsseason.php?id=${target.provider_league_id}&s=${encodeURIComponent(target.next_season!)}`)
         const events = (json.events as RawEvent[] | null) ?? []
         await upsertEvents(ctx, events, counters, now + 100_000)
+        const checkedAt = new Date().toISOString()
+        const nextEventAt = events.map(event => startsAtFor(event, ctx.sportKey).iso)
+          .filter((start): start is string => Boolean(start && start > checkedAt)).sort()[0] ?? null
         const { error } = await supabase.from('provider_targets').update({
-          next_season_synced_at: new Date().toISOString(),
+          next_season_synced_at: checkedAt,
+          next_season_due_at: new Date(Date.parse(checkedAt) + futureSeasonRefreshMs(nextEventAt, target.priority, Date.parse(checkedAt))).toISOString(),
           last_status: `future_season:${target.next_season}:${events.length}`, last_error: null,
         }).eq('id', target.id)
         if (error) throw error
@@ -662,6 +704,21 @@ Deno.serve(async (req) => {
             .from('provider_targets')
             .update({ events_synced_at: syncedAt, next_synced_at: syncedAt, last_status: `season_synced:${events.length}` })
             .eq('id', target.id)
+          // Around a season change the next fixtures belong to the following season, which this call
+          // did not return. Fetch them too, and roll the target over once the old season is finished.
+          const today = new Date(now).toISOString().slice(0, 10)
+          const upcoming = events.filter(e => (e.dateEvent ?? '') >= today).length
+          if (upcoming < 15) {
+            const nextJson = await api(`eventsnextleague.php?id=${target.provider_league_id}`)
+            const nextEvents = (nextJson.events as RawEvent[] | null) ?? []
+            await upsertEvents(ctx, nextEvents, counters, now + 100_000)
+            if (!upcoming && target.next_season && nextEvents.some(e => e.strSeason === target.next_season)) {
+              await supabase.from('provider_targets').update({
+                current_season: target.next_season, next_season: followingSeason(target.next_season),
+                next_season_synced_at: null, next_season_due_at: null, events_synced_at: null, last_status: `season_rolled:${target.next_season}`,
+              }).eq('id', target.id)
+            }
+          }
         } else {
           // Season string empty/wrong — fall back to upcoming-events delta so the league
           // still gets data, and mark it so we don't loop on the empty season.
@@ -687,22 +744,30 @@ Deno.serve(async (req) => {
           .update({ next_synced_at: new Date().toISOString(), last_status: `next_synced:${events.length}` })
           .eq('id', target.id)
       }
+      await scheduleNext(target, 0, { last_error: null })
      } catch (targetError) {
        // One league's bad endpoint/data must not abort the whole batch — record and move on.
        // A partial or failing target moves to the back of the queue (events_synced_at stays
        // stale, so it resumes next rotation). Without this, UEFA Europa League re-synced the same
        // 80 rows every run from 2026-12-13 to 12-15 and starved the other 68 targets.
+       if (body.future && (targetError instanceof PartialTarget || !(targetError instanceof BudgetSpent || targetError instanceof RateLimited))) {
+         const retryHours = targetError instanceof PartialTarget ? 8 : 24
+         const { error } = await supabase.from('provider_targets').update({
+           next_season_due_at: new Date(Date.now() + retryHours * 3600_000).toISOString(),
+           last_status: 'future_season_retry', last_error: safeError(targetError),
+         }).eq('id', target.id)
+         if (error) throw error
+         if (targetError instanceof PartialTarget) throw targetError
+         continue
+       }
        if (targetError instanceof PartialTarget) {
          await supabase.from('provider_targets')
-           .update({ next_synced_at: new Date().toISOString(), last_status: 'partial_season' })
+           .update({ next_synced_at: new Date().toISOString(), next_due_at: new Date(Date.now() + 3600_000).toISOString(), last_status: 'partial_season' })
            .eq('id', target.id)
          throw targetError
        }
        if (targetError instanceof RateLimited || targetError instanceof BudgetSpent) throw targetError
-       await supabase
-         .from('provider_targets')
-         .update({ next_synced_at: new Date().toISOString(), last_status: 'error', last_error: safeError(targetError) })
-         .eq('id', target.id)
+       await scheduleNext(target, target.failure_count + 1, { last_status: 'error', last_error: safeError(targetError) })
      }
     }
   } catch (error) {

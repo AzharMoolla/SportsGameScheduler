@@ -15,6 +15,8 @@ on:
         default: both
   schedule:
     - cron: '23 13 * * *'
+    # Retry slot. The durable delivery ledger is keyed by Toronto date, so a day already posted is skipped.
+    - cron: '23 17 * * *'
 
 permissions:
   contents: read
@@ -24,8 +26,47 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  draft:
+  plan:
     if: github.event_name == 'workflow_dispatch' || vars.SILBO_BUFFER_DRAFTS_ENABLED == 'true' || vars.SILBO_BUFFER_PUBLISH_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs:
+      platforms: ${{ steps.plan.outputs.platforms }}
+      needed: ${{ steps.plan.outputs.needed }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - id: plan
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          SILBO_SOCIAL_DESTINATIONS: ${{ github.event_name == 'workflow_dispatch' && inputs.destination == 'both' && '["x","bluesky"]' || github.event_name == 'workflow_dispatch' && inputs.destination == 'x' && '["x"]' || github.event_name == 'workflow_dispatch' && inputs.destination == 'bluesky' && '["bluesky"]' || vars.SILBO_X_AUTOMATION_READY == 'true' && '["x","bluesky"]' || '["bluesky"]' }}
+          SILBO_BOT_PUBLISH_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || vars.SILBO_BUFFER_PUBLISH_ENABLED == 'true' && 'now' || 'draft' }}
+        run: node scripts/media-bot/roundup-plan.mjs
+  fixture-health:
+    needs: plan
+    if: needs.plan.outputs.needed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run data:health -- --social-window
+      - uses: actions/upload-artifact@v4
+        with:
+          name: silbo-social-fixture-health
+          if-no-files-found: error
+          retention-days: 14
+          include-hidden-files: true
+          path: .cache/operations/data-health.*
+  draft:
+    needs: [plan, fixture-health]
+    if: needs.plan.outputs.needed == 'true'
     permissions:
       contents: write
     runs-on: ubuntu-latest
@@ -33,7 +74,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        platform: ${{ fromJSON(github.event_name == 'workflow_dispatch' && inputs.destination == 'both' && '["x","bluesky"]' || github.event_name == 'workflow_dispatch' && inputs.destination == 'x' && '["x"]' || github.event_name == 'workflow_dispatch' && inputs.destination == 'bluesky' && '["bluesky"]' || vars.SILBO_X_AUTOMATION_READY == 'true' && '["x","bluesky"]' || '["bluesky"]') }}
+        platform: ${{ fromJSON(needs.plan.outputs.platforms) }}
     env:
       SILBO_BUFFER_PLATFORM: ${{ matrix.platform }}
       SILBO_BOT_PUBLISH_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || vars.SILBO_BUFFER_PUBLISH_ENABLED == 'true' && 'now' || 'draft' }}
@@ -54,9 +95,10 @@ jobs:
           SILBO_BUFFER_BLUESKY_CHANNEL_ID: ${{ vars.SILBO_BUFFER_BLUESKY_CHANNEL_ID }}
           SILBO_BUFFER_KEY_EXPIRES_AT: ${{ vars.SILBO_BUFFER_KEY_EXPIRES_AT }}
         run: node scripts/media-bot/buffer-account.mjs
-      - run: npm run data:health
-        env:
-          SILBO_BOT_PUBLISH_MODE: dry-run
+      - uses: actions/download-artifact@v4
+        with:
+          name: silbo-social-fixture-health
+          path: .cache/operations
       - name: Render the complete Programme graphic and deliver with durable reservations
         if: env.SILBO_BOT_PUBLISH_MODE != 'check'
         env:
@@ -67,6 +109,7 @@ jobs:
           SILBO_BUFFER_X_CHANNEL_ID: ${{ steps.buffer.outputs.channel_id }}
           SILBO_BUFFER_BLUESKY_CHANNEL_ID: ${{ steps.buffer.outputs.channel_id }}
           SILBO_BOT_DURABLE_STATE: 'true'
+          SILBO_BOT_REQUIRE_SOCIAL_HEALTH: 'true'
           GITHUB_TOKEN: ${{ github.token }}
           SILBO_BOT_APPROVE_PUBLIC_POSTING: ${{ vars.SILBO_BUFFER_PUBLISH_ENABLED }}
           SILBO_X_AUTOMATION_READY: ${{ vars.SILBO_X_AUTOMATION_READY }}
@@ -79,5 +122,3 @@ jobs:
           retention-days: 14
           path: |
             .cache/media-bot/out/roundup-daily*
-            .cache/operations/data-health.*
-            .cache/operations/seo-health.json
