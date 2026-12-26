@@ -98,8 +98,12 @@ database requests were logged in 24 hours: 61,645 from ExaSearchBot running the 
 - ExaSearchBot gets the complete HTML without the app's scripts, so it can still index every page.
 - Images and fonts skip the Worker. Entity pages are cached 30 minutes.
 
-- Browser tests can't reach Supabase: `playwright.config.ts` blocks it, and tests supply their own data. Before
-  2026-12-24 under two hours of test runs made over 10,000 live requests.
+- Browser tests start their own Vite server with a synthetic database URL and mocked data.
+  The Chromium hostname rule adds a second guard. CI compiles the app through
+  `npm run build:app`. The scheduled operations workflow checks the deployed
+  sitemap and live data. The release command `npm run build` verifies live data and
+  generates the live sitemap before deployment. Before 2026-12-24, under two hours
+  of test runs made over 10,000 live requests.
 
 If egress rises again, open Supabase Logs, group `edge_logs` by user agent, and look for a new crawler first.
 

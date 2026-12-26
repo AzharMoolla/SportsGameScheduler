@@ -89,7 +89,7 @@ for (const mode of ['broadcast','program']) test(`store layout and keyboard cont
 
 test('signed-in unpaid accounts are gated and cannot follow an untrusted checkout URL', async ({ page }) => {
   const id = 'aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa'
-  await page.addInitScript(id => localStorage.setItem('sb-bgbkqxdsjnbsizwkslsr-auth-token', JSON.stringify({ access_token:'test-token', refresh_token:'test-refresh', expires_at:Math.floor(Date.now()/1000)+3600, expires_in:3600, token_type:'bearer', user:{id,email:'fan@example.test',aud:'authenticated',role:'authenticated'} })), id)
+  await page.addInitScript(id => localStorage.setItem('sb-silbo-e2e-auth-token', JSON.stringify({ access_token:'test-token', refresh_token:'test-refresh', expires_at:Math.floor(Date.now()/1000)+3600, expires_in:3600, token_type:'bearer', user:{id,email:'fan@example.test',aud:'authenticated',role:'authenticated'} })), id)
   await page.route('**/auth/v1/**', r => r.fulfill({ json:{id,email:'fan@example.test'} }))
   await page.route('**/rest/v1/**', r => r.fulfill({ json:new URL(r.request().url()).pathname.endsWith('/my_fan_access') ? false : [] }))
   let checkoutBody: unknown

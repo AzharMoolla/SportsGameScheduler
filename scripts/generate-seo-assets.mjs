@@ -560,8 +560,15 @@ async function fetchDbRoutes() {
     ? `<ul>${blogRoutes.map((route) => `<li><a href="${escapeXml(route.path)}">${escapeXml(route.description)}</a></li>`).join('')}</ul>`
     : ''
 
-  const {data: inventory, error: inventoryError} = await supabase.rpc('public_seo_inventory')
-  if (inventoryError || !Array.isArray(inventory)) throw new Error('Public SEO inventory failed; refusing a truncated sitemap')
+  let inventoryResult = await supabase.rpc('public_seo_inventory')
+  if (inventoryResult.status === 429 || inventoryResult.status >= 500) {
+    await new Promise(resolve => setTimeout(resolve, 1500))
+    inventoryResult = await supabase.rpc('public_seo_inventory')
+  }
+  const { data: inventory, error: inventoryError, status: inventoryStatus } = inventoryResult
+  if (inventoryError || !Array.isArray(inventory)) {
+    throw new Error(`Public SEO inventory failed (HTTP ${inventoryStatus}); refusing a truncated sitemap`)
+  }
   return { routes: [...leagueRoutes, ...eventRoutes, ...teamRoutes, ...blogRoutes], sportBodies, blogBody, inventory }
 }
 
