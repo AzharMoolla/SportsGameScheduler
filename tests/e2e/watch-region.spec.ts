@@ -29,6 +29,7 @@ test('viewing override stays on this browser and is independent of account regio
       regionCode:'CA', broadcastRegion:'DE', timezone:'America/Toronto', locale:'en'
     }))
   })
+  await fakeSchedule(page)
   await page.goto('/sports/football')
   const picker = page.getByLabel('Viewing country', { exact: true }).first()
   await expect(picker).toBeVisible()
