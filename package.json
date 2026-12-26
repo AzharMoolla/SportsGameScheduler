@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "npm run brand:assets && npm run brand:venues && tsc -b && npm run verify:live-data -- --strict && vite build && node scripts/generate-seo-assets.mjs",
+    "build": "npm run verify:live-data -- --strict && npm run build:app && node scripts/generate-seo-assets.mjs",
+    "build:app": "npm run brand:assets && npm run brand:venues && tsc -b && vite build",
     "lint": "eslint .",
     "translations:check": "node scripts/check-translations.mjs",
     "test": "vitest run && npm run test:atlas",

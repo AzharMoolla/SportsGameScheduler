@@ -158,24 +158,39 @@ export async function sha256Hex(value: string): Promise<string> {
     .join('')
 }
 
+function normalizedIcsEvent(event: IcsFeedEvent) {
+  return {
+    uid: event.uid,
+    sequence: event.sequence,
+    summary: event.summary,
+    description: event.description,
+    location: event.location,
+    startsAt: event.startsAt,
+    endsAt: event.endsAt,
+    allDay: event.allDay,
+    timezone: event.timezone,
+    status: event.status,
+    url: event.url,
+  }
+}
+
 export async function hashIcsEvent(event: IcsFeedEvent): Promise<string> {
-  return sha256Hex(
-    JSON.stringify({
-      uid: event.uid,
-      sequence: event.sequence,
-      summary: event.summary,
-      description: event.description,
-      location: event.location,
-      startsAt: event.startsAt,
-      endsAt: event.endsAt,
-      allDay: event.allDay,
-      timezone: event.timezone,
-      status: event.status,
-      url: event.url,
-    }),
-  )
+  return sha256Hex(JSON.stringify(normalizedIcsEvent(event)))
+}
+
+export async function hashIcsSchedule(events: IcsFeedEvent[]): Promise<string> {
+  // Publishers may regenerate DTSTAMP and reorder the calendar on every request.
+  const observations = events.map(event => JSON.stringify(normalizedIcsEvent(event))).sort()
+  return sha256Hex(JSON.stringify(observations))
 }
 
 export function externalIcsId(targetKey: string, uid: string) {
   return `${targetKey}:${uid}`.slice(0, 500)
+}
+
+export function currentIcsIds(targetKey: string, events: IcsFeedEvent[], checkedAt: string): string[] {
+  const today = `${checkedAt.slice(0, 10)}T00:00:00.000Z`
+  return [...new Set(events.filter(event => event.startsAt && (
+    event.endsAt ? event.endsAt > checkedAt : event.startsAt >= (event.allDay ? today : checkedAt)
+  )).map(event => externalIcsId(targetKey, event.uid)))]
 }

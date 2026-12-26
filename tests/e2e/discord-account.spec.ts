@@ -5,7 +5,7 @@ const identity = { discord_user_id: '999900000000000001', display_name: 'Silbo Q
 test.beforeEach(async ({ page }) => {
   await page.addInitScript(id => {
     localStorage.setItem('mp.onboarded','1')
-    localStorage.setItem('sb-bgbkqxdsjnbsizwkslsr-auth-token',JSON.stringify({access_token:'test-token',refresh_token:'test-refresh',expires_at:Math.floor(Date.now()/1000)+3600,expires_in:3600,token_type:'bearer',user:{id,email:'fan@example.test',aud:'authenticated',role:'authenticated'}}))
+    localStorage.setItem('sb-silbo-e2e-auth-token',JSON.stringify({access_token:'test-token',refresh_token:'test-refresh',expires_at:Math.floor(Date.now()/1000)+3600,expires_in:3600,token_type:'bearer',user:{id,email:'fan@example.test',aud:'authenticated',role:'authenticated'}}))
   }, id)
   await page.route('**/auth/v1/**',route => route.fulfill({json:{id,email:'fan@example.test'}}))
   await page.route('**/rest/v1/**',route => {

@@ -4,7 +4,7 @@
 import { createClient } from 'npm:@supabase/supabase-js@2'
 import { authorizeMaintenance } from '../_shared/maintenance-auth.ts'
 import { refreshIntervalMs } from '../_shared/refresh-policy.ts'
-import { externalIcsId, hashIcsEvent, parseIcsFeed, sha256Hex, type IcsFeedEvent } from '../_shared/ics-feed.ts'
+import { currentIcsIds, externalIcsId, hashIcsEvent, hashIcsSchedule, parseIcsFeed, type IcsFeedEvent } from '../_shared/ics-feed.ts'
 
 const supabase = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!)
 
@@ -60,8 +60,13 @@ function kindForSport(sportKey: string) {
 async function ensureVenueId(location: string | null) {
   if (!location) return null
   const name = location.slice(0, 240)
-  await supabase.from('venues').upsert({ name }, { onConflict: 'name' })
-  const { data } = await supabase.from('venues').select('id').eq('name', name).maybeSingle()
+  const { data: existing, error: lookupError } = await supabase.from('venues').select('id').eq('name', name).maybeSingle()
+  if (lookupError) throw lookupError
+  if (existing) return existing.id
+  const { error: insertError } = await supabase.from('venues').upsert({ name }, { onConflict: 'name', ignoreDuplicates: true })
+  if (insertError) throw insertError
+  const { data, error } = await supabase.from('venues').select('id').eq('name', name).maybeSingle()
+  if (error) throw error
   return data?.id ?? null
 }
 
@@ -77,7 +82,6 @@ async function upsertIcsEvent(target: SourceTarget, sportId: string, event: IcsF
   const providerKey = 'ics_feed'
   const externalId = externalIcsId(target.target_key, event.uid)
   const eventHash = await hashIcsEvent(event)
-  const venueId = await ensureVenueId(event.location)
 
   const { data: linked } = await supabase
     .from('event_external_ids')
@@ -133,7 +137,7 @@ async function upsertIcsEvent(target: SourceTarget, sportId: string, event: IcsF
       status: nextStatus,
       starts_at: event.startsAt,
       starts_at_tbd: event.allDay,
-      venue_id: venueId,
+      venue_id: await ensureVenueId(event.location),
       metadata,
       payload_hash: eventHash,
       last_checked_at: checkedAt,
@@ -180,7 +184,7 @@ async function upsertIcsEvent(target: SourceTarget, sportId: string, event: IcsF
     .insert({
       sport_id: sportId,
       league_id: target.league_id,
-      venue_id: venueId,
+      venue_id: await ensureVenueId(event.location),
       provider_key: providerKey,
       provider_event_id: externalId,
       kind: kindForSport(target.sport_key),
@@ -209,6 +213,11 @@ async function upsertIcsEvent(target: SourceTarget, sportId: string, event: IcsF
   return { skipped: false, changed: true }
 }
 
+async function updateTarget(id: string, values: Record<string, unknown>) {
+  const { error } = await supabase.from('source_targets').update(values).eq('id', id)
+  if (error) throw new Error(error.message)
+}
+
 Deno.serve(async (req) => {
   const rejected = await authorizeMaintenance(req, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY'))
   if (rejected) return rejected
@@ -231,7 +240,7 @@ Deno.serve(async (req) => {
     .order('priority', { ascending: true })
     .limit(50)
   if (targetId) query = query.eq('id', targetId)
-  // Trial sources have their own weekly run and never take a slot from published ones.
+  // Trial sources are checked separately and never take a slot from published ones.
   else query = query.eq('dry_run', dryRunOverride)
 
   const { data: rows, error: targetError } = await query
@@ -243,6 +252,7 @@ Deno.serve(async (req) => {
   const results = []
 
   for (const target of targets) {
+    const previewOnly = dryRunOverride && !target.dry_run
     const checkedAt = new Date().toISOString()
     const nextDue = (events: IcsFeedEvent[], failures = 0) => {
       const next = events.map(event => event.startsAt).filter((at): at is string => at !== null && at > checkedAt).sort()[0]
@@ -255,40 +265,41 @@ Deno.serve(async (req) => {
         signal: AbortSignal.timeout(25000),
       })
       if (!response.ok) throw new Error(`fetch ${response.status}`)
-      const text = await response.text()
-      const feedHash = await sha256Hex(text)
-      const parsed = parseIcsFeed(text)
+      const parsed = parseIcsFeed(await response.text())
       if (!parsed.events.length) throw new Error('Empty or unrecognized calendar; existing schedule retained')
-      if (!target.dry_run && !dryRunOverride && parsed.events.some(event => !event.allDay && event.timezone !== 'UTC')) {
-        throw new Error('Floating or TZID calendar times require timezone review before activation')
+      if (!target.dry_run && !dryRunOverride) {
+        if (parsed.events.some(event => !event.allDay && event.timezone !== 'UTC')) {
+          throw new Error('Floating or TZID calendar times require timezone review before activation')
+        }
+        const ids = new Set(parsed.events.map(event => externalIcsId(target.target_key, event.uid)))
+        if (ids.size !== parsed.events.length) throw new Error('Repeated calendar identities require review before publishing')
       }
+      const feedHash = await hashIcsSchedule(parsed.events)
 
       if (target.payload_hash === feedHash && target.events_synced_at && !target.dry_run && !dryRunOverride) {
-        if (!target.dry_run) {
+        const ids = currentIcsIds(target.target_key, parsed.events, checkedAt)
+        for (let i = 0; i < ids.length; i += 50) {
           const { error } = await supabase.from('events').update({ last_checked_at: checkedAt })
             .eq('provider_key', 'ics_feed').contains('metadata', { source_target_id: target.id })
+            .in('provider_event_id', ids.slice(i, i + 50))
           if (error) throw error
         }
-        await supabase
-          .from('source_targets')
-          .update({ last_checked_at: checkedAt, last_status: `unchanged:${parsed.events.length}`, last_error: null, ...nextDue(parsed.events) })
-          .eq('id', target.id)
+        await updateTarget(target.id, { last_checked_at: checkedAt, last_status: `unchanged:${parsed.events.length}`, last_error: null, ...nextDue(parsed.events) })
         results.push({ targetKey: target.target_key, status: 'unchanged', events: parsed.events.length })
         continue
       }
 
       if (target.dry_run || dryRunOverride) {
-        await supabase
-          .from('source_targets')
-          .update({
+        if (!previewOnly) {
+          await updateTarget(target.id, {
             payload_hash: feedHash,
             last_checked_at: checkedAt,
-            last_changed_at: target.payload_hash === feedHash ? null : checkedAt,
+            ...(target.payload_hash === feedHash ? {} : { last_changed_at: checkedAt }),
             last_status: `dry_run:${parsed.events.length}`,
             last_error: null,
             ...nextDue(parsed.events),
           })
-          .eq('id', target.id)
+        }
         results.push({ targetKey: target.target_key, status: 'dry_run', events: parsed.events.length, title: parsed.title })
         continue
       }
@@ -304,26 +315,27 @@ Deno.serve(async (req) => {
         if (result.changed) changed += 1
       }
 
-      await supabase
-        .from('source_targets')
-        .update({
-          payload_hash: feedHash,
-          last_checked_at: checkedAt,
-          last_changed_at: changed ? checkedAt : target.payload_hash === feedHash ? null : checkedAt,
-          events_synced_at: checkedAt,
-          last_status: `synced:${parsed.events.length}:changed:${changed}:skipped:${skipped}`,
-          last_error: null,
-          ...nextDue(parsed.events),
-        })
-        .eq('id', target.id)
+      await updateTarget(target.id, {
+        payload_hash: feedHash,
+        last_checked_at: checkedAt,
+        ...(changed ? { last_changed_at: checkedAt } : {}),
+        events_synced_at: checkedAt,
+        last_status: `synced:${parsed.events.length}:changed:${changed}:skipped:${skipped}`,
+        last_error: null,
+        ...nextDue(parsed.events),
+      })
 
       results.push({ targetKey: target.target_key, status: 'synced', events: parsed.events.length, changed, skipped })
     } catch (error) {
-      await supabase
-        .from('source_targets')
-        .update({ last_checked_at: checkedAt, last_status: 'error', last_error: String(error), ...nextDue([], target.failure_count + 1) })
-        .eq('id', target.id)
-      results.push({ targetKey: target.target_key, status: 'error', error: String(error) })
+      let message = String(error)
+      try {
+        if (!previewOnly) {
+          await updateTarget(target.id, { last_checked_at: checkedAt, last_status: 'error', last_error: message, ...nextDue([], target.failure_count + 1) })
+        }
+      } catch {
+        message += ' (could not save retry state)'
+      }
+      results.push({ targetKey: target.target_key, status: 'error', error: message })
     }
   }
 

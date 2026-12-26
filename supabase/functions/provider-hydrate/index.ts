@@ -188,38 +188,18 @@ async function loadCtx(target: Target): Promise<Ctx | null> {
   return { sportId: league.sport_id, sportKey: target.sport_key, leagueId: league.id, leagueName: league.name, targetId: target.id }
 }
 
-async function ensureCompetitors(ctx: Ctx, rows: CompetitorSeed[]) {
-  if (!rows.length) return new Map<string, string>()
-  const enrichedNames = new Map<string, string>()
-  if (ctx.sportKey === 'combat_sports') {
-    const ids = rows.map(row => row.id)
-    for (let i = 0; i < ids.length; i += 200) {
-      const { data, error } = await supabase.from('competitors').select('provider_competitor_id,name,theme')
-        .eq('provider_key','thesportsdb').in('provider_competitor_id',ids.slice(i,i+200))
-      if (error) throw error
-      for (const competitor of data ?? []) if (competitor.theme?.cito_fighter_id) enrichedNames.set(competitor.provider_competitor_id,competitor.name)
-    }
-  }
-  const payload = rows.map((r) => ({
-    sport_id: ctx.sportId,
-    league_id: ctx.leagueId,
-    kind: r.kind ?? (ctx.sportKey === 'combat_sports' ? 'person' : 'team'),
-    name: enrichedNames.get(r.id) ?? r.name,
-    logo_url: r.badge ?? null,
-    country: r.country ?? null,
-    provider_key: 'thesportsdb',
-    provider_competitor_id: r.id,
-  }))
-  await supabase.from('competitors').upsert(payload, { onConflict: 'provider_key,provider_competitor_id' })
-  const ids = rows.map((r) => r.id)
+async function ensureCompetitors(ctx: Ctx, rows: CompetitorSeed[], roster = false) {
+  const unique = [...new Map(rows.map(row => [row.id, row])).values()]
   const map = new Map<string, string>()
-  for (let i = 0; i < ids.length; i += 200) {
-    const { data } = await supabase
-      .from('competitors')
-      .select('id, provider_competitor_id')
-      .eq('provider_key', 'thesportsdb')
-      .in('provider_competitor_id', ids.slice(i, i + 200))
-    for (const c of data ?? []) map.set(c.provider_competitor_id, c.id)
+  for (let i = 0; i < unique.length; i += 200) {
+    const competitors = unique.slice(i, i + 200).map(row => ({
+      ...row, kind: row.kind ?? (ctx.sportKey === 'combat_sports' ? 'person' : 'team'),
+    }))
+    const { data, error } = await supabase.rpc('sync_thesportsdb_competitors', {
+      p_sport_id: ctx.sportId, p_league_id: ctx.leagueId, p_roster: roster, p_competitors: competitors,
+    })
+    if (error) throw error
+    for (const competitor of data ?? []) map.set(competitor.provider_id, competitor.competitor_id)
   }
   return map
 }
@@ -311,9 +291,10 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
   }
 
   const linkedIds = new Map<string, string>()
-  for (let i = 0; i < pids.length; i += 200) {
+  const idsToLink = pids.filter(id => !existing.has(id))
+  for (let i = 0; i < idsToLink.length; i += 200) {
     const { data, error } = await supabase.from('event_external_ids').select('external_id,event_id')
-      .eq('provider_key', 'thesportsdb').in('external_id', pids.slice(i, i + 200))
+      .eq('provider_key', 'thesportsdb').in('external_id', idsToLink.slice(i, i + 200))
     if (error) throw error
     for (const row of data ?? []) linkedIds.set(row.external_id, row.event_id)
   }
@@ -677,6 +658,7 @@ Deno.serve(async (req) => {
             badge: t.strBadge,
             country: t.strCountry,
           })),
+          true,
         )
         await ensureVenues(teams.map((t) => t.strStadium ?? '').filter(Boolean) as string[])
         counters.teams += teams.length
