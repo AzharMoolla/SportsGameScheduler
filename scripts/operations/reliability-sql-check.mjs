@@ -10,6 +10,12 @@ create table public.events(id uuid primary key default extensions.gen_random_uui
  provider_event_id text,visibility text default 'public',custom_league_id uuid,canonical_event_id uuid,
  status text,starts_at timestamptz,metadata jsonb default '{}',version int default 1,last_checked_at timestamptz);
 create table public.provider_event_sources(provider_key text,external_id text,status text,last_seen_at timestamptz,raw_payload jsonb,metadata jsonb);
+create table public.competitors(
+ id uuid primary key default extensions.gen_random_uuid(),
+ sport_id uuid not null, league_id uuid, kind text not null, name text not null, logo_url text, country text,
+ theme jsonb not null default '{}', provider_key text, provider_competitor_id text,
+ unique (provider_key,provider_competitor_id));
+grant select,insert,update on public.competitors to service_role;
 create table public.recovery_alert_control(id boolean primary key,token_hash text,degraded boolean default false,
  last_sent_reason text,last_sent_at timestamptz,pending_reason text,pending_id uuid,claimed_at timestamptz);
 insert into public.recovery_alert_control(id,token_hash)values(true,'testhash');
@@ -70,7 +76,35 @@ do $$ declare ids text[]; begin
  assert not exists(select 1 from private.event_reconciliation_queue where external_id='baseball:47');
 end $$;
 `
+const competitorChecks = `
+set local role service_role;
+do $$ declare sport uuid := gen_random_uuid(); league uuid := gen_random_uuid(); original uuid; linked uuid; previous_tid tid;
+begin
+  assert not has_function_privilege('anon','public.sync_thesportsdb_competitors(uuid,uuid,boolean,jsonb)','execute');
+  assert not has_function_privilege('authenticated','public.sync_thesportsdb_competitors(uuid,uuid,boolean,jsonb)','execute');
+  select competitor_id into original from public.sync_thesportsdb_competitors(sport,league,true,
+   '[{"id":"team-1","kind":"team","name":"Roster team","badge":"https://example.test/badge.png","country":"Canada"}]');
+  assert original is not null;
+  select ctid into previous_tid from public.competitors where id=original;
+  select competitor_id into linked from public.sync_thesportsdb_competitors(sport,league,false,
+   '[{"id":"team-1","kind":"team","name":"Fixture abbreviation"}]');
+  assert linked=original;
+  assert (select ctid=previous_tid and logo_url='https://example.test/badge.png' and country='Canada'
+    and name='Roster team' from public.competitors where id=original);
+  perform public.sync_thesportsdb_competitors(sport,league,true,
+   '[{"id":"team-1","kind":"team","name":"Updated roster name","badge":null,"country":" "}]');
+  assert (select logo_url='https://example.test/badge.png' and country='Canada' and name='Updated roster name'
+    from public.competitors where id=original);
+  select competitor_id into linked from public.sync_thesportsdb_competitors(sport,league,false,
+   '[{"id":"team-2","kind":"team","name":"New fixture team"}]');
+  assert linked is not null and linked<>original;
+  perform public.sync_thesportsdb_competitors(sport,league,true,
+   '[{"id":"team-2","kind":"team","name":"New fixture team","badge":"https://example.test/new.png","country":"Canada"}]');
+  assert (select logo_url='https://example.test/new.png' and country='Canada' from public.competitors where id=linked);
+end $$;
+`
 const sql = 'begin;\n' + seed + migrations.map(readMigration).join('\n') + checks +
-  readMigration('20261226081652_bound_event_recovery_backlog.sql') + backlogChecks + '\nrollback;'
+  readMigration('20261226081652_bound_event_recovery_backlog.sql') + backlogChecks +
+  readMigration('20261226085355_preserve_thesportsdb_competitor_metadata.sql') + competitorChecks + '\nrollback;'
 execFileSync('docker',['exec','-i','silbo-ops-qa-20261221','psql','-U','postgres','-v','ON_ERROR_STOP=1'],{input:sql,stdio:['pipe','pipe','pipe']})
-console.log('SQL recovery leases, identity gates, retry limits, permissions and incident deduplication passed')
+console.log('SQL recovery, alert deduplication, role gates and competitor metadata checks passed')

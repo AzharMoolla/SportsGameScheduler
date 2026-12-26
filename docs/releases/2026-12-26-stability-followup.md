@@ -38,11 +38,26 @@ individual due dates. Four manual trial calendars had no weekly cron and remain 
   only observed events still scheduled or underway. Removed entries remain available for
   investigation and their last observation ages normally. Published preview requests leave
   the production fingerprint and refresh cursor untouched.
+- Fixture polls resolve known team IDs without rewriting their roster rows. The scheduled
+  roster check applies new named team details and preserves known badges and countries when
+  the provider omits those fields. These operations use one database request per 200 teams,
+  and source-alias lookups only cover fixture IDs missing from the primary event table.
 - The latest encrypted [backup run](https://github.com/AzharMoolla/silbo-recovery/actions/runs/51883663895)
   uploaded and checked the daily archive. The first local restore found missing search
   extensions in its bootstrap. Private repo commit `65b37f6` added them, and a second
   restore matched Auth contents, application counts, identity digests and authorized export
   access in a network-isolated Docker container. No backup warning was open at review start.
+- Private repo commit `86d5953` checks the archive age before sending an alert for a
+  failed attempt. The [hosted run](https://github.com/AzharMoolla/silbo-recovery/actions/runs/51923339189)
+  verified the existing immutable archive and suppressed its routine health message. Commit
+  `aa69b83` streams a restore into the isolated database and matched the same archive
+  without extracting plaintext to the host.
+
+The final [hosted operations run](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/51923950820)
+passed all seven checks and strict live-data verification. The ICS pilot wrote the
+expected semantic fingerprint for six Australian tennis entries. The second live call
+hit the existing daily cap. Replaying the public feed offline matched the stored
+fingerprint after changing stamps and order, and the target kept its regular due time.
 
 Supabase logged 9,107 edge requests for the day ending 26 December at 08:00 UTC.
 Request and scanned-row counts can track changes to operational load. Monthly egress needs
