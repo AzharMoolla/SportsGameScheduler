@@ -34,6 +34,14 @@ export function followingSeason(season: string): string {
   return season.replace(/\d{4}/g, year => String(Number(year) + 1))
 }
 
+export function futureSeasonRefreshMs(nextEventAt: string | null, priority: number, now: number): number {
+  if (!nextEventAt || !Number.isFinite(Date.parse(nextEventAt))) return 7 * DAY
+  const until = Date.parse(nextEventAt) - now
+  const interval = refreshIntervalMs({ nextEventAt, priority, now })
+  if (until > 30 * DAY) return Math.max(8 * HOUR, Math.min(7 * DAY, interval, until - 30 * DAY))
+  return Math.max(8 * HOUR, interval)
+}
+
 export function formatForProvider(providerKey: string | null | undefined): SourceFormat {
   return providerKey === 'ics_feed' ? 'ics' : 'api'
 }

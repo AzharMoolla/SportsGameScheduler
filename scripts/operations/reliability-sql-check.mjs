@@ -71,6 +71,6 @@ do $$ declare ids text[]; begin
 end $$;
 `
 const sql = 'begin;\n' + seed + migrations.map(readMigration).join('\n') + checks +
-  readMigration('20261226080233_bound_event_recovery_backlog.sql') + backlogChecks + '\nrollback;'
+  readMigration('20261226081652_bound_event_recovery_backlog.sql') + backlogChecks + '\nrollback;'
 execFileSync('docker',['exec','-i','silbo-ops-qa-20261221','psql','-U','postgres','-v','ON_ERROR_STOP=1'],{input:sql,stdio:['pipe','pipe','pipe']})
 console.log('SQL recovery leases, identity gates, retry limits, permissions and incident deduplication passed')
