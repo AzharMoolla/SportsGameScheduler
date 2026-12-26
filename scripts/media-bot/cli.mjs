@@ -234,15 +234,26 @@ export function heldBackEventIds(report) {
   ])
 }
 
-function readHeldBack(publishMode) {
+function readHeldBack(publishMode, now) {
   const file = path.join(root, '.cache/operations/data-health.json')
-  if (existsSync(file)) return heldBackEventIds(JSON.parse(readFileSync(file, 'utf8')))
-  if (publishMode === 'dry-run') return new Set()
+  const requireSocialHealth = process.env.SILBO_BOT_REQUIRE_SOCIAL_HEALTH === 'true'
+  if (existsSync(file)) {
+    const report = JSON.parse(readFileSync(file, 'utf8'))
+    if (requireSocialHealth && !coversDailyRoundup(report, now)) throw new Error('The fixture health report does not cover the daily roundup window.')
+    return heldBackEventIds(report)
+  }
+  if (!requireSocialHealth && publishMode === 'dry-run') return new Set()
   throw new Error('Run npm run data:health first; publishing needs its list of held-back fixtures.')
 }
 
-export async function fetchWindowEvents(supabase, horizonDays) {
-  const now = new Date()
+export function coversDailyRoundup(report, now) {
+  const from = Date.parse(report.socialWindow?.from)
+  const through = Date.parse(report.socialWindow?.through)
+  return Array.isArray(report.findings) && Array.isArray(report.duplicateGroups) &&
+    from <= now.getTime() && through >= now.getTime() + 86_400_000
+}
+
+export async function fetchWindowEvents(supabase, horizonDays, now = new Date()) {
   const end = new Date(now.getTime() + horizonDays * 86_400_000)
   const EVENT_SELECT =
     'id, title, starts_at, starts_at_tbd, home_competitor_id, away_competitor_id, status, kind, metadata, provider_key, league_id, updated_at, leagues(name), sports!inner(key), venues(name)'
@@ -324,8 +335,9 @@ async function runUnlocked(argv) {
 
   if (['daily', 'weekly', 'monthly'].includes(opts.mode)) {
     const horizonMap = { daily: 1, weekly: 7, monthly: 31 }
-    const heldBack = readHeldBack(opts.publishMode)
-    const rawEvents = (await fetchWindowEvents(supabase, horizonMap[opts.mode])).filter(event => !heldBack.has(event.id))
+    const roundupAt = new Date()
+    const heldBack = readHeldBack(opts.publishMode, roundupAt)
+    const rawEvents = (await fetchWindowEvents(supabase, horizonMap[opts.mode], roundupAt)).filter(event => !heldBack.has(event.id))
     const cardFormat = opts.format
     const selected = selectRoundupEvents(rawEvents, opts.mode)
     if (!selected.length) {
@@ -333,7 +345,7 @@ async function runUnlocked(argv) {
       console.log(`::warning title=No ${opts.mode} roundup::No recently verified fixtures; nothing was posted.`)
       return { mode: opts.mode, skipped: 'no_verified_fixtures' }
     }
-    const windowLabel = formatRoundupWindowLabel(opts.mode)
+    const windowLabel = formatRoundupWindowLabel(opts.mode, roundupAt)
     const captions = buildRoundupCaptions(opts.mode, selected, windowLabel)
     const pngPath = path.join(opts.outDir, `roundup-${opts.mode}-${cardFormat}.png`)
     const rendered = await renderRoundupCard(
@@ -343,7 +355,7 @@ async function runUnlocked(argv) {
     if (rendered.pages.length > 1 && provider !== 'buffer' && opts.publishMode !== 'dry-run') throw new Error('This publisher cannot deliver the complete image set; hold for review')
     const targets = resolvePublishingTargets(captions, publisher)
     const candidate = {
-      fingerprint: roundupFingerprint(opts.mode),
+      fingerprint: roundupFingerprint(opts.mode, roundupAt),
       kind: `roundup_${opts.mode}`,
       event: { id: `roundup-${opts.mode}`, title: windowLabel, sportKey: 'multi' },
     }

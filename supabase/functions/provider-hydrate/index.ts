@@ -560,11 +560,16 @@ type Target = {
 }
 
 async function scheduleNext(target: Target, failures: number, extra: Record<string, unknown> = {}) {
-  const { data } = await supabase.from('events').select('starts_at, leagues!inner(provider_key, provider_league_id)')
-    .eq('leagues.provider_key', 'thesportsdb').eq('leagues.provider_league_id', target.provider_league_id)
-    .eq('visibility', 'public').eq('status', 'scheduled').gt('starts_at', new Date().toISOString())
-    .order('starts_at', { ascending: true }).limit(1)
-  const wait = refreshIntervalMs({ nextEventAt: data?.[0]?.starts_at ?? null, priority: target.priority, failures })
+  let nextEventAt: string | null = null
+  if (!failures) {
+    const { data, error } = await supabase.from('events').select('starts_at, leagues!inner(provider_key, provider_league_id)')
+      .eq('leagues.provider_key', 'thesportsdb').eq('leagues.provider_league_id', target.provider_league_id)
+      .eq('visibility', 'public').is('canonical_event_id', null).eq('status', 'scheduled').gt('starts_at', new Date().toISOString())
+      .order('starts_at', { ascending: true }).limit(1)
+    if (error) throw error
+    nextEventAt = data?.[0]?.starts_at ?? null
+  }
+  const wait = refreshIntervalMs({ nextEventAt, priority: target.priority, failures })
   const { error } = await supabase.from('provider_targets')
     .update({ ...extra, failure_count: failures, next_due_at: new Date(Date.now() + wait).toISOString() }).eq('id', target.id)
   if (error) throw error
@@ -602,6 +607,8 @@ Deno.serve(async (req) => {
     .order('priority', { ascending: true })
   if (body.sportKey) targetQuery = targetQuery.eq('sport_key', body.sportKey)
   if (body.providerLeagueId) targetQuery = targetQuery.eq('provider_league_id', body.providerLeagueId)
+  if (body.future) targetQuery = targetQuery.not('next_season', 'is', null)
+    .or(`next_season_synced_at.is.null,next_season_synced_at.lt.${new Date(now - 7 * 24 * 3600_000).toISOString()}`)
   // A named league or sport is a manual request and runs now; the schedule only takes what is due.
   if (!body.future && !body.sportKey && !body.providerLeagueId) targetQuery = targetQuery.or(`next_due_at.is.null,next_due_at.lte.${new Date(now).toISOString()}`)
   let stopped: 'budget' | 'rate_limited' | 'done' = 'done'

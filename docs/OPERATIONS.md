@@ -1,12 +1,14 @@
 # Silbo operations: one place to look
 
-Updated 2026-12-24. Postgres + pg_cron + edge functions in Supabase project `bgbkqxdsjnbsizwkslsr` (free plan),
+Updated 2026-12-26. Postgres + pg_cron + edge functions in Supabase project `bgbkqxdsjnbsizwkslsr` (free plan),
 plus GitHub Actions for checks, social drafts and backups. No other platforms.
 
 ## The rules
 
-One policy, `supabase/functions/_shared/refresh-policy.ts`, decides how often every source is checked. Each source
-row stores its last check, `next_due_at` and `failure_count`; a run takes only what is due, most overdue first.
+TheSportsDB league targets and calendar sources use `supabase/functions/_shared/refresh-policy.ts`.
+Their source rows store a last check, `next_due_at` and `failure_count`. A run takes what is due, most overdue first.
+API-Sports uses a short date window plus exact game rechecks. PandaScore, OpenF1, TV and rosters have their own
+query types and fixed cron opportunities, listed below.
 See everything at once in the SQL editor: `select * from private.refresh_schedule;`
 
 | Next event | API source is checked | Why |
@@ -45,7 +47,8 @@ The daily calendar run takes 4 sources. Raise its `limit` (maximum 10) before pu
 
 Social posting doesn't depend on that result. The bot itself refuses fixtures the health report flagged or that were not
 checked in 48 h, posts the rest, and skips the day if nothing is left. The second daily slot can't double-post: the
-delivery ledger is keyed by Toronto date.
+delivery ledger is keyed by Toronto date. A confirmed delivery skips the platform before fixture reads. Pending platforms
+share one 26-hour fixture health report per slot, and its timestamp and coverage must include the full posting window.
 
 ## Scheduled jobs
 
@@ -71,7 +74,9 @@ API-Sports also reconciles up to four older unresolved game IDs per invocation, 
 the existing endpoint request ledger. Confirmed outcomes update the original ID. Missing
 or inaccessible outcomes remain explicitly unconfirmed with bounded retries, not invented
 finals. Private queue access is service RPC-only; backup-reader SELECT is preserved.
-Unknown results stay quarantined, and a failed recovery never stops the normal refresh. See the
+Live flags come first, followed by first checks and recent games. Older scheduled records stop using provider requests
+after three checks without a result or 45 days of age. Their source status, event ID and saved references are retained.
+A failed recovery never stops the normal refresh. See the
 [21 December release](releases/2026-12-21-operations-reliability.md).
 
 Backup failures and staleness form one email incident with at most one reminder/day and
@@ -143,6 +148,6 @@ order by 3 desc;
 
 ## Known follow-ups
 
-- Target "Australian NBL" uses TheSportsDB id 4547, which is actually EuroCup Basketball; the real NBL isn't tracked.
+- EuroCup Basketball uses TheSportsDB id 4547, and the Australian NBL uses id 4434. Existing EuroCup fixtures retain their IDs.
 - GitHub cron is best effort and has skipped backup slots; a Supabase-triggered `workflow_dispatch` would remove that
   dependency but needs a GitHub token stored in Supabase Vault (owner decision).

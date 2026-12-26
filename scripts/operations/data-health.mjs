@@ -93,22 +93,29 @@ export function assessEventHealth(events, now = Date.now()) {
   }
 }
 
-export async function runDataHealth(db, outDir) {
+export async function runDataHealth(db, outDir, { socialWindow = false } = {}) {
   const now = Date.now()
   const events = []
   const pageSize = 500
-  const maxPages = 60
+  const maxPages = socialWindow ? 10 : 60
+  let afterId
+  const from = new Date(now).toISOString()
+  const through = new Date(now + 26 * 3600_000).toISOString()
   // Bounded 30-day archive + 180-day future inventory, including abandoned live flags.
   for (let page = 0; page < maxPages; page++) {
-    const { data, error } = await db.from('events')
+    const query = db.from('events')
       .select('id,canonical_event_id,title,starts_at,starts_at_tbd,status,provider_key,provider_event_id,league_id,last_checked_at,precision:metadata->>starts_at_precision,reconciliation:metadata->reconciliation,sports(key)')
       .eq('visibility', 'public')
-      .or(`and(starts_at.gte.${new Date(now - 30 * DAY).toISOString()},starts_at.lte.${new Date(now + 180 * DAY).toISOString()}),status.eq.live,starts_at.is.null`)
-      .order('id').range(page * pageSize, (page + 1) * pageSize - 1).abortSignal(AbortSignal.timeout(20_000))
+    if (socialWindow) query.is('canonical_event_id', null).gte('starts_at', from).lte('starts_at', through)
+    else query.or(`and(starts_at.gte.${new Date(now - 30 * DAY).toISOString()},starts_at.lte.${new Date(now + 180 * DAY).toISOString()}),status.eq.live,starts_at.is.null`)
+    if (afterId) query.gt('id', afterId)
+    const { data, error } = await query.order('id').limit(pageSize).abortSignal(AbortSignal.timeout(20_000))
     if (error) throw new Error(`Data health could not read page ${page + 1}: ${error.message}`)
     events.push(...(data ?? []))
+    afterId = data?.at(-1)?.id
     if (!data?.length || data.length < pageSize) {
       const report = assessEventHealth(events, now)
+      if (socialWindow) report.socialWindow = { from, through }
       if (!events.length) { report.ok = false; report.counts['empty-public-inventory'] = 1 }
       mkdirSync(outDir, { recursive: true })
       writeFileSync(path.join(outDir, 'data-health.json'), JSON.stringify(report, null, 2))
@@ -116,5 +123,5 @@ export async function runDataHealth(db, outDir) {
       return report
     }
   }
-  throw new Error('Data health exceeded its 30,000-record budget; scan is incomplete.')
+  throw new Error(`Data health exceeded its ${maxPages * pageSize}-record budget; scan is incomplete.`)
 }
