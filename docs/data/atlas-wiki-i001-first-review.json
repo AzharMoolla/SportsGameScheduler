@@ -3,7 +3,7 @@
   "scopeVersion": "wiki-v1",
   "batchId": "WIKI-I001",
   "stage": "provisional_first_review",
-  "reviewedAt": "2026-12-26T08:27:29.088Z",
+  "reviewedAt": "2026-12-26T08:43:41.174Z",
   "publicGitPublicationEligible": true,
   "productionEligible": false,
   "publicationEligible": false,
@@ -35,7 +35,18 @@
     "kick": "https://cheerunion.org/education-schedule/scoresheets/",
     "isu": "https://www.isu.org/en/inside-isu/about",
     "fai": "https://www.fai.org/sport/paragliding",
-    "ipsf": "https://www.polesports.org/world-pole/pole-disciplines/"
+    "ipsf": "https://www.polesports.org/world-pole/pole-disciplines/",
+    "idoRules": "https://www.ido-dance.com/files/ido/downloads/2024-IDO-Rule-Book.pdf#page=46",
+    "idoWorlds": "https://www.ido-dance.com/news/news-details/a-spectacular-start-to-the-ido-world-championships-in-mikolajki-poland/",
+    "assa": "https://www.acrosport.co.za/competitions/acro-dance",
+    "circus": "https://stagelync.com/circus-acts/partner-acrobatics-hand-to-hand",
+    "acroyoga": "https://www.acroyoga.org/learn/what-is-acroyoga",
+    "acroFestival": "https://acroyoga.pt/events",
+    "stuntweek": "https://german-stuntweek.de/en/",
+    "stuntgp": "https://stuntgp.eu/?page=zawodnicy_pl",
+    "gloveScene": "https://www.gloving.throwlights.com/",
+    "gloveLaunch": "https://www.greengalactic.com/clients/el-ihr-gloving-backgrounder/",
+    "taiwan": "https://ctdlda.org.tw/int_01"
   },
   "records": [
     {
@@ -60,9 +71,12 @@
         "WIKI-OCC-1466"
       ],
       "existingArchiveCandidateIds": [],
-      "decision": "scope_hold",
-      "evidenceIds": [],
-      "note": "Keep the two appearances together for review. Find event and rule evidence before joining to Acrobatic Gymnastics or treating it as a separate competitive identity.",
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "circus",
+        "gym"
+      ],
+      "note": "Partner balancing appears as a circus act and as a scored component within Acrobatic Gymnastics. Retain the umbrella technique and both appearances. Standalone competition rules remain unverified.",
       "canonicalSportId": null
     },
     {
@@ -73,9 +87,11 @@
         "WIKI-OCC-1467"
       ],
       "existingArchiveCandidateIds": [],
-      "decision": "scope_hold",
-      "evidenceIds": [],
-      "note": "Nested under acrobalance in both appearances. Hold the performance form until a competitive ruleset can be tied to this subject.",
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "circus"
+      ],
+      "note": "This source occurrence is an acrobalance performance context. Retain the closed link to partner balance; the reviewed circus example does not establish a standalone sport.",
       "canonicalSportId": null
     },
     {
@@ -86,9 +102,13 @@
         "WIKI-OCC-1469"
       ],
       "existingArchiveCandidateIds": [],
-      "decision": "scope_hold",
-      "evidenceIds": [],
-      "note": "Keep distinct from Acrobatic Gymnastics. Look for organizer divisions and rulebooks for the competitive dance context.",
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "idoRules",
+        "idoWorlds",
+        "assa"
+      ],
+      "note": "IDO documents competitive Acrobatic Dance in solo, duo, group and formation categories. ASSA offers a national competition pathway and distinguishes it from technical Acro Sport. Keep this identity separate from Acrobatic Gymnastics.",
       "canonicalSportId": null
     },
     {
@@ -99,9 +119,12 @@
         "WIKI-OCC-1422"
       ],
       "existingArchiveCandidateIds": [],
-      "decision": "scope_hold",
-      "evidenceIds": [],
-      "note": "Appears in acrobatic and yoga contexts. Record the practice and require a competition-specific source before admitting a distinct sports dossier.",
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "acroyoga",
+        "acroFestival"
+      ],
+      "note": "AcroYoga International describes a partner practice, and AcroYoga Portugal lists a workshop festival. Keep both Wiki occurrences together. Separately governed competition remains unverified.",
       "canonicalSportId": null
     },
     {
@@ -273,9 +296,10 @@
       "evidenceIds": [
         "dragon",
         "lion",
-        "categories"
+        "categories",
+        "taiwan"
       ],
-      "note": "One Wikipedia occurrence names dragon dance and lion dance. The organizers list them separately. Preserve both names and investigate competitive rules and settings separately.",
+      "note": "The Wiki occurrence references dragon and lion dance. The federations treat them as separate judged competition types. Preserve two proposed subjects and hold both pending dedicated rules, edition and canonical reuse checks.",
       "proposedSeparateSubjects": [
         "Dragon dance",
         "Lion dance"
@@ -290,8 +314,11 @@
       ],
       "existingArchiveCandidateIds": [],
       "decision": "scope_hold",
-      "evidenceIds": [],
-      "note": "Preserve the performance category. Require independently verifiable organizer and event evidence before deciding its scope.",
+      "evidenceIds": [
+        "gloveScene",
+        "gloveLaunch"
+      ],
+      "note": "Historical EmazingLights events and community-reported 2024 Vietnam battles establish competitive precedents. A durable current organizer, rulebook and future calendar still need confirmation.",
       "canonicalSportId": null
     },
     {
@@ -349,9 +376,12 @@
         "WIKI-OCC-1599"
       ],
       "existingArchiveCandidateIds": [],
-      "decision": "scope_hold",
-      "evidenceIds": [],
-      "note": "Preserve the existing subject across categories. Verify a named competition organizer and applicable rules before joining to motorcycle racing or another discipline.",
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "stuntweek",
+        "stuntgp"
+      ],
+      "note": "Two organizers document closed-course streetbike freestyle contests. Keep this lane distinct from conventional motorcycle racing and from FIM freestyle motocross without exact competition evidence.",
       "canonicalSportId": null
     },
     {
@@ -398,8 +428,17 @@
       "evidenceIds": [
         "ipsf"
       ],
-      "note": "The broad practice overlaps but is not interchangeable with IPSF competitive Pole Sports or Artistic Pole. Resolve scope before admitting a separate ruleset.",
+      "note": "Pole dance remains a broad performance term. The IPSF disciplines support scoped competitive records; no umbrella record should imply that they cover every pole dance practice.",
       "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Acro dance",
+      "pageUrl": "https://www.ido-dance.com/news/news-details/a-spectacular-start-to-the-ido-world-championships-in-mikolajki-poland/",
+      "creator": "Pineapple Media",
+      "description": "On-site IDO World Acrobatic Dance Championships photographs from the 2026 Mikołajki edition.",
+      "reuse": "permission_unverified"
     }
   ]
 }

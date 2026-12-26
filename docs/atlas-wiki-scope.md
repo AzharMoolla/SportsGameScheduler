@@ -53,9 +53,11 @@ existing routes: 10 sport routes, eight sport or ruleset groupings, and two cont
 It keeps American and Canadian football distinct, scopes the hockey route to ice hockey,
 and excludes fantasy football from the soccer identity. This review creates zero verified
 profiles and does not change production routing or canonical IDs.
-The [WIKI-I001 first review](data/atlas-wiki-i001-first-review.json) records provisional
-identity classifications and federation evidence for 25 acrobatic arts candidates.
-Scope holds and a linked entry split still need review. This earns no completion credit.
+The provisional [WIKI-I001 review](data/atlas-wiki-i001-first-review.json) and
+[WIKI-I002 review](data/atlas-wiki-i002-first-review.json) cover 36 acrobatic arts
+candidates across 56 list occurrences. Four records need more review, including a
+compound dragon/lion dance entry. Two organizer photo leads have unverified reuse
+rights. These records carry no identity, dossier, or batch completion credit.
 The [two-sided reconciliation](data/atlas-wiki-reconciliation.json) links original SP IDs,
 current app routes and source-registry labels without canonical database merges. It
 includes 224 existing source labels, with 121 exact wiki candidate relationships. Later
