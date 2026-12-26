@@ -48,6 +48,14 @@ heading-only admitted subjects add a versioned amendment. Do not report 576 dist
 research goals, 576 completed tasks or a percentage of all world sport from these counts.
 
 The [baseline](data/atlas-wiki-baseline.json) retains source occurrences and candidate IDs.
+The [WIKI-APP01 route review](data/atlas-wiki-app-crosswalk-review.json) covers all 20
+existing routes: 10 sport routes, eight sport or ruleset groupings, and two containers.
+It keeps American and Canadian football distinct, scopes the hockey route to ice hockey,
+and excludes fantasy football from the soccer identity. This review creates zero verified
+profiles and does not change production routing or canonical IDs.
+The [WIKI-I001 first review](data/atlas-wiki-i001-first-review.json) records provisional
+identity classifications and federation evidence for 25 acrobatic arts candidates.
+Scope holds and a linked entry split still need review. This earns no completion credit.
 The [two-sided reconciliation](data/atlas-wiki-reconciliation.json) links original SP IDs,
 current app routes and source-registry labels without canonical database merges. It
 includes 224 existing source labels, with 121 exact wiki candidate relationships. Later

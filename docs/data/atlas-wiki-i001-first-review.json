@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I001",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-26T08:27:29.088Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "gym": "https://www.gymnastics.sport/site/pages/disciplines/acro-presentation.php",
+    "uci": "https://www.uci.org/article/indoor-cycling-172528/5NrKbNGndaVihA6XutjHyA",
+    "wgi": "https://www.wgi.org/color-guard/",
+    "wdsf": "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines",
+    "para": "https://worldabilitysport.org/sports/international-federation/world-para-dance-sport/",
+    "dragon": "https://wuzong.com/dragon-dance/competition-dragon/",
+    "lion": "https://fobi.or.id/en/indonesia-successfully-hosts-1st-fobi-world-championship/",
+    "categories": "https://fobi.or.id/en/indonesia-secures-two-bronze-medals-at-the-2026-sanya-cup/",
+    "icu": "https://cheerunion.org/about/what/",
+    "kick": "https://cheerunion.org/education-schedule/scoresheets/",
+    "isu": "https://www.isu.org/en/inside-isu/about",
+    "fai": "https://www.fai.org/sport/paragliding",
+    "ipsf": "https://www.polesports.org/world-pole/pole-disciplines/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-2a8b7e1ad7bca4b0",
+      "sourceLabel": "Acrobatics",
+      "sourceOccurrences": [
+        "WIKI-OCC-0001"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "gym"
+      ],
+      "note": "Separate the broad activity from competitive Acrobatic Gymnastics. Gymnastics producer materials establish the latter, not every listed acrobatic practice.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-75d51bfcd6f5f4d1",
+      "sourceLabel": "Acrobalance",
+      "sourceOccurrences": [
+        "WIKI-OCC-0002",
+        "WIKI-OCC-1466"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Keep the two appearances together for review. Find event and rule evidence before joining to Acrobatic Gymnastics or treating it as a separate competitive identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4af629f5294f76a2",
+      "sourceLabel": "Adagio",
+      "sourceOccurrences": [
+        "WIKI-OCC-0003",
+        "WIKI-OCC-1467"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Nested under acrobalance in both appearances. Hold the performance form until a competitive ruleset can be tied to this subject.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f9e216844530a06b",
+      "sourceLabel": "Acro dance",
+      "sourceOccurrences": [
+        "WIKI-OCC-0004",
+        "WIKI-OCC-1469"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Keep distinct from Acrobatic Gymnastics. Look for organizer divisions and rulebooks for the competitive dance context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-35e6d982c5f0f9c4",
+      "sourceLabel": "Acroyoga",
+      "sourceOccurrences": [
+        "WIKI-OCC-0005",
+        "WIKI-OCC-1422"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Appears in acrobatic and yoga contexts. Record the practice and require a competition-specific source before admitting a distinct sports dossier.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-66e2124f6577aefc",
+      "sourceLabel": "Artistic cycling",
+      "sourceOccurrences": [
+        "WIKI-OCC-0006",
+        "WIKI-OCC-1640"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0431"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "uci"
+      ],
+      "note": "UCI indoor cycling includes artistic cycling as a competition discipline. Reuse the existing SP record and keep Cycle-ball separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0798c777d8308d52",
+      "sourceLabel": "Color guard (flag spinning)",
+      "sourceOccurrences": [
+        "WIKI-OCC-0007"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "wgi"
+      ],
+      "note": "WGI identifies a competitive color guard season and divisions. Scope this lead to WGI-style competition and retain ceremonial meanings separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-572a7dd1347e8b12",
+      "sourceLabel": "Dancing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0008"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "wdsf"
+      ],
+      "note": "The broad activity is a context node. Reviewed DanceSport disciplines can have individual competition records.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-23767e8b3bf0ec79",
+      "sourceLabel": "Dancesport",
+      "sourceOccurrences": [
+        "WIKI-OCC-0009"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "wdsf"
+      ],
+      "note": "Use the federation’s discipline list for the family. Record Standard, Latin and Breaking and other branches individually where evidenced.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f6f33b7ee88af2f6",
+      "sourceLabel": "Ballroom dancing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0010"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "wdsf"
+      ],
+      "note": "Broad ballroom practice overlaps competition formats. Keep Standard, Latin, and other ballroom contexts separately keyed.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-93865e9e50d951f3",
+      "sourceLabel": "Standard",
+      "sourceOccurrences": [
+        "WIKI-OCC-0011"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "wdsf"
+      ],
+      "note": "The unlinked label means Standard DanceSport in this list hierarchy. Qualify it to avoid merging unrelated Standard labels.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4793eead7d935c1e",
+      "sourceLabel": "Latin",
+      "sourceOccurrences": [
+        "WIKI-OCC-0012"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "wdsf"
+      ],
+      "note": "The linked article is broader than WDSF International Latin. Preserve both scopes and create only the competitive format when that scope is evidenced.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2446163d75880c62",
+      "sourceLabel": "Salsa",
+      "sourceOccurrences": [
+        "WIKI-OCC-0013"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "wdsf"
+      ],
+      "note": "WDSF lists a competitive Salsa discipline. Keep social Salsa and independent event rules distinct from that entry.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d09b1dff65ab1460",
+      "sourceLabel": "Breakdancing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0014"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "wdsf"
+      ],
+      "note": "Use Breaking as the competition label and retain breakdancing as a source-name variant.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8eaae688ac3e2d82",
+      "sourceLabel": "Acrobatic rock and roll",
+      "sourceOccurrences": [
+        "WIKI-OCC-0015"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "wdsf"
+      ],
+      "note": "The list label points specifically to Acrobatic Rock and Roll. Retain the broader article as provenance without joining all dance forms to the competitive discipline.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1cc2c4d8d8c98f57",
+      "sourceLabel": "Wheelchair dancesport",
+      "sourceOccurrences": [
+        "WIKI-OCC-0016",
+        "WIKI-OCC-2289"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "para"
+      ],
+      "note": "World Abilitysport identifies Para dance sport and multiple formats. Keep this sport separately identified with classifications and an adaptive relationship to DanceSport.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8d77d80722f4f8cb",
+      "sourceLabel": "Dragon dance",
+      "sourceOccurrences": [
+        "WIKI-OCC-0017"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "split_required",
+      "evidenceIds": [
+        "dragon",
+        "lion",
+        "categories"
+      ],
+      "note": "One Wikipedia occurrence names dragon dance and lion dance. The organizers list them separately. Preserve both names and investigate competitive rules and settings separately.",
+      "proposedSeparateSubjects": [
+        "Dragon dance",
+        "Lion dance"
+      ],
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bd0abce3dfb099c9",
+      "sourceLabel": "Gloving",
+      "sourceOccurrences": [
+        "WIKI-OCC-0018"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Preserve the performance category. Require independently verifiable organizer and event evidence before deciding its scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-61a4ca32f4cfce62",
+      "sourceLabel": "Cheerleading",
+      "sourceOccurrences": [
+        "WIKI-OCC-0019"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0454"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "icu"
+      ],
+      "note": "The International Cheer Union sanctions competitive events. Reuse SP evidence and separate game cheer, competitive cheerleading and Performance Cheer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d99a3e341d7d488e",
+      "sourceLabel": "Figure skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-0020",
+        "WIKI-OCC-1752",
+        "WIKI-OCC-2236"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "isu"
+      ],
+      "note": "ISU groups singles, pair skating and ice dance under dedicated competitive skating governance. Reuse one identity across repeated appearances.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-71fa8f3f838b703f",
+      "sourceLabel": "High kick",
+      "sourceOccurrences": [
+        "WIKI-OCC-0021"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "kick"
+      ],
+      "note": "Team Performance Cheer High Kick is evidenced. The general source label also needs a technique-versus-competition distinction.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6ab4441b58db93a9",
+      "sourceLabel": "Motorcycle stunt riding",
+      "sourceOccurrences": [
+        "WIKI-OCC-0022",
+        "WIKI-OCC-1595",
+        "WIKI-OCC-1599"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Preserve the existing subject across categories. Verify a named competition organizer and applicable rules before joining to motorcycle racing or another discipline.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-43a406af37a8aa73",
+      "sourceLabel": "Paragliding",
+      "sourceOccurrences": [
+        "WIKI-OCC-0023",
+        "WIKI-OCC-0062"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0594"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "fai"
+      ],
+      "note": "FAI provides an events and governance pathway for paragliding. Keep different competition formats under it and reuse the existing SP record.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d71559de6c92b88a",
+      "sourceLabel": "Pole sports",
+      "sourceOccurrences": [
+        "WIKI-OCC-0024",
+        "WIKI-OCC-1479"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "ipsf"
+      ],
+      "note": "IPSF lists competition disciplines. Separate its scored formats and retain room for other rule publishers or performance practices.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-582d17d636955c43",
+      "sourceLabel": "Pole dance",
+      "sourceOccurrences": [
+        "WIKI-OCC-0025",
+        "WIKI-OCC-1481"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "ipsf"
+      ],
+      "note": "The broad practice overlaps but is not interchangeable with IPSF competitive Pole Sports or Artistic Pole. Resolve scope before admitting a separate ruleset.",
+      "canonicalSportId": null
+    }
+  ]
+}
