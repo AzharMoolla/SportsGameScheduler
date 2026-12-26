@@ -58,13 +58,13 @@ test('route receipt closes only APP01 and leaves the frozen queue intact',()=>{
 })
 
 test('first reviews count occurrences and holds without awarding identity or profile credit',()=>{
-  for(const [id,length,occurrences,unresolved] of [['WIKI-I001',25,38,3],['WIKI-I002',11,18,1]]){
+  for(const [id,length,occurrences,unresolved,photos] of [['WIKI-I001',25,38,3,1],['WIKI-I002',11,18,1,1],['WIKI-I003',25,44,2,2]]){
     const batch=plan.reconciliationBatches.find(b=>b.id===id)
     const receipt=load(id.slice(5).toLowerCase()+'-first-review')
     const hashes=Object.fromEntries(receipt.inputs.map(e=>[e.file,e.sha256]))
     const project=r=>firstReview(r,batch,base,hashes)
     assert.equal(batch.candidateIds.length,length)
-    assert.deepEqual(project(receipt),{occurrences,unresolved,photos:1})
+    assert.deepEqual(project(receipt),{occurrences,unresolved,photos})
     for(const key of ['completedBatchCredit','acceptedIdentityCredit','researchProfileCredit','publicationEligible','productionEligible','importEligible']){
       assert.throws(()=>project({...receipt,[key]:key.endsWith('Credit')?1:true}),/Review wiki-v1/)
     }

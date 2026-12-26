@@ -129,7 +129,7 @@ export function withInventory(template,root) {
   const view=inventoryView(plan,base,read('reconciliation'))
   const raw=readFileSync(resolve(root,'docs/data/atlas-wiki-app-crosswalk-review.json'),'utf8')
   const {ready,counts}=reviewedRoutes(raw,plan,view,inputs)
-  for(const id of ['WIKI-I001','WIKI-I002']){
+  for(const id of ['WIKI-I001','WIKI-I002','WIKI-I003']){
     const row=ready.find(r=>r.id===id)
     const batch=plan.reconciliationBatches.find(r=>r.id===id)
     const file='docs/data/atlas-wiki-'+id.slice(5).toLowerCase()+'-first-review.json'
@@ -237,7 +237,7 @@ function mountInventory(queues) {
     profiles.setAttribute('aria-pressed',String(Boolean(i)))
     panel.querySelector('#queueHint').textContent=i?
       'Provisional packs may merge. Profile work waits for identity, admission and evidence reuse checks.':
-      `Next first review · ${nextReview.id} · ${nextReview.category}. Both acrobatic arts batches remain open. Expand either for its receipt.`
+      `Next first review · ${nextReview.id} · ${nextReview.category}. Batches with a first review remain open. Expand a reviewed batch for its receipt.`
     const options=queues[i].map(r=>i?r.category:r.type)
     filter.replaceChildren(new Option(i?'All categories':'All review types',''))
     for(const name of new Set(options))filter.add(new Option(name+' ('+options.filter(n=>n===name).length+')',name))
