@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 
@@ -69,11 +70,39 @@ export function inventoryView(plan,base,recon) {
     archive:recon.archiveCandidates.length,archiveHits,sourceHits,labels:recon.sourceEvidenceLabels.length,wikiHits}
 }
 
+// The signed-off route review advances only the working queue. Keep the frozen plan immutable.
+const digest=text=>createHash('sha256').update(text.replaceAll('\r\n','\n')).digest('hex')
+
+export function reviewedRoutes(raw, plan, view, inputs) {
+  check(digest(raw)==='c0e480dbbe6953f146c6e767798490af86ff1bb5309a26c9c2c2f9509d89b48b')
+  const receipt=JSON.parse(raw)
+  check(receipt.batchId==='WIKI-APP01' && receipt.scopeVersion===plan.scopeVersion &&
+    receipt.sourceRevision===plan.source.revision && receipt.publicGitPublicationEligible===true &&
+    receipt.stage==='route_coverage_reviewed' && receipt.inventoryIdentityCompletionCredit===0 &&
+    receipt.researchProfileCredit===0)
+  for(const [file,hash] of Object.entries(inputs))check(receipt.evidence.some(e=>e.file===file && e.sha256===hash))
+  const routeIds=plan.reconciliationBatches.find(b=>b.id===receipt.batchId)?.routeIds
+  const records=new Map(receipt.records.map(r=>[r.routeId,r.scope]))
+  check(routeIds?.length===view.routes && records.size===view.routes && routeIds.every(id=>records.has(id)))
+  const ready=view.ready.filter(row=>row.id!==receipt.batchId)
+  check(ready.length===view.ready.length-1 && ready[0]?.id==='WIKI-I001')
+  return {ready,counts:receipt.counts}
+}
+
 export function withInventory(template,root) {
-  const read=part=>JSON.parse(readFileSync(resolve(root,'docs/data/atlas-wiki-'+part+'.json'),'utf8'))
-  const view=inventoryView(read('research-plan'),read('baseline'),read('reconciliation'))
+  const inputs={}
+  const read=part=>{
+    const file='docs/data/atlas-wiki-'+part+'.json'
+    const raw=readFileSync(resolve(root,file),'utf8')
+    inputs[file]=digest(raw)
+    return JSON.parse(raw)
+  }
+  const plan=read('research-plan')
+  const view=inventoryView(plan,read('baseline'),read('reconciliation'))
+  const raw=readFileSync(resolve(root,'docs/data/atlas-wiki-app-crosswalk-review.json'),'utf8')
+  const {ready,counts}=reviewedRoutes(raw,plan,view,inputs)
   const num=n=>n.toLocaleString('en-US')
-  const {ready,blocked,requirements,markets,occurrences,candidates,headings,routes,archive,archiveHits,sourceHits,labels,wikiHits}=view
+  const {blocked,requirements,markets,occurrences,candidates,headings,routes,archive,archiveHits,sourceHits,labels,wikiHits}=view
   const payload=JSON.stringify([ready,blocked]).replaceAll('<','\\u003c')
   const html=`<section id="inventory" aria-labelledby="inventoryTitle">
   <div class="sectionhead"><h2 id="inventoryTitle">Release inventory</h2><span class="note">wiki-v1 · Frozen Wikipedia list · Revision 1392518512</span></div>
@@ -96,8 +125,13 @@ export function withInventory(template,root) {
     </details>
     <p class="note">Source · Wikipedia contributors, <a href="https://en.wikipedia.org/w/index.php?oldid=1392518512&amp;title=List_of_sports">List of sports</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Names grouped for review.</p>
   </div>
-  <div class="sectionhead" id="batches"><h2>Work queue</h2><span class="note">0 batches completed · 0 identity reviews accepted · 0 profile reviews accepted</span></div>
+  <div class="sectionhead" id="batches"><h2>Work queue</h2><span class="note">1 route review completed · 0 identity reviews accepted · 0 profile reviews accepted</span></div>
   <div class="panel">
+    <details id="routeReceipt"><summary>WIKI-APP01 · Complete · ${counts.routes} of ${routes} routes reviewed</summary>
+      <p>${counts.sport} individual sport routes · ${counts.family} grouped routes · ${counts.container} containers</p>
+      <p>This closes one of the ${view.ready.length} inventory batches. Candidate identities and sport profiles require their own reviews.</p>
+      <p><a href="data/atlas-wiki-app-crosswalk-review.json">Open WIKI-APP01 review receipt (JSON)</a></p>
+    </details>
     <div class="queueSwitch"><button aria-pressed="true">Inventory review · ${ready.length} ready</button><button aria-pressed="false">Sport profiles · ${blocked.length} blocked</button></div>
     <p id="queueHint"></p>
     <div class="activityFilters"><input type="search" aria-label="Find a batch" placeholder="Sport, category or batch ID"><select aria-label="Filter batches"></select><button class="btn secondary" id="queueReset">Clear</button></div>
@@ -151,7 +185,7 @@ function mountInventory(queues) {
     profiles.setAttribute('aria-pressed',String(Boolean(i)))
     panel.querySelector('#queueHint').textContent=i?
       'Provisional packs may merge. Profile work waits for identity, admission and evidence reuse checks.':
-      'Ready for offline review. Start with WIKI-APP01 to check the 20 existing routes. Open any batch to see its contents.'
+      `Next · ${queues[0][0].id} · ${queues[0][0].category} · ${queues[0][0].names.length} candidates. Open a batch to review its contents.`
     const options=queues[i].map(r=>i?r.category:r.type)
     filter.replaceChildren(new Option(i?'All categories':'All review types',''))
     for(const name of new Set(options))filter.add(new Option(name+' ('+options.filter(n=>n===name).length+')',name))

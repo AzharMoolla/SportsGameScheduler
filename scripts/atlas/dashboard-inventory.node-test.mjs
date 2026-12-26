@@ -2,7 +2,7 @@ import { fileURLToPath } from 'node:url'
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { inventoryView, withInventory } from './dashboard-inventory.mjs'
+import { inventoryView, withInventory, reviewedRoutes } from './dashboard-inventory.mjs'
 
 const load=part=>JSON.parse(readFileSync(new URL('../../docs/data/atlas-wiki-'+part+'.json',import.meta.url),'utf8'))
 const plan=load('research-plan'), base=load('baseline'), recon=load('reconciliation')
@@ -41,4 +41,18 @@ test('batch export discards evidence text and rejects unsafe labels',()=>{
   assert.doesNotMatch(JSON.stringify(inventoryView(p,base,recon)),/private-marker/)
   p.conditionalDossierBatches[0].category='</script>'
   assert.throws(()=>inventoryView(p,base,recon),/Review wiki-v1/)
+})
+
+test('route receipt closes only APP01 and leaves the frozen queue intact',()=>{
+  const raw=readFileSync(new URL('../../docs/data/atlas-wiki-app-crosswalk-review.json',import.meta.url),'utf8')
+  const frozen=inventoryView(plan,base,recon)
+  const html=withInventory('<!--INVENTORY-->',fileURLToPath(new URL('../../',import.meta.url)))
+  const {ready,counts}=reviewedRoutes(raw,plan,frozen,{})
+  assert.deepEqual(counts,{routes:20,sport:10,family:8,container:2})
+  assert.deepEqual([ready.length,ready[0].id,frozen.ready.length,frozen.ready[0].id],[127,'WIKI-I001',128,'WIKI-APP01'])
+  assert.match(html,/1 route review completed · 0 identity reviews accepted · 0 profile reviews accepted/)
+  assert.match(html,/href="data\/atlas-wiki-app-crosswalk-review.json"/)
+  assert.doesNotMatch(html,/primaryReferences|rejectedIdentitySuggestions|appSourceCommit/)
+  assert.throws(()=>reviewedRoutes(raw.replace('route_coverage_reviewed','pending'),plan,frozen,{}),/Review wiki-v1/)
+  assert.throws(()=>reviewedRoutes(raw,plan,frozen,{'docs/data/atlas-wiki-baseline.json':'changed'}),/Review wiki-v1/)
 })
