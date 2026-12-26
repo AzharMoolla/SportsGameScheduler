@@ -58,7 +58,7 @@ test('route receipt closes only APP01 and leaves the frozen queue intact',()=>{
 })
 
 test('first reviews count occurrences and holds without awarding identity or profile credit',()=>{
-  for(const [id,length,occurrences,unresolved,photos] of [['WIKI-I001',25,38,3,1],['WIKI-I002',11,18,1,1],['WIKI-I003',25,44,2,2]]){
+  for(const [id,length,occurrences,unresolved,photos] of [['WIKI-I001',25,38,3,1],['WIKI-I002',11,18,1,1],['WIKI-I003',25,44,2,2],['WIKI-I004',2,3,0,1]]){
     const batch=plan.reconciliationBatches.find(b=>b.id===id)
     const receipt=load(id.slice(5).toLowerCase()+'-first-review')
     const hashes=Object.fromEntries(receipt.inputs.map(e=>[e.file,e.sha256]))

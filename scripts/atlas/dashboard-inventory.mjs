@@ -129,7 +129,7 @@ export function withInventory(template,root) {
   const view=inventoryView(plan,base,read('reconciliation'))
   const raw=readFileSync(resolve(root,'docs/data/atlas-wiki-app-crosswalk-review.json'),'utf8')
   const {ready,counts}=reviewedRoutes(raw,plan,view,inputs)
-  for(const id of ['WIKI-I001','WIKI-I002','WIKI-I003']){
+  for(const id of ['WIKI-I001','WIKI-I002','WIKI-I003','WIKI-I004']){
     const row=ready.find(r=>r.id===id)
     const batch=plan.reconciliationBatches.find(r=>r.id===id)
     const file='docs/data/atlas-wiki-'+id.slice(5).toLowerCase()+'-first-review.json'
