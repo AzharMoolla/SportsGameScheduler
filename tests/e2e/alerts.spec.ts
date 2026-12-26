@@ -7,7 +7,7 @@ test.beforeEach(async ({ page }) => {
   await page.addInitScript(({ userId, sportId, eventId }) => {
     localStorage.setItem('mp.onboarded', '1')
     localStorage.setItem('mp.follows', JSON.stringify([{ targetType: 'sport', targetId: sportId, intent: 'watch' }, { targetType: 'event', targetId: eventId, intent: 'watch' }]))
-    localStorage.setItem('sb-bgbkqxdsjnbsizwkslsr-auth-token', JSON.stringify({ access_token: 'test-token', refresh_token: 'test-refresh', expires_at: Math.floor(Date.now() / 1000) + 3600, expires_in: 3600, token_type: 'bearer', user: { id: userId, email: 'fan@example.test', aud: 'authenticated', role: 'authenticated' } }))
+    localStorage.setItem('sb-silbo-e2e-auth-token', JSON.stringify({ access_token: 'test-token', refresh_token: 'test-refresh', expires_at: Math.floor(Date.now() / 1000) + 3600, expires_in: 3600, token_type: 'bearer', user: { id: userId, email: 'fan@example.test', aud: 'authenticated', role: 'authenticated' } }))
   }, { userId, sportId, eventId })
   await page.route('**/functions/v1/notifications', route => route.fulfill({ json: { enabled: true, email: true, push: true, vapidPublicKey: 'test-public-key' } }))
   await page.route('**/auth/v1/**', route => route.fulfill({ json: { id: userId, email: 'fan@example.test' } }))

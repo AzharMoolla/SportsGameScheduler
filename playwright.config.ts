@@ -1,5 +1,8 @@
 import { defineConfig, devices } from '@playwright/test'
 
+const testPort = 4175
+const baseURL = `http://127.0.0.1:${testPort}`
+
 export default defineConfig({
   testDir: './tests/e2e',
   timeout: 30_000,
@@ -7,15 +10,20 @@ export default defineConfig({
   fullyParallel: true,
   reporter: process.env.CI ? 'github' : 'list',
   use: {
-    baseURL: 'http://127.0.0.1:5173',
+    baseURL,
     trace: 'retain-on-failure',
-    // Tests must fake their data: live reads cost thousands of database requests a run and vary by day.
+    serviceWorkers: 'block',
+    // Keep an extra browser-side guard against hard-coded production URLs.
     launchOptions: { args: ['--host-resolver-rules=MAP *.supabase.co ~NOTFOUND'] },
   },
   webServer: {
-    command: 'npm run dev -- --host 127.0.0.1',
-    url: 'http://127.0.0.1:5173',
-    reuseExistingServer: !process.env.CI,
+    command: `npm run dev -- --host 127.0.0.1 --port ${testPort} --strictPort`,
+    url: baseURL,
+    reuseExistingServer: false,
+    env: {
+      VITE_SUPABASE_URL: 'https://silbo-e2e.invalid',
+      VITE_SUPABASE_PUBLISHABLE_KEY: 'sb_publishable_playwright_fixture',
+    },
     timeout: 120_000,
   },
   projects: [

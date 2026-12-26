@@ -4,6 +4,13 @@ import { fakeSchedule } from './fakeSchedule'
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 
+test('browser tests request the synthetic schedule endpoint', async ({ page }) => {
+  await fakeSchedule(page)
+  const schedule = page.waitForRequest(request => new URL(request.url()).pathname === '/rest/v1/events')
+  await page.goto('/sports/football')
+  expect(new URL((await schedule).url()).origin).toBe('https://silbo-e2e.invalid')
+})
+
 const smokeRoutes = [
   { path: '/', landmark: /your sports\.\s*your time/i },
   { path: '/my-schedule', landmark: /my schedule|world cup schedule/i },
