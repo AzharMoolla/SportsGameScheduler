@@ -1,0 +1,43 @@
+{
+  "schemaVersion":1,
+  "batch":256,
+  "producerBatch":254,
+  "status":"pass_bounded_dated_participation_observations_with_method_holds",
+  "reviewedAtUtc":"2026-12-20T21:02:31Z",
+  "estimatedSizePoints":2,
+  "earnedPoints":0,
+  "producerUnchanged":true,
+  "inputs":[
+    {"path":"docs/atlas-bls-sport-timeuse-proxy-254.json","sha256":"a21210877da7d1b3b568190dcdfd0e36d43fddbe6129b8d49a204061f36404c0"},
+    {"path":"docs/atlas-bls-sport-timeuse-proxy-254.md","sha256":"dc17ab4752ab257ebc6a3c08c8b6e51d00ce64b03466efa8f361b40628b321fd"}
+  ],
+  "checks":[
+    {"area":"numeric_accuracy","result":"All four selected activity percentages match the compiled table: Golfing6.5, Running3.9, Cycling2.9, Basketball2.4. No new rows acquired."},
+    {"area":"cohort_denominator","result":"2021–23 U.S. people15+ participating in any sport/exercise on an average day; denominator is participants, not all residents. Article's20.3percent context is separate, not a fifth activity row or a calculated population estimate."},
+    {"area":"metric","result":"Percent of daily sport/exercise participants, not minutes, per-person time, annual unique participants, audience or viewership. Mutual exclusivity, weighting/design derivation, sample size, standard errors and confidence intervals remain unverified."},
+    {"area":"reuse","result":"BLS declares publications public domain with previously copyrighted photo/illustration exceptions, requests source citation and separately protects its emblem. Selected numerical table facts fall within the declared publication scope; no images/emblem acquired. This is a publisher declaration check, not broad legal certification."},
+    {"area":"gates","result":"Historical selected-row observations do not establish current2026popularity, global following or a sport ranking. Production, baseline publication, scoring and social activation remain held; canonical activity mapping requires review."},
+    {"area":"selected_export","result":"Producer pair contains minimal factual notes and locators, no respondent diaries, raw microdata, source-body archive or media. Producer request arrays support2queries/4opens; historical execution not replayed."}
+  ],
+  "qaRequests":[
+    {"url":"https://www.bls.gov/opub/copyright-information.htm","result":"readable","locators":"164–171"},
+    {"url":"https://www.bls.gov/opub/ted/2024/watching-the-olympics-many-common-sports-and-exercise-activities-are-part-of-the-competition.htm","result":"readable_compiled_table_and_denominator","locators":"171,173–188,205,210–211"}
+  ],
+  "qaOpenAttempts":2,
+  "qaOpenBudget":3,
+  "qaSearchQueries":0,
+  "selectedActivityValueCount":4,
+  "separateDenominatorContextValueCount":1,
+  "additionalActivityValuesAcquired":0,
+  "sourceQuotesRetainedWords":0,
+  "requestMeaning":"Declared tool operations, not HTTP calls, tokens or billed cost",
+  "remainingHolds":["Weight/design and uncertainty review","Canonical source-activity mapping","Historical cohort and editorial acceptance"],
+  "productionEligible":false,
+  "baselinePublicationEligible":false,
+  "scoringEligible":false,
+  "socialActivationEligible":false,
+  "canonicalImports":0,
+  "databaseWrites":0,
+  "mediaFetches":0,
+  "rawRespondentDataAcquired":false
+}

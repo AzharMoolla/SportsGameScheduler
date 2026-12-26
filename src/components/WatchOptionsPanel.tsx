@@ -1,3 +1,4 @@
+import { useWatchTerritory } from '../lib/watchTerritory'
 import { ExternalLink } from 'lucide-react'
 import { useWatchOptions } from '../data/watchLinks'
 import { watchBrandStyle } from '../lib/watchBrand'
@@ -42,13 +43,13 @@ export function WatchOptionsPanel({
   compact = false,
   variant = 'default',
 }: WatchOptionsPanelProps) {
-  const region = (regionCode ?? 'US').toUpperCase()
-  const { links } = useWatchOptions({ eventId, leagueId, leagueName, sportKey, regionCode: region, limit })
+  const { territory: region } = useWatchTerritory(regionCode)
+  const { links, loading } = useWatchOptions({ eventId, leagueId, leagueName, sportKey, regionCode: region, limit })
   const styles = VARIANTS[variant]
 
   return (
     <div className={compact ? 'space-y-2' : 'space-y-2.5'}>
-      {!compact && (
+      {!compact && links.some(link => link.countryMatched) && !links.some(link => link.scope === 'event') && (
         <p className={`text-sm ${variant === 'paper' ? 'text-paper-muted' : 'text-muted'}`}>
           {t('event.watchNoBroadcast', undefined, locale)}
         </p>
@@ -72,13 +73,20 @@ export function WatchOptionsPanel({
               className={`h-6 w-1.5 shrink-0 rounded-full ${watchBrandStyle(link).className}`}
               aria-hidden="true"
             />
-            <span className="max-w-[190px] truncate">{link.name}</span>
+            <span className="grid min-w-0 text-left">
+              <span className="max-w-[190px] truncate">{link.name}</span>
+              <span className="text-xs font-medium">
+                {!link.countryMatched ? 'Guide · country unverified' : link.scope === 'event' ? 'Event listing' : 'Provider directory'}
+              </span>
+            </span>
             <ExternalLink size={13} className="shrink-0 opacity-55 transition-opacity group-hover:opacity-90" />
           </a>
         ))}
       </div>
       <p className={`font-mono text-[10px] uppercase tracking-wide ${styles.note}`}>
-        {region} viewing options · check event coverage and local blackout restrictions
+        {region} · {loading ? 'Checking listings…' : !links.some(link => link.countryMatched)
+          ? 'Coverage unknown for this area' : links.some(link => link.scope === 'event')
+            ? 'Check subscriptions and local restrictions' : 'Provider directory · event coverage unconfirmed'}
       </p>
     </div>
   )

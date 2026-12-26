@@ -1,0 +1,9 @@
+# Russia UCL research162
+
+Research only, pending independent QA; zero credit and zero complete country baselines. [UEFA's 2026/27 guide](https://www.uefa.com/uefachampionsleague/news/0253-0d82037aaedd-f371c464f919-1000--where-to-watch-the-uefa-champions-league-tv-broadcast-partners-streams/) names Okko for Russia. [Official football help](https://help.okko.tv/sport/sports) corroborates edition-specific live and recorded coverage, with a qualifying play-off boundary and RU/BY territory. This records Russia only; Belarus is a source boundary, not an additional researched market.
+
+[Subscription help](https://help.okko.tv/subs/subscription) identifies the RU Prime lineup. Exact account entitlement, current event inventory, highlights, expiry and subnational exceptions remain unresolved. The [linked calendar](https://okko.sport/sport/calendar) returned an empty text state, which establishes neither unavailability nor platform blocking. No geopolitical, sanctions or legal conclusion is inferred. No access workaround or player test occurred.
+
+The JSON references immutable104 by SHA256 and country/provider/destination pointers. All19 market codes remain represented; the other18 are unchanged and unresearched here. Canonical IDs remain null. Native passport/provider/service/package normalization, viewing, rights and all product activation gates remain HOLD. Narrow original public facts and URLs are eligible for public Git only; product publication remains false.
+
+Exactly2 search entries and5 official text opens; zero failures, retries, finds, media, downloads, login/account actions, payments, contact or spend. Only this research pair was written. No source bodies or restricted material retained; no Git, index, code, UI, DB, import, deploy or job changes. Source dates, receipts, exact attempts and refresh conditions are in JSON.

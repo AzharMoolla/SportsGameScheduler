@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "batch": 163,
+  "asOf": "2026-12-20T12:51:54.6155958Z",
+  "status": "PASS_bounded_TR_research_only; rights_activation_HOLD",
+  "earnedPoints": 0,
+  "newSourceCredit": 0,
+  "newEventCredit": 0,
+  "completeCountryBaselines": 0,
+  "inputs": [
+    {
+      "path": "docs/atlas-ucl-turkiye-watch-163.md",
+      "sha256": "2cee9e6dd9a1f4b174dd80ec798ace2dddc9807e3cc3653d13a2c62f233d2925"
+    },
+    {
+      "path": "docs/atlas-ucl-turkiye-watch-163.json",
+      "sha256": "4735ea6f728d5f496a3654050cf72d3de8b18b1392f96560940cd090c7e1a6e7"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.json",
+      "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-validation-104.json",
+      "sha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    }
+  ],
+  "baselineReference": {
+    "path": "docs/atlas-uefa-g20-watch-104.json",
+    "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+    "marketCodes": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "marketCount": 19,
+    "overlayCountries": [
+      "TR"
+    ],
+    "other18Researched": false,
+    "other18Unchanged": true,
+    "copyAllProviderObjects": false,
+    "guideReopened": false,
+    "guideReuseReason": "Fresh104 guide and independent QA reused; no observed contradiction to TRT country listing.",
+    "targetPatch": {
+      "baselinePointer": "/markets/16",
+      "country": "TR",
+      "providerRefs": [
+        "P104-TR-1"
+      ],
+      "destinationRefs": [
+        "D104-TR-1"
+      ],
+      "overlayPointer": "/turkiyeOverlay"
+    },
+    "marketPointers": [
+      {
+        "country": "AR",
+        "pointer": "/markets/0",
+        "researchedThisBatch": false
+      },
+      {
+        "country": "AU",
+        "pointer": "/markets/1",
+        "researchedThisBatch": false
+      },
+      {
+        "country": "BR",
+        "pointer": "/markets/2",
+        "researchedThisBatch": false
+      },
+      {
+        "country": "CA",
+        "pointer": "/markets/3",
+        "researchedThisBatch": false
+      },
+      {
+        "country": "CN",
+        "pointer": "/markets/4",
+        "researchedThisBatch": false
+      },
+      {
+        "country": "FR",
+        "pointer": "/markets/5",
+        "researchedThisBatch": false
+      },
+      {
+        "country": "DE",
+        "pointer": "/markets/6",
+        "researchedThisBatch": false
+      },
+      {
+        "country": "IN",
+        "pointer": "/markets/7",
+        "researchedThisBatch": false
+      },
+      {
+        "country": "ID",
+        "pointer": "/markets/8",
+        "researchedThisBatch": false
+      },
+      {
+        "country": "IT",
+        "pointer": "/markets/9",
+        "researchedThisBatch": false
+      },
+      {
+        "country": "JP",
+        "pointer": "/markets/10",
+        "researchedThisBatch": false
+      },
+      {
+        "country": "MX",
+        "pointer": "/markets/11",
+        "researchedThisBatch": false
+      },
+      {
+        "country": "KR",
+        "pointer": "/markets/12",
+        "researchedThisBatch": false
+      },
+      {
+        "country": "RU",
+        "pointer": "/markets/13",
+        "researchedThisBatch": false
+      },
+      {
+        "country": "SA",
+        "pointer": "/markets/14",
+        "researchedThisBatch": false
+      },
+      {
+        "country": "ZA",
+        "pointer": "/markets/15",
+        "researchedThisBatch": false
+      },
+      {
+        "country": "TR",
+        "pointer": "/markets/16",
+        "researchedThisBatch": true
+      },
+      {
+        "country": "GB",
+        "pointer": "/markets/17",
+        "researchedThisBatch": false
+      },
+      {
+        "country": "US",
+        "pointer": "/markets/18",
+        "researchedThisBatch": false
+      }
+    ]
+  },
+  "marketChecks": [
+    {
+      "country": "AR",
+      "pointer": "/markets/0",
+      "mappingMatches": true,
+      "researchedThisBatch": false
+    },
+    {
+      "country": "AU",
+      "pointer": "/markets/1",
+      "mappingMatches": true,
+      "researchedThisBatch": false
+    },
+    {
+      "country": "BR",
+      "pointer": "/markets/2",
+      "mappingMatches": true,
+      "researchedThisBatch": false
+    },
+    {
+      "country": "CA",
+      "pointer": "/markets/3",
+      "mappingMatches": true,
+      "researchedThisBatch": false
+    },
+    {
+      "country": "CN",
+      "pointer": "/markets/4",
+      "mappingMatches": true,
+      "researchedThisBatch": false
+    },
+    {
+      "country": "FR",
+      "pointer": "/markets/5",
+      "mappingMatches": true,
+      "researchedThisBatch": false
+    },
+    {
+      "country": "DE",
+      "pointer": "/markets/6",
+      "mappingMatches": true,
+      "researchedThisBatch": false
+    },
+    {
+      "country": "IN",
+      "pointer": "/markets/7",
+      "mappingMatches": true,
+      "researchedThisBatch": false
+    },
+    {
+      "country": "ID",
+      "pointer": "/markets/8",
+      "mappingMatches": true,
+      "researchedThisBatch": false
+    },
+    {
+      "country": "IT",
+      "pointer": "/markets/9",
+      "mappingMatches": true,
+      "researchedThisBatch": false
+    },
+    {
+      "country": "JP",
+      "pointer": "/markets/10",
+      "mappingMatches": true,
+      "researchedThisBatch": false
+    },
+    {
+      "country": "MX",
+      "pointer": "/markets/11",
+      "mappingMatches": true,
+      "researchedThisBatch": false
+    },
+    {
+      "country": "KR",
+      "pointer": "/markets/12",
+      "mappingMatches": true,
+      "researchedThisBatch": false
+    },
+    {
+      "country": "RU",
+      "pointer": "/markets/13",
+      "mappingMatches": true,
+      "researchedThisBatch": false
+    },
+    {
+      "country": "SA",
+      "pointer": "/markets/14",
+      "mappingMatches": true,
+      "researchedThisBatch": false
+    },
+    {
+      "country": "ZA",
+      "pointer": "/markets/15",
+      "mappingMatches": true,
+      "researchedThisBatch": false
+    },
+    {
+      "country": "TR",
+      "pointer": "/markets/16",
+      "mappingMatches": true,
+      "researchedThisBatch": true
+    },
+    {
+      "country": "GB",
+      "pointer": "/markets/17",
+      "mappingMatches": true,
+      "researchedThisBatch": false
+    },
+    {
+      "country": "US",
+      "pointer": "/markets/18",
+      "mappingMatches": true,
+      "researchedThisBatch": false
+    }
+  ],
+  "producerInputsMatch": true,
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalSeasonId": null,
+  "canonicalEditionId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "newPollingJobsApproved": false,
+  "publicGitPublicationEligible": true,
+  "gates": {
+    "researchComplete": false,
+    "independentQaAccepted": false,
+    "rightsApproved": false,
+    "canonicalApproved": false,
+    "viewingApproved": false,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "promotionEligible": false,
+    "socialActivationEligible": false,
+    "newPollingJobsApproved": false
+  },
+  "checks": {
+    "immutableBaselineHashMatches": true,
+    "all19PointersMatch": true,
+    "onlyTRResearched": true,
+    "other18Unchanged": true,
+    "trProviderDestinationReferencesResolve": true,
+    "edition": "2026/27",
+    "noFutureRollForward": true,
+    "approvedDestinations": 0,
+    "consumerApprovals": 0,
+    "allActivationFalse": true,
+    "nativeContractReview": "UNKNOWN",
+    "exactLegalWindows": "UNKNOWN",
+    "inventory": "UNKNOWN",
+    "countryEligibility": "UNKNOWN_exact_exclusions_and_portability",
+    "directTabiiPackage": "UNKNOWN",
+    "playback": "UNKNOWN"
+  },
+  "network": {
+    "maxSuccessfulOfficialTextOpens": 3,
+    "officialTextOpens": 3,
+    "successfulTextOpens": 3,
+    "queries": 0,
+    "retries": 0,
+    "shellOpens": 0,
+    "uefaReopened": false,
+    "tabiiShellRetried": false,
+    "receipts": [
+      {
+        "sourceRef": "S163-TRT",
+        "url": "https://www.trthaber.com/haber/spor/sampiyonlar-ligi-avrupa-ligi-ve-konferans-ligi-trtde-832018.html",
+        "receipt": "turn1095view0",
+        "locator": "lines168-180,192",
+        "finding": "Announced seasons include2026/27; Turkish-club games unencrypted on TRT1/TRT Spor, additional tabii matches. Announcement is not exact inventory or legal contract."
+      },
+      {
+        "sourceRef": "S163-TVPLUS-EDITION",
+        "url": "https://tvplus.com.tr/blog/kategori/spor/sampiyonlar-ligi-maclari-hangi-kanalda-2026-27-sezonu-yayin-rehberi-ve-lig-asamasi-formati",
+        "receipt": "turn1095view1",
+        "locator": "lines7-29",
+        "finding": "Exact edition/Türkiye; selected broadcasts; TV+ Premium for tabii Spor UCL; replay features conditional."
+      },
+      {
+        "sourceRef": "S163-TVPLUS-CHANNEL",
+        "url": "https://tvplus.com.tr/canli-tv/--4399",
+        "receipt": "turn1095view2",
+        "locator": "lines64-95",
+        "finding": "TV+ account route; TV+ Premium versus tabii Premium wording ambiguous. No shared direct-tabii entitlement inferred."
+      }
+    ]
+  },
+  "interpretation": {
+    "allocation": "TRT current-edition allocation supported; no all-match-free inference.",
+    "entitlement": "Separate TV+ retailer subscription from direct tabii; package naming ambiguity retained.",
+    "linear": "Unencrypted Turkish-club selection does not make online/platform subscription free.",
+    "highlights": "Current schedule is dynamic: UEFA magazine and Europa highlights labels now visible; earlier producer UCL highlights label remains producer-attributed observation, not independently reconfirmed. Generic highlights copy proves no exact edition clip inventory or expiry.",
+    "unknowns": "Exact match list, service eligibility/exclusions, blackouts, direct package, account equivalence, playback and legal/expiry windows remain unknown.",
+    "nativeContract": "Turkish announcement text read as metadata; no signed contract or professional native legal review."
+  },
+  "exportBoundary": {
+    "publicRepository": true,
+    "publicGitPublicationEligible": true,
+    "productPublicationEligible": false,
+    "representation": "narrow original attributed metadata and URLs only",
+    "fullSourceBodiesStored": false,
+    "restrictedCorpusStoredInGit": false,
+    "privateCorpusLocation": "outside Git if collected",
+    "republicationLicense": "UNKNOWN",
+    "mediaUseApproved": false,
+    "automatedCollectionPermission": "not_established"
+  },
+  "limitations": [
+    "No UEFA repeat or direct tabii shell retry; prior shell outcome is producer-attributed.",
+    "Independent QA passes bounded research fidelity only; every activation gate remains false.",
+    "No raw source-body hashes, playback, exact inventory or native contract approval."
+  ],
+  "operations": {
+    "onlyWrittenPaths": [
+      "docs/atlas-ucl-turkiye-watch-validation-163.md",
+      "docs/atlas-ucl-turkiye-watch-validation-163.json"
+    ],
+    "producerEdits": false,
+    "git": false,
+    "code": false,
+    "ui": false,
+    "database": false,
+    "import": false,
+    "deploy": false,
+    "jobs": false,
+    "posts": false,
+    "login": false,
+    "media": false,
+    "player": false,
+    "downloads": false,
+    "spend": 0,
+    "fullSuiteOrProductionAcceptanceClaimed": false,
+    "localCheckNote": "Python executable unavailable; no source retry; native PowerShell used for file/hash checks."
+  }
+}

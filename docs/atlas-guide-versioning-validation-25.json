@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-17T11:24:52.599Z",
+  "producer": {
+    "file": "docs/data/atlas-guide-revisions-25.json",
+    "sha256": "c2ada3fc5be026b05efc6279a840fee1e1917752029b33305b3668263ee442d7",
+    "document": "docs/atlas-guide-versioning.md",
+    "documentSha256": "1c144f3f8ddbeabd2879e8218dda04a213b0ab02b874260be3eda849ada6d8b3"
+  },
+  "pointers": [
+    {
+      "file": "docs/atlas-korfball-variants-23.json",
+      "pointer": "/sources/0",
+      "hashPass": true,
+      "effectiveDatePass": true,
+      "versionPass": true,
+      "sourceUrl": "https://korfball.sport/rules"
+    },
+    {
+      "file": "docs/atlas-korfball-variants-23.json",
+      "pointer": "/sources/1",
+      "hashPass": true,
+      "effectiveDatePass": true,
+      "versionPass": true,
+      "sourceUrl": "https://korfball.sport/wp-content/uploads/2026/07/The-Rules-of-Beach-Korfball-2026.pdf"
+    },
+    {
+      "file": "docs/atlas-korfball-variants-23.json",
+      "pointer": "/sources/2",
+      "hashPass": true,
+      "effectiveDatePass": true,
+      "versionPass": true,
+      "sourceUrl": "https://korfball.sport/wp-content/uploads/2026/10/The-Rules-of-Urban-Korfball-2026.pdf"
+    }
+  ],
+  "acceptedResearchReceipts": [
+    {
+      "file": "docs/atlas-korfball-research-validation-11.json",
+      "exists": true,
+      "sha256": "26b1446789ef42643cb36f9c91d3916ef35279c7f560cc0906e7cab6921e3bcc"
+    },
+    {
+      "file": "docs/atlas-korfball-notables-validation-22.json",
+      "exists": true,
+      "sha256": "5070219611575ee8397e5db7138510b1c16a4f9d281558085aaaa055c0dfc0e6"
+    },
+    {
+      "file": "docs/atlas-korfball-variants-validation-23.json",
+      "exists": true,
+      "sha256": "e8602a15548a0e7c70a5fa89d1972d658abd9982c26ceb12461341121fa13051"
+    }
+  ],
+  "checks": {
+    "stableGuideId": "atlas-guide-korfball-standard",
+    "uniqueRevisionIds": true,
+    "supersedesRootNull": true,
+    "uniqueCorrectionIds": true,
+    "correctionsTargetExistingRevision": true,
+    "canonicalSportNull": true,
+    "productionHeld": true,
+    "editorialMediaViewingHeld": true
+  },
+  "lifecycleReview": [
+    "MD separates effective date from retrieval timestamp and event adoption",
+    "Revision IDs immutable by contract; no enforced append-only store implemented",
+    "Corrections append-only by contract; historical2025timing retired from current inference, not false historicalfact",
+    "Annual source review plus change triggers and pre-use watch checks are instructions, not activated jobs",
+    "No polling budget, scheduler, deployedCMS or public editorial approval"
+  ],
+  "findings": [
+    {
+      "id": "H08-TRACE-01",
+      "status": "resolved_after_root_revision",
+      "severity": "reviewable_contract_gap",
+      "description": "Correction queue affectedFact free text lacks stable fact ID and exact snapshot fact pointer/hash. MD promises affectedfactIDs and sourcepage/section/permitted editorial use. Add small fact reference table and correction links; historical22source also needs pinned exactpointer/hash."
+    }
+  ],
+  "disposition": "Recommend bounded offline H08 versioning acceptance after independently verified traceability repair. Documented append-only process, not enforced deployedCMS or public guide approval. All promotion gates remain closed.",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "networkRequests": 0,
+  "resolutionRecheck": {
+    "checkedAt": "2026-12-17T11:25:30.521Z",
+    "revisedProducerSha256": "55e27be700ddd11f571b2edb831aed7b6fd67966ed0c7cc1b58aa0feab1a1220",
+    "factChecks": [
+      {
+        "factId": "KORF-FACT-BEACH-WINNER-2026",
+        "hashPass": true,
+        "pointerResolves": true,
+        "pointer": "/holds/0",
+        "primaryUrlsInSnapshot": true,
+        "editorialUseHeld": true
+      },
+      {
+        "factId": "KORF-FACT-EXCEPTIONS-2026",
+        "hashPass": true,
+        "pointerResolves": true,
+        "pointer": "/holds/1",
+        "primaryUrlsInSnapshot": true,
+        "editorialUseHeld": true
+      },
+      {
+        "factId": "KORF-FACT-WG-TIMING-2025",
+        "hashPass": true,
+        "pointerResolves": true,
+        "pointer": "/limitations/3",
+        "primaryUrlsInSnapshot": true,
+        "editorialUseHeld": true
+      }
+    ],
+    "correctionLinks": [
+      {
+        "id": "GUIDE-CORR-25-01",
+        "targetFactPass": true
+      },
+      {
+        "id": "GUIDE-CORR-25-02",
+        "targetFactPass": true
+      },
+      {
+        "id": "GUIDE-CORR-25-03",
+        "targetFactPass": true
+      }
+    ],
+    "uniqueFactIds": true,
+    "historicalRetirementPreserved": true,
+    "publicationStillHeld": true
+  }
+}

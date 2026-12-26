@@ -1,0 +1,11 @@
+# Atlas tidiness decisions229–230
+
+Owner requested Ponytail and Untangle Codebase on20December2026, then authorized both optional comment and test cleanup. Scope is the Atlas research and offline storage tooling within the existing four-hour pass, ending23:59:25UTC. UI, running services, database migrations and unrelated code remain outside these structural changes.
+
+Accepted fix229: bound final escaped SQL UTF8 bytes in the existing storage generator, conservatively below the connector's approximate2MB ceiling. Audit228 reproduced2,252,611bytes from nine otherwise valid documents. Set a1,800,000byte ceiling and reject before dispatch; callers split their explicit reviewed selections. Preserve all current validation and tests, add actual byte-budget controls. No batching framework or new loader/CLI.
+
+Accepted fix230: move the428 explicit reviewed index paths from executable code into adjacent `scripts/atlas/research-index-inputs.json`. Keep the pure indexing function separate from registry loading. Require every selected input to exist/read/parse before output write; no glob/discovery and no silent `existsSync` omission. Audit227 verified all428currently exist and are unique. Preserve exactly the current selection and byte-identical generated index in this refactor; new research registration is a later explicit data change. Validate the new manifest at its boundary. Do not combine it with the42-snapshot intake whitelist, whose acceptance scope differs.
+
+Replace the identical-call index test with duplicate-input source/reference cardinality assertions, preserving the two meaningful existing tests. Check missing/invalid selection and exact unchanged real index. No demonstrably redundant comment was found in the audited modules, so comment removal is unnecessary. Independent fresh QA must review both fixes and search the changed scope for remaining worthwhile structural problems.
+
+Before implementation these are decisions only. No source-policy/private-export trust anchor is being merged or weakened; no DB data is deleted. Required pre-push checks and actual-index export guard remain in force. Actual billed-token savings are unknown; the audit measured module layout, not billing.

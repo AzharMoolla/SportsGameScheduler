@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-17T08:16:06.434Z",
+  "scope": "Next manual currentness research queue, not approved fetch jobs or connectors",
+  "inputs": [
+    "docs/data/atlas-source-triage.json",
+    "docs/atlas-source-currentness-03.json",
+    "docs/data/atlas-research-source-index.json"
+  ],
+  "counts": {
+    "p3ScheduleLeads": 147,
+    "initialAndBatch03ManualCurrentnessReviews": 20,
+    "otherReferencedP3Ids": 30,
+    "remainingUnreviewedAndUnreferencedLeads": 120,
+    "queued": 10
+  },
+  "selection": "Round-robin by original research region; exclude initial and batch03 currentness reviews and any already-referenced original source ID. A reference is NOT a verified inspection or rights grant.",
+  "records": [
+    {
+      "originalSourceId": "P3-SRC-0005",
+      "url": "https://africaarmwrestling.com/category/competition/",
+      "sportHint": "Armwrestling",
+      "originalRegion": "Africa",
+      "originalKind": "CALENDAR",
+      "currentness": "unverified",
+      "permissionStatus": "unresolved",
+      "importEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0026",
+      "url": "https://www.naginata.jp/leagu/format.html",
+      "sportHint": "Naginata",
+      "originalRegion": "Asia",
+      "originalKind": "CALENDAR",
+      "currentness": "unverified",
+      "permissionStatus": "unresolved",
+      "importEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0058",
+      "url": "https://www.kerrygaa.ie/api-fixtures-and-results/football/club/senior/",
+      "sportHint": "County hurling; Gaelic football",
+      "originalRegion": "Europe",
+      "originalKind": "FIXTURES",
+      "currentness": "unverified",
+      "permissionStatus": "unresolved",
+      "importEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0094",
+      "url": "https://canotaglace.com/le-circuit/",
+      "sportHint": "Ice canoe racing",
+      "originalRegion": "North America",
+      "originalKind": "CALENDAR",
+      "currentness": "unverified",
+      "permissionStatus": "unresolved",
+      "importEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0123",
+      "url": "https://pecbrasil.com.br/divisao/federacao-mineira-de-peteca",
+      "sportHint": "Peteca",
+      "originalRegion": "South America",
+      "originalKind": "CALENDAR",
+      "currentness": "unverified",
+      "permissionStatus": "unresolved",
+      "importEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0153",
+      "url": "https://www.mybeach.com.au/events/category/surf-sports/list/",
+      "sportHint": "Surf lifesaving",
+      "originalRegion": "Oceania",
+      "originalKind": "CALENDAR",
+      "currentness": "unverified",
+      "permissionStatus": "unresolved",
+      "importEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0178",
+      "url": "https://kurash-ika.org/2026/01/19/ika-calendar-2026/",
+      "sportHint": "Kurash",
+      "originalRegion": "Global",
+      "originalKind": "CALENDAR",
+      "currentness": "unverified",
+      "permissionStatus": "unresolved",
+      "importEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0008",
+      "url": "https://diriscrabbleclassic.com/",
+      "sportHint": "Scrabble",
+      "originalRegion": "Africa",
+      "originalKind": "EVENT",
+      "currentness": "unverified",
+      "permissionStatus": "unresolved",
+      "importEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0027",
+      "url": "https://jsta.or.jp/events/",
+      "sportHint": "Soft tennis",
+      "originalRegion": "Asia",
+      "originalKind": "CALENDAR",
+      "currentness": "unverified",
+      "permissionStatus": "unresolved",
+      "importEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0059",
+      "url": "https://www.dublingaa.ie/fixtures",
+      "sportHint": "County hurling; Gaelic football",
+      "originalRegion": "Europe",
+      "originalKind": "FIXTURES",
+      "currentness": "unverified",
+      "permissionStatus": "unresolved",
+      "importEligible": false
+    }
+  ],
+  "executionRule": "Read current terms/access restrictions before any connector work; brief manual fact review only. Retain zero-yield, inaccessible and month-only findings. Compare all original and new event ledgers before declaring a new research observation.",
+  "productionEligible": false
+}

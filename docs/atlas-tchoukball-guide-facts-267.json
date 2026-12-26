@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "batch": 267,
+  "estimatedSizePoints": 3,
+  "earnedPoints": 0,
+  "observedAtUtc": "2026-12-20T21:24:07.660Z",
+  "status": "six_original_spectator_candidates_licensed_article_text_current_rule_edition_held",
+  "scope": "One Tchoukball spectator factpack, not a new canonical sport or competition identity. General indoor descriptions only; no claim about all variants or 2027 competition adoption.",
+  "facts": [
+    {
+      "id": "TC267-01",
+      "category": "format",
+      "text": "The indoor game uses seven players per side on court.",
+      "source": "wikipedia-tchoukball-text",
+      "locator": "Basic rules, rendered lines 187–188",
+      "scope": "General indoor description; not a competition-specific squad rule"
+    },
+    {
+      "id": "TC267-02",
+      "category": "objective",
+      "text": "Either team can attack either rebound frame.",
+      "source": "wikipedia-tchoukball-text",
+      "locator": "Basic rules / Scoring, rendered line 204",
+      "scope": "General indoor description"
+    },
+    {
+      "id": "TC267-03",
+      "category": "scoring",
+      "text": "A shot can earn a point when its rebound lands on court beyond the forbidden zone before being caught.",
+      "source": "wikipedia-tchoukball-text",
+      "locator": "Lead, rendered line 170; Basic rules / Scoring, lines 205–207",
+      "scope": "One scoring route, not an exhaustive rule or list of exceptions"
+    },
+    {
+      "id": "TC267-04",
+      "category": "format",
+      "text": "Defenders cannot intercept attacking passes, and player contact is prohibited.",
+      "source": "wikipedia-tchoukball-text",
+      "locator": "Basic rules, rendered line 188",
+      "scope": "General indoor description; exact infringements remain unvalidated"
+    },
+    {
+      "id": "TC267-05",
+      "category": "history",
+      "text": "Hermann Brandt developed the sport in Switzerland.",
+      "source": "wikipedia-tchoukball-text",
+      "locator": "History, rendered line 174",
+      "scope": "Historical origin; no precise founding date inferred"
+    },
+    {
+      "id": "TC267-06",
+      "category": "terminology",
+      "text": "The name echoes the sound made when the ball hits a frame.",
+      "source": "wikipedia-tchoukball-text",
+      "locator": "Etymology, rendered line 180",
+      "scope": "Name explanation; no pronunciation universality claim"
+    }
+  ],
+  "candidateWordCount": 65,
+  "wordCountMethod": "Whitespace-separated words in facts[].text only",
+  "sources": [
+    {
+      "id": "wikipedia-tchoukball-text",
+      "url": "https://en.wikipedia.org/wiki/Tchoukball",
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Tchoukball&oldid=1385814457",
+      "revision": "1385814457",
+      "lastEditedUtc": "2026-11-15T09:33:00Z",
+      "revisionLocator": "Rendered lines 532, 544",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenceEvidence": "Article footer, rendered line 546, explicitly identifies text availability under CC BY-SA 4.0 and notes additional terms may apply",
+      "licenceScope": "Article text only; no licence claim about photographs, logos, flags, other media, linked websites or FITB rulebooks",
+      "attribution": "Original factual notes adapted from Tchoukball, Wikipedia contributors, revision 1385814457, CC BY-SA 4.0; condensed and reworded by Silbo research, observed 20 December 2026.",
+      "attributionHistoryUrl": "https://en.wikipedia.org/w/index.php?title=Tchoukball&action=history",
+      "adaptedNotesLicence": "CC BY-SA 4.0",
+      "bodyStored": false,
+      "mediaFetched": false,
+      "ruleEditionVerified": false
+    },
+    {
+      "id": "fitb-current-rules-landing",
+      "url": "https://fitb.org/rules/",
+      "authority": "International Tchoukball Federation (FITB), official rules landing",
+      "observedMetadata": "Landing distinguishes indoor/standard seven-a-side, beach five-a-side and wheelchair seven-a-side; it links separate rules and official interpretations.",
+      "locator": "Rendered lines 108–129",
+      "edition": null,
+      "effectiveDate": null,
+      "currentEditionVerified": false,
+      "currentEditionReason": "Landing has no visible version or effective date; linked rulebooks were not opened or retained. Current availability is not proof of a current edition.",
+      "copyrightEvidence": "Rendered line 131: copyright 2026 FITB",
+      "reusePermission": "No open licence established; ordinary copyright notice is not permission to copy body text",
+      "retainedScope": "Minimal original landing metadata and locators only",
+      "bodyStored": false,
+      "rulebookOpened": false,
+      "pdfFetched": false
+    }
+  ],
+  "versionBoundary": "Article notes are unversioned secondary descriptions. They do not validate a 2015/older rulebook, a current official rule edition, wheelchair/beach/youth exceptions, or adoption by any 2027 competition.",
+  "overlapCheck": {
+    "paths": ["docs/atlas-research-source-index.md", "docs/data/atlas-research-source-index.json"],
+    "method": "Case-insensitive targeted search for tchouk and 267; numeric unrelated matches discarded",
+    "tchoukballMatches": 0,
+    "meaning": "No targeted overlap found in inspected index snapshot; not a new canonical identity or exhaustive repository novelty claim"
+  },
+  "inputs": [
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "sha256": "61ed8b214db97468340ad64f448e7052a9e32d31b82c58cef6ea8d22f1beb5b6",
+      "role": "Targeted overlap snapshot only"
+    },
+    {
+      "path": "docs/atlas-goalball-guide-facts-240.json",
+      "sha256": "7b949608bcc803916b07108aa1c8ebdbbb084d829f1d084cef61dc44d2dc74e1",
+      "role": "Receipt shape only; no facts or permissions inherited"
+    }
+  ],
+  "requestLedger": {
+    "searchQueries": [
+      "site.tchoukball.org rules official rules tchoukball 2026 FITT",
+      "site.en.wikipedia.org/wiki/Tchoukball"
+    ],
+    "openAttempts": [
+      {"url": "https://fitb.org/rules/", "result": "Readable official landing; no version/effective date visible"},
+      {"url": "https://en.wikipedia.org/wiki/Tchoukball", "result": "Readable article descriptions"},
+      {"url": "https://en.wikipedia.org/wiki/Tchoukball", "line": 510, "result": "Footer confirms article-text licence, revision and edit date"}
+    ],
+    "searchCount": 2,
+    "openCount": 3,
+    "maxSearchQueries": 2,
+    "maxOpens": 5,
+    "meaning": "Declared web-tool requests, not HTTP/network requests, tokens or billed costs; search results were not downloaded as source bodies"
+  },
+  "remainingHolds": [
+    "Independent factual and editorial QA",
+    "Validate current official edition, effective date and candidate rule details before presenting them as current rules",
+    "Check the article text attribution and share-alike presentation in any eventual public guide",
+    "Competition-specific adoption and exceptions remain unverified",
+    "No event, viewing-country, popularity, full-rulebook or media clearance established"
+  ],
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "independentQaPending": true,
+  "verifiedCurrentRuleFacts": 0,
+  "canonicalImports": 0,
+  "mediaFetches": 0,
+  "databaseWrites": 0,
+  "jobsCreated": 0,
+  "spend": 0,
+  "futureEvent": null
+}

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "batch": "275",
+  "observedAt": "2026-12-20T21:39:44Z",
+  "status": "hold_publisher_declared_authority_inbound_unknown",
+  "estimatedSizePoints": 1,
+  "earnedPoints": 0,
+  "scope": "Authority overlay only; producer and independent QA history preserved without edits or date re-verification.",
+  "pins": [
+    {
+      "path": "docs/atlas-calendar-compilation-delta-266.json",
+      "sha256": "8fb209d249079e26cb59b64b0c982fa379b29c8eb4b7385485b54c5296697744"
+    },
+    {
+      "path": "docs/atlas-calendar-compilation-delta-266.md",
+      "sha256": "3e420c0a796feda4b6f3f0ac597b7566945cfdc5a64b6bd3d1e460b155ddb9fb"
+    },
+    {
+      "path": "docs/atlas-civa-calendar-validation-269.json",
+      "sha256": "333ca746269fa79279548917e7bcd22710169e34ea75a277c68680e6c5355b51"
+    },
+    {
+      "path": "docs/atlas-civa-calendar-validation-269.md",
+      "sha256": "20728ac4f680c9b1fa10de04963532c8e5104c4703071c27b216033887b1d7aa"
+    }
+  ],
+  "requests": {
+    "searchQueries": 2,
+    "officialMetadataOpenAttempts": 4,
+    "successfulOfficialMetadataOpens": 1,
+    "retries": 0,
+    "limits": {
+      "searchQueries": 2,
+      "officialMetadataOpenAttempts": 4
+    },
+    "queries": [
+      "site:fai.org CIVA civanews.com",
+      "site:fai.org commission CIVA aerobatics official website"
+    ],
+    "opens": [
+      {
+        "url": "https://www.fai.org/commission/civa",
+        "result": "readable_html_metadata",
+        "finding": "Identifies FAI Aerobatics Commission and its responsibility for FAI aerobatics and international competitions. Readable output labels a CIVA events calendar link but does not expose a civanews.com target."
+      },
+      {
+        "url": "https://www.fai.org/page/civa-about-us",
+        "result": "tool_inaccessible"
+      },
+      {
+        "url": "https://www.fai.org/civa-documents",
+        "result": "tool_inaccessible"
+      },
+      {
+        "url": "https://www.fai.org/sites/default/files/documents/2024_civa_plenary_meeting_minutes_v1.1.pdf",
+        "result": "tool_inaccessible",
+        "scope": "Single revised-budget text open; no download, images, archive or retry"
+      }
+    ],
+    "budgetRevision": {
+      "originalOfficialOpenCap": 3,
+      "revisedOfficialOpenCap": 4,
+      "authorizedBy": "lead explicit follow-up",
+      "reason": "One already-found FAI-hosted minutes text open to resolve material authority gap",
+      "additionalSearches": 0,
+      "additionalOpenCap": 1
+    }
+  },
+  "authority": {
+    "calendarUrl": "https://www.civanews.com/championship-calendar/",
+    "classification": "publisher_declared_inbound_unknown",
+    "commissionRoleConfirmed": true,
+    "explicitInboundLinkToExactDomainVerified": false,
+    "ownershipVerified": false,
+    "endorsementOfExactDomainVerified": false,
+    "unknownIsNotDisproof": true,
+    "unverifiedLead": {
+      "kind": "search_preview_only_not_accepted_authority_proof",
+      "url": "https://www.fai.org/sites/default/files/documents/2024_civa_plenary_meeting_minutes_v1.1.pdf",
+      "finding": "Search preview describes civanews.com as CIVA's main website. The single subsequently authorized PDF text open was tool-inaccessible; underlying context and current applicability remain unverified."
+    },
+    "exactKnownScope": "266 and 269 document what the publisher's calendar and one detail page reported. 275 confirms CIVA's institutional role on FAI's commission page, but does not independently establish the exact publisher domain's authority or FAI adoption of any listed dates."
+  },
+  "overlay": {
+    "appliesTo": [
+      "266 source.authority",
+      "266 MD official-calendar wording",
+      "269 MD official-calendar wording",
+      "269 requests.officialOpenAttempts label"
+    ],
+    "interpretation": "Treat official CIVA calendar wording as publisher-declared pending verified inbound authority evidence; prior official-open counts describe producer/QA labels, not independent authority confirmation.",
+    "dateStatus": "reported_by_publisher_not_confirmed_FAI_adoption",
+    "priorFactQAPreserved": true,
+    "newCalendarEntries": 0,
+    "datesRecopied": false
+  },
+  "gates": {
+    "importEligible": false,
+    "publicationEligible": false,
+    "productionEligible": false,
+    "legalClearance": false,
+    "reuseClearance": false
+  },
+  "limits": [
+    "Stopped at request caps; inaccessible opens do not prove worldwide unavailability or absent authority.",
+    "No calendar/body re-read, new entries, images, PDF download, retries, WHOIS, private-person details, contacts or outreach. One revised-budget PDF text open failed.",
+    "No DB, schema, code, UI, Git, spending, jobs or additional agents; only this receipt pair written.",
+    "No legal, licence, commercial-reuse, source/feed coverage or completed-objective credit."
+  ]
+}

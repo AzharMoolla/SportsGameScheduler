@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-12-17",
+  "scope": "Manual public navigation sample, not directory export or automated ingestion approval",
+  "production_import_eligible": false,
+  "original_pair_csv": "phase_3/data/SILBO_V03_DIRECTORY_SPORT_PAIRS.csv",
+  "original_pair_count": 301,
+  "original_directory_count": 11,
+  "directories": [
+    {
+      "original_source_id": "P3-SRC-0177",
+      "staging_source_id": "atlas-url-df01a1c31d939dc49f36",
+      "url": "https://www.guamnoc.org/sports-noc-members",
+      "paired_csv_rows": 25,
+      "visible_member_entries": 27,
+      "linked_member_entries": 27,
+      "distinct_member_destinations": 27,
+      "scope_note": "Internal member profiles, not 27 fixture feeds. University sport is an umbrella label.",
+      "policy_status": "unclear",
+      "policy_evidence": "Footer rights reserved; bounded site search did not locate applicable reuse terms. No ingestion or image reuse grant.",
+      "robots_url": "https://guamnoc.org/robots.txt",
+      "robots_result": "tool_inaccessible_not_permission",
+      "sample_size": 5
+    },
+    {
+      "original_source_id": "P3-SRC-0018",
+      "staging_source_id": "atlas-url-6dc4431b666941908494",
+      "url": "https://www.nocz.org/affiliates",
+      "paired_csv_rows": 30,
+      "visible_member_label_rows": 30,
+      "distinct_visible_labels": 29,
+      "linked_member_rows": 27,
+      "unlinked_member_rows": 3,
+      "distinct_rendered_link_destinations": 25,
+      "scope_note": "Volleyball label appears twice; Squash and Martial Arts reuse the second Volleyball Facebook destination.",
+      "misdirected_shared_destination": "https://web.facebook.com/profile.php?id=100063477953953",
+      "policy_status": "unclear",
+      "policy_evidence": "Footer copyright; bounded site search yielded medical privacy news, not site reuse terms. No ingestion or image reuse grant.",
+      "robots_url": "https://www.nocz.org/robots.txt",
+      "robots_result": "tool_inaccessible_not_permission",
+      "sample_size": 5
+    }
+  ],
+  "sample": [
+    {
+      "sample_id": "DY01-01",
+      "parent_original_source_id": "P3-SRC-0177",
+      "organization": "Guam National Archery Federation",
+      "linked_url": "https://www.guamnoc.org/members/guam-national-archery-federation",
+      "navigation_result": "readable_internal_contact_profile",
+      "calendar_navigation_found": false,
+      "existing_exact_url_source_ids": [],
+      "fixture_currentness": "unknown",
+      "production_import_eligible": false
+    },
+    {
+      "sample_id": "DY01-02",
+      "parent_original_source_id": "P3-SRC-0177",
+      "organization": "Guam Cycling Federation",
+      "linked_url": "https://www.guamnoc.org/members/guam-cycling-federation",
+      "navigation_result": "readable_internal_contact_profile",
+      "calendar_navigation_found": false,
+      "existing_exact_url_source_ids": [],
+      "fixture_currentness": "unknown",
+      "production_import_eligible": false
+    },
+    {
+      "sample_id": "DY01-03",
+      "parent_original_source_id": "P3-SRC-0177",
+      "organization": "Guam Dragon Boat Federation",
+      "linked_url": "https://www.guamnoc.org/members/guam-dragon-boat-federation",
+      "navigation_result": "readable_internal_contact_profile",
+      "calendar_navigation_found": false,
+      "existing_exact_url_source_ids": [],
+      "fixture_currentness": "unknown",
+      "production_import_eligible": false
+    },
+    {
+      "sample_id": "DY01-04",
+      "parent_original_source_id": "P3-SRC-0177",
+      "organization": "Guam Kayak & Canoe Federation",
+      "linked_url": "https://www.guamnoc.org/members/guam-kayak-canoe-federation",
+      "navigation_result": "readable_internal_contact_profile",
+      "calendar_navigation_found": false,
+      "existing_exact_url_source_ids": [],
+      "fixture_currentness": "unknown",
+      "production_import_eligible": false
+    },
+    {
+      "sample_id": "DY01-05",
+      "parent_original_source_id": "P3-SRC-0177",
+      "organization": "Guam Triathlon Federation",
+      "linked_url": "https://www.guamnoc.org/members/guam-triathlon-federation",
+      "navigation_result": "readable_internal_contact_profile",
+      "calendar_navigation_found": false,
+      "existing_exact_url_source_ids": [],
+      "fixture_currentness": "unknown",
+      "production_import_eligible": false
+    },
+    {
+      "sample_id": "DY01-06",
+      "parent_original_source_id": "P3-SRC-0018",
+      "organization": "Zambia Athletics",
+      "linked_url": "https://web.facebook.com/ZambiaAthletics",
+      "navigation_result": "tool_inaccessible",
+      "calendar_navigation_found": false,
+      "existing_exact_url_source_ids": [],
+      "fixture_currentness": "unknown",
+      "production_import_eligible": false
+    },
+    {
+      "sample_id": "DY01-07",
+      "parent_original_source_id": "P3-SRC-0018",
+      "organization": "Badminton Association of Zambia",
+      "linked_url": "https://web.facebook.com/Zambia-Badminton-Association-Events-1953195108121559",
+      "navigation_result": "tool_inaccessible",
+      "calendar_navigation_found": false,
+      "existing_exact_url_source_ids": [],
+      "fixture_currentness": "unknown",
+      "production_import_eligible": false
+    },
+    {
+      "sample_id": "DY01-08",
+      "parent_original_source_id": "P3-SRC-0018",
+      "organization": "Zambia National Equestrian Federation",
+      "linked_url": "https://zanef.com/",
+      "navigation_result": "readable_official_federation",
+      "calendar_navigation_found": true,
+      "existing_exact_url_source_ids": [],
+      "fixture_currentness": "unknown",
+      "production_import_eligible": false
+    },
+    {
+      "sample_id": "DY01-09",
+      "parent_original_source_id": "P3-SRC-0018",
+      "organization": "Wrestling Association of Zambia",
+      "linked_url": "https://zambiawrestling.org/",
+      "navigation_result": "tool_inaccessible",
+      "calendar_navigation_found": false,
+      "existing_exact_url_source_ids": [],
+      "fixture_currentness": "unknown",
+      "production_import_eligible": false
+    },
+    {
+      "sample_id": "DY01-10",
+      "parent_original_source_id": "P3-SRC-0018",
+      "organization": "Zambia Baseball & SoftBall Association",
+      "linked_url": "https://zambiabaseballsoftballassociation.com/",
+      "navigation_result": "tool_inaccessible",
+      "calendar_navigation_found": false,
+      "existing_exact_url_source_ids": [],
+      "fixture_currentness": "unknown",
+      "production_import_eligible": false
+    }
+  ],
+  "calendar_candidates": [
+    {
+      "parent_original_source_id": "P3-SRC-0018",
+      "organization": "Zambia National Equestrian Federation",
+      "url": "https://zanef.com/event-calendar/",
+      "existing_exact_url_source_ids": [],
+      "navigation_verified": true,
+      "visible_month": "December 2026",
+      "visible_distinct_historic_listings": 2,
+      "verified_future_fixtures": 0,
+      "currentness": "unknown beyond rendered month; zero visible future events does not establish inactivity",
+      "policy_status": "unreviewed; homepage exposes no reuse terms; no calendar export used",
+      "production_import_eligible": false
+    }
+  ],
+  "measurement": {
+    "core_navigation_url_operations": 12,
+    "core_readable_pages": 8,
+    "core_inaccessible_destinations": 4,
+    "sample_member_links": 10,
+    "readable_member_destinations": 6,
+    "distinct_official_calendar_candidates": 1,
+    "additional_calendar_validation_operations": 1,
+    "verified_future_fixture_yield": 0,
+    "sample_calendar_candidate_yield": 0.1,
+    "whole_study_tool_operations": 36,
+    "whole_study_url_operations": 32,
+    "whole_study_search_queries": 4,
+    "measurement_limit": "Tool requests, including repeat retrievals and failed alternatives; not HTTP/network counts, tokens or elapsed throughput. Core is 2 directory opens + 10 clicks; excludes overhead. A first 10-click retrieval had output truncated and was repeated."
+  },
+  "duplicate_controls": {
+    "unique_sample_urls": 10,
+    "existing_directory_joins": 2,
+    "new_registry_writes": 0,
+    "exact_url_match_only": true,
+    "semantic_duplicate_status": "unresolved: absent exact URL is not proof of a new organization/source",
+    "no_sport_or_event_created": true
+  },
+  "limits": [
+    "Purposive five-per-directory sample; no statistical generalization.",
+    "No per-federation extraction or bulk export; no downloads, accounts, outreach, DB writes or artwork.",
+    "Current official status inferred only from directory linking, not independent legal identity validation.",
+    "Permission unclear is not permitted; all ingestion eligibility remains false."
+  ]
+}

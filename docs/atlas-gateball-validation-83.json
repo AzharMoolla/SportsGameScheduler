@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "packetId": "atlas-gateball-validation-83",
+  "producerPacket": "docs/atlas-gateball-83.json",
+  "producerSha256": "bf04309ac17c44b78124bcb107c544e5032b5201cc02c601fac7de18d3a3aa3c",
+  "status": "bounded_independent_qa_pass_partial_research_retained",
+  "producerUnchanged": true,
+  "producerStatusRetained": "partial_pending_independent_qa",
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "automaticAliasMerge": false,
+  "countryCoverageComplete": false,
+  "canonicalSportId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "canonicalNovelty": null,
+  "budget": {"primaryTextOpenCap": 2, "primaryTextOpenOperations": 2, "readablePrimaryPages": 2, "queryCap": 0, "searchQueries": 0, "mediaFetches": 0, "binaryDownloads": 0, "screenshots": 0, "accounts": 0, "spend": 0, "outreach": 0, "imports": 0, "dbWrites": 0, "jobs": 0},
+  "primaryChecks": [
+    {"ref": "rules", "url": "https://gateball.or.jp/wgu/play/play_05.html", "evidenceRef": "turn818view0", "lines": "94-117", "tier": "independently_opened_primary_html", "result": "2025 edition; revisions effective 2025-04-01; applies to World and Asia championships. Country/region governing bodies control local adoption and timing, and tournaments may use special rules. English translation notice is not an official-rule change. PDFs and correction document remain unopened."},
+    {"ref": "world2027", "url": "https://gateball.or.jp/wgu/game/world/news/detail/?pid=17724", "evidenceRef": "turn818view1", "lines": "61-78", "tier": "independently_opened_primary_html", "result": "Published 2026-06-05; 13th World Gateball Championship dated 2027-03-12 through 2027-03-14 at Supachalasai National Stadium, Bangkok, Thailand, natural grass. Date-only parent. Expected teams do not establish entrants. Navigation label 2026 does not override explicit 2027 body."}
+  ],
+  "producerOnlyClaims": [
+    {"ref": "intro", "tier": "producer_only_unopened_by_qa", "scope": "Four introductory play facts; no independently verified rulebook detail."},
+    {"ref": "news", "tier": "producer_only_unopened_by_qa", "scope": "2026 international-open PDF listing; no 2027 open calendar verified."}
+  ],
+  "localChecks": {
+    "inputHashes": {"directMatches": 13, "total": 14, "directMismatch": "docs/data/atlas-research-source-index.json", "reason": "Concurrent index advancement"},
+    "indexAsOf": {"recordedTotalUrlGroups": 1753, "recordedSha256": "fd11b64323728a43c49c23539b8b75ea17a39f56f633eef181dad813ffdc17a9", "originalUrlGroups": 457, "newResearchUrls": 1296, "referencedExistingUrls": 64, "verificationTier": "lead_independent_in_memory_replay_report", "verification": "Lead reported exact hash replay using current index indexedFiles minus seven later 80–82 files plus clock overlay; current index untouched."},
+    "currentIndex": {"totalUrlGroups": 1758, "sha256": "08ceecf017b9475ada0b465eb702cc90412fae3eb466a20b46ddff848c43ee0c", "originalUrlGroups": 457, "newResearchUrls": 1301, "referencedExistingUrls": 69, "tier": "reviewer_direct_local_check"},
+    "sharedNormalizer": "Imported exact normalizeUrl and reconcile from scripts/atlas/reconcile-sources.mjs",
+    "sourceChecks": [
+      {"ref": "rules", "stagingSourceId": "atlas-url-c078b799b869b63beee6", "normalizationMatches": true, "stagingIdMatches": true, "currentIndexMatches": 0},
+      {"ref": "intro", "stagingSourceId": "atlas-url-39d5eb6789b3e668e07c", "normalizationMatches": true, "stagingIdMatches": true, "currentIndexMatches": 0},
+      {"ref": "world2027", "stagingSourceId": "atlas-url-85491c82e561ad5d09f7", "normalizationMatches": true, "stagingIdMatches": true, "currentIndexMatches": 0},
+      {"ref": "news", "stagingSourceId": "atlas-url-e6f45fa0a3999238f631", "normalizationMatches": true, "stagingIdMatches": true, "currentIndexMatches": 0}
+    ],
+    "priorProducer": {"pointer": "docs/atlas-global-expansion-10b.json#/leads/19", "id": "EXP10B-020", "scope": "CESA workplace multisport directory Gateball mention; not WGU rule or event verification"},
+    "priorQa": {"file": "docs/atlas-global-validation-10-11.json", "rowId": "EXP10B-020", "array": "rowReconciliation", "scope": "Identity and normalization receipt, not WGU rule or event proof"},
+    "originalSourceIds": ["P2-ASI-010", "P2-ASI-011"],
+    "originalSourceStatus": "Search-evidence-only, rights unreviewed; not fetched",
+    "priorWorldGateballUnionReferencesFound": [],
+    "taxonomy": {"phaseOneLabels": 717, "phaseTwoAdditions": 11, "phaseThreeAdditions": 17, "archivedLabelsTotal": 745, "aliasRows": 26, "gateball": "SP-0292", "distinctCroquetCandidates": ["SP-0290", "SP-0291"], "automaticAliasMerge": false, "absenceImpliesNovelty": false},
+    "allProducerCanonicalFieldsNull": true,
+    "allProducerPromotionGatesFalse": true
+  },
+  "holds": ["Full rules and translation correction PDFs unopened", "Competition-specific adoption and entrants unverified", "Intro and news claims retain producer-only QA tier", "2026 calendar not rolled forward to 2027", "No start times, UTC conversion, participant pairs or match fixtures established", "Rights unreviewed; media captions and video links are text-only references", "Canonical novelty unknown; all promotion gates remain false"]
+}

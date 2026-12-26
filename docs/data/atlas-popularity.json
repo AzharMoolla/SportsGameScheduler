@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-17",
+  "state": "research_seed_not_live_selector",
+  "nextReviewAt": "2027-03-17",
+  "globalRankComplete": false,
+  "sources": {
+    "gwi2025": {"url":"https://www.gwi.com/blog/worlds-most-popular-sports","publishedAt":"2025-08-11","scope":"18-market survey overview","methodologyStatus":"underlying panel, weighting and question harmonization pending","quality":"research_provider_public_summary"},
+    "nielsen2025": {"url":"https://www.nielsen.com/insights/2025/global-sports-report-2025/","quality":"research_provider_public_summary"},
+    "pl2025": {"url":"https://resources.premierleague.pulselive.com/premierleague/document/2025/11/17/40ca290f-0ea5-42ff-a9a8-a130ba584940/2024-25-Premier-League-Annual-Report.pdf","quality":"rights_holder_report"},
+    "f12025": {"url":"https://corp.formula1.com/formula-1-2025-season-review/","quality":"rights_holder_report"},
+    "nfl2025": {"url":"https://www.sportsmediawatch.com/2026/01/nfl-regular-season-viewership-cbs-nbc-top-season/","quality":"specialist_secondary_measurement_report"},
+    "nba2025": {"url":"https://www.sportsmediawatch.com/2025/04/nba-regular-season-viewership-down-slightly/","quality":"specialist_secondary_measurement_report"},
+    "icc2023": {"url":"https://www.icc-cricket.com/media-releases/biggest-cricket-world-cup-ever-smashes-broadcast-and-digital-records","quality":"rights_holder_report"}
+  },
+  "sportInterest": [
+    {"sport":"soccer","market":"18-market sample","value":49,"approximate":false},
+    {"sport":"basketball","market":"18-market sample","value":40,"approximate":true},
+    {"sport":"volleyball","market":"18-market sample","value":null,"reported":"nearly one third; denominator needs review"},
+    {"sport":"tennis","market":"18-market sample","value":null,"reported":"nearly one third; denominator needs review"},
+    {"sport":"swimming","market":"18-market sample","value":31,"approximate":false},
+    {"sport":"badminton","market":"18-market sample","value":31,"approximate":false},
+    {"sport":"table_tennis","market":"18-market sample","value":29,"approximate":false},
+    {"sport":"gymnastics","market":"18-market sample","value":25,"approximate":false},
+    {"sport":"athletics","market":"18-market sample","value":24,"approximate":false},
+    {"sport":"boxing","market":"18-market sample","value":23,"approximate":false},
+    {"sport":"hockey","market":"CA","value":58},
+    {"sport":"american_football","market":"CA","value":33},
+    {"sport":"basketball","market":"CA","value":32},
+    {"sport":"soccer","market":"CA","value":32},
+    {"sport":"baseball","market":"CA","value":31},
+    {"sport":"american_football","market":"US","value":65},
+    {"sport":"basketball","market":"US","value":46},
+    {"sport":"baseball","market":"US","value":46}
+  ],
+  "sportInterestDefaults": {"source":"gwi2025","unit":"percent","period":"2025 article; fieldwork dates pending","population":"see source; denominator review required","retrievedAt":"2026-12-17","usage":"provisional_editorial_research"},
+  "corroboration": [{"sport":"soccer","source":"nielsen2025","metric":"reported global fandom percent","value":51,"period":"2025","usage":"corroboration_only_do_not_average"}],
+  "competitionAudience": [
+    {"id":"premier-league","sport":"soccer","kind":"league","source":"pl2025","metric":"estimated_following","value":1900000000,"unit":"estimated_people","market":"global_claim","period":"2024/25 report","comparableCohort":null},
+    {"id":"formula-1","sport":"motorsport","kind":"series","source":"f12025","metric":"estimated_fanbase","value":827000000,"unit":"estimated_people","market":"global_claim","period":"2025","comparableCohort":null},
+    {"id":"nfl","sport":"american_football","kind":"league","source":"nfl2025","metric":"average_telecast_window_audience","value":18700000,"unit":"average_viewers","market":"US","period":"2025 regular season","comparableCohort":null,"caveat":"Nielsen methodology changed; not global fanbase"},
+    {"id":"nba","sport":"basketball","kind":"league","source":"nba2025","metric":"average_national_telecast_audience","value":1530000,"unit":"average_viewers","market":"US","period":"2024/25 regular season","platforms":["ABC","ESPN","TNT"],"comparableCohort":null,"caveat":"Excludes NBA TV and local/global viewing; not directly NFL-comparable"},
+    {"id":"icc-mens-cricket-world-cup","sport":"cricket","kind":"tournament","source":"icc2023","metric":"live_viewing_minutes","value":1000000000000,"qualifier":"over","unit":"viewer_minutes","market":"global_claim","period":"2023 edition","comparableCohort":null}
+  ],
+  "unresearchedSportsAreUnknown": true,
+  "productionActivation": false
+}

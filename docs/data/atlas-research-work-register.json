@@ -1,0 +1,1846 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "2026-12-21.v1",
+  "generatedAt": "2026-12-21T08:37:46.875Z",
+  "purpose": "One accounting register for current named followup definitions, parent outcomes, coverage facets and evidence history. This is not a claim that all remaining worldwide research is scoped.",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "progress": {
+    "unit": "one distinct scoped deliverable, counted once after acceptance-contract review",
+    "knownNamedFollowupDefinitions": 40,
+    "acceptedCompleteFollowupCount": null,
+    "acceptanceReconciliationPending": true,
+    "allRemainingWorldwideResearchTotal": null,
+    "allRemainingWorldwideResearchEstimate": null,
+    "worldwideCompletionPercent": null,
+    "reason": "Forty named definitions are known, but later evidence, readiness and task-specific acceptance need reconciliation; country coverage has not been decomposed into all atomic future work. No global denominator or percentage is manufactured."
+  },
+  "parentOutcomes": {
+    "count": 133,
+    "recordedVerified": 39,
+    "recordedEarnedPoints": 98,
+    "plannedPoints": 350,
+    "countedAgainAsResearchLeaves": false,
+    "source": "docs/atlas-program.md and docs/atlas-status.json"
+  },
+  "coverageSummary": {
+    "countryOrAreaTargets": 248,
+    "sportingJurisdictionTargets": 2,
+    "initialCountryReceipts": 248,
+    "acceptedCountryBaselines": 0,
+    "coverageTargetsAreAdditiveToResearchDenominator": false
+  },
+  "history": {
+    "recentActivityRows": 235,
+    "uniqueRecentIds": 235,
+    "duplicateRecentIds": 0,
+    "allHistoricalActivityCount": null,
+    "scope": "Two recent ledger passes only; six-hour IDs87–204 excluding127/183/187/196, plus205–325.",
+    "primaryRoleCounts": {
+      "independent_qa": 49,
+      "planning": 12,
+      "producer_research": 131,
+      "audit": 11,
+      "repair": 6,
+      "retry_acquisition": 2,
+      "engineering": 9,
+      "operations": 3,
+      "storage": 12
+    },
+    "activityIsResearchDeliverable": false,
+    "qaRetryRepairStoragePlanningAreEvidenceNotAdditionalResearchCompletion": true
+  },
+  "storageVerification": {
+    "observedAtUtc": "2026-12-21T08:31:19Z",
+    "documentRows": 39,
+    "distinctPaths": 39,
+    "distinctContentHashes": 39,
+    "distinctVersions": 39,
+    "exactDuplicateDocumentRows": 0,
+    "semanticDeduplicationProven": false,
+    "canonicalImportsFromAtlas": 0,
+    "newDatabaseWritesThisAudit": 0
+  },
+  "repetitionFindings": {
+    "confirmedUnnecessaryReacquisition": [
+      {
+        "activityId": 162,
+        "parentActivityId": 104,
+        "recordedException": "one_fresh_UEFA_guide_fetch_despite_reuse_instruction"
+      }
+    ],
+    "candidateAvoidableRepeat": [
+      {
+        "activityId": 270,
+        "reason": "Same parked Darts guide question, zero evidence advance; changed trigger not proven."
+      }
+    ],
+    "noClaimOfZeroRepeatedEffort": true
+  },
+  "workItems": [
+    {
+      "id": "NEXT36-01",
+      "kind": "defined_followup",
+      "title": "Abula current rules and category identity",
+      "deliverable": "One rule-version comparison and partial guide capsule with clause pointers.",
+      "preciseScope": "Follow the existing Nigerian traditional-sport regulations into Abula only; compare current rule authority and court/scoring categories, without merging Aarin/Ayo/Dambe/Kokawa/Langa.",
+      "region": "Africa",
+      "owner": "Atlas research",
+      "acceptance": [
+        "Currentness/effective date explicit or unknown; distinct sport labels preserved; no universalized age rules.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 3,
+        "effort": "M",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/0",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/0",
+      "substantiveQuestion": "Which named authority currently adopts which Abula edition, and how do its sanction/substitution and age/category clauses resolve the recorded conflicts?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "readiness_review_required",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "A federation adoption/effective-edition notice or substantive rules revision; quarterly manual review only if it can test this gap.",
+      "stopCondition": "Stop at source-attributed comparison if authority, precedence or effective date remains unknown; no universal rule synthesis.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-abula-depth-111.json",
+          "pointer": "/status",
+          "kind": "producer",
+          "sha256": "acc208af46ea6c27f435f2593fa9171f84e332ae862fd9b9f54f8ca15278f65c",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-abula-depth-validation-111.json",
+          "pointer": "/decision",
+          "kind": "independent_qa",
+          "sha256": "5462bb6897330ca9c3229925212bc01a5cd55653564f63f8b06bc4418020dfb5",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-02",
+      "kind": "defined_followup",
+      "title": "Kunama Andada ruleset depth",
+      "deliverable": "Provenance-led ruleset capsule with unresolved language and cultural authority notes.",
+      "preciseScope": "Find publicly available cultural/educational primary descriptions specific to Kunama Andada; compare with Gebeta only where source supports relationship.",
+      "region": "Africa",
+      "owner": "Atlas research",
+      "acceptance": [
+        "No Mancala-wide synonym claim; at least one applicable rule description or explicit unresolved outcome.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 3,
+        "effort": "M",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/1",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/1",
+      "substantiveQuestion": "Does authorized Pankhurst page170 or a culturally accountable Kunama publication resolve the terminal objective and opening, with translation/version provenance?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "readiness_review_required",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "New readable authorized historical passage or Kunama-language/community review availability.",
+      "stopCondition": "Do not repeat failed evidence/WorldCat routes without changed access; stop before selecting a winning condition or declaring current adoption.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-andada-research-51.json",
+          "pointer": "/result",
+          "kind": "producer",
+          "sha256": "375a9d84fd7dbca7406ab608e16913707c55c588b5901c6b2bb08464e38a3d28",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-andada-validation-51.json",
+          "pointer": "/result",
+          "kind": "independent_qa",
+          "sha256": "5b9ba8d5d5052f0c7d22a9bbf192633ce9b6222dcf4e652353d904040ca2b286",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-03",
+      "kind": "defined_followup",
+      "title": "Djibouti named game disambiguation beyond Shax",
+      "deliverable": "Three label-pair decisions with original script, transliteration and authority layer.",
+      "preciseScope": "Inspect the exact official cultural-policy contexts and one public educational/cultural authority per selected label pair; exclude the already resolved source-context Shax31 task.",
+      "region": "Africa",
+      "owner": "Atlas research",
+      "acceptance": [
+        "Exact page pointers and unreviewed translations retained; ambiguous pairs held; zero canonical merges.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 4,
+        "effort": "L",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/2",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/2",
+      "substantiveQuestion": "What readable authorized local rules and Somali/Afar community evidence establish whether each named pair is alias, variant or unrelated label?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "readiness_review_required",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "Readable local manual/policy rule text plus qualified Somali/Afar review, rather than another report listing names.",
+      "stopCondition": "Do not retry challenged hosts or convert co-listing/spelling resemblance to canonical equivalence.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-djibouti-games-60.json",
+          "pointer": "",
+          "kind": "producer",
+          "sha256": "d9ce8824d30ff79c5a6132c4f6a4642864211dbfa9264d4d684d8dab9cc6305f",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-djibouti-games-validation-60.json",
+          "pointer": "/verdict",
+          "kind": "independent_qa",
+          "sha256": "6ea617ff0119b887338b2a84aaf9795c3a49f1737ad1744538c89a7e63852918",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-04",
+      "kind": "defined_followup",
+      "title": "Cabo Verde Uril educational rules",
+      "deliverable": "Dated educational rules capsule, alias candidate and adult-competition gap.",
+      "preciseScope": "Read relevant manual pages and inspect one corroborating local educational source; do not merge Uril with every sowing game.",
+      "region": "Africa",
+      "owner": "Atlas research",
+      "acceptance": [
+        "Manual edition separated from upload metadata; rule details page-cited or explicitly unreadable.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 2,
+        "effort": "M",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/3",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/3",
+      "substantiveQuestion": "Does an accessible ministry manual or authorized local rule text define an actual school ruleset, edition and regional context?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "readiness_review_required",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "Readable publisher-linked curriculum/local rules body or substantive curriculum edition change.",
+      "stopCondition": "Do not fill listening-exercise blanks or transfer implementation rules into school/community authority.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-uril-research-55.json",
+          "pointer": "/result",
+          "kind": "producer",
+          "sha256": "4179d7da122b131a2b520dc8b8beb14fc79af44c5cdcd8ed8a03d98613332f35",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-uril-validation-55.json",
+          "pointer": "/disposition",
+          "kind": "independent_qa",
+          "sha256": "1d2ca935ecc99fbb6959f343bf2ce600e9da8e171c1be44cf92475887ecf9cbd",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-05",
+      "kind": "defined_followup",
+      "title": "Senegal wrestling event-market viewing evidence",
+      "deliverable": "Event×market evidence ledger with unknown cells and rights expiry.",
+      "preciseScope": "Trace public rights release into specific event announcements and supported-market territorial wording; separate French/Wolof/English broadcasts and subscription access.",
+      "region": "Africa",
+      "owner": "Atlas research",
+      "acceptance": [
+        "No sub-Saharan-rights-to-worldwide inference; no stream login, purchase or playback claim; no content republishing license inferred.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 4,
+        "effort": "L",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/4",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/4",
+      "substantiveQuestion": "Which exact event guide, covered-country set, consumer service/package and rights window support each retained wrestling parent?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "readiness_review_required",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "Primary event-day guide, enumerated territory/package notice, rights change or official date correction.",
+      "stopCondition": "Stop at announcement-only evidence if exact consumer entitlement is absent; no regional-to-country inference or duplicate deal credit.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-senegal-wrestling-watch-109.json",
+          "pointer": "/status",
+          "kind": "producer",
+          "sha256": "aca0bfb33a44654a7a160cb2041365744df214345b86292a27579cfc665fe0eb",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-senegal-wrestling-watch-validation-109.json",
+          "pointer": "/status",
+          "kind": "independent_qa",
+          "sha256": "f08f1ee44895ff9003caf4045f15fe7cf6ecb180cf4a31c4724a8ae39084dc73",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-06",
+      "kind": "defined_followup",
+      "title": "Moringue practice versus competition guide",
+      "deliverable": "Partial beginner guide and event-type taxonomy, with remaining cultural-review hold.",
+      "preciseScope": "Follow the Réunion club and existing university cultural account into public rule/history sources; keep cultural context and competition claims separate.",
+      "region": "Africa",
+      "owner": "Atlas research",
+      "acceptance": [
+        "No invented scoring/duration or assertion every practice is a contest; media26 reference reused rather than researched again.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 3,
+        "effort": "M",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/5",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/5",
+      "substantiveQuestion": "Can the CKMT body and named event adoption/effective notice establish the local practice/competition distinctions without combining academic42 and technical codes?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "readiness_review_required",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "Readable publisher booklet or revised adopted technical edition/event detail; avoid replaying a failed body without change.",
+      "stopCondition": "Stop with source-specific attribution if adoption is unknown; do not treat announcements as delivered bouts or picnic/demonstration as competition.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-moringue-depth-130.json",
+          "pointer": "/status",
+          "kind": "producer",
+          "sha256": "facf5209e3b678a4783b88be6a01075ce0f0809d88590d65bd2c1e1304aab445",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-moringue-depth-validation-130.json",
+          "pointer": "/decision",
+          "kind": "independent_qa",
+          "sha256": "05b0e6d028c0054d4b3c9de1e52df2ec2cb012626f47c3ddf6c3efb063ba3152",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-07",
+      "kind": "defined_followup",
+      "title": "Thai Takraw League fixture and round identity",
+      "deliverable": "Small reconciled fixture sample and parent/round relationship proposal.",
+      "preciseScope": "Inspect one named2027league phase in Thai, record source keys, teams, venue and local clocks; compare observations across existing receipts.",
+      "region": "Asia",
+      "owner": "Atlas research",
+      "acceptance": [
+        "No bracket-slot-as-match assumption; no invented timezone conversion; all entity IDs null.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 3,
+        "effort": "M",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/6",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/6",
+      "substantiveQuestion": "Which newly published2027 main-league rows identify actual pairs under a dated revision, and what delay amendment completes this edition's rule authority?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "readiness_review_required",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "Main-league named-pair fixture release, dated round/calendar revision or readable delay amendment.",
+      "stopCondition": "Do not reclassify2026 qualifiers as2027 fixtures, bracket slots as teams or match ordinals as stable IDs; stop before timezone inference.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-takraw-league-depth-131.json",
+          "pointer": "/status",
+          "kind": "producer",
+          "sha256": "cb6ad8a18a280089ba26ddd104c4c67e025b25eb85093bb5b771ff5c324c475e",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-takraw-league-depth-validation-131.json",
+          "pointer": "/status",
+          "kind": "independent_qa",
+          "sha256": "67bb6846cae6886f60cab2fceb5acc700d349a5b497c9ea9821cbfa197428934",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-08",
+      "kind": "defined_followup",
+      "title": "Khuru rulebook body and distance conflict",
+      "deliverable": "Clause-level conflict comparison and capsule revision proposal.",
+      "preciseScope": "Read the named government booklet and corroborate applicability/effective edition with public BIGSA material; one ruleset at a time.",
+      "region": "Asia",
+      "owner": "Atlas research",
+      "acceptance": [
+        "Preserve differences if variant/context unresolved; current men/women rules not inferred from a historical article.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 4,
+        "effort": "L",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/7",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/7",
+      "substantiveQuestion": "What publisher-provided rulebook body and effective/adoption notice determine the applicable distances, scoring and competition context?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "readiness_review_required",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "New publisher-provided body/link, official adoption notice or qualified Dzongkha/community review.",
+      "stopCondition": "Do not retry known failed bodies absent changed access or infer withdrawal from pagination mismatch; no universal distance from tourism/reporting.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-khuru-depth-132.json",
+          "pointer": "/result",
+          "kind": "producer",
+          "sha256": "c9d1953feb0dc3fd6237c4e666a72635be89d1b52d603efde7acde2957b2ba6a",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-khuru-depth-validation-132.json",
+          "pointer": "/recommendation",
+          "kind": "independent_qa",
+          "sha256": "6e2e51a72d75337b397702fcf733150c0482b69668dabcd7ab76e26844b8ce3b",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-09",
+      "kind": "defined_followup",
+      "title": "Philippine Indigenous Games community-specific identity",
+      "deliverable": "Community-scoped identity and rules-source capsule, with cultural-use limitations.",
+      "preciseScope": "Obtain readable public PSC/local community documentation for one named game in one leg; distinguish exhibition from competition and retain community naming.",
+      "region": "Asia",
+      "owner": "Atlas research",
+      "acceptance": [
+        "No pan-Indigenous universal rules; no permission inferred for sacred/restricted material; no outreach performed.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 4,
+        "effort": "L",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/8",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/8",
+      "substantiveQuestion": "Which applicable community/PSC rule edition and explicit mandate substantiate the named community/game context and its technical rules?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "readiness_review_required",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "Readable PSC/community technical publication and competent naming/cultural/language review.",
+      "stopCondition": "Do not generalize a leg or delegation list across communities; no direct-body upgrade from search corroboration or absence-based novelty.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-philippine-games-63.json",
+          "pointer": "/status",
+          "kind": "producer",
+          "sha256": "b02b0ae8da0501b4ba46d592ce0075c0577ef2623497752b07a2d3bac10a975b",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-philippine-games-validation-63.json",
+          "pointer": "/status",
+          "kind": "independent_qa",
+          "sha256": "cd28ee08a17a122c75fe8d2df0b5fa56ba022b688ef3b689d594ad5f9e9b3f12",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-10",
+      "kind": "defined_followup",
+      "title": "Bahrain heritage challenge season granularity",
+      "deliverable": "Two dated edition/source records or documented unresolved outcomes.",
+      "preciseScope": "Select two named heritage competitions from the Arabic committee source; separate camel/horse/falcon/shooting disciplines and administrative registration windows.",
+      "region": "Asia",
+      "owner": "Atlas research",
+      "acceptance": [
+        "Source-native names retained; no2025registration upgraded to2027event; animal-sport rules not generalized.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 3,
+        "effort": "M",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/9",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/9",
+      "substantiveQuestion": "Which current desert edition, event location and classes have explicit organizer evidence, and what dates/categories apply to the maritime report?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "readiness_review_required",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "Dated heritage-season calendar or competition-specific rule/registration notice with explicit edition and location.",
+      "stopCondition": "Preserve QA64 correction requirements; do not assign adjacent programme or organizer country as event facts, nor report publication as race day.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-bahrain-heritage-64.json",
+          "pointer": "/result",
+          "kind": "producer",
+          "sha256": "b9781313c85e8d3101dc5318f45cdb680c01a935422362db57f6d9cb4a06cb34",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-bahrain-heritage-validation-64.json",
+          "pointer": "/result",
+          "kind": "independent_qa",
+          "sha256": "9d4c94b04d13648ff46c427ae724d4fb8654526dfa343be0e8212dd6bd4f72ea",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-11",
+      "kind": "defined_followup",
+      "title": "Turkish wrestling finals post-event result reconciliation",
+      "deliverable": "Session-to-results reconciliation with status/date provenance, not new session counts.",
+      "preciseScope": "After the scheduled finals, compare official results with the two accepted34 session observations; retain postponement/cancellation and source revisions.",
+      "region": "Asia",
+      "owner": "Atlas research",
+      "acceptance": [
+        "No medal result forecast from programme; no athlete personal-data expansion; exact parent/component scope preserved.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 2,
+        "effort": "M",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/10",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/10",
+      "substantiveQuestion": "After27December, do official exact-season results preserve the existing GR/WW session and weight relationships, or does an organizer revision change them?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "waiting_for_trigger",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "Official results after27December2026 or organizer schedule revision.",
+      "stopCondition": "Keep quiet before trigger; no result/completion inference from an upcoming parent or absence of attachments.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-turkish-wrestling-65.json",
+          "pointer": "/status",
+          "kind": "producer",
+          "sha256": "885c41fe2346041ae272164b7f9d1140132051c66b6ada06505a322aa6b5676b",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-turkish-wrestling-validation-65.json",
+          "pointer": "/disposition",
+          "kind": "independent_qa",
+          "sha256": "971528518ae8ae7dbf60047a78ce91a94fa52f35d93290d4d17e96ae85096bb0",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-12",
+      "kind": "defined_followup",
+      "title": "Fiji completed traditional-games manual trace",
+      "deliverable": "Publication lineage and page-level game inventory with cultural authority notes.",
+      "preciseScope": "Follow the exact reported workshop/manual pathway to public education/iTaukei publications; select at most three named games for next identity passes.",
+      "region": "Oceania",
+      "owner": "Atlas research",
+      "acceptance": [
+        "Historical project report not treated as completed manual; no slogan turned into event title; no universal rules inferred.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 4,
+        "effort": "L",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/11",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/11",
+      "substantiveQuestion": "Is there a publisher-linked completed games manual/catalog record for the2020 project, and what authorized page-level games/rules does it contain?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "readiness_review_required",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "New publisher catalog/manual link, accessible education/iTaukei endpoint or curriculum publication.",
+      "stopCondition": "Do not substitute the2005 research-method manual, infer completion from workshop preparation or retry failed eLibrary routes unchanged.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-fiji-manual-66.json",
+          "pointer": "/status",
+          "kind": "producer",
+          "sha256": "7fe6c37c913a529f070b25e99837bfd02d6e44501824235bcb77a9f66bf6caf4",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-fiji-manual-validation-66.json",
+          "pointer": "/decision",
+          "kind": "independent_qa",
+          "sha256": "839e0be8f54054d4eee622c71dbf38b890415b04f0f75920b9497ce0a0c5eb79",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-13",
+      "kind": "defined_followup",
+      "title": "Fiji Va'a/Bilibili tentative edition and viewing claims",
+      "deliverable": "Edition confirmation/conflict ledger plus Fiji/NZ/Australia viewing evidence, not entitlement assumptions.",
+      "preciseScope": "Recheck organizer and public technical-host announcements; retain the impossible31April registration date as conflict until corrected by source.",
+      "region": "Oceania",
+      "owner": "Atlas research",
+      "acceptance": [
+        "No silent date repair; Va'a and Bilibili separated; no commercial-organizer country used as event location.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 3,
+        "effort": "M",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/12",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/12",
+      "substantiveQuestion": "Has the organizer corrected the tentative2027 Va'a race/eligibility/deadline claims, and is there an exact platform with enumerated territories? Bilibili still needs its own evidence.",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "waiting_for_trigger",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "Organizer correction, Notice of Race or platform announcement.",
+      "stopCondition": "Do not promote tentative programme/component windows or unnamed broadcast claims; no country-completeness claim from Fiji33.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-country-fiji-33.json",
+          "pointer": "/status",
+          "kind": "producer",
+          "sha256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-country-fiji-validation-33.json",
+          "pointer": "/decision",
+          "kind": "independent_qa",
+          "sha256": "9598b801a4c7e472932281e105c83c406c08f0549c527659dcbf616a56101dcc",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-14",
+      "kind": "defined_followup",
+      "title": "Kaupapa Māori sport authority and rules pathway",
+      "deliverable": "One authority map and partial rules/history capsule with language/cultural review gaps.",
+      "preciseScope": "Follow SportNZ's Kaupapa Māori route into one Māori-led public game/rules source; preserve iwi/community and edition distinctions.",
+      "region": "Oceania",
+      "owner": "Atlas research",
+      "acceptance": [
+        "No government umbrella treated as universal cultural authority; no invented synonym or unrestricted cultural reuse.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 4,
+        "effort": "L",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/13",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/13",
+      "substantiveQuestion": "What named community mandate, adopted edition and qualified language/cultural review support the retained Ki-o-rahi context?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "readiness_review_required",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "Named community edition/adoption notice or competent community/language review.",
+      "stopCondition": "Do not infer universal Maori authority or certified orthography; stop at the attributed module if mandate/adoption remains unknown.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-maori-game-depth-118.json",
+          "pointer": "/status",
+          "kind": "producer",
+          "sha256": "6e04b1b7cd03c656e3273215b3ad95d6a7e3449662ea09ca39127a33fb12f56b",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-maori-game-depth-validation-118.json",
+          "pointer": "/decision",
+          "kind": "independent_qa",
+          "sha256": "22df9faa1dcb8bcf375f12f4af7b6b743a714837fc9f6d90357e1050026c57af",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-15",
+      "kind": "defined_followup",
+      "title": "Christmas Island marathon announced-date refresh",
+      "deliverable": "Dated parent/component proposal or unchanged-pending receipt.",
+      "preciseScope": "Revisit the existing organizer-linked listing only on date release or bounded quarterly refresh; separate full/half/relay/family components.",
+      "region": "Oceania",
+      "owner": "Atlas research",
+      "acceptance": [
+        "No inferred date from annual recurrence; no tourism transport schedule mistaken for competition.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 1,
+        "effort": "S",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/14",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/14",
+      "substantiveQuestion": "Have the explicitly pending2027 dates and public start venue been published for the existing marathon/component context?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "waiting_for_trigger",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "Date-announcement change or quarterly review.",
+      "stopCondition": "No repeat fetch until trigger; no annual recurrence, transport-time substitution or parent/component promotion.",
+      "evidenceReferences": [],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-16",
+      "kind": "defined_followup",
+      "title": "Cook Islands bowls organizer and island coverage",
+      "deliverable": "Authority-confirmed endpoint and one edition/calendar observation with access evidence.",
+      "preciseScope": "Use the already linked bowls body and one public organizer branch; record Rarotonga/outer-island scope rather than repeating federation directory collection.",
+      "region": "Oceania",
+      "owner": "Atlas research",
+      "acceptance": [
+        "No content reconstructed from truncated output; island coverage explicit; failure remains unknown.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 2,
+        "effort": "M",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/15",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/15",
+      "substantiveQuestion": "Can an accessible organizer/host source substantiate a current island-specific competition calendar, applicable programme/rules and independent host/national relationship?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "readiness_review_required",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "New current calendar/programme publication or meaningful source-access change; qualified island-specific organizer evidence.",
+      "stopCondition": "Do not retry three failed QA routes unchanged or infer annual recurrence/completed status/national endorsement; Aitutaki tourism is not competition.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-cook-bowls-depth-127.json",
+          "pointer": "/result",
+          "kind": "producer",
+          "sha256": "ada41d9fd1c761fb8bf52613f62c0179766ee0c3c52f05050f47cc1c4d8d72ba",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-cook-bowls-depth-validation-127.json",
+          "pointer": "/disposition",
+          "kind": "independent_qa",
+          "sha256": "6916debc77fff44f0c71eb8cae49963e309bba9aa5437df8434dd2e98406e0ae",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-17",
+      "kind": "defined_followup",
+      "title": "Guatemala agenda iCal semantics and permitted use",
+      "deliverable": "Endpoint contract and permission assessment; no polling job or production feed.",
+      "preciseScope": "Inspect the publisher-linked action/terms using bounded manual access; document UID/timezone/cancellation semantics only if actually present.",
+      "region": "Americas",
+      "owner": "Atlas research",
+      "acceptance": [
+        "No rights inferred from reachable endpoint; no old concluded rows promoted as future; raw event imports prohibited.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 3,
+        "effort": "M",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/16",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/16",
+      "substantiveQuestion": "Is applicable written commercial-use permission or a material policy change available before metadata-first resolution and any justified native calendar inspection?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "readiness_review_required",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "Applicable written permission or material permission-statement change.",
+      "stopCondition": "Do not follow/guess feed endpoint or acquire native fixtures while permission hold persists; export label alone does not clear reuse.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-guatemala-calendar-52.json",
+          "pointer": "/disposition",
+          "kind": "producer",
+          "sha256": "ff61d916f9a07a3563b755029260e3a7f1878168bc11c0b25976710a854a9ee3",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-guatemala-calendar-validation-52.json",
+          "pointer": "/result",
+          "kind": "independent_qa",
+          "sha256": "5368cd6d35fbfe87db1152126cee33b3033f3e53fceef71c8d71fa0b248142d0",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-18",
+      "kind": "defined_followup",
+      "title": "Martinique Grandes/Bébé Yoles rules and calendar editions",
+      "deliverable": "Class/edition mapping and partial beginner guide with date precision.",
+      "preciseScope": "Follow existing federation rules/history/current calendar branches; compare two explicitly named classes and stale2025/2026 calendar context.",
+      "region": "Americas",
+      "owner": "Atlas research",
+      "acceptance": [
+        "No class-as-new-sport count; parent windows not individual races; source-native French labels preserved.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 3,
+        "effort": "M",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/17",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/17",
+      "substantiveQuestion": "What explicit current-season adoption, class-specific Grandes/Bebe technical rules and current calendar revision can be read?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "readiness_review_required",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "New season calendar, adopted class-rule revision or changed primary access.",
+      "stopCondition": "Do not retry failed pages unchanged, upgrade producer facts to fresh QA truth or roll historical class/age/race details into2027.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-yoles-depth-125.json",
+          "pointer": "/status",
+          "kind": "producer",
+          "sha256": "097e8f9113b1df7da1147ca6f4c43d8c5274e5360d13bbb96494edf5b821f024",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-yoles-depth-validation-125.json",
+          "pointer": "/result",
+          "kind": "independent_qa",
+          "sha256": "e4c4ff2e56c73db933d9d7b31095c7177b0aed9b8df1503c4862cab8c97ac138",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-19",
+      "kind": "defined_followup",
+      "title": "STIR2027 wing-foiling class Notice of Race",
+      "deliverable": "One class rule/edition record and parent-child evidence comparison.",
+      "preciseScope": "Inspect the organizer-linked2027Notice of Race and class amendments; preserve Three Sheets component relation already established in22.",
+      "region": "Americas",
+      "owner": "Atlas research",
+      "acceptance": [
+        "Do not redo accepted parent/component decision; no race starts invented from overall8–11Aprilwindow; no photo reuse inferred.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 2,
+        "effort": "M",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/18",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/18",
+      "substantiveQuestion": "Which current2027 class NOR/amendment supplies wingfoil eligibility, equipment, authority and exact race identity/window?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "readiness_review_required",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "Official2027 class NOR/amendment or corrected schedule; manual pre-recommendation/within14days race review retained.",
+      "stopCondition": "Do not retry discovery without a document trigger or inherit2026/IC24 rules; retire upcoming framing after11April2027 or official withdrawal.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-119.json",
+          "pointer": "/result",
+          "kind": "producer",
+          "sha256": "0e2c603211328d49e6d55e732e3fda5facae380744e434e51d70840b02a0c27b",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-stir-wingfoil-depth-validation-119.json",
+          "pointer": "/result",
+          "kind": "independent_qa",
+          "sha256": "e0d8e4554578415edd50a179b41d42885ef77c9fcbb15be864051dff1d1cf425",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-20",
+      "kind": "defined_followup",
+      "title": "El Salvador Lima Lama ruleset and adapted-sport separation",
+      "deliverable": "Authority/format capsule and exact alias candidates.",
+      "preciseScope": "Follow INDES's named Lima Lama organizer to one public technical ruleset and competition category; retain original spelling and discipline scope.",
+      "region": "Americas",
+      "owner": "Atlas research",
+      "acceptance": [
+        "Directory alone is insufficient; no generic martial-art equivalence; no invented para category from neighboring directory entries.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 3,
+        "effort": "M",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/19",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/19",
+      "substantiveQuestion": "Which Salvadoran technical rule edition/adoption defines local formats, scoring and eligibility, with cultural/language review?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "readiness_review_required",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "Published local technical rules/adoption or a new local edition with exact organizer evidence.",
+      "stopCondition": "Do not substitute Mexican2018 comparator or statutes for local match rules; no adapted-class or universal cultural-origin inference.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-limalama-depth-128.json",
+          "pointer": "/status",
+          "kind": "producer",
+          "sha256": "7e09af9fc61ecaf36ee8c2896940033ca32e298c00787fe36898d5bb6acdbe3d",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-limalama-depth-validation-128.json",
+          "pointer": "/status",
+          "kind": "independent_qa",
+          "sha256": "e9066a7f6d6b4c84c70a912489f16157298b479cbbe8466a6d263b88b9dd3304",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-21",
+      "kind": "defined_followup",
+      "title": "Native calendar PDF source eligibility after access change",
+      "deliverable": "Eligible-source assessment, or retained hold with zero fixture acquisition.",
+      "preciseScope": "Only resume32after source accessibility changes or an alternative eligible publisher is evidenced; inspect calendar text permission, not generic imagery policy.",
+      "region": "Americas",
+      "owner": "Atlas research",
+      "acceptance": [
+        "No parser fixture or factual row before document-specific permission and root review; restricted venue admission remains unknown.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 2,
+        "effort": "M",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/20",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/20",
+      "substantiveQuestion": "Can a readable publisher-linked native calendar and document-specific applicable reuse statement both be inspected under the original32/root review gate?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "blocked",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "Readable publisher calendar plus applicable permission candidate.",
+      "stopCondition": "Repeated failed retrieval is not progress; no parser fixture/factual row until document-specific permission and root review, no access bypass.",
+      "evidenceReferences": [],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-22",
+      "kind": "defined_followup",
+      "title": "Shinty public season-list revision authority",
+      "deliverable": "Version precedence and small date/status discrepancy ledger.",
+      "preciseScope": "Compare hub with a publisher-linked public season document for one competition; do not contact competition managers or clubs.",
+      "region": "Europe",
+      "owner": "Atlas research",
+      "acceptance": [
+        "No empty-hub absence inference; if public authority is unavailable, preserve outreach hold instead of sending messages.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 3,
+        "effort": "M",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/21",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/21",
+      "substantiveQuestion": "Which current public full-season list and amendment identifier has precedence over lagging match-hub entries?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "readiness_review_required",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "Public authoritative season-list publication or dated weekly public amendment.",
+      "stopCondition": "Do not refetch generic procedures as current fixtures, infer season dates from byelaws or join repeated pairings/reschedules without identity evidence.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-shinty-depth-112.json",
+          "pointer": "/status",
+          "kind": "producer",
+          "sha256": "20dc4fd8cbf8b647d3d61625ca790a70fac773bb34ed29b4807a32e5e55a7a85",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-shinty-depth-validation-112.json",
+          "pointer": "/verdict",
+          "kind": "independent_qa",
+          "sha256": "4f88bebfad100e3af3848f3bfe87520ccb6794f63b2d0c2f4f26f24b7f956ca7",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-23",
+      "kind": "defined_followup",
+      "title": "Hornussen header-aware youth/women/veteran schedule mapping",
+      "deliverable": "Header-aware sample mapping and uncertainty contract, no production parser.",
+      "preciseScope": "Inspect one current schedule segment and category-specific organizer reference; preserve tournament-day versus individual-match grain.",
+      "region": "Europe",
+      "owner": "Atlas research",
+      "acceptance": [
+        "No repeated columns counted as duplicate events; date/edition and youth/women/veteran boundaries explicit.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 3,
+        "effort": "M",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/22",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/22",
+      "substantiveQuestion": "What current planner revision and organizer authority resolve the veteran clock discrepancy and establish each edition/category mapping without a full-season claim?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "readiness_review_required",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "Dated schedule revision, primary organizer clarification or exact indoor replacement announcement.",
+      "stopCondition": "Do not repeat six-row mapping as new fixtures/coverage; no outdoor cancellation, continuous youth range, numeric eligibility or timezone inference.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-hornussen-depth-113.json",
+          "pointer": "/status",
+          "kind": "producer",
+          "sha256": "71cacdba1ea27d8795e4c095ba19995c5586dce3fe6d0b04f71bea50cf2d7591",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-hornussen-depth-validation-113.json",
+          "pointer": "/result",
+          "kind": "independent_qa",
+          "sha256": "0440c10a7ccef2e16c44d18b48539733f62c11c6cef6fcc50eb2266d0bc65075",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-24",
+      "kind": "defined_followup",
+      "title": "Sark Triathlon public course and schedule precision",
+      "deliverable": "Venue/window precision upgrade or unchanged-island-only receipt.",
+      "preciseScope": "Follow later organizer public course/registration notices; retain Sark separately from main-island venue assumptions.",
+      "region": "Europe",
+      "owner": "Atlas research",
+      "acceptance": [
+        "No coordinates inferred; no private logistics or participant data; no new event count for reobservation.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 1,
+        "effort": "S",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/23",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/23",
+      "substantiveQuestion": "Does a new organizer2027 course/registration notice give precise venue, course, classes and whether10:00-14:00 is only an event window?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "waiting_for_trigger",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "Course or registration publication.",
+      "stopCondition": "Do not retry current card unchanged or inherit Maseline Harbour/distances/eligibility from historical editions; no cancellation from failure.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-sark-triathlon-71.json",
+          "pointer": "/status",
+          "kind": "producer",
+          "sha256": "f61f45b2638993faca63ffc9c0cf15fa9a413a45112ee561155a59e3cd133ce9",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-sark-triathlon-validation-71.json",
+          "pointer": "/verdict",
+          "kind": "independent_qa",
+          "sha256": "968b5412d6110727db7f098ca9461a4402ac0d2c6c4fedc652caa8e30b337982",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-25",
+      "kind": "defined_followup",
+      "title": "Novuss Latvian summary language review",
+      "deliverable": "Reviewed translations and exception corrections, retaining source clauses and version dates.",
+      "preciseScope": "Qualified language/rules review of existing seven capsules and terminology; no new general Novuss discovery or copied rulebook.",
+      "region": "Europe",
+      "owner": "Qualified language/rules reviewer; no outreach authorized",
+      "acceptance": [
+        "Human language competence documented;§12.3normal victory and§§12.4–12.5exceptions preserved; public guide still separately gated.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 2,
+        "effort": "M",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/24",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/24",
+      "substantiveQuestion": "Does competent Latvian review confirm working glosses, normal-win summary and exceptions against the applicable current rulebook/amendment?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "blocked",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "Qualified reviewer available or rulebook amendment.",
+      "stopCondition": "No new fetch required for the existing language review; do not treat locator correction or older English translation as translation approval.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-guide-novuss-29.json",
+          "pointer": "",
+          "kind": "producer",
+          "sha256": "87d8135d798c616a69db88cbdaf277ed67856415b3de87083a41094f1dc41170",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-guide-novuss-validation-29.json",
+          "pointer": "/recommendation",
+          "kind": "independent_qa",
+          "sha256": "6d0db2ff24447c4c65f30b7bb7ff5991ffeafb4c2c20bc6cec113141651fa4f3",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-26",
+      "kind": "defined_followup",
+      "title": "Existing five media references Design visual acceptance",
+      "deliverable": "Per-reference accepted/held/rejected decision and attribution/adaptation checklist.",
+      "preciseScope": "Design-owned visual identification and license/attribution acceptance for the five existing references; no new artwork or automatic image downloads in this queue.",
+      "region": "Cross-region",
+      "owner": "Silbo Design",
+      "acceptance": [
+        "Ringo equipment fallback remains explicit; Novuss composition unknown until reviewed; no asset-ready flag from metadata alone.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 3,
+        "effort": "M",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/25",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/25",
+      "substantiveQuestion": "When Design takes the original five references and related metadata, which exact intended-sport scene is visually suitable and independently cleared for intended use?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "external_design_review",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "Design takes visual review with rights context; any new asset-specific permission or exact-form evidence.",
+      "stopCondition": "133 permits no image fetch/preview/pixels. Metadata, caption, displayed licence or public VRT notice is not visual, identity, privacy/cultural or publication approval.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-photo-reference-76.json",
+          "pointer": "/status",
+          "kind": "producer",
+          "sha256": "82b099e3706327f528fb568c08237bdf4c8110759d0116b9c7826f7f2417a6a4",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-photo-reference-validation-76.json",
+          "pointer": "/status",
+          "kind": "independent_qa",
+          "sha256": "13f069f7d15d4e6fdaacfe6da44f8a31365a740d041cdfd07ee6cd6c2475a407",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-photo-metadata-115.json",
+          "pointer": "/status",
+          "kind": "related_metadata_producer",
+          "sha256": "c4e64a704627bbe676b9d0411083b4491a59ecb0400ca7bc66d192ac3b635afd",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-photo-metadata-validation-115.json",
+          "pointer": "/status",
+          "kind": "related_metadata_independent_qa",
+          "sha256": "78066409ddc514af3af795aa8a0b31a00c9046525b5d732947ee12e4b89e9b37",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-27",
+      "kind": "defined_followup",
+      "title": "2026 IBM following-table and method comparison",
+      "deliverable": "Comparable/noncomparable decision and rights hold; no social ranking activation.",
+      "preciseScope": "Reattempt only after a readable publisher-linked report appears; compare question, screened population and market sample before proposing a new historical wave.",
+      "region": "Cross-region",
+      "owner": "Atlas research",
+      "acceptance": [
+        "Do not infer2026values from2025selected-six UK data; no trend without matching method; no YouGov acquisition.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 3,
+        "effort": "M",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/26",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/26",
+      "substantiveQuestion": "Can a readable primary2026 report lawfully expose exact same-question market rows and denominator/method needed for comparison with historical2025 rows?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "blocked",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "Readable2026 primary report or applicable permission clarification.",
+      "stopCondition": "No retry of same failed report routes without changed access; no licensed dataset acquisition, extrapolation, ranking, trend or zero-filling from broad method similarity.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-ibm-audience-70.json",
+          "pointer": "/status",
+          "kind": "producer",
+          "sha256": "0f13b534cea8c7a3d2fb8ba2623abd57c2aa40ee0ab240c4b0b869472e2794b0",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-ibm-audience-validation-70.json",
+          "pointer": "/recommendation",
+          "kind": "independent_qa",
+          "sha256": "aef720b16fcc5c06933f59ce1a5dfb7ce645449d6e5cde848c1d0054dad72ade",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "NEXT36-28",
+      "kind": "defined_followup",
+      "title": "FIM X-Trial2027 public event-market availability evidence",
+      "deliverable": "Eight event×market cells with evidence or unknown, freshness/expiry and account requirement.",
+      "preciseScope": "Pamplona27December2026 (2027season) plus the next chronologically confirmed official season round, across CA/US/GB/AU. Inspect public availability/territory notices only; distinguish channel listing, entitlement and playback.",
+      "region": "Cross-region",
+      "owner": "Atlas research",
+      "acceptance": [
+        "No account, premium purchase, VPN or playback testing; personal/noncommercial terms do not authorize republication; old2026prices excluded.",
+        "Deliverable retains source/date/version/access limits and null canonical IDs; independent review before any promotion."
+      ],
+      "estimate": {
+        "sizePoints": 3,
+        "effort": "M",
+        "kind": "planning_estimate_not_measured_effort",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-next-research-batches-36.json#/definitions/27",
+      "latestReconciliationRef": "docs/atlas-next-research-reconciliation-133.json#/rows/27",
+      "substantiveQuestion": "What exact event-country entitlement, service availability, package, blackout and live/replay/highlights validity evidence applies to each retained round?",
+      "questionState": "unresolved_at_last_reconciliation",
+      "outputAcceptance": "requires_contract_specific_review",
+      "executionState": "readiness_review_required",
+      "originalReadyLabelIsCurrentAuthorization": false,
+      "resumeTrigger": "Official event-territory/blackout notice, platform/terms change; retained manual dates25December2026 and21January2027.",
+      "stopCondition": "No worldwide inference from season pass or platform naming; stop live interpretation after each event and require separate replay evidence; no new polling.",
+      "evidenceReferences": [
+        {
+          "file": "docs/atlas-fim-g20-watch-117.json",
+          "pointer": "/status",
+          "kind": "producer",
+          "sha256": "3b4e16d3f9eb81d71543902240598ac18b4fce1733b10aa13739137548f121e3",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        },
+        {
+          "file": "docs/atlas-fim-g20-watch-validation-117.json",
+          "pointer": "/disposition",
+          "kind": "independent_qa",
+          "sha256": "62d6afcb7f3e459f88a6876063b56e770df5f404f4c7b388c88110e50e4925a6",
+          "hashMeaning": "historical referenced snapshot; not a fresh acceptance"
+        }
+      ],
+      "laterEvidenceReviewRequired": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID and manual scope review; not title-only or automatic semantic deduplication."
+    },
+    {
+      "id": "REC310-01",
+      "kind": "affinity_followup",
+      "title": "Canonical identity boundary",
+      "deliverable": "Node and alias candidate table for owner examples and variants.",
+      "acceptance": "Every candidate has sport/discipline/format scope, parent and native identity evidence or unresolved status; union/league separate; no invented IDs.",
+      "estimate": {
+        "sizePoints": 2,
+        "effort": "S",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-sport-affinity-plan-310.json#/subbatches/0",
+      "dependencies": [],
+      "executionState": "readiness_review_required",
+      "questionState": "not_accepted_as_complete",
+      "outputAcceptance": "requires_contract_specific_review",
+      "resumeTrigger": "New native identifier, identity dispute or ruleset split/merge.",
+      "existingActivityEvidence": [
+        313
+      ],
+      "evidenceDoesNotMeanCompletion": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID; extend earlier contracts instead of recounting copied fields."
+    },
+    {
+      "id": "REC310-02",
+      "kind": "affinity_followup",
+      "title": "Claim provenance schema",
+      "deliverable": "Reusable claim ledger schema plus synthetic complete, unknown and contradictory examples.",
+      "acceptance": "Every trait/edge has URL, native pointer, revision, licensing, observedAt, confidence and version; required missing evidence blocks acceptance; synthetic records never factual.",
+      "estimate": {
+        "sizePoints": 3,
+        "effort": "M",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-sport-affinity-plan-310.json#/subbatches/1",
+      "dependencies": [
+        "REC310-01"
+      ],
+      "executionState": "prerequisite_acceptance_review_required",
+      "questionState": "not_accepted_as_complete",
+      "outputAcceptance": "requires_contract_specific_review",
+      "resumeTrigger": "Source, licence or provenance-contract change.",
+      "existingActivityEvidence": [
+        322,
+        323,
+        324,
+        325
+      ],
+      "evidenceDoesNotMeanCompletion": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID; extend earlier contracts instead of recounting copied fields."
+    },
+    {
+      "id": "REC310-03",
+      "kind": "affinity_followup",
+      "title": "Operational trait dictionary",
+      "deliverable": "Definitions for skills/scoring/tactics/pace/equipment/environment, scope and exclusions.",
+      "acceptance": "Each dimension reproducible and format-scoped; pace operationally defined; unknown explicit; no sport-specific assertion without proof.",
+      "estimate": {
+        "sizePoints": 3,
+        "effort": "M",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-sport-affinity-plan-310.json#/subbatches/2",
+      "dependencies": [
+        "REC310-02"
+      ],
+      "executionState": "prerequisite_acceptance_review_required",
+      "questionState": "not_accepted_as_complete",
+      "outputAcceptance": "requires_contract_specific_review",
+      "resumeTrigger": "Ambiguity or new dimension found during pilot review.",
+      "existingActivityEvidence": [
+        314,
+        317,
+        318
+      ],
+      "evidenceDoesNotMeanCompletion": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID; extend earlier contracts instead of recounting copied fields."
+    },
+    {
+      "id": "REC310-04",
+      "kind": "affinity_followup",
+      "title": "Cricket/baseball pilot",
+      "deliverable": "Bounded rules-source capsule and two directed edge candidates or abstentions.",
+      "acceptance": "At most two chosen cricket formats and one defined baseball ruleset; cite every asserted shared trait and difference; review both directions independently.",
+      "estimate": {
+        "sizePoints": 3,
+        "effort": "M",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-sport-affinity-plan-310.json#/subbatches/3",
+      "dependencies": [
+        "REC310-01",
+        "REC310-02",
+        "REC310-03"
+      ],
+      "executionState": "prerequisite_acceptance_review_required",
+      "questionState": "not_accepted_as_complete",
+      "outputAcceptance": "requires_contract_specific_review",
+      "resumeTrigger": "Format rules revision, contradiction or missing source availability.",
+      "existingActivityEvidence": [
+        314,
+        315
+      ],
+      "evidenceDoesNotMeanCompletion": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID; extend earlier contracts instead of recounting copied fields."
+    },
+    {
+      "id": "REC310-05",
+      "kind": "affinity_followup",
+      "title": "Rugby/American football variant pilot",
+      "deliverable": "Separate union and league comparisons with one chosen American football ruleset.",
+      "acceptance": "At most four directed candidates; no umbrella rugby edge; variant evidence, differences and editorial inference recorded; unresolved scope abstains.",
+      "estimate": {
+        "sizePoints": 5,
+        "effort": "L",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-sport-affinity-plan-310.json#/subbatches/4",
+      "dependencies": [
+        "REC310-01",
+        "REC310-02",
+        "REC310-03"
+      ],
+      "executionState": "prerequisite_acceptance_review_required",
+      "questionState": "not_accepted_as_complete",
+      "outputAcceptance": "requires_contract_specific_review",
+      "resumeTrigger": "Code-specific revision or identity correction.",
+      "existingActivityEvidence": [
+        317,
+        319
+      ],
+      "evidenceDoesNotMeanCompletion": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID; extend earlier contracts instead of recounting copied fields."
+    },
+    {
+      "id": "REC310-06",
+      "kind": "affinity_followup",
+      "title": "Polo/water polo lexical-risk pilot",
+      "deliverable": "Independent comparison with accepted/rejected/insufficient decisions.",
+      "acceptance": "Name overlap cannot support a strong edge; each trait/difference sourced; rejection is a valid outcome; directions separately reviewed.",
+      "estimate": {
+        "sizePoints": 3,
+        "effort": "M",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-sport-affinity-plan-310.json#/subbatches/5",
+      "dependencies": [
+        "REC310-01",
+        "REC310-02",
+        "REC310-03"
+      ],
+      "executionState": "prerequisite_acceptance_review_required",
+      "questionState": "not_accepted_as_complete",
+      "outputAcceptance": "requires_contract_specific_review",
+      "resumeTrigger": "New rules evidence or challenge to name-driven inference.",
+      "existingActivityEvidence": [
+        318,
+        319
+      ],
+      "evidenceDoesNotMeanCompletion": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID; extend earlier contracts instead of recounting copied fields."
+    },
+    {
+      "id": "REC310-07",
+      "kind": "affinity_followup",
+      "title": "Evidence-backed long-tail expansion",
+      "deliverable": "Up to four additional pairs from existing reviewed Atlas capsules.",
+      "acceptance": "At least two family search lenses; reuse prior evidence first; no popularity/geography-only selection, repeated owner pair or unreviewed identity merge; no-match allowed.",
+      "estimate": {
+        "sizePoints": 3,
+        "effort": "M",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-sport-affinity-plan-310.json#/subbatches/6",
+      "dependencies": [
+        "REC310-02",
+        "REC310-03",
+        "REC310-04",
+        "REC310-05",
+        "REC310-06"
+      ],
+      "executionState": "prerequisite_acceptance_review_required",
+      "questionState": "not_accepted_as_complete",
+      "outputAcceptance": "requires_contract_specific_review",
+      "resumeTrigger": "Coverage audit identifies a supported underrepresented comparison.",
+      "existingActivityEvidence": [],
+      "evidenceDoesNotMeanCompletion": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID; extend earlier contracts instead of recounting copied fields."
+    },
+    {
+      "id": "REC310-08",
+      "kind": "affinity_followup",
+      "title": "Explicit preference and score contract",
+      "deliverable": "Offline score specification and synthetic traces for single/multiple/conflicting/no likes.",
+      "acceptance": "Affinity/confidence/audience/eligibility/rights separate; null and coverage explicit; no hidden renormalization; no signals means no fabricated personalization.",
+      "estimate": {
+        "sizePoints": 3,
+        "effort": "M",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-sport-affinity-plan-310.json#/subbatches/7",
+      "dependencies": [
+        "REC310-04",
+        "REC310-05",
+        "REC310-06"
+      ],
+      "executionState": "prerequisite_acceptance_review_required",
+      "questionState": "not_accepted_as_complete",
+      "outputAcceptance": "requires_contract_specific_review",
+      "resumeTrigger": "Preference dimension, missing-data issue or graph version changes.",
+      "existingActivityEvidence": [],
+      "evidenceDoesNotMeanCompletion": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID; extend earlier contracts instead of recounting copied fields."
+    },
+    {
+      "id": "REC310-09",
+      "kind": "affinity_followup",
+      "title": "Discovery/event/rights boundary fixtures",
+      "deliverable": "Synthetic guide-only, eligible-event, outage, date-only and rights-unknown records.",
+      "acceptance": "No-confirmed-event scoped to snapshot/window; no invented kickoff/fixture; regional current rights required; existing random modes unchanged; no UI/runtime.",
+      "estimate": {
+        "sizePoints": 2,
+        "effort": "S",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-sport-affinity-plan-310.json#/subbatches/8",
+      "dependencies": [
+        "REC310-08"
+      ],
+      "executionState": "prerequisite_acceptance_review_required",
+      "questionState": "not_accepted_as_complete",
+      "outputAcceptance": "requires_contract_specific_review",
+      "resumeTrigger": "Existing random eligibility, timing or viewing contract changes.",
+      "existingActivityEvidence": [
+        321,
+        323
+      ],
+      "evidenceDoesNotMeanCompletion": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID; extend earlier contracts instead of recounting copied fields."
+    },
+    {
+      "id": "REC310-10",
+      "kind": "affinity_followup",
+      "title": "Independent offline benchmark",
+      "deliverable": "Frozen human-review set and replay protocol with negative controls.",
+      "acceptance": "Blind labels and adjudication; precision@3 denominators, abstention, evidence coverage, family/long-tail diversity and confidence consistency; lexical/geography/popularity-only, wrong-variant and transitive controls cannot become strong edges. No achieved performance claim.",
+      "estimate": {
+        "sizePoints": 5,
+        "effort": "L",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-sport-affinity-plan-310.json#/subbatches/9",
+      "dependencies": [
+        "REC310-07",
+        "REC310-08",
+        "REC310-09"
+      ],
+      "executionState": "prerequisite_acceptance_review_required",
+      "questionState": "not_accepted_as_complete",
+      "outputAcceptance": "requires_contract_specific_review",
+      "resumeTrigger": "Scoring revision, claim correction, leakage or new families.",
+      "existingActivityEvidence": [],
+      "evidenceDoesNotMeanCompletion": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID; extend earlier contracts instead of recounting copied fields."
+    },
+    {
+      "id": "REC310-11",
+      "kind": "affinity_followup",
+      "title": "Feedback and correction lifecycle",
+      "deliverable": "Explicit feedback/rejection/correction/retirement decision table and synthetic receipts.",
+      "acceptance": "Rejection stays personal; wrong reason opens review; retired claims suspend dependent edges; immutable versions auditable and corrections reversible; no telemetry/storage added.",
+      "estimate": {
+        "sizePoints": 2,
+        "effort": "S",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-sport-affinity-plan-310.json#/subbatches/10",
+      "dependencies": [
+        "REC310-02",
+        "REC310-08"
+      ],
+      "executionState": "prerequisite_acceptance_review_required",
+      "questionState": "not_accepted_as_complete",
+      "outputAcceptance": "requires_contract_specific_review",
+      "resumeTrigger": "Explicit wrong-reason feedback, source correction or retirement.",
+      "existingActivityEvidence": [
+        321,
+        322
+      ],
+      "evidenceDoesNotMeanCompletion": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID; extend earlier contracts instead of recounting copied fields."
+    },
+    {
+      "id": "REC310-12",
+      "kind": "affinity_followup",
+      "title": "Reviewable data handoff gates",
+      "deliverable": "Research handoff manifest for Design and future separately authorized integration.",
+      "acceptance": "Evidence/licence coverage, benchmark limitations, graph/config versions and reviewer decisions recorded; activation gates false; 0 earned points, unchanged 133/350; no UI implementation.",
+      "estimate": {
+        "sizePoints": 2,
+        "effort": "S",
+        "earnedPoints": 0
+      },
+      "definitionRef": "docs/atlas-sport-affinity-plan-310.json#/subbatches/11",
+      "dependencies": [
+        "REC310-09",
+        "REC310-10",
+        "REC310-11"
+      ],
+      "executionState": "prerequisite_acceptance_review_required",
+      "questionState": "not_accepted_as_complete",
+      "outputAcceptance": "requires_contract_specific_review",
+      "resumeTrigger": "Activation proposal, graph candidate release or unresolved gate change.",
+      "existingActivityEvidence": [],
+      "evidenceDoesNotMeanCompletion": true,
+      "countOnce": true,
+      "aliasOf": null,
+      "scopeIdentityBasis": "Existing planning ID; extend earlier contracts instead of recounting copied fields."
+    }
+  ],
+  "admissionRules": [
+    "Keep stable deliverable ID and precise sport/ruleset/edition/market/version scope.",
+    "Check existing deliverables and source evidence before adding or requesting anything.",
+    "Attach QA, retries, negative searches, storage and repairs to the same parent; retain history without increasing completed-deliverable count.",
+    "Reopen parked work only with a documented changed gap, source, edition, permission or meaningful refresh trigger.",
+    "Research acceptance, unresolved question, execution eligibility and consumer publication are independent states.",
+    "Reuse one sport guide/photo/trait record across countries; share regional rights evidence while validating genuinely different market constraints.",
+    "Do not multiply country × sport × market combinations into invented work.",
+    "Freeze each approved execution-window denominator and version additions/removals with reasons; unknown future scope remains visible.",
+    "Do not add programme parents, geographic targets and activity history to the leaf count."
+  ],
+  "auditReferences": [
+    "docs/data/atlas-planning-layer-audit.json",
+    "docs/data/atlas-activity-accounting-audit.json"
+  ],
+  "auditIsNotNewResearchCompletion": true,
+  "coverageSources": [
+    {
+      "file": "docs/data/atlas-global-expansion-queue.json",
+      "pointer": "/batches",
+      "count": 248,
+      "role": "country/area coverage dimension, not an added leaf count"
+    },
+    {
+      "file": "docs/data/atlas-global-expansion-queue.json",
+      "pointer": "/sportingJurisdictionSurveys",
+      "count": 2,
+      "role": "separate sporting-jurisdiction dimension, not two extra countries"
+    }
+  ],
+  "coverageMembershipSelfCheck": {
+    "countryIdsUnique": 248,
+    "jurisdictionIdsUnique": 2,
+    "totalUniqueCoverageIds": 250
+  },
+  "readModel": true,
+  "sourceOfTruthRule": "Original definitions and coverage records are referenced, not renumbered. This register owns reconciled work-item state only after explicit acceptance review; historical sources remain immutable.",
+  "inputs": [
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5"
+    },
+    {
+      "file": "docs/atlas-next-research-reconciliation-133.json",
+      "sha256": "5189e07573090eac9704ce546aef90492b3e0e4d731ad43994205e7b2dd0243b"
+    },
+    {
+      "file": "docs/atlas-sport-affinity-plan-310.json",
+      "sha256": "fb7499e88c68863dcdf713ce7d489705f74d618019c34b7db5e357eebee03e87"
+    },
+    {
+      "file": "docs/data/atlas-global-expansion-queue.json",
+      "sha256": "521d5a1d6627c9f06afa4224d9374ac8027386c56434fa4fce0a3b5b4013821f"
+    },
+    {
+      "file": "docs/atlas-status.json",
+      "sha256": "c7ded85276b3bd7abf3579b067c4b8e53fb511c8ec13879aebba14ab91668b9d"
+    },
+    {
+      "file": "docs/data/atlas-planning-layer-audit.json",
+      "sha256": "d8784abe7aa2e7f59c03941cf99e8cd63396d3e2619684e4048797e1c0549150"
+    },
+    {
+      "file": "docs/data/atlas-activity-accounting-audit.json",
+      "sha256": "52d2de56bbd33fb4b6acae44a1c5e05b5f56102af6d751c77d599a0ea66d26d2"
+    }
+  ],
+  "inventoryCoverage": {
+    "complete": false,
+    "includedDefinitionSets": [
+      "28 NEXT36 followup definitions",
+      "12 REC310 affinity definitions"
+    ],
+    "contextOnly": [
+      "133 programme outcomes",
+      "248country/area targets and2sporting-jurisdiction targets",
+      "235recent activity records"
+    ],
+    "stillNeedsScopeReconciliation": [
+      "Open work in later source/calendar/guide/photo/viewing capsules that has no stable followup definition yet.",
+      "Atomic research needed beneath geographic coverage targets.",
+      "Current trigger/readiness and contract-specific acceptance of existing partial evidence."
+    ],
+    "rule": "These gaps are visible and excluded from any invented global denominator; admit a new counted deliverable only after scope/overlap/acceptance review."
+  },
+  "currentExecutionPlan": {
+    "scopeVersion": "wiki-v1",
+    "changedAt": "2026-12-21T20:41:29.084Z",
+    "source": "docs/data/atlas-wiki-research-plan.json",
+    "ownerDecision": "Wikipedia List of sports is the fixed first Atlas baseline; sport dossiers and competition/viewing research replace open-ended country completeness.",
+    "historicalDefinitionsRemainReusable": true,
+    "oldFortyFollowupCountIsNotCurrentGoal": true
+  }
+}

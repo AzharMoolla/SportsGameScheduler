@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 1,
+  "batch": "56",
+  "objective": "S07",
+  "scope": "Six selected publishers only; correction/contact/request-path metadata, no outreach or rights acquisition",
+  "startedAtUtc": "2026-12-17T21:03:46Z",
+  "endedAtUtc": "2026-12-17T21:05:32.299Z",
+  "clockScope": "Observed intake clock to artifact generation; not active labour measurement",
+  "programmeState": {
+    "programmeFile": "docs/atlas-program.md",
+    "programmeDefinition": "Record official corrections/contact paths without private contacts in public content",
+    "sizePoints": 2,
+    "priorStatus": null,
+    "priorStatusMeaning": "No S07 entry in read status snapshot; not already marked verified",
+    "S06Status": "blocked",
+    "S06Unchanged": true,
+    "earnedPoints": 0,
+    "independentReviewRequired": true,
+    "rootAcceptanceRequired": true
+  },
+  "budget": {
+    "maxPrimaryTextOpens": 10,
+    "actualPrimaryTextOpenAttempts": 10,
+    "successfulResponses": 9,
+    "failedResponses": 1,
+    "maxQueries": 4,
+    "actualQueries": 2,
+    "media": 0,
+    "nativeFeedRequests": 0,
+    "accountActions": 0,
+    "formEntries": 0,
+    "submissions": 0,
+    "emails": 0,
+    "outreach": 0,
+    "spend": 0,
+    "transportBytes": null,
+    "underlyingHttpRequests": null
+  },
+  "queries": [
+    "site:novuss-lnf.lv kontakti federācija",
+    "site:federationdesyolesrondes.org contact"
+  ],
+  "records": [
+    {
+      "id": "S07-56-IKF",
+      "publisher": "International Korfball Federation",
+      "cohortRole": "official rules and event publisher",
+      "sourceUrl": "https://korfball.sport/rules",
+      "pathUrl": "https://korfball.sport/contact",
+      "pathKind": "general_office_contact_not_dedicated_correction",
+      "pathStatus": "publisher_linked_page_inspected",
+      "purpose": "General questions to IKF office; potential clarification request routing only.",
+      "identityEvidence": "Rules navigation Contact link22 leads to page naming the federation and office message form.",
+      "evidenceRefs": [
+        "turn700view0:29",
+        "turn702view0:34–59"
+      ],
+      "language": "en",
+      "access": "Public text readable; form not used; privacy notice linked.",
+      "pagePublishedAt": null,
+      "dedicatedCorrection": false,
+      "dedicatedLicensingRequest": false,
+      "observedOn": "2026-12-17",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false,
+      "contactUsed": false,
+      "permissionInferred": false
+    },
+    {
+      "id": "S07-56-LNF",
+      "publisher": "Latvijas Novusa Federācija",
+      "cohortRole": "official rules and competition publisher",
+      "sourceUrl": "https://novuss-lnf.lv/",
+      "pathUrl": null,
+      "candidateUrl": "https://novuss-lnf.lv/par-federaciju/",
+      "pathKind": "unverified_institutional_contact_candidate",
+      "pathStatus": "missing_verified_publisher_linked_path",
+      "purpose": "Federation contact metadata candidate only; correction/licensing route unestablished.",
+      "identityEvidence": "Homepage federation footer identifies publisher. Search-only About Federation result contains institutional contact metadata; candidate not opened or observed linked by homepage text.",
+      "evidenceRefs": [
+        "turn700view1:73–75",
+        "turn703search3"
+      ],
+      "language": "lv",
+      "access": "Homepage readable, candidate search-only. No reliable contact route confirmed within budget.",
+      "pagePublishedAt": null,
+      "dedicatedCorrection": false,
+      "dedicatedLicensingRequest": false,
+      "rejectedCandidateUrl": "https://novuss-lnf.lv/contact-2/",
+      "rejection": "Search excerpt presents generic theme/company and unrelated city template. Not accepted as a federation contact route; no personal contacts retained.",
+      "observedOn": "2026-12-17",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false,
+      "contactUsed": false,
+      "permissionInferred": false
+    },
+    {
+      "id": "S07-56-YOLES",
+      "publisher": "Fédération des Yoles Rondes de Martinique",
+      "cohortRole": "official event and cultural publisher",
+      "sourceUrl": "https://www.federationdesyolesrondes.org/",
+      "pathUrl": null,
+      "candidateUrl": "https://www.federationdesyolesrondes.org/contact/",
+      "pathKind": "unverified_general_contact_candidate",
+      "pathStatus": "fresh_access_failure_prior_home_form_observation",
+      "purpose": "General federation inquiry, not an explicit factual-correction service.",
+      "identityEvidence": "Earlier independent53 home response contains federation contact form and Contact navigation. Fresh56 home open failed; same-domain contact candidate appears in search only.",
+      "evidenceRefs": [
+        "turn701view1",
+        "turn694view0:81–98,132",
+        "turn703search0"
+      ],
+      "language": "fr",
+      "access": "Fresh homepage Internal Error. Candidate unopened; prior form observation is separately dated context, not fresh verification.",
+      "pagePublishedAt": null,
+      "dedicatedCorrection": false,
+      "dedicatedLicensingRequest": false,
+      "priorEvidenceFile": "docs/atlas-yoles-validation-53.json",
+      "observedOn": "2026-12-17",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false,
+      "contactUsed": false,
+      "permissionInferred": false
+    },
+    {
+      "id": "S07-56-ERINOC",
+      "publisher": "Eritrean National Olympic Committee",
+      "cohortRole": "institutional cultural heritage publisher",
+      "sourceUrl": "https://erinoc.org/eritrean-traditional-sports/",
+      "pathUrl": "https://erinoc.org/contact-us/",
+      "pathKind": "general_feedback_and_institutional_contact",
+      "pathStatus": "publisher_linked_page_inspected",
+      "purpose": "General feedback/institutional inquiries; heritage page specifically invites verified historical material through its contact link.",
+      "identityEvidence": "Heritage page Contact Eri-NOC link4 reaches committee-branded contact page and form.",
+      "evidenceRefs": [
+        "turn701view2:124–130",
+        "turn702view1:64–109"
+      ],
+      "language": "en",
+      "access": "Public text readable; form requires JavaScript. No fields entered or submission tested.",
+      "pagePublishedAt": null,
+      "dedicatedCorrection": false,
+      "dedicatedLicensingRequest": false,
+      "observedOn": "2026-12-17",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false,
+      "contactUsed": false,
+      "permissionInferred": false
+    },
+    {
+      "id": "S07-56-IBERIAN",
+      "publisher": "Iberian Apex",
+      "cohortRole": "licensed factual-calendar compilation",
+      "sourceUrl": "https://iberianapex.com/en/terms/",
+      "pathUrl": "https://iberianapex.com/en/submit-event/",
+      "pathKind": "explicit_error_reporting_guidance_shared_submission_page",
+      "pathStatus": "publisher_linked_page_inspected",
+      "purpose": "Error-reporting guidance on shared event-submission page; per-event error buttons stated but no specific event button inspected.",
+      "identityEvidence": "Publisher Terms footer Report an error link38 reaches shared page with Spotted an error section. Terms identify the operating publisher and separate correction submissions.",
+      "evidenceRefs": [
+        "turn701view0:20–22,39–41,80",
+        "turn702view3:58–62"
+      ],
+      "language": "en",
+      "access": "Public text readable; no form or email used. Initial response thank-you text is page content, not evidence of a submission.",
+      "pagePublishedAt": null,
+      "policyUpdatedAt": "2026-11-11",
+      "dedicatedCorrection": true,
+      "dedicatedLicensingRequest": false,
+      "rightsBoundary": "Earlier recorded CC-BY factual-calendar scope is separate evidence. Contact route itself grants no new permission or media rights.",
+      "observedOn": "2026-12-17",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false,
+      "contactUsed": false,
+      "permissionInferred": false
+    },
+    {
+      "id": "S07-56-CDAG",
+      "publisher": "Confederación Deportiva Autónoma de Guatemala",
+      "cohortRole": "official agenda publisher with commercial reuse hold",
+      "sourceUrl": "https://cdag.com.gt/terminos-y-condiciones/",
+      "pathUrl": "https://cdag.com.gt/contactenos/",
+      "pathKind": "general_institutional_contact_not_dedicated_correction",
+      "pathStatus": "publisher_linked_page_inspected",
+      "purpose": "General institutional questions; possible routing of a later authorized written-permission request. LAIP public-information channel is separate and not classified as correction/licensing.",
+      "identityEvidence": "Publisher Terms Contact link5 reaches branded official-channel directory with general message form.",
+      "evidenceRefs": [
+        "turn701view3:7,138–145",
+        "turn702view2:86–122"
+      ],
+      "language": "es",
+      "access": "Public text readable; form not used; no response promise operationally tested.",
+      "pagePublishedAt": null,
+      "policyDisplayedUpdate": "2026-12-06",
+      "dedicatedCorrection": false,
+      "dedicatedLicensingRequest": false,
+      "rightsBoundary": "Prior written authorization required for commercial use; not acquired. Availability of a form does not relax the52 hold.",
+      "observedOn": "2026-12-17",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false,
+      "contactUsed": false,
+      "permissionInferred": false
+    }
+  ],
+  "urlIdentities": [
+    {
+      "url": "https://korfball.sport/rules",
+      "normalizedUrl": "https://korfball.sport/rules",
+      "stagingSourceId": "atlas-url-196232403f1ea71bc8c3",
+      "indexSourceIds": [
+        "atlas-url-196232403f1ea71bc8c3"
+      ],
+      "indexStatus": "existing_url_identity_reused"
+    },
+    {
+      "url": "https://korfball.sport/contact",
+      "normalizedUrl": "https://korfball.sport/contact",
+      "stagingSourceId": "atlas-url-51c7dcbef736b741c1f4",
+      "indexSourceIds": [],
+      "indexStatus": "absent_metadata_only_not_provider_novelty"
+    },
+    {
+      "url": "https://novuss-lnf.lv/",
+      "normalizedUrl": "https://novuss-lnf.lv/",
+      "stagingSourceId": "atlas-url-92ff671deaded49bf884",
+      "indexSourceIds": [],
+      "indexStatus": "absent_metadata_only_not_provider_novelty"
+    },
+    {
+      "url": "https://novuss-lnf.lv/par-federaciju/",
+      "normalizedUrl": "https://novuss-lnf.lv/par-federaciju/",
+      "stagingSourceId": "atlas-url-eb546335721fad4df051",
+      "indexSourceIds": [],
+      "indexStatus": "absent_metadata_only_not_provider_novelty"
+    },
+    {
+      "url": "https://novuss-lnf.lv/contact-2/",
+      "normalizedUrl": "https://novuss-lnf.lv/contact-2/",
+      "stagingSourceId": "atlas-url-fd15d0f902d345fec0bb",
+      "indexSourceIds": [],
+      "indexStatus": "absent_metadata_only_not_provider_novelty"
+    },
+    {
+      "url": "https://www.federationdesyolesrondes.org/",
+      "normalizedUrl": "https://www.federationdesyolesrondes.org/",
+      "stagingSourceId": "atlas-url-29f5128e465b79cee34e",
+      "indexSourceIds": [],
+      "indexStatus": "absent_metadata_only_not_provider_novelty"
+    },
+    {
+      "url": "https://www.federationdesyolesrondes.org/contact/",
+      "normalizedUrl": "https://www.federationdesyolesrondes.org/contact/",
+      "stagingSourceId": "atlas-url-7294cf57577f3d66201d",
+      "indexSourceIds": [],
+      "indexStatus": "absent_metadata_only_not_provider_novelty"
+    },
+    {
+      "url": "https://erinoc.org/eritrean-traditional-sports/",
+      "normalizedUrl": "https://erinoc.org/eritrean-traditional-sports/",
+      "stagingSourceId": "atlas-url-a1c4c5b35dd426dc4765",
+      "indexSourceIds": [
+        "atlas-url-a1c4c5b35dd426dc4765"
+      ],
+      "indexStatus": "existing_url_identity_reused"
+    },
+    {
+      "url": "https://erinoc.org/contact-us/",
+      "normalizedUrl": "https://erinoc.org/contact-us/",
+      "stagingSourceId": "atlas-url-29055277601426703802",
+      "indexSourceIds": [],
+      "indexStatus": "absent_metadata_only_not_provider_novelty"
+    },
+    {
+      "url": "https://iberianapex.com/en/terms/",
+      "normalizedUrl": "https://iberianapex.com/en/terms/",
+      "stagingSourceId": "atlas-url-0b5a21c61dd9ec851453",
+      "indexSourceIds": [
+        "atlas-url-0b5a21c61dd9ec851453"
+      ],
+      "indexStatus": "existing_url_identity_reused"
+    },
+    {
+      "url": "https://iberianapex.com/en/submit-event/",
+      "normalizedUrl": "https://iberianapex.com/en/submit-event/",
+      "stagingSourceId": "atlas-url-d4c550e60757a433eb70",
+      "indexSourceIds": [],
+      "indexStatus": "absent_metadata_only_not_provider_novelty"
+    },
+    {
+      "url": "https://cdag.com.gt/terminos-y-condiciones/",
+      "normalizedUrl": "https://cdag.com.gt/terminos-y-condiciones/",
+      "stagingSourceId": "atlas-url-20bda70d9b067ed7ff46",
+      "indexSourceIds": [],
+      "indexStatus": "absent_metadata_only_not_provider_novelty"
+    },
+    {
+      "url": "https://cdag.com.gt/contactenos/",
+      "normalizedUrl": "https://cdag.com.gt/contactenos/",
+      "stagingSourceId": "atlas-url-df61f58f19b375f7f703",
+      "indexSourceIds": [],
+      "indexStatus": "absent_metadata_only_not_provider_novelty"
+    }
+  ],
+  "inputHashes": [
+    {
+      "file": "docs/atlas-program.md",
+      "sha256": "2394ead34ab452460e4bdd6f9fc30af610a73444ed2a82bf67ef3eacce9c8157"
+    },
+    {
+      "file": "docs/atlas-status.json",
+      "sha256": "51eaa36cc79e719c06ca75bd9b64d211b5941f23154c6011352c91733b3635ae"
+    },
+    {
+      "file": "docs/atlas-source-permission-requests.md",
+      "sha256": "87b7db0e133c34707607054cf4f88b46bc1e6472cc2d7ed8b974ba8e9b38e952"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "83a7bd2d582ef99d1754ac56292caea2107da382aa12cb578935db4919a8bf54"
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e"
+    },
+    {
+      "file": "docs/atlas-yoles-validation-53.json",
+      "sha256": "c76ea8aa0518e35da3931df9dca439ecca91640114b06e6455168f6a575f8c69"
+    }
+  ],
+  "identityMethod": "Exact imported normalizeUrl then SHA256 first20 hex with atlas-url- prefix; no host/protocol/slash aliases or canonical entity joins",
+  "counts": {
+    "cohortRecords": 6,
+    "publisherLinkedPathsFreshlyInspected": 4,
+    "unverifiedOrMissingPaths": 2,
+    "explicitCorrectionGuidance": 1,
+    "dedicatedLicensingRequestPaths": 0,
+    "urlMetadataRecords": 13,
+    "indexReuse": 3
+  },
+  "noPermissionInferredFromContactAvailability": true,
+  "canonicalProviderId": null,
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEventId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "promotionEligible": false,
+  "privateOrIndividualContactsRetained": false,
+  "limits": [
+    "Six-publisher cohort is not universal source coverage.",
+    "General inquiry pages are not dedicated correction or licensing services.",
+    "LNF and Yoles candidates remain unverified; search results alone do not establish publisher-linked usable endpoints.",
+    "Readability and route availability do not authorize reuse or sending. S06 written permission remains blocked.",
+    "No page publication timestamp inferred from crawl date or copyright footer.",
+    "No email addresses, names, telephone numbers, postal addresses or submitted form data retained."
+  ],
+  "sideEffects": {
+    "producerEdits": 0,
+    "code": 0,
+    "database": 0,
+    "jobs": 0,
+    "media": 0,
+    "spend": 0,
+    "outreach": 0
+  }
+}

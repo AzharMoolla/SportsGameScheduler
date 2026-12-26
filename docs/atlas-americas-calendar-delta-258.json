@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "batch": 258,
+  "status": "partial_current_event_venue_revision_lead_independent_QA_required",
+  "estimatedSizePoints": 3,
+  "earnedPoints": 0,
+  "observedAtUtc": "2026-12-20T21:03:56Z",
+  "observationTimeMeaning": "Receipt assembly clock, not source revision or event state",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "localOverlap": {
+    "existing": "Pato federation2026calendar and Quebec ice-canoe routes already indexed; targeted exact late-venue article search returned no match",
+    "scope": "Bounded current-index text search, not exhaustive identity resolution",
+    "delta": "Current84thPato final venue-change headline, rather than a new sport or2027calendar claim"
+  },
+  "subject": {
+    "sport": "Pato",
+    "edition": "84º Abierto Argentino de Pato",
+    "grain": "final match lead",
+    "eventDateLead": "2026-12-20",
+    "dateEvidence": "Official homepage/search excerpts; final article direct body not retained/readable",
+    "nativeEventId": null,
+    "canonicalId": null,
+    "eventState": "unknown",
+    "countryCode": "AR",
+    "workingTranslation": "84th Argentine Pato Open final; unreviewed English translation"
+  },
+  "venueRevision": {
+    "newVenueName": "Complejo Alfredo Lalor",
+    "newLocality": "Pilar",
+    "previousVenueLead": "Cancha1, Campo Argentino de Polo, Palermo",
+    "evidence": "Federation homepage and directly opened correction heading name venue transfer to Pilar; older preview heading identifies same84thfinal",
+    "sourcePublishedDateLead": "2026-12-18",
+    "publishedDateEvidence": "Homepage/search metadata only",
+    "timeAfterRevision": null,
+    "timezone": null,
+    "utcStart": null,
+    "geocode": null,
+    "holds": [
+      "Direct correction body confirmation",
+      "Exact revised date/time and venue identity",
+      "Do not inherit older16:00Palermo preview time into revised venue",
+      "No live-state inference from elapsed advertised date"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://pato.org.ar/",
+      "status": "readable_homepage_header_and_latest_post_metadata",
+      "locator": "latest posts and headline links"
+    },
+    {
+      "url": "https://pato.org.ar/traslado-de-sede-final-84o-abierto-argentino-de-pato-se-jugara-en-el-complejo-alfredo-lalor-en-pilar/",
+      "status": "direct_heading_readable_body_followup_failed",
+      "locator": "heading and homepage link"
+    },
+    {
+      "url": "https://pato.org.ar/san-patricio-vs-el-parque-la-gran-final-84o-abierto-argentino-de-pato/",
+      "status": "direct_heading_readable_body_followup_failed",
+      "locator": "heading; old preview only"
+    }
+  ],
+  "sourcePolicy": {
+    "status": "reuse_permission_unknown",
+    "inspection": "Third bounded policy search returned no results; homepage copyright FIND failed. No open licence or commercial clearance established.",
+    "retention": "Minimal original event-revision notes and URLs only; no full calendar, body, contact, ticket, participant or media payload",
+    "bulkAcquisitionEligible": false
+  },
+  "watch": {
+    "countryTargets": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "status": "unknown_all_targets",
+    "consumerLinks": [],
+    "historicalOrGenericVideoNotPromoted": true
+  },
+  "requestLedger": {
+    "queries": [
+      "site.paleta-fronton.com 2027 calendario torneo",
+      "site.pato.org.ar 2027 calendario",
+      "site:pato.org.ar privacidad términos copyright"
+    ],
+    "searchQueries": 3,
+    "openAttempts": [
+      {
+        "url": "https://pato.org.ar/",
+        "result": "readable"
+      },
+      {
+        "url": "https://pato.org.ar/traslado-de-sede-final-84o-abierto-argentino-de-pato-se-jugara-en-el-complejo-alfredo-lalor-en-pilar/",
+        "method": "homepage link",
+        "result": "heading_readable"
+      },
+      {
+        "url": "https://pato.org.ar/san-patricio-vs-el-parque-la-gran-final-84o-abierto-argentino-de-pato/",
+        "method": "homepage link",
+        "result": "heading_readable"
+      },
+      {
+        "source": "correction article",
+        "method": "body-line reposition",
+        "result": "inaccessible"
+      },
+      {
+        "source": "old preview",
+        "method": "body-line reposition",
+        "result": "inaccessible"
+      }
+    ],
+    "openCount": 5,
+    "findRequests": 4,
+    "findResults": "All inaccessible; body-line opens followed those failures in the same orchestration call, then no further requests",
+    "maximumQueries": 3,
+    "maximumOpens": 5,
+    "meaning": "Declared tool requests, not HTTP/token/cost measurement"
+  },
+  "nextObjective": "Independent confirm current venue-revision metadata and source precision. Reopen body only under a separately scoped source-currentness pass; no automatic retry. Seek2027calendar separately rather than rolling2026forward.",
+  "canonicalImports": 0,
+  "newCanonicalIdentities": 0,
+  "completeCountryBaselines": 0,
+  "verifiedConsumerWatchLinks": 0,
+  "mediaFetches": 0,
+  "databaseWrites": 0,
+  "independentQaPending": true
+}

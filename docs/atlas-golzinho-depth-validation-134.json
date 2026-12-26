@@ -1,0 +1,617 @@
+{
+  "schemaVersion": 1,
+  "batch": 134,
+  "independent": true,
+  "reviewedAt": "2026-12-20T11:39:54.499Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "recommendation": "bounded_integrity_and_2015_local_context_PASS_remaining_fresh_source_truth_HOLD",
+  "wholeQuestionResolved": false,
+  "producer": {
+    "file": "docs/atlas-golzinho-depth-134.json",
+    "sha256": "498ad9fed14bd0e821d04eb07245052bd1f5f0922e30670abe180034409b7fd0",
+    "markdownFile": "docs/atlas-golzinho-depth-134.md",
+    "markdownSha256": "28f98a31bade73006cb956611fabde932c35dffc27818ae2ee19595ff2c4b4f1",
+    "unchanged": true
+  },
+  "inputHashChecks": [
+    {
+      "file": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "actualSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "matches": true,
+      "interpretation": "Immutable input snapshot."
+    },
+    {
+      "file": "AGENT_PROJECT_PLAYBOOK.md",
+      "sha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae",
+      "actualSha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae",
+      "matches": true,
+      "interpretation": "Immutable input snapshot."
+    },
+    {
+      "file": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "307346f050be5f8de816ca1359709762d8dc4535bcb97826231133d1cc032e9b",
+      "actualSha256": "aa2682a9ab63b86daede791c5b7f93ffb598c523e4f87226aac6b5828bb9583e",
+      "matches": false,
+      "interpretation": "Mutable shared run log; as-of drift allowed, not a source-fact correction."
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "actualSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "matches": true,
+      "interpretation": "Immutable input snapshot."
+    },
+    {
+      "file": "docs/atlas-native-labels-92.md",
+      "sha256": "27e03a2f234459265a8cb3468e0cf69385b15b2d09e536525e0235c278df40db",
+      "actualSha256": "27e03a2f234459265a8cb3468e0cf69385b15b2d09e536525e0235c278df40db",
+      "matches": true,
+      "interpretation": "Immutable input snapshot."
+    },
+    {
+      "file": "docs/atlas-native-labels-92.json",
+      "sha256": "1eb667f029e14570af78dc79b1bb5c794b6d8d6c8e38804cfb4937f5b2015932",
+      "actualSha256": "1eb667f029e14570af78dc79b1bb5c794b6d8d6c8e38804cfb4937f5b2015932",
+      "matches": true,
+      "interpretation": "Immutable input snapshot."
+    },
+    {
+      "file": "docs/atlas-native-labels-validation-92.json",
+      "sha256": "0f183f17e14a7635c0ea25e74a97355a6b556187e1ff20ea5d706187e3e57ae0",
+      "actualSha256": "0f183f17e14a7635c0ea25e74a97355a6b556187e1ff20ea5d706187e3e57ae0",
+      "matches": true,
+      "interpretation": "Immutable input snapshot."
+    },
+    {
+      "file": "docs/atlas-wikidata-seed-pilot-88.json",
+      "sha256": "1ed4170f60b39bc318c817572f94dff70b50c4cd59856314d16c92a7f425e16e",
+      "actualSha256": "1ed4170f60b39bc318c817572f94dff70b50c4cd59856314d16c92a7f425e16e",
+      "matches": true,
+      "interpretation": "Immutable input snapshot."
+    },
+    {
+      "file": "docs/atlas-bulk-seed-reconciliation-89.json",
+      "sha256": "faa01af0f81a89119758de318452d9bd6c6e98ced01927bba57dad307e4b849c",
+      "actualSha256": "faa01af0f81a89119758de318452d9bd6c6e98ced01927bba57dad307e4b849c",
+      "matches": true,
+      "interpretation": "Immutable input snapshot."
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07",
+      "actualSha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07",
+      "matches": true,
+      "interpretation": "Immutable input snapshot."
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "actualSha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "matches": true,
+      "interpretation": "Immutable input snapshot."
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+      "sha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+      "actualSha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+      "matches": true,
+      "interpretation": "Immutable input snapshot."
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+      "sha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+      "actualSha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+      "matches": true,
+      "interpretation": "Immutable input snapshot."
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+      "sha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+      "actualSha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+      "matches": true,
+      "interpretation": "Immutable input snapshot."
+    },
+    {
+      "file": "src/domain/sports.ts",
+      "sha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35",
+      "actualSha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35",
+      "matches": true,
+      "interpretation": "Immutable input snapshot."
+    },
+    {
+      "file": "src/pages/OtherSports.tsx",
+      "sha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc",
+      "actualSha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc",
+      "matches": true,
+      "interpretation": "Immutable input snapshot."
+    }
+  ],
+  "priorQaSnapshots": [
+    {
+      "file": "docs/atlas-native-labels-validation-92.json",
+      "sha256": "0f183f17e14a7635c0ea25e74a97355a6b556187e1ff20ea5d706187e3e57ae0"
+    },
+    {
+      "file": "docs/atlas-wikidata-seed-validation-88.json",
+      "sha256": "09898cce3bdf2bba6769f27162ceaa663f17453aa6adbcb09c6d571a68d113e6"
+    },
+    {
+      "file": "docs/atlas-bulk-seed-reconciliation-validation-89.json",
+      "sha256": "85758b0f900780ef7054fc2f7d1caee9e50a78118bb0969e2d1f31208d59f1a0"
+    }
+  ],
+  "lineageChecks": [
+    {
+      "file": "docs/atlas-wikidata-seed-pilot-88.json",
+      "pointer": "/rows/10",
+      "sha256": "1ed4170f60b39bc318c817572f94dff70b50c4cd59856314d16c92a7f425e16e",
+      "knowledgeId": "Q10290448",
+      "matches": true,
+      "label": "Q10290448",
+      "meaning": "QID fallback, not English name."
+    },
+    {
+      "file": "docs/atlas-bulk-seed-reconciliation-89.json",
+      "pointer": "/rows/10",
+      "sha256": "faa01af0f81a89119758de318452d9bd6c6e98ced01927bba57dad307e4b849c",
+      "knowledgeId": "Q10290448",
+      "matches": true,
+      "label": null,
+      "meaning": "Null English label in nonmutating overlay."
+    },
+    {
+      "file": "docs/atlas-native-labels-92.json",
+      "pointer": "/rows/1",
+      "sha256": "1eb667f029e14570af78dc79b1bb5c794b6d8d6c8e38804cfb4937f5b2015932",
+      "knowledgeId": "Q10290448",
+      "matches": true,
+      "label": null,
+      "meaning": "Community metadata pt:futebol de 3 and pt-br:golzinho; null English label."
+    }
+  ],
+  "sourceChecks": [
+    {
+      "pointer": "/sources/0",
+      "id": "GO134-S1",
+      "url": "https://portaleducacao.guarulhos.sp.gov.br/siseduc/portal/site/detalhar/conteudo/6977/",
+      "urlSha256": "0480315d452cde33b4dc71038df8e0edf2d4b5057c5c79a7dd0efcda6c01eb60",
+      "stagingSourceId": "atlas-url-0480315d452cde33b4dc",
+      "expectedStagingSourceId": "atlas-url-0480315d452cde33b4dc",
+      "stagingIdMatches": true,
+      "findingSha256": "76134f0186f99666727b8330d735497dba186b4364e9c4f8afea5fc635298b75",
+      "findingHashMatches": true,
+      "bodySha256": null,
+      "indexReferences": [],
+      "producerIndexReferencesMatch": true
+    },
+    {
+      "pointer": "/sources/1",
+      "id": "GO134-S2",
+      "url": "https://novaiguacu.rj.gov.br/2015/11/24/feras-da-bola-coloca-nova-iguacu-na-grande-final-do-golzinho-de-rua/",
+      "urlSha256": "3029899e57ed770b2ba81f72df9bfbc5ba6bba82b6932abe84cebc103ac5a697",
+      "stagingSourceId": "atlas-url-3029899e57ed770b2ba8",
+      "expectedStagingSourceId": "atlas-url-3029899e57ed770b2ba8",
+      "stagingIdMatches": true,
+      "findingSha256": "1ceda0bc1bb9bc15196f93a480f0abb7f07ca2184642f1a140836b32a62cdafa",
+      "findingHashMatches": true,
+      "bodySha256": null,
+      "indexReferences": [],
+      "producerIndexReferencesMatch": true
+    },
+    {
+      "pointer": "/sources/2",
+      "id": "GO134-S3",
+      "url": "https://pirapora.mg.gov.br/noticia/4692/campeonato-de-golzinho-foi-atracao-no-residencial-sao-francisco/",
+      "urlSha256": "eb50dd6bdf92a4d20564235406c8cd08ee0f12db5aaa609ab4847d62f4875a02",
+      "stagingSourceId": "atlas-url-eb50dd6bdf92a4d20564",
+      "expectedStagingSourceId": "atlas-url-eb50dd6bdf92a4d20564",
+      "stagingIdMatches": true,
+      "findingSha256": "54fb27e0632bb437c2c98ee4f003cbbee57793023b040b659ab145cf975c26d9",
+      "findingHashMatches": true,
+      "bodySha256": null,
+      "indexReferences": [],
+      "producerIndexReferencesMatch": true
+    },
+    {
+      "pointer": "/sources/3",
+      "id": "GO134-S4",
+      "url": "https://noticias.itapevi.sp.gov.br/jogos-escolares-de-itapevi-promovem-competicao-golzinho-misto-callerejo/",
+      "urlSha256": "5a0534ca77308507136d458e786917a6363d5f0638b829c9ed258b094845d8ba",
+      "stagingSourceId": "atlas-url-5a0534ca77308507136d",
+      "expectedStagingSourceId": "atlas-url-5a0534ca77308507136d",
+      "stagingIdMatches": true,
+      "findingSha256": "ad225cfb5063e07e01596b16237c7bb8c351efd956af4eb6b5342a09164b7051",
+      "findingHashMatches": true,
+      "bodySha256": null,
+      "indexReferences": [],
+      "producerIndexReferencesMatch": true
+    }
+  ],
+  "currentTargetedScanChecks": [
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "variants": [
+        "golzinho",
+        "futebol de 3",
+        "futebol de três",
+        "futebol de tres",
+        "futebol de travinha",
+        "futebol 3v3",
+        "futebol 3 x 3"
+      ],
+      "hitLineNumbers": [],
+      "producerEmptyHitsMatch": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+      "variants": [
+        "golzinho",
+        "futebol de 3",
+        "futebol de três",
+        "futebol de tres",
+        "futebol de travinha",
+        "futebol 3v3",
+        "futebol 3 x 3"
+      ],
+      "hitLineNumbers": [],
+      "producerEmptyHitsMatch": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+      "variants": [
+        "golzinho",
+        "futebol de 3",
+        "futebol de três",
+        "futebol de tres",
+        "futebol de travinha",
+        "futebol 3v3",
+        "futebol 3 x 3"
+      ],
+      "hitLineNumbers": [],
+      "producerEmptyHitsMatch": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+      "variants": [
+        "golzinho",
+        "futebol de 3",
+        "futebol de três",
+        "futebol de tres",
+        "futebol de travinha",
+        "futebol 3v3",
+        "futebol 3 x 3"
+      ],
+      "hitLineNumbers": [],
+      "producerEmptyHitsMatch": true
+    },
+    {
+      "file": "src/domain/sports.ts",
+      "variants": [
+        "golzinho",
+        "futebol de 3",
+        "futebol de três",
+        "futebol de tres",
+        "futebol de travinha",
+        "futebol 3v3",
+        "futebol 3 x 3"
+      ],
+      "hitLineNumbers": [],
+      "producerEmptyHitsMatch": true
+    },
+    {
+      "file": "src/pages/OtherSports.tsx",
+      "variants": [
+        "golzinho",
+        "futebol de 3",
+        "futebol de três",
+        "futebol de tres",
+        "futebol de travinha",
+        "futebol 3v3",
+        "futebol 3 x 3"
+      ],
+      "hitLineNumbers": [],
+      "producerEmptyHitsMatch": true
+    }
+  ],
+  "sourceObservations": [
+    {
+      "id": "GO134-S2",
+      "url": "https://novaiguacu.rj.gov.br/2015/11/24/feras-da-bola-coloca-nova-iguacu-na-grande-final-do-golzinho-de-rua/",
+      "toolReference": "turn979view0",
+      "locator": "lines 9-17; publication date line 10; local playing description line 16",
+      "result": "readable",
+      "finding": "Municipal report dated 24 November 2015 describes a historical sub-16 Golzinho de Rua tournament with three players on field, reduced goal and no goalkeeper. Scope is this tournament only, not universal rules or current fixtures."
+    },
+    {
+      "id": "GO134-S1",
+      "url": "https://portaleducacao.guarulhos.sp.gov.br/siseduc/portal/site/detalhar/conteudo/6977/",
+      "toolReference": "turn979view1",
+      "result": "tool_internal_error_inaccessible",
+      "attempts": 1,
+      "retries": 0,
+      "consequence": "Fresh independent source truth HOLD. Producer-attributed 3 October 2025 school adaptation: four active children, three five-minute periods, unresolved simultaneous six-player-team wording."
+    },
+    {
+      "id": "GO134-S4",
+      "url": "https://noticias.itapevi.sp.gov.br/jogos-escolares-de-itapevi-promovem-competicao-golzinho-misto-callerejo/",
+      "toolReference": "turn979view2",
+      "result": "tool_internal_error_inaccessible",
+      "attempts": 1,
+      "retries": 0,
+      "consequence": "Fresh independent source truth HOLD; producer-attributed 2023 mixed school context only."
+    },
+    {
+      "id": "GO134-S3",
+      "url": "https://pirapora.mg.gov.br/noticia/4692/campeonato-de-golzinho-foi-atracao-no-residencial-sao-francisco/",
+      "result": "not_opened_by_QA",
+      "consequence": "Producer-attributed 6 June 2024 report of 1 June local championship; no rules, separate futsal mention. No fresh verification."
+    }
+  ],
+  "contextSeparation": {
+    "passes": true,
+    "localRuleSetsKeptSeparate": true,
+    "guarulhosFourActiveNotThreeOnField": true,
+    "sixPlayerRosterAmbiguityUnresolved": true,
+    "noGeneralScoringObjectiveInvented": true,
+    "objectivePointer": "/attributedCapsule/objective",
+    "noUniversalRulebookOrOriginDate": true,
+    "noEnglishTranslationOrQidMerge": true,
+    "noStandardized3v3SoccerFutsalFutebolDe3Football3Equivalence": true,
+    "allFourMunicipalContextsHistorical": true,
+    "parentTimeHandling": "2015/2023/2024/2025 remain publication/local historical programme contexts, not origin dates or current events. QA independently refreshes only 2015. No exact local clock, UTC time, recurrence or stable parent identity is invented."
+  },
+  "canonicalChecks": {
+    "count": 6,
+    "allNull": true,
+    "pointers": [
+      {
+        "pointer": "/historicalParentContexts/0/canonicalEventId",
+        "value": null
+      },
+      {
+        "pointer": "/historicalParentContexts/1/canonicalEventId",
+        "value": null
+      },
+      {
+        "pointer": "/historicalParentContexts/2/canonicalEventId",
+        "value": null
+      },
+      {
+        "pointer": "/canonicalSportId",
+        "value": null
+      },
+      {
+        "pointer": "/canonicalCompetitionId",
+        "value": null
+      },
+      {
+        "pointer": "/canonicalEventId",
+        "value": null
+      }
+    ]
+  },
+  "gateChecks": {
+    "count": 9,
+    "allFalse": true,
+    "pointers": [
+      {
+        "pointer": "/photo/publicationEligible",
+        "value": false
+      },
+      {
+        "pointer": "/activationEligible",
+        "value": false
+      },
+      {
+        "pointer": "/productionEligible",
+        "value": false
+      },
+      {
+        "pointer": "/importEligible",
+        "value": false
+      },
+      {
+        "pointer": "/publicationEligible",
+        "value": false
+      },
+      {
+        "pointer": "/canonicalPromotionEligible",
+        "value": false
+      },
+      {
+        "pointer": "/mergeEligible",
+        "value": false
+      },
+      {
+        "pointer": "/fixtureEligible",
+        "value": false
+      },
+      {
+        "pointer": "/rightsEligible",
+        "value": false
+      }
+    ]
+  },
+  "watchChecks": {
+    "countries": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "exact19CountrySet": true,
+    "rows": [
+      {
+        "pointer": "/watch/countryMarkets/0",
+        "country": "AR",
+        "allUnknownOrNull": true
+      },
+      {
+        "pointer": "/watch/countryMarkets/1",
+        "country": "AU",
+        "allUnknownOrNull": true
+      },
+      {
+        "pointer": "/watch/countryMarkets/2",
+        "country": "BR",
+        "allUnknownOrNull": true
+      },
+      {
+        "pointer": "/watch/countryMarkets/3",
+        "country": "CA",
+        "allUnknownOrNull": true
+      },
+      {
+        "pointer": "/watch/countryMarkets/4",
+        "country": "CN",
+        "allUnknownOrNull": true
+      },
+      {
+        "pointer": "/watch/countryMarkets/5",
+        "country": "FR",
+        "allUnknownOrNull": true
+      },
+      {
+        "pointer": "/watch/countryMarkets/6",
+        "country": "DE",
+        "allUnknownOrNull": true
+      },
+      {
+        "pointer": "/watch/countryMarkets/7",
+        "country": "IN",
+        "allUnknownOrNull": true
+      },
+      {
+        "pointer": "/watch/countryMarkets/8",
+        "country": "ID",
+        "allUnknownOrNull": true
+      },
+      {
+        "pointer": "/watch/countryMarkets/9",
+        "country": "IT",
+        "allUnknownOrNull": true
+      },
+      {
+        "pointer": "/watch/countryMarkets/10",
+        "country": "JP",
+        "allUnknownOrNull": true
+      },
+      {
+        "pointer": "/watch/countryMarkets/11",
+        "country": "MX",
+        "allUnknownOrNull": true
+      },
+      {
+        "pointer": "/watch/countryMarkets/12",
+        "country": "KR",
+        "allUnknownOrNull": true
+      },
+      {
+        "pointer": "/watch/countryMarkets/13",
+        "country": "RU",
+        "allUnknownOrNull": true
+      },
+      {
+        "pointer": "/watch/countryMarkets/14",
+        "country": "SA",
+        "allUnknownOrNull": true
+      },
+      {
+        "pointer": "/watch/countryMarkets/15",
+        "country": "ZA",
+        "allUnknownOrNull": true
+      },
+      {
+        "pointer": "/watch/countryMarkets/16",
+        "country": "TR",
+        "allUnknownOrNull": true
+      },
+      {
+        "pointer": "/watch/countryMarkets/17",
+        "country": "GB",
+        "allUnknownOrNull": true
+      },
+      {
+        "pointer": "/watch/countryMarkets/18",
+        "country": "US",
+        "allUnknownOrNull": true
+      }
+    ],
+    "allRemainUnknown": true,
+    "completedConsumerRightsConclusions": 0,
+    "unknownDoesNotMeanUnavailable": true
+  },
+  "limitations": [
+    "Only Nova Iguacu freshly corroborated by QA; Guarulhos and Itapevi failed once, Pirapora not opened. No failed-source retries or fallback requests.",
+    "Finding digests hash authored summaries; URL hashes/staging IDs do not prove publisher body/version identity. No source bodies retained.",
+    "Prior QA92 language-tagged community metadata supports no authority, real-world identity, English translation, novelty or ruleset inference.",
+    "All current fixtures, exact rules editions and consumer viewing entitlements remain held.",
+    "Narrow public factual paraphrases and URLs only; no raw bodies, media, contacts or license transfer."
+  ],
+  "budget": {
+    "primaryTextOpenCap": 3,
+    "primaryTextOpenAttempts": 3,
+    "readablePrimaryPages": 1,
+    "failedOpens": 2,
+    "retries": 0,
+    "searches": 0,
+    "downloads": 0,
+    "media": 0,
+    "contacts": 0,
+    "paidRequests": 0,
+    "purchases": 0,
+    "actualUsageCost": "unknown",
+    "localInspectionNotes": [
+      "Python unavailable; no changes; corrected with Node.",
+      "First pre-write integrity assertion stopped on concurrent run-log drift; no files written by that attempt."
+    ]
+  },
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEventId": null,
+  "activationEligible": false,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "canonicalPromotionEligible": false,
+  "mergeEligible": false,
+  "fixtureEligible": false,
+  "rightsEligible": false,
+  "earnedPoints": 0,
+  "newSportsCredited": 0,
+  "newEntitiesCredited": 0,
+  "newEventsCredited": 0,
+  "imports": 0,
+  "writes": [
+    "docs/atlas-golzinho-depth-validation-134.md",
+    "docs/atlas-golzinho-depth-validation-134.json"
+  ],
+  "mutations": {
+    "producer": false,
+    "index": false,
+    "code": false,
+    "git": false,
+    "ui": false,
+    "db": false,
+    "jobs": false,
+    "accounts": false,
+    "spend": false
+  },
+  "checks": "Documentation integrity only; no application tests required."
+}

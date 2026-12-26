@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sports Atlas · Programme desk</title>
+<style>
+:root{font-family:Inter,Arial,sans-serif;color:#19283b;background:#f3eee3;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0}button,input,select{font:inherit}button,select{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #f5a623;outline-offset:2px}
+/*__FONTS__*/
+:root{--pine:#103b32;--ink:#15382d;--paper:#faf4e6;--rule:#dcdcca;--mint:#64c798;--gold:#ffca63;--coral:#ff865e;color:var(--ink);background:var(--paper);font:15px Body,Arial,sans-serif}
+header{background:var(--pine);position:relative;isolation:isolate;overflow:hidden;padding:24px max(4vw,calc((100vw - 1360px)/2));color:#fff2d7}
+.globe{position:absolute;height:100%;top:0;right:max(15%,calc((100vw - 1030px)/2));z-index:-1}
+.eyebrow,.tag,.headmeta,.jump{display:flex;align-items:center;gap:12px}
+.eyebrow{font:13px Mono;letter-spacing:.13em;text-transform:uppercase;color:#ffe5ad}
+.eyebrow svg{width:39px;height:32px;fill:#fff2d7;filter:brightness(0) invert(.95) sepia(.3)}
+.eyebrow span{color:#92d6b7}
+h1{font:clamp(44px,5vw,72px)/1 Display;letter-spacing:-.055em;margin:12px 0 16px}
+.headmeta{flex-wrap:wrap;font:14px Body;gap:8px 18px;color:#c5e6d7}
+.headmeta span+span{border-left:1px solid #ffffff5c;padding-left:16px}
+.jump{position:absolute;right:max(4vw,calc((100vw - 1360px)/2));top:calc(50% - 22px);border-radius:12px;height:44px;background:#ffd074;color:var(--pine);text-decoration:none;padding:0 17px}
+.stripe{height:6px;background:linear-gradient(112deg,#ff865e 23%,#ffd074 23% 43%,#ffe6ad 43% 61%,#96d8d7 61% 77%,#73c4a0 77%)}
+main{max-width:1452px;padding:26px;margin:auto}.sectionhead{display:flex;justify-content:space-between;gap:15px;align-items:end;margin:28px 0 13px}
+h2{font-family:Georgia,serif;font-size:25px;font-weight:600;letter-spacing:-.03em;margin:0}.note{font-size:12px;color:#5b6a72;line-height:1.4}
+.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:11px}.card,.panel{background:#fffcf5;border:1px solid #ded5c6;border-radius:13px;box-shadow:0 6px 20px #27394a0b}.card{padding:18px;min-height:129px;position:relative;overflow:hidden}.card:before{content:"";position:absolute;top:0;left:0;width:100%;height:4px;background:#c7aa71}.card:nth-child(2):before{background:#497489}.card:nth-child(3):before{background:#bd6154}.card:nth-child(4):before{background:#758b69}.card:nth-child(5):before{background:#c58b49}
+.card .label{text-transform:uppercase;letter-spacing:.13em;font-weight:800;font-size:10px;color:#61707a}.card .value{font-family:Georgia,serif;font-size:40px;line-height:1.1;margin:14px 0 4px;font-variant-numeric:tabular-nums}.card .detail{font-size:11px;color:#5f6c72}
+.grid{display:grid;grid-template-columns:1.3fr .7fr;gap:12px}.panel{padding:19px}.panel h3{font-size:13px;text-transform:uppercase;letter-spacing:.11em;margin:0 0 17px;color:#334a5c}.priorityrow,.grouprow{display:grid;grid-template-columns:120px 1fr 68px;gap:12px;align-items:center;margin:10px 0;font-size:12px}.priorityrow strong,.grouprow strong{text-align:right;font-variant-numeric:tabular-nums}.track{height:13px;background:#e7e3d9;border-radius:20px;overflow:hidden}.fill{height:100%;background:#406d83;border-radius:20px}.priorityrow:nth-of-type(2) .fill{background:#bf6151}.priorityrow:nth-of-type(3) .fill{background:#c49354}.priorityrow:nth-of-type(4) .fill{background:#7e9073}
+.legend{font-size:11px;color:#61717b;margin-top:13px}.groupgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 22px}.grouprow{grid-template-columns:minmax(100px,1.4fr) minmax(60px,1fr) 68px;margin:8px 0}.grouprow button{background:none;border:0;color:#224c67;text-align:left;padding:0;font-size:12px}.grouprow button:hover{text-decoration:underline}
+.barline{height:9px;background:#eae5d9;border-radius:20px;overflow:hidden;display:flex}.barline .verified{background:#568474}.barline .working{background:#d59e51}.barline .blocked{background:#bb6252}
+.emptybench{background:#f6f1e7;padding:20px;border-radius:9px;border:1px dashed #c7bca9;color:#526573;line-height:1.5;font-size:13px}
+.controls{display:grid;grid-template-columns:minmax(200px,1fr) repeat(3,minmax(120px,180px)) auto;gap:10px;align-items:end;margin:12px 0}.controls label{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:800;color:#53636b}.controls input,.controls select{width:100%;height:39px;margin-top:6px;border:1px solid #c8c6bd;border-radius:8px;background:#fffcf5;color:#172c3d;padding:0 10px}.btn{height:39px;border:1px solid #1b4359;color:#fff;background:#1b4359;border-radius:8px;padding:0 13px;white-space:nowrap}.btn.secondary{background:#fffcf5;color:#1b4359}.toolbar{display:flex;gap:8px;flex-wrap:wrap}.tablewrap{overflow:auto;background:#fffcf5;border:1px solid #ded5c6;border-radius:13px}table{border-collapse:collapse;width:100%;min-width:800px}th{text-transform:uppercase;letter-spacing:.1em;font-size:10px;text-align:left;color:#52636d;background:#f4f0e8;padding:13px 12px;position:sticky;top:0}td{padding:11px 12px;border-top:1px solid #ede7dc;font-size:12px;vertical-align:top}td:nth-child(2){max-width:590px;line-height:1.4}td:nth-child(1),td:nth-child(4),td:nth-child(5){font-variant-numeric:tabular-nums;white-space:nowrap}tr:hover td{background:#faf5ea}.pill{font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:5px 8px;border-radius:6px;background:#e6e8e4;color:#3a4a51}.pill.in_progress{background:#f3e1bf;color:#664319}.pill.blocked{background:#f1d7d2;color:#843d32}.pill.verified{background:#d9e8dc;color:#2f6249}
+td button{font-size:11px;padding:5px 8px;border:1px solid #b8c5c8;background:transparent;color:#21526b;border-radius:6px}.foot{color:#596a71;font-size:12px;line-height:1.55;margin:28px 0}.foot a{color:#1a5874}
+dialog{border:1px solid #b9b5a9;border-radius:13px;box-shadow:0 24px 80px #17253755;max-width:520px;width:calc(100% - 30px);background:#fffcf5;color:#19283b;padding:22px}dialog::backdrop{background:#152536a8}dialog h3{font-family:Georgia,serif;font-size:24px;margin:0 0 8px}dialog label{display:block;margin:14px 0;font-size:12px;font-weight:700}dialog select,dialog input{display:block;width:100%;height:40px;margin-top:6px;border:1px solid #c2c2b7;border-radius:8px;padding:8px;background:white;color:#182d3d}dialog .actions{display:flex;justify-content:flex-end;gap:8px;margin-top:20px}#dialog-error{color:#a53e31;font-size:12px;min-height:1.2em}
+@media(max-width:950px){.cards{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr}.controls{grid-template-columns:repeat(2,1fr)}.controls label:first-child{grid-column:span 2}}
+@media(max-width:610px){header{padding:25px 18px}main{padding:16px}.cards{grid-template-columns:repeat(2,1fr)}.card{min-height:105px}.card .value{font-size:31px}.groupgrid{grid-template-columns:1fr}.controls{grid-template-columns:1fr}.controls label:first-child{grid-column:auto}}
+
+main{max-width:calc(1360px + 8vw);padding:0 4vw 32px}
+h2,dialog h3{font:clamp(21px,2.2vw,28px)/1.1 Display;letter-spacing:-.045em}
+.note,.legend,.card .detail,.foot{color:#50655b;font:13px/1.4 Arial,sans-serif}
+.card,.panel,.tablewrap,dialog{background:#fffdf5;border-color:var(--rule);border-radius:16px;box-shadow:0 3px 0 #1b422908}
+.card{padding:17px 18px 14px;min-height:120px}
+.card:before,.card:nth-child(2):before,.barline .verified,.legend span:first-child:before{background:var(--mint)}
+.card:nth-child(3):before,.barline .working,.legend span:nth-child(2):before{background:var(--gold)}
+.card:nth-child(4):before,.barline .blocked,.legend span:nth-child(3):before{background:var(--coral)}
+.card:nth-child(5):before{background:#73bfb9}
+.card .label,.panel h3,.controls label,th,.pill{font:12px Mono;color:#345347;letter-spacing:.055em}
+.card .value{font:42px/1.15 Mono;letter-spacing:-.055em;margin:8px 0 3px}
+.panel h3{font-size:14px;margin-bottom:11px}.grid{grid-template-columns:minmax(0,1.7fr) minmax(340px,1fr);gap:15px;align-items:stretch}
+.panel{padding:19px}.groupgrid{gap:0 24px}.grouprow{position:relative;grid-template-columns:1fr 48px;gap:0 8px;margin:0;border-bottom:1px solid #e6e9db;padding:6px 4px 10px}
+.grouprow button{display:flex;align-items:center;gap:10px;min-height:44px;font:14px/1.2 Body;color:var(--ink);padding:0}
+.grouprow button:before{content:attr(data-code);flex:none;width:28px;height:28px;display:grid;place-items:center;border-radius:50%;color:var(--pine);background:#d6efdd;font:14px Mono}
+.grouprow button:after{content:'';position:absolute;inset:0}.grouprow button:hover{text-decoration:none}
+.grouprow:has([aria-pressed=true]),.grouprow:hover,#next button:hover,tr:hover td{background:#edf6e9}
+.grouprow [aria-pressed=true]:before{background:var(--pine);color:white}
+.grouprow strong,.priorityrow strong{font:13px Mono}.barline{position:absolute;bottom:8px;height:5px;left:42px;right:6px;background:#e8e7da}
+.legend span{display:inline-flex;align-items:center;gap:6px;margin-right:15px}
+.legend span:before{content:'';width:10px;height:10px;border-radius:50%;background:#dedecf}
+.priorityrow{grid-template-columns:116px 1fr 94px;gap:6px;font-size:13px;margin:14px 0}
+.track{height:10px}.priorityrow:nth-child(n) .fill{background:#23705b}.priorityrow:nth-child(2) .fill{background:#3c9584}.priorityrow:nth-child(3) .fill{background:#6ba995}.priorityrow:nth-child(4) .fill{background:#83b6a3}
+.nexthead{margin-top:22px!important;border-top:1px solid var(--rule);padding-top:17px}
+#next button{display:flex;align-items:flex-start;gap:10px;border:0;background:none;text-align:left;font:14px/1.35 Body;color:var(--ink);padding:13px 0;width:100%}
+#next button:hover{background:#edf6e9}
+#next button:after{content:'↗';margin-left:auto}
+.pill{white-space:nowrap;display:inline-flex;font-size:11px;background:#eeede3}
+details{margin-top:14px}summary{cursor:pointer;color:#236652}.emptybench{margin-top:10px}
+.controls{position:sticky;top:0;z-index:3;background:var(--paper);padding:12px 0;box-shadow:0 2px 0 #19372b12}
+.controls input,.controls select,.btn,td button,dialog input,dialog select{border-color:#bcc9ba;color:var(--ink);font:14px Body;height:42px;border-radius:10px}
+.btn,td button,.jump,.grouprow,#next button{transition:background .16s,transform .16s}
+.btn{background:var(--pine);color:white}.btn.secondary,td button{color:var(--pine);background:#fffdf6}.btn:hover,td button:hover,.jump:hover{background:#b5eac8;color:var(--pine)}
+button:active,.jump:active{transform:scale(.975)}
+th{background:#deecdf;z-index:1}td{font:14px/1.35 Arial;vertical-align:middle;overflow-wrap:anywhere}td:first-child,td:nth-child(4),td:nth-child(5){font:13px Mono}
+td:nth-child(7){max-width:185px}td button{height:36px}#empty{padding:16px}
+.tablewrap{max-height:66vh}dialog{color:var(--ink)}dialog::backdrop{background:#09291fcc}
+@media(max-width:1120px){.grid{grid-template-columns:1fr}.groupgrid{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:repeat(4,1fr)}.card:last-child{grid-column:1/-1;display:flex;align-items:center;gap:18px;min-height:72px;padding:10px 18px}.card:last-child .value{margin:0}.globe{right:16%;opacity:.68}}
+@media(max-width:850px){.globe{right:-110px;opacity:.7}.jump{position:static;display:inline-flex;margin-top:14px}.controls{position:static}.card{padding:14px}}
+@media(max-width:680px){
+.globe{right:-224px;opacity:.35;height:100%}.eyebrow{font-size:10px;gap:8px}.eyebrow svg{width:30px}header{padding:18px 16px}.headmeta{font-size:13px;gap:6px 10px}.headmeta span:last-child{width:100%;border:none;padding:0}.sectionhead{align-items:start;flex-direction:column;gap:5px;margin-top:22px}.cards{grid-template-columns:repeat(2,1fr);gap:8px}.card .label{font-size:10px}.card .value{font-size:34px}.card:last-child{display:grid;grid-template-columns:1fr auto;gap:0 10px}.card:last-child .value{grid-column:2;grid-row:1/3}.groupgrid{grid-template-columns:1fr}.panel{padding:14px}.controls{grid-template-columns:1fr 1fr;gap:8px;position:sticky}.controls label:first-child{grid-column:span 2}.controls label{min-width:0}.controls select,.controls input,.btn{height:40px;font-size:13px}.toolbar{gap:6px}.toolbar .btn{padding:0 9px}.priorityrow{grid-template-columns:105px 1fr 80px;font-size:12px}.priorityrow strong{font-size:11px}
+.tablewrap{max-height:none;overflow:visible}table,tbody{display:block;min-width:0}thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}tr{display:grid;grid-template-columns:auto auto 1fr auto;align-items:center;padding:14px;gap:9px;border-bottom:1px solid var(--rule)}td{padding:0;border:none}td:nth-child(2),td:nth-child(3),td:nth-child(7){grid-column:1/-1;max-width:none}td:nth-child(2){font:15px Body;grid-row:2}td:nth-child(3){grid-row:3}td:nth-child(7){grid-row:4;font-size:12px}td:nth-child(5):after{content:' pts'}td:nth-child(8){grid-column:1/-1}td button{width:100%;height:42px}td:nth-child(3),td:nth-child(7){color:#53675e}}
+@media(max-height:580px){.controls{position:static}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;transform:none!important}}
+/*__SURVEY_STYLES__*/
+.scopeLead{display:flex;align-items:center;flex-wrap:wrap;gap:14px 32px;background:var(--pine);color:var(--paper);border-radius:10px;border-left:6px solid var(--gold);padding:18px}
+.scopeLead div{font:19px Display}.scopeLead b{font:36px Display;color:var(--gold);vertical-align:middle}
+.scopeLead p{margin:0;flex:1 1 420px;line-height:1.5}.scopeLead strong{color:#b8f2d6}
+.scopeNav{display:flex;flex-wrap:wrap;gap:0 24px;border-top:1px solid var(--rule);margin-top:12px}
+.scopeNav a{color:var(--pine);padding:14px 0 6px;text-underline-offset:4px}
+#research .panel>p,#history p{line-height:1.5}#history summary{cursor:pointer}
+.activityBand{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--pine);color:var(--paper);border-radius:10px;overflow:hidden}
+.activityBand div{padding:16px 18px;border-top:5px solid var(--mint)}
+.activityBand div:nth-child(2){border-color:var(--gold)}.activityBand div:last-child{border-color:var(--coral)}
+.activityBand b{font:26px Display;margin-right:7px}.activityBand small{display:block;color:#d1ecdd;line-height:1.5;margin-top:5px}
+#research .activityFacts{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:14px;line-height:1.5;padding:14px 0;border-bottom:1px solid var(--rule)}
+#research .activityFacts b{font:15px Mono}
+#research .activityMap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:10px;margin:10px 0}
+#research .activityMap article{border:1px solid var(--rule);border-radius:10px;padding:14px;line-height:1.4}
+.planItem{border-top:1px solid var(--rule);margin-top:10px;padding-top:8px;font-size:14px}
+.activityNumber{display:inline-block;font:15px Mono;padding:3px 8px;margin-right:7px;background:var(--pine);color:var(--paper);border-radius:6px}
+#research .activityMap article p{margin:6px 0;font-size:14px}
+#research .activityMap button{font:13px Mono;background:#edf6e9;color:var(--pine);border:1px solid #a9c3ae;border-radius:7px;min-height:38px;margin:4px 4px 0 0;padding:0 9px}
+#research .activityMap button:hover{background:#b5eac8}
+#research details{margin-top:4px}#research summary,#history summary{padding:9px 0;line-height:1.45}#research summary span{font:12px Mono;margin-right:8px}
+.activityFilters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+.activityFilters :is(input,select){height:44px;padding:0 12px;max-width:100%;min-width:0;background:#fffdf6;border:1px solid #abc0b1;color:var(--ink);border-radius:10px}
+.activityFilters input{flex:1 1 280px}.activityList{max-height:420px;overflow:auto;overflow-wrap:anywhere}
+.activityList details{margin:0;padding:4px 10px;border-top:1px solid var(--rule)}.activityList details[open]{background:#edf6e9}
+.activityList p{line-height:1.5;margin:0 0 10px;max-width:85ch}
+@media(max-width:780px){.activityBand{grid-template-columns:1fr}.activityBand div{border-top:0;border-left:5px solid var(--mint);padding:10px 14px}.activityBand b{font-size:21px}}
+#inventory p,#inventory li{line-height:1.5}
+#inventory a{color:var(--pine)}
+#inventory summary{padding:9px 0;line-height:1.4}
+#inventory details{margin:0;border-bottom:1px solid var(--rule)}
+#inventory .facetList{columns:2}
+.queueSwitch{display:flex;flex-wrap:wrap;gap:5px;border-radius:13px;padding:5px;background:#ede9db}
+.queueSwitch button{flex:1 1 230px;padding:12px 8px;color:var(--pine);border:0;border-radius:9px;background:transparent}
+.queueSwitch button:hover{background:#d0e9d8}
+.queueSwitch button[aria-pressed=true]{background:var(--pine);color:var(--paper)}
+#inventory #batchRows summary{display:flex;align-items:center;gap:12px;padding:12px 6px}
+#batchRows summary span:first-child{color:var(--pine);font:13px Mono}
+#batchRows summary span:last-child{margin-left:auto;white-space:nowrap;color:var(--ink);font:12px Mono}
+#batchRows small{display:block;margin-top:5px;font:13px/1.45 Body}
+#batchRows .firstReview{color:var(--pine)}
+#batchRows .reviewMedia{color:#565749}
+#batchRows summary:after{content:'+';font:18px Mono}
+#batchRows details[open] summary:after{content:'−'}
+#batchRows details[open],#batchRows summary:hover{background:#edf6e9}
+#batchRows p{margin:0;padding:0 12px 10px;overflow-wrap:anywhere}
+#batchRows p:last-child{font-size:14px}
+.queuePages{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:15px}
+.queuePages span{margin-right:auto;font:13px Mono}
+.queuePages button:disabled{opacity:.55;cursor:default}
+@media(max-width:600px){
+#inventory .facetList{columns:1}
+#inventory #batchRows summary{display:grid;grid-template-columns:1fr auto auto;gap:4px 10px}
+#batchRows summary span:nth-child(2){grid-row:2;grid-column:1/4}
+#batchRows summary:after{grid-row:1;grid-column:3}
+#inventory .activityFilters select{flex:1;min-width:0}
+.queuePages span{width:100%}
+}
+</style>
+</head>
+<body>
+<header>
+<svg class="globe" viewBox="0 0 540 210" aria-hidden="true">
+<defs><linearGradient id="sea" x2="1" y2="1"><stop stop-color="#377f67"/><stop offset="1" stop-color="#11372f"/></linearGradient>
+<clipPath id="orb"><circle cx="310" cy="142" r="129"/></clipPath></defs>
+<g fill="none" stroke="#85d7b4"><ellipse cx="314" cy="131" rx="218" ry="49" transform="rotate(-20 314 131)"/><ellipse cx="306" cy="122" rx="207" ry="62" stroke="#ffd074" transform="rotate(16 306 122)"/></g>
+<circle cx="310" cy="142" r="129" fill="url(#sea)" stroke="#96cdb2"/>
+<g clip-path="url(#orb)" transform="rotate(-22 310 142)" stroke="#a7e2bf" stroke-opacity=".5" fill="none">
+<ellipse cx="310" cy="142" rx="26" ry="129"/><ellipse cx="310" cy="142" rx="51" ry="129"/><ellipse cx="310" cy="142" rx="76" ry="129"/><ellipse cx="310" cy="142" rx="97" ry="129"/><ellipse cx="310" cy="142" rx="113" ry="129"/><ellipse cx="310" cy="142" rx="124" ry="129"/><path d="M175 5q135 58 270 0"/><path d="M175 27q135 58 270 0"/><path d="M175 49q135 58 270 0"/><path d="M175 71q135 58 270 0"/><path d="M175 93q135 58 270 0"/><path d="M175 115q135 58 270 0"/><path d="M175 137q135 58 270 0"/><path d="M175 159q135 58 270 0"/><path d="M175 181q135 58 270 0"/><path d="M175 203q135 58 270 0"/><path d="M175 225q135 58 270 0"/><path d="M175 247q135 58 270 0"/></g>
+<path d="M112 196C130 231 523 90 519 56" stroke="#85d7b4" stroke-width="2" fill="none"/>
+<circle cx="360" cy="142" r="6" fill="#ffd074"/><circle cx="182" cy="198" r="5" fill="#fd926a"/>
+<circle cx="466" cy="46" r="4" fill="#ffd074"/></svg>
+<div class="eyebrow"><!--WHISTLE--> Silbo Sports <span>/</span> Programme desk</div>
+<h1>Sports Atlas</h1>
+<div class="headmeta"><span>Release 1</span><span>Sport inventory and profiles</span></div>
+<a class="jump" href="#batches">Review batches ↓</a>
+</header>
+<div class="stripe"></div>
+<main>
+<div id="older" hidden><p>A newer ledger is available. Showing the shared version. Your previous browser edits are saved separately.</p><button class="btn secondary" id="download-old">Export previous edits</button></div>
+<!--INVENTORY-->
+<!--RESEARCH-->
+<div class="sectionhead" id="programme"><h2>Programme outcomes</h2><span class="note"><span id="ledger-date"></span> · Only verified objectives earn points.</span></div>
+<section class="cards" aria-label="Programme metrics">
+<div class="card"><div class="label">Objectives verified</div><div class="value" id="k-verified">0</div><div class="detail" id="k-verified-sub">of __COUNT__</div></div>
+<div class="card"><div class="label">Points earned</div><div class="value" id="k-points">0</div><div class="detail">of __POINTS__ planned</div></div>
+<div class="card"><div class="label">In progress</div><div class="value" id="k-working">0</div><div class="detail">active objectives</div></div>
+<div class="card"><div class="label">Blocked</div><div class="value" id="k-blocked">0</div><div class="detail">awaiting resolution</div></div>
+<div class="card"><div class="label">Research benchmark</div><div class="value" id="k-rate">—</div><div class="detail">verified points per active hour</div></div>
+</section>
+<div class="sectionhead"><h2>Workstreams</h2><span class="note">Select a workstream to filter the register.</span></div>
+<section class="grid">
+<div class="panel"><h3>Progress by workstream</h3><div class="groupgrid" id="groups"></div><div class="legend"><span>Verified</span><span>In progress</span><span>Blocked</span><span>Planned</span></div></div>
+<div class="panel"><h3>Priority allocation</h3><div id="priority"></div><div class="legend">Bar length shows the share of objectives. Points estimate effort.</div><h3 class="nexthead">Next up</h3><div id="next"></div><details><summary>Research benchmark</summary><div id="benchmark" class="emptybench">No verified active-hour benchmark yet. The ten-source trial measured elapsed time only. A rate requires verified points and recorded active hours.</div></details></div>
+</section>
+<!--SURVEYS-->
+<!--HISTORY-->
+<div class="sectionhead" id="register" tabindex="-1"><h2>Objective register</h2><span class="note" id="result-count" aria-live="polite">__COUNT__ shown</span></div>
+<div class="controls">
+<label>Search objectives<input id="search" type="search" placeholder="ID, sport, source, rights, viewing…"></label>
+<label>Workstream<select id="group-filter"><option value="">All workstreams</option></select></label>
+<label>Priority<select id="priority-filter"><option value="">All priorities</option><option value="0">P0 · foundation</option><option value="1">P1 · first product</option><option value="2">P2 · expansion</option><option value="3">P3 · experiment</option></select></label>
+<label>Status<select id="status-filter"><option value="">All statuses</option><option value="planned">Planned</option><option value="in_progress">In progress</option><option value="blocked">Blocked</option><option value="verified">Verified</option></select></label>
+<button type="button" class="btn secondary" id="reset">Clear filters</button>
+</div>
+<div class="toolbar" style="margin-bottom:10px"><button type="button" class="btn" id="export">Export ledger JSON</button><button class="btn secondary" id="choose-file">Import ledger JSON</button><input id="import" type="file" accept="application/json" hidden><span class="note" style="align-self:center">Edits stay in this browser until exported and placed in docs/atlas-status.json.</span></div>
+<div class="tablewrap"><table><thead><tr><th>ID</th><th>Objective</th><th>Workstream</th><th>Priority</th><th>Size</th><th>Status</th><th>Evidence</th><th>Update</th></tr></thead><tbody id="rows"></tbody></table><p id="empty" hidden>No matches. Try another search or clear the filters.</p></div>
+<p class="foot">Source of truth: <a href="atlas-program.md">Atlas programme</a> and <a href="atlas-status.json">status ledger</a>. Dashboard layout follows Microsoft's guidance to put monitoring measures first and keep detail in a drill-down register. <a href="https://learn.microsoft.com/en-gb/power-BI/create-reports/service-dashboards-design-tips">Power BI guidance</a> · <a href="https://awesomedataviz.com/">Awesome Dataviz directory</a> · <a href="https://accessibility.mass.gov/training/data-vis/index.html">accessible data visualization guidance</a>. No external scripts, analytics or accounts are used.</p>
+</main>
+<dialog id="edit-dialog"><form method="dialog" id="edit-form"><h3 id="dialog-title">Update objective</h3><p id="dialog-objective" class="note"></p><label>Status<select id="edit-status"><option value="planned">Planned</option><option value="in_progress">In progress</option><option value="blocked">Blocked</option><option value="verified">Verified</option></select></label><label>Evidence URL or local reference<input id="edit-evidence" type="text" placeholder="Required for verified status"></label><label>Note<input id="edit-note" type="text" placeholder="What changed or what blocks it?"></label><div id="dialog-error" role="alert"></div><div class="actions"><button class="btn secondary" value="cancel">Cancel</button><button class="btn" id="save" value="save">Save update</button></div></form></dialog>
+<script>
+const emptyBenchmark = document.getElementById('benchmark').textContent
+const DATA = /*__ATLAS_DATA__*/;
+const KEY='silbo-atlas-ledger-v1';
+const allowed=new Set(['planned','in_progress','blocked','verified']);
+const baseVersion=JSON.stringify(DATA.ledger)
+let ledger=JSON.parse(baseVersion),working=false,previous=null;
+try{const saved=JSON.parse(localStorage.getItem(KEY));if(saved?.schemaVersion===1&&saved.objectives){if(localStorage.getItem(KEY+'-base')===baseVersion){ledger=saved;working=true}else{previous=saved;localStorage.setItem(KEY+'-previous',JSON.stringify(saved))}}
+previous??=JSON.parse(localStorage.getItem(KEY+'-previous'))}catch{}
+const rows=DATA.rows;
+const byId=Object.fromEntries(rows.map(row=>[row.id,row]));
+const $=id=>document.getElementById(id);
+const status=id=>ledger.objectives[id]?.status||'planned';
+const safeText=s=>document.createTextNode(String(s??''));
+function persist(){$('older').hidden=true;working=true;localStorage.setItem(KEY+'-base',baseVersion);ledger.updatedAt=new Date().toISOString();localStorage.setItem(KEY,JSON.stringify(ledger));render()}
+$('choose-file').onclick=()=>$('import').click()
+function renderNext(){
+  const queue=rows.filter(row=>status(row.id)!=='verified')
+  const rank={blocked:0,in_progress:1,planned:2}
+  queue.sort((a,b)=>rank[status(a.id)]-rank[status(b.id)]||a.priority-b.priority)
+  $('next').replaceChildren(...queue.slice(0,3).map(row=>{
+    const button=document.createElement('button'),label=document.createElement('span')
+    const state=status(row.id)
+    label.className='pill '+state
+    label.textContent=row.id+' · '+(state==='planned'?'P'+row.priority:state.replace('_',' '))
+    const title=document.createElement('span')
+    title.textContent=row.title
+    button.append(label,title)
+    button.onclick=()=>openEdit(row)
+    return button
+  }))
+  if(!queue.length)$('next').textContent='All objectives verified.'
+}
+function render(){
+  renderNext()
+  const total=rows.reduce((sum,row)=>sum+row.points,0);
+  const verified=rows.filter(row=>status(row.id)==='verified');
+  const points=verified.reduce((sum,row)=>sum+row.points,0);
+  $('k-verified').textContent=verified.length;$('k-verified-sub').textContent=`of ${rows.length} · ${Math.round(100*verified.length/rows.length)}%`;
+  $('k-points').textContent=points;$('k-points').nextElementSibling.textContent=`of ${total} planned · ${Math.round(100*points/total)}%`;
+  $('k-working').textContent=rows.filter(row=>status(row.id)==='in_progress').length;
+  $('k-blocked').textContent=rows.filter(row=>status(row.id)==='blocked').length;
+  $('ledger-date').textContent=ledger.updatedAt?(working?'Browser copy · ':'Ledger updated ' )+new Date(ledger.updatedAt).toLocaleString():'No ledger updates yet';
+  const bench=ledger.benchmarks||[];
+  const timed=bench.filter(b=>Number(b.activeHours)>0)
+  const hours=timed.reduce((n,b)=>n+(Number(b.activeHours)||0),0);
+  const earned=timed.reduce((n,b)=>n+(Number(b.verifiedPoints)||0),0);
+  $('k-rate').textContent=hours>0?(earned/hours).toFixed(1):'—';
+  if(!timed.length) $('benchmark').textContent=emptyBenchmark
+  else $('benchmark').textContent=`${timed.length} measured batch${timed.length===1?'':'es'} · ${earned} verified points in ${hours.toFixed(1)} active hours. Review accepted evidence and correction rate in the ledger.`;
+  const groups=[...new Set(rows.map(row=>row.group))];
+  $('groups').replaceChildren(...groups.map(group=>{
+    const subset=rows.filter(row=>row.group===group),done=subset.filter(row=>status(row.id)==='verified').length,working=subset.filter(row=>status(row.id)==='in_progress').length,blocked=subset.filter(row=>status(row.id)==='blocked').length;
+    const item=document.createElement('div');item.className='grouprow';
+    const button=document.createElement('button');button.type='button';button.textContent=group.replace(' (Design chat builds UI)','');button.dataset.group=group;button.dataset.code=subset[0].id[0];button.addEventListener('click',()=>{$('group-filter').value=group;renderTable();$('register').scrollIntoView();$('search').focus({preventScroll:true})});
+    const bar=document.createElement('div');bar.className='barline';bar.setAttribute('role','img');bar.setAttribute('aria-label',`${group}: ${done} verified, ${working} active, ${blocked} blocked of ${subset.length}`);
+    for(const [name,count] of [['verified',done],['working',working],['blocked',blocked]]){const fill=document.createElement('span');fill.className=name;fill.style.width=`${100*count/subset.length}%`;bar.append(fill)}
+    const count=document.createElement('strong');count.textContent=`${done}/${subset.length}`;item.append(button,bar,count);return item;
+  }));
+  $('priority').replaceChildren(...[0,1,2,3].map(p=>{const subset=rows.filter(row=>row.priority===p),item=document.createElement('div');item.className='priorityrow';const label=document.createElement('span');label.textContent=`P${p} · ${['Foundation','First product','Expansion','Experiment'][p]}`;const track=document.createElement('div');track.className='track';const fill=document.createElement('div');fill.className='fill';fill.style.width=`${100*subset.length/rows.length}%`;track.append(fill);const count=document.createElement('strong');count.textContent=`${subset.length} / ${subset.reduce((n,r)=>n+r.points,0)} pts`;item.append(label,track,count);return item}));
+  renderTable();
+}
+function renderTable(){
+  const query=$('search').value.trim().toLowerCase(),group=$('group-filter').value,priority=$('priority-filter').value,filterStatus=$('status-filter').value;
+  for(const button of document.querySelectorAll('[data-group]'))button.setAttribute('aria-pressed',button.dataset.group===group)
+  const subset=rows.filter(row=>(!group||row.group===group)&&(!priority||String(row.priority)===priority)&&(!filterStatus||status(row.id)===filterStatus)&&(!query||`${row.id} ${row.title} ${row.group}`.toLowerCase().includes(query)));
+  $('result-count').textContent=`${subset.length} shown of ${rows.length}`;
+  $('rows').replaceChildren(...subset.map(row=>{
+    const tr=document.createElement('tr');
+    for(const value of [row.id,row.title,row.group,`P${row.priority}`,row.points]){const td=document.createElement('td');td.append(safeText(value));tr.append(td)}
+    const state=document.createElement('td');const pill=document.createElement('span');pill.className='pill '+status(row.id);pill.textContent=status(row.id).replace('_',' ');state.append(pill);tr.append(state);
+    const evidence=document.createElement('td');evidence.textContent=ledger.objectives[row.id]?.evidence||'—';tr.append(evidence);
+    const action=document.createElement('td');const button=document.createElement('button');button.textContent='Update';button.type='button';button.addEventListener('click',()=>openEdit(row));action.append(button);tr.append(action);return tr;
+  }));
+  $('empty').hidden=subset.length!==0
+}
+let editing=null;
+function openEdit(row){editing=row.id;$('dialog-title').textContent=`Update ${row.id}`;$('dialog-objective').textContent=row.title;$('edit-status').value=status(row.id);$('edit-evidence').value=ledger.objectives[row.id]?.evidence||'';$('edit-note').value=ledger.objectives[row.id]?.note||'';$('dialog-error').textContent='';$('edit-dialog').showModal()}
+$('edit-form').addEventListener('submit',event=>{if(event.submitter?.value!=='save')return;event.preventDefault();const state=$('edit-status').value,evidence=$('edit-evidence').value.trim(),note=$('edit-note').value.trim();if(state==='verified'&&!evidence){$('dialog-error').textContent='Verified work needs an evidence reference.';return}if(state==='planned'&&!evidence&&!note)delete ledger.objectives[editing];else ledger.objectives[editing]={status:state,evidence,note,updatedAt:new Date().toISOString()};$('edit-dialog').close();persist()});
+for(const id of ['search','group-filter','priority-filter','status-filter'])$(id).addEventListener(id==='search'?'input':'change',renderTable);
+$('reset').addEventListener('click',()=>{for(const id of ['search','group-filter','priority-filter','status-filter'])$(id).value='';renderTable()});
+function download(data,filename){const blob=new Blob([JSON.stringify(data,null,2)+'\n'],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+$('export').onclick=()=>download(ledger,'atlas-status.json')
+$('older').hidden=!previous||working
+$('download-old').onclick=()=>download(previous,'atlas-previous.json')
+$('import').addEventListener('change',async event=>{const file=event.target.files?.[0];if(!file)return;try{const next=JSON.parse(await file.text());if(next.schemaVersion!==1||!next.objectives||typeof next.objectives!=='object')throw Error('Invalid ledger schema');for(const [id,state] of Object.entries(next.objectives))if(!byId[id]||!allowed.has(state.status)||(state.status==='verified'&&!state.evidence))throw Error(`Invalid objective state: ${id}`);ledger=next;persist()}catch(error){alert(error.message)}event.target.value=''});
+for(const group of [...new Set(rows.map(row=>row.group))]){const option=document.createElement('option');option.value=group;option.textContent=group;$('group-filter').append(option)}
+render();
+</script>
+</body>
+</html>

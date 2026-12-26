@@ -1,0 +1,13 @@
+# Batch134 independent Golzinho QA
+
+**Bounded PASS for receipt integrity and the 2015 Nova Iguaçu local description; HOLD for fresh verification of the remaining municipal findings, identity, general rules and activation.** Reviewed 2026-12-20T11:39:54.499Z, before the 20 December 2026 15:07:59 UTC hard stop. Exact hashes, IDs, pointers and counters are in the [QA receipt](atlas-golzinho-depth-validation-134.json).
+
+Three primary text opens used: the [Nova Iguaçu municipal report](https://novaiguacu.rj.gov.br/2015/11/24/feras-da-bola-coloca-nova-iguacu-na-grande-final-do-golzinho-de-rua/) is readable, dated 24 November 2015, and confirms three on field, reduced goal and no goalkeeper for that historical sub-16 tournament (lines 9–17, especially 16). Guarulhos and Itapevi returned tool accessibility errors once each; no retry. Pirapora was not opened by QA. Those earlier findings remain producer-attributed.
+
+The producer correctly separates the 2025 Guarulhos school adaptation: four active children and three five-minute periods, with unresolved six-player-team wording. It does not overwrite the 2015 three-player description or establish universal rules. All four municipal contexts are historical. No exact parent clock, UTC timestamp, current recurrence, origin date, federation rulebook, English translation, QID merge or equivalence to standardized 3v3 soccer, futsal, futebol de 3 or football3 is approved. General winning/scoring objective remains unknown.
+
+Fifteen immutable input hashes match; the mutable shared run log advanced during review, with both hashes recorded as as-of drift. The 88 row10 → 89 row10 → 92 row1 pointers resolve to Q10290448: 88 holds a QID fallback; 89/92 retain null English labels. Prior QA92 supports language-tagged community metadata only. All four finding hashes and deterministic URL staging IDs recompute; all four URLs have zero exact references in the unchanged index. These are authored-summary/URL hashes, not publisher body/version hashes. Six targeted variant scans reproduce zero matching lines; absence gives no novelty credit.
+
+All 6 producer canonical fields remain null and all 9 eligibility flags false. All 19 G20 sovereign market rows preserve unknown or null live/replay/highlights, provider/destination, service/account/package, exceptions and validity. Zero consumer-rights conclusions.
+
+Zero earned points, new sports/entities/events, imports, media, downloads, contacts, purchases or paid requests; actual usage/cost unknown. Only this validation pair was written. Producer/index/code/Git/UI/DB/jobs unchanged by QA. Public output contains narrow factual paraphrases and URLs, with no source-body copy or license transfer. Documentation-only review; no application checks needed.

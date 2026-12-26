@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "batch": 97,
+  "title": "Independent offline PDC rendered-source acquisition QA97",
+  "reviewedAt": "2026-12-20T09:47:39.448Z",
+  "status": "PASS_bounded_offline_receipt_consistency_only_rights_held",
+  "reviewMode": "Offline local artifact review only; no network or browser; producer runtime outcomes not rerun or independently observed",
+  "inputs": [
+    {
+      "path": "docs/atlas-pdc-rendered-source-97.md",
+      "sha256": "2ab3002de313c7aecacfeb7d1e5d759dfa1bc4f000e1fcece56c9d7c428893e0",
+      "pointer": "whole file"
+    },
+    {
+      "path": "docs/atlas-pdc-rendered-source-97.json",
+      "sha256": "76a536b1131e7aaf326f621c15364e4916d9a3e30c5919845ce83ebf6efb6fca",
+      "pointer": "whole file"
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "sha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+      "pointer": "whole file"
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-validation-95.json",
+      "sha256": "c4d05cffa0a36b510f2d87d800c5459cc93ddfee8cb1a896eec6ff1a3d9f9e9d",
+      "pointer": "whole file"
+    }
+  ],
+  "producerObservation": {
+    "observedAt": "2026-12-20T09:41:53.251Z",
+    "completedAt": "2026-12-20T09:42:09.095Z",
+    "recordedElapsedSeconds": 15.844,
+    "targetUrl": "https://www.pdc.tv/news/2026/december/19/2026-27-paddy-power-world-darts-championship---day-nine-latest/",
+    "primaryNavigationCount": 1,
+    "resourceBlockingInstalledBeforeNavigation": true,
+    "serviceWorkers": "blocked",
+    "constraints": {
+      "screenshots": 0,
+      "mediaDownloads": 0,
+      "additionalNavigations": 0,
+      "accounts": 0,
+      "purchases": 0,
+      "spend": 0,
+      "sourceBodyFiles": 0
+    },
+    "attribution": "Producer97-reported runtime observations; only receipt arithmetic and hashes independently checked locally"
+  },
+  "network": {
+    "observedRequestEvents": 205,
+    "routeContinued": 195,
+    "routeAborted": 10,
+    "responseEvents": 195,
+    "requestFailedEvents": 10,
+    "abortReasons": {
+      "blocked_binary_media_ad_analytics_url": 1,
+      "third_party_data_request": 5,
+      "other_nontext_resource": 2,
+      "blocked_resource_type": 2
+    },
+    "countsMeaning": "Observed Playwright events and route decisions, not claimed server HTTP totals"
+  },
+  "domEvidence": {
+    "url": "https://www.pdc.tv/news/2026/december/19/2026-27-paddy-power-world-darts-championship---day-nine-latest/",
+    "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+    "canonical": null,
+    "articleCount": 0,
+    "h1": [],
+    "dates": [],
+    "jsonLdCount": 0,
+    "relevantLines": "",
+    "bodyTextCharacters": 0,
+    "bodyTextSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "articleTextCharacters": 0,
+    "articleTextSha256": null,
+    "locators": {
+      "body": "body innerText",
+      "article": "article innerText",
+      "title": "document.title",
+      "canonical": "link[rel=\"canonical\"]",
+      "date": "time, [itemprop=\"datePublished\"], meta[property=\"article:published_time\"]"
+    }
+  },
+  "protocolAssessment": {
+    "singleCleanAnonymousNavigation": "Producer describes anonymous installed headless Chromium with preinstalled blocking; count 1, additional 0. Clean browser state not independently tested.",
+    "max45Seconds": "Timestamp difference 15.844 seconds is below 45; configured deadline not retained, so runtime enforcement unverified.",
+    "noRetry": "Producer reports no repeat or alternate URL, additionalNavigations 0; not independently observed.",
+    "imageMediaExclusion": "Preinstalled image/media/font/binary/video/ad/analytics blocking reported. No response-type inventory retained; zero image/media responses cannot be independently established from aggregate counts.",
+    "eventCountMeaning": "195 continued + 10 aborted = 205 observed request events, response195/fail10; Playwright events, not server HTTP totals or article HTTP status proof."
+  },
+  "checks": {
+    "jsonParsed": true,
+    "routeArithmetic": true,
+    "abortReasonArithmetic": true,
+    "responseEventsEqualContinued": true,
+    "failedEventsEqualAborted": true,
+    "recordedElapsedWithin45Seconds": true,
+    "emptyTextHashMatches": true,
+    "historicalHashesMatch": true,
+    "zeroFacts": true,
+    "zeroPoints": true,
+    "producerGatesClosed": true,
+    "historical95GatesClosed": true,
+    "noArticleEvidence": true
+  },
+  "conclusions": {
+    "newFacts": [],
+    "earnedPoints": 0,
+    "newSourceCredit": 0,
+    "newEventCredit": 0,
+    "sourceIdentityMerges": [],
+    "consumerEligibility": "HELD_WITHOUT_COUNTRY_SERVICE_PROOF",
+    "watchRights": "UNKNOWN",
+    "rightsApproved": false,
+    "polandConflictResolution": "UNRESOLVED",
+    "canadaConflictResolution": "UNRESOLVED",
+    "publisherOutageEstablished": false,
+    "publisherProhibitionEstablished": false,
+    "articleDateEstablished": false,
+    "sourceRevisionEstablished": false,
+    "meaning": "Generic title and empty DOM establish no article, currentness, publication date, country service or rights. URL date is not publication proof. No www/help/tickets identity merge authorized."
+  },
+  "gates": {
+    "researchComplete": false,
+    "independentRightsQaAccepted": false,
+    "rightsApproved": false,
+    "canonicalApproved": false,
+    "viewingApproved": false,
+    "designAccepted": false,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "promotionEligible": false,
+    "socialActivationEligible": false
+  },
+  "provenance": {
+    "receiptType": "Rendered DOM summary distinct from historical95 raw HTTP receipt",
+    "bodyTextHashScope": "Empty rendered body innerText; not publisher response bytes or article content",
+    "historical95Preserved": true,
+    "producer97Unmodified": true,
+    "historical95ConflictPointer": "docs/atlas-darts-g20-watch-validation-95.json#/findings",
+    "locators": {
+      "body": "body innerText",
+      "article": "article innerText",
+      "title": "document.title",
+      "canonical": "link[rel=\"canonical\"]",
+      "date": "time, [itemprop=\"datePublished\"], meta[property=\"article:published_time\"]"
+    },
+    "sourceAliasPolicy": "No www/help/tickets merges; historical URLs/hashes remain separate",
+    "wordLimits": {
+      "publisherArticleWordsAvailable": 0,
+      "publisherArticleWordsQuoted": 0,
+      "publisherArticleWordsSummarizedAsNewFacts": 0,
+      "ordinarySingleSourceQuoteLimitWords": 25,
+      "note": "No article excerpt reproduced/reconstructed; title metadata remains attributed producer DOM metadata."
+    }
+  },
+  "limitations": [
+    "Runtime outcomes producer-reported, not rerun.",
+    "Local consistency pass only; enforcement lacks retained configuration and response-type evidence.",
+    "Empty DOM under blocking is not publisher outage or prohibition.",
+    "Poland and Canadian service/package conflicts remain held.",
+    "Historical95 concurrent-source drift warning preserved; no current-source reconciliation."
+  ],
+  "operations": {
+    "writtenFiles": [
+      "docs/atlas-pdc-rendered-source-validation-97.md",
+      "docs/atlas-pdc-rendered-source-validation-97.json"
+    ],
+    "networkRequests": 0,
+    "browserOperations": 0,
+    "gitOperations": 0,
+    "databaseOperations": 0,
+    "uiOperations": 0,
+    "mediaAcquisitions": 0,
+    "sourceOrIndexChanges": 0,
+    "jobsChanged": 0,
+    "spend": 0
+  }
+}

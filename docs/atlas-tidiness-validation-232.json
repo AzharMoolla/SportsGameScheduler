@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "batch": 232,
+  "status": "pass_independent_scoped_tidiness_QA",
+  "reviewedAtUtc": "2026-12-20T20:32:24.092Z",
+  "estimatedSizePoints": 2,
+  "earnedPoints": 0,
+  "productionEligible": false,
+  "inputs": [
+    {
+      "path": "scripts/atlas/staged-storage.mjs",
+      "sha256": "eb9e2b68cfd66421818cf28b37ee4dd40fd8cb60a2267e412fc894810eed32dc"
+    },
+    {
+      "path": "scripts/atlas/staged-storage.node-test.mjs",
+      "sha256": "80289f518d41ba33e219613dcfae7062b0b786d2580e8be758bec33cc521fc27"
+    },
+    {
+      "path": "scripts/atlas/build-research-index.mjs",
+      "sha256": "ee543e3fcd439c92843a8c383a3a65be0299db48f93ad7bc44824c2e51dcd3bf"
+    },
+    {
+      "path": "scripts/atlas/research-index-inputs.json",
+      "sha256": "a5d0c0c93040547db9ff1d5d27b102ae365f1c85db5615ceedb9ca344044759e"
+    },
+    {
+      "path": "scripts/atlas/research-index.node-test.mjs",
+      "sha256": "c526286406a5e63956e95144d19a816c241597626967107f1aa79a291c532db1"
+    }
+  ],
+  "focusedTests": {
+    "storage": 13,
+    "index": 8,
+    "total": 21,
+    "failed": 0
+  },
+  "independentControls": [
+    "exact ordered428 manifest matches850ae80",
+    "same current input output byte equivalence",
+    "all output remains held",
+    "unsafe path \"docs/../x.json\"",
+    "unsafe path \"docs/%2e%2e/x.json\"",
+    "unsafe path \"C:/x.json\"",
+    "unsafe path \"docs/a.json\\n\"",
+    "unsafe path \"docs//a.json\"",
+    "missing selected path fails",
+    "selection order preserved",
+    "under-budget native query",
+    "multi-document valid documents rejected at final SQL ceiling",
+    "UTF8 valid documents rejected at final SQL ceiling",
+    "quote expansion valid documents rejected at final SQL ceiling"
+  ],
+  "independentControlCount": 14,
+  "manifestCount": 428,
+  "exactOrderedMatchTo": "850ae80",
+  "sameCurrentInputsOutputSha256": "f136693038bc8d70f5b617c064555594dee1e57935fd3cb2bf04ef2f93519e98",
+  "algorithmOutputByteIdentical": true,
+  "remainingWorthwhileStructuralIssues": [],
+  "structuralScope": "Changed offline storage/index modules and direct callers/config/tests only",
+  "harnessNote": "Initial old-array extraction offset failed before assertions or file writes; corrected explicit array-block parser then passed.",
+  "limits": [
+    "No DB/schema/RLS/deploy/UI review or mutation",
+    "Full pre-push gates remain root responsibility",
+    "Same-input equivalence does not assert unchanged saved index after root policy-input update",
+    "No billed-token savings or whole-repository cleanup claim"
+  ]
+}

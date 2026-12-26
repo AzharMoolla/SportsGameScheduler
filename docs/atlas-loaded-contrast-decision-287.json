@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "batch": 287,
+  "observedAtUtc": "2026-12-20T22:08:43.417Z",
+  "scope": "tests/e2e/loaded-contrast.spec.ts only; test harness, no production UI change",
+  "problem": "Loaded contrast depends on live schedule state and multi-step network loading inside7500ms. CI50685637997 failed loaded-row precondition before Axe; exact transient response unavailable.",
+  "evidence": "docs/atlas-ci-triage-285.json",
+  "decision": "Use test-local deterministic fixed-date schedule REST fixtures for soccer and motorsport, preserving loaded row precondition and full-page Axe assertions in both themes. Reuse existing fixture pattern if suitable. Match upcoming/recent query semantics and route scope. No arbitrary timeout, retries, skips or weakened assertion.",
+  "optionalTestCleanupAuthorized": true,
+  "commentCleanupAuthorized": true,
+  "validation": "Focused loaded-contrast with3workers, independent test-fixture review; full required gates before push with all repository writes frozen during browser execution.",
+  "productionCodeChanges": 0,
+  "earnedPoints": 0
+}

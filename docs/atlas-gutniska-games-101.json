@@ -1,0 +1,823 @@
+{
+  "schemaVersion": 1,
+  "batch": 101,
+  "scope": "Bounded Swedish primary-text profile of gutniska lekar; collection versus discipline identity, not canonical approval",
+  "asOfUtc": "2026-12-20T09:50:15Z",
+  "status": "held_collection_and_discipline_candidates_pending_independent_qa",
+  "seed": {
+    "knowledgeId": "Q10511221",
+    "priorFile": "docs/atlas-native-labels-92.json",
+    "priorPointer": "/rows/2",
+    "producer88Pointer": "/rows/23",
+    "label": {
+      "language": "sv",
+      "value": "gutniska lekar"
+    },
+    "description": {
+      "language": "sv",
+      "value": "traditionella idrotter på Gotland"
+    },
+    "englishLabel": null,
+    "identityMapping": "Community QID mapping candidate only; primary publishers do not assert Q10511221"
+  },
+  "workingGloss": {
+    "value": "traditional games of Gotland",
+    "language": "en",
+    "status": "Working descriptive gloss, not an attested English name or canonical translation",
+    "sourceBasis": [
+      "Native92 Swedish description",
+      "G101-S4:L71 and L93–95",
+      "G101-S5:L4–5"
+    ]
+  },
+  "localPreflight": {
+    "masterRows": 745,
+    "aliasRows": 26,
+    "currentRoutes": 20,
+    "communityProposals": 9,
+    "sourceIndexGroups": 1763,
+    "terms": [
+      "gutnisk",
+      "gotland",
+      "stånga",
+      "stanga",
+      "varpa",
+      "pärk"
+    ],
+    "relatedArchiveRows": [],
+    "relatedIndexRecords": [],
+    "priorProducerQa": "No related indexed Gotland/gutniska/Stångaspelen/varpa/pärk record or related expansion/QA found. Native92 and its QA read. Park golf SP-0724 and Ground golf SP-0733 lexical park matches are unrelated and not joined.",
+    "limits": "Lexical comparison only; no match establishes neither novelty nor absence. No current route or community label matched the local terms.",
+    "inputs": [
+      {
+        "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+        "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f"
+      },
+      {
+        "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+        "sha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f"
+      },
+      {
+        "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+        "sha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500"
+      },
+      {
+        "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+        "sha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a"
+      },
+      {
+        "file": "src/domain/sports.ts",
+        "sha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35"
+      },
+      {
+        "file": "src/pages/OtherSports.tsx",
+        "sha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc"
+      },
+      {
+        "file": "docs/atlas-native-labels-92.json",
+        "sha256": "1eb667f029e14570af78dc79b1bb5c794b6d8d6c8e38804cfb4937f5b2015932"
+      },
+      {
+        "file": "docs/atlas-native-labels-validation-92.json",
+        "sha256": "0f183f17e14a7635c0ea25e74a97355a6b556187e1ff20ea5d706187e3e57ae0"
+      },
+      {
+        "file": "docs/data/atlas-research-source-index.json",
+        "sha256": "7f800dc49891fa3aff41a84929003b7fb437996e4265155be9c43495297afdbe"
+      },
+      {
+        "file": "docs/atlas-viewer-watch-markets-94.json",
+        "sha256": "43e6d23d67004a8c4066471c05aa8072e8d1c5fefe8d68fa011f619f6237214c"
+      },
+      {
+        "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+        "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+      },
+      {
+        "file": "scripts/atlas/reconcile-sources.mjs",
+        "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e"
+      }
+    ]
+  },
+  "normalizer": {
+    "module": "scripts/atlas/reconcile-sources.mjs",
+    "function": "normalizeUrl",
+    "sourceIdRule": "atlas-url- plus first20 lowercase hex SHA256 of normalized URL",
+    "indexMutated": false
+  },
+  "sources": [
+    {
+      "researchSourceRef": "G101-S1",
+      "sourceId": "atlas-url-298a52ef5552451674f2",
+      "url": "https://www.gutniskidrott.org/stangaspelen/",
+      "normalizedUrl": "https://www.gutniskidrott.org/stangaspelen/",
+      "publisher": "Föreningen Gutnisk Idrott",
+      "sourceLanguage": "sv",
+      "publisherCountry": "SE",
+      "viewerEntitlementNotInferred": true,
+      "toolRef": "turn853view0",
+      "locator": "L26–55",
+      "evidenceExcerpt": "Detta evenemang innehåller alla de gutniska idrotterna",
+      "evidenceExcerptSha256": "493b39d39914daca12b49152849f372f3c4bebac1ac441e50fd36e2b6f1d1c26",
+      "hashScope": "Exact UTF-8 excerpt above only; not origin bytes or full tool response",
+      "summary": "Organizer event directory describes a multi-discipline gathering; 2026 results/invitation and separate Pärk/Varpa/arena forms are listed.",
+      "observedAsOfUtc": "2026-12-20T09:50:15Z",
+      "observationTimePrecision": "Assembly timestamp; exact individual request times not instrumented",
+      "toolCacheLabel": "today",
+      "originHttpStatus": null,
+      "originBodySha256": null,
+      "publisherUpdatedAt": null,
+      "existingIndexReferences": [],
+      "status": "public_primary_text_read",
+      "rightsPolicy": "Unreviewed; minimal factual paraphrases and short evidence locators only; no text/media reuse permission inferred"
+    },
+    {
+      "researchSourceRef": "G101-S2",
+      "sourceId": "atlas-url-4903ea78693df90d861d",
+      "url": "https://www.gutniskidrott.org/",
+      "normalizedUrl": "https://www.gutniskidrott.org/",
+      "publisher": "Föreningen Gutnisk Idrott",
+      "sourceLanguage": "sv",
+      "publisherCountry": "SE",
+      "viewerEntitlementNotInferred": true,
+      "toolRef": "turn853view1",
+      "locator": "L26–50",
+      "evidenceExcerpt": "Gutniska Idrotter",
+      "evidenceExcerptSha256": "2c5d6ac84ea8555b96fe4c16f72593a240954a0ecc9aa0c38a127a665e181b6c",
+      "hashScope": "Exact UTF-8 excerpt above only; not origin bytes or full tool response",
+      "summary": "Organizer directory separates named 2026 competitions and links a sport-information PDF, left unopened.",
+      "observedAsOfUtc": "2026-12-20T09:50:15Z",
+      "observationTimePrecision": "Assembly timestamp; exact individual request times not instrumented",
+      "toolCacheLabel": "today",
+      "originHttpStatus": null,
+      "originBodySha256": null,
+      "publisherUpdatedAt": null,
+      "existingIndexReferences": [],
+      "status": "public_primary_text_read",
+      "rightsPolicy": "Unreviewed; minimal factual paraphrases and short evidence locators only; no text/media reuse permission inferred"
+    },
+    {
+      "researchSourceRef": "G101-S3",
+      "sourceId": "atlas-url-53b52170312d89f454e1",
+      "url": "https://www.gutniskidrott.org/dokument/",
+      "normalizedUrl": "https://www.gutniskidrott.org/dokument/",
+      "publisher": "Föreningen Gutnisk Idrott",
+      "sourceLanguage": "sv",
+      "publisherCountry": "SE",
+      "viewerEntitlementNotInferred": true,
+      "toolRef": "turn853view2",
+      "locator": "L26–40",
+      "evidenceExcerpt": "Regler Pärk",
+      "evidenceExcerptSha256": "accaf15d539b99518704627a59240833f99e6c45ad662c2678e77c000ed5a73f",
+      "hashScope": "Exact UTF-8 excerpt above only; not origin bytes or full tool response",
+      "summary": "Separate rule-document links exist for Pärk, Stenvarpa and Stanggstörtningg; their files were not fetched or validated.",
+      "observedAsOfUtc": "2026-12-20T09:50:15Z",
+      "observationTimePrecision": "Assembly timestamp; exact individual request times not instrumented",
+      "toolCacheLabel": "today",
+      "originHttpStatus": null,
+      "originBodySha256": null,
+      "publisherUpdatedAt": null,
+      "existingIndexReferences": [],
+      "status": "public_primary_text_read",
+      "rightsPolicy": "Unreviewed; minimal factual paraphrases and short evidence locators only; no text/media reuse permission inferred"
+    },
+    {
+      "researchSourceRef": "G101-S4",
+      "sourceId": "atlas-url-bb35275c0f2494bf9a1a",
+      "url": "https://gotland.com/stangaspelen/",
+      "normalizedUrl": "https://gotland.com/stangaspelen/",
+      "publisher": "Region Gotland official inspiration site",
+      "sourceLanguage": "sv",
+      "publisherCountry": "SE",
+      "viewerEntitlementNotInferred": true,
+      "toolRef": "turn853view3",
+      "locator": "L64–95; L181",
+      "evidenceExcerpt": "8-12 juli 2026",
+      "evidenceExcerptSha256": "81577640b4b7e6344624db966582c4f0ac00fa725302e6dbc48f51db3b0ecc34",
+      "hashScope": "Exact UTF-8 excerpt above only; not origin bytes or full tool response",
+      "summary": "Region page distinguishes varpa, pärk, gutnisk femkamp, stanggstörtningg and a games category. Pärk description concerns Bakpärk. Only 2026 dates are explicit.",
+      "observedAsOfUtc": "2026-12-20T09:50:15Z",
+      "observationTimePrecision": "Assembly timestamp; exact individual request times not instrumented",
+      "toolCacheLabel": "today",
+      "originHttpStatus": null,
+      "originBodySha256": null,
+      "publisherUpdatedAt": null,
+      "existingIndexReferences": [],
+      "status": "public_primary_text_read",
+      "rightsPolicy": "Unreviewed; minimal factual paraphrases and short evidence locators only; no text/media reuse permission inferred"
+    },
+    {
+      "researchSourceRef": "G101-S5",
+      "sourceId": "atlas-url-a0549c73d751b131e965",
+      "url": "https://www.bungemuseet.se/lekplats/",
+      "normalizedUrl": "https://www.bungemuseet.se/lekplats/",
+      "publisher": "Bungemuseet",
+      "sourceLanguage": "sv",
+      "publisherCountry": "SE",
+      "viewerEntitlementNotInferred": true,
+      "toolRef": "turn853view4",
+      "locator": "L0–5; L20",
+      "evidenceExcerpt": "De gamla gutniska lekarna är en del av det gotländska kulturarvet.",
+      "evidenceExcerptSha256": "cfc4c092ff6f51bbe7885515bfb20432ed5fbc4a0bd0e8d68f1d522aa2f6fb84",
+      "hashScope": "Exact UTF-8 excerpt above only; not origin bytes or full tool response",
+      "summary": "Museum treats the games as cultural heritage, with some competitive sporting practice; this does not establish one uniform sport.",
+      "observedAsOfUtc": "2026-12-20T09:50:15Z",
+      "observationTimePrecision": "Assembly timestamp; exact individual request times not instrumented",
+      "toolCacheLabel": "last week",
+      "originHttpStatus": null,
+      "originBodySha256": null,
+      "publisherUpdatedAt": null,
+      "existingIndexReferences": [],
+      "status": "public_primary_text_read",
+      "rightsPolicy": "Unreviewed; minimal factual paraphrases and short evidence locators only; no text/media reuse permission inferred"
+    }
+  ],
+  "identityFinding": {
+    "candidateKind": "collection of traditional games/sports and cultural practices",
+    "singleSportClaim": false,
+    "reason": "Organizer uses plural sports and separate forms/rule pointers; Region describes several named disciplines; museum gives cultural-heritage context. Scope can be broad collectively and narrower as a programme category; neither implies a universal ruleset.",
+    "qidJoinApproved": false,
+    "sourceRefs": [
+      "G101-S1",
+      "G101-S3",
+      "G101-S4",
+      "G101-S5"
+    ],
+    "canonicalSportId": null,
+    "canonicalCompetitionId": null,
+    "canonicalEventId": null,
+    "gates": {
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "canonicalPromotionEligible": false,
+      "sportIdentityVerified": false,
+      "authorityVerified": false,
+      "fixtureVerified": false,
+      "rightsVerified": false,
+      "watchVerified": false,
+      "photoReady": false,
+      "mergeEligible": false,
+      "pollingEligible": false
+    },
+    "watchRightsRef": "G101-WATCH-01"
+  },
+  "disciplineCandidates": [
+    {
+      "researchRef": "G101-D1",
+      "label": "Varpa",
+      "labelLanguage": "sv",
+      "classificationCandidate": "distinct discipline; throwing sport",
+      "context": "Separate organizer entry forms/rule pointers; keep distinct from Pärk and the games collection.",
+      "proof": [
+        "G101-S1:L51–53",
+        "G101-S3:L36–38",
+        "G101-S4:L74–76"
+      ],
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "gates": {
+        "productionEligible": false,
+        "importEligible": false,
+        "publicationEligible": false,
+        "canonicalPromotionEligible": false,
+        "sportIdentityVerified": false,
+        "authorityVerified": false,
+        "fixtureVerified": false,
+        "rightsVerified": false,
+        "watchVerified": false,
+        "photoReady": false,
+        "mergeEligible": false,
+        "pollingEligible": false
+      },
+      "watchRightsRef": "G101-WATCH-01"
+    },
+    {
+      "researchRef": "G101-D2",
+      "label": "Pärk",
+      "labelLanguage": "sv",
+      "classificationCandidate": "distinct discipline; team ball game",
+      "context": "Organizer has separate forms and rule pointers. Region prose describes Bakpärk; this does not equate every Pärk variant or justify a merged ruleset.",
+      "proof": [
+        "G101-S1:L42–49",
+        "G101-S3:L32–34",
+        "G101-S4:L79–81"
+      ],
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "gates": {
+        "productionEligible": false,
+        "importEligible": false,
+        "publicationEligible": false,
+        "canonicalPromotionEligible": false,
+        "sportIdentityVerified": false,
+        "authorityVerified": false,
+        "fixtureVerified": false,
+        "rightsVerified": false,
+        "watchVerified": false,
+        "photoReady": false,
+        "mergeEligible": false,
+        "pollingEligible": false
+      },
+      "watchRightsRef": "G101-WATCH-01"
+    },
+    {
+      "researchRef": "G101-D3",
+      "label": "Gutnisk femkamp",
+      "labelLanguage": "sv",
+      "classificationCandidate": "combined multi-discipline contest",
+      "context": "Region describes a five-part elimination contest; component list/rules intentionally not reproduced.",
+      "proof": [
+        "G101-S4:L84–86"
+      ],
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "gates": {
+        "productionEligible": false,
+        "importEligible": false,
+        "publicationEligible": false,
+        "canonicalPromotionEligible": false,
+        "sportIdentityVerified": false,
+        "authorityVerified": false,
+        "fixtureVerified": false,
+        "rightsVerified": false,
+        "watchVerified": false,
+        "photoReady": false,
+        "mergeEligible": false,
+        "pollingEligible": false
+      },
+      "watchRightsRef": "G101-WATCH-01"
+    },
+    {
+      "researchRef": "G101-D4",
+      "label": "Stanggstörtningg",
+      "labelLanguage": "sv",
+      "classificationCandidate": "distinct discipline; pole-toss contest",
+      "context": "Regional page also supplies Swedish form stångstörtning; organizer has a separate rules-document pointer. No equivalence to Scottish rules is asserted.",
+      "proof": [
+        "G101-S3:L40",
+        "G101-S4:L89–91"
+      ],
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "gates": {
+        "productionEligible": false,
+        "importEligible": false,
+        "publicationEligible": false,
+        "canonicalPromotionEligible": false,
+        "sportIdentityVerified": false,
+        "authorityVerified": false,
+        "fixtureVerified": false,
+        "rightsVerified": false,
+        "watchVerified": false,
+        "photoReady": false,
+        "mergeEligible": false,
+        "pollingEligible": false
+      },
+      "watchRightsRef": "G101-WATCH-01"
+    }
+  ],
+  "parentCompetitionLead": {
+    "researchRef": "G101-P1",
+    "label": "Stångaspelen",
+    "kind": "multi-discipline event/competition directory lead",
+    "date2027": null,
+    "dated2027CandidateCreated": false,
+    "historicalDateEvidence": {
+      "startDate": "2026-07-08",
+      "endDate": "2026-07-12",
+      "precision": "date_only",
+      "sourceRef": "G101-S4:L69",
+      "notCurrentFixture": true
+    },
+    "context": "Annual description cannot roll 2026 dates into 2027. Organizer banner age 101 conflicts with regional age 102; no derived edition number retained. This is one undated parent lead, zero new dated events.",
+    "officialDirectorySourceRef": "G101-S1",
+    "canonicalSportId": null,
+    "canonicalCompetitionId": null,
+    "canonicalEventId": null,
+    "gates": {
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "canonicalPromotionEligible": false,
+      "sportIdentityVerified": false,
+      "authorityVerified": false,
+      "fixtureVerified": false,
+      "rightsVerified": false,
+      "watchVerified": false,
+      "photoReady": false,
+      "mergeEligible": false,
+      "pollingEligible": false
+    },
+    "watchRightsRef": "G101-WATCH-01"
+  },
+  "watchRights": {
+    "researchRef": "G101-WATCH-01",
+    "policyFile": "docs/data/atlas-watch-coverage-policy-20261220.json",
+    "policy94": "docs/atlas-viewer-watch-markets-94.md",
+    "scope": "Collection/discipline/undated parent directory leads only; no sport-wide or event-season entitlement",
+    "sportAndDisciplineRefs": [
+      "Q10511221",
+      "G101-D1",
+      "G101-D2",
+      "G101-D3",
+      "G101-D4"
+    ],
+    "competitionRef": "G101-P1",
+    "season": null,
+    "edition": null,
+    "event": null,
+    "canonicalSportId": null,
+    "canonicalCompetitionId": null,
+    "canonicalEventId": null,
+    "rightsHolder": null,
+    "broadcaster": null,
+    "platform": null,
+    "agreement": null,
+    "officialDestinations": [
+      {
+        "destinationRef": "G101-DEST-1",
+        "sourceRef": "G101-S1",
+        "url": "https://www.gutniskidrott.org/stangaspelen/",
+        "role": "organizer event directory",
+        "playback": false
+      },
+      {
+        "destinationRef": "G101-DEST-2",
+        "sourceRef": "G101-S2",
+        "url": "https://www.gutniskidrott.org/",
+        "role": "organizer sport/competition directory",
+        "playback": false
+      }
+    ],
+    "evidenceSourceRefs": [
+      "G101-S1",
+      "G101-S2",
+      "G101-S3",
+      "G101-S4",
+      "G101-S5"
+    ],
+    "live": "unknown",
+    "replay": "unknown",
+    "highlights": "unknown",
+    "audio": "unknown",
+    "feedLanguage": "unknown",
+    "sessionCoverage": "unknown",
+    "accountRequired": "unknown",
+    "packageName": null,
+    "cost": "unknown",
+    "rightsTerm": null,
+    "eventApplicability": null,
+    "playbackWindow": null,
+    "replayWindow": null,
+    "territorialInclusions": null,
+    "territorialExclusions": null,
+    "subnationalBlackouts": null,
+    "serviceAvailability": "unknown",
+    "marketObservations": [
+      {
+        "viewerCountry": "AR",
+        "state": "unknown",
+        "reason": "No matching broadcaster, platform, territory, content or window grant found in bounded primary text; targeted service/rights research not performed.",
+        "coverageRef": null,
+        "approvedDestinationRef": null,
+        "subnationalContext": null,
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "audio": "unknown",
+        "serviceAvailability": "unknown"
+      },
+      {
+        "viewerCountry": "AU",
+        "state": "unknown",
+        "reason": "No matching broadcaster, platform, territory, content or window grant found in bounded primary text; targeted service/rights research not performed.",
+        "coverageRef": null,
+        "approvedDestinationRef": null,
+        "subnationalContext": null,
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "audio": "unknown",
+        "serviceAvailability": "unknown"
+      },
+      {
+        "viewerCountry": "BR",
+        "state": "unknown",
+        "reason": "No matching broadcaster, platform, territory, content or window grant found in bounded primary text; targeted service/rights research not performed.",
+        "coverageRef": null,
+        "approvedDestinationRef": null,
+        "subnationalContext": null,
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "audio": "unknown",
+        "serviceAvailability": "unknown"
+      },
+      {
+        "viewerCountry": "CA",
+        "state": "unknown",
+        "reason": "No matching broadcaster, platform, territory, content or window grant found in bounded primary text; targeted service/rights research not performed.",
+        "coverageRef": null,
+        "approvedDestinationRef": null,
+        "subnationalContext": null,
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "audio": "unknown",
+        "serviceAvailability": "unknown"
+      },
+      {
+        "viewerCountry": "CN",
+        "state": "unknown",
+        "reason": "No matching broadcaster, platform, territory, content or window grant found in bounded primary text; targeted service/rights research not performed.",
+        "coverageRef": null,
+        "approvedDestinationRef": null,
+        "subnationalContext": null,
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "audio": "unknown",
+        "serviceAvailability": "unknown"
+      },
+      {
+        "viewerCountry": "FR",
+        "state": "unknown",
+        "reason": "No matching broadcaster, platform, territory, content or window grant found in bounded primary text; targeted service/rights research not performed.",
+        "coverageRef": null,
+        "approvedDestinationRef": null,
+        "subnationalContext": null,
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "audio": "unknown",
+        "serviceAvailability": "unknown"
+      },
+      {
+        "viewerCountry": "DE",
+        "state": "unknown",
+        "reason": "No matching broadcaster, platform, territory, content or window grant found in bounded primary text; targeted service/rights research not performed.",
+        "coverageRef": null,
+        "approvedDestinationRef": null,
+        "subnationalContext": null,
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "audio": "unknown",
+        "serviceAvailability": "unknown"
+      },
+      {
+        "viewerCountry": "IN",
+        "state": "unknown",
+        "reason": "No matching broadcaster, platform, territory, content or window grant found in bounded primary text; targeted service/rights research not performed.",
+        "coverageRef": null,
+        "approvedDestinationRef": null,
+        "subnationalContext": null,
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "audio": "unknown",
+        "serviceAvailability": "unknown"
+      },
+      {
+        "viewerCountry": "ID",
+        "state": "unknown",
+        "reason": "No matching broadcaster, platform, territory, content or window grant found in bounded primary text; targeted service/rights research not performed.",
+        "coverageRef": null,
+        "approvedDestinationRef": null,
+        "subnationalContext": null,
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "audio": "unknown",
+        "serviceAvailability": "unknown"
+      },
+      {
+        "viewerCountry": "IT",
+        "state": "unknown",
+        "reason": "No matching broadcaster, platform, territory, content or window grant found in bounded primary text; targeted service/rights research not performed.",
+        "coverageRef": null,
+        "approvedDestinationRef": null,
+        "subnationalContext": null,
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "audio": "unknown",
+        "serviceAvailability": "unknown"
+      },
+      {
+        "viewerCountry": "JP",
+        "state": "unknown",
+        "reason": "No matching broadcaster, platform, territory, content or window grant found in bounded primary text; targeted service/rights research not performed.",
+        "coverageRef": null,
+        "approvedDestinationRef": null,
+        "subnationalContext": null,
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "audio": "unknown",
+        "serviceAvailability": "unknown"
+      },
+      {
+        "viewerCountry": "MX",
+        "state": "unknown",
+        "reason": "No matching broadcaster, platform, territory, content or window grant found in bounded primary text; targeted service/rights research not performed.",
+        "coverageRef": null,
+        "approvedDestinationRef": null,
+        "subnationalContext": null,
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "audio": "unknown",
+        "serviceAvailability": "unknown"
+      },
+      {
+        "viewerCountry": "KR",
+        "state": "unknown",
+        "reason": "No matching broadcaster, platform, territory, content or window grant found in bounded primary text; targeted service/rights research not performed.",
+        "coverageRef": null,
+        "approvedDestinationRef": null,
+        "subnationalContext": null,
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "audio": "unknown",
+        "serviceAvailability": "unknown"
+      },
+      {
+        "viewerCountry": "RU",
+        "state": "unknown",
+        "reason": "No matching broadcaster, platform, territory, content or window grant found in bounded primary text; targeted service/rights research not performed.",
+        "coverageRef": null,
+        "approvedDestinationRef": null,
+        "subnationalContext": null,
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "audio": "unknown",
+        "serviceAvailability": "unknown"
+      },
+      {
+        "viewerCountry": "SA",
+        "state": "unknown",
+        "reason": "No matching broadcaster, platform, territory, content or window grant found in bounded primary text; targeted service/rights research not performed.",
+        "coverageRef": null,
+        "approvedDestinationRef": null,
+        "subnationalContext": null,
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "audio": "unknown",
+        "serviceAvailability": "unknown"
+      },
+      {
+        "viewerCountry": "ZA",
+        "state": "unknown",
+        "reason": "No matching broadcaster, platform, territory, content or window grant found in bounded primary text; targeted service/rights research not performed.",
+        "coverageRef": null,
+        "approvedDestinationRef": null,
+        "subnationalContext": null,
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "audio": "unknown",
+        "serviceAvailability": "unknown"
+      },
+      {
+        "viewerCountry": "TR",
+        "state": "unknown",
+        "reason": "No matching broadcaster, platform, territory, content or window grant found in bounded primary text; targeted service/rights research not performed.",
+        "coverageRef": null,
+        "approvedDestinationRef": null,
+        "subnationalContext": null,
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "audio": "unknown",
+        "serviceAvailability": "unknown"
+      },
+      {
+        "viewerCountry": "GB",
+        "state": "unknown",
+        "reason": "No matching broadcaster, platform, territory, content or window grant found in bounded primary text; targeted service/rights research not performed.",
+        "coverageRef": null,
+        "approvedDestinationRef": null,
+        "subnationalContext": null,
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "audio": "unknown",
+        "serviceAvailability": "unknown"
+      },
+      {
+        "viewerCountry": "US",
+        "state": "unknown",
+        "reason": "No matching broadcaster, platform, territory, content or window grant found in bounded primary text; targeted service/rights research not performed.",
+        "coverageRef": null,
+        "approvedDestinationRef": null,
+        "subnationalContext": null,
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "audio": "unknown",
+        "serviceAvailability": "unknown"
+      }
+    ],
+    "unknownNotUnavailable": true,
+    "sourceCountryLanguageDoNotEstablishRights": true,
+    "officialYouTubeWorldwideInferred": false,
+    "historicalReplayImpliesLive": false,
+    "lastSuccessfulRightsCheckAt": null,
+    "observedAsOfUtc": "2026-12-20T09:50:15Z",
+    "publisherUpdatedAt": null,
+    "failedCheckHistory": [
+      {
+        "url": "https://www.gutniskidrott.org/kalendarie-2/",
+        "toolRef": "turn854view0",
+        "status": "Internal Error / inaccessible via tool",
+        "rightsEvidenceObtained": false,
+        "retried": false
+      }
+    ],
+    "reviewer": "producer101; independent QA required",
+    "correctionLineage": [],
+    "manualReviewTrigger": "When organizer posts an explicit future edition or an official rights/broadcast announcement; no polling created",
+    "nextPrimaryCheck": "Read organizer future-edition/rights announcement or accessible competition calendar, then the named official broadcaster exact event listing and territory/package help. Keep each live/replay/highlights window separate; service reach must be evidenced for G20 countries before approval.",
+    "gates": {
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "canonicalPromotionEligible": false,
+      "sportIdentityVerified": false,
+      "authorityVerified": false,
+      "fixtureVerified": false,
+      "rightsVerified": false,
+      "watchVerified": false,
+      "photoReady": false,
+      "mergeEligible": false,
+      "pollingEligible": false
+    }
+  },
+  "budget": {
+    "searchQueryCap": 2,
+    "searchQueries": 2,
+    "primaryTextOpenCap": 6,
+    "primaryTextOpenAttempts": 6,
+    "successfulPrimaryTextOpens": 5,
+    "failedPrimaryTextOpens": 1,
+    "retries": 0,
+    "capReached": true,
+    "alternateAfterError": 0,
+    "searchQueriesText": [
+      "Stångaspelen officiell gutniska lekar pärk varpa 2027",
+      "site.gotland.se gutniska lekar Stångaspelen"
+    ],
+    "searchToolRef": "turn852search0–17",
+    "unopenedSearchResultsNotFactEvidence": true,
+    "networkRequestTimes": null,
+    "mediaRequests": 0,
+    "binaryDownloads": 0,
+    "playback": 0,
+    "accounts": 0,
+    "spend": 0,
+    "outreach": 0
+  },
+  "constraints": {
+    "onlyAssignedFilesWritten": true,
+    "noUiDbImportsJobsGit": true,
+    "noMediaPixelsPreviewsDownloads": true,
+    "rawBodiesRetained": false,
+    "sourceIndexMutated": false,
+    "qaRequired": true
+  },
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEventId": null,
+  "gates": {
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "canonicalPromotionEligible": false,
+    "sportIdentityVerified": false,
+    "authorityVerified": false,
+    "fixtureVerified": false,
+    "rightsVerified": false,
+    "watchVerified": false,
+    "photoReady": false,
+    "mergeEligible": false,
+    "pollingEligible": false
+  },
+  "earnedPoints": 0,
+  "newSportsCredited": 0,
+  "newEventsCredited": 0,
+  "independentQARequired": true,
+  "ownedFiles": [
+    "docs/atlas-gutniska-games-101.md",
+    "docs/atlas-gutniska-games-101.json"
+  ],
+  "nextStep": "Independent QA of evidence pointers, local input hashes, collection/discipline separation and 19-market unknown watch passport. Producer stopped at source cap."
+}

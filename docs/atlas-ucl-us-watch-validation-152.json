@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "batch": 152,
+  "asOf": "2026-12-20T12:25:26.495Z",
+  "status": "PASS_bounded_US_advertisement_followup_ONLY; consumer_rights_activation_HOLD",
+  "earnedPoints": 0,
+  "newSourceCredit": 0,
+  "newEventCredit": 0,
+  "completeCountryBaselines": 0,
+  "approvedDestinations": 0,
+  "inputs": [
+    {
+      "path": "docs/atlas-ucl-us-watch-152.md",
+      "sha256": "197fa7cfc32109fd5a7fa173019088d74b6b14c61a18f2cac306069846384010",
+      "observedAt": "2026-12-20T12:25:26.495Z"
+    },
+    {
+      "path": "docs/atlas-ucl-us-watch-152.json",
+      "sha256": "0048b8c87f675e34e6f677c678dffc10a62174c58e94dc63e1c2e512ef4a542d",
+      "observedAt": "2026-12-20T12:25:26.495Z"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.json",
+      "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+      "observedAt": "2026-12-20T12:25:26.495Z"
+    }
+  ],
+  "producerInputComparisons": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "currentSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "matches": true,
+      "mutableLedger": false
+    },
+    {
+      "path": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "3919e344fb4b7277151cfa80516c8c2d6d8b5e616c1664b2cfd0c1d7bff7df16",
+      "currentSha256": "a8523eaf93e6b3aebc74f1adf02fb04822f601e9572a05a2576f0729d3f5a566",
+      "matches": false,
+      "mutableLedger": true
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "currentSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "matches": true,
+      "mutableLedger": false
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-validation-104.json",
+      "sha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8",
+      "currentSha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8",
+      "matches": true,
+      "mutableLedger": false
+    }
+  ],
+  "baselineReference": {
+    "subjectPointer": "/subject",
+    "destinationRefs": [
+      "D104-US-1",
+      "D104-US-2",
+      "D104-US-3"
+    ],
+    "reuseMode": "reference_only_no_baseline_objects_copied",
+    "path": "docs/atlas-uefa-g20-watch-104.json",
+    "countryCodes": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "marketPointer": "/markets/18",
+    "locator": "line85",
+    "sourceRef": "S104-GUIDE",
+    "providerRefs": [
+      "P104-US-1",
+      "P104-US-2",
+      "P104-US-3"
+    ],
+    "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+    "other18Countries": "unresearched_unchanged",
+    "hashMatches": true,
+    "marketMatches": true,
+    "providerAndDestinationRefsResolve": true,
+    "subjectAndEditionMatch": true,
+    "countryCount": 19,
+    "uniqueCountryCount": 19
+  },
+  "independentSources": [
+    {
+      "sourceRef": "S152-SEASON",
+      "producerPointer": "/sources/0",
+      "url": "https://www.paramountplus.com/sneak-peak/uefa-champions-league-schedule/",
+      "receipt": "turn1046view0",
+      "locator": "lines7-20,31,86-90,159-163",
+      "fact": "The2026/27 article advertises every match live/on demand, app access with any subscription plan, and prompt replays. Advertisement is not inventory or territorial clearance.",
+      "urlSha256": "f2595363e8cbfd9be0042ce1bdcceed4a881ee254ebcff96998d15876cb469cc",
+      "publisherBodySha256": null
+    },
+    {
+      "sourceRef": "S152-HELP",
+      "producerPointer": "/sources/1",
+      "url": "https://cbsi.my.salesforce-sites.com/CBSi/articles/en_US/Knowledge/PD-How-do-I-find-UEFA-Champions-League-and-Europa-League-schedules-and-watch-matches-live?data=&popup=false&template=ottShoTemplate",
+      "receipt": "turn1046view1",
+      "locator": "lines27-30,50-57,59-65; legacy footer80-82",
+      "fact": "Help identifies the UCL route and Match Replays carousel; a delay follows completion. Its highlights channel is advertised for Essential/Premium. The SHOWTIME footer does not establish Paramount+ US service-country terms.",
+      "urlSha256": "1a9a3c88bee42426de31a60546ab6f032f26b7f9114a4f91805b7177dc815441",
+      "publisherBodySha256": null
+    }
+  ],
+  "network": {
+    "maxOfficialTextOpens": 3,
+    "opensUsed": 2,
+    "queriesUsed": 0,
+    "failedOpens": 0,
+    "redirects": 0,
+    "retries": 0,
+    "failedProducerRoutesRetried": false,
+    "availabilityHelpOpened": false,
+    "homepageOpened": false,
+    "mediaRequests": 0,
+    "login": false,
+    "playback": false,
+    "downloads": 0
+  },
+  "producerBudgetAudit": {
+    "claimed": {
+      "failedRetries": 0,
+      "spend": 0,
+      "accounts": 0,
+      "mediaRequests": 0,
+      "failedOpens": 2,
+      "opensUsed": 5,
+      "officialTextOpenLimit": 5,
+      "queriesUsed": 2,
+      "queryLimit": 2,
+      "redirects": 1
+    },
+    "queriesRecorded": 2,
+    "sourcesRecorded": 5,
+    "receiptHashMatches": true,
+    "receiptSourceMetadataMatches": true,
+    "sourceOutcomeCountsConsistent": true,
+    "historicalToolExecutionIndependentlyReplayed": false,
+    "meaning": "Two searches/five opens are producer-attributed and metadata-consistent; two failures and one Brazil redirect were not retried. QA used two separate readable text opens."
+  },
+  "checks": {
+    "producerReferencesResolved": true,
+    "baselineByteIdentityVerified": true,
+    "countryOrderAnd19UniqueTargetsVerified": true,
+    "USOnlyOverlay": true,
+    "other18UnresearchedUnchanged": true,
+    "localProviderAndDestinationIDsPreserved": true,
+    "paramountOnlyDeepened": true,
+    "tudnDaznRightsLanguagePackageNotUpgraded": true,
+    "canonicalNullAndActivationFalse": true,
+    "zeroCredit": true,
+    "privateReceiptHashAndMetadataVerified": true
+  },
+  "scopeInterpretation": {
+    "currentEdition": "2026/27 only; no2027/28 rollforward",
+    "live": "All-match streaming advertisement confirmed; CBS linear carriage is not all-match evidence.",
+    "replay": "Advertised on demand; carousel selection and post-match delay confirmed, no fixed latency or retention guarantee.",
+    "highlights": "Essential/Premium claim describes the UCL channel; channel programming is not every-match live entitlement.",
+    "serviceCountry": "UNKNOWN; en_US help path, US partner directory and legacy SHOWTIME footer do not supply separate Paramount+ US territorial/service terms.",
+    "route": "Official help supplies https://www.paramountplus.com/shows/uefa-champions-league/; producer failed direct open retained without retry.",
+    "canada": "Platform presence does not transfer Canadian UCL rights.",
+    "otherProviders": "TUDN and DAZN remain source-listed local identities with unknown language/package/live/replay/highlights/service scope.",
+    "windows": "No exact legal rights window, blackouts, subnational restrictions, replay retention, individual inventory or playback confirmed.",
+    "pricing": "No prices/trials/free-entitlement inference.",
+    "ledger": "Run-log hash drift is mutable as-of drift; other producer input hashes match."
+  },
+  "limitations": [
+    "No source corpus or publisher-body hash captured; public output contains narrow factual summaries and source URLs.",
+    "Producer historical failed-open/redirect observations checked for internal consistency only, not independently reproduced.",
+    "Consumer terms, destination access and event inventory require a separately bounded review before activation."
+  ],
+  "operations": {
+    "onlyWrittenPaths": [
+      "docs/atlas-ucl-us-watch-validation-152.md",
+      "docs/atlas-ucl-us-watch-validation-152.json"
+    ],
+    "producerEdits": false,
+    "indexWrites": false,
+    "codeEdits": false,
+    "git": false,
+    "ui": false,
+    "database": false,
+    "jobs": false,
+    "accounts": false,
+    "media": false,
+    "spend": 0
+  },
+  "gates": {
+    "researchComplete": false,
+    "independentQaAccepted": false,
+    "rightsApproved": false,
+    "canonicalApproved": false,
+    "viewingApproved": false,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "promotionEligible": false,
+    "socialActivationEligible": false
+  },
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEditionId": null,
+  "canonicalSeasonId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false
+}

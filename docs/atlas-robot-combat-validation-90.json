@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "batch": "90-QA",
+  "reviewer": "independent_robot90qa20",
+  "asOf": "2026-12-20T09:17:31.6894340Z",
+  "recommendation": "accept_bounded_research_receipt_only_with_currentness_hold",
+  "wholeQuestionResolved": false,
+  "producerFile": "docs/atlas-robot-combat-90.json",
+  "producerSha256": "4193b28b4b7f4f59970e2d451abd354f6d821fc4824cc43136cccb47c4c61b44",
+  "producerMarkdownSha256": "6f9a403595b9043c30692ebe0e11224aef963c319b13dbdbc157d45a1bbca27f",
+  "producerAsOf": "2026-12-20T09:14:24.716Z",
+  "producerImmutable": true,
+  "inputHashChecks": [
+    {
+      "file": "docs/atlas-wikidata-seed-pilot-88.json",
+      "recordedSha256": "1ed4170f60b39bc318c817572f94dff70b50c4cd59856314d16c92a7f425e16e",
+      "sha256": "1ed4170f60b39bc318c817572f94dff70b50c4cd59856314d16c92a7f425e16e",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-wikidata-seed-validation-88.json",
+      "recordedSha256": "09898cce3bdf2bba6769f27162ceaa663f17453aa6adbcb09c6d571a68d113e6",
+      "sha256": "09898cce3bdf2bba6769f27162ceaa663f17453aa6adbcb09c6d571a68d113e6",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-bulk-seed-reconciliation-89.json",
+      "recordedSha256": "faa01af0f81a89119758de318452d9bd6c6e98ced01927bba57dad307e4b849c",
+      "sha256": "faa01af0f81a89119758de318452d9bd6c6e98ced01927bba57dad307e4b849c",
+      "matches": true
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "recordedSha256": "7f800dc49891fa3aff41a84929003b7fb437996e4265155be9c43495297afdbe",
+      "sha256": "7f800dc49891fa3aff41a84929003b7fb437996e4265155be9c43495297afdbe",
+      "matches": true
+    },
+    {
+      "file": "docs/data/atlas-taxonomy-review.json",
+      "recordedSha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+      "sha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+      "matches": true
+    },
+    {
+      "file": "src/domain/sports.ts",
+      "recordedSha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35",
+      "sha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35",
+      "matches": true
+    },
+    {
+      "file": "src/pages/OtherSports.tsx",
+      "recordedSha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc",
+      "sha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc",
+      "matches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "recordedSha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "matches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+      "recordedSha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+      "sha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+      "matches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+      "recordedSha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+      "sha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+      "matches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+      "recordedSha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+      "sha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+      "matches": true
+    }
+  ],
+  "allElevenInputHashesMatch": true,
+  "classificationLimits": [
+    "Q1052229 is an external community reference, not a canonical identifier or governance proof.",
+    "88 direct P31 classification and producer-reported English labels do not prove real-world sporting status.",
+    "89 exact-label nonmatch is neither novelty nor absence; its QA corrects an unrelated six-versus-five indexed-reference count.",
+    "No ruleset, independent-league, human/animal/robot taxonomy or robot class inferred."
+  ],
+  "sources": [
+    {
+      "sourceId": "QA90-S1",
+      "url": "https://battlebots.com/events/list/page/28/?tribe-bar-date=2024-05-22",
+      "producerSourceAttemptIndex": 1,
+      "webReference": "turn830view0",
+      "webResult": "Internal Error; URL not accessible via tool",
+      "nativeGet": {
+        "retrievedAtApproxUtc": "2026-12-20T09:16:33Z",
+        "timestampBasis": "HTTP Date header, not independently proven content revision time",
+        "status": 200,
+        "redirectsFollowed": 0,
+        "requestCount": 1,
+        "responseBytes": 293946,
+        "responseBodySha256": "977e392bdc515a23dfa6c55d8bd94f22553f5144edc5d787c6afad4894d63110",
+        "rawResponseRetained": false,
+        "bodyPersisted": false,
+        "contentType": "text/html; charset=UTF-8",
+        "lastModified": null,
+        "etag": null,
+        "age": null,
+        "sourceRevision": null,
+        "findings": [
+          "Rendered date spans independently show December 20 afternoon and December 21 evening with PST explicit.",
+          "Calendar year heading is December 2026; two named date entries occur in returned content.",
+          "Public venue text/structured address identifies BattleBots Arena, 4165 Koval Lane, Las Vegas, NV, United States.",
+          "Structured data contains scheduled-event labels, which are publisher assertions and not independent cancellation or occurrence verification."
+        ],
+        "limitation": "A direct HTTP200 and response Date show retrieval only. Missing revision/cache validators and the producer pagination/snippet conflict prevent fresh event-confirmation claims; source bytes were discarded after in-memory inspection."
+      }
+    },
+    {
+      "sourceId": "QA90-S2",
+      "url": "https://battlebots.com/event/battlebots-destruct-a-thon-sunday-10-18-2pm/",
+      "producerSourceAttemptIndex": 2,
+      "webReference": "turn830view1",
+      "webResult": "Internal Error; URL not accessible via tool",
+      "nativeGet": null,
+      "independentTextReproduction": false,
+      "claimBoundary": "Producer historical detail context retained as reported, not independently reproduced by this QA. Tool failure proves no publisher downtime or denial."
+    }
+  ],
+  "parentWindows": [
+    {
+      "sourceId": "QA90-S1",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "publishedStartTime": "2:00 pm",
+      "publishedEndTime": "3:20 pm",
+      "publishedZone": "PST",
+      "venue": "BattleBots Arena",
+      "address": "4165 Koval Lane, Las Vegas, NV, United States",
+      "precision": "published_local_window",
+      "qaFinding": "independently_observed_calendar_text_only",
+      "ianaTimeZone": null,
+      "utcStart": null,
+      "canonicalEventId": null,
+      "currentOccurrenceConfirmed": false
+    },
+    {
+      "sourceId": "QA90-S1",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-21",
+      "publishedStartTime": "6:00 pm",
+      "publishedEndTime": "7:20 pm",
+      "publishedZone": "PST",
+      "venue": "BattleBots Arena",
+      "address": "4165 Koval Lane, Las Vegas, NV, United States",
+      "precision": "published_local_window",
+      "qaFinding": "independently_observed_calendar_text_only",
+      "ianaTimeZone": null,
+      "utcStart": null,
+      "canonicalEventId": null,
+      "currentOccurrenceConfirmed": false
+    }
+  ],
+  "authorityReview": {
+    "organizerReported": "BattleBots",
+    "historicalLiveVersusTvDistinction": "Producer reports a live show based on television; calendar parent is live-show scope, not a TV episode or World Championship edition.",
+    "rookieDistinction": "Producer reports rookie trials at some performances only; neither selected date is confirmed a qualifier.",
+    "historicalDetailIndependentlyReproduced": false,
+    "universalRobotCombatGoverningAuthority": false,
+    "governingBody": null,
+    "robotClass": null,
+    "equipmentRulesVerified": false,
+    "independentLeaguesReviewed": false,
+    "limitation": "Accept organizer-specific attribution as bounded producer evidence only; never promote one organizer into universal robot-combat authority."
+  },
+  "currentness": {
+    "sourceRetrievalPerformed": true,
+    "freshSourceRevisionVerified": false,
+    "freshLiveEventConfirmation": false,
+    "producerCalendarCachedAge": "5 months ago",
+    "producerHistoricalDetailCachedAge": "2 months ago",
+    "paginationSnippetConflictResolved": false,
+    "cancellationStatus": null,
+    "actualAttendance": null,
+    "actualOccurrence": null,
+    "revision": null,
+    "admissionAvailability": null,
+    "entryConditions": null,
+    "ticketPurchaseRequiredOrAvailable": null,
+    "promiseOfAdmission": false,
+    "recurrenceExpanded": false,
+    "eventParentCount": 2,
+    "currentDateSensitivity": "QA date is 20 December 2026, the first observed parent date; no same-day occurrence or attendance promise follows."
+  },
+  "rights": {
+    "scheduleReuse": "unreviewed",
+    "textReuse": "unreviewed",
+    "mediaReuse": "unreviewed",
+    "watchDestination": null,
+    "territory": null,
+    "cc0Scope": "Prior structured community metadata only; no primary-source or media rights transfer."
+  },
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEventId": null,
+  "gates": {
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "canonicalPromotionEligible": false,
+    "sportIdentityVerified": false,
+    "authorityVerified": false,
+    "fixtureVerified": false,
+    "rightsVerified": false,
+    "watchVerified": false,
+    "photoReady": false,
+    "mergeEligible": false
+  },
+  "earnedPoints": 0,
+  "newSportsCredited": 0,
+  "newEventsCredited": 0,
+  "budget": {
+    "publicReadonlyRequestCap": 3,
+    "publicReadonlyRequests": 3,
+    "webTextOpenAttempts": 2,
+    "successfulWebTextOpens": 0,
+    "nativeHttpGets": 1,
+    "searchQueries": 0,
+    "redirectsFollowed": 0,
+    "mediaRequests": 0,
+    "retries": 0,
+    "purchases": 0,
+    "actualTokens": null,
+    "actualMonetaryCost": null,
+    "costNote": "Usage and monetary cost unavailable; no zero-total-cost or efficiency claim."
+  },
+  "nextStep": "Hold currentness, historical detail reproduction, taxonomy, class, rights, viewing and cancellation/attendance questions. No further requests in QA90.",
+  "ownedFiles": [
+    "docs/atlas-robot-combat-validation-90.md",
+    "docs/atlas-robot-combat-validation-90.json"
+  ],
+  "mutations": "Only assigned QA receipt pair. No producer, index, archive, route, UI, media, accounts, spend, outreach, DB, import, jobs or git changes."
+}

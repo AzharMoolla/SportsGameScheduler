@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "status": "owner_requested_research_policy",
+  "scope": "All major countries, starting with G20 sovereign markets; every sport, league and event research passport",
+  "countryMarketBase": ["AR", "AU", "BR", "CA", "CN", "FR", "DE", "IN", "ID", "IT", "JP", "MX", "KR", "RU", "SA", "ZA", "TR", "GB", "US"],
+  "institutionalGroups": [
+    {"key": "group:european_union", "membershipDoesNotGrantBroadcastRights": true},
+    {"key": "group:african_union", "membershipDoesNotGrantBroadcastRights": true}
+  ],
+  "membershipEvidence": {
+    "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/g20/index.aspx?lang=eng",
+    "observedDate": "2026-12-20",
+    "locator": "Membership, lines51-74",
+    "countryCount": 19,
+    "regionalUnionCount": 2
+  },
+  "requiredResearch": [
+    "exact sport, competition, season, edition and event scope",
+    "live, replay and highlights separately",
+    "official broadcaster, provider and exact destination URL",
+    "source-defined covered countries, exclusions and subnational restrictions",
+    "separate platform and service availability evidence",
+    "account and package requirements; unknowns explicit",
+    "rights and destination validity, observation date and currentness",
+    "proof pointers, correction lineage and refresh trigger"
+  ],
+  "sharedRegionalLinksAllowed": true,
+  "reuseSharedAgreementAndDestinationObjects": true,
+  "forceDifferentLinksByCountry": false,
+  "unknownDoesNotMeanUnavailable": true,
+  "examplesAreNotScopeCeiling": true,
+  "guards": [
+    "Country AU means Australia, not the African Union.",
+    "Europe and EU are not interchangeable broadcast territories.",
+    "Africa, African Union and sub-Saharan Africa are not interchangeable broadcast territories.",
+    "Publisher or event location is not viewer entitlement.",
+    "Worldwide rights alone do not prove service availability in each country.",
+    "England is subnational context under GB; preserve regional exceptions where evidenced.",
+    "An official directory is not proof of live event playback.",
+    "Political membership does not establish regional contract coverage."
+  ],
+  "researchOnly": true,
+  "canonicalIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "newPollingJobsApproved": false
+}

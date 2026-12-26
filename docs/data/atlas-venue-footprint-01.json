@@ -1,0 +1,1241 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-12-17T07:52:09.908Z",
+  "scope": "Single bounded public Overpass request; research only",
+  "api_url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A20%5D%5Bmaxsize%3A16777216%5D%3Bway(id%3A526548805%2C19882585%2C579646390)%3Bout%20meta%20geom%3B",
+  "query": "[out:json][timeout:20][maxsize:16777216];way(id:526548805,19882585,579646390);out meta geom;",
+  "http_status": 200,
+  "overpass_osm_base": "2026-12-17T07:50:20Z",
+  "policies_reviewed": [
+    "https://operations.osmfoundation.org/policies/api/",
+    "https://dev.overpass-api.de/overpass-doc/en/preface/commons.html",
+    "https://www.openstreetmap.org/copyright"
+  ],
+  "cc0_coordinate_provenance": "Unchanged from docs/data/atlas-venue-coordinates-01.json and validation follow-up; CC0 structured Wikidata",
+  "osm_geometry_license": {
+    "identifier": "ODbL-1.0",
+    "attribution": "© OpenStreetMap contributors",
+    "copyright_url": "https://www.openstreetmap.org/copyright",
+    "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "scope": "osm_geometry and OSM-derived comparison results; not relicensed as CC0"
+  },
+  "method": "Planar lon/lat ray casting on complete closed named building way; boundary epsilon 1e-12 degree-space cross product. No survey accuracy inferred. Not multipolygon/hole support; these way outlines only.",
+  "rows": [
+    {
+      "venue_id": "600346d3-0737-4abf-875a-34114bb81941",
+      "snapshot_name": "Little Caesars Arena",
+      "wikidata_item_id": "Q18154984",
+      "cc0_coordinate": {
+        "latitude": 42.3412,
+        "longitude": -83.0549,
+        "altitude": null,
+        "precision": 0.012153405702996,
+        "globe": "http://www.wikidata.org/entity/Q2"
+      },
+      "cc0_revision_id": 2576677812,
+      "official_identity_url": "https://www.nhl.com/redwings/arena/",
+      "osm_way_id": "526548805",
+      "osm_object_url": "https://www.openstreetmap.org/way/526548805",
+      "osm_version": 7,
+      "osm_timestamp": "2024-08-20T20:38:47Z",
+      "osm_tags": {
+        "addr:city": "Detroit",
+        "addr:housenumber": "2645",
+        "addr:postcode": "48201",
+        "addr:state": "MI",
+        "addr:street": "Woodward Avenue",
+        "building": "yes",
+        "building:levels": "0",
+        "building:levels:underground": "3",
+        "leisure": "stadium",
+        "name": "Little Caesars Arena",
+        "phone": "+1-313-471-7000",
+        "sport": "basketball;ice_hockey",
+        "start_date": "09-05-2017",
+        "website": "https://www.313presents.com/venue/little-caesars-arena",
+        "wikidata": "Q18154984",
+        "wikipedia": "en:Little Caesars Arena"
+      },
+      "closed_node_ring": true,
+      "complete_geometry": true,
+      "building_tag_present": true,
+      "exact_name_match": true,
+      "point_in_building_ring": "inside",
+      "review_status": "source_point_within_named_osm_building_outline_precision_unchanged",
+      "production_import_eligible": false,
+      "event_venue_linkage_verified": false,
+      "exact_wikidata_tag_match": true
+    },
+    {
+      "venue_id": "b6bff9cb-5a1f-4ac8-aa03-f17b17b0d6c4",
+      "snapshot_name": "Scotiabank Arena",
+      "wikidata_item_id": "Q406972",
+      "cc0_coordinate": {
+        "latitude": 43.643333333333,
+        "longitude": -79.379166666667,
+        "altitude": null,
+        "precision": null,
+        "globe": "http://www.wikidata.org/entity/Q2"
+      },
+      "cc0_revision_id": 2513198505,
+      "official_identity_url": "https://www.nhl.com/info/nhl-affiliates-member-clubs",
+      "osm_way_id": "19882585",
+      "osm_object_url": "https://www.openstreetmap.org/way/19882585",
+      "osm_version": 54,
+      "osm_timestamp": "2026-07-19T20:49:52Z",
+      "osm_tags": {
+        "addr:city": "Toronto",
+        "addr:housenumber": "40",
+        "addr:street": "Bay Street",
+        "building": "yes",
+        "building:levels": "5",
+        "check_date": "2026-07-19",
+        "leisure": "stadium",
+        "name": "Scotiabank Arena",
+        "name:en": "Scotiabank Arena",
+        "name:ko": "스코샤뱅크 아레나(에어 캐나다 센터)",
+        "name:ru": "Эйр Канада-центр",
+        "name:uk": "Ер-Канада-центр",
+        "old_name": "Air Canada Centre",
+        "phone": "+1-416-815-5500",
+        "roof:colour": "lightgrey",
+        "sport": "hockey;basketball",
+        "website": "http://www.theaircanadacentre.com/",
+        "wheelchair": "yes",
+        "wikidata": "Q406972",
+        "wikipedia": "en:Air Canada Centre"
+      },
+      "closed_node_ring": true,
+      "complete_geometry": true,
+      "building_tag_present": true,
+      "exact_name_match": true,
+      "point_in_building_ring": "inside",
+      "review_status": "source_point_within_named_osm_building_outline_precision_unchanged",
+      "production_import_eligible": false,
+      "event_venue_linkage_verified": false,
+      "exact_wikidata_tag_match": true
+    },
+    {
+      "venue_id": "b64697e0-6633-4fb7-86a0-c1382494bece",
+      "snapshot_name": "Chase Center",
+      "wikidata_item_id": "Q15262098",
+      "cc0_coordinate": {
+        "latitude": 37.767833333333336,
+        "longitude": -122.38738888888889,
+        "altitude": null,
+        "precision": 0.00002777777777777778,
+        "globe": "http://www.wikidata.org/entity/Q2"
+      },
+      "cc0_revision_id": 2540536652,
+      "official_identity_url": "https://www.nba.com/warriors/contests-and-promotions/kia-drive-and-score",
+      "osm_way_id": "579646390",
+      "osm_object_url": "https://www.openstreetmap.org/way/579646390",
+      "osm_version": 9,
+      "osm_timestamp": "2026-02-03T00:30:45Z",
+      "osm_tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "1",
+        "addr:postcode": "94158",
+        "addr:state": "CA",
+        "addr:street": "Warriors Way",
+        "building": "yes",
+        "capacity": "18,064",
+        "height": "38.1",
+        "leisure": "stadium",
+        "name": "Chase Center",
+        "opening_date": "2019",
+        "sport": "basketball",
+        "website": "https://www.chasecenter.com/",
+        "wikidata": "Q15262098",
+        "wikipedia": "en:Chase Center"
+      },
+      "closed_node_ring": true,
+      "complete_geometry": true,
+      "building_tag_present": true,
+      "exact_name_match": true,
+      "point_in_building_ring": "inside",
+      "review_status": "source_point_within_named_osm_building_outline_precision_unchanged",
+      "production_import_eligible": false,
+      "event_venue_linkage_verified": false,
+      "exact_wikidata_tag_match": true
+    }
+  ],
+  "osm_geometry": [
+    {
+      "type": "way",
+      "id": 19882585,
+      "timestamp": "2026-07-19T20:49:52Z",
+      "version": 54,
+      "bounds": {
+        "minlat": 43.6427328,
+        "minlon": -79.3800576,
+        "maxlat": 43.6441285,
+        "maxlon": -79.3781417
+      },
+      "nodes": [
+        208548417,
+        1145668719,
+        10103626759,
+        10103626756,
+        10103626757,
+        10103626758,
+        208548427,
+        1328102013,
+        1328101997,
+        10103626754,
+        10103626755,
+        727828381,
+        10103626753,
+        689649785,
+        727828376,
+        208548451,
+        727828369,
+        208548461,
+        1810723194,
+        1982318187,
+        1810723196,
+        10103626747,
+        1982318182,
+        1982318179,
+        10103626730,
+        1982318175,
+        1982318172,
+        1982318170,
+        1982318173,
+        10103626760,
+        10103626761,
+        10103626762,
+        1810723195,
+        208548503,
+        208548510,
+        766935194,
+        1328101999,
+        1328102002,
+        766935190,
+        560227620,
+        1328102014,
+        1328102016,
+        1328102018,
+        10103626727,
+        10794053449,
+        10794053447,
+        10794053448,
+        1328101993,
+        10794027198,
+        10794027196,
+        10794027197,
+        3019224558,
+        208548417
+      ],
+      "geometry": [
+        {
+          "lat": 43.6433416,
+          "lon": -79.3799644
+        },
+        {
+          "lat": 43.6433669,
+          "lon": -79.3799024
+        },
+        {
+          "lat": 43.6434392,
+          "lon": -79.379957
+        },
+        {
+          "lat": 43.6434283,
+          "lon": -79.3799862
+        },
+        {
+          "lat": 43.6434666,
+          "lon": -79.3800107
+        },
+        {
+          "lat": 43.6434758,
+          "lon": -79.3799842
+        },
+        {
+          "lat": 43.6435567,
+          "lon": -79.3800419
+        },
+        {
+          "lat": 43.6435863,
+          "lon": -79.3800324
+        },
+        {
+          "lat": 43.6436142,
+          "lon": -79.3800557
+        },
+        {
+          "lat": 43.6436313,
+          "lon": -79.380014
+        },
+        {
+          "lat": 43.6436585,
+          "lon": -79.3800043
+        },
+        {
+          "lat": 43.6436958,
+          "lon": -79.379899
+        },
+        {
+          "lat": 43.6437095,
+          "lon": -79.379892
+        },
+        {
+          "lat": 43.6437643,
+          "lon": -79.3799467
+        },
+        {
+          "lat": 43.6438193,
+          "lon": -79.3800006
+        },
+        {
+          "lat": 43.6438369,
+          "lon": -79.3800171
+        },
+        {
+          "lat": 43.6438545,
+          "lon": -79.3799848
+        },
+        {
+          "lat": 43.6439477,
+          "lon": -79.3800576
+        },
+        {
+          "lat": 43.6440335,
+          "lon": -79.3796793
+        },
+        {
+          "lat": 43.644111,
+          "lon": -79.3793002
+        },
+        {
+          "lat": 43.6441285,
+          "lon": -79.3792363
+        },
+        {
+          "lat": 43.6439413,
+          "lon": -79.3791368
+        },
+        {
+          "lat": 43.643928,
+          "lon": -79.3791297
+        },
+        {
+          "lat": 43.6439579,
+          "lon": -79.3790179
+        },
+        {
+          "lat": 43.6439535,
+          "lon": -79.3789903
+        },
+        {
+          "lat": 43.6439447,
+          "lon": -79.3789358
+        },
+        {
+          "lat": 43.6439398,
+          "lon": -79.3788736
+        },
+        {
+          "lat": 43.6439398,
+          "lon": -79.3788201
+        },
+        {
+          "lat": 43.6439417,
+          "lon": -79.378788
+        },
+        {
+          "lat": 43.6439477,
+          "lon": -79.3787402
+        },
+        {
+          "lat": 43.6439099,
+          "lon": -79.3787185
+        },
+        {
+          "lat": 43.6439739,
+          "lon": -79.3784925
+        },
+        {
+          "lat": 43.6440819,
+          "lon": -79.3785368
+        },
+        {
+          "lat": 43.6441114,
+          "lon": -79.3784881
+        },
+        {
+          "lat": 43.6432893,
+          "lon": -79.3781417
+        },
+        {
+          "lat": 43.6428909,
+          "lon": -79.3789306
+        },
+        {
+          "lat": 43.6429496,
+          "lon": -79.3789832
+        },
+        {
+          "lat": 43.6429305,
+          "lon": -79.3790317
+        },
+        {
+          "lat": 43.6429052,
+          "lon": -79.379017
+        },
+        {
+          "lat": 43.6428013,
+          "lon": -79.3792948
+        },
+        {
+          "lat": 43.6427852,
+          "lon": -79.3793379
+        },
+        {
+          "lat": 43.6427983,
+          "lon": -79.3793448
+        },
+        {
+          "lat": 43.6427734,
+          "lon": -79.3794119
+        },
+        {
+          "lat": 43.6428003,
+          "lon": -79.3794294
+        },
+        {
+          "lat": 43.6427624,
+          "lon": -79.3795298
+        },
+        {
+          "lat": 43.6427512,
+          "lon": -79.3795593
+        },
+        {
+          "lat": 43.6427403,
+          "lon": -79.3795886
+        },
+        {
+          "lat": 43.6427328,
+          "lon": -79.3796085
+        },
+        {
+          "lat": 43.6428447,
+          "lon": -79.3796911
+        },
+        {
+          "lat": 43.6428627,
+          "lon": -79.3797044
+        },
+        {
+          "lat": 43.6428723,
+          "lon": -79.3797115
+        },
+        {
+          "lat": 43.6431174,
+          "lon": -79.3798925
+        },
+        {
+          "lat": 43.6433416,
+          "lon": -79.3799644
+        }
+      ],
+      "tags": {
+        "addr:city": "Toronto",
+        "addr:housenumber": "40",
+        "addr:street": "Bay Street",
+        "building": "yes",
+        "building:levels": "5",
+        "check_date": "2026-07-19",
+        "leisure": "stadium",
+        "name": "Scotiabank Arena",
+        "name:en": "Scotiabank Arena",
+        "name:ko": "스코샤뱅크 아레나(에어 캐나다 센터)",
+        "name:ru": "Эйр Канада-центр",
+        "name:uk": "Ер-Канада-центр",
+        "old_name": "Air Canada Centre",
+        "phone": "+1-416-815-5500",
+        "roof:colour": "lightgrey",
+        "sport": "hockey;basketball",
+        "website": "http://www.theaircanadacentre.com/",
+        "wheelchair": "yes",
+        "wikidata": "Q406972",
+        "wikipedia": "en:Air Canada Centre"
+      }
+    },
+    {
+      "type": "way",
+      "id": 526548805,
+      "timestamp": "2024-08-20T20:38:47Z",
+      "version": 7,
+      "bounds": {
+        "minlat": 42.340001,
+        "minlon": -83.0563228,
+        "maxlat": 42.3419717,
+        "maxlon": -83.0536859
+      },
+      "nodes": [
+        5120189427,
+        6146925313,
+        6146925428,
+        5304185888,
+        6146925429,
+        11277448771,
+        6146925430,
+        6146925454,
+        6146925453,
+        6146925455,
+        6146925457,
+        6146925458,
+        6146925459,
+        6146925460,
+        6146925461,
+        6146925462,
+        6146925463,
+        6146925456,
+        6146925467,
+        6146925466,
+        6146925408,
+        6146925465,
+        6146925464,
+        6146925468,
+        6146925471,
+        6146925470,
+        6146925472,
+        6146925473,
+        6146925474,
+        6146925475,
+        6146925476,
+        5304185891,
+        6146925477,
+        6146925478,
+        6146925469,
+        6146925480,
+        6146925479,
+        5120189428,
+        6146925433,
+        6146925432,
+        6146925435,
+        6146925436,
+        6146925434,
+        6146925431,
+        6146925439,
+        6146925438,
+        6146925437,
+        6146925441,
+        6146925442,
+        6146925440,
+        6146925443,
+        6146925445,
+        6146925444,
+        6146925448,
+        5304185890,
+        6146925447,
+        6146925446,
+        5120189425,
+        6146925450,
+        6146925449,
+        6146925451,
+        6146925452,
+        5120189426,
+        6146925310,
+        9324791184,
+        5304185889,
+        6146925422,
+        6146925426,
+        11277448770,
+        6146925425,
+        6146925424,
+        6146925427,
+        6146925305,
+        5120189427
+      ],
+      "geometry": [
+        {
+          "lat": 42.3404651,
+          "lon": -83.0556102
+        },
+        {
+          "lat": 42.3402602,
+          "lon": -83.0553601
+        },
+        {
+          "lat": 42.340277,
+          "lon": -83.0553339
+        },
+        {
+          "lat": 42.3402181,
+          "lon": -83.0552635
+        },
+        {
+          "lat": 42.3401591,
+          "lon": -83.055193
+        },
+        {
+          "lat": 42.3401437,
+          "lon": -83.0552161
+        },
+        {
+          "lat": 42.3400908,
+          "lon": -83.0552945
+        },
+        {
+          "lat": 42.3400299,
+          "lon": -83.055249
+        },
+        {
+          "lat": 42.340001,
+          "lon": -83.0552274
+        },
+        {
+          "lat": 42.3400536,
+          "lon": -83.0550952
+        },
+        {
+          "lat": 42.3400633,
+          "lon": -83.0551022
+        },
+        {
+          "lat": 42.3400988,
+          "lon": -83.0550181
+        },
+        {
+          "lat": 42.34009,
+          "lon": -83.0550116
+        },
+        {
+          "lat": 42.3401942,
+          "lon": -83.0547575
+        },
+        {
+          "lat": 42.3402042,
+          "lon": -83.054765
+        },
+        {
+          "lat": 42.3402205,
+          "lon": -83.054726
+        },
+        {
+          "lat": 42.3402113,
+          "lon": -83.054719
+        },
+        {
+          "lat": 42.3402982,
+          "lon": -83.0545143
+        },
+        {
+          "lat": 42.3403092,
+          "lon": -83.0545225
+        },
+        {
+          "lat": 42.340357,
+          "lon": -83.0544165
+        },
+        {
+          "lat": 42.3403466,
+          "lon": -83.054405
+        },
+        {
+          "lat": 42.3404022,
+          "lon": -83.0543236
+        },
+        {
+          "lat": 42.3403872,
+          "lon": -83.0543042
+        },
+        {
+          "lat": 42.3404735,
+          "lon": -83.0541116
+        },
+        {
+          "lat": 42.3405034,
+          "lon": -83.0541333
+        },
+        {
+          "lat": 42.340537,
+          "lon": -83.054084
+        },
+        {
+          "lat": 42.3405531,
+          "lon": -83.0541026
+        },
+        {
+          "lat": 42.3405756,
+          "lon": -83.0541302
+        },
+        {
+          "lat": 42.3405852,
+          "lon": -83.0541417
+        },
+        {
+          "lat": 42.3406084,
+          "lon": -83.0541081
+        },
+        {
+          "lat": 42.3406331,
+          "lon": -83.0541382
+        },
+        {
+          "lat": 42.3406755,
+          "lon": -83.0540761
+        },
+        {
+          "lat": 42.3407414,
+          "lon": -83.0539795
+        },
+        {
+          "lat": 42.3406517,
+          "lon": -83.0538696
+        },
+        {
+          "lat": 42.3406086,
+          "lon": -83.0538158
+        },
+        {
+          "lat": 42.340617,
+          "lon": -83.0538032
+        },
+        {
+          "lat": 42.3406208,
+          "lon": -83.0538082
+        },
+        {
+          "lat": 42.3406785,
+          "lon": -83.0536859
+        },
+        {
+          "lat": 42.3407176,
+          "lon": -83.05371
+        },
+        {
+          "lat": 42.3410684,
+          "lon": -83.0539456
+        },
+        {
+          "lat": 42.3410573,
+          "lon": -83.0539725
+        },
+        {
+          "lat": 42.3410945,
+          "lon": -83.0539988
+        },
+        {
+          "lat": 42.3411063,
+          "lon": -83.053968
+        },
+        {
+          "lat": 42.3414047,
+          "lon": -83.0541669
+        },
+        {
+          "lat": 42.3413907,
+          "lon": -83.0542042
+        },
+        {
+          "lat": 42.3414341,
+          "lon": -83.0542335
+        },
+        {
+          "lat": 42.3414484,
+          "lon": -83.0541987
+        },
+        {
+          "lat": 42.3415804,
+          "lon": -83.0542867
+        },
+        {
+          "lat": 42.3416196,
+          "lon": -83.0543348
+        },
+        {
+          "lat": 42.3416277,
+          "lon": -83.0543231
+        },
+        {
+          "lat": 42.3418329,
+          "lon": -83.0544613
+        },
+        {
+          "lat": 42.3417958,
+          "lon": -83.054551
+        },
+        {
+          "lat": 42.3418483,
+          "lon": -83.0546154
+        },
+        {
+          "lat": 42.3417433,
+          "lon": -83.054759
+        },
+        {
+          "lat": 42.3417873,
+          "lon": -83.0548112
+        },
+        {
+          "lat": 42.3418314,
+          "lon": -83.0548635
+        },
+        {
+          "lat": 42.3418493,
+          "lon": -83.0548391
+        },
+        {
+          "lat": 42.3419717,
+          "lon": -83.054931
+        },
+        {
+          "lat": 42.3418084,
+          "lon": -83.055293
+        },
+        {
+          "lat": 42.3417145,
+          "lon": -83.0555142
+        },
+        {
+          "lat": 42.3416161,
+          "lon": -83.0557363
+        },
+        {
+          "lat": 42.341536,
+          "lon": -83.0559236
+        },
+        {
+          "lat": 42.3413778,
+          "lon": -83.0563228
+        },
+        {
+          "lat": 42.3412584,
+          "lon": -83.0562317
+        },
+        {
+          "lat": 42.341256,
+          "lon": -83.0561655
+        },
+        {
+          "lat": 42.3412132,
+          "lon": -83.0561466
+        },
+        {
+          "lat": 42.3411555,
+          "lon": -83.0561213
+        },
+        {
+          "lat": 42.3411495,
+          "lon": -83.0561503
+        },
+        {
+          "lat": 42.3408975,
+          "lon": -83.0559662
+        },
+        {
+          "lat": 42.3406733,
+          "lon": -83.0557773
+        },
+        {
+          "lat": 42.3406783,
+          "lon": -83.0557648
+        },
+        {
+          "lat": 42.3406388,
+          "lon": -83.0557337
+        },
+        {
+          "lat": 42.3406346,
+          "lon": -83.0557443
+        },
+        {
+          "lat": 42.3404651,
+          "lon": -83.0556102
+        }
+      ],
+      "tags": {
+        "addr:city": "Detroit",
+        "addr:housenumber": "2645",
+        "addr:postcode": "48201",
+        "addr:state": "MI",
+        "addr:street": "Woodward Avenue",
+        "building": "yes",
+        "building:levels": "0",
+        "building:levels:underground": "3",
+        "leisure": "stadium",
+        "name": "Little Caesars Arena",
+        "phone": "+1-313-471-7000",
+        "sport": "basketball;ice_hockey",
+        "start_date": "09-05-2017",
+        "website": "https://www.313presents.com/venue/little-caesars-arena",
+        "wikidata": "Q18154984",
+        "wikipedia": "en:Little Caesars Arena"
+      }
+    },
+    {
+      "type": "way",
+      "id": 579646390,
+      "timestamp": "2026-02-03T00:30:45Z",
+      "version": 9,
+      "bounds": {
+        "minlat": 37.7671732,
+        "minlon": -122.3883149,
+        "maxlat": 37.768603,
+        "maxlon": -122.3865271
+      },
+      "nodes": [
+        7101767140,
+        5550830971,
+        7101767141,
+        7101767142,
+        5550830972,
+        7101767143,
+        7101767144,
+        5550830973,
+        7101767145,
+        7101767146,
+        5550830955,
+        7101767147,
+        7101767148,
+        5550830956,
+        7101767149,
+        7101767150,
+        5550830957,
+        5550830958,
+        7101767118,
+        5550830959,
+        7101767119,
+        5550830976,
+        7101767120,
+        6784690637,
+        7101767121,
+        5550830960,
+        7101767122,
+        5550830977,
+        7101767123,
+        5550830961,
+        5550830962,
+        5550830963,
+        7101767124,
+        7101767125,
+        5550830964,
+        7101767126,
+        7101767127,
+        5550830965,
+        7101767128,
+        7101767129,
+        5550830966,
+        7101767130,
+        7101767131,
+        5550830996,
+        7101767132,
+        5550830967,
+        7101767133,
+        5550830974,
+        7101767134,
+        7101767135,
+        7101767136,
+        12134962995,
+        7101767052,
+        7101767051,
+        13520701773,
+        7101767050,
+        13520701772,
+        7101767049,
+        7101767048,
+        7101767047,
+        7101767046,
+        7101767045,
+        7101767044,
+        7101767043,
+        7101767042,
+        7101767041,
+        7101767140
+      ],
+      "geometry": [
+        {
+          "lat": 37.7683973,
+          "lon": -122.387922
+        },
+        {
+          "lat": 37.7684405,
+          "lon": -122.3878524
+        },
+        {
+          "lat": 37.7684737,
+          "lon": -122.3877999
+        },
+        {
+          "lat": 37.7685076,
+          "lon": -122.3877221
+        },
+        {
+          "lat": 37.7685422,
+          "lon": -122.3876306
+        },
+        {
+          "lat": 37.7685648,
+          "lon": -122.3875545
+        },
+        {
+          "lat": 37.768586,
+          "lon": -122.3874512
+        },
+        {
+          "lat": 37.768599,
+          "lon": -122.3873481
+        },
+        {
+          "lat": 37.768603,
+          "lon": -122.3872554
+        },
+        {
+          "lat": 37.7685987,
+          "lon": -122.3871495
+        },
+        {
+          "lat": 37.7685848,
+          "lon": -122.3870511
+        },
+        {
+          "lat": 37.7685712,
+          "lon": -122.3869845
+        },
+        {
+          "lat": 37.7685457,
+          "lon": -122.3868974
+        },
+        {
+          "lat": 37.7685161,
+          "lon": -122.3868257
+        },
+        {
+          "lat": 37.7684853,
+          "lon": -122.3867498
+        },
+        {
+          "lat": 37.7684408,
+          "lon": -122.3866747
+        },
+        {
+          "lat": 37.7683423,
+          "lon": -122.3867756
+        },
+        {
+          "lat": 37.7682984,
+          "lon": -122.3867361
+        },
+        {
+          "lat": 37.7682388,
+          "lon": -122.3866868
+        },
+        {
+          "lat": 37.7681679,
+          "lon": -122.3866422
+        },
+        {
+          "lat": 37.7680819,
+          "lon": -122.3865983
+        },
+        {
+          "lat": 37.767997,
+          "lon": -122.3865685
+        },
+        {
+          "lat": 37.7679293,
+          "lon": -122.386548
+        },
+        {
+          "lat": 37.7678391,
+          "lon": -122.3865318
+        },
+        {
+          "lat": 37.7677437,
+          "lon": -122.3865279
+        },
+        {
+          "lat": 37.7676509,
+          "lon": -122.3865271
+        },
+        {
+          "lat": 37.7675556,
+          "lon": -122.3865487
+        },
+        {
+          "lat": 37.7674489,
+          "lon": -122.3865978
+        },
+        {
+          "lat": 37.7673647,
+          "lon": -122.386656
+        },
+        {
+          "lat": 37.7672789,
+          "lon": -122.3867208
+        },
+        {
+          "lat": 37.7673744,
+          "lon": -122.3869056
+        },
+        {
+          "lat": 37.7672864,
+          "lon": -122.3870554
+        },
+        {
+          "lat": 37.7672556,
+          "lon": -122.3871173
+        },
+        {
+          "lat": 37.767229,
+          "lon": -122.3872018
+        },
+        {
+          "lat": 37.7672011,
+          "lon": -122.387296
+        },
+        {
+          "lat": 37.7671845,
+          "lon": -122.3873882
+        },
+        {
+          "lat": 37.767175,
+          "lon": -122.3874794
+        },
+        {
+          "lat": 37.7671732,
+          "lon": -122.3875738
+        },
+        {
+          "lat": 37.7671845,
+          "lon": -122.3876725
+        },
+        {
+          "lat": 37.7672025,
+          "lon": -122.3877731
+        },
+        {
+          "lat": 37.7672275,
+          "lon": -122.3878517
+        },
+        {
+          "lat": 37.7672619,
+          "lon": -122.38793
+        },
+        {
+          "lat": 37.7673086,
+          "lon": -122.3880158
+        },
+        {
+          "lat": 37.7673502,
+          "lon": -122.3880717
+        },
+        {
+          "lat": 37.7674125,
+          "lon": -122.3881352
+        },
+        {
+          "lat": 37.7674712,
+          "lon": -122.3881888
+        },
+        {
+          "lat": 37.7675577,
+          "lon": -122.3882398
+        },
+        {
+          "lat": 37.7676242,
+          "lon": -122.3882593
+        },
+        {
+          "lat": 37.7676817,
+          "lon": -122.3882787
+        },
+        {
+          "lat": 37.7677528,
+          "lon": -122.3882841
+        },
+        {
+          "lat": 37.7678217,
+          "lon": -122.3882827
+        },
+        {
+          "lat": 37.7678248,
+          "lon": -122.3883149
+        },
+        {
+          "lat": 37.7678752,
+          "lon": -122.3883049
+        },
+        {
+          "lat": 37.767925,
+          "lon": -122.3882988
+        },
+        {
+          "lat": 37.7679569,
+          "lon": -122.3882882
+        },
+        {
+          "lat": 37.7679696,
+          "lon": -122.388284
+        },
+        {
+          "lat": 37.7679951,
+          "lon": -122.3882728
+        },
+        {
+          "lat": 37.768021,
+          "lon": -122.3882613
+        },
+        {
+          "lat": 37.7680623,
+          "lon": -122.3882412
+        },
+        {
+          "lat": 37.7681164,
+          "lon": -122.3882117
+        },
+        {
+          "lat": 37.7681588,
+          "lon": -122.3881808
+        },
+        {
+          "lat": 37.7682087,
+          "lon": -122.3881439
+        },
+        {
+          "lat": 37.7682516,
+          "lon": -122.3881064
+        },
+        {
+          "lat": 37.7682897,
+          "lon": -122.3880668
+        },
+        {
+          "lat": 37.7683268,
+          "lon": -122.3880252
+        },
+        {
+          "lat": 37.7683573,
+          "lon": -122.3879854
+        },
+        {
+          "lat": 37.7683973,
+          "lon": -122.387922
+        }
+      ],
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "1",
+        "addr:postcode": "94158",
+        "addr:state": "CA",
+        "addr:street": "Warriors Way",
+        "building": "yes",
+        "capacity": "18,064",
+        "height": "38.1",
+        "leisure": "stadium",
+        "name": "Chase Center",
+        "opening_date": "2019",
+        "sport": "basketball",
+        "website": "https://www.chasecenter.com/",
+        "wikidata": "Q15262098",
+        "wikipedia": "en:Chase Center"
+      }
+    }
+  ],
+  "production_import_eligible": false
+}

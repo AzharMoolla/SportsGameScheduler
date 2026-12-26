@@ -1,0 +1,11 @@
+# Lima Lama depth independent validation — 128
+
+PASS for bounded partial research; HOLD current rules, adoption, viewing rights and every activation. Reviewed 2026-12-20T11:24:38.732Z, before the 20 December 15:07:59 UTC stop. [Machine receipt](atlas-limalama-depth-validation-128.json) pins producer bytes, exact source IDs/hashes, queue and prior QA lineage. Eleven of twelve input hashes match; the mutable run log changed concurrently and its current hash is recorded separately. NEXT36-20 remains unresolved; zero earned points or completed objectives, null canonical IDs and all activation gates false.
+
+Three official text opens passed. The [2020 INDES report](https://web.indes.gob.sv/?p=17769) concerns statutes/disciplinary compliance (reviewer lines37–38,50–59), without establishing a technical match-rule edition. The [2023 national report](https://web.indes.gob.sv/?p=82713) supports historical forms/point-combat labels, distinct grade advancement and undefined eligibility/scoring; some forms labels have skill descriptors. The [directory](https://web.indes.gob.sv/?page_id=198) lists Lima Lama separately from adapted-sport organizations (line70,98–104). It is not a calendar and supplies no adapted Lima Lama class.
+
+Current local adoption and technical authority remain unknown. The 2021 school pathway was checked through prior QA lineage only; Mexican 2018 rules remain a foreign comparator. No universal cultural-origin claim or homonym merge is accepted. The existing 2023 subject is reused without exact weekend dates, a new dated parent or annual rollforward.
+
+All 19 G20 markets retain 57 unknown live/replay/highlights cells, unknown service/account/package requirements and null provider/destination/proof. Unknown does not mean unavailable. Source identity checks, three existing index memberships and four original-registry absences match the snapshot; URL identity adds no novelty credit.
+
+Reviewer counters: 3/3 readable official text opens; zero failures, retries, searches, media, downloads, contact or spend. Producer counters remain 2 queries/4 text opens, with no independent query replay. Only this validation pair was written; no producer/index/code/Git/UI/database/jobs changes. Public output contains narrow facts and URLs, no copied raw pages, contacts, results tables or media.

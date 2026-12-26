@@ -1,0 +1,36 @@
+{
+  "schemaVersion":1,
+  "batch":228,
+  "status":"offline_structural_audit_one_proven_issue_pending_root_decision",
+  "observedAtUtc":"2026-12-20T20:26:02Z",
+  "estimatedSizePoints":2,
+  "earnedPoints":0,
+  "scope":"Offline staged storage/export/source-reference modules and direct callers; no database schema, migration or RLS review",
+  "skills":["ponytail","untangle-codebase"],
+  "issues":[{
+    "id":"228-SQL-BUDGET",
+    "kind":"hidden_link",
+    "priority":1,
+    "estimatedFixSize":1,
+    "location":"scripts/atlas/staged-storage.mjs:61-64",
+    "problem":"The generator bounds document bytes and count but returns one unbounded escaped SQL statement. Its caller must independently know the SQL connector's approximately2MB request ceiling.",
+    "reproduction":{"acceptedDocuments":9,"eachContentBytes":250008,"sqlUtf8Bytes":2252611,"databaseCalls":0},
+    "minimalFix":"Measure the final escaped SQL UTF8 bytes in generateStagedStorageSql and reject above a documented conservative limit below2MB. Root splits the explicit reviewed selection and invokes the same helper again; no automatic batching framework or new CLI required.",
+    "changeScope":["scripts/atlas/staged-storage.mjs","scripts/atlas/staged-storage.node-test.mjs","storage usage receipt documenting the limit"],
+    "acceptance":"Existing10focused groups remain green; add behavior controls proving a valid multi-document selection that expands beyond the SQL budget fails before dispatch, a smaller selection succeeds, and byte counting handles Unicode plus escape expansion.",
+    "risk":"Potential failed oversized administrative upload, not demonstrated data loss or duplicate insertion. Existing66010-byte pilot is unaffected."
+  }],
+  "retainedDesignDecisions":[
+    "Keep storage preparation and source-ID pinning pure; their explicit supplied bytes avoid hidden filesystem reads.",
+    "Do not combine root storage-marker rejection with the public export guard: the latter additionally verifies exact reviewed receipt templates and selected known archive hashes.",
+    "Keep public-export CRITICAL_BASES independent of editable policy data: the duplicate-looking inventory is an intentional trust anchor.",
+    "Do not centralize SHA256 one-liners or coincident32MiB limits across independent trust boundaries without a real co-change requirement.",
+    "No production caller or repeated supported CLI was found for staged storage beyond tests and root's ignored pilot harness; a new general loader would be speculative."
+  ],
+  "optionalCleanup":{"ownerAuthorizedCommentsAndTests":true,"provenRedundantComments":0,"provenUselessTests":0,"changesMade":0,"note":"Existing SQL escaping, hash tamper, path, UTF8, hold-marker, bounds and replay-shape controls test meaningful behavior and should remain."},
+  "inspection":{"directCallers":"staged-storage.node-test.mjs; public-export.node-test.mjs plus package test:atlas/AGENTS CLI; pin-source-references.node-test.mjs","gitEvidence":"Latest scoped commits850ae80,75f24c3,d4eb883 inspected as history hints, not proof of repeated co-change","testsRun":"One independent native Node offline reproduction; no full suite rerun for documentation-only audit"},
+  "databaseCalls":0,
+  "codeChanges":0,
+  "productionEligible":false,
+  "wholeCodebaseAudit":false
+}

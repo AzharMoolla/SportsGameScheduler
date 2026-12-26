@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "batch": 116,
+  "title": "Existing-parent venue granularity before globe placement",
+  "status": "staged_pending_independent_QA",
+  "plannedSizePoints": 3,
+  "earnedPoints": 0,
+  "asOf": "2026-12-20T10:50:18.028Z",
+  "inputs": [
+    {
+      "path": "docs/data/atlas-reviewed-event-capsules-84.json",
+      "sha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c",
+      "observedAt": "2026-12-20T10:50:18.028Z",
+      "phase": "post_collection_reconciliation_not_prediscovery_snapshot"
+    },
+    {
+      "path": "docs/atlas-gateball-83.json",
+      "sha256": "bf04309ac17c44b78124bcb107c544e5032b5201cc02c601fac7de18d3a3aa3c",
+      "observedAt": "2026-12-20T10:50:18.028Z",
+      "phase": "post_collection_reconciliation_not_prediscovery_snapshot"
+    },
+    {
+      "path": "docs/atlas-gateball-validation-83.json",
+      "sha256": "f7a547d6d3fb2f516d27061171fefd3c2965df0c8ab1c8a77e8884855e8e4196",
+      "observedAt": "2026-12-20T10:50:18.028Z",
+      "phase": "post_collection_reconciliation_not_prediscovery_snapshot"
+    },
+    {
+      "path": "docs/atlas-fistball-watch-107.json",
+      "sha256": "62deaedcd89afc090cdf34f6bb1a50e5da4ec6206a8aee7e77050ea3d36c47e7",
+      "observedAt": "2026-12-20T10:50:18.028Z",
+      "phase": "post_collection_reconciliation_not_prediscovery_snapshot"
+    },
+    {
+      "path": "docs/data/atlas-venue-coordinates-01.json",
+      "sha256": "ab05cb5d1d19cb93f884c9cfbd44635f445f5fbdff9f874b0d33f09489bf2228",
+      "observedAt": "2026-12-20T10:50:18.028Z",
+      "phase": "post_collection_reconciliation_not_prediscovery_snapshot"
+    },
+    {
+      "path": "docs/data/atlas-venue-validation-01.json",
+      "sha256": "dbaf5da7d4a6e66d085f9ebd5e3dea4a4f43f7b7f9d7de3e336f81011c9829cf",
+      "observedAt": "2026-12-20T10:50:18.028Z",
+      "phase": "post_collection_reconciliation_not_prediscovery_snapshot"
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "sha256": "cd5610a63c401cfa32e7f20ea7c36cd26e26e6ca23aec44aa0f51018f2e81602",
+      "observedAt": "2026-12-20T10:50:18.028Z",
+      "phase": "post_collection_reconciliation_not_prediscovery_snapshot"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S116-CLUB",
+      "url": "https://sgnh.com.br/contato/",
+      "status": "open_failed_search_context_only",
+      "locator": "search excerpt address, direct open InternalError",
+      "summary": "Club contact search text matches organizer street address, but direct primary body was inaccessible; no independent fresh club address proof.",
+      "observedAt": "2026-12-20T10:50:18.028Z",
+      "urlSha256": "abf962d2bfcd5f316670843dc2b5e769a25873a55c7d2f8b8000fa55ae860264",
+      "summarySha256": "42f6a4d5de16e3b7b7f32b79779893dcd7934770eefc2063cc2fe3dc7feb0f61",
+      "rawBodyRetained": false
+    },
+    {
+      "id": "S116-IFA",
+      "url": "https://ifa.fistball.sport/novo-hamburgo-2027/",
+      "status": "official_readable",
+      "locator": "lines46–65,90–95,108–129",
+      "summary": "Named club venue and street address support an announced venue campus for the 2027 men national-team edition; two match courts are mentioned without distinct court geometry. Masters is separate.",
+      "observedAt": "2026-12-20T10:50:18.028Z",
+      "urlSha256": "8b713e094ea1e484f75b7553b78d5ebc3a37243cdd2ae639621f5873dba01556",
+      "summarySha256": "2baac95734d726c3c0b0dd0552fef42be7511ef16445d582d5b3735313387b7a",
+      "rawBodyRetained": false
+    },
+    {
+      "id": "S116-WGU",
+      "url": "https://gateball.or.jp/wgu/game/world/news/detail/?pid=17724",
+      "status": "official_readable",
+      "locator": "lines61–74,96–98",
+      "summary": "June2026 announcement names Supachalasai National Stadium natural grass for March12–14,2027 world edition. A credited stadium image is metadata, not geometry or court placement.",
+      "observedAt": "2026-12-20T10:50:18.028Z",
+      "urlSha256": "85491c82e561ad5d09f74033c89b5e5f96e8a0bd48d3d6d1bd0d380b92e8f67a",
+      "summarySha256": "c770879497197f6183a96c69c8094f435675ec00b9cbd36aa5d7d33565d5db63",
+      "rawBodyRetained": false
+    },
+    {
+      "id": "S116-MASTERS",
+      "url": "https://gateball.or.jp/wp/wp-content/uploads/2000/11/26Thai_Particulars.pdf",
+      "status": "official_hosted_pdf_text_readable",
+      "locator": "PDFp1lines0–4,p2lines18–30,p3lines63–75",
+      "summary": "Invitation datedNovember5,2025 concerns Thailand Open Masters Games January7–11,2026. It names Jindarak within National Stadium and separate classic/triple rules. It cannot refine the different 2027 world championship venue by inheritance.",
+      "observedAt": "2026-12-20T10:50:18.028Z",
+      "urlSha256": "ad0a5842da35521d2f575fb08fca7e60f3a2e676055dfbfffacdc08b8a780793",
+      "summarySha256": "5b7071f64c189573685badd3c7bf9e3099d1e6a9a0a04aaa625fceee96ec8bd4",
+      "rawBodyRetained": false
+    },
+    {
+      "id": "S116-QID",
+      "url": "https://www.wikidata.org/wiki/Q122834533",
+      "status": "community_readable_cached_revision",
+      "locator": "lines45–108,117–121,159–165,248–254",
+      "summary": "Community item distinguishes stadium as part of National Stadium and displays DMS coordinate without references. Rendered oldid2317964065 datedFebruary28,2025; present API revision/statement precision not retrieved. Structured namespace declares CC0; no media license follows.",
+      "observedAt": "2026-12-20T10:50:18.028Z",
+      "urlSha256": "ef33b00e2f94878dbdcd77b4f9f5f51055605fff1a32c1e6aedb79b7ef4f7b50",
+      "summarySha256": "649cfef01d13b962864d5d017e4fa9b04bd0683b9feb40e8d84c0cb09bb0c0e0",
+      "rawBodyRetained": false
+    }
+  ],
+  "budget": {
+    "queries": 2,
+    "opens": 5,
+    "readable": 4,
+    "failed": 1,
+    "retries": 0,
+    "nativeApiRequests": 0,
+    "mediaRequests": 0,
+    "downloads": 0
+  },
+  "parents": [
+    {
+      "file": "docs/data/atlas-reviewed-event-capsules-84.json",
+      "pointer": "/observations/2",
+      "observationKey": "FISTBALL78-03",
+      "eventIdentityAccepted": false,
+      "venueText": "Sociedade Ginástica Novo Hamburgo",
+      "streetAddress": "R. Castro Alves,166 – Rio Branco,Novo Hamburgo–RS,Brazil",
+      "spatialSupport": "named_venue_campus_address_only",
+      "coordinate": null,
+      "courtGeometry": null,
+      "globePlacementApproved": false,
+      "sourceRef": "S116-IFA",
+      "separateMastersNotSameEdition": true
+    },
+    {
+      "file": "docs/atlas-gateball-83.json",
+      "pointer": "/parentEvents/0",
+      "eventIdentityAccepted": false,
+      "venueText": "Supachalasai National Stadium,Bangkok,Thailand",
+      "spatialSupport": "named_stadium_complex_court_not_verified",
+      "surfaceText": "Natural Grass",
+      "coordinate": null,
+      "courtGeometry": null,
+      "globePlacementApproved": false,
+      "sourceRef": "S116-WGU",
+      "communityCandidate": {
+        "qid": "Q122834533",
+        "label": "Suphachalasai Stadium",
+        "sourceCoordinateDms": "13°44'44\"N,100°31'32\"E",
+        "derivedDecimal": null,
+        "referenceCount": 0,
+        "renderedRevision": 2317964065,
+        "renderedModified": "2025-02-28T02:30:00Z",
+        "apiCurrentRevisionVerified": false,
+        "license": "CC0 structured data declaration only",
+        "status": "held_stadium_item_vs_complex_and_actual_event_field_match_unverified",
+        "sourceRef": "S116-QID"
+      },
+      "wrongEditionTrap": {
+        "sourceRef": "S116-MASTERS",
+        "subject": "6th Thailand Open Masters Games2026",
+        "venue": "Jindarak Stadium,National Stadium",
+        "inheritTo2027WorldChampionship": false
+      }
+    }
+  ],
+  "guards": [
+    "No city centroid substituted for venue/court",
+    "A campus/stadium marker must not claim exact playing field",
+    "Existing parent references reused without new event/canonical credit",
+    "Historical related tournament venue cannot change future edition venue",
+    "Geolocation does not establish occurrence or viewer rights",
+    "No opaque geocoder, map tile, editing API or geometry endpoint called"
+  ],
+  "nextWork": [
+    {
+      "question": "Which actual2027gateball playing field/courts within announced venue?",
+      "trigger": "Exact venue plan or organizer change notice",
+      "sizePoints": 2
+    },
+    {
+      "question": "Which Fistball courts at club campus and licensed coordinate source?",
+      "trigger": "Official venue plan plus separately reviewed geographic evidence",
+      "sizePoints": 2
+    },
+    {
+      "question": "Current community statement identity/reference/precision snapshot?",
+      "trigger": "Bounded permitted structured API validation after identity crosswalk",
+      "sizePoints": 1
+    }
+  ],
+  "canonicalVenueIds": null,
+  "newEventCredit": 0,
+  "newSourceCredit": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "independentReviewRequired": true
+}

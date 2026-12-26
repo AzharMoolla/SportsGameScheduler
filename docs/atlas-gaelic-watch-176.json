@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 1,
+  "batch": 176,
+  "asOf": "2026-12-20T13:14:46.515Z",
+  "status": "bounded_service_policy_evidence_exact_event_and_country_access_unknown",
+  "estimatedSizePoints": 3,
+  "effort": "M",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "2069c225d345fe7c820def4d6d9d343d549f873aa6480158de1f83bc4f870ca4",
+      "stableIdLookups": [
+        {
+          "id": "atlas-url-da11a311941650e4cf3d",
+          "pointer": "/sources/165"
+        },
+        {
+          "id": "atlas-url-931ea0039f6b9ffbf37d",
+          "pointer": "/sources/684"
+        },
+        {
+          "id": "atlas-url-2b5e44ed90dd0a3b4848",
+          "pointer": "/sources/1335"
+        },
+        {
+          "id": "atlas-url-ae3781a2bc4ff76d480c",
+          "pointer": "/sources/1453"
+        },
+        {
+          "id": "atlas-url-5ffd0813e759ca14fa83",
+          "pointer": "/sources/1455"
+        },
+        {
+          "id": "atlas-url-03413650ca5e38b28c35",
+          "pointer": "/sources/1582"
+        }
+      ]
+    },
+    {
+      "file": "docs/data/schedule-sources.json",
+      "sha256": "cca934a386dea3739dd63adbc9f03ebbfd701d49cbf804f0036a7e91b9c076ed",
+      "stableIdLookups": [],
+      "pointer": "/"
+    },
+    {
+      "file": "docs/data/atlas-market-inventory.json",
+      "sha256": "946413e0951c360031ead9507c4626ebf7f34c02060c3e29bce21dff6c360d4a",
+      "stableIdLookups": [],
+      "pointer": "/"
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "stableIdLookups": [],
+      "pointer": "/"
+    },
+    {
+      "file": "docs/atlas-watch-rollout-methodology-167.json",
+      "sha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76",
+      "stableIdLookups": [],
+      "pointer": "/"
+    },
+    {
+      "file": "docs/atlas-global-expansion-13b.json",
+      "sha256": "7a9caa801b04732ae438eb08afa09e933390cc869a9b3ea52d65dbedceb51734",
+      "stableIdLookups": [
+        {
+          "id": "EXP13B-009",
+          "pointer": "/leads/8"
+        }
+      ]
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "stableIdLookups": [
+        {
+          "id": "SP-0010",
+          "locator": "table row keyed by SP-0010"
+        },
+        {
+          "id": "SP-0011",
+          "locator": "table row keyed by SP-0011"
+        },
+        {
+          "id": "SP-0012",
+          "locator": "table row keyed by SP-0012"
+        },
+        {
+          "id": "SP-0013",
+          "locator": "table row keyed by SP-0013"
+        }
+      ]
+    }
+  ],
+  "preflight": {
+    "existingTaxonomyIds": [
+      "SP-0010",
+      "SP-0011",
+      "SP-0012",
+      "SP-0013"
+    ],
+    "separateSports": true,
+    "aliasExcluded": "Gaelic handball SP-0090 is not football or hurling",
+    "existingGaaMasterLead": "EXP13B-009",
+    "existingFixtureDirectorySource": "atlas-url-5ffd0813e759ca14fa83",
+    "sourceIndexNoGaagoGaaplusMatch": true,
+    "scheduleAndProviderCatalogueNoGaelicHurlingGaagoGaaplusMatch": true,
+    "sequenceLimit": "Initial compact local scan preceded network; exact archive taxonomy row and GAA-host source-index lookup completed afterward. No novelty or canonical credit claimed.",
+    "newIdentityCreated": false
+  },
+  "subject": {
+    "sports": [
+      {
+        "existingId": "SP-0010",
+        "label": "Gaelic football"
+      },
+      {
+        "existingId": "SP-0012",
+        "label": "Hurling"
+      }
+    ],
+    "excludedFromAutomaticInheritance": [
+      {
+        "existingId": "SP-0011",
+        "label": "Ladies Gaelic football"
+      },
+      {
+        "existingId": "SP-0013",
+        "label": "Camogie"
+      },
+      "club vs intercounty",
+      "league vs championship",
+      "senior vs underage"
+    ],
+    "season": "Explicit 2027 Championship service/award references only; no assumed 2026/27 season",
+    "eventParents": [],
+    "eventParentReason": "Official service/package and retrospective pages contain no exact upcoming fixture; none added.",
+    "canonicalIds": null
+  },
+  "sources": [
+    {
+      "id": "S176-GAA-RIGHTS",
+      "url": "https://www.gaa.ie/article/2026-was-another-positive-year-of-growth-for-gaa",
+      "receipt": "turn1118view0; turn1119view0",
+      "status": "readable",
+      "locator": "lines221–236",
+      "publication": "2026-08-27 11:01AM (source time zone unstated)",
+      "finding": "Official retrospective reports an existing GAA+ media-rights agreement through the end of the 2027 Championship. Historical 2026 worldwide stream totals do not establish 2027 fixture inventory, country entitlement or replay duration."
+    },
+    {
+      "id": "S176-SUCCESSOR",
+      "url": "https://www.gaa.ie/article/gaa-to-go-from-strength-to-strength-in-2026",
+      "receipt": "turn1118view1; turn1119view1",
+      "status": "readable",
+      "locator": "lines221–246",
+      "publication": "2026-02-11 12:44PM (source time zone unstated)",
+      "finding": "Official GAA article establishes GAAGO was rebranded GAA+ and is solely GAA-owned. Prior-year totals are historical; no new provider ID or canonical merger is created."
+    },
+    {
+      "id": "S176-PACKAGE-HELP",
+      "url": "https://help.gaaplus.ie/support/solutions/articles/77000577630-what-can-i-buy-",
+      "receipt": "turn1118view2",
+      "status": "tool_inaccessible",
+      "finding": "Direct open failed; search text is discovery only. No retry, alternate acquisition or accepted ROW-country enumeration."
+    },
+    {
+      "id": "S176-GB",
+      "url": "https://help.gaaplus.ie/support/solutions/articles/77000579347-what-is-included-in-the-annual-pass-gb-",
+      "receipt": "turn1118view3",
+      "status": "readable",
+      "locator": "lines47–56",
+      "modifiedAsDisplayed": "Thu, 8 Jan at 12:48 PM; year absent",
+      "finding": "Annual Pass GB excludes BBC-televised games for England, Scotland and Wales, including senior All-Ireland semifinals/finals. Island of Ireland travel restrictions concern RTÉ, TG4 and BBC NI productions. This is package policy, not blanket UK exclusion or exact-event unavailability."
+    },
+    {
+      "id": "S176-CURRENT-PACKAGES",
+      "url": "https://www.gaaplus.ie/packages",
+      "receipt": "turn1118view4",
+      "status": "readable",
+      "locator": "lines32–101",
+      "version": "Observed Christmas-gift presentation; no publication timestamp displayed",
+      "finding": "Ireland gift explicitly names Championship 2027 exclusives. GB gift describes twelve-month access with senior All-Ireland semifinal/final exclusions. Rest-of-world gift describes televised league, both All-Ireland and club content; countries are not enumerated. Annual and Flex products, highlight shows and individual live/on-demand purchases are offered. Page does not establish viewer location, a specific fixture, women’s rights or exact replay expiry."
+    }
+  ],
+  "territoryPolicy": {
+    "coveragePolicyRef": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase",
+    "markets": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "defaults": {
+      "live": "UNKNOWN",
+      "replay": "UNKNOWN",
+      "highlights": "UNKNOWN",
+      "audio": "UNKNOWN",
+      "exactEventDestination": "UNKNOWN",
+      "serviceAvailability": "UNKNOWN",
+      "accountRequirements": "UNKNOWN",
+      "packageEntitlement": "UNKNOWN",
+      "validity": "UNKNOWN"
+    },
+    "explicitOverrides": [],
+    "sharedPolicyObservations": [
+      {
+        "sourceRef": "S176-GB",
+        "territory": "GB: England, Scotland, Wales only",
+        "type": "consumer_package_rule_not_event_entitlement",
+        "exclusion": "BBC-televised games on GAA+; source includes senior All-Ireland semifinals/finals",
+        "northernIreland": "Separate island-of-Ireland context; do not apply GB package exclusion to NI"
+      },
+      {
+        "sourceRef": "S176-CURRENT-PACKAGES",
+        "territory": "Ireland / GB / rest of world as source labels",
+        "actualCountriesEnumerated": false,
+        "regionalAwardCountries": [],
+        "consumerEligibilityNotCountryVerification": true
+      }
+    ],
+    "unknownDoesNotMeanUnavailable": true,
+    "verifiedConsumerLinks": 0,
+    "countryBaselinesCompleted": 0
+  },
+  "clocks": {
+    "observationDateUtc": "2026-12-20",
+    "legalInterval": {
+      "start": null,
+      "endEvent": "end of 2027 Championship",
+      "exactEndTimestamp": null,
+      "sourceRef": "S176-GAA-RIGHTS"
+    },
+    "packageAvailability": "point observation, not season-long guarantee",
+    "eventStatus": null,
+    "playbackObservedAt": null,
+    "defaultSourceMaxAgeHours": 48,
+    "defaultPlaybackMaxAgeHours": 24
+  },
+  "queries": [
+    {
+      "q": "site:gaa.ie GAA+ 2026 2027 worldwide Ireland Britain",
+      "receipt": "turn1117search4 etc"
+    },
+    {
+      "q": "site:gaaplus.ie 2027 season pass territories",
+      "receipt": "turn1117search9 etc"
+    }
+  ],
+  "attempts": {
+    "searchEntries": 2,
+    "maxSearchEntries": 2,
+    "officialTextOpenAttempts": 5,
+    "maxOfficialTextOpens": 5,
+    "readable": 4,
+    "toolInaccessible": 1,
+    "textFindOperations": 3,
+    "uniqueOpenedDocuments": 5,
+    "failedRetries": 0,
+    "scriptedNetworkRequests": 0,
+    "mediaPlayerRequests": 0,
+    "downloads": 0,
+    "login": 0,
+    "spoofing": 0,
+    "contacts": 0,
+    "spend": 0,
+    "posts": 0,
+    "jobs": 0
+  },
+  "sourceExport": {
+    "classification": "reviewed_public_minimal_original_metadata",
+    "publicGitExportEligible": true,
+    "sourceBodiesCopied": false,
+    "mediaCopied": false,
+    "underlyingSourceReusePermission": "unknown",
+    "restrictedSourceEncountered": false,
+    "noRestrictionCircumvention": true,
+    "scope": "Original short findings, source locators and local integrity metadata only; no licence for underlying articles, tables or media"
+  },
+  "refreshTriggers": [
+    "Official exact 2027 fixture broadcast guide or corrected inventory with sport/competition identity",
+    "Material GAA+ territory/package-policy revision, enumerated country eligibility or rights amendment",
+    "Clarification of BBC/NI/ROI exceptions and dated 2027 service terms",
+    "Separate LGFA/camogie or club award evidence for those distinct scopes"
+  ],
+  "stoppedBecause": "Budget reached; failed help article parked without retry. No exact event inventory or playback examined.",
+  "verification": {
+    "inputHashesFromSameBytes": true,
+    "stableIdsResolvedFromSameParsedBytes": true,
+    "jsonParsed": true,
+    "independentQaRequired": true
+  },
+  "credit": {
+    "earnedPoints": 0,
+    "objectivesCompleted": 0,
+    "countryBaselinesCompleted": 0,
+    "imports": 0
+  },
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "deploymentEligible": false,
+  "newPollingJobsApproved": false,
+  "canonicalIdentityCreated": false
+}

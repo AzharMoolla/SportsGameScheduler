@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "batch": "atlas-turkish-wrestling-validation-65",
+  "proposalId": "NEXT36-11",
+  "reviewedAtUtc": "2026-12-17T21:24:11.012Z",
+  "firstInstrumentedClockUtc": "2026-12-17T21:21:41Z",
+  "clockCaution": "First clock followed initial local reads; interval is not full-task effort or billing duration.",
+  "producerFile": "docs/atlas-turkish-wrestling-65.json",
+  "producerSha256": "885c41fe2346041ae272164b7f9d1140132051c66b6ada06505a322aa6b5676b",
+  "producerMarkdownSha256": "9ffabdb358424f21645d61e43961ff0d56891a897826db81e491107abbacb0e8",
+  "producerModified": false,
+  "disposition": "accepted_bounded_receipt_with_snapshot_drift_and_existing_holds",
+  "completed": false,
+  "wholeProposalClosed": false,
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "primaryCheck": {
+    "url": "https://www.tgf.tr/public/index.php/faaliyet-programi/57",
+    "result": "supported",
+    "facts": "Upcoming 21-27 December 2026; GR-FS-WW; zero result attachments on page.",
+    "lineEvidence": [
+      71,
+      73,
+      75,
+      86,
+      90,
+      92,
+      100,
+      117
+    ],
+    "scope": "Page-local absence; not proof no results exist elsewhere. No medal, completion, cancellation or postponement inference."
+  },
+  "scopeChecks": {
+    "exactProposal": "NEXT36-11 post-event GR/WW session-to-results reconciliation, not traditional/oil wrestling.",
+    "futureTriggerReached": false,
+    "existingSessions": [
+      "EVENT34-TGF-GR-FINALS",
+      "EVENT34-TGF-WW-FINALS"
+    ],
+    "newSessions": 0,
+    "newEntities": 0,
+    "pdf": "No retry; validation34 and producer65 failures preserved; session dates/clocks/categories remain collector34-attributed.",
+    "unknown": [
+      "Current PDF revision",
+      "Timezone and UTC",
+      "Individual bouts and actual weight mapping",
+      "Stable parent UID",
+      "Official result evidence"
+    ],
+    "rightsAndLanguageHoldsPreserved": true
+  },
+  "initialInputHashAudit": {
+    "matched": 15,
+    "total": 15,
+    "clockBracketUtc": [
+      "2026-12-17T21:21:41Z",
+      "2026-12-17T21:22:10Z"
+    ]
+  },
+  "finalInputHashChecks": [
+    {
+      "path": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "producerSha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "currentSha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "currentMatched": true,
+      "initialAuditMatched": true
+    },
+    {
+      "path": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+      "producerSha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+      "currentSha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+      "currentMatched": true,
+      "initialAuditMatched": true
+    },
+    {
+      "path": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+      "producerSha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+      "currentSha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+      "currentMatched": true,
+      "initialAuditMatched": true
+    },
+    {
+      "path": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+      "producerSha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+      "currentSha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+      "currentMatched": true,
+      "initialAuditMatched": true
+    },
+    {
+      "path": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_EVENT_OBSERVATIONS.csv",
+      "producerSha256": "561a3dc4d0b214d90e51e54914938494442b0b639585b0f4d2d8b9571ef54464",
+      "currentSha256": "561a3dc4d0b214d90e51e54914938494442b0b639585b0f4d2d8b9571ef54464",
+      "currentMatched": true,
+      "initialAuditMatched": true
+    },
+    {
+      "path": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_EVENT_OBSERVATIONS.csv",
+      "producerSha256": "22c0000e1753fe046bbcc173b276f01dca077d82d9826d7d095cc8a733c7252e",
+      "currentSha256": "22c0000e1753fe046bbcc173b276f01dca077d82d9826d7d095cc8a733c7252e",
+      "currentMatched": true,
+      "initialAuditMatched": true
+    },
+    {
+      "path": "src/domain/sports.ts",
+      "producerSha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35",
+      "currentSha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35",
+      "currentMatched": true,
+      "initialAuditMatched": true
+    },
+    {
+      "path": "src/pages/OtherSports.tsx",
+      "producerSha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc",
+      "currentSha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc",
+      "currentMatched": true,
+      "initialAuditMatched": true
+    },
+    {
+      "path": "docs/atlas-event-research-34.json",
+      "producerSha256": "3ce4b7eb9733ded8d3cda2d7e1973781207defd73e0f7b67cd05fa9443623cbb",
+      "currentSha256": "3ce4b7eb9733ded8d3cda2d7e1973781207defd73e0f7b67cd05fa9443623cbb",
+      "currentMatched": true,
+      "initialAuditMatched": true
+    },
+    {
+      "path": "docs/atlas-event-validation-34.json",
+      "producerSha256": "c6e38fa2cef80dc993643a202ca4a9007ed546f49bf7d3dfbe9f541779fb7e1e",
+      "currentSha256": "c6e38fa2cef80dc993643a202ca4a9007ed546f49bf7d3dfbe9f541779fb7e1e",
+      "currentMatched": true,
+      "initialAuditMatched": true
+    },
+    {
+      "path": "docs/atlas-next-research-batches-36.json",
+      "producerSha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "currentSha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "currentMatched": true,
+      "initialAuditMatched": true
+    },
+    {
+      "path": "docs/atlas-research-refresh-37.json",
+      "producerSha256": "1b888223de3837e066b35598814857bfcb59d1fbee2cff94ac98b00f679c7360",
+      "currentSha256": "1b888223de3837e066b35598814857bfcb59d1fbee2cff94ac98b00f679c7360",
+      "currentMatched": true,
+      "initialAuditMatched": true
+    },
+    {
+      "path": "docs/atlas-research-refresh-validation-37.json",
+      "producerSha256": "a23251925a81346d029df75d2d5bb2ab4400222aeb668ea80602485f161576cb",
+      "currentSha256": "a23251925a81346d029df75d2d5bb2ab4400222aeb668ea80602485f161576cb",
+      "currentMatched": true,
+      "initialAuditMatched": true
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "producerSha256": "f3a939dbb5bda5b090166533e7cbfb9f21f38f390b207f82abe6e88303ce0d52",
+      "currentSha256": "f3a939dbb5bda5b090166533e7cbfb9f21f38f390b207f82abe6e88303ce0d52",
+      "currentMatched": true,
+      "initialAuditMatched": true
+    },
+    {
+      "path": "docs/data/atlas-research-corrections.json",
+      "producerSha256": "553ee4b91a314c2bf992b0034dcacd3a6b2247e0c7004c956ee2a2dc5f4f86d6",
+      "currentSha256": "b6d77ac635c0c0910e416f30ecbef2e7300a6009262897f4b0c12a21c5e0ddc7",
+      "currentMatched": false,
+      "initialAuditMatched": true
+    }
+  ],
+  "snapshotDrift": "Corrections file changed concurrently after initial successful audit; producer immutable. Historical input hash remains its as-of receipt, not a claim of latest corrections coverage.",
+  "sourceChecks": [
+    {
+      "url": "https://www.tgf.tr/public/index.php/faaliyet-programi/57",
+      "derivedId": "atlas-url-b9386587a4a6c90e8a4c",
+      "producerId": "atlas-url-b9386587a4a6c90e8a4c",
+      "indexRowEqual": true
+    },
+    {
+      "url": "https://www.tgf.tr/public/storage/activity-attachments/01M9DE231JRST5N3G783H99YC3.pdf",
+      "derivedId": "atlas-url-b67fece1fc10b2641582",
+      "producerId": "atlas-url-b67fece1fc10b2641582",
+      "indexRowEqual": true
+    }
+  ],
+  "sharedIndexSnapshot": {
+    "sha256": "f3a939dbb5bda5b090166533e7cbfb9f21f38f390b207f82abe6e88303ce0d52",
+    "totalUrlGroups": 1695,
+    "actualRows": 1695,
+    "asOfUtc": "2026-12-17T21:24:11.012Z",
+    "scope": "Provenance only, no index update or entity novelty"
+  },
+  "gateChecks": [
+    {
+      "pointer": "/sources/0/productionEligible",
+      "value": false
+    },
+    {
+      "pointer": "/sources/0/importEligible",
+      "value": false
+    },
+    {
+      "pointer": "/sources/0/publicationEligible",
+      "value": false
+    },
+    {
+      "pointer": "/sources/0/sharedIndexRow/productionEligible",
+      "value": false
+    },
+    {
+      "pointer": "/sources/1/productionEligible",
+      "value": false
+    },
+    {
+      "pointer": "/sources/1/importEligible",
+      "value": false
+    },
+    {
+      "pointer": "/sources/1/publicationEligible",
+      "value": false
+    },
+    {
+      "pointer": "/sources/1/sharedIndexRow/productionEligible",
+      "value": false
+    },
+    {
+      "pointer": "/sessionReconciliation/0/productionEligible",
+      "value": false
+    },
+    {
+      "pointer": "/sessionReconciliation/0/importEligible",
+      "value": false
+    },
+    {
+      "pointer": "/sessionReconciliation/0/publicationEligible",
+      "value": false
+    },
+    {
+      "pointer": "/sessionReconciliation/1/productionEligible",
+      "value": false
+    },
+    {
+      "pointer": "/sessionReconciliation/1/importEligible",
+      "value": false
+    },
+    {
+      "pointer": "/sessionReconciliation/1/publicationEligible",
+      "value": false
+    },
+    {
+      "pointer": "/freshnessOverlay/newPollingApproved",
+      "value": false
+    },
+    {
+      "pointer": "/productionEligible",
+      "value": false
+    },
+    {
+      "pointer": "/importEligible",
+      "value": false
+    },
+    {
+      "pointer": "/publicationEligible",
+      "value": false
+    },
+    {
+      "pointer": "/socialActivationEligible",
+      "value": false
+    },
+    {
+      "pointer": "/promotionEligible",
+      "value": false
+    },
+    {
+      "pointer": "/pollingApproved",
+      "value": false
+    }
+  ],
+  "canonicalChecks": [
+    {
+      "pointer": "/sources/0/canonicalProviderId",
+      "value": null
+    },
+    {
+      "pointer": "/sources/1/canonicalProviderId",
+      "value": null
+    },
+    {
+      "pointer": "/sessionReconciliation/0/canonicalEntityId",
+      "value": null
+    },
+    {
+      "pointer": "/sessionReconciliation/1/canonicalEntityId",
+      "value": null
+    },
+    {
+      "pointer": "/comparison/canonicalEntityIds",
+      "value": null
+    },
+    {
+      "pointer": "/canonicalEntityIds",
+      "value": null
+    }
+  ],
+  "allCanonicalIdsNull": true,
+  "allGatesClosed": true,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "promotionEligible": false,
+  "pollingApproved": false,
+  "budget": {
+    "maximumPrimaryTextOpens": 2,
+    "actualPrimaryTextOpens": 1,
+    "successfulPrimaryTextOpens": 1,
+    "failedPrimaryTextOpens": 0,
+    "actualQueries": 0,
+    "pdfRetries": 0,
+    "mediaFetches": 0,
+    "downloads": 0,
+    "paidOperations": 0,
+    "spendAuthorized": 0,
+    "cost": null,
+    "costStatus": "unknown_no_billing_telemetry",
+    "underlyingHttpRequests": null
+  },
+  "nextStep": "Separate authorized manual check after27December or organizer revision; exact season/parent/session/category and programme/result provenance remain required. No polling created.",
+  "concurrentMutationReceipt": "Lead confirmed at review: root appended two explicit Bahrain64 interpretation errata around21:23UTC. Expected unrelated corrections overlay; not a blocker for bounded65 receipt. Producer65 remains as-of immutable."
+}

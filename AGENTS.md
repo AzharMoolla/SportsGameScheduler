@@ -31,9 +31,34 @@ alongside Silbo's Channel S broadcast/programme identity.
 
 ## Working efficiently (owner 2026-12-15)
 
+The repository is public. Keep explicitly private or restricted research payloads outside Git;
+closed product-publication gates alone do not prevent public Git export. Before each push, run
+`node scripts/atlas/public-export.mjs --staged` against the actual index. Preserve the reviewed
+sanitized receipts and private archive hashes. This is a selected-path guard, not a claim that
+historical commits were erased or that every source has reuse clearance.
+
 Follow `docs/BENCHMARKS.md`: one batch per fresh session (hand off or `/compact` past 40% context),
 plan in the lead session and delegate whole tasks to `.claude/agents/implementer` (Sonnet) and
 `.claude/agents/checker` (Haiku), keep tool output small, run lint + tsc + vitest + desktop e2e
 once before every push, deploy from a clean worktree of `origin/main`, and score each batch in the
 ledger. Data refresh should be sized to actually keep data fresh: the owner prefers a cheap side
 project but approves more frequent or smaller, smarter scans when the current budget cannot work.
+
+## Research accounting (owner 2026-12-21)
+
+The current Atlas execution goal is `wiki-v1` in `docs/atlas-wiki-scope.md` and
+`docs/data/atlas-wiki-research-plan.json`: reconcile the frozen Wikipedia sport inventory,
+then complete sourced, gap-aware sport dossiers and competition/viewing research. The
+248 country targets are supporting coverage metadata; do not resume universal country
+sport-discovery surveys. Extra local sports are a separate extension backlog. The old
+40 follow-ups remain reusable evidence/work definitions, not the new goal denominator.
+
+Before new Atlas research, consult `docs/atlas-research-accounting.md` and the selected
+work item in `docs/data/atlas-research-work-register.json`. Reuse its stable deliverable ID.
+Link QA, retries, storage and repairs as evidence under that deliverable; do not count them
+as additional research completion. Coverage targets, programme outcomes and activity history
+are different units and must not be added into one progress total. The worldwide remaining
+total is unknown until scoped; version each approved execution denominator rather than
+inventing a percentage. Check existing evidence and a meaningful changed trigger before
+reopening parked work. Keep output acceptance, question resolution and execution readiness
+separate; copying an existing contract or finding an old URL earns no new discovery credit.

@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 1,
+  "packetId": "atlas-philippine-games-validation-63",
+  "producerPacketId": "atlas-philippine-games-63",
+  "queueId": "NEXT36-09",
+  "reviewedAt": "2026-12-17T21:23:57.168Z",
+  "status": "partial_retained_with_access_and_ordering_limits",
+  "completed": false,
+  "wholeQuestionClosed": false,
+  "earnedPoints": 0,
+  "canonicalEntityIds": null,
+  "promotionEligible": false,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "producerImmutable": true,
+  "producerInputs": [
+    {
+      "file": "docs/atlas-philippine-games-63.md",
+      "sha256": "9c0ed10c8756103e71a0efba8d27d4629337b5551ffd702f35c33fe08a166458"
+    },
+    {
+      "file": "docs/atlas-philippine-games-63.json",
+      "sha256": "b02b0ae8da0501b4ba46d592ce0075c0577ef2623497752b07a2d3bac10a975b"
+    }
+  ],
+  "scope": "Independent bounded source/identity QA; accepts partial staging only, not complete community rules authority.",
+  "budget": {
+    "textOpenLimit": 3,
+    "textOpenAttempts": 3,
+    "failedDirectOpens": 3,
+    "readableDirectBodies": 0,
+    "queryLimit": 1,
+    "queries": 1,
+    "mediaFetches": 0,
+    "downloads": 0,
+    "outreach": 0,
+    "accountActions": 0,
+    "uiOperations": 0,
+    "imports": 0,
+    "productionMutations": 0,
+    "spend": 0,
+    "totalModelToolCost": null,
+    "totalElapsedLabour": null
+  },
+  "sourceChecks": [
+    {
+      "sourceId": "PH63-04",
+      "url": "https://pia.gov.ph/news/psc-ncip-run-indigenous-sports-games-in-antique/",
+      "reviewEvidenceMode": "direct_open_failed",
+      "ref": "turn751view0",
+      "finding": "Antique body and focal-person attribution not independently re-read; producer claims remain qualified."
+    },
+    {
+      "sourceId": "PH63-09",
+      "url": "https://journalnews.com.ph/iloilo-antique-share-limelight-in-visayas-leg-of-psc-indigenous-peoples-games/",
+      "reviewEvidenceMode": "direct_open_failed_query_indexed_text_only",
+      "refs": [
+        "turn751view1",
+        "turn752search0"
+      ],
+      "finding": "Indexed April 22 2026 results corroborate Halawodnon/Iloilo first in Palosebo and Halowodnon spelling in Lisik-Lisik; Kawayan and Paya are distinct result headings. Reporter results support only this reported edition, not community mandate or adopted technical rules."
+    },
+    {
+      "sourceId": "PH63-06",
+      "url": "https://www.pna.gov.ph/articles/1273221",
+      "reviewEvidenceMode": "direct_open_failed",
+      "ref": "turn751view2",
+      "finding": "Alternate route still failed; no redirect or alias join."
+    },
+    {
+      "sourceId": "PH63-05",
+      "url": "https://www.pna.gov.ph/index.php/articles/1273221",
+      "reviewEvidenceMode": "query_indexed_text_only",
+      "ref": "turn752search2",
+      "finding": "Indexed PNA/PSC Media preview is dated April 18 2026; Palosebo is in competition list while pitiw, patintero, ukbo, turnilyo, piol and pana are demonstrations. Broad delegation list does not assign a game to every community; no applicable adopted rule text established."
+    }
+  ],
+  "sourceLimits": [
+    "No new readable primary body or current technical rules edition verified.",
+    "Earlier PSC/brochure failures, unreadable DepEd PDF and historical SunStar descriptions remain producer observations, not independently upgraded.",
+    "Search index text may be stale; it does not repair failed navigation or prove body completeness.",
+    "Competition result and demonstration lists are edition-specific; no universal pan-Indigenous classification or community-name merge.",
+    "No future fixture/calendar endpoint verified; no image fetched despite text-only photo references.",
+    "Government participation and event permission do not establish Silbo reuse rights, cultural mandate, language clearance or depicted-person consent."
+  ],
+  "indexSnapshot": {
+    "asOf": "2026-12-17T21:21:29.412Z",
+    "originalUrlGroups": 457,
+    "totalUrlGroups": 1695,
+    "newResearchUrls": 1238,
+    "referencedExistingUrls": 56,
+    "sha256": "f3a939dbb5bda5b090166533e7cbfb9f21f38f390b207f82abe6e88303ce0d52",
+    "actualUrlGroups": 1695,
+    "countsMatch": true
+  },
+  "sourceIdentityChecks": [
+    {
+      "sourceId": "PH63-01",
+      "stagingSourceId": "atlas-url-5b4a8995c806744ffe32",
+      "sha256IdMatches": true,
+      "currentIndexSourceId": "atlas-url-5b4a8995c806744ffe32",
+      "indexReferences": [
+        {
+          "file": "docs/atlas-global-expansion-14a.json",
+          "pointer": "/leads/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-14a.json",
+          "pointer": "/leads/0/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-validation-14.json",
+          "pointer": "/rowReconciliation/0/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-next-research-batches-36.json",
+          "pointer": "/definitions/8/evidence/sourceUrl",
+          "role": "research_reference"
+        }
+      ],
+      "newToCurrentIndexMatches": true,
+      "allCanonicalEntityIdsNull": true,
+      "allPromotionGatesFalse": true
+    },
+    {
+      "sourceId": "PH63-02",
+      "stagingSourceId": "atlas-url-c114c8e37cdc3dde43ec",
+      "sha256IdMatches": true,
+      "currentIndexSourceId": null,
+      "indexReferences": [],
+      "newToCurrentIndexMatches": true,
+      "allCanonicalEntityIdsNull": true,
+      "allPromotionGatesFalse": true
+    },
+    {
+      "sourceId": "PH63-03",
+      "stagingSourceId": "atlas-url-dfd281ea27d2de0088e6",
+      "sha256IdMatches": true,
+      "currentIndexSourceId": null,
+      "indexReferences": [],
+      "newToCurrentIndexMatches": true,
+      "allCanonicalEntityIdsNull": true,
+      "allPromotionGatesFalse": true
+    },
+    {
+      "sourceId": "PH63-04",
+      "stagingSourceId": "atlas-url-ceb78378525f8d295d87",
+      "sha256IdMatches": true,
+      "currentIndexSourceId": null,
+      "indexReferences": [],
+      "newToCurrentIndexMatches": true,
+      "allCanonicalEntityIdsNull": true,
+      "allPromotionGatesFalse": true
+    },
+    {
+      "sourceId": "PH63-05",
+      "stagingSourceId": "atlas-url-5b5e48e36a55d36618fd",
+      "sha256IdMatches": true,
+      "currentIndexSourceId": null,
+      "indexReferences": [],
+      "newToCurrentIndexMatches": true,
+      "allCanonicalEntityIdsNull": true,
+      "allPromotionGatesFalse": true
+    },
+    {
+      "sourceId": "PH63-06",
+      "stagingSourceId": "atlas-url-0690ac5d6571c5804c2a",
+      "sha256IdMatches": true,
+      "currentIndexSourceId": null,
+      "indexReferences": [],
+      "newToCurrentIndexMatches": true,
+      "allCanonicalEntityIdsNull": true,
+      "allPromotionGatesFalse": true
+    },
+    {
+      "sourceId": "PH63-07",
+      "stagingSourceId": "atlas-url-1694a2ff06185a563f55",
+      "sha256IdMatches": true,
+      "currentIndexSourceId": null,
+      "indexReferences": [],
+      "newToCurrentIndexMatches": true,
+      "allCanonicalEntityIdsNull": true,
+      "allPromotionGatesFalse": true
+    },
+    {
+      "sourceId": "PH63-08",
+      "stagingSourceId": "atlas-url-00007dbcb23cdc17ea44",
+      "sha256IdMatches": true,
+      "currentIndexSourceId": null,
+      "indexReferences": [],
+      "newToCurrentIndexMatches": true,
+      "allCanonicalEntityIdsNull": true,
+      "allPromotionGatesFalse": true
+    },
+    {
+      "sourceId": "PH63-09",
+      "stagingSourceId": "atlas-url-6a87a4cfd87d83187c93",
+      "sha256IdMatches": true,
+      "currentIndexSourceId": null,
+      "indexReferences": [],
+      "newToCurrentIndexMatches": true,
+      "allCanonicalEntityIdsNull": true,
+      "allPromotionGatesFalse": true
+    }
+  ],
+  "orderingException": {
+    "retained": true,
+    "assessment": "Producer disclosed exact current URL-index row inspected after discovery, despite producer/QA inspection before discovery. This is a sequencing departure, not retrospectively repaired by QA. Accept partial provenance with exception; no completion or novelty credit.",
+    "historicalProducerNovelty": "EXP14A-001 newToCurrentIndex=true was historical; current PH63-01 correctly false. Exact four index references independently matched."
+  },
+  "identityComparison": {
+    "archivePhaseCounts": [
+      717,
+      11,
+      17
+    ],
+    "archiveRows": 745,
+    "aliasRows": 26,
+    "currentRouteLabels": 20,
+    "currentProposalLabels": 9,
+    "observedLabels": 15,
+    "exactNormalizedMatchesAcrossAllFourSets": 0,
+    "method": "Independently parsed immutable phase files and alias CSV; NFKD/remove marks/lowercase/nonalphanumeric to spaces, compared exact labels; checked route/proposal labels against hashed taxonomy review.",
+    "noveltyProven": false,
+    "allNewCanonicalSportIdsNull": true,
+    "automaticAliasMerges": false,
+    "meaning": "Absence of lexical matches is not evidence of a new sport or separate ruleset."
+  },
+  "inputHashReview": {
+    "producerAsOf": "2026-12-17T21:21:29.412Z",
+    "initialCheck": "All 14 producer input hashes matched during initial reviewer local check before the root-reported concurrent corrections append; exact initial wall clock was not retained.",
+    "latestCheckedAt": "2026-12-17T21:23:57.168Z",
+    "files": [
+      {
+        "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+        "producerSha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+        "currentSha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+        "matchesNow": true
+      },
+      {
+        "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+        "producerSha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+        "currentSha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+        "matchesNow": true
+      },
+      {
+        "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+        "producerSha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+        "currentSha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+        "matchesNow": true
+      },
+      {
+        "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+        "producerSha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+        "currentSha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+        "matchesNow": true
+      },
+      {
+        "file": "docs/data/atlas-taxonomy-review.json",
+        "producerSha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+        "currentSha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+        "matchesNow": true
+      },
+      {
+        "file": "src/domain/sports.ts",
+        "producerSha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35",
+        "currentSha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35",
+        "matchesNow": true
+      },
+      {
+        "file": "src/pages/OtherSports.tsx",
+        "producerSha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc",
+        "currentSha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc",
+        "matchesNow": true
+      },
+      {
+        "file": "docs/data/atlas-research-source-index.json",
+        "producerSha256": "f3a939dbb5bda5b090166533e7cbfb9f21f38f390b207f82abe6e88303ce0d52",
+        "currentSha256": "f3a939dbb5bda5b090166533e7cbfb9f21f38f390b207f82abe6e88303ce0d52",
+        "matchesNow": true
+      },
+      {
+        "file": "docs/data/atlas-sources-reconciled.json",
+        "producerSha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a",
+        "currentSha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a",
+        "matchesNow": true
+      },
+      {
+        "file": "docs/atlas-next-research-batches-36.json",
+        "producerSha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+        "currentSha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+        "matchesNow": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-14a.json",
+        "producerSha256": "17f56e5163fa443f27edb15c61ee42cf2caffb2fb750ce6ed93149ce87b45397",
+        "currentSha256": "17f56e5163fa443f27edb15c61ee42cf2caffb2fb750ce6ed93149ce87b45397",
+        "matchesNow": true
+      },
+      {
+        "file": "docs/atlas-global-validation-14.json",
+        "producerSha256": "f28e1dc4083cb29d4ad1cb54d5be02a70ad190f121dda38d838ea804c18f51a7",
+        "currentSha256": "f28e1dc4083cb29d4ad1cb54d5be02a70ad190f121dda38d838ea804c18f51a7",
+        "matchesNow": true
+      },
+      {
+        "file": "docs/data/atlas-source-policy-overrides.json",
+        "producerSha256": "baaa634cced701c57911b97f04c88d43d1c4b96ed57d61876b5bdbe216c93b8a",
+        "currentSha256": "baaa634cced701c57911b97f04c88d43d1c4b96ed57d61876b5bdbe216c93b8a",
+        "matchesNow": true
+      },
+      {
+        "file": "docs/data/atlas-research-corrections.json",
+        "producerSha256": "553ee4b91a314c2bf992b0034dcacd3a6b2247e0c7004c956ee2a2dc5f4f86d6",
+        "currentSha256": "522c2d9dcdad825255bfc7fa98c3ab174f737edb8021bb47d76194b14c747b8e",
+        "matchesNow": false
+      }
+    ],
+    "concurrentEditNote": "Root disclosed two Bahrain64 errata appended to atlas-research-corrections.json around 21:24 UTC; retain original producer snapshot rather than claiming its hash stays current."
+  },
+  "overlayReview": {
+    "files": [
+      "docs/data/atlas-source-policy-overrides.json",
+      "docs/data/atlas-research-corrections.json"
+    ],
+    "matchingPSCOrEXP14A001Rows": 0,
+    "meaning": "No direct matching exception found; absence is not a rights grant or authority upgrade."
+  },
+  "remainingGates": [
+    "Readable applicable PSC/local community rule text and effective edition/date",
+    "Community-specific mandate, spelling/language and cultural attribution review",
+    "Reuse/acquisition permission and media consent where applicable",
+    "Current calendar/public endpoint evidence",
+    "Any later independent promotion review"
+  ],
+  "acceptance": "Partial-only provenance and cautious result attribution retained; no NEXT36-09 closure."
+}

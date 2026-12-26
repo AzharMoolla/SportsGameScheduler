@@ -1,0 +1,37 @@
+{
+  "schemaVersion":1,
+  "batch":237,
+  "producerBatches":[233,234],
+  "status":"pass_bounded_terminal_hold_and_draw_scope_exclusion",
+  "reviewedAtUtc":"2026-12-20T20:48:30Z",
+  "estimatedSizePoints":2,
+  "earnedPoints":0,
+  "productionEligible":false,
+  "inputs":[
+    {"path":"docs/atlas-interest-endpoint-semantics-233.json","sha256":"7e2a18bbe7ea29fd67915eafc97fc551ee4f9ca9b736e745c40a79eb8052cc29"},
+    {"path":"docs/atlas-interest-endpoint-semantics-233.md","sha256":"1241a16233ffcb43706d4e4c7a7a1bb0766a54e3612139e78c0c221397236359"},
+    {"path":"docs/atlas-handball-watch-delta-234.json","sha256":"9b9c16a008983ef9c97b96ef4fd2506cecbec1653ed0f268b686c1295f4eeb1f"},
+    {"path":"docs/atlas-handball-watch-delta-234.md","sha256":"4a8205be1b280500a9f2f912642a1b0a4dd1be4b89a3be17ce5bc10d8cb9c585"}
+  ],
+  "checks":[
+    {"producer":234,"area":"draw_scope","result":"Official IHF article explicitly binds worldwide video and broadcaster table to the preliminary draw, not championship matches. It separately states Germany and13–31January2027 tournament dates. Draw rights cannot be inherited by the championship; no country table copied or promoted."},
+    {"producer":234,"area":"provider_policy","result":"Opened press-service terms confirm a personal/non-commercial access limitation and exclusions for commercial/derivative use. Exact corporate-newsroom applicability remains unresolved; conservative acquisition park accepted without a legal determination. Provider release was not reopened; empty provider/country arrays and zero retained provider values confirmed in selected files. URL slug remains provenance, not a retained award observation."},
+    {"producer":233,"area":"terminal_hold","result":"Official mirror root and linked source-directory route exist; inspected root does not establish exact current-deployment monthly UTC semantics. QA did not follow directory or restart the endpoint search. Terminal park, zero new samples, and closed baseline/ranking/scoring/social gates are appropriate; no deployment-equivalence claim accepted."},
+    {"producer":233,"area":"local_write_control","result":"Producer describes automatic rejection of a local receipt-writing pipeline followed by purpose-built apply_patch, distinct from source acquisition. Selected receipt files contain metadata only and declare zero native HTTP requests/retries. The original policy rejection/execution trace was not independently available or replayed; QA does not certify its exact reason. No retained evidence supports a source-access bypass claim."},
+    {"producer":"both","area":"accounting_export","result":"Producer ledger arithmetic agrees:233two queries/two opens,234four queries/five opens. These are historical declarations, not independently replayed HTTP logs. Four selected input files contain concise metadata/locators, no raw bodies/media or explicit private payload markers. This is selected-file review, not repository-wide DLP or semantic deduplication."}
+  ],
+  "qaRequests":[
+    {"url":"https://www.ihf.info/media-center/news/how-watch-draw-2027-ihf-mens-world-championship","result":"readable_draw_scope_confirmed","locators":"8,12–19"},
+    {"url":"https://press.viaplaygroup.dk/terms-and-conditions-viaplaygroup","result":"readable_policy_park_confirmed","locators":"3–7,15–18"},
+    {"url":"https://github.com/wikimedia/analytics-aqs","result":"readable_mirror_root_only","locators":"115–123,165–173"}
+  ],
+  "requestCounts":{"openAttempts":3,"readableOpens":3,"searchQueries":0,"findRequests":0,"retries":0,"maximumOpens":3,"meaning":"Declared QA tool operations, not HTTP counts, tokens or billed cost"},
+  "remainingHolds":["Exact REST UTC/completeness specification, terminally parked","Applicable provider access/retention permission","Championship-specific country viewing evidence","Independent execution trace for producer local-write rejection"],
+  "retainedProviderPayloadValues":0,
+  "newPageviewSamples":0,
+  "canonicalImports":0,
+  "completeCountryBaselines":0,
+  "verifiedConsumerWatchLinks":0,
+  "mediaFetches":0,
+  "wholeQuestionClosure":false
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "batch": "atlas-open-pdf-source-32",
+  "scope": "Bounded native sports-calendar PDF and applicable reuse-permission discovery; no parser fixture",
+  "startedAtUtc": null,
+  "continuationObservedAtUtc": "2026-12-17T11:35:26Z",
+  "completedAtUtc": "2026-12-17T11:35:58Z",
+  "hardStopUtc": "2026-12-17T13:05:38Z",
+  "decision": "held_source_probe_no_eligible_fixture",
+  "counts": {
+    "searchQueriesUsed": 4,
+    "maximumSearchQueries": 4,
+    "primaryOpenOperationsUsed": 4,
+    "maximumPrimaryOpenOperations": 8,
+    "readablePrimaryPages": 0,
+    "confirmedNativeCalendarPdfs": 0,
+    "permissionClearedCandidates": 0,
+    "calendarRowsRetained": 0,
+    "datasetsOrFixturesSaved": 0,
+    "underlyingHttpRequests": null
+  },
+  "inputs": [
+    {"path": "docs/atlas-native-format-source-11.json", "sha256": "c5532adb52017e871c2b014a43688f15f305d67217555fcae21175b87eab383b"},
+    {"path": "docs/atlas-program.md", "sha256": "2394ead34ab452460e4bdd6f9fc30af610a73444ed2a82bf67ef3eacce9c8157"}
+  ],
+  "hashScope": "Exact worktree file bytes read during this probe; inputs not modified",
+  "queries": [
+    {"query": "sports calendar 2027 pdf \"Creative Commons\"", "resultRetention": "Tool output was truncated across context compaction; no result promoted or reconstructed"},
+    {"query": "site.armedforcessports.defense.gov calendar 2027 pdf", "resultRetention": "Tool output was truncated across context compaction; no result promoted or reconstructed"},
+    {"query": "site.armedforcessports.defense.gov \"calendar\" filetype:pdf", "resultRetention": "Search returned 2026 SOP and indexed calendar landing page; no verified native calendar file acquired"},
+    {"query": "site.armedforcessports.defense.gov \"public domain\"", "resultRetention": "Search returned generic government, imagery and other-site notices; no applicable AFS calendar permission established"}
+  ],
+  "candidate": {
+    "localStageId": "PDF32-AFS-01",
+    "canonicalSourceId": null,
+    "canonicalCompetitionId": null,
+    "canonicalEventId": null,
+    "publisherClaim": "Armed Forces Sports",
+    "landingUrl": "https://armedforcessports.defense.gov/Events-Calendar/",
+    "searchOnlyTitle": "2026 Armed Forces Sports Calendar",
+    "evidenceTier": "search_only_with_failed_primary_retrieval",
+    "nativePdfUrl": null,
+    "nativePdfVerified": false,
+    "calendarPagePointer": null,
+    "retainedCalendarRow": null,
+    "documentLicense": null,
+    "applicableSitePermission": null,
+    "commercialReuseScope": "unknown",
+    "automatedAcquisitionPermission": "unknown",
+    "attributionRequirement": "unknown",
+    "thirdPartyContentExclusions": "unknown",
+    "publicVenueAdmission": "unknown",
+    "blockers": [
+      "Calendar landing page and publisher site were inaccessible through the web viewer",
+      "No native calendar PDF endpoint verified",
+      "No publisher statement demonstrably covering calendar text/data extraction and commercial reuse inspected",
+      "Restricted military venues, participant eligibility and spectator admission were not researched or approved"
+    ]
+  },
+  "operations": [
+    {"n": 1, "url": "https://armedforcessports.defense.gov/Events-Calendar/", "result": "viewer inaccessible; no HTTP status supplied"},
+    {"n": 2, "url": "https://armedforcessports.defense.gov/Privacy-Security/", "result": "viewer inaccessible; candidate policy path guessed, existence and applicability unverified"},
+    {"n": 3, "url": "https://armedforcessports.defense.gov/", "result": "viewer inaccessible; no HTTP status supplied"},
+    {"n": 4, "url": "https://armedforcessports.defense.gov/SiteMap.aspx", "result": "viewer inaccessible; no HTTP status supplied"}
+  ],
+  "excludedEvidence": [
+    "2026 Armed Forces Sports SOP search result is a procedures book, not a verified standalone sports-calendar PDF; not opened or copied",
+    "Other agencies' notices and public-domain statements about imagery do not establish a license for this publisher's calendar text",
+    "Public access, a .mil/.gov domain and a general reference to US federal copyright law are not treated as a document-specific clearance",
+    "Prior NOC Kazakhstan PDF remains a separate historical rights-scope hold; it was not re-fetched, re-counted or upgraded"
+  ],
+  "nextEvidenceRequired": [
+    "A readable publisher-linked native calendar PDF",
+    "An inspected publisher/document permission expressly covering the relevant calendar material and intended commercial factual extraction/reuse, including exclusions and attribution",
+    "Only after those gates: one factual calendar row with page-level provenance and independent root review before any C03 acceptance"
+  ],
+  "limits": [
+    "A bounded failed-access probe is not proof that no licensed sports-calendar PDF exists",
+    "Four queries exhausted; unused open budget does not justify guessing or downloading unrelated documents",
+    "No source-registry or objective count was changed",
+    "No full PDF, raw media, image, calendar dataset or parser code saved"
+  ],
+  "productionEligible": false,
+  "productionImportEligible": false,
+  "publicationEligible": false,
+  "pollingApproved": false,
+  "c03AcceptanceClaimed": false
+}

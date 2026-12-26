@@ -1,0 +1,52 @@
+{
+  "task": 285,
+  "checkpoint": "44cfce1921674cb69d8eeda7893fac3cdf3c92f8",
+  "run_id": 50685637997,
+  "run_url": "https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/50685637997",
+  "observed_log_date_utc": "2026-12-20",
+  "result": { "passed": 127, "skipped": 1, "failed": 1, "duration": "3.7m" },
+  "failure": {
+    "test": "/sports/soccer fixture text passes contrast in broadcast",
+    "source": "tests/e2e/loaded-contrast.spec.ts:13",
+    "kind": "fixture readiness locator absent",
+    "timeout_ms": 7500,
+    "axe_ran_for_failed_case": false,
+    "chromium_gpu_crash_evidence": false
+  },
+  "artifact_availability": {
+    "github_artifact_count": 0,
+    "trace_retained_on_runner": true,
+    "trace_uploaded": false,
+    "reason": "CI workflow has no artifact upload step; trace path exists only in failed log, unavailable through run artifacts."
+  },
+  "demonstrated_harness_issue": "The loaded fixture contrast cases depend on live Supabase reads and the current fixture window. They set theme/onboarding only, without request interception, fixed clock, or seeded schedule cache.",
+  "evidence": [
+    "playwright.config.ts sets fullyParallel true and expect timeout 7500ms; CI runs three workers against a local Vite server with live Supabase configuration.",
+    "useSportSchedule first awaits league reads, then both upcoming/recent event reads, then event-participant reads before setting loaded state.",
+    "retryRead permits three attempts with backoff and has no request deadline in this helper; a successful cold load can exceed the assertion window.",
+    "On a cold context, both league and event reads failing leaves the schedule loading; events failing alone with successful leagues can resolve to an empty schedule. Both paths omit EventTicket and its Expand details button.",
+    "EventTicket still renders an unconditional Expand details action when a fixture is present. Locator wording matches the current source, so no selector rename is demonstrated.",
+    "Sibling loaded-contrast cases passed in this run; local test-results/.last-run.json says passed, consistent with parent-reported full local pass but not sufficient alone to establish that run's count."
+  ],
+  "likely_causes_ranked": [
+    { "cause": "Transient live read latency/failure during cold fixture load", "confidence": "most plausible, unconfirmed without trace/network evidence" },
+    { "cause": "Transient empty/changed live fixture response", "confidence": "possible; no observed response body" },
+    { "cause": "App/route loading failure unrelated to schedule reads", "confidence": "not excluded; no error-context snapshot available" }
+  ],
+  "minimal_recommendation": {
+    "scope": "tests/e2e/loaded-contrast.spec.ts only",
+    "change": "Install test-local deterministic public schedule responses before navigation for both soccer and motorsport, with a fixed clock, appropriate leagues/events, and empty optional REST responses. Match upcoming/recent query semantics rather than returning a scheduled fixture to both queries. Preserve the existing loaded-fixture visibility and full-page Axe color-contrast assertions in both themes.",
+    "basis": "Live fixture/network dependence is demonstrated; this fixes that harness dependency, not a proven production defect.",
+    "validation_after_authorization": "Run the focused loaded-contrast desktop cases with three workers, followed by the required verification batch before push.",
+    "not_recommended": ["UI changes", "longer arbitrary timeout", "skip or weakened assertion", "treating this as the prior GPU crash", "blind rerun as diagnosis"]
+  },
+  "limits": {
+    "local_read_calls": 8,
+    "github_requests": 2,
+    "tests_rerun": false,
+    "source_changes": false,
+    "production_or_database_changes": false,
+    "git_mutations": false,
+    "files_written": ["docs/atlas-ci-triage-285.json", "docs/atlas-ci-triage-285.md"]
+  }
+}

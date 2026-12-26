@@ -1,0 +1,782 @@
+{
+  "schemaVersion": 1,
+  "batch": 89,
+  "scope": "Offline exact normalized label reconciliation of batch88 bounded external candidates; no network requests or source revalidation",
+  "asOf": "2026-12-20T09:12:38.071Z",
+  "producer": {
+    "file": "docs/atlas-wikidata-seed-pilot-88.json",
+    "sha256": "1ed4170f60b39bc318c817572f94dff70b50c4cd59856314d16c92a7f425e16e",
+    "startedAt": "2026-12-17T22:36:12.468Z",
+    "finishedAt": "2026-12-17T22:36:22.802Z",
+    "responseSha256": "701a70e5f67c40106a5accd9424040205af412890a95b177ded1e028dbd8f479",
+    "rawResponseRetained": false,
+    "query": "SELECT ?item ?itemLabel WHERE { ?item wdt:P31 wd:Q31629 . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } } ORDER BY ?item LIMIT 25",
+    "orderingCaveat": "ORDER BY item QID lexicographic URL order with LIMIT25: not popularity, representative sampling, coverage, completeness or random discovery."
+  },
+  "normalizer": {
+    "id": "atlas-taxonomy-review-nfkd-ascii-v1",
+    "source": "scripts/atlas/taxonomy-review.mjs",
+    "expression": "s=>s.normalize('NFKD').replace(/\\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()",
+    "matchRule": "Exact normalized complete label equality only; alias source_label and existing_label compared separately without splitting scope expressions; missing English-label fallbacks excluded."
+  },
+  "inputSnapshots": [
+    {
+      "file": "docs/atlas-wikidata-seed-pilot-88.json",
+      "sha256": "1ed4170f60b39bc318c817572f94dff70b50c4cd59856314d16c92a7f425e16e",
+      "prior85Sha256": null,
+      "prior85HashMatches": null
+    },
+    {
+      "file": "docs/atlas-wikidata-seed-pilot-85.json",
+      "sha256": "cfd1524109d25be7903f6623a8dcb4d8083479b594c042f4453a578326d52247",
+      "prior85Sha256": null,
+      "prior85HashMatches": null
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "prior85Sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "prior85HashMatches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+      "sha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+      "prior85Sha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+      "prior85HashMatches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+      "sha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+      "prior85Sha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+      "prior85HashMatches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+      "sha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+      "prior85Sha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+      "prior85HashMatches": true
+    },
+    {
+      "file": "src/domain/sports.ts",
+      "sha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35",
+      "prior85Sha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35",
+      "prior85HashMatches": true
+    },
+    {
+      "file": "src/pages/OtherSports.tsx",
+      "sha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc",
+      "prior85Sha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc",
+      "prior85HashMatches": true
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "7f800dc49891fa3aff41a84929003b7fb437996e4265155be9c43495297afdbe",
+      "prior85Sha256": "085593918963bf55ec38478559b3fdfdc74be82af644b451795a42476a50526d",
+      "prior85HashMatches": false
+    },
+    {
+      "file": "scripts/atlas/taxonomy-review.mjs",
+      "sha256": "12c0f7a126273860bd9042344897663264639fedc137b4d97ae817f5a3ecc65a",
+      "prior85Sha256": null,
+      "prior85HashMatches": null
+    },
+    {
+      "file": "docs/atlas-program.md",
+      "sha256": "2394ead34ab452460e4bdd6f9fc30af610a73444ed2a82bf67ef3eacce9c8157",
+      "prior85Sha256": null,
+      "prior85HashMatches": null
+    },
+    {
+      "file": "docs/atlas-fistball-78.json",
+      "sha256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e",
+      "prior85Sha256": null,
+      "prior85HashMatches": null
+    },
+    {
+      "file": "docs/data/atlas-parent-identity-review-87.json",
+      "sha256": "fccdf8388617b56a92dd340ef904f440e1de40919e7e62b4eb2e644684a7ab06",
+      "prior85Sha256": null,
+      "prior85HashMatches": null
+    }
+  ],
+  "counts": {
+    "candidates": 25,
+    "masterRows": 745,
+    "aliasRows": 26,
+    "currentRouteLabels": 20,
+    "currentCommunityLabels": 9,
+    "eligibleEnglishLabels": 22,
+    "missingEnglishLabels": 3,
+    "exactMasterMatchedCandidates": 5,
+    "exactAliasMatchedCandidates": 0,
+    "exactRouteMatchedCandidates": 0,
+    "exactCommunityMatchedCandidates": 0,
+    "eligibleLabelsWithoutExactMatches": 17,
+    "nextValidationProposals": 4,
+    "networkRequests": 0
+  },
+  "rows": [
+    {
+      "knowledgeId": "Q1002529",
+      "producerPointer": "/rows/0",
+      "englishLabel": "Kite buggy",
+      "producerReturnedLabel": "Kite buggy",
+      "labelStatus": "english_label_returned",
+      "normalizedLabel": "kite buggy",
+      "exactMasterMatches": [],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "Does the entity describe land kite buggy racing, equipment, or a broader activity; which organizer rules distinguish it from existing kite disciplines?",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q100348482",
+      "producerPointer": "/rows/1",
+      "englishLabel": "marathon running",
+      "producerReturnedLabel": "marathon running",
+      "labelStatus": "english_label_returned",
+      "normalizedLabel": "marathon running",
+      "exactMasterMatches": [],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "Does marathon running correspond to the archived Marathon discipline SP-0318 or a broader activity? Distances and organizer rules need primary evidence.",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q100552708",
+      "producerPointer": "/rows/2",
+      "englishLabel": "amateur boxing",
+      "producerReturnedLabel": "amateur boxing",
+      "labelStatus": "english_label_returned",
+      "normalizedLabel": "amateur boxing",
+      "exactMasterMatches": [],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "How does this amateur scope relate to archived boxing rulesets and contested governing bodies? Do not join professional boxing by family alone.",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q1007807",
+      "producerPointer": "/rows/3",
+      "englishLabel": "canter and gallop",
+      "producerReturnedLabel": "canter and gallop",
+      "labelStatus": "english_label_returned",
+      "normalizedLabel": "canter and gallop",
+      "exactMasterMatches": [],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "Is this label a gait description, competition format, or another scope? Obtain primary definition before taxonomy decision.",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q1017290",
+      "producerPointer": "/rows/4",
+      "englishLabel": "Buschball",
+      "producerReturnedLabel": "Buschball",
+      "labelStatus": "english_label_returned",
+      "normalizedLabel": "buschball",
+      "exactMasterMatches": [],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "Which organizer rules and current organized competition define this label and distinguish any existing ball-game candidates?",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q102109349",
+      "producerPointer": "/rows/5",
+      "englishLabel": "aquatic hiking",
+      "producerReturnedLabel": "aquatic hiking",
+      "labelStatus": "english_label_returned",
+      "normalizedLabel": "aquatic hiking",
+      "exactMasterMatches": [],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "Does the label mean recreation, competition or another scope? Require primary organizer definition and current competition evidence.",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q10235779",
+      "producerPointer": "/rows/6",
+      "englishLabel": "indoor athletics",
+      "producerReturnedLabel": "indoor athletics",
+      "labelStatus": "english_label_returned",
+      "normalizedLabel": "indoor athletics",
+      "exactMasterMatches": [],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "Is indoor athletics a venue/season container or distinct discipline scope? Retain athletics family only until event-specific evidence.",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q10259864",
+      "producerPointer": "/rows/7",
+      "englishLabel": "Para archery",
+      "producerReturnedLabel": "Para archery",
+      "labelStatus": "english_label_returned",
+      "normalizedLabel": "para archery",
+      "exactMasterMatches": [
+        {
+          "archiveId": "SP-0698",
+          "label": "Para archery",
+          "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+          "line": 838
+        }
+      ],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "Exact label supports archive reference only; verify adaptive classification and governing rules before any identity join.",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q102843",
+      "producerPointer": "/rows/8",
+      "englishLabel": "tug of war",
+      "producerReturnedLabel": "tug of war",
+      "labelStatus": "english_label_returned",
+      "normalizedLabel": "tug of war",
+      "exactMasterMatches": [
+        {
+          "archiveId": "SP-0239",
+          "label": "Tug of war",
+          "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+          "line": 329
+        }
+      ],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "Exact label supports archive reference only; distinguish applicable format and organizer rules.",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q10286812",
+      "producerPointer": "/rows/9",
+      "englishLabel": null,
+      "producerReturnedLabel": "Q10286812",
+      "labelStatus": "missing_english_label_qid_fallback",
+      "normalizedLabel": null,
+      "exactMasterMatches": [],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "English label unavailable: obtain an English label or retain a sourced original-language name with language/provenance; QID is an external identifier, never an English name.",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q10290448",
+      "producerPointer": "/rows/10",
+      "englishLabel": null,
+      "producerReturnedLabel": "Q10290448",
+      "labelStatus": "missing_english_label_qid_fallback",
+      "normalizedLabel": null,
+      "exactMasterMatches": [],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "English label unavailable: obtain an English label or retain a sourced original-language name with language/provenance; QID is an external identifier, never an English name.",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q10293684",
+      "producerPointer": "/rows/11",
+      "englishLabel": "wheelchair handball",
+      "producerReturnedLabel": "wheelchair handball",
+      "labelStatus": "english_label_returned",
+      "normalizedLabel": "wheelchair handball",
+      "exactMasterMatches": [
+        {
+          "archiveId": "SP-0058",
+          "label": "Wheelchair handball",
+          "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+          "line": 128
+        }
+      ],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "Exact label supports archive reference only; verify wheelchair format, classification and governing rules.",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q1030283",
+      "producerPointer": "/rows/12",
+      "englishLabel": "Ludo",
+      "producerReturnedLabel": "Ludo",
+      "labelStatus": "english_label_returned",
+      "normalizedLabel": "ludo",
+      "exactMasterMatches": [],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "Which organized competitive ruleset and organizer does Ludo denote here? No sport-validity conclusion from community classification.",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q10366239",
+      "producerPointer": "/rows/13",
+      "englishLabel": "Rédeas",
+      "producerReturnedLabel": "Rédeas",
+      "labelStatus": "english_label_returned",
+      "normalizedLabel": "redeas",
+      "exactMasterMatches": [],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "Does Rédeas correspond to reining SP-0611, a translation, or a distinct local ruleset? Preserve original spelling pending primary language/rules evidence.",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q10379715",
+      "producerPointer": "/rows/14",
+      "englishLabel": "Gulesh",
+      "producerReturnedLabel": "Gulesh",
+      "labelStatus": "english_label_returned",
+      "normalizedLabel": "gulesh",
+      "exactMasterMatches": [],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "Which local wrestling name/ruleset does Gulesh denote? Primary-language authority and scope comparison required.",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q10389571",
+      "producerPointer": "/rows/15",
+      "englishLabel": "para sailing",
+      "producerReturnedLabel": "para sailing",
+      "labelStatus": "english_label_returned",
+      "normalizedLabel": "para sailing",
+      "exactMasterMatches": [
+        {
+          "archiveId": "SP-0712",
+          "label": "Para sailing",
+          "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+          "line": 852
+        }
+      ],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "Exact label supports archive reference only; verify para sailing classification, classes and organizer scope.",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q1040498",
+      "producerPointer": "/rows/16",
+      "englishLabel": "Chinese yo-yo",
+      "producerReturnedLabel": "Chinese yo-yo",
+      "labelStatus": "english_label_returned",
+      "normalizedLabel": "chinese yo yo",
+      "exactMasterMatches": [],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "Does Chinese yo-yo denote apparatus, practice or a defined competitive format? Need primary rules before comparing catalogue.",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q10431397",
+      "producerPointer": "/rows/17",
+      "englishLabel": "salamapallo",
+      "producerReturnedLabel": "salamapallo",
+      "labelStatus": "english_label_returned",
+      "normalizedLabel": "salamapallo",
+      "exactMasterMatches": [],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "What primary rules and organizer definition distinguish salamapallo from existing ball-game candidates?",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q104846130",
+      "producerPointer": "/rows/18",
+      "englishLabel": "pistol duelling",
+      "producerReturnedLabel": "pistol duelling",
+      "labelStatus": "english_label_returned",
+      "normalizedLabel": "pistol duelling",
+      "exactMasterMatches": [],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "Is pistol duelling historical, current competitive activity or another scope? Require edition-specific primary evidence; infer no current fixtures.",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q10494941",
+      "producerPointer": "/rows/19",
+      "englishLabel": "Fiddy",
+      "producerReturnedLabel": "Fiddy",
+      "labelStatus": "english_label_returned",
+      "normalizedLabel": "fiddy",
+      "exactMasterMatches": [],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "What activity and ruleset does Fiddy denote? Primary definition and current organized competition evidence are missing.",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q10498242",
+      "producerPointer": "/rows/20",
+      "englishLabel": "Forza",
+      "producerReturnedLabel": "Forza",
+      "labelStatus": "english_label_returned",
+      "normalizedLabel": "forza",
+      "exactMasterMatches": [],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "What activity and ruleset does Forza denote? Resolve label ambiguity before family assignment.",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q1050041",
+      "producerPointer": "/rows/21",
+      "englishLabel": "cat agility",
+      "producerReturnedLabel": "cat agility",
+      "labelStatus": "english_label_returned",
+      "normalizedLabel": "cat agility",
+      "exactMasterMatches": [],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "What organizer competition rules define cat agility and its human/animal event scope? Catalogue inclusion remains a review question.",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q1050588",
+      "producerPointer": "/rows/22",
+      "englishLabel": "fistball",
+      "producerReturnedLabel": "fistball",
+      "labelStatus": "english_label_returned",
+      "normalizedLabel": "fistball",
+      "exactMasterMatches": [
+        {
+          "archiveId": "SP-0099",
+          "label": "Fistball",
+          "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+          "line": 174
+        }
+      ],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "Exact archive family already has batch78 and87 work; reuse it and resolve held parent/event identity rather than add duplicate research or canonical.",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q10511221",
+      "producerPointer": "/rows/23",
+      "englishLabel": null,
+      "producerReturnedLabel": "Q10511221",
+      "labelStatus": "missing_english_label_qid_fallback",
+      "normalizedLabel": null,
+      "exactMasterMatches": [],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "English label unavailable: obtain an English label or retain a sourced original-language name with language/provenance; QID is an external identifier, never an English name.",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "knowledgeId": "Q1052229",
+      "producerPointer": "/rows/24",
+      "englishLabel": "robot combat",
+      "producerReturnedLabel": "robot combat",
+      "labelStatus": "english_label_returned",
+      "normalizedLabel": "robot combat",
+      "exactMasterMatches": [],
+      "exactAliasMatches": [],
+      "exactRouteMatches": [],
+      "exactCommunityMatches": [],
+      "reviewQuestion": "Which robot combat organizer/ruleset and competition scope does this entity denote? No automatic esports or sport-family mapping.",
+      "novelty": "unassessed",
+      "canonicalSportId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    }
+  ],
+  "nextSourceValidationProposals": [
+    {
+      "id": "B89-N01",
+      "knowledgeIds": [
+        "Q100348482",
+        "Q10235779"
+      ],
+      "objectives": [
+        "T03",
+        "S02",
+        "E04"
+      ],
+      "planningPointsEstimate": 2,
+      "existingSourceReferences": [
+        {
+          "file": "docs/data/atlas-research-source-index.json",
+          "pointer": "/sources/962",
+          "sourceId": "atlas-url-396ea5912523ff7ac618",
+          "url": "https://worldathletics.org/competition/calendar-results",
+          "originalSourceIds": []
+        },
+        {
+          "file": "docs/data/atlas-research-source-index.json",
+          "pointer": "/sources/963",
+          "sourceId": "atlas-url-a4e570d79280218bbe2d",
+          "url": "https://worldathletics.org/competitions/world-athletics-indoor-tour",
+          "originalSourceIds": []
+        }
+      ],
+      "primaryEvidenceNeeded": "Use existing athletics publisher/family: official discipline definitions and edition programme to distinguish marathon discipline from indoor meeting container. Compare Marathon SP-0318 and current track route without asserting identity.",
+      "rightsNeed": "Recheck source terms/caching/redistribution for any fields proposed for use; existing source identity transfers no permission.",
+      "currentnessNeed": "A current season/edition and observed date; no meeting-to-heat expansion. Existing adapter is working and is not a rebuild task."
+    },
+    {
+      "id": "B89-N02",
+      "knowledgeIds": [
+        "Q10259864",
+        "Q10293684",
+        "Q10389571"
+      ],
+      "objectives": [
+        "A04",
+        "T03",
+        "S02",
+        "S03"
+      ],
+      "planningPointsEstimate": 3,
+      "existingSourceReferences": [
+        {
+          "file": "docs/data/atlas-research-source-index.json",
+          "pointer": "/sources/1727",
+          "sourceId": "atlas-url-c997c7ed5d79a40ac5c2",
+          "url": "https://www.worldarchery.sport/",
+          "originalSourceIds": [
+            "AFR-SRC-008"
+          ]
+        }
+      ],
+      "primaryEvidenceNeeded": "Review exact adaptive archive references with discipline-specific official rules/classifications and organizer evidence; identify primary handball/sailing sources only if not already indexed. Archery publisher evidence cannot establish handball/sailing authority.",
+      "rightsNeed": "Separate each publisher terms and allowed schedule fields; structured metadata CC0 does not clear federation material or images.",
+      "currentnessNeed": "Confirm current classification/rules version and upcoming edition; historical para programmes cannot establish current activity."
+    },
+    {
+      "id": "B89-N03",
+      "knowledgeIds": [
+        "Q100552708"
+      ],
+      "objectives": [
+        "T03",
+        "A05",
+        "S02",
+        "S03"
+      ],
+      "planningPointsEstimate": 2,
+      "existingSourceReferences": [
+        {
+          "file": "docs/data/atlas-research-source-index.json",
+          "pointer": "/sources/966",
+          "sourceId": "atlas-url-dc6903350daae2079c9d",
+          "url": "https://worldboxing.org/calendar/category/world-boxing-competition-calendar/2026-12/",
+          "originalSourceIds": [
+            "ASI-SRC-016"
+          ]
+        }
+      ],
+      "primaryEvidenceNeeded": "Reuse existing boxing publisher/family and inspect current organizer rules and sanctioning scope; distinguish amateur terminology, professional rules and specific cards/bouts before candidate linking.",
+      "rightsNeed": "Obtain current terms and caching/redistribution evidence; calendar visibility gives no import permission.",
+      "currentnessNeed": "December2026 URL is a recorded lead, not a currently validated edition; verify official current season and exact dates."
+    },
+    {
+      "id": "B89-N04",
+      "knowledgeIds": [
+        "Q10286812",
+        "Q10290448",
+        "Q10511221",
+        "Q10366239",
+        "Q10379715"
+      ],
+      "objectives": [
+        "T02",
+        "T04",
+        "S02"
+      ],
+      "planningPointsEstimate": 2,
+      "existingSourceReferences": [],
+      "primaryEvidenceNeeded": "Resolve three missing English labels via cited entity revision/language evidence; retain sourced original-language name where appropriate. For Rédeas compare reining SP-0611; for Gulesh compare primary local wrestling rules before alias proposal. Reuse publisher references if found in existing index, do not append guessed authorities.",
+      "rightsNeed": "CC0 scope applies only to structured labels; primary text/rules and media need separate permission assessment.",
+      "currentnessNeed": "Record entity revision/observation and current primary rules edition; label correction alone establishes no fixtures."
+    }
+  ],
+  "existingWorkReuse": [
+    {
+      "knowledgeId": "Q1050588",
+      "archiveId": "SP-0099",
+      "files": [
+        "docs/atlas-fistball-78.json",
+        "docs/data/atlas-parent-identity-review-87.json"
+      ],
+      "sourceReferences": [
+        {
+          "file": "docs/data/atlas-research-source-index.json",
+          "pointer": "/sources/487",
+          "sourceId": "atlas-url-4084c9a72428f633c4fa",
+          "url": "https://ifa.fistball.sport/events/",
+          "originalSourceIds": [
+            "EUR-SRC-017"
+          ]
+        }
+      ],
+      "reason": "Existing family/calendar and held parent identity evidence reused; no redundant next-source proposal or new discovery credit."
+    }
+  ],
+  "limitations": [
+    "Exact absence does not establish novelty or nonexistence; all ambiguous classifications remain review questions, never a judgment of real/not-real sport.",
+    "QIDs are external knowledge references; SP IDs are immutable archive candidate references, not database canonicals.",
+    "Exact matches establish label correspondence only, not ruleset identity, governing authority, current competition, fixtures, popularity, rights or completeness.",
+    "No inherited country/region, event, live status, media permission or schedule permission inferred.",
+    "Producer88 as-of retained; reconciliation time does not refresh remote source evidence. Original raw response was not retained.",
+    "Planning estimates are unearned and proposals are not approved fetch targets or accepted programme completions."
+  ],
+  "canonicalSportId": null,
+  "canonicalEventId": null,
+  "canonicalCompetitionId": null,
+  "gates": {
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "canonicalPromotionEligible": false,
+    "sportValidated": false,
+    "authorityValidated": false,
+    "fixtureValidated": false,
+    "popularityValidated": false,
+    "rightsTransferEligible": false,
+    "automaticMergeApproved": false
+  },
+  "earnedPoints": 0,
+  "newSportsCredited": 0,
+  "independentQARequired": true,
+  "pointerChecks": {
+    "producerRows": 25,
+    "masterMatches": 5,
+    "aliasMatches": 0,
+    "existingIndexedSourceReferences": 5,
+    "status": "Producer row indices, exact archive label pointers and existing source IDs resolved against hashed inputs during generation; independent QA pending"
+  },
+  "inputDriftNotes": [
+    "The current source-index hash differs from prior85 (recorded side by side); current snapshot is used only to reuse URL identities/pointers. No index rebuild or modification performed. All six other prior85 comparison inputs match their receipts."
+  ],
+  "selfCheck": {
+    "status": "passed_local_not_independent_QA",
+    "inputHashesChecked": 13,
+    "producerPointersChecked": 25,
+    "masterLinePointersChecked": 5,
+    "indexedSourcePointersChecked": 6,
+    "missingEnglishLabelsChecked": 3,
+    "falseGatesChecked": 10
+  }
+}

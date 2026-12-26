@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 1,
+  "batch": 179,
+  "observedAt": "2026-12-20T13:20:16Z",
+  "status": "bounded_research_pending_independent_qa",
+  "estimatedSizePoints": 2,
+  "earnedPoints": 0,
+  "objectivesCompleted": 0,
+  "countryBaselinesCompleted": 0,
+  "publicOriginalMetadataGitEligible": true,
+  "publicationEligible": false,
+  "productEligible": false,
+  "productionEligible": false,
+  "importEligible": false,
+  "canonicalIds": null,
+  "scope": "Official World Boccia 2027 calendar delta and one para regional championship window; viewing gaps retained",
+  "preflight": {
+    "retainedSportCandidate": "SP-0274",
+    "retainedGuideId": "GUIDE-02-02",
+    "retainedOriginalSource": "P3-SRC-0185",
+    "newSportIdentities": 0,
+    "newProviderIdentities": 0,
+    "newEventIdentities": 0,
+    "sourceIndexFile": "docs/data/atlas-research-source-index.json",
+    "sourceIndexPins": {
+      "schemaVersion": 1,
+      "sourceIndexSha256": "2069c225d345fe7c820def4d6d9d343d549f873aa6480158de1f83bc4f870ca4",
+      "references": [
+        {
+          "sourceId": "atlas-url-352dacbf1f0a6bec7738",
+          "pointer": "/sources/2046"
+        },
+        {
+          "sourceId": "atlas-url-93c09347c40f8b493c2a",
+          "pointer": "/sources/2044"
+        },
+        {
+          "sourceId": "atlas-url-108835fa477d734cae44",
+          "pointer": "/sources/2045"
+        },
+        {
+          "sourceId": "atlas-url-5a8c48d8fc6004938a11",
+          "pointer": "/sources/2047"
+        }
+      ]
+    },
+    "inputSnapshots": [
+      {
+        "file": "docs/atlas-guide-research-02.json",
+        "sha256": "e7736a3ad503d7a16187a7e4324203bf92066e3719798966a397e23cd84a4dd2",
+        "bocciaMentions": 16,
+        "selectedPointer": "/entries/1",
+        "retainedId": "GUIDE-02-02"
+      },
+      {
+        "file": "docs/data/atlas-taxonomy-review.json",
+        "sha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+        "bocciaMentions": 0
+      },
+      {
+        "file": "docs/atlas-taxonomy-rules-review-02.json",
+        "sha256": "b496377bcb0140864459b3d34aa01017e3024dc8806ce24316f26b3c14f21077",
+        "bocciaMentions": 0
+      },
+      {
+        "file": "docs/atlas-watch-rollout-methodology-167.json",
+        "sha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76",
+        "bocciaMentions": 0
+      },
+      {
+        "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+        "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+        "bocciaMentions": 0
+      },
+      {
+        "file": "docs/data/atlas-coverage-2026-12-17.json",
+        "sha256": "e569a140a2be4db87e2c0cfcc9cd00a537eb5da87e37bc3bbd55930b5a04ec3a",
+        "bocciaMentions": 0
+      },
+      {
+        "file": "docs/data/atlas-media-watch-coverage-2026-12-17.json",
+        "sha256": "21732c6d09694ab1bcdc6e8edbd632595e4682581c86f5e3ed020a9ec033d9b0",
+        "bocciaMentions": 0
+      }
+    ],
+    "providerScheduleFinding": "The selected current coverage and media-watch ledgers have no Boccia literal; this is a bounded staging lookup, not proof of absence in production. Existing guide current_watch_provider=null and broadcast_rights_verified=false. No database queried.",
+    "taxonomyFinding": "Existing Boccia scope retained. Taxonomy review ledgers do not add Boccia authority; no aliases merged.",
+    "urlIdentityLookups": [
+      {
+        "url": "https://www.worldboccia.com/events-list/",
+        "existingSourceIds": [],
+        "registrationPerformed": false
+      },
+      {
+        "url": "https://www.worldboccia.com/2026/10/26/zagreb-and-astana-confirmed-as-qualification-venues-for-la-2028-paralympics/",
+        "existingSourceIds": [],
+        "registrationPerformed": false
+      },
+      {
+        "url": "https://www.worldboccia.com/about-boccia/classes/",
+        "existingSourceIds": [],
+        "registrationPerformed": false
+      }
+    ],
+    "sameBufferHashAndPointer": true
+  },
+  "sourceObservations": [
+    {
+      "url": "https://www.worldboccia.com/events-list/",
+      "authority": "World Boccia/BISFed official site",
+      "locator": "Events List, lines77-112",
+      "result": "Readable current retrieval lists 2026 events only; not a usable complete 2027 calendar.",
+      "publicationOrRevision": null,
+      "successfulObservation": "2026-12-20",
+      "representation": "official HTML text; metadata only",
+      "sourceBodyStored": false
+    },
+    {
+      "url": "https://www.worldboccia.com/2026/10/26/zagreb-and-astana-confirmed-as-qualification-venues-for-la-2028-paralympics/",
+      "authority": "World Boccia/BISFed official announcement",
+      "locator": "General News date line79; regional calendar lines102-105",
+      "publicationOrRevision": "2026-10-26",
+      "successfulObservation": "2026-12-20",
+      "result": "Dated 2027 regional championship window supports the single selected Cape Town parent; not a complete or latest-revision guarantee for all 2027 events.",
+      "representation": "official HTML text; metadata only",
+      "sourceBodyStored": false
+    },
+    {
+      "url": "https://www.worldboccia.com/about-boccia/rules/",
+      "existingSourceId": "atlas-url-93c09347c40f8b493c2a",
+      "locator": "English heading, lines81-93",
+      "successfulObservation": "2026-12-20",
+      "publicationOrRevision": "2026-04-23",
+      "result": "English rules index lists 2025–2028 v1.2.1. Translations indexed as v1.1; versions not equivalent.",
+      "linkedPdfFetched": false,
+      "sourceBodyStored": false
+    },
+    {
+      "url": "https://www.worldboccia.com/about-boccia/the-sport/",
+      "existingSourceId": "atlas-url-108835fa477d734cae44",
+      "locator": "What is Boccia, line80",
+      "successfulObservation": "2026-12-20",
+      "publicationOrRevision": null,
+      "result": "Beginner page retains mixed-gender blanket wording. Conflict already recorded in GUIDE-02-02; do not use it to assign selected event divisions.",
+      "sourceBodyStored": false
+    }
+  ],
+  "competitionWindow": {
+    "existingSportRef": "SP-0274",
+    "existingEventRef": null,
+    "recordKind": "source_supported_calendar_window_no_identity_creation",
+    "sourceLabel": "World Boccia Africa Regional Championships",
+    "edition": 2027,
+    "sport": "Boccia",
+    "governingBodyContext": "World Boccia / BISFed",
+    "paraScope": "World Boccia regional championship; sport-specific classification context, not a universal disability-category alias",
+    "competitionLevel": "regional championship",
+    "region": "Africa",
+    "hostCountry": "ZA",
+    "hostCity": "Cape Town",
+    "venue": null,
+    "venuePrecision": "city_only",
+    "startDate": "2027-07-05",
+    "endDate": "2027-07-12",
+    "datePrecision": "date_only_parent_window",
+    "timeZone": null,
+    "startTime": null,
+    "endTime": null,
+    "fixtureOrSessionTimes": null,
+    "status": "announced_in_official_2026-10-26_news",
+    "sourceUrl": "https://www.worldboccia.com/2026/10/26/zagreb-and-astana-confirmed-as-qualification-venues-for-la-2028-paralympics/",
+    "sourceLocator": "lines102-105",
+    "notInferred": [
+      "daily competition hours",
+      "arrival/departure versus competition days",
+      "exact venue",
+      "court/session inventory",
+      "individual entries",
+      "gender divisions",
+      "age eligibility",
+      "event-specific class programme",
+      "classification availability"
+    ],
+    "classification": {
+      "sportContext": "BC1–BC4 retained from existing GUIDE-02-02; not verified as the selected event entry list",
+      "currentClassificationRulesVersion": null,
+      "classificationReviewStatus": "official classes text request inaccessible; specialist/event-specific eligibility review unresolved",
+      "eventSpecificEligibility": null,
+      "ruleIndexVersion": "2025–2028 v1.2.1 English",
+      "ruleIndexUpdated": "2026-04-23",
+      "eventAdoptedRuleVersion": null,
+      "aliasExclusions": [
+        "bocce",
+        "pétanque",
+        "all disability sport categories"
+      ]
+    },
+    "watch": {
+      "requiredResearchRef": "WATCH100-REQUIRED",
+      "countryTargetSetRef": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase",
+      "targetCountryCount": 19,
+      "exactEventWatchGuide": null,
+      "exactDestinationUrl": null,
+      "provider": null,
+      "territoryScope": null,
+      "countryExceptions": null,
+      "subnationalExceptions": null,
+      "serviceAvailability": null,
+      "package": null,
+      "accountRequirement": null,
+      "rightsValidityStart": null,
+      "rightsValidityEnd": null,
+      "live": {
+        "status": "unknown",
+        "inventory": null,
+        "availabilityWindow": null,
+        "playbackObservedAt": null
+      },
+      "replay": {
+        "status": "unknown",
+        "inventory": null,
+        "availabilityWindow": null,
+        "playbackObservedAt": null
+      },
+      "highlights": {
+        "status": "unknown",
+        "inventory": null,
+        "availabilityWindow": null,
+        "playbackObservedAt": null
+      },
+      "audio": {
+        "status": "unknown",
+        "inventory": null,
+        "availabilityWindow": null,
+        "playbackObservedAt": null
+      },
+      "appliesUnknownDefaultsToAllTargetCountries": true,
+      "unknownIsNotUnavailable": true,
+      "sourceAcceptance": "official calendar observation only",
+      "rightsAccessAcceptance": "not_established",
+      "playbackAcceptance": "not_observed",
+      "noEvidenceInheritance": [
+        "event host country",
+        "World Boccia brand",
+        "site Videos link",
+        "general YouTube presence",
+        "past event streams",
+        "parent sport rules",
+        "continental political membership"
+      ],
+      "countryCopiesCreated": 0
+    }
+  },
+  "budget": {
+    "maxSearchEntries": 2,
+    "usedSearchEntries": 1,
+    "maxOfficialTextOpenAttempts": 5,
+    "usedOfficialTextOpenAttempts": 5,
+    "successfulOfficialTextOpens": 4,
+    "failedOfficialTextOpens": 1,
+    "searchQuery": "site.worldboccia.com 2027 calendar events",
+    "otherSearchResultsNotAccepted": "Unopened host/federation results and conflicting dates are leads only, not selected event or access proof.",
+    "failure": {
+      "url": "https://www.worldboccia.com/about-boccia/classes/",
+      "result": "web tool inaccessible/internal error; no status code or reason supplied",
+      "successfulObservation": null,
+      "retry": "parked; no alternate acquisition or repeated attempt"
+    },
+    "unusedSearchEntries": 1
+  },
+  "refreshTriggers": [
+    "Official 2027 event calendar or dated revision replacing the 2026-only listing.",
+    "Exact Cape Town event page/info guide confirming date window, venue, programme and classification.",
+    "Accessible official classification authority with identifiable current version; no automatic retry of unchanged failed URL.",
+    "Exact event broadcast guide or rights award defining content, territory, legal interval, package and account terms.",
+    "Exact event live/replay/highlights inventory or a documented service-policy/country exception change."
+  ],
+  "refreshRules": {
+    "manualOnly": true,
+    "newPollingJobs": false,
+    "sourceAgeAndPlaybackAgeSeparate": true,
+    "stagingSourceHours": 48,
+    "stagingPlaybackHours": 24,
+    "successfulSourceObservationDoesNotRefreshPlayback": true,
+    "elapsedLiveRightsDoNotBecomeReplayRights": true,
+    "unchangedFailureDoesNotRefreshEvidence": true
+  },
+  "exportReview": {
+    "classification": "reviewed minimal public factual metadata and original gap analysis",
+    "fullSourceBodiesCleared": false,
+    "readabilityIsNotReusePermission": true,
+    "restrictedPayloadStored": false,
+    "restrictionEncountered": false,
+    "privateArchiveRequired": false,
+    "privateArchiveRootIfRequired": "outside Git under boccia179",
+    "sourceBodyOrTableCopied": false,
+    "mediaFetched": false,
+    "photoMetadataAdded": false,
+    "publicGitEligibleOnlyForThisOriginalPacket": true,
+    "stagedPublicExportGuardStillRequiredBeforeAnyPush": true
+  },
+  "localValidation": {
+    "jsonParse": true,
+    "sourcePinsResolvedByStableId": true,
+    "hashAndPointersFromSameBuffer": true,
+    "oneCalendarWindowOnly": true,
+    "watchUnknownDefaults": true,
+    "independentQa": "pending"
+  },
+  "actions": {
+    "filesWritten": [
+      "docs/atlas-boccia-calendar-watch-179.md",
+      "docs/atlas-boccia-calendar-watch-179.json"
+    ],
+    "codeChanges": 0,
+    "gitActions": 0,
+    "databaseActions": 0,
+    "imports": 0,
+    "deployments": 0,
+    "jobs": 0,
+    "posts": 0,
+    "spending": 0,
+    "login": 0,
+    "playerAccess": 0,
+    "downloads": 0,
+    "mediaFetches": 0,
+    "contacts": 0
+  }
+}

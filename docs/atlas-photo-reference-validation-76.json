@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "batch": "76",
+  "status": "accepted_metadata_only_with_holds",
+  "asOf": "2026-12-17T21:47:32.095Z",
+  "scope": "Independent text-only QA of PHOTO76-01; not visual, legal clearance, publication or entity acceptance.",
+  "producerImmutable": true,
+  "producer": {
+    "file": "docs/atlas-photo-reference-76.json",
+    "sha256": "82b099e3706327f528fb568c08237bdf4c8110759d0116b9c7826f7f2417a6a4",
+    "asOf": "2026-12-17T21:44:11.856Z",
+    "earnedPoints": 0,
+    "completedObjectivesAdded": 0
+  },
+  "independentQaPassed": true,
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "canonicalSportId": null,
+  "canonicalSourceId": null,
+  "canonicalNovelty": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "budget": {
+    "primaryTextOpens": 1,
+    "primaryTextOpenCap": 1,
+    "queries": 0,
+    "queryCap": 0,
+    "mediaFetches": 0,
+    "mediaBytesFetched": 0,
+    "downloads": 0,
+    "previews": 0,
+    "generatedImages": 0,
+    "spend": 0
+  },
+  "evidence": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Ori_(1).jpg",
+      "kind": "file_description_text_only",
+      "returnedRevisionId": "1008073086",
+      "returnedLastEdited": "2025-03-10 17:02",
+      "locators": {
+        "caption": "121–124",
+        "license": "132–143",
+        "flickrIds": "184–220",
+        "footerScope": "258–259"
+      },
+      "findings": {
+        "caption": "Supports people playing Uril on Santiago, Cabo Verde; description includes a girl.",
+        "attribution": "DuncanCV; Flickr photo 379938804 and creator account 22136045@N00. Bot is uploader/reviewer, not established photographer.",
+        "license": "File displays CC BY-SA 2.0 Generic. Credit, license link, change indication, no implied endorsement; adaptations require same or compatible license.",
+        "scope": "File license distinguished from Commons structured-data CC0 and page-text licensing.",
+        "provenance": "Commons records Flickr review on 18 October 2007. Underlying Flickr and license pages were not reopened."
+      },
+      "currentness": "Returned cached/extracted revision matches producer; no uncached-currentness claim."
+    }
+  ],
+  "inputSnapshotChecks": [
+    {
+      "file": "docs/atlas-media-references-26.json",
+      "expectedSha256": "091997dc56a8f969bbbfb04bcb1ee523832dbcbc7703cae76f283c4a04ee1583",
+      "observedSha256": "091997dc56a8f969bbbfb04bcb1ee523832dbcbc7703cae76f283c4a04ee1583",
+      "passed": true
+    },
+    {
+      "file": "docs/atlas-ringo-photo-reference-47.json",
+      "expectedSha256": "bc3a3d8779004bf95cd94f315f5855ace65b368313abe4e69469d181dfff0523",
+      "observedSha256": "bc3a3d8779004bf95cd94f315f5855ace65b368313abe4e69469d181dfff0523",
+      "passed": true
+    },
+    {
+      "file": "docs/atlas-uril-research-55.json",
+      "expectedSha256": "4179d7da122b131a2b520dc8b8beb14fc79af44c5cdcd8ed8a03d98613332f35",
+      "observedSha256": "4179d7da122b131a2b520dc8b8beb14fc79af44c5cdcd8ed8a03d98613332f35",
+      "passed": true
+    },
+    {
+      "file": "docs/atlas-uril-validation-55.json",
+      "expectedSha256": "1d2ca935ecc99fbb6959f343bf2ce600e9da8e171c1be44cf92475887ecf9cbd",
+      "observedSha256": "1d2ca935ecc99fbb6959f343bf2ce600e9da8e171c1be44cf92475887ecf9cbd",
+      "passed": true
+    },
+    {
+      "file": "docs/atlas-maori-sport-59.json",
+      "expectedSha256": "f14c1b687faad3079a2ce62983375b519c3a5c01e29a4e77eef07e05ff2a7d6c",
+      "observedSha256": "f14c1b687faad3079a2ce62983375b519c3a5c01e29a4e77eef07e05ff2a7d6c",
+      "passed": true
+    },
+    {
+      "file": "docs/atlas-maori-sport-validation-59.json",
+      "expectedSha256": "0c188bba481105c1923c4b23208e1f03194cf2ed2fb8f031dce0a83a852bb87e",
+      "observedSha256": "0c188bba481105c1923c4b23208e1f03194cf2ed2fb8f031dce0a83a852bb87e",
+      "passed": true
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "expectedSha256": "db459fa5a751f10f85ba98bae0845f28b9f973c16421826bab0423dc8a4e7ece",
+      "observedSha256": "db459fa5a751f10f85ba98bae0845f28b9f973c16421826bab0423dc8a4e7ece",
+      "passed": true,
+      "observationStage": "Initial independent check before root rebuild; all eight matched then."
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "expectedSha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "observedSha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "passed": true
+    }
+  ],
+  "sourceReconciliation": {
+    "asOf": "2026-12-17T21:47:32.095Z",
+    "indexRows": 1724,
+    "indexSha256": "db459fa5a751f10f85ba98bae0845f28b9f973c16421826bab0423dc8a4e7ece",
+    "snapshotStatus": "1724-row snapshot verified before pending rebuild; no claim about later index state.",
+    "method": "Shared normalizeUrl preserves semantic URL components; SHA-256 first 20 hex prefixed atlas-url-.",
+    "sources": [
+      {
+        "id": "P76-S01",
+        "normalizedUrl": "https://commons.wikimedia.org/wiki/File:Ori_(1).jpg",
+        "stagingSourceId": "atlas-url-2b3600db27a33a309fc9",
+        "idVerified": true,
+        "exactIndexMatches": [],
+        "canonicalSourceId": null,
+        "productionEligible": false,
+        "publicationEligible": false
+      },
+      {
+        "id": "P76-S02",
+        "normalizedUrl": "https://www.flickr.com/photos/22136045@N00/379938804/",
+        "stagingSourceId": "atlas-url-1dd6e77f5a716a85c5a9",
+        "idVerified": true,
+        "exactIndexMatches": [],
+        "canonicalSourceId": null,
+        "productionEligible": false,
+        "publicationEligible": false
+      },
+      {
+        "id": "P76-S03",
+        "normalizedUrl": "https://www.flickr.com/people/22136045@N00",
+        "stagingSourceId": "atlas-url-77541246d963bf965fb0",
+        "idVerified": true,
+        "exactIndexMatches": [],
+        "canonicalSourceId": null,
+        "productionEligible": false,
+        "publicationEligible": false
+      },
+      {
+        "id": "P76-S04",
+        "normalizedUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "stagingSourceId": "atlas-url-cb7313b68ff04d57795f",
+        "idVerified": true,
+        "exactIndexMatches": [],
+        "canonicalSourceId": null,
+        "productionEligible": false,
+        "publicationEligible": false
+      }
+    ],
+    "fileTitleOrFlickrPhotoIdMatches": 0,
+    "exactUrlReuses": 0,
+    "canonicalSourceIdsAdded": 0,
+    "noveltyCaveat": "No match in this snapshot establishes neither global image novelty nor a new sport/entity.",
+    "laterRootRebuild": {
+      "observedAt": "2026-12-17T21:48:00.143Z",
+      "indexRows": 1734,
+      "indexSha256": "b48ee615d6fb841d0dd584ac26c83d174f19a2658419c1e5ed9a1c5dc79e31b1",
+      "expectedDrift": true,
+      "reason": "Root rebuilt index after initial independent 1724-row hash check; producer remains an immutable as-of snapshot.",
+      "matches": [
+        {
+          "id": "P76-S01",
+          "stagingSourceId": "atlas-url-2b3600db27a33a309fc9",
+          "exactIndexMatches": []
+        },
+        {
+          "id": "P76-S02",
+          "stagingSourceId": "atlas-url-1dd6e77f5a716a85c5a9",
+          "exactIndexMatches": []
+        },
+        {
+          "id": "P76-S03",
+          "stagingSourceId": "atlas-url-77541246d963bf965fb0",
+          "exactIndexMatches": []
+        },
+        {
+          "id": "P76-S04",
+          "stagingSourceId": "atlas-url-cb7313b68ff04d57795f",
+          "exactIndexMatches": []
+        }
+      ]
+    }
+  },
+  "gateChecks": [
+    {
+      "path": "/canonicalSportId",
+      "actual": null,
+      "passed": true
+    },
+    {
+      "path": "/canonicalNovelty",
+      "actual": null,
+      "passed": true
+    },
+    {
+      "path": "/productionEligible",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/importEligible",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/publicationEligible",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/candidate/canonicalSportId",
+      "actual": null,
+      "passed": true
+    },
+    {
+      "path": "/candidate/actualGameActionVisuallyVerified",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/candidate/visuallyVerified",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/candidate/compositionVerified",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/candidate/assetReady",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/candidate/rights/republicationApproved",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/candidate/productionEligible",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/candidate/importEligible",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/candidate/publicationEligible",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/sources/0/canonicalSourceId",
+      "actual": null,
+      "passed": true
+    },
+    {
+      "path": "/sources/0/productionEligible",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/sources/0/publicationEligible",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/sources/1/canonicalSourceId",
+      "actual": null,
+      "passed": true
+    },
+    {
+      "path": "/sources/1/productionEligible",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/sources/1/publicationEligible",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/sources/2/canonicalSourceId",
+      "actual": null,
+      "passed": true
+    },
+    {
+      "path": "/sources/2/productionEligible",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/sources/2/publicationEligible",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/sources/3/canonicalSourceId",
+      "actual": null,
+      "passed": true
+    },
+    {
+      "path": "/sources/3/productionEligible",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/sources/3/publicationEligible",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/gates/automatedFetchingApproved",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/gates/productionApproved",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/gates/importApproved",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/gates/publicationApproved",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/gates/assetReady",
+      "actual": false,
+      "passed": true
+    },
+    {
+      "path": "/gates/visuallyVerified",
+      "actual": false,
+      "passed": true
+    }
+  ],
+  "holds": [
+    "No pixels/media inspected; visual identity, gameplay, quality, crop, composition and suitability remain for Silbo Design.",
+    "Copyright metadata does not establish model releases, privacy/personality rights, guardian permission, community/cultural consent or approval of intended use.",
+    "Caption does not prove the Mindelo rules variant, justify Oware identity merger, or establish current participation/event details.",
+    "Original Flickr provenance remains unverified independently; displayed license is a source claim, not completed rights clearance.",
+    "Existing 26/47 references remain metadata-only; their prior holds and accepted 55/59 findings are unchanged."
+  ],
+  "gates": {
+    "automatedFetchingApproved": false,
+    "productionApproved": false,
+    "importApproved": false,
+    "publicationApproved": false,
+    "assetReady": false,
+    "visuallyVerified": false,
+    "rightsClearanceComplete": false
+  },
+  "counts": {
+    "referencesAcceptedAsMetadata": 1,
+    "visuallyVerifiedActionPhotos": 0,
+    "publicationReadyAssets": 0
+  },
+  "limitations": "License obligations checked only against file-description text. No separate legal-code assessment or broader rights clearance.",
+  "changes": "Only this validation JSON and companion Markdown authored; producer unchanged."
+}

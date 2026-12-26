@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "batch": 186,
+  "kind": "independent_bounded_calendar_watch_validation",
+  "reviewedAt": "2026-12-20T13:40:30Z",
+  "producerObservedAt": "2026-12-20T13:38:46.199Z",
+  "producerReceiptSha256": "082e9589ce11794a14650b5e247c857a58b42dc41b84eb6b26eed51cf672ad72",
+  "status": "qualified_pass_research_only_organizer_and_watch_holds",
+  "publicOriginalMetadataGitEligible": true,
+  "publicationEligible": false,
+  "productEligible": false,
+  "productionEligible": false,
+  "importEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "canonicalIds": null,
+  "earnedPoints": 0,
+  "objectivesCompleted": 0,
+  "countryBaselinesCompleted": 0,
+  "attemptBudget": {"officialTextOpenAttemptLimit": 3, "officialTextOpenAttemptsUsed": 3, "readable": 2, "failed": 1, "searchAttempts": 0, "otherNetworkAttempts": 0, "exhausted": true},
+  "attempts": [
+    {"ordinal": 1, "url": "https://www.dodgeballeurope.org/edf/world-dodgeball/", "authority": "European Dodgeball Federation", "outcome": "failed_tool_inaccessible", "finding": "Earlier producer governing-calendar observation not independently refreshed. No retry or failed detail open."},
+    {"ordinal": 2, "url": "https://www.irishdodgeball.ie/national-squad", "authority": "Irish Dodgeball Association national federation", "outcome": "readable", "locator": "European Championships 2027 lines131-142", "finding": "Corroborates 4–8 August 2027, Utebo, Zaragoza, Spain, cloth and foam; subordinate to readable exact organizer detail.", "sourceRevisionDate": null},
+    {"ordinal": 3, "url": "https://worlddodgeballfederation.com/rules/", "authority": "World Dodgeball Federation", "outcome": "readable_index_only", "locator": "Rules lines41-80", "finding": "Separate foam and cloth revisions May 2026; youth/grassroots adaptations June 2026. Index applicability statement does not prove full adoption or amendments for this exact EDF event.", "sourceRevisionDate": null}
+  ],
+  "offlineChecks": {
+    "sourceIndexRows": 2102,
+    "sourceIndexSha256": "ef6340d5ce073c0144551c38eb51789b64bc0d4b10b0b62c59ec47be12465a9f",
+    "sameBufferHashAndPointers": true,
+    "pinsMatchProducer": true,
+    "references": [
+      {"sourceId": "atlas-url-c68976ed583990c4ec7d", "pointer": "/sources/1147", "originalSourceId": "NOR-SRC-015"},
+      {"sourceId": "atlas-url-20a73ebe1691410d2213", "pointer": "/sources/1091", "originalSourceId": "P3-SRC-0105"}
+    ],
+    "missingIdProbe": "atlas-url-00000000000000000000",
+    "missingIdOutcome": "SOURCE_ID_NOT_FOUND",
+    "fallbackUsed": false,
+    "inputSnapshotHashesChecked": 8,
+    "inputSnapshotHashMatches": 8,
+    "researchWindowCount": 1,
+    "targetCountryCount": 19,
+    "uniqueTargetCountryCount": 19,
+    "sharedWatchDefaultFieldCount": 16,
+    "allSharedWatchDefaultsUnknownOrNull": true,
+    "evidencedCountryOverrides": 0,
+    "exactEventCountryAccessProof": 0,
+    "sourcePermissions": "unreviewed",
+    "sourceSemanticIdentity": "unreviewed"
+  },
+  "reviewedWindow": {"researchReference": "D186-EUROS-2027", "competition": "EDF European Championships", "edition": 2027, "startsOn": "2027-08-04", "endsOn": "2027-08-08", "location": "Utebo, Zaragoza, Spain", "dateAuthority": "national_federation_corroboration_pending_readable_exact_organizer_detail", "datePrecision": "date_only", "ballCategories": ["cloth", "foam"], "genderDivisions": null, "mixedDivision": null, "eventTimezone": null, "fixtures": null, "canonicalEventId": null, "status": "research_window_only"},
+  "scopeChecks": [
+    "WDBF and World Dodgeball Association remain separate; no alias merge.",
+    "Ball format does not prove every gender/mixed, junior, regional or club scope.",
+    "WDBF Events not reopened by QA; producer shell observation is not proof of no 2027 event or cancellation.",
+    "No WDBF 2027 Worlds inferred from 2026 or recurrence.",
+    "Nineteen country targets reference shared unknown defaults, not completed access baselines.",
+    "Public original metadata Git eligibility does not establish source payload reuse clearance."
+  ],
+  "holds": [
+    "Readable exact EDF organizer dates, divisions, regulations and amendments.",
+    "Current governing-calendar representation inaccessible to QA; failed detail stays parked.",
+    "Exact-event watch guide, broadcaster/destination, territory, service, package, account, live/replay/highlights/audio inventory, validity and playback.",
+    "Source payload reuse permission."
+  ],
+  "asOfDrift": {"producerToQaSeconds": 103.801, "localInputSnapshotDrift": false, "officialRepresentationDrift": "EDF governing calendar readable for producer but inaccessible to QA; cause undetermined and no event change inferred.", "readablePageFactDisagreement": false, "currentOrCompleteCalendarClaim": false},
+  "exportReview": {"minimalOriginalMetadataOnly": true, "sourceBodiesRetained": false, "sourceTablesRetained": false, "bookletsOpened": false, "mediaOpened": false, "publicGitEligibilityIsNotReuseClearance": true},
+  "sideEffects": {"writtenPaths": ["docs/atlas-dodgeball-calendar-watch-validation-186.md", "docs/atlas-dodgeball-calendar-watch-validation-186.json"], "code": false, "ui": false, "git": false, "database": false, "import": false, "deploy": false, "canonicalIdCreation": false, "player": false, "download": false, "login": false, "contact": false, "spend": false, "posts": false, "jobs": false},
+  "validation": {"jsonParsed": true, "oneResearchWindow": true, "noEarnedCredit": true, "fullCodeChecksRun": false, "reason": "Documentation-only QA; no code changes or release."}
+}

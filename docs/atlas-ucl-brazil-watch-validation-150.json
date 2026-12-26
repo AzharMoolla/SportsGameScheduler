@@ -1,0 +1,862 @@
+{
+  "schemaVersion": 1,
+  "batch": 150,
+  "sizeEstimate": 2,
+  "asOf": "2026-12-20T12:16:17.421Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "status": "PASS_bounded_BR_official_allocation_receipt_ONLY; consumer_rights_activation_HOLD",
+  "earnedPoints": 0,
+  "newSourceCredit": 0,
+  "newEventCredit": 0,
+  "completedObjectivesAdded": 0,
+  "completedCountryBaselines": 0,
+  "canonicalIds": null,
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalSeasonId": null,
+  "canonicalEditionId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "gates": {
+    "researchComplete": false,
+    "independentQaAccepted": false,
+    "rightsApproved": false,
+    "canonicalApproved": false,
+    "viewingApproved": false,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "promotionEligible": false,
+    "socialActivationEligible": false
+  },
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "newPollingJobsApproved": false,
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "observedAt": "2026-12-20T12:16:17.421Z"
+    },
+    {
+      "path": "docs/atlas-ucl-brazil-watch-150.md",
+      "sha256": "ea40c0e2e88d4c640e5e08056217fc338270bca52e2b2902d3f2ee8bcca02ac6",
+      "observedAt": "2026-12-20T12:16:17.421Z"
+    },
+    {
+      "path": "docs/atlas-ucl-brazil-watch-150.json",
+      "sha256": "4a2225bfd3010e5668a111a4668cf1e5b2ed5e761bf1b0e9f472bdc799ca8f68",
+      "observedAt": "2026-12-20T12:16:17.421Z"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.json",
+      "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+      "observedAt": "2026-12-20T12:16:17.421Z"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-validation-104.json",
+      "sha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8",
+      "observedAt": "2026-12-20T12:16:17.421Z"
+    }
+  ],
+  "producerInputComparisons": [
+    {
+      "path": "AGENTS.md",
+      "producerSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "currentSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "matches": true,
+      "mutableLedger": false,
+      "observedAt": "2026-12-20T12:16:17.421Z"
+    },
+    {
+      "path": "docs/atlas-six-hour-run-20261220.md",
+      "producerSha256": "d6abf9111176eeaef4bf83fa6afbaf436aeca3f3e068cc2cdcf67c9d06e16731",
+      "currentSha256": "3919e344fb4b7277151cfa80516c8c2d6d8b5e616c1664b2cfd0c1d7bff7df16",
+      "matches": false,
+      "mutableLedger": true,
+      "observedAt": "2026-12-20T12:16:17.421Z"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "producerSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "currentSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "matches": true,
+      "mutableLedger": false,
+      "observedAt": "2026-12-20T12:16:17.421Z"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.md",
+      "producerSha256": "4feed793c49d72b12c88c064438d95f59a968f84d09d74cbe367f1640e6b6eac",
+      "currentSha256": "4feed793c49d72b12c88c064438d95f59a968f84d09d74cbe367f1640e6b6eac",
+      "matches": true,
+      "mutableLedger": false,
+      "observedAt": "2026-12-20T12:16:17.421Z"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.json",
+      "producerSha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+      "currentSha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+      "matches": true,
+      "mutableLedger": false,
+      "observedAt": "2026-12-20T12:16:17.421Z"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-validation-104.md",
+      "producerSha256": "7bcaaa135f214a18521144113d417d23199514cd95aec5efd78380644874ca36",
+      "currentSha256": "7bcaaa135f214a18521144113d417d23199514cd95aec5efd78380644874ca36",
+      "matches": true,
+      "mutableLedger": false,
+      "observedAt": "2026-12-20T12:16:17.421Z"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-validation-104.json",
+      "producerSha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8",
+      "currentSha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8",
+      "matches": true,
+      "mutableLedger": false,
+      "observedAt": "2026-12-20T12:16:17.421Z"
+    }
+  ],
+  "sourceReconciliation": [
+    {
+      "producerPointer": "/sources/0",
+      "localSourceId": "S150-UEFA",
+      "lineageSourceRef": "S104-GUIDE",
+      "url": "https://www.uefa.com/uefachampionsleague/news/0253-0d82037aaedd-f371c464f919-1000--where-to-watch-the-uefa-champions-league-tv-broadcast-partners-streams/",
+      "normalizedUrl": "https://www.uefa.com/uefachampionsleague/news/0253-0d82037aaedd-f371c464f919-1000--where-to-watch-the-uefa-champions-league-tv-broadcast-partners-streams/",
+      "normalizedUrlSha256": "9df80d9e8b9c2f266cd9560a36efd938faa777776411258a3ffd2daf433cf5eb",
+      "derivedSourceId": "atlas-url-9df80d9e8b9c2f266cd9",
+      "indexReadOrWrite": false,
+      "qaReceipt": "turn1032view0",
+      "qaLocator": "lines7-14,76,83,119",
+      "publisherBodySha256": null
+    },
+    {
+      "producerPointer": "/sources/1",
+      "localSourceId": "S150-SBT",
+      "lineageSourceRef": null,
+      "url": "https://sports.sbt.com.br/noticia/sbt-sports-na-tv/269640-sbt-renova-direitos-de-transmissao-da-uefa-champions-league-ate-2027",
+      "normalizedUrl": "https://sports.sbt.com.br/noticia/sbt-sports-na-tv/269640-sbt-renova-direitos-de-transmissao-da-uefa-champions-league-ate-2027",
+      "normalizedUrlSha256": "2b01b3217f3007b3d14cc9418b06fb96f442174a7540d5710a0835a0c3dafc1d",
+      "derivedSourceId": "atlas-url-2b01b3217f3007b3d14c",
+      "indexReadOrWrite": false,
+      "qaReceipt": "turn1032view1",
+      "qaLocator": "lines19-33",
+      "publisherBodySha256": null
+    }
+  ],
+  "checks": {
+    "uniqueBaselineMarkets": 19,
+    "unchangedOther18": [
+      {
+        "country": "AR",
+        "matches": true
+      },
+      {
+        "country": "AU",
+        "matches": true
+      },
+      {
+        "country": "CA",
+        "matches": true
+      },
+      {
+        "country": "CN",
+        "matches": true
+      },
+      {
+        "country": "FR",
+        "matches": true
+      },
+      {
+        "country": "DE",
+        "matches": true
+      },
+      {
+        "country": "IN",
+        "matches": true
+      },
+      {
+        "country": "ID",
+        "matches": true
+      },
+      {
+        "country": "IT",
+        "matches": true
+      },
+      {
+        "country": "JP",
+        "matches": true
+      },
+      {
+        "country": "MX",
+        "matches": true
+      },
+      {
+        "country": "KR",
+        "matches": true
+      },
+      {
+        "country": "RU",
+        "matches": true
+      },
+      {
+        "country": "SA",
+        "matches": true
+      },
+      {
+        "country": "ZA",
+        "matches": true
+      },
+      {
+        "country": "TR",
+        "matches": true
+      },
+      {
+        "country": "GB",
+        "matches": true
+      },
+      {
+        "country": "US",
+        "matches": true
+      }
+    ],
+    "brazilBaselineUnchangedExceptFollowup150": true,
+    "consumerUnknown": 19,
+    "exactLegalWindowsAllNull": true,
+    "approvedDestinations": 0,
+    "verifiedPlaybackDestinations": 0,
+    "canonicalAndGateAuditPassed": true,
+    "referenceResolutionContext": "local150 plus explicitly hashed104 baseline; inherited provider/destination/source references are not standalone150 definitions",
+    "referencesResolved": 113,
+    "referenceChecks": [
+      {
+        "pointer": "/scope/subjectRef",
+        "ref": "UEFA-UCL-2026-27-104",
+        "resolves": true
+      },
+      {
+        "pointer": "/subject/sourceRef",
+        "ref": "S104-GUIDE",
+        "resolves": true
+      },
+      {
+        "pointer": "/sources/0/lineageSourceRef",
+        "ref": "S104-GUIDE",
+        "resolves": true
+      },
+      {
+        "pointer": "/destinationObservations/0/providerRef",
+        "ref": "P104-BR-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/destinationObservations/0/sourceRef",
+        "ref": "S150-UEFA",
+        "resolves": true
+      },
+      {
+        "pointer": "/destinationObservations/1/providerRef",
+        "ref": "P104-BR-2",
+        "resolves": true
+      },
+      {
+        "pointer": "/destinationObservations/1/sourceRef",
+        "ref": "S150-SBT",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/0/subjectRef",
+        "ref": "UEFA-UCL-2026-27-104",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/0/providerAssertions/0/providerRef",
+        "ref": "P104-AR-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/0/providerAssertions/0/destinationRef",
+        "ref": "D104-AR-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/0/providerAssertions/1/providerRef",
+        "ref": "P104-AR-2",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/0/providerAssertions/1/destinationRef",
+        "ref": "D104-AR-2",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/0/evidenceRefs/0",
+        "ref": "S104-GUIDE",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/1/subjectRef",
+        "ref": "UEFA-UCL-2026-27-104",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/1/providerAssertions/0/providerRef",
+        "ref": "P104-AU-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/1/providerAssertions/0/destinationRef",
+        "ref": "D104-AU-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/1/evidenceRefs/0",
+        "ref": "S104-GUIDE",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/2/subjectRef",
+        "ref": "UEFA-UCL-2026-27-104",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/2/providerAssertions/0/providerRef",
+        "ref": "P104-BR-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/2/providerAssertions/0/destinationRef",
+        "ref": "D104-BR-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/2/providerAssertions/1/providerRef",
+        "ref": "P104-BR-2",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/2/providerAssertions/1/destinationRef",
+        "ref": "D104-BR-2",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/2/evidenceRefs/0",
+        "ref": "S104-GUIDE",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/2/followup150/sourceRefs/0",
+        "ref": "S150-UEFA",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/2/followup150/sourceRefs/1",
+        "ref": "S150-SBT",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/3/subjectRef",
+        "ref": "UEFA-UCL-2026-27-104",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/3/providerAssertions/0/providerRef",
+        "ref": "P104-CA-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/3/providerAssertions/0/destinationRef",
+        "ref": "D104-CA-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/3/providerAssertions/1/providerRef",
+        "ref": "P104-CA-2",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/3/providerAssertions/1/destinationRef",
+        "ref": "D104-CA-2",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/3/evidenceRefs/0",
+        "ref": "S104-GUIDE",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/4/subjectRef",
+        "ref": "UEFA-UCL-2026-27-104",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/4/providerAssertions/0/providerRef",
+        "ref": "P104-CN-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/4/providerAssertions/0/destinationRef",
+        "ref": "D104-CN-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/4/evidenceRefs/0",
+        "ref": "S104-GUIDE",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/5/subjectRef",
+        "ref": "UEFA-UCL-2026-27-104",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/5/providerAssertions/0/providerRef",
+        "ref": "P104-FR-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/5/providerAssertions/0/destinationRef",
+        "ref": "D104-FR-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/5/evidenceRefs/0",
+        "ref": "S104-GUIDE",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/6/subjectRef",
+        "ref": "UEFA-UCL-2026-27-104",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/6/providerAssertions/0/providerRef",
+        "ref": "P104-DE-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/6/providerAssertions/0/destinationRef",
+        "ref": "D104-DE-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/6/providerAssertions/1/providerRef",
+        "ref": "P104-DE-2",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/6/providerAssertions/1/destinationRef",
+        "ref": "D104-DE-2",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/6/providerAssertions/2/providerRef",
+        "ref": "P104-DE-3",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/6/providerAssertions/2/destinationRef",
+        "ref": "D104-DE-3",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/6/evidenceRefs/0",
+        "ref": "S104-GUIDE",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/7/subjectRef",
+        "ref": "UEFA-UCL-2026-27-104",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/7/providerAssertions/0/providerRef",
+        "ref": "P104-IN-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/7/providerAssertions/0/destinationRef",
+        "ref": "D104-IN-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/7/evidenceRefs/0",
+        "ref": "S104-GUIDE",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/8/subjectRef",
+        "ref": "UEFA-UCL-2026-27-104",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/8/providerAssertions/0/providerRef",
+        "ref": "P104-ID-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/8/providerAssertions/0/destinationRef",
+        "ref": "D104-ID-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/8/providerAssertions/1/providerRef",
+        "ref": "P104-ID-2",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/8/providerAssertions/1/destinationRef",
+        "ref": "D104-ID-2",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/8/evidenceRefs/0",
+        "ref": "S104-GUIDE",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/9/subjectRef",
+        "ref": "UEFA-UCL-2026-27-104",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/9/providerAssertions/0/providerRef",
+        "ref": "P104-IT-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/9/providerAssertions/0/destinationRef",
+        "ref": "D104-IT-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/9/providerAssertions/1/providerRef",
+        "ref": "P104-IT-2",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/9/providerAssertions/1/destinationRef",
+        "ref": "D104-IT-2",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/9/evidenceRefs/0",
+        "ref": "S104-GUIDE",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/10/subjectRef",
+        "ref": "UEFA-UCL-2026-27-104",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/10/providerAssertions/0/providerRef",
+        "ref": "P104-JP-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/10/providerAssertions/0/destinationRef",
+        "ref": "D104-JP-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/10/providerAssertions/1/providerRef",
+        "ref": "P104-JP-2",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/10/providerAssertions/1/destinationRef",
+        "ref": "D104-JP-2",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/10/providerAssertions/2/providerRef",
+        "ref": "P104-JP-3",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/10/providerAssertions/2/destinationRef",
+        "ref": "D104-JP-3",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/10/evidenceRefs/0",
+        "ref": "S104-GUIDE",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/11/subjectRef",
+        "ref": "UEFA-UCL-2026-27-104",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/11/providerAssertions/0/providerRef",
+        "ref": "P104-MX-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/11/providerAssertions/0/destinationRef",
+        "ref": "D104-MX-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/11/providerAssertions/1/providerRef",
+        "ref": "P104-MX-2",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/11/providerAssertions/1/destinationRef",
+        "ref": "D104-MX-2",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/11/evidenceRefs/0",
+        "ref": "S104-GUIDE",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/12/subjectRef",
+        "ref": "UEFA-UCL-2026-27-104",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/12/providerAssertions/0/providerRef",
+        "ref": "P104-KR-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/12/providerAssertions/0/destinationRef",
+        "ref": "D104-KR-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/12/evidenceRefs/0",
+        "ref": "S104-GUIDE",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/13/subjectRef",
+        "ref": "UEFA-UCL-2026-27-104",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/13/providerAssertions/0/providerRef",
+        "ref": "P104-RU-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/13/providerAssertions/0/destinationRef",
+        "ref": "D104-RU-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/13/evidenceRefs/0",
+        "ref": "S104-GUIDE",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/14/subjectRef",
+        "ref": "UEFA-UCL-2026-27-104",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/14/providerAssertions/0/providerRef",
+        "ref": "P104-SA-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/14/providerAssertions/0/destinationRef",
+        "ref": "D104-SA-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/14/evidenceRefs/0",
+        "ref": "S104-GUIDE",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/15/subjectRef",
+        "ref": "UEFA-UCL-2026-27-104",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/15/providerAssertions/0/providerRef",
+        "ref": "P104-ZA-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/15/providerAssertions/0/destinationRef",
+        "ref": "D104-ZA-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/15/evidenceRefs/0",
+        "ref": "S104-GUIDE",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/16/subjectRef",
+        "ref": "UEFA-UCL-2026-27-104",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/16/providerAssertions/0/providerRef",
+        "ref": "P104-TR-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/16/providerAssertions/0/destinationRef",
+        "ref": "D104-TR-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/16/evidenceRefs/0",
+        "ref": "S104-GUIDE",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/17/subjectRef",
+        "ref": "UEFA-UCL-2026-27-104",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/17/providerAssertions/0/providerRef",
+        "ref": "P104-GB-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/17/providerAssertions/0/destinationRef",
+        "ref": "D104-GB-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/17/providerAssertions/1/providerRef",
+        "ref": "P104-GB-2",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/17/providerAssertions/1/destinationRef",
+        "ref": "D104-GB-2",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/17/providerAssertions/2/providerRef",
+        "ref": "P104-GB-3",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/17/providerAssertions/2/destinationRef",
+        "ref": "D104-GB-3",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/17/evidenceRefs/0",
+        "ref": "S104-GUIDE",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/18/subjectRef",
+        "ref": "UEFA-UCL-2026-27-104",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/18/providerAssertions/0/providerRef",
+        "ref": "P104-US-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/18/providerAssertions/0/destinationRef",
+        "ref": "D104-US-1",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/18/providerAssertions/1/providerRef",
+        "ref": "P104-US-2",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/18/providerAssertions/1/destinationRef",
+        "ref": "D104-US-2",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/18/providerAssertions/2/providerRef",
+        "ref": "P104-US-3",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/18/providerAssertions/2/destinationRef",
+        "ref": "D104-US-3",
+        "resolves": true
+      },
+      {
+        "pointer": "/markets/18/evidenceRefs/0",
+        "ref": "S104-GUIDE",
+        "resolves": true
+      }
+    ],
+    "producerCountersConsistent": true,
+    "producerBudget": {
+      "queries": 2,
+      "countedOpenAttempts": 5,
+      "successfulTextOpens": 3,
+      "repeatedTextWindowOpens": 1,
+      "failedOpens": 2,
+      "retries": 0
+    },
+    "failedGuessExcludedFromEvidence": true,
+    "failedGuideDestinationNotRetried": true
+  },
+  "network": {
+    "maxOfficialTextOpens": 2,
+    "opensUsed": 2,
+    "queries": 0,
+    "retries": 0,
+    "failedDestinationOpens": 0,
+    "media": 0,
+    "players": 0,
+    "downloads": 0,
+    "logins": 0,
+    "spend": 0,
+    "receipts": [
+      "turn1032view0",
+      "turn1032view1"
+    ],
+    "observedAt": "2026-12-20T12:16:17.421Z"
+  },
+  "interpretation": {
+    "edition": "UEFA confirms2026/27 and9December2026 guide date; source date is not a legal window.",
+    "brazil": "UEFA names TNT Sports and SBT for Brazil. Regional ESPN exclusion does not cancel that separate listing.",
+    "sbt": "SBT states Brazil free-to-air allocation for2024/25,2025/26,2026/27 and describes live games; current individual selection and digital access remain unknown.",
+    "consumer": "No Caze allocation, free streaming, account/package conditions, every-match inventory, replay, highlights, service availability or playback established.",
+    "destination": "Exact https://www.hbomax.com/br/pt is producer-attributed UEFA link70 destination information only. Independent QA observed link70 host www.hbomax.com without following it; full href and failed route outcome were not independently reverified. It is not an approved service or playback destination.",
+    "failures": "One unverified sports-path guess and one exact guide-linked access failure remain counted producer attempts; the guess is not accepted evidence. Neither was retried.",
+    "hashes": "Six of seven producer input hashes match at QA. Mutable run ledger differs as-of; this is recorded drift, not producer falsity."
+  },
+  "limitations": [
+    "Bounded allocation receipt only; country gap and consumer activation remain held.",
+    "No raw publisher-body hash, collection permission or republication licence established; output is narrow facts, URLs and provenance.",
+    "Producer tool refs and failed request outcomes remain attributed historical receipts, not independently replayed.",
+    "No full suite, country completion, service/package proof or production acceptance claimed."
+  ],
+  "operations": {
+    "onlyWrittenPaths": [
+      "docs/atlas-ucl-brazil-watch-validation-150.md",
+      "docs/atlas-ucl-brazil-watch-validation-150.json"
+    ],
+    "producerEdits": false,
+    "index": false,
+    "code": false,
+    "git": false,
+    "ui": false,
+    "database": false,
+    "jobs": false,
+    "accounts": false,
+    "media": false,
+    "spend": 0
+  }
+}

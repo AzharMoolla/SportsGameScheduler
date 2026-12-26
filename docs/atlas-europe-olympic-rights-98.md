@@ -1,0 +1,9 @@
+# European Olympic regional rights case98
+
+Research only, 20 December 2026. Independent QA required; zero credit and all promotion gates closed. [Packet](atlas-europe-olympic-rights-98.json) records one shared agreement, explicit country evidence, dependencies and bounded receipts. This is a regional-sharing example, not completed G20 coverage.
+
+The [IOC award](https://www.olympics.com/ioc/news/ioc-awards-exclusive-2026-2032-olympic-games-media-rights-in-europe) supports GB, FR, DE, IT and TR; RU remains unknown. Germany has a streaming exclusivity exception. No current consumer playback was checked. The [EBU announcement](https://www.ebu.ch/news/2023/01/ioc-awards-exclusive-2026-2032-olympic-games-media-rights-in-europe-to-european-broadcasting-union-and-warner-bros-discovery) and [WBD German announcement](https://wbd-deutschland.de/post/ioc-vergibt-exklusive-medienrechte-fur-die-olympischen-spiele-20) corroborate the shared award; they are information destinations.
+
+Country service, package, account, cost and current brand evidence remain unknown. Future rights do not prove playback today; elapsed 2026 live coverage does not prove replay. No federation-wide rights follow from an Olympic package. Source reuse/publication stays on hold under [EBU terms](https://www.ebu.ch/terms-of-use) and the press-room restrictions. No media or source body copied.
+
+Budget consumed: two queries, five text opens (including a targeted second terms read), zero errors, zero spend. No accounts, UI, database, jobs or Git operations. Only this pair was written. Local dependency hashes establish local byte identity; raw page hashes remain null because browser text retrieval supplied no raw-byte receipt. QA should validate the 49-country list and six non-exclusive countries, explicit-market conclusions, single-agreement references, date precision and separate service/playback unknowns.

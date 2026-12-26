@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "batch": 158,
+  "asOf": "2026-12-20T12:38:01.457Z",
+  "status": "PASS_narrow_factual_overlay_WITH_budget_exception; native_contract_and_activation_HOLD",
+  "earnedPoints": 0,
+  "newSourceCredit": 0,
+  "newEventCredit": 0,
+  "completeCountryBaselines": 0,
+  "inputs": [
+    {
+      "path": "docs/atlas-ucl-korea-watch-158.md",
+      "sha256": "53eea6ef76f285e330957760bf899b5415050785f7c7e70aefe289b5997cd3ad"
+    },
+    {
+      "path": "docs/atlas-ucl-korea-watch-158.json",
+      "sha256": "fea7017efa90771c7b46f96be2bbc55e682b7514e448352717f539f9376924cd"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.json",
+      "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-validation-104.json",
+      "sha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    }
+  ],
+  "producerInputComparisons": [
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.json",
+      "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+      "currentSha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-validation-104.json",
+      "sha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8",
+      "currentSha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8",
+      "matches": true
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "currentSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "matches": true
+    }
+  ],
+  "baselineChecks": {
+    "marketCount": 19,
+    "uniqueCountries": 19,
+    "marketPointers": [
+      {
+        "country": "AR",
+        "pointer": "/markets/0",
+        "matches": true
+      },
+      {
+        "country": "AU",
+        "pointer": "/markets/1",
+        "matches": true
+      },
+      {
+        "country": "BR",
+        "pointer": "/markets/2",
+        "matches": true
+      },
+      {
+        "country": "CA",
+        "pointer": "/markets/3",
+        "matches": true
+      },
+      {
+        "country": "CN",
+        "pointer": "/markets/4",
+        "matches": true
+      },
+      {
+        "country": "FR",
+        "pointer": "/markets/5",
+        "matches": true
+      },
+      {
+        "country": "DE",
+        "pointer": "/markets/6",
+        "matches": true
+      },
+      {
+        "country": "IN",
+        "pointer": "/markets/7",
+        "matches": true
+      },
+      {
+        "country": "ID",
+        "pointer": "/markets/8",
+        "matches": true
+      },
+      {
+        "country": "IT",
+        "pointer": "/markets/9",
+        "matches": true
+      },
+      {
+        "country": "JP",
+        "pointer": "/markets/10",
+        "matches": true
+      },
+      {
+        "country": "MX",
+        "pointer": "/markets/11",
+        "matches": true
+      },
+      {
+        "country": "KR",
+        "pointer": "/markets/12",
+        "matches": true
+      },
+      {
+        "country": "RU",
+        "pointer": "/markets/13",
+        "matches": true
+      },
+      {
+        "country": "SA",
+        "pointer": "/markets/14",
+        "matches": true
+      },
+      {
+        "country": "ZA",
+        "pointer": "/markets/15",
+        "matches": true
+      },
+      {
+        "country": "TR",
+        "pointer": "/markets/16",
+        "matches": true
+      },
+      {
+        "country": "GB",
+        "pointer": "/markets/17",
+        "matches": true
+      },
+      {
+        "country": "US",
+        "pointer": "/markets/18",
+        "matches": true
+      }
+    ],
+    "all19PointersMatch": true,
+    "targetPointer": "/markets/12",
+    "overlayCountries": [
+      "KR"
+    ],
+    "providerRef": "P104-KR-1",
+    "providerLabel": "SPO TV",
+    "destinationRef": "D104-KR-1",
+    "other18Researched": false,
+    "other18Unchanged": true,
+    "baselineFactsChanged": false,
+    "guideReopened": false
+  },
+  "network": {
+    "maximumQueries": 0,
+    "queriesUsed": 0,
+    "maximumOfficialTextOpens": 2,
+    "officialTextOpensUsed": 2,
+    "retries": 0,
+    "uefaOpens": 0,
+    "shellOrFailedRouteRetries": 0,
+    "mediaOpens": 0,
+    "sources": [
+      {
+        "url": "https://www.spotv.net/news/news_detail.asp?idx=9280",
+        "receipt": "turn1076view0",
+        "locator": "lines11,25,31-38,71-85",
+        "outcome": "readable_official_notice"
+      },
+      {
+        "url": "https://www.spotv.net/news/news_detail.asp?idx=9295&page=7",
+        "receipt": "turn1076view1",
+        "locator": "lines11,15-17,34-36",
+        "outcome": "readable_official_notice"
+      }
+    ]
+  },
+  "producerBudgetReview": {
+    "maximumQueries": 2,
+    "queriesUsed": 3,
+    "queryBudgetCompliant": false,
+    "overage": 1,
+    "maximumOfficialTextOpens": 5,
+    "opensUsed": 5,
+    "readableOpens": 3,
+    "shellOpens": 1,
+    "failedOpens": 1,
+    "retries": 0,
+    "timelineBasis": "Producer declared attempts and source tool receipt identifiers only; unavailable full tool history not reconstructed",
+    "earlyOpens": {
+      "count": 3,
+      "attemptSequences": [
+        2,
+        3,
+        4
+      ],
+      "receiptGroup": "turn1066view0..2"
+    },
+    "laterOpens": {
+      "count": 2,
+      "attemptSequences": [
+        7,
+        8
+      ],
+      "receiptGroup": "turn1069view0..1"
+    },
+    "searchInterpretation": "Two search calls contain three query entries; second call has two entries. Calls are not queries.",
+    "compliantBenchmarkClaim": false,
+    "exceptionRetained": true
+  },
+  "interpretation": {
+    "historicalPass": "Sale window 2026-08-10 through 2026-10-31 elapsed. Use-through 2027-06-30 had not elapsed as of producer observation; neither is legal rights expiry or per-item replay expiry.",
+    "purchasability": "No current purchase recommendation. Historical elapsed sale window does not establish all-market or whole-service unavailability. Notice permits adjusted conditions.",
+    "package": "August notice generally names UEFA in Basic/Premium and live competitions plus VOD in Champs Pass. Dated package marketing is not verified present exact 2026/27 event inventory or contract.",
+    "exactEdition": "August notice expressly names 26-27 UCL playoffs and associates coverage with SPOTV NOW, linking the football collection. Dated announcement and route do not establish current playback entitlement.",
+    "country": "KR partner listing reused from reviewed104. Language, address, domain and unreviewed app snippet do not establish KR consumer eligibility. Service country remains UNKNOWN.",
+    "collection": "Generic inventory/packages remain producer-attributed, not independently reopened. Navigation, results and video labels do not prove player access, highlights format or current UCL inclusion.",
+    "coverage": "Live, replay, highlights and audio remain separate; account requirements, blackouts, travel, subnational restrictions and individual expiry unresolved.",
+    "review": "Narrow factual QA completed; native Korean interpretation and independent contract review remain HOLD."
+  },
+  "checks": {
+    "allActivationFalse": true,
+    "canonicalIdsNull": true,
+    "approvedDestinationNull": true,
+    "consumerPlaybackApproved": false,
+    "countryGapResolved": false,
+    "publicSanitizedNarrowFactsOnly": true,
+    "noRawCorpusOrPrivatePolicyReproduced": true
+  },
+  "reviewHolds": [
+    "Native Korean interpretation and independent contract review",
+    "KR consumer service availability and eligibility",
+    "Current exact UCL package/account entitlement",
+    "Exact live/replay/highlights inventory and individual expiry",
+    "Blackouts, travel and subnational restrictions",
+    "Query-budget exception retained; no compliant benchmark claim"
+  ],
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalSeasonId": null,
+  "canonicalEditionId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "newPollingJobsApproved": false,
+  "gates": {
+    "researchComplete": false,
+    "independentQaAccepted": false,
+    "rightsApproved": false,
+    "canonicalApproved": false,
+    "viewingApproved": false,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "promotionEligible": false,
+    "socialActivationEligible": false,
+    "newPollingJobsApproved": false
+  },
+  "operations": {
+    "onlyWrittenPaths": [
+      "docs/atlas-ucl-korea-watch-validation-158.md",
+      "docs/atlas-ucl-korea-watch-validation-158.json"
+    ],
+    "producerEdits": false,
+    "git": false,
+    "code": false,
+    "ui": false,
+    "database": false,
+    "imports": false,
+    "deploy": false,
+    "canonicalWrites": false,
+    "media": false,
+    "downloads": false,
+    "accounts": false,
+    "posts": false,
+    "jobs": false,
+    "spend": 0
+  }
+}

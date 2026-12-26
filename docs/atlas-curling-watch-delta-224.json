@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "batch": 224,
+  "title": "Curling provider acquisition policy stop",
+  "status": "parked_provider_permission_review_required",
+  "estimatedSizePoints": 3,
+  "earnedPoints": 0,
+  "observedAtUtc": "2026-12-20T20:24:42Z",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "parentResearch": "docs/atlas-curling-calendar-watch-175.json",
+  "localOverlap": {
+    "scope": "Targeted curling URL matches in current source index and parent175 JSON/MD; not exhaustive entity deduplication",
+    "result": "Season calendar, women championship correction, broadcaster package landing, provider home and broadcaster privacy already referenced. No prior provider support/terms URL appeared in targeted index matches."
+  },
+  "sourcePolicy": {
+    "status": "commercial_access_and_content_retention_permission_hold",
+    "sourceUrl": "https://curlingchannel.tv/terms-and-conditions",
+    "locators": [
+      "4.6.2",
+      "4.6.7"
+    ],
+    "retention": "Only URL/status and policy section locators retained; no provider FAQ, package, entitlement, country or playback payload",
+    "action": "Stopped immediately after reading terms; no further provider requests or alternate acquisition route",
+    "legalInterpretation": "Conservative project acquisition hold, not a legal conclusion. Applicable permission or qualified review required."
+  },
+  "discoveredRoutes": [
+    {
+      "url": "https://curlingchannel.tv/support",
+      "status": "readable_then_policy_park_no_payload_retained"
+    },
+    {
+      "url": "https://curlingchannel.tv/terms-and-conditions",
+      "status": "readable_policy_stop"
+    }
+  ],
+  "countryTargets": [
+    "AR",
+    "AU",
+    "BR",
+    "CA",
+    "CN",
+    "FR",
+    "DE",
+    "IN",
+    "ID",
+    "IT",
+    "JP",
+    "MX",
+    "KR",
+    "RU",
+    "SA",
+    "ZA",
+    "TR",
+    "GB",
+    "US"
+  ],
+  "countryStatus": "All nineteen current live/replay/highlights/access cases remain unknown; no new country allocations retained",
+  "countryObservations": [],
+  "providerObservations": [],
+  "eventObservations": [],
+  "requestLedger": {
+    "searchQueries": [
+      "site.worldcurling.org 2026 December broadcast Curling Channel geo blocking countries",
+      "site:worldcurling.org 2026 broadcast 2027 countries",
+      "site:worldcurling.org 2026 geo Canada Curling Channel"
+    ],
+    "openAttempts": [
+      {
+        "url": "https://curlingchannel.tv/",
+        "status": "readable_then_policy_park"
+      },
+      {
+        "url": "https://worldcurling.org/2026/09/earlybird-launch-2026/",
+        "status": "readable_no_new_observation_retained"
+      },
+      {
+        "url": "https://worldcurling.org/privacy/",
+        "status": "readable_existing_policy_reference"
+      },
+      {
+        "url": "https://curlingchannel.tv/support",
+        "method": "visible FAQ link",
+        "status": "readable_then_policy_park"
+      },
+      {
+        "url": "https://curlingchannel.tv/terms-and-conditions",
+        "method": "visible terms link",
+        "status": "readable_policy_stop"
+      }
+    ],
+    "searchCount": 3,
+    "openAttemptCount": 5,
+    "maximumSearches": 4,
+    "maximumOpenAttempts": 6,
+    "meaning": "Declared tool requests, not HTTP counts, unique documents, billed tokens or cost"
+  },
+  "excludedLeads": "Historical country broadcast lists and a separate Grand Slam organizer award surfaced in search; neither was opened or promoted to current World Curling rights.",
+  "nextObjective": "Resolve applicable provider access/retention permission before further provider acquisition. Preserve parent175 broadcaster-site provenance separately; do not transfer its observations into new provider entitlement claims.",
+  "refreshTrigger": "Applicable permission or qualified policy review; no automatic retry or polling job",
+  "canonicalImports": 0,
+  "newCanonicalIdentities": 0,
+  "completeCountryBaselines": 0,
+  "verifiedConsumerWatchLinks": 0,
+  "retainedProviderPayloadValues": 0,
+  "mediaFetches": 0,
+  "databaseWrites": 0,
+  "independentQaPending": true,
+  "targetedPriorOriginReferences": {
+    "affectedOrigin": "https://curlingchannel.tv",
+    "sameOrigin": [
+      {
+        "path": "docs/atlas-curling-calendar-watch-175.json",
+        "pointer": "/serviceAnnouncement/destinationReference",
+        "url": "https://curlingchannel.tv",
+        "scope": "destination reference only; prior175 network ledger has no provider-origin open"
+      }
+    ],
+    "separateBroadcasterOrigin": "https://worldcurling.org",
+    "separateBroadcasterPointers": [
+      "/network/attempts/1/url",
+      "/network/attempts/2/url",
+      "/network/attempts/3/url",
+      "/network/attempts/5/url",
+      "/network/attempts/6/url",
+      "/calendar/authorityUrl",
+      "/subject/stableResearchLocator",
+      "/subject/correctionUrl",
+      "/serviceAnnouncement/stableResearchLocator"
+    ],
+    "inspection": "Local URL/pointer inspection only; no source bodies or private values copied, no reopen, no retroactive legal conclusion"
+  }
+}

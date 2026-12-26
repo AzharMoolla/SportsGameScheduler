@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "batch": 308,
+  "title": "Independent bounded Trugo research QA",
+  "observedAtUtc": "2026-12-20T22:47:53Z",
+  "status": "bounded_content_and_metadata_corroborated_consumer_holds_preserved",
+  "earnedPoints": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "inputHashes": [
+    {"path":"docs/atlas-trugo-calendar-delta-306.json","sha256":"7810536e611afff4b471ccca2dc37c5f9cc5c6cb9582b83807a58d3ab20cd9d2"},
+    {"path":"docs/atlas-trugo-calendar-delta-306.md","sha256":"4747d0844e632128db48c4cd690defc0f4c11fd83dbbab8264f4382de94fedbc"},
+    {"path":"docs/atlas-trugo-guide-facts-307.json","sha256":"4a8057ed20b12ee8c95beb567c42c5e1a855be684c8e35f0f143bdd0bc22bb9c"},
+    {"path":"docs/atlas-trugo-guide-facts-307.md","sha256":"54f768153101cc28a555fe2ee4df527f38aeb012c6a7c444f21261388dfe8c90"},
+    {"path":"docs/atlas-trugo-photo-metadata-309.json","sha256":"ba2a774ed974c5697cb261ebe6ba748b45682dc0c9ca1ed370cb0daa1d96f6c6"},
+    {"path":"docs/atlas-trugo-photo-metadata-309.md","sha256":"3f335d06d70a40b732d3c48e84b09e86f3cc3c1b8a5a531e8ba847a332ce2a2a"}
+  ],
+  "requestLedger": [
+    {"attempt":1,"kind":"text_open","url":"https://trugo.app/fixture","method":"web.open","result":"inaccessible; counts toward cap"},
+    {"attempt":2,"kind":"text_open","url":"https://en.wikipedia.org/w/index.php?title=Trugo&oldid=1387631084","method":"web.open","result":"Exact revision body, revision banner, history link and text-license footer readable in one representation"},
+    {"attempt":3,"kind":"text_open","url":"https://trugo.app/fixture","method":"Invoke-WebRequest HTML text","result":"Readable season and Round 12 fixture details; no raw source archived"},
+    {"attempt":4,"kind":"text_open","url":"https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AGrandFinal22.jpg&prop=revisions%7Cimageinfo&rvprop=ids%7Ctimestamp&iiprop=size%7Cextmetadata","method":"Invoke-RestMethod JSON text","result":"File-specific revision and image metadata readable; no image URL requested"}
+  ],
+  "requestCounts": {"queries":0,"textOpens":4,"finds":0,"mediaFetches":0},
+  "calendar": {
+    "sourceUrl":"https://trugo.app/fixture",
+    "result":"Three retained future fixtures corroborated in explicit 2026 / 2027 season, Round 12",
+    "observations":[
+      {"observationId":"research306-round12-brunswick-footscraygumnuts","date":"2027-01-13","participants":["Brunswick","Footscray Gumnuts"],"venue":"Temple Park","corroborated":true},
+      {"observationId":"research306-round12-yarraville-ascotvale","date":"2027-01-14","participants":["Yarraville","Ascot Vale"],"venue":"Beaton Reserve","corroborated":true},
+      {"observationId":"research306-round12-portmelbourne-sandridge","date":"2027-01-14","participants":["Port Melbourne","Sandridge"],"venue":"Edwards Park","corroborated":true}
+    ],
+    "datePrecision":"day; source explicitly supplies January 2027 calendar days",
+    "timeHandling":"Source displays local-looking clock times, but retained localStartTime, timezone and startsAtUtc remain null. No timezone/UTC interpretation accepted.",
+    "authorityHandling":"306 expressly limits its finding to club endorsement and does not claim association ownership/operator of trugo.app. Club and association endpoints were not reopened in this independent four-open cap; endorsement remains producer evidence, not independently reverified here.",
+    "reuseHandling":"Unknown held reuse and automation false preserved; no independent permission grant or exhaustive policy review established.",
+    "canonicalEventsAdded":0
+  },
+  "guide": {
+    "revisionUrl":"https://en.wikipedia.org/w/index.php?title=Trugo&oldid=1387631084",
+    "revisionId":1387631084,
+    "revisionClock":"24 November 2026 22:26 UTC; minute precision corroborated",
+    "factCount":6,
+    "whitespaceWordCount":60,
+    "allSixFactsCorroborated":true,
+    "locators":"QA representation: lead 126; play 133-136; historical uncertainty 141-143; association formation 147; revision banner 108; retrieved-from 200; last edit 215; text license 217. Producer rendered line offsets differ, while named sections and content match.",
+    "license":"CC BY-SA 4.0; additional terms may apply; article text only",
+    "licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/",
+    "attributionReview":"Wikipedia contributors, exact revision, contributor-history link, condensation/change disclosure and adapted-text CC BY-SA 4.0 present. Latest editor is not treated as sole author. History destination was not separately reopened.",
+    "selectedFactsHashVerified":"672914f5c638bcfd1256424532a10b4f56debac47e1fecc3c288ec665986c043",
+    "hashScope":"JSON.stringify(facts) UTF-8 insertion order; selected local paraphrases, not remote-body integrity",
+    "limitation":"Secondary background only; no current official rules or 2027 competition adoption verified. Article-text license grants no image rights."
+  },
+  "photo": {
+    "candidateId":"PHOTO309-TRUGO-01",
+    "fileTitle":"File:GrandFinal22.jpg",
+    "pageId":119667440,
+    "pageRevisionId":976871201,
+    "pageRevisionTimestamp":"2024-12-29T11:32:58Z",
+    "authorDeclared":"Astaga100",
+    "sourceDeclared":"Own work",
+    "licenseDeclared":"CC BY-SA 4.0",
+    "licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0",
+    "fileSpecificDeclarationsCorroborated":true,
+    "metadataChecks":"File description, original date 2022-05-29, upload clock 2022-06-24 03:54:50, 1528x1372 dimensions, 663787 bytes, AttributionRequired true, LicenseShortName/UsageTerms/LicenseUrl from commons-desc-page and License cc-by-sa-4.0 from commons-templates match 309.",
+    "authorCaution":"API artist link is a redlink; attribution declaration remains readable but is not independent identity or ownership proof.",
+    "remainingHolds":["Ownership","Actual scene/action","Visual quality","Personality/publicity rights","Intended-use and final attribution","Design and owner use approval"],
+    "sceneVerified":false,
+    "ownershipVerified":false,
+    "rightsReviewed":false,
+    "designApproved":false,
+    "assetBytesObtained":false,
+    "productionEligible":false,
+    "importEligible":false,
+    "publicationEligible":false
+  },
+  "localChecks": {
+    "allThreeProducerRootGatesFalse":true,
+    "allThreeProducerEarnedPointsZero":true,
+    "calendarObservationGatesFalse":true,
+    "calendarUnprovenTimeUidCanonicalCategoryFieldsNull":true,
+    "calendarViewingTerritories":19,
+    "calendarAllTerritoriesUnknown":true,
+    "guideViewingScopeCount":19,
+    "guideViewingVerified":0,
+    "photoViewingClaim":"No verified viewing territories claimed by metadata-only photo packet",
+    "producerHistoryPreserved":true
+  },
+  "viewing":{"scopeCount":19,"status":"unknown","verified":0},
+  "limitations":["Independent live QA is limited to four text-open attempts; no global overlap, canonical reconciliation or full policy audit repeated.","Producer historical acquisition claims are preserved rather than rewritten; this receipt is a separate overlay.","Metadata and background corroboration do not open production, import, publication or media-use gates."],
+  "stopReason":"Four text opens exhausted; useful bounded QA complete. Only this JSON and companion Markdown written; writes frozen thereafter. No DB, Git/index, tests, UI, media, spending, outreach, jobs or agents."
+}

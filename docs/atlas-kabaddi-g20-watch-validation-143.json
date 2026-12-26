@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "batch": 143,
+  "checkedAt": "2026-12-20T11:59:36.757Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "verdict": "PASS_bounded_receipt_and_historical_edition_disambiguation_HOLD_exact_2026_edition_rights_activation",
+  "questionClosed": false,
+  "producerFiles": [
+    {
+      "file": "docs/atlas-kabaddi-g20-watch-143.md",
+      "sha256": "e5f565a6ec6ef22339f1e4246d9a41b8ad77c2cd0ede32702a97eb788753208c"
+    },
+    {
+      "file": "docs/atlas-kabaddi-g20-watch-143.json",
+      "sha256": "473c1d2b769ddde9917c0b1c10eb91bf397a82e2730eea60d387a3bab1149e99"
+    }
+  ],
+  "inputs": [
+    {
+      "file": "AGENTS.md",
+      "producerSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "qaSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-six-hour-run-20261220.md",
+      "producerSha256": "a543b77d3352fe8e57f955b2ba47c5b8da94702fd5301078d1f459027f277d48",
+      "qaSha256": "93cfc2d062bfc9ba106586987143d0ddcb59e06fdeb6987542392234614f4585",
+      "matches": false
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "producerSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "qaSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "matches": true
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "producerSha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07",
+      "qaSha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-research-source-index.md",
+      "producerSha256": "e8d23d34348876ae287396edab96da493660523e32dc91528c743ce618c8d3e3",
+      "qaSha256": "e8d23d34348876ae287396edab96da493660523e32dc91528c743ce618c8d3e3",
+      "matches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "producerSha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "qaSha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "matches": true
+    }
+  ],
+  "inputDrift": "All six inputs matched initial QA read. Concurrent run-log changed before writing; current hash recorded separately. First pre-write assertion stopped without writing files.",
+  "checks": [
+    {
+      "check": "Producer Markdown embeds exact JSON SHA256; producer pair unchanged",
+      "result": "PASS"
+    },
+    {
+      "check": "SP-0227 Kabaddi standard CANDIDATE at taxonomy L317; circle SP-0228 and beach SP-0230 excluded; no all-kabaddi, other competition or men/women inheritance",
+      "result": "PASS"
+    },
+    {
+      "check": "Existing exact schedule URL/source identity and original ASI-SRC-014 pointer resolve; index counters match 457/1913/1456/72",
+      "result": "PASS"
+    },
+    {
+      "check": "Fresh schedule Season 12 uses August–October 2025 filters; no confirmed 2026 season/dates, no annual-number guess",
+      "result": "PASS"
+    },
+    {
+      "check": "19 prescribed markets remain unknown for rights/live/replay/highlights/service availability; packages/inventory null and playback false",
+      "result": "PASS"
+    },
+    {
+      "check": "No accepted YuppTV or other provider/destination; historical network context is not current edition rights",
+      "result": "PASS"
+    },
+    {
+      "check": "Producer two-query/five-open/four-URL accounting internally reconciles, repeated homepage counted and typo-query unused secondary results disclosed",
+      "result": "PASS_internal_accounting_only"
+    },
+    {
+      "check": "Canonical null, activation/polling false, earned/objective/entity/event/source credit zero",
+      "result": "PASS"
+    }
+  ],
+  "lineage": {
+    "seed": {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "locator": "L317–320",
+      "existingSeedSportId": "SP-0227",
+      "label": "Kabaddi standard",
+      "status": "CANDIDATE",
+      "excludedSeedSportIds": [
+        "SP-0228",
+        "SP-0230"
+      ]
+    },
+    "sourceIndex": {
+      "file": "docs/data/atlas-research-source-index.json",
+      "pointer": "/sources/1659",
+      "sourceId": "atlas-url-500db92d89c3b141a1e3",
+      "url": "https://www.prokabaddi.com/schedule-fixtures-results",
+      "originalSourceId": "ASI-SRC-014"
+    },
+    "originalRegistry": {
+      "file": "docs/data/atlas-sources-reconciled.json",
+      "sha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a",
+      "pointer": "/sources/401/observations/0",
+      "originalReviewStatus": "LOCATED — verify access/rights/current edition",
+      "originalRightsStatus": "unreviewed"
+    },
+    "sourceIndexObservedCounts": {
+      "originalUrlGroups": 457,
+      "totalUrlGroups": 1913,
+      "newResearchUrls": 1456,
+      "referencedExistingUrls": 72
+    }
+  },
+  "freshOfficialText": [
+    {
+      "url": "https://www.prokabaddi.com/schedule-fixtures-results",
+      "webRef": "turn1009view0",
+      "locator": "L31–50, L70–76",
+      "observation": "Season 12 selector, August/September/October 2025 filters, first listed date 29 August 2025; historical edition disambiguation only."
+    },
+    {
+      "url": "https://www.prokabaddi.com/",
+      "webRef": "turn1009view1",
+      "locator": "L119–120; L52–60, L75–79",
+      "observation": "Season 12 tracker alongside separately labelled CWKC 2026 material. Separate competition is not a 2026 PKL edition."
+    }
+  ],
+  "producerSourceLocators": [
+    {
+      "receiptId": "143-S1",
+      "url": "https://www.prokabaddi.com/schedule-fixtures-results",
+      "webRef": "turn1004view0",
+      "locator": "L31-50, L70-76",
+      "freshQaRead": "schedule core rechecked"
+    },
+    {
+      "receiptId": "143-S2",
+      "url": "https://www.prokabaddi.com/",
+      "webRef": "turn1004view1",
+      "locator": "L560-566",
+      "freshQaRead": "exact producer passage not freshly re-opened"
+    },
+    {
+      "receiptId": "143-S3",
+      "url": "https://www.prokabaddi.com/",
+      "webRef": "turn1006view0",
+      "locator": "L657-675",
+      "freshQaRead": "exact producer passage not freshly re-opened"
+    },
+    {
+      "receiptId": "143-S4",
+      "url": "https://www.prokabaddi.com/about-prokabaddi",
+      "webRef": "turn1006view1",
+      "locator": "L31-43",
+      "freshQaRead": "exact producer passage not freshly re-opened"
+    },
+    {
+      "receiptId": "143-S5",
+      "url": "https://www.prokabaddi.com/news",
+      "webRef": "turn1006view2",
+      "locator": "L41-46, L85-127",
+      "freshQaRead": "exact producer passage not freshly re-opened"
+    }
+  ],
+  "sourceTruthLimits": [
+    "Exactly two fresh official text opens. About/news/partner passages and homepage champion passage not independently re-opened; retain bounded producer-observation status, not fresh source-truth certification.",
+    "Currently displayed historical network wording supplies no confirmed 2026 rights term.",
+    "Historical web refs and original query execution cannot be replay-audited from producer files; counters are reported with internal consistency only. First malformed site query and unused secondary results transparently disclosed.",
+    "No observed exact 2026 edition does not prove nonexistence, postponement or cancellation. Unknown is not unavailable."
+  ],
+  "producerCounters": {
+    "searchQueries": 2,
+    "officialTextOpenCalls": 5,
+    "uniqueOfficialUrlsOpened": 4,
+    "failedOpens": 0,
+    "retries": 0,
+    "searchQueryDefects": 1,
+    "secondaryResultsUsedAsEvidence": 0,
+    "current2026CountryAllocations": 0,
+    "completeConsumerCountryConclusions": 0,
+    "unknownCountryCells": 19,
+    "mediaRequests": 0,
+    "playerOpens": 0,
+    "logins": 0,
+    "contacts": 0,
+    "downloads": 0
+  },
+  "qaCounters": {
+    "searchQueries": 0,
+    "officialTextOpenCalls": 2,
+    "uniqueOfficialUrlsOpened": 2,
+    "failedOpens": 0,
+    "retries": 0,
+    "secondarySourcesUsed": 0,
+    "mediaRequests": 0,
+    "playerOpens": 0,
+    "downloads": 0,
+    "logins": 0,
+    "contacts": 0,
+    "dbActions": 0,
+    "jobActions": 0,
+    "spendingActions": 0,
+    "gitActions": 0,
+    "stoppedLocalPrewriteAssertionAttempts": 1
+  },
+  "countryChecks": {
+    "markets": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "count": 19,
+    "allRightsUnknown": true,
+    "allContentModesUnknown": true,
+    "allServiceAvailabilityUnknown": true,
+    "allPackagesNull": true,
+    "allInventoryNull": true,
+    "allPlaybackFalse": true,
+    "acceptedProviders": 0,
+    "acceptedDestinations": 0
+  },
+  "confirmed2026SeasonNumber": null,
+  "confirmed2026Dates": null,
+  "canonicalIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "newPollingJobsApproved": false,
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "newCanonicalEntities": 0,
+  "newEventCredit": 0,
+  "newSourceCredit": 0,
+  "publicExportScope": "Narrow factual paraphrases and official URLs only; no private audience values or raw page bodies copied; no source-body reuse clearance claimed.",
+  "remainingHolds": [
+    "Exact 2026 PKL edition/season/dates",
+    "Current edition-specific India and international allocations/exceptions",
+    "Independent service-country/account/package requirements",
+    "Exact live/replay/highlight inventory and consumer playback",
+    "All activation"
+  ],
+  "writeScope": [
+    "docs/atlas-kabaddi-g20-watch-validation-143.md",
+    "docs/atlas-kabaddi-g20-watch-validation-143.json"
+  ],
+  "producerUnchanged": true
+}

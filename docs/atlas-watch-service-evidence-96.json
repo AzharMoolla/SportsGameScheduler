@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "batch": 96,
+  "title": "Offline staging service and playback context gate",
+  "asOf": "2026-12-20T09:53:40Z",
+  "asOfMeaning": "Local implementation/test evidence only, not external rights verification",
+  "earnedPoints": 0,
+  "newProgrammeCredit": 0,
+  "networkRequests": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "independentReviewRequired": true,
+  "independentReviewStatus": "pending",
+  "ownedPaths": [
+    "scripts/atlas/watch-evidence.mjs",
+    "scripts/atlas/watch-evidence.node-test.mjs",
+    "docs/atlas-watch-service-evidence-96.md",
+    "docs/atlas-watch-service-evidence-96.json"
+  ],
+  "historicalInputsPreserved": [
+    {
+      "path": "docs/atlas-viewer-watch-markets-94.json",
+      "sha256": "43e6d23d67004a8c4066471c05aa8072e8d1c5fefe8d68fa011f619f6237214c",
+      "meaning": "Immutable producer94 planning contract; no source refresh"
+    },
+    {
+      "path": "docs/atlas-viewer-watch-markets-validation-94.json",
+      "sha256": "eefd4c1412cb49cfb47520d451ea88df5ba8d7cc0e17abc34837809543bd0554",
+      "pointer": "integrationCounterexample",
+      "meaning": "Immutable exact input and historical pre-fix output/code hashes; test reads it directly"
+    }
+  ],
+  "implementationHashes": [
+    {
+      "path": "scripts/atlas/watch-evidence.mjs",
+      "sha256": "febf1e6f0d250425e8bd16ef0eb12f48fb49cd2f6911f18747ad214649457112"
+    },
+    {
+      "path": "scripts/atlas/watch-evidence.node-test.mjs",
+      "sha256": "4b0de8b67440ca82e5851db22e543a86ef55e9defc1641dbc9351dba5173a238"
+    }
+  ],
+  "contract": {
+    "scope": "Small explicit staging assertion contract; not complete94 shared adapter",
+    "servicePath": "platforms[].serviceEvidence",
+    "serviceRequired": [
+      "status=reviewed_available",
+      "destinationUrl",
+      "providerRef",
+      "serviceRef",
+      "packageRef",
+      "subject",
+      "contentKinds",
+      "territory.includedMarkets",
+      "territory.subnationalRestrictions",
+      "sourceType",
+      "sourceUrl",
+      "observedAt"
+    ],
+    "playbackPath": "platforms[].playbackEvidence",
+    "playbackRequired": [
+      "status=successful_test",
+      "destinationUrl",
+      "providerRef",
+      "serviceRef",
+      "packageRef",
+      "subject",
+      "contentKinds",
+      "territory.includedMarkets",
+      "territory.subnationalRestrictions",
+      "verifiedAt"
+    ],
+    "optionalValidity": [
+      "validFrom",
+      "validUntil exclusive"
+    ],
+    "optionalTerritory": [
+      "excludedMarkets",
+      "includedSubnationalRegions",
+      "excludedSubnationalRegions"
+    ],
+    "serviceMaxAgeHoursDefault": 48,
+    "playbackMaxAgeHours": 24,
+    "clockSkewAllowanceMinutes": 5,
+    "rightsWorldwideCannotPopulateServiceCountries": true,
+    "rowPlaybackFlagsIgnoredForVerification": true,
+    "destinationAndServicePackageBindingRequired": true,
+    "perDestinationFiltering": true,
+    "explicitExclusionsWin": true,
+    "missingServiceContext": "unknown at current service gate",
+    "explicitServiceExclusion": "unavailable if every candidate is explicitly excluded",
+    "noHistoricalAutoMigration": true,
+    "directoryAndFutureAnnouncementSemanticsPreserved": true,
+    "loginMetadataMeaning": "Declared row metadata, not a tested authentication or entitlement guarantee",
+    "allObservationLinksRequireServiceScope": true
+  },
+  "tests": [
+    {
+      "command": "node --test scripts/atlas/watch-evidence.node-test.mjs scripts/atlas/observation-schema.node-test.mjs scripts/atlas/research-intake.node-test.mjs scripts/atlas/refresh-plan.node-test.mjs",
+      "passed": 41,
+      "failed": 0,
+      "watchTests": 17,
+      "adjacentExistingTests": 24
+    },
+    {
+      "command": "npx vitest run src/data/__tests__/watchLinks.test.ts src/lib/__tests__/broadcastCountry.test.ts",
+      "passed": 22,
+      "failed": 0,
+      "testFiles": 2
+    }
+  ],
+  "counterexample96Result": {
+    "input": "docs/atlas-viewer-watch-markets-validation-94.json#integrationCounterexample",
+    "state": "unknown",
+    "destinations": 0,
+    "reason": "service_availability_not_evidenced_for_context",
+    "explicitSyntheticCNServiceAndScopedPlayback": "verified_destination with1 destination",
+    "explicitServiceWithOnlyGlobalPlaybackFlags": "no verified destinations; playback_not_recently_verified_for_content"
+  },
+  "regressions": [
+    "exact94 CN",
+    "CN/ID/KR/RU/TR missing country service evidence",
+    "per-platform Sky GB and DAZN DE",
+    "shared regional URL explicit FR exception",
+    "GB-ENG included/excluded/missing context",
+    "CA/US blackout isolation and alternate broadcaster",
+    "live/replay isolation and expiry",
+    "service source freshness/private/failed/window/subject/package gates",
+    "playback country/content/destination/provider/service/package/subject/time scope",
+    "Early future announcement GB Sky/DE DAZN, unknown and excluded service link withholding",
+    "Directory early branch scoped links with source guide provenance",
+    "Missing GB-ENG context hides early announcement/directory platform URLs"
+  ],
+  "originalResearchStates": [
+    "announcement_future",
+    "directory",
+    "unknown",
+    "expired",
+    "expired",
+    "held"
+  ],
+  "originalResearchVerifiedDestinations": 0,
+  "remainingHolds": [
+    "Full shared passport/agreement/coverage and package/language adapter",
+    "Reviewed collection/provenance for all assertions",
+    "Normalized provider/agreement blackout identity; existing comparison remains by display name",
+    "Production integration and external/browser acceptance",
+    "Missing G20/static/UI and wider-market research"
+  ],
+  "scopeInvariants": {
+    "productionUiDbUnchanged": true,
+    "sourceIndexStatusProgrammeUnchanged": true,
+    "historical94Unchanged": true,
+    "gitOperations": 0,
+    "accountsJobsDependenciesSpendingMedia": "none",
+    "realPlaybackOrLoginVerified": false,
+    "externalRightsVerified": false,
+    "publicReleaseOrFullSuiteClaimed": false
+  },
+  "revision": 2,
+  "revisionStatus": "AMENDED",
+  "amendment": {
+    "reason": "QA96/lead blocker: early announcement/directory observations leaked unfiltered foreign or unscoped platform URLs. Filter service scope before every platform-emitting return; retain source provenance and state semantics.",
+    "previousMarkdownSha256": "72d011061c7d7b4d57bf94c5aa7bff88274b49c59311858324f0dbab664dc001",
+    "previousJsonSha256": "a528b732138def2fdced6f53c24aa411b734ab7b7bf9b54ab9976853306f6b5a",
+    "previousResolverSha256": "044c88ca8d52e6a00364c6cf55a9bed2f162bb376413a8afc9829fe9bcd9fd89",
+    "previousTestSha256": "f0e262a284c7d198bd48e53d6f115d7e92181ebb2db33a723d70f1df203509d8",
+    "historical94Unchanged": true
+  }
+}

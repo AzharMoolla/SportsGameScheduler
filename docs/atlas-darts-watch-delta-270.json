@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "batch": "270",
+  "asOf": "2026-12-20T21:28:02Z",
+  "status": "bounded_negative_existing_guide_only",
+  "estimatedSizePoints": 3,
+  "earnedPoints": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "consumerPromotionEligible": false,
+  "subject": {
+    "researchRef": "R95-PDC-WDC-2026-27",
+    "name": "2026/27 Paddy Power World Darts Championship",
+    "startDate": "2026-12-11",
+    "endDate": "2027-01-03",
+    "datePrecision": "local_calendar_date",
+    "validity": "December belongs to 2026; January belongs to 2027. Exact edition only; no historical rights roll-forward or invented UTC expiry. Dates are inherited context and concordant current search evidence, not newly verified publisher-body facts."
+  },
+  "localOverlap": [
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "sourceId": "atlas-url-e23e5d800d2372bb173a",
+      "finding": "Current December 11 guide URL already indexed; reuse identity, no new source credit."
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "pointer": "/sources/0",
+      "finding": "Same current-edition guide retained as search-only; direct body failed. Country allocations are not newly established by this pass."
+    },
+    {
+      "path": "docs/atlas-acquisition-holds-177.json",
+      "id": "H177-PDC-PARK-MAPPING",
+      "finding": "95 failed/sparse bodies and 97 empty render stay parked. Resume requires newly readable primary exact-edition body; this pass did not retry failed endpoints or attempt alternate hosts."
+    }
+  ],
+  "queries": [
+    "site:pdc.tv \"2026/27\" \"where to watch\" \"World Darts Championship\"",
+    "site:pdc.tv \"2026-27\" \"World Darts Championship\" \"broadcast\"",
+    "site:www.pdc.tv/news/2026/december/ \"where to watch\" \"championship\" -inurl:11"
+  ],
+  "observations": [
+    {
+      "url": "https://tickets.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+      "sourceId": "atlas-url-e23e5d800d2372bb173a",
+      "publisherPublishedDate": "2026-12-11",
+      "representation": "search_index_only",
+      "proofLocator": "turn1303search0",
+      "finding": "Same edition guide resurfaced; no newly readable body, destination hrefs or allocation delta. No table retained."
+    },
+    {
+      "url": "https://www.pdc.tv/news/2025/december/10/where-watch-20252026-paddy-power-world-darts-championship/",
+      "representation": "search_index_only",
+      "proofLocator": "turn1304search1",
+      "finding": "Historical 2025/26 guide excluded. Its December is 2025 and January is 2026; no allocations carried into 2026/27."
+    }
+  ],
+  "countryAllocationDelta": [],
+  "newDestinationHrefs": [],
+  "unknownTargetCases": ["AR", "AU", "BR", "CA", "CN", "FR", "DE", "IN", "ID", "IT", "JP", "MX", "RU", "SA", "ZA", "KR", "TR", "GB", "US"],
+  "proofSeparation": {
+    "allocatedBroadcasterOrChannel": "No new accepted allocation; existing research observations do not become fresh body proof.",
+    "serviceHomepage": "Not checked; guide URL is an article locator, not a service destination.",
+    "player": "Not checked",
+    "package": "UNKNOWN",
+    "accountEntitlement": "UNKNOWN",
+    "exactInventory": "UNKNOWN",
+    "live": "UNKNOWN for all 19 target cases",
+    "replay": "UNKNOWN for all 19 target cases",
+    "playback": "Not attempted"
+  },
+  "retention": {
+    "rawPublisherBodyRetained": false,
+    "fullTableCopied": false,
+    "policyOpened": false,
+    "permission": "UNKNOWN; search visibility and ordinary copyright notices confer no open licence. No new extraction or reuse clearance claimed.",
+    "restrictionRule": "An explicit commercial data-retention restriction would park that URL/status without retaining its data; no new policy determination made."
+  },
+  "yield": {
+    "newOfficialCompilations": 0,
+    "newCountryAllocations": 0,
+    "newDestinationHrefs": 0,
+    "verifiedAvailabilityCases": 0,
+    "remainingUnknownAvailabilityCases": 19,
+    "newSourceCredit": 0
+  },
+  "requestCounts": {
+    "searchQueries": 3,
+    "searchToolCalls": 2,
+    "opensIncludingPolicy": 0,
+    "underlyingHttpRequests": null,
+    "accountsPurchasesPlaybackBypassDownloads": 0,
+    "paidOperations": 0
+  },
+  "remainingGaps": [
+    "Newly readable official exact-2026/27 country guide and source policy review before retaining any new allocation.",
+    "Existing Canada broadcaster and Poland PDCTV exclusion questions remain unresolved; no reconciliation from search snippets.",
+    "Country-specific destination href, service/package, account eligibility, exact event inventory, live/replay availability and playback remain separate unverified gates."
+  ],
+  "stopReason": "Three-query cap reached; only already-covered current guide and historical guide surfaced. No new current country facts fabricated; no follow-on work authorized by this receipt."
+}

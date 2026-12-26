@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-17T11:26:48.055Z",
+  "sourceFile": "docs/atlas-viewing-research-27.json",
+  "sourceSha256": "45af7f7ac4461e974fbb5d7fe25a0137ee39e6a75a5b37d4cf61a4d2fd082772",
+  "budget": {
+    "primaryOpens": 3,
+    "textFinds": 1,
+    "queries": 0,
+    "playback": 0,
+    "login": 0,
+    "purchase": 0
+  },
+  "checks": {
+    "sourceUrlHashes": 10,
+    "sourceUrlHashesPass": true,
+    "marketInventoryHashPass": true,
+    "observations": 4,
+    "markets": 35,
+    "unknownEventMarketCells": 140,
+    "verifiedEntitlements": 0,
+    "canonicalIdsNull": true,
+    "allPromotionFalse": true,
+    "currentPlaybackTested": false
+  },
+  "disposition": "Bounded source/rights research accepted for review; FIM series destination announcement supported, all territorial entitlements remainunknown.",
+  "findings": [
+    {
+      "id": "WATCH27-QA-01",
+      "state": "supported",
+      "url": "https://fim-moto.tv/x_trial",
+      "evidence": "Seriespage2027SeasonPass explicitlyincludesall8rounds; round2NavarraArena27December2026. Seasonyearnotcalendaryear. No marketlist or packageprice renderedhere."
+    },
+    {
+      "id": "WATCH27-QA-02",
+      "state": "supported",
+      "url": "https://fim-xtrial.com/es/calendario/pamplona",
+      "evidence": "OrganizerCalendario2027listsPamplona27December2026round2 andVideoPasslink; eventdateconcordantwithplatform."
+    },
+    {
+      "id": "WATCH27-QA-03",
+      "state": "supported_rights_hold",
+      "url": "https://fim-moto.tv/terms_and_conditions",
+      "evidence": "Accountregistrationrequired; premiumcontentrequiressubscription. Contentpersonal/noncommercialonly, copying/modification/distributionrequirespriorwrittenconsent. NoSilborepublicationlicense."
+    },
+    {
+      "id": "WATCH27-QA-04",
+      "state": "supported",
+      "evidence": "35marketrows×4observations=140unknowncells. Matrixrecordsresearchgap, not140completedrightschecks orworldwideentitlement."
+    }
+  ],
+  "corrections": [],
+  "limitations": [
+    "No2027price/currencyacceptancefromold2026€69.99; productdetailandmarketblackoutsunknown.",
+    "C1/Jarama/TGFnotfreshlyopened in3opensample; failed/unannounced paths do notproveabsenceofbroadcast.",
+    "No playback/account/purchase/geoVPN/streamdownload orcurrentconsumeravailabilitytest.",
+    "Rightsstart/end,replayexpiry,language/audio/sessioncoverageunknown."
+  ],
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false
+}

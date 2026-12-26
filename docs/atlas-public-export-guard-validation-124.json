@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "batch": 124,
+  "role": "independent_validation",
+  "status": "PASS_bounded_guard_contract",
+  "asOf": "2026-12-20T11:11:02.627Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "head": "9afffc7578c3b9245278fc759f239019d87d113b",
+  "earnedPoints": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "privateArchiveOpened": false,
+  "protectedPayloadRead": false,
+  "actualIndexMutated": false,
+  "externalActionsPerformed": false,
+  "focusedNodeTestGroups": {
+    "passed": 9,
+    "failed": 0
+  },
+  "independentAdditionalProbes": {
+    "total": 25,
+    "expectedOutcomesMatched": 25,
+    "breakdown": {
+      "gateAndReceiptFalsityRejected": 6,
+      "missingCriticalPathsRejected": 6,
+      "documentedScopeLimitationsAccepted": 3,
+      "jsonAndJsoncSemanticsMatched": 4,
+      "malformedBase64Rejected": 6
+    }
+  },
+  "actualCli": {
+    "working": {
+      "ok": true,
+      "errors": []
+    },
+    "staged": {
+      "ok": true,
+      "errors": []
+    }
+  },
+  "selectedStagedPaths": [
+    "docs/atlas-india-audience-91.json",
+    "docs/atlas-india-audience-91.md",
+    "docs/atlas-india-audience-validation-91.json",
+    "docs/atlas-india-audience-validation-91.md",
+    "docs/atlas-us-sport-audience-122.json",
+    "docs/atlas-us-sport-audience-122.md",
+    "docs/data/atlas-public-export-policy.json"
+  ],
+  "reviewedWorkingHashes": [
+    {
+      "path": "scripts/atlas/public-export.mjs",
+      "workingSha256": "7dea9d49e55bee5d7f625dc592c0772796f12971e7296a7609babcc5d382b6f1"
+    },
+    {
+      "path": "scripts/atlas/public-export.node-test.mjs",
+      "workingSha256": "d552420e9fce9e0b1418e62b3048e3c30fc2f167538ffe94a8ae70976e055064"
+    },
+    {
+      "path": "docs/data/atlas-public-export-policy.json",
+      "workingSha256": "cb981fcc4f1425f2dde0d0d8a1ef6f6e0a0729c8b4bb75a2669e5a61074d36a7"
+    },
+    {
+      "path": "docs/atlas-public-export-guard-124.md",
+      "workingSha256": "cba6c52b908df8d0c406676d1482cb8164df66e352224aafcdf84565fcc4a102"
+    },
+    {
+      "path": "docs/atlas-public-export-guard-124.json",
+      "workingSha256": "ad6bbd35cf1aedb942fc98c7fd7f7023d6ee963d80c61032078da7725fb13783"
+    },
+    {
+      "path": "docs/atlas-india-audience-91.json",
+      "workingSha256": "ba847ce4a62ddbe7a7dcbe36ef77ee15f3b5e56b92730ff4f8892ede4c39fe92"
+    },
+    {
+      "path": "docs/atlas-india-audience-91.md",
+      "workingSha256": "8bfe18a41e9a9269b849cdb6323f8cc65010429f893afea75f27146163a0ac80"
+    },
+    {
+      "path": "docs/atlas-india-audience-validation-91.json",
+      "workingSha256": "8a793d551a944e5c0d3316fed77ac56d6c4035640119ad4a752cc56a9d9383e7"
+    },
+    {
+      "path": "docs/atlas-india-audience-validation-91.md",
+      "workingSha256": "f652a4bb23047f0a10f9b94a0f9af97ded686478e88f125cb3a83ceef5f5822b"
+    },
+    {
+      "path": "docs/atlas-us-sport-audience-122.json",
+      "workingSha256": "b2ca0c6c545f60b8cd66bc993873222c3a92373a9c8954491de71ae4d884c2ab"
+    },
+    {
+      "path": "docs/atlas-us-sport-audience-122.md",
+      "workingSha256": "a91ed5af9ade42e5a8016c121c62dbee930cb49dca515bcd6fed0fe8482b7924"
+    }
+  ],
+  "criticalIndexByteViews": [
+    {
+      "path": "docs/data/atlas-public-export-policy.json",
+      "indexSha256": "cb981fcc4f1425f2dde0d0d8a1ef6f6e0a0729c8b4bb75a2669e5a61074d36a7",
+      "matchesWorking": true
+    },
+    {
+      "path": "docs/atlas-india-audience-91.json",
+      "indexSha256": "ba847ce4a62ddbe7a7dcbe36ef77ee15f3b5e56b92730ff4f8892ede4c39fe92",
+      "matchesWorking": true
+    },
+    {
+      "path": "docs/atlas-india-audience-91.md",
+      "indexSha256": "8bfe18a41e9a9269b849cdb6323f8cc65010429f893afea75f27146163a0ac80",
+      "matchesWorking": true
+    },
+    {
+      "path": "docs/atlas-india-audience-validation-91.json",
+      "indexSha256": "8a793d551a944e5c0d3316fed77ac56d6c4035640119ad4a752cc56a9d9383e7",
+      "matchesWorking": true
+    },
+    {
+      "path": "docs/atlas-india-audience-validation-91.md",
+      "indexSha256": "f652a4bb23047f0a10f9b94a0f9af97ded686478e88f125cb3a83ceef5f5822b",
+      "matchesWorking": true
+    },
+    {
+      "path": "docs/atlas-us-sport-audience-122.json",
+      "indexSha256": "b2ca0c6c545f60b8cd66bc993873222c3a92373a9c8954491de71ae4d884c2ab",
+      "matchesWorking": true
+    },
+    {
+      "path": "docs/atlas-us-sport-audience-122.md",
+      "indexSha256": "a91ed5af9ade42e5a8016c121c62dbee930cb49dca515bcd6fed0fe8482b7924",
+      "matchesWorking": true
+    }
+  ],
+  "indexEntriesSha256": "4055a3b9eb93286350b738ed9f961da14decd99e29d630813695b2c368f41ace",
+  "integration": {
+    "reviewedHashes": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1"
+      },
+      {
+        "path": "package.json",
+        "sha256": "27a7eadb6e28904e0e01b13211653205d854f51e04df6d44738d159a87d16e8d"
+      },
+      {
+        "path": "scripts/atlas/run-tests.mjs",
+        "sha256": "583c6e93fd573742289332fdf7bb2f4095a0ead40f1bd7006319235dec2997b2"
+      }
+    ],
+    "packageScript": "node scripts/atlas/run-tests.mjs && node scripts/atlas/public-export.mjs",
+    "runnerDiscoversFocusedNodeTests": true,
+    "workingGuardRunsOnlyAfterSuccessfulNodeTests": true,
+    "agentsRequiresIndexCheckBeforePush": true,
+    "npmAggregateExecutedByThisQa": false,
+    "automaticPrePushHookAdded": false
+  },
+  "limitations": [
+    "Selected current/index JSON and six critical receipt paths only; not all-repository DLP.",
+    "Root private marker only; nested markers and non-JSON content are not rejected.",
+    "Policy and code are review trust roots; coordinated allowed-field policy/receipt edits can pass.",
+    "Exact decoded-byte hash matches only; transformed/reformatted/renamed free text, other encodings and unknown restricted sources can pass.",
+    "Root tsconfig*.json JSONC uses TypeScript parser; other JSON is strict JSON. Parser acceptance is not TypeScript config schema validation.",
+    "No historical Git erasure, source permission clearance, private archive integrity reread, product activation or full release gate acceptance follows.",
+    "Before push rerun working and staged checks after final explicit staging; current seven-path staged pass does not inspect later unstaged files in index view."
+  ],
+  "producerDocumentationDrift": "Producer expected staged failure before lead staging; actual seven-path staged set now passes. This is temporal integration drift, not producer test falsity.",
+  "revision2": {
+    "status": "PASS_bounded_guard_contract",
+    "asOf": "2026-12-20T11:24:37.837Z",
+    "head": "9afffc7578c3b9245278fc759f239019d87d113b",
+    "focusedNodeTestGroups": {
+      "passed": 10,
+      "failed": 0
+    },
+    "actualCli": {
+      "working": {
+        "ok": true,
+        "errors": []
+      },
+      "staged": {
+        "ok": true,
+        "errors": []
+      }
+    },
+    "selectedStagedCount": 71,
+    "stagedWorkingMismatchPaths": [
+      "AGENTS.md",
+      "docs/atlas-shinty-depth-112.md",
+      "docs/atlas-six-hour-run-20261220.md",
+      "docs/atlas-six-hour-status-20261220.json",
+      "docs/atlas-stir-wingfoil-depth-119.md",
+      "docs/atlas-watch-refresh-plan-validation-120.json",
+      "docs/atlas-watch-refresh-plan-validation-120.md",
+      "package.json"
+    ],
+    "indexEntriesSha256Before": "3c6543878129d0a85eb7d74ffb1c6b78dabe50cc1fe158250bbcdec2a6ce48d1",
+    "indexEntriesSha256After": "3c6543878129d0a85eb7d74ffb1c6b78dabe50cc1fe158250bbcdec2a6ce48d1",
+    "reviewedHashes": [
+      {
+        "path": "scripts/atlas/public-export.mjs",
+        "workingSha256": "965c25173037a0c41c397609e5af1350a9c93c564422dae400733986105ec5f0",
+        "indexSha256": "965c25173037a0c41c397609e5af1350a9c93c564422dae400733986105ec5f0",
+        "workingBytes": 7132,
+        "indexBytes": 7132,
+        "matchesWorking": true
+      },
+      {
+        "path": "scripts/atlas/public-export.node-test.mjs",
+        "workingSha256": "b9bff9407f16bb9c3f819af527cc72be8d0634a2a6a65b9dc7a104cf337f1209",
+        "indexSha256": "b9bff9407f16bb9c3f819af527cc72be8d0634a2a6a65b9dc7a104cf337f1209",
+        "workingBytes": 8187,
+        "indexBytes": 8187,
+        "matchesWorking": true
+      },
+      {
+        "path": "docs/data/atlas-public-export-policy.json",
+        "workingSha256": "cb981fcc4f1425f2dde0d0d8a1ef6f6e0a0729c8b4bb75a2669e5a61074d36a7",
+        "indexSha256": "cb981fcc4f1425f2dde0d0d8a1ef6f6e0a0729c8b4bb75a2669e5a61074d36a7",
+        "workingBytes": 7586,
+        "indexBytes": 7586,
+        "matchesWorking": true
+      },
+      {
+        "path": "docs/atlas-public-export-guard-124.md",
+        "workingSha256": "d54c3001ceaafb0aa4d0d610b7a8084665cb87f88f0417c0bee88625b1f32302",
+        "indexSha256": "d54c3001ceaafb0aa4d0d610b7a8084665cb87f88f0417c0bee88625b1f32302",
+        "workingBytes": 3815,
+        "indexBytes": 3815,
+        "matchesWorking": true
+      },
+      {
+        "path": "docs/atlas-public-export-guard-124.json",
+        "workingSha256": "f8ebb468c87d6aa5087f9084fb5995ab26e2b2aa7baf80dafceac202b7a5f134",
+        "indexSha256": "f8ebb468c87d6aa5087f9084fb5995ab26e2b2aa7baf80dafceac202b7a5f134",
+        "workingBytes": 1578,
+        "indexBytes": 1578,
+        "matchesWorking": true
+      },
+      {
+        "path": "docs/data/atlas-public-export-124-revision1-bytes.json",
+        "workingSha256": "52dd6749136fe4894d6df0e99c4372df2d52e9bc2e9afdd0cfac79c76cf47b18",
+        "indexSha256": "52dd6749136fe4894d6df0e99c4372df2d52e9bc2e9afdd0cfac79c76cf47b18",
+        "workingBytes": 18816,
+        "indexBytes": 18816,
+        "matchesWorking": true
+      },
+      {
+        "path": "docs/data/atlas-research-source-index.json",
+        "workingSha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07",
+        "indexSha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07",
+        "workingBytes": 1498175,
+        "indexBytes": 1498175,
+        "matchesWorking": true
+      }
+    ],
+    "synthetic": {
+      "oversizeBytes": 34603067,
+      "capBytes": 33554432,
+      "stagedRejected": true,
+      "benignWorkingViewPassed": true,
+      "noWorkingFallback": true,
+      "cliExit": 1,
+      "diagnosticsPayloadFree": true,
+      "diagnosticLength": 111
+    },
+    "scopeUnchanged": true,
+    "privateArchiveOpened": false,
+    "protectedPayloadRead": false,
+    "actualIndexMutated": false,
+    "externalActionsPerformed": false,
+    "earnedPoints": 0,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "fullProjectGatesExecutedByThisQa": false,
+    "stagedWorkingMismatchDetails": [
+      {
+        "path": "AGENTS.md",
+        "matchesAfterCrLfNormalization": true
+      },
+      {
+        "path": "docs/atlas-shinty-depth-112.md",
+        "matchesAfterCrLfNormalization": true
+      },
+      {
+        "path": "docs/atlas-six-hour-run-20261220.md",
+        "matchesAfterCrLfNormalization": false
+      },
+      {
+        "path": "docs/atlas-six-hour-status-20261220.json",
+        "matchesAfterCrLfNormalization": false
+      },
+      {
+        "path": "docs/atlas-stir-wingfoil-depth-119.md",
+        "matchesAfterCrLfNormalization": true
+      },
+      {
+        "path": "docs/atlas-watch-refresh-plan-validation-120.json",
+        "matchesAfterCrLfNormalization": true
+      },
+      {
+        "path": "docs/atlas-watch-refresh-plan-validation-120.md",
+        "matchesAfterCrLfNormalization": true
+      },
+      {
+        "path": "package.json",
+        "matchesAfterCrLfNormalization": true
+      }
+    ],
+    "criticalReceiptPairsAllMatchWorking": true,
+    "initialIndexSnapshotPrecedesQaReceiptAppend": true,
+    "afterReceiptAppendCli": {
+      "working": {
+        "ok": true,
+        "errors": []
+      },
+      "staged": {
+        "ok": true,
+        "errors": []
+      }
+    }
+  },
+  "effectiveStatus": "PASS_bounded_guard_contract_revision2",
+  "effectiveAsOf": "2026-12-20T11:24:37.837Z"
+}

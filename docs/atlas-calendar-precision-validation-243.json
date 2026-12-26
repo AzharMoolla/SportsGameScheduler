@@ -1,0 +1,40 @@
+{
+  "schemaVersion":1,
+  "batch":243,
+  "producerBatches":[238,239],
+  "status":"pass_bounded_parent_and_two_day_game_metadata",
+  "reviewedAtUtc":"2026-12-20T20:52:16Z",
+  "estimatedSizePoints":2,
+  "earnedPoints":0,
+  "productionEligible":false,
+  "inputs":[
+    {"path":"docs/atlas-ultrarunning-calendar-delta-238.json","sha256":"5f8088138a7561f62fbfe3989f7717164789387744a4057ea46cac086d07256a"},
+    {"path":"docs/atlas-ultrarunning-calendar-delta-238.md","sha256":"0f32c67150c0330c8cc8668d02e446aba10765fe1f94587001b2ad66c8e8192e"},
+    {"path":"docs/atlas-shogi-calendar-delta-239.json","sha256":"c8bee95afb20bcb0e3d1832d800c459465d113d90c0c611e9c150e13ce791d4c"},
+    {"path":"docs/atlas-shogi-calendar-delta-239.md","sha256":"ac22881e9f8c28fe5adf46b861132bda665c51ad8fc719f88ce9a853fcab983b"}
+  ],
+  "checks":[
+    {"producer":238,"result":"Official preliminary notice and championship listing independently agree on Cape Town, South Africa,6–10October2027. This is a parent mountain/trail championship with multiple disciplines, not a single ultramarathon race, five invented fixtures or a verified course/timetable. Published label18June2026 is separate from observation; unrelated listing inconsistencies do not establish whole-calendar freshness."},
+    {"producer":239,"result":"Sponsor body explicitly binds76th ALSOK Cup Osho seven-game stage to January–March2027 and first game to11–12January at さんべ荘, 島根県 大田市. One two-day game, not two fixtures or the entire title series. Stage-level9:00 is not independently per-day-bound; timezone/UTC remain unknown. Working English names remain unreviewed translations. Association-to-sponsor link was not independently reopened in this budget."},
+    {"producer":"both","result":"IAU footer reserves copyright; ALSOK copyright section reserves protected-content uses subject to legal exceptions. No open reuse licence or legal publication clearance inferred. Selected packets retain minimal original metadata/locators, not source bodies, full tables, game scores or assets. All consumer, identity, reuse and19G20 viewing holds remain."},
+    {"producer":"both","result":"Producer ledger arithmetic matches238three searches/five opens and239two searches/five opens/three FINDs. Historical operations were not replayed. QA made four official opens,zero searches/FINDs/retries; declared tool operations are not HTTP or billed-cost measurements."}
+  ],
+  "qaRequests":[
+    {"url":"https://iau-ultramarathon.org/cape-town-confirmed-as-host-of-the-2027-world-mountain-and-trail-running-championships.html","result":"readable","locators":"34,39–46,92–93"},
+    {"url":"https://iau-ultramarathon.org/championships-listing.html","result":"readable","locators":"36–39,49–52"},
+    {"url":"https://www.alsok.co.jp/info/alsokhai-oushousen/","result":"readable","locators":"15–20,53–68"},
+    {"url":"https://www.alsok.co.jp/policy/site.html","result":"readable_copyright_section","locators":"193–203"}
+  ],
+  "qaOpenAttempts":4,
+  "qaSearchQueries":0,
+  "qaFindRequests":0,
+  "qaOpenBudget":4,
+  "remainingHolds":["Durable edition/game identity and semantic dedup","Final mountain/trail courses and timetable","Japanese translation review and per-day timezone/start binding","Reuse/publication permission","Exact-edition country viewing/service/package/inventory/playback"],
+  "producerUnchanged":true,
+  "canonicalImports":0,
+  "newCanonicalIdentities":0,
+  "completeCountryBaselines":0,
+  "verifiedConsumerWatchLinks":0,
+  "mediaFetches":0,
+  "wholeQuestionClosure":false
+}

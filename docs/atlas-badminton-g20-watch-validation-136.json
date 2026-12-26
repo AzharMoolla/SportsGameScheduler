@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "batch": 136,
+  "asOf": "2026-12-20T11:45:31.721Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "status": "bounded_independent_PASS_consumer_rights_HOLD",
+  "verdict": {
+    "receiptIntegrity": "PASS",
+    "historicalOfficialAnnouncement": "PASS",
+    "consumerCountryRights": "HOLD",
+    "currentReplayAndHighlights": "HOLD",
+    "completeMatchInventory": "HOLD",
+    "searchMetadataSourceTruth": "not_independently_reopened"
+  },
+  "producerFiles": [
+    {
+      "path": "docs/atlas-badminton-g20-watch-136.json",
+      "sha256": "28c32b43a12fd75dfa3f8d748bf6a30e2256aba2b41824cec8ef69addc74e721"
+    },
+    {
+      "path": "docs/atlas-badminton-g20-watch-136.md",
+      "sha256": "c2af5b6375f9a38c53dddeca7367fc673b1ddc65c2a45d762b7561744eb50b58"
+    }
+  ],
+  "checks": {
+    "nineInputHashes": true,
+    "exactSeedReferences": true,
+    "sourceIdsAndIndex": true,
+    "countrySet": true,
+    "allCountryRightsHeld": true,
+    "allActivationFalse": true,
+    "canonicalNull": true,
+    "zeroEarned": true,
+    "sourceIndexCount": true,
+    "producerCounters": true,
+    "privateReceiptHash": true
+  },
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "actualSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "matches": true
+    },
+    {
+      "path": "AGENT_PROJECT_PLAYBOOK.md",
+      "sha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae",
+      "actualSha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae",
+      "matches": true
+    },
+    {
+      "path": "docs/BENCHMARKS.md",
+      "sha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4",
+      "actualSha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "aa2682a9ab63b86daede791c5b7f93ffb598c523e4f87226aac6b5828bb9583e",
+      "actualSha256": "aa2682a9ab63b86daede791c5b7f93ffb598c523e4f87226aac6b5828bb9583e",
+      "matches": true
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "actualSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "matches": true
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "sha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07",
+      "actualSha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07",
+      "matches": true
+    },
+    {
+      "path": "docs/data/schedule-sources.json",
+      "sha256": "cca934a386dea3739dd63adbc9f03ebbfd701d49cbf804f0036a7e91b9c076ed",
+      "actualSha256": "cca934a386dea3739dd63adbc9f03ebbfd701d49cbf804f0036a7e91b9c076ed",
+      "matches": true
+    },
+    {
+      "path": "docs/data/atlas-taxonomy-review.json",
+      "sha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+      "actualSha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+      "matches": true
+    },
+    {
+      "path": "docs/other-sports-source-map.md",
+      "sha256": "b9ca6017cad5669b401b4dccd6165f0a5a4757f8b383feb3ec6b5eab604539c9",
+      "actualSha256": "b9ca6017cad5669b401b4dccd6165f0a5a4757f8b383feb3ec6b5eab604539c9",
+      "matches": true
+    }
+  ],
+  "seedReferences": [
+    {
+      "file": "docs/data/schedule-sources.json",
+      "pointer": "/sources/32",
+      "id": "src_7aece2b2a7e3",
+      "url": "https://bwfworldtour.bwfbadminton.com/calendar/",
+      "idAndUrlMatch": true
+    },
+    {
+      "file": "docs/data/schedule-sources.json",
+      "pointer": "/sources/33",
+      "id": "src_c1918601552a",
+      "url": "https://corporate.bwfbadminton.com/events/calendar/",
+      "idAndUrlMatch": true
+    }
+  ],
+  "taxonomy": {
+    "pointer": "docs/data/atlas-taxonomy-review.json#/communityLabels/0",
+    "label": "Badminton",
+    "archiveCandidateSportId": "SP-0069",
+    "canonical": false
+  },
+  "sourceChecks": [
+    {
+      "id": "BWF136-S1",
+      "url": "https://bwfworldtourfinals.bwfbadminton.com/",
+      "urlHashMatches": true,
+      "stagingIdMatches": true,
+      "indexMatches": [],
+      "recordedMatches": [],
+      "canonicalIdNull": true
+    },
+    {
+      "id": "BWF136-S2",
+      "url": "https://www.ffbad.org/en/actualites/actualites/2026/comment-suivre-les-hsbc-bwf-world-tour-finals",
+      "urlHashMatches": true,
+      "stagingIdMatches": true,
+      "indexMatches": [],
+      "recordedMatches": [],
+      "canonicalIdNull": true
+    },
+    {
+      "id": "BWF136-S3",
+      "url": "https://corporate.bwfbadminton.com/events/bwf-tv/",
+      "urlHashMatches": true,
+      "stagingIdMatches": true,
+      "indexMatches": [],
+      "recordedMatches": [],
+      "canonicalIdNull": true
+    },
+    {
+      "id": "BWF136-S4",
+      "url": "https://www.lequipe.fr/tv/",
+      "urlHashMatches": true,
+      "stagingIdMatches": true,
+      "indexMatches": [],
+      "recordedMatches": [],
+      "canonicalIdNull": true
+    },
+    {
+      "id": "BWF136-S5",
+      "url": "https://bwfworldtourfinals.bwfbadminton.com/results/5602/hsbc-bwf-world-tour-finals-2026/draw/",
+      "urlHashMatches": true,
+      "stagingIdMatches": true,
+      "indexMatches": [],
+      "recordedMatches": [],
+      "canonicalIdNull": true
+    },
+    {
+      "id": "BWF136-S6",
+      "url": "https://www.youtube.com/watch?v=ugCJYEHd4JQ",
+      "urlHashMatches": true,
+      "stagingIdMatches": true,
+      "indexMatches": [],
+      "recordedMatches": [],
+      "canonicalIdNull": true
+    }
+  ],
+  "countries": [
+    {
+      "country": "AR",
+      "held": true
+    },
+    {
+      "country": "AU",
+      "held": true
+    },
+    {
+      "country": "BR",
+      "held": true
+    },
+    {
+      "country": "CA",
+      "held": true
+    },
+    {
+      "country": "CN",
+      "held": true
+    },
+    {
+      "country": "FR",
+      "held": true
+    },
+    {
+      "country": "DE",
+      "held": true
+    },
+    {
+      "country": "IN",
+      "held": true
+    },
+    {
+      "country": "ID",
+      "held": true
+    },
+    {
+      "country": "IT",
+      "held": true
+    },
+    {
+      "country": "JP",
+      "held": true
+    },
+    {
+      "country": "MX",
+      "held": true
+    },
+    {
+      "country": "KR",
+      "held": true
+    },
+    {
+      "country": "RU",
+      "held": true
+    },
+    {
+      "country": "SA",
+      "held": true
+    },
+    {
+      "country": "ZA",
+      "held": true
+    },
+    {
+      "country": "TR",
+      "held": true
+    },
+    {
+      "country": "GB",
+      "held": true
+    },
+    {
+      "country": "US",
+      "held": true
+    }
+  ],
+  "officialTextReview": {
+    "sourceId": "BWF136-S2",
+    "url": "https://www.ffbad.org/en/actualites/actualites/2026/comment-suivre-les-hsbc-bwf-world-tour-finals",
+    "readable": true,
+    "publicationDate": "2026-12-07",
+    "eventDates": {
+      "from": "2026-12-09",
+      "through": "2026-12-13"
+    },
+    "locators": {
+      "publication": "line27",
+      "eventWindow": "line30",
+      "limitedLiveAnnouncement": "lines33-35",
+      "scoresSeparateFromVideo": "lines36-38"
+    },
+    "finding": "Exact historical 2026 edition. French participants’ matches announced live on L’Équipe Live. National-player scope and editorial context do not establish FR territorial entitlement, all-match inventory, account/package/service terms or current replay/highlights."
+  },
+  "metadataBoundary": {
+    "sourceId": "BWF136-S6",
+    "review": "Producer search metadata retained as unverified lead; no media/player open. Geoblocking caveat is not a country allocation matrix or current playback proof.",
+    "thirdPartyGuides": "Excluded from official allocation proof; no third-party country table accepted."
+  },
+  "requestAccounting": {
+    "producerReported": {
+      "maxSearchQueries": 2,
+      "usedSearchQueries": 2,
+      "maxOfficialPublicTextOpens": 5,
+      "usedOfficialPublicTextOpens": 5,
+      "readableOfficialOpens": 1,
+      "inaccessibleOfficialOpens": 4,
+      "failedRetries": 0,
+      "searchOnlyOfficialMetadata": 1,
+      "mediaRequests": 0,
+      "playerRequests": 0,
+      "downloads": 0,
+      "logins": 0,
+      "contacts": 0,
+      "nativeRequests": 0
+    },
+    "producerRequestHistoryIndependentlyReplayed": false,
+    "qaMaxOfficialTextOpens": 2,
+    "qaUsedOfficialTextOpens": 1,
+    "qaReadableOfficialTextOpens": 1,
+    "qaSearchQueries": 0,
+    "qaFailedRetries": 0,
+    "qaOtherOfficialOpens": 0,
+    "qaMediaRequests": 0,
+    "qaPlayerRequests": 0,
+    "qaDownloads": 0,
+    "qaLogins": 0,
+    "qaContacts": 0,
+    "qaNativeRequests": 0,
+    "knownFailedUrlsRetried": 0
+  },
+  "publicExport": "Narrow paraphrases, URLs and proof locators only; private notes not copied or parsed; receipt bytes hashed only.",
+  "canonicalIds": null,
+  "earnedPoints": 0,
+  "activation": {
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "promotionEligible": false,
+    "automatedFetchApproved": false,
+    "newPollingJobsApproved": false,
+    "mediaReuseApproved": false,
+    "canonicalActivationApproved": false
+  },
+  "limitations": [
+    "No complete official broadcaster matrix independently available in this bounded review.",
+    "Four producer inaccessible URLs were not retried; failure does not prove absence.",
+    "BWF TV search-only lead not independently reopened; no source-truth upgrade.",
+    "No historical 2025 or future 2027 rights rolled into 2026."
+  ],
+  "nonActions": [
+    "No producer, source index, code, Git, UI, database, jobs or spending changes."
+  ]
+}

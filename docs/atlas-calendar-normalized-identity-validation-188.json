@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "task": 188,
+  "kind": "offline-defensive-parser-repair",
+  "reviewedAt": "2026-12-20T13:42:11.063Z",
+  "baseCheckpoint": "75f24c3",
+  "status": "focused-offline-checks-pass-independent-qa189-required",
+  "earnedPoints": 0,
+  "wholeQuestionClosure": false,
+  "inputReceipt": {
+    "path": "docs/atlas-athletics-calendar-diagnostic-validation-184.json",
+    "sha256": "4206a98a0e4996769ba3c32df4fc261d0567a8de12637301590c8a75aee7dd86"
+  },
+  "codeHashes": [
+    {"path":"worker/official-calendars.ts","sha256":"eda4ae66585b77accf15246f37c586e2a2b103fc71e7ac92716850ba37d2498b"},
+    {"path":"src/lib/__tests__/officialCalendars.test.ts","sha256":"bb8eae37b53d0dac36d6e7f3819ab3fd08d066e9605d107b79267a75fc6d651f"}
+  ],
+  "change": "Require string indoor name/venue, normalize once with existing text helper, reject normalized empty identities, emit normalized values",
+  "checks": {
+    "focusedVitest": {
+      "command": "npx --no-install vitest run src/lib/__tests__/officialCalendars.test.ts src/lib/__tests__/icsFeed.test.ts",
+      "passed": true,
+      "files": 2,
+      "tests": 8
+    },
+    "syntheticContainers": ["legacy __NEXT_DATA__", "Flight initialData"],
+    "syntheticRejectionCasesPerContainer": 17,
+    "positiveCases": ["Unicode/accent preservation", "existing markup/entity/whitespace cleanup", "stable native UID", "date-only UTC and exclusive end", "stable UID across generation timestamps"],
+    "fullReleaseGatesRun": false,
+    "independentQa189Complete": false
+  },
+  "preserved": ["legacy/Flight parsing", "season/count/native-ID/date/duplicate guards", "shared text normalization", "other adapters", "alias precision", "existing fairness/grace repairs", "budgets/jobs"],
+  "held": ["source75 rights/acquisition", "current official payload/compatibility", "deployed compatibility", "live freshness", "pagination/completeness", "two consecutive scheduled four-feed receipts", "independent QA189", "lead release checks"],
+  "controls": {
+    "networkRequests": 0,
+    "sourceBodiesSaved": 0,
+    "implementationChanges": true,
+    "productionChanges": false,
+    "gitCommands": 0,
+    "gitMutations": 0,
+    "jobsChanged": false,
+    "spend": 0,
+    "baselineChanges": 0,
+    "newCanonicalIds": [],
+    "mediaAcquired": 0
+  },
+  "gates": {"activation":false,"import":false,"publication":false,"promotion":false,"deploy":false,"newCanonical":false},
+  "ownedFiles": ["worker/official-calendars.ts","src/lib/__tests__/officialCalendars.test.ts","docs/atlas-calendar-normalized-identity-validation-188.md","docs/atlas-calendar-normalized-identity-validation-188.json"]
+}

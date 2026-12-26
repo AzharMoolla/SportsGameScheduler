@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "batch": 141,
+  "validationType": "independent_bounded_qa",
+  "checkedAt": "2026-12-20T11:50:32.387Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "verdict": "PASS_BOUNDED_RESEARCH_HOLD_ACTIVATION",
+  "sourceTruthVerdict": "PASS_announced_venue_section_dates_four_event_channel_route",
+  "consumerRightsVerdict": "HOLD_all_19_markets_unknown",
+  "producerInputs": [
+    {
+      "file": "docs/atlas-chess-g20-watch-141.json",
+      "sha256": "849a7081caa6282ff612b2033de07c3427462637382ef249289d05dac915e9ab"
+    },
+    {
+      "file": "docs/atlas-chess-g20-watch-141.md",
+      "sha256": "a8133150e8867f6b332f0de5b5d25a0473f257b8e4fab3fadf2a944076006e00"
+    }
+  ],
+  "receiptHashReproduced": true,
+  "producerInputHashChecks": [
+    {
+      "file": "AGENTS.md",
+      "expectedSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "actualSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "match": true
+    },
+    {
+      "file": "docs/atlas-six-hour-run-20261220.md",
+      "expectedSha256": "a543b77d3352fe8e57f955b2ba47c5b8da94702fd5301078d1f459027f277d48",
+      "actualSha256": "a543b77d3352fe8e57f955b2ba47c5b8da94702fd5301078d1f459027f277d48",
+      "match": true
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "expectedSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "actualSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "match": true
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "expectedSha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07",
+      "actualSha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07",
+      "match": true
+    },
+    {
+      "file": "docs/atlas-research-source-index.md",
+      "expectedSha256": "e8d23d34348876ae287396edab96da493660523e32dc91528c743ce618c8d3e3",
+      "actualSha256": "e8d23d34348876ae287396edab96da493660523e32dc91528c743ce618c8d3e3",
+      "match": true
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "expectedSha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "actualSha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "match": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "expectedSha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "actualSha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "match": true
+    }
+  ],
+  "sourceIdentityChecks": [
+    {
+      "receipt": "event-home",
+      "url": "https://worldrapidandblitz.fide.com/",
+      "sourceId": "atlas-url-128ed9505d7ec511bfc1",
+      "identityMatches": true,
+      "sourceIdInObservedIndex": false
+    },
+    {
+      "receipt": "edition-schedule",
+      "url": "https://worldrapidandblitz.fide.com/schedule",
+      "sourceId": "atlas-url-901be3bac5158d4043e8",
+      "identityMatches": true,
+      "sourceIdInObservedIndex": false
+    },
+    {
+      "receipt": "official-preview",
+      "url": "https://www.fide.com/istanbul-prepares-for-a-spectacular-end-to-the-chess-year/",
+      "sourceId": "atlas-url-9ce2179c97ab80a0e634",
+      "identityMatches": true,
+      "sourceIdInObservedIndex": false
+    },
+    {
+      "receipt": "venue-route",
+      "url": "https://worldrapidandblitz.fide.com/venue",
+      "sourceId": "atlas-url-c85350e5bd096dd0b997",
+      "identityMatches": true,
+      "sourceIdInObservedIndex": false
+    },
+    {
+      "receipt": "announced-youtube-channel",
+      "url": "https://www.youtube.com/@FIDE_chess",
+      "sourceId": "atlas-url-8692663446b1570a35a3",
+      "identityMatches": true,
+      "sourceIdInObservedIndex": false
+    }
+  ],
+  "seedLineage": {
+    "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+    "locator": "L801–803",
+    "rapid": "SP-0667",
+    "blitz": "SP-0668",
+    "classicalExcluded": "SP-0666",
+    "status": "CANDIDATE",
+    "newIdentityCredit": 0
+  },
+  "officialQaEvidence": [
+    {
+      "url": "https://www.fide.com/istanbul-prepares-for-a-spectacular-end-to-the-chess-year/",
+      "evidenceRef": "turn1000view0",
+      "locators": [
+        "L98–109",
+        "L149–152",
+        "L202"
+      ],
+      "finding": "December14 future announcement identifies Istanbul WOW venue and four title categories; shared YouTube broadcast announcement, no territorial entitlement."
+    },
+    {
+      "url": "https://worldrapidandblitz.fide.com/schedule",
+      "evidenceRef": "turn1000view1",
+      "locators": [
+        "L11–46",
+        "L63–83"
+      ],
+      "finding": "2026 Open and Women rapid December26–28, blitz December29–30; section windows only."
+    },
+    {
+      "url": "https://www.fide.com/istanbul-prepares-for-a-spectacular-end-to-the-chess-year/",
+      "evidenceRef": "qa141-native-href-only",
+      "locator": "anchor labelled FIDE YouTube channel",
+      "destination": "https://www.youtube.com/@FIDE_chess",
+      "finding": "Exact href independently extracted; linked destination and player not opened."
+    }
+  ],
+  "qaCounters": {
+    "queries": 0,
+    "officialPublicTextOpenAttempts": 3,
+    "webTextOpens": 2,
+    "nativeHrefOnlyTextGets": 1,
+    "inaccessibleOpens": 0,
+    "retries": 0,
+    "mediaOpens": 0,
+    "playerOpens": 0,
+    "downloads": 0,
+    "logins": 0,
+    "contacts": 0
+  },
+  "producerCountersVerified": {
+    "queries": 2,
+    "officialPublicTextOpenAttempts": 5,
+    "inaccessibleOpens": 1,
+    "failedRetries": 0,
+    "note": "Internal receipt accounting verified; historical tool actions not independently replayed."
+  },
+  "controls": {
+    "sovereignG20Countries": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "countryRows": 19,
+    "subjects": 4,
+    "sectionCountryCells": 76,
+    "unknownFieldsPerCountry": 9,
+    "completeConsumerConclusions": 0,
+    "gatedObjectsChecked": 30,
+    "individualBoardKickoffsNull": true,
+    "clockTimeTimezoneNotInferred": true,
+    "freeWorldwideAvailabilityNotInferred": true,
+    "chinaUnavailabilityNotInferred": true,
+    "replayHighlightsNotProven": true,
+    "announcedRouteNotServiceOrPlaybackProof": true
+  },
+  "publicationBoundary": {
+    "repository": "PUBLIC",
+    "narrowFactsUrlsLocatorsHashesOnly": true,
+    "rawSourceRetained": false,
+    "copiedArticleText": false,
+    "storageCorpus": false,
+    "playerListCopied": false,
+    "pgnCopied": false,
+    "privatePayload": false,
+    "sourceRestrictionLocator": "FIDE article L202",
+    "reusePermissionEstablished": false
+  },
+  "canonicalIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "newPollingJobsApproved": false,
+  "earnedPoints": 0,
+  "newCanonicalEntities": 0,
+  "newEventCredit": 0,
+  "newSourceCredit": 0,
+  "imports": 0,
+  "jobsCreated": 0,
+  "spend": 0,
+  "findings": [],
+  "holds": [
+    "Playback, territorial rights, service availability, account/package conditions and exceptions remain unknown in all19 markets.",
+    "Future announcement does not prove occurrence, playback, replay or highlights.",
+    "Failed venue route was not retried; article supplies venue fact.",
+    "No mechanics/round-count or individual-board-time conclusion accepted."
+  ],
+  "refreshTriggers": [
+    "Before December26 playback use: recheck official edition schedule and exact event broadcast destinations.",
+    "New FIDE territory, service, account, package or restriction announcement.",
+    "Any venue/date revision or cancellation; preserve old receipt and add correction lineage.",
+    "After event: verify actual replay/highlights inventory and retention separately; no automatic entitlement rollover."
+  ],
+  "validationContentSha256": "d56ecec614798b6cad3e1073766547c762a211a5d8d1b3a17df9bb6b22d6011d",
+  "validationHashMethod": "SHA256 UTF-8 JSON.stringify before validationContentSha256 and validationHashMethod fields appended"
+}

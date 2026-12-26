@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "batch": "atlas-reviewed-event-capsules-84",
+  "status": "held_pending_root_QA",
+  "earnedPoints": 0,
+  "observationCount": 5,
+  "newEvents": 0,
+  "noveltyAssessment": "unassessed",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialEligible": false,
+  "editorialApproved": false,
+  "rightsApproved": false,
+  "mediaApproved": false,
+  "viewingApproved": false,
+  "canonicalApproved": false,
+  "automaticAliasMerge": false,
+  "inputSnapshots": [
+    {
+      "file": "docs/atlas-fistball-78.json",
+      "snapshotSHA256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e"
+    },
+    {
+      "file": "docs/atlas-fistball-validation-78.json",
+      "snapshotSHA256": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d"
+    },
+    {
+      "file": "docs/atlas-underwater-hockey-82.json",
+      "snapshotSHA256": "37a5fcd08b0317a08a8733a8ccaf942b06eb135e17a0aa24bac749eb5157a026"
+    },
+    {
+      "file": "docs/atlas-underwater-hockey-validation-82.json",
+      "snapshotSHA256": "1d383e1e77f098b57e25d9f2575e5e741e72cc357f74cbca530e4e4759bf3ce5"
+    }
+  ],
+  "limits": [
+    "Parent date windows only; no individual matches or continuous play inferred.",
+    "URL identities are source references, never canonical event or sport identities.",
+    "Producer-only CMAS rules, failed Masters dates, image dates, media/viewing and rights claims excluded.",
+    "Historical producer input/index hashes remain as-of evidence, not current registry verification."
+  ],
+  "observations": [
+    {
+      "observationKey": "FISTBALL78-01",
+      "title": "EFA Men’s & Women’s Champions Cup indoor",
+      "startDate": "2027-03-05",
+      "endDate": "2027-03-06",
+      "datePrecision": "date_only_parent_edition",
+      "endDateInclusive": null,
+      "locality": "Oberentfelden",
+      "country": "Switzerland",
+      "venueText": null,
+      "classLabels": [
+        "MEN & WOMEN"
+      ],
+      "variant": "indoor explicit in title",
+      "sourceId": "atlas-url-4084c9a72428f633c4fa",
+      "sourceUrl": "https://ifa.fistball.sport/events/",
+      "originalSourceIds": [
+        "EUR-SRC-017"
+      ],
+      "indexReferences": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/0/existing_source_links/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "researchCandidate": "SP-0099",
+      "qaLabels": {
+        "countryCode": "SUI",
+        "class": "men and women",
+        "variant": "indoor"
+      },
+      "provenance": {
+        "producer": {
+          "file": "docs/atlas-fistball-78.json",
+          "pointer": "/calendar/rows/0",
+          "snapshotSHA256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e"
+        },
+        "qa": {
+          "file": "docs/atlas-fistball-validation-78.json",
+          "pointer": "/calendarChecks/0",
+          "snapshotSHA256": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d"
+        },
+        "source": {
+          "file": "docs/atlas-fistball-78.json",
+          "pointer": "/sources/2",
+          "snapshotSHA256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e"
+        },
+        "identity": {
+          "file": "docs/atlas-fistball-78.json",
+          "pointer": "/identity",
+          "snapshotSHA256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e"
+        },
+        "producerLocator": "Events lines54–64",
+        "qaLocator": "Events lines54–64"
+      },
+      "kind": "parent_observation",
+      "identityStatus": "held_unassessed",
+      "sourceEventUid": null,
+      "timezone": null,
+      "localStartTime": null,
+      "startAtUtc": null,
+      "endAtUtc": null,
+      "participants": null,
+      "canonicalSportId": null,
+      "canonicalEventId": null,
+      "canonicalProviderId": null,
+      "canonicalNovelty": null,
+      "permission": {
+        "status": "unknown",
+        "allowedUses": []
+      },
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false,
+      "socialEligible": false,
+      "editorialApproved": false,
+      "rightsApproved": false,
+      "mediaApproved": false,
+      "viewingApproved": false,
+      "canonicalApproved": false,
+      "automaticAliasMerge": false
+    },
+    {
+      "observationKey": "FISTBALL78-02",
+      "title": "IFA World Tour Finals 2027",
+      "startDate": "2027-07-22",
+      "endDate": "2027-07-25",
+      "datePrecision": "date_only_parent_edition",
+      "endDateInclusive": null,
+      "locality": "Vöcklabruck",
+      "country": "Austria",
+      "venueText": null,
+      "classLabels": [
+        "Men & WOMEN"
+      ],
+      "variant": null,
+      "sourceId": "atlas-url-4084c9a72428f633c4fa",
+      "sourceUrl": "https://ifa.fistball.sport/events/",
+      "originalSourceIds": [
+        "EUR-SRC-017"
+      ],
+      "indexReferences": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/0/existing_source_links/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "researchCandidate": "SP-0099",
+      "qaLabels": {
+        "countryCode": "AUT",
+        "class": "men and women",
+        "variant": null
+      },
+      "provenance": {
+        "producer": {
+          "file": "docs/atlas-fistball-78.json",
+          "pointer": "/calendar/rows/1",
+          "snapshotSHA256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e"
+        },
+        "qa": {
+          "file": "docs/atlas-fistball-validation-78.json",
+          "pointer": "/calendarChecks/1",
+          "snapshotSHA256": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d"
+        },
+        "source": {
+          "file": "docs/atlas-fistball-78.json",
+          "pointer": "/sources/2",
+          "snapshotSHA256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e"
+        },
+        "identity": {
+          "file": "docs/atlas-fistball-78.json",
+          "pointer": "/identity",
+          "snapshotSHA256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e"
+        },
+        "producerLocator": "Events lines66–74, year explicit in title; 11 December decision line61 preserves 2027 Finals",
+        "qaLocator": "Events lines66–74; year explicit in title"
+      },
+      "kind": "parent_observation",
+      "identityStatus": "held_unassessed",
+      "sourceEventUid": null,
+      "timezone": null,
+      "localStartTime": null,
+      "startAtUtc": null,
+      "endAtUtc": null,
+      "participants": null,
+      "canonicalSportId": null,
+      "canonicalEventId": null,
+      "canonicalProviderId": null,
+      "canonicalNovelty": null,
+      "permission": {
+        "status": "unknown",
+        "allowedUses": []
+      },
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false,
+      "socialEligible": false,
+      "editorialApproved": false,
+      "rightsApproved": false,
+      "mediaApproved": false,
+      "viewingApproved": false,
+      "canonicalApproved": false,
+      "automaticAliasMerge": false
+    },
+    {
+      "observationKey": "FISTBALL78-03",
+      "title": "IFA 2027 Men’s World Championship",
+      "startDate": "2027-10-12",
+      "endDate": "2027-10-17",
+      "datePrecision": "date_only_parent_edition",
+      "endDateInclusive": null,
+      "locality": "Novo Hamburgo",
+      "country": "Brazil",
+      "venueText": null,
+      "classLabels": [
+        "MEN"
+      ],
+      "variant": null,
+      "sourceId": "atlas-url-4084c9a72428f633c4fa",
+      "sourceUrl": "https://ifa.fistball.sport/events/",
+      "originalSourceIds": [
+        "EUR-SRC-017"
+      ],
+      "indexReferences": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/0/existing_source_links/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "researchCandidate": "SP-0099",
+      "qaLabels": {
+        "countryCode": "BRA",
+        "class": "men",
+        "variant": null
+      },
+      "provenance": {
+        "producer": {
+          "file": "docs/atlas-fistball-78.json",
+          "pointer": "/calendar/rows/2",
+          "snapshotSHA256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e"
+        },
+        "qa": {
+          "file": "docs/atlas-fistball-validation-78.json",
+          "pointer": "/calendarChecks/2",
+          "snapshotSHA256": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d"
+        },
+        "source": {
+          "file": "docs/atlas-fistball-78.json",
+          "pointer": "/sources/2",
+          "snapshotSHA256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e"
+        },
+        "identity": {
+          "file": "docs/atlas-fistball-78.json",
+          "pointer": "/identity",
+          "snapshotSHA256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e"
+        },
+        "producerLocator": "Events lines134–144; homepage lines126–136",
+        "qaLocator": "Events lines138–147"
+      },
+      "kind": "parent_observation",
+      "identityStatus": "held_unassessed",
+      "sourceEventUid": null,
+      "timezone": null,
+      "localStartTime": null,
+      "startAtUtc": null,
+      "endAtUtc": null,
+      "participants": null,
+      "canonicalSportId": null,
+      "canonicalEventId": null,
+      "canonicalProviderId": null,
+      "canonicalNovelty": null,
+      "permission": {
+        "status": "unknown",
+        "allowedUses": []
+      },
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false,
+      "socialEligible": false,
+      "editorialApproved": false,
+      "rightsApproved": false,
+      "mediaApproved": false,
+      "viewingApproved": false,
+      "canonicalApproved": false,
+      "automaticAliasMerge": false
+    },
+    {
+      "observationKey": "FISTBALL78-04",
+      "title": "IFA Masters World Cup 2027",
+      "startDate": "2027-10-21",
+      "endDate": "2027-10-24",
+      "datePrecision": "date_only_parent_edition",
+      "endDateInclusive": null,
+      "locality": "Novo Hamburgo",
+      "country": "Brazil",
+      "venueText": null,
+      "classLabels": [
+        "MEN & WOMEN"
+      ],
+      "variant": null,
+      "sourceId": "atlas-url-4084c9a72428f633c4fa",
+      "sourceUrl": "https://ifa.fistball.sport/events/",
+      "originalSourceIds": [
+        "EUR-SRC-017"
+      ],
+      "indexReferences": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/0/existing_source_links/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "researchCandidate": "SP-0099",
+      "qaLabels": {
+        "countryCode": "BRA",
+        "class": "men and women; age thresholds unresolved",
+        "variant": null
+      },
+      "provenance": {
+        "producer": {
+          "file": "docs/atlas-fistball-78.json",
+          "pointer": "/calendar/rows/3",
+          "snapshotSHA256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e"
+        },
+        "qa": {
+          "file": "docs/atlas-fistball-validation-78.json",
+          "pointer": "/calendarChecks/3",
+          "snapshotSHA256": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d"
+        },
+        "source": {
+          "file": "docs/atlas-fistball-78.json",
+          "pointer": "/sources/2",
+          "snapshotSHA256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e"
+        },
+        "identity": {
+          "file": "docs/atlas-fistball-78.json",
+          "pointer": "/identity",
+          "snapshotSHA256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e"
+        },
+        "producerLocator": "Events lines145–155; Masters age thresholds unspecified",
+        "qaLocator": "Events lines149–159"
+      },
+      "kind": "parent_observation",
+      "identityStatus": "held_unassessed",
+      "sourceEventUid": null,
+      "timezone": null,
+      "localStartTime": null,
+      "startAtUtc": null,
+      "endAtUtc": null,
+      "participants": null,
+      "canonicalSportId": null,
+      "canonicalEventId": null,
+      "canonicalProviderId": null,
+      "canonicalNovelty": null,
+      "permission": {
+        "status": "unknown",
+        "allowedUses": []
+      },
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false,
+      "socialEligible": false,
+      "editorialApproved": false,
+      "rightsApproved": false,
+      "mediaApproved": false,
+      "viewingApproved": false,
+      "canonicalApproved": false,
+      "automaticAliasMerge": false
+    },
+    {
+      "observationKey": "research82-cmas-elite-2027",
+      "title": "2027 CMAS World Championships Underwater Hockey | Elite",
+      "startDate": "2027-04-14",
+      "endDate": "2027-04-24",
+      "datePrecision": "date_only_parent_range",
+      "endDateInclusive": null,
+      "locality": null,
+      "country": null,
+      "venueText": "Stade Nautique Pierre-de-Coubertin",
+      "classLabels": [
+        "ELITE"
+      ],
+      "variant": null,
+      "sourceId": "atlas-url-0017c049a90cef2f802d",
+      "sourceUrl": "https://www.cmas.org/underwater-hockey-events/2027-cmas-world-championships-underwater-hockey-elite.html",
+      "originalSourceIds": [],
+      "indexReferences": [],
+      "researchCandidate": "SP-0050",
+      "organizationProvenanceOnly": {
+        "originalSourceIds": [
+          "SOU-SRC-013"
+        ],
+        "caution": "Archived CMAS finswimming calendar is organization-level provenance only, not hockey evidence or an alias."
+      },
+      "provenance": {
+        "producer": {
+          "file": "docs/atlas-underwater-hockey-82.json",
+          "pointer": "/parentWindows/0",
+          "snapshotSHA256": "37a5fcd08b0317a08a8733a8ccaf942b06eb135e17a0aa24bac749eb5157a026"
+        },
+        "qa": {
+          "file": "docs/atlas-underwater-hockey-validation-82.json",
+          "pointer": "/primaryChecks/0",
+          "snapshotSHA256": "1d383e1e77f098b57e25d9f2575e5e741e72cc357f74cbca530e4e4759bf3ce5"
+        },
+        "source": {
+          "file": "docs/atlas-underwater-hockey-82.json",
+          "pointer": "/sources/3",
+          "snapshotSHA256": "37a5fcd08b0317a08a8733a8ccaf942b06eb135e17a0aa24bac749eb5157a026"
+        },
+        "identity": {
+          "file": "docs/atlas-underwater-hockey-82.json",
+          "pointer": "/preflight/masterSport",
+          "snapshotSHA256": "37a5fcd08b0317a08a8733a8ccaf942b06eb135e17a0aa24bac749eb5157a026"
+        },
+        "producerLocator": "heading; Event Information lines18-22",
+        "qaLocator": "heading line9; Event Information lines18-21"
+      },
+      "kind": "parent_observation",
+      "identityStatus": "held_unassessed",
+      "sourceEventUid": null,
+      "timezone": null,
+      "localStartTime": null,
+      "startAtUtc": null,
+      "endAtUtc": null,
+      "participants": null,
+      "canonicalSportId": null,
+      "canonicalEventId": null,
+      "canonicalProviderId": null,
+      "canonicalNovelty": null,
+      "permission": {
+        "status": "unknown",
+        "allowedUses": []
+      },
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false,
+      "socialEligible": false,
+      "editorialApproved": false,
+      "rightsApproved": false,
+      "mediaApproved": false,
+      "viewingApproved": false,
+      "canonicalApproved": false,
+      "automaticAliasMerge": false
+    }
+  ]
+}

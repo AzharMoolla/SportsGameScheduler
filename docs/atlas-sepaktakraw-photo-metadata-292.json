@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "batch": 292,
+  "status": "one_metadata_candidate_independent_QA_required",
+  "observedAtUtc": "2026-12-20T22:22:50.588Z",
+  "estimatedSizePoints": 1,
+  "earnedPoints": 0,
+  "candidateCount": 1,
+  "localOverlap": {
+    "scope": "Targeted existing photo/image packets and generated source index; no database or general repository scan",
+    "existingRecord": "docs/atlas-image-research-02.json /entries/4/filePageUrl: File:Sepak_Takraw_(3828519859).jpg",
+    "result": "Existing Sepak file differs; selected Vietnam_and_Laos filename and spaced title absent from targeted photo/image/source-index files. Not exhaustive deduplication.",
+    "commandCorrection": "Initial PowerShell wildcard rg paths failed; repeated successfully using rg -g filters."
+  },
+  "candidates": [
+    {
+      "id": "PHOTO292-SEPAKTAKRAW-01",
+      "sport": "Sepaktakraw",
+      "filePageUrl": "https://commons.wikimedia.org/wiki/File:Vietnam_and_Laos_in_King%27s_Cup_Sepak_Takraw.jpg",
+      "pageRevisionId": 1173884323,
+      "permanentPageUrl": "https://commons.wikimedia.org/w/index.php?title=File:Vietnam_and_Laos_in_King%27s_Cup_Sepak_Takraw.jpg&oldid=1173884323",
+      "authorDeclared": "B20180",
+      "authorPageUrl": "https://commons.wikimedia.org/wiki/User:B20180",
+      "sourceDeclared": "Own work",
+      "copyrightDeclaration": "Uploader declares copyright ownership and publishes this specific file under CC BY-SA 3.0 Unported; independent ownership unverified.",
+      "licenceDeclared": "CC BY-SA 3.0 Unported",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenceBasis": "File-specific licensing block lines128-141, corroborated by structured declaration lines198-225; footer/category/article licences not used.",
+      "depictionDeclared": "Vietnam and Laos in King's Cup Sepak Takraw",
+      "depictionBasis": "File description line120 only; match-context candidate, actual play and scene unverified. No score, round or individual identities established.",
+      "dateDeclared": "2011-09-12",
+      "dimensionsDeclared": {
+        "width": 2112,
+        "height": 2816
+      },
+      "fileSizeDeclared": "1.36 MB",
+      "mimeTypeDeclared": "image/jpeg",
+      "metadataLocators": "101-103 size;120-123 description/date/source/author;128-141 licence;148 upload;198-225 structured author/licence/source;245 revision",
+      "attributionDraft": "B20180, Vietnam and Laos in King's Cup Sepak Takraw.jpg, Wikimedia Commons (link file page), CC BY-SA 3.0 Unported (link licence); indicate modifications and review ShareAlike obligations before adaptation.",
+      "sceneQuality": "UNVERIFIED",
+      "sceneVerified": false,
+      "visualQualityVerified": false,
+      "assetBytesObtained": false,
+      "ownershipVerified": false,
+      "personalityRightsReviewed": false,
+      "rightsReviewed": false,
+      "designApproved": false,
+      "intendedUseApproved": false,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    }
+  ],
+  "candidateRecordHash": {
+    "algorithm": "SHA-256",
+    "serialization": "UTF-8 JSON candidate object with recursively sorted keys and compact separators",
+    "value": "cd01a16cd28db0f5e661e00470fa793364eb1bd29ee3fa9af08ad882c4527ea1",
+    "meaning": "Local metadata integrity only; no media hash or ownership proof"
+  },
+  "requestLedger": {
+    "queries": [
+      "site:commons.wikimedia.org/wiki/File: \"Sepak takraw\" \"Own work\" match"
+    ],
+    "opens": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Vietnam_and_Laos_in_King%27s_Cup_Sepak_Takraw.jpg",
+        "result": "Readable text metadata; redirected to apostrophe spelling of same file; revision1173884323"
+      }
+    ],
+    "searchQueries": 1,
+    "textOpens": 1,
+    "maximumQueries": 1,
+    "maximumTextOpens": 3,
+    "stoppedBecause": "One bounded suitable match-context metadata candidate found; no quota filling",
+    "meaning": "Tool operations, not underlying HTTP requests"
+  },
+  "consumerGates": {
+    "canonicalImport": "closed",
+    "publicExportOfAsset": "closed",
+    "productUse": "closed",
+    "publication": "closed",
+    "designUse": "closed",
+    "mediaRetrieval": "closed"
+  },
+  "remainingHolds": [
+    "Independent metadata QA",
+    "Actual match action, scene and quality verification",
+    "Copyright ownership and file-specific rights assessment",
+    "Personality/publicity and identifiable-person permissions assessment",
+    "Intended-use attribution and ShareAlike review",
+    "Design and owner use approval"
+  ],
+  "mediaFetches": 0,
+  "imagesSent": 0,
+  "artGeneration": 0,
+  "databaseWrites": 0,
+  "canonicalImports": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false
+}

@@ -1,0 +1,345 @@
+{
+  "schemaVersion": 1,
+  "batch": "38-independent-review",
+  "reviewedAt": "2026-12-17T11:57:52.456Z",
+  "producer": {
+    "file": "docs/atlas-takraw-research-38.json",
+    "sha256": "c18445f21545336e7574b7ca505d9dca8208873ec1902afd0ee779cc83ceb5d9",
+    "document": "docs/atlas-takraw-research-38.md",
+    "documentSha256": "a21b3e650168ba2059cf8207660a98830cb9810962f93de1d53041a02b4b1da7"
+  },
+  "budget": {
+    "primaryOpens": 3,
+    "maximumPrimaryOpens": 3,
+    "searchQueries": 0,
+    "maximumQueries": 1,
+    "textFindCalls": 5,
+    "mediaFetches": 0,
+    "downloads": 0,
+    "previews": 0
+  },
+  "sourcesChecked": [
+    {
+      "url": "https://www.takrawthailandleague.com/about/format",
+      "status": "readable",
+      "locator": "lines272–319",
+      "finding": "All five first-leg windows and repeated venue text match the producer."
+    },
+    {
+      "url": "https://www.takrawthailandleague.com/competition?tab=fixtures",
+      "status": "readable",
+      "locator": "lines12–39",
+      "finding": "2027 heading coexists with explicit December2569 qualifier table;43-match summary, not future main-league pairings."
+    },
+    {
+      "url": "https://www.takrawthailandleague.com/static/uploads/docs/20261113152212-01ab.pdf",
+      "status": "readable_pdf_text",
+      "locator": "PDF index2 lines34–42",
+      "finding": "Confirms qualifier dates and announcement date; rules references are not event UIDs."
+    }
+  ],
+  "roundChecks": [
+    {
+      "pointer": "/roundObservations/0",
+      "original": "5–7 ก.พ. 2570",
+      "start": "2027-02-05",
+      "end": "2027-02-07",
+      "pass": true,
+      "locator": "lines272–278"
+    },
+    {
+      "pointer": "/roundObservations/1",
+      "original": "19–21 ก.พ. 2570",
+      "start": "2027-02-19",
+      "end": "2027-02-21",
+      "pass": true,
+      "locator": "lines282–288"
+    },
+    {
+      "pointer": "/roundObservations/2",
+      "original": "5–7 มี.ค. 2570",
+      "start": "2027-03-05",
+      "end": "2027-03-07",
+      "pass": true,
+      "locator": "lines294–300"
+    },
+    {
+      "pointer": "/roundObservations/3",
+      "original": "19–21 มี.ค. 2570",
+      "start": "2027-03-19",
+      "end": "2027-03-21",
+      "pass": true,
+      "locator": "lines303–309"
+    },
+    {
+      "pointer": "/roundObservations/4",
+      "original": "26–28 มี.ค. 2570",
+      "start": "2027-03-26",
+      "end": "2027-03-28",
+      "pass": true,
+      "locator": "lines313–319"
+    }
+  ],
+  "eraCheck": {
+    "status": "pass",
+    "method": "Modern Thai Buddhist Era year minus543;2570→2027 and2569→2026. Month abbreviations independently consistent with February/March/December.",
+    "qualifier": "2026-12-04 through2026-12-07",
+    "announcement": "2026-11-11",
+    "caution": "Season naming does not override explicit event year."
+  },
+  "venueCheck": {
+    "status": "pass_text_only",
+    "producerPointer": "/commonVenue",
+    "original": "คอนเวนชั่นฮอลล์ ชั้น 6 ศูนย์การค้าอิมพีเรียลเวิลด์ สำโรง",
+    "workingTranslation": "Convention Hall,6thfloor,Imperial World Samrong",
+    "precision": "Public named hall/floor, not geocoded venue identity",
+    "coordinates": null,
+    "canonicalVenueId": null
+  },
+  "identityCheck": {
+    "status": "appropriate_hold",
+    "knownSeasonPointer": "/priorSeasonReference",
+    "sameKnownSeason": true,
+    "stableEventUidVerified": false,
+    "roundLabelIsUid": false,
+    "documentIdentifiersAreEventUids": false,
+    "newCanonicalEventsClaimed": 0,
+    "note": "Bracket rank positions cannot establish teams, home/away roles or individual fixtures."
+  },
+  "languageAndRights": {
+    "languageSpecialistReviewed": false,
+    "workingTranslationOnly": true,
+    "acquisitionPermissionVerified": false,
+    "redistributionPermissionVerified": false,
+    "watchEntitlementVerified": false,
+    "note": "Broadcast match count is not market rights. Named venue text is not a country/coordinate join."
+  },
+  "offlineChecks": {
+    "inputHashes": [
+      {
+        "file": "docs/atlas-event-research-01.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-event-research-02.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-event-research-34.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-04a.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-04b.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-04c.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-05a.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-05b.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-05c.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-06a.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-06b.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-06c.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-07a.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-07b.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-07c.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-08a.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-08b.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-09a.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-09b.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-10a.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-10b.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-11c.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-12a.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-12b.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-13a.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-13b.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-14a.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-14b.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-15a.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-15b.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-16a.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-16b.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-17a.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-17b.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-18a.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-18b.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-19a.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-19b.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-20a.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-20b.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-21a.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-21b.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-source-event-identity-22.json",
+        "pass": true
+      },
+      {
+        "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_EVENT_OBSERVATIONS.csv",
+        "pass": true
+      },
+      {
+        "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_EVENT_OBSERVATIONS.csv",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-validation-14.json",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-next-research-batches-36.json",
+        "pass": true
+      }
+    ],
+    "sourceIdsPass": true,
+    "priorSourcePointers": [
+      {
+        "file": "docs/atlas-global-expansion-14a.json",
+        "pointer": "/leads/7",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-14a.json",
+        "pointer": "/leads/17",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-14a.json",
+        "pointer": "/leads/6",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-14a.json",
+        "pointer": "/leads/20",
+        "pass": true
+      }
+    ],
+    "knownSeasonPointerResolves": true,
+    "roundRowsMatch": true,
+    "allClocksTeamsIdsNull": true,
+    "allPromotionGatesClosed": true
+  },
+  "recommendation": "Accept bounded staged round-window precision under known14a season, retaining all identity/language/rights holds; no production or canonical novelty approval.",
+  "gates": {
+    "productionApproved": false,
+    "importApproved": false,
+    "publicationApproved": false,
+    "canonicalCreationApproved": false,
+    "automaticMergeApproved": false
+  },
+  "producerEdited": false
+}

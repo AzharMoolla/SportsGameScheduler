@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "batch": "73-independent-review",
+  "reviewedAt": "2026-12-17T21:41:45.130Z",
+  "status": "hold_validated_partial_primary_evidence",
+  "producer": {
+    "file": "docs/atlas-europe-compilation-73.json",
+    "sha256": "6c2902c60fc33ceeb7a36ec07fb5feb07f569d9c7e19ab23ba40b89521e28af7",
+    "document": "docs/atlas-europe-compilation-73.md",
+    "documentSha256": "d366e90dcb83716b8d06e6ca099a75743eda64cfb801072ae4418a4ea01ed454",
+    "immutable": true
+  },
+  "budget": {
+    "maximumPrimaryTextOpens": 2,
+    "primaryTextOpens": 2,
+    "successfulPrimaryTextOpens": 1,
+    "failedPrimaryTextOpens": 1,
+    "maximumQueries": 0,
+    "queries": 0,
+    "textFindCalls": 0,
+    "retries": 0,
+    "bypassAttempts": 0,
+    "binaryDownloads": 0,
+    "mediaFetches": 0,
+    "screenshots": 0,
+    "spend": 0,
+    "accounts": 0,
+    "outreach": 0,
+    "imports": 0
+  },
+  "primaryChecks": [
+    {
+      "url": "https://entigames.eu/",
+      "status": "readable",
+      "locators": [
+        "Partners, lines 45–59; AEJeST line 53",
+        "Project identifier lines 70–71",
+        "Footer line 83"
+      ],
+      "finding": "Project site independently lists AEJeST as partner and project 101134307. Educational inclusion purpose is supported by lines 23–39. Footer year 2024 is not a report publication date."
+    },
+    {
+      "url": "https://entigames.eu/images/reports/Traditional_Games_Collection.pdf",
+      "status": "failed_open",
+      "finding": "Tool returned not accessible. No front matter, page count, contents, report outline or game body independently readable in QA. Producer front-matter locators remain producer-only evidence. Stopped; no continuation retry or alternative access."
+    }
+  ],
+  "tiers": [
+    {
+      "tier": "project_attribution",
+      "result": "pass_limited",
+      "detail": "Partner listing and project number verified; institutional novelty or universal authority not established."
+    },
+    {
+      "tier": "report_front_matter",
+      "result": "unverified_access_failure",
+      "detail": "PDF failed. Producer title, programme, 1028-page count and outline not independently corroborated."
+    },
+    {
+      "tier": "entry_bodies_and_identity",
+      "result": "fail_closed",
+      "detail": "Zero staged entries is proper hold. Contents titles cannot prove bodies, rules or distinct families; zero entry comparisons."
+    },
+    {
+      "tier": "rights_community_version",
+      "result": "fail_closed",
+      "detail": "No licence, community permission or report date/revision independently verified; EU funding/public access grants no reuse permission."
+    },
+    {
+      "tier": "events_country_promotion",
+      "result": "fail_closed",
+      "detail": "No fixture, league, country completion, canonical or promotion credit."
+    }
+  ],
+  "inputSnapshot": {
+    "asOf": "2026-12-17T21:41:45.130Z",
+    "indexCounts": {
+      "originalUrlGroups": 457,
+      "totalUrlGroups": 1724,
+      "newResearchUrls": 1267,
+      "referencedExistingUrls": 58
+    },
+    "inputHashes": [
+      {
+        "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+        "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+        "currentSha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+        "matches": true
+      },
+      {
+        "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+        "sha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+        "currentSha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+        "matches": true
+      },
+      {
+        "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+        "sha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+        "currentSha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+        "matches": true
+      },
+      {
+        "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+        "sha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+        "currentSha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+        "matches": true
+      },
+      {
+        "file": "docs/data/atlas-taxonomy-review.json",
+        "sha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+        "currentSha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+        "matches": true
+      },
+      {
+        "file": "src/domain/sports.ts",
+        "sha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35",
+        "currentSha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35",
+        "matches": true
+      },
+      {
+        "file": "src/pages/OtherSports.tsx",
+        "sha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc",
+        "currentSha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc",
+        "matches": true
+      },
+      {
+        "file": "docs/data/atlas-research-source-index.json",
+        "sha256": "db459fa5a751f10f85ba98bae0845f28b9f973c16421826bab0423dc8a4e7ece",
+        "currentSha256": "db459fa5a751f10f85ba98bae0845f28b9f973c16421826bab0423dc8a4e7ece",
+        "matches": true
+      },
+      {
+        "file": "scripts/atlas/reconcile-sources.mjs",
+        "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+        "currentSha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+        "matches": true
+      },
+      {
+        "file": "docs/atlas-traditional-game-compilation-45.json",
+        "sha256": "9413fa35587ae936f37294c53ba937260a4fa766b29d218f2c358f3d0a7d2625",
+        "currentSha256": "9413fa35587ae936f37294c53ba937260a4fa766b29d218f2c358f3d0a7d2625",
+        "matches": true
+      },
+      {
+        "file": "docs/atlas-traditional-game-compilation-validation-45.json",
+        "sha256": "ad6e4d505d4b4dd0d5531df259c001fa731de5f02bea730513ba09db27e91e41",
+        "currentSha256": "ad6e4d505d4b4dd0d5531df259c001fa731de5f02bea730513ba09db27e91e41",
+        "matches": true
+      }
+    ],
+    "allProducerInputHashesMatch": true,
+    "note": "Time-bounded snapshot; independently regenerated index may change later. Hash agreement establishes input integrity, not semantic acceptance."
+  },
+  "sources": [
+    {
+      "url": "https://entigames.eu/images/reports/Traditional_Games_Collection.pdf",
+      "normalizedUrl": "https://entigames.eu/images/reports/Traditional_Games_Collection.pdf",
+      "stagingSourceId": "atlas-url-61a20902859a631434f6",
+      "sharedNormalizeUrlVerified": true,
+      "sha256UrlIdVerified": true,
+      "currentIndexMatches": 0,
+      "canonicalSourceId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "url": "https://entigames.eu/",
+      "normalizedUrl": "https://entigames.eu/",
+      "stagingSourceId": "atlas-url-dacd06084fe92233298e",
+      "sharedNormalizeUrlVerified": true,
+      "sha256UrlIdVerified": true,
+      "currentIndexMatches": 0,
+      "canonicalSourceId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "url": "https://entigames.eu/index.php/reports",
+      "normalizedUrl": "https://entigames.eu/index.php/reports",
+      "stagingSourceId": "atlas-url-fa311bce2333f4a767dc",
+      "sharedNormalizeUrlVerified": true,
+      "sha256UrlIdVerified": true,
+      "currentIndexMatches": 0,
+      "canonicalSourceId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    }
+  ],
+  "identityFinding": "All three conservative URL identities match shared normalizeUrl and SHA-256 ID computation. Absence from sampled index establishes a URL lead only; no new institutional entity or canonical novelty proved.",
+  "entries": [],
+  "entryCount": 0,
+  "entryComparisonsPerformed": 0,
+  "canonicalSportId": null,
+  "canonicalRulesetId": null,
+  "canonicalActivityId": null,
+  "canonicalEntityIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "automatedFetchingApproved": false,
+  "rightsCleared": false,
+  "communityPermissionVerified": false,
+  "gates": {
+    "canonicalIdentity": false,
+    "rights": false,
+    "communityReview": false,
+    "currentEvents": false,
+    "independentQa": false,
+    "promotion": false
+  },
+  "independentQaMeaning": "Independent review completed for this receipt; promotion-quality report/body verification failed, so producer independentQa/promotion gates remain false.",
+  "benchmark": {
+    "earnedPoints": 0,
+    "newCanonicalEntities": 0,
+    "newCountriesCompleted": 0,
+    "newCountryBaseline": 0,
+    "cost": "unknown",
+    "tokens": "unknown"
+  },
+  "limitations": [
+    "Producer historical failed continuation/find calls are recorded history, not independently replayed.",
+    "Reports endpoint E73-3 not opened during QA; remains producer failed endpoint, not verified equal to live navigation target.",
+    "No institutional entity deduplication, current-event authority, rules authority or permissions established."
+  ]
+}

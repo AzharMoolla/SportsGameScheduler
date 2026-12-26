@@ -1,0 +1,453 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-12-17T08:10:04.348Z",
+  "scope": "Synthetic candidate revision policy; not approved production behavior",
+  "image_id": "sha256:69bacad2d537e24ac7f3e54cf875c3f0c2e8a985a40db3f63d27ab777748cd67",
+  "container_name": "atlas-revision-lab-1797495004348-14032",
+  "checks": [
+    {
+      "label": "Higher material authority supersedes lower provider, same reviewed UUID",
+      "passed": true,
+      "row": {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "date": "2027-01-02",
+        "state": "scheduled",
+        "provider": "official",
+        "revision": 1,
+        "authority": 100
+      }
+    },
+    {
+      "label": "Six parallel differing same-provider revisions converge to freshest revision",
+      "passed": true,
+      "revisions": [
+        2,
+        5,
+        3,
+        9,
+        4,
+        8
+      ],
+      "clients": [
+        {
+          "id": "00000000-0000-4000-8000-000000000001",
+          "tx": 751,
+          "pid": 141,
+          "action": "apply",
+          "revision": 2
+        },
+        {
+          "id": "00000000-0000-4000-8000-000000000001",
+          "tx": 752,
+          "pid": 149,
+          "action": "apply",
+          "revision": 5
+        },
+        {
+          "id": "00000000-0000-4000-8000-000000000001",
+          "tx": 753,
+          "pid": 162,
+          "action": "stale_provider_revision",
+          "revision": 3
+        },
+        {
+          "id": "00000000-0000-4000-8000-000000000001",
+          "tx": 754,
+          "pid": 163,
+          "action": "apply",
+          "revision": 9
+        },
+        {
+          "id": "00000000-0000-4000-8000-000000000001",
+          "tx": 755,
+          "pid": 164,
+          "action": "stale_provider_revision",
+          "revision": 4
+        },
+        {
+          "id": "00000000-0000-4000-8000-000000000001",
+          "tx": 756,
+          "pid": 165,
+          "action": "stale_provider_revision",
+          "revision": 8
+        }
+      ],
+      "row": {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "date": "2027-01-11",
+        "state": "scheduled",
+        "provider": "official",
+        "revision": 9,
+        "authority": 100
+      }
+    },
+    {
+      "label": "Late older same-provider revision cannot revert material date",
+      "passed": true,
+      "decision": {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "tx": 757,
+        "pid": 179,
+        "action": "stale_provider_revision",
+        "revision": 6
+      },
+      "row": {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "date": "2027-01-11",
+        "state": "scheduled",
+        "provider": "official",
+        "revision": 9,
+        "authority": 100
+      }
+    },
+    {
+      "label": "Numerically newer low-authority provider cannot overwrite official facts",
+      "passed": true,
+      "decision": {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "tx": 758,
+        "pid": 193,
+        "action": "lower_material_authority",
+        "revision": 1000
+      },
+      "row": {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "date": "2027-01-11",
+        "state": "scheduled",
+        "provider": "official",
+        "revision": 9,
+        "authority": 100
+      }
+    },
+    {
+      "label": "Equal-authority different-provider conflict holds rather than timestamp tie-break",
+      "passed": true,
+      "decision": {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "tx": 759,
+        "pid": 207,
+        "action": "equal_authority_cross_provider_conflict",
+        "revision": 999
+      }
+    },
+    {
+      "label": "Explicit cancellation advances revision with same canonical ID",
+      "passed": true,
+      "row": {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "date": "2027-01-11",
+        "state": "cancelled",
+        "provider": "official",
+        "revision": 10,
+        "authority": 100
+      }
+    },
+    {
+      "label": "Newer scheduled observation alone cannot silently resume cancellation",
+      "passed": true,
+      "decision": {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "tx": 761,
+        "pid": 229,
+        "action": "resume_requires_reviewed_correction",
+        "revision": 11
+      },
+      "row": {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "date": "2027-01-11",
+        "state": "cancelled",
+        "provider": "official",
+        "revision": 10,
+        "authority": 100
+      }
+    },
+    {
+      "label": "Explicit reviewed official correction resumes with before/after audit",
+      "passed": true,
+      "row": {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "date": "2027-01-13",
+        "state": "scheduled",
+        "provider": "official",
+        "revision": 12,
+        "authority": 100
+      },
+      "audit": [
+        {
+          "id": "00000000-0000-4000-8000-000000000001",
+          "provider": "community",
+          "revision": 1,
+          "action": "apply",
+          "before": {
+            "date": "2027-01-01",
+            "state": "scheduled",
+            "provider": null,
+            "revision": null,
+            "authority": 0
+          },
+          "after": {
+            "date": "2027-01-01",
+            "state": "scheduled",
+            "provider": "community",
+            "revision": 1,
+            "authority": 10
+          }
+        },
+        {
+          "id": "00000000-0000-4000-8000-000000000001",
+          "provider": "official",
+          "revision": 1,
+          "action": "apply",
+          "before": {
+            "date": "2027-01-01",
+            "state": "scheduled",
+            "provider": "community",
+            "revision": 1,
+            "authority": 10
+          },
+          "after": {
+            "date": "2027-01-02",
+            "state": "scheduled",
+            "provider": "official",
+            "revision": 1,
+            "authority": 100
+          }
+        },
+        {
+          "id": "00000000-0000-4000-8000-000000000001",
+          "provider": "official",
+          "revision": 2,
+          "action": "apply",
+          "before": {
+            "date": "2027-01-02",
+            "state": "scheduled",
+            "provider": "official",
+            "revision": 1,
+            "authority": 100
+          },
+          "after": {
+            "date": "2027-01-04",
+            "state": "scheduled",
+            "provider": "official",
+            "revision": 2,
+            "authority": 100
+          }
+        },
+        {
+          "id": "00000000-0000-4000-8000-000000000001",
+          "provider": "official",
+          "revision": 5,
+          "action": "apply",
+          "before": {
+            "date": "2027-01-04",
+            "state": "scheduled",
+            "provider": "official",
+            "revision": 2,
+            "authority": 100
+          },
+          "after": {
+            "date": "2027-01-07",
+            "state": "scheduled",
+            "provider": "official",
+            "revision": 5,
+            "authority": 100
+          }
+        },
+        {
+          "id": "00000000-0000-4000-8000-000000000001",
+          "provider": "official",
+          "revision": 9,
+          "action": "apply",
+          "before": {
+            "date": "2027-01-07",
+            "state": "scheduled",
+            "provider": "official",
+            "revision": 5,
+            "authority": 100
+          },
+          "after": {
+            "date": "2027-01-11",
+            "state": "scheduled",
+            "provider": "official",
+            "revision": 9,
+            "authority": 100
+          }
+        },
+        {
+          "id": "00000000-0000-4000-8000-000000000001",
+          "provider": "official",
+          "revision": 10,
+          "action": "apply",
+          "before": {
+            "date": "2027-01-11",
+            "state": "scheduled",
+            "provider": "official",
+            "revision": 9,
+            "authority": 100
+          },
+          "after": {
+            "date": "2027-01-11",
+            "state": "cancelled",
+            "provider": "official",
+            "revision": 10,
+            "authority": 100
+          }
+        },
+        {
+          "id": "00000000-0000-4000-8000-000000000001",
+          "provider": "official",
+          "revision": 12,
+          "action": "reviewed_correction",
+          "before": {
+            "date": "2027-01-11",
+            "state": "cancelled",
+            "provider": "official",
+            "revision": 10,
+            "authority": 100
+          },
+          "after": {
+            "date": "2027-01-13",
+            "state": "scheduled",
+            "provider": "official",
+            "revision": 12,
+            "authority": 100
+          }
+        }
+      ]
+    },
+    {
+      "label": "Old cancellation cannot revert reviewed resumed facts",
+      "passed": true,
+      "decision": {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "tx": 763,
+        "pid": 264,
+        "action": "stale_provider_revision",
+        "revision": 0
+      }
+    },
+    {
+      "label": "Unknown revision/provider authority and unreviewed identities hold without writes",
+      "passed": true,
+      "holds": [
+        {
+          "action": "hold",
+          "reason": "unknown_identity_uid_or_revision"
+        },
+        {
+          "action": "hold",
+          "reason": "unknown_provider_authority"
+        },
+        {
+          "action": "hold",
+          "reason": "identity_not_reviewed"
+        },
+        {
+          "action": "hold",
+          "reason": "unknown_identity_uid_or_revision"
+        }
+      ],
+      "counts_before": {
+        "events": 1,
+        "observations": 15,
+        "mappings": 3
+      },
+      "counts_after": {
+        "events": 1,
+        "observations": 15,
+        "mappings": 3
+      }
+    },
+    {
+      "label": "Provider UID canonical collision rolls back new event and preserves mapping",
+      "passed": true,
+      "exit_code": 3,
+      "reason": "canonical_mapping_collision",
+      "counts": {
+        "events": 1,
+        "candidate_exists": false,
+        "mapping_preserved": true
+      }
+    },
+    {
+      "label": "Identical revision replays; same revision with changed payload fails closed",
+      "passed": true,
+      "replay": {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "tx": 765,
+        "pid": 334,
+        "action": "replay",
+        "revision": 12
+      },
+      "conflict_exit_code": 3,
+      "reason": "same_revision_payload_conflict"
+    }
+  ],
+  "production_connections": 0,
+  "cleanup": {
+    "confirmed": true,
+    "stop_exit_code": 0
+  },
+  "image": {
+    "id": "sha256:69bacad2d537e24ac7f3e54cf875c3f0c2e8a985a40db3f63d27ab777748cd67",
+    "digests": [
+      "postgres@sha256:69bacad2d537e24ac7f3e54cf875c3f0c2e8a985a40db3f63d27ab777748cd67"
+    ],
+    "tags": [
+      "postgres:17-alpine"
+    ],
+    "created": "2026-12-08T01:21:51.579206933Z"
+  },
+  "isolation": {
+    "network": "none",
+    "port_bindings": {},
+    "mounts": [],
+    "tmpfs": {
+      "/var/lib/postgresql/data": "rw,nosuid,size=128m",
+      "/var/run/postgresql": "rw,nosuid,size=8m"
+    },
+    "memory_bytes": 268435456,
+    "nano_cpus": 1000000000,
+    "pids_limit": 96,
+    "auto_remove": true
+  },
+  "postgres_version": "17.12",
+  "final": {
+    "events": 1,
+    "mappings": 3,
+    "observations": 15,
+    "audit_entries": 7,
+    "heads": [
+      {
+        "provider": "community",
+        "revision": 1000
+      },
+      {
+        "provider": "official",
+        "revision": 12
+      },
+      {
+        "provider": "peer-official",
+        "revision": 999
+      }
+    ]
+  },
+  "final_canonical": {
+    "id": "00000000-0000-4000-8000-000000000001",
+    "date": "2027-01-13",
+    "state": "scheduled",
+    "provider": "official",
+    "revision": 12,
+    "authority": 100
+  },
+  "passed": true,
+  "finished_at": "2026-12-17T08:10:13.809Z",
+  "limitations": [
+    "Candidate synthetic authority policy only; owner has not approved these semantics for production.",
+    "Provider revisions are explicitly monotonic synthetic integers; real providers may not expose comparable revisions.",
+    "Material date/status share one synthetic authority rank; production field-specific precedence remains unresolved.",
+    "No timestamp-based authority, fuzzy identity, production migration or real-source correctness tested.",
+    "Read-only review flags are trusted synthetic constants; no authorization/RLS proof.",
+    "Parallel clients exercise transactions and row locks, not sustained load or global exactly-once delivery."
+  ]
+}

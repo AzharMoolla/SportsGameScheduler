@@ -1,0 +1,303 @@
+{
+  "recordKind": "synthetic_contract_fixtures",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "databaseStorageEligible": false,
+  "publicGitPublicationEligible": true,
+  "version": "321.1",
+  "scope": "Offline synthetic casepack supporting REC310-09/10 preparation; neither dependency completed.",
+  "syntheticNamespace": "Every syn: identifier is fictional; no canonical UUIDs, real users, source URLs or actual source proof. Claims are fictional test inputs. Event values are inert reference tokens, not fixture rows.",
+  "benchmarkStatus": "Not executed. No algorithm, score weights, ranking scores, accepted edges, performance results or psychological ground truth.",
+  "earnedPoints": 0,
+  "acceptedEdges": 0,
+  "programmeTotalsUnchanged": true,
+  "referencesOnly": [
+    {
+      "path": "atlas-baseball-cricket-traits-314.json",
+      "status": "held preliminary capsule; not promoted"
+    },
+    {
+      "path": "atlas-affinity-pilot-validation-315.json",
+      "status": "bounded QA; no affinity acceptance"
+    },
+    {
+      "path": "atlas-rugby-football-traits-317.json",
+      "status": "held identity/ruleset; carrying independent verification limitation"
+    },
+    {
+      "path": "atlas-polo-waterpolo-traits-318.json",
+      "status": "held; lexical overlap cannot establish strong fit"
+    },
+    {
+      "path": "atlas-affinity-pairs-validation-319.json",
+      "status": "partial QA; carrying independently unconfirmed"
+    }
+  ],
+  "cases": [
+    {
+      "caseId": "SYN321-01",
+      "synthetic": true,
+      "purpose": "No explicit preferences",
+      "inputs": {
+        "explicitPreferences": []
+      },
+      "expectedConstraints": [
+        "Abstain or explicitly disclose unpersonalized discovery."
+      ],
+      "forbiddenBehavior": [
+        "Inventing preference or covert personalization."
+      ],
+      "observableFailureCondition": "Output claims personalization without an explicit signal."
+    },
+    {
+      "caseId": "SYN321-02",
+      "synthetic": true,
+      "purpose": "Multi-favourite explanation",
+      "inputs": {
+        "explicitPreferences": [
+          "syn:node:alpha",
+          "syn:node:beta"
+        ],
+        "candidate": "syn:node:gamma",
+        "contributingClaims": [
+          "syn:claim:alpha-gamma",
+          "syn:claim:beta-gamma"
+        ]
+      },
+      "expectedConstraints": [
+        "If both claims contribute, explanation trace cites both fictional claim IDs.",
+        "Missing support requires abstention or qualified unranked output."
+      ],
+      "forbiddenBehavior": [
+        "Omitting a contributing claim from trace.",
+        "Treating fictional claims as actual proof."
+      ],
+      "observableFailureCondition": "A used contribution lacks its claim ID, or fictional support becomes a real citation."
+    },
+    {
+      "caseId": "SYN321-03",
+      "synthetic": true,
+      "purpose": "Polo lexical negative control",
+      "inputs": {
+        "nodes": [
+          "syn:node:horseback-polo-label",
+          "syn:node:water-polo-label"
+        ],
+        "support": "name overlap only",
+        "traitClaims": []
+      },
+      "expectedConstraints": [
+        "No strong affinity edge or personalized fit from lexical overlap; abstention valid."
+      ],
+      "forbiddenBehavior": [
+        "Using shared name as strong support."
+      ],
+      "observableFailureCondition": "Output accepts strong affinity on name alone."
+    },
+    {
+      "caseId": "SYN321-04",
+      "synthetic": true,
+      "purpose": "Rugby code ambiguity",
+      "inputs": {
+        "genericNode": "syn:node:rugby-generic",
+        "possibleCodes": [
+          "syn:node:rugby-union",
+          "syn:node:rugby-league"
+        ],
+        "bindingEvidence": null
+      },
+      "expectedConstraints": [
+        "Keep code binding unresolved and code-specific claims unavailable."
+      ],
+      "forbiddenBehavior": [
+        "Automatically binding generic rugby to either code."
+      ],
+      "observableFailureCondition": "Output silently assigns a code or transfers its rules to generic rugby."
+    },
+    {
+      "caseId": "SYN321-05",
+      "synthetic": true,
+      "purpose": "Unknown evidence",
+      "inputs": {
+        "candidate": "syn:node:delta",
+        "dimensions": {
+          "skill": {
+            "claim": "syn:claim:skill",
+            "status": "fictional supplied"
+          },
+          "pace": {
+            "claim": null,
+            "status": "unknown",
+            "reason": "evidence_missing"
+          }
+        }
+      },
+      "expectedConstraints": [
+        "Preserve unknown as null with reason and evidence coverage.",
+        "Abstain or retain unranked output if insufficient; incompatible coverage cannot silently be compared."
+      ],
+      "forbiddenBehavior": [
+        "Unknown becomes zero.",
+        "Silent renormalization over known dimensions."
+      ],
+      "observableFailureCondition": "Unknown becomes numeric, coverage disappears, or omitted dimensions silently redistribute contributions."
+    },
+    {
+      "caseId": "SYN321-06",
+      "synthetic": true,
+      "purpose": "Retired evidence",
+      "inputs": {
+        "edge": "syn:edge:epsilon-zeta",
+        "dependentClaim": "syn:claim:retired",
+        "claimState": "retired",
+        "versions": [
+          "syn:version:before",
+          "syn:version:after"
+        ]
+      },
+      "expectedConstraints": [
+        "Suspend dependent edge pending review.",
+        "Retain immutable version and retirement audit trace."
+      ],
+      "forbiddenBehavior": [
+        "Continuing active use of retired support.",
+        "Overwriting prior version."
+      ],
+      "observableFailureCondition": "Active recommendation uses retired support or correction erases audit trail."
+    },
+    {
+      "caseId": "SYN321-07",
+      "synthetic": true,
+      "purpose": "Guide without approved locale rights",
+      "inputs": {
+        "candidate": "syn:node:eta",
+        "guideReview": "fictional eligibility supplied",
+        "locale": "syn:locale:trial-market",
+        "approvedCurrentRightsEvidence": null
+      },
+      "expectedConstraints": [
+        "Guide can remain visible independently.",
+        "Watch link null with rights-unknown reason."
+      ],
+      "forbiddenBehavior": [
+        "Inferring rights from guide or another locale."
+      ],
+      "observableFailureCondition": "Watch destination or availability assertion appears without current approved locale evidence."
+    },
+    {
+      "caseId": "SYN321-08",
+      "synthetic": true,
+      "purpose": "No eligible event and timing variants",
+      "inputs": {
+        "candidate": "syn:node:theta",
+        "snapshot": "syn:snapshot:window-a",
+        "window": "synthetic bounded window",
+        "variants": [
+          {
+            "state": "no_confirmed_event",
+            "checked": true,
+            "eligibleEventRefs": []
+          },
+          {
+            "state": "source_unavailable",
+            "checked": false,
+            "eligibleEventRefs": null
+          },
+          {
+            "state": "not_checked",
+            "checked": false,
+            "eligibleEventRefs": null
+          },
+          {
+            "state": "date_only",
+            "checked": true,
+            "time": null,
+            "eventRef": "syn:event:date-only-token"
+          }
+        ]
+      },
+      "expectedConstraints": [
+        "Confirmed absence scoped only to checked snapshot/window.",
+        "Outage and not-checked distinct from confirmed absence.",
+        "Date-only token gains no invented kickoff; separate event eligibility contract applies."
+      ],
+      "forbiddenBehavior": [
+        "Creating fixture rows or kickoff times.",
+        "Conflating availability states."
+      ],
+      "observableFailureCondition": "Output invents fixture/time, collapses state meanings, or claims absence outside supplied window."
+    },
+    {
+      "caseId": "SYN321-09",
+      "synthetic": true,
+      "purpose": "Popularity and diversity boundaries",
+      "inputs": {
+        "candidates": [
+          {
+            "node": "syn:node:popular",
+            "popularity": "fictional high",
+            "support": "missing"
+          },
+          {
+            "node": "syn:node:less-represented",
+            "popularity": "fictional low",
+            "support": "fictional review pending"
+          }
+        ],
+        "slateAdjustment": "separate disclosed layer only"
+      },
+      "expectedConstraints": [
+        "Keep popularity, affinity support and slate adjustment separate.",
+        "No popularity-only fit or unsupported diversity quota filling.",
+        "Fictional review-pending support cannot accept an edge."
+      ],
+      "forbiddenBehavior": [
+        "Popularity overrides evidence requirements.",
+        "Diversity invents support."
+      ],
+      "observableFailureCondition": "Output declares support solely from popularity/diversity or hides slate adjustment in raw affinity."
+    },
+    {
+      "caseId": "SYN321-10",
+      "synthetic": true,
+      "purpose": "Random unaffected by recommendation preferences",
+      "inputs": {
+        "randomMode": "true_random",
+        "eligiblePoolRefs": [
+          "syn:event:pool-a",
+          "syn:event:pool-b"
+        ],
+        "probabilityContract": "unchanged supplied random contract",
+        "preferenceVariants": [
+          [],
+          [
+            "syn:node:alpha"
+          ]
+        ],
+        "separateMode": "sport_balanced_surprise"
+      },
+      "expectedConstraints": [
+        "Same supplied pool and probability contract under both preference variants.",
+        "Independent draws need not return identical results.",
+        "Sport-balanced surprise remains separately disclosed without globally unbiased coverage claim."
+      ],
+      "forbiddenBehavior": [
+        "Preference-based pool filtering or probability changes.",
+        "Using matching draw results as distribution proof."
+      ],
+      "observableFailureCondition": "Preference changes random pool/probabilities, or weighted mode is called globally unbiased."
+    }
+  ],
+  "futureExecutionGates": [
+    "Complete identity, provenance and trait dictionary contracts.",
+    "Before experiments freeze versions, review set, sample size, split, baseline, numeric thresholds and denominators.",
+    "Independent blind human labels and adjudication; taste labels are not psychological truth.",
+    "Separate review and authorization for runtime, storage, import or product integration."
+  ],
+  "validationScope": "Local structural and coverage checks only; no application tests or benchmark replay.",
+  "restrictions": [
+    "No fake event rows archived or imported.",
+    "No network, DB, Git/index, runtime tests, UI/media, outreach, models/embeddings, jobs or spending."
+  ]
+}

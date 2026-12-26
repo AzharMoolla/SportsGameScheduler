@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "batch": 245,
+  "title": "Source-specific permission clarification drafts",
+  "status": "internal_drafts_owner_review_required_no_outreach",
+  "observedAtUtc": "2026-12-20T20:54:34Z",
+  "estimatedSizePoints": 2,
+  "earnedPoints": 0,
+  "inputs": [
+    {
+      "path": "docs/atlas-source-permission-requests.md",
+      "sha256": "87b7db0e133c34707607054cf4f88b46bc1e6472cc2d7ed8b974ba8e9b38e952"
+    },
+    {
+      "path": "docs/atlas-audience-baseline-delta-213.json",
+      "sha256": "d464d169be7c0e08b46c49ea61fe9c30bd9a504b5be6634bd2f46bfa52e51e9b"
+    },
+    {
+      "path": "docs/atlas-curling-watch-delta-224.json",
+      "sha256": "49f77814ebae4df43bfe68720ebeea6a079d37490f1a70072ba3475b3189d355"
+    },
+    {
+      "path": "docs/atlas-handball-watch-delta-234.json",
+      "sha256": "9b9c16a008983ef9c97b96ef4fd2506cecbec1653ed0f268b686c1295f4eeb1f"
+    },
+    {
+      "path": "docs/atlas-padel-watch-delta-241.json",
+      "sha256": "a3c88c5c218efe3efaeccf1478ad5d27fdfb3ca7db6d921a99b0be95a7a9c904"
+    },
+    {
+      "path": "docs/atlas-ausplay-participation-proxy-242.json",
+      "sha256": "a0c32a9ce60de61c66fa3555dcd20c144c23b188d094be347e380d7f2397023d"
+    }
+  ],
+  "reusedTemplate": "docs/atlas-source-permission-requests.md",
+  "overlapReview": {
+    "method": "Targeted local source-name search in the existing request template",
+    "result": "No existing source-specific entries for these five publishers; generic limited-scope request reused, not duplicated as five form letters",
+    "exhaustiveAllRepositorySearch": false
+  },
+  "commonScope": {
+    "serviceContext": "Sports scheduling/discovery with an optional paid subscription; no ads or affiliate/ticket commissions, per existing template",
+    "internalUse": "Ask separately about private database research storage; owner storage authorization is not publisher permission",
+    "laterUse": "Ask separately about original factual summaries and official links; calendar exports and factual social use require distinct clarification if proposed",
+    "exclusions": [
+      "Source prose/full tables",
+      "Images, logos, video or rulebook bodies",
+      "Login/paywall bypass",
+      "Private subscriber content",
+      "Implied endorsement"
+    ],
+    "controls": [
+      "Approved endpoints and access rate",
+      "Attribution and link conditions",
+      "Cache and retention",
+      "Geographic/content/season limits",
+      "Revision, withdrawal and correction route"
+    ]
+  },
+  "drafts": [
+    {
+      "id": "PERM245-NETBALL",
+      "publisher": "World Netball",
+      "producer": "docs/atlas-audience-baseline-delta-213.json",
+      "policyUrl": "https://netball.sport/terms-of-use/",
+      "policyLocators": [
+        "How you may use material on our sites",
+        "Rules about linking to our sites"
+      ],
+      "requestedFields": [
+        "Metric name and definition",
+        "Edition and measurement period",
+        "Measured territory and methodology attribution",
+        "Minimal numerical observations only if expressly permitted"
+      ],
+      "scopeUncertainty": "Producer reported commercial-use and linking restrictions; independent terms recheck was unavailable in QA214. Current applicability remains unconfirmed.",
+      "questions": [
+        "Does the policy permit private internal storage of a small number of audience observations for a service with optional paid subscriptions, without copying report text or tables?",
+        "If separately permitted, may Silbo publish original factual summaries with source attribution and official report links? Please specify numerical, methodology, linking and correction restrictions."
+      ],
+      "refreshProposal": "No polling proposed; ask whether explicit report revisions may be checked and what retention/expiry is allowed.",
+      "recipient": null,
+      "verifiedContactRoute": null,
+      "deliveryStatus": "not_sent",
+      "permissionGranted": false
+    },
+    {
+      "id": "PERM245-CURLING",
+      "publisher": "Curling Channel provider",
+      "producer": "docs/atlas-curling-watch-delta-224.json",
+      "policyUrl": "https://curlingchannel.tv/terms-and-conditions",
+      "policyLocators": [
+        "4.6.2",
+        "4.6.7"
+      ],
+      "requestedFields": [
+        "Official event/service URL",
+        "Explicit country availability or exclusions",
+        "Package/account requirement labels",
+        "Live/replay inventory and observation date"
+      ],
+      "scopeUncertainty": "Provider-origin access/retention hold; separate worldcurling.org announcements are not automatically covered by this provider policy.",
+      "questions": [
+        "Is limited service-metadata access and private research retention permitted for Silbo, or is a separate written grant required before any further provider acquisition?",
+        "Could a grant separately cover factual country-specific viewing summaries and official destination links, excluding player/video, subscription content and source prose? Which territories, fields and expiry conditions apply?"
+      ],
+      "refreshProposal": "Ask for a permitted endpoint and low-rate or event-triggered review ceiling; no current polling or retries.",
+      "recipient": null,
+      "verifiedContactRoute": null,
+      "deliveryStatus": "not_sent",
+      "permissionGranted": false
+    },
+    {
+      "id": "PERM245-VIAPLAY",
+      "publisher": "Viaplay Group",
+      "producer": "docs/atlas-handball-watch-delta-234.json",
+      "policyUrl": "https://press.viaplaygroup.dk/terms-and-conditions-viaplaygroup",
+      "policyLocators": [
+        "General",
+        "License and Site Access"
+      ],
+      "requestedFields": [
+        "Announced competition/season",
+        "Explicit territorial allocation and exceptions",
+        "Official service destination URL",
+        "Publication/revision date"
+      ],
+      "scopeUncertainty": "Press-service terms were found on a different origin from the corporate newsroom release; applicability to that release has not been established.",
+      "questions": [
+        "Do these press-service terms govern the investigated corporate newsroom release, and is there a resource-specific permission for factual rights-announcement metadata?",
+        "If permitted, may limited original factual notes be stored privately and later cited with official links? Please separate internal retention, public summaries, territory scope and any required press-use qualification."
+      ],
+      "refreshProposal": "Ask whether release updates may be checked and cached at an approved cadence; no rights values or polling currently retained.",
+      "recipient": null,
+      "verifiedContactRoute": null,
+      "deliveryStatus": "not_sent",
+      "permissionGranted": false
+    },
+    {
+      "id": "PERM245-FIP",
+      "publisher": "International Padel Federation",
+      "producer": "docs/atlas-padel-watch-delta-241.json",
+      "policyUrl": "https://www.padelfip.com/legal/",
+      "policyLocators": [
+        "Ownership of the Site and its Contents",
+        "Use of the Site items1–2"
+      ],
+      "requestedFields": [
+        "Competition/edition name",
+        "Factual schedule or rights validity dates",
+        "Explicit broadcaster territories and exceptions",
+        "Official event/watch URL"
+      ],
+      "scopeUncertainty": "Acquisition stopped at the padelfip.com policy hold. Premier Padel and Red Bull routes were not treated as permission substitutes.",
+      "questions": [
+        "Is a limited written grant available for access to factual calendar and country-viewing metadata, with private internal retention and separately authorized original summaries/official links?",
+        "Which exact endpoints, fields, attribution and territorial limitations would such a grant cover, and would dates/rights revisions require withdrawal or correction? No copying of article text, full tables, marks or media is proposed."
+      ],
+      "refreshProposal": "Request an approved low-rate mechanism and cache/removal limits; no extraction or alternate acquisition while unresolved.",
+      "recipient": null,
+      "verifiedContactRoute": null,
+      "deliveryStatus": "not_sent",
+      "permissionGranted": false
+    },
+    {
+      "id": "PERM245-ASC",
+      "publisher": "Australian Sports Commission",
+      "producer": "docs/atlas-ausplay-participation-proxy-242.json",
+      "policyUrl": "https://www.ausport.gov.au/clearinghouse/copyright",
+      "additionalPolicyUrls": [
+        "https://www.ausport.gov.au/legal_information/copyright"
+      ],
+      "policyLocators": [
+        "Use of content and licensing",
+        "Commercial or derivative use"
+      ],
+      "requestedFields": [
+        "One adult participation cohort and period",
+        "Sport-level estimates only if permitted",
+        "Age/denominator/methodology and uncertainty metadata",
+        "Dataset revision and attribution"
+      ],
+      "scopeUncertainty": "Default publisher restrictions were observed; no applicable resource-specific permissive licence for current AusPlay tables was established. A catalogue label was not inherited.",
+      "questions": [
+        "Is there a resource-specific licence for the exact AusPlay table/version that permits the proposed service use, overriding or supplementing the default publisher conditions?",
+        "If permission is available, can one comparable adult cohort be stored privately and later displayed as an explicitly labelled participation proxy, with required methodology, uncertainty, attribution and revision notices? Participation would not be described as audience or global following."
+      ],
+      "refreshProposal": "Ask which releases may be reviewed, retention/derivative limits and whether historical versions may be preserved; no table values or collection retained.",
+      "recipient": null,
+      "verifiedContactRoute": null,
+      "deliveryStatus": "not_sent",
+      "permissionGranted": false
+    }
+  ],
+  "reviewBeforeAnySend": [
+    "Owner must authorize outreach explicitly",
+    "Verify correct public rights/policy recipient and source applicability",
+    "Confirm exact requested fields and uses; obtain named permissions rather than treating silence as consent"
+  ],
+  "s06Status": "blocked_permission_not_obtained_no_outreach_authorized",
+  "webRequests": 0,
+  "messagesSent": 0,
+  "formsSubmitted": 0,
+  "providerPayloadValuesRetained": 0,
+  "databaseWrites": 0,
+  "canonicalImports": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "limitations": "Offline drafts only; no current policy revalidation, recipient verification, legal determination or permission grant."
+}

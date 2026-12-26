@@ -1,0 +1,32 @@
+{
+  "schemaVersion":1,
+  "batch":262,
+  "status":"producer_complete_independent_QA_required_mixed_year_surface_hold",
+  "estimatedSizePoints":3,
+  "earnedPoints":0,
+  "observedAtUtc":"2026-12-20T21:06:26Z",
+  "inputs":[
+    {"path":"docs/atlas-boccia-calendar-watch-179.json","sha256":"f7509d8f95ac87db137b2cd6be1931e2b14476b7ed59d1696cc0ce18e1056c0b"},
+    {"path":"docs/atlas-boccia-calendar-watch-validation-179.json","sha256":"b2b7ab184a4bee17e2a3e57627a2c0d14a8972a6097663c28d4d565cb5e2d863"}
+  ],
+  "overlap":{"scope":"Targeted current index and179 packet review, not exhaustive deduplication","existing":"179 researched Cape Town and current rule metadata","delta":"Montreal exact edition and narrower organizer competition window; no new sport identity or repeated rules research","exactHostUrlSearchResult":"No match returned in targeted current-index/179 search"},
+  "edition":{"sport":"Boccia","name":"Montreal 2027 World Boccia Cup","country":"CA","city":"Montréal","nativeEventId":null,"canonicalId":null,"datePrecision":"date_only_parent_and_competition_windows_separate","federationWindow":{"start":"2027-04-22","endInclusive":"2027-04-30","source":"S262-FED","scope":"Announced federation event interval, not individual matches"},"organizerCompetitionCandidate":{"start":"2027-04-24","endInclusive":"2027-04-29","venueName":"Aréna Maurice-Richard","source":"S262-HOST","scope":"Explicit Time and Place paragraph, not fixture start times"},"timezone":null,"utcStart":null,"limits":["Host page title still says2026 while its header and event paragraph say2027","Linked venue directory body still says2026; not accepted as verified2027 venue-address binding","No arrival/departure explanation inferred for broader federation window","No individual match, BC-class schedule, classification availability or athlete eligibility inferred"]},
+  "sources":[
+    {"id":"S262-HOST","url":"https://defisportif.com/en/athletes-en/competitive-sports/international-sports/boccia-world-open-tournament/","status":"readable_mixed_year_surface","locators":"2,46,55–61,113","sourcePublishedAt":null,"retention":"Minimal original date/venue metadata only"},
+    {"id":"S262-FED","url":"https://www.worldboccia.com/2026/10/26/zagreb-and-astana-confirmed-as-qualification-venues-for-la-2028-paralympics/","status":"readable_reused_parent_source_new_selected_row","locators":"79,119–123","sourcePublishedAt":"2026-10-26","retention":"One selected edition row paraphrased; full calendar not retained"},
+    {"id":"S262-POLICY","url":"https://defisportif.com/en/the-organization/privacy-policy-and-information-security/","status":"verification_challenge_no_retry_no_body_retained"},
+    {"id":"S262-VENUES","url":"https://defisportif.com/en/the-event/competition-sites/","status":"readable_2026_body_2027_header","locators":"2,49–61,106","retention":"Version caution and venue/city identity only; no addresses retained"}
+  ],
+  "sourcePolicy":{"footer":"Copyright reserved","reuseLicence":"unknown","policyRead":"Verification challenge; stopped further acquisition with no retry or alternate route","scope":"Original minimal factual notes only; no full calendar/body/table, contact details, addresses, images or medical information stored","bulkAcquisitionEligible":false,"consumerPublicationEligible":false},
+  "viewing":{"countryTargets":["AR","AU","BR","CA","CN","FR","DE","IN","ID","IT","JP","MX","KR","RU","SA","ZA","TR","GB","US"],"status":"unknown_all19","reason":"No same-edition viewing statement inspected; social/video menu and host geography establish no entitlement","consumerLinks":[],"playbackVerified":false},
+  "requests":{"queries":["site.worldboccia.com 2027 calendar World Cup"],"openAttempts":["https://defisportif.com/en/athletes-en/competitive-sports/international-sports/boccia-world-open-tournament/","https://www.worldboccia.com/2026/10/26/zagreb-and-astana-confirmed-as-qualification-venues-for-la-2028-paralympics/","https://defisportif.com/en/the-organization/privacy-policy-and-information-security/","https://defisportif.com/en/the-event/competition-sites/"],"queryCount":1,"openCount":4,"readable":3,"challenge":1,"maxQueries":3,"maxOpens":5,"sequenceNote":"The policy and venue clicks were dispatched together before the policy challenge result; no requests followed it","meaning":"Declared tool operations, not HTTP requests, billed tokens or cost"},
+  "nextObjective":"Independent date/grain/version QA; require current authoritative edition confirmation before promoting organizer candidate. Reopen venue/policy and viewing questions only on a new readable authorized source or permission, without challenge retries.",
+  "productionEligible":false,
+  "importEligible":false,
+  "publicationEligible":false,
+  "canonicalImports":0,
+  "newCanonicalIdentities":0,
+  "completeCountryBaselines":0,
+  "verifiedConsumerWatchLinks":0,
+  "mediaFetches":0
+}

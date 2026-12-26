@@ -1,0 +1,39 @@
+{
+  "schemaVersion":1,
+  "batch":250,
+  "producerBatch":247,
+  "status":"pass_bounded_parent_edition_date_place_metadata",
+  "reviewedAtUtc":"2026-12-20T20:56:38Z",
+  "estimatedSizePoints":2,
+  "earnedPoints":0,
+  "productionEligible":false,
+  "producerUnchanged":true,
+  "inputs":[
+    {"path":"docs/atlas-dragonboat-calendar-delta-247.json","sha256":"297475ed892a71944188bc5396e48418d6330670acd14f6ecd0324bcd027fbc7"},
+    {"path":"docs/atlas-dragonboat-calendar-delta-247.md","sha256":"47d4f006d61496ba9dc1364f88d627b98a62d4df41db9f47afe15824712447b9"}
+  ],
+  "checks":[
+    {"area":"edition_dates","result":"Official invitation identifies the18th IDBF World Dragon Boat Racing Championships and17–24October2027. Directory independently agrees. These are inclusive date-only parent bounds, not individual races or kickoff times."},
+    {"area":"place","result":"Official directory explicitly names Kwun Tong Promenade, Hong Kong, China. Source place wording is preserved; no coordinates, timezone or mainland-CN viewing entitlement inferred."},
+    {"area":"competition_grain","result":"Directory separates World Dragon Boat Racing Championships from a later Club Crew World Championships entry. No ICF event or club calendar merged. Detailed national-team eligibility rules were not independently inspected, so no roster/qualification interpretation accepted."},
+    {"area":"source_dates","result":"Invitation publication date16December2026 is distinct from news-release label2026-10 and event year2027. No source revision date inferred."},
+    {"area":"policy_export","result":"Privacy page concerns personal-data handling and supplies no calendar reuse licence in inspected material. Selected producer files contain minimal original metadata and locators, no bodies, contacts, entrants or assets. Unknown reuse and consumer-publication holds remain; selected-file review is not legal clearance or repository-wide DLP."},
+    {"area":"viewing","result":"No2027rights or playback destination accepted. Historical livestream exclusion is preserved; no player opened or2025right rolled forward. All19G20cases remain unknown, not unavailable."},
+    {"area":"accounting","result":"Producer ledger supports1search/4opens. QA made3officialopens, zero searches/retries. These are declared tool operations, not HTTP, billed tokens or cost."}
+  ],
+  "qaRequests":[
+    {"url":"https://www.dragonboat.sport/news/official-invitation-2027-18th-idbf-world-dragon-boat-racing-championships-hong-kong-china/","result":"readable","locators":"82–96"},
+    {"url":"https://www.dragonboat.sport/events/idbf-championships-ccwc-wdbrc/","result":"readable","locators":"82–121"},
+    {"url":"https://www.dragonboat.sport/privacy-policy/","result":"readable_privacy_not_calendar_reuse_licence","locators":"82–87"}
+  ],
+  "qaOpenAttempts":3,
+  "qaSearchQueries":0,
+  "qaBudgetMaxOpens":3,
+  "remainingHolds":["Final race programme and native identity","Individual-race times and venue coordinates","Reuse/publication permission","Exact-edition viewing rights and country access","Detailed eligibility/classification rules"],
+  "canonicalImports":0,
+  "newCanonicalIdentities":0,
+  "completeCountryBaselines":0,
+  "verifiedConsumerWatchLinks":0,
+  "mediaFetches":0,
+  "wholeQuestionClosure":false
+}

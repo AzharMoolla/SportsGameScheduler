@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "batch": "130-independent-review",
+  "queueObjective": "NEXT36-06",
+  "reviewedAtUtc": "2026-12-20T11:33:32.1852681Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "decision": "PASS_bounded_staged_receipt_HOLD_unreplayed_mechanics_and_activation",
+  "earnedPoints": 0,
+  "producer": {
+    "file": "docs/atlas-moringue-depth-130.json",
+    "sha256": "facf5209e3b678a4783b88be6a01075ce0f0809d88590d65bd2c1e1304aab445",
+    "document": "docs/atlas-moringue-depth-130.md",
+    "documentSha256": "87c4804941c682d820f40020497ed780b09c7e80a045702a053612a06feaf357"
+  },
+  "lineage": [
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "pointer": "/definitions/5",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "actualSha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-moringue-research-42.json",
+      "pointer": "/",
+      "sha256": "735d527c5f32a5cd9d333ab1a14675349767645615c537128f9f449c787b921b",
+      "actualSha256": "735d527c5f32a5cd9d333ab1a14675349767645615c537128f9f449c787b921b",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-moringue-validation-42.json",
+      "pointer": "/",
+      "sha256": "8d37026fec845bca80893dd9ca19577840d5497c21541733435f6d5b1054fa17",
+      "actualSha256": "8d37026fec845bca80893dd9ca19577840d5497c21541733435f6d5b1054fa17",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-global-expansion-20a.json",
+      "pointer": "/leads/3",
+      "sha256": "61301466ed7da45404eefa7213dc108c17ea7be0db3b918e6810db6859dd422a",
+      "actualSha256": "61301466ed7da45404eefa7213dc108c17ea7be0db3b918e6810db6859dd422a",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-media-references-26.json",
+      "pointer": "/references/4",
+      "sha256": "091997dc56a8f969bbbfb04bcb1ee523832dbcbc7703cae76f283c4a04ee1583",
+      "actualSha256": "091997dc56a8f969bbbfb04bcb1ee523832dbcbc7703cae76f283c4a04ee1583",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-media-references-validation-26.json",
+      "pointer": "/",
+      "sha256": "3f4e534ff012c6b5f0409be91a7b296134a7296324fedb8ee64231e4ec96d6c2",
+      "actualSha256": "3f4e534ff012c6b5f0409be91a7b296134a7296324fedb8ee64231e4ec96d6c2",
+      "matches": true
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "pointer": "/",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "actualSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-viewer-watch-markets-94.json",
+      "pointer": "/",
+      "sha256": "43e6d23d67004a8c4066471c05aa8072e8d1c5fefe8d68fa011f619f6237214c",
+      "actualSha256": "43e6d23d67004a8c4066471c05aa8072e8d1c5fefe8d68fa011f619f6237214c",
+      "matches": true
+    }
+  ],
+  "budget": {
+    "primaryOpenOperations": 3,
+    "maximumPrimaryOpens": 3,
+    "readableDestinations": 2,
+    "failedOpens": 1,
+    "failedRetries": 0,
+    "searchQueries": 0,
+    "textFindCalls": 3,
+    "noMatchFindCalls": 1,
+    "mediaFetches": 0,
+    "downloads": 0,
+    "previews": 0,
+    "contacts": 0,
+    "spend": 0,
+    "underlyingHttpRequests": null
+  },
+  "sourceChecks": [
+    {
+      "url": "https://sites.ffkarate.fr/liguereunion/wp-content/uploads/sites/122/2026/09/Reglement-Moringue-Combat_.pdf",
+      "finding": "Booklet mechanics not independently replayed; producer clause pointers remain attribution only.",
+      "status": "failed_tool_access_no_retry",
+      "toolReceipt": "turn968view0",
+      "locator": null,
+      "sourceId": "MOR130-05"
+    },
+    {
+      "url": "https://sites.ffkarate.fr/liguereunion/calendrier/pdf/",
+      "finding": "Two selected future competition announcements and separate picnic/gathering labels supported. Header20/12/2026 is generated metadata, not immutable publication edition.",
+      "status": "readable_public_pdf_text",
+      "toolReceipt": "turn968view1;turn970view0;turn970view1;turn970view2",
+      "locator": "index0 line1; index4 lines357-359; index5 lines374-378,400; index6 line432",
+      "sourceId": "MOR130-02"
+    },
+    {
+      "url": "https://sites.ffkarate.fr/liguereunion/2026/10/11/moringue-1er-galo-au-dojo-regional-le-10-octobre/",
+      "finding": "Report supports occurred-as-reported10 October2026 parent; results and media unopened.",
+      "status": "readable_public_text",
+      "toolReceipt": "turn968view2",
+      "locator": "lines79,84-95",
+      "sourceId": "MOR130-01"
+    }
+  ],
+  "checks": [
+    {
+      "pointer": "/guideDelta/booklet",
+      "status": "PASS_scoping_HOLD_mechanics",
+      "finding": "Assaut/combat/Zako remain CKMT source-defined and producer-attributed. No independent age/contact/timing/judging replay. Effective edition and current event adoption unknown; no universal code or supersession of scholarly42 established."
+    },
+    {
+      "pointer": "/eventKindTaxonomy",
+      "status": "PASS_bounded_separation",
+      "finding": "Prior42 performance/instruction/academic distinctions preserved, not reopened. Calendar picnic and gatherings do not establish competitive fixtures."
+    },
+    {
+      "pointer": "/parentObservations/0",
+      "status": "PASS_historical_only",
+      "finding": "Report dated11 October2026 describes10 October2026 competition at Champ Fleuri. No winner extracted."
+    },
+    {
+      "pointer": "/parentObservations/1",
+      "status": "PASS_announced_date_only",
+      "finding": "20 March2027 championship at Gymnase St Paul; occurrence, participants, exact time and rules unknown."
+    },
+    {
+      "pointer": "/parentObservations/2",
+      "status": "PASS_announced_date_only",
+      "finding": "10 April2027 regional dojo competition.14H-23H remains allocation, not first bout/public opening; no UTC time inferred."
+    },
+    {
+      "pointer": "/calendarCurrentness",
+      "status": "PASS_current_header_HOLD_mutation_replay",
+      "finding": "QA header20/12/2026 matches later producer receipt. Earlier18/12/2026 remains producer-observed, not independently replayed. No immutable source bytes/hash claimed."
+    },
+    {
+      "pointer": "/watchRights",
+      "status": "PASS_unknowns",
+      "finding": "Five subjects each separately carry19 G20 sovereign markets:95 unknown subject-market cells. No territorial/service/package/live/replay/highlights conclusion; location, language and embedded links prove no entitlement."
+    },
+    {
+      "pointer": "/photoMetadata",
+      "status": "PASS_inherited_metadata_only",
+      "finding": "MEDIA26-05 lineage preserved; no new visual/license inspection or final-use approval."
+    },
+    {
+      "pointer": "/publicExport",
+      "status": "PASS_bounded_payload_review",
+      "finding": "Producer pair contains narrow factual summaries/URLs/provenance, no raw or restricted corpus. Public access is not reuse clearance."
+    }
+  ],
+  "offlineChecks": {
+    "lineageHashesMatch": true,
+    "lineagePointersReviewed": [
+      "/definitions/5",
+      "/",
+      "/",
+      "/leads/3",
+      "/references/4",
+      "/",
+      "/",
+      "/"
+    ],
+    "sourceIdsReviewed": [
+      "MOR130-01",
+      "MOR130-02",
+      "MOR130-03",
+      "MOR130-04",
+      "MOR130-05"
+    ],
+    "sourceReferencesResolve": true,
+    "reviewPointersResolve": true,
+    "canonicalIdsNull": true,
+    "activationFlagsClosed": true,
+    "watchMarketTargetsMatchPolicy": true,
+    "subjects": 5,
+    "marketsPerSubject": 19,
+    "unknownSubjectMarketCells": 95,
+    "verifiedConsumerRightsConclusions": 0,
+    "newCanonicalEntities": 0
+  },
+  "limits": [
+    "Booklet and university content not independently replayed.",
+    "Future occurrence/cancellation and event-specific adopted code remain unverified.",
+    "No completeness, cultural qualification or source reuse clearance claim."
+  ],
+  "canonicalEntityIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "pollingApproved": false,
+  "mediaApproved": false,
+  "canonicalCreationApproved": false,
+  "automaticMergeApproved": false,
+  "producerEdited": false,
+  "publicExport": {
+    "privateArchive": null,
+    "restrictedCorpusSaved": false,
+    "classification": "narrow_factual_summaries_and_source_URLs_only",
+    "rawSourceCorpusSaved": false
+  },
+  "recommendation": "Accept bounded staged receipt and conservative classifications only; retain mechanics/current-adoption, cultural review, event-currentness, rights and media holds. No programme credit or activation."
+}

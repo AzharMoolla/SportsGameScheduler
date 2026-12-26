@@ -1,3 +1,4 @@
+import { useWatchTerritory } from '../lib/watchTerritory'
 import { ExternalLink } from 'lucide-react'
 import { useWatchOptions } from '../data/watchLinks'
 import { watchBrandStyle } from '../lib/watchBrand'
@@ -26,7 +27,7 @@ export function WatchProviderBadges({
   variant = 'paper',
   className = '',
 }: WatchProviderBadgesProps) {
-  const region = (regionCode ?? 'US').toUpperCase()
+  const { territory: region } = useWatchTerritory(regionCode)
   const { links } = useWatchOptions({ eventId, leagueId, leagueName, sportKey, regionCode: region, limit })
   const visible = links.slice(0, maxVisible)
   const hidden = links.slice(visible.length)
@@ -50,24 +51,28 @@ export function WatchProviderBadges({
       <div className="flex shrink-0 flex-nowrap items-center gap-1.5">
         {visible.map((link) => {
           const style = watchBrandStyle(link)
+          const description = link.countryMatched
+            ? `${link.scope === 'event' ? 'Event listing' : 'Check coverage'} on ${link.name} for ${region}; local restrictions may apply`
+            : `Check coverage on ${link.name} · general guide · country unverified`
           return (
             <a
               key={`${link.name}-${link.href}`}
               href={link.href}
               target="_blank"
               rel="noopener noreferrer"
-              title={`${link.scope === 'event' ? 'Event listing' : 'Check coverage'} on ${link.name} for ${region}; local restrictions may apply`}
+              title={description}
+              aria-label={link.countryMatched ? undefined : style.label + ' · ' + description}
               onClick={(event) => event.stopPropagation()}
               className={`watch-provider-badge watch-link-motion inline-flex h-7 min-w-10 shrink-0 items-center justify-center rounded-md border px-2 font-mono text-[10px] font-black uppercase leading-none tracking-wide shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${style.className}`}
             >
-              <span>{style.label}</span>
+              <span className="text-center">{style.label}{!link.countryMatched && <span className="mt-0.5 block">Guide</span>}</span>
               <ExternalLink size={10} className="ml-1 opacity-70" aria-hidden="true" />
             </a>
           )
         })}
         {extra > 0 && (
           <span
-            title={`Also on ${hidden.map((link) => link.name).join(', ')} — expand the event for all options`}
+            title={`More links: ${hidden.map(link => link.countryMatched ? link.name : link.name + ' (country unverified)').join(', ')} — expand the event for all options`}
             aria-label={`${extra} more: ${hidden.map((link) => link.name).join(', ')}`}
             className={`inline-flex h-7 shrink-0 cursor-help items-center rounded-md border px-2 font-mono text-[10px] font-black ${extraClass}`}
           >

@@ -1,0 +1,21 @@
+# Official announced-route contract extension140
+
+Implemented offline; **independent QA pending**. Size2, zero earned points. [Exact inputs, before/after outputs, hashes and checks](atlas-announced-route-contract-140.json). No production or viewing-rights activation.
+
+Lead selected the narrow compatible contract after the QA139 freeze: existing `observation.platforms` retains reviewed service-scoped routes for an official announcement without recent matching playback. Ordinary unknown rows still withhold routes. No new public field was introduced. The viewing/94 contracts had not expressly required current-day announcement retention or specified its field; this is an explicit contract extension, not a claim that earlier105 acceptance was invalid.
+
+The resolver changes one assignment beside the verified-playback filter. When zero reviewed services have recent matching playback and the row is an official announcement, scoped service links survive into its announcement observation. All existing source, country, GB-ENG, subject, content, service/package identity, legal/local/edition date, privacy, freshness and safe-URL gates remain in place. Future/directory and early held/expired/restrictions paths are unchanged. A recent scoped playback still produces the existing verified destination. An unplayed announcement has empty `destinations`, false `playbackVerified`, and no promoted access cost, login requirement or package identity.
+
+The existing105 effective exact-offer postfilter applies to these retained links. Renamed blocked offers disappear in either row order. A distinct package at the same URL or a distinct destination survives. Public source provenance survives blocked-route filtering; private rows retain their existing short redaction.
+
+Before: resolver SHA256 `531f855cfe516c2c74c85617e4b9e9f5f6bf8f18c895899baa354432a2576923`, tests `d96535bbb37151271eb4527744c34326851052b0b289ccf3cbcb2fab300c29ef`. QA139 froze these bytes at **2026-12-20T11:50:09.327Z**, passed24 exact cases/26 tests/23 independent controls, and released the writer. Its completed MD/JSON hashes are pinned in this receipt.
+
+After: resolver SHA256 `de1b9d91032b9f1a27db861c2325c0c6b997e285caf369810958b1f7155b2e85`, tests `4b8754d3971110d330e70d62d0badcb54ec550c1087c8fe52b2bad0297093cd4`. These are exact working-file bytes; later line-ending normalization requires updated receipts.
+
+Focused Node checks passed **54/54:30 watch and24 adjacent**. The24 frozen139 inputs change exactly two outputs: current announcement without playback and current announcement with stale playback each retain one scoped route. The other22 outputs remain exact, including future/directory positives and unknown, foreign, missing GB-ENG, stale and private controls. Six current blackout/order/alternative cases pass, as do15 additional negative gate mutations, a current recent-playback positive, all17 exact source105 preservation outputs, and the six historical observation states `announcement_future, directory, unknown, expired, expired, held`.
+
+The first new-test run passed29/30: a new assertion incorrectly assumed the existing early invalid-edition held path hid routes. It was corrected to explicitly preserve that path; resolver logic was not broadened to satisfy the assertion. Final checks pass. Existing restrictions-unknown, expired-edition and invalid-edition early-route policies remain separate review questions.
+
+Reproduce with `node --test scripts/atlas/watch-evidence.node-test.mjs scripts/atlas/observation-schema.node-test.mjs scripts/atlas/research-intake.node-test.mjs scripts/atlas/refresh-plan.node-test.mjs`. No full application/browser/HTML checks were run in this bounded task. Fresh independent QA must assess this revision before acceptance; root retains the actual staged export guard and release checks.
+
+Only the resolver, its Node tests and this140 MD/JSON pair were written. All fixtures are synthetic public examples; no private corpus, network, source producer, QA file, Git/index, UI, DB, dependencies, jobs, media or spending changes. All production/import/publication/promotion/social/rights/playback gates remain false. No imports, canonical identities, country baselines or programme credit. The existing hard stop remains20December2026at15:07:59UTC.

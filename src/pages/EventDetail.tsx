@@ -1,3 +1,5 @@
+import { WatchTerritoryPicker } from '../components/WatchTerritoryPicker'
+import { coversViewer, listingLabel, useWatchTerritory } from '../lib/watchTerritory'
 import { ScheduleMark } from '../components/ScheduleMark'
 import { ProgrammeArt } from '../components/ProgrammeArt'
 import { FightTimingPanel } from '../components/FightTimingPanel'
@@ -38,6 +40,8 @@ const STATUS_TONE: Record<string, 'secondary' | 'muted' | 'warning'> = {
 export function EventDetailPage() {
   const { eventId } = useParams()
   const { prefs, toggleFollow, followedLeagueIds, followedCompetitorIds, followedEventIds } = useAppState()
+  const defaultRegion = prefs.broadcastRegion || prefs.regionCode
+  const { country: regionCode, territory } = useWatchTerritory(defaultRegion)
   const { event, loading, configured, error } = useEvent(eventId, true)
 
   useDocumentMeta({
@@ -92,7 +96,7 @@ export function EventDetailPage() {
   const when = eventWhen(event, prefs.timezone, timeOpts, t('event.timeTbd', undefined, prefs.locale))
   const venue = [event.venue, event.venueCity, event.venueCountry].filter(Boolean).join(', ')
   const leagueFollowed = event.leagueId ? followedLeagueIds.includes(event.leagueId) : false
-  const regionCode = prefs.broadcastRegion || prefs.regionCode
+  const listings = event.broadcasts.filter(b => coversViewer(territory, [b.country.toUpperCase()]))
 
   function exportIcs() {
     downloadBlob(createMultiSportIcsBlob([event!], { reminderMinutes: [60] }), exportFilename('event', 'ics'))
@@ -213,11 +217,12 @@ export function EventDetailPage() {
         <PanelHeading title={t('home.watchTitle', undefined, prefs.locale)}>
           <Tv size={18} className="text-primary" />
         </PanelHeading>
-        {event.broadcasts.some(b => b.country.toUpperCase() === regionCode.toUpperCase()) ? (
+        <WatchTerritoryPicker defaultRegion={defaultRegion} />
+        {listings.length ? (
           <div className="space-y-2">
-          <p className="text-xs text-muted">{regionCode} channel listings · local blackout and subscription restrictions may apply.</p>
+          <p className="text-xs text-muted">{territory} channel listings · playback depends on your package and local restrictions.</p>
           <ul className="space-y-1 text-sm">
-            {event.broadcasts.filter(b => b.country.toUpperCase() === regionCode.toUpperCase()).map((b, i) => {
+            {listings.map((b, i) => {
               const provider = matchWatchProvider(b.channel, regionCode)
               const link = provider ? watchLinkFor(provider.key) : null
               const href = safeWatchUrl(b.streamUrl) ?? link?.href
@@ -236,7 +241,7 @@ export function EventDetailPage() {
                   ) : (
                     <span className="font-medium">{b.channel}</span>
                   )}
-                  <span className="text-muted">· {b.kind}</span>
+                  <span className="text-muted">· {listingLabel(b.kind)}{!safeWatchUrl(b.streamUrl) && link ? ' · Provider directory' : ''}</span>
                 </li>
               )
             })}

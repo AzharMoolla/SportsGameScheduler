@@ -1,0 +1,558 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-17T08:20:43Z",
+  "scope": "Bounded manual Central America/Caribbean discovery; research leads only, not connectors, coverage or sporting events",
+  "comparisonInputs": [
+    "docs/data/atlas-sources-reconciled.json",
+    "docs/data/atlas-research-source-index.json",
+    "docs/atlas-event-research-01.json",
+    "docs/atlas-event-research-02.json",
+    "phase_2/data/SILBO_V02_EVENT_OBSERVATIONS.csv",
+    "phase_3/data/SILBO_V03_EVENT_OBSERVATIONS.csv"
+  ],
+  "budget": {
+    "searchQueries": 6,
+    "primaryPageOperationsIncludingRereadsAndFailedOpens": 15,
+    "maxQueries": 6,
+    "maxPageOperations": 15,
+    "accountsOrBypass": false
+  },
+  "method": "Exact conservative normalizeUrl and source hash match existing registry convention. URL novelty is not provider novelty. Search-only and linked-but-unread evidence are explicitly weaker than inspected pages. No schedule dates inferred from title years.",
+  "areas": [
+    {
+      "code": "BZ",
+      "name": "Belize",
+      "selection": "No area-named URL found in preflight index search; inspect NOC and federation directory",
+      "result": "New directory branch; calendar research remains incomplete",
+      "languageObserved": [
+        "English"
+      ]
+    },
+    {
+      "code": "HT",
+      "name": "Haiti",
+      "selection": "No area-named URL found in preflight index search; inspect French NOC branch",
+      "result": "New institutional branch; empty events response and affiliate link challenge recorded",
+      "languageObserved": [
+        "French"
+      ]
+    },
+    {
+      "code": "AW",
+      "name": "Aruba",
+      "selection": "No relevant area provider found; unrelated aruba.it hosting domain is not Aruba coverage",
+      "result": "New athletics and aquatic calendar leads; actual date rows not retrieved",
+      "languageObserved": [
+        "English",
+        "Dutch document title",
+        "Spanish organization name"
+      ]
+    },
+    {
+      "code": "SR",
+      "name": "Suriname",
+      "selection": "Existing P3-SRC-0152 homepage but no useful local schedule branch in index; Caribbean sporting-region research, geographically South America",
+      "result": "Reobservation only; federation navigation resolves same homepage, no new URL yield",
+      "languageObserved": [
+        "English",
+        "Dutch and Spanish interface options"
+      ]
+    }
+  ],
+  "defaultEvidencePolicy": {
+    "manualFactualResearch": "owner_authorized",
+    "automatedFetchAndRedistributionScope": "unknown_not_cleared",
+    "watchRights": "unknown",
+    "imageRights": "unknown",
+    "productionEligible": false,
+    "canonicalSportMapping": "unreviewed",
+    "countryWideCoverageClaim": false
+  },
+  "leads": [
+    {
+      "id": "EXP04C-001",
+      "area": "BZ",
+      "url": "https://www.belizeolympic.org/",
+      "organization": "Belize Olympic & Commonwealth Games Association",
+      "providerGroup": "belize-noc",
+      "role": "national_multisport_homepage",
+      "language": "en",
+      "sportFamilies": [
+        "multisport"
+      ],
+      "categories": [
+        "Olympic",
+        "Commonwealth"
+      ],
+      "evidenceMode": "page_inspected",
+      "countryEvidence": "Page identifies itself as Belize NOC; Panam Sports profile links this exact host",
+      "currentness": "Homepage metadata 2024-09-03, historical 2022/2023 news. Leadership conflicts with Panam profile: do not treat people fields as current.",
+      "scheduleEvidence": "Named Games families only; no future fixture dates",
+      "priority": "directory_followup",
+      "stagingSourceId": "atlas-url-bcd9ff8bc3445575a02c",
+      "urlAlreadyIndexed": false,
+      "newToOriginalRegistry": true,
+      "newToCurrentResearchIndex": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "EXP04C-002",
+      "area": "BZ",
+      "url": "https://www.belizeolympic.org/national-federations/",
+      "organization": "Belize Olympic & Commonwealth Games Association",
+      "providerGroup": "belize-noc",
+      "role": "national_federation_directory",
+      "language": "en",
+      "sportFamilies": [
+        "athletics",
+        "basketball",
+        "bodybuilding",
+        "boxing",
+        "canoeing",
+        "cricket",
+        "cycling",
+        "fencing",
+        "football",
+        "judo",
+        "karate",
+        "rugby",
+        "sailing",
+        "softball",
+        "table tennis",
+        "tennis",
+        "triathlon",
+        "volleyball",
+        "weightlifting",
+        "shooting"
+      ],
+      "categories": [],
+      "evidenceMode": "page_inspected",
+      "countryEvidence": "Belize-named federation roster on linked national NOC site",
+      "currentness": "Page metadata 2018-07-20; current membership and suspended shooting status require recheck",
+      "scheduleEvidence": "Directory only; repeated president/secretary rows are not separate federations; private contact fields deliberately not copied",
+      "priority": "high_directory_yield",
+      "stagingSourceId": "atlas-url-31ced1b2664dd321718a",
+      "urlAlreadyIndexed": false,
+      "newToOriginalRegistry": true,
+      "newToCurrentResearchIndex": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "EXP04C-003",
+      "area": "BZ",
+      "url": "https://www.panamsports.org/en/olympic-committees/belize-olympic-and-commonwealth-games-association/",
+      "organization": "Panam Sports",
+      "providerGroup": "panam-sports",
+      "role": "regional_noc_directory",
+      "language": "en",
+      "sportFamilies": [
+        "multisport"
+      ],
+      "categories": [],
+      "evidenceMode": "page_inspected",
+      "countryEvidence": "Belize member profile links national NOC site",
+      "currentness": "Undated member profile; identity corroboration only, leadership differs from national homepage",
+      "scheduleEvidence": "No event dates",
+      "priority": "identity_reference",
+      "stagingSourceId": "atlas-url-8751362231854a6f48cd",
+      "urlAlreadyIndexed": false,
+      "newToOriginalRegistry": true,
+      "newToCurrentResearchIndex": true,
+      "existingProviderHost": true,
+      "productionEligible": false
+    },
+    {
+      "id": "EXP04C-004",
+      "area": "HT",
+      "url": "https://comiteolympiquehaitien.com/",
+      "organization": "Comité Olympique Haïtien",
+      "providerGroup": "haiti-noc",
+      "role": "national_multisport_homepage",
+      "language": "fr",
+      "sportFamilies": [
+        "multisport",
+        "aquatics",
+        "cycling",
+        "skiing"
+      ],
+      "categories": [
+        "Junior"
+      ],
+      "evidenceMode": "page_inspected",
+      "countryEvidence": "National organization and Port-au-Prince address; IOC and ANOC search results name same NOC",
+      "currentness": "Latest visible news February 2026; listed event August 2025 historical",
+      "scheduleEvidence": "Historical parent Games entry; displayed 3h00–3h00 is not a trusted fixture kickoff",
+      "priority": "directory_followup",
+      "stagingSourceId": "atlas-url-7ff67dd5e461b8fe89a3",
+      "urlAlreadyIndexed": false,
+      "newToOriginalRegistry": true,
+      "newToCurrentResearchIndex": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "EXP04C-005",
+      "area": "HT",
+      "url": "https://comiteolympiquehaitien.com/people/federations-et-associations",
+      "organization": "Comité Olympique Haïtien",
+      "providerGroup": "haiti-noc",
+      "role": "directory_shell",
+      "language": "fr",
+      "sportFamilies": [
+        "multisport"
+      ],
+      "categories": [],
+      "evidenceMode": "page_inspected",
+      "countryEvidence": "Linked from national NOC homepage",
+      "currentness": "No update date; no enumerated federation roster in returned page",
+      "scheduleEvidence": "None",
+      "priority": "held_low_yield",
+      "stagingSourceId": "atlas-url-e223dbf2b07180073851",
+      "urlAlreadyIndexed": false,
+      "newToOriginalRegistry": true,
+      "newToCurrentResearchIndex": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "EXP04C-006",
+      "area": "HT",
+      "url": "https://comiteolympiquehaitien.com/events",
+      "organization": "Comité Olympique Haïtien",
+      "providerGroup": "haiti-noc",
+      "role": "events_archive_empty_response",
+      "language": "fr",
+      "sportFamilies": [
+        "multisport"
+      ],
+      "categories": [],
+      "evidenceMode": "page_inspected",
+      "countryEvidence": "National NOC event navigation",
+      "currentness": "Returned no matching events at observation; not proof Haiti has no future sport",
+      "scheduleEvidence": "Zero retrieved events",
+      "priority": "held_zero_yield",
+      "stagingSourceId": "atlas-url-23a2ddc74bf481860a1d",
+      "urlAlreadyIndexed": false,
+      "newToOriginalRegistry": true,
+      "newToCurrentResearchIndex": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "EXP04C-007",
+      "area": "HT",
+      "url": "https://comiteolympiquehaitien.com/directory/bowling-point",
+      "organization": "Comité Olympique Haïtien",
+      "providerGroup": "haiti-noc",
+      "role": "misleading_affiliate_navigation",
+      "language": "unknown",
+      "sportFamilies": [],
+      "categories": [],
+      "evidenceMode": "challenge_page",
+      "countryEvidence": "Actual destination of liste affiliés link; URL slug does not verify bowling affiliation",
+      "currentness": "Robot verification; stopped without bypass",
+      "scheduleEvidence": "None",
+      "priority": "held_do_not_automate",
+      "stagingSourceId": "atlas-url-20dd061bae6b2cbe4486",
+      "urlAlreadyIndexed": false,
+      "newToOriginalRegistry": true,
+      "newToCurrentResearchIndex": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "EXP04C-008",
+      "area": "HT",
+      "url": "https://comiteolympiquehaitien.com/statuts",
+      "organization": "Comité Olympique Haïtien",
+      "providerGroup": "haiti-noc",
+      "role": "governance_reference",
+      "language": "fr",
+      "sportFamilies": [
+        "multisport"
+      ],
+      "categories": [],
+      "evidenceMode": "search_result_only",
+      "countryEvidence": "Statutes identify Haitian NOC and federation membership framework",
+      "currentness": "Search describes approximately three-year-old publication; current instrument version unverified",
+      "scheduleEvidence": "None; no roster inferred from membership rules",
+      "priority": "governance_followup",
+      "stagingSourceId": "atlas-url-c81794cf063c658ada71",
+      "urlAlreadyIndexed": false,
+      "newToOriginalRegistry": true,
+      "newToCurrentResearchIndex": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "EXP04C-009",
+      "area": "AW",
+      "url": "https://aaf.aw/records/calendar/",
+      "organization": "Aruba Athletic Federation",
+      "providerGroup": "aruba-athletics",
+      "role": "calendar_lead_unread",
+      "language": "en_search_snippet",
+      "sportFamilies": [
+        "athletics"
+      ],
+      "categories": [],
+      "evidenceMode": "search_result_then_inaccessible_open",
+      "countryEvidence": "Search result identifies federation and Oranjestad Aruba address",
+      "currentness": "Search heading 2026 calendar; current date rows unavailable",
+      "scheduleEvidence": "No future dates verified",
+      "priority": "high_calendar_followup",
+      "stagingSourceId": "atlas-url-12ac762c6d7ee5614393",
+      "urlAlreadyIndexed": false,
+      "newToOriginalRegistry": true,
+      "newToCurrentResearchIndex": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "EXP04C-010",
+      "area": "AW",
+      "url": "https://www.olympicaruba.com/",
+      "organization": "Comité Olímpico Arubano",
+      "providerGroup": "aruba-noc",
+      "role": "national_noc_homepage_inaccessible",
+      "language": "unknown",
+      "sportFamilies": [
+        "multisport"
+      ],
+      "categories": [],
+      "evidenceMode": "inaccessible_open",
+      "countryEvidence": "IOC and Panam directory results link http://www.olympicaruba.com; HTTPS attempt not verified as same working resource",
+      "currentness": "Inaccessible; protocol alias remains unverified",
+      "scheduleEvidence": "None",
+      "priority": "identity_followup",
+      "stagingSourceId": "atlas-url-5647bc03eeec2f83bd73",
+      "urlAlreadyIndexed": false,
+      "newToOriginalRegistry": true,
+      "newToCurrentResearchIndex": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "EXP04C-011",
+      "area": "AW",
+      "url": "https://arubaaquatics.org/",
+      "organization": "Aruba Aquatics",
+      "providerGroup": "aruba-aquatics",
+      "role": "national_federation_resources",
+      "language": "en_with_nl_resource_labels",
+      "sportFamilies": [
+        "swimming",
+        "artistic swimming",
+        "open water swimming",
+        "water polo"
+      ],
+      "categories": [
+        "age-group records links; event eligibility unknown"
+      ],
+      "evidenceMode": "page_inspected",
+      "countryEvidence": "Federation self-identification plus indexed statutes describe Aruba registered office and COA affiliation",
+      "currentness": "Calendar navigation 2026–2027 and resource 2026 labels; footer 2024 does not date fixtures",
+      "scheduleEvidence": "Links calendar but no actual event rows on landing page",
+      "priority": "high_calendar_followup",
+      "stagingSourceId": "atlas-url-aa7cdb242607238e3254",
+      "urlAlreadyIndexed": false,
+      "newToOriginalRegistry": true,
+      "newToCurrentResearchIndex": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "EXP04C-012",
+      "area": "AW",
+      "url": "https://drive.google.com/file/d/1bO3E-2NYltoCcIldHL6e77kqq8i4NeXs/view?usp=sharing",
+      "organization": "Aruba Aquatics calendar hosted on Google Drive",
+      "providerGroup": "aruba-aquatics",
+      "role": "federation_linked_calendar_document_unread",
+      "language": "unknown",
+      "sportFamilies": [
+        "aquatics"
+      ],
+      "categories": [],
+      "evidenceMode": "federation_link_then_loading_shell",
+      "countryEvidence": "Exact Calendar 2026–2027 destination from federation resource menu",
+      "currentness": "Document title 2026–2027 only; content not retrieved, interface offers sign in",
+      "scheduleEvidence": "No dates, venue, eligibility or future event verified; do not change endpoint or sign in to bypass",
+      "priority": "high_manual_calendar_review",
+      "stagingSourceId": "atlas-url-b054c7ab15bab10c8825",
+      "urlAlreadyIndexed": false,
+      "newToOriginalRegistry": true,
+      "newToCurrentResearchIndex": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "EXP04C-013",
+      "area": "AW",
+      "url": "https://www.panamsports.org/en/olympic-committees/comite-olimpico-arubano/",
+      "organization": "Panam Sports",
+      "providerGroup": "panam-sports",
+      "role": "regional_noc_directory",
+      "language": "en",
+      "sportFamilies": [
+        "multisport"
+      ],
+      "categories": [],
+      "evidenceMode": "search_result_only",
+      "countryEvidence": "Aruba NOC member profile and Oranjestad Aruba address",
+      "currentness": "Undated profile; no independently checked officeholders",
+      "scheduleEvidence": "None",
+      "priority": "identity_reference",
+      "stagingSourceId": "atlas-url-409c8e98ab70883b64a2",
+      "urlAlreadyIndexed": false,
+      "newToOriginalRegistry": true,
+      "newToCurrentResearchIndex": true,
+      "existingProviderHost": true,
+      "productionEligible": false
+    },
+    {
+      "id": "EXP04C-014",
+      "area": "AW",
+      "url": "https://www.olympics.com/ioc/aruba",
+      "organization": "International Olympic Committee",
+      "providerGroup": "ioc",
+      "role": "international_noc_directory",
+      "language": "en",
+      "sportFamilies": [
+        "multisport"
+      ],
+      "categories": [],
+      "evidenceMode": "search_result_only",
+      "countryEvidence": "Aruba NOC profile identifies official domain and Oranjestad address",
+      "currentness": "Profile update date unverified",
+      "scheduleEvidence": "None",
+      "priority": "identity_reference",
+      "stagingSourceId": "atlas-url-c29119352c582429cdb2",
+      "urlAlreadyIndexed": false,
+      "newToOriginalRegistry": true,
+      "newToCurrentResearchIndex": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "EXP04C-015",
+      "area": "AW",
+      "url": "https://www.gobierno.aw/en/nominations-for-strea-deportivo-aruba-2025-officially-open",
+      "organization": "Government of Aruba / ministry sports announcement",
+      "providerGroup": "aruba-government",
+      "role": "government_sport_network_reference",
+      "language": "en",
+      "sportFamilies": [
+        "multisport"
+      ],
+      "categories": [
+        "athlete recognition; not fixture eligibility"
+      ],
+      "evidenceMode": "search_result_only",
+      "countryEvidence": "Government announcement references COA and Aruba Sports Union affiliated federations",
+      "currentness": "Dated June 24 2026, nomination deadline July 5 2026; historical administrative dates",
+      "scheduleEvidence": "Not a sporting competition or calendar",
+      "priority": "network_followup",
+      "stagingSourceId": "atlas-url-232eb977bb34be1b49c6",
+      "urlAlreadyIndexed": false,
+      "newToOriginalRegistry": true,
+      "newToCurrentResearchIndex": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "EXP04C-016",
+      "area": "AW",
+      "url": "https://arubaaquatics.org/wp-content/uploads/2024/11/AAF-2023-Statuten-Engels.pdf#page=2",
+      "organization": "Aruba Aquatics",
+      "providerGroup": "aruba-aquatics",
+      "role": "federation_governance_reference",
+      "language": "en_translation_of_nl_instrument",
+      "sportFamilies": [
+        "aquatics"
+      ],
+      "categories": [],
+      "evidenceMode": "search_result_only",
+      "countryEvidence": "Indexed text identifies Aruba registered office and COA affiliation",
+      "currentness": "Filename instrument 2023, upload path 2024; neither proves present rules edition",
+      "scheduleEvidence": "None; translation authority and current validity unresolved",
+      "priority": "identity_governance_followup",
+      "stagingSourceId": "atlas-url-8fe9f3b2cf0bea35bb58",
+      "urlAlreadyIndexed": false,
+      "newToOriginalRegistry": true,
+      "newToCurrentResearchIndex": true,
+      "existingProviderHost": false,
+      "productionEligible": false
+    },
+    {
+      "id": "EXP04C-017",
+      "area": "SR",
+      "url": "https://surolympic.org/",
+      "organization": "Surinaams Olympisch Comité",
+      "providerGroup": "suriname-noc",
+      "role": "existing_multisport_homepage_reobservation",
+      "language": "en_with_nl_es_options",
+      "sportFamilies": [
+        "multisport"
+      ],
+      "categories": [],
+      "evidenceMode": "page_inspected",
+      "countryEvidence": "Organization self-identifies Suriname national committee and Paramaribo office",
+      "currentness": "Calendar/federation headings present but opened representation lacks event or roster rows; search snippet showed broad Games year labels, not usable fixtures",
+      "scheduleEvidence": "Federation navigation resolves same root; zero new URL or future event yield",
+      "originalSourceIds": [
+        "P3-SRC-0152"
+      ],
+      "priority": "held_existing_branch",
+      "stagingSourceId": "atlas-url-782d20dc703aeecf86aa",
+      "urlAlreadyIndexed": true,
+      "newToOriginalRegistry": false,
+      "newToCurrentResearchIndex": false,
+      "existingProviderHost": true,
+      "productionEligible": false,
+      "existingOriginalSourceIds": [
+        "P3-SRC-0152"
+      ]
+    }
+  ],
+  "futureEvents": [],
+  "eventComparison": "No future sporting event date was retrieved at adequate primary precision. Therefore zero new event observations, no parent-to-fixture expansion, and no event dedup/import candidates against original P2/P3 or research01/02.",
+  "gaps": {
+    "searchedZeroYield": [
+      "HT events response",
+      "HT affiliate destination challenge",
+      "SR federation navigation new URLs",
+      "AW calendar document content"
+    ],
+    "unsearched": [
+      "Guatemala",
+      "Honduras",
+      "El Salvador",
+      "Nicaragua",
+      "Costa Rica",
+      "Panama",
+      "Curaçao",
+      "Bonaire",
+      "Sint Maarten",
+      "other Caribbean jurisdictions"
+    ],
+    "languageLimits": "French and English substantive pages retrieved. Dutch resource labels/translated instrument lead only; no substantive Dutch or Spanish calendar retrieved. Papiamento and Haitian Creole unsearched."
+  },
+  "comparisonIndexCounts": {
+    "originalUrlGroups": 457,
+    "totalUrlGroups": 667,
+    "newResearchUrls": 210,
+    "referencedExistingUrls": 27
+  },
+  "counts": {
+    "areasResearched": 4,
+    "urlRows": 17,
+    "newToCurrentResearchIndex": 16,
+    "alreadyIndexed": 1,
+    "distinctProviderGroups": 9,
+    "newHostGroups": 8,
+    "futureEvents": 0,
+    "productionEligible": 0
+  }
+}

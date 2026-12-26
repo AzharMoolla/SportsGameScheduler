@@ -1,0 +1,46 @@
+{
+  "schemaVersion":1,
+  "batch":253,
+  "status":"catalogue_licence_metadata_confirmed_current_resource_exception_unproven",
+  "observedAtUtc":"2026-12-20T21:00:29Z",
+  "estimatedSizePoints":1,
+  "earnedPoints":0,
+  "inputs":[
+    {"path":"docs/atlas-ausplay-participation-proxy-242.json","sha256":"a0c32a9ce60de61c66fa3555dcd20c144c23b188d094be347e380d7f2397023d"},
+    {"path":"docs/atlas-ausplay-participation-proxy-242.md","sha256":"dbfa7560bebd80cff23cf1a5414c0eb0e1023f813ce98f71ecced54e2890f39e"},
+    {"path":"docs/atlas-ausplay-policy-validation-246.json","sha256":"bead8a059287f39fae5e1b4719315b69b8b569d0f6f3636d4dfd9da1ea32298c"},
+    {"path":"docs/atlas-ausplay-policy-validation-246.md","sha256":"6823847cd858577713a79c4d6100977937f5ebe89ff13d3f33522e541e807f1b"}
+  ],
+  "catalogue":{
+    "url":"https://data.nsw.gov.au/data/dataset/ausplay-survey",
+    "publisherAgency":"Australian Sports Commission",
+    "catalogueId":"95a73175-c2c5-40d7-b158-5de1ae814fa4",
+    "displayedPublishedDate":"2019-02-18",
+    "displayedUpdatedDate":"2019-02-18",
+    "metadataModified":"2019-02-18T04:10:59.383657",
+    "licenceLabel":"Creative Commons Attribution",
+    "licenceId":"cc-by",
+    "licenceUrl":"http://www.opendefinition.org/licenses/cc-by",
+    "licenceVersion":null,
+    "datasetVersion":null,
+    "advertisedUpdateFrequency":"annually",
+    "resources":[{"resourceId":"be637962-21ab-4db6-a738-d124234f3786","format":"Website Link","url":"https://www.clearinghouseforsport.gov.au/research/smi/ausplay","resourceMetadataModified":"2019-02-18T04:05:52.462326","resourceLastModified":null,"resourceHash":"","datastoreActive":false,"opened":false}]
+  },
+  "decision":"This confirms the official catalogue declaration only. Its sole resource is an unversioned external website link, not a licensed table or dated downloadable artifact. No exact mapping to current ASC tables, dataset-specific exception, grant scope or licence version is established. Preserve242/246permission park; do not acquire values under this record.",
+  "requests":[
+    {"url":"https://data.nsw.gov.au/data/dataset/ausplay-survey","result":"readable_catalogue_metadata","locators":"162–173,190–215"},
+    {"url":"https://data.nsw.gov.au/data/api/3/action/package_show?id=95a73175-c2c5-40d7-b158-5de1ae814fa4","method":"visible JSON metadata link","result":"readable_catalogue_licence_and_resource_metadata_only"}
+  ],
+  "requestCounts":{"officialOpens":2,"searchQueries":0,"resourceOpens":0,"maximumOpens":2,"meaning":"Declared tool operations, not HTTP, tokens or cost"},
+  "remainingHolds":["Exact current resource and licence-version mapping","Applicable publisher permission or explicit resource exception","Independent QA before any new acquisition decision"],
+  "retainedParticipationValues":0,
+  "sourceBodiesStored":false,
+  "mediaFetches":0,
+  "canonicalImports":0,
+  "databaseWrites":0,
+  "productionEligible":false,
+  "baselineEligible":false,
+  "rankingEligible":false,
+  "publicationEligible":false,
+  "independentQaPending":true
+}

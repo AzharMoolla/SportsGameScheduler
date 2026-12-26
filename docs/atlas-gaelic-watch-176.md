@@ -1,0 +1,13 @@
+# Gaelic viewing service research176
+
+Bounded public metadata; independent QA required. Gaelic football SP-0010 and hurling SP-0012 remain separate. Ladies Gaelic football SP-0011, camogie SP-0013, club/intercounty and age categories require separate rights proof. Existing source references are retained; no provider, canonical ID or event parent was created. The [receipt](atlas-gaelic-watch-176.json) records same-byte input hashes and stable-ID pointers.
+
+[GAA’s February2026 article](https://www.gaa.ie/article/gaa-to-go-from-strength-to-strength-in-2026) confirms the GAAGO successor is GAA+, owned by GAA. [The August2026 retrospective](https://www.gaa.ie/article/2026-was-another-positive-year-of-growth-for-gaa) states its existing agreement runs to the end of the2027 Championship. Historical2026 stream totals supply no2027 fixture or country entitlement.
+
+[Current packages](https://www.gaaplus.ie/packages), lines32–101, explicitly offer an Ireland gift for Championship2027 and describe GB/rest-of-world products. Those labels do not enumerate overseas countries, prove a viewer’s eligibility or establish exact replay validity. No exact fixture was present in the inspected pages. [The GB FAQ](https://help.gaaplus.ie/support/solutions/articles/77000579347-what-is-included-in-the-annual-pass-gb-), lines47–56, applies its BBC-game exclusion to England, Scotland and Wales; NI remains distinct island-of-Ireland context. The general package-help direct open failed; its search snippet remains a lead only.
+
+All19G20 exact-event live/replay/highlights/audio, destination, service/account/package and validity conclusions remain UNKNOWN under the shared coverage-policy reference, with no country entitlement overrides. GB policy is retained separately from country-completion claims. Unknown does not mean unavailable; worldwide wording alone is insufficient.
+
+Used2search entries,5official text-open attempts (4readable/1tool-inaccessible),3find operations on already opened documents,0retries. Initial compact local scan preceded network; exact archive taxonomy/GAA-host identity completion followed it, explicitly disclosed without novelty credit. No media, player, downloads, login, spoofing, contacts, spending, posts, jobs, code/UI, Git, DB, import or deployment. Only this Markdown/JSON pair was written.
+
+Resume on an exact2027 fixture guide, material territory/package amendment or independently scoped women’s/club award. Preserve separate source-observation, legal expiry, event and playback clocks; no2026-to2027 entitlement inheritance. Original minimal metadata is public-Git eligible; underlying source reuse remains unknown. Product gates remain false, with0points,0completed objectives,0country baselines and0imports.

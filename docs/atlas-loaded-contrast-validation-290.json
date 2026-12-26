@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "batch": 290,
+  "reviewType": "independent static review of implementation 287",
+  "result": "PASS_STATIC_REVIEW_RUNTIME_PENDING",
+  "scope": "tests/e2e/loaded-contrast.spec.ts, implementation receipt 287, decision 287 and triage 285, with relevant production consumers read only",
+  "checks": {
+    "leagueQuery": "PASS: useSportSchedule requests leagues with sports.key=eq.<sport>; fixture matcher and nested sports shape match. Public league name and league ID make the event visible.",
+    "upcomingQuery": "PASS: new Date().toISOString() under setFixedTime is exactly 2026-12-13T17:00:00.000Z; starts_at=gte.<now> and sports.key match. Starts 2026-12-14T18:00:00Z, 25 hours later, status scheduled, confirmed time.",
+    "recentQuery": "PASS: hook uses starts_at=lt.<now> plus recentVisibilityClauses; route returns [] for that query. No future fixture leaks into recent results.",
+    "participants": "PASS: loadEventParticipants uses event_competitors with event_id=in.(<uuid>), matching decoded URLSearchParams. Nested competitors and home/away roles map to real LiveEvent participants and ParticipantMarks. No synthetic schedule DOM is injected. Empty motorsport participants are supported.",
+    "soccerLoadedBranch": "PASS: fixture reaches EventTicket. Its unconditional Expand details for <title> action at SportPage.tsx:1587 matches the original readiness locator.",
+    "motorsportLoadedBranch": "PASS: Monaco Grand Prix - Race splits to a race session/weekend; the nonempty raceWeekends branch renders the readiness text and RaceWeekendCard.",
+    "themesAndAxe": "PASS: both routes run in broadcast and program themes, preserving onboarding setup, readiness assertions, document.fonts.ready and full-page color-contrast Axe analysis with zero violation assertion.",
+    "independentBadges": "PASS: two Telemundo cases remain separate, retaining badge-specific inclusion, label, zero violations and explicit color-contrast pass assertion. Their existing synthetic badge is independent of the real schedule rendering cases.",
+    "policy": "PASS: no extra timeout, retry, skip or weakened readiness/Axe assertion introduced. Route is installed before navigation and scoped to each loaded-fixture page context.",
+    "externalNetwork": "PASS for loaded schedule dependency isolation: all /rest/v1/ requests are fulfilled locally; no required live schedule endpoint remains. Participant/league logos and venue are null; named soccer participants have no approved remote portrait; fonts are self-hosted. Auth begins with fresh anonymous storage. No clicked outbound destinations or remote fixture media are required. This is static evidence, not a captured network audit."
+  },
+  "endpointInventory": {
+    "required": ["leagues", "events upcoming", "events recent", "event_competitors"],
+    "optionalHandledAsEmpty": ["sportActivity events query without sports.key", "watch_links and any other REST read"],
+    "missingRequiredEndpoints": []
+  },
+  "limitations": [
+    "The fixture route checks sport/date/path, not every production visibility/canonical/order/select filter; it validates rendering and contrast, not REST query correctness or RLS.",
+    "The all-sport activity query is intentionally empty, so dynamic featured sport promotion is not covered; loaded fixture cards still render through useSportSchedule.",
+    "Other optional REST reads return empty arrays; unexpected future required reads could be masked or fail the preserved loaded preconditions.",
+    "Independent badge cases retain their prior live homepage context and are not newly made offline by this helper.",
+    "Fixed December Monaco race is a rendering fixture, not a claim about the official calendar. Its relative timing is appropriate and stable across host timezones.",
+    "No tests were run by this reviewer; parent must supply focused three-worker and required batch execution evidence. Automated artwork contrast incompletes remain outside AA certification."
+  ],
+  "minimumFix": "None required by static review. Keep focused runtime validation and full required gates before push; do not broaden matcher or alter production code on this review alone.",
+  "constraints": {
+    "testsRun": false,
+    "sourceOrTestEdits": false,
+    "databaseGitIndexUiMediaSpendOutreachActions": false,
+    "filesWritten": ["docs/atlas-loaded-contrast-validation-290.json", "docs/atlas-loaded-contrast-validation-290.md"],
+    "writesFrozenAfterReceipt": true
+  },
+  "earnedPoints": 0
+}

@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "batch": 107,
+  "asOf": "2026-12-20T10:26:35.895Z",
+  "decision": "PASS_bounded_receipt_only_current_viewing_HOLD",
+  "earnedPoints": 0,
+  "producerUnchanged": true,
+  "checkedInputs": [
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "expected": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "actual": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "matches": true
+    },
+    {
+      "path": "docs/data/atlas-reviewed-event-capsules-84.json",
+      "expected": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c",
+      "actual": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-fistball-78.json",
+      "expected": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e",
+      "actual": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-fistball-validation-78.json",
+      "expected": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d",
+      "actual": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d",
+      "matches": true
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "expected": "deb6b5b2160c59e3e5c0fb1661de2f6bb1a6b8308bfcfe107e219df46a209b9b",
+      "actual": "deb6b5b2160c59e3e5c0fb1661de2f6bb1a6b8308bfcfe107e219df46a209b9b",
+      "matches": true
+    }
+  ],
+  "reviewInputs": [
+    {
+      "path": "docs/atlas-fistball-watch-107.md",
+      "sha256": "cf01b21f9bc04fafd976fe304d3bb154a1317f5acc9f3d8f57034442d24a0ad0"
+    },
+    {
+      "path": "docs/atlas-fistball-watch-107.json",
+      "sha256": "62deaedcd89afc090cdf34f6bb1a50e5da4ec6206a8aee7e77050ea3d36c47e7"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    },
+    {
+      "path": "docs/data/atlas-reviewed-event-capsules-84.json",
+      "sha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c"
+    },
+    {
+      "path": "docs/atlas-fistball-78.json",
+      "sha256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e"
+    },
+    {
+      "path": "docs/atlas-fistball-validation-78.json",
+      "sha256": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d"
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "sha256": "deb6b5b2160c59e3e5c0fb1661de2f6bb1a6b8308bfcfe107e219df46a209b9b"
+    }
+  ],
+  "sourceHashChecks": [
+    {
+      "sourceId": "S107-MIGRATION",
+      "urlHashMatches": true,
+      "summaryHashMatches": true,
+      "rawBodyRetained": false
+    },
+    {
+      "sourceId": "S107-DESTINATION",
+      "urlHashMatches": true,
+      "summaryHashMatches": true,
+      "rawBodyRetained": false
+    },
+    {
+      "sourceId": "S107-REGULATIONS",
+      "urlHashMatches": true,
+      "summaryHashMatches": true,
+      "rawBodyRetained": false
+    },
+    {
+      "sourceId": "S107-EVENT",
+      "urlHashMatches": true,
+      "summaryHashMatches": true,
+      "rawBodyRetained": false
+    }
+  ],
+  "assertions": {
+    "fiveInputHashes": true,
+    "fourUrlAndSummaryHashes": true,
+    "parentPointer": true,
+    "parentKey": true,
+    "parentTitle": true,
+    "parentStart": true,
+    "parentEnd": true,
+    "producerSubjectDates": true,
+    "nineteenUniqueTargets": true,
+    "exactPolicyMarkets": true,
+    "allRightsUnknown": true,
+    "noCountryDestinationOrPlayback": true,
+    "noEventDestination": true,
+    "noCanonicalIdentity": true,
+    "gatesClosed": true,
+    "zeroCredit": true
+  },
+  "independentSourceChecks": [
+    {
+      "url": "https://ifa.fistball.sport/fistball-tv/",
+      "locator": "lines44–54",
+      "status": "readable_official_text",
+      "conclusion": "Undated replacement/migration text supports unresolved service state. It does not prove universal outage or country entitlement.",
+      "publisherBodyRetained": false
+    },
+    {
+      "url": "https://ifa.fistball.sport/novo-hamburgo-2027/",
+      "locator": "lines46–65,99–110",
+      "status": "readable_official_text",
+      "conclusion": "Exact parent window and venue corroborated. Stream details still pending; Masters separately dated21–24October2027.",
+      "publisherBodyRetained": false
+    }
+  ],
+  "boundaries": [
+    "Producer2queries/4opens are historical counters, not QA activity.",
+    "No direct platform, PDF, search or alternative access attempt in QA. Search-only replay catalogue and regulations remain unverified leads; no clause or territorial rule promoted.",
+    "Summary hashes validate retained text only, not source response bytes or historical HTTP outcome.",
+    "All19 country conclusions remain unknown. Shared information URL is not playback. Broad world audience wording does not prove service/country/package availability.",
+    "Existing84 parent endDateInclusive and time/UTC remain null; matching announced date window does not invent exclusive/inclusive timestamp, timezone or canonical acceptance.",
+    "Other three prior parents listed in producer are research context, not merged with the national-team championship.",
+    "Generic event promise does not establish replay/highlights/audio rights, account/package, blackout or exact legal validity."
+  ],
+  "counters": {
+    "queries": 0,
+    "officialTextOpens": 2,
+    "readable": 2,
+    "failures": 0,
+    "retries": 0,
+    "mediaRequests": 0,
+    "playbackTests": 0
+  },
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialEligible": false
+}

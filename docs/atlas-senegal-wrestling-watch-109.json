@@ -1,0 +1,718 @@
+{
+  "schemaVersion": 1,
+  "batch": 109,
+  "proposalExecuted": "NEXT36-05",
+  "asOf": "2026-12-20T10:30:22.964Z",
+  "status": "partial_followup_zero_new_entitlements_independent_qa_required",
+  "plannedSizePoints": 3,
+  "originalProposalSizePoints": 4,
+  "sizeMeaning": "3pointboundedfollowupestimate; does not replace36proposal or earn credit",
+  "earnedPoints": 0,
+  "newEventCredit": 0,
+  "newSourceCredit": 0,
+  "canonicalIds": null,
+  "inputs": [
+    {
+      "path": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5"
+    },
+    {
+      "path": "docs/atlas-global-expansion-12a.json",
+      "sha256": "bd97891d4a5a6bfbeba9dcfb2258aab192a06c28104010ec4560b0698b548783"
+    },
+    {
+      "path": "docs/atlas-senegal-watch-62.json",
+      "sha256": "abada07888d2bab7a1f81e85ad0136a90fdaaeaef21b6618309e57e8e8ad2b5e"
+    },
+    {
+      "path": "docs/atlas-senegal-watch-validation-62.json",
+      "sha256": "b996d8490013163a79230264fddcf681b33bee4a157adf4c7c2d8dea42817a6f"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "sha256": "deb6b5b2160c59e3e5c0fb1661de2f6bb1a6b8308bfcfe107e219df46a209b9b"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S109-1",
+      "url": "https://www.canalplusgroup.com/fr/press/press-330",
+      "urlSha256": "315a17d18ce10d3a1daa6d3917845ebfe261d6ab5f92811e9e860287b4c9d13f",
+      "summary": "Official release still displays23October2026; six-produced-event2026–27regional deal, French/Wolof CANAL+SPORT and EnglishSuperSport. Selected existing two future bouts retain dates. More than40subSaharan territories not enumerated; no event-specific service destination, package or precise legal expiry.",
+      "summarySha256": "129d65c266ae087f35fda6c4ed92040bcdb0a881f96c07359389debee072604f",
+      "rawBodySha256": null,
+      "observedAt": "2026-12-20T10:30:22.963Z",
+      "publicationDate": "2026-10-23",
+      "locator": "lines65–86",
+      "access": "readable_official_text",
+      "exactIndexMatches": [
+        "atlas-url-315a17d18ce10d3a1daa"
+      ]
+    },
+    {
+      "id": "S109-2",
+      "url": "https://supersport.com/generic-sport/news/cf70febf-1a7a-4d4f-b508-cbfe82020f8a/canal-acquires-exclusive-rights-to-six-major-senegalese-wrestling-events",
+      "urlSha256": "5b56340051a32b9d821089f617f914e12bc976772b69f9d451efe6676706067d",
+      "summary": "New main-site generic-sport URL reproduces sameCANAL+BEUZPRO deal and both named dates, not a second agreement. Displayed timestamp15:52 lacks timezone. No named-country access evidence or consumer destination.",
+      "summarySha256": "d51376752069f40060f5219878aef7e83e4a5672cc06945c0211f8b605be90dd",
+      "rawBodySha256": null,
+      "observedAt": "2026-12-20T10:30:22.964Z",
+      "publicationDate": "2026-10-23",
+      "locator": "lines15–32",
+      "access": "readable_official_text",
+      "exactIndexMatches": []
+    },
+    {
+      "id": "S109-3",
+      "url": "https://supersport.com/tv-guide",
+      "urlSha256": "ecd7dc94ce04690078988abc96812b343fc81299c91855ffa861ed6483534d70",
+      "summary": "Public TVGuide text shows date navigation20December–2January but no readable event rows. This does not include selected3Januaryeventday and proves no absence/cancellation. No guide retry or rendering workaround.",
+      "summarySha256": "8bf4b7f8fbfc72eb20abd96a3bc47e961b1d44bd83da1889ba457bf7187bcd28",
+      "rawBodySha256": null,
+      "observedAt": "2026-12-20T10:30:22.964Z",
+      "publicationDate": null,
+      "locator": "lines12–22",
+      "access": "readable_navigation_only_no_event_rows",
+      "exactIndexMatches": []
+    }
+  ],
+  "sharedAgreement": {
+    "researchRef": "existing_EXP12A-003_CANAL_BEUZPRO_2026_27",
+    "canonicalId": null,
+    "sourceRefs": [
+      "S109-1",
+      "S109-2"
+    ],
+    "territoryText": "French-,English-,Portuguese-speaking Sub-Saharan Africa; more than40territories",
+    "explicitCountries": null,
+    "excludedCountries": null,
+    "legalStart": null,
+    "legalEnd": null,
+    "season": "2026–2027",
+    "channels": [
+      {
+        "name": "CANAL+SPORT",
+        "languages": [
+          "fr",
+          "wo"
+        ],
+        "exactChannelNumber": null
+      },
+      {
+        "name": "SuperSport",
+        "languages": [
+          "en"
+        ],
+        "exactChannelNumber": null
+      }
+    ],
+    "content": {
+      "live": "announced_future_selected_events",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown"
+    },
+    "destination": null,
+    "consumerPackage": null,
+    "account": null,
+    "price": null,
+    "blackouts": null
+  },
+  "existingEventFollowups": [
+    {
+      "priorFile": "docs/atlas-senegal-watch-62.json",
+      "priorPointer": "/observations/0",
+      "priorObservationId": "S62-ROYAL",
+      "originalFile": "docs/atlas-global-expansion-12a.json",
+      "originalPointer": "/eventObservations/0",
+      "originalLeadRef": "EXP12A-003",
+      "name": "Le Combat Royal / The Royal Clash",
+      "participants": [
+        "Sa Thiès",
+        "Siteu"
+      ],
+      "date": "2027-01-03",
+      "dateMatchOriginal": true,
+      "temporalStatus": "future_announced_date_only_asof2026_12_20",
+      "identity": "existing_held_broadcast_parent_no_new_canonical_identity",
+      "canonicalEventId": null,
+      "eventCountry": null,
+      "venue": null,
+      "clock": null,
+      "timezone": null,
+      "sourceRefs": [
+        "S109-1",
+        "S109-2"
+      ],
+      "countryTargets": [
+        {
+          "market": "AR",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "AU",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "BR",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "CA",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "CN",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "FR",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "DE",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "IN",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "ID",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "IT",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "JP",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "MX",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "KR",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "RU",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "SA",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "ZA",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "TR",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "GB",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "US",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        }
+      ],
+      "nextReviewDate": "2027-01-01",
+      "reviewMeaning": "prior62 editorial check date retained, not rights expiry or approved polling schedule"
+    },
+    {
+      "priorFile": "docs/atlas-senegal-watch-62.json",
+      "priorPointer": "/observations/1",
+      "priorObservationId": "S62-MILLENNIUM",
+      "originalFile": "docs/atlas-global-expansion-12a.json",
+      "originalPointer": "/eventObservations/1",
+      "originalLeadRef": "EXP12A-003",
+      "name": "Le Combat du Millénaire / The Fight of the Millennium",
+      "participants": [
+        "Franc",
+        "Reug Reug"
+      ],
+      "date": "2027-02-07",
+      "dateMatchOriginal": true,
+      "temporalStatus": "future_announced_date_only_asof2026_12_20",
+      "identity": "existing_held_broadcast_parent_no_new_canonical_identity",
+      "canonicalEventId": null,
+      "eventCountry": null,
+      "venue": null,
+      "clock": null,
+      "timezone": null,
+      "sourceRefs": [
+        "S109-1",
+        "S109-2"
+      ],
+      "countryTargets": [
+        {
+          "market": "AR",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "AU",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "BR",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "CA",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "CN",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "FR",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "DE",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "IN",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "ID",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "IT",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "JP",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "MX",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "KR",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "RU",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "SA",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "ZA",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "TR",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "GB",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "US",
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown",
+          "service": "unknown",
+          "package": "unknown",
+          "account": "unknown",
+          "blackout": "unknown",
+          "destination": null,
+          "playbackVerified": false
+        }
+      ],
+      "nextReviewDate": "2027-02-05",
+      "reviewMeaning": "prior62 editorial check date retained, not rights expiry or approved polling schedule"
+    }
+  ],
+  "nigeria": {
+    "addedCountryEntitlement": false,
+    "reason": "No explicit NG allocation/country service proof in inspected text; SSA label insufficient. Existing wider35market research remains unchanged."
+  },
+  "sourceLineage": {
+    "frenchRelease": "same existing62/12a source; no freshsourcecredit",
+    "superSport": "same article slug/deal on main generic-sport path; prior campaigns/rugby URL not separately fetched or silently declared redirect-equivalent",
+    "channelNumberWarning": "Prior AprilCANAL+SPORT1 clause is historical previousbroadcast, not chosen2027channelnumber"
+  },
+  "searchBounds": [
+    "Two bounded official-targeted queries returned replicated agreement and secondary sources. No exact official event-consumer page or explicit country/package statement obtained; absence not established.",
+    "Secondary snippets for venue/starttime/replays and possibledatechange not adopted. No date changed without primaryproof."
+  ],
+  "refreshMethod": [
+    "Trace next official event announcement into exact dated guide entry plus country/package terms; current guide navigation stops beforeselectedeventday.",
+    "Recheck on primary territorial/channel/package/date-change evidence; otherwise keep62manual Jan1/Feb5review targets ifbudgetallows.",
+    "Shared source/guide fetched once perversion; country exceptions separate, no19identicalfetches.",
+    "After local event date hold live interpretation unless fresh timing provesotherwise; no inventedUTC/legalexpiry. Replayrequiresseparateproof."
+  ],
+  "counters": {
+    "queries": 2,
+    "officialTextOpens": 3,
+    "readableFullText": 2,
+    "navigationOnly": 1,
+    "failures": 0,
+    "retries": 0,
+    "mediaRequests": 0,
+    "playbackTests": 0,
+    "g20EventMarketUnknownCells": 38,
+    "verifiedConsumerLinks": 0,
+    "imports": 0
+  },
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialEligible": false
+}

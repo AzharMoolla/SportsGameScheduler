@@ -1,0 +1,11 @@
+# UEFA Champions League Indonesia research156
+
+Research only; zero credit, no completed country baseline, all activation gates false. Actual104 lists beIN and SCTV for Indonesia at /markets/8 (guide line94). Its independently checked2026/27 guide evidence is reused without refetch; the JSON pins baseline/QA hashes and all19 target pointers. Only Indonesia was researched; other18 remain unresearched and inherit104 unchanged. No provider objects copied.
+
+The [beIN announcement](https://www.beinsports.com/en-mena/football/articles-video/bein-media-group-extends-rights-deal-in-mena-and-asia-to-broadcast-uefa-club-competitions-until-2027-2025-04-28) explicitly names Indonesia and ends2026/27. Regional live/all-match language supports an announcement, while Indonesia exclusivity remains held against UEFA's separate SCTV listing. No automatic Asia/ASEAN entitlement or consumer package approval follows. This is the same source as146 S146-1, now checked specifically for Indonesia.
+
+The [Indonesia-labelled CONNECT page](https://connect-id.beinsports.com/en) returned an input-only text shell. It is a typed candidate host, not the resolved104 guide href. The [SCTV homepage](https://www.sctv.co.id/) points to a [UCL programme](https://www.sctv.co.id/program/olahraga/uefa-champions-league) whose visible clips concern2020/21 and2021. Its old Vidio promotion establishes no current Vidio provider or package. The [schedule](https://www.sctv.co.id/jadwal-tv) exposes no current dated inventory. Unknown does not mean unavailable.
+
+Service-country entitlement, account/package/cost, current live/replay/highlights inventory, languages, blackouts, subnational limits and destination validity remain UNKNOWN. All exact legal timestamps and canonical IDs are null; no approved playback destination. Short Indonesian attribution is in JSON, with competent independent language review pending.
+
+Two queries and five distinct official public-text opens; zero failed opens/retries, media/player/download/login/spoof/contact/spend actions. Only this pair was written. Public output contains narrow facts/URLs, no source bodies or restricted payload. Independent QA pending; no code/index/Git/UI/DB/job changes or full-suite/production acceptance claim.

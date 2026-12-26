@@ -1,0 +1,17 @@
+# Globe data contract and offline projection
+
+G01 contract, 17 December 2026. The Design chat owns all globe rendering, pages, controls and motion. This data prototype supplies no public endpoint and performs no geocoding or database writes.
+
+`scripts/atlas/globe-payload.mjs` accepts a source-reviewed public canonical event snapshot and projects a bounded set of display facts: canonical ID, sport reference, title, source-proven status, date/time precision, original local date/range, explicit zone for timed events, source observation time/age, safe HTTP(S) source URL, event path, place label/precision and reviewed point coordinates where available. Internal source notes and coordinate-evidence text are not projected.
+
+Private/custom/sensitive venue records are rejected and their IDs are suppressed from diagnostics. Missing coordinates or unreviewed points remain in listOnly with an explicit reason; no centroid is substituted. Source/identity approval fields are upstream assertions that need a real reviewed registry and RLS-protected query at eventual integration. This projection cannot independently establish rights, provenance or source currency from the network.
+
+The request window is a finite number from one hour to 30 days. Each marker/list collection is capped at 500 rows, sorted by event start and canonical ID; counts and truncation are explicit. The window uses UTC instants for timed events and a date-level broad window for date-only entries, whose exact start remains unknown. A local-day filter is a separate future query contract, not inferred from the viewer's IP.
+
+A scheduled event is never promoted to live by wall-clock arithmetic. A live marker requires an exact-time event, a separate source live-state observation within 15 minutes, at most five minutes clock tolerance, a start that is not in the future, and a bounded seven-day maximum live span in this prototype. Long-duration multi-day competitions need a reviewed source-specific live-span policy instead of relaxing this guard globally.
+
+The prototype validates strict dates/ISO timestamps, supported precision, range ordering, timezone existence, local-date consistency and safe source links. Identical repeated canonical rows collapse to one; conflicting facts hold the entire ID group in either arrival order. A privacy conflict also redacts that group's rejection identifiers. It does not convert an unproven local clock to UTC: upstream observation validation owns that, including DST folds/gaps and offset evidence.
+
+Run `node --test scripts/atlas/globe-payload.node-test.mjs` for private/stale/repeated eligibility, date-only/live distinction, invalid dates/timezones/windows, unknown location, safe links, withheld internal notes and deterministic caps. Fixtures are synthetic and marked as such; the real 17 December venue snapshot has no verified points ready for this map.
+
+G01 is accepted as a defined and tested projection contract. G02/G06/G07 remain implementation/integration work: source-reviewed production query, local-time filtering, full public response budgets/cache, accessible list data delivery and Design chat rendering still need acceptance. This document does not claim a live event globe has shipped.
