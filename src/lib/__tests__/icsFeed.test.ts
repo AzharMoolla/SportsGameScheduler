@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'vitest'
-import { externalIcsId, hashIcsEvent, parseIcsFeed } from '../../../supabase/functions/_shared/ics-feed'
+import { currentIcsIds, externalIcsId, hashIcsEvent, hashIcsSchedule, parseIcsFeed } from '../../../supabase/functions/_shared/ics-feed'
 
 const sample = [
   'BEGIN:VCALENDAR',
@@ -61,5 +61,25 @@ describe('parseIcsFeed', () => {
     expect(hash).toHaveLength(64)
     expect(await hashIcsEvent(feed.events[0])).toBe(hash)
     expect(externalIcsId('mlb-official', feed.events[0].uid)).toBe('mlb-official:event-1@example.test')
+  })
+
+  test('refreshes based on calendar facts, including removals, rather than publisher stamps', async () => {
+    const { events } = parseIcsFeed(sample)
+    const restamped = parseIcsFeed(sample.replace('SEQUENCE:4', 'DTSTAMP:20260710T140000Z\r\nSEQUENCE:4')).events.reverse()
+    const original = await hashIcsSchedule(events)
+    expect(await hashIcsSchedule(restamped)).toBe(original)
+    expect(await hashIcsSchedule(events.slice(0, 1))).not.toBe(original)
+    const cancelled = [{ ...events[0], status: 'cancelled' as const }, events[1]]
+    expect(await hashIcsSchedule(cancelled)).not.toBe(original)
+  })
+
+  test('only touches currently observed events that have not ended', () => {
+    const { events } = parseIcsFeed(sample)
+    const target = 'official'
+    const [timed, dateOnly] = events.map(event => externalIcsId(target, event.uid))
+    expect(currentIcsIds(target, events, '2026-07-14T03:00:00.000Z')).toEqual([timed, dateOnly])
+    expect(currentIcsIds(target, events, '2026-07-15T18:00:00.000Z')).toEqual([dateOnly])
+    expect(currentIcsIds(target, events, '2026-07-16T00:00:00.000Z')).toEqual([])
+    expect(currentIcsIds(target, [events[0]], '2026-07-14T03:00:00.000Z')).toEqual([timed])
   })
 })

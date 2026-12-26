@@ -27,6 +27,17 @@ individual due dates. Four manual trial calendars had no weekly cron and remain 
   endpoints with faster checks when fixtures approach. A migration holds the NFL source
   placeholder while preserving its ID. The worker can restore that same record if it gets
   distinct, identified opponents from the provider. Existing venues skip redundant writes.
+- The deployed worker v31 processed the 109-item PGA season payload and advanced its next
+  check by 24 hours. The payload omitted the first three American Express rounds. The
+  [PGA Tour schedule](https://internationalmedia.pgatour.com/uploads/other_resources/2027-international-delivery-schedule-12102026.pdf#page=4)
+  confirms their dates. The release kept the three original IDs, replaced the old tentative
+  times with date-only entries, and saved official source and timing history. The next full
+  audit passed on 22,507 rows with zero overdue fixtures and zero upcoming duplicate groups.
+- The official calendar importer compares normalized event contents. A new `DTSTAMP` or
+  event order does not trigger per-event reads and venue writes. A matching calendar updates
+  only observed events still scheduled or underway. Removed entries remain available for
+  investigation and their last observation ages normally. Published preview requests leave
+  the production fingerprint and refresh cursor untouched.
 - The latest encrypted [backup run](https://github.com/AzharMoolla/silbo-recovery/actions/runs/51883663895)
   uploaded and checked the daily archive. The first local restore found missing search
   extensions in its bootstrap. Private repo commit `65b37f6` added them, and a second
