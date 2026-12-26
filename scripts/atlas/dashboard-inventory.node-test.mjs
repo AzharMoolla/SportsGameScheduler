@@ -2,7 +2,7 @@ import { fileURLToPath } from 'node:url'
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { inventoryView, withInventory, reviewedRoutes } from './dashboard-inventory.mjs'
+import { inventoryView, withInventory, reviewedRoutes, firstReview } from './dashboard-inventory.mjs'
 
 const load=part=>JSON.parse(readFileSync(new URL('../../docs/data/atlas-wiki-'+part+'.json',import.meta.url),'utf8'))
 const plan=load('research-plan'), base=load('baseline'), recon=load('reconciliation')
@@ -55,4 +55,27 @@ test('route receipt closes only APP01 and leaves the frozen queue intact',()=>{
   assert.doesNotMatch(html,/primaryReferences|rejectedIdentitySuggestions|appSourceCommit/)
   assert.throws(()=>reviewedRoutes(raw.replace('route_coverage_reviewed','pending'),plan,frozen,{}),/Review wiki-v1/)
   assert.throws(()=>reviewedRoutes(raw,plan,frozen,{'docs/data/atlas-wiki-baseline.json':'changed'}),/Review wiki-v1/)
+})
+
+test('first reviews count occurrences and holds without awarding identity or profile credit',()=>{
+  for(const [id,length,occurrences,unresolved] of [['WIKI-I001',25,38,3],['WIKI-I002',11,18,1]]){
+    const batch=plan.reconciliationBatches.find(b=>b.id===id)
+    const receipt=load(id.slice(5).toLowerCase()+'-first-review')
+    const hashes=Object.fromEntries(receipt.inputs.map(e=>[e.file,e.sha256]))
+    const project=r=>firstReview(r,batch,base,hashes)
+    assert.equal(batch.candidateIds.length,length)
+    assert.deepEqual(project(receipt),{occurrences,unresolved,photos:1})
+    for(const key of ['completedBatchCredit','acceptedIdentityCredit','researchProfileCredit','publicationEligible','productionEligible','importEligible']){
+      assert.throws(()=>project({...receipt,[key]:key.endsWith('Credit')?1:true}),/Review wiki-v1/)
+    }
+    assert.throws(()=>project({...receipt,records:receipt.records.slice(1)}),/Review wiki-v1/)
+    assert.throws(()=>project({...receipt,mediaLeads:[{reuse:'approved'}]}),/Review wiki-v1/)
+    const changed=structuredClone(receipt)
+    changed.records[0].sourceOccurrences[0]='other'
+    assert.throws(()=>project(changed),/Review wiki-v1/)
+  }
+  const html=withInventory('<!--INVENTORY-->',fileURLToPath(new URL('../../',import.meta.url)))
+  assert.match(html,/127 open/)
+  assert.match(html,/448 blocked/)
+  assert.doesNotMatch(html,/pageUrl|sourceOccurrences|evidenceIds|mediaLeads/)
 })

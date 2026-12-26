@@ -89,6 +89,33 @@ export function reviewedRoutes(raw, plan, view, inputs) {
   return {ready,counts:receipt.counts}
 }
 
+// A first review records evidence only. Keep these batches in the open queue.
+export function firstReview(receipt,batch,base,inputs) {
+  check(receipt.schemaVersion===1 && receipt.scopeVersion===base.scopeVersion &&
+    receipt.sourceRevision===base.source.revision && receipt.batchId===batch.id &&
+    receipt.stage==='provisional_first_review' && receipt.publicGitPublicationEligible===true &&
+    receipt.productionEligible===false && receipt.importEligible===false && receipt.publicationEligible===false &&
+    receipt.completedBatchCredit===0 && receipt.acceptedIdentityCredit===0 && receipt.researchProfileCredit===0)
+  for(const part of ['baseline','research-plan']){
+    const file='docs/data/atlas-wiki-'+part+'.json'
+    check(receipt.inputs.some(e=>e.file===file && e.sha256===inputs[file]))
+  }
+  const remaining=new Set(batch.candidateIds)
+  let occurrences=0,unresolved=0
+  for(const record of receipt.records){
+    check(remaining.delete(record.candidateId) && record.canonicalSportId===null)
+    const candidate=base.candidates.find(c=>c.id===record.candidateId)
+    const ids=new Set(record.sourceOccurrences)
+    check(ids.size===record.sourceOccurrences.length && ids.size===candidate.occurrences.length &&
+      candidate.occurrences.every(o=>ids.has(o.occurrenceId)))
+    occurrences+=ids.size
+    if(['scope_hold','split_required'].includes(record.decision))unresolved++
+    else check(['family_context','context_candidate','discipline_candidate','format_candidate','sport_candidate'].includes(record.decision))
+  }
+  check(!remaining.size && receipt.mediaLeads.every(m=>m.reuse==='permission_unverified'))
+  return {occurrences,unresolved,photos:receipt.mediaLeads.length}
+}
+
 export function withInventory(template,root) {
   const inputs={}
   const read=part=>{
@@ -98,9 +125,16 @@ export function withInventory(template,root) {
     return JSON.parse(raw)
   }
   const plan=read('research-plan')
-  const view=inventoryView(plan,read('baseline'),read('reconciliation'))
+  const base=read('baseline')
+  const view=inventoryView(plan,base,read('reconciliation'))
   const raw=readFileSync(resolve(root,'docs/data/atlas-wiki-app-crosswalk-review.json'),'utf8')
   const {ready,counts}=reviewedRoutes(raw,plan,view,inputs)
+  for(const id of ['WIKI-I001','WIKI-I002']){
+    const row=ready.find(r=>r.id===id)
+    const batch=plan.reconciliationBatches.find(r=>r.id===id)
+    const file='docs/data/atlas-wiki-'+id.slice(5).toLowerCase()+'-first-review.json'
+    row.review=firstReview(JSON.parse(readFileSync(resolve(root,file),'utf8')),batch,base,inputs)
+  }
   const num=n=>n.toLocaleString('en-US')
   const {blocked,requirements,markets,occurrences,candidates,headings,routes,archive,archiveHits,sourceHits,labels,wikiHits}=view
   const payload=JSON.stringify([ready,blocked]).replaceAll('<','\\u003c')
@@ -132,7 +166,7 @@ export function withInventory(template,root) {
       <p>This closes one of the ${view.ready.length} inventory batches. Candidate identities and sport profiles require their own reviews.</p>
       <p><a href="data/atlas-wiki-app-crosswalk-review.json">Open WIKI-APP01 review receipt (JSON)</a></p>
     </details>
-    <div class="queueSwitch"><button aria-pressed="true">Inventory review · ${ready.length} ready</button><button aria-pressed="false">Sport profiles · ${blocked.length} blocked</button></div>
+    <div class="queueSwitch"><button aria-pressed="true">Inventory review · ${ready.length} open</button><button aria-pressed="false">Sport profiles · ${blocked.length} blocked</button></div>
     <p id="queueHint"></p>
     <div class="activityFilters"><input type="search" aria-label="Find a batch" placeholder="Sport, category or batch ID"><select aria-label="Filter batches"></select><button class="btn secondary" id="queueReset">Clear</button></div>
     <div id="batchRows"></div>
@@ -151,6 +185,7 @@ function mountInventory(queues) {
   const input=panel.querySelector('input'), filter=panel.querySelector('select')
   const list=panel.querySelector('#batchRows'), pageSize=6
   const key=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
+  const nextReview=queues[0].find(row=>!row.review)
   let mode=0,page=0
   function render() {
     const query=key(input.value.trim())
@@ -161,7 +196,7 @@ function mountInventory(queues) {
     for(const row of matches.slice(start,start+pageSize)){
       const item=document.createElement('details')
       const summary=document.createElement('summary')
-      for(const value of [row.id,row.category,row.names.length+' '+(row.names.length===1?'item':'items')]){
+      for(const value of [row.id,row.category,row.names.length+' '+(row.review?'candidates':row.names.length===1?'item':'items')]){
         const span=document.createElement('span')
         span.textContent=value
         summary.append(span)
@@ -170,6 +205,23 @@ function mountInventory(queues) {
       instruction.textContent=row.reason
       names.textContent=row.names.join(' · ')
       item.append(summary,instruction,names)
+      if(row.review){
+        const {occurrences,unresolved,photos}=row.review
+        const status=document.createElement('small')
+        status.className='firstReview'
+        status.textContent='First review recorded · '+occurrences+' list occurrences · '+unresolved+' unresolved'
+        summary.children[1].append(status)
+        const note=document.createElement('p')
+        const link=document.createElement('a')
+        link.href='data/atlas-wiki-'+row.id.slice(5).toLowerCase()+'-first-review.json'
+        link.textContent='Open '+row.id+' receipt (JSON)'
+        note.append(link)
+        item.append(note)
+        const media=document.createElement('small')
+        media.className='reviewMedia'
+        media.textContent=photos+' photo lead'+(photos===1?'':'s')+' · Permission unverified'
+        summary.children[1].append(media)
+      }
       list.append(item)
     }
     if(!matches.length)list.textContent='No matching batches. Try a shorter name or clear the filter.'
@@ -185,7 +237,7 @@ function mountInventory(queues) {
     profiles.setAttribute('aria-pressed',String(Boolean(i)))
     panel.querySelector('#queueHint').textContent=i?
       'Provisional packs may merge. Profile work waits for identity, admission and evidence reuse checks.':
-      `Next · ${queues[0][0].id} · ${queues[0][0].category} · ${queues[0][0].names.length} candidates. Open a batch to review its contents.`
+      `Next first review · ${nextReview.id} · ${nextReview.category}. Both acrobatic arts batches remain open. Expand either for its receipt.`
     const options=queues[i].map(r=>i?r.category:r.type)
     filter.replaceChildren(new Option(i?'All categories':'All review types',''))
     for(const name of new Set(options))filter.add(new Option(name+' ('+options.filter(n=>n===name).length+')',name))
