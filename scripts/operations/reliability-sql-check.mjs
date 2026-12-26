@@ -53,6 +53,24 @@ begin
 end $$;
 `
 const migrations=['20261221223000_reconcile_unresolved_provider_events.sql','20261221223500_group_recovery_alert_incidents.sql']
-const sql='begin;\n'+seed+migrations.map(p=>readFileSync(new URL('../../supabase/migrations/'+p,import.meta.url),'utf8')).join('\n')+checks+'\nrollback;'
+const readMigration = file => readFileSync(new URL('../../supabase/migrations/' + file, import.meta.url), 'utf8')
+const backlogChecks = `
+insert into public.events(provider_key,provider_event_id,status,starts_at)
+ values ('apisports','baseball:43','scheduled',now()-interval '46 days'),
+        ('apisports','baseball:44','scheduled',now()-interval '6 days'),
+        ('apisports','baseball:45','scheduled',now()-interval '6 days'),
+        ('apisports','baseball:46','live',now()-interval '46 days'),
+        ('apisports','baseball:47','scheduled',now()+interval '1 day');
+insert into private.event_reconciliation_queue(event_id,external_id,attempts,outcome)
+ select id,provider_event_id,3,'unconfirmed' from public.events where provider_event_id in ('baseball:43','baseball:44','baseball:46','baseball:47');
+do $$ declare ids text[]; begin
+ select array_agg(x.external_id order by x.external_id) into ids from public.claim_event_reconciliations() x;
+ assert ids=array['baseball:45','baseball:46'];
+ assert (select count(*)=2 from private.event_reconciliation_queue where outcome='archived_unconfirmed');
+ assert not exists(select 1 from private.event_reconciliation_queue where external_id='baseball:47');
+end $$;
+`
+const sql = 'begin;\n' + seed + migrations.map(readMigration).join('\n') + checks +
+  readMigration('20261226080233_bound_event_recovery_backlog.sql') + backlogChecks + '\nrollback;'
 execFileSync('docker',['exec','-i','silbo-ops-qa-20261221','psql','-U','postgres','-v','ON_ERROR_STOP=1'],{input:sql,stdio:['pipe','pipe','pipe']})
 console.log('SQL recovery leases, identity gates, retry limits, permissions and incident deduplication passed')
