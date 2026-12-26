@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I004",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-26T08:56:10.796Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "formats": "https://www.fai.org/page/our-sport-2",
+    "ultralights": "https://www.fai.org/page/microlights",
+    "competitions": "https://www.fai.org/page/cima-competitions",
+    "slalom": "https://www.fai.org/news/paramotor-slalom-2026-two-events-flown-one-go-next-stop-bornos?id=24624&type=node",
+    "microlightOpen": "https://www.fai.org/news/official-results-3rd-czech-microlight-open-2026-most"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-5adcdb12a19f1a13",
+      "sourceLabel": "Powered paragliding",
+      "sourceOccurrences": [
+        "WIKI-OCC-0063",
+        "WIKI-OCC-1508"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "formats",
+        "competitions",
+        "slalom"
+      ],
+      "note": "FAI CIMA uses Paramotors for scored Classic, Slalom, Endurance and Precision competition formats. Preserve Powered paragliding and Paramotoring as aliases for their evidenced competitive scope and keep unpowered paragliding separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1e8316b831effb9c",
+      "sourceLabel": "Ultralight aviation",
+      "sourceOccurrences": [
+        "WIKI-OCC-0064"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "ultralights",
+        "formats",
+        "microlightOpen"
+      ],
+      "note": "Link this broad aviation term to the FAI Microlights competition family. Aircraft and airworthiness categories can vary by jurisdiction. Record specific microlight classes and promoter events before assigning an individual fixture.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Powered paragliding",
+      "pageUrl": "https://www.fai.org/news/paramotor-slalom-2026-two-events-flown-one-go-next-stop-bornos?id=24624&type=node",
+      "creator": null,
+      "description": "FAI event report features imagery from paramotor slalom competition. Verify photographer and permission for the selected still.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}
