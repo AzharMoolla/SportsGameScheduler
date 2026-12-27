@@ -203,8 +203,15 @@ and [tracker](atlas-dashboard.html) for current counts and open work.
 | Cutting, Campdrafting, Tent pegging and Cirit | 4 | 3m45s | 56s | 55 | Preserved exact individual results and held conflicting team rankings. |
 | Collegiate wrestling, GAA rounders, Wheelchair lacrosse and Wheelchair pickleball | 4 | 2m28s | 37s | 19 | Newly admitted governed scopes, with duplicate wheelchair lacrosse occurrences linked to one profile. |
 
+| Grand Prix motorcycle racing, Superbike racing, Freestyle skiing and Competition aerobatics | 4 | 4m50s | 73s | 66 | Kept restrictive timing sheets as link evidence and used independent Olympic sport sources. |
+| Dock jumping, Flyball, Dog scootering and Sheepdog trial | 4 | 3m40s | 55s | 68 | Retained exact licensed viewing leads with programme and playback limitations. |
+| Powered paragliding, Wingsuit flying, Skysurfing and Mounted orienteering | 4 | 4m13s | 63s | 28 | Distinguished qualifying stages, historical broadcasts and actual starts. |
+| Treibball, Schutzhund, Hound trailing and Lure coursing | 4 | 3m11s | 48s | 47 | Kept umbrella events, competition stages and separate cancellations distinct. |
+| New Zealand Indoor Bowls, Five-pins, Sinuca brasileira and Straight rail | 4 | 4m21s | 65s | 33 | Separated sanctioned match results from preliminary or missing source rows. |
+| 3000 metres steeplechase, Club throw, Decathlon and Heptathlon | 4 | about 4m30s | 68s | 39 | Three Birmingham profiles reuse the edition viewing evidence, while Tunis Class F51 stays separate. |
+
 The median two-profile batch above took 3m49s, about 115 seconds per
-profile. The 88 four-profile batches ranged from about 34 to 129 seconds
+profile. The 94 four-profile batches ranged from about 34 to 129 seconds
 per profile and from about 4 to 25 query phrases per profile. Scope and
 source difficulty vary. These figures capture wall time and issued search
 phrases only. Billed tokens and complete retrieval counts were unavailable.

@@ -10,7 +10,7 @@ The pool requires a public non-custom event, no private/sensitive venue flag, re
 
 Date-only records remain date-only; no kickoff is invented. Live requires an exact-time event plus a fresh live-state observation. A source fetch outage is `source_unavailable`, distinct from a valid source with no eligible rows (`empty`). A source URL in the input is not independently fetched or reverified by this selector.
 
-Duplicate canonical IDs collapse to one event when public output facts agree. Conflicting facts under one canonical ID exclude that ID for review. Neither exact repeats nor provider aliases can multiply a canonical event's selection chance. The upstream canonical reconciliation remains necessary; this prototype does not discover semantic duplicates with different IDs.
+Duplicate canonical IDs collapse to one event when public output facts agree. Conflicting facts under one canonical ID exclude that ID for review. If any row in a canonical group carries a private, custom or sensitive scope, the entire group is held and its identifier is omitted from diagnostics. Neither exact repeats nor provider aliases can multiply a canonical event's selection chance. The upstream canonical reconciliation remains necessary; this prototype does not discover semantic duplicates with different IDs.
 
 ## Two named selection modes
 
@@ -49,7 +49,7 @@ Use the pool produced by `discoveryPool` within the same trusted data boundary. 
 
 ## Tests and observed distribution
 
-Run `node --test scripts/atlas/random-discovery.node-test.mjs`. Six tests cover deterministic replay/input reorder, full 600-row pool inclusion, integer rejection-tail handling, duplicate/private/stale/invalid gates, confirmed date-only and observed-live semantics, caller filters/exclusions, source outage, oversize rejection and unknown mode/seed errors.
+Run `node --test scripts/atlas/random-discovery.node-test.mjs`. Seven tests cover deterministic replay/input reorder, full 600-row pool inclusion, integer rejection-tail handling, duplicate/private/stale/invalid gates, mixed-visibility duplicate groups, confirmed date-only and observed-live semantics, caller filters/exclusions, source outage, oversize rejection and unknown mode/seed errors.
 
 For seeds 0–9,999 in a synthetic 90-dominant/10-thin pool, the thin sport was selected **986/10,000** times in true_random and **4,994/10,000** times in sport_balanced_surprise. Acceptance tolerances were 850–1,150 and 4,750–5,250 respectively. These fixed-case results detect gross weighting regressions; they do not statistically prove all possible inputs or compare production user outcomes.
 

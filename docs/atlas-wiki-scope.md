@@ -148,14 +148,17 @@ combine two frozen entries into one research identity. The
 Competitive swimming heading uses the
 existing Swimming candidate for a pool racing profile, with its strokes and events recorded
 under the same dossier. The second Wikipedia Blind baseball candidate
-reuses the WBSC profile, with both source occurrences traceable. 525 identities have a staged
-dossier across 284 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
+reuses the WBSC profile, with both source occurrences traceable. 549 identities have a staged
+dossier across 292 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
 preserves prior research outside the frozen denominator. The [sprint canoe format receipt](atlas-dossier-canoe-sprint.md)
 at WIKI-D360 documents a boat class within canoe sprint while its frozen identity remains a format candidate. The [profile queue](../scripts/atlas/wiki-queue.mjs) derives ready draft work
 from accepted candidates and links existing drafts by pack. Run
 `node scripts/atlas/wiki-queue.mjs WIKI-D222` to see one pack, or use the command
 without an ID for all actionable packs. Run `node scripts/atlas/wiki-queue.mjs --scope` for a once-only inventory count that separates admitted subjects, inherited coverage and first review. Use `node scripts/atlas/wiki-queue.mjs --review discipline_candidate` to list first-review-only candidates and their original batches for that decision. The [nested scope review](data/atlas-wiki-nested-scope-review.json)
-links 84 frozen candidates to parent research. It covers track and field,
+links 106 frozen candidates to parent research. The 22 athletics format
+decisions preserve timed track running, road distances, race walking and
+relays as separate competition objects within athletics. It also covers
+track and field,
 gymnastics, motorsport, cricket, competitive pool strokes and race formats,
 CMAS finswimming formats, ICF sprint craft, single sculls, mountain-bike downhill,
 the generic speed-skating family, singles, pairs and free skating, and handcycle classes.

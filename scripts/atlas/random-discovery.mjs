@@ -2,6 +2,8 @@
 import {createHash} from 'node:crypto'
 import {globePayload} from './globe-payload.mjs'
 export const MAX_DISCOVERY_INPUT=10000
+const isRecord=value=>value&&typeof value==='object'&&!Array.isArray(value)
+const isPublic=event=>event.visibility==='public'&&!event.customLeagueId&&!event.privateVenue&&!event.sensitiveVenue
 export function uniformIndex(size,next32){
   if(!Number.isInteger(size)||size<1||size>MAX_DISCOVERY_INPUT)throw Error('Invalid draw size')
   const ceiling=Math.floor(0x100000000/size)*size
@@ -20,11 +22,12 @@ export function discoveryPool(events,{now=Date.now(),windowHours=24,sourceAvaila
   if(typeof sourceAvailable!=='boolean')throw Error('Invalid source availability')
   if(!sourceAvailable)return {state:'source_unavailable',events:[],rejected:[],inputCount:events.length,truncated:false}
   const groups=new Map(),rejected=[],wanted=new Set(sportRefs),excluded=new Set(excludedIds)
+  const protectedIds=new Set(events.filter(event=>isRecord(event)&&!isPublic(event)&&typeof event.canonicalId==='string')
+    .map(event=>event.canonicalId))
   for(const event of events){
-    if(!event||typeof event!=='object'||Array.isArray(event)){rejected.push({canonicalId:null,reason:'invalid_record'});continue}
-    const publicScope=event.visibility==='public'&&!event.customLeagueId&&!event.privateVenue&&!event.sensitiveVenue
-    const publicId=publicScope&&typeof event.canonicalId==='string'?event.canonicalId:null
-    if(!publicScope){rejected.push({canonicalId:null,reason:'non_public'});continue}
+    if(!isRecord(event)){rejected.push({canonicalId:null,reason:'invalid_record'});continue}
+    if(!isPublic(event)||protectedIds.has(event.canonicalId)){rejected.push({canonicalId:null,reason:'non_public'});continue}
+    const publicId=typeof event.canonicalId==='string'?event.canonicalId:null
     if(typeof event.canonicalId!=='string'||!event.canonicalId||event.canonicalId.length>200||typeof event.sportRef!=='string'||!event.sportRef||event.sportRef.length>200){rejected.push({canonicalId:publicId,reason:'missing_identity'});continue}
     if(event.certainty!=='confirmed'){rejected.push({canonicalId:publicId,reason:'unconfirmed'});continue}
     const gated=globePayload([event],{now,windowHours,limit:1})

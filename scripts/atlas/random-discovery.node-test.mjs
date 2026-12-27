@@ -26,6 +26,19 @@ test('date-only remains date-only; real live state must be freshly observed',()=
   assert.equal(pool.events.length,2);assert.equal(pool.events.find(e=>e.canonicalId==='date').startsAt,null)
   assert.equal(discoveryPool([{...date,status:'live',liveStateObservedAt:'2026-12-17T11:59:00Z'}],{now}).events.length,0)
 })
+test('a private or sensitive duplicate holds the entire canonical group in either order',()=>{
+  const unrelated={...event,canonicalId:'unrelated'}
+  for(const scope of [{visibility:'private'},{customLeagueId:'private-league'},{privateVenue:true},{sensitiveVenue:true}]){
+    const publicRow={...event,canonicalId:'mixed-scope-event'}
+    const protectedRow={...publicRow,...scope}
+    for(const rows of [[publicRow,protectedRow],[protectedRow,publicRow]]){
+      const pool=discoveryPool([...rows,unrelated],{now})
+      assert.deepEqual(pool.events.map(row=>row.canonicalId),['unrelated'])
+      assert.deepEqual(pool.rejected,Array(2).fill({canonicalId:null,reason:'non_public'}))
+      assert.ok(!JSON.stringify(pool).includes(publicRow.canonicalId))
+    }
+  }
+})
 test('session exclusion, filters, source outage and invalid input are explicit',()=>{
   assert.equal(discoveryPool([event],{now,excludedIds:['one']}).state,'empty')
   assert.equal(discoveryPool([event],{now,sportRefs:['different']}).state,'empty')
