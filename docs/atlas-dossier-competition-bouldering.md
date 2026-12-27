@@ -25,7 +25,7 @@ Exact shared edition: **World Climbing Series Innsbruck 2026, 17–21 June**. Th
 
 | Exact panel codes | Historical listed scope |
 | --- | --- |
-| EG GH KE NG ZA | Africa: YouTube live/on-demand |
+| EG GH KE MA NG ZA | Africa: YouTube live/on-demand |
 | AE ID IN JP QA SA TR | Asia except China/Chinese Taipei: YouTube live/on-demand |
 | AR | Central/South America except Brazil/Mexico: YouTube live/on-demand |
 | BR | Globo live or delayed |
@@ -34,9 +34,9 @@ Exact shared edition: **World Climbing Series Innsbruck 2026, 17–21 June**. Th
 | AU NZ | Oceania: YouTube live/on-demand |
 | KR | YouTube live; IB Sports delayed |
 | MX | TV Azteca live or delayed |
-| AT BE CH DE DK ES FI FR GB HU IE IT LU NL NO PL PT RU SE | Europe: Eurosport/Discovery Plus/HBO Max live/on-demand; Olympic Channel delayed 24h |
+| AT BE CH DE DK ES FI FR GB IE IT LU NL NO PL PT RU SE | Europe: Eurosport/Discovery Plus/HBO Max live/on-demand; Olympic Channel delayed 24h |
 
-AT additionally has ORF; supplemental TW has ELTA TV live or delayed. The regional notice does not prove every named European service operates in every panel country, especially RU. TR's Asian mapping is geographic; overlapping European service applicability is unresolved. Packages, prices, device access, archive expiry and current playback remain unverified. No universal-free claim or geoblock bypass.
+AT additionally has ORF. TW has ELTA TV live or delayed. Hungary belongs to the historical Europe lead outside the initial panel. The regional notice does not prove every named European service operates in every panel country, especially RU. TR's Asian mapping is geographic; overlapping European service applicability is unresolved. Packages, prices, device access, archive expiry and current playback remain unverified. No universal-free claim or geoblock bypass.
 
 ## Research receipt
 

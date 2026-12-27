@@ -156,8 +156,14 @@ and [tracker](atlas-dashboard.html) for current counts and open work.
 | Sport stacking, Arimaa, Yo-yoing and Long drive | 4 | 3m35s | 54s | 31 | Separated organizer title confirmation from exact final scores, dates and local rights. |
 | Ringette, Broomball, Ball hockey and Blind hockey | 4 | 3m54s | 59s | 56 | Tracked replay and result precision separately and linked the Canadian Ringette final to domestic edition rights. |
 
+| Pool, Carom billiards, Rackets and Crossminton | 4 | 3m13s | 48s | 27 | Reused the Blois match already scoped in three-cushion and reconciled the final inning counts against the signed table. |
+| Horseball, Polocrosse, Pato and Eventing | 4 | 3m35s | 54s | 42 | Contrasted mounted rulesets and kept 13 eventing market confirmations at their announced delivery modes. |
+| Drag racing, Stock car racing, Tractor pulling and Motocross | 4 | 5m29s | 82s | 47 | Separated exact schedules from sessions and retained Motocross listings with their announced territories and live or delayed modes. |
+| Stoolball, Oină, Pärk and Elle | 4 | 3m14s | 49s | 21 | Used domestic evidence and held an AI-generated image out of the real-play asset list. |
+| Australian football, Canadian football, Camogie and Shinty | 4 | 4m14s | 64s | 42 | Verified completed championship finals with relevant local destinations and retained conflicting clock evidence. |
+
 The median two-profile batch above took 3m49s, about 115 seconds per
-profile. The 47 four-profile batches ranged from about 46 to 129 seconds
+profile. The 52 four-profile batches ranged from about 46 to 129 seconds
 per profile and from about 4 to 25 query phrases per profile. Scope and
 source difficulty vary. These figures capture wall time and issued search
 phrases only. Billed tokens and complete retrieval counts were unavailable.

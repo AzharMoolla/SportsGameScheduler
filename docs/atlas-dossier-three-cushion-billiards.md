@@ -13,12 +13,15 @@ in Blois, France, separate from the World Championship for National Teams.
 | Competitions | UMB sanctions World Cups and separate individual and team world championships. Blois used 16 groups of three then a 32-player knockout. Group results, knockout match IDs and World Cup stops must remain separate. [UMB individual event](https://www.umb-carom.org/events/371), [Competition format](https://www.umb-carom.org/news/518) |
 | Calendar | September 23–27, 2026 in Europe/Paris. UMB published live scoring and official results. Each exact match needs the scorer's match ID/time; the tournament date window and final result are verified. [UMB event and results](https://www.umb-carom.org/events/371) |
 | Venue | Espace Éric Tabarly, Blois, France, as named by Fédération Française de Billard. Venue footprint and seating coordinates remain open. [French federation edition guide](https://www.ffbillard.com/articles/billard-francais-3-bandes-championnat-du-monde-2026-3662.html) |
-| Titles and athletes | Eddy Merckx won his third world title by defeating Phuong Vinh Bao 50–39 in 19 innings. Pool players and athletes with the same name outside cue sports need separate identity. [UMB final report](https://www.umb-carom.org/news/518) |
+| Titles and athletes | Eddy Merckx won his third world title by defeating Phuong Vinh Bao 50–39 with Merckx recorded at 19 innings and Bao at 18 in the [official final sheet](https://files.umb-carom.org/Uploads/Results/371/R.%20MTResults_Semi_Final-Final.pdf). This is the shared event example in the [parent carom profile](atlas-dossier-carom-billiards.md). Pool players and athletes with the same name outside cue sports need separate identity. [UMB final report](https://www.umb-carom.org/news/518) |
 | Viewing | UMB links SOOP Billiards as its edition stream. The French federation separately directed its audience there. Exact access window, restrictions and current replay remain unknown. [UMB event](https://www.umb-carom.org/events/371), [France-facing federation guide](https://www.ffbillard.com/articles/billard-francais-3-bandes-championnat-du-monde-2026-3662.html) |
 | Audience | UMB's 1.556 tournament average is a game-performance statistic. No verified match audience, follower estimate or comparable cross-market measurement is present here. [UMB recap](https://www.umb-carom.org/news/518) |
 | Photo | Edmund Mevissen, Frédéric Caudron at the three-cushion World Cup in Medellín in 2013. Keep its actual edition and source rights. [Asset page](https://commons.wikimedia.org/wiki/File:3-Cushion_World_Cup_2013-4_Medellin,_Columbia-Fr%C3%A9d%C3%A9ric_Caudron_(BEL)-2.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | Discovery and editorial | Pool and snooker fans can follow the same angle and spin concepts while learning a different objective. A primer can follow a cue ball's path and show why the match result includes innings. Spell out the full discipline name. |
 
-FR has a historical France-facing federation notice for SOOP. No specific
-territory right or present playback was verified. The other 39 have no
-territory-specific evidence in this pass: AE AR AT AU BE BR CA CH CN DE DK EG ES FI GB GH ID IE IN IT JP KE KR LU MA MX NG NL NO NZ PL PT QA RU SA SE TR US ZA.
+## Viewing coverage
+
+| Markets | Historical evidence and access |
+| --- | --- |
+| FR | [France-facing federation notice](https://www.ffbillard.com/articles/billard-francais-3-bandes-championnat-du-monde-2026-3662.html) identifies SOOP. Local entitlement and current replay remain open. |
+| Other 39 initial markets | No territorial evidence or current full-match access was verified. |

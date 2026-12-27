@@ -18,7 +18,9 @@ Competition sample: the completed Russian Lapta Championships, September 2026.
 | Photo | János Korom Dr., image within the Commons Lapta game category. Exact competition and visual subject need review. Credit source, author and license if the image passes the visual check. [File record](https://commons.wikimedia.org/wiki/File:Lapta_506DSC_0386_(46128087794).jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
 | Discovery and editorial | Baseball and rounders share hitting and base or field-running elements, while the field and ways of stopping runs need an explicit comparison. A guide can compare the standard and mini-lapta formats without merging their calendars. Use the plain sport name in captions. |
 
-In RU, the historic publisher link is a highlight lead. Exact live or full replay
-viewing is unknown. The other 39 markets have no named local services in reviewed
-evidence: AE AR AT AU BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE IN IT JP KE KR LU MA MX NG NL NO NZ PL PT QA SA SE TR US ZA.
-No current playback was tested in any market.
+## Viewing coverage
+
+| Markets | Historical evidence and access |
+| --- | --- |
+| RU | The federation's [2026 edition highlight](https://rutube.ru/video/3f3a4c4c96ad9de09fef8d801f5b35f5/) remains a publisher lead. Exact live and full replay entitlement remain open. |
+| Other 39 initial markets | No local service was named in reviewed evidence. Current playback remains unknown per market. |

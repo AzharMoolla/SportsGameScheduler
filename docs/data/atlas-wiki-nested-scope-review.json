@@ -25,7 +25,13 @@
     "figure_skating_discipline": 2,
     "para_cycling_equipment_and_class": 1,
     "figure_skating_segment": 1,
-    "paralympic_sport_history_context": 1
+    "paralympic_sport_history_context": 1,
+    "hockey_context": 2,
+    "bowling_family_context": 1,
+    "football_family_context": 1,
+    "walking_family_context": 1,
+    "skating_race_family": 1,
+    "aquatic_context": 1
   },
   "inputs": [
     {
@@ -79,7 +85,20 @@
     "isuFreeSkating": "https://www.isu-skating.com/en/figure-skating/news/figure-skating-explained-the-programs-that-make-up-a-competition/",
     "ipcBlindFootball": "https://www.paralympic.org/blind-football",
     "ipcCPFootball": "https://www.paralympic.org/news/pre-paralympic-tournament-gives-football-7-teams-warm-rio",
-    "ipcLA28Football": "https://www.paralympic.org/sites/default/files/2026-11/2026_11_06%20LosAngelesQR_v1.13.pdf#page=63"
+    "ipcLA28Football": "https://www.paralympic.org/sites/default/files/2026-11/2026_11_06%20LosAngelesQR_v1.13.pdf#page=63",
+    "iihf2627": "https://blob.iihf.com/iihf-media/iihfmvc/media/downloads/rule%20book/2026-27_iihf_rule_book.pdf#page=2",
+    "fihOutdoor": "https://www.fih.hockey/about-fih/official-documents/rules-of-hockey",
+    "usbcTenpin": "https://bowl.com/rules/usbc-playing-rules/",
+    "crystalMark": "https://www.worldbowls.com/laws-of-the-sport/",
+    "ifab2627": "https://downloads.theifab.com/downloads/laws-of-the-game-202627-double-pages?l=en#page=84",
+    "nfl2627": "https://operations.nfl.com/rules-officiating/2026-nfl-rulebook",
+    "unionLaws": "https://passport.world.rugby/laws-of-the-game/",
+    "waRaceWalking": "https://worldathletics.org/disciplines/race-walks",
+    "inwaCompetition": "https://www.inwa-nordicwalking.com/competition",
+    "isuRacingScopes": "https://www.isu-skating.com/en/speed-skating/news/speed-skating-vs-roller-skating-vs-short-track-whats-the-difference/",
+    "wseSpeedRules": "https://europe.worldskate.org/wp-content/uploads/WSE_Speed_Rulebook_2026.pdf#page=4",
+    "waNaturalCliffs": "https://www.worldaquatics.com/competitions/5398/world-aquatics-high-diving-world-cup-2026-hosted-by-marmeeting",
+    "waAquaticRules": "https://www.worldaquatics.com/rules/competition-regulations"
   },
   "records": [
     {
@@ -1469,6 +1488,173 @@
       "relatedCandidateIds": [
         "WIKI-80f723d5edb0c7a4",
         "WIKI-632d20d5b7a2a73f"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-386573d0eedf5a6f",
+      "label": "Hockey",
+      "firstReviewBatch": "WIKI-I097",
+      "firstReviewDecision": "split_required",
+      "occurrences": [
+        "WIKI-OCC-2243"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "parentResearchRef": "hockey-ice-classification",
+      "recordKind": "hockey_context",
+      "researchRef": "hockey-ice-classification",
+      "variant": "ice-surface-context",
+      "sourceRefs": [
+        "iihf2627"
+      ],
+      "relatedCandidateIds": [
+        "WIKI-e9bf4f98fc5069be"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-706af696ae76f187",
+      "label": "Hockey",
+      "firstReviewBatch": "WIKI-I101",
+      "firstReviewDecision": "split_required",
+      "occurrences": [
+        "WIKI-OCC-2465"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "parentResearchRef": "hockey-team-code-family",
+      "recordKind": "hockey_context",
+      "researchRef": "hockey-team-code-family",
+      "variant": "governed-codes-separate",
+      "sourceRefs": [
+        "iihf2627",
+        "fihOutdoor"
+      ],
+      "relatedCandidateIds": [
+        "WIKI-e9bf4f98fc5069be",
+        "WIKI-247c8c6d233dbfa4"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-fc8e1998daafabbb",
+      "label": "Bowling",
+      "firstReviewBatch": "WIKI-I100",
+      "firstReviewDecision": "split_required",
+      "occurrences": [
+        "WIKI-OCC-2421",
+        "WIKI-OCC-2457"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "parentResearchRef": "bowling-umbrella",
+      "recordKind": "bowling_family_context",
+      "researchRef": "bowling-umbrella",
+      "variant": "pin-and-jack-families",
+      "sourceRefs": [
+        "usbcTenpin",
+        "crystalMark"
+      ],
+      "relatedCandidateIds": [
+        "WIKI-ae8a8ab5309c8bfd",
+        "WIKI-346b81b9aaf2e64a",
+        "WIKI-a5af1ce9d60703b2"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-42caa67420df3c27",
+      "label": "Football",
+      "firstReviewBatch": "WIKI-I101",
+      "firstReviewDecision": "split_required",
+      "occurrences": [
+        "WIKI-OCC-2461"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "parentResearchRef": "football-team-code-family",
+      "recordKind": "football_family_context",
+      "researchRef": "football-team-code-family",
+      "variant": "governed-codes-separate",
+      "sourceRefs": [
+        "ifab2627",
+        "nfl2627",
+        "unionLaws"
+      ],
+      "relatedCandidateIds": [
+        "WIKI-69f692c2632633d2",
+        "WIKI-c889e06a36c540ce",
+        "WIKI-07aa74b318236cdb"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-24ae4c22b46e93dd",
+      "label": "Walking",
+      "firstReviewBatch": "WIKI-I083",
+      "firstReviewDecision": "split_required",
+      "occurrences": [
+        "WIKI-OCC-1886"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "parentResearchRef": "walking-umbrella",
+      "recordKind": "walking_family_context",
+      "researchRef": "walking-umbrella",
+      "variant": "recreation-and-separate-competitions",
+      "sourceRefs": [
+        "waRaceWalking",
+        "inwaCompetition"
+      ],
+      "relatedCandidateIds": [
+        "WIKI-eff12afc071c4b6b",
+        "WIKI-e2f1939db365e4cf"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-09b9ddf632cb46b1",
+      "label": "Skating",
+      "firstReviewBatch": "WIKI-I072",
+      "firstReviewDecision": "split_required",
+      "occurrences": [
+        "WIKI-OCC-1677"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "parentResearchRef": "skating-race-classification",
+      "recordKind": "skating_race_family",
+      "researchRef": "skating-race-classification",
+      "variant": "ice-and-inline-governed-separately",
+      "sourceRefs": [
+        "isuRacingScopes",
+        "wseSpeedRules"
+      ],
+      "relatedCandidateIds": [
+        "WIKI-91acd03278d78862",
+        "WIKI-2f99beaeaf650492",
+        "WIKI-dfc477b7bdd1c478"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-fdf9b3f795e6743a",
+      "label": "Cliff jumping",
+      "firstReviewBatch": "WIKI-I084",
+      "firstReviewDecision": "split_required",
+      "occurrences": [
+        "WIKI-OCC-1912"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "parentResearchRef": "world-aquatics-high-diving",
+      "recordKind": "aquatic_context",
+      "researchRef": "cliff-jumping-classification",
+      "variant": "high-diving-on-natural-cliffs-and-recreation",
+      "sourceRefs": [
+        "waNaturalCliffs",
+        "waAquaticRules"
       ],
       "canonicalId": null
     }

@@ -130,7 +130,7 @@ leads, 260 related scopes, seven homonym risks, 14 extension leads, one rejected
 near-match and one archive quality hold. The
 [cross-batch review](data/atlas-wiki-cross-batch-review.json) records 84 scoped candidate
 relationships, covering all 56 remaining pairs with identical normalized labels. The [acceptance receipt](data/atlas-wiki-accepted-research-identities.json)
-clears 577 scoped sport and discipline identities for research profiling. That includes
+clears 578 scoped sport and discipline identities for research profiling. That includes
 131 disciplines with a single archive match and 165 additional governed disciplines
 with a reviewed governing or organizer source and no exact archive match. The
 same receipt links 67 archive aliases to already admitted scopes for research
@@ -144,14 +144,14 @@ skating and wing foiling now have independently sourced competition scopes. The
 Competitive swimming heading uses the
 existing Swimming candidate for a pool racing profile, with its strokes and events recorded
 under the same dossier. The second Wikipedia Blind baseball candidate
-reuses the WBSC profile, with both source occurrences traceable. 354 identities have a staged
-dossier across 211 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
+reuses the WBSC profile, with both source occurrences traceable. 375 identities have a staged
+dossier across 220 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
 preserves prior research outside the frozen denominator. The [sprint canoe format receipt](atlas-dossier-canoe-sprint.md)
 at WIKI-D360 documents a boat class within canoe sprint while its frozen identity remains a format candidate. The [profile queue](../scripts/atlas/wiki-queue.mjs) derives ready draft work
 from accepted candidates and links existing drafts by pack. Run
 `node scripts/atlas/wiki-queue.mjs WIKI-D222` to see one pack, or use the command
 without an ID for all actionable packs. Run `node scripts/atlas/wiki-queue.mjs --scope` for a once-only inventory count that separates admitted subjects, inherited coverage and first review. Use `node scripts/atlas/wiki-queue.mjs --review discipline_candidate` to list first-review-only candidates and their original batches for that decision. The [nested scope review](data/atlas-wiki-nested-scope-review.json)
-links 75 frozen candidates to parent research. It covers track and field,
+links 82 frozen candidates to parent research. It covers track and field,
 gymnastics, motorsport, cricket, competitive pool strokes and race formats,
 CMAS finswimming formats, ICF sprint craft, single sculls, mountain-bike downhill,
 the generic speed-skating family, singles, pairs and free skating, and handcycle classes.
@@ -299,3 +299,10 @@ Integration checks passed: lint, TypeScript, 337 Vitest tests, 181 Atlas checks 
 129 desktop browser tests (one intentional skip), including the offline table parser
 regression. Design independently checked the tracker at mobile and desktop widths.
 The actual staged-index public-export check is required before pushing.
+
+Run `node scripts/atlas/dossier-market-audit.mjs` to check each staged dossier's
+40-market accounting before an import or rights handoff. A shared edition
+matrix stays attached once to its source and can support multiple dossiers
+at that same scope. The audit flags missing, repeated and out-of-panel
+country codes, plus layouts it cannot read. A structurally complete panel
+may include unknown rights or unverified playback for any territory.
