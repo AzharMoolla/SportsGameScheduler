@@ -21,6 +21,8 @@ and date they actually depict.
 
 [Badminton](atlas-dossier-badminton.md) · [Beach handball](atlas-dossier-beach-handball.md) · [Beach volleyball](atlas-dossier-beach-volleyball.md) · [Canoe slalom](atlas-dossier-canoe-slalom.md) · [Inline speed skating](atlas-dossier-inline-speed-skating.md) · [Motorcycle speedway](atlas-dossier-motorcycle-speedway.md) · [Parkour](atlas-dossier-parkour.md) · [Rogaining](atlas-dossier-rogaining.md) · [Roundnet](atlas-dossier-roundnet.md) · [Softball](atlas-dossier-softball.md) · [Squash](atlas-dossier-squash.md) · [Table tennis](atlas-dossier-table-tennis.md) · [Three-cushion billiards](atlas-dossier-three-cushion-billiards.md)
 
+[3D archery](atlas-dossier-3d-archery.md) · [Field archery](atlas-dossier-field-archery.md) · [Para-alpine skiing](atlas-dossier-para-alpine-skiing.md) · [Paracanoe](atlas-dossier-paracanoe.md) · [Paraclimbing](atlas-dossier-paraclimbing.md) · [Pararowing](atlas-dossier-pararowing.md) · [Powerlifting](atlas-dossier-powerlifting.md) · [Rowing](atlas-dossier-rowing.md) · [Olympic weightlifting](atlas-dossier-weightlifting.md) · [Sprint canoe format](atlas-dossier-canoe-sprint.md)
+
 **Permission or visual review open.** [Footbag](atlas-dossier-footbag.md) retains a public-domain-labelled illustration lead pending visual review.  [Kho kho](atlas-dossier-kho-kho.md) has a
 conflicting image description, and the image identities in [Lapta](atlas-dossier-lapta.md)
 and [Novuss](atlas-dossier-novuss.md) need visual review. [Kilikiti](atlas-dossier-kilikiti.md),

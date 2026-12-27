@@ -152,6 +152,40 @@ test('Chengdu territory evidence stays at edition scope and the sample fixtures 
   assert.equal(womenFinal.excludedConflictingDate.localDate, '2025-08-12')
 })
 
+test('Milano Cortina keeps edition routes and exact-event rights separate', () => {
+  const receipt = JSON.parse(read('docs/atlas-milano-cortina-2026-paralympic-bundle.json'))
+  assert.deepEqual(receipt.marketMatrix.map(row => row.market), plan.viewingMarkets.initialCountryCodes)
+  const providers = new Map(receipt.providers.map(provider => [provider.id, provider]))
+  const sources = new Set(receipt.sources.map(source => source.id))
+  assert.equal(receipt.counts.publisherReferences, providers.size)
+  assert.equal(receipt.worldwideNonexclusiveAudio.mode, 'audio')
+  for (const row of receipt.marketMatrix) {
+    assert.ok(sources.has(row.sourceRef))
+    assert.equal(row.exactSessionLive, 'unknown')
+    assert.equal(row.currentReplay, 'unknown')
+    assert.equal(new Set(row.destinations.map(item => item.providerId)).size, row.destinations.length)
+    for (const item of row.destinations) {
+      const provider = providers.get(item.providerId)
+      assert.ok(provider)
+      if (item.editionPackage) assert.equal(provider.mode, 'daily_highlights_only')
+    }
+  }
+  for (const id of ['trt-tr', 'nrk-no']) assert.equal(providers.get(id).url, null)
+  assert.match(providers.get('nine-au').url, /9now\.com\.au\/shows\/paralympic-/)
+  assert.equal(providers.get('supersport').mode, 'daily_highlights_announced')
+  assert.equal(new Set(receipt.events.map(event => event.sport)).size, receipt.edition.sports)
+  for (const event of receipt.events) {
+    assert.ok(candidates.has(event.frozenCandidateId))
+    assert.ok(event.sourceRefs.every(id => sources.has(id)))
+    assert.ok(event.date >= receipt.edition.earliestCompetitionDate && event.date <= receipt.edition.ceremonyWindow.end)
+    assert.equal(event.canonicalEventId, null)
+  }
+  const bankedSlalom = receipt.events.find(event => event.key === 'snowboard-m-banked-slalom-sb-ul')
+  assert.equal(bankedSlalom.date, '2026-03-13')
+  assert.equal(bankedSlalom.scheduledProgrammeStart, '09:00')
+  assert.equal(bankedSlalom.actualStart, null)
+})
+
 test('venue comparison never treats a place reference as a reviewed map point', () => {
   const receipt = JSON.parse(read('docs/atlas-wiki-venue-event-crosswalk.json'))
   const keys = new Set()
