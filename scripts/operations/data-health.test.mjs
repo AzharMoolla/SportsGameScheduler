@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { assessEventHealth } from './data-health.mjs'
+import { assessEventHealth, dataHealthScope } from './data-health.mjs'
 import { heldBackEventIds } from '../media-bot/cli.mjs'
 
 it('reviewed aliases remain counted as source rows without being separate fixture candidates', () => {
@@ -13,6 +13,16 @@ it('reviewed aliases remain counted as source rows without being separate fixtur
 })
 
 const now = Date.parse('2026-12-13T17:00:00Z')
+it('uses a recent full audit only for routine scheduled checks', () => {
+  const lastFullAuditAt = '2026-12-13T05:00:00Z'
+  expect(dataHealthScope({ scheduled: true, lastFullAuditAt }, now)).toBe('active')
+  expect(dataHealthScope({ scheduled: true, lastFullAuditAt: '2026-12-12T23:00:00Z' }, now)).toBe('full')
+  expect(dataHealthScope({ scheduled: true, lastFullAuditAt: '2026-12-13T18:00:00Z' }, now)).toBe('full')
+  expect(dataHealthScope({ scheduled: true, lastFullAuditAt: 'unavailable' }, now)).toBe('full')
+  expect(dataHealthScope({ lastFullAuditAt }, now)).toBe('full')
+  expect(dataHealthScope({ socialWindow: true, scheduled: true, lastFullAuditAt }, now)).toBe('social')
+})
+
 const fixture = { id: 'a', title: 'Team A vs Team B', league_id: 'league', sports: { key: 'hockey' }, provider_key: 'thesportsdb', starts_at: '2026-12-14T00:00:00Z', starts_at_tbd: false, metadata: { starts_at_precision: 'exact' }, status: 'scheduled', last_checked_at: '2026-12-13T16:00:00Z' }
 describe('public fixture health', () => {
   it('names managed unknown results and falls back to a stale flag when the retry stalls',()=>{

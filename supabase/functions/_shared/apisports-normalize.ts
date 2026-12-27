@@ -1,5 +1,5 @@
 export type GameRecord = {
-  id: string; startsAt: string; title: string; status: string;
+  id: string; startsAt: string; title: string; status: string; startConfirmed: boolean;
   league: {id: string; name: string; country: string | null};
   home: {id: string; name: string}; away: {id: string; name: string};
   result: {homeScore: number; awayScore: number; homeName: string; awayName: string} | null
@@ -28,11 +28,15 @@ export function normalizeApiSportsGame(endpoint: string, raw: Raw): GameRecord |
   if(!Number.isFinite(time) || game.id==null || league.id==null || !league.name || home.id==null || away.id==null || !home.name || !away.name) return null
   const short=String(object(game.status).short??'').toUpperCase()
   const long=String(object(game.status).long??'').toLowerCase()
-  const status=/^(FT|AOT|AP|AET|PEN|AWD|WO)$/.test(short)||/finished|ended|final/.test(long) ? 'finished' :
-    /postpon/.test(long)||short==='PST' ? 'postponed' : /cancel|abandon/.test(long)||/^(CANC|ABD)$/.test(short) ? 'cancelled' :
-    /^(Q[1-4]|OT|BT|HT|P[1-3]|[12]H|LIVE|INP|IN\d+)$/.test(short)||/in progress|half time|quarter|period|inning/.test(long) ? 'live' : 'scheduled'
   const scores=object(raw.scores), homeScore=score(scores.home), awayScore=score(scores.away)
+  const hasScore=homeScore!==null && awayScore!==null
+  const awardedHockey=endpoint==='hockey' && short==='AW' && hasScore
+  const status=/^(FT|AOT|AP|AET|PEN|AWD|WO)$/.test(short)||awardedHockey||/finished|ended|final/.test(long) ? 'finished' :
+    /postpon/.test(long)||/^(PST|POST)$/.test(short) ? 'postponed' : /cancel|abandon/.test(long)||/^(CANC|ABD)$/.test(short) ? 'cancelled' :
+    /^(Q[1-4]|OT|BT|HT|P[1-3]|[12]H|LIVE|INP|IN\d+)$/.test(short)||/in progress|half time|quarter|period|inning/.test(long) ? 'live' : 'scheduled'
+  const startConfirmed=status==='scheduled' && short==='NS' || status==='finished' && hasScore
   return {id:`${endpoint}:${game.id}`,startsAt:new Date(time).toISOString(),title:`${home.name} vs ${away.name}`,status,
+    startConfirmed,
     league:{id:`${endpoint}:${league.id}`,name:String(league.name),country:String(object(raw.country ?? league.country).name??'')||null},
     home:{id:`${endpoint}:${home.id}`,name:String(home.name)},away:{id:`${endpoint}:${away.id}`,name:String(away.name)},
     result:homeScore!==null && awayScore!==null ? {homeScore,awayScore,homeName:String(home.name),awayName:String(away.name)} : null}

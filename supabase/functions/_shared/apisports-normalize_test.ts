@@ -32,3 +32,11 @@ Deno.test('API-Sports null scores and malformed records are not invented',()=>{
   assert(normalizeApiSportsGame('handball',{...fixture,timestamp:undefined,date:'bad'})===null,'Reject invalid dates')
   assert(normalizeApiSportsGame('handball',{...fixture,teams:{}})===null,'Reject missing teams')
 })
+Deno.test('API-Sports Hockey award scores are terminal without implying play or inventing a score',()=>{
+  const awarded={...fixture,status:{short:'AW',long:'Awarded'}}
+  const scored=normalizeApiSportsGame('hockey',awarded)
+  assert(scored?.status==='finished' && scored.result?.homeScore===0,'An awarded fixture with an explicit score is terminal')
+  const unscored=normalizeApiSportsGame('hockey',{...awarded,scores:{home:null,away:null}})
+  assert(unscored?.status!=='finished' && !unscored?.startConfirmed,'An unscored award cannot close or move a fixture')
+  assert(normalizeApiSportsGame('hockey',{...fixture,status:{short:'POST'}})?.status==='postponed','POST is the API-Sports Hockey postponement code')
+})

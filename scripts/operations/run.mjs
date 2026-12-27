@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url'
 import { createClient } from '@supabase/supabase-js'
 import { runMediaBot } from '../media-bot/cli.mjs'
 import { generateWeeklyReport } from '../marketing/growth-engine.mjs'
-import { runDataHealth } from './data-health.mjs'
+import { dataHealthScope, runDataHealth } from './data-health.mjs'
 import { auditPublicSeo } from './seo-health.mjs'
 
 // Deterministic unattended maintenance. No LLMs, personal-data exports, or public posting.
@@ -36,8 +36,11 @@ try {
     writeFileSync(path.join(outDir, 'seo-health.json'), JSON.stringify(seo, null, 2))
     checks.push({ name: 'crawl-and-indexing-health', ok: seo.ok, sitemapUrls: seo.sitemapUrls, checks: seo.checks })
   }
-  const health = await runDataHealth(db, outDir, { socialWindow })
-  checks.push({ name: 'fixture-data-health', ok: health.ok, eventsChecked: health.eventsChecked, counts: health.counts, quarantinedLeagues: health.quarantinedLeagues })
+  const scope = dataHealthScope({
+    socialWindow, scheduled: process.env.SILBO_OPERATIONS_SCHEDULED === 'true', lastFullAuditAt: state.lastFullAuditAt,
+  })
+  const health = await runDataHealth(db, outDir, { scope })
+  checks.push({ name: 'fixture-data-health', ok: health.ok, scan: health.scan, eventsChecked: health.eventsChecked, counts: health.counts, quarantinedLeagues: health.quarantinedLeagues })
   // GitHub annotation: one owner-visible warning per run, without failing the job.
   if (health.quarantinedLeagues.length) console.log(`::warning title=Stale leagues quarantined::${health.quarantinedLeagues.map(l => `${l.sport}/${l.provider} league ${l.leagueId}: ${l.stale} overdue fixtures`).join('; ')}`)
   if (health.quarantinedRecords) console.log(`::warning title=Fixture records quarantined::${health.quarantinedRecords} record(s) need repair (run fails above ${health.recordLimit}): ${JSON.stringify(health.counts)}. See data-health.json.`)
@@ -46,7 +49,7 @@ try {
   if (!socialWindow && !health.ok) throw new Error('Fixture data health failed; inspect data-health.json before creating promotional drafts.')
   if (process.argv.includes('--health-only')) {
     writeFileSync(path.join(outDir, 'latest.json'), JSON.stringify({ ok: health.ok, startedAt, checks }, null, 2))
-    console.log(`Data health report completed: ${health.eventsChecked} public fixtures, ${health.ok ? 'healthy' : 'findings held back'}.`)
+    console.log(`${scope} data health report completed: ${health.eventsChecked} public fixtures, ${health.ok ? 'healthy' : 'findings held back'}.`)
   } else {
   for (const [name, endpoint] of [['website', 'https://silbosports.com/'], ['sitemap', 'https://silbosports.com/sitemap.xml'], ['billing', `${url}/functions/v1/billing`], ['notifications', `${url}/functions/v1/notifications`]]) {
     const response = await fetch(endpoint, { signal: AbortSignal.timeout(15_000) })
@@ -87,6 +90,7 @@ try {
     state.reportWeek = week
   }
   state.lastCompletedAt = new Date().toISOString()
+  if (scope === 'full') state.lastFullAuditAt = health.checkedAt
   writeFileSync(`${statePath}.tmp`, JSON.stringify(state, null, 2))
   renameSync(`${statePath}.tmp`, statePath)
   writeFileSync(path.join(outDir, 'latest.json'), JSON.stringify({ ok: true, startedAt, completedAt: state.lastCompletedAt, mode, checks }, null, 2))

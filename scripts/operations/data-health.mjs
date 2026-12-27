@@ -5,7 +5,19 @@ import { isOverdue } from '../../supabase/functions/_shared/refresh-policy.ts'
 import { canonicalLeagueId } from '../../supabase/functions/_shared/league-identity.ts'
 
 const DAY = 86400_000
+const FULL_AUDIT_INTERVAL = 18 * 3600_000
+const SCAN_WINDOWS = {
+  full: { lookback: 30 * DAY, lookahead: 180 * DAY },
+  active: { lookback: 2 * DAY, lookahead: 30 * DAY },
+  social: { lookback: 0, lookahead: 26 * 3600_000 },
+}
 const normalizedTitle = title => String(title ?? '').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
+
+export function dataHealthScope({ socialWindow = false, scheduled = false, lastFullAuditAt } = {}, now = Date.now()) {
+  if (socialWindow) return 'social'
+  const age = now - Date.parse(lastFullAuditAt)
+  return scheduled && age >= 0 && age < FULL_AUDIT_INTERVAL ? 'active' : 'full'
+}
 
 // Findings identify records for review; no automatic merging, deletion or invented times.
 export function assessEventHealth(events, now = Date.now()) {
@@ -93,21 +105,22 @@ export function assessEventHealth(events, now = Date.now()) {
   }
 }
 
-export async function runDataHealth(db, outDir, { socialWindow = false } = {}) {
+export async function runDataHealth(db, outDir, { scope = 'full' } = {}) {
   const now = Date.now()
   const events = []
   const pageSize = 500
+  const socialWindow = scope === 'social'
   const maxPages = socialWindow ? 10 : 60
   let afterId
-  const from = new Date(now).toISOString()
-  const through = new Date(now + 26 * 3600_000).toISOString()
-  // Bounded 30-day archive + 180-day future inventory, including abandoned live flags.
+  const { lookback, lookahead } = SCAN_WINDOWS[scope]
+  const from = new Date(now - lookback).toISOString()
+  const through = new Date(now + lookahead).toISOString()
   for (let page = 0; page < maxPages; page++) {
     const query = db.from('events')
       .select('id,canonical_event_id,title,starts_at,starts_at_tbd,status,provider_key,provider_event_id,league_id,last_checked_at,precision:metadata->>starts_at_precision,reconciliation:metadata->reconciliation,sports(key)')
       .eq('visibility', 'public')
     if (socialWindow) query.is('canonical_event_id', null).gte('starts_at', from).lte('starts_at', through)
-    else query.or(`and(starts_at.gte.${new Date(now - 30 * DAY).toISOString()},starts_at.lte.${new Date(now + 180 * DAY).toISOString()}),status.eq.live,starts_at.is.null`)
+    else query.or(`and(starts_at.gte.${from},starts_at.lte.${through}),status.eq.live,starts_at.is.null`)
     if (afterId) query.gt('id', afterId)
     const { data, error } = await query.order('id').limit(pageSize).abortSignal(AbortSignal.timeout(20_000))
     if (error) throw new Error(`Data health could not read page ${page + 1}: ${error.message}`)
@@ -115,6 +128,7 @@ export async function runDataHealth(db, outDir, { socialWindow = false } = {}) {
     afterId = data?.at(-1)?.id
     if (!data?.length || data.length < pageSize) {
       const report = assessEventHealth(events, now)
+      report.scan = { scope, from, through, includesAllLiveAndUndated: !socialWindow }
       if (socialWindow) report.socialWindow = { from, through }
       if (!events.length) { report.ok = false; report.counts['empty-public-inventory'] = 1 }
       mkdirSync(outDir, { recursive: true })
