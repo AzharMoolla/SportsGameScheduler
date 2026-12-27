@@ -1,5 +1,7 @@
 -- EOK confirms PAOK's revised scheduled start and completed result.
 -- FRB confirms Arad's replacement local date, with time to be announced.
+-- The Bosnia federation replay corroborates the documented sixth-round result.
+-- The Slovenian cup return leg is separate from the December 1 game at Polzela.
 -- Preserve each canonical fixture and its original provider source.
 with verified (
   provider_id, provider_league_id, title, original_start, status,
@@ -16,7 +18,17 @@ with verified (
     ('basketball:521447', 'basketball:79', 'Arad W vs Sepsi SIC W',
       '2026-11-28 16:00Z', 'postponed', 'frb_official', '2913115', 'lnbf',
       'https://www.romania.basketball/en/meciuri/2913115-fcc-baschet-uav-arad-acs-sepsi-sic-sfantu-gheorghe',
-      null, null, null, null, null, '2027-02-01', 'Europe/Bucharest', null)
+      null, null, null, null, null, '2027-02-01', 'Europe/Bucharest', null),
+    ('basketball:521312', 'basketball:219', 'Play Off Sarajevo W vs Banovici W',
+      '2026-11-28 17:00Z', 'finished', 'bhwbl_corroborated', '2026-27-round-6-play-off-banovici',
+      'prvenstvo-bih-women', 'https://sportsport.ba/utakmica/zkk-play-off-zkk-rmu-banovici-6-kolo-kosarkasko-prvenstvo-bih-z-20262027/128006',
+      63, 82, 'ŽKK Play Off', 'ŽKK RMU Banovići', '2026-12-02 17:00Z',
+      '2026-12-02', 'Europe/Sarajevo', 'https://www.youtube.com/watch?v=AorW3G-Al7g'),
+    ('basketball:535476', 'basketball:163', 'Terme Olimia Podčetrtek vs Polzela',
+      '2026-12-01 17:00Z', 'finished', 'kzs_official', '111731',
+      'pokal-spar', 'https://www.kzs.si/novica/pokal-spar-krka-po-preobratu-do-prednosti-terme-olimia-podcetrtek-izlocil-hopse',
+      79, 58, 'Terme Olimia Podčetrtek', 'Hopsi Polzela', '2026-12-23 17:30Z',
+      '2026-12-23', 'Europe/Ljubljana', 'https://podcetrtek.emesto.si/sport')
 ), eligible as materialized (
   select q.event_id, v.*
   from verified v
@@ -89,7 +101,8 @@ insert into public.provider_event_sources
   (event_id, provider_key, external_id, sport_key, provider_league_id, normalized_title,
    starts_at, status, source_confidence, metadata)
 select id, source_key, source_id, split_part(provider_id, ':', 1), source_league, lower(title),
-  effective_start, status, 'official',
+  effective_start, status,
+  case when source_key = 'bhwbl_corroborated' then 'manual' else 'official' end,
   jsonb_strip_nulls(jsonb_build_object('source_url', source_url, 'result', result, 'reschedule', postponement))
 from patched
 on conflict (provider_key, external_id) do nothing;
