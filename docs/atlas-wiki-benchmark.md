@@ -292,6 +292,7 @@ sample captures profile drafting and structured verification with reused sources
 | Traditional sport scope | 12 | 4m55s | 32 | Seven admissions, two nested placements and three holds after evidence review. |
 | Final specialty discipline scope | 9 | 3m31s | 31 | Seven admissions, one profile reuse and one regional variant nested. |
 | Athletics track and field formats | 15 | 3m54s | 23 | Fourteen nested and one hold. Exact distances and standing variants retain separate evidence. |
+| Remaining bat-and-ball format candidates | 16 | 4m39s | 102 | Eight bounded admissions, six nested and two holds. Sixteen exact URLs reused. |
 
 | Dossier sample | Profiles | Wall time | Search phrases | Evidence reuse |
 | --- | ---: | ---: | ---: | --- |
@@ -309,6 +310,8 @@ sample captures profile drafting and structured verification with reused sources
 | Follow-up combat sport profiles | 2 | 1m47s | 7 | Existing scope sources reused. |
 | Follow-up animal competition profiles | 5 | 4m35s | 36 | Prior scope leads supplemented with event and class results. |
 | Inline Alpine, motorcycle stunt, BASE race, snowmobile watercross and Virtual Taekwondo | 5 | 3m12s | 25 | Previously scoped sources supplemented with classification and format checks. |
+| Vintage base ball and four bounded cricket codes | 5 | 1m19s | 0 | Fifteen exact locators from scope research converted to profiles. |
+| Windball, Vitilla and Danish longball | 3 | 2m10s | 6 | Nine prior locators reused alongside exact edition checks. |
 
 Each combination contributes one disposition per frozen ID. Scope decisions
 and dossier drafts measure different work. A complete 40-market matrix includes

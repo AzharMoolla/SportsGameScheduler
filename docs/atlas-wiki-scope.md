@@ -130,7 +130,7 @@ leads, 260 related scopes, seven homonym risks, 14 extension leads, one rejected
 near-match and one archive quality hold. The
 [cross-batch review](data/atlas-wiki-cross-batch-review.json) records 84 scoped candidate
 relationships, covering all 56 remaining pairs with identical normalized labels. The [acceptance receipt](data/atlas-wiki-accepted-research-identities.json)
-clears 739 scoped sport and discipline identities for research profiling. That includes
+clears 747 scoped sport and discipline identities for research profiling. That includes
 131 disciplines with a single archive match and 165 additional governed disciplines
 with a reviewed governing or organizer source and no exact archive match. The
 same receipt links 67 archive aliases to already admitted scopes for research
@@ -148,16 +148,20 @@ combine two frozen entries into one research identity. The
 Competitive swimming heading uses the
 existing Swimming candidate for a pool racing profile, with its strokes and events recorded
 under the same dossier. The second Wikipedia Blind baseball candidate
-reuses the WBSC profile, with both source occurrences traceable. 739 identities have a staged
+reuses the WBSC profile, with both source occurrences traceable. 747 identities have a staged
 dossier across 348 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
 preserves prior research outside the frozen denominator. The [sprint canoe format receipt](atlas-dossier-canoe-sprint.md)
 at WIKI-D360 documents a boat class within canoe sprint while its frozen identity remains a format candidate. The [profile queue](../scripts/atlas/wiki-queue.mjs) derives ready draft work
 from accepted candidates and links existing drafts by pack. Run
 `node scripts/atlas/wiki-queue.mjs WIKI-D222` to see one pack, or use the command
 without an ID for all actionable packs. Run `node scripts/atlas/wiki-queue.mjs --scope` for a once-only inventory count that separates admitted subjects, inherited coverage and first review. Use `node scripts/atlas/wiki-queue.mjs --review discipline_candidate` to list first-review-only candidates and their original batches for that decision. The [nested scope review](data/atlas-wiki-nested-scope-review.json)
-links 174 frozen candidates to parent research. The 22 athletics format
+links 180 frozen candidates to parent research. The 22 athletics format
 decisions preserve timed track running, road distances, race walking and
-relays as separate competition objects within athletics. The 24 family
+relays as separate competition objects within athletics. A further 14 athletics
+decisions retain exact distances, standing jumps and aggregate events in their
+reviewed track or field context. The bat-and-ball format review maps governed
+competitions to bounded profiles and preserves historic and training variants
+under the applicable cricket or baseball parent. The 24 family
 decisions connect governing and competition context to existing profiles,
 including rodeo disciplines, cricket classifications, women's and collegiate
 baseball, and types of cue games. The register also covers track and field,
