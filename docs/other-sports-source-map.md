@@ -213,9 +213,26 @@ provider. The best next trial candidates are:
 - The Odds API / betting APIs: useful enrichment for where demand is and fight odds, but not a
   primary fight-card source for bout-order timing.
 
-Recommended path: build an API-Sports MMA verifier first because we already have the account/key;
-if it lacks undercards or live bout status, buy a one-month SportsDataIO MMA/UFC trial before
-building user-facing fight-specific reminders.
+The existing API-Sports allowance can support a bounded verification of stable bout and card IDs.
+Keep event pages as corroboration for late replacements, local time and venue.
+
+#### Public schedule leads reviewed December 27, 2026
+
+The [source watch run](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/52128605836)
+found no sources due and carried forward the combat-sports schedule gap in the
+monitored registry. These primary references give that gap concrete review targets.
+
+| Source | Verified sample | Viewing evidence and limits |
+| --- | --- | --- |
+| [UFC upcoming cards](https://www.ufc.com/events?language_content_entity=en) | Indexed January 30 UFC card at Scotiabank Arena, Toronto. Cross-check the event detail for changing participants and separate prelims from the main card. Direct access to the indexed URL was inconsistent during this review. | [Paramount+ provider article](https://stage.paramountplus.com/sneak-peak/ufc-schedule-fights-events-2027/) is a distribution lead. Confirm the country-specific exact listing and offer independently. |
+| [ONE Championship calendar](https://www.onefc.com/events/) | [ONE Fight Night 51](https://www.onefc.com/events/onefightnight51/) lists January 30 at 02:00 UTC, or 09:00 in Bangkok. Preserve the date difference for North American listings and the sport listed on each individual contest. | Earlier [ONE Fight Night 50 guidance](https://www.onefc.com/how-to-watch/onefightnight50/) was event- and territory-specific. Use the equivalent guide for each new edition. |
+| [GLORY events](https://glorykickboxing.com/events) | [GLORY Rivals 7](https://glorykickboxing.com/events/glory-rivals-7) lists January 16 at Topsportcentrum Almere with prelims at 17:00 UTC, or 18:00 local. | [DAZN Netherlands announcement](https://glorykickboxing.com/news/dazn-the-new-home-of-glory-in-the-netherlands) names the exact edition. [Combate announcement](https://glorykickboxing.com/news/glory-returns-to-combate) gives a Brazilian season-level lead. Current local playback remains open. |
+| [World Boxing competitions](https://worldboxing.org/competitions/) | [Astana edition programme](https://worldboxing.org/wp-content/uploads/2026/11/World_Boxing_Championships_Astana_2027_Event_Invitation_Information_v1.pdf#page=6) lists April 12–25, 2027. Keep the tournament range distinct from individual bouts. | Follow the exact edition stream directory when published. Earlier World Boxing Cup rights cover a different event. |
+
+Retain these as research references until access and reuse terms, repeat retrieval,
+stable source identifiers and reconciliation against existing events are reviewed.
+After admission, refresh when a card changes, near event day and when official
+results settle. A local rights check follows the exact edition and product.
 
 ## Direct Calendar Candidates
 
