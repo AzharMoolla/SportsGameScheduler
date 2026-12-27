@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I043",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:02:04.425Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "wel": "https://collections.storipowys.org.uk/image/1077/Fives_Balls",
+    "esc": "https://19-24.fedpival.es/static/pdf/2023/11/normativa_escala_i_corda.pdf",
+    "paume": "https://www.fft.fr/actualites/regles-jeu-courte-paume",
+    "real": "https://www.tennisandrackets.com/real-tennis/play/laws-of-tennis",
+    "padbol": "https://padbol.com/en/deporte/reglamento",
+    "padel": "https://www.padelfip.com/documentation-2/",
+    "plat": "https://platformtennis.org/rules/",
+    "stick": "https://uscourttennis.org/2015/sticke-tennis/",
+    "wall": "https://www.jcymca.org/racquetball-court-activities/",
+    "chaza": "https://dapre.presidencia.gov.co/normativa/normativa/LEY%202426%20DEL%209%20DE%20SEPTIEMBRE%20DE%202024.pdf",
+    "cross": "https://crossminton.org/rules-and-regulations/",
+    "four": "https://www.playworks.org/game-library/foursquare/",
+    "fy": "https://www.knkb.nl/sites/default/files/2024-11/kaatsreglement_-_2024_.pdf#page=7",
+    "cijb": "https://cijb.info/c-i-j-b/",
+    "champ": "https://www.cijb.eu/",
+    "punch": "https://ballonaupoing.com/ou-nous-joindre/",
+    "long": "https://www.federation-longue-paume.fr/",
+    "kin": "https://www.kin-ball.fr/reglement/",
+    "nad": "https://www.onmanorama.com/sports/other-sports/2026/11/20/manaloor-nadan-panthukali-century-old-local-sporting-spectacle-of-keralam.html",
+    "speed": "https://www.worldspeedball.org/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-ecfffcdfcc0c88b4",
+      "sourceLabel": "Welsh handball",
+      "sourceOccurrences": [
+        "WIKI-OCC-1016",
+        "WIKI-OCC-1076"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "wel"
+      ],
+      "note": "Powys museum collection gives historical local scope. Exact contemporary rules and fixtures need organizer evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-cf582d92269526ca",
+      "sourceLabel": "Escala i corda",
+      "sourceOccurrences": [
+        "WIKI-OCC-1017",
+        "WIKI-OCC-1072"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "esc"
+      ],
+      "note": "Valencian federation publishes dedicated competition conditions. Keep court and participation scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8c352c177bf51470",
+      "sourceLabel": "Jeu de paume",
+      "sourceOccurrences": [
+        "WIKI-OCC-1018",
+        "WIKI-OCC-1061"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "paume",
+        "real"
+      ],
+      "note": "French federation documents courte paume. Preserve historical and longue-paume contexts while reviewing the precise links to Real Tennis.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d0da3ec22c8f6bf1",
+      "sourceLabel": "Real Tennis",
+      "sourceOccurrences": [
+        "WIKI-OCC-1019"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0077"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "real",
+        "paume"
+      ],
+      "note": "Rules source matches the recognized court sport. Case-only inventory repetition is explicitly linked for coalescence after review.",
+      "canonicalSportId": null,
+      "relatedWikiCandidateIds": [
+        "WIKI-8ee8618c49bd24d3"
+      ]
+    },
+    {
+      "candidateId": "WIKI-28722a4348fa9560",
+      "sourceLabel": "Padbol",
+      "sourceOccurrences": [
+        "WIKI-OCC-1020"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "padbol"
+      ],
+      "note": "International organization publishes specialized rules. Keep distinct from padel and football training variants.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4b43e6739b35a3ec",
+      "sourceLabel": "Padel",
+      "sourceOccurrences": [
+        "WIKI-OCC-1021",
+        "WIKI-OCC-1109"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0074"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "padel"
+      ],
+      "note": "International federation publishes its governing documents. Preserve competitive tours and classifications.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5c2700c1a3f74b4a",
+      "sourceLabel": "Platform tennis",
+      "sourceOccurrences": [
+        "WIKI-OCC-1022",
+        "WIKI-OCC-1114"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0076"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "plat"
+      ],
+      "note": "APTA publishes a named court code. Keep separate from paddle tennis, padel and court-tennis aliases.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-10b143d5993b0096",
+      "sourceLabel": "Squalleyball",
+      "sourceOccurrences": [
+        "WIKI-OCC-1023"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find exact rules and whether the game matches any similar squash-volleyball variant.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-613414547259612b",
+      "sourceLabel": "Squash-volleyball",
+      "sourceOccurrences": [
+        "WIKI-OCC-1024"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find a named regional or organizer rules source for this hybrid before any match.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9dfd96a0d0dd18d9",
+      "sourceLabel": "Stické",
+      "sourceOccurrences": [
+        "WIKI-OCC-1025",
+        "WIKI-OCC-1093"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "stick"
+      ],
+      "note": "US court tennis association documents the historic game. Preserve dates, club and exact named rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-62f2f032a11a7113",
+      "sourceLabel": "Table squash",
+      "sourceOccurrences": [
+        "WIKI-OCC-1026",
+        "WIKI-OCC-1116"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Verify the exact game and equipment against a competition or archival source.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-eaca6c369685fb45",
+      "sourceLabel": "Wallyball",
+      "sourceOccurrences": [
+        "WIKI-OCC-1027"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "wall"
+      ],
+      "note": "YMCA documents a court activity with this shared name. Determine governing rules and edition separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-86347f2d3ace0a25",
+      "sourceLabel": "Chaza",
+      "sourceOccurrences": [
+        "WIKI-OCC-1028",
+        "WIKI-OCC-1048"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "chaza"
+      ],
+      "note": "Colombian national law documents recognition of the game. Match exact sporting and regional variant rules separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1046bbfa00449e68",
+      "sourceLabel": "Crossminton",
+      "sourceOccurrences": [
+        "WIKI-OCC-1029",
+        "WIKI-OCC-1082"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "cross"
+      ],
+      "note": "International organisation provides named rulebooks. Keep the format and original equipment names linked.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8d23a2e0b2110032",
+      "sourceLabel": "Four square",
+      "sourceOccurrences": [
+        "WIKI-OCC-1030",
+        "WIKI-OCC-1054"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "four"
+      ],
+      "note": "Rules from a national play organization identify a specific playground form. Local variants remain separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e37cf569cbc73bc1",
+      "sourceLabel": "Russian four square",
+      "sourceOccurrences": [
+        "WIKI-OCC-1031"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "four"
+      ],
+      "note": "General four-square rules do not establish the Russian ball-game identity. Find an authoritative local source.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bf5457403a42b1ba",
+      "sourceLabel": "Frisian handball",
+      "sourceOccurrences": [
+        "WIKI-OCC-1032",
+        "WIKI-OCC-1053"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fy"
+      ],
+      "note": "Dutch federation publishes kaatsen rules. Preserve exact local game and regional terminology.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-840a888e71090226",
+      "sourceLabel": "Gain-ground",
+      "sourceOccurrences": [
+        "WIKI-OCC-1033",
+        "WIKI-OCC-1056"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "cijb"
+      ],
+      "note": "Group connects distinct goal and territory ball games. Maintain each rule and geography separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dcca7d79035d6feb",
+      "sourceLabel": "Balle à la main",
+      "sourceOccurrences": [
+        "WIKI-OCC-1034",
+        "WIKI-OCC-1057"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "cijb"
+      ],
+      "note": "International hand-ball umbrella is context. Seek a precise Picardy or association source for this game.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0214dfdfab95de5d",
+      "sourceLabel": "Ballon au poing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1035",
+        "WIKI-OCC-1058"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "punch"
+      ],
+      "note": "French federation identifies a distinct regional ball sport. Capture exact rules and fixtures with club contacts.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e9fc7f4575a3ec09",
+      "sourceLabel": "International game",
+      "sourceOccurrences": [
+        "WIKI-OCC-1036",
+        "WIKI-OCC-1059",
+        "WIKI-OCC-2212"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "champ",
+        "cijb"
+      ],
+      "note": "The international confederation organizes a specific international code. Pin the relevant championship discipline and edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2386cdac5c44d0f0",
+      "sourceLabel": "Longue paume",
+      "sourceOccurrences": [
+        "WIKI-OCC-1037",
+        "WIKI-OCC-1062"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0739"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "long"
+      ],
+      "note": "French federation confirms separate long-court rules and programme scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d5f7c0bc38b61fa3",
+      "sourceLabel": "Kin-Ball",
+      "sourceOccurrences": [
+        "WIKI-OCC-1038",
+        "WIKI-OCC-2469"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0111"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "kin"
+      ],
+      "note": "French federation publishes rules for a named independent sport. Verify exact international edition conditions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-85625a99030241a7",
+      "sourceLabel": "Nadan panthu kali",
+      "sourceOccurrences": [
+        "WIKI-OCC-1039"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "nad"
+      ],
+      "note": "Kerala reporting names the Manaloor sport and community competitions. Edition and historical terms remain local.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3339df4b69f26194",
+      "sourceLabel": "Speed-ball",
+      "sourceOccurrences": [
+        "WIKI-OCC-1040",
+        "WIKI-OCC-1089"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "speed"
+      ],
+      "note": "International federation identifies the tethered-ball game. Keep homonymous speedball sports apart.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Escala i corda",
+      "pageUrl": "https://19-24.fedpival.es/static/pdf/2023/11/normativa_escala_i_corda.pdf",
+      "creator": null,
+      "description": "Governing document identifies the competition categories for a targeted image search. Verify an individual match photo and rights.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

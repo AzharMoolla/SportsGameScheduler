@@ -83,9 +83,11 @@ football and rugby codes. [WIKI-I033](data/atlas-wiki-i033-first-review.json)
 through [WIKI-I036](data/atlas-wiki-i036-first-review.json) cover gridiron,
 Australian and Gaelic football, handball, water polo and hockey. [WIKI-I037](data/atlas-wiki-i037-first-review.json)
 through [WIKI-I040](data/atlas-wiki-i040-first-review.json) cover lacrosse, polo,
-regional and international net games, tennis and volleyball. Across all 40 first reviews,
-950 candidate IDs and 1,171 source occurrences are unique. There are 135 scope
-decisions or splits and 41 photo permissions open. The
+regional and international net games, tennis and volleyball. [WIKI-I041](data/atlas-wiki-i041-first-review.json)
+through [WIKI-I044](data/atlas-wiki-i044-first-review.json) cover volleyball variants,
+pelota, Wallball, fives, racketlon and other court and ball games. Across all 44 first reviews,
+1,050 candidate IDs and 1,329 source occurrences are unique. There are 155 scope decisions
+or splits and 45 photo permissions open. The
 [Baseball5 dossier](atlas-dossier-baseball5.md) adds dated event, venue, rules and
 historical Japan viewing evidence. The tracker identifies the first untouched batch.
 The [two-sided reconciliation](data/atlas-wiki-reconciliation.json) links original SP IDs,
