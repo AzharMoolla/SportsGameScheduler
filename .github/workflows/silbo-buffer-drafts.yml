@@ -13,6 +13,10 @@ on:
         type: choice
         options: [both, bluesky, x]
         default: both
+      audit_snapshot:
+        description: Save public fixture inputs for an offline selection audit
+        type: boolean
+        default: false
   schedule:
     - cron: '23 13 * * *'
     # Retry slot. The durable delivery ledger is keyed by Toronto date, so a day already posted is skipped.
@@ -109,12 +113,17 @@ jobs:
           SILBO_BUFFER_X_CHANNEL_ID: ${{ steps.buffer.outputs.channel_id }}
           SILBO_BUFFER_BLUESKY_CHANNEL_ID: ${{ steps.buffer.outputs.channel_id }}
           SILBO_BOT_DURABLE_STATE: 'true'
+          SILBO_ROUNDUP_AUDIT: ${{ github.event_name == 'workflow_dispatch' && inputs.audit_snapshot }}
+          SILBO_ROUNDUP_AUDIT_THROUGH: ${{ github.event_name == 'schedule' && vars.SILBO_ROUNDUP_AUDIT_THROUGH || '' }}
           SILBO_BOT_REQUIRE_SOCIAL_HEALTH: 'true'
           GITHUB_TOKEN: ${{ github.token }}
           SILBO_BOT_APPROVE_PUBLIC_POSTING: ${{ vars.SILBO_BUFFER_PUBLISH_ENABLED }}
           SILBO_X_AUTOMATION_READY: ${{ vars.SILBO_X_AUTOMATION_READY }}
         # One portrait keeps all seven fixtures readable without multi-image tile crops.
-        run: node scripts/media-bot/cli.mjs --mode=daily --format=portrait --publish="$SILBO_BOT_PUBLISH_MODE"
+        run: |
+          args=(--mode=daily --format=portrait "--publish=$SILBO_BOT_PUBLISH_MODE")
+          if [[ "$SILBO_ROUNDUP_AUDIT" == "true" ]]; then args+=(--audit-snapshot); fi
+          node scripts/media-bot/cli.mjs "${args[@]}"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
