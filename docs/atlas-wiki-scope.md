@@ -130,7 +130,7 @@ leads, 260 related scopes, seven homonym risks, 14 extension leads, one rejected
 near-match and one archive quality hold. The
 [cross-batch review](data/atlas-wiki-cross-batch-review.json) records 83 scoped candidate
 relationships, covering all 56 remaining pairs with identical normalized labels. The [acceptance receipt](data/atlas-wiki-accepted-research-identities.json)
-clears 569 scoped sport and discipline identities for research profiling. That includes
+clears 572 scoped sport and discipline identities for research profiling. That includes
 131 disciplines with a single archive match and 165 additional governed disciplines
 with a reviewed governing or organizer source and no exact archive match. The
 same receipt links 67 archive aliases to already admitted scopes for research
@@ -138,15 +138,17 @@ lookup, including WPA pool disciplines, Paralympic codes and the four World
 Archery disciplines. This reuses the profile identity and keeps archive records intact.
 The [standalone sport review](data/atlas-wiki-standalone-sport-review.json) resolved
 21 first-pass sport candidates. Thirteen were admitted for research and eight reuse
-a supported existing identity where their scope matches. 141 identities have a staged
-dossier across 102 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
+a supported existing identity where their scope matches. A follow-up added Racewalking,
+Blind baseball and Five-pin bowling. The second Wikipedia Blind baseball candidate
+reuses the WBSC profile, with both source occurrences traceable. 160 identities have a staged
+dossier across 116 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
 preserves prior research outside the frozen denominator. The [sprint canoe format receipt](atlas-dossier-canoe-sprint.md)
 at WIKI-D360 documents a boat class within canoe sprint while its frozen identity remains a format candidate. The [profile queue](../scripts/atlas/wiki-queue.mjs) derives ready draft work
 from accepted candidates and links existing drafts by pack. Run
 `node scripts/atlas/wiki-queue.mjs WIKI-D222` to see one pack, or use the command
 without an ID for all actionable packs. The [nested scope review](data/atlas-wiki-nested-scope-review.json)
-links 49 additional frozen candidates as track and field disciplines,
-gymnastics apparatus or motorsport competition series. They use their parent
+links 55 additional frozen candidates as track and field disciplines,
+gymnastics apparatus, motorsport competition series or cricket formats. They use their parent
 research scope and preserve their specific event or series identity. Production
 identity and publication gates stay closed. These links preserve all candidates and source occurrences. Later
 evidence remains available through the source/provenance index and the prior 40 follow-up
@@ -248,8 +250,8 @@ adds current sourced comparisons for MLB/MCC and NFL/rugby union, with holds
 for missing current polo rule bodies. The [audience audit](atlas-audience-sidecar.md)
 compares the daily slate from a dated fixture capture without changing selection.
 
-The [batch benchmark](atlas-wiki-benchmark.md) keeps the wider first review
-interval and 14 measured dossier pairs together.
+The [batch benchmark](atlas-wiki-benchmark.md) keeps initial inventory throughput
+and subsequent dossier drafting measurements together.
 
 ## Refactor decisions and verification
 

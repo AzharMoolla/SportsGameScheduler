@@ -1,0 +1,47 @@
+# Futsal research dossier
+
+Reviewed 27 December 2026. Accepted discipline `Futsal`, archive subject
+`SP-0002`, candidate `WIKI-f433e6864f423b3e`, occurrence `WIKI-OCC-0708`,
+first review [WIKI-I030](data/atlas-wiki-i030-first-review.json), pack
+`WIKI-D142`. The sample is the senior men's UEFA Futsal EURO 2026 final.
+
+| Facet | Evidence and coverage |
+| --- | --- |
+| Identity | This profile covers FIFA-law futsal on a hard court, with four outfield players and one goalkeeper per side. Preserve distinct identities for eleven-a-side football, beach soccer and other indoor football codes. [Football Australia discipline](https://futsal.footballaustralia.com.au/about), [FIFA rule primer](https://inside.fifa.com/en/news/a-crash-course-in-futsal-rules) |
+| History | FIFA credits Juan Carlos Ceriani with developing futsal in Uruguay in the 1930s. UEFA lists a first European tournament in 1996 and championship status from 1999. [FIFA history](https://inside.fifa.com/news/gonzalez-argentinian-experience-help-american-renaissance), [UEFA European championship history](https://www.uefa.com/futsaleuro/news/029e-1f0306490e6a-f0ee1a82c598-1000--who-has-won-the-futsal-euro-champions-teams-players-scorers-a/) |
+| Rules | FIFA futsal uses two 20-minute stopped-clock halves, rolling substitutions and kick-ins from touch. Accumulated fouls can produce a direct free kick without a defensive wall. Store the applicable edition and rule for any play used in a guide. [FIFA laws and resources](https://legal.fifa.com/laws-of-the-game), [FIFA rule primer](https://inside.fifa.com/en/news/a-crash-course-in-futsal-rules) |
+| Beginner guide | Watch how quick substitutions change the press and how the pivot provides a central passing option. In this final, Portugal's sixth accumulated foul gave Spain a ten-metre chance. It illustrates how foul counts can shape a close match. [FIFA rule primer](https://inside.fifa.com/en/news/a-crash-course-in-futsal-rules), [UEFA final match report](https://www.uefa.com/futsaleuro/news/02a2-1fdf125d077c-97395500758d-1000--uefa-futsal-euro-2026-final-report-portugal-3-5-spain/) |
+| Organizations and competitions | FIFA publishes the laws and runs the world championship. UEFA runs this national-team European tournament and separate club and women's competitions. UEFA Futsal EURO 2026 included 16 men's national teams across Latvia, Lithuania and Slovenia. [UEFA competition overview](https://www.uefa.com/running-competitions/our-competitions/futsal/), [UEFA finals guide](https://www.uefa.com/futsaleuro/finals/) |
+| Calendar and precision | The final tournament started 21 January 2026. UEFA scheduled match `2046729` for 19:30 on 7 February `Europe/Ljubljana`, 18:30 UTC. Record this as scheduled kickoff. Actual first whistle and a supported fixture API remain open. [UEFA final schedule](https://www.uefa.com/futsaleuro/finals/), [UEFA match centre](https://www.uefa.com/futsaleuro/match/2046729--portugal-vs-spain/) |
+| Venue | Arena Stožice in Ljubljana, Slovenia. The venue hosted both medal matches on 7 February. Keep the final attached to the named arena and Slovenia, with Latvia and Lithuania recorded as co-hosts of the edition. [UEFA venue profile](https://www.uefa.com/futsaleuro/hosts/ljubljana/) |
+| Titles and athletes | Spain beat Portugal 5–3 to take its eighth European title. Antonio Pérez scored a hat-trick and UEFA named him Player of the Tournament. Croatia beat France on penalties for bronze. [UEFA final report](https://www.uefa.com/futsaleuro/news/02a2-1fdf125d077c-97395500758d-1000--uefa-futsal-euro-2026-final-report-portugal-3-5-spain/), [UEFA Player of the Tournament](https://www.uefa.com/futsaleuro/news/02a2-1fdf104daeef-a0afe5cabae4-1000--antonio-perez-named-futsal-euro-2026-player-of-the-tourn/) |
+| Viewing | UEFA published competition-level country appointments and a territory-limited UEFA.tv live announcement. Spain's RTVE confirms historic carriage and has an exact final highlights listing. UEFA also lists an exact final highlight. Read head-to-head names from the match IDs or structured titles. RTVE's exact asset synopsis incorrectly names Croatia. [UEFA viewing directory](https://www.uefa.com/futsaleuro/news/0281-17f8d64a8630-b0468ddfe281-1000--where-to-watch-futsal-euro-2026-tv-live-streaming/), [RTVE exact asset](https://www.rtve.es/play/videos/futbol-sala/resumen-final-eurocopa-futbol-sala-2026-portugal-espana/16928317/), [UEFA exact highlight](https://www.uefa.com/futsaleuro/video/highlights/02a2-1fdf2366e8e5-e618ac0365f7-1000--futsal-euro-2026-final-highlights-portugal-3-5-spain/) |
+| Audience | UEFA describes a final crowd above 8,000, an arena-attendance figure. Unique broadcast or streaming viewers and market splits remain open. [UEFA final report](https://www.uefa.com/futsaleuro/news/02a2-1fdf125d077c-97395500758d-1000--uefa-futsal-euro-2026-final-report-portugal-3-5-spain/) |
+| Photo lead | Harpagornis photographed the senior Spain–Finland futsal friendly on 2 April 2018 in Pontevedra. The exact file carries CC BY-SA 4.0. Credit the photographer, link the license and mark adaptations. Likeness review and image rights for the selected 2026 final remain open. [Photo and credit](https://commons.wikimedia.org/wiki/File:Spain_v_Finland_-_Futsal_International_Friendly_Match_-_34.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Discovery context | Connect football fans through control in tight spaces and pressing, using the stopped clock, rolling changes and team foul count to teach the code. Store the senior men's final separately from women's national-team and club programmes so rights and recommendations stay scoped. [FIFA primer](https://inside.fifa.com/en/news/a-crash-course-in-futsal-rules), [UEFA competitions](https://www.uefa.com/running-competitions/our-competitions/futsal/) |
+
+## Viewing coverage
+
+Exact final on 7 February 2026. The [40-country panel](data/atlas-wiki-research-plan.json)
+records the February 6 final-week UEFA directory as historical edition evidence.
+Treat current local playback as a separate evidence field.
+
+| Markets | Scoped evidence and destination |
+| --- | --- |
+| ES | RTVE Play and La 2 evidence applies to Spain. RTVE reports historical edition carriage and lists an exact final highlight. Current local access and a full-final replay remain open. [RTVE historical coverage recap](https://www.rtve.es/play/noticias/20261222/del-gol-mundial-ferran-torres-oro-olimpico-oriol-cardona-grandes-exitos-del-deporte-espanol-2026/17369603.shtml), [Exact RTVE listing](https://www.rtve.es/play/videos/futbol-sala/resumen-final-eurocopa-futbol-sala-2026-portugal-espana/16928317/) |
+| PT | UEFA names Canal 11 and Sport TV for Portugal. Confirm exact final programme and contemporary replay access separately. [Canal 11](https://www.canal11.pt/), [Sport TV](https://www.sporttv.pt/), [UEFA directory](https://www.uefa.com/futsaleuro/news/0281-17f8d64a8630-b0468ddfe281-1000--where-to-watch-futsal-euro-2026-tv-live-streaming/) |
+| AT CH DE | UEFA lists Sportdigital in these three markets. Final-specific carriage and replay are unverified. [Sportdigital](https://start.sportdigital.de/) |
+| BE FR IT NL PL | UEFA names RTBF Auvio and VRT in Belgium, L'Équipe in France, Rai Sport in Italy, Ziggo Sport in the Netherlands and TVP Sport in Poland. Confirm exact local schedule and replay individually. [UEFA territory links](https://www.uefa.com/futsaleuro/news/0281-17f8d64a8630-b0468ddfe281-1000--where-to-watch-futsal-euro-2026-tv-live-streaming/) |
+| AE EG MA QA SA | UEFA lists beIN Connect in these five territories. Rights for additional territories and local full-final access remain open. [beIN Connect](https://connect.bein.com/), [UEFA territory list](https://www.uefa.com/futsaleuro/news/0281-17f8d64a8630-b0468ddfe281-1000--where-to-watch-futsal-euro-2026-tv-live-streaming/) |
+| GH KE NG ZA | UEFA lists SportyTV for Ghana, Kenya, Nigeria and South Africa. Exact final programming and current archive are unverified. [SportyTV](https://www.sportytv.com/), [UEFA territory list](https://www.uefa.com/futsaleuro/news/0281-17f8d64a8630-b0468ddfe281-1000--where-to-watch-futsal-euro-2026-tv-live-streaming/) |
+| AR BR | UEFA identifies Disney+ for Argentina and Brazil. Final programming, package and current archive are unverified. [Disney+](https://www.disneyplus.com/), [UEFA territory list](https://www.uefa.com/futsaleuro/news/0281-17f8d64a8630-b0468ddfe281-1000--where-to-watch-futsal-euro-2026-tv-live-streaming/) |
+| US | UEFA identifies ViX for the United States. Exact final and current archive are unverified. [ViX](https://vix.com/), [UEFA territory list](https://www.uefa.com/futsaleuro/news/0281-17f8d64a8630-b0468ddfe281-1000--where-to-watch-futsal-euro-2026-tv-live-streaming/) |
+| AU CA CN DK FI GB ID IE IN JP KR LU MX NO NZ RU SE TR | Exact local rights, package and replay remain unknown. UEFA.tv coverage in unspecified territories and the organizer's highlight are unassigned leads. [UEFA territory list](https://www.uefa.com/futsaleuro/news/0281-17f8d64a8630-b0468ddfe281-1000--where-to-watch-futsal-euro-2026-tv-live-streaming/) |
+
+## Maintenance
+
+Join match records by UEFA match ID and keep edition, draw and local time
+as separate fields. Keep each country's competition appointment, match-level
+listing, asset type and expiry as independent observations. Recheck when
+rights renew or before showing an exact watch link. The completed final
+requires no live polling.

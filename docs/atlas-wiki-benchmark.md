@@ -7,7 +7,7 @@ accepted identity scopes and completed dossier evidence are different units.
 | --- | --- | --- |
 | WIKI-I009–I028, grouped official sources | 20 batches, 487 candidate IDs and 548 occurrences in 26 minutes | From the prior I008 receipt to I028. This is elapsed time including unrelated checks between receipts. |
 | WIKI-I005–I105, whole new candidate pass | 101 batches, 2,113 candidate IDs and 2,502 occurrences | About 89 minutes between the first and last newly saved receipts. Work before the first save is outside the interval. The four earlier receipts brought the frozen total to 2,176 candidates and 2,605 occurrences. |
-| Fifty-eight two-dossier batches | 116 scoped drafts, median 3m54.5s per pair, range 1m45s–6m34s | Self-reported elapsed time per pair. Workers sometimes ran in parallel. Search phrases are a workload proxy and include issued phrases in one failed mixed search. |
+| Sixty-seven two-dossier batches | 134 scoped drafts, median 3m49s per pair, range 1m45s–6m34s | Self-reported elapsed time per pair. Workers sometimes ran in parallel. Search phrases are a workload proxy and include issued phrases in one failed mixed search. |
 
 ## Dossier samples
 
@@ -71,8 +71,17 @@ accepted identity scopes and completed dossier evidence are different units.
 | Tower running, Skyrunning | 2m 52s | 29 |
 | Indoor handball, Wheelchair handball | 4m 41s | 55 |
 | Tennikoit, Throwball | 2m 20s | 12 |
+| Cross country running, Marathon | 3m 25s | 42 |
+| Triathlon, Duathlon | 3m 10s | 46 |
+| Eton fives, Rugby fives | 2m 21s | 12 |
+| Indoor volleyball, Sitting volleyball | 3m 20s | 32 |
+| American handball, Gaelic handball | 2m 17s | 14 |
+| Snow volleyball, Beach volleyball 4x4 | 2m 35s | 31 |
+| Racewalking, Blind baseball | 3m 49s | 31 |
+| Five-pin bowling, Candlepin bowling | 3m 05s | 20 |
+| 3x3 basketball, Futsal | 3m 21s | 35 |
 
-Median issued search phrases per pair was 36.5. Primary sources, local guide
+Median issued search phrases per pair was 35. Primary sources, local guide
 reuse and direct URL checks vary by subject. Search phrases are different
 from HTTP calls or model tokens. These samples do not establish a
 like-for-like token or cost result between operator methods.

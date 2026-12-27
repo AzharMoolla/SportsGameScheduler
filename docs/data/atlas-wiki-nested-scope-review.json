@@ -12,7 +12,9 @@
     "athletics_discipline": 26,
     "artistic_apparatus": 8,
     "rhythmic_apparatus": 4,
-    "single_seater_competition": 11
+    "single_seater_competition": 11,
+    "cricket_match_format": 3,
+    "cricket_format_scope": 3
   },
   "inputs": [
     {
@@ -46,7 +48,10 @@
     "sf": "https://superformula.net/sf3/race_taxonomy/2026/",
     "sfl": "https://honda.racing/ja/super-formula-lights/calendar/sfl-2026",
     "regional": "https://motorsports.jaf.or.jp/-/media/1/3375/3379/3400/3462/3463/3479/2026_jaf_sport_reg_race_20260101.pdf",
-    "formulaBeat": "https://formula-beat.com/results/formula-beat/2026-results/"
+    "formulaBeat": "https://formula-beat.com/results/formula-beat/2026-results/",
+    "iccFormats": "https://www.icc-cricket.com/about/cricket/game-formats/the-three-formats",
+    "iccPlaying": "https://www.icc-cricket.com/about/cricket/rules-and-regulations/playing-conditions",
+    "iccClassification": "https://images.icc-cricket.com/image/upload/prd/ilr4nwhuw3yt0a0vt0by.pdf"
   },
   "records": [
     {
@@ -917,6 +922,123 @@
       "variant": "series",
       "sourceRefs": [
         "formulaBeat"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-c6027963f508fe85",
+      "label": "Test cricket",
+      "firstReviewBatch": "WIKI-I019",
+      "occurrences": [
+        "WIKI-OCC-0415"
+      ],
+      "parentHeadingId": "WIKI-H018",
+      "parentCandidateId": "WIKI-19cf6ecd6aedee8a",
+      "recordKind": "cricket_match_format",
+      "researchRef": "test-cricket",
+      "variant": "test",
+      "sourceRefs": [
+        "iccFormats",
+        "iccPlaying",
+        "iccClassification"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-8816bfd133cda64d",
+      "label": "ODI",
+      "firstReviewBatch": "WIKI-I019",
+      "occurrences": [
+        "WIKI-OCC-0426"
+      ],
+      "parentHeadingId": "WIKI-H018",
+      "parentCandidateId": "WIKI-19cf6ecd6aedee8a",
+      "recordKind": "cricket_match_format",
+      "researchRef": "one-day-international-cricket",
+      "variant": "odi",
+      "sourceRefs": [
+        "iccFormats",
+        "iccPlaying",
+        "iccClassification"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-237af64f451c58e2",
+      "label": "Twenty20",
+      "firstReviewBatch": "WIKI-I019",
+      "occurrences": [
+        "WIKI-OCC-0430"
+      ],
+      "parentHeadingId": "WIKI-H018",
+      "parentCandidateId": "WIKI-19cf6ecd6aedee8a",
+      "recordKind": "cricket_match_format",
+      "researchRef": "twenty20-cricket",
+      "variant": "t20",
+      "sourceRefs": [
+        "iccFormats",
+        "iccPlaying",
+        "iccClassification"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-df5d83d043434287",
+      "label": "T20I",
+      "firstReviewBatch": "WIKI-I019",
+      "occurrences": [
+        "WIKI-OCC-0431"
+      ],
+      "parentHeadingId": "WIKI-H018",
+      "parentCandidateId": "WIKI-19cf6ecd6aedee8a",
+      "recordKind": "cricket_format_scope",
+      "researchRef": "twenty20-international-cricket",
+      "variant": "t20",
+      "division": "international",
+      "sourceRefs": [
+        "iccFormats",
+        "iccPlaying",
+        "iccClassification"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-5945e2b473b194dc",
+      "label": "Women Test",
+      "firstReviewBatch": "WIKI-I020",
+      "occurrences": [
+        "WIKI-OCC-0449"
+      ],
+      "parentHeadingId": "WIKI-H018",
+      "parentCandidateId": "WIKI-19cf6ecd6aedee8a",
+      "recordKind": "cricket_format_scope",
+      "researchRef": "womens-test-cricket",
+      "variant": "test",
+      "division": "women_international",
+      "sourceRefs": [
+        "iccFormats",
+        "iccPlaying",
+        "iccClassification"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-5ddc3c0d70470eb9",
+      "label": "Women ODI",
+      "firstReviewBatch": "WIKI-I020",
+      "occurrences": [
+        "WIKI-OCC-0450"
+      ],
+      "parentHeadingId": "WIKI-H018",
+      "parentCandidateId": "WIKI-19cf6ecd6aedee8a",
+      "recordKind": "cricket_format_scope",
+      "researchRef": "womens-one-day-international-cricket",
+      "variant": "odi",
+      "division": "women_international",
+      "sourceRefs": [
+        "iccFormats",
+        "iccPlaying",
+        "iccClassification"
       ],
       "canonicalId": null
     }

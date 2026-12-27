@@ -112,6 +112,9 @@ test('accepted research identities preserve occurrence provenance and have no pr
     batch.rows.map(row => [row.archiveId, {batchId: batch.batchId, ...row}])))
   const aliasIds = new Set(archiveIds)
   let linkedAliases = 0
+  const wikiAliasIds = new Set(receipt.records.map(row => row.candidateId))
+  let linkedWikiAliases = 0
+  let laterAdmissions = 0
   assert.equal(receipt.records.filter(row => row.dossier).length, receipt.counts.dossiersWithStagedEvidence)
   assert.equal(receipt.counts.fullyVerifiedDossiers, 0)
   const packByCandidate = new Map(plan.conditionalDossierBatches.flatMap(batch =>
@@ -140,6 +143,23 @@ test('accepted research identities preserve occurrence provenance and have no pr
       assert.equal(record.decision, row.scopeType === 'discipline' ? 'discipline_candidate' : 'sport_candidate')
       assert.deepEqual(row.governingEvidence, record.evidenceIds.map(key => evidence.sources[key]))
     }
+    if (row.additionalScopeEvidence) {
+      const evidence = JSON.parse(read('docs/'+row.firstReview))
+      const initial = evidence.records.find(record => record.candidateId === row.candidateId)
+      assert.equal(row.additionalScopeEvidence.previousDecision, initial.decision)
+      assert.ok(row.additionalScopeEvidence.sourceUrls.length > 1)
+      assert.ok(row.additionalScopeEvidence.sourceUrls.every(url => url.startsWith('https://')))
+      laterAdmissions++
+    }
+    for (const alias of row.sameScopeWikiCandidates ?? []) {
+      assert.ok(!wikiAliasIds.has(alias.candidateId), alias.candidateId)
+      const pair = [row.candidateId, alias.candidateId].sort()
+      assert.ok(load('cross-batch-review').relationships.some(relation => relation.kind === 'repeated_scope'
+        && relation.subjects.map(subject => subject.candidateId).sort().join() === pair.join()))
+      assert.deepEqual(alias.occurrenceIds, candidates.get(alias.candidateId).occurrences.map(item => item.occurrenceId))
+      wikiAliasIds.add(alias.candidateId)
+      linkedWikiAliases++
+    }
     if (row.existingRouteKey) {
       const route = routes.get(row.existingRouteKey)
       assert.equal(route.scope, 'sport')
@@ -151,6 +171,8 @@ test('accepted research identities preserve occurrence provenance and have no pr
     }
   }
   assert.equal(linkedAliases, receipt.counts.researchArchiveAliasLinks)
+  assert.equal(linkedWikiAliases, receipt.counts.sameScopeWikiCandidateLinks)
+  assert.equal(laterAdmissions, receipt.counts.followupDisciplineAdmissions)
 })
 
 test('standalone sport decisions cover every provisional sport exactly once', () => {

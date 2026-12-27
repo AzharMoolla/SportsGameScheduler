@@ -19,6 +19,16 @@ Selected match: **ICC Men's T20 World Cup 2026 final, India v New Zealand, 8 Mar
 | Photo lead | Real match action: Cambridge University CC v MCC, Cambridge, 27 June 2019, file011, creator Acabashi, CC BY-SA 4.0. Preserve credit, source, licence and changes. File page includes personality-rights and social-publication cautions. Not Ahmedabad 2026 or a T20-specific illustration. [File and licence](https://commons.wikimedia.org/wiki/File:Cambridge_University_CC_v_MCC_at_Cambridge,_England_011.jpg) |
 | Discovery context | Editorial explanation bridge to table cricket may mention batting, field placement and scorekeeping, while stating the different playing surface, delivery method and six-player tabletop teams. No accepted affinity edge or fan-fit prediction follows. |
 
+## Match formats and divisions
+
+Test, One Day International and Twenty20 are match formats under the cricket
+profile. The ICC publishes separate playing conditions for men's and women's
+international matches, including specific Test variants. Twenty20 identifies
+the short format, while T20I also identifies international match status.
+Store a competition's format and division alongside its season and fixture IDs.
+Apply the rights and playing conditions from the individual competition and
+edition. [ICC formats](https://www.icc-cricket.com/about/cricket/game-formats/the-three-formats), [ICC playing conditions](https://www.icc-cricket.com/about/cricket/rules-and-regulations/playing-conditions), [Atlas format crosswalk](data/atlas-wiki-nested-scope-review.json)
+
 ## MCC source receipt
 
 The directly inspected document is [MCC Laws of Cricket, 2017 Code fourth edition, 2026](https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf). The title page identifies MCC copyright and the edition. Law 18.1 is at printed page 52. No open rulebook reuse licence inferred. This document was reused from the earlier affinity primary-rules pass and reopened, rather than reacquired through a new broad search.
