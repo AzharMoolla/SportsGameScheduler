@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I055",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:15:50.485Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "kaj": "https://kajukenbo.org/history/",
+    "kal": "https://www.keralatourism.org/artforms/kalaripayattu-martial-art-kerala/27/",
+    "kuk": "https://kswrogers.com/origin",
+    "mma": "https://immaf.org/about/what-is-mma/",
+    "ninja": "https://www.iganinja.jp/en/museum/index.html",
+    "pank": "https://cdn.uww.org/2025-08/uww_pankration_rules_-_2025.08.pdf",
+    "sil": "https://setkab.go.id/en/pencak-silat-added-to-unescos-intangible-cultural-heritage-list/",
+    "silr": "https://worldpencaksilat.org/wp-content/uploads/2025/11/IPSF-Sport-Rules-and-Regulations-Ver-Oct-2023.pdf",
+    "sanda": "https://www.iwuf.org/en/news/gjwl/2024/0914/8955.html",
+    "okin": "https://okf.okinawa/%E7%B5%84%E7%B9%94%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/list_of_affiliated_dojos/",
+    "shooto": "https://shooto-mma.com/",
+    "shootbox": "https://shootboxing.org/rule/",
+    "shorin": "https://www.shorinjikempo.or.jp/wsko/wsko/about",
+    "tai": "https://ich.unesco.org/en/RL/taijiquan-00424?RL=00424",
+    "uni": "https://unifight.net/documents/charter/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-f5a28169f22f5e55",
+      "sourceLabel": "Kajukenbo",
+      "sourceOccurrences": [
+        "WIKI-OCC-1323"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "kaj"
+      ],
+      "note": "Community organization documents martial art lineage. Confirm tournament structure independently.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4183da30d18744d2",
+      "sourceLabel": "Kalaripayattu",
+      "sourceOccurrences": [
+        "WIKI-OCC-1324"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "kal"
+      ],
+      "note": "Kerala tourism verifies the named tradition and cultural origins. Keep named institutional programmes separate from competition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-946eacce89d28c6b",
+      "sourceLabel": "Krav Maga",
+      "sourceOccurrences": [
+        "WIKI-OCC-1325"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find an institutional history reference for the named discipline and distinguish school affiliation from sport.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3d602e368ae1ce5e",
+      "sourceLabel": "Kuk Sool Won",
+      "sourceOccurrences": [
+        "WIKI-OCC-1326"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "kuk"
+      ],
+      "note": "A named school describes the lineage. Verify association-level competition rules separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-40b0df518b2a4108",
+      "sourceLabel": "Luta livre",
+      "sourceOccurrences": [
+        "WIKI-OCC-1327"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Require a Brazilian federation or heritage source for the grappling discipline, preserving context and exact name.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dd7aaf3ab1cdf70d",
+      "sourceLabel": "Marine Corps Martial Arts Program",
+      "sourceOccurrences": [
+        "WIKI-OCC-1328"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Institutional programme label. Verify administrative scope before profiling, with no competition inference.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a0875f47b68325ea",
+      "sourceLabel": "Mixed martial arts",
+      "sourceOccurrences": [
+        "WIKI-OCC-1329"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0177"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "mma"
+      ],
+      "note": "IMMAF publishes amateur governance and competition scope. Keep separate results for individual promoters and professional rule regimes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2ee5545e4b3030ae",
+      "sourceLabel": "Medieval MMA",
+      "sourceOccurrences": [
+        "WIKI-OCC-1330"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find an exact dated organizer and event rules before linking a named promotional format.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e8147ed141e932d9",
+      "sourceLabel": "Northern Praying Mantis",
+      "sourceOccurrences": [
+        "WIKI-OCC-1331"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Obtain a precise heritage or school source for the named tradition and lineages.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-52836160df3b0a0b",
+      "sourceLabel": "Ninjutsu",
+      "sourceOccurrences": [
+        "WIKI-OCC-1332"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "ninja"
+      ],
+      "note": "Museum supplies historical context. Preserve distinct historical and modern institutional claims.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-68a2df2f3061059f",
+      "sourceLabel": "Pankration",
+      "sourceOccurrences": [
+        "WIKI-OCC-1333"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "pank"
+      ],
+      "note": "UWW publishes modern competition rules. Keep ancient Greek history and governing scope separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-38b00c625bc31503",
+      "sourceLabel": "Pencak Silat",
+      "sourceOccurrences": [
+        "WIKI-OCC-1334"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0192"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "sil",
+        "silr"
+      ],
+      "note": "Indonesian cultural recognition and published IPSF competition rules identify a specific scope beneath Silat.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-be762fdac33fb72b",
+      "sourceLabel": "Sanda",
+      "sourceOccurrences": [
+        "WIKI-OCC-1335"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0158"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "sanda"
+      ],
+      "note": "IWUF publishes a specific competitive wushu discipline. Preserve date, class and rules version.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a98a74bb13da7379",
+      "sourceLabel": "Shidōkan Karate",
+      "sourceOccurrences": [
+        "WIKI-OCC-1336"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "okin"
+      ],
+      "note": "Okinawan association is context for name collision. The competition code named Shidōkan needs its own authority.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bf7d4c0fb80f38f1",
+      "sourceLabel": "Shōrin-ryū Shidōkan",
+      "sourceOccurrences": [
+        "WIKI-OCC-1337"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "okin"
+      ],
+      "note": "Regional dojo directory is organizational context. Keep styles and exact association mappings distinct.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8d7cd1c42e1fc152",
+      "sourceLabel": "Shooto",
+      "sourceOccurrences": [
+        "WIKI-OCC-1338"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0179"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "shooto"
+      ],
+      "note": "Promoter identifies Japan Shooto Association sanctioning. Keep rules and actual schedules scoped to named events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-31658d65c5a81e69",
+      "sourceLabel": "Shoot boxing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1339"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "shootbox"
+      ],
+      "note": "Governing promoter publishes its named code. Match competition divisions to official listings.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1d6b595b175dda2f",
+      "sourceLabel": "Shootfighting",
+      "sourceOccurrences": [
+        "WIKI-OCC-1340"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Need an exact rights or event organizer and rules source for the promotional identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9bbcb3ebaa1c12e3",
+      "sourceLabel": "Shoot wrestling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1341"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "shooto"
+      ],
+      "note": "Shooto is context only. Find source support for historical style, promotions and nomenclature.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f56063f4cfe7e07e",
+      "sourceLabel": "Shorinji Kempo",
+      "sourceOccurrences": [
+        "WIKI-OCC-1342"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0214"
+      ],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "shorin"
+      ],
+      "note": "World organization documents an independent lineage. Competition or demonstrations require their own sources.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-fbebb595aa8dc48b",
+      "sourceLabel": "Systema",
+      "sourceOccurrences": [
+        "WIKI-OCC-1343"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Name spans several organizers. Require trusted historical or governing evidence of the exact candidate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2f4a621eeb06e327",
+      "sourceLabel": "Tai chi",
+      "sourceOccurrences": [
+        "WIKI-OCC-1344"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "tai"
+      ],
+      "note": "UNESCO establishes Taijiquan cultural scope. Competition taolu and lineage-specific practices have separate documented identities.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4793aaeeb4ed0da3",
+      "sourceLabel": "Unifight",
+      "sourceOccurrences": [
+        "WIKI-OCC-1345"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "uni"
+      ],
+      "note": "International amateur federation documents formal organization. Confirm original named classes and edition coverage separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e6f96d1636829ff6",
+      "sourceLabel": "Vajra-mushti",
+      "sourceOccurrences": [
+        "WIKI-OCC-1346",
+        "WIKI-OCC-1410"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find a museum or heritage authority for the named traditional discipline and era.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-274bebc47eb3e3a2",
+      "sourceLabel": "Vale tudo",
+      "sourceOccurrences": [
+        "WIKI-OCC-1347"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "mma"
+      ],
+      "note": "Modern IMMAF rules provide contrast context. Source the historical Brazilian format and individual promotions before mapping it.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Shooto",
+      "pageUrl": "https://shooto-mma.com/",
+      "creator": null,
+      "description": "Sanctioned promoter coverage is a source to locate a dated in-competition photo. Verify asset credit and reuse.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}
