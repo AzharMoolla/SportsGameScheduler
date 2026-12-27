@@ -138,8 +138,8 @@ lookup, including WPA pool disciplines, Paralympic codes and the four World
 Archery disciplines. This reuses the profile identity and keeps archive records intact.
 The [standalone sport review](data/atlas-wiki-standalone-sport-review.json) resolved
 21 first-pass sport candidates. Thirteen were admitted for research and eight reuse
-a supported existing identity where their scope matches. 125 identities have a staged
-dossier across 97 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
+a supported existing identity where their scope matches. 141 identities have a staged
+dossier across 102 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
 preserves prior research outside the frozen denominator. The [sprint canoe format receipt](atlas-dossier-canoe-sprint.md)
 at WIKI-D360 documents a boat class within canoe sprint while its frozen identity remains a format candidate. The [profile queue](../scripts/atlas/wiki-queue.mjs) derives ready draft work
 from accepted candidates and links existing drafts by pack. Run

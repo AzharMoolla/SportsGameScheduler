@@ -1,3 +1,4 @@
+import { profileQueue } from './wiki-queue.mjs'
 import { createHash } from 'node:crypto'
 import { readdirSync, readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
@@ -237,6 +238,20 @@ function breakdown(title,counts,labels,file){
   return '<details><summary>'+title+'</summary><ul class="facetList">'+rows+'</ul><p><a href="data/atlas-wiki-'+file+'-review.json">Open '+file.replaceAll('-',' ')+' receipt (JSON)</a></p></details>'
 }
 
+export function dossierView(plan,accepted,files){
+  const {counts,packs}=profileQueue(plan,accepted)
+  const rows=packs.filter(p=>p.subjects.length).map(pack=>{
+    const drafts=pack.subjects.map(s=>{
+      if(s.dossier===null)return null
+      check(typeof s.dossier==='string' && /^atlas-dossier-[a-z0-9-]+\.md$/.test(s.dossier) && files.has(s.dossier))
+      return s.dossier
+    })
+    return {id:pack.id,category:label(pack.category),names:pack.subjects.map(s=>label(s.label)),drafts,pending:pack.pending}
+  })
+  rows.sort((a,b)=>Number(!a.pending)-Number(!b.pending))
+  return {counts,rows}
+}
+
 export function withInventory(template,root) {
   const inputs={}
   const read=part=>{
@@ -254,12 +269,20 @@ export function withInventory(template,root) {
   for(const row of ready)if(reviews.has(row.id))row.review=reviews.get(row.id)
   const hasAccepted=readdirSync(resolve(root,'docs/data')).includes('atlas-wiki-accepted-research-identities.json')
   const heading=read('heading-review'), difference=read('archive-difference-review'), cross=read('cross-batch-review')
-  const summary=reviewSummary({heading,archive:difference,cross,accepted:hasAccepted?read('accepted-research-identities'):undefined},plan,base,inputs,reviews)
+  const accepted=hasAccepted?read('accepted-research-identities'):undefined
+  const summary=reviewSummary({heading,archive:difference,cross,accepted},plan,base,inputs,reviews)
+  const {counts:q,rows:packs}=accepted?dossierView(plan,accepted,new Set(readdirSync(resolve(root,'docs')))):{rows:[]}
+  const recorded=reviews.size+summary.batches.size
   for(const row of ready)if(summary.batches.has(row.id))row.statuses=summary.batches.get(row.id)
   const reviewed=ready.filter(row=>row.review)
+  if(accepted){
+    const admitted=new Map(accepted.records.map(r=>[r.candidateId,r.plannedDossierBatchId]))
+    const planned=new Map(plan.reconciliationBatches.map(b=>[b.id,b]))
+    for(const row of reviewed)row.admissions=planned.get(row.id).candidateIds.map(id=>admitted.get(id)||null)
+  }
   const num=n=>n.toLocaleString('en-US')
-  const {blocked,requirements,markets,occurrences,candidates,headings,routes,archive,archiveHits,sourceHits,labels,wikiHits}=view
-  const payload=JSON.stringify([ready,blocked]).replaceAll('<','\\u003c')
+  const {requirements,markets,occurrences,candidates,headings,routes,archive,archiveHits,sourceHits,labels,wikiHits}=view
+  const payload=JSON.stringify([ready,packs]).replaceAll('<','\\u003c')
   const html=`<section id="inventory" aria-labelledby="inventoryTitle">
   <div class="sectionhead"><h2 id="inventoryTitle">Release inventory</h2><span class="note">wiki-v1 · Frozen Wikipedia list · Revision 1392518512</span></div>
   <div class="panel">
@@ -285,16 +308,21 @@ ${hasAccepted?'<p><a href="data/atlas-wiki-accepted-research-identities.json">Op
     </details>
     <p class="note">Source · Wikipedia contributors, <a href="https://en.wikipedia.org/w/index.php?oldid=1392518512&amp;title=List_of_sports">List of sports</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Names grouped for review.</p>
   </div>
-  <div class="sectionhead" id="batches"><h2>Work queue</h2><span class="note">1 route review completed · ${ready.length} batches still open · 0 profiles verified</span></div>
+  <div class="sectionhead" id="batches"><h2>Work queue</h2><span class="note">1 route review completed · ${recorded} of ${ready.length} first reviews recorded · 0 profiles verified</span></div>
   <div class="panel">
     <details id="routeReceipt"><summary>WIKI-APP01 · Complete · ${counts.routes} of ${routes} routes reviewed</summary>
       <p>${counts.sport} individual sport routes · ${counts.family} grouped routes · ${counts.container} containers</p>
       <p>This closes one of the ${view.ready.length} inventory batches. Candidate identities and sport profiles require their own reviews.</p>
       <p><a href="data/atlas-wiki-app-crosswalk-review.json">Open WIKI-APP01 review receipt (JSON)</a></p>
     </details>
-    <div class="queueSwitch"><button aria-pressed="true">Inventory review · ${ready.length} open</button><button aria-pressed="false">Sport profiles · ${blocked.length} blocked</button></div>
+    <div class="queueSwitch"><button aria-pressed="true">First reviews · ${recorded} / ${ready.length}</button><button aria-pressed="false">Dossier packs · ${q?q.packsWithDraftWork+' need drafts':'Awaiting receipt'}</button></div>
     <p id="queueHint"></p>
-    <div class="activityFilters"><input type="search" aria-label="Find a batch" placeholder="Sport, status or batch ID"><select aria-label="Filter batches"></select><button class="btn secondary" id="queueReset">Clear</button></div>
+    <div id="packStats" hidden>${q?`<div class="activityBand">
+      <div><b>${q.subjectsWithoutDrafts}</b> Subjects awaiting drafts<small>${summary.staged} drafts across ${q.acceptedSubjects} admitted subjects</small></div>
+      <div><b>${q.packsWithDraftWork}</b> Packs needing drafts<small>${q.packsWithAllCurrentAdmissionsDrafted} have drafts for every current admission</small></div>
+      <div><b>${q.conditionalPacks}</b> Planned packs<small>${q.packsWithoutAdmittedSubjects} have no admissions yet and stay off the list</small></div>
+    </div>`:''}</div>
+    <div class="activityFilters"><input type="search" aria-label="Find a batch" placeholder="Sport, status or batch ID"><select aria-label="Filter batches"></select><select hidden id="draftFilter" aria-label="Dossier status"><option value="">All admitted packs</option><option value="pending">Needs drafts</option><option value="drafts">Contains drafts</option><option value="done">All current subjects drafted</option></select><button class="btn secondary" id="queueReset">Clear</button></div>
     <div id="batchRows"></div>
     <div class="queuePages"><span role="status"></span><button class="btn secondary">Previous</button><button class="btn secondary">Next</button></div>
   </div>
@@ -311,25 +339,41 @@ function mountInventory(queues) {
   const input=panel.querySelector('input'), filter=panel.querySelector('select')
   const list=panel.querySelector('#batchRows'), pageSize=6
   const key=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
+  const draftFilter=panel.querySelector('#draftFilter')
+  function matchesDraft(row){
+    if(!mode || !draftFilter.value)return true
+    if(draftFilter.value==='pending')return row.pending>0
+    if(draftFilter.value==='drafts')return row.drafts.some(Boolean)
+    return row.pending===0
+  }
   const nextReview=queues[0].find(row=>/^WIKI-I[0-9]{3}$/.test(row.id) && !row.review)
   let mode=0,page=0
   function render() {
     const query=key(input.value.trim())
-    const matches=queues[mode].filter(r=>(!filter.value||filter.value===(mode?r.category:r.type))&&
+    const matches=queues[mode].filter(r=>matchesDraft(r)&&(!filter.value||filter.value===(mode?r.category:r.type))&&
       key([r.id,r.category,r.type,...r.names,...(r.statuses||[])].join(' ')).includes(query))
     const start=page*pageSize
     list.replaceChildren()
     for(const row of matches.slice(start,start+pageSize)){
       const item=document.createElement('details')
       const summary=document.createElement('summary')
-      for(const value of [row.id,row.category,row.names.length+' '+(row.review?'candidates':row.names.length===1?'item':'items')]){
+      for(const value of [row.id,row.category,mode?(row.pending?row.pending+' pending':'Drafted'):row.names.length+' '+(row.review?'candidates':row.names.length===1?'item':'items')]){
         const span=document.createElement('span')
         span.textContent=value
         summary.append(span)
       }
       const instruction=document.createElement('p'),names=document.createElement('p')
       instruction.textContent=row.reason
-      if(row.statuses){
+      if(row.drafts){
+        instruction.textContent=(row.names.length-row.pending)+' of '+row.names.length+' admitted subjects drafted. Verification pending.'
+        for(const [index,name] of row.names.entries()){
+          const file=row.drafts[index]
+          const line=document.createElement(file?'a':'span')
+          if(file)line.href=file
+          line.textContent=name+(file?' · Open draft (Markdown)':' · Needs draft')
+          names.append(line,document.createElement('br'))
+        }
+      }else if(row.statuses){
         const status=document.createElement('small')
         status.className='firstReview'
         status.textContent='Provisional review recorded'
@@ -343,13 +387,20 @@ function mountInventory(queues) {
           line.textContent=name+' — '+row.statuses[index]
           names.append(line,document.createElement('br'))
         }
+      }else if(row.admissions){
+        const count=row.admissions.filter(Boolean).length
+        instruction.textContent=count+' of '+row.names.length+' accepted for research since first review.'
+        for(const [index,name] of row.names.entries()){
+          const pack=row.admissions[index]
+          names.append(name+(pack?' · Accepted for research · '+pack:' · No admission recorded'),document.createElement('br'))
+        }
       }else names.textContent=row.names.join(' · ')
       item.append(summary,instruction,names)
       if(row.review){
         const {occurrences,unresolved,photos}=row.review
         const status=document.createElement('small')
         status.className='firstReview'
-        status.textContent='First review recorded · '+occurrences+' list occurrences · '+unresolved+' unresolved'
+        status.textContent='First review recorded · '+occurrences+' list occurrences · '+unresolved+' unresolved at first review'
         summary.children[1].append(status)
         const note=document.createElement('p')
         const link=document.createElement('a')
@@ -375,21 +426,25 @@ function mountInventory(queues) {
     mode=i
     review.setAttribute('aria-pressed',String(!i))
     profiles.setAttribute('aria-pressed',String(Boolean(i)))
+    draftFilter.hidden=!i
+    draftFilter.value=''
+    panel.querySelector('#packStats').hidden=!i
     panel.querySelector('#queueHint').textContent=i?
-      'Provisional packs may merge. Profile work waits for identity, admission and evidence reuse checks.':
-      !nextReview ? 'All candidate batches have a first review. Search by name or status to inspect open decisions.' :
-      `Next first review · ${nextReview.id} · ${nextReview.category}. Batches with a first review remain open. Expand a reviewed batch for its receipt.`
+      'Only admitted research subjects appear here. Expand a pack to see pending subjects and open draft evidence.':
+      !nextReview ? 'First reviews flag issues for later identity decisions. Expand a batch to see the original findings.' :
+      `Next first review · ${nextReview.id} · ${nextReview.category}. Batches with a first review still need identity decisions. Expand a reviewed batch for its receipt.`
     const options=queues[i].map(r=>i?r.category:r.type)
     filter.replaceChildren(new Option(i?'All categories':'All review types',''))
     for(const name of new Set(options))filter.add(new Option(name+' ('+options.filter(n=>n===name).length+')',name))
+    input.placeholder=i?'Sport, category or WIKI-D ID':'Sport, status or batch ID'
     input.value=''
     reset()
   }
   review.onclick=()=>selectMode(0)
   profiles.onclick=()=>selectMode(1)
-  input.oninput=filter.onchange=reset
-  panel.querySelector('#queueReset').onclick=()=>{input.value='';filter.value='';reset();input.focus()}
+  input.oninput=filter.onchange=draftFilter.onchange=reset
+  panel.querySelector('#queueReset').onclick=()=>{input.value='';filter.value='';draftFilter.value='';reset();input.focus()}
   prev.onclick=()=>{page--;render()}
   next.onclick=()=>{page++;render()}
-  selectMode(0)
+  selectMode(queues[1].length?1:0)
 }

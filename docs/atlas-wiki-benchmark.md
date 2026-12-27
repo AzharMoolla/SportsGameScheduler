@@ -7,7 +7,7 @@ accepted identity scopes and completed dossier evidence are different units.
 | --- | --- | --- |
 | WIKI-I009–I028, grouped official sources | 20 batches, 487 candidate IDs and 548 occurrences in 26 minutes | From the prior I008 receipt to I028. This is elapsed time including unrelated checks between receipts. |
 | WIKI-I005–I105, whole new candidate pass | 101 batches, 2,113 candidate IDs and 2,502 occurrences | About 89 minutes between the first and last newly saved receipts. Work before the first save is outside the interval. The four earlier receipts brought the frozen total to 2,176 candidates and 2,605 occurrences. |
-| Fifty two-dossier batches | 100 scoped drafts, median 3m55s per pair, range 1m45s–6m34s | Self-reported elapsed time per pair. Workers sometimes ran in parallel. Search phrases are a workload proxy and include issued phrases in one failed mixed search. |
+| Fifty-eight two-dossier batches | 116 scoped drafts, median 3m54.5s per pair, range 1m45s–6m34s | Self-reported elapsed time per pair. Workers sometimes ran in parallel. Search phrases are a workload proxy and include issued phrases in one failed mixed search. |
 
 ## Dossier samples
 
@@ -63,8 +63,16 @@ accepted identity scopes and completed dossier evidence are different units.
 | Cornhole, Horseshoes | 2m 15s | 12 |
 | Canicross, Bikejoring | 3m 29s | 20 |
 | Disc golf, Ultimate | 3m 58s | 52 |
+| Jukskei, Dartball | 1m 51s | 12 |
+| Trail running, Fell running | 4m 28s | 32 |
+| Jianzi, Wushu | 2m 13s | 14 |
+| Soft tennis, Pickleball | 5m 00s | 60 |
+| Sumo, Kurash | 2m 11s | 14 |
+| Tower running, Skyrunning | 2m 52s | 29 |
+| Indoor handball, Wheelchair handball | 4m 41s | 55 |
+| Tennikoit, Throwball | 2m 20s | 12 |
 
-Median issued search phrases per pair was 38. Primary sources, local guide
+Median issued search phrases per pair was 36.5. Primary sources, local guide
 reuse and direct URL checks vary by subject. Search phrases are different
 from HTTP calls or model tokens. These samples do not establish a
 like-for-like token or cost result between operator methods.

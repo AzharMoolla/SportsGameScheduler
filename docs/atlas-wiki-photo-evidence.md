@@ -45,6 +45,14 @@ and date they actually depict.
 
 [Arena polo](atlas-dossier-arena-polo.md) has a licensed practice action photograph. Selected tournament photo reuse remains open.
 
+[Fell running](atlas-dossier-fell-running.md) · [Jianzi](atlas-dossier-jianzi.md) · [Jukskei](atlas-dossier-jukskei.md) · [Kurash](atlas-dossier-kurash.md) · [Pickleball](atlas-dossier-pickleball.md) · [Skyrunning](atlas-dossier-skyrunning.md) · [Soft tennis](atlas-dossier-soft-tennis.md) · [Sumo](atlas-dossier-sumo.md) · [Tower running](atlas-dossier-tower-running.md) · [Trail running](atlas-dossier-trail-running.md) · [Wushu](atlas-dossier-wushu.md)
+
+[Dartball](atlas-dossier-dartball.md) has a credited board photo. Live competition photography remains open.
+
+[Indoor handball](atlas-dossier-indoor-handball.md) · [Tennikoit](atlas-dossier-tennikoit.md) · [Throwball](atlas-dossier-throwball.md)
+
+[Wheelchair handball](atlas-dossier-wheelchair-handball.md) has credited final photography with reuse permission open.
+
 **Permission or visual review open.** [Road tennis](atlas-dossier-road-tennis.md), [Slingshotting](atlas-dossier-slingshotting.md), [Strongman](atlas-dossier-strongman.md) and [Table Cricket](atlas-dossier-table-cricket.md) each retain credited leads with permission open. [Woodball](atlas-dossier-woodball.md) retains credited competition leads with permission open. [Kaisa](atlas-dossier-kaisa.md) has a federation action lead with reuse still open. [Blackball](atlas-dossier-blackball.md) has a credited WPA competition lead with permission open and a licensed regional-rule illustration. [One-pocket](atlas-dossier-one-pocket.md) retains credited edition photography with reuse rights open and a licensed table photograph. [Ten-ball](atlas-dossier-ten-ball.md) has a licensed regulation rack photo and a distinct general pool action lead. Exact ten-ball action rights remain open. [Deaf basketball](atlas-dossier-deaf-basketball.md) has a licensed archival video lead. Exact still selection and its suitability remain open. [Footbag](atlas-dossier-footbag.md) retains a public-domain-labelled illustration lead pending visual review.  [Kho kho](atlas-dossier-kho-kho.md) has a
 conflicting image description, and the image identities in [Lapta](atlas-dossier-lapta.md)
 and [Novuss](atlas-dossier-novuss.md) need visual review. [Kilikiti](atlas-dossier-kilikiti.md),

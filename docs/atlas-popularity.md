@@ -76,6 +76,27 @@ Australians aged 14 and over. Store them as club support and retain the
 published television estimates under a separate metric.
 [AFL release](https://www.roymorgan.com/findings/10329-afl-supporter-ladder-september-2026), [NRL release](https://www.roymorgan.com/findings/10334-nrl-supporters-june-2026)
 
+Three further sources add distinct audience measures to the research queue.
+Review their use before copying detailed observations into a public product.
+
+- **India.** Ormax's historical TV and streaming estimates put cricket,
+  association football and kabaddi in that order. The study covered urban
+  and rural audiences in late 2023 and early 2024. It gives the social
+  research a dated sports-viewing benchmark for India. [Ormax study summary](https://www.ormaxmedia.com/insights/stories/678-million-sports-audiences-in-india-game-on.html)
+- **Mexico.** Mitofsky's January 2026 national sample put soccer first. The
+  survey combines interest in watching, playing and keeping up with a sport,
+  so retain it as its own engagement metric. The same study separately covers
+  club support within Mexico's top men's soccer division. [Mitofsky release and methodology link](https://www.mitofsky.mx/post/la-aficion-al-futbol-mexicano-2026)
+- **Ghana, Kenya, Nigeria, Rwanda and South Africa.** GeoPoll's October 2026
+  mobile sample placed soccer first among the sports measured in each market.
+  Within the basketball-fan subsamples, the local league led the NBA in
+  Rwanda. The study identifies that subgroup as directional. These are
+  observations about an unweighted mobile sample. [GeoPoll report](https://www.geopoll.com/blog/africa-sports-report-2026/)
+
+Use the country, question, fieldwork, subject and population together when
+grouping observations. In particular, GeoPoll's country-level sport-interest
+answers and the league answers from basketball fans have different denominators.
+
 ## Daily social integration acceptance
 
 Research daily candidates from the existing fixture pool. Reserve the main selection for the strongest evidenced events; keep one deliberate under-the-radar discovery when fresh approved data exists. Cap repeated competitions so a large soccer slate cannot fill every slot. Log selected/rejected candidates, evidence version, ranking components, diversity adjustments and tie-breaks. Preserve the existing post idempotency ledger and platform length/image/freshness gates.

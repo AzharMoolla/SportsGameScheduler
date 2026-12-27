@@ -4,7 +4,7 @@ import assert from 'node:assert/strict'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { mkdtempSync, rmSync, writeFileSync, readFileSync } from 'node:fs'
-import { inventoryView, withInventory, reviewedRoutes, firstReview, discoverReviews, reviewSummary } from './dashboard-inventory.mjs'
+import { inventoryView, withInventory, reviewedRoutes, firstReview, discoverReviews, reviewSummary, dossierView } from './dashboard-inventory.mjs'
 
 const load=part=>JSON.parse(readFileSync(new URL('../../docs/data/atlas-wiki-'+part+'.json',import.meta.url),'utf8'))
 const plan=load('research-plan'), base=load('baseline'), recon=load('reconciliation')
@@ -52,7 +52,7 @@ test('route receipt closes only APP01 and leaves the frozen queue intact',()=>{
   const {ready,counts}=reviewedRoutes(raw,plan,frozen,{})
   assert.deepEqual(counts,{routes:20,sport:10,family:8,container:2})
   assert.deepEqual([ready.length,ready[0].id,frozen.ready.length,frozen.ready[0].id],[127,'WIKI-I001',128,'WIKI-APP01'])
-  assert.match(html,/1 route review completed · 127 batches still open · 0 profiles verified/)
+  assert.match(html,/1 route review completed · 127 of 127 first reviews recorded · 0 profiles verified/)
   assert.match(html,/href="data\/atlas-wiki-app-crosswalk-review.json"/)
   assert.doesNotMatch(html,/primaryReferences|rejectedIdentitySuggestions|appSourceCommit/)
   assert.throws(()=>reviewedRoutes(raw.replace('route_coverage_reviewed','pending'),plan,frozen,{}),/Review wiki-v1/)
@@ -88,8 +88,8 @@ test('first reviews count occurrences and holds without awarding identity or pro
     }
   }
   const html=withInventory('<!--INVENTORY-->',fileURLToPath(new URL('../../',import.meta.url)))
-  assert.match(html,/127 open/)
-  assert.match(html,/448 blocked/)
+  assert.doesNotMatch(html,/127 open|448 blocked/)
+  assert.match(html,/448<\/b> Planned packs/)
   assert.doesNotMatch(html,/pageUrl|sourceOccurrences|evidenceIds|mediaLeads/)
 })
 
@@ -140,4 +140,20 @@ test('provisional decisions cover the frozen batches and cannot grant production
     assert.throws(()=>render({accepted:{...accepted,records:[{...record,...change}]}}))
   }
   assert.throws(()=>render({accepted:{...accepted,records:[record,record]}}))
+})
+
+test('dossier packs project admitted subjects only and reject missing or unsafe draft links',()=>{
+  const [a,b]=plan.conditionalDossierBatches
+  const subject=(pack,i,dossier)=>({candidateId:pack.candidateIds[i],plannedDossierBatchId:pack.id,label:'Subject '+i,dossier})
+  const file='atlas-dossier-example.md'
+  const render=(records)=>dossierView(plan,{records,counts:{fullyVerifiedDossiers:0}},new Set([file]))
+  const {rows,counts}=render([subject(a,0,file),subject(b,0,null)])
+  assert.deepEqual(rows.map(r=>[r.id,r.pending,r.drafts]),[[b.id,1,[null]],[a.id,0,[file]]])
+  assert.equal(counts.packsWithoutAdmittedSubjects,446)
+  assert.equal(counts.packsWithDraftWork,1)
+  assert.equal(counts.packsWithAllCurrentAdmissionsDrafted,1)
+  for(const path of ['../'+file,'atlas-dossier-missing.md','https://example.com/x.md']){
+    assert.throws(()=>render([subject(a,0,path)]))
+  }
+  assert.throws(()=>render([{...subject(a,0,null),plannedDossierBatchId:b.id}]))
 })
