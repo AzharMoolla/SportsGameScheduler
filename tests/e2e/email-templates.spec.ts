@@ -27,7 +27,9 @@ test.describe('email template presentation', () => {
       for (const item of contrast) expect(item.ratio, item.selector).toBeGreaterThanOrEqual(4.5)
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
       await expect(page.locator('.brand-lockup')).toHaveJSProperty('naturalWidth', 960)
-      await page.screenshot({ path: `.cache/qa/email-${colorScheme}.png`, fullPage: true })
+      if (!process.env.CI) {
+        await page.screenshot({ path: `.cache/qa/email-${colorScheme}.png`, fullPage: true })
+      }
     })
   }
 
