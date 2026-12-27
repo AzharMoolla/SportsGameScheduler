@@ -1,0 +1,27 @@
+# Sports to explore from a fan's favourites
+
+The [editorial comparison set](data/atlas-editorial-affinity.json) records
+11 sport pairs. Each pair has a shared trait, a meaningful difference and
+references to the existing sport research. The three owner examples are
+covered. The polo comparison uses the Argentine outdoor rules and standard
+water polo. The American football comparison uses the NFL rules and rugby union.
+
+The offline shortlist counts how many distinct favourites support each
+candidate. It excludes sports the viewer already chose. Ties use the research
+ID for consistent ordering.
+
+With baseball as a favourite, cricket appears as a candidate through the
+shared batting and fielding roles. With both baseball and cricket selected,
+fast-pitch softball has two separate reasons to appear. The viewer could see
+what carries across from each favourite and what changes when watching the
+new sport.
+
+```sh
+node scripts/atlas/affinity-shortlist.mjs WIKI-6499a6369ed23b93 WIKI-19cf6ecd6aedee8a
+```
+
+These are candidates for an editorial preview. Research IDs still need an
+approved mapping to production identities. Fan preference, recommendation
+quality, current fixtures and territorial watch availability each need
+separate evidence. The comparison stays scoped to the cited rulesets and
+programmes. Design owns the eventual controls and wording.

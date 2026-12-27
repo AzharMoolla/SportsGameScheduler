@@ -148,8 +148,8 @@ combine two frozen entries into one research identity. The
 Competitive swimming heading uses the
 existing Swimming candidate for a pool racing profile, with its strokes and events recorded
 under the same dossier. The second Wikipedia Blind baseball candidate
-reuses the WBSC profile, with both source occurrences traceable. 583 identities have a staged
-dossier across 302 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
+reuses the WBSC profile, with both source occurrences traceable. 591 identities have a staged
+dossier across 308 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
 preserves prior research outside the frozen denominator. The [sprint canoe format receipt](atlas-dossier-canoe-sprint.md)
 at WIKI-D360 documents a boat class within canoe sprint while its frozen identity remains a format candidate. The [profile queue](../scripts/atlas/wiki-queue.mjs) derives ready draft work
 from accepted candidates and links existing drafts by pack. Run

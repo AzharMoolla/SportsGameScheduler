@@ -2,6 +2,9 @@
 
 Atlas identity `WIKI-7da047f961abbb3e` · dossier pack `WIKI-D319` · reviewed December 27, 2026.
 
+Edition key `archery:nfaa:outdoor-target-nationals:2026`. The
+[Archery overview](atlas-dossier-archery.md) uses the same championship.
+
 ## Research facets
 
 | Facet | Evidence |

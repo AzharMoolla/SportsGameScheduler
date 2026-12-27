@@ -219,9 +219,11 @@ and [tracker](atlas-dashboard.html) for current counts and open work.
 | Bunnock, Varpa, Jeu provençal and Beep baseball | 4 | 4m50s | 73s | 65 | Four edition-specific results, with two exact video listings. |
 | Aikido, Taidō, Shooto and Armored combat | 4 | 4m00s | 60s | 47 | Separated a demonstration from ranked contests and retained source disagreement. |
 | Indoor archery and Target archery | 2 | about 3m | about 90s | 11 | Independent NFAA editions and discipline evidence, separate from the held World Archery calendar. |
+| Bare-knuckle boxing, Lethwei, Canne de combat and Fast-pitch softball | 4 | 3m21s | 50s | 32 | Separated conflicting dates, future rules and historical final evidence. |
+| Iaido, Kyūdō, Paintball and Archery | 4 | 2m42s | 41s | 34 | Reused the independently verified NFAA edition in the Archery overview. |
 
 The median two-profile batch in the initial benchmark took 3m49s, about 115
-seconds per profile. The 102 four-profile batches ranged from about 34 to 129 seconds
+seconds per profile. The 104 four-profile batches ranged from about 34 to 129 seconds
 per profile and from about 4 to 25 query phrases per profile. Scope and
 source difficulty vary. These figures capture wall time and issued search
 phrases only. Billed tokens and complete retrieval counts were unavailable.
