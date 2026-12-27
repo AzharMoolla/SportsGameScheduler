@@ -61,9 +61,15 @@ rights. These records carry no identity, dossier, or batch completion credit.
 The provisional [WIKI-I003](data/atlas-wiki-i003-first-review.json) and
 [WIKI-I004](data/atlas-wiki-i004-first-review.json) reviews add 27 air-sports candidates
 across 47 more list occurrences. They distinguish regulated disciplines, equipment classes,
-promoter-owned series, historical editions and record attempts. Across the four reviews,
-63 candidate IDs and 103 source occurrences are unique, and five organizer photo leads
-await reuse verification. WIKI-I005 is the next untouched inventory batch.
+promoter-owned series, historical editions and record attempts. The
+[WIKI-I005](data/atlas-wiki-i005-first-review.json),
+[WIKI-I006](data/atlas-wiki-i006-first-review.json),
+[WIKI-I007](data/atlas-wiki-i007-first-review.json) and
+[WIKI-I008](data/atlas-wiki-i008-first-review.json) reviews add 100 candidates across
+114 list occurrences. They distinguish competitive rulesets, cultural events, historical
+records and activities requiring more evidence. Across all eight reviews, 163 candidate IDs
+and 217 source occurrences are unique. Ten photo leads await reuse verification.
+WIKI-I009 is the next untouched inventory batch.
 The [two-sided reconciliation](data/atlas-wiki-reconciliation.json) links original SP IDs,
 current app routes and source-registry labels without canonical database merges. It
 includes 224 existing source labels, with 121 exact wiki candidate relationships. Later
@@ -122,7 +128,10 @@ stale/unknown visible. Identity, edition, venue and source IDs support duplicate
 before any future event or viewing import. Current production jobs are not changed here.
 
 Pilot three dossiers after identity/reuse review: one current app sport, one community
-proposal and one niche Atlas candidate (Baseball, Netball, Taekkyeon are proposed cases).
+proposal and one niche Atlas candidate (Baseball, Netball and Taekkyeon). The
+[Taekkyeon first-pass dossier](atlas-dossier-taekkyeon.md) reuses the existing subject
+and source history. It adds verified historical competition dates and official replay
+leads, with territory access and image permissions open.
 Record active minutes, accepted subject/facet outputs, requests, reuse, blocked gaps and
 QA failures. Batch sizes/points are provisional planning estimates, not elapsed-time or
 token/cost promises. Compare equivalent small-agent work only after measuring the pilot.

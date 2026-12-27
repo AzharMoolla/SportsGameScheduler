@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I006",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:14:58.501Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "fci": "https://www.fci.be/EN/Utility-Dogs-58.html",
+    "ifss": "https://sleddogsport.net/library/Documents/Regulations/Race%20Rules/IFSS_Race_Rules_2024-2026_Rev.3.pdf",
+    "draft": "https://gsmdca.org/activities/drafting/",
+    "weight": "https://www.iwpa.net/Rules.html",
+    "grey": "https://rules.gbgb.org.uk/",
+    "dach": "https://www.axios.com/local/cincinnati/2026/09/16/gus-just-can-t-quit-oktoberfest-s-wiener-dog-races",
+    "shemo": "https://shemozzle.co.nz/about/",
+    "akcHound": "https://www.akc.org/sports/field-events-hounds/",
+    "hunt": "https://www.gov.uk/hunting/mammals",
+    "act": "https://www.legislation.gov.uk/ukpga/2004/37/data.xht",
+    "earth": "https://www.akc.org/expert-advice/training/is-your-dog-a-champion-earthdog/",
+    "coursing": "https://www.akc.org/sports/coursing/lure-coursing/getting-started/",
+    "trailing": "https://www.houndtrailingassociation.com/results/",
+    "scent": "https://www.akc.org/sports/akc-scent-work/",
+    "horseSki": "https://apnews.com/article/6e1b99406e52f310e1711d8ec45e653d"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-7dd930bf9fef3c89",
+      "sourceLabel": "Schutzhund",
+      "sourceOccurrences": [
+        "WIKI-OCC-0090"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fci"
+      ],
+      "note": "Link the historical name to the applicable IGP competitive scope. Preserve historical or organization-specific rules separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8c59fab9c6f95768",
+      "sourceLabel": "Bikejoring",
+      "sourceOccurrences": [
+        "WIKI-OCC-0091"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0649"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "ifss"
+      ],
+      "note": "Reuse SP-0649. Distinguish the dog and bicycle class from human-only cycling and other dog-powered disciplines.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7307d762c1173056",
+      "sourceLabel": "Canicross",
+      "sourceOccurrences": [
+        "WIKI-OCC-0092"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0648"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "ifss"
+      ],
+      "note": "Reuse SP-0648. Match the dog-and-runner class to organizer and governing rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9023edbfdda4ea6f",
+      "sourceLabel": "Carting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0093"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "draft",
+        "ifss"
+      ],
+      "note": "Scope the label to dog drafting tests where supported. Keep it distinct from competitive dryland rigs and weighted pulls.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d916f6d6c9fc13ae",
+      "sourceLabel": "Dog scootering",
+      "sourceOccurrences": [
+        "WIKI-OCC-0094"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "ifss"
+      ],
+      "note": "IFSS dryland rules define scooter classes. Keep one- and two-dog classes beneath the discipline.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d1ecd8add5628b38",
+      "sourceLabel": "Mushing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0095"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "ifss"
+      ],
+      "note": "Umbrella for dog-powered travel and sport. Preserve scheduled racing descendants without treating the umbrella as one fixture format.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8a45e22942ae8d1d",
+      "sourceLabel": "Skijoring",
+      "sourceOccurrences": [
+        "WIKI-OCC-0096",
+        "WIKI-OCC-1833"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0499"
+      ],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "ifss",
+        "horseSki"
+      ],
+      "note": "Reuse SP-0499 as a review lead only. Both occurrences need explicit dog-powered and horse-powered scopes before shared identity can be accepted.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-974a2dcc99d8abcd",
+      "sourceLabel": "Weight pulling",
+      "sourceOccurrences": [
+        "WIKI-OCC-0097"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "weight",
+        "draft"
+      ],
+      "note": "IWPA defines a load-pulling competition separate from drafting tests and race classes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e5a199150d74aac6",
+      "sourceLabel": "Dachshund racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0098"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "dach"
+      ],
+      "note": "Cincinnati festival coverage documents a breed-specific sprint event. Do not infer a single governing body or a global tour.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0f6c6b698a574874",
+      "sourceLabel": "Greyhound racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0099"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "grey"
+      ],
+      "note": "GBGB publishes an identifiable regulated track format in Great Britain. Keep rights, welfare, legal review and licensing scoped to jurisdiction and edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-14e28c40e8b112b9",
+      "sourceLabel": "Shepherd's Shemozzle",
+      "sourceOccurrences": [
+        "WIKI-OCC-0100"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "shemo"
+      ],
+      "note": "The Hunterville organizer establishes a named local festival race. Record it as an organizer-specific format with edition-level evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a455359bd112b0af",
+      "sourceLabel": "Sled dog racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0101"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "ifss"
+      ],
+      "note": "IFSS organizes racing into snow and dryland classes. Keep listed race formats separate from recreational mushing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-216f6d867a133038",
+      "sourceLabel": "Terrier",
+      "sourceOccurrences": [
+        "WIKI-OCC-0102"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "earth"
+      ],
+      "note": "The animal group is contextual. Link separately to relevant sports such as Earthdog instead of assigning a breed group a competition record.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-fdbecdf1d32cbe97",
+      "sourceLabel": "Beagling",
+      "sourceOccurrences": [
+        "WIKI-OCC-0103",
+        "WIKI-OCC-0175"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "akcHound",
+        "act"
+      ],
+      "note": "The two occurrences need a split between hunting history and organized hound trials. Verify the applicable jurisdiction and rules before mapping any event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-23db29e4b8fdc97d",
+      "sourceLabel": "Coon hunting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0104"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "akcHound"
+      ],
+      "note": "Retain the hunting-context label and keep named Coonhound trials separate. A kennel-club field event does not establish the whole activity as one discipline.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4f4b9db3f894126f",
+      "sourceLabel": "Coursing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0105"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "coursing",
+        "act"
+      ],
+      "note": "Umbrella vocabulary covers live-quarry and artificial-lure contexts. Preserve those separate identities and policy gates.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d12473497a9b5601",
+      "sourceLabel": "Drag hunting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0106"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "hunt"
+      ],
+      "note": "The UK guidance distinguishes simulated hunting. Preserve the method as a contextual candidate and require a named organizer with current scope before listing an event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0e451a686e1f8205",
+      "sourceLabel": "Earthdog trial",
+      "sourceOccurrences": [
+        "WIKI-OCC-0107"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "earth"
+      ],
+      "note": "The AKC describes an identifiable governed test. Preserve organizer-specific classifications without merging the broader terrier category.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-275395711f13429c",
+      "sourceLabel": "Field trial",
+      "sourceOccurrences": [
+        "WIKI-OCC-0108"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "akcHound"
+      ],
+      "note": "A general type of evaluated sporting dog event. Scope claims to breed group, organization and current rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e9b00911b89cbe30",
+      "sourceLabel": "Fox hunting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0109",
+        "WIKI-OCC-0180"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "hunt",
+        "act"
+      ],
+      "note": "Preserve historical and jurisdictional context. Keep live-quarry cases separate from the similarly named simulated activities.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6613ed5875376252",
+      "sourceLabel": "Hare coursing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0110"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "act",
+        "coursing"
+      ],
+      "note": "Document the live-quarry label apart from artificial lure coursing. The cited statutory text is jurisdiction-specific.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c30cca5ad314878f",
+      "sourceLabel": "Hound trailing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0111"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "trailing"
+      ],
+      "note": "The Hound Trailing Association records classes and season results. Preserve this scent-trail race separately from other hunting and field-trial terms.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b18764481cca24bd",
+      "sourceLabel": "Hunting the clean boot",
+      "sourceOccurrences": [
+        "WIKI-OCC-0112"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "hunt"
+      ],
+      "note": "Retain the term separately. A direct organizer or rule source is still needed to resolve the human-scent format and its boundaries.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b6351a2dafd57bd3",
+      "sourceLabel": "Lure coursing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0113"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "coursing"
+      ],
+      "note": "AKC describes the artificial-lure course as a separate competition scope. Keep registry and class identifiers under the organizer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3fd99aac5b04d55f",
+      "sourceLabel": "Nosework",
+      "sourceOccurrences": [
+        "WIKI-OCC-0114"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "scent"
+      ],
+      "note": "AKC Scent Work confirms the competitive detection family. Preserve branding and independently governed Nosework rule variants.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Dachshund racing",
+      "pageUrl": "https://www.axios.com/local/cincinnati/2026/09/16/gus-just-can-t-quit-oktoberfest-s-wiener-dog-races",
+      "creator": null,
+      "description": "Cincinnati event coverage identifies a real race imagery lead. Verify the specific still and its licence.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

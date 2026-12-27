@@ -1,0 +1,452 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I007",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:16:35.435Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "tracking": "https://www.akc.org/sports/tracking/",
+    "trail": "https://www.gov.uk/government/consultations/proposals-to-prohibit-trail-hunting-in-england-and-wales",
+    "dock": "https://www.akc.org/sports/title-recognition-program/dock-diving/",
+    "surf": "https://www.visitpacifica.com/world-dog-surfing-championships",
+    "akc": "https://www.akc.org/sports/contact-information-sports/",
+    "agility": "https://www.akc.org/expert-advice/training/akc-sports-overview-competition-mixed-breed/",
+    "skate": "https://www.guinnessworldrecords.com/records/hall-of-fame/otto-the-skateboarding-bulldog",
+    "disc": "https://usddn.com/wp-content/uploads/2025/07/USDDN-2025-judging-handbook-v2.pdf#page=7",
+    "fly": "https://flyball.org/rules/?SD=",
+    "junior": "https://www.akc.org/sports/conformation/junior-showmanship/junior-showmanship-faqs/",
+    "puppy": "https://www.discovery.com/shows/puppy-bowl/see/get-ready-for-puppy-bowl-xxii",
+    "buz": "https://www.youtube.com/watch?v=1JCegD-HhSk",
+    "barrel": "https://nbha.com/official-rulebook/",
+    "camp": "https://www.nationalcampdraft.com.au/campdraft-associations/",
+    "campFormat": "https://ponyclubqld.com.au/disciplines/campdraft-stockmans-challenge-v2/",
+    "cirit": "https://www.tgasdf.gov.tr/atli-binicilik/",
+    "charra": "https://ich.unesco.org/en/RL/charreria-equestrian-tradition-in-mexico-01108",
+    "chile": "https://www.camara.cl/verDoc.aspx?prmID=346346&prmTIPO=DOCUMENTO_COMISION#page=7",
+    "wagon": "https://www.calgarystampede.com/stampede/shows/evening/rangeland-derby",
+    "wagon2026": "https://news.calgarystampede.com/releases/countdown-begins-to-high-energy-chuckwagon-and-relay-racing-at-the-2026-calgary-stampede",
+    "fei": "https://www.fei.org/DISCIPLINES",
+    "eventing": "https://www.fei.org/node/38531",
+    "cutting": "https://www.nchacutting.com/judges/judging",
+    "endurance": "https://www.fei.org/stories/sport/endurance/endurance-explained-everything-you-need-know",
+    "english": "https://www.usef.org/compete/disciplines/english-pleasure",
+    "equitation": "https://www.usef.org/compete/disciplines/hunter-seat-equitation"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-f1019cb318976534",
+      "sourceLabel": "Tracking trial",
+      "sourceOccurrences": [
+        "WIKI-OCC-0115"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "tracking"
+      ],
+      "note": "AKC tracking tests verify the judged scent-tracking scope. Keep it distinct from the separately scored search environments in scent work.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6d52aac26139c7ed",
+      "sourceLabel": "Trail hunting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0116"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "trail"
+      ],
+      "note": "The government consultation documents an evolving regional policy subject. Keep explicitly separate from drag hunting and live-quarry hunting. Recheck law before any coverage decision.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-49884e01b2770aab",
+      "sourceLabel": "Dock jumping",
+      "sourceOccurrences": [
+        "WIKI-OCC-0117"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "dock"
+      ],
+      "note": "AKC recognition establishes Diving Dogs as a competitive context for distance jumping. Governed variants can carry specific measurement classes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1f94f0837cb08d82",
+      "sourceLabel": "Dog surfing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0118",
+        "WIKI-OCC-1156"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "surf"
+      ],
+      "note": "The municipal tourism listing confirms a named 2026 competition. Preserve both Wiki occurrences and keep per-edition organizer and venues.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9c4d7d2f440aecec",
+      "sourceLabel": "Agility",
+      "sourceOccurrences": [
+        "WIKI-OCC-0119"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0646"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "agility"
+      ],
+      "note": "Reuse SP-0646 by qualifying this context as dog agility. Do not collapse general agility labels from other categories.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2f9484d02b6b0bcc",
+      "sourceLabel": "Dog show",
+      "sourceOccurrences": [
+        "WIKI-OCC-0120"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "akc",
+        "junior"
+      ],
+      "note": "Preserve conformation as a judged show family with affiliated handler categories. Separate agility, performance and other neighboring events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-19b7659a3bb1ff5c",
+      "sourceLabel": "Dog skateboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-0121"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "skate"
+      ],
+      "note": "Guinness verifies one record and related demonstrations. A competition rules publisher and recurring events remain unverified.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3516e7b35da7f0d1",
+      "sourceLabel": "Disc dog",
+      "sourceOccurrences": [
+        "WIKI-OCC-0122",
+        "WIKI-OCC-1426"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0238"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "disc"
+      ],
+      "note": "Reuse SP-0238 across both occurrences. Preserve judged freestyle and other formats by rule publisher.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dd42717d59e92df4",
+      "sourceLabel": "Flyball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0123"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0647"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fly"
+      ],
+      "note": "Reuse SP-0647. NAFA publishes governing rules by edition. Link other flyball rule publishers only after comparing classes and scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-de3dbd3802aa09eb",
+      "sourceLabel": "Junior showmanship",
+      "sourceOccurrences": [
+        "WIKI-OCC-0124"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "junior"
+      ],
+      "note": "AKC defines a youth handler competition class. Keep it under the applicable show context with its own scoring and eligibility.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-24f1c93a6a9906b3",
+      "sourceLabel": "Puppy Bowl",
+      "sourceOccurrences": [
+        "WIKI-OCC-0125"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "puppy"
+      ],
+      "note": "Discovery identifies it as a branded adoption television event. Keep edition and rights facts within entertainment context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c3354765fc8b8cc2",
+      "sourceLabel": "Buzkashi",
+      "sourceOccurrences": [
+        "WIKI-OCC-0126"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0636"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "buz"
+      ],
+      "note": "Reuse SP-0636. Dated reporting documents an Afghan competition. Keep regional games and rule variants separate until governing evidence confirms their relationship.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1a7f8fe57ddc54ca",
+      "sourceLabel": "Barrel racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0127",
+        "WIKI-OCC-0182"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0625"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "barrel"
+      ],
+      "note": "Reuse SP-0625 across both occurrences. NBHA supplies official competition rules, with other promoter formats kept separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c543c93a4a450b68",
+      "sourceLabel": "Campdrafting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0128"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0628"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "camp",
+        "campFormat"
+      ],
+      "note": "Reuse SP-0628. Australian campdraft organizations and the Queensland discipline guide define the scope. Keep it distinct from cutting.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e1950bf55f51c68f",
+      "sourceLabel": "Cirit",
+      "sourceOccurrences": [
+        "WIKI-OCC-0129"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "cirit"
+      ],
+      "note": "Qualify this label to the equestrian Atlı Cirit discipline recognized by the Turkish federation. Compile league and registrations only when dated.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8326f86d5128cf18",
+      "sourceLabel": "Charreada",
+      "sourceOccurrences": [
+        "WIKI-OCC-0130"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0630"
+      ],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "charra"
+      ],
+      "note": "Reuse SP-0630. Tie the named event format to the broader Mexican charrería heritage, while keeping each competition component separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8d1b0667685c4297",
+      "sourceLabel": "Chilean rodeo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0131",
+        "WIKI-OCC-0190"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0633"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "chile"
+      ],
+      "note": "Reuse SP-0633 across both occurrences. The Chilean parliamentary brief documents national recognition and local rules, distinct from other rodeo families.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-35769e56e843d7eb",
+      "sourceLabel": "Chuckwagon racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0132"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "wagon",
+        "wagon2026"
+      ],
+      "note": "The Stampede documents the Rangeland Derby with locations and named competitors. Preserve independent event series rather than treating the Derby as the whole discipline.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3b38d17779386fd0",
+      "sourceLabel": "Cross country",
+      "sourceOccurrences": [
+        "WIKI-OCC-0133"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "eventing"
+      ],
+      "note": "The equestrian section warrants a context-qualified phase of eventing. Keep standalone formats and identically named athletics entries separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-05e5431aff1572ac",
+      "sourceLabel": "Cutting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0134"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0612"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "cutting"
+      ],
+      "note": "Reuse SP-0612. NCHA publishes judging criteria and a rulebook. Keep other cattle-work competition identities distinct.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8eda2fde4495fd2e",
+      "sourceLabel": "Dressage",
+      "sourceOccurrences": [
+        "WIKI-OCC-0135"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fei",
+        "eventing"
+      ],
+      "note": "FEI identifies a standalone discipline and eventing also uses a dressage phase. These have separate event and discipline relationships.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4a4f5413f59f0346",
+      "sourceLabel": "Endurance riding",
+      "sourceOccurrences": [
+        "WIKI-OCC-0136"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0608"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "endurance"
+      ],
+      "note": "Reuse SP-0608. FEI evidence confirms long-distance competition with stated edition date and venue and distinct scope from eventing cross country.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bb82fab3d5c8cd4f",
+      "sourceLabel": "English pleasure",
+      "sourceOccurrences": [
+        "WIKI-OCC-0137"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "english"
+      ],
+      "note": "USEF governs classes evaluating suitability, manners and movement. Keep ride and drive variants below the governed category.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ee7ec24ca6fa31dc",
+      "sourceLabel": "Equitation",
+      "sourceOccurrences": [
+        "WIKI-OCC-0138"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "equitation"
+      ],
+      "note": "Rider-judged classes form a broader family. The USEF hunter or jumping seat page confirms one scoped ruleset.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-231f28622096c8fd",
+      "sourceLabel": "Eventing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0139"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0606"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "fei",
+        "eventing"
+      ],
+      "note": "Reuse SP-0606. The FEI defines a combined competition of dressage, cross country and jumping. Store these as phases beneath the event without duplicating fixtures.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Dog surfing",
+      "pageUrl": "https://www.visitpacifica.com/world-dog-surfing-championships",
+      "creator": null,
+      "description": "Municipal event page with competition image leads. Confirm the photo depicts judged competition and verify reuse rights.",
+      "reuse": "permission_unverified"
+    },
+    {
+      "sourceLabel": "Chuckwagon racing",
+      "pageUrl": "https://news.calgarystampede.com/releases/countdown-begins-to-high-energy-chuckwagon-and-relay-racing-at-the-2026-calgary-stampede",
+      "creator": null,
+      "description": "Organizer newsroom reference for the 2026 Rangeland Derby. Confirm photo ownership and reuse terms.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

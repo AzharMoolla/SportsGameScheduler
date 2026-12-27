@@ -1,0 +1,463 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I008",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:18:52.366Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "fei": "https://www.fei.org/DISCIPLINES",
+    "gym": "https://calgymkhana.com/downloads/",
+    "harness": "https://www.ustrotting.com/about.cfm",
+    "hobby": "https://visitkannus.fi/en/hobby-horse-polo-world-championship-2025/",
+    "race": "https://www.ifhaonline.org/default.asp?area=29&section=About+IFHA",
+    "polo": "https://www.fippolo.com/rules-procedures",
+    "ball": "https://fihb.net/",
+    "jin": "https://festival.org.ar/jineteada.html",
+    "joust": "https://www.hrp.org.uk/blog/the-thrill-of-the-joust/",
+    "joustToday": "https://www.english-heritage.org.uk/members-area/members-magazine/joust-spotters-guide/",
+    "games": "https://mounted-games.org/imga-rule-book/",
+    "archery": "https://www.ihaa.info/",
+    "welfare": "https://www.bai.gov.ph/media/dn1dabnl/compendium-of-animal-welfare-legislation-policies-and-issuances-in-the-philippines.pdf#page=146",
+    "pato": "https://pato.org.ar/reglamentacion/",
+    "drive": "https://www.usef.org/forms-pubs/PiZ5Mms1FY8/2/2026-usef-rulebook#page=1167",
+    "reining": "https://nrha.com/about-us/",
+    "rodeo": "https://www.prorodeo.org/Documents/Portal/Home/PrcaBusiness/2026-PRCA-Rule-Book.pdf#page=111",
+    "usHunter": "https://www.usef.org/learning-center/videos/introduction-to-show-hunters",
+    "ukHunter": "https://britishshowhorse.org/bsha-rule-book/",
+    "steeple": "https://nationalsteeplechase.com/about-the-nsa/",
+    "sur": "https://turangames.org/sports/sur-papaq",
+    "az": "https://amina-azif.az/en/sports/national-equestrian-games",
+    "tent": "https://itpf.net/wp-content/uploads/2022/09/itpf-tent-pegging-rules-english.pdf#page=6",
+    "western": "https://eit-wagpress-prod.s3.amazonaws.com/media/documents/AQHA-Judging-Manual-Revised-2021.pdf#page=37",
+    "angle": "https://www.cips-fips.com/about-us/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-ead81e975c72c567",
+      "sourceLabel": "Equestrian vaulting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0140"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fei"
+      ],
+      "note": "FEI identifies a governed discipline. Separate individual, pair and team structures at edition level.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c54906cc555d05e8",
+      "sourceLabel": "Gymkhana",
+      "sourceOccurrences": [
+        "WIKI-OCC-0141"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "gym"
+      ],
+      "note": "This heading qualifies the equestrian use. California’s association supplies a ruleset with multiple arena games, without implying that its programme is universal.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dcb49ea309f67854",
+      "sourceLabel": "Harness racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0142"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0621"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "harness"
+      ],
+      "note": "Reuse SP-0621. Preserve trotting and pacing classes under the governed race family and distinguish them from flat racing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2f2ea89e1260ebe2",
+      "sourceLabel": "Hobby horse polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0143",
+        "WIKI-OCC-0899"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "hobby"
+      ],
+      "note": "Kannus tourism documents a dated event with a named venue. Keep separate from mounted polo and make future editions depend on the organizer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-49f48a7afdbef68c",
+      "sourceLabel": "Trick riding",
+      "sourceOccurrences": [
+        "WIKI-OCC-0144"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Retain the performance context. A scoped governed competition title, current rules and organizer still need stronger evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3e6b6965172f01b1",
+      "sourceLabel": "Horse racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0145"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "race"
+      ],
+      "note": "Identify the equestrian racing umbrella. Preserve local authority, discipline, venue and edition for any fixture, with no assumption of one global regulator.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e992efb245e402b6",
+      "sourceLabel": "Horse polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0146"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0615"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "polo"
+      ],
+      "note": "Reuse SP-0615. The inline polo link is an alias for the horseback game in this heading. Separate variants by rules and avoid conflating other sports with similar names.",
+      "canonicalSportId": null,
+      "linkedSubjectReview": [
+        {
+          "occurrenceId": "WIKI-OCC-0146",
+          "label": "Horse polo",
+          "articleTitle": "Horse polo"
+        },
+        {
+          "occurrenceId": "WIKI-OCC-0146",
+          "label": "polo",
+          "articleTitle": "Polo"
+        }
+      ],
+      "linkedSubjectDisposition": "same_horseback_subject"
+    },
+    {
+      "candidateId": "WIKI-41a87280469ae3c7",
+      "sourceLabel": "Horseball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0147",
+        "WIKI-OCC-0644"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0617"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "ball"
+      ],
+      "note": "Reuse SP-0617. The international federation defines the competition directly. Preserve it as a separate ruleset from polo and pato.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f27f99d6157fe5c4",
+      "sourceLabel": "Jineteada gaucha",
+      "sourceOccurrences": [
+        "WIKI-OCC-0148"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "jin"
+      ],
+      "note": "The Jesús María festival documents the judged activity and dates for its 2027 edition. Keep organizer-specific categories and avoid merging with North American bronc events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-52174451a7490da0",
+      "sourceLabel": "Jousting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0149",
+        "WIKI-OCC-1370"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "joust",
+        "joustToday"
+      ],
+      "note": "Maintain historical jousting and present-day heritage events as related contexts. A reenactment programme is not evidence of a governing competition circuit.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a2a09a5e89ae2db7",
+      "sourceLabel": "Mounted games",
+      "sourceOccurrences": [
+        "WIKI-OCC-0150"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0614"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "games"
+      ],
+      "note": "Reuse SP-0614. IMGA publishes its competition rulebook. Group races by class without merging unrelated heritage games.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8f6acea4f90bbe21",
+      "sourceLabel": "Mounted archery",
+      "sourceOccurrences": [
+        "WIKI-OCC-0151",
+        "WIKI-OCC-1696"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0254"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "archery"
+      ],
+      "note": "Reuse SP-0254. Handled as a competition family with IHAA rules and track categories, linked to archery where justified.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-78eb56dc56c3b581",
+      "sourceLabel": "Organized horse fighting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0152"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "welfare"
+      ],
+      "note": "Catalogue as animal-welfare documentary context. The Philippine bureau’s source concerns that jurisdiction. No live event or viewing record is proposed.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dad5c6f868f122b7",
+      "sourceLabel": "Pato",
+      "sourceOccurrences": [
+        "WIKI-OCC-0153",
+        "WIKI-OCC-0643"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0634"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "pato"
+      ],
+      "note": "Reuse SP-0634. Argentina’s federation publishes rules, giving a clear scope separate from other mounted ball sports.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6454ec2726419686",
+      "sourceLabel": "Pleasure driving",
+      "sourceOccurrences": [
+        "WIKI-OCC-0154"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "drive"
+      ],
+      "note": "USEF rules document a governed driving class family. Keep it separate from harness racing and from general leisure driving.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0b3eff13312f9403",
+      "sourceLabel": "Reining",
+      "sourceOccurrences": [
+        "WIKI-OCC-0155"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0611"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "reining"
+      ],
+      "note": "Reuse SP-0611. NRHA defines scored arena competition with levels and classes, distinct from western pleasure.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-023f32cc9858e0fe",
+      "sourceLabel": "Rodeo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0156"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0623"
+      ],
+      "decision": "family_context",
+      "evidenceIds": [
+        "rodeo"
+      ],
+      "note": "Reuse SP-0623 as an umbrella. PRCA provides one organizing ruleset. Buffalo, bronc and other unrelated entries should not inherit a shared event identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-53d43f44946ac1f6",
+      "sourceLabel": "Show hunter",
+      "sourceOccurrences": [
+        "WIKI-OCC-0157"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "split_required",
+      "evidenceIds": [
+        "usHunter",
+        "ukHunter"
+      ],
+      "note": "Retain both linked identities. North American show hunter and British ridden or working hunter classes are not interchangeable. Review class rules before creating child IDs.",
+      "canonicalSportId": null,
+      "linkedSubjectReview": [
+        {
+          "occurrenceId": "WIKI-OCC-0157",
+          "label": "Show hunter",
+          "articleTitle": "Show hunter"
+        },
+        {
+          "occurrenceId": "WIKI-OCC-0157",
+          "label": "British",
+          "articleTitle": "Show hunter (British)"
+        }
+      ],
+      "linkedSubjectDisposition": "distinct_jurisdictional_rulesets_pending_child_review"
+    },
+    {
+      "candidateId": "WIKI-b463dbf9dfce0529",
+      "sourceLabel": "Show jumping",
+      "sourceOccurrences": [
+        "WIKI-OCC-0158"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0605"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fei"
+      ],
+      "note": "Reuse SP-0605. Recognize the independent FEI discipline separately from the jumping phase within eventing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7acfffa64a7a41f1",
+      "sourceLabel": "Steeplechase",
+      "sourceOccurrences": [
+        "WIKI-OCC-0159"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "steeple"
+      ],
+      "note": "The equestrian context qualifies this as jump racing, distinct from the running event with the same name.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ec52667a308bffd2",
+      "sourceLabel": "Sur-papakh",
+      "sourceOccurrences": [
+        "WIKI-OCC-0160"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "sur",
+        "az"
+      ],
+      "note": "Turan Games uses the form Sur-papag and describes a mounted team game. Preserve spelling variants and require an edition source to validate future scheduling.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5ed1915a7dcba323",
+      "sourceLabel": "Team penning",
+      "sourceOccurrences": [
+        "WIKI-OCC-0161"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Hold all assumptions about governing scope until organizer and rules links can be verified. Keep distinct from cutting and ranch sorting.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a0d64a0af6c2ce4a",
+      "sourceLabel": "Tent pegging",
+      "sourceOccurrences": [
+        "WIKI-OCC-0162"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0618"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "tent"
+      ],
+      "note": "Reuse SP-0618. The ITPF documents a governed competition family with separate event classes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9d66b4ec7278f0fe",
+      "sourceLabel": "Western pleasure",
+      "sourceOccurrences": [
+        "WIKI-OCC-0163"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "western"
+      ],
+      "note": "AQHA judging materials provide a scoped evidence lead. Preserve rulebook year and class context rather than applying it to all western riding.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b5dfc0c602debf0a",
+      "sourceLabel": "Angling",
+      "sourceOccurrences": [
+        "WIKI-OCC-0164"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "angle"
+      ],
+      "note": "CIPS organizes sport fishing disciplines, while angling also names a recreational umbrella. Keep competition, water and technique classes distinct.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Jineteada gaucha",
+      "pageUrl": "https://festival.org.ar/jineteada.html",
+      "creator": null,
+      "description": "Festival organizer page for the named competition. Confirm specific photo, creator and permission before reuse.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}
