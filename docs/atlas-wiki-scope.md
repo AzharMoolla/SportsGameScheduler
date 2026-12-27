@@ -128,11 +128,11 @@ six planned batches, including Gymnastics as a heading-only family lead. The
 398 unmatched archive rows across 16 planned batches. It records 115 spelling or alias
 leads, 260 related scopes, seven homonym risks, 14 extension leads, one rejected
 near-match and one archive quality hold. The
-[cross-batch review](data/atlas-wiki-cross-batch-review.json) records 25 scoped candidate
-relationships. The [acceptance receipt](data/atlas-wiki-accepted-research-identities.json)
-clears 476 scoped sport and discipline identities for research profiling. That includes
-131 disciplines with a single archive match and 85 additional governed disciplines
-with a reviewed governing or organizer source and no exact archive match. 56 identities have a staged dossier across 50 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
+[cross-batch review](data/atlas-wiki-cross-batch-review.json) records 83 scoped candidate
+relationships, covering all 56 remaining pairs with identical normalized labels. The [acceptance receipt](data/atlas-wiki-accepted-research-identities.json)
+clears 556 scoped sport and discipline identities for research profiling. That includes
+131 disciplines with a single archive match and 165 additional governed disciplines
+with a reviewed governing or organizer source and no exact archive match. 65 identities have a staged dossier across 56 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
 preserves prior research outside the frozen denominator. The [sprint canoe format receipt](atlas-dossier-canoe-sprint.md)
 at WIKI-D360 documents a boat class within canoe sprint while its frozen identity remains a format candidate. Production identity and
 publication gates stay closed. These links preserve all candidates and source occurrences. Later

@@ -120,7 +120,7 @@ test('provisional decisions cover the frozen batches and cannot grant production
   assert.equal(result.batches.size,22)
   assert.deepEqual(result.differences,archive.counts)
   assert.equal(Object.keys(result.differences).length,7)
-  assert.equal(Object.values(result.relationships).reduce((a,b)=>a+b),25)
+  assert.equal(Object.values(result.relationships).reduce((a,b)=>a+b),cross.relationships.length)
   assert.equal(result.acceptedCount,0)
   assert.throws(()=>render({heading:{...heading,completedBatchCredit:1}}))
   assert.throws(()=>render({archive:{...archive,counts:{}}}))

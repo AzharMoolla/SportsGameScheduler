@@ -36,6 +36,13 @@ league game-viewing share and live final telecast audience remain separate input
 - Eligibility is checked first: real future/live fixture, fresh source, correct time precision, canonical identity and usable content. A large audience score cannot override stale or fabricated event data.
 - A final or derby should be ranked at event level. A popular sport does not make every fixture equally significant. Avoid counting the same audience evidence twice through both sport and competition.
 
+The 2026 Para ice hockey gold-medal game averaged 1.2 million US viewers
+across NBC, Peacock and CNBC. Venue attendance was 11,500. CBC and
+Radio-Canada’s 1.63 million reported streams cover wider Games coverage.
+The records remain in different metric families and scopes.
+[NBCUniversal measurement via IPC](https://www.paralympic.org/news/milano-cortina-2026-most-watched-record-usa),
+[World Para Ice Hockey reporting](https://www.paralympic.org/news/world-para-ice-hockey-digital-channels-record-milano-cortina-2026)
+
 ## Daily social integration acceptance
 
 Research daily candidates from the existing fixture pool. Reserve the main selection for the strongest evidenced events; keep one deliberate under-the-radar discovery when fresh approved data exists. Cap repeated competitions so a large soccer slate cannot fill every slot. Log selected/rejected candidates, evidence version, ranking components, diversity adjustments and tie-breaks. Preserve the existing post idempotency ledger and platform length/image/freshness gates.

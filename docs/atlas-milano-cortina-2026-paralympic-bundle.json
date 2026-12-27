@@ -87,6 +87,54 @@
     {
       "id": "au9now",
       "url": "https://www.9now.com.au/shows/paralympic-winter-games-milano-2026"
+    },
+    {
+      "id": "ibuSprint",
+      "url": "https://www.biathlonworld.com/results/PB2526SWRLPG__IWSP"
+    },
+    {
+      "id": "nbcBiathlon",
+      "url": "https://www.nbcolympics.com/news/how-watch-para-biathlon-2026-milan-cortina-paralympics-tv-and-stream-schedule"
+    },
+    {
+      "id": "fisSprint",
+      "url": "https://www.fis-ski.com/DB/general/event-details.html?eventid=57984&racecodex=0066&seasoncode=2026&sectorcode=PCC"
+    },
+    {
+      "id": "svtSprint",
+      "url": "https://www.svt.se/sport/video/4483b4e94bf2f45d-se-zebastian-modins-bronslopp-i-paralympics/3oe074"
+    },
+    {
+      "id": "channel4BankedSlalom",
+      "url": "https://www.youtube.com/watch?v=srcG0Lupw48"
+    },
+    {
+      "id": "nbcSnowboard",
+      "url": "https://www.nbcolympics.com/news/how-watch-para-snowboarding-2026-milan-cortina-paralympics-tv-and-stream-schedule"
+    },
+    {
+      "id": "worldCurlingSheet",
+      "url": "https://livescores.worldcurling.org/pg/PDF/0054-CURXTEAM4---00000-----FNL-000100---01.00.pdf"
+    },
+    {
+      "id": "cbcCurling",
+      "url": "https://www.youtube.com/watch?v=iuNedHXKAjg"
+    },
+    {
+      "id": "nbcCurling",
+      "url": "https://www.nbcolympics.com/news/how-watch-wheelchair-curling-2026-milan-cortina-paralympics-tv-and-stream-schedule"
+    },
+    {
+      "id": "hockeySchedule",
+      "url": "https://www.paralympic.org/news/milano-cortina-2026-venue-guide-milano-santagiulia-ice-hockey-arena"
+    },
+    {
+      "id": "cbcHockey",
+      "url": "https://www.youtube.com/watch?v=FCW452t5-Tk"
+    },
+    {
+      "id": "nbcHockey",
+      "url": "https://www.nbcolympics.com/news/how-watch-sled-hockey-2026-milan-cortina-paralympics-tv-and-stream-schedule"
     }
   ],
   "sourcePageSha256": "d777a5ab194c194972e48f01176cc630fec8851da2fb75c2964a68178463a022",
@@ -1136,17 +1184,19 @@
       "name": "Women’s sprint sitting",
       "date": "2026-03-07",
       "timezone": "Europe/Rome",
-      "scheduledProgrammeStart": null,
+      "scheduledProgrammeStart": "09:00",
       "actualStart": null,
       "venue": "Tesero Cross-Country Skiing Stadium",
       "city": "Tesero",
       "result": "Oksana Masters, 21:21.3",
       "sourceRefs": [
         "biathlon",
-        "sports"
+        "sports",
+        "ibuSprint"
       ],
       "canonicalEventId": null,
-      "frozenCandidateId": "WIKI-5367142f7b9ae028"
+      "frozenCandidateId": "WIKI-5367142f7b9ae028",
+      "startPrecision": "published_competition_time"
     },
     {
       "key": "cross-country-m-sprint-classic-vi",
@@ -1154,17 +1204,19 @@
       "name": "Men’s classic sprint vision impaired final",
       "date": "2026-03-10",
       "timezone": "Europe/Rome",
-      "scheduledProgrammeStart": null,
+      "scheduledProgrammeStart": "13:10",
       "actualStart": null,
       "venue": "Tesero Cross-Country Skiing Stadium",
       "city": "Tesero",
       "result": "Jake Adicoff, 2:44.70",
       "sourceRefs": [
         "xc",
-        "sports"
+        "sports",
+        "fisSprint"
       ],
       "canonicalEventId": null,
-      "frozenCandidateId": "WIKI-616a52bc9c1c2503"
+      "frozenCandidateId": "WIKI-616a52bc9c1c2503",
+      "startPrecision": "finals_programme_only"
     },
     {
       "key": "ice-hockey-gold-medal-game",
@@ -1172,16 +1224,18 @@
       "name": "Gold medal game",
       "date": "2026-03-15",
       "timezone": "Europe/Rome",
-      "scheduledProgrammeStart": null,
+      "scheduledProgrammeStart": "16:05",
       "actualStart": null,
       "venue": "Milano Santagiulia Ice Hockey Arena",
       "city": "Milan",
       "result": "United States 6–2 Canada",
       "sourceRefs": [
-        "hockey"
+        "hockey",
+        "hockeySchedule"
       ],
       "canonicalEventId": null,
-      "frozenCandidateId": "WIKI-c56b47ea4602fb31"
+      "frozenCandidateId": "WIKI-c56b47ea4602fb31",
+      "startPrecision": "published_match_time"
     },
     {
       "key": "snowboard-m-banked-slalom-sb-ul",
@@ -1208,17 +1262,20 @@
       "name": "Mixed team gold medal game",
       "date": "2026-03-14",
       "timezone": "Europe/Rome",
-      "scheduledProgrammeStart": null,
+      "scheduledProgrammeStart": "15:05",
       "actualStart": null,
       "venue": "Cortina Curling Olympic Stadium",
       "city": "Cortina d’Ampezzo",
       "result": "Canada 4–3 China",
       "sourceRefs": [
         "curling",
-        "curlingRange"
+        "curlingRange",
+        "worldCurlingSheet"
       ],
       "canonicalEventId": null,
-      "frozenCandidateId": "WIKI-78bbeb037ba38eab"
+      "frozenCandidateId": "WIKI-78bbeb037ba38eab",
+      "startPrecision": "published_match_time",
+      "venueSection": "Sheet C"
     }
   ],
   "supplementaryCoverage": [
@@ -1261,5 +1318,71 @@
     "marketPublisherLinks": 93,
     "organizerOnlyMarkets": 8,
     "sampledMedalEvents": 6
-  }
+  },
+  "eventViewing": [
+    {
+      "eventKey": "biathlon-w-sprint-sitting",
+      "market": "US",
+      "provider": "NBC",
+      "scope": "historical_coverage_listing_includes_event_group",
+      "sourceRef": "nbcBiathlon",
+      "currentPlayback": "unknown"
+    },
+    {
+      "eventKey": "cross-country-m-sprint-classic-vi",
+      "market": "SE",
+      "provider": "SVT",
+      "scope": "exact_race_clip_listing",
+      "sourceRef": "svtSprint",
+      "currentPlayback": "unknown"
+    },
+    {
+      "eventKey": "snowboard-m-banked-slalom-sb-ul",
+      "market": "GB",
+      "provider": "Channel 4 Sport",
+      "scope": "exact_run_two_listing",
+      "sourceRef": "channel4BankedSlalom",
+      "currentPlayback": "unknown"
+    },
+    {
+      "eventKey": "snowboard-m-banked-slalom-sb-ul",
+      "market": "US",
+      "provider": "NBC",
+      "scope": "historical_finals_coverage_and_replay_listing",
+      "sourceRef": "nbcSnowboard",
+      "currentPlayback": "unknown"
+    },
+    {
+      "eventKey": "wheelchair-curling-mixed-team-gold",
+      "market": "CA",
+      "provider": "CBC Sports",
+      "scope": "exact_match_full_replay_listing",
+      "sourceRef": "cbcCurling",
+      "currentPlayback": "unknown"
+    },
+    {
+      "eventKey": "wheelchair-curling-mixed-team-gold",
+      "market": "US",
+      "provider": "NBC",
+      "scope": "historical_exact_match_coverage_listing",
+      "sourceRef": "nbcCurling",
+      "currentPlayback": "unknown"
+    },
+    {
+      "eventKey": "ice-hockey-gold-medal-game",
+      "market": "CA",
+      "provider": "CBC Sports",
+      "scope": "exact_match_full_replay_listing",
+      "sourceRef": "cbcHockey",
+      "currentPlayback": "unknown"
+    },
+    {
+      "eventKey": "ice-hockey-gold-medal-game",
+      "market": "US",
+      "provider": "NBC",
+      "scope": "historical_exact_match_coverage_listing",
+      "sourceRef": "nbcHockey",
+      "currentPlayback": "unknown"
+    }
+  ]
 }

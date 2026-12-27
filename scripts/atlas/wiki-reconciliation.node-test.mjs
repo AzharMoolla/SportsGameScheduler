@@ -84,6 +84,7 @@ test('cross-batch relations link distinct, known candidate pairs', () => {
   const receipt = load('cross-batch-review')
   verifyInputs(receipt)
   const seen = new Set()
+  const acceptedIds = new Set(load('accepted-research-identities').records.map(row => row.candidateId))
   for (const relation of receipt.relationships) {
     const ids = relation.subjects.map(subject => subject.candidateId)
     assert.equal(new Set(ids).size, 2)
@@ -92,6 +93,9 @@ test('cross-batch relations link distinct, known candidate pairs', () => {
     seen.add(key)
     for (const subject of relation.subjects) {
       assert.equal(candidates.get(subject.candidateId).label, subject.sourceLabel)
+    }
+    if (relation.kind === 'repeated_scope' || relation.kind === 'alias_candidate') {
+      assert.ok(!ids.every(id => acceptedIds.has(id)), key)
     }
   }
 })
@@ -179,6 +183,13 @@ test('Milano Cortina keeps edition routes and exact-event rights separate', () =
     assert.ok(event.sourceRefs.every(id => sources.has(id)))
     assert.ok(event.date >= receipt.edition.earliestCompetitionDate && event.date <= receipt.edition.ceremonyWindow.end)
     assert.equal(event.canonicalEventId, null)
+  }
+  const eventKeys = new Set(receipt.events.map(event => event.key))
+  for (const overlay of receipt.eventViewing) {
+    assert.ok(eventKeys.has(overlay.eventKey))
+    assert.ok(sources.has(overlay.sourceRef))
+    assert.ok(plan.viewingMarkets.initialCountryCodes.includes(overlay.market))
+    assert.equal(overlay.currentPlayback, 'unknown')
   }
   const bankedSlalom = receipt.events.find(event => event.key === 'snowboard-m-banked-slalom-sb-ul')
   assert.equal(bankedSlalom.date, '2026-03-13')

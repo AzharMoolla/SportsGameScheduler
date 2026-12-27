@@ -23,7 +23,11 @@ and date they actually depict.
 
 [3D archery](atlas-dossier-3d-archery.md) · [Field archery](atlas-dossier-field-archery.md) · [Para-alpine skiing](atlas-dossier-para-alpine-skiing.md) · [Paracanoe](atlas-dossier-paracanoe.md) · [Paraclimbing](atlas-dossier-paraclimbing.md) · [Pararowing](atlas-dossier-pararowing.md) · [Powerlifting](atlas-dossier-powerlifting.md) · [Rowing](atlas-dossier-rowing.md) · [Olympic weightlifting](atlas-dossier-weightlifting.md) · [Sprint canoe format](atlas-dossier-canoe-sprint.md)
 
-**Permission or visual review open.** [Footbag](atlas-dossier-footbag.md) retains a public-domain-labelled illustration lead pending visual review.  [Kho kho](atlas-dossier-kho-kho.md) has a
+[Cyclo-cross](atlas-dossier-cyclo-cross.md) · [Para biathlon](atlas-dossier-para-biathlon.md) · [Para snowboard](atlas-dossier-para-snowboard.md) · [Paralympic cross-country skiing](atlas-dossier-paralympic-cross-country-skiing.md) · [Sledge hockey](atlas-dossier-sledge-hockey.md) · [Wheelchair curling](atlas-dossier-wheelchair-curling.md)
+
+[Breaking](atlas-dossier-breakdancing.md) · [Para dance sport](atlas-dossier-wheelchair-dancesport.md)
+
+**Permission or visual review open.** [Deaf basketball](atlas-dossier-deaf-basketball.md) has a licensed archival video lead. Exact still selection and its suitability remain open. [Footbag](atlas-dossier-footbag.md) retains a public-domain-labelled illustration lead pending visual review.  [Kho kho](atlas-dossier-kho-kho.md) has a
 conflicting image description, and the image identities in [Lapta](atlas-dossier-lapta.md)
 and [Novuss](atlas-dossier-novuss.md) need visual review. [Kilikiti](atlas-dossier-kilikiti.md),
 [Ringball](atlas-dossier-ringball.md) and the [Ringo extension](atlas-dossier-ringo.md)
