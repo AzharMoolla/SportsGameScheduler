@@ -1,0 +1,1991 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "stage": "heading_scope_first_review",
+  "reviewedAt": "2026-12-27T07:18:52.366Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "fei": "https://www.fei.org/DISCIPLINES",
+    "gym": "https://calgymkhana.com/downloads/",
+    "harness": "https://www.ustrotting.com/about.cfm",
+    "hobby": "https://visitkannus.fi/en/hobby-horse-polo-world-championship-2025/",
+    "race": "https://www.ifhaonline.org/default.asp?area=29&section=About+IFHA",
+    "polo": "https://www.fippolo.com/rules-procedures",
+    "ball": "https://fihb.net/",
+    "jin": "https://festival.org.ar/jineteada.html",
+    "joust": "https://www.hrp.org.uk/blog/the-thrill-of-the-joust/",
+    "joustToday": "https://www.english-heritage.org.uk/members-area/members-magazine/joust-spotters-guide/",
+    "games": "https://mounted-games.org/imga-rule-book/",
+    "archery": "https://www.ihaa.info/",
+    "welfare": "https://www.bai.gov.ph/media/dn1dabnl/compendium-of-animal-welfare-legislation-policies-and-issuances-in-the-philippines.pdf#page=146",
+    "pato": "https://pato.org.ar/reglamentacion/",
+    "drive": "https://www.usef.org/forms-pubs/PiZ5Mms1FY8/2/2026-usef-rulebook#page=1167",
+    "reining": "https://nrha.com/about-us/",
+    "rodeo": "https://www.prorodeo.org/Documents/Portal/Home/PrcaBusiness/2026-PRCA-Rule-Book.pdf#page=111",
+    "usHunter": "https://www.usef.org/learning-center/videos/introduction-to-show-hunters",
+    "ukHunter": "https://britishshowhorse.org/bsha-rule-book/",
+    "steeple": "https://nationalsteeplechase.com/about-the-nsa/",
+    "sur": "https://turangames.org/sports/sur-papaq",
+    "az": "https://amina-azif.az/en/sports/national-equestrian-games",
+    "tent": "https://itpf.net/wp-content/uploads/2022/09/itpf-tent-pegging-rules-english.pdf#page=6",
+    "western": "https://eit-wagpress-prod.s3.amazonaws.com/media/documents/AQHA-Judging-Manual-Revised-2021.pdf#page=37",
+    "angle": "https://www.cips-fips.com/about-us/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-ead81e975c72c567",
+      "sourceLabel": "Equestrian vaulting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0140"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fei"
+      ],
+      "note": "FEI identifies a governed discipline. Separate individual, pair and team structures at edition level.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c54906cc555d05e8",
+      "sourceLabel": "Gymkhana",
+      "sourceOccurrences": [
+        "WIKI-OCC-0141"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "gym"
+      ],
+      "note": "This heading qualifies the equestrian use. California’s association supplies a ruleset with multiple arena games, without implying that its programme is universal.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dcb49ea309f67854",
+      "sourceLabel": "Harness racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0142"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0621"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "harness"
+      ],
+      "note": "Reuse SP-0621. Preserve trotting and pacing classes under the governed race family and distinguish them from flat racing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2f2ea89e1260ebe2",
+      "sourceLabel": "Hobby horse polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0143",
+        "WIKI-OCC-0899"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "hobby"
+      ],
+      "note": "Kannus tourism documents a dated event with a named venue. Keep separate from mounted polo and make future editions depend on the organizer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-49f48a7afdbef68c",
+      "sourceLabel": "Trick riding",
+      "sourceOccurrences": [
+        "WIKI-OCC-0144"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Retain the performance context. A scoped governed competition title, current rules and organizer still need stronger evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3e6b6965172f01b1",
+      "sourceLabel": "Horse racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0145"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "race"
+      ],
+      "note": "Identify the equestrian racing umbrella. Preserve local authority, discipline, venue and edition for any fixture, with no assumption of one global regulator.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e992efb245e402b6",
+      "sourceLabel": "Horse polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0146"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0615"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "polo"
+      ],
+      "note": "Reuse SP-0615. The inline polo link is an alias for the horseback game in this heading. Separate variants by rules and avoid conflating other sports with similar names.",
+      "canonicalSportId": null,
+      "linkedSubjectReview": [
+        {
+          "occurrenceId": "WIKI-OCC-0146",
+          "label": "Horse polo",
+          "articleTitle": "Horse polo"
+        },
+        {
+          "occurrenceId": "WIKI-OCC-0146",
+          "label": "polo",
+          "articleTitle": "Polo"
+        }
+      ],
+      "linkedSubjectDisposition": "same_horseback_subject"
+    },
+    {
+      "candidateId": "WIKI-41a87280469ae3c7",
+      "sourceLabel": "Horseball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0147",
+        "WIKI-OCC-0644"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0617"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "ball"
+      ],
+      "note": "Reuse SP-0617. The international federation defines the competition directly. Preserve it as a separate ruleset from polo and pato.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f27f99d6157fe5c4",
+      "sourceLabel": "Jineteada gaucha",
+      "sourceOccurrences": [
+        "WIKI-OCC-0148"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "jin"
+      ],
+      "note": "The Jesús María festival documents the judged activity and dates for its 2027 edition. Keep organizer-specific categories and avoid merging with North American bronc events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-52174451a7490da0",
+      "sourceLabel": "Jousting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0149",
+        "WIKI-OCC-1370"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "joust",
+        "joustToday"
+      ],
+      "note": "Maintain historical jousting and present-day heritage events as related contexts. A reenactment programme is not evidence of a governing competition circuit.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a2a09a5e89ae2db7",
+      "sourceLabel": "Mounted games",
+      "sourceOccurrences": [
+        "WIKI-OCC-0150"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0614"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "games"
+      ],
+      "note": "Reuse SP-0614. IMGA publishes its competition rulebook. Group races by class without merging unrelated heritage games.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8f6acea4f90bbe21",
+      "sourceLabel": "Mounted archery",
+      "sourceOccurrences": [
+        "WIKI-OCC-0151",
+        "WIKI-OCC-1696"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0254"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "archery"
+      ],
+      "note": "Reuse SP-0254. Handled as a competition family with IHAA rules and track categories, linked to archery where justified.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-78eb56dc56c3b581",
+      "sourceLabel": "Organized horse fighting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0152"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "welfare"
+      ],
+      "note": "Catalogue as animal-welfare documentary context. The Philippine bureau’s source concerns that jurisdiction. No live event or viewing record is proposed.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dad5c6f868f122b7",
+      "sourceLabel": "Pato",
+      "sourceOccurrences": [
+        "WIKI-OCC-0153",
+        "WIKI-OCC-0643"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0634"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "pato"
+      ],
+      "note": "Reuse SP-0634. Argentina’s federation publishes rules, giving a clear scope separate from other mounted ball sports.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6454ec2726419686",
+      "sourceLabel": "Pleasure driving",
+      "sourceOccurrences": [
+        "WIKI-OCC-0154"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "drive"
+      ],
+      "note": "USEF rules document a governed driving class family. Keep it separate from harness racing and from general leisure driving.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0b3eff13312f9403",
+      "sourceLabel": "Reining",
+      "sourceOccurrences": [
+        "WIKI-OCC-0155"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0611"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "reining"
+      ],
+      "note": "Reuse SP-0611. NRHA defines scored arena competition with levels and classes, distinct from western pleasure.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-023f32cc9858e0fe",
+      "sourceLabel": "Rodeo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0156"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0623"
+      ],
+      "decision": "family_context",
+      "evidenceIds": [
+        "rodeo"
+      ],
+      "note": "Reuse SP-0623 as an umbrella. PRCA provides one organizing ruleset. Buffalo, bronc and other unrelated entries should not inherit a shared event identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-53d43f44946ac1f6",
+      "sourceLabel": "Show hunter",
+      "sourceOccurrences": [
+        "WIKI-OCC-0157"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "split_required",
+      "evidenceIds": [
+        "usHunter",
+        "ukHunter"
+      ],
+      "note": "Retain both linked identities. North American show hunter and British ridden or working hunter classes are not interchangeable. Review class rules before creating child IDs.",
+      "canonicalSportId": null,
+      "linkedSubjectReview": [
+        {
+          "occurrenceId": "WIKI-OCC-0157",
+          "label": "Show hunter",
+          "articleTitle": "Show hunter"
+        },
+        {
+          "occurrenceId": "WIKI-OCC-0157",
+          "label": "British",
+          "articleTitle": "Show hunter (British)"
+        }
+      ],
+      "linkedSubjectDisposition": "distinct_jurisdictional_rulesets_pending_child_review"
+    },
+    {
+      "candidateId": "WIKI-b463dbf9dfce0529",
+      "sourceLabel": "Show jumping",
+      "sourceOccurrences": [
+        "WIKI-OCC-0158"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0605"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fei"
+      ],
+      "note": "Reuse SP-0605. Recognize the independent FEI discipline separately from the jumping phase within eventing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7acfffa64a7a41f1",
+      "sourceLabel": "Steeplechase",
+      "sourceOccurrences": [
+        "WIKI-OCC-0159"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "steeple"
+      ],
+      "note": "The equestrian context qualifies this as jump racing, distinct from the running event with the same name.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ec52667a308bffd2",
+      "sourceLabel": "Sur-papakh",
+      "sourceOccurrences": [
+        "WIKI-OCC-0160"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "sur",
+        "az"
+      ],
+      "note": "Turan Games uses the form Sur-papag and describes a mounted team game. Preserve spelling variants and require an edition source to validate future scheduling.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5ed1915a7dcba323",
+      "sourceLabel": "Team penning",
+      "sourceOccurrences": [
+        "WIKI-OCC-0161"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Hold all assumptions about governing scope until organizer and rules links can be verified. Keep distinct from cutting and ranch sorting.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a0d64a0af6c2ce4a",
+      "sourceLabel": "Tent pegging",
+      "sourceOccurrences": [
+        "WIKI-OCC-0162"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0618"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "tent"
+      ],
+      "note": "Reuse SP-0618. The ITPF documents a governed competition family with separate event classes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9d66b4ec7278f0fe",
+      "sourceLabel": "Western pleasure",
+      "sourceOccurrences": [
+        "WIKI-OCC-0163"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "western"
+      ],
+      "note": "AQHA judging materials provide a scoped evidence lead. Preserve rulebook year and class context rather than applying it to all western riding.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b5dfc0c602debf0a",
+      "sourceLabel": "Angling",
+      "sourceOccurrences": [
+        "WIKI-OCC-0164"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "angle"
+      ],
+      "note": "CIPS organizes sport fishing disciplines, while angling also names a recreational umbrella. Keep competition, water and technique classes distinct.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Jineteada gaucha",
+      "pageUrl": "https://festival.org.ar/jineteada.html",
+      "creator": null,
+      "description": "Festival organizer page for the named competition. Confirm specific photo, creator and permission before reuse.",
+      "reuse": "permission_unverified"
+    }
+  ],
+  "createdAt": "2026-12-27T08:47:57.393Z",
+  "batchCount": 6,
+  "headingCount": 134,
+  "headingOnlyFamilyLeads": 1,
+  "batches": [
+    {
+      "batchId": "WIKI-HR001",
+      "rows": [
+        {
+          "id": "WIKI-H001",
+          "label": "Acrobatic arts",
+          "sectionPath": [
+            "Acrobatic arts"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 36
+        },
+        {
+          "id": "WIKI-H002",
+          "label": "Parkour/Freerunning",
+          "sectionPath": [
+            "Acrobatic arts",
+            "Parkour/Freerunning"
+          ],
+          "disposition": "sport_or_discipline_scope",
+          "childOccurrences": 6
+        },
+        {
+          "id": "WIKI-H003",
+          "label": "Air sports",
+          "sectionPath": [
+            "Air sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 28
+        },
+        {
+          "id": "WIKI-H004",
+          "label": "Animal sports",
+          "sectionPath": [
+            "Animal sports"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 177
+        },
+        {
+          "id": "WIKI-H005",
+          "label": "Bovines",
+          "sectionPath": [
+            "Animal sports",
+            "Bovines"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 15
+        },
+        {
+          "id": "WIKI-H006",
+          "label": "Dog sports",
+          "sectionPath": [
+            "Animal sports",
+            "Dog sports"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 46
+        },
+        {
+          "id": "WIKI-H007",
+          "label": "Equines",
+          "sectionPath": [
+            "Animal sports",
+            "Equines"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 38
+        },
+        {
+          "id": "WIKI-H008",
+          "label": "Fishing",
+          "sectionPath": [
+            "Animal sports",
+            "Fishing"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 11,
+          "related": [
+            "WIKI-3b063dda8b1ffe3c",
+            "WIKI-b5dfc0c602debf0a"
+          ],
+          "source": "https://www.cips-fips.com/about-us/",
+          "note": "Sport fishing and angling are related branches."
+        },
+        {
+          "id": "WIKI-H009",
+          "label": "Hunting",
+          "sectionPath": [
+            "Animal sports",
+            "Hunting"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 7
+        },
+        {
+          "id": "WIKI-H010",
+          "label": "Rodeo-originated",
+          "sectionPath": [
+            "Animal sports",
+            "Rodeo-originated"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 19
+        },
+        {
+          "id": "WIKI-H011",
+          "label": "Others",
+          "sectionPath": [
+            "Animal sports",
+            "Others"
+          ],
+          "disposition": "editorial_remainder",
+          "childOccurrences": 41
+        },
+        {
+          "id": "WIKI-H012",
+          "label": "Athletics",
+          "sectionPath": [
+            "Athletics"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 116,
+          "archive": [
+            "SP-0314"
+          ],
+          "route": "track",
+          "source": "https://worldathletics.org/disciplines",
+          "note": "The athletics umbrella spans the track route plus road, cross-country and race walking. Reuse route scope rather than creating a duplicate."
+        },
+        {
+          "id": "WIKI-H013",
+          "label": "Jumping",
+          "sectionPath": [
+            "Athletics",
+            "Jumping"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 8
+        },
+        {
+          "id": "WIKI-H014",
+          "label": "Throwing",
+          "sectionPath": [
+            "Athletics",
+            "Throwing"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 13
+        },
+        {
+          "id": "WIKI-H015",
+          "label": "Running",
+          "sectionPath": [
+            "Athletics",
+            "Running"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 86
+        },
+        {
+          "id": "WIKI-H016",
+          "label": "Combined",
+          "sectionPath": [
+            "Athletics",
+            "Combined"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 9
+        },
+        {
+          "id": "WIKI-H017",
+          "label": "Ball games",
+          "sectionPath": [
+            "Ball games"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 774
+        },
+        {
+          "id": "WIKI-H018",
+          "label": "Bat-and-ball games (safe haven games)",
+          "sectionPath": [
+            "Ball games",
+            "Bat-and-ball games (safe haven games)"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 109,
+          "related": [
+            "WIKI-822757257e48b083"
+          ],
+          "note": "This heading is an equipment-based family classification."
+        },
+        {
+          "id": "WIKI-H019",
+          "label": "Billiards",
+          "sectionPath": [
+            "Ball games",
+            "Billiards"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 70,
+          "related": [
+            "WIKI-48d6ed81d2d7b28e"
+          ],
+          "source": "https://wcbs.sport/sports/",
+          "note": "Cue sports are one child. Ground billiards is a separate inventory branch."
+        },
+        {
+          "id": "WIKI-H020",
+          "label": "Cue sports",
+          "sectionPath": [
+            "Ball games",
+            "Billiards",
+            "Cue sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 64
+        },
+        {
+          "id": "WIKI-H021",
+          "label": "Ground billiards",
+          "sectionPath": [
+            "Ball games",
+            "Billiards",
+            "Ground billiards"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 6
+        },
+        {
+          "id": "WIKI-H022",
+          "label": "Boules sports",
+          "sectionPath": [
+            "Ball games",
+            "Boules sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 17,
+          "related": [
+            "WIKI-4097bd3512ea7d58"
+          ],
+          "source": "https://www.theworldgames.org/sports/Boules_Sports-24",
+          "note": "The heading includes neighboring games outside the IWGA Boules competition scope."
+        },
+        {
+          "id": "WIKI-H023",
+          "label": "Bowling",
+          "sectionPath": [
+            "Ball games",
+            "Bowling"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 15
+        },
+        {
+          "id": "WIKI-H024",
+          "label": "Dodgeball",
+          "sectionPath": [
+            "Ball games",
+            "Dodgeball"
+          ],
+          "disposition": "sport_or_discipline_scope",
+          "childOccurrences": 8
+        },
+        {
+          "id": "WIKI-H025",
+          "label": "Golf",
+          "sectionPath": [
+            "Ball games",
+            "Golf"
+          ],
+          "disposition": "sport_or_discipline_scope",
+          "childOccurrences": 33
+        }
+      ]
+    },
+    {
+      "batchId": "WIKI-HR002",
+      "rows": [
+        {
+          "id": "WIKI-H026",
+          "label": "Invasion games",
+          "sectionPath": [
+            "Ball games",
+            "Invasion games"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 310
+        },
+        {
+          "id": "WIKI-H027",
+          "label": "Basketball",
+          "sectionPath": [
+            "Ball games",
+            "Invasion games",
+            "Basketball"
+          ],
+          "disposition": "sport_or_discipline_scope",
+          "childOccurrences": 36
+        },
+        {
+          "id": "WIKI-H028",
+          "label": "Football",
+          "sectionPath": [
+            "Ball games",
+            "Invasion games",
+            "Football"
+          ],
+          "disposition": "sport_or_discipline_scope",
+          "childOccurrences": 164
+        },
+        {
+          "id": "WIKI-H029",
+          "label": "Handball",
+          "sectionPath": [
+            "Ball games",
+            "Invasion games",
+            "Handball"
+          ],
+          "disposition": "sport_or_discipline_scope",
+          "childOccurrences": 13,
+          "archive": [
+            "SP-0056"
+          ],
+          "related": [
+            "WIKI-8f3fdc8081bc49b8"
+          ],
+          "route": "handball",
+          "source": "https://www.ihf.info/about/wheelchair",
+          "note": "Keep beach, wheelchair and indoor forms scoped separately. Unrelated ball sports should not inherit this identity."
+        },
+        {
+          "id": "WIKI-H030",
+          "label": "Stick and Ball",
+          "sectionPath": [
+            "Ball games",
+            "Invasion games",
+            "Stick and Ball"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 82
+        },
+        {
+          "id": "WIKI-H031",
+          "label": "Hockey",
+          "sectionPath": [
+            "Ball games",
+            "Invasion games",
+            "Stick and Ball",
+            "Hockey"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 48
+        },
+        {
+          "id": "WIKI-H032",
+          "label": "Hurling and shinty",
+          "sectionPath": [
+            "Ball games",
+            "Invasion games",
+            "Stick and Ball",
+            "Hurling and shinty"
+          ],
+          "disposition": "sport_or_discipline_scope",
+          "childOccurrences": 7
+        },
+        {
+          "id": "WIKI-H033",
+          "label": "Lacrosse",
+          "sectionPath": [
+            "Ball games",
+            "Invasion games",
+            "Stick and Ball",
+            "Lacrosse"
+          ],
+          "disposition": "sport_or_discipline_scope",
+          "childOccurrences": 10
+        },
+        {
+          "id": "WIKI-H034",
+          "label": "Polo",
+          "sectionPath": [
+            "Ball games",
+            "Invasion games",
+            "Stick and Ball",
+            "Polo"
+          ],
+          "disposition": "sport_or_discipline_scope",
+          "childOccurrences": 16
+        },
+        {
+          "id": "WIKI-H035",
+          "label": "Other goal sports",
+          "sectionPath": [
+            "Ball games",
+            "Invasion games",
+            "Other goal sports"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 15
+        },
+        {
+          "id": "WIKI-H036",
+          "label": "Net and wall games",
+          "sectionPath": [
+            "Ball games",
+            "Net and wall games"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 199
+        },
+        {
+          "id": "WIKI-H037",
+          "label": "Pilota family",
+          "sectionPath": [
+            "Ball games",
+            "Net and wall games",
+            "Pilota family"
+          ],
+          "disposition": "compound_or_ambiguous_scope",
+          "childOccurrences": 33,
+          "related": [
+            "WIKI-f0db139ae6859735",
+            "WIKI-81a7cf33df36eedc"
+          ],
+          "note": "Pilota classification has both Basque and Valencian branches."
+        },
+        {
+          "id": "WIKI-H038",
+          "label": "Racket (or racquet) sports",
+          "sectionPath": [
+            "Ball games",
+            "Net and wall games",
+            "Racket (or racquet) sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 42
+        },
+        {
+          "id": "WIKI-H039",
+          "label": "Sports that use a netted racket",
+          "sectionPath": [
+            "Ball games",
+            "Net and wall games",
+            "Racket (or racquet) sports",
+            "Sports that use a netted racket"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 19
+        },
+        {
+          "id": "WIKI-H040",
+          "label": "Sports that use a non-netted racket, or paddle",
+          "sectionPath": [
+            "Ball games",
+            "Net and wall games",
+            "Racket (or racquet) sports",
+            "Sports that use a non-netted racket, or paddle"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 22
+        },
+        {
+          "id": "WIKI-H041",
+          "label": "Other ball sports",
+          "sectionPath": [
+            "Ball games",
+            "Other ball sports"
+          ],
+          "disposition": "editorial_remainder",
+          "childOccurrences": 13
+        },
+        {
+          "id": "WIKI-H042",
+          "label": "Board sports",
+          "sectionPath": [
+            "Board sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 34
+        },
+        {
+          "id": "WIKI-H043",
+          "label": "Climbing",
+          "sectionPath": [
+            "Climbing"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 32,
+          "related": [
+            "WIKI-2330eba109f2c57f",
+            "WIKI-65daefcd0f5f938b"
+          ],
+          "source": "https://www.worldclimbing.com/~/speed/index",
+          "note": "Competition and sport climbing link to broader climbing. Outdoor and technical branches remain distinct."
+        },
+        {
+          "id": "WIKI-H044",
+          "label": "Combat sports",
+          "sectionPath": [
+            "Combat sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 215,
+          "route": "combat",
+          "note": "Retain the existing grouped route per APP01."
+        },
+        {
+          "id": "WIKI-H045",
+          "label": "Grappling",
+          "sectionPath": [
+            "Combat sports",
+            "Grappling"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 71
+        },
+        {
+          "id": "WIKI-H046",
+          "label": "Striking",
+          "sectionPath": [
+            "Combat sports",
+            "Striking"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 44
+        },
+        {
+          "id": "WIKI-H047",
+          "label": "Mixed or hybrid",
+          "sectionPath": [
+            "Combat sports",
+            "Mixed or hybrid"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 37
+        },
+        {
+          "id": "WIKI-H048",
+          "label": "Weapons",
+          "sectionPath": [
+            "Combat sports",
+            "Weapons"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 63
+        },
+        {
+          "id": "WIKI-H049",
+          "label": "Other",
+          "sectionPath": [
+            "Combat sports",
+            "Other"
+          ],
+          "disposition": "editorial_remainder",
+          "childOccurrences": 0,
+          "note": "This is the lone frozen heading without a path-matched occurrence."
+        },
+        {
+          "id": "WIKI-H050",
+          "label": "Exercising",
+          "sectionPath": [
+            "Exercising"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 11
+        }
+      ]
+    },
+    {
+      "batchId": "WIKI-HR003",
+      "rows": [
+        {
+          "id": "WIKI-H051",
+          "label": "Flying disc sports",
+          "sectionPath": [
+            "Flying disc sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 19,
+          "related": [
+            "WIKI-3c905424ed80d226",
+            "WIKI-04130accbda1c03e"
+          ],
+          "source": "https://aafdf.wfdf.sport/about/disciplines",
+          "note": "WFDF describes multiple flying disc disciplines."
+        },
+        {
+          "id": "WIKI-H052",
+          "label": "Gymnastics",
+          "sectionPath": [
+            "Gymnastics"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 49,
+          "related": [
+            "WIKI-a9b4dc26c212516d",
+            "WIKI-80746445b3bdc2d7",
+            "WIKI-c7a93fe1bfb9ca8d",
+            "WIKI-e884f49881a6fae8"
+          ],
+          "source": "https://www.gymnastics.sport/site/about.php?mobileformat=false",
+          "headingOnlyFamilyLead": true,
+          "note": "The named FIG family is heading-only in this frozen inventory and has separate child disciplines. Keep the umbrella and its membership."
+        },
+        {
+          "id": "WIKI-H053",
+          "label": "Kite sports",
+          "sectionPath": [
+            "Kite sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 9
+        },
+        {
+          "id": "WIKI-H054",
+          "label": "Motorsports",
+          "sectionPath": [
+            "Motorsports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 122,
+          "archive": [
+            "SP-0540"
+          ],
+          "route": "motorsport",
+          "source": "https://www.fia.com/",
+          "note": "Existing named family and app route. Preserve air, marine and land branches separately."
+        },
+        {
+          "id": "WIKI-H055",
+          "label": "Aircraft",
+          "sectionPath": [
+            "Motorsports",
+            "Aircraft"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 11
+        },
+        {
+          "id": "WIKI-H056",
+          "label": "Motorboat",
+          "sectionPath": [
+            "Motorsports",
+            "Motorboat"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 8,
+          "related": [
+            "WIKI-6a3bea4a1ace9da7",
+            "WIKI-bf988417c4990097"
+          ],
+          "archive": [
+            "SP-0417"
+          ],
+          "source": "https://www.uim.sport/Wys.aspx?num=3",
+          "note": "Inshore and offshore formats share the vehicle grouping."
+        },
+        {
+          "id": "WIKI-H057",
+          "label": "Terrestrial vehicles",
+          "sectionPath": [
+            "Motorsports",
+            "Terrestrial vehicles"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 103
+        },
+        {
+          "id": "WIKI-H058",
+          "label": "Automobile",
+          "sectionPath": [
+            "Motorsports",
+            "Terrestrial vehicles",
+            "Automobile"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 59,
+          "related": [
+            "WIKI-bb70a50bc190c972"
+          ],
+          "note": "Automobile describes the vehicle context. Auto racing is a related family."
+        },
+        {
+          "id": "WIKI-H059",
+          "label": "Motorcycle",
+          "sectionPath": [
+            "Motorsports",
+            "Terrestrial vehicles",
+            "Motorcycle"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 30,
+          "related": [
+            "WIKI-cddf5f3b658fff75"
+          ],
+          "source": "https://www.fim-moto.com/en/sport",
+          "note": "Motorcycle describes vehicles used in several FIM disciplines."
+        },
+        {
+          "id": "WIKI-H060",
+          "label": "Others",
+          "sectionPath": [
+            "Motorsports",
+            "Terrestrial vehicles",
+            "Others"
+          ],
+          "disposition": "editorial_remainder",
+          "childOccurrences": 14
+        },
+        {
+          "id": "WIKI-H061",
+          "label": "Orienteering",
+          "sectionPath": [
+            "Orienteering"
+          ],
+          "disposition": "sport_or_discipline_scope",
+          "childOccurrences": 17
+        },
+        {
+          "id": "WIKI-H062",
+          "label": "Pedal vehicle",
+          "sectionPath": [
+            "Pedal vehicle"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 32
+        },
+        {
+          "id": "WIKI-H063",
+          "label": "Cycling",
+          "sectionPath": [
+            "Pedal vehicle",
+            "Cycling"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 31,
+          "route": "cycling",
+          "note": "Retain the existing grouped route per APP01."
+        },
+        {
+          "id": "WIKI-H064",
+          "label": "Bicycle",
+          "sectionPath": [
+            "Pedal vehicle",
+            "Cycling",
+            "Bicycle"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 18
+        },
+        {
+          "id": "WIKI-H065",
+          "label": "Quadracycle",
+          "sectionPath": [
+            "Pedal vehicle",
+            "Cycling",
+            "Quadracycle"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 1
+        },
+        {
+          "id": "WIKI-H066",
+          "label": "Tricycle",
+          "sectionPath": [
+            "Pedal vehicle",
+            "Cycling",
+            "Tricycle"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 3
+        },
+        {
+          "id": "WIKI-H067",
+          "label": "Unicycle",
+          "sectionPath": [
+            "Pedal vehicle",
+            "Cycling",
+            "Unicycle"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 9,
+          "related": [
+            "WIKI-2a97c637b79dd873"
+          ],
+          "source": "https://unicycling.org/unicycling/disciplines/",
+          "note": "Equipment heading has a matching governed discipline family."
+        },
+        {
+          "id": "WIKI-H068",
+          "label": "Watercraft",
+          "sectionPath": [
+            "Pedal vehicle",
+            "Watercraft"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 1
+        },
+        {
+          "id": "WIKI-H069",
+          "label": "Racing",
+          "sectionPath": [
+            "Racing"
+          ],
+          "disposition": "compound_or_ambiguous_scope",
+          "childOccurrences": 9
+        },
+        {
+          "id": "WIKI-H070",
+          "label": "Shooting sports",
+          "sectionPath": [
+            "Shooting sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 70,
+          "related": [
+            "WIKI-58bf389382e396d6"
+          ],
+          "note": "This source heading groups multiple independent event families."
+        },
+        {
+          "id": "WIKI-H071",
+          "label": "Archery",
+          "sectionPath": [
+            "Shooting sports",
+            "Archery"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 18
+        },
+        {
+          "id": "WIKI-H072",
+          "label": "Gun sports",
+          "sectionPath": [
+            "Shooting sports",
+            "Gun sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 34
+        },
+        {
+          "id": "WIKI-H073",
+          "label": "Individual",
+          "sectionPath": [
+            "Shooting sports",
+            "Gun sports",
+            "Individual"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 28
+        },
+        {
+          "id": "WIKI-H074",
+          "label": "Skirmish",
+          "sectionPath": [
+            "Shooting sports",
+            "Gun sports",
+            "Skirmish"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 6
+        },
+        {
+          "id": "WIKI-H075",
+          "label": "Athletic hybrid",
+          "sectionPath": [
+            "Shooting sports",
+            "Athletic hybrid"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 18
+        }
+      ]
+    },
+    {
+      "batchId": "WIKI-HR004",
+      "rows": [
+        {
+          "id": "WIKI-H076",
+          "label": "Skating sports",
+          "sectionPath": [
+            "Skating sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 56,
+          "related": [
+            "WIKI-09b9ddf632cb46b1"
+          ],
+          "note": "Ice and roller disciplines have separate governing bodies."
+        },
+        {
+          "id": "WIKI-H077",
+          "label": "Snow sports",
+          "sectionPath": [
+            "Snow sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 42
+        },
+        {
+          "id": "WIKI-H078",
+          "label": "Skiing",
+          "sectionPath": [
+            "Snow sports",
+            "Skiing"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 33
+        },
+        {
+          "id": "WIKI-H079",
+          "label": "Sled sports",
+          "sectionPath": [
+            "Snow sports",
+            "Sled sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 9
+        },
+        {
+          "id": "WIKI-H080",
+          "label": "Stacking",
+          "sectionPath": [
+            "Stacking"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 4,
+          "related": [
+            "WIKI-7143ee0ef70f9ff7"
+          ],
+          "note": "Sport stacking is a child of the broader editorial grouping."
+        },
+        {
+          "id": "WIKI-H081",
+          "label": "Strength sports",
+          "sectionPath": [
+            "Strength sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 8
+        },
+        {
+          "id": "WIKI-H082",
+          "label": "Tag games",
+          "sectionPath": [
+            "Tag games"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 19
+        },
+        {
+          "id": "WIKI-H083",
+          "label": "Walking",
+          "sectionPath": [
+            "Walking"
+          ],
+          "disposition": "compound_or_ambiguous_scope",
+          "childOccurrences": 7
+        },
+        {
+          "id": "WIKI-H084",
+          "label": "Water sports",
+          "sectionPath": [
+            "Water sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 79
+        },
+        {
+          "id": "WIKI-H085",
+          "label": "Aquatic ball sports",
+          "sectionPath": [
+            "Water sports",
+            "Aquatic ball sports"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 13
+        },
+        {
+          "id": "WIKI-H086",
+          "label": "Surface",
+          "sectionPath": [
+            "Water sports",
+            "Aquatic ball sports",
+            "Surface"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 9
+        },
+        {
+          "id": "WIKI-H087",
+          "label": "Underwater",
+          "sectionPath": [
+            "Water sports",
+            "Aquatic ball sports",
+            "Underwater"
+          ],
+          "disposition": "compound_or_ambiguous_scope",
+          "childOccurrences": 4
+        },
+        {
+          "id": "WIKI-H088",
+          "label": "Competitive swimming",
+          "sectionPath": [
+            "Water sports",
+            "Competitive swimming"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 12,
+          "related": [
+            "WIKI-4ca35e37fa15fc4c"
+          ],
+          "archive": [
+            "SP-0370"
+          ],
+          "source": "https://www.worldaquatics.com/about",
+          "note": "Competitive swimming covers pool and related race contexts. Artistic and finswimming decisions are distinct."
+        },
+        {
+          "id": "WIKI-H089",
+          "label": "Kindred activities",
+          "sectionPath": [
+            "Water sports",
+            "Competitive swimming",
+            "Kindred activities"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 2
+        },
+        {
+          "id": "WIKI-H090",
+          "label": "Diving",
+          "sectionPath": [
+            "Water sports",
+            "Diving"
+          ],
+          "disposition": "compound_or_ambiguous_scope",
+          "childOccurrences": 2,
+          "related": [
+            "WIKI-527d9ffa656692fa"
+          ],
+          "note": "Separate aquatic diving, high diving, underwater competitive sports and recreation."
+        },
+        {
+          "id": "WIKI-H091",
+          "label": "Subsurface and recreational",
+          "sectionPath": [
+            "Water sports",
+            "Subsurface and recreational"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 14
+        },
+        {
+          "id": "WIKI-H092",
+          "label": "Non motorized vehicles",
+          "sectionPath": [
+            "Water sports",
+            "Non motorized vehicles"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 38
+        },
+        {
+          "id": "WIKI-H093",
+          "label": "Paddling sports",
+          "sectionPath": [
+            "Water sports",
+            "Non motorized vehicles",
+            "Paddling sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 27
+        },
+        {
+          "id": "WIKI-H094",
+          "label": "Canoeing and kayaking",
+          "sectionPath": [
+            "Water sports",
+            "Non motorized vehicles",
+            "Paddling sports",
+            "Canoeing and kayaking"
+          ],
+          "disposition": "compound_or_ambiguous_scope",
+          "childOccurrences": 18,
+          "related": [
+            "WIKI-165faad869bea605",
+            "WIKI-c97972fb4f19a4de"
+          ],
+          "source": "https://www.canoeicf.com/disciplines",
+          "note": "The title joins two equipment-linked branches under the paddling family."
+        },
+        {
+          "id": "WIKI-H095",
+          "label": "Rafting",
+          "sectionPath": [
+            "Water sports",
+            "Non motorized vehicles",
+            "Paddling sports",
+            "Rafting"
+          ],
+          "disposition": "sport_or_discipline_scope",
+          "childOccurrences": 2
+        },
+        {
+          "id": "WIKI-H096",
+          "label": "Rowing",
+          "sectionPath": [
+            "Water sports",
+            "Non motorized vehicles",
+            "Paddling sports",
+            "Rowing"
+          ],
+          "disposition": "sport_or_discipline_scope",
+          "childOccurrences": 5,
+          "related": [
+            "WIKI-108d96c1bf85afad"
+          ],
+          "source": "https://www.worldrowing.com/about",
+          "note": "Link to the existing Rowing (sport) candidate."
+        },
+        {
+          "id": "WIKI-H097",
+          "label": "Other paddling sports",
+          "sectionPath": [
+            "Water sports",
+            "Non motorized vehicles",
+            "Paddling sports",
+            "Other paddling sports"
+          ],
+          "disposition": "editorial_remainder",
+          "childOccurrences": 2
+        },
+        {
+          "id": "WIKI-H098",
+          "label": "Sailing",
+          "sectionPath": [
+            "Water sports",
+            "Non motorized vehicles",
+            "Sailing"
+          ],
+          "disposition": "sport_or_discipline_scope",
+          "childOccurrences": 10
+        },
+        {
+          "id": "WIKI-H099",
+          "label": "Weightlifting",
+          "sectionPath": [
+            "Weightlifting"
+          ],
+          "disposition": "sport_or_discipline_scope",
+          "childOccurrences": 9
+        },
+        {
+          "id": "WIKI-H100",
+          "label": "Mixed discipline",
+          "sectionPath": [
+            "Mixed discipline"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 38
+        }
+      ]
+    },
+    {
+      "batchId": "WIKI-HR005",
+      "rows": [
+        {
+          "id": "WIKI-H101",
+          "label": "Mind sports",
+          "sectionPath": [
+            "Mind sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 172
+        },
+        {
+          "id": "WIKI-H102",
+          "label": "Card games",
+          "sectionPath": [
+            "Mind sports",
+            "Card games"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 16
+        },
+        {
+          "id": "WIKI-H103",
+          "label": "Combination puzzle",
+          "sectionPath": [
+            "Mind sports",
+            "Combination puzzle"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 22
+        },
+        {
+          "id": "WIKI-H104",
+          "label": "Competitive model sports",
+          "sectionPath": [
+            "Mind sports",
+            "Competitive model sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 14
+        },
+        {
+          "id": "WIKI-H105",
+          "label": "Remote control",
+          "sectionPath": [
+            "Mind sports",
+            "Competitive model sports",
+            "Remote control"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 10
+        },
+        {
+          "id": "WIKI-H106",
+          "label": "Esports",
+          "sectionPath": [
+            "Mind sports",
+            "Esports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 38,
+          "route": "esports",
+          "note": "Retain the existing grouped route per APP01."
+        },
+        {
+          "id": "WIKI-H107",
+          "label": "Strategy board games",
+          "sectionPath": [
+            "Mind sports",
+            "Strategy board games"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 65
+        },
+        {
+          "id": "WIKI-H108",
+          "label": "Fantasy sports",
+          "sectionPath": [
+            "Mind sports",
+            "Fantasy sports"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 10
+        },
+        {
+          "id": "WIKI-H109",
+          "label": "Other",
+          "sectionPath": [
+            "Mind sports",
+            "Other"
+          ],
+          "disposition": "editorial_remainder",
+          "childOccurrences": 6
+        },
+        {
+          "id": "WIKI-H110",
+          "label": "Both physical and mind",
+          "sectionPath": [
+            "Both physical and mind"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 9
+        },
+        {
+          "id": "WIKI-H111",
+          "label": "Different classification",
+          "sectionPath": [
+            "Different classification"
+          ],
+          "disposition": "editorial_remainder",
+          "childOccurrences": 344
+        },
+        {
+          "id": "WIKI-H112",
+          "label": "Air sports",
+          "sectionPath": [
+            "Different classification",
+            "Air sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 5
+        },
+        {
+          "id": "WIKI-H113",
+          "label": "Beach sports",
+          "sectionPath": [
+            "Different classification",
+            "Beach sports"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 11
+        },
+        {
+          "id": "WIKI-H114",
+          "label": "Compromise rules",
+          "sectionPath": [
+            "Different classification",
+            "Compromise rules"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 5
+        },
+        {
+          "id": "WIKI-H115",
+          "label": "Electronic sports",
+          "sectionPath": [
+            "Different classification",
+            "Electronic sports"
+          ],
+          "disposition": "compound_or_ambiguous_scope",
+          "childOccurrences": 11,
+          "note": "Electronics group gaming, RC, darts and pinball in this source. Keep title and rule-set scope."
+        },
+        {
+          "id": "WIKI-H116",
+          "label": "Endurance sports",
+          "sectionPath": [
+            "Different classification",
+            "Endurance sports"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 10
+        },
+        {
+          "id": "WIKI-H117",
+          "label": "Ice sports",
+          "sectionPath": [
+            "Different classification",
+            "Ice sports"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 34
+        },
+        {
+          "id": "WIKI-H118",
+          "label": "Marker sports",
+          "sectionPath": [
+            "Different classification",
+            "Marker sports"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 4
+        },
+        {
+          "id": "WIKI-H119",
+          "label": "Parasports",
+          "sectionPath": [
+            "Different classification",
+            "Parasports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 69
+        },
+        {
+          "id": "WIKI-H120",
+          "label": "Visual impaired",
+          "sectionPath": [
+            "Different classification",
+            "Parasports",
+            "Visual impaired"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 10
+        },
+        {
+          "id": "WIKI-H121",
+          "label": "Wheelchair sports",
+          "sectionPath": [
+            "Different classification",
+            "Parasports",
+            "Wheelchair sports"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 17
+        },
+        {
+          "id": "WIKI-H122",
+          "label": "Other",
+          "sectionPath": [
+            "Different classification",
+            "Parasports",
+            "Other"
+          ],
+          "disposition": "editorial_remainder",
+          "childOccurrences": 42
+        },
+        {
+          "id": "WIKI-H123",
+          "label": "Snow sports",
+          "sectionPath": [
+            "Different classification",
+            "Snow sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 11
+        },
+        {
+          "id": "WIKI-H124",
+          "label": "Street sports",
+          "sectionPath": [
+            "Different classification",
+            "Street sports"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 10
+        },
+        {
+          "id": "WIKI-H125",
+          "label": "Strength sports",
+          "sectionPath": [
+            "Different classification",
+            "Strength sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 21
+        }
+      ]
+    },
+    {
+      "batchId": "WIKI-HR006",
+      "rows": [
+        {
+          "id": "WIKI-H126",
+          "label": "Tabletop games",
+          "sectionPath": [
+            "Different classification",
+            "Tabletop games"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 32
+        },
+        {
+          "id": "WIKI-H127",
+          "label": "Tabletop sports",
+          "sectionPath": [
+            "Different classification",
+            "Tabletop games",
+            "Tabletop sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 18
+        },
+        {
+          "id": "WIKI-H128",
+          "label": "Target sports",
+          "sectionPath": [
+            "Different classification",
+            "Target sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 35
+        },
+        {
+          "id": "WIKI-H129",
+          "label": "Team sports",
+          "sectionPath": [
+            "Different classification",
+            "Team sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 36
+        },
+        {
+          "id": "WIKI-H130",
+          "label": "Vehicle sports",
+          "sectionPath": [
+            "Different classification",
+            "Vehicle sports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 14
+        },
+        {
+          "id": "WIKI-H131",
+          "label": "Windsports",
+          "sectionPath": [
+            "Different classification",
+            "Windsports"
+          ],
+          "disposition": "governed_family",
+          "childOccurrences": 4
+        },
+        {
+          "id": "WIKI-H132",
+          "label": "By retribution",
+          "sectionPath": [
+            "Different classification",
+            "By retribution"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 22,
+          "note": "Retain the literal frozen wording. Professional and amateur are classifications."
+        },
+        {
+          "id": "WIKI-H133",
+          "label": "Fictional sports",
+          "sectionPath": [
+            "Different classification",
+            "Fictional sports"
+          ],
+          "disposition": "classification",
+          "childOccurrences": 10,
+          "note": "The heading preserves fictional source coverage without adding event or sport identity."
+        },
+        {
+          "id": "WIKI-H134",
+          "label": "Miscellaneous sports",
+          "sectionPath": [
+            "Miscellaneous sports"
+          ],
+          "disposition": "editorial_remainder",
+          "childOccurrences": 68
+        }
+      ]
+    }
+  ]
+}

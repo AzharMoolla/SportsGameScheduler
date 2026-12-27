@@ -117,7 +117,15 @@ tracker retains the open identity-review batches and dossier queue.
 for Baseball5, Pesäpallo and Taekkyeon.
 The [two-sided reconciliation](data/atlas-wiki-reconciliation.json) links original SP IDs,
 current app routes and source-registry labels without canonical database merges. It
-includes 224 existing source labels, with 121 exact wiki candidate relationships. Later
+includes 224 existing source labels, with 121 exact wiki candidate relationships. The
+[heading review](data/atlas-wiki-heading-review.json) classifies all 134 contexts across
+six planned batches, including Gymnastics as a heading-only family lead. The
+[archive difference review](data/atlas-wiki-archive-difference-review.json) covers all
+398 unmatched archive rows across 16 planned batches. It records 115 spelling or alias
+leads, 260 related scopes, seven homonym risks, 14 extension leads, one rejected
+near-match and one archive quality hold. The
+[cross-batch review](data/atlas-wiki-cross-batch-review.json) records 25 scoped candidate
+relationships. These links preserve candidates and source occurrences for acceptance. Later
 evidence remains available through the source/provenance index and the prior 40 follow-up
 IDs. Unmatched existing labels first get alias/heading/format review; genuine extras stay
 in the extension backlog. Reusing an old fact is useful, but earns no new discovery credit.
@@ -173,7 +181,9 @@ stale/unknown visible. Identity, edition, venue and source IDs support duplicate
 before any future event or viewing import. Current production jobs are not changed here.
 
 Pilot three dossiers after identity/reuse review: one current app sport, one community
-proposal and one niche Atlas candidate (Baseball, Netball and Taekkyeon). The
+proposal and one niche Atlas candidate. The [Baseball](atlas-dossier-baseball.md) and
+[Netball](atlas-dossier-netball.md) pilots each cover the 12 facets with a 40-market
+viewing review and a credited real-match image reference. The
 [Taekkyeon first-pass dossier](atlas-dossier-taekkyeon.md) reuses the existing subject
 and source history. It adds verified historical competition dates and official replay
 leads, with territory access and image permissions open.
@@ -185,7 +195,10 @@ One bundled-source sample recorded 20 provisional batches (487 candidates and 54
 occurrences) through WIKI-I028. About 26 minutes elapsed from the preceding WIKI-I008
 receipt to WIKI-I028. This receipt-to-receipt timing includes other work and measures first
 review throughput only. It carries zero accepted identity or dossier credit. Active minutes,
-token cost and parallel-agent performance were not measured in this sample.
+token cost and parallel-agent performance were not measured in this sample. The later
+Baseball and Netball pilot batch took about five minutes of elapsed time, using 46 search
+phrases and seven existing local artifacts. This measures dossier drafting under a
+different acceptance target, so it supplies no like-for-like token or speed comparison.
 
 ## Refactor decisions and verification
 

@@ -105,6 +105,18 @@ export function firstReview(receipt,batch,base,inputs) {
   for(const record of receipt.records){
     check(remaining.delete(record.candidateId) && record.canonicalSportId===null)
     const candidate=base.candidates.find(c=>c.id===record.candidateId)
+    check(record.sourceLabel===candidate.label)
+    check(Array.isArray(record.evidenceIds) && record.evidenceIds.every(id=>
+      Object.hasOwn(receipt.sources,id) && /^https:\/\//.test(receipt.sources[id])))
+    const archiveIds=new Set(record.existingArchiveCandidateIds)
+    check(archiveIds.size===record.existingArchiveCandidateIds.length &&
+      archiveIds.size===candidate.existingArchiveIds.length &&
+      candidate.existingArchiveIds.every(id=>archiveIds.has(id)))
+    if(record.relatedWikiCandidateIds!==undefined){
+      check(Array.isArray(record.relatedWikiCandidateIds) &&
+        new Set(record.relatedWikiCandidateIds).size===record.relatedWikiCandidateIds.length &&
+        record.relatedWikiCandidateIds.every(id=>id!==candidate.id && base.candidates.some(row=>row.id===id)))
+    }
     const ids=new Set(record.sourceOccurrences)
     check(ids.size===record.sourceOccurrences.length && ids.size===candidate.occurrences.length &&
       candidate.occurrences.every(o=>ids.has(o.occurrenceId)))

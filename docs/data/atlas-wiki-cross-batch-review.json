@@ -1,0 +1,865 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "stage": "cross_batch_scope_first_review",
+  "reviewedAt": "2026-12-27T07:18:52.366Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "fei": "https://www.fei.org/DISCIPLINES",
+    "gym": "https://calgymkhana.com/downloads/",
+    "harness": "https://www.ustrotting.com/about.cfm",
+    "hobby": "https://visitkannus.fi/en/hobby-horse-polo-world-championship-2025/",
+    "race": "https://www.ifhaonline.org/default.asp?area=29&section=About+IFHA",
+    "polo": "https://www.fippolo.com/rules-procedures",
+    "ball": "https://fihb.net/",
+    "jin": "https://festival.org.ar/jineteada.html",
+    "joust": "https://www.hrp.org.uk/blog/the-thrill-of-the-joust/",
+    "joustToday": "https://www.english-heritage.org.uk/members-area/members-magazine/joust-spotters-guide/",
+    "games": "https://mounted-games.org/imga-rule-book/",
+    "archery": "https://www.ihaa.info/",
+    "welfare": "https://www.bai.gov.ph/media/dn1dabnl/compendium-of-animal-welfare-legislation-policies-and-issuances-in-the-philippines.pdf#page=146",
+    "pato": "https://pato.org.ar/reglamentacion/",
+    "drive": "https://www.usef.org/forms-pubs/PiZ5Mms1FY8/2/2026-usef-rulebook#page=1167",
+    "reining": "https://nrha.com/about-us/",
+    "rodeo": "https://www.prorodeo.org/Documents/Portal/Home/PrcaBusiness/2026-PRCA-Rule-Book.pdf#page=111",
+    "usHunter": "https://www.usef.org/learning-center/videos/introduction-to-show-hunters",
+    "ukHunter": "https://britishshowhorse.org/bsha-rule-book/",
+    "steeple": "https://nationalsteeplechase.com/about-the-nsa/",
+    "sur": "https://turangames.org/sports/sur-papaq",
+    "az": "https://amina-azif.az/en/sports/national-equestrian-games",
+    "tent": "https://itpf.net/wp-content/uploads/2022/09/itpf-tent-pegging-rules-english.pdf#page=6",
+    "western": "https://eit-wagpress-prod.s3.amazonaws.com/media/documents/AQHA-Judging-Manual-Revised-2021.pdf#page=37",
+    "angle": "https://www.cips-fips.com/about-us/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-ead81e975c72c567",
+      "sourceLabel": "Equestrian vaulting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0140"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fei"
+      ],
+      "note": "FEI identifies a governed discipline. Separate individual, pair and team structures at edition level.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c54906cc555d05e8",
+      "sourceLabel": "Gymkhana",
+      "sourceOccurrences": [
+        "WIKI-OCC-0141"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "gym"
+      ],
+      "note": "This heading qualifies the equestrian use. California’s association supplies a ruleset with multiple arena games, without implying that its programme is universal.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dcb49ea309f67854",
+      "sourceLabel": "Harness racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0142"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0621"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "harness"
+      ],
+      "note": "Reuse SP-0621. Preserve trotting and pacing classes under the governed race family and distinguish them from flat racing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2f2ea89e1260ebe2",
+      "sourceLabel": "Hobby horse polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0143",
+        "WIKI-OCC-0899"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "hobby"
+      ],
+      "note": "Kannus tourism documents a dated event with a named venue. Keep separate from mounted polo and make future editions depend on the organizer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-49f48a7afdbef68c",
+      "sourceLabel": "Trick riding",
+      "sourceOccurrences": [
+        "WIKI-OCC-0144"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Retain the performance context. A scoped governed competition title, current rules and organizer still need stronger evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3e6b6965172f01b1",
+      "sourceLabel": "Horse racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0145"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "race"
+      ],
+      "note": "Identify the equestrian racing umbrella. Preserve local authority, discipline, venue and edition for any fixture, with no assumption of one global regulator.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e992efb245e402b6",
+      "sourceLabel": "Horse polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0146"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0615"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "polo"
+      ],
+      "note": "Reuse SP-0615. The inline polo link is an alias for the horseback game in this heading. Separate variants by rules and avoid conflating other sports with similar names.",
+      "canonicalSportId": null,
+      "linkedSubjectReview": [
+        {
+          "occurrenceId": "WIKI-OCC-0146",
+          "label": "Horse polo",
+          "articleTitle": "Horse polo"
+        },
+        {
+          "occurrenceId": "WIKI-OCC-0146",
+          "label": "polo",
+          "articleTitle": "Polo"
+        }
+      ],
+      "linkedSubjectDisposition": "same_horseback_subject"
+    },
+    {
+      "candidateId": "WIKI-41a87280469ae3c7",
+      "sourceLabel": "Horseball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0147",
+        "WIKI-OCC-0644"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0617"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "ball"
+      ],
+      "note": "Reuse SP-0617. The international federation defines the competition directly. Preserve it as a separate ruleset from polo and pato.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f27f99d6157fe5c4",
+      "sourceLabel": "Jineteada gaucha",
+      "sourceOccurrences": [
+        "WIKI-OCC-0148"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "jin"
+      ],
+      "note": "The Jesús María festival documents the judged activity and dates for its 2027 edition. Keep organizer-specific categories and avoid merging with North American bronc events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-52174451a7490da0",
+      "sourceLabel": "Jousting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0149",
+        "WIKI-OCC-1370"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "joust",
+        "joustToday"
+      ],
+      "note": "Maintain historical jousting and present-day heritage events as related contexts. A reenactment programme is not evidence of a governing competition circuit.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a2a09a5e89ae2db7",
+      "sourceLabel": "Mounted games",
+      "sourceOccurrences": [
+        "WIKI-OCC-0150"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0614"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "games"
+      ],
+      "note": "Reuse SP-0614. IMGA publishes its competition rulebook. Group races by class without merging unrelated heritage games.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8f6acea4f90bbe21",
+      "sourceLabel": "Mounted archery",
+      "sourceOccurrences": [
+        "WIKI-OCC-0151",
+        "WIKI-OCC-1696"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0254"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "archery"
+      ],
+      "note": "Reuse SP-0254. Handled as a competition family with IHAA rules and track categories, linked to archery where justified.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-78eb56dc56c3b581",
+      "sourceLabel": "Organized horse fighting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0152"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "welfare"
+      ],
+      "note": "Catalogue as animal-welfare documentary context. The Philippine bureau’s source concerns that jurisdiction. No live event or viewing record is proposed.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dad5c6f868f122b7",
+      "sourceLabel": "Pato",
+      "sourceOccurrences": [
+        "WIKI-OCC-0153",
+        "WIKI-OCC-0643"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0634"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "pato"
+      ],
+      "note": "Reuse SP-0634. Argentina’s federation publishes rules, giving a clear scope separate from other mounted ball sports.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6454ec2726419686",
+      "sourceLabel": "Pleasure driving",
+      "sourceOccurrences": [
+        "WIKI-OCC-0154"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "drive"
+      ],
+      "note": "USEF rules document a governed driving class family. Keep it separate from harness racing and from general leisure driving.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0b3eff13312f9403",
+      "sourceLabel": "Reining",
+      "sourceOccurrences": [
+        "WIKI-OCC-0155"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0611"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "reining"
+      ],
+      "note": "Reuse SP-0611. NRHA defines scored arena competition with levels and classes, distinct from western pleasure.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-023f32cc9858e0fe",
+      "sourceLabel": "Rodeo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0156"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0623"
+      ],
+      "decision": "family_context",
+      "evidenceIds": [
+        "rodeo"
+      ],
+      "note": "Reuse SP-0623 as an umbrella. PRCA provides one organizing ruleset. Buffalo, bronc and other unrelated entries should not inherit a shared event identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-53d43f44946ac1f6",
+      "sourceLabel": "Show hunter",
+      "sourceOccurrences": [
+        "WIKI-OCC-0157"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "split_required",
+      "evidenceIds": [
+        "usHunter",
+        "ukHunter"
+      ],
+      "note": "Retain both linked identities. North American show hunter and British ridden or working hunter classes are not interchangeable. Review class rules before creating child IDs.",
+      "canonicalSportId": null,
+      "linkedSubjectReview": [
+        {
+          "occurrenceId": "WIKI-OCC-0157",
+          "label": "Show hunter",
+          "articleTitle": "Show hunter"
+        },
+        {
+          "occurrenceId": "WIKI-OCC-0157",
+          "label": "British",
+          "articleTitle": "Show hunter (British)"
+        }
+      ],
+      "linkedSubjectDisposition": "distinct_jurisdictional_rulesets_pending_child_review"
+    },
+    {
+      "candidateId": "WIKI-b463dbf9dfce0529",
+      "sourceLabel": "Show jumping",
+      "sourceOccurrences": [
+        "WIKI-OCC-0158"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0605"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fei"
+      ],
+      "note": "Reuse SP-0605. Recognize the independent FEI discipline separately from the jumping phase within eventing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7acfffa64a7a41f1",
+      "sourceLabel": "Steeplechase",
+      "sourceOccurrences": [
+        "WIKI-OCC-0159"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "steeple"
+      ],
+      "note": "The equestrian context qualifies this as jump racing, distinct from the running event with the same name.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ec52667a308bffd2",
+      "sourceLabel": "Sur-papakh",
+      "sourceOccurrences": [
+        "WIKI-OCC-0160"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "sur",
+        "az"
+      ],
+      "note": "Turan Games uses the form Sur-papag and describes a mounted team game. Preserve spelling variants and require an edition source to validate future scheduling.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5ed1915a7dcba323",
+      "sourceLabel": "Team penning",
+      "sourceOccurrences": [
+        "WIKI-OCC-0161"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Hold all assumptions about governing scope until organizer and rules links can be verified. Keep distinct from cutting and ranch sorting.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a0d64a0af6c2ce4a",
+      "sourceLabel": "Tent pegging",
+      "sourceOccurrences": [
+        "WIKI-OCC-0162"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0618"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "tent"
+      ],
+      "note": "Reuse SP-0618. The ITPF documents a governed competition family with separate event classes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9d66b4ec7278f0fe",
+      "sourceLabel": "Western pleasure",
+      "sourceOccurrences": [
+        "WIKI-OCC-0163"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "western"
+      ],
+      "note": "AQHA judging materials provide a scoped evidence lead. Preserve rulebook year and class context rather than applying it to all western riding.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b5dfc0c602debf0a",
+      "sourceLabel": "Angling",
+      "sourceOccurrences": [
+        "WIKI-OCC-0164"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "angle"
+      ],
+      "note": "CIPS organizes sport fishing disciplines, while angling also names a recreational umbrella. Keep competition, water and technique classes distinct.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Jineteada gaucha",
+      "pageUrl": "https://festival.org.ar/jineteada.html",
+      "creator": null,
+      "description": "Festival organizer page for the named competition. Confirm specific photo, creator and permission before reuse.",
+      "reuse": "permission_unverified"
+    }
+  ],
+  "createdAt": "2026-12-27T08:48:26.595Z",
+  "relationships": [
+    {
+      "kind": "repeated_scope",
+      "subjects": [
+        {
+          "candidateId": "WIKI-cfd6051401d0a99f",
+          "sourceLabel": "Ferret-legging",
+          "receipt": "atlas-wiki-i010-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-ad62151746702729",
+          "sourceLabel": "Ferret legging",
+          "receipt": "atlas-wiki-i103-first-review.json"
+        }
+      ],
+      "note": "Same historical Ferret-legging label. Shared identity review still needs a source."
+    },
+    {
+      "kind": "repeated_scope",
+      "subjects": [
+        {
+          "candidateId": "WIKI-6d21cbe8793dcfcf",
+          "sourceLabel": "Unicycle basketball",
+          "receipt": "atlas-wiki-i027-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-dfa986d977ee86a4",
+          "sourceLabel": "Unicycle basketball",
+          "receipt": "atlas-wiki-i070-first-review.json"
+        }
+      ],
+      "note": "IUF team-sport competition repeated across classifications."
+    },
+    {
+      "kind": "repeated_scope",
+      "subjects": [
+        {
+          "candidateId": "WIKI-32b444969101e971",
+          "sourceLabel": "Powerchair Football",
+          "receipt": "atlas-wiki-i030-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-09dae8f3a3e12f05",
+          "sourceLabel": "Powerchair football",
+          "receipt": "atlas-wiki-i098-first-review.json"
+        }
+      ],
+      "note": "Same FIPFA powerchair football subject."
+    },
+    {
+      "kind": "repeated_scope",
+      "subjects": [
+        {
+          "candidateId": "WIKI-27cccb6185fa7c0f",
+          "sourceLabel": "Beach water polo",
+          "receipt": "atlas-wiki-i035-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-64b592b2ce79e1ff",
+          "sourceLabel": "Beach water polo",
+          "receipt": "atlas-wiki-i084-first-review.json"
+        }
+      ],
+      "note": "Reuse World Aquatics format evidence from WIKI-I084."
+    },
+    {
+      "kind": "repeated_scope",
+      "subjects": [
+        {
+          "candidateId": "WIKI-5cfa4498460effd1",
+          "sourceLabel": "Beach hockey",
+          "receipt": "atlas-wiki-i035-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-51960e55c1277634",
+          "sourceLabel": "Beach hockey",
+          "receipt": "atlas-wiki-i097-first-review.json"
+        }
+      ],
+      "note": "Reuse the WIKI-I035 FIH beach hockey source in the alternate heading."
+    },
+    {
+      "kind": "repeated_scope",
+      "subjects": [
+        {
+          "candidateId": "WIKI-aebb5fb0461ee499",
+          "sourceLabel": "Composite rules shinty-hurling",
+          "receipt": "atlas-wiki-i037-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-0d58de23f8660fbc",
+          "sourceLabel": "Composite rules shinty–hurling",
+          "receipt": "atlas-wiki-i097-first-review.json"
+        }
+      ],
+      "note": "Reuse the WIKI-I097 GAA composite fixture evidence."
+    },
+    {
+      "kind": "repeated_scope",
+      "subjects": [
+        {
+          "candidateId": "WIKI-e36277e25229cdf0",
+          "sourceLabel": "Wheelchair lacrosse",
+          "receipt": "atlas-wiki-i037-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-faf191398977293c",
+          "sourceLabel": "Wheelchair lacrosse",
+          "receipt": "atlas-wiki-i098-first-review.json"
+        }
+      ],
+      "note": "Repeat wheelchair lacrosse in adaptive classification."
+    },
+    {
+      "kind": "repeated_scope",
+      "subjects": [
+        {
+          "candidateId": "WIKI-a852c34bff6ffa84",
+          "sourceLabel": "Teqvoly",
+          "receipt": "atlas-wiki-i040-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-fa0885671359128e",
+          "sourceLabel": "Teqvoly",
+          "receipt": "atlas-wiki-i100-first-review.json"
+        }
+      ],
+      "note": "Same Teqvoly subject under distinct source headings."
+    },
+    {
+      "kind": "repeated_scope",
+      "subjects": [
+        {
+          "candidateId": "WIKI-97a7574674c43586",
+          "sourceLabel": "Beach volleyball 4x4",
+          "receipt": "atlas-wiki-i041-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-71abaca28b3d3a57",
+          "sourceLabel": "Beach volleyball 4x4",
+          "receipt": "atlas-wiki-i097-first-review.json"
+        }
+      ],
+      "note": "Reuse the WIKI-I041 FIVB 4x4 format rules."
+    },
+    {
+      "kind": "repeated_scope",
+      "subjects": [
+        {
+          "candidateId": "WIKI-80f6e06c3e7736ca",
+          "sourceLabel": "Beach ParaVolley",
+          "receipt": "atlas-wiki-i041-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-3749853901472ece",
+          "sourceLabel": "Beach ParaVolley",
+          "receipt": "atlas-wiki-i099-first-review.json"
+        }
+      ],
+      "note": "Same World ParaVolley beach discipline."
+    },
+    {
+      "kind": "repeated_scope",
+      "subjects": [
+        {
+          "candidateId": "WIKI-1381b1e6c65a6316",
+          "sourceLabel": "Arm Wrestling",
+          "receipt": "atlas-wiki-i050-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-416a14ca51ffde52",
+          "sourceLabel": "Arm Wrestling",
+          "receipt": "atlas-wiki-i081-first-review.json"
+        }
+      ],
+      "note": "Same arm wrestling sport under two groupings."
+    },
+    {
+      "kind": "repeated_scope",
+      "subjects": [
+        {
+          "candidateId": "WIKI-3c905424ed80d226",
+          "sourceLabel": "Ultimate",
+          "receipt": "atlas-wiki-i060-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-a61d9444e5dd9cb8",
+          "sourceLabel": "Ultimate",
+          "receipt": "atlas-wiki-i101-first-review.json"
+        }
+      ],
+      "note": "Same governed Ultimate subject."
+    },
+    {
+      "kind": "repeated_scope",
+      "subjects": [
+        {
+          "candidateId": "WIKI-fbd3377de3731cd2",
+          "sourceLabel": "Inline slalom/Alpine skating",
+          "receipt": "atlas-wiki-i076-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-d4cb335ebdd70d54",
+          "sourceLabel": "Inline slalom/Alpine skating",
+          "receipt": "atlas-wiki-i079-first-review.json"
+        }
+      ],
+      "note": "Same World Skate discipline in skating and off-season snow sports."
+    },
+    {
+      "kind": "repeated_scope",
+      "subjects": [
+        {
+          "candidateId": "WIKI-1ab09a147f8b8f09",
+          "sourceLabel": "Cross-country skiing",
+          "receipt": "atlas-wiki-i078-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-e4465a6e0087775c",
+          "sourceLabel": "Cross-country skiing",
+          "receipt": "atlas-wiki-i097-first-review.json"
+        }
+      ],
+      "note": "Same FIS cross-country skiing discipline."
+    },
+    {
+      "kind": "repeated_scope",
+      "subjects": [
+        {
+          "candidateId": "WIKI-a71e757deee50d70",
+          "sourceLabel": "Sailing",
+          "receipt": "atlas-wiki-i086-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-b9e18ff3cffe517c",
+          "sourceLabel": "Sailing",
+          "receipt": "atlas-wiki-i101-first-review.json"
+        }
+      ],
+      "note": "Same World Sailing family under two groupings."
+    },
+    {
+      "kind": "alias_candidate",
+      "subjects": [
+        {
+          "candidateId": "WIKI-47f193f49c4e545c",
+          "sourceLabel": "Woodchopping",
+          "receipt": "atlas-wiki-i097-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-956ea959118103cb",
+          "sourceLabel": "Wood chopping",
+          "receipt": "atlas-wiki-i104-first-review.json"
+        }
+      ],
+      "note": "Woodchopping and wood chopping share the same generic scope. Keep local codes and saw disciplines separate."
+    },
+    {
+      "kind": "alias_candidate",
+      "subjects": [
+        {
+          "candidateId": "WIKI-609aaac9d62f0c23",
+          "sourceLabel": "Strongman",
+          "receipt": "atlas-wiki-i081-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-04d52f9d717619ba",
+          "sourceLabel": "Strength athletics (strongman)",
+          "receipt": "atlas-wiki-i087-first-review.json"
+        }
+      ],
+      "note": "World’s Strongest Man source is reusable across Strongman and Strength athletics (strongman)."
+    },
+    {
+      "kind": "alias_candidate",
+      "subjects": [
+        {
+          "candidateId": "WIKI-d884acd244aec9f0",
+          "sourceLabel": "Weightlifting",
+          "receipt": "atlas-wiki-i081-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-cf03bac6262c9688",
+          "sourceLabel": "Olympic weightlifting",
+          "receipt": "atlas-wiki-i087-first-review.json"
+        }
+      ],
+      "note": "Shared IWF evidence for the Olympic form. Explicitly retain traditional competitors and disciplines separately."
+    },
+    {
+      "kind": "related_scope",
+      "subjects": [
+        {
+          "candidateId": "WIKI-2f9e2d37ff9c31ce",
+          "sourceLabel": "Skibobbing",
+          "receipt": "atlas-wiki-i079-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-dd4dd970d89c0772",
+          "sourceLabel": "Skibob",
+          "receipt": "atlas-wiki-i099-first-review.json"
+        }
+      ],
+      "note": "Same FISB evidence. Confirm when Skibob means equipment versus the sport."
+    },
+    {
+      "kind": "equipment_context",
+      "subjects": [
+        {
+          "candidateId": "WIKI-c783b22efa64b4a9",
+          "sourceLabel": "Horseshoes",
+          "receipt": "atlas-wiki-i100-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-12c15dd5f1c52992",
+          "sourceLabel": "Horseshoe",
+          "receipt": "atlas-wiki-i101-first-review.json"
+        }
+      ],
+      "note": "Game and implement names need separate context."
+    },
+    {
+      "kind": "equipment_context",
+      "subjects": [
+        {
+          "candidateId": "WIKI-e5eba4b0228f3b55",
+          "sourceLabel": "Robot football",
+          "receipt": "atlas-wiki-i090-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-3b7137377f089568",
+          "sourceLabel": "Soccer robot",
+          "receipt": "atlas-wiki-i090-first-review.json"
+        }
+      ],
+      "note": "RoboCup game and robot device are separate entities."
+    },
+    {
+      "kind": "distinct_fiction_reference",
+      "subjects": [
+        {
+          "candidateId": "WIKI-908039612bf00d0d",
+          "sourceLabel": "Quidditch",
+          "receipt": "atlas-wiki-i039-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-6195e53f532b62a3",
+          "sourceLabel": "Quidditch (Harry Potter)",
+          "receipt": "atlas-wiki-i102-first-review.json"
+        }
+      ],
+      "note": "Real Quadball fixtures and the fictional sport are separate."
+    },
+    {
+      "kind": "heading_context",
+      "subjects": [
+        {
+          "candidateId": "WIKI-8deae3bb29fc33e2",
+          "sourceLabel": "Hockey",
+          "receipt": "atlas-wiki-i076-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-e9bf4f98fc5069be",
+          "sourceLabel": "Ice hockey",
+          "receipt": "atlas-wiki-i036-first-review.json"
+        }
+      ],
+      "note": "The skating Hockey category includes the Ice hockey discipline."
+    },
+    {
+      "kind": "heading_context",
+      "subjects": [
+        {
+          "candidateId": "WIKI-386573d0eedf5a6f",
+          "sourceLabel": "Hockey",
+          "receipt": "atlas-wiki-i097-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-e9bf4f98fc5069be",
+          "sourceLabel": "Ice hockey",
+          "receipt": "atlas-wiki-i036-first-review.json"
+        }
+      ],
+      "note": "The ice sports Hockey category includes the Ice hockey discipline."
+    },
+    {
+      "kind": "unresolved_homonym",
+      "subjects": [
+        {
+          "candidateId": "WIKI-92027fb16940f0cc",
+          "sourceLabel": "Bowling",
+          "receipt": "atlas-wiki-i074-first-review.json"
+        },
+        {
+          "candidateId": "WIKI-fc8e1998daafabbb",
+          "sourceLabel": "Bowling",
+          "receipt": "atlas-wiki-i100-first-review.json"
+        }
+      ],
+      "note": "The shooting section Athletic hybrid label is ambiguous. Require primary evidence before linking the two Bowling subjects."
+    }
+  ]
+}

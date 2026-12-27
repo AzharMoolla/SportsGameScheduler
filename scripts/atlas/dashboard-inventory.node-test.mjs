@@ -75,6 +75,17 @@ test('first reviews count occurrences and holds without awarding identity or pro
     const changed=structuredClone(receipt)
     changed.records[0].sourceOccurrences[0]='other'
     assert.throws(()=>project(changed),/Review wiki-v1/)
+    for(const fields of [
+      {sourceLabel:'Wrong label'},
+      {evidenceIds:['missing-source']},
+      {existingArchiveCandidateIds:['SP-INVALID']},
+      {relatedWikiCandidateIds:['WIKI-unknown']},
+      {relatedWikiCandidateIds:[receipt.records[0].candidateId]},
+    ]){
+      const mismatched=structuredClone(receipt)
+      Object.assign(mismatched.records[0],fields)
+      assert.throws(()=>project(mismatched),/Review wiki-v1/)
+    }
   }
   const html=withInventory('<!--INVENTORY-->',fileURLToPath(new URL('../../',import.meta.url)))
   assert.match(html,/127 open/)
