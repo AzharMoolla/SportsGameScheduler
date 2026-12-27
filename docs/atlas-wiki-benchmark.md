@@ -170,8 +170,16 @@ and [tracker](atlas-dashboard.html) for current counts and open work.
 | Tamburello, Valencian pilota, Hornussen and Yukigassen | 4 | 3m00s | 45s | 19 | Retained official results, including a previous completed Yukigassen edition and next scheduled edition. |
 | Flag football, Arena football, International rules football and Ladies’ Gaelic football | 4 | 5m22s | 81s | 51 | Kept rulesets separate and distinguished the historical hybrid result from a 2026 Australian-rules fixture. |
 
+| Trugo, Teqvoly, Ritinis and Kolf | 4 | 2m52s | 43s | 23 | Kept regional source archives and competition levels separate. |
+| Czech handball, Rollball, Hemsball and Speed-ball | 4 | 3m07s | 47s | 22 | Retained exact local episodes and held an award claim when its primary document remained unavailable. |
+| Walking football, Minifootball, Freestyle football and Sprint football | 4 | 4m24s | 66s | 52 | Kept shoot-outs, exact kickoff and broadcast timing in separate fields. |
+| Paragliding, Drone racing, Gliding and Hang gliding | 4 | 6m54s | 104s | 64 | Reused FAI result and tracking families. Separated task gate opening, measured performances and race footage. |
+| Kickball, Ki-o-rahi, Atya patya and Langdi | 4 | 3m47s | 57s | 23 | Bounded school and national results to the correct levels and marked image permission gaps. |
+| Hot air ballooning, Slacklining, Indoor skydiving and Mountaineering | 4 | 3m59s | 60s | 35 | Distinguished launch and venue revisions, event phases and award ceremony location. |
+| Harrow football, Winchester College football, Circle rules football and Para-athletics | 4 | 4m49s | 72s | 42 | Held school scores where unreported, preserved one historical exact replay and tracked a medal rerun. |
+
 The median two-profile batch above took 3m49s, about 115 seconds per
-profile. The 59 four-profile batches ranged from about 43 to 129 seconds
+profile. The 66 four-profile batches ranged from about 43 to 129 seconds
 per profile and from about 4 to 25 query phrases per profile. Scope and
 source difficulty vary. These figures capture wall time and issued search
 phrases only. Billed tokens and complete retrieval counts were unavailable.

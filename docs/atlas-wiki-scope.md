@@ -144,8 +144,8 @@ skating and wing foiling now have independently sourced competition scopes. The
 Competitive swimming heading uses the
 existing Swimming candidate for a pool racing profile, with its strokes and events recorded
 under the same dossier. The second Wikipedia Blind baseball candidate
-reuses the WBSC profile, with both source occurrences traceable. 408 identities have a staged
-dossier across 237 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
+reuses the WBSC profile, with both source occurrences traceable. 436 identities have a staged
+dossier across 253 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
 preserves prior research outside the frozen denominator. The [sprint canoe format receipt](atlas-dossier-canoe-sprint.md)
 at WIKI-D360 documents a boat class within canoe sprint while its frozen identity remains a format candidate. The [profile queue](../scripts/atlas/wiki-queue.mjs) derives ready draft work
 from accepted candidates and links existing drafts by pack. Run
@@ -306,3 +306,16 @@ matrix stays attached once to its source and can support multiple dossiers
 at that same scope. The audit flags missing, repeated and out-of-panel
 country codes, plus layouts it cannot read. A structurally complete panel
 may include unknown rights or unverified playback for any territory.
+
+The [2027 United Cup receipt](atlas-united-cup-2027-bundle.json) applies this
+boundary to 25 announced ties at two venues. Its 18 group pairings carry the
+official daily schedule. Seven bracket slots retain unknown teams until
+qualification. The published starting window belongs to the tie. Individual
+rubbers have separate clocks and should be promoted only with evidence. The
+official broadcasters directory names 39 panel markets, with no explicit 2027
+date on the page. Independent dated 2027 coverage exists for Australia,
+Germany, Great Britain, Japan and the United States. Nigeria, Ghana, Kenya and
+South Africa have an organizer SuperSport lead. Country-specific programme,
+offers and playback are checked independently. The cache should revisit each
+group schedule near event day and immediately after a confirmed revision.
+Settled results need a single final evidence refresh after the tie.

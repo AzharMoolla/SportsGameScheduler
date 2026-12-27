@@ -1,0 +1,1152 @@
+{
+  "scopeVersion": "wiki-v1",
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-27",
+  "stage": "edition_tie_and_territory_research",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "publicGitPublicationEligible": true,
+  "edition": {
+    "key": "tennis:united-cup:2027",
+    "sportCandidateId": "WIKI-1c84d0a8afe07d0a",
+    "localFrom": "2027-01-01",
+    "localThrough": "2027-01-10",
+    "venues": {
+      "perth": {
+        "name": "RAC Arena",
+        "city": "Perth",
+        "timeZone": "Australia/Perth",
+        "offset": "+08:00",
+        "gateSource": "perthGates",
+        "day": "10:00",
+        "night": "17:00"
+      },
+      "sydney": {
+        "name": "Ken Rosewall Arena",
+        "city": "Sydney Olympic Park",
+        "timeZone": "Australia/Sydney",
+        "offset": "+11:00",
+        "gateSource": "sydneyGates",
+        "day": "10:30",
+        "night": "17:30"
+      }
+    }
+  },
+  "sources": {
+    "format": "https://www.unitedcup.com/en/about/overview",
+    "field": "https://www.unitedcup.com/en/media/news/united-cup-2027-field-announced",
+    "perthGates": "https://www.unitedcup.com/en/perth/gate-opening-times",
+    "sydneyGates": "https://www.unitedcup.com/en/sydney/gate-opening-times",
+    "broadcasters": "https://www.unitedcup.com/en/about/broadcasters",
+    "draw": "https://www.unitedcup.com/en/scores/draw",
+    "jpNotice": "https://help.unext.jp/info-video/detail/info304c",
+    "gbOpening": "https://www.skysports.com/football/news/13623781/all-108-efl-matches-from-three-festive-rounds-exclusively-live-on-sky-sports",
+    "gbLta": "https://www.lta.org.uk/fan-zone/united-cup/preview-teams-schedule-how-to-watch/",
+    "nine2027": "https://www.nineforbrands.com.au/media-release/9network-set-to-dominate-in-2027-with-australias-biggest-shows-new-shows-and-sporting-moments/",
+    "stan": "https://www.stan.com.au/watch/sport/tennis",
+    "deSky": "https://sport.sky.de/tennis/artikel/united-cup-live-auf-sky-sport-uebertragung/13480969/34344",
+    "deOpening": "https://www.primevideo.com/detail/0JX0VB6C66IM6XS1M12XF4WJ39",
+    "usPolandSwiss": "https://www.primevideo.com/detail/0SY99ZDD8922GGQ5MUYYBN6496",
+    "caMirror": "https://www.europesays.com/tennis/112841/",
+    "tennisTv": "https://www.tennistv.com/tournaments/united-cup",
+    "ngPackage": "https://www.dstv.com/en-ng/new-dstv-packages/stream/premium/",
+    "day1": "https://www.unitedcup.com/en/scores/schedule?day=1",
+    "day2": "https://www.unitedcup.com/en/scores/schedule?day=2",
+    "day3": "https://www.unitedcup.com/en/scores/schedule?day=3",
+    "day4": "https://www.unitedcup.com/en/scores/schedule?day=4",
+    "day5": "https://www.unitedcup.com/en/scores/schedule?day=5",
+    "day6": "https://www.unitedcup.com/en/scores/schedule?day=6"
+  },
+  "counts": {
+    "timedTeamTies": 25,
+    "groupTies": 18,
+    "uniqueTeams": 18,
+    "markets": 40,
+    "directoryLeadMarkets": 39,
+    "datedCorroboratedMarkets": 5,
+    "testedPlaybackMarkets": 0
+  },
+  "ties": [
+    {
+      "key": "tennis:united-cup:2027:2027-01-01:perth:day",
+      "date": "2027-01-01",
+      "venue": "perth",
+      "block": "day",
+      "phase": "group",
+      "group": "A",
+      "teams": [
+        "CRO",
+        "KAZ"
+      ],
+      "groupOrderOfPlay": "day1",
+      "scheduledClockType": "session_programme",
+      "announcedLocalClock": "2027-01-01T10:00:00+08:00",
+      "scheduledStartUtc": "2027-01-01T02:00:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "perthGates",
+        "day1"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-01:perth:night",
+      "date": "2027-01-01",
+      "venue": "perth",
+      "block": "night",
+      "phase": "group",
+      "group": "E",
+      "teams": [
+        "POL",
+        "SUI"
+      ],
+      "groupOrderOfPlay": "day1",
+      "scheduledClockType": "not_before",
+      "announcedLocalClock": "2027-01-01T17:00:00+08:00",
+      "scheduledStartUtc": "2027-01-01T09:00:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "perthGates",
+        "day1"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-02:sydney:day",
+      "date": "2027-01-02",
+      "venue": "sydney",
+      "block": "day",
+      "phase": "group",
+      "group": "D",
+      "teams": [
+        "FRA",
+        "GBR"
+      ],
+      "groupOrderOfPlay": "day2",
+      "scheduledClockType": "session_programme",
+      "announcedLocalClock": "2027-01-02T10:30:00+11:00",
+      "scheduledStartUtc": "2027-01-01T23:30:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "sydneyGates",
+        "day2"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-02:sydney:night",
+      "date": "2027-01-02",
+      "venue": "sydney",
+      "block": "night",
+      "phase": "group",
+      "group": "B",
+      "teams": [
+        "CZE",
+        "GRE"
+      ],
+      "groupOrderOfPlay": "day2",
+      "scheduledClockType": "not_before",
+      "announcedLocalClock": "2027-01-02T17:30:00+11:00",
+      "scheduledStartUtc": "2027-01-02T06:30:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "sydneyGates",
+        "day2"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-02:perth:day",
+      "date": "2027-01-02",
+      "venue": "perth",
+      "block": "day",
+      "phase": "group",
+      "group": "C",
+      "teams": [
+        "ITA",
+        "DEN"
+      ],
+      "groupOrderOfPlay": "day2",
+      "scheduledClockType": "session_programme",
+      "announcedLocalClock": "2027-01-02T10:00:00+08:00",
+      "scheduledStartUtc": "2027-01-02T02:00:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "perthGates",
+        "day2"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-02:perth:night",
+      "date": "2027-01-02",
+      "venue": "perth",
+      "block": "night",
+      "phase": "group",
+      "group": "A",
+      "teams": [
+        "USA",
+        "KAZ"
+      ],
+      "groupOrderOfPlay": "day2",
+      "scheduledClockType": "not_before",
+      "announcedLocalClock": "2027-01-02T17:00:00+08:00",
+      "scheduledStartUtc": "2027-01-02T09:00:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "perthGates",
+        "day2"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-03:sydney:day",
+      "date": "2027-01-03",
+      "venue": "sydney",
+      "block": "day",
+      "phase": "group",
+      "group": "F",
+      "teams": [
+        "BEL",
+        "ARG"
+      ],
+      "groupOrderOfPlay": "day3",
+      "scheduledClockType": "session_programme",
+      "announcedLocalClock": "2027-01-03T10:30:00+11:00",
+      "scheduledStartUtc": "2027-01-02T23:30:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "sydneyGates",
+        "day3"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-03:sydney:night",
+      "date": "2027-01-03",
+      "venue": "sydney",
+      "block": "night",
+      "phase": "group",
+      "group": "D",
+      "teams": [
+        "AUS",
+        "GBR"
+      ],
+      "groupOrderOfPlay": "day3",
+      "scheduledClockType": "not_before",
+      "announcedLocalClock": "2027-01-03T17:30:00+11:00",
+      "scheduledStartUtc": "2027-01-03T06:30:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "sydneyGates",
+        "day3"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-03:perth:day",
+      "date": "2027-01-03",
+      "venue": "perth",
+      "block": "day",
+      "phase": "group",
+      "group": "E",
+      "teams": [
+        "GER",
+        "SUI"
+      ],
+      "groupOrderOfPlay": "day3",
+      "scheduledClockType": "session_programme",
+      "announcedLocalClock": "2027-01-03T10:00:00+08:00",
+      "scheduledStartUtc": "2027-01-03T02:00:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "perthGates",
+        "day3"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-03:perth:night",
+      "date": "2027-01-03",
+      "venue": "perth",
+      "block": "night",
+      "phase": "group",
+      "group": "C",
+      "teams": [
+        "CAN",
+        "ITA"
+      ],
+      "groupOrderOfPlay": "day3",
+      "scheduledClockType": "not_before",
+      "announcedLocalClock": "2027-01-03T17:00:00+08:00",
+      "scheduledStartUtc": "2027-01-03T09:00:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "perthGates",
+        "day3"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-04:sydney:day",
+      "date": "2027-01-04",
+      "venue": "sydney",
+      "block": "day",
+      "phase": "group",
+      "group": "B",
+      "teams": [
+        "CZE",
+        "HUN"
+      ],
+      "groupOrderOfPlay": "day4",
+      "scheduledClockType": "session_programme",
+      "announcedLocalClock": "2027-01-04T10:30:00+11:00",
+      "scheduledStartUtc": "2027-01-03T23:30:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "sydneyGates",
+        "day4"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-04:sydney:night",
+      "date": "2027-01-04",
+      "venue": "sydney",
+      "block": "night",
+      "phase": "group",
+      "group": "F",
+      "teams": [
+        "ESP",
+        "ARG"
+      ],
+      "groupOrderOfPlay": "day4",
+      "scheduledClockType": "not_before",
+      "announcedLocalClock": "2027-01-04T17:30:00+11:00",
+      "scheduledStartUtc": "2027-01-04T06:30:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "sydneyGates",
+        "day4"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-04:perth:day",
+      "date": "2027-01-04",
+      "venue": "perth",
+      "block": "day",
+      "phase": "group",
+      "group": "E",
+      "teams": [
+        "POL",
+        "GER"
+      ],
+      "groupOrderOfPlay": "day4",
+      "scheduledClockType": "session_programme",
+      "announcedLocalClock": "2027-01-04T10:00:00+08:00",
+      "scheduledStartUtc": "2027-01-04T02:00:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "perthGates",
+        "day4"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-04:perth:night",
+      "date": "2027-01-04",
+      "venue": "perth",
+      "block": "night",
+      "phase": "group",
+      "group": "A",
+      "teams": [
+        "USA",
+        "CRO"
+      ],
+      "groupOrderOfPlay": "day4",
+      "scheduledClockType": "not_before",
+      "announcedLocalClock": "2027-01-04T17:00:00+08:00",
+      "scheduledStartUtc": "2027-01-04T09:00:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "perthGates",
+        "day4"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-05:sydney:day",
+      "date": "2027-01-05",
+      "venue": "sydney",
+      "block": "day",
+      "phase": "group",
+      "group": "B",
+      "teams": [
+        "GRE",
+        "HUN"
+      ],
+      "groupOrderOfPlay": "day5",
+      "scheduledClockType": "session_programme",
+      "announcedLocalClock": "2027-01-05T10:30:00+11:00",
+      "scheduledStartUtc": "2027-01-04T23:30:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "sydneyGates",
+        "day5"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-05:sydney:night",
+      "date": "2027-01-05",
+      "venue": "sydney",
+      "block": "night",
+      "phase": "group",
+      "group": "D",
+      "teams": [
+        "FRA",
+        "AUS"
+      ],
+      "groupOrderOfPlay": "day5",
+      "scheduledClockType": "not_before",
+      "announcedLocalClock": "2027-01-05T17:30:00+11:00",
+      "scheduledStartUtc": "2027-01-05T06:30:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "sydneyGates",
+        "day5"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-05:perth:day",
+      "date": "2027-01-05",
+      "venue": "perth",
+      "block": "day",
+      "phase": "group",
+      "group": "C",
+      "teams": [
+        "CAN",
+        "DEN"
+      ],
+      "groupOrderOfPlay": "day5",
+      "scheduledClockType": "session_programme",
+      "announcedLocalClock": "2027-01-05T10:00:00+08:00",
+      "scheduledStartUtc": "2027-01-05T02:00:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "perthGates",
+        "day5"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-06:sydney:day",
+      "date": "2027-01-06",
+      "venue": "sydney",
+      "block": "day",
+      "phase": "group",
+      "group": "F",
+      "teams": [
+        "BEL",
+        "ESP"
+      ],
+      "groupOrderOfPlay": "day6",
+      "scheduledClockType": "session_programme",
+      "announcedLocalClock": "2027-01-06T10:30:00+11:00",
+      "scheduledStartUtc": "2027-01-05T23:30:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "sydneyGates",
+        "day6"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-06:perth:day",
+      "date": "2027-01-06",
+      "venue": "perth",
+      "block": "day",
+      "phase": "quarterfinal",
+      "group": null,
+      "teams": null,
+      "groupOrderOfPlay": null,
+      "scheduledClockType": "session_programme",
+      "announcedLocalClock": "2027-01-06T10:00:00+08:00",
+      "scheduledStartUtc": "2027-01-06T02:00:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "perthGates",
+        "format"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-06:perth:night",
+      "date": "2027-01-06",
+      "venue": "perth",
+      "block": "night",
+      "phase": "quarterfinal",
+      "group": null,
+      "teams": null,
+      "groupOrderOfPlay": null,
+      "scheduledClockType": "session_programme",
+      "announcedLocalClock": "2027-01-06T17:00:00+08:00",
+      "scheduledStartUtc": "2027-01-06T09:00:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "perthGates",
+        "format"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-07:sydney:night",
+      "date": "2027-01-07",
+      "venue": "sydney",
+      "block": "night",
+      "phase": "quarterfinal",
+      "group": null,
+      "teams": null,
+      "groupOrderOfPlay": null,
+      "scheduledClockType": "session_programme",
+      "announcedLocalClock": "2027-01-07T17:30:00+11:00",
+      "scheduledStartUtc": "2027-01-07T06:30:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "sydneyGates",
+        "format"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-08:sydney:night",
+      "date": "2027-01-08",
+      "venue": "sydney",
+      "block": "night",
+      "phase": "quarterfinal",
+      "group": null,
+      "teams": null,
+      "groupOrderOfPlay": null,
+      "scheduledClockType": "session_programme",
+      "announcedLocalClock": "2027-01-08T17:30:00+11:00",
+      "scheduledStartUtc": "2027-01-08T06:30:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "sydneyGates",
+        "format"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-09:sydney:day",
+      "date": "2027-01-09",
+      "venue": "sydney",
+      "block": "day",
+      "phase": "semifinal",
+      "group": null,
+      "teams": null,
+      "groupOrderOfPlay": null,
+      "scheduledClockType": "session_programme",
+      "announcedLocalClock": "2027-01-09T10:30:00+11:00",
+      "scheduledStartUtc": "2027-01-08T23:30:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "sydneyGates",
+        "format"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-09:sydney:night",
+      "date": "2027-01-09",
+      "venue": "sydney",
+      "block": "night",
+      "phase": "semifinal",
+      "group": null,
+      "teams": null,
+      "groupOrderOfPlay": null,
+      "scheduledClockType": "session_programme",
+      "announcedLocalClock": "2027-01-09T17:30:00+11:00",
+      "scheduledStartUtc": "2027-01-09T06:30:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "sydneyGates",
+        "format"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    },
+    {
+      "key": "tennis:united-cup:2027:2027-01-10:sydney:night",
+      "date": "2027-01-10",
+      "venue": "sydney",
+      "block": "night",
+      "phase": "final",
+      "group": null,
+      "teams": null,
+      "groupOrderOfPlay": null,
+      "scheduledClockType": "session_programme",
+      "announcedLocalClock": "2027-01-10T17:30:00+11:00",
+      "scheduledStartUtc": "2027-01-10T06:30:00Z",
+      "actualStartUtc": null,
+      "localSourceRefs": [
+        "sydneyGates",
+        "format"
+      ],
+      "individualRubbers": {
+        "menSingles": "unassigned_in_this_receipt",
+        "womenSingles": "unassigned_in_this_receipt",
+        "mixedDoubles": "after_singles"
+      }
+    }
+  ],
+  "marketDirectory": [
+    {
+      "market": "AE",
+      "directoryProvider": "W Sport",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "AR",
+      "directoryProvider": "TyC Sports",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "AT",
+      "directoryProvider": "Tennis Channel and Sky Deutschland",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "AU",
+      "directoryProvider": "Nine",
+      "evidenceState": "dated_edition_corroboration",
+      "reviewedSources": [
+        "broadcasters",
+        "nine2027",
+        "stan"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "BE",
+      "directoryProvider": "Tennis Vlaanderen",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "BR",
+      "directoryProvider": "N Sports",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "CA",
+      "directoryProvider": "TSN and RDS",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters",
+        "caMirror"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "CH",
+      "directoryProvider": "Tennis Channel and Sky Deutschland",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "CN",
+      "directoryProvider": "GDTV, iQiYi and YouKu",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "DE",
+      "directoryProvider": "Tennis Channel and Sky Deutschland",
+      "evidenceState": "dated_edition_corroboration",
+      "reviewedSources": [
+        "broadcasters",
+        "deSky"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "DK",
+      "directoryProvider": "Viaplay",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "EG",
+      "directoryProvider": "W Sport",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "ES",
+      "directoryProvider": "Tennis Channel and TVE",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "FI",
+      "directoryProvider": "Viaplay",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "FR",
+      "directoryProvider": "Eurosport France",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "GB",
+      "directoryProvider": "Tennis Channel and Sky UK",
+      "evidenceState": "dated_edition_corroboration",
+      "reviewedSources": [
+        "broadcasters",
+        "gbLta",
+        "gbOpening"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "GH",
+      "directoryProvider": "SuperSport",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "ID",
+      "directoryProvider": "beIN Sports",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "IE",
+      "directoryProvider": "Tennis Channel and Sky UK",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "IN",
+      "directoryProvider": "Sony India and Tennis Channel",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "IT",
+      "directoryProvider": "SuperTennis",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "JP",
+      "directoryProvider": "U-NEXT",
+      "evidenceState": "dated_edition_corroboration",
+      "reviewedSources": [
+        "broadcasters",
+        "jpNotice"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "KE",
+      "directoryProvider": "SuperSport",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "KR",
+      "directoryProvider": "Sky K",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "LU",
+      "directoryProvider": "Sky Deutschland",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "MA",
+      "directoryProvider": "W Sport",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "MX",
+      "directoryProvider": "TyC Sports",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "NG",
+      "directoryProvider": "SuperSport",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters",
+        "ngPackage"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "NL",
+      "directoryProvider": "Viaplay",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "NO",
+      "directoryProvider": "Viaplay",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "NZ",
+      "directoryProvider": "Sky NZ",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "PL",
+      "directoryProvider": "Polsat",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "PT",
+      "directoryProvider": "Sport TV",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "QA",
+      "directoryProvider": "W Sport",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "RU",
+      "directoryProvider": null,
+      "evidenceState": "unknown",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "SA",
+      "directoryProvider": "W Sport",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "SE",
+      "directoryProvider": "Viaplay",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "TR",
+      "directoryProvider": "TRT",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "US",
+      "directoryProvider": "Tennis Channel",
+      "evidenceState": "dated_edition_corroboration",
+      "reviewedSources": [
+        "broadcasters",
+        "usPolandSwiss"
+      ],
+      "localPlaybackVerified": false
+    },
+    {
+      "market": "ZA",
+      "directoryProvider": "SuperSport",
+      "evidenceState": "undated_organizer_directory_lead",
+      "reviewedSources": [
+        "broadcasters"
+      ],
+      "localPlaybackVerified": false
+    }
+  ],
+  "jpOffers": [
+    {
+      "day": 1,
+      "listedOffer": "https://www.video.unext.jp/livedetail/LIV0000017857",
+      "eventDateAtVenue": "2027-01-01",
+      "publishedReplayThrough": "2027-01-15T23:59:00+09:00",
+      "confirmedPlayback": false
+    },
+    {
+      "day": 2,
+      "listedOffer": "https://www.video.unext.jp/livedetail/LIV0000017858",
+      "eventDateAtVenue": "2027-01-02",
+      "publishedReplayThrough": "2027-01-16T23:59:00+09:00",
+      "confirmedPlayback": false
+    },
+    {
+      "day": 5,
+      "listedOffer": "https://www.video.unext.jp/livedetail/LIV0000017861",
+      "eventDateAtVenue": "2027-01-05",
+      "publishedReplayThrough": null,
+      "confirmedPlayback": false
+    },
+    {
+      "day": 6,
+      "listedOffer": "https://www.video.unext.jp/livedetail/LIV0000017862",
+      "eventDateAtVenue": "2027-01-06",
+      "publishedReplayThrough": null,
+      "confirmedPlayback": false
+    },
+    {
+      "day": 7,
+      "listedOffer": "https://www.video.unext.jp/livedetail/LIV0000017863",
+      "eventDateAtVenue": "2027-01-07",
+      "publishedReplayThrough": null,
+      "confirmedPlayback": false
+    },
+    {
+      "day": 9,
+      "listedOffer": "https://www.video.unext.jp/livedetail/LIV0000017865",
+      "eventDateAtVenue": "2027-01-09",
+      "publishedReplayThrough": null,
+      "confirmedPlayback": false
+    },
+    {
+      "day": 10,
+      "listedOffer": "https://www.video.unext.jp/livedetail/LIV0000017866",
+      "eventDateAtVenue": "2027-01-10",
+      "publishedReplayThrough": "2027-01-24T23:59:00+09:00",
+      "confirmedPlayback": false
+    }
+  ],
+  "exactOfferSample": [
+    {
+      "market": "GB",
+      "tieKey": "tennis:united-cup:2027:2027-01-01:perth:day",
+      "source": "gbOpening",
+      "scope": "opening_session_live_listing",
+      "publishedStartUtc": "2027-01-01T02:00:00Z"
+    },
+    {
+      "market": "US",
+      "tieKey": "tennis:united-cup:2027:2027-01-01:perth:night",
+      "source": "usPolandSwiss",
+      "scope": "named_tie_subscription_listing",
+      "publishedStartUtc": "2027-01-01T09:00:00Z"
+    },
+    {
+      "market": "DE",
+      "tieKey": null,
+      "source": "deOpening",
+      "scope": "dated_edition_slot_only",
+      "publishedStartUtc": "2027-01-03T08:00:00Z"
+    }
+  ],
+  "gaps": [
+    "Full authenticated playback and market rights expiry remain open.",
+    "The directory has no explicit 2027 edition date. Do not propagate dated corroboration from one country to a whole region.",
+    "Resolve official knockout draw participant placeholders on qualification. Session clocks do not set singles or mixed doubles starts.",
+    "The 2026 9Now replay and previous-edition rights remain separate. The LTA guide labels Great Britain Group F while the official draw, daily and local schedule put the team in Group D."
+  ]
+}

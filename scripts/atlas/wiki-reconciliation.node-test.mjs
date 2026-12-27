@@ -331,6 +331,31 @@ test('darts session times and regional carrier evidence stay at their verified s
   assert.equal(edition.marketMatrix.find(row => row.market === 'PL').pdctv, 'conflicting_exclusion')
 })
 
+test('United Cup preserves local dates, unknown bracket teams and exact-offer scope', () => {
+  const bundle = JSON.parse(read('docs/atlas-united-cup-2027-bundle.json'))
+  assert.equal(bundle.ties.length, 25)
+  assert.equal(new Set(bundle.ties.map(row => row.key)).size, 25)
+  const groups = bundle.ties.filter(row => row.group)
+  assert.equal(groups.length, 18)
+  assert.equal(new Set(groups.flatMap(row => row.teams)).size, 18)
+  for (const group of ['A', 'B', 'C', 'D', 'E', 'F']) {
+    assert.equal(new Set(groups.filter(row => row.group === group).map(row => row.teams.join('-'))).size, 3)
+  }
+  assert.equal(bundle.ties.filter(row => row.teams === null).length, 7)
+  assert.ok(bundle.ties.every(row => row.actualStartUtc === null))
+  const sydney = groups.find(row => row.teams.join('-') === 'FRA-GBR')
+  assert.equal(sydney.date, '2027-01-02')
+  assert.equal(sydney.scheduledStartUtc, '2027-01-01T23:30:00Z')
+  assert.equal(sydney.group, 'D')
+  const nig = bundle.marketDirectory.find(row => row.market === 'NG')
+  assert.equal(nig.directoryProvider, 'SuperSport')
+  assert.equal(nig.evidenceState, 'undated_organizer_directory_lead')
+  assert.deepEqual(bundle.marketDirectory.map(row => row.market), plan.viewingMarkets.initialCountryCodes)
+  assert.ok(bundle.marketDirectory.every(row => row.localPlaybackVerified === false))
+  assert.equal(bundle.exactOfferSample.find(row => row.market === 'DE').tieKey, null)
+  assert.equal(bundle.jpOffers.find(row => row.day === 10).publishedReplayThrough, '2027-01-24T23:59:00+09:00')
+})
+
 test('Budapest result-book fixtures and regional access preserve timing and evidence scope', () => {
   const receipt = JSON.parse(read('docs/atlas-world-athletics-budapest-2026-bundle.json'))
   const discipline = new Map(load('nested-scope-review').records.map(row => [row.researchRef, row.candidateId]))

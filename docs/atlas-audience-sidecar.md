@@ -52,3 +52,17 @@ daily candidate fetch also enumerates twelve priority sports. Research into
 the long tail must include a verified eligible-event source before a test can
 measure whether those events would have been selected. The seven-day acceptance
 run remains open.
+
+### Seven-day replay command
+
+Run `node scripts/atlas/roundup-week-audit.mjs CA 2026-12-27 <snapshot-files>`
+on the downloaded JSON snapshots from the existing social workflow artifacts.
+The command uses seven Toronto calendar days starting with the supplied date.
+The market identifies the audience comparison, independently of the calendar.
+Pass local snapshot paths as separate arguments. Copies of the same confirmed
+snapshot count once. Missing days, preview-only days, conflicting published
+captures and changed selection each have their own result state. A successful
+baseline replay and a day with comparable audience evidence are counted
+separately. The command runs offline and uses existing research permissions
+and joins. More common sports and competitions appear in the published slate
+only after verified evidence, data coverage and selector policy support them.

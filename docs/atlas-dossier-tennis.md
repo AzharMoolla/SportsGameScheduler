@@ -1,5 +1,9 @@
 # Tennis research dossier
 
+For upcoming team tennis, see the [2027 United Cup tie schedule and territorial
+evidence](atlas-united-cup-2027-bundle.json). The match and rights sample below
+remains scoped to the US Open.
+
 Reviewed 27 December 2026. Accepted candidate `WIKI-1c84d0a8afe07d0a`, archive subject `SP-0064`,
 Frozen occurrences `WIKI-OCC-0945` and `WIKI-OCC-1094`. Existing route `tennis`. First review [WIKI-I040](data/atlas-wiki-i040-first-review.json), pack `WIKI-D188`.
 Sample: 2026 US Open men’s singles final, Zverev v Shelton.
