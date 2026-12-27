@@ -34,7 +34,8 @@
     "aquatic_context": 1,
     "archery_equipment_context": 1,
     "sport_programme_context": 1,
-    "athletics_race_format": 22
+    "athletics_race_format": 22,
+    "competition_family_context": 24
   },
   "inputs": [
     {
@@ -121,7 +122,23 @@
     "i015-relays15": "https://worldathletics.org/news/press-releases/world-relays-2015-prize-money",
     "i015-penn": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/thepennrelays.sidearmsports.com/documents/2023/5/1/2023_Penn_Relays_R_Section_as_singles_no_ads.pdf#page=18",
     "i015-walk": "https://worldathletics.org/results/olympic-games/2024/the-xxxiii-olympic-games-7153115/mixed/marathon-race-walk-mixed-relay/final/result",
-    "i016-u18": "https://worldathletics.org/ebooks/2017/WCH/publication/contents/pdfweb.pdf#page=387"
+    "i016-u18": "https://worldathletics.org/ebooks/2017/WCH/publication/contents/pdfweb.pdf#page=387",
+    "i003-aerobatics": "https://www.fai.org/page/our-sport",
+    "i008-race": "https://www.ifhaonline.org/default.asp?area=29&section=About+IFHA",
+    "i008-rodeo": "https://www.prorodeo.org/Documents/Portal/Home/PrcaBusiness/2026-PRCA-Rule-Book.pdf#page=111",
+    "i009-prca": "https://www.prorodeo.org/Documents/Portal/Home/PrcaBusiness/2026-PRCA-Rule-Book.pdf",
+    "i010-wpra": "https://wpra.com/roping-program/",
+    "i008-angle": "https://www.cips-fips.com/about-us/",
+    "i009-igfa": "https://igfa.org/international-angling-rules/",
+    "i013-road": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races",
+    "i013-ultra": "https://iau-ultramarathon.org/iau-championships/",
+    "i016-low": "https://mastershistory.org/200-meter-low-hurdles/",
+    "i017-college": "https://www.ncaa.org/championships/playing-rules/baseball-playing-rules/",
+    "i018-women": "https://www.iwbc.org/worldcup/",
+    "i019-class": "https://images.icc-cricket.com/image/upload/prd/ilr4nwhuw3yt0a0vt0by.pdf#page=1",
+    "i019-rules": "https://www.icc-cricket.com/about/cricket/rules-and-regulations/playing-conditions?appview=true",
+    "i021-wpa": "https://wpapool.com/rules/",
+    "i023-english": "https://www.wpbsa.com/rules/"
   },
   "records": [
     {
@@ -2125,6 +2142,513 @@
       "canonicalId": null,
       "relatedCandidateIds": [
         "WIKI-e8e46d75264d63b2"
+      ]
+    },
+    {
+      "candidateId": "WIKI-789ce4b369139469",
+      "label": "Aerobatics",
+      "firstReviewBatch": "WIKI-I003",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0037",
+        "WIKI-OCC-1501",
+        "WIKI-OCC-2497"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "family-aerobatics",
+      "variant": "demonstration_and_judged_competition",
+      "sourceRefs": [
+        "i003-aerobatics"
+      ],
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-81f7a52f6c58a915"
+      ]
+    },
+    {
+      "candidateId": "WIKI-3e6b6965172f01b1",
+      "label": "Horse racing",
+      "firstReviewBatch": "WIKI-I008",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0145"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "family-horse-racing",
+      "variant": "race_family_with_distinct_gaits_and_codes",
+      "sourceRefs": [
+        "i008-race"
+      ],
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-dcb49ea309f67854"
+      ]
+    },
+    {
+      "candidateId": "WIKI-023f32cc9858e0fe",
+      "label": "Rodeo",
+      "firstReviewBatch": "WIKI-I008",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0156"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "family-rodeo",
+      "variant": "shared_programme_separate_discipline_awards",
+      "sourceRefs": [
+        "i008-rodeo"
+      ],
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-b97a714278d29dda",
+        "WIKI-6f73958410c8770a",
+        "WIKI-8877cb296c62c1f2",
+        "WIKI-a62a219a3bad227d",
+        "WIKI-4823dfa75ddf3b3e"
+      ]
+    },
+    {
+      "candidateId": "WIKI-a41f338701d3f795",
+      "label": "Bronc riding",
+      "firstReviewBatch": "WIKI-I009",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0183"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "family-bronc-riding",
+      "variant": "distinct_bareback_and_saddle_rulesets",
+      "sourceRefs": [
+        "i009-prca"
+      ],
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-b97a714278d29dda",
+        "WIKI-6f73958410c8770a"
+      ]
+    },
+    {
+      "candidateId": "WIKI-144438c49c0efdc0",
+      "label": "Roping",
+      "firstReviewBatch": "WIKI-I010",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0194",
+        "WIKI-OCC-0197"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "family-rodeo-roping",
+      "variant": "distinct_sanctioned_rodeo_event_scopes",
+      "sourceRefs": [
+        "i009-prca",
+        "i010-wpra"
+      ],
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-a62a219a3bad227d",
+        "WIKI-4823dfa75ddf3b3e"
+      ]
+    },
+    {
+      "candidateId": "WIKI-b5dfc0c602debf0a",
+      "label": "Angling",
+      "firstReviewBatch": "WIKI-I008",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0164"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "family-angling",
+      "variant": "rod_based_fishing_modes_and_event_scopes",
+      "sourceRefs": [
+        "i008-angle"
+      ],
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-ac3d3b185b71d425",
+        "WIKI-023193e8b0906173"
+      ]
+    },
+    {
+      "candidateId": "WIKI-3b063dda8b1ffe3c",
+      "label": "Sport fishing",
+      "firstReviewBatch": "WIKI-I009",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0169"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "family-sport-fishing",
+      "variant": "discipline_family_with_separate_catch_classification",
+      "sourceRefs": [
+        "i008-angle",
+        "i009-igfa"
+      ],
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-ac3d3b185b71d425",
+        "WIKI-023193e8b0906173",
+        "WIKI-721859141a887128"
+      ]
+    },
+    {
+      "candidateId": "WIKI-c288fb5cd8f09ee8",
+      "label": "Road running",
+      "firstReviewBatch": "WIKI-I013",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0280"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "family-road-running",
+      "variant": "road_race_families_preserve_distance",
+      "sourceRefs": [
+        "i013-road",
+        "i013-cert"
+      ],
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-c922fc991009c52e"
+      ]
+    },
+    {
+      "candidateId": "WIKI-ebbc72c32ff48dc3",
+      "label": "Ultramarathon",
+      "firstReviewBatch": "WIKI-I013",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0283"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "family-ultramarathon",
+      "variant": "distance_and_timed_event_categories",
+      "sourceRefs": [
+        "i013-ultra"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-3be1266cb30d1a7f",
+      "label": "Sprint",
+      "firstReviewBatch": "WIKI-I014",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0308",
+        "WIKI-OCC-1675"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "family-track-sprint",
+      "variant": "track_race_distance_and_surface_controls",
+      "sourceRefs": [
+        "wa"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-ad628d8fe46c1b06",
+      "label": "Relay race",
+      "firstReviewBatch": "WIKI-I015",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0324"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "family-track-relays",
+      "variant": "event_specific_leg_counts_order_and_team_scope",
+      "sourceRefs": [
+        "i015-relays"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-5ae9ed36ca9b5f73",
+      "label": "Hurdles",
+      "firstReviewBatch": "WIKI-I015",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0337"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "family-track-hurdles",
+      "variant": "distance_hurdle_height_and_class_distinct",
+      "sourceRefs": [
+        "wa"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-9b1924a11cd87870",
+      "label": "Low hurdles",
+      "firstReviewBatch": "WIKI-I016",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0344"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "family-low-hurdles",
+      "variant": "historical_or_class_specific_hurdle_height",
+      "sourceRefs": [
+        "i016-low"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-1f1aaaf20071722d",
+      "label": "Steeplechase",
+      "firstReviewBatch": "WIKI-I016",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0345"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "family-track-steeplechase",
+      "variant": "track_barrier_race_family",
+      "sourceRefs": [
+        "wa"
+      ],
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-e8e46d75264d63b2"
+      ]
+    },
+    {
+      "candidateId": "WIKI-3dfc19b217b5f472",
+      "label": "College baseball",
+      "firstReviewBatch": "WIKI-I017",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0366",
+        "WIKI-OCC-2518"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "baseball-collegiate-competition-context",
+      "variant": "age_and_competition_governance",
+      "sourceRefs": [
+        "i017-college"
+      ],
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-6499a6369ed23b93"
+      ]
+    },
+    {
+      "candidateId": "WIKI-20a5604c8b6c9caf",
+      "label": "Women baseball",
+      "firstReviewBatch": "WIKI-I018",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0402"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "baseball-womens-competition-context",
+      "variant": "gender_specific_competitions_and_rights",
+      "sourceRefs": [
+        "i018-women"
+      ],
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-6499a6369ed23b93"
+      ]
+    },
+    {
+      "candidateId": "WIKI-4fe12d10fa0a93af",
+      "label": "Club cricket",
+      "firstReviewBatch": "WIKI-I019",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0413"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "cricket-club-competition-context",
+      "variant": "club_play_and_local_league_scope",
+      "sourceRefs": [
+        "i019-class"
+      ],
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-19cf6ecd6aedee8a"
+      ]
+    },
+    {
+      "candidateId": "WIKI-8f7112335b2b732b",
+      "label": "First-class cricket",
+      "firstReviewBatch": "WIKI-I019",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0414"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "cricket-first-class-classification",
+      "variant": "match_status_and_competition_classification",
+      "sourceRefs": [
+        "i019-class"
+      ],
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-19cf6ecd6aedee8a"
+      ]
+    },
+    {
+      "candidateId": "WIKI-9934d46f1c344292",
+      "label": "Limited overs cricket",
+      "firstReviewBatch": "WIKI-I019",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0424"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "cricket-limited-overs-family",
+      "variant": "innings_length_varies_by_format",
+      "sourceRefs": [
+        "iccFormats",
+        "i019-rules"
+      ],
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-19cf6ecd6aedee8a"
+      ]
+    },
+    {
+      "candidateId": "WIKI-dba42a6fc30f07cb",
+      "label": "List A cricket",
+      "firstReviewBatch": "WIKI-I019",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0425"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "cricket-list-a-classification",
+      "variant": "competition_status_with_distinct_representative_formats",
+      "sourceRefs": [
+        "i019-class"
+      ],
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-19cf6ecd6aedee8a"
+      ]
+    },
+    {
+      "candidateId": "WIKI-5cc6074b87e53dcf",
+      "label": "Women cricket",
+      "firstReviewBatch": "WIKI-I020",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0448"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "cricket-womens-competition-context",
+      "variant": "gender_specific_competitions_and_rights",
+      "sourceRefs": [
+        "i019-rules"
+      ],
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-19cf6ecd6aedee8a"
+      ]
+    },
+    {
+      "candidateId": "WIKI-43b487b9ff3bc588",
+      "label": "Women T20",
+      "firstReviewBatch": "WIKI-I020",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0451"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "cricket-womens-t20-context",
+      "variant": "gender_times_match_format_and_edition",
+      "sourceRefs": [
+        "i019-rules"
+      ],
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-19cf6ecd6aedee8a"
+      ]
+    },
+    {
+      "candidateId": "WIKI-1fe33af8c11964b3",
+      "label": "Pocket games",
+      "firstReviewBatch": "WIKI-I021",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0467"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "cue-games-pocket-family",
+      "variant": "pocket_table_family_with_distinct_disciplines",
+      "sourceRefs": [
+        "i021-wpa"
+      ],
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-98e706514a7ab06c"
+      ]
+    },
+    {
+      "candidateId": "WIKI-48545e6bdbd8d259",
+      "label": "Hybrid carom–pocket games",
+      "firstReviewBatch": "WIKI-I023",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-0518"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "cue-games-hybrid-family",
+      "variant": "hybrid_table_scoring_context",
+      "sourceRefs": [
+        "i023-english"
+      ],
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-d314beb2b47b6b8f"
       ]
     }
   ]

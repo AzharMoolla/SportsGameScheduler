@@ -210,8 +210,18 @@ and [tracker](atlas-dashboard.html) for current counts and open work.
 | New Zealand Indoor Bowls, Five-pins, Sinuca brasileira and Straight rail | 4 | 4m21s | 65s | 33 | Separated sanctioned match results from preliminary or missing source rows. |
 | 3000 metres steeplechase, Club throw, Decathlon and Heptathlon | 4 | about 4m30s | 68s | 39 | Three Birmingham profiles reuse the edition viewing evidence, while Tunis Class F51 stays separate. |
 
-The median two-profile batch above took 3m49s, about 115 seconds per
-profile. The 94 four-profile batches ranged from about 34 to 129 seconds
+| Laser-run, Triathle, Tetrathlon and Paralympic powerlifting | 4 | 3m42s | 56s | 47 | Reused the Funchal parent competition and retained clock discrepancies. |
+| Four-wall paddleball, One-wall paddleball, Paddle tennis and Touchtennis | 4 | 3m09s | 47s | 35 | Reused exact editions and kept historical evidence and regulated access separate. |
+| Bass fishing, Fly fishing, Ice fishing and Spearfishing | 4 | 3m36s | 54s | 48 | Verified the discipline-specific result units and published video scope. |
+| Slamball, Piterbasket, Roller soccer and Socca | 4 | 2m54s | 44s | 34 | Held Piterbasket's missing result and photo permission. |
+| Special hockey, Australian handball, Hardball squash and Tambourelli | 4 | 3m29s | 52s | 46 | Two exact replay leads and an explicitly unresolved Australian handball result. |
+| Calcio Fiorentino, Field game, Wall game and Jorkyball | 4 | 2m37s | 39s | 21 | Preserved distinct school competition identities and held ambiguous date and score details. |
+| Bunnock, Varpa, Jeu provençal and Beep baseball | 4 | 4m50s | 73s | 65 | Four edition-specific results, with two exact video listings. |
+| Aikido, Taidō, Shooto and Armored combat | 4 | 4m00s | 60s | 47 | Separated a demonstration from ranked contests and retained source disagreement. |
+| Indoor archery and Target archery | 2 | about 3m | about 90s | 11 | Independent NFAA editions and discipline evidence, separate from the held World Archery calendar. |
+
+The median two-profile batch in the initial benchmark took 3m49s, about 115
+seconds per profile. The 102 four-profile batches ranged from about 34 to 129 seconds
 per profile and from about 4 to 25 query phrases per profile. Scope and
 source difficulty vary. These figures capture wall time and issued search
 phrases only. Billed tokens and complete retrieval counts were unavailable.

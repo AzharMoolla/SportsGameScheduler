@@ -1,5 +1,10 @@
 # Basketball research dossier
 
+The [Basketball Africa League edition research](atlas-africa-competition-editions.json)
+records the announced 2027 conference windows in Pretoria and Kigali and links
+the separate 2026 final. The current season's individual fixtures and local
+viewing offers remain open.
+
 Reviewed 27 December 2026. Accepted candidate `WIKI-5e520dc614e1f16e`, archive subject `SP-0059`,
 Frozen occurrences `WIKI-OCC-0610` and `WIKI-OCC-2454`. Existing route `basketball`. First review [WIKI-I027](data/atlas-wiki-i027-first-review.json), pack `WIKI-D123`.
 Sample: 2026 NBA Finals Game 5, New York Knicks at San Antonio Spurs, men’s 5-on-5.

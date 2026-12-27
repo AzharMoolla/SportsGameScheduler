@@ -522,6 +522,27 @@ test('Formula E revisions preserve race keys, date precision and territorial sco
   assert.equal(receipt.marketMatrix.find(row => row.market === 'MX').confirmedSeason13, null)
 })
 
+test('African competition research separates exact national awards and historic leads', () => {
+  const bundle = JSON.parse(read('docs/atlas-africa-competition-editions.json'))
+  const plan = JSON.parse(read('docs/data/atlas-wiki-research-plan.json'))
+  const { wafcon2026: football, bal2027: basketball } = bundle
+  for (const competition of [football, basketball]) {
+    assert.deepEqual(competition.rightsPanel.map(row => row.market), plan.viewingMarkets.initialCountryCodes)
+    assert.ok(competition.rightsPanel.every(row => row.currentPlayback === 'unverified'))
+  }
+  const rights = new Map(football.rightsPanel.map(offer => [offer.market, offer]))
+  assert.equal(rights.get('NG').historicEvidence.channel, '202')
+  assert.equal(rights.get('GB').historicEvidence.service, 'E4')
+  assert.equal(rights.get('CA').status, 'unknown')
+  assert.equal(rights.get('ZA').status, 'historic_regional_lead')
+  assert.equal(Date.parse(football.final.scheduledAtLocal), Date.parse(football.final.scheduledAtUtc))
+  assert.equal(football.final.actualAtUtc, null)
+  assert.equal(basketball.schedule.groups.reduce((sum, group) => sum + group.fixtureCountAnnounced, 0), 30)
+  assert.ok(basketball.schedule.groups.every(group => group.exactGames.length === 0))
+  assert.ok(basketball.rightsPanel.every(offer => offer.status === 'unknown'))
+  assert.equal(bundle.importEligible, false)
+})
+
 test('Tour de Ski keeps host programme clocks and market-specific coverage separate', () => {
   const bundle = JSON.parse(read('docs/atlas-tour-de-ski-2027-bundle.json'))
   const plan = JSON.parse(read('docs/data/atlas-wiki-research-plan.json'))

@@ -1,5 +1,10 @@
 # Association football research dossier
 
+The [Morocco WAFCON 2026 edition research](atlas-africa-competition-editions.json)
+records Cameroon's final win over Malawi and the historical Nigeria, Great
+Britain and United States viewing routes. Country-specific replay access
+remains open.
+
 Reviewed 27 December 2026. Accepted candidate `WIKI-69f692c2632633d2`, archive subject `SP-0001`,
 frozen occurrence `WIKI-OCC-0687`. First review [WIKI-I030](data/atlas-wiki-i030-first-review.json), pack `WIKI-D138`.
 This is the sport behind the existing `soccer` route. The sample is the senior men’s 2026 FIFA World Cup final, match 104.
