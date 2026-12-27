@@ -9,6 +9,7 @@ import { renderAnnouncementCard, renderRoundupCard } from './graphics.mjs'
 import { PostizClient, PostizError } from './postiz-client.mjs'
 import { BufferClient, BufferError, SILBO_BUFFER_LIMITS, bufferLedgerFile } from './buffer-client.mjs'
 import { formatRoundupWindowLabel, selectRoundupEvents, roundupFingerprint } from './roundups.mjs'
+import { createRoundupAudit, shouldCaptureRoundupAudit } from './roundup-audit.mjs'
 import { isUnconfirmedMidnightPlaceholder } from '../../supabase/functions/_shared/thesportsdb-time.ts'
 
 // Standalone CLI for Silbo Sports Automated Media Bot.
@@ -42,11 +43,13 @@ function parseArgs(argv) {
     limit: 3,
     lookbackHours: 24,
     outDir: path.join(root, '.cache', 'media-bot', 'out'),
+    auditSnapshot: false,
     stateFile: path.resolve(root, process.env.SILBO_BOT_LEDGER_PATH ?? (process.env.SILBO_BOT_PROVIDER === 'buffer'
       ? bufferLedgerFile() : '.cache/media-bot/ledger.json')),
   }
   for (const arg of argv) {
     if (arg === '--dry-run') opts.publishMode = 'dry-run'
+    else if (arg === '--audit-snapshot') opts.auditSnapshot = true
     else if (arg.startsWith('--mode=')) opts.mode = arg.split('=')[1]
     else if (arg.startsWith('--format=')) opts.format = arg.split('=')[1]
     else if (arg.startsWith('--publish=')) opts.publishMode = arg.split('=')[1]
@@ -381,6 +384,22 @@ async function runUnlocked(argv) {
     if (!publishResult.dryRun) {
       ledger.recordPublished(candidate, publishResult)
       ledger.save()
+    }
+    if (opts.mode === 'daily' && cardFormat === 'portrait' && shouldCaptureRoundupAudit(roundupAt, {
+      requested: opts.auditSnapshot,
+      through: process.env.SILBO_ROUNDUP_AUDIT_THROUGH,
+    })) {
+      try {
+        const snapshot = createRoundupAudit({
+          capturedAt: roundupAt, revision: process.env.GITHUB_SHA, candidates: rawEvents, selected, delivery: publishResult,
+        })
+        const stamp = snapshot.capturedAt.replaceAll(':', '-')
+        const platforms = targets.map(target => target.platform).sort().join('-') || 'preview'
+        writeFileSync(path.join(opts.outDir, `roundup-daily-input-${stamp}-${platforms}.json`),
+          JSON.stringify(snapshot, null, 2) + '\n', { flag: 'wx' })
+      } catch {
+        console.warn('[silbo-media-bot] Selection audit snapshot was not saved')
+      }
     }
     const manifestOut = path.join(opts.outDir, `roundup-${opts.mode}.json`)
     writeFileSync(
