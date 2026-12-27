@@ -2,10 +2,16 @@ import type { SupabaseClient } from 'npm:@supabase/supabase-js@2'
 import { normalizeApiSportsGame, apiSportsResultMetadata } from './apisports-normalize.ts'
 
 export function reconciliationObservation(endpoint:string,externalId:string,rows:Record<string,unknown>[]) {
-  const matches=rows.map(row=>normalizeApiSportsGame(endpoint,row)).filter(game=>game?.id===externalId)
-  if(matches.length!==1||!matches[0]||!['finished','cancelled','postponed'].includes(matches[0].status))return null
-  return {external_id:externalId,status:matches[0].status,...apiSportsResultMetadata(matches[0]),
-    raw_payload:rows.find(row=>normalizeApiSportsGame(endpoint,row)?.id===externalId)}
+  const matches=rows.map(raw=>({raw,game:normalizeApiSportsGame(endpoint,raw)})).filter(entry=>entry.game?.id===externalId)
+  if(matches.length!==1 || !matches[0].game)return null
+  const {game,raw}=matches[0]
+  if(!['finished','cancelled','postponed'].includes(game.status)
+    && !(game.status==='scheduled' && game.startConfirmed && Date.parse(game.startsAt)>Date.now()))return null
+  return {
+    external_id:externalId, status:game.status, ...apiSportsResultMetadata(game), raw_payload:raw,
+    source_starts_at:game.startsAt, provider_league_id:game.league.id,
+    home_provider_id:game.home.id, away_provider_id:game.away.id,
+  }
 }
 
 export async function reconcileApiSportsEvents(db:SupabaseClient,key:string,deadline:number) {
@@ -29,7 +35,7 @@ export async function reconcileApiSportsEvents(db:SupabaseClient,key:string,dead
           else if(!response.ok||json.errors&&Object.keys(json.errors).length)outcome='provider_rejected'
           else{
             observation=reconciliationObservation(endpoint,claim.external_id,Array.isArray(json.response)?json.response:[])
-            outcome=observation?'confirmed':'unconfirmed'
+            outcome=observation?.status==='scheduled'?'rescheduled':observation?'confirmed':'unconfirmed'
           }
         }catch{outcome='request_failed'}
         await new Promise(resolve=>setTimeout(resolve,700))
