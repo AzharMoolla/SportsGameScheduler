@@ -1,8 +1,10 @@
 import { fileURLToPath } from 'node:url'
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
-import { inventoryView, withInventory, reviewedRoutes, firstReview } from './dashboard-inventory.mjs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+import { mkdtempSync, rmSync, writeFileSync, readFileSync } from 'node:fs'
+import { inventoryView, withInventory, reviewedRoutes, firstReview, discoverReviews } from './dashboard-inventory.mjs'
 
 const load=part=>JSON.parse(readFileSync(new URL('../../docs/data/atlas-wiki-'+part+'.json',import.meta.url),'utf8'))
 const plan=load('research-plan'), base=load('baseline'), recon=load('reconciliation')
@@ -78,4 +80,22 @@ test('first reviews count occurrences and holds without awarding identity or pro
   assert.match(html,/127 open/)
   assert.match(html,/448 blocked/)
   assert.doesNotMatch(html,/pageUrl|sourceOccurrences|evidenceIds|mediaLeads/)
+})
+
+test('discover only planned reviews across gaps and reject corrupt or mismatched receipts',t=>{
+  const dir=mkdtempSync(join(tmpdir(),'atlas-inventory-'))
+  t.after(()=>rmSync(dir,{recursive:true,force:true}))
+  const receipt=load('i001-first-review')
+  const hashes=Object.fromEntries(receipt.inputs.map(e=>[e.file,e.sha256]))
+  const batch={...plan.reconciliationBatches.find(b=>b.id===receipt.batchId),id:'WIKI-I987'}
+  const discover=()=>discoverReviews(dir,{reconciliationBatches:[...plan.reconciliationBatches,batch]},base,hashes)
+  const file=join(dir,'atlas-wiki-i987-first-review.json')
+  writeFileSync(join(dir,'atlas-wiki-i999-first-review.json'),'invalid outside plan')
+  assert.equal(discover().size,0)
+  writeFileSync(file,'{')
+  assert.throws(discover,/WIKI-I987/)
+  writeFileSync(file,JSON.stringify(receipt))
+  assert.throws(discover,/WIKI-I987/)
+  writeFileSync(file,JSON.stringify({...receipt,batchId:batch.id}))
+  assert.deepEqual([...discover()],[[batch.id,{occurrences:38,unresolved:3,photos:1}]])
 })

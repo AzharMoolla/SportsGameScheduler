@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto'
-import { readFileSync } from 'node:fs'
+import { readdirSync, readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 
 const facets = {
@@ -116,6 +116,24 @@ export function firstReview(receipt,batch,base,inputs) {
   return {occurrences,unresolved,photos:receipt.mediaLeads.length}
 }
 
+export function discoverReviews(directory,plan,base,inputs) {
+  const files=new Set(readdirSync(directory))
+  const reviews=new Map()
+  for(const batch of plan.reconciliationBatches){
+    if(batch.kind!=='inventory_identity_and_reuse')continue
+    check(/^WIKI-I[0-9]{3}$/.test(batch.id))
+    const file='atlas-wiki-'+batch.id.slice(5).toLowerCase()+'-first-review.json'
+    if(!files.has(file))continue
+    try{
+      const receipt=JSON.parse(readFileSync(resolve(directory,file),'utf8'))
+      reviews.set(batch.id,firstReview(receipt,batch,base,inputs))
+    }catch{
+      throw new Error('Invalid or unreadable first review for '+batch.id+' in '+file)
+    }
+  }
+  return reviews
+}
+
 export function withInventory(template,root) {
   const inputs={}
   const read=part=>{
@@ -129,12 +147,8 @@ export function withInventory(template,root) {
   const view=inventoryView(plan,base,read('reconciliation'))
   const raw=readFileSync(resolve(root,'docs/data/atlas-wiki-app-crosswalk-review.json'),'utf8')
   const {ready,counts}=reviewedRoutes(raw,plan,view,inputs)
-  for(const id of ['WIKI-I001','WIKI-I002','WIKI-I003','WIKI-I004']){
-    const row=ready.find(r=>r.id===id)
-    const batch=plan.reconciliationBatches.find(r=>r.id===id)
-    const file='docs/data/atlas-wiki-'+id.slice(5).toLowerCase()+'-first-review.json'
-    row.review=firstReview(JSON.parse(readFileSync(resolve(root,file),'utf8')),batch,base,inputs)
-  }
+  const reviews=discoverReviews(resolve(root,'docs/data'),plan,base,inputs)
+  for(const row of ready)if(reviews.has(row.id))row.review=reviews.get(row.id)
   const num=n=>n.toLocaleString('en-US')
   const {blocked,requirements,markets,occurrences,candidates,headings,routes,archive,archiveHits,sourceHits,labels,wikiHits}=view
   const payload=JSON.stringify([ready,blocked]).replaceAll('<','\\u003c')
@@ -185,7 +199,7 @@ function mountInventory(queues) {
   const input=panel.querySelector('input'), filter=panel.querySelector('select')
   const list=panel.querySelector('#batchRows'), pageSize=6
   const key=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
-  const nextReview=queues[0].find(row=>!row.review)
+  const nextReview=queues[0].find(row=>/^WIKI-I[0-9]{3}$/.test(row.id) && !row.review)
   let mode=0,page=0
   function render() {
     const query=key(input.value.trim())
@@ -237,6 +251,7 @@ function mountInventory(queues) {
     profiles.setAttribute('aria-pressed',String(Boolean(i)))
     panel.querySelector('#queueHint').textContent=i?
       'Provisional packs may merge. Profile work waits for identity, admission and evidence reuse checks.':
+      !nextReview ? 'All candidate batches have a first review. They remain open pending acceptance.' :
       `Next first review · ${nextReview.id} · ${nextReview.category}. Batches with a first review remain open. Expand a reviewed batch for its receipt.`
     const options=queues[i].map(r=>i?r.category:r.type)
     filter.replaceChildren(new Option(i?'All categories':'All review types',''))
