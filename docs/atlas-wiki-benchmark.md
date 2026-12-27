@@ -312,6 +312,8 @@ sample captures profile drafting and structured verification with reused sources
 | Inline Alpine, motorcycle stunt, BASE race, snowmobile watercross and Virtual Taekwondo | 5 | 3m12s | 25 | Previously scoped sources supplemented with classification and format checks. |
 | Vintage base ball and four bounded cricket codes | 5 | 1m19s | 0 | Fifteen exact locators from scope research converted to profiles. |
 | Windball, Vitilla and Danish longball | 3 | 2m10s | 6 | Nine prior locators reused alongside exact edition checks. |
+| Jallikattu, Tōgyū and Kambala | 3 | 2m12s | 35 | Three first-review URLs and 15 distinct scope and edition locators. |
+| Course landaise and Idi probak | 2 | 2m40s | 13 | Two first-review URLs and nine distinct scope and edition locators. |
 
 Each combination contributes one disposition per frozen ID. Scope decisions
 and dossier drafts measure different work. A complete 40-market matrix includes

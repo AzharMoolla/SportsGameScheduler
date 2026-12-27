@@ -27,6 +27,20 @@ All 40 initial markets appear once. Neither catalog listing independently establ
 
 The edition trailer is a shared viewing lead. The Kendo Jidai International final listing is exact to the match. Archive both publication URLs with provider and title metadata. [Stream promotion](https://www.youtube.com/watch?v=ypdyFvco8mI), [Match listing](https://www.youtube.com/watch?v=XFU2mYPrQ7k)
 
+## Korean domestic competition
+
+The Korea Kumdo Association is Korea's FIK affiliate. The 2026 SBS Cup took
+place at Jamsil Student Gymnasium, Seoul, February 23–24, after a venue change
+from Yongin. Lee Yeong-uk (이영욱, Dalseo District) won the senior men's
+individual title. The organizer announced an SBS Sports slot from 15:00 KST
+on February 24. SBS lists a separate edition replay with a February 23
+label. Exact final timestamp, replay segment and country playback remain open.
+The regional results report supplies an edition photograph credited to Daegu
+Kumdo Association. Reuse permission remains open. [FIK affiliates](https://www.kendo-fik.org/organization/affiliate),
+[KKA programme and results](https://kumdo.org/bbs/board.php?bo_table=schedule_guide&month=&page=1&shsubid=&wr_id=1842&year=2026),
+[SBS Korea replay](https://programs.sbs.co.kr/sports/general/vod/52374/22000627107),
+[Daegu results and photo credit](https://www.imaeil.com/page/view/2026022610555745930).
+
 ## Refresh and reuse
 
 Use FIK’s edition report and the senior men’s individual final as the stable result scope. Keep session timetable, actual final clock and separate publication destinations distinct. Recheck the organizer at announcement of the next European edition and verify each synced rights or replay record by market.
