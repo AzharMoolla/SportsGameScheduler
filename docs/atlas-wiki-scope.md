@@ -77,9 +77,11 @@ cricket and their related, historical and adaptive codes. [WIKI-I021](data/atlas
 through [WIKI-I024](data/atlas-wiki-i024-first-review.json) cover traditional bat-and-ball,
 cue sports, croquet, bowls, curling and pin-bowling codes. [WIKI-I025](data/atlas-wiki-i025-first-review.json)
 through [WIKI-I028](data/atlas-wiki-i028-first-review.json) cover skittles, dodgeball, golf,
-basketball, netball and traditional ball games. Across all 28 first reviews, 650 candidate IDs
-and 765 source occurrences are unique. Eighty-four scope decisions or splits and 29 photo
-permissions remain open. The
+basketball, netball and traditional ball games. [WIKI-I029](data/atlas-wiki-i029-first-review.json)
+through [WIKI-I032](data/atlas-wiki-i032-first-review.json) cover folk football, association
+football and rugby codes. Across all 32 first reviews, 750 candidate IDs and 881 source
+occurrences are unique. Ninety-four scope decisions or splits and 33 photo permissions
+remain open. The
 [Baseball5 dossier](atlas-dossier-baseball5.md) adds dated event, venue, rules and
 historical Japan viewing evidence. The tracker identifies the first untouched batch.
 The [two-sided reconciliation](data/atlas-wiki-reconciliation.json) links original SP IDs,

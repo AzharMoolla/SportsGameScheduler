@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I031",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:48:17.610Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "arena": "https://ds-web-assets.s3.amazonaws.com/1cbd28e2-c81d-4542-b401-2504615000cd/f-518b70f3-82f0-46b0-811d-6a998451ea0c/MASL%20RULES%20OF%20THE%20GAME%2011_06_2018.pdf#page=19",
+    "masters": "https://www.mastersfootball.com/ukmastersmatches",
+    "mini": "https://minifootball.com/documents/",
+    "papi": "https://muniasuncionmita.gob.gt/2022/11/07/torneo-municipal-navideno-de-papi-futbol-infantil/",
+    "roller": "https://ffroller-skateboard.fr/blog/roller-soccer-histoire/",
+    "rollRules": "https://rollersoccerusa.com/rules-of-the-game/",
+    "kings": "https://pages.kingsleague.pro/rules",
+    "sevens": "https://www.worldsevensfootball.com/About",
+    "socca": "https://soccafederation.com/the-game/",
+    "walk": "https://www.englandfootball.com/play/ways-to-play/walking-football/Rules-and-Refereeing",
+    "free": "https://thewffa.org/wp-content/uploads/2024/12/WFFA-Official-Rules-of-Freestyle-Football.pdf#page=3",
+    "swamp": "https://suopotkupallo.fi/en/saannot/",
+    "tri": "https://www.visitdenmark.com/denmark/plan-your-trip/the-trialectic-football-field-gdk1138619",
+    "omega": "https://omegaball.com/pages/rules",
+    "law": "https://www.theifab.com/?tab=3",
+    "league": "https://www.internationalrugbyleague.com/about/about-the-irl",
+    "union": "https://www.world.rugby/the-game/laws/home",
+    "mrl": "https://www.rugby-league.com/get-involved/play/masters?logout=",
+    "mod": "https://www.playrugbyleague.com/media/1699/2016-coaches-manual.pdf#page=18",
+    "flag": "https://www.rugbypa.org/flag"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-26aef16f37aae919",
+      "sourceLabel": "Indoor soccer",
+      "sourceOccurrences": [
+        "WIKI-OCC-0710"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0004"
+      ],
+      "decision": "family_context",
+      "evidenceIds": [
+        "arena",
+        "law"
+      ],
+      "note": "Venue and rules family. MASL establishes one regional arena version; preserve Futsal, open or boarded variations separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-82b2d70a5f0c6b95",
+      "sourceLabel": "Masters Football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0711"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "masters"
+      ],
+      "note": "Promoter identifies a named alumni competition. Store leagues and editions independently from the broader veterans category.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-63d6f9080c8f0acd",
+      "sourceLabel": "Minifootball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0712"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "mini"
+      ],
+      "note": "World federation publishes a distinct playing code. Keep competition classes and smaller-sided organizers independently scoped.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6331d800e38bf625",
+      "sourceLabel": "Papi fut",
+      "sourceOccurrences": [
+        "WIKI-OCC-0713"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "papi"
+      ],
+      "note": "Guatemalan municipal tournament notice gives a named local competition. Preserve rules and edition with the organiser.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-370a1699b026a5d0",
+      "sourceLabel": "Roller soccer",
+      "sourceOccurrences": [
+        "WIKI-OCC-0714",
+        "WIKI-OCC-1785"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "roller",
+        "rollRules"
+      ],
+      "note": "National federation history and organizer rules identify a version played on skates. Record date and team format separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-32ece5d6f5941ce7",
+      "sourceLabel": "Rush goalie",
+      "sourceOccurrences": [
+        "WIKI-OCC-0715"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "An exact recreational rules or local game source is needed for the term in this branch.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-51131c3e82e0f69c",
+      "sourceLabel": "Seven-a-side football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0716"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "sevens",
+        "kings"
+      ],
+      "note": "An umbrella for distinct league and community playing conditions. Avoid mapping all 7-a-side games to any producer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-534cf74095102be0",
+      "sourceLabel": "Kings League",
+      "sourceOccurrences": [
+        "WIKI-OCC-0717"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "kings"
+      ],
+      "note": "League publishes its own rules and competition brand. Preserve each league and country separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-839f7b0bc98eb4fb",
+      "sourceLabel": "Sevens football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0718"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "sevens"
+      ],
+      "note": "World Sevens is a named programme. Store this organizer scope and distinguish generic seven-a-side formats.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9f35799ff1ada620",
+      "sourceLabel": "Socca",
+      "sourceOccurrences": [
+        "WIKI-OCC-0719"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "socca"
+      ],
+      "note": "International Socca Federation publishes precise playing scope. Related six-a-side disciplines retain independent rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f79c6075d570bf8b",
+      "sourceLabel": "Walking football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0720"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0005"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "walk"
+      ],
+      "note": "The FA provides a local governed walking code. Preserve association and age-group differences.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7d2aea0603aab40b",
+      "sourceLabel": "Street football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0721",
+        "WIKI-OCC-2361"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "mini"
+      ],
+      "note": "Umbrella for local play and some organised formats. Keep competition, surfaces and locale distinct.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f9aa6a940584f78b",
+      "sourceLabel": "Keepie uppie",
+      "sourceOccurrences": [
+        "WIKI-OCC-0722"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "free"
+      ],
+      "note": "Football-control skill family. A record or tournament needs an exact scoring condition and organizer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bb28736243b7e5ce",
+      "sourceLabel": "Freestyle football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0723",
+        "WIKI-OCC-2356"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "free"
+      ],
+      "note": "WFFA publishes a scored competition rulebook. Keep judged and showdown formats properly scoped.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d6bb9c90c53bff79",
+      "sourceLabel": "Hacky sack",
+      "sourceOccurrences": [
+        "WIKI-OCC-0724"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "The common term may mean casual footbag or specific disciplines. A formal footbag governing source is needed before matching identities.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3c8a05ad0033f09e",
+      "sourceLabel": "Swamp football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0725"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "swamp"
+      ],
+      "note": "Finnish organizer publishes a named event and rules. Track location, event date and status at edition level.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-146d4ce8368a4f6a",
+      "sourceLabel": "Three sided football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0726"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "tri"
+      ],
+      "note": "Museum Jorn field documented by Danish tourism establishes a specific tradition. Keep independent from OmegaBall.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7465b746754ca203",
+      "sourceLabel": "Omegaball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0727"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "omega"
+      ],
+      "note": "Promoter publishes separate three-team rules. Record distinct eligibility and specific match evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e28b7ef7f61656e0",
+      "sourceLabel": "Women's association football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0728"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "law"
+      ],
+      "note": "Competition participation scope across leagues. Preserve women’s team and organizer identifiers under the football sport.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a46b2b4fb60611f1",
+      "sourceLabel": "Rugby football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0729"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "league",
+        "union"
+      ],
+      "note": "Separate governing codes and rules. Do not attach rugby league and rugby union events to a shared results scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bd61a78c7ccdff1a",
+      "sourceLabel": "Rugby league",
+      "sourceOccurrences": [
+        "WIKI-OCC-0730"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0020"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "league"
+      ],
+      "note": "International rugby league governing scope. Keep rugby union and non-tackle variants distinct.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4cf82c2b02b70726",
+      "sourceLabel": "Masters Rugby League",
+      "sourceOccurrences": [
+        "WIKI-OCC-0731"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "mrl"
+      ],
+      "note": "RFL provides a named modified programme. Use competition and age rules scoped to the relevant organizer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4ef54cb1326d30e8",
+      "sourceLabel": "Mod league",
+      "sourceOccurrences": [
+        "WIKI-OCC-0732"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "mod"
+      ],
+      "note": "Australian manual identifies a junior programme. Distinguish version and age class from adult rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b70e3e979d6e07f6",
+      "sourceLabel": "Non tackle variants",
+      "sourceOccurrences": [
+        "WIKI-OCC-0733"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "flag",
+        "mrl"
+      ],
+      "note": "Rules grouping, with exact tag, touch or flag conditions documented at child level.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bbbe5c56ab277817",
+      "sourceLabel": "American flag rugby",
+      "sourceOccurrences": [
+        "WIKI-OCC-0734"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "flag"
+      ],
+      "note": "Rugby Pennsylvania provides a national-local flag rugby format. Keep it independent of gridiron flag football and specific competition matches.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Swamp football",
+      "pageUrl": "https://suopotkupallo.fi/en/saannot/",
+      "creator": null,
+      "description": "Finnish championship organizer is a lead for an actual competition photo. Confirm rights with the photographer.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}
