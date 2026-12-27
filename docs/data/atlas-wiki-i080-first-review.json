@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I080",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:34:46.847Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "cards": "https://upperdeck.com/common-cards-are-no-problem-for-bryan-berg/",
+    "jenga": "https://www.jenga.com/about.php",
+    "wssa": "https://usasportstacking.com/about/the-wssa/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-ea56bb96d4c7035c",
+      "sourceLabel": "Card stacking",
+      "sourceOccurrences": [
+        "WIKI-OCC-1849"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "cards"
+      ],
+      "note": "Card company documents record-holder practice. Sanctioned recurring fixture evidence remains open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9c39de08bf2b2a98",
+      "sourceLabel": "Dice stacking",
+      "sourceOccurrences": [
+        "WIKI-OCC-1850"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Preserve the baseline term pending organizer or dated event evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ca78d5dd9dd4afa2",
+      "sourceLabel": "Jenga",
+      "sourceOccurrences": [
+        "WIKI-OCC-1851"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "jenga"
+      ],
+      "note": "The official product identifies a named game. Any competitive edition needs separate event and organizer evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7143ee0ef70f9ff7",
+      "sourceLabel": "Sport stacking",
+      "sourceOccurrences": [
+        "WIKI-OCC-1852"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0686"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "wssa"
+      ],
+      "note": "National affiliate documents World Sport Stacking Association competition governance.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}

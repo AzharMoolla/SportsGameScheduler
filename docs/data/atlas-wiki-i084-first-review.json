@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I084",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:36:09.258Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "wa": "https://www.worldaquatics.com/rules/competition-regulations",
+    "beach": "https://www.worldaquatics.com/news/1908353/beach-culture-joins-fina-world-championship-schedule",
+    "stone": "https://www.stoneskimming.com/faq/",
+    "waboba": "https://waboba.com/pages/faq",
+    "fin": "https://www.cmas.org/finswimming/how-to-regulations.html",
+    "free": "https://www.cmas.org/freediving.html",
+    "sport": "https://www.cmas.org/sport-diving-events/2026-cmas-world-cup-sport-diving.html",
+    "japan": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202108/202108_05_en.html",
+    "georgia": "https://www.bia.ge/EN/Company/16254?ServiceId=2918&VisitCompanyType=3"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-64b592b2ce79e1ff",
+      "sourceLabel": "Beach water polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-1889"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "beach"
+      ],
+      "note": "The international federation documents a distinct beach championship format.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4bc6110d20bc4489",
+      "sourceLabel": "Stone skipping",
+      "sourceOccurrences": [
+        "WIKI-OCC-1894"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "stone"
+      ],
+      "note": "The Easdale organizer organizes the World Stone Skimming Championships.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c09e69a71c75952d",
+      "sourceLabel": "Waboba",
+      "sourceOccurrences": [
+        "WIKI-OCC-1895"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "waboba"
+      ],
+      "note": "The official source identifies a product and activity family. Require dated competition evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2d511da697e75172",
+      "sourceLabel": "Swimming stroke",
+      "sourceOccurrences": [
+        "WIKI-OCC-1900"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "wa"
+      ],
+      "note": "The term covers techniques and event classifications. Specific entries establish competitive scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5c089647f77cbd16",
+      "sourceLabel": "Backstroke",
+      "sourceOccurrences": [
+        "WIKI-OCC-1901"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "wa"
+      ],
+      "note": "World Aquatics identifies backstroke as a pool race classification.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5d11098bcb6717df",
+      "sourceLabel": "Breaststroke",
+      "sourceOccurrences": [
+        "WIKI-OCC-1902"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "wa"
+      ],
+      "note": "World Aquatics identifies breaststroke separately in its pool competitions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6c9201fb169b143d",
+      "sourceLabel": "Butterfly stroke",
+      "sourceOccurrences": [
+        "WIKI-OCC-1903"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "wa"
+      ],
+      "note": "World Aquatics identifies butterfly as a competition classification.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-56b5a1872332c720",
+      "sourceLabel": "Freestyle swimming",
+      "sourceOccurrences": [
+        "WIKI-OCC-1904"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "wa"
+      ],
+      "note": "World Aquatics recognizes a freestyle race classification.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-326a29e3af033c2c",
+      "sourceLabel": "Front crawl",
+      "sourceOccurrences": [
+        "WIKI-OCC-1905"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "wa"
+      ],
+      "note": "Technique context relates to freestyle, with distinct rule semantics. Keep the technique out of separate fixture identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-81a3713f41d29400",
+      "sourceLabel": "Sidestroke",
+      "sourceOccurrences": [
+        "WIKI-OCC-1906"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "wa"
+      ],
+      "note": "Pool competition rules supply a comparator. Evidence of sidestroke as a standalone scheduled discipline remains open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-083b1617cdec4d90",
+      "sourceLabel": "Individual medley",
+      "sourceOccurrences": [
+        "WIKI-OCC-1907"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "wa"
+      ],
+      "note": "World Aquatics recognizes medley by individual athletes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-cd7146306d5d9e81",
+      "sourceLabel": "Synchronized swimming",
+      "sourceOccurrences": [
+        "WIKI-OCC-1908"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "wa"
+      ],
+      "note": "World Aquatics uses artistic swimming terminology. Keep the historic alias available for reconciliation.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9ce700fdf8be92ad",
+      "sourceLabel": "Medley relay",
+      "sourceOccurrences": [
+        "WIKI-OCC-1909"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "wa"
+      ],
+      "note": "World Aquatics distinguishes team medley relay from individual medley.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-98f5a7ec35069d4d",
+      "sourceLabel": "Bifins (finswimming)",
+      "sourceOccurrences": [
+        "WIKI-OCC-1910",
+        "WIKI-OCC-1914"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "fin"
+      ],
+      "note": "CMAS recognizes the equipment-specific bifins event classification.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-12961f6724984cb6",
+      "sourceLabel": "Surface finswimming",
+      "sourceOccurrences": [
+        "WIKI-OCC-1911"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "fin"
+      ],
+      "note": "CMAS identifies surface finswimming within governed finswimming.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-fdf9b3f795e6743a",
+      "sourceLabel": "Cliff jumping",
+      "sourceOccurrences": [
+        "WIKI-OCC-1912"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "split_required",
+      "evidenceIds": [
+        "wa"
+      ],
+      "note": "The generic activity could include organized high diving or recreational contexts. Confirm edition and exact discipline before linking.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-527d9ffa656692fa",
+      "sourceLabel": "Diving",
+      "sourceOccurrences": [
+        "WIKI-OCC-1913"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "split_required",
+      "evidenceIds": [
+        "wa",
+        "sport",
+        "free"
+      ],
+      "note": "Aquatics diving and multiple underwater sport categories need distinct canonical scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-291c3a71a5057812",
+      "sourceLabel": "Cave diving",
+      "sourceOccurrences": [
+        "WIKI-OCC-1916"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Preserve activity context pending exact sports-competition evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b99a292f90052d19",
+      "sourceLabel": "Freediving",
+      "sourceOccurrences": [
+        "WIKI-OCC-1917"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "free"
+      ],
+      "note": "CMAS documents freediving as an organized underwater discipline with multiple formats.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6ab03d223bf539f1",
+      "sourceLabel": "Georgian swimming",
+      "sourceOccurrences": [
+        "WIKI-OCC-1918"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "georgia"
+      ],
+      "note": "The association directory supplies a traditional swimming lead. Seek primary federation and current edition before classifying.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0b2497eed855c640",
+      "sourceLabel": "Immersion finswimming",
+      "sourceOccurrences": [
+        "WIKI-OCC-1919"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "fin"
+      ],
+      "note": "CMAS separates immersion from other finswimming events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-947e8ccfa722b8d2",
+      "sourceLabel": "Scuba diving",
+      "sourceOccurrences": [
+        "WIKI-OCC-1920"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "sport"
+      ],
+      "note": "A broader activity and equipment context. CMAS sport diving is separately identifiable.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2f03edd13850ed51",
+      "sourceLabel": "Snorkeling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1921"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "The broad recreational activity needs a specific organized event source.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-195b63e2587d3438",
+      "sourceLabel": "Sport diving (sport)",
+      "sourceOccurrences": [
+        "WIKI-OCC-1923"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "sport"
+      ],
+      "note": "CMAS supplies a dated 2026 World Cup for sport diving.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2a1e077f8f017b45",
+      "sourceLabel": "Suijutsu",
+      "sourceOccurrences": [
+        "WIKI-OCC-1924"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "japan"
+      ],
+      "note": "Japanese government history describes classical swimming schools. Treat dated modern competitions as separate evidence.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "World Aquatics beach championship report",
+      "pageUrl": "https://www.worldaquatics.com/news/1908353/beach-culture-joins-fina-world-championship-schedule",
+      "creator": null,
+      "description": "Review for an action image showing the beach water polo format.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

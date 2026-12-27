@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I086",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:36:09.260Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "surf": "https://asrl.com.au/event-calendar/",
+    "row": "https://worldrowing.com/",
+    "dragon": "https://www.dragonboat.sport/events/",
+    "sail": "https://www.sailing.org/our-sport/types-of-sailing/",
+    "ice": "https://www.idniyra.org/about/",
+    "wing": "https://wingfoilracing.com/events/pensacola-wc-2027/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-bb80c459848fa83e",
+      "sourceLabel": "Surfboat",
+      "sourceOccurrences": [
+        "WIKI-OCC-1952"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "surf"
+      ],
+      "note": "Australian Surf Rowers League publishes a season calendar. Keep the boat and competition relation.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b59a21677ed2b43a",
+      "sourceLabel": "Single scull",
+      "sourceOccurrences": [
+        "WIKI-OCC-1953"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "row"
+      ],
+      "note": "The boat class is a governed rowing event distinction.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f97b90314dc3a14d",
+      "sourceLabel": "Dragon boat racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1954"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0363"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "dragon"
+      ],
+      "note": "International Dragon Boat Federation publishes events. Preserve club and national editions separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2aebddd5fb0874bf",
+      "sourceLabel": "Dinghy sailing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1956"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0402"
+      ],
+      "decision": "family_context",
+      "evidenceIds": [
+        "sail"
+      ],
+      "note": "Vessel grouping across several classes. Exact eligible boat class belongs to the event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2a5de99480151aa7",
+      "sourceLabel": "Fleet racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1957"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "sail"
+      ],
+      "note": "World Sailing distinguishes fleet from other race formats.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2c238033eb884672",
+      "sourceLabel": "Ice yachting",
+      "sourceOccurrences": [
+        "WIKI-OCC-1958",
+        "WIKI-OCC-2256"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "ice"
+      ],
+      "note": "DN class association documents organized iceboat competition. Additional classes need separate source review.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a71e757deee50d70",
+      "sourceLabel": "Sailing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1962"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "sail"
+      ],
+      "note": "World Sailing provides governance and multiple race formats for the sport.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e1a61e6b99ebca5f",
+      "sourceLabel": "Wing foiling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1964"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "wing"
+      ],
+      "note": "IWSA supplies a dated WingFoil World Cup listing. Separate race and freestyle evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4e18f3830720540a",
+      "sourceLabel": "Yacht racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1965"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "sail"
+      ],
+      "note": "The broad vessel-based term spans offshore, match and fleet formats.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}

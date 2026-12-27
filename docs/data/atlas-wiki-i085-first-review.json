@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I085",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:36:09.259Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "icf": "https://www.canoeicf.com/disciplines",
+    "wild": "https://www.canoeicf.com/disciplines/wildwater-canoeing",
+    "free": "https://www.canoeicf.com/disciplines/canoe-freestyle",
+    "sprint": "https://www.canoeicf.com/disciplines/canoe-sprint",
+    "waka": "https://wakaama.co.nz/racecalendar/entries/2304/team/131200",
+    "surf": "https://wska.org/",
+    "raft": "https://internationalrafting.com/racing/events/",
+    "row": "https://worldrowing.com/events/coastal-events/",
+    "ocean": "https://www.worldstoughestrow.com/the-atlantic/",
+    "gig": "https://www.wpgc.uk/2027-registration.html",
+    "orient": "https://www.cmas.org/gallery/event/32ndOpenEuropeanChampionshipinunderwaterorienteering.html",
+    "photo": "https://www.cmas.org/visual-events/2026-cmas-world-championship-underwater-photography-and-video-bali-indonesia.html"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-134548e3ae947970",
+      "sourceLabel": "Underwater orienteering",
+      "sourceOccurrences": [
+        "WIKI-OCC-1925"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0383"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "orient"
+      ],
+      "note": "CMAS documents the named European championship. Keep separate from terrestrial orienteering.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-335d1927379d7c61",
+      "sourceLabel": "Underwater photography (sport)",
+      "sourceOccurrences": [
+        "WIKI-OCC-1926"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "photo"
+      ],
+      "note": "CMAS records a joint 2026 underwater photography and video world championship. Each competition category needs its own scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b783cb33fc8524af",
+      "sourceLabel": "Boat racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1928"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "icf",
+        "row"
+      ],
+      "note": "The broad term includes distinct vehicle, course and propulsion categories.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-29bd63b96ca817e8",
+      "sourceLabel": "Canoe and kayak diving",
+      "sourceOccurrences": [
+        "WIKI-OCC-1929"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "The cross-activity label needs direct evidence of governed competition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-165faad869bea605",
+      "sourceLabel": "Canoeing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1930"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "icf"
+      ],
+      "note": "ICF governs distinct disciplines involving canoes and kayaks.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-69a367ea95396a82",
+      "sourceLabel": "Canoe camping",
+      "sourceOccurrences": [
+        "WIKI-OCC-1931"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "icf"
+      ],
+      "note": "The activity falls within recreational paddling context. Dated competitive evidence remains open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-85ff8ba63bc61ae5",
+      "sourceLabel": "Canoe marathon",
+      "sourceOccurrences": [
+        "WIKI-OCC-1932"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "icf"
+      ],
+      "note": "The ICF disciplines list includes dedicated marathon competition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8ab11e03e0f67997",
+      "sourceLabel": "Canoe slalom",
+      "sourceOccurrences": [
+        "WIKI-OCC-1933"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0357"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "icf"
+      ],
+      "note": "ICF identifies slalom independently from sprint and marathon.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f8d498c0dd44c0de",
+      "sourceLabel": "Outrigger canoeing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1934"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "waka"
+      ],
+      "note": "Waka Ama Aotearoa supplies national sprint records. Retain Waka Ama and related boat aliases with territory context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f3855487cdff2613",
+      "sourceLabel": "Sprint canoe",
+      "sourceOccurrences": [
+        "WIKI-OCC-1935"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "sprint"
+      ],
+      "note": "ICF separates canoe equipment classes within sprint competition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1215a49f23703766",
+      "sourceLabel": "Whitewater canoeing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1936"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "wild",
+        "free"
+      ],
+      "note": "Whitewater context contains multiple sports or disciplines. Match venues and equipment to the exact event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c97972fb4f19a4de",
+      "sourceLabel": "Kayaking",
+      "sourceOccurrences": [
+        "WIKI-OCC-1937",
+        "WIKI-OCC-2491"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "icf"
+      ],
+      "note": "The equipment-based umbrella links multiple disciplines.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-06e7b8b9e80c70fa",
+      "sourceLabel": "Creeking",
+      "sourceOccurrences": [
+        "WIKI-OCC-1938"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "wild"
+      ],
+      "note": "Whitewater is a related context. Find a regulated creek race and organizer before assigning the label.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ab341ce91abeab50",
+      "sourceLabel": "Flyak",
+      "sourceOccurrences": [
+        "WIKI-OCC-1939"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Confirm product or equipment versus recurring competitive class.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1c8a82cf2430f506",
+      "sourceLabel": "Freeboating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1940"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0359"
+      ],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "free"
+      ],
+      "note": "Could refer to a recreational or freestyle context. An exact organizer label remains open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1b4ffeb41ac27102",
+      "sourceLabel": "Sea kayaking",
+      "sourceOccurrences": [
+        "WIKI-OCC-1941"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "icf"
+      ],
+      "note": "The environment term can describe recreation or an organized ocean format. Resolve by actual course and sanctioning.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8a5260f4c9ea4023",
+      "sourceLabel": "Sprint kayak",
+      "sourceOccurrences": [
+        "WIKI-OCC-1942"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "sprint"
+      ],
+      "note": "ICF separates kayak classes within sprint competition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3af33e33ff4a64fa",
+      "sourceLabel": "Surf kayaking",
+      "sourceOccurrences": [
+        "WIKI-OCC-1943"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "surf"
+      ],
+      "note": "Dedicated international association documents surf kayak championships.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a3e73d9f09e6130e",
+      "sourceLabel": "Whitewater kayaking",
+      "sourceOccurrences": [
+        "WIKI-OCC-1944"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "wild",
+        "free"
+      ],
+      "note": "The umbrella spans competition with different scoring formats and courses.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-82debd78e5dc23e9",
+      "sourceLabel": "Squirt boating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1945"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "free"
+      ],
+      "note": "ICF freestyle covers named competition formats. Verify exact squirt class for each listed edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e07f1a6e92807bf1",
+      "sourceLabel": "Wildwater canoeing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1946"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "wild"
+      ],
+      "note": "ICF documents a distinct race discipline.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5d01c67a01021df6",
+      "sourceLabel": "Rafting",
+      "sourceOccurrences": [
+        "WIKI-OCC-1947",
+        "WIKI-OCC-1948"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0366"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "raft"
+      ],
+      "note": "The International Rafting Federation publishes dated events. Confirm governing body beside each fixture.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-108d96c1bf85afad",
+      "sourceLabel": "Rowing (sport)",
+      "sourceOccurrences": [
+        "WIKI-OCC-1949",
+        "WIKI-OCC-2231",
+        "WIKI-OCC-2480",
+        "WIKI-OCC-2490"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "row"
+      ],
+      "note": "World Rowing supplies separate event disciplines. Scope canoe and rowing records independently.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1f902461cf90bf02",
+      "sourceLabel": "Gig racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1950"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "gig"
+      ],
+      "note": "World Pilot Gig Championships publishes a 2027 organizer registration page.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2a2f335d606dd68b",
+      "sourceLabel": "Coastal and ocean rowing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1951"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "split_required",
+      "evidenceIds": [
+        "row",
+        "ocean"
+      ],
+      "note": "World Rowing coastal formats and hosted ocean crossing races differ in distance and event identity.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "CMAS underwater orienteering gallery",
+      "pageUrl": "https://www.cmas.org/gallery/event/32ndOpenEuropeanChampionshipinunderwaterorienteering.html",
+      "creator": null,
+      "description": "Review for a CMAS championship action image with a traceable credit.",
+      "reuse": "permission_unverified"
+    },
+    {
+      "sourceLabel": "World Rowing coastal competition",
+      "pageUrl": "https://worldrowing.com/events/coastal-events/",
+      "creator": null,
+      "description": "Review for an action frame of coastal rowing or beach sprint competition.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

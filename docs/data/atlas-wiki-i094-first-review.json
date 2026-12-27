@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I094",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:39:34.681Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "fmjd": "https://www.fmjd.org/news-23.html?p=turkish",
+    "variants": "https://www.fmjd.org/downloads/variants/Checkers_families_and_rules_28-9-2018.pdf",
+    "english": "https://wcdf.net/bylaws.htm",
+    "dip": "https://renegadegamestudios.com/blog/renegade-announces-official-sponsorship-of-diplomacy-world-championship-events/",
+    "dom": "https://fidomino.org/",
+    "go": "https://intergofed.org/46th-world-amateur-go-championship-to-be-held-in-mungyeong-korea/",
+    "renju": "https://www.renju.net/tournament/3565/",
+    "mah": "https://mahjong-europe.org/ranking/Calendar.html",
+    "manc": "https://www.czechopen.net/uploads/downloads/mancala-2025-en.pdf",
+    "othello": "https://worldothello.org/about/tournaments/world-othello-championship-series",
+    "wbc": "https://www.boardgamers.org/downloads/WBC-2024-Program-Final-Booklet.pdf",
+    "scrabble": "https://wespa.org/tournaments/wespa-open",
+    "sholo": "https://www.ijcaonline.org/archives/volume176/number8/nawshin-2017-ijca-915622.pdf",
+    "sudoku": "https://wspc2026.logicmastersindia.com/?g=WSC",
+    "bg": "https://wbgf.info/about/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-bc543694b3538013",
+      "sourceLabel": "Banqi",
+      "sourceOccurrences": [
+        "WIKI-OCC-2142"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Identify the exact hidden-piece game and competitive organizer separately from Xiangqi.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7d3626de8d6b2385",
+      "sourceLabel": "Game of the Three Kingdoms",
+      "sourceOccurrences": [
+        "WIKI-OCC-2143"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Confirm the exact historical board game and organized competition context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bbbc662dd694b80c",
+      "sourceLabel": "Checkers",
+      "sourceOccurrences": [
+        "WIKI-OCC-2144",
+        "WIKI-OCC-2392"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "variants"
+      ],
+      "note": "FMJD describes multiple draughts families. Exact rule set belongs at discipline or event level.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-10340e76be0ca170",
+      "sourceLabel": "International",
+      "sourceOccurrences": [
+        "WIKI-OCC-2145"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0676"
+      ],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "variants"
+      ],
+      "note": "The heading resolves to international draughts in context. Keep the generic label scoped to its parent.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a0833dc73533a78e",
+      "sourceLabel": "Canadian",
+      "sourceOccurrences": [
+        "WIKI-OCC-2146"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "variants"
+      ],
+      "note": "FMJD variant reference supplies Canadian draughts context. Dated event research remains open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2e42103092433137",
+      "sourceLabel": "English",
+      "sourceOccurrences": [
+        "WIKI-OCC-2147"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "english"
+      ],
+      "note": "World Checkers Draughts Federation supplies a specific governing lead for English draughts.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1cc6d31e55df19ed",
+      "sourceLabel": "Turkish",
+      "sourceOccurrences": [
+        "WIKI-OCC-2148"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "fmjd"
+      ],
+      "note": "FMJD publishes named Turkish draughts competition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-fdd5ddd833187b05",
+      "sourceLabel": "Chinese checkers",
+      "sourceOccurrences": [
+        "WIKI-OCC-2149"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "variants"
+      ],
+      "note": "The name resembles draughts terminology, with distinct game geometry. Verify its own competition organizer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8cbef77564bd2733",
+      "sourceLabel": "Diplomacy",
+      "sourceOccurrences": [
+        "WIKI-OCC-2150"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "dip"
+      ],
+      "note": "Publisher confirms organized world championship events for the board game.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bd776191da441f7f",
+      "sourceLabel": "Dominoes",
+      "sourceOccurrences": [
+        "WIKI-OCC-2151",
+        "WIKI-OCC-2393"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "dom"
+      ],
+      "note": "International federation supplies organized competition context. Resolve exact scoring and region by event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-15bb2ceaae0c3d51",
+      "sourceLabel": "Go",
+      "sourceOccurrences": [
+        "WIKI-OCC-2152"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "go"
+      ],
+      "note": "IGF publishes dated world amateur championship information.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e7053b03165c58b3",
+      "sourceLabel": "Go-Moku",
+      "sourceOccurrences": [
+        "WIKI-OCC-2153"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "renju"
+      ],
+      "note": "Renju organizer lists a Gomoku championship. Keep related rulesets distinct.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-087be17f7116be07",
+      "sourceLabel": "Ludo",
+      "sourceOccurrences": [
+        "WIKI-OCC-2154"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Direct evidence of governed tabletop events or specifically identified digital competitions is needed.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c5123972b61249e7",
+      "sourceLabel": "Mahjong",
+      "sourceOccurrences": [
+        "WIKI-OCC-2155",
+        "WIKI-OCC-2394"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "mah"
+      ],
+      "note": "European Mahjong Association publishes a tournament calendar. Preserve different rule systems in edition data.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c058c5b38062ccb8",
+      "sourceLabel": "Mancala",
+      "sourceOccurrences": [
+        "WIKI-OCC-2156"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "manc"
+      ],
+      "note": "Czech Open materials list multiple Mancala forms. Keep separate event identities.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ffbcebe88e2ad6ad",
+      "sourceLabel": "Monopoly",
+      "sourceOccurrences": [
+        "WIKI-OCC-2157"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "wbc"
+      ],
+      "note": "Board game identity needs a named tournament and publisher evidence before fixture admission.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ba336885277efb92",
+      "sourceLabel": "Reversi",
+      "sourceOccurrences": [
+        "WIKI-OCC-2158",
+        "WIKI-OCC-2396"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "othello"
+      ],
+      "note": "World Othello Federation provides a related governed ruleset. Validate the identity relationship during alias review.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-acab16aa2051ae58",
+      "sourceLabel": "Risk",
+      "sourceOccurrences": [
+        "WIKI-OCC-2159"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "wbc"
+      ],
+      "note": "World board-game competition is an organizer lead. Check the named game and current event schedule.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5df6526e653625e4",
+      "sourceLabel": "Scrabble",
+      "sourceOccurrences": [
+        "WIKI-OCC-2160",
+        "WIKI-OCC-2397"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "scrabble"
+      ],
+      "note": "WESPA publishes dated governed open championships.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e1634bea6597d3e5",
+      "sourceLabel": "Sholo Guti",
+      "sourceOccurrences": [
+        "WIKI-OCC-2161"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "sholo"
+      ],
+      "note": "Research identifies the rural board game. Primary event organizer evidence remains open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-baed82d471f6c611",
+      "sourceLabel": "Sogo",
+      "sourceOccurrences": [
+        "WIKI-OCC-2162"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "The exact game, spelling and organizer require verification.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ba6c5fdbf6285c3e",
+      "sourceLabel": "Stratego",
+      "sourceOccurrences": [
+        "WIKI-OCC-2163"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "wbc"
+      ],
+      "note": "Board-game organizer provides context. Find the exact Stratego tournament schedule before ingestion.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-44861d4f9162eeb8",
+      "sourceLabel": "Sudoku",
+      "sourceOccurrences": [
+        "WIKI-OCC-2164"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "sudoku"
+      ],
+      "note": "2026 championship organizer identifies a distinct World Sudoku Championship.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-549640c485932d6a",
+      "sourceLabel": "Tables games",
+      "sourceOccurrences": [
+        "WIKI-OCC-2165"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "bg"
+      ],
+      "note": "Broad game family. Use Backgammon and other specific rulesets in named events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-80a0dae5209047c9",
+      "sourceLabel": "Backgammon",
+      "sourceOccurrences": [
+        "WIKI-OCC-2166",
+        "WIKI-OCC-2385"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0680"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "bg"
+      ],
+      "note": "World Backgammon Federation identifies a governed competition ecosystem.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}

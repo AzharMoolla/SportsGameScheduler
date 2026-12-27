@@ -99,9 +99,12 @@ flying-disc sports, gymnastics, kite sports and the first motorsport classes.
 [WIKI-I072](data/atlas-wiki-i072-first-review.json) cover motorsport, orienteering,
 pedal vehicles and skating. [WIKI-I073](data/atlas-wiki-i073-first-review.json) through
 [WIKI-I079](data/atlas-wiki-i079-first-review.json) cover sanctioned target sports,
-combined events, ice and roller skating, skiing and sliding sports. Across all 79 first
-reviews, 1,681 candidate IDs and 2,070 source occurrences are unique. There are 266
-scope decisions or splits and 66 provisional photo leads awaiting specific rights review. The
+combined events, ice and roller skating, skiing and sliding sports.
+[WIKI-I080](data/atlas-wiki-i080-first-review.json) through
+[WIKI-I096](data/atlas-wiki-i096-first-review.json) review stacking, strength, tag, walking,
+water sports, mixed events, mind sports and physical/digital competitions. Across all 96
+first reviews, 1,977 candidate IDs and 2,395 source occurrences are unique. There are
+360 scope decisions or splits and 69 provisional photo leads awaiting specific rights review. The
 [Baseball5 dossier](atlas-dossier-baseball5.md) adds dated event, venue, rules and
 historical Japan viewing evidence. The [2026 INDY NXT matrix](atlas-viewing-indy-nxt-2026.json)
 records the separate INDYCAR LIVE series column for all 40 markets and names season

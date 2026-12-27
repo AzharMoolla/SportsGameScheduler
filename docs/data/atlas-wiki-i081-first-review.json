@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I081",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:34:46.869Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "arm": "https://www.waf-armwrestling.com/events/",
+    "hyrox": "https://hyrox.com/hyrox-world-championships/",
+    "power": "https://www.powerlifting.sport/championships/calendar",
+    "strong": "https://www.theworldsstrongestman.com/2026-information/",
+    "thumb": "https://www.thumbwrestling.co.uk/about",
+    "toe": "https://toewrestling.com/events/world-championship-2026",
+    "iwf": "https://iwf.sport/events/calendar-2026/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-416a14ca51ffde52",
+      "sourceLabel": "Arm Wrestling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1853",
+        "WIKI-OCC-2364"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "arm"
+      ],
+      "note": "WAF publishes dated fixtures including world championships.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-276f9601b7cd2183",
+      "sourceLabel": "Hyrox",
+      "sourceOccurrences": [
+        "WIKI-OCC-1854"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "hyrox"
+      ],
+      "note": "The operator publishes a named hybrid race championship. Preserve brand and competition identity at intake.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-21907aca0515392e",
+      "sourceLabel": "Powerlifting",
+      "sourceOccurrences": [
+        "WIKI-OCC-1855",
+        "WIKI-OCC-1971",
+        "WIKI-OCC-2374"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "power"
+      ],
+      "note": "IPF publishes a dedicated international competition calendar.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-609aaac9d62f0c23",
+      "sourceLabel": "Strongman",
+      "sourceOccurrences": [
+        "WIKI-OCC-1856",
+        "WIKI-OCC-2376"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0522"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "strong"
+      ],
+      "note": "World’s Strongest Man organizer supplies an annual competition lead. Reconcile related strength athletics label before creating a second identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-641b2cf3318b55dc",
+      "sourceLabel": "Thumb war",
+      "sourceOccurrences": [
+        "WIKI-OCC-1857",
+        "WIKI-OCC-2377"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "thumb"
+      ],
+      "note": "Named promoter records a World Thumb Wrestling Championships edition. Differentiate organized occurrences from casual play.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-96cd64909ef9b0b4",
+      "sourceLabel": "Toe Wrestling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1858",
+        "WIKI-OCC-2378"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "toe"
+      ],
+      "note": "Organizer publishes a 2026 world championship listing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d884acd244aec9f0",
+      "sourceLabel": "Weightlifting",
+      "sourceOccurrences": [
+        "WIKI-OCC-1859"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "iwf"
+      ],
+      "note": "IWF competition calendar anchors the governed sport. Review whether local weightlifting traditions require related distinct records.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}
