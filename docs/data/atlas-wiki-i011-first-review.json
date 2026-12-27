@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I011",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:25:58.480Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "finch": "https://www.immaterieelerfgoed.be/nl/immaterieel-erfgoed/vinkenzetten-in-vlaanderen",
+    "cock": "https://www.aspca.org/improving-laws-animals/public-policy/cockfighting",
+    "duck": "https://www.independent.co.uk/arts-entertainment/travel-fowl-play-in-payakumbuh-duck-racing-is-the-unique-sport-of-west-sumatra-sue-nelson-joined-the-spectators-1474357.html",
+    "ostrich": "https://ostrichfestival.com/faq/",
+    "pigeon": "https://www.pigeonsfci.net/history.html",
+    "pigeonShot": "https://www.olympedia.org/results/925488",
+    "gator": "https://www.floridaseminoletourism.com/1910s-1920s-tourist-attractions/",
+    "frog": "https://www.frogtown.org/",
+    "snake": "https://arav.org/position-statement-on-rattlesnake-roundups/",
+    "turtles": "https://www.longville.com/events",
+    "bug": "https://ag.purdue.edu/department/entm/bugbowl/history.html",
+    "cricket": "https://www.samuseum.org/artwork/exhibition/the-chinese-art-of-cricket-keeping-the-ernest-kh-lee-collection/",
+    "snail": "https://snailracing.world/",
+    "spider": "https://www.smithsonianmag.com/science-nature/does-playing-games-with-spiders-reduce-arachnophobia-in-the-philippines-180982588/",
+    "worms": "https://fwsawillaston.wixsite.com/wormcharming"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-8b5b60b7db292669",
+      "sourceLabel": "Squirrel fishing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0220"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "A named competition or archival institution is still needed to identify the source label.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-abbee0dfaf0d96da",
+      "sourceLabel": "Birds",
+      "sourceOccurrences": [
+        "WIKI-OCC-0221"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "finch",
+        "pigeon"
+      ],
+      "note": "Taxonomic heading. Keep song contests, homing races and documentary entries separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-204bb18d86563aee",
+      "sourceLabel": "Bird singing contest",
+      "sourceOccurrences": [
+        "WIKI-OCC-0222"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "finch"
+      ],
+      "note": "The Flemish inventory provides one regional song-counting tradition. Formal rules and birds must be researched by contest.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6afdbc7998fa82e3",
+      "sourceLabel": "Cockfighting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0223"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "cock"
+      ],
+      "note": "Animal-welfare policy source supports documentary context. Keep current event and viewing fields empty.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c3cbaaccdd44f9e3",
+      "sourceLabel": "Flying duck race",
+      "sourceOccurrences": [
+        "WIKI-OCC-0224"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "duck"
+      ],
+      "note": "Historical reporting documents released live birds in West Sumatra. Confirm current organizer scope before any event listing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a6b97ebfe8d54877",
+      "sourceLabel": "Ostrich racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0225"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "ostrich"
+      ],
+      "note": "The Chandler festival identity alone cannot substantiate an ostrich race. Require a dated programme that names the actual activity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f78c5532d47678bb",
+      "sourceLabel": "Pigeon racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0226"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0652"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "pigeon"
+      ],
+      "note": "The international federation verifies organized homing competition. Preserve distance, release and scoring scopes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-99c41858221d3951",
+      "sourceLabel": "Pigeon-shooting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0227"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "pigeonShot"
+      ],
+      "note": "Olympedia records the historical live-bird exposition competition. Preserve the archival distinction from target shooting.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-420a773772ab02c6",
+      "sourceLabel": "Vinkensport",
+      "sourceOccurrences": [
+        "WIKI-OCC-0228"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "finch"
+      ],
+      "note": "Flemish heritage authority documents a specifically named finch-singing tradition. Relate it to the broader contest family.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-990bc5ac87c8e70b",
+      "sourceLabel": "Herpetiles",
+      "sourceOccurrences": [
+        "WIKI-OCC-0229"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "gator",
+        "frog"
+      ],
+      "note": "Preserve the original group label and treat it as an editorial grouping across reptile and amphibian subjects.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-641e07791e6661e5",
+      "sourceLabel": "Alligator wrestling",
+      "sourceOccurrences": [
+        "WIKI-OCC-0230"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "gator"
+      ],
+      "note": "The Seminole tourism authority documents a historic attraction and cultural context. Preserve its community attribution.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-65b00db47bfd165a",
+      "sourceLabel": "Frog jumping contest",
+      "sourceOccurrences": [
+        "WIKI-OCC-0231"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "frog"
+      ],
+      "note": "Calaveras County Fair runs a named jubilee. Keep scoring and event date scoped to Calaveras and its edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-73b718c3d93e8393",
+      "sourceLabel": "Rattlesnake round-up",
+      "sourceOccurrences": [
+        "WIKI-OCC-0232"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "snake"
+      ],
+      "note": "Veterinary association position statement supports classification as a contested wildlife event practice. Keep historical and policy context only.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-81a35e5084f1d6fc",
+      "sourceLabel": "Toad Day Out",
+      "sourceOccurrences": [
+        "WIKI-OCC-0233"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find the named programme in an Australian public archive and establish the specific organizer before classification as a local event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d34de13b8fe5e986",
+      "sourceLabel": "Turtle racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0234"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "turtles"
+      ],
+      "note": "Longville is a village event lead. Any race date or programme should be linked to its own edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7818be675ddf3ca8",
+      "sourceLabel": "Invertebrates",
+      "sourceOccurrences": [
+        "WIKI-OCC-0235"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "bug",
+        "cricket"
+      ],
+      "note": "Taxonomic heading. Keep people’s festival contests distinct from historical animal activities and welfare-sensitive entries.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-442c4e7de8ae6107",
+      "sourceLabel": "Cricket-spitting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0236"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "bug"
+      ],
+      "note": "Purdue Bug Bowl records a named festival contest. Keep university programme history separate from competitive insect fighting.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5f80b0340e010afc",
+      "sourceLabel": "Insect fighting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0237"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "cricket"
+      ],
+      "note": "Documentary parent for distinct traditions. Local evidence is required for individual species and practice.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-65076d592d338823",
+      "sourceLabel": "Cricket fighting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0238"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "cricket"
+      ],
+      "note": "Museum exhibition provides documented cultural history. Retain archival context with no current listing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-68c85ee2bb2f75f3",
+      "sourceLabel": "Snail racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0239"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "snail"
+      ],
+      "note": "Name-specific organizer presents a festival championship. Check individual edition results and media before recording them.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1c95b612de1ebd6b",
+      "sourceLabel": "Spider fighting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0240"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "spider"
+      ],
+      "note": "Documentary reporting on Filipino cultural practice is a historical and social context lead.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2c16d4bb83dbe0e1",
+      "sourceLabel": "Worm charming",
+      "sourceOccurrences": [
+        "WIKI-OCC-0241"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "worms"
+      ],
+      "note": "Willaston describes a named community contest. Confirm the live programme against the exact edition.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Frog jumping contest",
+      "pageUrl": "https://www.frogtown.org/",
+      "creator": null,
+      "description": "Organizer page for the real Calaveras contest. Confirm the chosen event image and its rights.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

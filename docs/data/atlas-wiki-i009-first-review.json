@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I009",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:24:07.268Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "igfa": "https://igfa.org/international-angling-rules/",
+    "icsf": "https://icsf-castingsport.com/resources/rules",
+    "ok": "https://www.wildlifedepartment.com/fishing/regs/method-take",
+    "cmas": "https://www.cmas.org/spearfishing/how-to-regulations.html",
+    "cips": "https://www.cips-fips.com/about-us/",
+    "sea": "https://fips-m.cips-fips.com/championship/",
+    "surf": "https://usangling.org/usa-surf-fishing-team-announces-2026-fips-m-world-shore-angling-championship-team-for-italy/",
+    "rock": "https://www.nationalparks.nsw.gov.au/safety/water-activities/fishing",
+    "fly": "https://fips-mouche.cips-fips.com/world/",
+    "ice": "https://usangling.org/ice-fishing/",
+    "bass": "https://www.bassmaster.com/schedule/?series=elite",
+    "basswatch": "https://www.bassmaster.com/watch/",
+    "big": "https://wvdnr.gov/plants-animals/big-game/",
+    "swine": "https://www.aphis.usda.gov/operational-wildlife-activities/feral-swine",
+    "cheetah": "https://www.metmuseum.org/art/collection/search/38048",
+    "wolf": "https://wgfd.wyo.gov/wyoming-wildlife/large-carnivore/wolves-wyoming",
+    "prca": "https://www.prorodeo.org/Documents/Portal/Home/PrcaBusiness/2026-PRCA-Rule-Book.pdf",
+    "mini": "https://www.imbabullriding.com/",
+    "charro": "https://ich.unesco.org/es/RL/la-charreria-arte-ecuestre-y-vaquero-tradicional-de-mexico-01108",
+    "jaripeo": "https://www.revistas.inah.gob.mx/index.php/dimension/article/view/1526",
+    "nlbra": "https://cdn.saffire.com/files.ashx?f=2025-2026_Rulebook3.pdf&rid=NLBRA&t=fg#page=108",
+    "infr": "https://infr.org/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-fd45dc104ad99b83",
+      "sourceLabel": "Big-game fishing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0165"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "igfa"
+      ],
+      "note": "IGFA saltwater record rules scope the large-fish format. Competition editions and fish classes need their own rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a2c6bb2ce880c769",
+      "sourceLabel": "Casting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0166"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "icsf"
+      ],
+      "note": "The linked article names a fishing technique. ICSF records regulated target and distance casting as a competitive activity. Retain the distinction pending an explicit source-to-sport mapping.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c8c1f9a87ba02199",
+      "sourceLabel": "Noodling",
+      "sourceOccurrences": [
+        "WIKI-OCC-0167"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "ok"
+      ],
+      "note": "Oklahoma documents hand fishing as a regulated method. This source gives no competition series or current calendar.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a45349b327e61815",
+      "sourceLabel": "Spearfishing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0168",
+        "WIKI-OCC-1922"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "cmas"
+      ],
+      "note": "CMAS identifies formal competition. Both list occurrences refer to the same parent scope. Keep recreational and edition eligibility separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3b063dda8b1ffe3c",
+      "sourceLabel": "Sport fishing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0169"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "cips",
+        "igfa"
+      ],
+      "note": "Umbrella evidence spans multiple federations and disciplines. The linked recreational concept has a wider scope than governed competition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-40029955c9711bfc",
+      "sourceLabel": "Surf fishing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0170"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "sea",
+        "surf"
+      ],
+      "note": "A national surf-fishing team enters FIPS-M shore angling. Preserve surf fishing, broader shore angling and local venue terms separately, with no automatic alias across every shore format.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-31b9ccd8de956994",
+      "sourceLabel": "Rock fishing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0171"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "rock"
+      ],
+      "note": "NSW identifies an angling location context. Hold competition claims until a named organizer and competition rules establish a distinct format.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ac3d3b185b71d425",
+      "sourceLabel": "Fly fishing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0172"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fly",
+        "igfa"
+      ],
+      "note": "FIPS-Mouche records competitive fly fishing. Target or distance fly casting requires a distinct mapping.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-721859141a887128",
+      "sourceLabel": "Ice fishing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0173",
+        "WIKI-OCC-2253"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "ice"
+      ],
+      "note": "USAngling identifies a world championship track. Both list occurrences map to the same parent review.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-023193e8b0906173",
+      "sourceLabel": "Bass fishing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0174"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "bass",
+        "basswatch"
+      ],
+      "note": "Bassmaster establishes a named competition series and a viewing lead. Validate each edition and viewing market separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-fbe37851576bc31a",
+      "sourceLabel": "Big game hunting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0176"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "big"
+      ],
+      "note": "The agency treats big game as a category. The linked trophy hunting concept has additional overlap and should remain editorial context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7b6d540fe049bb79",
+      "sourceLabel": "Boar hunting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0177"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "swine"
+      ],
+      "note": "USDA evidence concerns management of invasive feral swine. It cannot establish a global sport or the status of a particular event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c0aade81682eafbb",
+      "sourceLabel": "Hunting by cheetah",
+      "sourceOccurrences": [
+        "WIKI-OCC-0178"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "cheetah"
+      ],
+      "note": "Museum evidence documents the historical use of trained cheetahs. Keep documentary context without an event or viewing entry.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a5450c1baecc358b",
+      "sourceLabel": "Deer hunting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0179"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "big"
+      ],
+      "note": "The agency includes deer within wildlife management and hunting. Record a documentary relationship only.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a1c23180205aac1c",
+      "sourceLabel": "Wolf hunting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0181"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "wolf"
+      ],
+      "note": "Wyoming documentation is jurisdiction-specific wildlife management. Retain as documentary context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a41f338701d3f795",
+      "sourceLabel": "Bronc riding",
+      "sourceOccurrences": [
+        "WIKI-OCC-0183"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "prca"
+      ],
+      "note": "Parent grouping for at least the locally governed bareback and saddle events. Keep their programme and results scopes distinct.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6f73958410c8770a",
+      "sourceLabel": "Saddle Bronc Riding",
+      "sourceOccurrences": [
+        "WIKI-OCC-0184"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "prca"
+      ],
+      "note": "PRCA has an independently governed event. Map as a named discipline under bronc riding.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b97a714278d29dda",
+      "sourceLabel": "Bareback Bronc Riding",
+      "sourceOccurrences": [
+        "WIKI-OCC-0185"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "prca"
+      ],
+      "note": "PRCA has an independently governed bareback event. Retain a separate identity from saddle bronc riding.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8877cb296c62c1f2",
+      "sourceLabel": "Bull riding",
+      "sourceOccurrences": [
+        "WIKI-OCC-0186"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0624"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "prca"
+      ],
+      "note": "Reuse the existing SP-0624 subject review. Series and regional traditions need separate mappings.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ba3f800d0b7d4daf",
+      "sourceLabel": "Miniature Bull Riding",
+      "sourceOccurrences": [
+        "WIKI-OCC-0187"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "mini"
+      ],
+      "note": "An organizer documents a miniature bull riding circuit. Keep rider divisions and age-related eligibility at edition level.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f9abf5698aa75f1f",
+      "sourceLabel": "Charrería",
+      "sourceOccurrences": [
+        "WIKI-OCC-0188"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "charro"
+      ],
+      "note": "UNESCO verifies a Mexican equestrian tradition with formal competitions. Keep its constituent events and regional traditions separately scoped.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8c08922471494cc9",
+      "sourceLabel": "Jaripeo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0189"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "jaripeo"
+      ],
+      "note": "INAH documents a regional community tradition. It overlaps charrería and bull-riding practices in some contexts and needs organizer-level identity for event listings.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d158a527ce5ff893",
+      "sourceLabel": "Goat tying",
+      "sourceOccurrences": [
+        "WIKI-OCC-0191"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "nlbra"
+      ],
+      "note": "The youth rodeo association identifies a separate timed discipline. Use its own age and programme rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f97dd9b8924f796d",
+      "sourceLabel": "Indian rodeo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0192"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "infr"
+      ],
+      "note": "INFR identifies a specific Indigenous-led circuit. Its official name is retained for that organization while the broader tradition remains grouped.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1bab938fd29ba962",
+      "sourceLabel": "Pole bending",
+      "sourceOccurrences": [
+        "WIKI-OCC-0193"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "nlbra"
+      ],
+      "note": "The youth rodeo rulebook establishes a timed equestrian event. Keep rules scoped to the organizer and edition.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Charrería",
+      "pageUrl": "https://ich.unesco.org/es/RL/la-charreria-arte-ecuestre-y-vaquero-tradicional-de-mexico-01108",
+      "creator": null,
+      "description": "UNESCO heritage page includes real competition images. Identify the specific photographer and obtain permission before reuse.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

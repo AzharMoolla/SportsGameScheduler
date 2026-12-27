@@ -67,9 +67,13 @@ promoter-owned series, historical editions and record attempts. The
 [WIKI-I007](data/atlas-wiki-i007-first-review.json) and
 [WIKI-I008](data/atlas-wiki-i008-first-review.json) reviews add 100 candidates across
 114 list occurrences. They distinguish competitive rulesets, cultural events, historical
-records and activities requiring more evidence. Across all eight reviews, 163 candidate IDs
-and 217 source occurrences are unique. Ten photo leads await reuse verification.
-WIKI-I009 is the next untouched inventory batch.
+records and activities requiring more evidence. [WIKI-I009](data/atlas-wiki-i009-first-review.json)
+through [WIKI-I011](data/atlas-wiki-i011-first-review.json) cover fishing, rodeo, and regional
+animal-event contexts. [WIKI-I012](data/atlas-wiki-i012-first-review.json) through
+[WIKI-I016](data/atlas-wiki-i016-first-review.json) cover athletics field, track, road,
+trail, race-walk, relay and combined events. Across all 16 first reviews, 350 candidate IDs
+and 427 source occurrences are unique. Thirty-two candidates require a scope decision or split,
+and 17 photo leads await reuse verification. WIKI-I017 begins ball-game inventory review.
 The [two-sided reconciliation](data/atlas-wiki-reconciliation.json) links original SP IDs,
 current app routes and source-registry labels without canonical database merges. It
 includes 224 existing source labels, with 121 exact wiki candidate relationships. Later

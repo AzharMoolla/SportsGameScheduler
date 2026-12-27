@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I016",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:29:51.324Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "rules": "https://www.worldathletics.org/en/organisation/documents/book-of-rules",
+    "nfhs": "https://nfhs.org/sports/track-field/rules",
+    "prog": "https://www.worldathletics.org/en/heritage/news/1924-2024-changes-athletics-olympics-competition-programme",
+    "low": "https://mastershistory.org/200-meter-low-hurdles/",
+    "u18": "https://worldathletics.org/ebooks/2017/WCH/publication/contents/pdfweb.pdf#page=387",
+    "u20": "https://worldathletics.org/news/report/world-u20-championships-men-steeplechase",
+    "drake": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/drake.sidearmsports.com/documents/2025/5/1/2025_Drake_Relays_Results.pdf#page=46",
+    "women": "https://www.olympedia.org/event_names/119",
+    "scoring": "https://www.britishathletics.org.uk/resources/competitions/competition-rules/combined-events-scoring/",
+    "ultra": "https://icosathlon.fi/regulations-and-events/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-cfc53143a746d9a5",
+      "sourceLabel": "300 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0342"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "nfhs"
+      ],
+      "note": "The branch is hurdles and the high-school rules are a jurisdiction-specific lead. Preserve hurdle placement and distance separate from a flat 300m.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e614b8a69fc2145c",
+      "sourceLabel": "80 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0343"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "prog"
+      ],
+      "note": "Historical Olympic athletics programme records a women’s hurdles event. Keep youth or other use of the distance scoped independently.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9b1924a11cd87870",
+      "sourceLabel": "Low hurdles",
+      "sourceOccurrences": [
+        "WIKI-OCC-0344"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "low"
+      ],
+      "note": "Masters history distinguishes historical metric and imperial hurdle races. Hurdle height alone does not define a unique result scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1f1aaaf20071722d",
+      "sourceLabel": "Steeplechase",
+      "sourceOccurrences": [
+        "WIKI-OCC-0345"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "The athletics branch concerns barrier and water-jump running events. Horse racing steeplechase is independently scoped.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-14d9288ec3d5d617",
+      "sourceLabel": "2000 metres steeplechase",
+      "sourceOccurrences": [
+        "WIKI-OCC-0346"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "u18"
+      ],
+      "note": "IAAF Under-18 archive supports this particular format. Keep classification and course standards at edition level.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e8e46d75264d63b2",
+      "sourceLabel": "3000 metres steeplechase",
+      "sourceOccurrences": [
+        "WIKI-OCC-0347"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules",
+        "u20"
+      ],
+      "note": "Separate track event with barriers and water jumps. Preserve class and programme distinctions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a4b9792220e7ad7f",
+      "sourceLabel": "Shuttle hurdle relay",
+      "sourceOccurrences": [
+        "WIKI-OCC-0348"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "drake"
+      ],
+      "note": "Drake results verify a named team format. Store course rules and leg lengths independently from flat relays.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0556005d84d2f563",
+      "sourceLabel": "Pentathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-0349",
+        "WIKI-OCC-1993"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "rules",
+        "scoring"
+      ],
+      "note": "Athletics combined-event family. Maintain venue and class variants separately, and exclude Modern Pentathlon from the same identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bec2d7d6a73edf43",
+      "sourceLabel": "Women pentathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-0351",
+        "WIKI-OCC-1995"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "women",
+        "rules"
+      ],
+      "note": "Olympedia verifies the historical outdoor Olympic event while the federation rules identify current combined-events scope. Keep outdoor historical and indoor variants separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6de44b6b93e91583",
+      "sourceLabel": "Hexathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-0352",
+        "WIKI-OCC-2004"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "scoring"
+      ],
+      "note": "The label names a six-event format. An exact governing or programme source is needed for its event sequence and class.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a97f41652f586c92",
+      "sourceLabel": "Heptathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-0353",
+        "WIKI-OCC-2005"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules",
+        "scoring"
+      ],
+      "note": "Athletics multi-event discipline. Preserve each programme’s event sequence and classification.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c1ff39c37daaea99",
+      "sourceLabel": "Octathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-0354",
+        "WIKI-OCC-2006"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "u18"
+      ],
+      "note": "IAAF youth archive supplies a historical athletics programme lead. Preserve event sequence, category and year.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e114aa284aaf594c",
+      "sourceLabel": "Decathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-0355",
+        "WIKI-OCC-2007"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules",
+        "scoring"
+      ],
+      "note": "World Athletics combined-event discipline. Tie point calculations to the applicable rules edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f8a1feb45f4fdf7a",
+      "sourceLabel": "Tetradecathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-0356",
+        "WIKI-OCC-2008"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "ultra"
+      ],
+      "note": "The organizers document a named ultra multi-events format. Capture the rules edition and group scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1bb223f3830668a5",
+      "sourceLabel": "Icosathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-0357",
+        "WIKI-OCC-2009"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "ultra"
+      ],
+      "note": "The organizer rules describe the twenty-event format. Keep distinct from individual decathlon and tetradecathlon programmes.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}

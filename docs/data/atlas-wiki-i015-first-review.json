@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I015",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:29:23.971Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "rules": "https://www.worldathletics.org/en/organisation/documents/book-of-rules",
+    "bigten": "https://s3.amazonaws.com/bigten.org/documents/2018/6/7/5218_genrel__m-track.pdf#page=24",
+    "m150": "https://www.worldathletics.org/en/news/lyles-world-150m-best-ostrava-2026",
+    "m300": "https://worldathletics.org/records/all-time-toplists/sprints/300-metres/all/men/senior",
+    "ancient": "https://olympicgames.culture.gov.gr/en/agonismata/dromika_agwnizmata/index.html",
+    "relays": "https://worldathletics.org/news/feature/world-athletics-relays-greatest-moments",
+    "relays15": "https://worldathletics.org/news/press-releases/world-relays-2015-prize-money",
+    "relays14": "https://worldathletics.org/news/press-release/iaaf-world-relays-nassau-bahamas",
+    "mile": "https://villanova.com/news/2024/4/27/mens-track-field-penn-relays-a-race-for-the-ages-as-villanova-men-capture-second-straight-4xmile-championship-of-america-with-the-second-fastest-time-in-world-history.aspx",
+    "penn": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/thepennrelays.sidearmsports.com/documents/2023/5/1/2023_Penn_Relays_R_Section_as_singles_no_ads.pdf#page=18",
+    "walk": "https://worldathletics.org/results/olympic-games/2024/the-xxxiii-olympic-games-7153115/mixed/marathon-race-walk-mixed-relay/final/result",
+    "eki": "https://worldathletics.org/news/news/kenyan-men-win-in-chiba-with-worlds-fastest-e",
+    "river": "https://r2rrelay.com/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-e8b52027992a2f43",
+      "sourceLabel": "100-yard dash",
+      "sourceOccurrences": [
+        "WIKI-OCC-0317"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "bigten"
+      ],
+      "note": "Conference athletics archive supports the imperial sprint as historical competition evidence. Preserve exact yards and era.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-90cc822a7f6d1862",
+      "sourceLabel": "440-yard dash",
+      "sourceOccurrences": [
+        "WIKI-OCC-0318"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "bigten"
+      ],
+      "note": "Historical quarter-mile archive scope. Keep it separate from 400m and from relay splits.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8fb4e42a326e1bfe",
+      "sourceLabel": "150 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0319"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "m150"
+      ],
+      "note": "World Athletics documents an exact-distance meeting event. Course geometry and eligibility should travel with the result.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-efd78e26f91ebe5f",
+      "sourceLabel": "300 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0320"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "m300"
+      ],
+      "note": "Federation track toplists support this flat distance. The hurdles entry is a separate identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5c8521cbbfcd27ab",
+      "sourceLabel": "Historic",
+      "sourceOccurrences": [
+        "WIKI-OCC-0321"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "ancient"
+      ],
+      "note": "Source grouping for historical races. Preserve historically attested dates and local distance measures.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-02cdf4169750e9c1",
+      "sourceLabel": "Stadion",
+      "sourceOccurrences": [
+        "WIKI-OCC-0322"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "ancient"
+      ],
+      "note": "Greek cultural ministry documents the ancient foot race. Store historical context and venue-specific distance.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d37b9c3ebac17e5c",
+      "sourceLabel": "Diaulos",
+      "sourceOccurrences": [
+        "WIKI-OCC-0323"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "ancient"
+      ],
+      "note": "Greek cultural ministry distinguishes the ancient double-course foot race. Retain ancient event scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ad628d8fe46c1b06",
+      "sourceLabel": "Relay race",
+      "sourceOccurrences": [
+        "WIKI-OCC-0324"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "relays"
+      ],
+      "note": "Track running, road and race-walk relays are separate children under a broad team format.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-690e317b15518cb3",
+      "sourceLabel": "4 × 100",
+      "sourceOccurrences": [
+        "WIKI-OCC-0325"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules",
+        "relays"
+      ],
+      "note": "Track sprint relay. Preserve exchange rules and eligible categories.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-51c1caa655a7c74a",
+      "sourceLabel": "4 × 200",
+      "sourceOccurrences": [
+        "WIKI-OCC-0326"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "relays14",
+        "relays"
+      ],
+      "note": "World Relays documents this exact track event historically. Preserve programme dates and avoid inferring current championship inclusion.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1084dbd70ff93bd0",
+      "sourceLabel": "4 × 400",
+      "sourceOccurrences": [
+        "WIKI-OCC-0327"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules",
+        "relays"
+      ],
+      "note": "Track relay with separate mixed and other eligibility classes. The athletics context prevents a match to swimming.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-116791103391cf63",
+      "sourceLabel": "4 × 800",
+      "sourceOccurrences": [
+        "WIKI-OCC-0328"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "relays14"
+      ],
+      "note": "World Relays programme evidence identifies this distance. Preserve exact era and class.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-21d31f9f43ae0774",
+      "sourceLabel": "4 × 1500",
+      "sourceOccurrences": [
+        "WIKI-OCC-0329"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "relays14"
+      ],
+      "note": "World Relays documents programme inclusion. Keep records and future event availability scoped to the edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7a9ee27f7bcccd37",
+      "sourceLabel": "4 × mile",
+      "sourceOccurrences": [
+        "WIKI-OCC-0330"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "mile"
+      ],
+      "note": "Villanova reports the Penn Relays event and exact imperial legs. Preserve four miles as a distinct format.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2b81bbbac81daf6d",
+      "sourceLabel": "Sprint medley relay",
+      "sourceOccurrences": [
+        "WIKI-OCC-0331"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "penn"
+      ],
+      "note": "Penn Relays archive is a competition lead. Store leg order and distances at the programme level.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4a4aff36a00edc2d",
+      "sourceLabel": "Distance medley relay",
+      "sourceOccurrences": [
+        "WIKI-OCC-0332"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "relays15",
+        "penn"
+      ],
+      "note": "International and collegiate programmes support a named event. Store exact leg distances and order.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bc1f5bd43f0a291d",
+      "sourceLabel": "Swedish relay",
+      "sourceOccurrences": [
+        "WIKI-OCC-0333"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "penn"
+      ],
+      "note": "Require a Swedish or other relevant governing source for the exact staggered legs before mapping aliases to a sprint medley.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-cf46ff99ba8301bb",
+      "sourceLabel": "Marathon race walk mixed relay",
+      "sourceOccurrences": [
+        "WIKI-OCC-0334"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "walk"
+      ],
+      "note": "Official Paris 2024 results verify the format and edition. Future availability requires its own programme source.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6efc677e905247a8",
+      "sourceLabel": "Ekiden",
+      "sourceOccurrences": [
+        "WIKI-OCC-0335"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "eki"
+      ],
+      "note": "Federation coverage documents a named Japanese team road relay. Preserve route, leg distances and team format at competition level.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f9669355bb77fa1f",
+      "sourceLabel": "River to River Relay",
+      "sourceOccurrences": [
+        "WIKI-OCC-0336"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "river"
+      ],
+      "note": "Organizer defines a specific Illinois event series. Record its competition identity under road relay.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5ae9ed36ca9b5f73",
+      "sourceLabel": "Hurdles",
+      "sourceOccurrences": [
+        "WIKI-OCC-0337"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "Parent for hurdle variants. Distances, hurdle heights and classifications remain separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1ee22cd5f787bcbc",
+      "sourceLabel": "60 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0338"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "The list occurrence is hurdles. Keep it distinct from the 60m flat sprint even when titles omit the qualifier.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1822e0bf7af28dd2",
+      "sourceLabel": "100 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0339"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "The list occurrence is hurdles. Preserve event and competition classification rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1a7f11535d643d16",
+      "sourceLabel": "110 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0340"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "Distinct hurdles distance with class-specific implement specifications.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-fa8520b9190770ba",
+      "sourceLabel": "400 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0341"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "This is the 400m hurdles event. Keep the flat sprint and relays separate.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Marathon race walk mixed relay",
+      "pageUrl": "https://worldathletics.org/results/olympic-games/2024/the-xxxiii-olympic-games-7153115/mixed/marathon-race-walk-mixed-relay/final/result",
+      "creator": null,
+      "description": "Official Olympic competition result page identifies an exact edition for sourcing photographs. Confirm image ownership and permission.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}
