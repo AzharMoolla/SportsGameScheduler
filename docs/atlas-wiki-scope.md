@@ -128,7 +128,7 @@ six planned batches, including Gymnastics as a heading-only family lead. The
 398 unmatched archive rows across 16 planned batches. It records 115 spelling or alias
 leads, 260 related scopes, seven homonym risks, 14 extension leads, one rejected
 near-match and one archive quality hold. The
-[cross-batch review](data/atlas-wiki-cross-batch-review.json) records 83 scoped candidate
+[cross-batch review](data/atlas-wiki-cross-batch-review.json) records 84 scoped candidate
 relationships, covering all 56 remaining pairs with identical normalized labels. The [acceptance receipt](data/atlas-wiki-accepted-research-identities.json)
 clears 577 scoped sport and discipline identities for research profiling. That includes
 131 disciplines with a single archive match and 165 additional governed disciplines
@@ -144,8 +144,8 @@ skating and wing foiling now have independently sourced competition scopes. The
 Competitive swimming heading uses the
 existing Swimming candidate for a pool racing profile, with its strokes and events recorded
 under the same dossier. The second Wikipedia Blind baseball candidate
-reuses the WBSC profile, with both source occurrences traceable. 330 identities have a staged
-dossier across 195 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
+reuses the WBSC profile, with both source occurrences traceable. 354 identities have a staged
+dossier across 211 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
 preserves prior research outside the frozen denominator. The [sprint canoe format receipt](atlas-dossier-canoe-sprint.md)
 at WIKI-D360 documents a boat class within canoe sprint while its frozen identity remains a format candidate. The [profile queue](../scripts/atlas/wiki-queue.mjs) derives ready draft work
 from accepted candidates and links existing drafts by pack. Run

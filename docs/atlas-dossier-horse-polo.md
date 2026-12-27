@@ -58,3 +58,31 @@ Twelve issued search phrases for the shared pair:
 12. `site.fippolo.com "2025" "Arena" "champion"`
 
 Direct opens, PDF finds and official-page navigation are additional retrievals, not additional search phrases. The unsuccessful 2026 U.S. arena result lookup is not a negative assertion about whether that event occurred.
+
+## Argentine Open match and viewing evidence
+
+The team-sports inventory label Polo (`WIKI-2c0be051812ff2b0`, occurrence
+`WIKI-OCC-2476`) reuses this outdoor mounted polo profile and archive
+`SP-0615`. Arena polo, water polo and canoe polo retain independent profiles.
+[Frozen cross-batch review](data/atlas-wiki-cross-batch-review.json)
+
+The 133rd Argentine Open final took place at Campo Argentino de Polo,
+Cancha 1, Palermo, Buenos Aires, on 12 December 2026. The published match
+schedule said 16:30 local (19:30 UTC, America/Argentina/Buenos_Aires).
+The municipal tourism time differed. Record 16:30 as the match-schedule
+clock, with actual first play open. La Natividad La Dolfina beat La Zeta
+Kazak 20–8 after eight chukkers. Camilo Castagnola scored 11. The winner
+also completed its second consecutive AAP Triple Crown, comprising
+Hurlingham, Tortugas and Palermo. [Organizer match report](https://www.aapolo.com/noticias/detalle/9365) · [Dated TV and schedule guide](https://www.tycsports.com/polideportivo/final-del-abierto-de-polo-en-vivo-donde-ver-por-tv-y-online-id775020.html) · [Schedule conflict](https://desdelaciudad.com.ar/2026/12/11/la-natividad-la-dolfina-y-la-zeta-kazak-definiran-el-abierto-argentino-de-polo-en-palermo/)
+
+| Markets | 2026 Palermo final evidence |
+| --- | --- |
+| AR | Disney+ has an exact Argentina-localized replay listing. The contemporaneous guide names ESPN 3 on Flow, DirecTV and Telecentro, with Disney+ and operator streams. The host production contractor confirms ESPN production for the final. Subscription and current replay playback remain separate. [Disney+ Argentina final](https://www.disneyplus.com/es-ar/browse/entity-fb00a4a6-f257-4ea6-bc03-fd0ef6c18b42) · [Argentina TV guide](https://www.tycsports.com/polideportivo/final-del-abierto-de-polo-en-vivo-donde-ver-por-tv-y-online-id775020.html) · [Production credit](https://prensa.mediapro.tv/eng/news1.php?id=7339) |
+| BR MX | Disney+ Premium is a regional lead. An exact usable local catalogue listing and playback remain unverified in each country. [Organizer edition coverage](https://www.aapolo.com/index.php/noticias/detalle/9354) |
+| AE AT AU BE CA CH CN DE DK EG ES FI FR GB GH ID IE IN IT JP KE KR LU MA NG NL NO NZ PL PT QA RU SA SE TR US ZA | AAP Live is a first-party discovery destination and was reported as the paid non-Latin-American edition option. Exact match entitlement, local blackout and replay expiry remain open independently for each territory. [AAP fixture destination](https://live.aapolo.com/es/fixture) · [Edition scope report](https://horseacademy.com/en/trends/argentine-open-polo) |
+
+AAP's final photography is credited to **Matías Callejo / Prensa AAP** and
+carries an editorial-use condition. Commercial or promotional use requires
+permission. A separate 2010 photograph of outdoor play at Hurlingham by
+**Σταύρος** has CC BY 2.0 attribution terms and belongs at discipline level.
+Neither reference was downloaded. [Final press photography terms](https://www.aapolo.com/noticias/detalle/9365) · [Licensed historical action](https://commons.wikimedia.org/wiki/File:Polo_in_Argentina.jpg)

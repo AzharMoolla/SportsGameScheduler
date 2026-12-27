@@ -66,3 +66,27 @@ Queries (literal search strings):
 18. site.worldaquatics.com "November 2026" "goal" rules
 
 Publisher attribution is explicit in source titles above. MLB's retrieved copyright page says all rights reserved; no open licence is inferred for any primary publisher. Public reachability establishes no reuse permission. This public-safe addendum retains source links and brief original analysis/paraphrases only, no rulebook bodies, media or real account data. No source hash or immutable live-page revision is fabricated. Licensing/provenance, independent review, selected formats and identity gates remain open; no general primaryRulesVerified flag is flipped.
+
+## REC310-06 evidence update, 27 December 2026
+
+The November World Aquatics rulebook was subsequently read directly in
+memory. Part Six 2.1 and 2.3.1 confirm two teams with seven starters each,
+including one goalkeeper. Part Six 7.1–7.4 specifies how the whole ball must
+cross the goal opening to score. The rules edition is dated 26 November
+2026. Water Polo 4s has a separate appendix. [Team rules, printed p. 222](https://resources.fina.org/fina/document/2026/11/26/a63658dd-6078-4ef8-ab2a-2da081347f6b/_2026-11-26_World-Aquatics_CR.pdf#page=222) · [Scoring, printed p. 233](https://resources.fina.org/fina/document/2026/11/26/a63658dd-6078-4ef8-ab2a-2da081347f6b/_2026-11-26_World-Aquatics_CR.pdf#page=233)
+
+Argentina supplies a current outdoor polo comparison on its own
+jurisdiction. The October 2026 AAP amendments address goals, the second
+bell and restarts. The 2026 Liga Federal competition rules require four
+starting players and the Argentine Open final report confirms both
+four-player sides. The AAP material supports an Argentina-scoped
+comparison. Current HPA text remains unverified. [AAP rule changes](https://www.aapolo.com/noticias/detalle/9158) · [AAP 2026 Liga Federal rules IV.5](https://aapolo.com/bundles/web/files/Reglamento_Liga_Federal_2026.pdf#page=3) · [Argentina Open final](https://www.aapolo.com/noticias/detalle/9365)
+
+Beginner-guide lead for independent review. Both teams contest a ball and
+score through a goal opening. The contrast is outdoor four-per-side
+mounted mallet play in this Argentine sample and seven-per-side aquatic
+team play in the World Aquatics rules. Shared goals alone have low
+discovery specificity. Audience overlap and any recommendation score
+remain open. The inspected World Aquatics document had 602 PDF pages,
+40,357,324 bytes and SHA-256
+`5a3a748911f21e9ae8b8af98af1a2f374411d1cda8df98909d5a4f4d7b682965`.

@@ -149,8 +149,15 @@ and [tracker](atlas-dashboard.html) for current counts and open work.
 | Beach korfball, Indoor netball, Kin-Ball and Power hockey | 4 | 5m24s | 81s | 72 | Checked conflicting media dates and match indicators against official results. |
 | Chess, Chess960, Contract bridge and Shōgi | 4 | 3m05s | 46s | 19 | Reused federation and exact match workflows. Resolved a bridge bulletin score conflict against federation reporting. |
 
+| Boxing, Savate, Muay Thai and Sanda | 4 | 7m04s | 106s | 70 | Separated exact boxing and Muay Thai destinations from Savate and Sanda viewing leads. |
+| Janggi, Makruk, Skat and Diplomacy | 4 | 4m14s | 64s | 21 | Kept a Makruk numerical audience lead out of the comparable panel pending method and terms. |
+| Blind football, CP football, Amputee football and Wheelchair Australian rules football | 4 | 6m11s | 93s | 53 | Checked governing bodies, event winners and exact media at the ruleset level. |
+| Biathlon, Roller skiing, Speed skiing and Grass skiing | 4 | 5m30s | 83s | 53 | Reused official timing source discovery, with a canceled final and a finals-block clock recorded separately. |
+| Sport stacking, Arimaa, Yo-yoing and Long drive | 4 | 3m35s | 54s | 31 | Separated organizer title confirmation from exact final scores, dates and local rights. |
+| Ringette, Broomball, Ball hockey and Blind hockey | 4 | 3m54s | 59s | 56 | Tracked replay and result precision separately and linked the Canadian Ringette final to domestic edition rights. |
+
 The median two-profile batch above took 3m49s, about 115 seconds per
-profile. The 41 four-profile batches ranged from about 46 to 129 seconds
+profile. The 47 four-profile batches ranged from about 46 to 129 seconds
 per profile and from about 4 to 25 query phrases per profile. Scope and
 source difficulty vary. These figures capture wall time and issued search
 phrases only. Billed tokens and complete retrieval counts were unavailable.
