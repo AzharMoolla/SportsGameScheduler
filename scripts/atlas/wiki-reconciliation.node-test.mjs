@@ -129,3 +129,38 @@ test('accepted research identities preserve occurrence provenance and have no pr
     }
   }
 })
+
+test('Chengdu territory evidence stays at edition scope and the sample fixtures retain source evidence', () => {
+  const receipt = JSON.parse(read('docs/atlas-world-games-chengdu-2025-bundle.json'))
+  assert.deepEqual(receipt.marketMatrix.map(row => row.market), plan.viewingMarkets.initialCountryCodes)
+  assert.equal(receipt.marketMatrix.filter(row => row.namedHistoricEditionPartners.length).length, receipt.counts.editionPartnerMarkets)
+  assert.ok(receipt.marketMatrix.every(row => row.exactSessionLive === 'unknown' && row.currentReplay === 'unknown'))
+  assert.equal(new Set(receipt.events.map(row => row.competitionRef)).size, receipt.events.length)
+  const sourceIds = new Set(receipt.sources.map(row => row.id))
+  for (const event of receipt.events) {
+    assert.equal(event.canonicalEventId, null)
+    assert.equal(event.territorialCoverage, 'unknown')
+    assert.equal(event.currentReplay, 'unknown')
+    assert.equal(candidates.get(event.candidateId).label, event.sportLabel)
+    assert.ok(event.proofSourceIds.every(id => sourceIds.has(id)))
+  }
+  const womenFinal = receipt.events.find(event => event.upstreamMatchId === 'W22')
+  assert.equal(womenFinal.localDate, '2025-08-13')
+  assert.equal(womenFinal.excludedConflictingDate.localDate, '2025-08-12')
+})
+
+test('venue comparison never treats a place reference as a reviewed map point', () => {
+  const receipt = JSON.parse(read('docs/atlas-wiki-venue-event-crosswalk.json'))
+  const keys = new Set()
+  for (const venue of receipt.records) {
+    assert.ok(!keys.has(venue.key), venue.key)
+    keys.add(venue.key)
+    assert.equal(venue.canonicalVenueId, null)
+    assert.equal(venue.displayPointEligible, false)
+    if (!venue.coordinates) continue
+    const point = venue.coordinates
+    assert.equal(point.globe, 'Q2')
+    assert.ok(Math.abs(point.latitude) <= 90 && Math.abs(point.longitude) <= 180)
+    assert.match(point.source, /^https:\/\/www\.wikidata\.org\/wiki\/Special:EntityData\/Q\d+\.json\?revision=\d+$/)
+  }
+})

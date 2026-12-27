@@ -112,7 +112,11 @@ reviews cover all 2,176 frozen candidate IDs and 2,605 source occurrences. There
 historical Japan viewing evidence. The [2026 INDY NXT matrix](atlas-viewing-indy-nxt-2026.json)
 records the separate INDYCAR LIVE series column for all 40 markets and names season
 broadcasters for seven. It carries no current playback or rights allocation claim. The
-tracker retains the open identity-review batches and dossier queue.
+tracker retains the open identity-review batches and dossier queue. The
+[Chengdu 2025 bundle](atlas-world-games-chengdu-2025-bundle.json) links 11 scoped fixtures
+and schedule records to one historical 40-market coverage review. The
+[venue comparison](atlas-wiki-venue-event-crosswalk.json) links six event locations with
+four coordinate evidence candidates and explicit footprint and course gaps.
 [Photo evidence](atlas-wiki-photo-evidence.md) records individual file licenses and credits
 for Baseball5, Pesäpallo and Taekkyeon.
 The [two-sided reconciliation](data/atlas-wiki-reconciliation.json) links original SP IDs,
@@ -126,9 +130,10 @@ leads, 260 related scopes, seven homonym risks, 14 extension leads, one rejected
 near-match and one archive quality hold. The
 [cross-batch review](data/atlas-wiki-cross-batch-review.json) records 25 scoped candidate
 relationships. The [acceptance receipt](data/atlas-wiki-accepted-research-identities.json)
-clears 151 distinct identities for research profiling, including ten individually scoped
+clears 152 distinct identities for research profiling, including ten individually scoped
 app routes and 132 additional archive-backed subjects with governing or competition
-evidence. Ten identities have a staged dossier. Production identity and
+evidence. Nineteen identities have a staged dossier. The [Ringo extension dossier](atlas-dossier-ringo.md)
+preserves prior research outside the frozen denominator. Production identity and
 publication gates stay closed. These links preserve all candidates and source occurrences. Later
 evidence remains available through the source/provenance index and the prior 40 follow-up
 IDs. Unmatched existing labels first get alias/heading/format review; genuine extras stay
