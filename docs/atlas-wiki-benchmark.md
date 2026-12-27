@@ -241,3 +241,27 @@ Keep the local original and its content hash, group related phases under the
 edition event number and retain the official podium or flag a derived timed-final
 ranking. The 22 named markets come from one public edition rights notice, with a
 separate exact Peacock listing. Actual start and playback gates remain open.
+
+## Second-pass scope samples
+
+| Source family | Candidates | Wall time | Issued search phrases | Dispositions |
+| --- | ---: | ---: | ---: | --- |
+| Acrobatic arts, air sports and dance | 18 | 2m12s | 42 | 9 admitted, 1 reused, 6 retained within parent profiles, 2 unresolved. Thirteen existing exact source links reused. |
+| Wrestling | 18 | 3m15s to draft | 61 | 11 admitted, 1 reused, 3 retained within parent profiles, 3 unresolved. Validation followed the measured checkpoint. |
+| Bat-and-ball formats | 16 | 7m07s | 39 | 8 admitted, 2 newly nested, 1 existing nesting confirmed, 5 unresolved. |
+
+A follow-up hold records attempted research and remains open. An existing disposition
+confirmed in a second review earns no new closure. Simultaneous worker durations
+must not be summed as elapsed project time. Token prices and billed token counts were
+unavailable. Use wall time, evidence reuse, search phrases, and cases resolved as separate measures.
+
+| Follow-up dossier sample | Profiles | Wall time | Search phrases |
+| --- | ---: | ---: | ---: |
+| Standard DanceSport, International Latin, Salsa and Acrobatic Rock and Roll | 4 | 2m53s | 37 |
+| Pole Sport, Chase Tag and three competitive flying/model profiles | 5 | 3m16s | 46 |
+| Aquathlon, scholastic, catch and Alysh wrestling | 4 | 4m04s | 26 |
+| Scottish, Cornish, Collar and Elbow, Cumberland and Westmorland wrestling | 4 | 3m52s | 43 |
+| Banana Ball, Wiffleball, 16-inch softball and Last Man Stands | 4 | 4m03s | 23 |
+
+Freshness and confidence remain separate from batch throughput. Each draft must
+name the source and disclose missing clocks, coverage, photos and territory checks.

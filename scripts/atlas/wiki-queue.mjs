@@ -12,7 +12,7 @@ export function profileQueue(plan, acceptance) {
       const accepted = byCandidate.get(id)
       if (!accepted) return []
       if (accepted.plannedDossierBatchId !== batch.id) throw new Error('Wrong dossier pack for '+id)
-      return [{ candidateId: id, label: accepted.label, dossier: accepted.dossier }]
+      return [{ candidateId: id, label: accepted.researchTitle ?? accepted.label, dossier: accepted.dossier }]
     })
     const pending = subjects.filter(subject => !subject.dossier).length
     return { id: batch.id, category: batch.category, estimatedPoints: batch.sizePoints, pending, subjects }
@@ -40,7 +40,7 @@ export function profileQueue(plan, acceptance) {
   }
 }
 
-export function candidateProgress(baseline, firstReviews, acceptance, standalone, nested, reviewDecision) {
+export function candidateProgress(baseline, firstReviews, acceptance, standalone, nested, reviewDecision, holds = []) {
   const candidateIds = new Set(baseline.candidates.map(row => row.id))
   const reviews = new Map(firstReviews.flatMap(sheet => sheet.records.map(row => [row.candidateId, {
     batchId: sheet.batchId, label: row.sourceLabel, decision: row.decision,
@@ -66,7 +66,23 @@ export function candidateProgress(baseline, firstReviews, acceptance, standalone
   }
   for (const entry of nested.records) record(entry.candidateId, 'retainedWithinParentScope')
 
-  const stages = { admittedWithDraft: 0, admittedAwaitingDraft: 0, reusesAdmittedProfile: 0, retainedWithinParentScope: 0, firstReviewOnly: 0 }
+  for (const hold of holds) {
+    const review = reviews.get(hold.candidateId)
+    if (review?.decision !== hold.firstDecision || !hold.reason ||
+        hold.firstReview !== 'data/atlas-wiki-' + review.batchId.slice(5).toLowerCase() + '-first-review.json' ||
+        !Array.isArray(hold.sourceUrls) || hold.sourceUrls.some(url => !/^https:\/\//.test(url))) {
+      throw new Error('Invalid follow-up hold: ' + hold.candidateId)
+    }
+    record(hold.candidateId, 'followupUnresolved')
+  }
+
+  if (reviewDecision === 'followup_unresolved') {
+    return { scopeVersion: baseline.scopeVersion, sourceRevision: baseline.source.revision,
+      decision: reviewDecision, candidateCount: holds.length,
+      candidates: holds.map(hold => ({ ...reviews.get(hold.candidateId), ...hold })) }
+  }
+
+  const stages = { followupUnresolved: 0, admittedWithDraft: 0, admittedAwaitingDraft: 0, reusesAdmittedProfile: 0, retainedWithinParentScope: 0, firstReviewOnly: 0 }
   const firstReviewOnlyByDecision = {}
   const candidates = []
   for (const [id, review] of reviews) {
@@ -99,7 +115,8 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     const firstReviews = plan.reconciliationBatches.filter(batch => batch.candidateIds)
       .map(batch => load(batch.id.slice(5).toLowerCase() + '-first-review'))
     result = candidateProgress(load('baseline'), firstReviews, acceptance,
-      load('standalone-sport-review'), load('nested-scope-review'), filter === '--review' ? reviewDecision : undefined)
+      load('standalone-sport-review'), load('nested-scope-review'), filter === '--review' ? reviewDecision : undefined,
+      load('followup-holds').records)
   } else {
     const queue = profileQueue(plan, acceptance)
     result = filter === '--all' ? queue

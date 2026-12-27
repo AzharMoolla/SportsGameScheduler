@@ -1,4 +1,4 @@
-import { profileQueue } from './wiki-queue.mjs'
+import { candidateProgress, profileQueue } from './wiki-queue.mjs'
 import { createHash } from 'node:crypto'
 import { readdirSync, readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
@@ -272,6 +272,8 @@ export function withInventory(template,root) {
   const accepted=hasAccepted?read('accepted-research-identities'):undefined
   const summary=reviewSummary({heading,archive:difference,cross,accepted},plan,base,inputs,reviews)
   const {counts:q,rows:packs}=accepted?dossierView(plan,accepted,new Set(readdirSync(resolve(root,'docs')))):{rows:[]}
+  const scope=accepted && candidateProgress(base, [...reviews.keys()].map(id=>read(id.slice(5).toLowerCase()+'-first-review')),
+    accepted, read('standalone-sport-review'), read('nested-scope-review'), undefined, read('followup-holds').records)
   const recorded=reviews.size+summary.batches.size
   for(const row of ready)if(summary.batches.has(row.id))row.statuses=summary.batches.get(row.id)
   const reviewed=ready.filter(row=>row.review)
@@ -291,6 +293,7 @@ export function withInventory(template,root) {
       <div><b>${hasAccepted?summary.acceptedCount:'—'}</b> Accepted research identities<small>${hasAccepted?summary.staged+' with draft dossier evidence':'Awaiting research identity receipt'}</small></div>
       <div><b>0</b> Verified sport profiles<small>0 production IDs approved · Eligible sport total unknown</small></div>
     </div>
+    ${scope?'<p>'+num(scope.stages.firstReviewOnly)+' first review only · '+num(scope.stages.followupUnresolved)+' unresolved after follow-up · '+num(scope.stages.reusesAdmittedProfile)+' reuse a profile · '+num(scope.stages.retainedWithinParentScope)+' retained under a parent. <a href="data/atlas-wiki-followup-holds.json">Open follow-up holds</a></p>':''}
     <p>First reviews flag possible aliases, related sports and unresolved cases. Acceptance for research allows a draft profile. Publication needs a separate review.</p>
 ${hasAccepted?'<p><a href="data/atlas-wiki-accepted-research-identities.json">Open research identity receipt (JSON)</a></p>':''}
     ${breakdown(headings+' headings · '+heading.batchCount+' provisional batches',summary.headings,headingsMap,'heading')}

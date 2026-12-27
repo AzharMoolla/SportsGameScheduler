@@ -9,18 +9,18 @@
   "importEligible": false,
   "publicationEligible": false,
   "counts": {
-    "acceptedResearchIdentities": 591,
+    "acceptedResearchIdentities": 619,
     "routeBacked": 10,
-    "dossiersWithStagedEvidence": 591,
+    "dossiersWithStagedEvidence": 616,
     "fullyVerifiedDossiers": 0,
     "archiveBackedCohort": 138,
-    "dossierPacksTouched": 308,
+    "dossierPacksTouched": 314,
     "governingEvidenceCohort": 112,
     "archiveBackedDisciplines": 131,
     "governingEvidenceDisciplineCohort": 165,
     "researchArchiveAliasLinks": 67,
-    "sameScopeWikiCandidateLinks": 4,
-    "followupScopeAdmissions": 22
+    "sameScopeWikiCandidateLinks": 6,
+    "followupScopeAdmissions": 50
   },
   "inputs": [
     {
@@ -8775,7 +8775,25 @@
       "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
       "acceptedFor": "research_profiling",
       "canonicalSportId": null,
-      "plannedDossierBatchId": "WIKI-D409"
+      "plannedDossierBatchId": "WIKI-D409",
+      "sameScopeWikiCandidates": [
+        {
+          "candidateId": "WIKI-6382be86a0369f13",
+          "occurrenceIds": [
+            "WIKI-OCC-0061"
+          ],
+          "scopeEvidence": {
+            "usage": "research_scope_only",
+            "firstReview": "data/atlas-wiki-i003-first-review.json",
+            "basis": "FAI separately publishes Indoor Skydiving Dynamic rules and its 2026 World Cup. Reuse accepted Indoor skydiving for events governed by that indoor scope. Keep broader Bodyflight wording out of automatic mappings.",
+            "sourceUrls": [
+              "https://www.fai.org/page/indoor-skydiving",
+              "https://www.fai.org/sites/default/files/2026-04/2026_ISC_CR%20Dynamic.pdf#page=4",
+              "https://www.fai.org/ISC-BoucBelAir2026"
+            ]
+          }
+        }
+      ]
     },
     {
       "candidateId": "WIKI-5367142f7b9ae028",
@@ -13685,6 +13703,786 @@
       "acceptedFor": "research_profiling",
       "canonicalSportId": null,
       "plannedDossierBatchId": "WIKI-D416"
+    },
+    {
+      "candidateId": "WIKI-93865e9e50d951f3",
+      "label": "Standard",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0011"
+      ],
+      "firstReview": "data/atlas-wiki-i001-first-review.json",
+      "acceptanceBasis": "WDSF separates adjudicated Standard rankings from Latin. Rares Cojoc and Andreea Matei won the Standard GrandSlam Final in Shanghai on 13 December 2026. Preserve the ambiguous frozen label alongside the qualified sport name.",
+      "reference": "data/atlas-wiki-i001-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "format_candidate",
+        "sourceUrls": [
+          "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines",
+          "https://www.worlddancesport.org/About/Competition/Declaring-The-Winners",
+          "https://www.worlddancesport.org/News/2026-wdsf-grandslam-finals-shanghai-results-recap-3987?tags=shanghai"
+        ]
+      },
+      "dossier": "atlas-dossier-standard-dancesport.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D003",
+      "researchTitle": "Standard DanceSport"
+    },
+    {
+      "candidateId": "WIKI-4793eead7d935c1e",
+      "label": "Latin",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0012"
+      ],
+      "firstReview": "data/atlas-wiki-i001-first-review.json",
+      "acceptanceBasis": "WDSF International Latin is a separately judged and ranked competition category. Guillem Pascual and Diandra-Aniela Illes won the Adult Latin world title at Calvià on 21 November 2026. Preserve the broader Latin dance term as context.",
+      "reference": "data/atlas-wiki-i001-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "family_context",
+        "sourceUrls": [
+          "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines",
+          "https://www.worlddancesport.org/About/Competition/Declaring-The-Winners",
+          "https://www.worlddancesport.org/News/pascual-illes-win-wdsf-world-championship-latin-adult-calvia-2026-3971"
+        ]
+      },
+      "dossier": "atlas-dossier-latin-dancesport.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D003",
+      "researchTitle": "International Latin DanceSport"
+    },
+    {
+      "candidateId": "WIKI-2446163d75880c62",
+      "label": "Salsa",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0013"
+      ],
+      "firstReview": "data/atlas-wiki-i001-first-review.json",
+      "acceptanceBasis": "The WDSF Caribbean programme lists separate Salsa On One, Salsa On Two and Salsa Shine events, with component-scored Salsa Shine finals. Sara Sablone won adult female Solo Shine on 9 October 2026. Maintain independent promotion and social-dance scope.",
+      "reference": "data/atlas-wiki-i001-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "format_candidate",
+        "sourceUrls": [
+          "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines",
+          "https://www.worlddancesport.org/Competitions/Scores/World-Championship-Alicante-Adult-Salsa-Shine-Solo-Male-65772",
+          "https://www.worlddancesport.org/News/wdsf-world-championships-caribbean-dances-alicante-2026-recap-3929"
+        ]
+      },
+      "dossier": "atlas-dossier-competitive-salsa.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D003",
+      "researchTitle": "Competitive Salsa"
+    },
+    {
+      "candidateId": "WIKI-8eaae688ac3e2d82",
+      "label": "Acrobatic rock and roll",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0015"
+      ],
+      "firstReview": "data/atlas-wiki-i001-first-review.json",
+      "acceptanceBasis": "WRRC publishes separate artistic and acrobatic judging and Main Class Free Style and Contact Style categories. Veronika Megyesi and Christian Gartmeier won the Main Class Free Style World Cup classification at Kraków on 24 October 2026, with 83 points. The same meet contained separately titled world championships in other categories.",
+      "reference": "data/atlas-wiki-i001-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "format_candidate",
+        "sourceUrls": [
+          "https://wrrc.dance/rules/rock-n-roll-rules/",
+          "https://wrrc.dance/competitions/results-detail-view/?id=3453"
+        ]
+      },
+      "dossier": "atlas-dossier-acrobatic-rock-and-roll.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D003"
+    },
+    {
+      "candidateId": "WIKI-d71559de6c92b88a",
+      "label": "Pole sports",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0024",
+        "WIKI-OCC-1479"
+      ],
+      "firstReview": "data/atlas-wiki-i001-first-review.json",
+      "acceptanceBasis": "The IPSF names Code-of-Points Pole Sport and separate Artistic, Ultra and Para branches. The 2026 World Pole & Aerial Championships list Pole Sport divisions at Sportovní Hala Kbely, Prague, from 27 October to 1 November. Store discipline, event and rule publisher individually.",
+      "reference": "data/atlas-wiki-i001-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "family_context",
+        "sourceUrls": [
+          "https://www.polesports.org/world-pole/pole-disciplines/",
+          "https://ipsfsports.org/en/?id=27&view=category",
+          "https://czechpolesport.cz/open-athletes-english/"
+        ]
+      },
+      "dossier": "atlas-dossier-pole-sports.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D005"
+    },
+    {
+      "candidateId": "WIKI-b974a179ee04bdb1",
+      "label": "World Chase Tag",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0036",
+        "WIKI-OCC-1879"
+      ],
+      "firstReview": "data/atlas-wiki-i002-first-review.json",
+      "acceptanceBasis": "The rule publisher defines separate timed pursuit matches, results, divisions and qualification. WCT7 was held 6–7 June 2026 in Évry-Courcouronnes. Rooftop Kings took Open and Volt Women’s. Preserve World Chase Tag as promoter and scope the sporting admission to this evidenced ruleset.",
+      "reference": "data/atlas-wiki-i002-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "format_candidate",
+        "sourceUrls": [
+          "https://www.worldchasetag.com/the-rulebook",
+          "https://www.worldchasetag.com/news/paris-2026-chase-tag-tickets",
+          "https://www.worldchasetag.com/press"
+        ]
+      },
+      "dossier": "atlas-dossier-world-chase-tag.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D008"
+    },
+    {
+      "candidateId": "WIKI-a8bfa1316f495100",
+      "label": "3D Aerobatics",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0038"
+      ],
+      "firstReview": "data/atlas-wiki-i003-first-review.json",
+      "acceptanceBasis": "The Swiss Freestyle Challenge publishes class definitions and rules for judged 3D Evolution and 3D Master. The 10 October 2026 Vicques edition has standings. Distinguish its remote-controlled model category from crewed Competition aerobatics and F3A.",
+      "reference": "data/atlas-wiki-i003-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "format_candidate",
+        "sourceUrls": [
+          "https://indoor.modellflug.ch/de/cont/331",
+          "https://indoor.modellflug.ch/events.aspx?Event=10982&lang=DE",
+          "https://modellflug.ch/news.aspx?contid=51156&lang=de"
+        ]
+      },
+      "dossier": "atlas-dossier-rc-3d-aerobatics.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D009",
+      "researchTitle": "RC 3D Aerobatics"
+    },
+    {
+      "candidateId": "WIKI-865762e0c6cc185e",
+      "label": "Human-powered aircraft",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0052"
+      ],
+      "firstReview": "data/atlas-wiki-i003-first-review.json",
+      "acceptanceBasis": "The BHPFC rules establish solely human-powered eligibility and separate aggregate pilot and aircraft standings. At the 2026 Icarus Cup the organizer ranks Leith Bowman first among pilots with 16,806 and SUHPA AeroLazarus first in the aircraft table with 17,111. Preserve the aircraft term as context outside competition.",
+      "reference": "data/atlas-wiki-i003-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://bhpfc.co.uk/wp-content/uploads/2026/04/bhpfc-rules-of-competition-v1.2.pdf#page=3",
+          "https://bhpfc.co.uk/icaruscup/"
+        ]
+      },
+      "dossier": "atlas-dossier-competitive-human-powered-flight.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D012",
+      "researchTitle": "Competitive human-powered flight"
+    },
+    {
+      "candidateId": "WIKI-1e8316b831effb9c",
+      "label": "Ultralight aviation",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0064"
+      ],
+      "firstReview": "data/atlas-wiki-i004-first-review.json",
+      "acceptanceBasis": "FAI identifies championship classes for fixed-wing, weight-shift and gyroplanes. Its 7–12 July 2026 Czech Microlight Open report distinguishes divisions and records Marek Velát first in A-RAL1. Scope admission to organized microlight competition and preserve wider ultralight aviation context. Paramotor competition stays separate.",
+      "reference": "data/atlas-wiki-i004-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "family_context",
+        "sourceUrls": [
+          "https://www.fai.org/page/microlights",
+          "https://www.fai.org/news/official-results-3rd-czech-microlight-open-2026-most"
+        ]
+      },
+      "dossier": "atlas-dossier-competitive-microlight-flying.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D014",
+      "researchTitle": "Competitive microlight flying"
+    },
+    {
+      "candidateId": "WIKI-23d265f6358df1e9",
+      "label": "Aquathlon (underwater wrestling)",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1200",
+        "WIKI-OCC-1915"
+      ],
+      "firstReview": "data/atlas-wiki-i050-first-review.json",
+      "acceptanceBasis": "CMAS underwater wrestling has a dedicated commission and its own 2023 rules. Paldiski 2016 provides a named World Cup and public results. The admitted swim-run Aquathlon WIKI-0af88878212bd059 is a separate multisport identity.",
+      "reference": "data/atlas-wiki-i050-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.cmas.org/document/aquathlon/aquathlon-regulations/2023-rules-aquathlon.html",
+          "https://www.sportalsub.net/en/cmas-world-cup-aquathlon-2016-estonia/"
+        ]
+      },
+      "dossier": "atlas-dossier-aquathlon-underwater-wrestling.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D229"
+    },
+    {
+      "candidateId": "WIKI-a6f2a683d3cbb57d",
+      "label": "Scholastic wrestling",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1220",
+        "WIKI-OCC-2513"
+      ],
+      "firstReview": "data/atlas-wiki-i050-first-review.json",
+      "acceptanceBasis": "NFHS publishes a separate United States high-school rules framework and state associations deliver real state championships. Scope to NFHS-style scholastic events at admission. The admitted collegiate identity remains distinct by organizer, eligibility and rules.",
+      "reference": "data/atlas-wiki-i050-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.nfhs.org/sports/wrestling/rules",
+          "https://ighsau.org/news/2026-state-wrestling-championship-recap",
+          "https://www.flowrestling.org/articles/15450590-2026-ihsaa-iowa-state-wrestling-tournament-results-and-brackets"
+        ]
+      },
+      "dossier": "atlas-dossier-scholastic-wrestling.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D233"
+    },
+    {
+      "candidateId": "WIKI-f8af0e03cf902086",
+      "label": "Catch wrestling",
+      "scopeType": "discipline",
+      "existingArchiveIds": [
+        "SP-0170"
+      ],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1223"
+      ],
+      "firstReview": "data/atlas-wiki-i051-first-review.json",
+      "acceptanceBasis": "Snake Pit Wigan publishes a governed catch-as-catch-can code and documents a completed international championship in 2024. Use the Wigan competition scope for the initial profile and preserve other organizers' rules independently.",
+      "reference": "data/atlas-wiki-i051-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.snakepitwigan.com/rules/",
+          "https://www.youtube.com/watch?v=AsuJFS24lSg",
+          "https://www.snakepitwigan.com/world-championships/"
+        ]
+      },
+      "dossier": "atlas-dossier-catch-wrestling.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D234"
+    },
+    {
+      "candidateId": "WIKI-e0146abb6d62ba50",
+      "label": "Alysh",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1225"
+      ],
+      "firstReview": "data/atlas-wiki-i051-first-review.json",
+      "acceptanceBasis": "UWW defines a named traditional Kyrgyz-origin belt wrestling code with a 2026 international rulebook and a separate Alysh programme in Goa. Keep classic, freestyle and beach categories attached only where corroborated by the edition.",
+      "reference": "data/atlas-wiki-i051-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://uww.org/traditional/articles/uww-updates-alysh-international-rules",
+          "https://uww.org/traditional/events/world-belt-wrestling-championships-0",
+          "https://cdn.uww.org/2026-10/infos_12_goa_0.pdf#page=4"
+        ]
+      },
+      "dossier": "atlas-dossier-alysh.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D234"
+    },
+    {
+      "candidateId": "WIKI-0a7e34c5c000807c",
+      "label": "Scottish backhold",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1226"
+      ],
+      "firstReview": "data/atlas-wiki-i051-first-review.json",
+      "acceptanceBasis": "The Scottish Wrestling Bond publishes its own competition rules. The Ceres Highland Games scheduled a named 2026 Scottish Backhold competition. Academic research confirms distinct Scottish and Cumberland and Westmorland bodies and practices despite cross-entry.",
+      "reference": "data/atlas-wiki-i051-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.wrestle.co.uk/fullrules.htm",
+          "https://www.ceresgames.co.uk/events",
+          "https://open.journals.ed.ac.uk/ScottishStudies/article/view/148"
+        ]
+      },
+      "dossier": "atlas-dossier-scottish-backhold.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D234"
+    },
+    {
+      "candidateId": "WIKI-0da7be2b8ebcffd0",
+      "label": "Collar-and-elbow",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1233"
+      ],
+      "firstReview": "data/atlas-wiki-i051-first-review.json",
+      "acceptanceBasis": "The Irish Collar and Elbow Wrestling Federation publishes a current 2026 revival ruleset and lists the Connacht Open. Post-event footage corroborates its occurrence. Keep modern revival scope distinct from archival challenge titles and from Scottish Backhold.",
+      "reference": "data/atlas-wiki-i051-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "context_candidate",
+        "sourceUrls": [
+          "https://static1.squarespace.com/static/695b8c6e831bb92b7246d15b/t/6a319d7a7e2df06361e99f79/1781636474902/Modern%2BRuleset%2B1.3.pdf#page=1",
+          "https://www.collarandelbow.ie/events",
+          "https://www.youtube.com/watch?v=I9KJ_rz_SAE"
+        ]
+      },
+      "dossier": "atlas-dossier-collar-and-elbow.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D236"
+    },
+    {
+      "candidateId": "WIKI-fe58e55c65f506e9",
+      "label": "Cornish wrestling",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1234"
+      ],
+      "firstReview": "data/atlas-wiki-i051-first-review.json",
+      "acceptanceBasis": "The Cornish Wrestling Association publishes its own rules and championship categories. Independent reporting and the winner's funding body corroborate the 2025 Cornish heavyweight title. Shared Celtic events can host this code alongside other independently governed ones.",
+      "reference": "data/atlas-wiki-i051-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.cornishwrestling.co.uk/rule-book/",
+          "https://www.voicenewspapers.co.uk/news/cornish-wrestling-champion-crowned-841226",
+          "https://www.gllsportfoundation.org/news/gb-call-up-for-michael"
+        ]
+      },
+      "dossier": "atlas-dossier-cornish-wrestling.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D236"
+    },
+    {
+      "candidateId": "WIKI-6437ab3144414b67",
+      "label": "Cumberland and Westmorland wrestling",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1235"
+      ],
+      "firstReview": "data/atlas-wiki-i051-first-review.json",
+      "acceptanceBasis": "The Cumberland and Westmorland Wrestling Association publishes a separate constitution, rules and championships. The codes retain separate rules alongside cross-entry. Preserve age, weight and costume classes as championship categories.",
+      "reference": "data/atlas-wiki-i051-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.cwwa.org.uk/association/rules/",
+          "https://www.cwwa.org.uk/events-diary/15/202-Grasmere-Sports/",
+          "https://open.journals.ed.ac.uk/ScottishStudies/article/view/148",
+          "https://cwherald.com/sport/wrestlers-celebrate-2026-season/"
+        ]
+      },
+      "dossier": "atlas-dossier-cumberland-and-westmorland-wrestling.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D236"
+    },
+    {
+      "candidateId": "WIKI-af1de40d1e06f325",
+      "label": "Karakucak",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1242"
+      ],
+      "firstReview": "data/atlas-wiki-i051-first-review.json",
+      "acceptanceBasis": "The Turkish Traditional Wrestling Federation publishes a separate named Karakucak competition code. UWW verifies a completed second World Championship in 2026. Keep Karakucak separate from oil wrestling and other Turkish traditional wrestling rules.",
+      "reference": "data/atlas-wiki-i051-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://cdn.uww.org/2025-07/karakucak_style-rules.pdf#page=1",
+          "https://uww.org/articles/turkiye-hosts-karakucak-world-championships-ankara",
+          "https://tggf.org.tr/karakucak-guresi-2/"
+        ]
+      },
+      "dossier": null,
+      "dossierEvidenceState": "pending",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D237"
+    },
+    {
+      "candidateId": "WIKI-b9d032e5c7753c12",
+      "label": "Leonese wrestling",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1246"
+      ],
+      "firstReview": "data/atlas-wiki-i051-first-review.json",
+      "acceptanceBasis": "The provincial sports authority publishes competition guidance tied to the Leonese federation rules. An identifiable 2026 Liga de Verano winner and season awards confirm an active distinct code. Preserve women's and men's weight categories and team league editions.",
+      "reference": "data/atlas-wiki-i051-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.dipudeporte.es/wp-content/uploads/NORMATIVA-LUCHA-LEONESA-2024-25-competiciones-hasta-dic-2024.pdf#page=4",
+          "https://www.diariodevalderrueda.es/texto-diario/mostrar/6083430/lucha-leonesa-reconoce-quintana-ruedaa-mejores-luchadores-2026",
+          "https://cadenaser.com/castillayleon/2026/09/16/la-madrilena-maria-cabas-reina-en-el-corro-primera-foranea-en-ser-campeona-de-lucha-leonesa-radio-leon/"
+        ]
+      },
+      "dossier": null,
+      "dossierEvidenceState": "pending",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D238"
+    },
+    {
+      "candidateId": "WIKI-71261a018ff938a2",
+      "label": "Mongolian wrestling",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1250"
+      ],
+      "firstReview": "data/atlas-wiki-i052-first-review.json",
+      "acceptanceBasis": "UNESCO ICM verifies Bökh as Mongolian traditional wrestling and the 2026 National Naadam and World Nomad Games supply distinct dated competition evidence. Use the descriptive candidate as the single profile identity. Record State Lion and State Wide Champion as ranks or titles of a participant, distinct from event result and from region-specific code variants.",
+      "reference": "data/atlas-wiki-i052-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.unescoicm.org/en/global_arts/view/56",
+          "https://montsame.mn/en/article/state-lion-orkhonbayar-wins-national-wrestling-tournament-ea",
+          "https://montsame.mn/en/article/anar-wins-gold-in-mongolian-wrestling-at-world-nomad-games",
+          "https://ich.unesco.org/en/RL/naadam-the-mongolian-festival-of-the-three-manly-games-00395"
+        ]
+      },
+      "dossier": null,
+      "dossierEvidenceState": "pending",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D239",
+      "sameScopeWikiCandidates": [
+        {
+          "candidateId": "WIKI-2504b5803ade3157",
+          "occurrenceIds": [
+            "WIKI-OCC-1228"
+          ],
+          "scopeEvidence": {
+            "usage": "research_scope_only",
+            "firstReview": "data/atlas-wiki-i051-first-review.json",
+            "basis": "UNESCO ICM identifies Bokh or Bukh as traditional Mongolian wrestling and documents regional variants. Use it as an alias of the canonical research candidate Mongolian wrestling. Khalkh and Ujumchin variations can carry additional scope later if event rules support it.",
+            "sourceUrls": [
+              "https://www.unescoicm.org/en/global_arts/view/56",
+              "https://ich.unesco.org/en/RL/naadam-the-mongolian-festival-of-the-three-manly-games-00395"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "candidateId": "WIKI-da5234d1689aa60c",
+      "label": "Banana Ball",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0360"
+      ],
+      "firstReview": "data/atlas-wiki-i017-first-review.json",
+      "acceptanceBasis": "Explicit named rules and separate organized league justify a bounded research profile. Preserve baseball parent context and commercial organizer scope.",
+      "reference": "data/atlas-wiki-i017-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "format_candidate",
+        "sourceUrls": [
+          "https://bananaball.com/rules/",
+          "https://bananaball.com/schedule/"
+        ]
+      },
+      "dossier": "atlas-dossier-banana-ball.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D073"
+    },
+    {
+      "candidateId": "WIKI-73d37585ba28185b",
+      "label": "Wiffleball",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0379"
+      ],
+      "firstReview": "data/atlas-wiki-i017-first-review.json",
+      "acceptanceBasis": "Original named rules plus an official organized-play directory support a distinct research identity. Competition-specific rules must be obtained separately because the manufacturer explicitly allows customization.",
+      "reference": "data/atlas-wiki-i017-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "format_candidate",
+        "sourceUrls": [
+          "https://wiffle.com/play/learn-to-play",
+          "https://wiffle.com/play"
+        ]
+      },
+      "dossier": "atlas-dossier-wiffleball.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D077"
+    },
+    {
+      "candidateId": "WIKI-8737c7306082d1b8",
+      "label": "16-inch softball",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0397"
+      ],
+      "firstReview": "data/atlas-wiki-i018-first-review.json",
+      "acceptanceBasis": "NSA separately codifies sixteen-inch rules and USA Softball recognizes named championship categories. This supports profiling the format without creating a parent-softball duplicate.",
+      "reference": "data/atlas-wiki-i018-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://playnsa.com/wp-content/uploads/2025/01/2025-Slow-Pitch-Rule-Book-P.pdf",
+          "https://www.usasoftball.com/wp-content/uploads/sites/120/2026/05/USAS-Procedural-Code-5.27.26.pdf"
+        ]
+      },
+      "dossier": "atlas-dossier-16-inch-softball.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D080",
+      "researchTitle": "16-inch softball (Chicago rules)"
+    },
+    {
+      "candidateId": "WIKI-a5c9d165a635c768",
+      "label": "Last man stands cricket",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0423"
+      ],
+      "firstReview": "data/atlas-wiki-i019-first-review.json",
+      "acceptanceBasis": "Distinct organizer rules and dated national championship coverage establish a recognizable named competition format beyond generic social cricket.",
+      "reference": "data/atlas-wiki-i019-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "format_candidate",
+        "sourceUrls": [
+          "https://www.lastmanstands.com/lms-cricket-rules",
+          "https://www.lastmanstands.com/lms-news"
+        ]
+      },
+      "dossier": "atlas-dossier-last-man-stands-cricket.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D086",
+      "researchTitle": "Last Man Stands cricket"
+    },
+    {
+      "candidateId": "WIKI-e56d5ee523df9c4c",
+      "label": "100-ball cricket",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0428"
+      ],
+      "firstReview": "data/atlas-wiki-i019-first-review.json",
+      "acceptanceBasis": "The named competition and separate formal playing conditions justify a format-level profile. Preserve cricket as parent and do not generalize The Hundred conditions to every hundred-ball league.",
+      "reference": "data/atlas-wiki-i019-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "format_candidate",
+        "sourceUrls": [
+          "https://www.thehundred.com/info/competition-rules",
+          "https://resources.ecb.co.uk/ecb/document/2025/03/20/7b30895d-cccf-4e7e-ae29-50a0e53b0f31/The-Hundred-2025.pdf"
+        ]
+      },
+      "dossier": "atlas-dossier-100-ball-cricket.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D087",
+      "researchTitle": "100-ball cricket (The Hundred)"
+    },
+    {
+      "candidateId": "WIKI-7e2a4e55c45872c3",
+      "label": "Leg cricket",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0439"
+      ],
+      "firstReview": "data/atlas-wiki-i020-first-review.json",
+      "acceptanceBasis": "Named rulebook and federation national championship programme support a separate sport research scope rather than a synonym for ordinary cricket. Federation recognition statements remain attributed claims.",
+      "reference": "data/atlas-wiki-i020-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.legcricketindia.com/rule-book",
+          "https://legcricketindia.com/a-g-m-"
+        ]
+      },
+      "dossier": "atlas-dossier-leg-cricket.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D089"
+    },
+    {
+      "candidateId": "WIKI-022e4c26a05e5b34",
+      "label": "Palant",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0461"
+      ],
+      "firstReview": "data/atlas-wiki-i021-first-review.json",
+      "acceptanceBasis": "Association rules and an explicitly named dated Polish championship establish a distinct modern competition scope. Preserve regional/historical variation outside those standardized rules.",
+      "reference": "data/atlas-wiki-i021-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "format_candidate",
+        "sourceUrls": [
+          "https://palantpowraca.pl/zasady-gry/",
+          "https://palantpowraca.pl/szkoly/"
+        ]
+      },
+      "dossier": "atlas-dossier-palant.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D093"
+    },
+    {
+      "candidateId": "WIKI-4d7b4b81b0d48b56",
+      "label": "Schlagball",
+      "scopeType": "discipline",
+      "existingArchiveIds": [
+        "SP-0138"
+      ],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0462"
+      ],
+      "firstReview": "data/atlas-wiki-i021-first-review.json",
+      "acceptanceBasis": "Specialist club separately describes the sport and a named tournament programme including the German championship. These two same-owner primary pages support research identity only.",
+      "reference": "data/atlas-wiki-i021-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "scope_hold",
+        "sourceUrls": [
+          "https://www.schlagball-hamburg.de/sport",
+          "https://www.schlagball-hamburg.de/"
+        ]
+      },
+      "dossier": "atlas-dossier-schlagball.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D093"
     }
   ]
 }

@@ -184,3 +184,7 @@ These four objectives extend the Atlas roadmap; Design chat owns dashboard prese
 - [NFL 2025 regular season measurement](https://www.sportsmediawatch.com/2026/01/nfl-regular-season-viewership-cbs-nbc-top-season/)
 - [NBA 2024/25 national telecasts](https://www.sportsmediawatch.com/2025/04/nba-regular-season-viewership-down-slightly/)
 - [ICC 2023 World Cup viewing minutes](https://www.icc-cricket.com/media-releases/biggest-cricket-world-cup-ever-smashes-broadcast-and-digital-records)
+
+## England live-sport survey
+
+The 2025/26 DCMS survey uses two different measures. In Table N1, 54% of all England online respondents aged 16 and over reported watching live football on TV. The combined football row overlaps the men's and women's rows. Among people who attended a live sporting event and answered the sport question, 63% reported attending football. Overall attendance was 30% on a separate general-population base. The ledger stores weighted shares, 95% confidence intervals, source row numbers and the relevant unweighted base. England stays separate from UK-wide results. Rugby and motorsport groups retain the boundaries used in the survey, and none of these values is a league or match rating. [Official report and table release](https://www.gov.uk/government/statistics/community-and-engagement-survey-202526-live-sport-and-gambling)

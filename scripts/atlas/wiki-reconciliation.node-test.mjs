@@ -154,8 +154,15 @@ test('accepted research identities preserve occurrence provenance and have no pr
     for (const alias of row.sameScopeWikiCandidates ?? []) {
       assert.ok(!wikiAliasIds.has(alias.candidateId), alias.candidateId)
       const pair = [row.candidateId, alias.candidateId].sort()
-      assert.ok(load('cross-batch-review').relationships.some(relation => relation.kind === 'repeated_scope'
-        && relation.subjects.map(subject => subject.candidateId).sort().join() === pair.join()))
+      const originalMatch = load('cross-batch-review').relationships.some(relation => relation.kind === 'repeated_scope'
+        && relation.subjects.map(subject => subject.candidateId).sort().join() === pair.join())
+      if (!originalMatch) {
+        const evidence = alias.scopeEvidence
+        assert.ok(evidence?.basis && evidence.usage === 'research_scope_only')
+        assert.ok(evidence.sourceUrls?.length >= 2 && evidence.sourceUrls.every(url => url.startsWith('https://')))
+        const original = JSON.parse(read('docs/' + evidence.firstReview))
+        assert.ok(original.records.some(record => record.candidateId === alias.candidateId))
+      }
       assert.deepEqual(alias.occurrenceIds, candidates.get(alias.candidateId).occurrences.map(item => item.occurrenceId))
       wikiAliasIds.add(alias.candidateId)
       linkedWikiAliases++
@@ -270,7 +277,12 @@ test('frozen candidates count once regardless of review, alias and admission his
   const acceptance = load('accepted-research-identities')
   const standalone = load('standalone-sport-review')
   const nested = load('nested-scope-review')
-  const result = candidateProgress(baseline, firstReviews, acceptance, standalone, nested)
+  const holds = load('followup-holds').records
+  const result = candidateProgress(baseline, firstReviews, acceptance, standalone, nested, undefined, holds)
+  assert.equal(result.stages.followupUnresolved, holds.length)
+  const unresolved = candidateProgress(baseline, firstReviews, acceptance, standalone, nested, 'followup_unresolved', holds)
+  assert.deepEqual(unresolved.candidates.map(row=>row.candidateId), holds.map(row=>row.candidateId))
+  assert.throws(() => candidateProgress(baseline, firstReviews, acceptance, standalone, nested, undefined, [...holds, holds[0]]), /repeated candidate decision/)
   assert.equal(result.candidateCount, candidates.size)
   assert.equal(Object.values(result.stages).reduce((sum, n) => sum + n, 0), candidates.size)
   assert.equal(result.stages.admittedWithDraft, acceptance.counts.dossiersWithStagedEvidence)
@@ -282,7 +294,7 @@ test('frozen candidates count once regardless of review, alias and admission his
     sheet.records.map(row => [row.candidateId, { batchId: sheet.batchId, label: row.sourceLabel, decision: row.decision }])))
   const listed = new Set()
   for (const [decision, count] of Object.entries(result.firstReviewOnlyByDecision)) {
-    const queue = candidateProgress(baseline, firstReviews, acceptance, standalone, nested, decision)
+    const queue = candidateProgress(baseline, firstReviews, acceptance, standalone, nested, decision, holds)
     assert.equal(queue.candidateCount, count)
     for (const { candidateId, ...review } of queue.candidates) {
       assert.equal(listed.has(candidateId), false)
@@ -295,7 +307,7 @@ test('frozen candidates count once regardless of review, alias and admission his
     assert.equal(listed.has(entry.candidateId), false)
     for (const alias of entry.sameScopeWikiCandidates ?? []) assert.equal(listed.has(alias.candidateId), false)
   }
-  for (const entry of [...standalone.records, ...nested.records]) assert.equal(listed.has(entry.candidateId), false)
+  for (const entry of [...standalone.records, ...nested.records, ...holds]) assert.equal(listed.has(entry.candidateId), false)
   assert.throws(() => candidateProgress(baseline, firstReviews, acceptance, standalone, nested, 'typo'), /Unknown first-review decision/)
 })
 
