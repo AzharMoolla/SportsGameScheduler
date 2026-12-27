@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I074",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:30:13.475Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "bench": "https://www.ukbra.org.uk/about/about-benchrest-shooting/",
+    "para": "https://www.paralympic.org/shooting/about",
+    "issf": "https://www.issf-sports.org/issf/championships",
+    "prs": "https://www.precisionrifleseries.com/series?id=3",
+    "field": "https://www.world-field-target-federation.org/about",
+    "pistol": "https://www.pistol.org.au/events/356985",
+    "icfra": "https://icfra.com/",
+    "ipsc": "https://www.ipsc.org/category/worldshoot/",
+    "idpa": "https://idpa.com/news/victory-necessary-sports-to-sponsor-the-2026-idpa-national-championship-presented-by-jp-enterprises",
+    "sass": "https://www.sassnet.com/sass_world_championship_-_end_of_trail",
+    "ibu": "https://www.biathlonworld.com/en/discover-biathlon/how-it-works/competition-formats",
+    "ibf": "https://bowling.sport/about-ibf/",
+    "laser": "https://www.uipmworld.org/sport/uipm-laser-run",
+    "ioc": "https://stillmed.olympics.com/media/Documents/Olympic-Games/Factsheets/The-Olympic-Winter-Games.pdf",
+    "uipm": "https://www.uipmworld.org/sport/uipm-modern-pentathlon",
+    "fin": "https://metsastajaliitto.fi/en/association/get-involved/competitive-activities"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-a3e7bc81c6165478",
+      "sourceLabel": "Benchrest shooting",
+      "sourceOccurrences": [
+        "WIKI-OCC-1709"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "bench"
+      ],
+      "note": "A national association maintains this named competition discipline.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c440f17c6fd1b1ae",
+      "sourceLabel": "Paralympic rifle events",
+      "sourceOccurrences": [
+        "WIKI-OCC-1710",
+        "WIKI-OCC-1713",
+        "WIKI-OCC-2331"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "para"
+      ],
+      "note": "The governing Para sport page distinguishes rifle divisions within shooting Para sport.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ea681c067647312e",
+      "sourceLabel": "Handgun",
+      "sourceOccurrences": [
+        "WIKI-OCC-1711"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "issf",
+        "para"
+      ],
+      "note": "The equipment label spans multiple sporting disciplines. Use the exact event identity during reconciliation.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7fe4b34f3027f750",
+      "sourceLabel": "Field shooting",
+      "sourceOccurrences": [
+        "WIKI-OCC-1714"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "field"
+      ],
+      "note": "A similar field target discipline has governing evidence. An exact event or federation for field shooting in this context remains open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-15ad3269c4daf5da",
+      "sourceLabel": "Precision rifle competition",
+      "sourceOccurrences": [
+        "WIKI-OCC-1715"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "prs"
+      ],
+      "note": "Multiple series divisions establish competition context. The generic discipline remains separate from this organizer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-064dff17748db125",
+      "sourceLabel": "Precision Rifle Series",
+      "sourceOccurrences": [
+        "WIKI-OCC-1716"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "prs"
+      ],
+      "note": "The name identifies a particular organizer or series. Preserve its competition-type identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-44c432bf57a183e0",
+      "sourceLabel": "Field target",
+      "sourceOccurrences": [
+        "WIKI-OCC-1717"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "field"
+      ],
+      "note": "The World Field Target Federation identifies a separate discipline.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-336be1b1fe327544",
+      "sourceLabel": "Metallic silhouette shooting",
+      "sourceOccurrences": [
+        "WIKI-OCC-1718"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "pistol"
+      ],
+      "note": "Pistol Australia publishes a 2026 world championship listing with exact competition name.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-02e9ab683fa010b9",
+      "sourceLabel": "ICFRA Palma and F-Class",
+      "sourceOccurrences": [
+        "WIKI-OCC-1719"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "split_required",
+      "evidenceIds": [
+        "icfra"
+      ],
+      "note": "This combined label joins two ICFRA competition families. Give each separate review.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-43dea5a90a2486bd",
+      "sourceLabel": "Plinking",
+      "sourceOccurrences": [
+        "WIKI-OCC-1720"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Informal activity label. A governing competition tied to this usage remains open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-590270aa5ba7af10",
+      "sourceLabel": "Practical shooting",
+      "sourceOccurrences": [
+        "WIKI-OCC-1721"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "ipsc"
+      ],
+      "note": "The organizing discipline contains specific matches and divisions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2f88c96531c32e10",
+      "sourceLabel": "International Practical Shooting Confederation",
+      "sourceOccurrences": [
+        "WIKI-OCC-1722"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "ipsc"
+      ],
+      "note": "Organization identity. Associate individual competition records with their sanctioning body.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8c424a4ecb87af57",
+      "sourceLabel": "International Defensive Pistol Association",
+      "sourceOccurrences": [
+        "WIKI-OCC-1723"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "idpa"
+      ],
+      "note": "Organization identity documented by its national championship notice.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-528c1ef17ce1b915",
+      "sourceLabel": "Multigun",
+      "sourceOccurrences": [
+        "WIKI-OCC-1724"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "ipsc"
+      ],
+      "note": "Related organizer competitions exist. Identify the exact sanctioning series, label and dated fixture before assigning scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a4fb9b51a7746d94",
+      "sourceLabel": "Cowboy action shooting",
+      "sourceOccurrences": [
+        "WIKI-OCC-1725"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "sass"
+      ],
+      "note": "Official world championship identifies a defined sporting event format.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-fd471009b89f5028",
+      "sourceLabel": "Pistol dueling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1726"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "The ambiguous label can reference historical violence or a sporting reconstruction. Require historical or governed sporting context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d46006fe043ab7e6",
+      "sourceLabel": "Air baseball",
+      "sourceOccurrences": [
+        "WIKI-OCC-1733"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Exact sport identity and dateable competition are unresolved.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c6f92e35c46d277c",
+      "sourceLabel": "Biathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-1734",
+        "WIKI-OCC-1978"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0347"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "ibu"
+      ],
+      "note": "The IBU lists separate formats under its winter sport.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-92027fb16940f0cc",
+      "sourceLabel": "Bowling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1735"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "ibf"
+      ],
+      "note": "IBF evidence concerns bowling generally. The shooting-section occurrence needs a confirmed relationship or separate classification.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ebfa6b9fbc2c289a",
+      "sourceLabel": "Field running",
+      "sourceOccurrences": [
+        "WIKI-OCC-1736"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "The label needs dated organizer evidence and separation from similar cross-country and multi-event terms.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-594fa416dc67e9b9",
+      "sourceLabel": "Ice baseball",
+      "sourceOccurrences": [
+        "WIKI-OCC-1737"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Exact sport identity and dateable competition are unresolved.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-43229d722ab9164c",
+      "sourceLabel": "Laser-run",
+      "sourceOccurrences": [
+        "WIKI-OCC-1738",
+        "WIKI-OCC-1998"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "laser"
+      ],
+      "note": "UIPM offers a dedicated competition discipline and links it to pentathlon.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-52df273f09384277",
+      "sourceLabel": "Military patrol",
+      "sourceOccurrences": [
+        "WIKI-OCC-1739",
+        "WIKI-OCC-1979"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "ioc"
+      ],
+      "note": "The IOC historical factsheet provides Winter Olympic program context. Present-day competition needs separate evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4443947aa5c1bd34",
+      "sourceLabel": "Modern pentathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-1740",
+        "WIKI-OCC-1997"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0342"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "uipm"
+      ],
+      "note": "UIPM documents the distinct multisport discipline.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1be77f1c47929111",
+      "sourceLabel": "Moose biathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-1741"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "fin"
+      ],
+      "note": "The Finnish association supplies a national competitive activities lead. Verify exact Finnish discipline name and edition mapping separately.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}

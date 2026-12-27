@@ -97,11 +97,16 @@ through [WIKI-I064](data/atlas-wiki-i064-first-review.json) finish combat sports
 flying-disc sports, gymnastics, kite sports and the first motorsport classes.
 [WIKI-I065](data/atlas-wiki-i065-first-review.json) through
 [WIKI-I072](data/atlas-wiki-i072-first-review.json) cover motorsport, orienteering,
-pedal vehicles and skating. Across all 72 first reviews, 1,549 candidate IDs and
-1,911 source occurrences are unique. There are 240 scope decisions or splits and
-66 provisional photo leads awaiting specific rights review. The
+pedal vehicles and skating. [WIKI-I073](data/atlas-wiki-i073-first-review.json) through
+[WIKI-I079](data/atlas-wiki-i079-first-review.json) cover sanctioned target sports,
+combined events, ice and roller skating, skiing and sliding sports. Across all 79 first
+reviews, 1,681 candidate IDs and 2,070 source occurrences are unique. There are 266
+scope decisions or splits and 66 provisional photo leads awaiting specific rights review. The
 [Baseball5 dossier](atlas-dossier-baseball5.md) adds dated event, venue, rules and
-historical Japan viewing evidence. The tracker identifies the first untouched batch.
+historical Japan viewing evidence. The [2026 INDY NXT matrix](atlas-viewing-indy-nxt-2026.json)
+records the separate INDYCAR LIVE series column for all 40 markets and names season
+broadcasters for seven. It carries no current playback or rights allocation claim. The
+tracker identifies the first untouched batch.
 [Photo evidence](atlas-wiki-photo-evidence.md) records individual file licenses and credits
 for Baseball5, Pesäpallo and Taekkyeon.
 The [two-sided reconciliation](data/atlas-wiki-reconciliation.json) links original SP IDs,

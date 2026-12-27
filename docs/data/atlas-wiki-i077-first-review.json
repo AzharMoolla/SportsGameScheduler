@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I077",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:32:55.511Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "ws": "https://www.worldskate.org/",
+    "roll": "https://www.rollball.org/history.php",
+    "fis": "https://www.fis-ski.com/DB/roller-skiing/calendar-results.html",
+    "slalom": "https://www.worldskate.org/component/phocadownload/category/1352-bulletin.html?download=6755%3Abulletin-01-world-skate-games-2024-skateboarding-slalom",
+    "park": "https://www.worldskate.org/skateboarding/about/regulations.html?download=5133%3Afacility-certification-rules-vesrion-1-0-october-2021"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-a56ce79a65c707e4",
+      "sourceLabel": "Road skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1790"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "ws"
+      ],
+      "note": "Road is a surface descriptor and competition category in some disciplines. Clarify the exact label and organizer before assigning scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1ef7927ec742fdae",
+      "sourceLabel": "Roller basketball",
+      "sourceOccurrences": [
+        "WIKI-OCC-1791"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "roll"
+      ],
+      "note": "International Roll Ball is a distinct named team sport. Direct evidence needed before associating it with generic roller basketball.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3c08e8f287ad45da",
+      "sourceLabel": "Roller skiing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1792",
+        "WIKI-OCC-1838"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fis"
+      ],
+      "note": "FIS maintains a roller skiing results calendar. Link to its cross-season relationship without merging event feeds.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e68a4c6466d00c2f",
+      "sourceLabel": "Grass surfing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1797"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "The label could refer to multiple recreation or board-sport formats. Confirm an organized competition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d6eacad07aa6d516",
+      "sourceLabel": "Skateboarding trick",
+      "sourceOccurrences": [
+        "WIKI-OCC-1800"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "ws"
+      ],
+      "note": "A trick is a component of judged competition. The exact contest discipline determines event identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1f5b985870bf7821",
+      "sourceLabel": "Skatepark",
+      "sourceOccurrences": [
+        "WIKI-OCC-1801"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "park"
+      ],
+      "note": "World Skate certifies this facility type. Preserve the venue context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9f3aaf6a098fc724",
+      "sourceLabel": "Slalom skateboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-1802"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0441"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "slalom"
+      ],
+      "note": "World Skate Games bulletin names skateboard slalom events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7df06519c3f5fe54",
+      "sourceLabel": "Street skateboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-1804"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "ws"
+      ],
+      "note": "World Skate recognizes street skateboard competition separate from park.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-00ecae09d5160bc6",
+      "sourceLabel": "Vert skateboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-1806"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "ws"
+      ],
+      "note": "The skateboard variant needs exact vert contest and ruleset review separately from inline vert.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}

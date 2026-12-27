@@ -1,0 +1,694 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "researchedAt": "2026-12-27T08:31:50.914Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "currentPlaybackTested": false,
+  "season": {
+    "competitionRef": "motorsport:indy-nxt",
+    "candidateId": "WIKI-a609dd167ea95888",
+    "canonicalCompetitionId": null,
+    "year": 2026,
+    "announcedStart": "2026-03-01",
+    "announcedEnd": "2026-09-06",
+    "state": "ended"
+  },
+  "marketScope": {
+    "file": "docs/data/atlas-wiki-research-plan.json",
+    "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928",
+    "regionalOrWorldwideRights": false
+  },
+  "sources": [
+    {
+      "id": "NXT26-S1",
+      "url": "https://www.indycar.com/-/media/Files/2026/News/OTT_TERRITORIES_2026.pdf",
+      "publishedDate": "2026-02-19",
+      "role": "Platform access schedule",
+      "evidenceRef": "Pages 1–9, last column named INDY NXT. The preceding columns belong to the top series.",
+      "checkedAt": "2026-12-27T08:31:50.914Z",
+      "sourceReadingOnly": true
+    },
+    {
+      "id": "NXT26-S2",
+      "url": "https://www.indycar.com/news/2026/02/02-19-international-tv",
+      "publishedDate": "2026-02-19",
+      "role": "Series operator international broadcaster list",
+      "evidenceRef": "INDY NXT paragraph and its continuation. Regional wording retained separately.",
+      "checkedAt": "2026-12-27T08:31:50.914Z",
+      "sourceReadingOnly": true
+    },
+    {
+      "id": "NXT26-S3",
+      "url": "https://www.indycar.com/news/2025/12/12-19-nxt-tv-times-2026",
+      "publishedDate": "2025-12-19",
+      "role": "US schedule and season bounds as announced",
+      "evidenceRef": "Opening and closing dates, partner coverage and streaming paragraphs.",
+      "checkedAt": "2026-12-27T08:31:50.914Z",
+      "sourceReadingOnly": true
+    },
+    {
+      "id": "NXT26-S4",
+      "url": "https://motowizja.pl/indy-nxt-w-motowizji-ogladaj-wystepy-tymka-kucharczyka-na-zywo-i-z-polskim-komentarzem/",
+      "publishedDate": null,
+      "role": "Polish broadcaster season notice",
+      "evidenceRef": "Series viewing and Polish commentary announcement.",
+      "checkedAt": "2026-12-27T08:31:50.914Z",
+      "sourceReadingOnly": true
+    },
+    {
+      "id": "NXT26-S5",
+      "url": "https://www.foxsports.com/stories/motor/2026-indy-nxt-series-schedule",
+      "publishedDate": null,
+      "role": "US broadcaster event schedule destination",
+      "evidenceRef": "2026 races and FOX coverage.",
+      "checkedAt": "2026-12-27T08:31:50.914Z",
+      "sourceReadingOnly": true
+    },
+    {
+      "id": "NXT26-S6",
+      "url": "https://sport.sky.it/motori/2026/02/23/indycar-2026-gara-st-petersburg-news",
+      "publishedDate": "2026-02-23",
+      "role": "Italian broadcaster season guide",
+      "evidenceRef": "INDY NXT section in the 2026 Sky Sport preview.",
+      "checkedAt": "2026-12-27T08:31:50.914Z",
+      "sourceReadingOnly": true
+    }
+  ],
+  "directPlatform": {
+    "name": "INDYCAR LIVE",
+    "destination": "https://www.indycarlive.com/",
+    "destinationKind": "official_platform_home",
+    "historicalEvidence": "Only the INDY NXT column is captured. Yes does not specify package, race-by-race availability or replay expiry. Instant Replay is the exact historical US listing. No applies only to this platform and historical listing."
+  },
+  "namedBroadcastObservations": [
+    {
+      "market": "BR",
+      "broadcaster": "ESPN",
+      "destination": null,
+      "destinationKind": null,
+      "sourceIds": [
+        "NXT26-S2"
+      ],
+      "content": "season_race_coverage",
+      "rightsHolder": null,
+      "rightsTerm": null,
+      "blackouts": "unknown",
+      "package": "unknown",
+      "currentAvailability": "unknown"
+    },
+    {
+      "market": "CA",
+      "broadcaster": "REV TV",
+      "destination": null,
+      "destinationKind": null,
+      "sourceIds": [
+        "NXT26-S2"
+      ],
+      "content": "season_race_coverage",
+      "rightsHolder": null,
+      "rightsTerm": null,
+      "blackouts": "unknown",
+      "package": "unknown",
+      "currentAvailability": "unknown"
+    },
+    {
+      "market": "GB",
+      "broadcaster": "Sky Sports",
+      "destination": null,
+      "destinationKind": null,
+      "sourceIds": [
+        "NXT26-S2"
+      ],
+      "content": "season_race_coverage",
+      "rightsHolder": null,
+      "rightsTerm": null,
+      "blackouts": "unknown",
+      "package": "unknown",
+      "currentAvailability": "unknown"
+    },
+    {
+      "market": "IT",
+      "broadcaster": "Sky Sport",
+      "destination": "https://sport.sky.it/motori/2026/02/23/indycar-2026-gara-st-petersburg-news",
+      "destinationKind": "historical_guide",
+      "sourceIds": [
+        "NXT26-S2",
+        "NXT26-S6"
+      ],
+      "content": "season_race_coverage",
+      "rightsHolder": null,
+      "rightsTerm": null,
+      "blackouts": "unknown",
+      "package": "unknown",
+      "currentAvailability": "unknown"
+    },
+    {
+      "market": "PL",
+      "broadcaster": "Motowizja",
+      "destination": "https://motowizja.pl/indy-nxt-w-motowizji-ogladaj-wystepy-tymka-kucharczyka-na-zywo-i-z-polskim-komentarzem/",
+      "destinationKind": "historical_guide",
+      "sourceIds": [
+        "NXT26-S2",
+        "NXT26-S4"
+      ],
+      "content": "season_race_coverage",
+      "rightsHolder": null,
+      "rightsTerm": null,
+      "blackouts": "unknown",
+      "package": "unknown",
+      "currentAvailability": "unknown"
+    },
+    {
+      "market": "PL",
+      "broadcaster": "Tymek Kucharczyk official site",
+      "destination": "https://tymekkucharczyk.pl/",
+      "destinationKind": "historical_stream_destination",
+      "sourceIds": [
+        "NXT26-S2"
+      ],
+      "content": "season_race_coverage",
+      "rightsHolder": null,
+      "rightsTerm": null,
+      "blackouts": "unknown",
+      "package": "unknown",
+      "currentAvailability": "unknown"
+    },
+    {
+      "market": "PT",
+      "broadcaster": "Sport TV",
+      "destination": null,
+      "destinationKind": null,
+      "sourceIds": [
+        "NXT26-S2"
+      ],
+      "content": "season_race_coverage",
+      "rightsHolder": null,
+      "rightsTerm": null,
+      "blackouts": "unknown",
+      "package": "unknown",
+      "currentAvailability": "unknown"
+    },
+    {
+      "market": "US",
+      "broadcaster": "FOX Sports (FS1 and FS2)",
+      "destination": "https://www.foxsports.com/stories/motor/2026-indy-nxt-series-schedule",
+      "destinationKind": "historical_guide",
+      "sourceIds": [
+        "NXT26-S3",
+        "NXT26-S5"
+      ],
+      "content": "season_race_coverage",
+      "rightsHolder": null,
+      "rightsTerm": null,
+      "blackouts": "unknown",
+      "package": "unknown",
+      "currentAvailability": "unknown"
+    }
+  ],
+  "regionalLeads": [
+    {
+      "regionAsPublished": "Latin America",
+      "broadcaster": "ESPN",
+      "sourceId": "NXT26-S2",
+      "countryList": null
+    },
+    {
+      "regionAsPublished": "Nordics",
+      "broadcaster": "Viaplay",
+      "sourceId": "NXT26-S2",
+      "countryList": null
+    }
+  ],
+  "marketMatrix": [
+    {
+      "market": "AE",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 3,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "AR",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 9,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "AT",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 1,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "AU",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 7,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "BE",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 1,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "BR",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 9,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [
+        "ESPN"
+      ],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "CA",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 9,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [
+        "REV TV"
+      ],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "CH",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 2,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "CN",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 6,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "DE",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 1,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "DK",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 1,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "EG",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 3,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "ES",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 2,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "FI",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 1,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "FR",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 1,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "GB",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 2,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [
+        "Sky Sports"
+      ],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "GH",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 4,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "ID",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 6,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "IE",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 1,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "IN",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 6,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "IT",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 1,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [
+        "Sky Sport"
+      ],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "JP",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 6,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "KE",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 4,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "KR",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 6,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "LU",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 2,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "MA",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 3,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "MX",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 9,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "NG",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 5,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "NL",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 2,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "NO",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 2,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "NZ",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 7,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "PL",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 2,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [
+        "Motowizja",
+        "Tymek Kucharczyk official site"
+      ],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "PT",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 2,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [
+        "Sport TV"
+      ],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "QA",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 3,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "RU",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 2,
+      "directPlatformColumnValue": "No",
+      "historicalDirectPlatform": "publisher_listed_unavailable",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "SA",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 3,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "SE",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 2,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "TR",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 2,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "US",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 9,
+      "directPlatformColumnValue": "Instant Replay",
+      "historicalDirectPlatform": "publisher_listed_instant_replay",
+      "historicalNamedBroadcasters": [
+        "FOX Sports (FS1 and FS2)"
+      ],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "ZA",
+      "directPlatformSourceId": "NXT26-S1",
+      "directPlatformPage": 5,
+      "directPlatformColumnValue": "Yes",
+      "historicalDirectPlatform": "publisher_listed_availability",
+      "historicalNamedBroadcasters": [],
+      "currentLive": "unknown",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    }
+  ],
+  "counts": {
+    "markets": 40,
+    "listedAvailable": 38,
+    "listedInstantReplay": 1,
+    "listedUnavailable": 1,
+    "marketsWithNamedBroadcasters": 7,
+    "currentPlaybackVerified": 0
+  },
+  "refresh": {
+    "trigger": "Research the next season when an official dated access schedule or broadcaster announcement appears.",
+    "rollForward": false
+  }
+}

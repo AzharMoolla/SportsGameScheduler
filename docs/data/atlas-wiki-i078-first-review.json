@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I078",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:33:34.121Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "alpine": "https://www.fis-ski.com/DB/general/live.html?sectorcode=AL",
+    "para": "https://www.paralympic.org/alpine-skiing",
+    "free": "https://www.usskiandsnowboard.org/news/us-ski-snowboard-announces-2026-27-fis-domestic-world-cup-schedule",
+    "cross": "https://www.fis-ski.com/DB/freestyle-freeski/ski-cross/calendar-results.html?eventselection=",
+    "moguls": "https://www.fis-ski.com/freestyle/news/moguls-aerials-2025-26/freestyle-101-the-basics-of-moguls-and-aerials",
+    "history": "https://www.fis-ski.com/freestyle/news/moguls-aerials-2024-25/new-episode-of-this-is-fis100-delves-into-the-rich-history-and-exciting-future-of-freestyle-skiing",
+    "speed": "https://www.fis-ski.com/DB/speed-skiing/calendar-results.html",
+    "mono": "https://monoski-france.com/page/3/",
+    "nordic": "https://assets.fis-ski.com/f/252177/x/46d75109f7/wc-cal_nordic26-27.pdf",
+    "tele": "https://www.fis-ski.com/telemark/news/2025-26/speed-style-spectacle-telemarks-rise-and-stars-to-watch-25-26",
+    "sledge": "https://www.paralympicheritage.org.uk/ice-sledge-speed-racing",
+    "ismf": "https://ismf-ski.com/events-results/calendar/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-c3d70cacd8981791",
+      "sourceLabel": "Alpine skiing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1807"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0477"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "alpine"
+      ],
+      "note": "FIS maintains a separate live results sector across alpine disciplines.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-69dd9a63c6b39821",
+      "sourceLabel": "Downhill",
+      "sourceOccurrences": [
+        "WIKI-OCC-1808"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "alpine"
+      ],
+      "note": "An alpine event classification here. Preserve scope separate from downhill entries in other sports.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-309b9c387310c0ad",
+      "sourceLabel": "Super-G",
+      "sourceOccurrences": [
+        "WIKI-OCC-1809"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "alpine"
+      ],
+      "note": "FIS publishes a distinct super-G event classification in alpine skiing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-01caeb8db0c5f48f",
+      "sourceLabel": "Freeskiing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1810"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "free"
+      ],
+      "note": "The national federation distinguishes its sanctioned freeski events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f00b0b1be3bd6a46",
+      "sourceLabel": "Giant slalom",
+      "sourceOccurrences": [
+        "WIKI-OCC-1811"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "alpine"
+      ],
+      "note": "FIS distinguishes giant slalom within the alpine calendar.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ade44d96d3192a96",
+      "sourceLabel": "Slalom",
+      "sourceOccurrences": [
+        "WIKI-OCC-1812"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "alpine"
+      ],
+      "note": "The snow heading resolves this occurrence to alpine slalom.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2a5a1c4dcac08877",
+      "sourceLabel": "Alpine skiing combined",
+      "sourceOccurrences": [
+        "WIKI-OCC-1813"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "alpine"
+      ],
+      "note": "Keep the season-specific combined event identity and verify the variant when resolving fixtures.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-73e25932633ad0fc",
+      "sourceLabel": "Para-alpine skiing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1814",
+        "WIKI-OCC-2312"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "para"
+      ],
+      "note": "The Paralympic sport page gives separate competition and classification context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c4af5deba48eb388",
+      "sourceLabel": "Freestyle skiing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1815"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "moguls",
+        "free"
+      ],
+      "note": "The FIS feature and national calendar distinguish competition formats within freestyle skiing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-65f1d6ec4fab73a5",
+      "sourceLabel": "Aerials",
+      "sourceOccurrences": [
+        "WIKI-OCC-1816"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "moguls"
+      ],
+      "note": "FIS names aerials as a freestyle competition format.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b25a779ad462e45e",
+      "sourceLabel": "Moguls",
+      "sourceOccurrences": [
+        "WIKI-OCC-1817"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "moguls"
+      ],
+      "note": "FIS names moguls as a freestyle competition format.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-87a065f67a58849f",
+      "sourceLabel": "Halfpipe",
+      "sourceOccurrences": [
+        "WIKI-OCC-1818"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "free"
+      ],
+      "note": "Freeski halfpipe in this source context. Confirm skiing and snowboarding variants individually.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6550cbd96e7a3b1c",
+      "sourceLabel": "Slopestyle",
+      "sourceOccurrences": [
+        "WIKI-OCC-1819"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "free"
+      ],
+      "note": "Freeski slopestyle in this context. Keep distinct equipment variants.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-be98d9272858b73a",
+      "sourceLabel": "Ski cross",
+      "sourceOccurrences": [
+        "WIKI-OCC-1820"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0483"
+      ],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "cross"
+      ],
+      "note": "FIS publishes a dedicated ski cross calendar.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d807a94b503945f1",
+      "sourceLabel": "Ski ballet",
+      "sourceOccurrences": [
+        "WIKI-OCC-1821"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "history"
+      ],
+      "note": "FIS historical material documents this earlier freestyle context. Present-day competition requires contemporary evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-77fe72b62a4243c0",
+      "sourceLabel": "Speed skiing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1822"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "speed"
+      ],
+      "note": "FIS publishes a distinct speed skiing competition calendar.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e058ac8133c90d95",
+      "sourceLabel": "Backcountry skiing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1823"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "ismf"
+      ],
+      "note": "The broad terrain activity overlaps competitive ski mountaineering. It also includes recreation and needs context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-214b47c0158788f3",
+      "sourceLabel": "Monoski",
+      "sourceOccurrences": [
+        "WIKI-OCC-1824"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "split_required",
+      "evidenceIds": [
+        "mono",
+        "para"
+      ],
+      "note": "The recreational monoski community and Para alpine sit-ski context have distinct meanings.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1754486513e4d626",
+      "sourceLabel": "Nordic skiing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1825"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "nordic"
+      ],
+      "note": "The FIS calendar groups three named Nordic competition disciplines.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1ab09a147f8b8f09",
+      "sourceLabel": "Cross-country skiing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1826"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0478"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "nordic"
+      ],
+      "note": "FIS distinguishes cross-country World Cup series.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-93f547357942a9cd",
+      "sourceLabel": "Ski jumping",
+      "sourceOccurrences": [
+        "WIKI-OCC-1827"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0480"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "nordic"
+      ],
+      "note": "FIS distinguishes ski jumping competition and dated fixtures.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4f8d2e24f6cfe565",
+      "sourceLabel": "Nordic combined",
+      "sourceOccurrences": [
+        "WIKI-OCC-1828"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0479"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "nordic"
+      ],
+      "note": "FIS distinguishes Nordic combined competition and dated fixtures.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ad936b9bf02c988b",
+      "sourceLabel": "Telemark skiing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1829",
+        "WIKI-OCC-1835"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0487"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "tele"
+      ],
+      "note": "FIS documents Telemark competition and its seasonal scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1046bbf38f78ee6a",
+      "sourceLabel": "Ice sledge racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1830",
+        "WIKI-OCC-2307"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "sledge"
+      ],
+      "note": "Paralympic heritage source records the historical speed-racing discipline. Preserve distinction from ice hockey.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3fdec8ea3b53da2c",
+      "sourceLabel": "Ski mountaineering",
+      "sourceOccurrences": [
+        "WIKI-OCC-1831"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0493"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "ismf"
+      ],
+      "note": "ISMF supplies dated international competition calendars.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}
