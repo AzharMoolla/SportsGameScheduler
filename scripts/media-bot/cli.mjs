@@ -125,6 +125,7 @@ function mapDbEvent(row, spotlightByEventId = new Map()) {
     leagueId: row.league_id ?? null,
     leagueName: row.leagues?.name ?? '',
     sportKey: row.sports?.key ?? null,
+    sportName: row.sports?.name ?? null,
     gameName: row.sports?.key === 'esports' && typeof meta.videogame_name === 'string'
       ? meta.videogame_name.trim().replace(/\s+/g, ' ') : '',
     venue: row.venues?.name ?? null,
@@ -169,7 +170,7 @@ export async function fetchRecentAnnouncementItems(supabase, lookbackHours) {
   // Never promote a fixture the pipeline has not re-checked within the 48 h freshness SLO.
   const freshSinceIso = new Date(Date.now() - 48 * 3600_000).toISOString()
   const EVENT_SELECT =
-    'id, title, starts_at, starts_at_tbd, home_competitor_id, away_competitor_id, status, kind, metadata, provider_key, league_id, updated_at, leagues(name), sports(key), venues(name)'
+    'id, title, starts_at, starts_at_tbd, home_competitor_id, away_competitor_id, status, kind, metadata, provider_key, league_id, updated_at, leagues(name), sports(key,name), venues(name)'
   let eventsData = []
   if (eventIds.length > 0) {
     for (let i = 0; i < eventIds.length; i += 150) {
@@ -259,7 +260,7 @@ export function coversDailyRoundup(report, now) {
 export async function fetchWindowEvents(supabase, horizonDays, now = new Date()) {
   const end = new Date(now.getTime() + horizonDays * 86_400_000)
   const EVENT_SELECT =
-    'id, title, starts_at, starts_at_tbd, home_competitor_id, away_competitor_id, status, kind, metadata, provider_key, league_id, updated_at, leagues(name), sports!inner(key), venues(name)'
+    'id, title, starts_at, starts_at_tbd, home_competitor_id, away_competitor_id, status, kind, metadata, provider_key, league_id, updated_at, leagues(name), sports!inner(key,name), venues(name)'
   const prioritySports = [
     'soccer',
     'american_football',
