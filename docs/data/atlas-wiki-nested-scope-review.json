@@ -20,7 +20,9 @@
     "finswimming_format": 3,
     "canoe_sprint_boat_family": 2,
     "rowing_boat_class": 1,
-    "mountain_bike_format": 1
+    "mountain_bike_format": 1,
+    "ice_skating_family": 1,
+    "figure_skating_discipline": 2
   },
   "inputs": [
     {
@@ -66,7 +68,10 @@
     "icfSprintProgram": "https://www.canoeicf.com/sites/default/files/wc_szeged26_bulletin_v2.pdf#page=5",
     "rowingBoatClasses": "https://academy.worldrowing.com/about/",
     "rowingRegatta": "https://www.worldrowing.com/2026/08/17/2026-world-rowing-champioships-preview-guide-bring-on-amsterdam-races-rivalries-rowers-to-watch/",
-    "uciDownhill": "https://www.uci.org/article/what-is-mountain-bike-downhill/5f2uwAYz9gO6vIQsx5p2US"
+    "uciDownhill": "https://www.uci.org/article/what-is-mountain-bike-downhill/5f2uwAYz9gO6vIQsx5p2US",
+    "isuSpeedNames": "https://isu-skating.com/en/news/isu-council-accelerates-skatings-transformation-with-key-decisions-in-lausanne/",
+    "isuShortTrack": "https://www.isu-skating.com/en/news/short-track-everything-you-need-to-know/",
+    "isuFigureFormats": "https://www.isu-skating.com/en/news/figure-skating-everything-you-need-to-know/"
   },
   "records": [
     {
@@ -1330,6 +1335,68 @@
       "variant": "downhill",
       "sourceRefs": [
         "uciDownhill"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-950c867ec7340f7f",
+      "label": "Speed skating",
+      "firstReviewBatch": "WIKI-I072",
+      "firstReviewDecision": "discipline_candidate",
+      "occurrences": [
+        "WIKI-OCC-1679",
+        "WIKI-OCC-1766",
+        "WIKI-OCC-2261"
+      ],
+      "parentHeadingId": "WIKI-H076",
+      "parentCandidateId": null,
+      "parentResearchRef": "isu-ice-skating",
+      "recordKind": "ice_skating_family",
+      "researchRef": "ice-speed-skating",
+      "variant": "long-and-short-track",
+      "sourceRefs": [
+        "isuSpeedNames",
+        "isuShortTrack"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-109bdaf9f8bfb5c8",
+      "label": "Single skating",
+      "firstReviewBatch": "WIKI-I076",
+      "firstReviewDecision": "discipline_candidate",
+      "occurrences": [
+        "WIKI-OCC-1755",
+        "WIKI-OCC-2241"
+      ],
+      "parentHeadingId": "WIKI-H076",
+      "parentCandidateId": "WIKI-d99a3e341d7d488e",
+      "parentResearchRef": "isu-figure-skating",
+      "recordKind": "figure_skating_discipline",
+      "researchRef": "isu-figure-single-skating",
+      "variant": "singles",
+      "sourceRefs": [
+        "isuFigureFormats"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-9acb81add9250840",
+      "label": "Pair skating",
+      "firstReviewBatch": "WIKI-I076",
+      "firstReviewDecision": "discipline_candidate",
+      "occurrences": [
+        "WIKI-OCC-1756",
+        "WIKI-OCC-2240"
+      ],
+      "parentHeadingId": "WIKI-H076",
+      "parentCandidateId": "WIKI-d99a3e341d7d488e",
+      "parentResearchRef": "isu-figure-skating",
+      "recordKind": "figure_skating_discipline",
+      "researchRef": "isu-figure-pair-skating",
+      "variant": "pairs",
+      "sourceRefs": [
+        "isuFigureFormats"
       ],
       "canonicalId": null
     }

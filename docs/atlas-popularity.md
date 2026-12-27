@@ -1,6 +1,8 @@
 # Sports and competition audience baseline
 
-Research snapshot: 17 December 2026. Owner requested persistent popularity research to inform daily social selection, followed later by sport-family, market and lesser-followed breakdowns. This is a versioned research input; the live publisher has not yet been changed.
+This research snapshot was updated on 27 December 2026. It establishes audience
+baselines for daily social selection and future sport-family, market and
+lesser-followed breakdowns. The live publisher still uses its existing selector.
 
 ## First usable rankings
 
@@ -92,6 +94,43 @@ Review their use before copying detailed observations into a public product.
   Within the basketball-fan subsamples, the local league led the NBA in
   Rwanda. The study identifies that subgroup as directional. These are
   observations about an unweighted mobile sample. [GeoPoll report](https://www.geopoll.com/blog/africa-sports-report-2026/)
+
+- **South Korea.** In the Korea Professional Sports Association's 2025
+  multi-response live-broadcast question, KBO baseball led at 42.4%, followed
+  by K League 1 (22.7%) and women's V-League volleyball (9.8%). The survey
+  used telephone interviews with 3,001 residents aged 19–59 between November
+  2025 and January 2026. Korea Research separately found that domestic pro
+  baseball led its June 2026 professional-sport interest question. Maintain
+  separate series for viewing, highlights and interest. The exact K League 1
+  row provides a future join candidate. [KPSA Q4](https://www.prosports.or.kr/resources/upload/etc/260601_1.pdf#page=55),
+  [KPSA methods](https://www.prosports.or.kr/resources/upload/etc/260601_1.pdf#page=9),
+  [Korea Research June 2026](https://hrcopinion.co.kr/archives/37486)
+- **Italy.** Among adults in the Italian public sample for UEFA's 2025
+  reputation tracker, soccer led the measured sport-interest categories,
+  followed by tennis and a combined motorsport category. FIGC also reports
+  distinct soccer-fan and registered-player cohorts. Use the public column
+  for the country research baseline. Find the sample size before using it
+  as a weighted input. [FIGC ReportCalcio 2026](https://files.figc.it/resources/figc/uploads/pdf/ReportCalcio2026/hd/FIGC-ReportCalcio2026_EN_alta.pdf#page=37)
+- **Türkiye and Indonesia.** AXA/Kantar's published Türkiye summary ranks
+  soccer first and volleyball second by regular following among adults.
+  Fieldwork dates and sample size are outstanding. Nielsen Fan Insights
+  places soccer first by fandom in Indonesia in its published country
+  comparison. Keep both measures separate from telecast reach and flag
+  the limited published methodology before using them in scoring.
+  [AXA/Kantar release](https://www.axasigorta.com.tr/basin-bultenleri/axa-turkiye-den-spor-haritasi-futbol-genel-ilginin-zirvesinde-kadinlarda-voleybol-onde),
+  [Nielsen Indonesia](https://www.nielsen.com/id/insights/2026/aanhpi-sports-fans-fifa-world-cup/)
+- **Spain.** Preserve the SPSG followership barometer as a lead. Verify the
+  denominator and the original ranked table before recording a country
+  percentage. [SPSG barometer](https://www.spsgconsulting.com/projects/3%C2%BA-bar%C3%B3metro-de-h%C3%A1bitos-deportivos-espa%C3%B1a)
+
+For the existing Japanese Q29 cohort, the Sports Agency requests source
+attribution plus an extraction or translation notice. MEXT's use policy
+allows reuse of numerical facts. Keep the 15 observations in the same
+cohort. A fixture in one league needs its own compatible observation.
+For example, the combined NPB/MLB category cannot supply a standalone league
+rank, and J1–J3 cannot supply a J1 rank.
+[Survey release](https://www.mext.go.jp/sports/b_menu/toukei/chousa04/sports/1415963_00015.htm),
+[MEXT use policy](https://www.mext.go.jp/b_menu/1351168.htm)
 
 Use the country, question, fieldwork, subject and population together when
 grouping observations. In particular, GeoPoll's country-level sport-interest

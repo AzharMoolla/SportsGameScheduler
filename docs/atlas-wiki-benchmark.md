@@ -131,10 +131,20 @@ and [tracker](atlas-dashboard.html) for current counts and open work.
 | Wrestling disciplines | 4 | 6m37s | 99s | 79 | Two styles shared the Astana results book. Beach and Canarian evidence remained event-specific. |
 | Aquatic disciplines | 4 | 5m32s | 83s | 41 | Three CMAS dossiers reused the common source pattern. Artistic swimming used a separate World Aquatics edition. |
 | Regional cue games | 4 | 3m19s | 50s | 18 | Shared research approach. The four codes used separate sources and photo-scope checks. |
+| Gateball, Ground golf, Park golf and Croquet | 4 | 3m11s | 48s | 14 | Reused the lawn-game workflow, while organizer and image evidence remained separate. |
+| FootGolf, Pitch and putt, Speed golf and Swingolf | 4 | 3m08s | 47s | 16 | Reused the golf-derived scope and verified several distinct governing bodies and formats. |
+| Double disc court, Guts, Carrom and Table hockey | 4 | 3m36s | 54s | 21 | Used compact event proof and independent federation or organizer results. |
+| Glíma, Gouren, Schwingen and SAMBO | 4 | 6m39s | 100s | 80 | Kept regional and international sports distinct. Verified action photo leads for all four. |
+| Underwater orienteering, Underwater photography, Freediving and Swimrun | 4 | 4m49s | 72s | 47 | Used distinct results and withheld a conflicting finish duration. |
+| Surfing, Bodyboarding, Skimboarding and Surf kayaking | 4 | 5m20s | 80s | 56 | Reused intake for wave sports and validated each competition and organizer's coverage independently. |
+| Judo, Para judo, Taekwondo and Para taekwondo | 4 | 8m36s | 129s | 99 | Shared the taekwondo event and its protocol. Paired codes still needed separate sessions and viewing evidence. |
+| Disc dog, Agility, Obedience trial and Rally obedience | 4 | 4m27s | 67s | 17 | Reused the AKC source family across three scopes and checked event and rule version separately. |
+| Kiteboarding, Sailing, Land sailing and Hydroplane racing | 4 | 5m38s | 85s | 71 | Shared World Sailing source discovery. Independently checked four results, service scopes and a weather-affected race clock. |
+| Boomerang, Kubb, Tejo and Finnish skittles | 4 | 3m17s | 49s | 21 | Shared the regional precision workflow and kept conflicting edition dates and rule versions open. |
 
 The median two-profile batch above took 3m49s, about 115 seconds per
-profile. The first 24 four-profile batches ranged from about 50 to 109 seconds
-per profile and from about 4 to 24 query phrases per profile. Scope and
+profile. The 34 four-profile batches ranged from about 47 to 129 seconds
+per profile and from about 4 to 25 query phrases per profile. Scope and
 source difficulty vary. These figures capture wall time and issued search
 phrases only. Billed tokens and complete retrieval counts were unavailable.
 Continue measuring different shared-source packs before setting a single

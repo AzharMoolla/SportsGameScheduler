@@ -81,3 +81,33 @@ The action-photo leads for [Wheelchair rugby league](atlas-dossier-wheelchair-ru
 [Artistic roller skating](atlas-dossier-artistic-roller-skating.md) · [Slalom skateboarding](atlas-dossier-slalom-skateboarding.md) · [Scootering](atlas-dossier-scootering.md) · [Street skateboarding](atlas-dossier-street-skateboarding.md) · [Bobsleigh](atlas-dossier-bobsleigh.md) · [Skeleton](atlas-dossier-skeleton.md) · [Luge](atlas-dossier-luge.md) · [Frontenis](atlas-dossier-frontenis.md) · [Jai alai](atlas-dossier-jai-alai.md) · [Racquetball](atlas-dossier-racquetball.md) · [Cheerleading](atlas-dossier-cheerleading.md) · [Aesthetic group gymnastics](atlas-dossier-aesthetic-group-gymnastics.md) · [Baton twirling](atlas-dossier-baton-twirling.md) · [Wheel gymnastics](atlas-dossier-wheel-gymnastics.md) · [Figure skating](atlas-dossier-figure-skating.md) · [Ice dancing](atlas-dossier-ice-dancing.md) · [Synchronized skating](atlas-dossier-synchronized-skating.md) · [Curling](atlas-dossier-curling.md) · [Snooker](atlas-dossier-snooker.md) · [Artistic billiards](atlas-dossier-artistic-billiards.md) · [Beach tennis](atlas-dossier-beach-tennis.md) · [Greco roman wrestling](atlas-dossier-greco-roman-wrestling.md) · [Freestyle wrestling](atlas-dossier-freestyle-wrestling.md) · [Canarian wrestling](atlas-dossier-canarian-wrestling.md) · [Synchronized swimming](atlas-dossier-synchronized-swimming.md) · [Underwater hockey](atlas-dossier-underwater-hockey.md) · [Underwater rugby](atlas-dossier-underwater-rugby.md) · [Swimming](atlas-dossier-swimming.md)
 
 These records keep credits and open photo scope or permission checks: [Artistic pool](atlas-dossier-artistic-pool.md) · [Bank pool](atlas-dossier-bank-pool.md) · [Bar billiards](atlas-dossier-bar-billiards.md) · [Beach wrestling](atlas-dossier-beach-wrestling.md) · [Danish pin billiards](atlas-dossier-danish-pin-billiards.md) · [English billiards](atlas-dossier-english-billiards.md) · [Frontball](atlas-dossier-frontball.md) · [Platform tennis](atlas-dossier-platform-tennis.md) · [Racketlon](atlas-dossier-racketlon.md) · [Ball badminton](atlas-dossier-ball-badminton.md) · [Russian pyramid](atlas-dossier-russian-pyramid.md) · [Skibobbing](atlas-dossier-skibobbing.md) · [Sport diving](atlas-dossier-sport-diving.md). Bar billiards has a reusable table photograph. Danish pin billiards and Russian pyramid also retain historically related photo leads pending code confirmation.
+
+[Long-track speed skating](atlas-dossier-long-track-speed-skating.md),
+[Short-track speed skating](atlas-dossier-short-track-speed-skating.md) and
+[Wing foiling](atlas-dossier-wing-foiling.md) have licensed activity photos.
+Wing foiling also retains an exact-edition lead with Robert Hajduk / IWSA.
+
+[Ground golf](atlas-dossier-ground-golf.md), [Park golf](atlas-dossier-park-golf.md),
+[Croquet](atlas-dossier-croquet.md), [FootGolf](atlas-dossier-footgolf.md),
+[Swingolf](atlas-dossier-swingolf.md), [Carrom](atlas-dossier-carrom.md) and
+[Table hockey](atlas-dossier-table-hockey.md) have licensed historical activity photos.
+[Gateball](atlas-dossier-gateball.md) and [Pitch and putt](atlas-dossier-pitch-and-putt.md) have field or course photos.
+[Guts](atlas-dossier-guts.md) has a historical team photo, [Speed golf](atlas-dossier-speed-golf.md)
+has a credited athlete image with the action phase open, and [Double disc court](atlas-dossier-double-disc-court.md)
+has a federation action lead with permission open.
+
+[Disc dog](atlas-dossier-disc-dog.md), [Agility](atlas-dossier-agility.md)
+and [Obedience trial](atlas-dossier-obedience-trial.md) have reusable photographs
+of the relevant activities. [Rally obedience](atlas-dossier-rally-obedience.md)
+retains the credited Pix n Pages competition lead pending reuse clearance.
+
+See the [wave sport](atlas-dossier-surfing.md),
+[underwater sport](atlas-dossier-underwater-orienteering.md),
+[regional wrestling](atlas-dossier-schwingen.md),
+[martial sport](atlas-dossier-judo.md) and [sailing sport](atlas-dossier-sailing.md)
+dossiers for their competition and general photo references. Selected SailGP,
+ISA surfing, Para judo and Para taekwondo shots still need permission.
+
+[Boomerang](atlas-dossier-boomerang.md), [Kubb](atlas-dossier-kubb.md),
+[Tejo](atlas-dossier-tejo.md) and [Finnish skittles](atlas-dossier-finnish-skittles.md)
+retain reusable historical photographs of the activities.

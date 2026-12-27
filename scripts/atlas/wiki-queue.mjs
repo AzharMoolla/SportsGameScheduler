@@ -40,9 +40,11 @@ export function profileQueue(plan, acceptance) {
   }
 }
 
-export function candidateProgress(baseline, firstReviews, acceptance, standalone, nested) {
+export function candidateProgress(baseline, firstReviews, acceptance, standalone, nested, reviewDecision) {
   const candidateIds = new Set(baseline.candidates.map(row => row.id))
-  const reviews = new Map(firstReviews.flatMap(sheet => sheet.records.map(row => [row.candidateId, row.decision])))
+  const reviews = new Map(firstReviews.flatMap(sheet => sheet.records.map(row => [row.candidateId, {
+    batchId: sheet.batchId, label: row.sourceLabel, decision: row.decision,
+  }])))
   if (reviews.size !== candidateIds.size || reviews.size !== firstReviews.reduce((n, sheet) => n + sheet.records.length, 0)
       || [...reviews.keys()].some(id => !candidateIds.has(id))) {
     throw new Error('First reviews do not cover each frozen candidate once')
@@ -66,10 +68,21 @@ export function candidateProgress(baseline, firstReviews, acceptance, standalone
 
   const stages = { admittedWithDraft: 0, admittedAwaitingDraft: 0, reusesAdmittedProfile: 0, retainedWithinParentScope: 0, firstReviewOnly: 0 }
   const firstReviewOnlyByDecision = {}
-  for (const [id, decision] of reviews) {
+  const candidates = []
+  for (const [id, review] of reviews) {
     const stage = laterStages.get(id) ?? 'firstReviewOnly'
     stages[stage]++
-    if (stage === 'firstReviewOnly') firstReviewOnlyByDecision[decision] = (firstReviewOnlyByDecision[decision] ?? 0) + 1
+    if (stage !== 'firstReviewOnly') continue
+    const { decision } = review
+    firstReviewOnlyByDecision[decision] = (firstReviewOnlyByDecision[decision] ?? 0) + 1
+    if (reviewDecision === decision) candidates.push({ candidateId: id, ...review })
+  }
+  if (reviewDecision !== undefined) {
+    if (![...reviews.values()].some(review => review.decision === reviewDecision)) {
+      throw new Error('Unknown first-review decision: ' + reviewDecision)
+    }
+    return { scopeVersion: baseline.scopeVersion, sourceRevision: baseline.source.revision,
+      decision: reviewDecision, candidateCount: candidates.length, candidates }
   }
   return { scopeVersion: baseline.scopeVersion, sourceRevision: baseline.source.revision,
     candidateCount: candidateIds.size, firstReviewBatchCount: firstReviews.length, stages, firstReviewOnlyByDecision }
@@ -80,11 +93,13 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const acceptance = load('accepted-research-identities')
   const filter = process.argv[2]
   let result
-  if (filter === '--scope') {
+  if (filter === '--scope' || filter === '--review') {
+    const reviewDecision = process.argv[3]
+    if (filter === '--review' && !reviewDecision) throw new Error('Usage: wiki-queue.mjs --review <first-review decision>')
     const firstReviews = plan.reconciliationBatches.filter(batch => batch.candidateIds)
       .map(batch => load(batch.id.slice(5).toLowerCase() + '-first-review'))
     result = candidateProgress(load('baseline'), firstReviews, acceptance,
-      load('standalone-sport-review'), load('nested-scope-review'))
+      load('standalone-sport-review'), load('nested-scope-review'), filter === '--review' ? reviewDecision : undefined)
   } else {
     const queue = profileQueue(plan, acceptance)
     result = filter === '--all' ? queue

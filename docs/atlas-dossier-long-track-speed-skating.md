@@ -1,0 +1,84 @@
+# Long-track speed skating
+
+Research draft dated 2026-12-27. Frozen subject WIKI-91acd03278d78862.
+Dossier pack WIKI-D333. First review WIKI-I076. Production gates remain open.
+
+## Research facets
+
+| Facet | Evidence |
+| --- | --- |
+| Identity | Ice racing on a standard 400 m oval. The ISU uses Speed Skating for this competition through 2026/27 and will use Long Track Speed Skating from 2027/28. The generic Wiki parent still groups this with short track. [Naming decision](https://isu-skating.com/en/news/isu-council-accelerates-skatings-transformation-with-key-decisions-in-lausanne/) |
+| Basic play | Individual distances are timed, generally with alternating lanes. The fastest time wins the distance. Team pursuit, relay and elimination mass start use specific formats. [ISU formats](https://www.isu-skating.com/en/news/speed-skating-distances-race-formats-explained/) |
+| Governing rules | The ISU publishes discipline rules and competition communications. The 2026 Worlds announcement sets four distances per allround or sprint combination. [ISU rule application](https://isu-d8g8b4b7ece7aphs.a03.azurefd.net/isudamcontainer/CMS/Fansite/Speed-Skating/2025-2026/Events/World-Speed-Skating-Championships/Documents/Announcement-SS-World-Champs-Sprint---Allround-2026-Heerenveen-1761563841-483.pdf#page=2) |
+| History | The ISU archive distinguishes Sprint and Allround champions by season and gender. [Champion archive](https://isu-skating.com/en/speed-skating/news/speed-skating-world-champions-sprint-allround-complete-list-by-year-2001-2026/) |
+| Terms and roles | Pair, inner and outer lanes, crossover, lap split, samalog, team pursuit and mass start. Allround combines four distance efforts into a single overall classification. [ISU formats](https://www.isu-skating.com/en/news/speed-skating-distances-race-formats-explained/) |
+| Competitions | ISU World Cup plus separate World Championships titles and European Championships. The published 2026/27 senior calendar has six World Cup stops. [Season calendar](https://www.isu-skating.com/en/news/isu-speed-skating-event-calendar-202627/) |
+| Primary sources | ISU calendar and result pages with official timing PDF. Keep edition, distance, division, sex, session timing and source timestamps. One skater's run does not need a duplicate public fixture. [ISU results](https://live.isuresults.eu/events) |
+| Audited fixture | Men's World Allround combined standings concluded in Heerenveen on 8 March 2026. Sander Eitrem (NOR) beat Metoděj Jílek (CZE) and Vladimir Semirunniy (POL) in the combined result. The 10,000 m segment scheduled 16:06 CET was the last of four distances. [Schedule](https://www.isu-skating.com/en/news/isu-speed-skating-world-championships-schedule/), [ISU men's result](https://beta.isu-skating.com/en/speed-skating/news/eitrem-reels-in-stolz-to-take-first-norwegian-allround-title-since-1994/) |
+| Venue | Thialf, Heerenveen, Netherlands. Official announcement identifies an indoor 400 m oval. Store venue zone Europe/Amsterdam. [Host and specifications](https://isu-d8g8b4b7ece7aphs.a03.azurefd.net/isudamcontainer/CMS/Fansite/Speed-Skating/2025-2026/Events/World-Speed-Skating-Championships/Documents/Announcement-SS-World-Champs-Sprint---Allround-2026-Heerenveen-1761563841-483.pdf#page=2) |
+| Honours | Official world allround or sprint championship gold medals. Ragne Wiklund won the 2026 women's allround and Femke Kok and Jenning de Boo won the sprint combinations. [ISU champions](https://isu-skating.com/en/speed-skating/news/speed-skatings-first-ever-isu-awards-crown-stars-of-202526-season/) |
+| Viewing | Edition-specific list of named services plus the ISU's residual-territory stream. [March Worlds rights](https://isu-skating.com/en/speed-skating/news/where-to-watch-isu-speed-skating-world-championships-broadcast-partners/), [8 March day-four video](https://www.youtube.com/watch?v=DzGlqk3IHAQ) |
+| Photo | Eric Koch / Anefo, Peter Nottet and others at the 1968 international Heerenveen competition, archival activity photo, CC0. Use the historical caption. [Photo and license](https://commons.wikimedia.org/wiki/File:Internationale_Schaatswedstrijden_Heerenveen_Peter_Nottet_i.a.,_Bestanddeelnr_921-9812.jpg) |
+
+A December World Cup result separately demonstrates source timing. The signed
+5 December men's 10,000 m A sheet records the division start at 14:10 CET
+(13:10 UTC), versus the 14:15 guide and the result index's rendered 13:10
+without a zone label. Winner Jílek's 12:23.47 is a race duration. The signed
+sheet does not establish an individual start for his pair. Keep the edition
+IDs distinct even though both events used Thialf.
+[Signed competition protocol](https://media.isuresults.eu/downloads/10_result_men_10000_a-1_20261205150137.pdf#page=1),
+[December schedule](https://www.isu-skating.com/en/speed-skating/news/isu-speed-skating-world-cup-3-2026-schedule-and-who-to-watch/),
+[results index](https://www.isu-skating.com/en/speed-skating/events/eventdetail/isu-speed-skating-world-cup-3-heerenveen/?tab=results_16125)
+
+## Viewing markets
+
+March Worlds only. Treat provider links as regional destinations and the
+official day-four upload as an exact outside-partner fallback lead.
+The ISU reused a public World Cup rights URL for a later stop. Recheck the
+edition heading every time. The December source for the US is separate.
+[March rights notice](https://isu-skating.com/en/speed-skating/news/where-to-watch-isu-speed-skating-world-championships-broadcast-partners/),
+[ISU day four](https://www.youtube.com/watch?v=DzGlqk3IHAQ),
+[December US federation notice](https://www.usspeedskating.org/news/2026/december/05/podium-alert)
+
+| Market | Edition evidence | Current access |
+| --- | --- | --- | --- |
+| AE | ISU day-four stream listed as outside-partner coverage | Unverified |
+| AR | ISU day-four stream listed as outside-partner coverage | Unverified |
+| AT | ORF | Unverified |
+| AU | ISU day-four stream listed as outside-partner coverage | Unverified |
+| BE | ISU day-four stream listed as outside-partner coverage | Unverified |
+| BR | ISU day-four stream listed as outside-partner coverage | Unverified |
+| CA | CBC | Unverified |
+| CH | ISU day-four stream listed as outside-partner coverage | Unverified |
+| CN | ISU day-four stream listed as outside-partner coverage | Unverified |
+| DE | ZDF | Unverified |
+| DK | Viaplay | Unverified |
+| EG | ISU day-four stream listed as outside-partner coverage | Unverified |
+| ES | ISU day-four stream listed as outside-partner coverage | Unverified |
+| FI | Viaplay | Unverified |
+| FR | ISU day-four stream listed as outside-partner coverage | Unverified |
+| GB | ISU day-four stream listed as outside-partner coverage | Unverified |
+| GH | ISU day-four stream listed as outside-partner coverage | Unverified |
+| ID | ISU day-four stream listed as outside-partner coverage | Unverified |
+| IE | ISU day-four stream listed as outside-partner coverage | Unverified |
+| IN | ISU day-four stream listed as outside-partner coverage | Unverified |
+| IT | RAI | Unverified |
+| JP | ISU day-four stream listed as outside-partner coverage | Unverified |
+| KE | ISU day-four stream listed as outside-partner coverage | Unverified |
+| KR | SBS | Unverified |
+| LU | ISU day-four stream listed as outside-partner coverage | Unverified |
+| MA | ISU day-four stream listed as outside-partner coverage | Unverified |
+| MX | Sky México | Unverified |
+| NG | ISU day-four stream listed as outside-partner coverage | Unverified |
+| NL | NOS | Unverified |
+| NO | Viaplay | Unverified |
+| NZ | ISU day-four stream listed as outside-partner coverage | Unverified |
+| PL | ISU day-four stream listed as outside-partner coverage | Unverified |
+| PT | ISU day-four stream listed as outside-partner coverage | Unverified |
+| QA | ISU day-four stream listed as outside-partner coverage | Unverified |
+| RU | OKKO | Unverified |
+| SA | ISU day-four stream listed as outside-partner coverage | Unverified |
+| SE | Viaplay | Unverified |
+| TR | ISU day-four stream listed as outside-partner coverage | Unverified |
+| US | NBC | Unverified |
+| ZA | ISU day-four stream listed as outside-partner coverage | Unverified |

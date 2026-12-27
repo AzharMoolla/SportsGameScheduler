@@ -273,6 +273,25 @@ test('frozen candidates count once regardless of review, alias and admission his
   assert.equal(result.stages.reusesAdmittedProfile, standalone.counts.existingProfilesReused + acceptance.counts.sameScopeWikiCandidateLinks)
   assert.equal(result.stages.retainedWithinParentScope, nested.records.length)
   assert.equal(Object.values(result.firstReviewOnlyByDecision).reduce((sum, n) => sum + n, 0), result.stages.firstReviewOnly)
+  const firstReviewByCandidate = new Map(firstReviews.flatMap(sheet =>
+    sheet.records.map(row => [row.candidateId, { batchId: sheet.batchId, label: row.sourceLabel, decision: row.decision }])))
+  const listed = new Set()
+  for (const [decision, count] of Object.entries(result.firstReviewOnlyByDecision)) {
+    const queue = candidateProgress(baseline, firstReviews, acceptance, standalone, nested, decision)
+    assert.equal(queue.candidateCount, count)
+    for (const { candidateId, ...review } of queue.candidates) {
+      assert.equal(listed.has(candidateId), false)
+      listed.add(candidateId)
+      assert.deepEqual(review, firstReviewByCandidate.get(candidateId))
+    }
+  }
+  assert.equal(listed.size, result.stages.firstReviewOnly)
+  for (const entry of acceptance.records) {
+    assert.equal(listed.has(entry.candidateId), false)
+    for (const alias of entry.sameScopeWikiCandidates ?? []) assert.equal(listed.has(alias.candidateId), false)
+  }
+  for (const entry of [...standalone.records, ...nested.records]) assert.equal(listed.has(entry.candidateId), false)
+  assert.throws(() => candidateProgress(baseline, firstReviews, acceptance, standalone, nested, 'typo'), /Unknown first-review decision/)
 })
 
 test('Budapest result-book fixtures and regional access preserve timing and evidence scope', () => {
