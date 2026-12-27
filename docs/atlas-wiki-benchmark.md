@@ -178,8 +178,16 @@ and [tracker](atlas-dashboard.html) for current counts and open work.
 | Hot air ballooning, Slacklining, Indoor skydiving and Mountaineering | 4 | 3m59s | 60s | 35 | Distinguished launch and venue revisions, event phases and award ceremony location. |
 | Harrow football, Winchester College football, Circle rules football and Para-athletics | 4 | 4m49s | 72s | 42 | Held school scores where unreported, preserved one historical exact replay and tracked a medal rerun. |
 
+| Jugger, Mallakhamba, Charrería and Showdown | 4 | 2m20s | 35s | 18 | Retained separate competition scopes and coarse programme clocks. |
+| Hyrox, Pigeon racing, Sled dog racing and Amateur radio direction finding | 4 | 2m30s | 38s | 19 | Held disputed Hyrox clocks and conflicting pigeon entrant counts. |
+| Vovinam, Mixed martial arts, Pencak Silat and Brazilian jiu-jitsu | 4 | 3m02s | 46s | 43 | Preserved the original IBJJF final result and subsequent revised podium. |
+| Mounted archery, Ice yachting, Quadrathlon and Nordic walking | 4 | 5m13s | 78s | 48 | Reused governing references and preserved the separate World Archery source hold. |
+| Acro dance, Artistic cycling, Color guard and TeamGym | 4 | 2m16s | 34s | 16 | Distinguished event formats and held photo permissions where needed. |
+| Hockey5s, Indoor hockey, Inline hockey and Rink bandy | 4 | 3m56s | 59s | 54 | Recorded exact replay catalogue entries and separated near-identical matchups. Three phrases were repeated after a search error. |
+| Dressage, Equestrian vaulting, Show jumping and Para-equestrian | 4 | 5m23s | 81s | 47 | Reused Aachen sources and recorded the host programme and broadcaster clocks separately. |
+
 The median two-profile batch above took 3m49s, about 115 seconds per
-profile. The 66 four-profile batches ranged from about 43 to 129 seconds
+profile. The 73 four-profile batches ranged from about 34 to 129 seconds
 per profile and from about 4 to 25 query phrases per profile. Scope and
 source difficulty vary. These figures capture wall time and issued search
 phrases only. Billed tokens and complete retrieval counts were unavailable.

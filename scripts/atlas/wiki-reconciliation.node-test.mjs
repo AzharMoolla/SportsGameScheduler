@@ -522,6 +522,44 @@ test('Formula E revisions preserve race keys, date precision and territorial sco
   assert.equal(receipt.marketMatrix.find(row => row.market === 'MX').confirmedSeason13, null)
 })
 
+test('World Juniors preserves edition blackouts, local listings and Alberta clocks', () => {
+  const bundle = JSON.parse(read('docs/atlas-world-juniors-2027-bundle.json'))
+  const plan = JSON.parse(read('docs/data/atlas-wiki-research-plan.json'))
+  const policy = bundle.territoryPolicy
+  const panel = plan.viewingMarkets.initialCountryCodes
+  assert.deepEqual(policy.initialPanelBlocked, panel.filter(code => policy.blockedCountryCodes.includes(code)))
+  assert.deepEqual(policy.initialPanelPolicyCovered, panel.filter(code => !policy.blockedCountryCodes.includes(code)))
+  assert.deepEqual(Object.keys(bundle.localProviderEvidence).sort(), policy.blockedCountryCodes)
+  assert.ok(policy.initialPanelPolicyCovered.includes('NG'))
+  assert.ok(policy.initialPanelPolicyCovered.includes('GB'))
+  assert.equal(bundle.gates.playbackVerifiedCountryCount, 0)
+  assert.equal(bundle.productionEligible, false)
+  assert.equal(bundle.importEligible, false)
+  assert.equal(bundle.publicationEligible, false)
+  const games = new Map(bundle.eventSlice.map(game => [game.key, game]))
+  assert.equal(games.size, 4)
+  for (const game of games.values()) {
+    assert.ok(game.scheduledLocal.endsWith(bundle.edition.timeBasis.offset))
+    assert.equal(new Date(game.scheduledLocal).toISOString().replace('.000Z', 'Z'), game.scheduledUtc)
+    assert.ok(bundle.edition.venues[game.venue])
+    assert.equal(game.actualUtc, null)
+  }
+  for (const [market, offers] of Object.entries(bundle.localProviderEvidence)) {
+    assert.ok(policy.blockedCountryCodes.includes(market))
+    for (const offer of offers) {
+      assert.ok(bundle.sources[offer.source])
+      if (offer.gameKey) {
+        assert.ok(games.has(offer.gameKey))
+        assert.equal(offer.playbackVerified, false)
+      }
+      if (offer.broadcastBeginsLocal) {
+        assert.ok(Date.parse(offer.broadcastBeginsLocal) < Date.parse(games.get(offer.gameKey).scheduledUtc))
+      }
+    }
+  }
+  assert.equal(games.get('2026-12-27-group-a-de-fi').scheduledUtc, '2026-12-28T01:30:00Z')
+})
+
 test('venue comparison never treats a place reference as a reviewed map point', () => {
   const receipt = JSON.parse(read('docs/atlas-wiki-venue-event-crosswalk.json'))
   const keys = new Set()

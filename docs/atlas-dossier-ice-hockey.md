@@ -39,3 +39,19 @@ North American professional league. [Accepted identity](data/atlas-wiki-accepted
 Review changed fixture dates on the club and league schedules before kickoff,
 add the official box score after a match and verify the public video listing
 when it appears. Current market playback tested for 0 of 40 territories.
+
+## World Junior Championship 2027
+
+The December 27 research slice covers four group games in Edmonton and Red
+Deer. Alberta Time is UTC−6. The evening Germany–Finland fixture is on
+December 28 in UTC. Alberta's policy, the Hockey Canada schedule and the
+independent listing support the clock conversion. [Edition research bundle](atlas-world-juniors-2027-bundle.json)
+
+The provider's 2026/27 Top Division policy lists nine IIHF.tv blackouts.
+Six are in the 40-market panel, leaving 34 covered by the stated policy,
+including Great Britain and Nigeria. The separate U18 and older-edition
+restrictions apply to different tournaments. The bundle records exact local
+catalogue or telecast evidence in Czechia, Germany, Sweden and the United
+States, plus national leads in Canada, Finland and Slovakia. Local
+replacement leads for Latvia and Norway remain open. No local playback
+or consumer links are approved. [Edition blackout policy](https://iihftv.helpscoutdocs.com/article/179-territory-terms)
