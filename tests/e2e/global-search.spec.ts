@@ -47,13 +47,21 @@ test('header puts search before account while reduced effects avoids background 
   expect(searchBox!.height).toBe(44)
   for (const width of [320, 520, 640, 768, 1024, 1151, 1440]) {
     await page.setViewportSize({ width, height: 900 })
-    expect(await header.evaluate(el => {
+    await page.evaluate(() => document.fonts.ready)
+    await expect.poll(() => header.evaluate(el => {
       const brand = el.querySelector('a[href="/"]')!.getBoundingClientRect()
       const nav = el.querySelector('nav')!.getBoundingClientRect()
       const tools = el.querySelector('.programme-utilities')!.getBoundingClientRect()
-      return brand.right <= (nav.width ? nav.left : tools.left) && nav.right <= tools.left
-    })).toBe(true)
-    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+      return {
+        brandOverlaps: brand.right > (nav.width ? nav.left : tools.left),
+        navOverlaps: nav.right > tools.left,
+        pageOverflows: document.documentElement.scrollWidth > innerWidth,
+      }
+    }), { message: `header and page fit at ${width}px` }).toEqual({
+      brandOverlaps: false,
+      navOverlaps: false,
+      pageOverflows: false,
+    })
   }
   await search.click()
   const dialog = page.getByRole('dialog', { name: 'Search sports schedules' })
