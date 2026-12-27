@@ -31,7 +31,13 @@ and date they actually depict.
 
 [Eight-ball](atlas-dossier-eight-ball.md) · [Nine-ball](atlas-dossier-nine-ball.md) · [Para-badminton](atlas-dossier-para-badminton.md) · [Para table tennis](atlas-dossier-para-table-tennis.md)
 
-**Permission or visual review open.** [One-pocket](atlas-dossier-one-pocket.md) retains credited edition photography with reuse rights open and a licensed table photograph. [Ten-ball](atlas-dossier-ten-ball.md) has a licensed regulation rack photo and a distinct general pool action lead. Exact ten-ball action rights remain open. [Deaf basketball](atlas-dossier-deaf-basketball.md) has a licensed archival video lead. Exact still selection and its suitability remain open. [Footbag](atlas-dossier-footbag.md) retains a public-domain-labelled illustration lead pending visual review.  [Kho kho](atlas-dossier-kho-kho.md) has a
+[Adaptive Standing Tennis](atlas-dossier-adaptive-standing-tennis.md) · [Balkline](atlas-dossier-balkline.md) · [Competition bouldering](atlas-dossier-competition-bouldering.md) · [Competition ice climbing](atlas-dossier-competition-ice-climbing.md) · [Competition lead climbing](atlas-dossier-competition-lead-climbing.md) · [Competition speed climbing](atlas-dossier-competition-speed-climbing.md) · [One-cushion carom](atlas-dossier-one-cushion-carom.md) · [Straight pool](atlas-dossier-straight-pool.md) · [Wheelchair tennis](atlas-dossier-wheelchair-tennis.md)
+
+[Chinlone](atlas-dossier-chinlone.md) · [Miniature golf](atlas-dossier-miniature-golf.md) · [Teqball](atlas-dossier-teqball.md)
+
+[Capoeira](atlas-dossier-capoeira.md) · [Ssireum](atlas-dossier-ssireum.md) · [Stone skipping](atlas-dossier-stone-skipping.md)
+
+**Permission or visual review open.** [Woodball](atlas-dossier-woodball.md) retains credited competition leads with permission open. [Kaisa](atlas-dossier-kaisa.md) has a federation action lead with reuse still open. [Blackball](atlas-dossier-blackball.md) has a credited WPA competition lead with permission open and a licensed regional-rule illustration. [One-pocket](atlas-dossier-one-pocket.md) retains credited edition photography with reuse rights open and a licensed table photograph. [Ten-ball](atlas-dossier-ten-ball.md) has a licensed regulation rack photo and a distinct general pool action lead. Exact ten-ball action rights remain open. [Deaf basketball](atlas-dossier-deaf-basketball.md) has a licensed archival video lead. Exact still selection and its suitability remain open. [Footbag](atlas-dossier-footbag.md) retains a public-domain-labelled illustration lead pending visual review.  [Kho kho](atlas-dossier-kho-kho.md) has a
 conflicting image description, and the image identities in [Lapta](atlas-dossier-lapta.md)
 and [Novuss](atlas-dossier-novuss.md) need visual review. [Kilikiti](atlas-dossier-kilikiti.md),
 [Ringball](atlas-dossier-ringball.md) and the [Ringo extension](atlas-dossier-ringo.md)

@@ -130,15 +130,21 @@ leads, 260 related scopes, seven homonym risks, 14 extension leads, one rejected
 near-match and one archive quality hold. The
 [cross-batch review](data/atlas-wiki-cross-batch-review.json) records 83 scoped candidate
 relationships, covering all 56 remaining pairs with identical normalized labels. The [acceptance receipt](data/atlas-wiki-accepted-research-identities.json)
-clears 556 scoped sport and discipline identities for research profiling. That includes
+clears 569 scoped sport and discipline identities for research profiling. That includes
 131 disciplines with a single archive match and 165 additional governed disciplines
 with a reviewed governing or organizer source and no exact archive match. The
 same receipt links 67 archive aliases to already admitted scopes for research
 lookup, including WPA pool disciplines, Paralympic codes and the four World
-Archery disciplines. This reuses the profile identity and keeps archive records intact. 75 identities have a staged dossier across 63 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
+Archery disciplines. This reuses the profile identity and keeps archive records intact.
+The [standalone sport review](data/atlas-wiki-standalone-sport-review.json) resolved
+21 first-pass sport candidates. Thirteen were admitted for research and eight reuse
+a supported existing identity where their scope matches. 93 identities have a staged
+dossier across 73 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
 preserves prior research outside the frozen denominator. The [sprint canoe format receipt](atlas-dossier-canoe-sprint.md)
-at WIKI-D360 documents a boat class within canoe sprint while its frozen identity remains a format candidate. Production identity and
-publication gates stay closed. These links preserve all candidates and source occurrences. Later
+at WIKI-D360 documents a boat class within canoe sprint while its frozen identity remains a format candidate. The [profile queue](../scripts/atlas/wiki-queue.mjs) derives ready draft work
+from accepted candidates and links existing drafts by pack. Run
+`node scripts/atlas/wiki-queue.mjs WIKI-D222` to see one pack, or use the command
+without an ID for all actionable packs. Production identity and publication gates stay closed. These links preserve all candidates and source occurrences. Later
 evidence remains available through the source/provenance index and the prior 40 follow-up
 IDs. Unmatched existing labels first get alias/heading/format review; genuine extras stay
 in the extension backlog. Reusing an old fact is useful, but earns no new discovery credit.

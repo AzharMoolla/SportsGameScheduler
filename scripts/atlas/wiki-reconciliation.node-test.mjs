@@ -152,6 +152,45 @@ test('accepted research identities preserve occurrence provenance and have no pr
   assert.equal(linkedAliases, receipt.counts.researchArchiveAliasLinks)
 })
 
+test('standalone sport decisions cover every provisional sport exactly once', () => {
+  const review = load('standalone-sport-review')
+  verifyInputs(review)
+  const accepted = new Map(load('accepted-research-identities').records.map(row => [row.candidateId, row]))
+  const provisional = new Map()
+  for (const batch of plan.reconciliationBatches.filter(row => row.kind === 'inventory_identity_and_reuse')) {
+    const receipt = load(batch.id.slice(5).toLowerCase()+'-first-review')
+    for (const row of receipt.records.filter(record => record.decision === 'sport_candidate')) {
+      provisional.set(row.candidateId, batch.id)
+    }
+  }
+  const pending = new Set([...provisional.keys()].filter(id => !accepted.has(id)))
+  const reviewed = new Set()
+  let admissions = 0
+  for (const row of review.records) {
+    assert.ok(!reviewed.has(row.candidateId), row.candidateId)
+    reviewed.add(row.candidateId)
+    assert.equal(row.sourceBatch, provisional.get(row.candidateId))
+    assert.equal(row.label, candidates.get(row.candidateId).label)
+    assert.ok(plan.conditionalDossierBatches.some(batch =>
+      batch.id === row.plannedDossierBatchId && batch.candidateIds.includes(row.candidateId)))
+    assert.ok(row.decisionBasis && row.evidenceUrls.length && row.evidenceUrls.every(url => /^https:\/\//.test(url)))
+    assert.ok(accepted.has(row.acceptedTargetCandidateId), row.candidateId)
+    if (row.outcome === 'admitted_for_research') {
+      assert.equal(row.acceptedTargetCandidateId, row.candidateId)
+      admissions++
+    } else {
+      assert.ok(['same_sport', 'equivalent_in_governed_scope'].includes(row.outcome))
+      assert.ok(pending.delete(row.candidateId), row.candidateId)
+    }
+  }
+  assert.equal(pending.size, 0)
+  assert.deepEqual(review.counts, {
+    reviewed: reviewed.size,
+    admissions,
+    existingProfilesReused: reviewed.size - admissions,
+  })
+})
+
 test('Chengdu territory evidence stays at edition scope and the sample fixtures retain source evidence', () => {
   const receipt = JSON.parse(read('docs/atlas-world-games-chengdu-2025-bundle.json'))
   assert.deepEqual(receipt.marketMatrix.map(row => row.market), plan.viewingMarkets.initialCountryCodes)
