@@ -73,9 +73,11 @@ animal-event contexts. [WIKI-I012](data/atlas-wiki-i012-first-review.json) throu
 [WIKI-I016](data/atlas-wiki-i016-first-review.json) cover athletics field, track, road,
 trail, race-walk, relay and combined events. [WIKI-I017](data/atlas-wiki-i017-first-review.json)
 through [WIKI-I020](data/atlas-wiki-i020-first-review.json) cover baseball, softball,
-cricket and their related, historical and adaptive codes. Across all 20 first reviews,
-450 candidate IDs and 539 source occurrences are unique. 42
-scope decisions or splits and 21 photo permissions remain open. The
+cricket and their related, historical and adaptive codes. [WIKI-I021](data/atlas-wiki-i021-first-review.json)
+through [WIKI-I024](data/atlas-wiki-i024-first-review.json) cover traditional bat-and-ball,
+cue sports, croquet, bowls, curling and pin-bowling codes. Across all 24 first reviews,
+550 candidate IDs and 650 source occurrences are unique. Sixty-two scope decisions or splits
+and 25 photo permissions remain open. The
 [Baseball5 dossier](atlas-dossier-baseball5.md) adds dated event, venue, rules and
 historical Japan viewing evidence. The tracker identifies the first untouched batch.
 The [two-sided reconciliation](data/atlas-wiki-reconciliation.json) links original SP IDs,

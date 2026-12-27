@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I021",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:37:45.192Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "den": "https://www.baseball.dk/what-is-baseball/",
+    "lapta": "https://storage.minsport.gov.ru/cms-uploads/cms/Lapta_8831975ec9.pdf#page=2",
+    "oina": "https://froina.ro/reglementari-structuri-federatie/",
+    "palant": "https://palantpowraca.pl/o-nas/",
+    "trap": "https://sevenoaksbatandtrap.uk/",
+    "gilli": "https://www.saggoa.org/traditional-sport-detail.php?sport=koinde-baal",
+    "cat": "https://www.baseball-almanac.com/dictionary-term.php?term=one-old-cat",
+    "park": "https://www.gutniskidrott.org/dokument/",
+    "carrom": "https://internationalcarrom.com/who-we-are/",
+    "carromRules": "https://www.indiancarrom.co.in/laws-of-carrom/",
+    "novuss": "https://www.novuss-sport.org/documents/",
+    "piche": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/17565465/pichenotte",
+    "wpa": "https://wpapool.com/rules/",
+    "rulePdf": "https://wpapool.com/wp-content/uploads/2025/09/2025.09.15-WPA-Rules.pdf",
+    "one": "https://www.onepocket.org/getting-started/",
+    "archive": "https://www.pool-table-rules.com/gr31.php"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-b38a5cb9f861cc37",
+      "sourceLabel": "Danish longball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0458"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "den"
+      ],
+      "note": "The Danish federation describes a national bat-and-ball tradition. Competition and school terms require local scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-40df77e78431128e",
+      "sourceLabel": "Lapta",
+      "sourceOccurrences": [
+        "WIKI-OCC-0459"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0137"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "lapta"
+      ],
+      "note": "Russian sports ministry document provides a formal rules source. Preserve named versions and governing edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f1af9343f45ef760",
+      "sourceLabel": "Oină",
+      "sourceOccurrences": [
+        "WIKI-OCC-0460"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "oina"
+      ],
+      "note": "Romanian federation publishes competition rules. Keep Oină’s domestic leagues and cups distinct from related bat-and-ball games.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-022e4c26a05e5b34",
+      "sourceLabel": "Palant",
+      "sourceOccurrences": [
+        "WIKI-OCC-0461"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "palant"
+      ],
+      "note": "A Polish organization describes the revival of the named game. Applicable competition and locality need their own evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4d7b4b81b0d48b56",
+      "sourceLabel": "Schlagball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0462"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0138"
+      ],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Require an official organizer or archival source for the exact German game and league status.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-01ec3a31f74e8e00",
+      "sourceLabel": "Bat and trap",
+      "sourceOccurrences": [
+        "WIKI-OCC-0463"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "trap"
+      ],
+      "note": "Sevenoaks league provides actual organized competition evidence. Preserve the local rules and venue dates.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-db934f5afb8e7dc0",
+      "sourceLabel": "Gillidanda",
+      "sourceOccurrences": [
+        "WIKI-OCC-0464"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "gilli"
+      ],
+      "note": "Goa sports authority documents a local named related stick game. Preserve regional spelling and rule variants while mapping the exact relationship.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7627b712e9b1d654",
+      "sourceLabel": "Old cat",
+      "sourceOccurrences": [
+        "WIKI-OCC-0465"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "cat"
+      ],
+      "note": "Specialist history records a baseball precursor; multiple player-count variants require their own scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-724f292e6366c986",
+      "sourceLabel": "Pärk",
+      "sourceOccurrences": [
+        "WIKI-OCC-0466"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "park"
+      ],
+      "note": "Gotland association documentation supports a distinct game and named variants. Keep current fixture evidence separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1fe33af8c11964b3",
+      "sourceLabel": "Pocket games",
+      "sourceOccurrences": [
+        "WIKI-OCC-0467"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "wpa"
+      ],
+      "note": "Editorial group spanning pocket billiards and some tabletop activities. Derive rules and terms from each child.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1631709bc255f52c",
+      "sourceLabel": "Carrom",
+      "sourceOccurrences": [
+        "WIKI-OCC-0468",
+        "WIKI-OCC-2387"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0685"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "carrom",
+        "carromRules"
+      ],
+      "note": "Federation and national rules support an independently governed board sport.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ddb47b872c606851",
+      "sourceLabel": "Novuss",
+      "sourceOccurrences": [
+        "WIKI-OCC-0469"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "novuss"
+      ],
+      "note": "International federation publishes formal documents and competition scope. Keep it distinct from Carrom.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-854baffe7863900a",
+      "sourceLabel": "Pichenotte",
+      "sourceOccurrences": [
+        "WIKI-OCC-0470"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "piche"
+      ],
+      "note": "Québec language office establishes a named game term. Historical board names can overlap and require version-level rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-82d5ff50891ad618",
+      "sourceLabel": "Pitchnut",
+      "sourceOccurrences": [
+        "WIKI-OCC-0471"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "piche"
+      ],
+      "note": "A source may relate this to regional finger-flicked games. No exact rules source was verified for the Pitchnut identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-98e706514a7ab06c",
+      "sourceLabel": "Pool",
+      "sourceOccurrences": [
+        "WIKI-OCC-0472"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "wpa"
+      ],
+      "note": "WPA establishes the competitive pocket-billiards family. Reuse the applicable sports identity and catalogue disciplines beneath it.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e532b090cd9ff094",
+      "sourceLabel": "Eight-ball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0473"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rulePdf"
+      ],
+      "note": "WPA governs eight-ball as a distinct format. Preserve other regional eight-ball rules and tournament conditions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1c00182c3c8035b9",
+      "sourceLabel": "Blackball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0474"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rulePdf"
+      ],
+      "note": "WPA identifies a distinct game. Keep it separate from generic eight-ball scoring and equipment variants.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-41e6b3cf92e23b86",
+      "sourceLabel": "Nine-ball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0475"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rulePdf"
+      ],
+      "note": "WPA defines the named pool discipline. Store breaks, racks and match sets by event rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-814ed25cd40e0ef3",
+      "sourceLabel": "Straight pool",
+      "sourceOccurrences": [
+        "WIKI-OCC-0476"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rulePdf"
+      ],
+      "note": "WPA’s 14.1 continuous uses a distinct scoring method. Record this as a named scope and do not mix rack-based results.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7a332a1709c7c399",
+      "sourceLabel": "One-pocket",
+      "sourceOccurrences": [
+        "WIKI-OCC-0477"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "one"
+      ],
+      "note": "Discipline specialist publishes rules and play scope. Preserve tournament-specific variations.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7270c8ce9e7ce5a3",
+      "sourceLabel": "Three-ball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0478"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "archive"
+      ],
+      "note": "Require an exact rule source that fixes the rotation and scoring variant before closing this identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-010206a359a93fce",
+      "sourceLabel": "Seven-ball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0479"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "archive"
+      ],
+      "note": "Exact party or competition seven-ball rule source remains necessary.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f3aea5ad058e3e77",
+      "sourceLabel": "Ten-ball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0480"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rulePdf"
+      ],
+      "note": "WPA has a named rule set; preserve it independently from nine-ball and rotation.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d709fa25d0d41cf3",
+      "sourceLabel": "Rotation",
+      "sourceOccurrences": [
+        "WIKI-OCC-0481"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "archive"
+      ],
+      "note": "Specialist rules index gives a pool variant lead. Verify local and historical rule editions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-38ef165e18f79da0",
+      "sourceLabel": "Baseball pocket billiards",
+      "sourceOccurrences": [
+        "WIKI-OCC-0482"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "archive"
+      ],
+      "note": "Verify this name and scoring in a historical billiards manual or trusted rules source.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Oină",
+      "pageUrl": "https://froina.ro/reglementari-structuri-federatie/",
+      "creator": null,
+      "description": "The Romanian federation is a source for a sanctioned event and a possible action photo. Confirm the specific asset and reuse.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

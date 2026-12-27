@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I022",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:38:26.072Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "wpa": "https://wpapool.com/rules/",
+    "abf": "https://www.amateurbilliardsfederation.com/documents/ABF_RuleBook.pdf#page=44",
+    "derby": "https://www.derbycityclassic.com/pages/rules",
+    "art": "https://wpapool.com/apd/",
+    "bow": "https://www.bowlliards.com/bowlliards-rules.php",
+    "kelly": "https://www.billiardsforum.com/pool-rules/kelly-pool-rules",
+    "cut": "https://drdavepoolinfo.com/faq/game/cut-throat/",
+    "pyr": "https://wpapool.com/wp-content/uploads/2023/10/Official-International-IPC-Rules.pdf#page=1",
+    "pyrRu": "https://fbsrf.ru/sites/default/files/redakciya_pravil_piramidy_2026-03.pdf#page=1",
+    "wpbsa": "https://www.wpbsa.com/rules/",
+    "history": "https://www.wpbsa.com/about-us/history/full-history/",
+    "crud": "https://www.vintagewings.ca/stories/back-in-the-saddle",
+    "life": "https://billiard.co.uk/generate/pdf/download/antique-framed-rules/billiard-life-pool-pyramid-rules#page=2",
+    "power": "https://www.theguardian.com/sport/2010/oct/31/power-snooker-ronnie-osullivan",
+    "fifteen": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Rules_for_billiards_and_pool_%28IA_rulesforbilliard00brig%29.pdf#page=32",
+    "brazil": "https://www.asessinuca.com.br/regulamento-do-bilhar",
+    "six": "https://www.wst.tv/news/2023/march/05/six-red-world-championship-draw-and-format/",
+    "shoot": "https://www.wst.tv/shootout/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-d3ff3ec1bf989db0",
+      "sourceLabel": "Cribbage (pool)",
+      "sourceOccurrences": [
+        "WIKI-OCC-0483"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "abf"
+      ],
+      "note": "Find exact named pool rules and organizer scope. Preserve the qualifier so it cannot merge with cribbage cards.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dfd6d1da907aa1d4",
+      "sourceLabel": "Bank pool",
+      "sourceOccurrences": [
+        "WIKI-OCC-0484"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "derby"
+      ],
+      "note": "Derby City Classic publishes separate Bank Pool competition rules. Preserve discipline rather than generic bank-shot technique.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7f02f7210cb520ab",
+      "sourceLabel": "Artistic pool",
+      "sourceOccurrences": [
+        "WIKI-OCC-0485"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "art"
+      ],
+      "note": "WPA Artistic Pool Division governs a competitive programme. Keep it distinct from carom-table artistic billiards.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5724ff53e9b30db5",
+      "sourceLabel": "Trick shot",
+      "sourceOccurrences": [
+        "WIKI-OCC-0486"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "art"
+      ],
+      "note": "Broad skill and performance category. Governed artistic pool events are separately represented.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-41a692467fcecf87",
+      "sourceLabel": "Speed pool",
+      "sourceOccurrences": [
+        "WIKI-OCC-0487"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "wpa"
+      ],
+      "note": "Need a dated organizer and exact timed rules before assigning a competition identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6883ab31234b1734",
+      "sourceLabel": "Bowlliards",
+      "sourceOccurrences": [
+        "WIKI-OCC-0488"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "bow"
+      ],
+      "note": "Specialist rules describe this named scored pocket-billiards game. Preserve operator and league variation.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b993187a8fa87dcf",
+      "sourceLabel": "Chicago",
+      "sourceOccurrences": [
+        "WIKI-OCC-0489"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "abf"
+      ],
+      "note": "Retain the pocket-billiards context. An exact named ruleset must distinguish 15-ball, scoring, and other Chicago-named games.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7856edb297138909",
+      "sourceLabel": "Honolulu",
+      "sourceOccurrences": [
+        "WIKI-OCC-0490"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "abf"
+      ],
+      "note": "Retain the pocket-billiards context and require a trusted exact rules source.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-711ddf02da23e8f9",
+      "sourceLabel": "Kelly pool",
+      "sourceOccurrences": [
+        "WIKI-OCC-0491"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "kelly"
+      ],
+      "note": "Specialist rules give a numbered-token multiplayer scope. Record local terms and house variations.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-729c46abdc132ce3",
+      "sourceLabel": "Cutthroat",
+      "sourceOccurrences": [
+        "WIKI-OCC-0492"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "cut"
+      ],
+      "note": "Instructional billiards source describes the three-player format and variants. Keep game scope distinct from other sports using the term.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-32439bfb8774a351",
+      "sourceLabel": "Killer",
+      "sourceOccurrences": [
+        "WIKI-OCC-0493"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "abf"
+      ],
+      "note": "The name points to a multiplayer pool game. Require exact house or tournament rules and lives/scoring conventions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1b3957bc3855a686",
+      "sourceLabel": "Russian pyramid",
+      "sourceOccurrences": [
+        "WIKI-OCC-0494"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "pyr",
+        "pyrRu"
+      ],
+      "note": "International document and national federation rules establish a cue-sport family. Preserve individual pyramid games and their editions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-54f3d1e60fbfe60a",
+      "sourceLabel": "Snooker",
+      "sourceOccurrences": [
+        "WIKI-OCC-0495"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0297"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "wpbsa"
+      ],
+      "note": "WPBSA formal rules support an independent cue sport. Preserve competition formats and regional variations.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-08094bcfe4937edc",
+      "sourceLabel": "American snooker",
+      "sourceOccurrences": [
+        "WIKI-OCC-0496"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "wpbsa"
+      ],
+      "note": "An exact American rules or historical association source is needed before assigning a distinct code.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2432be02554fc82a",
+      "sourceLabel": "Black pool",
+      "sourceOccurrences": [
+        "WIKI-OCC-0497"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "life",
+        "history"
+      ],
+      "note": "Keep historical cue-game context. Verify exact rule lineage and relation to Life Pool.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8c4ff5670c465452",
+      "sourceLabel": "Crud",
+      "sourceOccurrences": [
+        "WIKI-OCC-0498"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "crud"
+      ],
+      "note": "Canadian aviation heritage describes a service-mess game. Preserve historic and venue context without inferring a national circuit.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f0eec9082fd3cb6e",
+      "sourceLabel": "Golf pool",
+      "sourceOccurrences": [
+        "WIKI-OCC-0499"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "abf"
+      ],
+      "note": "The title could cover multiple round-based cue games. Identify the exact rules and equipment before mapping.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-017630a9d80c285d",
+      "sourceLabel": "Life pool",
+      "sourceOccurrences": [
+        "WIKI-OCC-0500"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "life"
+      ],
+      "note": "Reproduced historical rules support a named game. Confirm the underlying publication when adding edition details.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f98724a4f69f25fe",
+      "sourceLabel": "Power Snooker",
+      "sourceOccurrences": [
+        "WIKI-OCC-0501"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "power"
+      ],
+      "note": "Contemporary event reporting verifies the 2010 format. Document the historical promotion independently from current tour fixtures.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-86e69e1af724069a",
+      "sourceLabel": "Pyramid pool",
+      "sourceOccurrences": [
+        "WIKI-OCC-0502"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "life",
+        "pyr"
+      ],
+      "note": "British historical pyramid and Russian pyramid are different potential contexts. Verify the specific inventory link before mapping.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-398de2472ef2aff3",
+      "sourceLabel": "Fifteen-ball pool",
+      "sourceOccurrences": [
+        "WIKI-OCC-0503"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "fifteen"
+      ],
+      "note": "Historical printed billiards rules substantiate this rack format. Keep distinct from current rotation and straight pool.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7ed3433202461f77",
+      "sourceLabel": "Sinuca brasileira",
+      "sourceOccurrences": [
+        "WIKI-OCC-0504"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "brazil"
+      ],
+      "note": "Brazilian association rules establish regional scope. Distinguish national code from informal names for cue games.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dc2caf12355d0217",
+      "sourceLabel": "Six-red snooker",
+      "sourceOccurrences": [
+        "WIKI-OCC-0505"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "six",
+        "wpbsa"
+      ],
+      "note": "Official tour records establish a named championship format. Scope current editions separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8c535c732fa534e6",
+      "sourceLabel": "Snooker plus",
+      "sourceOccurrences": [
+        "WIKI-OCC-0506"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "history"
+      ],
+      "note": "Seek a period rulebook or association reference for the exact additional-colour format.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-349087a7b99535ec",
+      "sourceLabel": "Snooker Shoot Out",
+      "sourceOccurrences": [
+        "WIKI-OCC-0507"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "shoot",
+        "wpbsa"
+      ],
+      "note": "World Snooker Tour and WPBSA provide the named competition and timed rules. Retain event year and governing edition.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Snooker Shoot Out",
+      "pageUrl": "https://www.wst.tv/shootout/",
+      "creator": null,
+      "description": "World Snooker Tour event page can be used to identify an action photo. Confirm the asset creator and reuse rights.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}
