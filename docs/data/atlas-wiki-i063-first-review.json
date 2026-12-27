@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I063",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:20:18.198Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "bug": "https://britishkitesports.org/kitesports-disciplines/kite-buggy/",
+    "fight": "https://www.kite.org/wp-content/uploads/2021/01/kitc.pdf#page=47",
+    "snow": "https://britishkitesports.org/kitesports-disciplines/snowkite/",
+    "para": "https://www.navcen.uscg.gov/sites/default/files/2025-09/MSIB_002_19%20Parasailing%20Navigation%20Rules%20and%20Flight%20Safety.pdf#page=1",
+    "sport": "https://www.kite.org/event-calendar/competitions/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-8ab2ac433de6873c",
+      "sourceLabel": "Kite buggy",
+      "sourceOccurrences": [
+        "WIKI-OCC-1493"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "bug"
+      ],
+      "note": "British governing resource identifies a land discipline. Capture race equipment and class at named competitions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-664a6e8b6e48134c",
+      "sourceLabel": "Kite fighting",
+      "sourceOccurrences": [
+        "WIKI-OCC-1494"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "fight"
+      ],
+      "note": "Association guide gives one sporting-history lead. Preserve traditions and locality-specific safety and event scope separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1e5af06633cf79d8",
+      "sourceLabel": "Kite ice skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1495"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "snow"
+      ],
+      "note": "Snowkite source gives related context. Confirm exact ice-skate discipline and authority independently.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f74e2ac87ad08152",
+      "sourceLabel": "Parasailing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1498"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "para"
+      ],
+      "note": "Coast Guard describes the towed recreational activity. Organized competition requires independent evidence and venue.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-71ac1fef9e84a300",
+      "sourceLabel": "Sport kite",
+      "sourceOccurrences": [
+        "WIKI-OCC-1500"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "sport"
+      ],
+      "note": "American association lists competitive style and event programmes. Match class and venue to actual event scope.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}

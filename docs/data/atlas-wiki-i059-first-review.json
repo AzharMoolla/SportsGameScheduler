@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I059",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:18:52.864Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "fig": "https://www.fig-aerobic.com/",
+    "cdc": "https://www.cdc.gov/physical-activity/media/pdfs/Physical_Activity_Guidelines_2nd_edition.pdf",
+    "aqu": "https://www.swimming.org/justswim/aqua-aerobics-benefits-equipment/",
+    "street": "https://wswcf.org/competitions/competition-types-and-differences/",
+    "uci": "https://www.uci.org/discipline/cycling-esports/5awP766tEGOobRlwSdHBDs",
+    "pil": "https://nationalpilatescertificationprogram.org/PMA/About/About-Pilates/PMA/About/About-Pilates.aspx",
+    "yog": "https://www.nccih.nih.gov/health/yoga-effectiveness-and-safety/",
+    "iysf": "https://www.iysf.org/about/yoga-as-a-sport/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-711f2f3d1ea8119c",
+      "sourceLabel": "Aerobics",
+      "sourceOccurrences": [
+        "WIKI-OCC-1413"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "fig",
+        "cdc"
+      ],
+      "note": "Exercise category with a related separately governed aerobic gymnastics code. Preserve terminology and any judging criteria at the child level.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0a3bbca9f4f80fd0",
+      "sourceLabel": "Aerobic exercise",
+      "sourceOccurrences": [
+        "WIKI-OCC-1414"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "cdc"
+      ],
+      "note": "Physiological activity grouping. Link organized sports individually rather than adding a general event identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6a1530b63c7db710",
+      "sourceLabel": "Water aerobics",
+      "sourceOccurrences": [
+        "WIKI-OCC-1415"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "aqu"
+      ],
+      "note": "National aquatics source describes a fitness activity. Verify actual organised performance programmes individually.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ce1bea22252897f2",
+      "sourceLabel": "Anaerobic exercise",
+      "sourceOccurrences": [
+        "WIKI-OCC-1416"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "cdc"
+      ],
+      "note": "Physiological activity grouping. Maintain underlying discipline and rules rather than scoring this label directly.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-28c5abadac97b6db",
+      "sourceLabel": "Calisthenics",
+      "sourceOccurrences": [
+        "WIKI-OCC-1417",
+        "WIKI-OCC-2384"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "street"
+      ],
+      "note": "Bodyweight exercise family with organized street-workout competitions. Other regional traditions need their own evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-add8dbf66a23881a",
+      "sourceLabel": "Street workout",
+      "sourceOccurrences": [
+        "WIKI-OCC-1418",
+        "WIKI-OCC-2363"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "street"
+      ],
+      "note": "International federation establishes competition types. Keep format, rounds and event duration scoped to named events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1c4f793cdb23f9b7",
+      "sourceLabel": "Indoor cycling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1419"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "uci"
+      ],
+      "note": "Both exercise and competitive variants exist. Separately scope governed virtual racing and other indoor contexts.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-916313a0518269a5",
+      "sourceLabel": "Pilates",
+      "sourceOccurrences": [
+        "WIKI-OCC-1420"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "pil"
+      ],
+      "note": "Certification body provides method and history context. Independent competition claims require a specific organiser.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-01015764746c9f4f",
+      "sourceLabel": "Yoga as exercise",
+      "sourceOccurrences": [
+        "WIKI-OCC-1421"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "yog"
+      ],
+      "note": "Government health reference identifies exercise context. Distinguish cultural and competitive forms by their exact source.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-11590816e644e75e",
+      "sourceLabel": "Competitive yoga",
+      "sourceOccurrences": [
+        "WIKI-OCC-1423"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "iysf"
+      ],
+      "note": "Sports federation identifies its programme and rules context. Preserve governing and scoring differences, and verify each named edition.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}

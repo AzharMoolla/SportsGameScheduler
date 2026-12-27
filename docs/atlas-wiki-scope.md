@@ -92,9 +92,11 @@ through [WIKI-I052](data/atlas-wiki-i052-first-review.json) finish the climbing 
 pass and begin combat sports, including international wrestling and local traditions.
 [WIKI-I053](data/atlas-wiki-i053-first-review.json) through
 [WIKI-I056](data/atlas-wiki-i056-first-review.json) review boxing, regulated martial arts,
-named historical schools and organized recreational codes. Across all 56 first reviews,
-1,294 candidate IDs and 1,627 source occurrences are unique. There are 207 scope
-decisions or splits and 57 provisional photo leads awaiting specific rights review. The
+named historical schools and organized recreational codes. [WIKI-I057](data/atlas-wiki-i057-first-review.json)
+through [WIKI-I064](data/atlas-wiki-i064-first-review.json) finish combat sports and cover exercising,
+flying-disc sports, gymnastics, kite sports and the first motorsport classes. Across all 64
+first reviews, 1,422 candidate IDs and 1,765 source occurrences are unique. There are 223 scope
+decisions or splits and 63 provisional photo leads awaiting specific rights review. The
 [Baseball5 dossier](atlas-dossier-baseball5.md) adds dated event, venue, rules and
 historical Japan viewing evidence. The tracker identifies the first untouched batch.
 [Photo evidence](atlas-wiki-photo-evidence.md) records individual file licenses and credits
