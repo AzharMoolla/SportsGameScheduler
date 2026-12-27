@@ -172,7 +172,7 @@ test('accepted research identities preserve occurrence provenance and have no pr
   }
   assert.equal(linkedAliases, receipt.counts.researchArchiveAliasLinks)
   assert.equal(linkedWikiAliases, receipt.counts.sameScopeWikiCandidateLinks)
-  assert.equal(laterAdmissions, receipt.counts.followupDisciplineAdmissions)
+  assert.equal(laterAdmissions, receipt.counts.followupScopeAdmissions)
 })
 
 test('standalone sport decisions cover every provisional sport exactly once', () => {
@@ -232,7 +232,8 @@ test('nested sporting objects have one source identity and no duplicate profile 
     if (row.parentHeadingId) assert.ok(headings.has(row.parentHeadingId))
     if (row.parentCandidateId) assert.ok(candidates.has(row.parentCandidateId))
     const firstReview = load(row.firstReviewBatch.slice(5).toLowerCase()+'-first-review')
-    assert.ok(firstReview.records.some(record => record.candidateId === row.candidateId && record.decision === 'discipline_candidate'))
+    assert.ok(firstReview.records.some(record => record.candidateId === row.candidateId
+      && record.decision === (row.firstReviewDecision ?? 'discipline_candidate')))
     counts[row.recordKind] = (counts[row.recordKind] ?? 0) + 1
   }
   assert.deepEqual(nested.counts, counts)
@@ -240,6 +241,22 @@ test('nested sporting objects have one source identity and no duplicate profile 
   assert.equal(queue.counts.acceptedSubjects, acceptance.counts.acceptedResearchIdentities)
   assert.equal(queue.counts.subjectsWithoutDrafts + acceptance.counts.dossiersWithStagedEvidence, queue.counts.acceptedSubjects)
   assert.ok(queue.actionable.every(pack => pack.pending && pack.subjects.some(subject => !subject.dossier)))
+})
+
+test('pool strokes, race formats and swimming techniques reuse the pool research identity', () => {
+  const pool = load('accepted-research-identities').records.find(row => row.candidateId === 'WIKI-4ca35e37fa15fc4c')
+  assert.equal(pool?.dossier, 'atlas-dossier-swimming.md')
+  assert.equal(pool?.plannedDossierBatchId, 'WIKI-D412')
+  const shapes = load('nested-scope-review').records
+  const poolFormats = shapes.filter(row => row.parentCandidateId === pool.candidateId)
+  assert.deepEqual(poolFormats.map(row => row.variant), ['backstroke', 'breaststroke', 'butterfly',
+    'freestyle', 'individual-medley', 'medley-relay', 'front-crawl'])
+  assert.equal(poolFormats.find(row => row.variant === 'front-crawl').recordKind, 'pool_swimming_technique')
+  assert.ok(shapes.filter(row => row.recordKind === 'finswimming_format')
+    .every(row => row.parentResearchRef === 'cmas-finswimming' && row.parentCandidateId === null))
+  const matrix = read('docs/' + pool.dossier).split('## Viewing review')[1].split('## Bulk source receipt')[0]
+  const marketCodes = [...matrix.matchAll(/^\| ([A-Z]{2}(?: [A-Z]{2})*) \|/gm)].flatMap(match => match[1].split(' '))
+  assert.deepEqual(marketCodes.sort(), [...plan.viewingMarkets.initialCountryCodes].sort())
 })
 
 test('frozen candidates count once regardless of review, alias and admission history', () => {

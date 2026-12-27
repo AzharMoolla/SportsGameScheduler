@@ -139,16 +139,19 @@ Archery disciplines. This reuses the profile identity and keeps archive records 
 The [standalone sport review](data/atlas-wiki-standalone-sport-review.json) resolved
 21 first-pass sport candidates. Thirteen were admitted for research and eight reuse
 a supported existing identity where their scope matches. A follow-up added Racewalking,
-Blind baseball and Five-pin bowling. The second Wikipedia Blind baseball candidate
-reuses the WBSC profile, with both source occurrences traceable. 216 identities have a staged
-dossier across 130 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
+Blind baseball and Five-pin bowling. The Competitive swimming heading now uses the
+existing Swimming candidate for a pool racing profile, with its strokes and events recorded
+under the same dossier. The second Wikipedia Blind baseball candidate
+reuses the WBSC profile, with both source occurrences traceable. 257 identities have a staged
+dossier across 153 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
 preserves prior research outside the frozen denominator. The [sprint canoe format receipt](atlas-dossier-canoe-sprint.md)
 at WIKI-D360 documents a boat class within canoe sprint while its frozen identity remains a format candidate. The [profile queue](../scripts/atlas/wiki-queue.mjs) derives ready draft work
 from accepted candidates and links existing drafts by pack. Run
 `node scripts/atlas/wiki-queue.mjs WIKI-D222` to see one pack, or use the command
 without an ID for all actionable packs. Run `node scripts/atlas/wiki-queue.mjs --scope` for a once-only inventory count that separates admitted subjects, inherited coverage and first review. The [nested scope review](data/atlas-wiki-nested-scope-review.json)
-links 55 additional frozen candidates as track and field disciplines,
-gymnastics apparatus, motorsport competition series or cricket formats. They use their parent
+links 69 frozen candidates to parent research. It covers track and field,
+gymnastics, motorsport, cricket, competitive pool strokes and race formats,
+CMAS finswimming formats, ICF sprint craft, single sculls and mountain-bike downhill. They use their parent
 research scope and preserve their specific event or series identity. Production
 identity and publication gates stay closed. These links preserve all candidates and source occurrences. Later
 evidence remains available through the source/provenance index and the prior 40 follow-up

@@ -121,11 +121,33 @@ and [tracker](atlas-dashboard.html) for current counts and open work.
 | Cricket codes and Rounders | 4 | 5m21s | 80s | 96 | Two draws shared an Australian federation event and all-games stream announcement. Separate results and playback evidence. |
 | Alpine, jumping, combined and Telemark | 4 | 4m47s | 72s | 59 | Shared FIS scoring and calendar discovery. Weather changes and territorial coverage stayed discipline-specific. |
 | Acrobatic, aerobic, trampoline and DMT | 4 | 3m22s | 51s | 15 | Shared World Gymnastics discovery plus one edition rights sheet across two distinct events. |
+| World Skate competition codes | 4 | 3m33s | 53s | 16 | Reused the ASU26 event, with separate discipline rules and finals. |
+| Sliding sports and skibob | 4 | 5m25s | 81s | 73 | Shared Cortina venue and IBSF discovery. FIL and FISB results and rights were separate. |
+| Basque pelota and racquetball | 4 | 7m17s | 109s | 85 | Three FIPV profiles shared the edition and archive. IRF evidence remained independent. |
+| Performance and gymnastics | 4 | 3m48s | 57s | 20 | Shared research approach, with distinct ICU, IFAGG, IBTF and IRV rules and results. |
+| Figure disciplines and curling | 4 | 4m50s | 73s | 60 | Two ISU profiles shared an edition and rights leads with separate events. Curling used its own source. |
+| Billiards and pool | 4 | 4m17s | 64s | 15 | Shared WPBSA rules for two codes. Artistic billiards and artistic pool use separate governing scopes. |
+| Racquet and net sports | 4 | 4m49s | 72s | 56 | Used ITF/APTA/FIR/BBFI source leads independently. Verified scope conflicts and close alternatives. |
+| Wrestling disciplines | 4 | 6m37s | 99s | 79 | Two styles shared the Astana results book. Beach and Canarian evidence remained event-specific. |
+| Aquatic disciplines | 4 | 5m32s | 83s | 41 | Three CMAS dossiers reused the common source pattern. Artistic swimming used a separate World Aquatics edition. |
+| Regional cue games | 4 | 3m19s | 50s | 18 | Shared research approach. The four codes used separate sources and photo-scope checks. |
 
 The median two-profile batch above took 3m49s, about 115 seconds per
-profile. The first fourteen four-profile batches ranged from 50 to 91 seconds
+profile. The first 24 four-profile batches ranged from about 50 to 109 seconds
 per profile and from about 4 to 24 query phrases per profile. Scope and
 source difficulty vary. These figures capture wall time and issued search
 phrases only. Billed tokens and complete retrieval counts were unavailable.
 Continue measuring different shared-source packs before setting a single
 throughput target.
+
+## Bulk event source benchmark
+
+The [Beijing short-course swimming dossier](atlas-dossier-swimming.md) used one
+organizer-linked LENEX file to normalize 45 medal events from 41 ordinary finals
+and four split timed finals. The successful local parse and evidence checks took
+about one second after the download. Source discovery, transfer time, failed
+retrievals, timing reconciliation, markets and photography are separate work.
+Keep the local original and its content hash, group related phases under the
+edition event number and retain the official podium or flag a derived timed-final
+ranking. The 22 named markets come from one public edition rights notice, with a
+separate exact Peacock listing. Actual start and playback gates remain open.
