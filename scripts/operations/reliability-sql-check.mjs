@@ -9,6 +9,7 @@ grant usage on schema private to silbo_backup_reader;
 create table public.events(id uuid primary key default extensions.gen_random_uuid(), provider_key text,
  provider_event_id text,visibility text default 'public',custom_league_id uuid,canonical_event_id uuid,
  status text,starts_at timestamptz,metadata jsonb default '{}',version int default 1,last_checked_at timestamptz);
+grant select, insert, update on public.events to service_role;
 create table public.provider_event_sources(provider_key text,external_id text,status text,last_seen_at timestamptz,raw_payload jsonb,metadata jsonb);
 create table public.competitors(
  id uuid primary key default extensions.gen_random_uuid(),
@@ -103,8 +104,37 @@ begin
   assert (select logo_url='https://example.test/new.png' and country='Canada' from public.competitors where id=linked);
 end $$;
 `
+const resultObservationChecks = `
+do $$ declare candidate uuid; official uuid; patch jsonb;
+begin
+  assert not has_function_privilege('anon','public.apply_apisports_result_observations(timestamptz,jsonb)','execute');
+  assert not has_function_privilege('authenticated','public.apply_apisports_result_observations(timestamptz,jsonb)','execute');
+  insert into public.events(provider_key,provider_event_id,status,last_checked_at,metadata)
+  values ('thesportsdb','parallel-source','live',now()-interval '20 minutes',
+    '{"venue_observation":"keep","reconciliation":{"state":"unconfirmed"}}') returning id into candidate;
+  insert into public.events(provider_key,provider_event_id,status,last_checked_at,metadata)
+  values ('apisports','hockey:verified','finished',now()-interval '20 minutes',
+    '{"result_source_url":"https://example.test/official","result":{"home_score":5,"away_score":4,"source":"echl_official"}}') returning id into official;
+  patch := jsonb_build_object('event_id',candidate,'status','finished',
+    'result',jsonb_build_object('home_score',2,'away_score',1,'source','apisports'));
+  assert public.apply_apisports_result_observations(null,jsonb_build_array(patch))=0;
+  assert public.apply_apisports_result_observations(now()-interval '21 minutes',jsonb_build_array(patch))=0;
+  assert public.apply_apisports_result_observations(now(),jsonb_build_array(patch,patch))=0;
+  assert public.apply_apisports_result_observations(now(),jsonb_build_array(patch))=1;
+  assert public.apply_apisports_result_observations(now(),jsonb_build_array(patch))=0;
+  assert public.apply_apisports_result_observations(now()+interval '1 minute',
+    jsonb_build_array(patch || '{"status":"live"}',patch || jsonb_build_object('event_id',official)))=0;
+  assert (select version=2 and status='finished' and metadata->>'venue_observation'='keep'
+    and not metadata ? 'reconciliation' and metadata #>> '{result,home_score}'='2'
+    from public.events where id=candidate);
+  assert (select version=1 and status='finished' and metadata #>> '{result,home_score}'='5'
+    from public.events where id=official);
+end $$;
+`
 const sql = 'begin;\n' + seed + migrations.map(readMigration).join('\n') + checks +
   readMigration('20261226081652_bound_event_recovery_backlog.sql') + backlogChecks +
-  readMigration('20261226085355_preserve_thesportsdb_competitor_metadata.sql') + competitorChecks + '\nrollback;'
+  readMigration('20261226085355_preserve_thesportsdb_competitor_metadata.sql') +
+  readMigration('20261227111200_apply_apisports_result_observations.sql') + competitorChecks +
+  resultObservationChecks + '\nrollback;'
 execFileSync('docker',['exec','-i','silbo-ops-qa-20261221','psql','-U','postgres','-v','ON_ERROR_STOP=1'],{input:sql,stdio:['pipe','pipe','pipe']})
-console.log('SQL recovery, alert deduplication, role gates and competitor metadata checks passed')
+console.log('SQL recovery, alert deduplication, role gates, competitor metadata and result observation checks passed')
