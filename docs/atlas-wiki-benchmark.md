@@ -7,7 +7,7 @@ accepted identity scopes and completed dossier evidence are different units.
 | --- | --- | --- |
 | WIKI-I009–I028, grouped official sources | 20 batches, 487 candidate IDs and 548 occurrences in 26 minutes | From the prior I008 receipt to I028. This is elapsed time including unrelated checks between receipts. |
 | WIKI-I005–I105, whole new candidate pass | 101 batches, 2,113 candidate IDs and 2,502 occurrences | About 89 minutes between the first and last newly saved receipts. Work before the first save is outside the interval. The four earlier receipts brought the frozen total to 2,176 candidates and 2,605 occurrences. |
-| Forty-two two-dossier batches | 84 scoped drafts, median 4m2.5s per pair, range 1m45s–6m34s | Self-reported elapsed time per pair. Workers sometimes ran in parallel. Search phrases are a workload proxy and include issued phrases in one failed mixed search. |
+| Fifty two-dossier batches | 100 scoped drafts, median 3m55s per pair, range 1m45s–6m34s | Self-reported elapsed time per pair. Workers sometimes ran in parallel. Search phrases are a workload proxy and include issued phrases in one failed mixed search. |
 
 ## Dossier samples
 
@@ -55,6 +55,14 @@ accepted identity scopes and completed dossier evidence are different units.
 | Rugby union, American football | 4m 16s | 55 |
 | Artistic gymnastics, Rhythmic gymnastics | 3m 37s | 59 |
 | Water polo, Gaelic football | 1m 45s | 8 |
+| Hurling, Box lacrosse | 3m 43s | 48 |
+| Horse polo, Arena polo | 3m 25s | 12 |
+| Hardcourt Bike Polo, Segway polo | 2m 10s | 12 |
+| Mountain running, Snowshoe running | 3m 11s | 37 |
+| Field lacrosse, Field hockey | 4m 20s | 41 |
+| Cornhole, Horseshoes | 2m 15s | 12 |
+| Canicross, Bikejoring | 3m 29s | 20 |
+| Disc golf, Ultimate | 3m 58s | 52 |
 
 Median issued search phrases per pair was 38. Primary sources, local guide
 reuse and direct URL checks vary by subject. Search phrases are different

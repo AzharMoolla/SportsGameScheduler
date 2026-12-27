@@ -311,6 +311,59 @@ test('Milano Cortina keeps edition routes and exact-event rights separate', () =
   assert.equal(bankedSlalom.actualStart, null)
 })
 
+test('Formula E revisions preserve race keys, date precision and territorial scope', () => {
+  const receipt = JSON.parse(read('docs/atlas-formula-e-2027-bundle.json'))
+  const series = load('nested-scope-review').records.find(row => row.researchRef === receipt.edition.seriesRef)
+  assert.equal(series.candidateId, receipt.edition.candidateId)
+  assert.equal(series.parentCandidateId, receipt.edition.parentCandidateId)
+  assert.deepEqual(receipt.marketMatrix.map(row => row.market), plan.viewingMarkets.initialCountryCodes)
+  const races = new Map(receipt.races.map(race => [race.key, race]))
+  assert.equal(races.size, 21)
+  assert.equal(new Set(receipt.races.map(race => race.venueKey)).size, 13)
+  assert.deepEqual(receipt.races.map(race => race.round), Array.from({ length: 21 }, (_, index) => index + 1))
+  for (const race of receipt.races) {
+    assert.equal(race.key, `formula-e:s13:${race.venueKey}:${race.venueRace}`)
+    assert.ok(race.sourceRefs.every(ref => receipt.sources[ref]))
+    assert.equal(race.canonicalEventId, null)
+    assert.equal(race.result, null)
+    assert.equal(race.sessions.some(session => session.kind === 'race'), race.raceTimePrecision === 'scheduled_minute')
+    const local = new Intl.DateTimeFormat('sv-SE', {
+      timeZone: race.timezone, dateStyle: 'short', timeStyle: 'short',
+    })
+    for (const session of race.sessions) {
+      assert.equal(local.format(new Date(session.scheduledStartUtc)), `${session.localDate} ${session.scheduledLocalStart}`)
+      assert.equal(session.actualStartUtc, null)
+      assert.ok(race.sourceRefs.includes(session.sourceRef))
+    }
+  }
+  assert.equal(races.get('formula-e:s13:jeddah:1').raceLocalDate, '2027-04-16')
+  assert.equal(races.get('formula-e:s13:jeddah:2').raceLocalDate, '2027-04-17')
+  assert.equal(races.get('formula-e:s13:mexico-city:1').sessions.find(s => s.kind === 'race').scheduledStartUtc, '2027-01-16T21:05:00.000Z')
+  assert.equal(races.get('formula-e:s13:austin:1').raceTimePrecision, 'date')
+  assert.equal(races.get('formula-e:s13:monaco:2').raceTimePrecision, 'date')
+  for (const change of receipt.observedChanges) {
+    assert.ok(races.has(change.raceKey))
+    assert.ok(receipt.sources[change.sourceRef])
+    const current = races.get(change.raceKey)
+    assert.ok(current.round !== change.previousRound || current.raceLocalDate !== change.previousDate)
+  }
+  const confirmed = receipt.marketMatrix.filter(row => row.confirmedSeason13)
+  assert.deepEqual(confirmed.map(row => row.market), ['AR', 'AU', 'BR', 'JP', 'NZ', 'US'])
+  assert.equal(confirmed.length, receipt.counts.marketsWithConfirmedSeason13)
+  for (const row of receipt.marketMatrix) {
+    assert.equal(row.currentPlayback, 'unverified')
+    if (row.confirmedSeason13) assert.ok(receipt.sources[row.confirmedSeason13.sourceRef])
+  }
+  for (const listing of receipt.raceListings) {
+    assert.ok(races.has(listing.raceKey))
+    assert.ok(receipt.sources[listing.sourceRef])
+    assert.equal(listing.currentPlayback, 'unverified')
+  }
+  assert.equal(receipt.raceListings.find(row => row.market === 'NZ').viewerLocalDate, '2027-01-17')
+  assert.equal(receipt.raceListings.find(row => row.market === 'SG').viewerLocalDate, '2027-01-17')
+  assert.ok(!receipt.marketMatrix.some(row => row.market === 'SG'))
+})
+
 test('venue comparison never treats a place reference as a reviewed map point', () => {
   const receipt = JSON.parse(read('docs/atlas-wiki-venue-event-crosswalk.json'))
   const keys = new Set()
