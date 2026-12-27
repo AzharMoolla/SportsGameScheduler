@@ -132,7 +132,7 @@ near-match and one archive quality hold. The
 relationships. The [acceptance receipt](data/atlas-wiki-accepted-research-identities.json)
 clears 391 scoped sport and discipline identities for research profiling. That includes
 131 newly admitted disciplines with a single archive match and a governing or organizer
-source. Thirty-three identities have a staged dossier across 30 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
+source. 47 identities have a staged dossier across 41 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
 preserves prior research outside the frozen denominator. Production identity and
 publication gates stay closed. These links preserve all candidates and source occurrences. Later
 evidence remains available through the source/provenance index and the prior 40 follow-up
@@ -208,6 +208,8 @@ token cost and parallel-agent performance were not measured in this sample. The 
 Baseball and Netball pilot batch took about five minutes of elapsed time, using 46 search
 phrases and seven existing local artifacts. This measures dossier drafting under a
 different acceptance target, so it supplies no like-for-like token or speed comparison.
+The [batch benchmark](atlas-wiki-benchmark.md) keeps the wider first review
+interval and 14 measured dossier pairs together.
 
 ## Refactor decisions and verification
 

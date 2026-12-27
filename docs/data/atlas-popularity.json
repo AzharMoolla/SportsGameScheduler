@@ -5,6 +5,9 @@
   "nextReviewAt": "2027-03-17",
   "globalRankComplete": false,
   "sources": {
+    "gallup2026": {"url":"https://news.gallup.com/poll/714281/football-top-sport-soccer-inching.aspx","publishedAt":"2026-09-09","quality":"primary_pollster_public_table"},
+    "kagan2026": {"url":"https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/07/us-sports-viewing-casual-to-avid-sports-fans","quality":"primary_research_provider_public_summary"},
+    "canadaAbacus2026": {"url":"https://news.canadasoccer.com/national-sports-survey-solidifies-soccer-as-canadas-sport-of-the-future","publishedAt":"2026-07-20","quality":"commissioner_release_of_primary_poll_summary"},
     "molkkyyle2026": {"url":"https://areena.yle.fi/1-78374687","quality":"broadcaster_archive_counter","retrievedAt":"2026-12-27"},
     "floorball2026": {"url":"https://floorball.sport/czechia-are-new-world-floorball-champions-for-the-first-time-ever/","quality":"organizer_final_report","retrievedAt":"2026-12-27"},
     "wbc2026": {"url":"https://www.mlb.com/news/2026-world-baseball-classic-final-viewership-numbers","quality":"rights_holder_public_measurement_report","retrievedAt":"2026-12-27"},
@@ -51,6 +54,139 @@
     {"id":"nfl","sport":"american_football","kind":"league","source":"nfl2025","metric":"average_telecast_window_audience","value":18700000,"unit":"average_viewers","market":"US","period":"2025 regular season","comparableCohort":null,"caveat":"Nielsen methodology changed; not global fanbase"},
     {"id":"nba","sport":"basketball","kind":"league","source":"nba2025","metric":"average_national_telecast_audience","value":1530000,"unit":"average_viewers","market":"US","period":"2024/25 regular season","platforms":["ABC","ESPN","TNT"],"comparableCohort":null,"caveat":"Excludes NBA TV and local/global viewing; not directly NFL-comparable"},
     {"id":"icc-mens-cricket-world-cup","sport":"cricket","kind":"tournament","source":"icc2023","metric":"live_viewing_minutes","value":1000000000000,"qualifier":"over","unit":"viewer_minutes","market":"global_claim","period":"2023 edition","comparableCohort":null}
+  ],
+  "surveyCohorts": [
+    {
+      "id": "sport-favorite-watch-us-gallup-2026-08",
+      "source": "gallup2026",
+      "market": "US",
+      "fieldwork": {
+        "start": "2026-08-03",
+        "end": "2026-08-24"
+      },
+      "population": "US adults",
+      "metric": "single favorite sport to watch",
+      "unit": "percent of respondents",
+      "sampleSize": null,
+      "rankScope": "reported named responses ordered by estimate",
+      "precision": "rounded percentages",
+      "observations": [
+        {
+          "subject": "american_football",
+          "value": 31
+        },
+        {
+          "subject": "basketball",
+          "value": 11
+        },
+        {
+          "subject": "baseball",
+          "value": 10
+        },
+        {
+          "subject": "soccer",
+          "value": 9
+        },
+        {
+          "subject": "ice_hockey",
+          "value": 4
+        },
+        {
+          "subject": "volleyball",
+          "value": 2
+        },
+        {
+          "subject": "auto_racing",
+          "value": 2
+        },
+        {
+          "subject": "mixed_martial_arts",
+          "value": 2
+        },
+        {
+          "subject": "golf",
+          "value": 1
+        },
+        {
+          "subject": "wrestling_unspecified",
+          "value": 1
+        },
+        {
+          "subject": "ice_or_figure_skating",
+          "value": 1
+        },
+        {
+          "subject": "tennis",
+          "value": 1
+        }
+      ],
+      "otherResponsePercent": 6,
+      "noneResponsePercent": 20,
+      "caveat": "Nearby point estimates and tied rounded values do not establish significant differences. Unlisted sports are not zero."
+    },
+    {
+      "id": "league-watch-us-kagan-2026-q1",
+      "source": "kagan2026",
+      "market": "US",
+      "fieldwork": {
+        "month": "2026-03"
+      },
+      "population": "US internet adults",
+      "sampleSizeApproximate": 2500,
+      "reportedMarginOfErrorPercentagePoints": 1.9,
+      "metric": "self-reported league game viewing",
+      "unit": "percent of respondents",
+      "rankScope": "four leagues reported by the publisher",
+      "observations": [
+        {
+          "subject": "nfl",
+          "value": null,
+          "reportedApproximation": "about half",
+          "scope": "regular-season NFL games",
+          "order": 1
+        },
+        {
+          "subject": "mlb",
+          "value": 34,
+          "order": 2
+        },
+        {
+          "subject": "nba",
+          "value": 29,
+          "order": 3
+        },
+        {
+          "subject": "nhl",
+          "value": 19,
+          "order": 4
+        }
+      ],
+      "caveat": "Directional estimates from a single wave. Do not substitute an audience count or combine with Gallup favorite-sport responses."
+    },
+    {
+      "id": "sport-soccer-ca-abacus-2026-07",
+      "source": "canadaAbacus2026",
+      "market": "CA",
+      "fieldwork": {
+        "start": "2026-07-14",
+        "end": "2026-07-16"
+      },
+      "population": "Canadian adults surveyed online",
+      "sampleSize": 1500,
+      "reportedMarginOfErrorEquivalentPercentagePoints": 2.5,
+      "metric": "favorite sport to watch or play",
+      "unit": "percent of respondents",
+      "rankScope": "reported favorite-sport ordering in partial commissioned summary",
+      "observations": [
+        {
+          "subject": "soccer",
+          "value": 12,
+          "order": 2
+        }
+      ],
+      "reportedLead": "hockey",
+      "caveat": "Sponsor is Canada Soccer. Exact other sport shares are unreported here. An additional 54% at-least-some-interest value comes from a different survey question."
+    }
   ],
   "unresearchedSportsAreUnknown": true,
   "productionActivation": false

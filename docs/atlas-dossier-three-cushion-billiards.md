@@ -1,0 +1,24 @@
+# Three-cushion billiards research dossier
+
+Reviewed 27 December 2026. Candidate `WIKI-1f757e68a8d9a832`, archive `SP-0295`.
+Sampled competition: the completed 2026 UMB Individual World Championship
+in Blois, France, separate from the World Championship for National Teams.
+
+| Facet | Evidence and coverage |
+| --- | --- |
+| Identity | Three-cushion is a carom billiards discipline played on a table without pockets. Use the exact discipline and individual or team classification. English billiards, pool and artistic carom remain distinct. [UMB federation](https://www.umb-carom.org/), [Individual regulations](https://files.umb-carom.org/Public/Rules/RULES_3Cushion_INDIVIDUALS.pdf) |
+| History | UMB tracks past tournaments and title records. The Blois report identifies Merckx's earlier world titles in 2006 and 2012, which are separate edition results. An independently corroborated origin date remains open. [UMB Blois report](https://www.umb-carom.org/news/518) |
+| Rules | Count a carom when the cue ball contacts the other two balls and makes the required cushion contacts before the second object ball. Blois groups played to 40 points with an equalizing inning. Knockout play ran to 50 without one. [UMB rules](https://files.umb-carom.org/Public/Rules/RULES_3Cushion_INDIVIDUALS.pdf), [Edition format](https://www.umb-carom.org/news/518) |
+| Beginner guide | Follow the cue-ball path rather than looking for a pocket. An inning measures a visit to the table. Compare points and average points per inning using the tournament format and match length. [Three-cushion rules](https://files.umb-carom.org/Public/Rules/RULES_3Cushion_INDIVIDUALS.pdf), [Edition recap](https://www.umb-carom.org/news/518) |
+| Competitions | UMB sanctions World Cups and separate individual and team world championships. Blois used 16 groups of three then a 32-player knockout. Group results, knockout match IDs and World Cup stops must remain separate. [UMB individual event](https://www.umb-carom.org/events/371), [Competition format](https://www.umb-carom.org/news/518) |
+| Calendar | September 23–27, 2026 in Europe/Paris. UMB published live scoring and official results. Each exact match needs the scorer's match ID/time; the tournament date window and final result are verified. [UMB event and results](https://www.umb-carom.org/events/371) |
+| Venue | Espace Éric Tabarly, Blois, France, as named by Fédération Française de Billard. Venue footprint and seating coordinates remain open. [French federation edition guide](https://www.ffbillard.com/articles/billard-francais-3-bandes-championnat-du-monde-2026-3662.html) |
+| Titles and athletes | Eddy Merckx won his third world title by defeating Phuong Vinh Bao 50–39 in 19 innings. Pool players and athletes with the same name outside cue sports need separate identity. [UMB final report](https://www.umb-carom.org/news/518) |
+| Viewing | UMB links SOOP Billiards as its edition stream. The French federation separately directed its audience there. Exact access window, restrictions and current replay remain unknown. [UMB event](https://www.umb-carom.org/events/371), [France-facing federation guide](https://www.ffbillard.com/articles/billard-francais-3-bandes-championnat-du-monde-2026-3662.html) |
+| Audience | UMB's 1.556 tournament average is a game-performance statistic. No verified match audience, follower estimate or comparable cross-market measurement is present here. [UMB recap](https://www.umb-carom.org/news/518) |
+| Photo | Edmund Mevissen, Frédéric Caudron at the three-cushion World Cup in Medellín in 2013. Keep its actual edition and source rights. [Asset page](https://commons.wikimedia.org/wiki/File:3-Cushion_World_Cup_2013-4_Medellin,_Columbia-Fr%C3%A9d%C3%A9ric_Caudron_(BEL)-2.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| Discovery and editorial | Pool and snooker fans can follow the same angle and spin concepts while learning a different objective. A primer can follow a cue ball's path and show why the match result includes innings. Spell out the full discipline name. |
+
+FR has a historical France-facing federation notice for SOOP. No specific
+territory right or present playback was verified. The other 39 have no
+territory-specific evidence in this pass: AE AR AT AU BE BR CA CH CN DE DK EG ES FI GB GH ID IE IN IT JP KE KR LU MA MX NG NL NO NZ PL PT QA RU SA SE TR US ZA.

@@ -1,0 +1,47 @@
+# Atlas research batch benchmark
+
+Measured December 27, 2026 on the frozen wiki-v1 inventory. First reviews,
+accepted identity scopes and completed dossier evidence are different units.
+
+| Batch sample | Measured throughput | Measurement scope |
+| --- | --- | --- |
+| WIKI-I009–I028, grouped official sources | 20 batches, 487 candidate IDs and 548 occurrences in 26 minutes | From the prior I008 receipt to I028. This is elapsed time including unrelated checks between receipts. |
+| WIKI-I005–I105, whole new candidate pass | 101 batches, 2,113 candidate IDs and 2,502 occurrences | About 89 minutes between the first and last newly saved receipts. Work before the first save is outside the interval. The four earlier receipts brought the frozen total to 2,176 candidates and 2,605 occurrences. |
+| Sixteen two-dossier batches | 32 scoped drafts, median 4m17.5s per pair, range 3m28s–5m36s | Self-reported elapsed time per pair. Workers sometimes ran in parallel. Search phrases are a workload proxy and include issued phrases in one failed mixed search. |
+
+## Dossier samples
+
+| Pair | Elapsed | Search phrases |
+| --- | --- | --- |
+| Baseball, Netball | 5m 17s | 46 |
+| Pesäpallo, Wheelchair basketball | 5m 36s | 52 |
+| Ski mountaineering, Fierljeppen | 4m 53s | 32 |
+| Ringball, Korfball | 3m 28s | 31 |
+| Sepak takraw, Tchoukball | 3m 53s | 28 |
+| Novuss, Ringo | 4m 22s | 22 |
+| Fistball, Goalball | 4m 13s | 23 |
+| Crokinole, Cestoball | 3m 49s | 28 |
+| Mölkky, Ice stock sport | 3m 55s | 31 |
+| Kabaddi, Kho kho | 3m 35s | 31 |
+| Boccia, Padel | 5m 08s | 36 |
+| Go, Xiangqi | 3m 38s | 22 |
+| Roundnet, Footbag | 4m 37s | 45 |
+| Table tennis, Badminton | 4m 01s | 45 |
+| Squash, Beach volleyball | 4m 59s | 47 |
+| Canoe slalom, Inline speed skating | 4m 41s | 36 |
+
+Median issued search phrases per pair was 31.5. Primary sources, local guide
+reuse and direct URL checks vary by subject. Search phrases are different
+from HTTP calls or model tokens. These samples do not establish a
+like-for-like token or cost result between operator methods.
+
+Source reuse can produce more calendar coverage with fewer rights checks.
+The [Chengdu edition bundle](atlas-world-games-chengdu-2025-bundle.json) reuses
+a reviewed historical broadcast notice for 11 sport sessions in 40 markets.
+The same edition announcement is stored once, and no session inherits playback
+rights from it. The most important QA result was the August 13 women's fistball
+final date from match report W22, which supersedes an August 12 retrospective
+date in the working evidence.
+
+See the [frozen scope](atlas-wiki-scope.md), [research acceptance receipt](data/atlas-wiki-accepted-research-identities.json)
+and [tracker](atlas-dashboard.html) for current counts and open work.

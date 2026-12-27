@@ -16,6 +16,17 @@ World Championships final, and historical Yle playback starts for the Mölkky fi
 The latter two use their own units. They support edition-level reporting and leave sport
 and league rank unknown when comparable evidence is missing. [Evidence ledger](data/atlas-popularity.json)
 
+### Comparable survey cohorts
+
+| Market and question | Reported estimates |
+| --- | --- |
+| US adults, favorite sport to watch, Gallup Aug 2026 | American football 31%, basketball 11%, baseball 10%, soccer 9%, ice hockey 4%. The top estimate leads. The next three sit within a narrow range. [Gallup table](https://news.gallup.com/poll/714281/football-top-sport-soccer-inching.aspx) |
+| US internet adults, reported league game viewing, Kagan Mar 2026 | NFL regular season about half, MLB 34%, NBA 29%, NHL 19%. Order applies to these four leagues from the same wave. [Kagan Consumer Insights](https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/07/us-sports-viewing-casual-to-avid-sports-fans) |
+| Canadian adults, favorite to watch or play, Abacus July 2026 | Canada Soccer’s summary names hockey first and soccer second at 12%. The sponsor published only selected shares. [Canada Soccer summary](https://news.canadasoccer.com/national-sports-survey-solidifies-soccer-as-canadas-sport-of-the-future) |
+
+Keep each result tied to its market, fieldwork and question. A favorite-sport share,
+league game-viewing share and live final telecast audience remain separate input types.
+
 ## How scoring works
 
 - Keep the observed survey percentage as the **interest score, 0–100**, only within its named study, metric, market, population and period. Approximate values stay marked approximate. Unknown is null, never zero.
