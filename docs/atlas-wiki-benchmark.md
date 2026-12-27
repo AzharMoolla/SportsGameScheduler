@@ -287,6 +287,11 @@ sample captures profile drafting and structured verification with reused sources
 | Endurance and tabletop | 17 | 3m16s | 68 | 15 admissions, one reuse and one hold. Fourteen exact source links reused. |
 | Cue sports, golf and adaptations | 16 | 6m12s | 32 | Six admissions, seven nested and three holds. |
 | Governed formats across seven initial batches | 11 | 2m12s | 58 | Eleven admissions. Ten exact source links reused. |
+| Specialty disciplines and judged competitions | 15 | 4m52s | 69 | Fourteen admissions and one nested placement. |
+| Animal competition scope | 14 | 3m42s | 82 | Twelve admissions and two holds. |
+| Traditional sport scope | 12 | 4m55s | 32 | Seven admissions, two nested placements and three holds after evidence review. |
+| Final specialty discipline scope | 9 | 3m31s | 31 | Seven admissions, one profile reuse and one regional variant nested. |
+| Athletics track and field formats | 15 | 3m54s | 23 | Fourteen nested and one hold. Exact distances and standing variants retain separate evidence. |
 
 | Dossier sample | Profiles | Wall time | Search phrases | Evidence reuse |
 | --- | ---: | ---: | ---: | --- |
@@ -297,6 +302,13 @@ sample captures profile drafting and structured verification with reused sources
 | Time attack, Japanese Auto Race, SuperEnduro, motorcycle drag racing and World Supersport | 5 | 5m19s | 42 | Existing sport and promoter sources supplemented with exact event cards. |
 | Basque stone lifting, aeronautical pentathlon, speedrunning, programming and debate | 5 | 2m56s | 31 | 19 accepted-scope URLs. |
 | Air guitar, competitive eating, drum corps, flair bartending and marching band | 5 | 4m57s | 17 | Prior rule and event sources reused. |
+| Court and throw profiles | 5 | 5m21s | 35 | Existing rules and sanctioned-event leads reused. |
+| Motorsport specialty profiles | 5 | 4m09s | 29 | Existing scope leads paired with class-specific schedules and results. |
+| Animal competition profiles | 5 | 3m14s | 25 | Organizer sources reused for disciplines and divisions. |
+| Combat sport profiles | 5 | 3m11s | 19 | Governing and dated programme sources reused. |
+| Follow-up combat sport profiles | 2 | 1m47s | 7 | Existing scope sources reused. |
+| Follow-up animal competition profiles | 5 | 4m35s | 36 | Prior scope leads supplemented with event and class results. |
+| Inline Alpine, motorcycle stunt, BASE race, snowmobile watercross and Virtual Taekwondo | 5 | 3m12s | 25 | Previously scoped sources supplemented with classification and format checks. |
 
 Each combination contributes one disposition per frozen ID. Scope decisions
 and dossier drafts measure different work. A complete 40-market matrix includes

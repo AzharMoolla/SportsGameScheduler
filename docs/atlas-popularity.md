@@ -144,6 +144,23 @@ Use the country, question, fieldwork, subject and population together when
 grouping observations. In particular, GeoPoll's country-level sport-interest
 answers and the league answers from basketball fans have different denominators.
 
+The Netherlands monitor places soccer first for media followership (59%,
+3,029 respondents) and reports Formula 1 (29%) and road cycling (18%) next.
+Its separate attendance figure puts soccer at 52% in a base of 1,001.
+The attendance cohort covers visits to elite events in the Netherlands.
+[2026 NSO figures 4.2 and 4.3](https://www.kennisbanksportenbewegen.nl/?action=file.download&file=12946&m=1794583778#page=20)
+
+The June 2026 Morning Consult survey for IBM records five additional
+market cohorts. Among the screened sports fans, soccer led the selected
+categories in the United Arab Emirates, Saudi Arabia, Mexico and Spain.
+Cricket led in India. Formula 1 is a named series in these responses.
+The survey was online and unweighted, screened for fans of a fixed set
+of categories, and overlapped the 2026 men's FIFA World Cup. These
+percentages measure stated followership in the sample. Keep unpublished
+sports and national audience sizes open.
+[Report results](https://newsroom.ibm.com/image/IBM+Sports+Intelligence+Report+August+2026.pdf#page=70)
+[Survey method](https://newsroom.ibm.com/image/IBM+Sports+Intelligence+Report+August+2026.pdf#page=3)
+
 ## Daily social integration acceptance
 
 Research daily candidates from the existing fixture pool. Reserve the main selection for the strongest evidenced events; keep one deliberate under-the-radar discovery when fresh approved data exists. Cap repeated competitions so a large soccer slate cannot fill every slot. Log selected/rejected candidates, evidence version, ranking components, diversity adjustments and tie-breaks. Preserve the existing post idempotency ledger and platform length/image/freshness gates.
