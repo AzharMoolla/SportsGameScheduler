@@ -14,7 +14,7 @@ on:
         options: [both, bluesky, x]
         default: both
       audit_snapshot:
-        description: Save the public fixture inputs for an offline selection audit
+        description: Save public fixture inputs for an offline selection audit
         type: boolean
         default: false
   schedule:
@@ -113,7 +113,8 @@ jobs:
           SILBO_BUFFER_X_CHANNEL_ID: ${{ steps.buffer.outputs.channel_id }}
           SILBO_BUFFER_BLUESKY_CHANNEL_ID: ${{ steps.buffer.outputs.channel_id }}
           SILBO_BOT_DURABLE_STATE: 'true'
-          SILBO_ROUNDUP_AUDIT: ${{ github.event_name == 'workflow_dispatch' && inputs.audit_snapshot || github.event_name == 'schedule' && vars.SILBO_ROUNDUP_AUDIT_ENABLED == 'true' }}
+          SILBO_ROUNDUP_AUDIT: ${{ github.event_name == 'workflow_dispatch' && inputs.audit_snapshot }}
+          SILBO_ROUNDUP_AUDIT_THROUGH: ${{ github.event_name == 'schedule' && vars.SILBO_ROUNDUP_AUDIT_THROUGH || '' }}
           SILBO_BOT_REQUIRE_SOCIAL_HEALTH: 'true'
           GITHUB_TOKEN: ${{ github.token }}
           SILBO_BOT_APPROVE_PUBLIC_POSTING: ${{ vars.SILBO_BUFFER_PUBLISH_ENABLED }}

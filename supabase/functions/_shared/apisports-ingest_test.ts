@@ -1,13 +1,29 @@
 import { ingestApiSportsGames } from './apisports-ingest.ts'
 
-Deno.test('unchanged games keep actual source observation time without a calendar revision',async()=>{
+const cases = [
+  {name:'unchanged observation refreshes only the check time', checked:'2026-12-12T22:00:00Z', status:'scheduled', short:'NS', official:false, changes:false},
+  {name:'new provider final is sent as a partial result change', checked:'2026-12-12T22:00:00Z', status:'scheduled', short:'FT', official:false, changes:true},
+  {name:'older cached final cannot overwrite a more recent status', checked:'2026-12-12T23:30:00Z', status:'scheduled', short:'FT', official:false, changes:false},
+  {name:'late live period cannot reopen a finished event', checked:'2026-12-12T22:00:00Z', status:'finished', short:'OT', official:false, changes:false},
+  {name:'provider final cannot replace an official result', checked:'2026-12-12T22:00:00Z', status:'finished', short:'AP', official:true, changes:false},
+]
+
+for (const sample of cases) Deno.test(sample.name,async()=>{
   const writes:Array<{table:string;operation:string;payload:Record<string,unknown>}>=[]
-  const raw={id:1,timestamp:1797163200,status:{short:'NS'},league:{id:12,name:'NBA'},teams:{home:{id:1,name:'Home'},away:{id:2,name:'Away'}},scores:{home:null,away:null}}
-  const old={id:'existing',title:'Home vs Away',starts_at:'2026-12-13T12:00:00Z',league_id:'league',provider_key:'apisports',provider_event_id:'basketball:1',status:'scheduled',version:7,metadata:{}}
-  const db={from:(table:string)=>{
+  const calls:Array<{name:string;args:Record<string,unknown>}>=[]
+  const projection:string[]=[]
+  const raw={id:1,timestamp:1797163200,status:{short:sample.short},league:{id:12,name:'NBA'},teams:{home:{id:1,name:'Home'},away:{id:2,name:'Away'}},
+    scores:sample.short==='NS'?{home:null,away:null}:{home:2,away:1}}
+  const old={id:'existing',title:'Home vs Away',starts_at:'2026-12-13T12:00:00Z',league_id:'league',provider_key:'apisports',
+    provider_event_id:'basketball:1',status:sample.status,last_checked_at:sample.checked,result:null,
+    result_source_url:sample.official?'https://example.test/official-result':null}
+  const db={rpc:(name:string,args:Record<string,unknown>)=>{
+    calls.push({name,args});return Promise.resolve({data:1,error:null})
+  },from:(table:string)=>{
     let operation='select'
     const builder={
-      select:()=>builder,eq:()=>builder,is:()=>builder,in:()=>builder,gte:()=>builder,lte:()=>builder,limit:()=>builder,or:()=>builder,
+      select:(fields:string)=>{if(table==='events')projection.push(fields);return builder},
+      eq:()=>builder,is:()=>builder,in:()=>builder,gte:()=>builder,lte:()=>builder,limit:()=>builder,or:()=>builder,
       single:()=>Promise.resolve({data:{id:'sport'},error:null}),
       upsert:(payload:Record<string,unknown>)=>{operation='upsert';writes.push({table,operation,payload});return builder},
       update:(payload:Record<string,unknown>)=>{operation='update';writes.push({table,operation,payload});return builder},
@@ -16,9 +32,18 @@ Deno.test('unchanged games keep actual source observation time without a calenda
     return builder
   }} as unknown as Parameters<typeof ingestApiSportsGames>[0]
   const observation='2026-12-12T23:00:00.000Z'
-  await ingestApiSportsGames(db,'basketball','basketball','2026-12-13',[raw],observation)
+  const result=await ingestApiSportsGames(db,'basketball','basketball','2026-12-13',[raw],observation)
   const freshness=writes.find(w=>w.table==='events'&&w.operation==='update')
   if(!freshness?.payload.last_checked_at) throw new Error('Unchanged games were not checked')
   if(freshness.payload.last_checked_at!==observation) throw new Error('Replaying cached data invented a fresh observation')
-  if(writes.some(w=>w.table==='events'&&w.operation==='upsert')) throw new Error('An unchanged check rewrote the fixture revision')
+  if(projection.length!==1 || projection[0].includes('*') || !projection[0].includes('result:metadata->result')) throw new Error('Candidate read returned extra metadata')
+  if(writes.some(w=>w.table==='events'&&w.operation==='upsert')) throw new Error('An existing event was sent as a full row')
+  if(result.updated!==Number(sample.changes) || calls.length!==Number(sample.changes)) throw new Error('Unexpected result change')
+  if(sample.changes){
+    const [call]=calls
+    const p=call.args.p_observations as Array<Record<string,unknown>>
+    const keys=Object.keys(p[0]).sort().join(',')
+    if(call.name!=='apply_apisports_result_observations' || call.args.p_observed_at!==observation || keys!=='event_id,result,status'
+        || p[0].event_id!=='existing' || p[0].status!=='finished')throw new Error('Incorrect partial result payload')
+  }
 })

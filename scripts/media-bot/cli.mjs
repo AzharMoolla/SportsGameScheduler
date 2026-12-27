@@ -8,7 +8,8 @@ import { BotLedger, evaluateCandidates } from './detector.mjs'
 import { renderAnnouncementCard, renderRoundupCard } from './graphics.mjs'
 import { PostizClient, PostizError } from './postiz-client.mjs'
 import { BufferClient, BufferError, SILBO_BUFFER_LIMITS, bufferLedgerFile } from './buffer-client.mjs'
-import { DAILY_AUDIT_CONFIG, formatRoundupWindowLabel, selectRoundupEvents, roundupFingerprint } from './roundups.mjs'
+import { formatRoundupWindowLabel, selectRoundupEvents, roundupFingerprint } from './roundups.mjs'
+import { createRoundupAudit, shouldCaptureRoundupAudit } from './roundup-audit.mjs'
 import { isUnconfirmedMidnightPlaceholder } from '../../supabase/functions/_shared/thesportsdb-time.ts'
 
 // Standalone CLI for Silbo Sports Automated Media Bot.
@@ -388,34 +389,18 @@ async function runUnlocked(argv) {
       ledger.recordPublished(candidate, publishResult)
       ledger.save()
     }
-    if (opts.auditSnapshot) {
-      const snapshot = {
-        schemaVersion: 1,
-        selectorConfig: DAILY_AUDIT_CONFIG,
-        capturedAt: roundupAt.toISOString(),
-        codeRevision: /^[a-f0-9]{40}$/i.test(process.env.GITHUB_SHA ?? '') ? process.env.GITHUB_SHA : null,
-        candidates: rawEvents.map(event => ({
-          id: event.id,
-          title: event.title,
-          startsAt: event.startsAt,
-          startsAtTbd: event.startsAtTbd,
-          startsAtPrecision: event.startsAtPrecision,
-          leagueId: event.leagueId,
-          leagueName: event.leagueName,
-          sportKey: event.sportKey,
-          globalImportance: event.globalImportance,
-          boutsCount: event.boutsCount,
-          participants: (event.participants ?? []).map(participant => ({name:participant.name})),
-        })),
-        selectedIds: selected.map(event => event.id),
-        publishedIds: !publishResult.reconciled && publishResult.deliveryStatus === 'sent'
-          ? selected.map(event => event.id) : null,
-      }
-      const snapshotTime = snapshot.capturedAt.replaceAll(':', '-')
-      const snapshotPlatform = targets.map(target => target.platform).sort().join('-') || 'preview'
-      const snapshotName = `roundup-daily-input-${snapshotTime}-${snapshotPlatform}.json`
+    if (opts.mode === 'daily' && cardFormat === 'portrait' && shouldCaptureRoundupAudit(roundupAt, {
+      requested: opts.auditSnapshot,
+      through: process.env.SILBO_ROUNDUP_AUDIT_THROUGH,
+    })) {
       try {
-        writeFileSync(path.join(opts.outDir, snapshotName), JSON.stringify(snapshot, null, 2)+'\n', { flag: 'wx' })
+        const snapshot = createRoundupAudit({
+          capturedAt: roundupAt, revision: process.env.GITHUB_SHA, candidates: rawEvents, selected, delivery: publishResult,
+        })
+        const stamp = snapshot.capturedAt.replaceAll(':', '-')
+        const platforms = targets.map(target => target.platform).sort().join('-') || 'preview'
+        writeFileSync(path.join(opts.outDir, `roundup-daily-input-${stamp}-${platforms}.json`),
+          JSON.stringify(snapshot, null, 2) + '\n', { flag: 'wx' })
       } catch {
         console.warn('[silbo-media-bot] Selection audit snapshot was not saved')
       }

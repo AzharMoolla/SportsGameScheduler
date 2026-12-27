@@ -33,15 +33,20 @@ export async function ingestApiSportsGames(db:SupabaseClient,endpoint:string,spo
   const competitorMap=new Map(competitors.map(row=>[row.provider_competitor_id,row.id]))
   const from=new Date(Date.parse(`${date}T00:00:00Z`)-12*3600000).toISOString()
   const to=new Date(Date.parse(`${date}T00:00:00Z`)+36*3600000).toISOString()
-  const existing=check(await db.from('events').select('*').eq('sport_id',sport.id).eq('visibility','public').is('canonical_event_id',null).is('custom_league_id',null)
+  const existing=check(await db.from('events')
+    .select('id,provider_key,provider_event_id,league_id,title,starts_at,status,last_checked_at,result:metadata->result,result_source_url:metadata->>result_source_url')
+    .eq('sport_id',sport.id).eq('visibility','public').is('canonical_event_id',null).is('custom_league_id',null)
     .in('provider_key',['thesportsdb','apisports','pandascore','openf1','apisports_f1','ics'])
     .gte('starts_at',from).lte('starts_at',to).limit(1000))??[]
   if(existing.length===1000) throw new Error('Candidate window needs pagination before importing')
   const identities=check(await db.from('event_external_ids').select('external_id,event_id').eq('provider_key','apisports').in('external_id',games.map(game=>game.id)))??[]
   const identityMap=new Map(identities.map(row=>[row.external_id,row.event_id]))
-  const writes:Record<string,unknown>[]=[];const links:Record<string,unknown>[]=[];const participants:Record<string,unknown>[]=[]
+  const newEvents:Record<string,unknown>[]=[]
+  const resultChanges:Record<string,unknown>[]=[]
+  const links:Record<string,unknown>[]=[]
+  const participants:Record<string,unknown>[]=[]
   const checkedIds:string[]=[]
-  let created=0,updated=0,linked=0
+  let linked=0
   for(const game of games){
     const identity=identityMap.get(game.id)
     const matches=existing.filter(row=>identity ? row.id===identity :
@@ -56,16 +61,14 @@ export async function ingestApiSportsGames(db:SupabaseClient,endpoint:string,spo
     if(old){
       checkedIds.push(old.id)
       linked++
-      // A delayed provider snapshot must not change a final game back to scheduled/live.
-      if((old.status!=='finished' || game.status==='finished') && !(Date.parse(old.last_checked_at)>Date.parse(observedAt))){
-        const metadata={...old.metadata,...resultMetadata}
-        if(old.status!==game.status || !sameApiSportsResult(old.metadata?.result,metadata.result)){
-          writes.push({...old,status:game.status,metadata,version:old.version+1,last_checked_at:observedAt});updated++
+      if ((old.status !== 'finished' || game.status === 'finished' && !old.result_source_url)
+          && !(Date.parse(old.last_checked_at) > Date.parse(observedAt))) {
+        if (old.status !== game.status || resultMetadata.result && !sameApiSportsResult(old.result, resultMetadata.result)) {
+          resultChanges.push({event_id:eventId,status:game.status,...resultMetadata})
         }
       }
     }else{
-      created++
-      writes.push({id:eventId,sport_id:sport.id,league_id:leagueMap.get(game.league.id),provider_key:'apisports',provider_event_id:game.id,
+      newEvents.push({id:eventId,sport_id:sport.id,league_id:leagueMap.get(game.league.id),provider_key:'apisports',provider_event_id:game.id,
         kind:'match',title:game.title,status:game.status,starts_at:game.startsAt,starts_at_tbd:false,timezone:'UTC',visibility:'public',
         home_competitor_id:competitorMap.get(game.home.id),away_competitor_id:competitorMap.get(game.away.id),
         metadata:{source_endpoint:endpoint,...resultMetadata},version:1,source_confidence:'provider',last_checked_at:observedAt})
@@ -76,10 +79,11 @@ export async function ingestApiSportsGames(db:SupabaseClient,endpoint:string,spo
     links.push({provider_key:'apisports',external_id:game.id,event_id:eventId,source_confidence:'provider',match_confidence:100,
       last_seen_at:observedAt,metadata:{endpoint}})
   }
-  // Separate shapes avoid sending omitted fields as NULL on newly inserted rows.
-  for(const rows of [writes.filter(row=>!('created_at' in row)),writes.filter(row=>'created_at' in row)]){
-    if(rows.length) check(await db.from('events').upsert(rows,{onConflict:'id'}))
-  }
+  if (newEvents.length) check(await db.from('events').upsert(newEvents,{onConflict:'id'}))
+  // Recheck status, observation time and official result precedence in the write transaction.
+  const updated = resultChanges.length ? check(await db.rpc('apply_apisports_result_observations',{
+    p_observed_at:observedAt,p_observations:resultChanges,
+  })) : 0
   // Freshness records an actual provider observation, including unchanged games.
   // Keep calendar SEQUENCE/version unchanged when only the check time advances.
   for(let offset=0;offset<checkedIds.length;offset+=200){
@@ -94,5 +98,5 @@ export async function ingestApiSportsGames(db:SupabaseClient,endpoint:string,spo
     starts_at:game.startsAt,status:game.status,raw_payload:raw.find(row=>normalizeApiSportsGame(endpoint,row)?.id===game.id)??{},
     metadata:{endpoint,queried_date:date},last_seen_at:observedAt}))
   if(sourceUpdates.length) check(await db.from('provider_event_sources').upsert(sourceUpdates,{onConflict:'provider_key,external_id'}))
-  return {created,updated,linked,staged:raw.length-games.length}
+  return {created:newEvents.length,updated,linked,staged:raw.length-games.length}
 }
