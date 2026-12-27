@@ -8,7 +8,7 @@ import { BotLedger, evaluateCandidates } from './detector.mjs'
 import { renderAnnouncementCard, renderRoundupCard } from './graphics.mjs'
 import { PostizClient, PostizError } from './postiz-client.mjs'
 import { BufferClient, BufferError, SILBO_BUFFER_LIMITS, bufferLedgerFile } from './buffer-client.mjs'
-import { formatRoundupWindowLabel, selectRoundupEvents, roundupFingerprint } from './roundups.mjs'
+import { DAILY_AUDIT_CONFIG, formatRoundupWindowLabel, selectRoundupEvents, roundupFingerprint } from './roundups.mjs'
 import { isUnconfirmedMidnightPlaceholder } from '../../supabase/functions/_shared/thesportsdb-time.ts'
 
 // Standalone CLI for Silbo Sports Automated Media Bot.
@@ -391,6 +391,7 @@ async function runUnlocked(argv) {
     if (opts.auditSnapshot) {
       const snapshot = {
         schemaVersion: 1,
+        selectorConfig: DAILY_AUDIT_CONFIG,
         capturedAt: roundupAt.toISOString(),
         codeRevision: /^[a-f0-9]{40}$/i.test(process.env.GITHUB_SHA ?? '') ? process.env.GITHUB_SHA : null,
         candidates: rawEvents.map(event => ({
@@ -410,7 +411,10 @@ async function runUnlocked(argv) {
         publishedIds: !publishResult.reconciled && publishResult.deliveryStatus === 'sent'
           ? selected.map(event => event.id) : null,
       }
-      writeFileSync(path.join(opts.outDir, 'roundup-daily-input.json'), JSON.stringify(snapshot, null, 2)+'\n')
+      const snapshotTime = snapshot.capturedAt.replaceAll(':', '-')
+      const snapshotPlatform = targets.map(target => target.platform).sort().join('-') || 'preview'
+      const snapshotName = `roundup-daily-input-${snapshotTime}-${snapshotPlatform}.json`
+      writeFileSync(path.join(opts.outDir, snapshotName), JSON.stringify(snapshot, null, 2)+'\n', { flag: 'wx' })
     }
     const manifestOut = path.join(opts.outDir, `roundup-${opts.mode}.json`)
     writeFileSync(

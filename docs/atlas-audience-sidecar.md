@@ -25,15 +25,18 @@ To prepare a first real dry run, the lead must review and approve an appropriate
 ## Daily snapshot audit
 
 The media bot accepts `--audit-snapshot` for a daily portrait run. It stores
-the already-fetched public candidates in `.cache/media-bot/out/roundup-daily-input.json`
+the already-fetched public candidates in a timestamped, per-destination
+`.cache/media-bot/out/roundup-daily-input-*.json` file
 with only the fields used by the selector and cohort join. It records the capture
-time, GitHub revision when available, selected IDs and confirmed published IDs
+time, selector configuration, GitHub revision when available, selected IDs and confirmed published IDs
 for a newly sent delivery. A preview, draft or previously confirmed delivery has
 no newly confirmed published IDs. Collection defaults to off.
 
 `auditDailyRoundup(snapshot, options)` compares the original published IDs
 with the baseline slate calculated from the same input. It returns the eligible
-pool's separate audience comparisons. A synthetic test covers comparison,
+pool's separate audience comparisons and the comparison against the captured
+selection. Supply the exact expected source revision to check for code drift.
+A synthetic test covers comparison,
 date-only filtering and rejection of unrelated IDs or out-of-window fixtures.
 The existing selection remains authoritative during the comparison.
 

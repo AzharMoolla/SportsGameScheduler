@@ -10,6 +10,7 @@ const PERIOD_CONFIG = {
   weekly: { horizonDays: 7, maxItems: 8, maxPerSport: 2 },
   monthly: { horizonDays: 31, maxItems: 10, maxPerSport: 2 },
 }
+export const DAILY_AUDIT_CONFIG = 'daily-portrait-v1'
 
 // Captions, alt text and renderer must describe the same visible fixtures.
 export function roundupRows(events, format = 'portrait') {

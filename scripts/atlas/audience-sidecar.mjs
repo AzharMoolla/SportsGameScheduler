@@ -1,5 +1,5 @@
 import {scoreNewsworthiness} from '../media-bot/detector.mjs'
-import {rankRoundupCandidates,roundupFingerprint,selectRoundupEvents} from '../media-bot/roundups.mjs'
+import {DAILY_AUDIT_CONFIG,rankRoundupCandidates,roundupFingerprint,selectRoundupEvents} from '../media-bot/roundups.mjs'
 const day=86400000
 const date=v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(v)&&Number.isFinite(Date.parse(v))&&new Date(v).toISOString().slice(0,10)===v
 const clock=v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}T([01]\d|2[0-3]):[0-5]\d:[0-5]\d(?:\.\d{1,3})?(?:Z|[+-]([01]\d|2[0-3]):[0-5]\d)$/.test(v)&&date(v.slice(0,10))&&Number.isFinite(Date.parse(v))
@@ -58,10 +58,15 @@ export function audienceSidecars(events,{cohorts=[],identities=[],targetMarket,t
  })
 }
 
-export function auditDailyRoundup(snapshot,{cohorts=[],identities=[],targetMarket,targetGeography='national'}={}){
- if(!clock(snapshot?.capturedAt)||!Array.isArray(snapshot.candidates)||!Array.isArray(snapshot.publishedIds)){
-  throw Error('A dated candidate snapshot and recorded publication IDs are required')
+export function auditDailyRoundup(snapshot,{cohorts=[],identities=[],targetMarket,targetGeography='national',expectedRevision=null}={}){
+ if(snapshot?.schemaVersion!==1||snapshot.selectorConfig!==DAILY_AUDIT_CONFIG){
+  throw Error('Unsupported daily snapshot schema or selection configuration')
  }
+ if(!clock(snapshot.capturedAt)||!Array.isArray(snapshot.candidates)||!Array.isArray(snapshot.selectedIds)||!Array.isArray(snapshot.publishedIds)){
+  throw Error('Dated candidates, captured selection and recorded publication IDs are required')
+ }
+ const validRevision=revision=>revision===null||(typeof revision==='string'&&/^[a-f0-9]{40}$/i.test(revision))
+ if(!validRevision(snapshot.codeRevision)||!validRevision(expectedRevision))throw Error('Invalid capture or expected revision')
  const now=Date.parse(snapshot.capturedAt)
  const end=now+day
  const ids=new Set()
@@ -75,9 +80,11 @@ export function auditDailyRoundup(snapshot,{cohorts=[],identities=[],targetMarke
    throw Error('Candidate starts outside the captured daily window')
   }
  }
- const publishedIds=snapshot.publishedIds
- if(publishedIds.length>7||new Set(publishedIds).size!==publishedIds.length||publishedIds.some(id=>!ids.has(id))){
-  throw Error('Published IDs must match the captured candidate universe')
+ const {selectedIds,publishedIds}=snapshot
+ for(const slate of [selectedIds,publishedIds]){
+  if(slate.length>7||new Set(slate).size!==slate.length||slate.some(id=>!ids.has(id))){
+   throw Error('The selected and published IDs must match the captured candidate universe')
+  }
  }
  const baseline=selectRoundupEvents(snapshot.candidates,'daily')
  const eligible=rankRoundupCandidates(snapshot.candidates,'daily')
@@ -86,7 +93,10 @@ export function auditDailyRoundup(snapshot,{cohorts=[],identities=[],targetMarke
  const selected=new Set(baselineIds),published=new Set(publishedIds)
  return {
   capturedAt:snapshot.capturedAt,dailyKey:roundupFingerprint('daily',new Date(now)),targetMarket,targetGeography,
-  candidateCount:ids.size,eligibleCount:eligible.length,baselineIds,publishedIds,
+  codeRevision:snapshot.codeRevision,selectorConfig:snapshot.selectorConfig,
+  sameCodeRevision:snapshot.codeRevision&&expectedRevision?snapshot.codeRevision.toLowerCase()===expectedRevision.toLowerCase():null,
+  candidateCount:ids.size,eligibleCount:eligible.length,baselineIds,selectedIds,publishedIds,
+  baselineMatchesCaptured:baselineIds.length===selectedIds.length&&baselineIds.every((id,index)=>id===selectedIds[index]),
   baselineMatchesPublished:baselineIds.length===publishedIds.length&&baselineIds.every((id,index)=>id===publishedIds[index]),
   baselineOnly:baselineIds.filter(id=>!published.has(id)),publishedOnly:publishedIds.filter(id=>!selected.has(id)),
   baselineWithComparableEvidence:comparisons.filter(row=>selected.has(row.eventId)&&row.comparisons.some(item=>item.rank!==null)).length,

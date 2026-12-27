@@ -36,11 +36,18 @@ test('actual research data remains held and ICC identity remains null',()=>{
 
 test('published slate is compared with the same dated candidate pool and stays unchanged', () => {
  const dateOnly = {...event, id:'date-only', startsAt:'2026-12-18T00:00:00Z', startsAtPrecision:'date'}
- const snapshot = {capturedAt:'2026-12-17T12:00:00Z', candidates:[event,dateOnly], publishedIds:['fixture']}
+ const snapshot = {
+  schemaVersion:1,selectorConfig:'daily-portrait-v1',codeRevision:'a'.repeat(40),
+  capturedAt:'2026-12-17T12:00:00Z',candidates:[event,dateOnly],selectedIds:['fixture'],publishedIds:['fixture'],
+ }
  const settings = {cohorts:[cohort], identities, targetMarket:'CA'}
  const report = auditDailyRoundup(snapshot,settings)
  assert.deepEqual(report.baselineIds,['fixture'])
  assert.equal(report.baselineMatchesPublished,true)
+ assert.equal(report.baselineMatchesCaptured,true)
+ assert.equal(report.sameCodeRevision,null)
+ assert.equal(auditDailyRoundup(snapshot,{...settings,expectedRevision:'a'.repeat(40)}).sameCodeRevision,true)
+ assert.equal(auditDailyRoundup(snapshot,{...settings,expectedRevision:'b'.repeat(40)}).sameCodeRevision,false)
  assert.equal(report.baselineWithComparableEvidence,1)
  assert.equal(report.selectionChanged,false)
  assert.equal(report.publicationEligible,false)
@@ -48,6 +55,8 @@ test('published slate is compared with the same dated candidate pool and stays u
  assert.deepEqual(changed.baselineOnly,['fixture'])
  assert.deepEqual(changed.publishedOnly,['date-only'])
  assert.throws(() => auditDailyRoundup({...snapshot,publishedIds:['unrecorded']},settings), /captured candidate universe/)
+ assert.throws(() => auditDailyRoundup({...snapshot,selectedIds:['unrecorded']},settings), /captured candidate universe/)
+ assert.throws(() => auditDailyRoundup({...snapshot,schemaVersion:999},settings), /Unsupported/)
  assert.throws(() => auditDailyRoundup({...snapshot,candidates:[event,event]},settings), /one candidate/)
  assert.throws(() => auditDailyRoundup({...snapshot,capturedAt:'2026-12-16T12:00:00Z'},settings), /daily window/)
 })

@@ -132,7 +132,10 @@ near-match and one archive quality hold. The
 relationships, covering all 56 remaining pairs with identical normalized labels. The [acceptance receipt](data/atlas-wiki-accepted-research-identities.json)
 clears 556 scoped sport and discipline identities for research profiling. That includes
 131 disciplines with a single archive match and 165 additional governed disciplines
-with a reviewed governing or organizer source and no exact archive match. 70 identities have a staged dossier across 61 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
+with a reviewed governing or organizer source and no exact archive match. The
+same receipt links 67 archive aliases to already admitted scopes for research
+lookup, including WPA pool disciplines, Paralympic codes and the four World
+Archery disciplines. This reuses the profile identity and keeps archive records intact. 75 identities have a staged dossier across 63 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
 preserves prior research outside the frozen denominator. The [sprint canoe format receipt](atlas-dossier-canoe-sprint.md)
 at WIKI-D360 documents a boat class within canoe sprint while its frozen identity remains a format candidate. Production identity and
 publication gates stay closed. These links preserve all candidates and source occurrences. Later

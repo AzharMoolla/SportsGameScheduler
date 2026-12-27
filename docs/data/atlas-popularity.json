@@ -5,6 +5,9 @@
   "nextReviewAt": "2027-03-17",
   "globalRankComplete": false,
   "sources": {
+    "ipsosFrance2026": {"url":"https://www.ipsos.com/sites/default/files/ct/news/documents/2026-05/enquete-football-2026-rapport-complet.pdf#page=3","quality":"primary_pollster_full_report","requiredCredit":"Étude Ipsos réalisée via l’omnibus Ipsos.Digital","retrievedAt":"2026-12-27"},
+    "crsJapan2026": {"url":"https://crs.or.jp/data/pdf/sports26.pdf","quality":"primary_pollster_report","retrievedAt":"2026-12-27"},
+    "jsaViewing2025": {"url":"https://www.mext.go.jp/sports/content/260313-spt_kensport01-000048203_2.pdf#page=20","quality":"government_survey_report","retrievedAt":"2026-12-27"},
     "paraIceUSA2026": {"url":"https://www.paralympic.org/news/milano-cortina-2026-most-watched-record-usa","publishedAt":"2026-04-02","quality":"nbcuniversal_measurement_report_republished_by_ipc","retrievedAt":"2026-12-27"},
     "paraIceWPIH2026": {"url":"https://www.paralympic.org/news/world-para-ice-hockey-digital-channels-record-milano-cortina-2026","publishedAt":"2026-04-02","quality":"organizer_attendance_and_coverage_report","retrievedAt":"2026-12-27"},
     "gallup2026": {"url":"https://news.gallup.com/poll/714281/football-top-sport-soccer-inching.aspx","publishedAt":"2026-09-09","quality":"primary_pollster_public_table"},
@@ -61,6 +64,205 @@
     {"id":"icc-mens-cricket-world-cup","sport":"cricket","kind":"tournament","source":"icc2023","metric":"live_viewing_minutes","value":1000000000000,"qualifier":"over","unit":"viewer_minutes","market":"global_claim","period":"2023 edition","comparableCohort":null}
   ],
   "surveyCohorts": [
+    {
+      "id": "sport-usual-following-fr-ipsos-2026-05",
+      "source": "ipsosFrance2026",
+      "market": "FR",
+      "fieldwork": {
+        "start": "2026-05-22",
+        "end": "2026-05-26"
+      },
+      "population": "France residents aged 18–75 in a quota-recruited Ipsos.Digital online panel",
+      "sampleSize": 1000,
+      "metric": "usually follows a listed sport",
+      "unit": "percent of respondents",
+      "rankScope": "first twelve named sport categories with visually confirmed values on report page 3",
+      "observations": [
+        {
+          "subject": "soccer",
+          "value": 39
+        },
+        {
+          "subject": "tennis",
+          "value": 23
+        },
+        {
+          "subject": "rugby_unspecified",
+          "value": 23
+        },
+        {
+          "subject": "cycling",
+          "value": 20
+        },
+        {
+          "subject": "athletics",
+          "value": 17
+        },
+        {
+          "subject": "swimming",
+          "value": 12
+        },
+        {
+          "subject": "motorsports_combined",
+          "value": 12
+        },
+        {
+          "subject": "basketball",
+          "value": 10
+        },
+        {
+          "subject": "figure_skating",
+          "value": 9
+        },
+        {
+          "subject": "handball",
+          "value": 9
+        },
+        {
+          "subject": "table_tennis",
+          "value": 6
+        },
+        {
+          "subject": "equestrian_sport",
+          "value": 4
+        }
+      ],
+      "noneResponsePercent": 30,
+      "otherResponsePercent": 6,
+      "caveat": "Respondents could follow multiple categories. Required credit from report p2 is retained. Remaining low values lack validated label alignment in the reviewed chart."
+    },
+    {
+      "id": "professional-sport-favorites-jp-crs-2026-05",
+      "source": "crsJapan2026",
+      "market": "JP",
+      "fieldwork": {
+        "start": "2026-05-08",
+        "end": "2026-05-18"
+      },
+      "population": "National random sample of residents of Japan aged 20 and above, individual interview",
+      "sampleSize": 1201,
+      "metric": "favorite professional or named spectator sport categories, multiple answers",
+      "unit": "percent of respondents",
+      "rankScope": "nine named choices in the current wave",
+      "observations": [
+        {
+          "subject": "professional_baseball",
+          "value": 47.5
+        },
+        {
+          "subject": "professional_soccer",
+          "value": 21.7
+        },
+        {
+          "subject": "professional_sumo",
+          "value": 20.8
+        },
+        {
+          "subject": "professional_golf",
+          "value": 10.8
+        },
+        {
+          "subject": "professional_basketball",
+          "value": 10.3
+        },
+        {
+          "subject": "professional_boxing",
+          "value": 8.2
+        },
+        {
+          "subject": "professional_tennis",
+          "value": 6.3
+        },
+        {
+          "subject": "motor_racing_including_f1",
+          "value": 6
+        },
+        {
+          "subject": "professional_wrestling",
+          "value": 3.1
+        }
+      ],
+      "noneResponsePercent": 22.9,
+      "otherResponsePercent": 7.3,
+      "caveat": "Professional focus and multiple-response preferences. No league estimates or viewing counts."
+    },
+    {
+      "id": "tv-internet-sports-jp-jsa-2025-11",
+      "source": "jsaViewing2025",
+      "market": "JP",
+      "fieldwork": {
+        "start": "2025-11-07",
+        "end": "2025-11-28"
+      },
+      "population": "Residents of Japan aged 18–79 in a Rakuten Insight online panel quota sample",
+      "sampleSize": 40000,
+      "metric": "watched category on television or internet in prior twelve months, multi-response",
+      "unit": "percent of respondents",
+      "rankScope": "first fifteen categories by reported share in Q29, TV/internet column",
+      "observations": [
+        {
+          "subject": "professional_baseball_npb_and_mlb_combined",
+          "value": 47.4
+        },
+        {
+          "subject": "high_school_baseball",
+          "value": 32.5
+        },
+        {
+          "subject": "japan_national_soccer",
+          "value": 27.2
+        },
+        {
+          "subject": "marathon_ekiden_combined",
+          "value": 25.6
+        },
+        {
+          "subject": "volleyball_v_league_and_japan_included",
+          "value": 21.1
+        },
+        {
+          "subject": "professional_sumo",
+          "value": 20.9
+        },
+        {
+          "subject": "athletics",
+          "value": 19.7
+        },
+        {
+          "subject": "figure_skating_speed_skating_ice_hockey_combined",
+          "value": 15.4
+        },
+        {
+          "subject": "j_league_j1_j2_j3_combined",
+          "value": 13.2
+        },
+        {
+          "subject": "golf",
+          "value": 12.9
+        },
+        {
+          "subject": "basketball_b_league_and_nba_included",
+          "value": 12.2
+        },
+        {
+          "subject": "rugby_domestic_amateur_and_foreign_combined",
+          "value": 9.5
+        },
+        {
+          "subject": "overseas_soccer",
+          "value": 9.1
+        },
+        {
+          "subject": "other_baseball_and_softball_combined",
+          "value": 8.9
+        },
+        {
+          "subject": "aquatics_swimming_water_polo_diving_artistic_combined",
+          "value": 8.8
+        }
+      ],
+      "caveat": "Answers can overlap. Combined rows stay combined. Anonymous aggregate survey responses do not establish individual league or programme ratings."
+    },
     {
       "id": "sport-favorite-watch-us-gallup-2026-08",
       "source": "gallup2026",

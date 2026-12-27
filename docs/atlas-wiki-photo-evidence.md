@@ -29,7 +29,9 @@ and date they actually depict.
 
 [Beach hockey](atlas-dossier-beach-hockey.md) · [Football tennis](atlas-dossier-football-tennis.md) · [Padbol](atlas-dossier-padbol.md) · [Quad hockey](atlas-dossier-quad-hockey.md)
 
-**Permission or visual review open.** [Ten-ball](atlas-dossier-ten-ball.md) has a licensed regulation rack photo and a distinct general pool action lead. Exact ten-ball action rights remain open. [Deaf basketball](atlas-dossier-deaf-basketball.md) has a licensed archival video lead. Exact still selection and its suitability remain open. [Footbag](atlas-dossier-footbag.md) retains a public-domain-labelled illustration lead pending visual review.  [Kho kho](atlas-dossier-kho-kho.md) has a
+[Eight-ball](atlas-dossier-eight-ball.md) · [Nine-ball](atlas-dossier-nine-ball.md) · [Para-badminton](atlas-dossier-para-badminton.md) · [Para table tennis](atlas-dossier-para-table-tennis.md)
+
+**Permission or visual review open.** [One-pocket](atlas-dossier-one-pocket.md) retains credited edition photography with reuse rights open and a licensed table photograph. [Ten-ball](atlas-dossier-ten-ball.md) has a licensed regulation rack photo and a distinct general pool action lead. Exact ten-ball action rights remain open. [Deaf basketball](atlas-dossier-deaf-basketball.md) has a licensed archival video lead. Exact still selection and its suitability remain open. [Footbag](atlas-dossier-footbag.md) retains a public-domain-labelled illustration lead pending visual review.  [Kho kho](atlas-dossier-kho-kho.md) has a
 conflicting image description, and the image identities in [Lapta](atlas-dossier-lapta.md)
 and [Novuss](atlas-dossier-novuss.md) need visual review. [Kilikiti](atlas-dossier-kilikiti.md),
 [Ringball](atlas-dossier-ringball.md) and the [Ringo extension](atlas-dossier-ringo.md)

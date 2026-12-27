@@ -43,6 +43,18 @@ The records remain in different metric families and scopes.
 [NBCUniversal measurement via IPC](https://www.paralympic.org/news/milano-cortina-2026-most-watched-record-usa),
 [World Para Ice Hockey reporting](https://www.paralympic.org/news/world-para-ice-hockey-digital-channels-record-milano-cortina-2026)
 
+France and Japan provide three additional comparison cohorts. In France, 39%
+normally follow soccer, and tennis and rugby tied at 23% in the May survey.
+[Étude Ipsos réalisée via l’omnibus Ipsos.Digital](https://www.ipsos.com/sites/default/files/ct/news/documents/2026-05/enquete-football-2026-rapport-complet.pdf#page=3)
+
+In Japan, the May professional-sport preference poll recorded baseball at
+47.5%, soccer at 21.7% and sumo at 20.8%. A different government survey put
+combined professional baseball television/internet viewing at 47.4%,
+high-school baseball at 32.5%, Japan national-team soccer at 27.2% and J.League
+J1–J3 combined at 13.2%. NPB and MLB remain together in the first response
+category. The two Japanese surveys describe different questions and samples.
+[Central Research Services](https://crs.or.jp/data/pdf/sports26.pdf), [Japan Sports Agency Q29](https://www.mext.go.jp/sports/content/260313-spt_kensport01-000048203_2.pdf#page=20)
+
 ## Daily social integration acceptance
 
 Research daily candidates from the existing fixture pool. Reserve the main selection for the strongest evidenced events; keep one deliberate under-the-radar discovery when fresh approved data exists. Cap repeated competitions so a large soccer slate cannot fill every slot. Log selected/rejected candidates, evidence version, ranking components, diversity adjustments and tie-breaks. Preserve the existing post idempotency ledger and platform length/image/freshness gates.

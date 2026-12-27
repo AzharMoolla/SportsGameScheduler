@@ -107,6 +107,10 @@ test('accepted research identities preserve occurrence provenance and have no pr
   assert.equal(new Set(receipt.records.map(row => row.candidateId)).size, receipt.records.length)
   const archiveIds = receipt.records.flatMap(row => row.existingArchiveIds)
   assert.equal(new Set(archiveIds).size, archiveIds.length)
+  const archiveDifferences = new Map(load('archive-difference-review').batches.flatMap(batch =>
+    batch.rows.map(row => [row.archiveId, {batchId: batch.batchId, ...row}])))
+  const aliasIds = new Set(archiveIds)
+  let linkedAliases = 0
   assert.equal(receipt.records.filter(row => row.dossier).length, receipt.counts.dossiersWithStagedEvidence)
   assert.equal(receipt.counts.fullyVerifiedDossiers, 0)
   const packByCandidate = new Map(plan.conditionalDossierBatches.flatMap(batch =>
@@ -119,6 +123,16 @@ test('accepted research identities preserve occurrence provenance and have no pr
     assert.equal(row.canonicalSportId, null)
     assert.equal(row.acceptedFor, 'research_profiling')
     assert.equal(row.plannedDossierBatchId, packByCandidate.get(row.candidateId))
+    for (const alias of row.researchArchiveAliases ?? []) {
+      const review = archiveDifferences.get(alias.archiveId)
+      assert.ok(review && !aliasIds.has(alias.archiveId), alias.archiveId)
+      assert.deepEqual(review.candidateIds, [row.candidateId])
+      assert.equal(alias.label, review.archiveLabel)
+      assert.equal(alias.archiveDifferenceBatchId, review.batchId)
+      assert.equal(alias.usage, 'research_scope_and_search_only')
+      aliasIds.add(alias.archiveId)
+      linkedAliases++
+    }
     if (row.governingEvidence) {
       const evidence = JSON.parse(read('docs/'+row.firstReview))
       const record = evidence.records.find(item => item.candidateId === row.candidateId)
@@ -135,6 +149,7 @@ test('accepted research identities preserve occurrence provenance and have no pr
       assert.ok(read('docs/'+row.dossier).includes(row.candidateId))
     }
   }
+  assert.equal(linkedAliases, receipt.counts.researchArchiveAliasLinks)
 })
 
 test('Chengdu territory evidence stays at edition scope and the sample fixtures retain source evidence', () => {
