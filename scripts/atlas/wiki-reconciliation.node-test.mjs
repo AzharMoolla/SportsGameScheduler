@@ -386,7 +386,7 @@ test('Formula E revisions preserve race keys, date precision and territorial sco
     assert.ok(current.round !== change.previousRound || current.raceLocalDate !== change.previousDate)
   }
   const confirmed = receipt.marketMatrix.filter(row => row.confirmedSeason13)
-  assert.deepEqual(confirmed.map(row => row.market), ['AR', 'AU', 'BR', 'JP', 'NZ', 'US'])
+  assert.deepEqual(confirmed.map(row => row.market), ['AR', 'AU', 'BR', 'GB', 'IE', 'JP', 'NZ', 'US'])
   assert.equal(confirmed.length, receipt.counts.marketsWithConfirmedSeason13)
   for (const row of receipt.marketMatrix) {
     assert.equal(row.currentPlayback, 'unverified')
@@ -400,6 +400,28 @@ test('Formula E revisions preserve race keys, date precision and territorial sco
   assert.equal(receipt.raceListings.find(row => row.market === 'NZ').viewerLocalDate, '2027-01-17')
   assert.equal(receipt.raceListings.find(row => row.market === 'SG').viewerLocalDate, '2027-01-17')
   assert.ok(!receipt.marketMatrix.some(row => row.market === 'SG'))
+  const [openerListings] = receipt.organizerRaceBroadcastListings
+  const opener = races.get(openerListings.raceKey)
+  assert.equal(openerListings.rawTerritoryCount, openerListings.reviewedPanelMarkets.length + openerListings.marketHolds.length + openerListings.outOfPanelTerritoryCount)
+  assert.equal(openerListings.urlPrecision, 'shared_service_hub')
+  assert.equal(openerListings.eligibleForLocalWatchLink, false)
+  assert.deepEqual(openerListings.marketHolds.map(row => row.market), ['RU'])
+  assert.ok(openerListings.marketHolds.every(row => row.conflictingSourceRefs.every(ref => receipt.sources[ref])))
+  assert.ok(openerListings.reviewedPanelMarkets.includes('GB'))
+  assert.ok(openerListings.reviewedPanelMarkets.includes('FR'))
+  assert.ok(!openerListings.reviewedPanelMarkets.some(market => ['CA', 'MX', 'NG', 'RU'].includes(market)))
+  const panel = new Set(receipt.marketMatrix.map(row => row.market))
+  const exactPanel = new Set([...receipt.raceListings.map(row => row.market), ...openerListings.reviewedPanelMarkets].filter(market => panel.has(market)))
+  assert.equal(exactPanel.size, receipt.counts.panelMarketsWithExactRaceListings)
+  assert.equal(openerListings.currentPlayback, 'unverified')
+  assert.equal(openerListings.sessions.length, 4)
+  for (const session of openerListings.sessions) {
+    assert.equal(session.scheduledTrackStartUtc, opener.sessions.find(row => row.kind === session.kind).scheduledStartUtc)
+    assert.ok(Date.parse(session.broadcasterAirtimeUtc) <= Date.parse(session.scheduledTrackStartUtc))
+    assert.ok(receipt.sources[session.sourceRef].endsWith('/broadcasts'))
+  }
+  assert.equal(openerListings.sessions.find(row => row.kind === 'race').broadcasterAirtimeUtc, '2027-01-16T20:30:00.000Z')
+  assert.equal(receipt.marketMatrix.find(row => row.market === 'MX').confirmedSeason13, null)
 })
 
 test('venue comparison never treats a place reference as a reviewed map point', () => {

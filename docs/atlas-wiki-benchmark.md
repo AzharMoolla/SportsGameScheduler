@@ -115,10 +115,16 @@ and [tracker](atlas-dashboard.html) for current counts and open work.
 | Field and indoor team codes | 4 | 6m04s | 91s | 96 | Shared FIFA source discovery across football codes, with separate finals and rights. Rugby league and indoor cricket needed separate governing and viewing evidence. |
 | Obstacle and cycling disciplines | 4 | 4m48s | 72s | 48 | Shared UCI results and rules across three cycling disciplines. Obstacle racing needed separate organizer evidence. |
 | Regional precision and court sports | 4 | 4m51s | 73s | 26 | Shared research and market schema. NDBC, ISA, World Bowls and CBI/USBF evidence stayed separate. |
+| Adaptive rugby, football and Torball | 4 | 4m55s | 74s | 74 | Rugby league reused verified edition rights across its draws. The other codes used different organizers. |
+| Road, freestyle, trials and Para cycling | 4 | 5m42s | 86s | 51 | Shared UCI rule and event discovery. Separate official results and session/market evidence. |
+| Strength disciplines | 4 | 3m19s | 50s | 19 | Shared research structure, independent IFBB, IUKL, CrossFit and WAF sources. |
+| Cricket codes and Rounders | 4 | 5m21s | 80s | 96 | Two draws shared an Australian federation event and all-games stream announcement. Separate results and playback evidence. |
+| Alpine, jumping, combined and Telemark | 4 | 4m47s | 72s | 59 | Shared FIS scoring and calendar discovery. Weather changes and territorial coverage stayed discipline-specific. |
+| Acrobatic, aerobic, trampoline and DMT | 4 | 3m22s | 51s | 15 | Shared World Gymnastics discovery plus one edition rights sheet across two distinct events. |
 
 The median two-profile batch above took 3m49s, about 115 seconds per
-profile. The first eight four-profile batches ranged from 54 to 91 seconds
-per profile and from about 5 to 24 query phrases per profile. Scope and
+profile. The first fourteen four-profile batches ranged from 50 to 91 seconds
+per profile and from about 4 to 24 query phrases per profile. Scope and
 source difficulty vary. These figures capture wall time and issued search
 phrases only. Billed tokens and complete retrieval counts were unavailable.
 Continue measuring different shared-source packs before setting a single

@@ -140,8 +140,8 @@ The [standalone sport review](data/atlas-wiki-standalone-sport-review.json) reso
 21 first-pass sport candidates. Thirteen were admitted for research and eight reuse
 a supported existing identity where their scope matches. A follow-up added Racewalking,
 Blind baseball and Five-pin bowling. The second Wikipedia Blind baseball candidate
-reuses the WBSC profile, with both source occurrences traceable. 192 identities have a staged
-dossier across 122 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
+reuses the WBSC profile, with both source occurrences traceable. 216 identities have a staged
+dossier across 130 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
 preserves prior research outside the frozen denominator. The [sprint canoe format receipt](atlas-dossier-canoe-sprint.md)
 at WIKI-D360 documents a boat class within canoe sprint while its frozen identity remains a format candidate. The [profile queue](../scripts/atlas/wiki-queue.mjs) derives ready draft work
 from accepted candidates and links existing drafts by pack. Run
@@ -157,8 +157,11 @@ in the extension backlog. Reusing an old fact is useful, but earns no new discov
 
 The [Formula E season receipt](atlas-formula-e-2027-bundle.json) assigns 21 races to
 13 venues, preserves the two races at each double-header, and records country-specific
-rights for six of the 40 initial markets. Four panel markets also have evidence for a
-specific race. The six rescheduled or renumbered races retain their research keys.
+season rights for eight of the 40 initial markets. Twenty-one panel markets have a
+race-specific listing across the organizer and broadcaster sources. The organizer
+records a shared service hub, explicit markets and separate stream and track times.
+The Russia listing is held while service availability conflicts. The six rescheduled
+or renumbered races retain their research keys.
 Where two organizer timetables disagree on an hour, the receipt keeps the race date
 and preserves both source links for the next guide check.
 
