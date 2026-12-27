@@ -75,9 +75,11 @@ trail, race-walk, relay and combined events. [WIKI-I017](data/atlas-wiki-i017-fi
 through [WIKI-I020](data/atlas-wiki-i020-first-review.json) cover baseball, softball,
 cricket and their related, historical and adaptive codes. [WIKI-I021](data/atlas-wiki-i021-first-review.json)
 through [WIKI-I024](data/atlas-wiki-i024-first-review.json) cover traditional bat-and-ball,
-cue sports, croquet, bowls, curling and pin-bowling codes. Across all 24 first reviews,
-550 candidate IDs and 650 source occurrences are unique. Sixty-two scope decisions or splits
-and 25 photo permissions remain open. The
+cue sports, croquet, bowls, curling and pin-bowling codes. [WIKI-I025](data/atlas-wiki-i025-first-review.json)
+through [WIKI-I028](data/atlas-wiki-i028-first-review.json) cover skittles, dodgeball, golf,
+basketball, netball and traditional ball games. Across all 28 first reviews, 650 candidate IDs
+and 765 source occurrences are unique. Eighty-four scope decisions or splits and 29 photo
+permissions remain open. The
 [Baseball5 dossier](atlas-dossier-baseball5.md) adds dated event, venue, rules and
 historical Japan viewing evidence. The tracker identifies the first untouched batch.
 The [two-sided reconciliation](data/atlas-wiki-reconciliation.json) links original SP IDs,
@@ -145,6 +147,12 @@ leads, with territory access and image permissions open.
 Record active minutes, accepted subject/facet outputs, requests, reuse, blocked gaps and
 QA failures. Batch sizes/points are provisional planning estimates, not elapsed-time or
 token/cost promises. Compare equivalent small-agent work only after measuring the pilot.
+
+One bundled-source sample recorded 20 provisional batches (487 candidates and 548 source
+occurrences) through WIKI-I028. About 26 minutes elapsed from the preceding WIKI-I008
+receipt to WIKI-I028. This receipt-to-receipt timing includes other work and measures first
+review throughput only. It carries zero accepted identity or dossier credit. Active minutes,
+token cost and parallel-agent performance were not measured in this sample.
 
 ## Refactor decisions and verification
 
