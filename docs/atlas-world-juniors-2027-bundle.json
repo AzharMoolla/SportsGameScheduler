@@ -47,7 +47,11 @@
     "fiCatalogue": "https://www.hbomax.com/fi/en/sports/ice-hockey",
     "deNotice": "https://www.presseportal.de/pm/147981/6415020",
     "deCatalogue": "https://sporteurope.tv/en/u20-eishockey-wm-2027/deutschland-vs-finnland-magentasport",
-    "skNotice": "https://jojsport.joj.sk/clanok/hokej/ms-v-hokeji-u20/1305069-ms-v-hokeji-do-20-rokov-2027-na-joj-sport-kompletny-program-vysledky-a-tabulky"
+    "skNotice": "https://jojsport.joj.sk/clanok/hokej/ms-v-hokeji-u20/1305069-ms-v-hokeji-do-20-rokov-2027-na-joj-sport-kompletny-program-vysledky-a-tabulky",
+    "lvTv6": "https://tv3.lv/tv6/programma/2026-12-27/",
+    "noFederation": "https://www.hockey.no/nyheter/2026/her-er-norges-tropp-til-u20-vm-i-canada/",
+    "noSchedule": "https://sportsbasen.no/ishockey-junior-vm-2027/",
+    "noOtherGame": "https://tv.vg.no/video/421169/tsjekkia-norge"
   },
   "acquisition": {
     "status": "IIHF_site_acquisition_hold",
@@ -210,8 +214,28 @@
         "exactPlayer": null
       }
     ],
-    "LV": [],
-    "NO": [],
+    "LV": [
+      {
+        "provider": "TV6",
+        "scope": "Dated Latvian channel guide lists Czechia–Latvia live at 20:00. The next morning listing is a separate repeat. Streaming and replay access are open.",
+        "source": "lvTv6",
+        "gameKey": "2026-12-27-group-b-cz-lv",
+        "listedStartLocal": "2026-12-27T20:00:00+02:00",
+        "playbackVerified": false
+      }
+    ],
+    "NO": [
+      {
+        "provider": "VG+ Sport",
+        "scope": "Norwegian schedule names the subscription sports service for Switzerland–Norway and cites the federation. VG's public video catalogue independently confirms the previous Czechia–Norway telecast. Exact day-two player is open.",
+        "source": "noSchedule",
+        "contextSource": "noFederation",
+        "otherGameSource": "noOtherGame",
+        "gameKey": "2026-12-27-group-b-ch-no",
+        "listedStartLocal": "2026-12-28T00:00:00+01:00",
+        "playbackVerified": false
+      }
+    ],
     "SE": [
       {
         "provider": "SVT Play / SVT2",
@@ -243,10 +267,7 @@
   "gates": {
     "playbackVerifiedCountryCount": 0,
     "fixtureStartKind": "scheduled",
-    "unknownLocalReplacementFor": [
-      "LV",
-      "NO"
-    ],
+    "unknownLocalReplacementFor": [],
     "rightsRecheck": "Refresh the policy before use and check the same edition, country and exact fixture after puck drop. Existing other-season tables may have different blackout markets. Verify every player and access requirement in its intended market before exposing a watch link.",
     "joinGate": "Match edition, group, teams and UTC with existing provider identities before intake."
   }

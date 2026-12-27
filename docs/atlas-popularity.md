@@ -18,6 +18,14 @@ World Championships final, and historical Yle playback starts for the Mölkky fi
 The latter two use their own units. They support edition-level reporting and leave sport
 and league rank unknown when comparable evidence is missing. [Evidence ledger](data/atlas-popularity.json)
 
+World Juniors audience leads for Canada and Sweden are queued for January 12,
+after the 2027 final and initial reporting window. Bell's prior edition report
+distinguishes Canadian reach from average audience. SVT reports Swedish reach
+for both the final and the full edition. The review queue retains both links
+and their use policies. Numeric observations and daily selector joins are
+pending reuse and methodology review. [Bell Media](https://www.bellmedia.ca/advertising-sales/opportunities/iihf-world-junior-championship/),
+[SVT Sport](https://www.svt.se/sport/ishockey/12-miljoner-sag-sveriges-final-i-jvm?mobilmeny=1)
+
 ### Comparable survey cohorts
 
 | Market and question | Reported estimates |

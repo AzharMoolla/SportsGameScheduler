@@ -186,8 +186,17 @@ and [tracker](atlas-dashboard.html) for current counts and open work.
 | Hockey5s, Indoor hockey, Inline hockey and Rink bandy | 4 | 3m56s | 59s | 54 | Recorded exact replay catalogue entries and separated near-identical matchups. Three phrases were repeated after a search error. |
 | Dressage, Equestrian vaulting, Show jumping and Para-equestrian | 4 | 5m23s | 81s | 47 | Reused Aachen sources and recorded the host programme and broadcaster clocks separately. |
 
+| Rope jumping, Tumbling, Double Dutch and Martial Arts Tricking | 4 | 2m20s | 35s | 15 | Kept shared jump-rope sources scoped by format and held unverified outcomes. |
+| AirBadminton, Footbag net, Footvolley and Bossaball | 4 | 2m34s | 39s | 17 | Distinguished organizer and archive scores and historical editions. |
+| Cycle speedway, Pedal car racing, Ice cross downhill and Model yacht racing | 4 | 2m39s | 40s | 15 | Anchored dated awards and marked representative photo scope and rights. |
+| Lacrosse, Lacrosse sixes, Rugby sevens and Snowboard cross | 4 | 4m37s | 69s | 57 | Reused the exact field lacrosse final instead of adding a second fixture. |
+| Endurance riding, Reining, Harness racing and Mounted games | 4 | 5m12s | 78s | 42 | Separated live from delayed TV and programme from actual starts. |
+| Drifting, Rallycross, Rally raid and Supercross | 4 | 5m29s | 82s | 55 | Preserved race stage, vehicle start, class result and edition rights separately. |
+| Bareback Bronc Riding, Bull riding, Saddle Bronc Riding and Barrel racing | 4 | 3m54s | 59s | 46 | Four separate results share one NFR Round 10 performance. |
+| Ballon au poing, Frisian handball, Longue paume and Klootschieten | 4 | 2m50s | 43s | 16 | Preserved the exact local result stage and held image-only rank evidence. |
+
 The median two-profile batch above took 3m49s, about 115 seconds per
-profile. The 73 four-profile batches ranged from about 34 to 129 seconds
+profile. The 81 four-profile batches ranged from about 34 to 129 seconds
 per profile and from about 4 to 25 query phrases per profile. Scope and
 source difficulty vary. These figures capture wall time and issued search
 phrases only. Billed tokens and complete retrieval counts were unavailable.

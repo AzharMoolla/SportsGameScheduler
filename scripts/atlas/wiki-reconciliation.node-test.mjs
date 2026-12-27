@@ -552,11 +552,15 @@ test('World Juniors preserves edition blackouts, local listings and Alberta cloc
         assert.ok(games.has(offer.gameKey))
         assert.equal(offer.playbackVerified, false)
       }
+      if (offer.listedStartLocal) {
+        assert.equal(Date.parse(offer.listedStartLocal), Date.parse(games.get(offer.gameKey).scheduledUtc))
+      }
       if (offer.broadcastBeginsLocal) {
         assert.ok(Date.parse(offer.broadcastBeginsLocal) < Date.parse(games.get(offer.gameKey).scheduledUtc))
       }
     }
   }
+  assert.ok(Object.values(bundle.localProviderEvidence).every(offers => offers.length))
   assert.equal(games.get('2026-12-27-group-a-de-fi').scheduledUtc, '2026-12-28T01:30:00Z')
 })
 

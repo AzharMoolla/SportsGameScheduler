@@ -52,6 +52,7 @@ Six are in the 40-market panel, leaving 34 covered by the stated policy,
 including Great Britain and Nigeria. The separate U18 and older-edition
 restrictions apply to different tournaments. The bundle records exact local
 catalogue or telecast evidence in Czechia, Germany, Sweden and the United
-States, plus national leads in Canada, Finland and Slovakia. Local
-replacement leads for Latvia and Norway remain open. No local playback
-or consumer links are approved. [Edition blackout policy](https://iihftv.helpscoutdocs.com/article/179-territory-terms)
+States, plus national leads in Canada, Finland and Slovakia. Latvia's dated TV6
+listing and Norway's VG+ Sport schedule supply replacement telecast evidence.
+The exact Norwegian player and all local playback checks remain open.
+[Edition blackout policy](https://iihftv.helpscoutdocs.com/article/179-territory-terms)
