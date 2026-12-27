@@ -42,11 +42,13 @@ function parseArgs(argv) {
     limit: 3,
     lookbackHours: 24,
     outDir: path.join(root, '.cache', 'media-bot', 'out'),
+    auditSnapshot: false,
     stateFile: path.resolve(root, process.env.SILBO_BOT_LEDGER_PATH ?? (process.env.SILBO_BOT_PROVIDER === 'buffer'
       ? bufferLedgerFile() : '.cache/media-bot/ledger.json')),
   }
   for (const arg of argv) {
     if (arg === '--dry-run') opts.publishMode = 'dry-run'
+    else if (arg === '--audit-snapshot') opts.auditSnapshot = true
     else if (arg.startsWith('--mode=')) opts.mode = arg.split('=')[1]
     else if (arg.startsWith('--format=')) opts.format = arg.split('=')[1]
     else if (arg.startsWith('--publish=')) opts.publishMode = arg.split('=')[1]
@@ -57,6 +59,9 @@ function parseArgs(argv) {
   if (!['events', 'daily', 'weekly', 'monthly'].includes(opts.mode)) throw new Error('Invalid bot mode.')
   if (!['landscape', 'portrait', 'story'].includes(opts.format)) throw new Error('Invalid graphic format.')
   if (!['dry-run', 'draft', 'schedule', 'now'].includes(opts.publishMode)) throw new Error('Invalid publishing mode.')
+  if (opts.auditSnapshot && (opts.mode !== 'daily' || opts.format !== 'portrait')) {
+    throw new Error('The snapshot audit requires a daily portrait roundup.')
+  }
   return opts
 }
 
@@ -382,6 +387,30 @@ async function runUnlocked(argv) {
     if (!publishResult.dryRun) {
       ledger.recordPublished(candidate, publishResult)
       ledger.save()
+    }
+    if (opts.auditSnapshot) {
+      const snapshot = {
+        schemaVersion: 1,
+        capturedAt: roundupAt.toISOString(),
+        codeRevision: /^[a-f0-9]{40}$/i.test(process.env.GITHUB_SHA ?? '') ? process.env.GITHUB_SHA : null,
+        candidates: rawEvents.map(event => ({
+          id: event.id,
+          title: event.title,
+          startsAt: event.startsAt,
+          startsAtTbd: event.startsAtTbd,
+          startsAtPrecision: event.startsAtPrecision,
+          leagueId: event.leagueId,
+          leagueName: event.leagueName,
+          sportKey: event.sportKey,
+          globalImportance: event.globalImportance,
+          boutsCount: event.boutsCount,
+          participants: (event.participants ?? []).map(participant => ({name:participant.name})),
+        })),
+        selectedIds: selected.map(event => event.id),
+        publishedIds: !publishResult.reconciled && publishResult.deliveryStatus === 'sent'
+          ? selected.map(event => event.id) : null,
+      }
+      writeFileSync(path.join(opts.outDir, 'roundup-daily-input.json'), JSON.stringify(snapshot, null, 2)+'\n')
     }
     const manifestOut = path.join(opts.outDir, `roundup-${opts.mode}.json`)
     writeFileSync(

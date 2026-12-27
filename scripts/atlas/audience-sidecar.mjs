@@ -1,4 +1,5 @@
 import {scoreNewsworthiness} from '../media-bot/detector.mjs'
+import {rankRoundupCandidates,roundupFingerprint,selectRoundupEvents} from '../media-bot/roundups.mjs'
 const day=86400000
 const date=v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(v)&&Number.isFinite(Date.parse(v))&&new Date(v).toISOString().slice(0,10)===v
 const clock=v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}T([01]\d|2[0-3]):[0-5]\d:[0-5]\d(?:\.\d{1,3})?(?:Z|[+-]([01]\d|2[0-3]):[0-5]\d)$/.test(v)&&date(v.slice(0,10))&&Number.isFinite(Date.parse(v))
@@ -55,4 +56,40 @@ export function audienceSidecars(events,{cohorts=[],identities=[],targetMarket,t
   })
   return {eventId:event.id||null,leagueId:event.leagueId||null,audienceEntityId:entity?.researchId||null,baselineScore,comparisons,writePermitted:false,selectionChanged:false}
  })
+}
+
+export function auditDailyRoundup(snapshot,{cohorts=[],identities=[],targetMarket,targetGeography='national'}={}){
+ if(!clock(snapshot?.capturedAt)||!Array.isArray(snapshot.candidates)||!Array.isArray(snapshot.publishedIds)){
+  throw Error('A dated candidate snapshot and recorded publication IDs are required')
+ }
+ const now=Date.parse(snapshot.capturedAt)
+ const end=now+day
+ const ids=new Set()
+ for(const candidate of snapshot.candidates){
+  if(typeof candidate?.id!=='string'||!candidate.id||ids.has(candidate.id)){
+   throw Error('Expected exactly one candidate per event ID')
+  }
+  ids.add(candidate.id)
+  const start=Date.parse(candidate.startsAt)
+  if(!clock(candidate.startsAt)||start<now||start>end){
+   throw Error('Candidate starts outside the captured daily window')
+  }
+ }
+ const publishedIds=snapshot.publishedIds
+ if(publishedIds.length>7||new Set(publishedIds).size!==publishedIds.length||publishedIds.some(id=>!ids.has(id))){
+  throw Error('Published IDs must match the captured candidate universe')
+ }
+ const baseline=selectRoundupEvents(snapshot.candidates,'daily')
+ const eligible=rankRoundupCandidates(snapshot.candidates,'daily')
+ const comparisons=audienceSidecars(eligible,{cohorts,identities,targetMarket,targetGeography,now})
+ const baselineIds=baseline.map(event=>event.id)
+ const selected=new Set(baselineIds),published=new Set(publishedIds)
+ return {
+  capturedAt:snapshot.capturedAt,dailyKey:roundupFingerprint('daily',new Date(now)),targetMarket,targetGeography,
+  candidateCount:ids.size,eligibleCount:eligible.length,baselineIds,publishedIds,
+  baselineMatchesPublished:baselineIds.length===publishedIds.length&&baselineIds.every((id,index)=>id===publishedIds[index]),
+  baselineOnly:baselineIds.filter(id=>!published.has(id)),publishedOnly:publishedIds.filter(id=>!selected.has(id)),
+  baselineWithComparableEvidence:comparisons.filter(row=>selected.has(row.eventId)&&row.comparisons.some(item=>item.rank!==null)).length,
+  comparisons,selectionChanged:false,publicationEligible:false,
+ }
 }

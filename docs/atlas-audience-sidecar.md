@@ -21,3 +21,26 @@ For GB requests, default geographic scope is national. England-only results requ
 The actual six research cohorts from the two audience review files yield **only null ranks**, as intended: their missing approvals, canonical audience joins, complete study dates or source metadata remain visible reasons. The module does not silently approve them because they have URLs or known numbers.
 
 To prepare a first real dry run, the lead must review and approve an appropriately scoped cohort and competition joins, save a public fixture snapshot with code/config version, then inspect baseline results beside the audience evidence. Seven dated dry runs, regression review and an explicit selection-policy decision still precede activation.
+
+## Daily snapshot audit
+
+The media bot accepts `--audit-snapshot` for a daily portrait run. It stores
+the already-fetched public candidates in `.cache/media-bot/out/roundup-daily-input.json`
+with only the fields used by the selector and cohort join. It records the capture
+time, GitHub revision when available, selected IDs and confirmed published IDs
+for a newly sent delivery. A preview, draft or previously confirmed delivery has
+no newly confirmed published IDs. Collection defaults to off.
+
+`auditDailyRoundup(snapshot, options)` compares the original published IDs
+with the baseline slate calculated from the same input. It returns the eligible
+pool's separate audience comparisons. A synthetic test covers comparison,
+date-only filtering and rejection of unrelated IDs or out-of-window fixtures.
+The existing selection remains authoritative during the comparison.
+
+The December 26 publication receipt contains the delivered slate and a
+440-row health total. Its workflow artifacts did not preserve the original
+scoring candidate list, so it cannot satisfy this replay contract. The current
+daily candidate fetch also enumerates twelve priority sports. Research into
+the long tail must include a verified eligible-event source before a test can
+measure whether those events would have been selected. The seven-day acceptance
+run remains open.

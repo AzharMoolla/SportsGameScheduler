@@ -1,7 +1,7 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
-import {audienceSidecars,normalizeAudienceReviews} from './audience-sidecar.mjs'
+import {auditDailyRoundup,audienceSidecars,normalizeAudienceReviews} from './audience-sidecar.mjs'
 import {scoreNewsworthiness} from '../media-bot/detector.mjs'
 const now=Date.parse('2026-12-17T12:00:00Z')
 const cohort={id:'synthetic-study-wave',source:'https://example.org/synthetic-study',studyId:'synthetic-study',metric:'fandom_percent',denominator:'synthetic adults',periodLabel:'synthetic2026',periodStart:'2026-01-01',periodEnd:'2026-11-01',reviewedAt:'2026-12-17T11:00:00Z',validUntil:'2027-01-01T00:00:00Z',market:'CA',permissionStatus:'approved',permissionEvidence:'Synthetic test approval only',commercialUseApproved:true,observations:[{entityId:'nba',value:50},{entityId:'nfl',value:50},{entityId:'nhl',value:60}]}
@@ -32,4 +32,22 @@ test('actual research data remains held and ICC identity remains null',()=>{
  const r=run({cohorts:normalizeAudienceReviews(reviews),identities:actual},[{...event,leagueId:nba},{...event,id:'icc',leagueId:'unknown-icc'}])
  assert.ok(r.every(row=>row.comparisons.every(c=>c.rank===null)))
  assert.equal(r[1].audienceEntityId,null)
+})
+
+test('published slate is compared with the same dated candidate pool and stays unchanged', () => {
+ const dateOnly = {...event, id:'date-only', startsAt:'2026-12-18T00:00:00Z', startsAtPrecision:'date'}
+ const snapshot = {capturedAt:'2026-12-17T12:00:00Z', candidates:[event,dateOnly], publishedIds:['fixture']}
+ const settings = {cohorts:[cohort], identities, targetMarket:'CA'}
+ const report = auditDailyRoundup(snapshot,settings)
+ assert.deepEqual(report.baselineIds,['fixture'])
+ assert.equal(report.baselineMatchesPublished,true)
+ assert.equal(report.baselineWithComparableEvidence,1)
+ assert.equal(report.selectionChanged,false)
+ assert.equal(report.publicationEligible,false)
+ const changed = auditDailyRoundup({...snapshot,publishedIds:['date-only']},settings)
+ assert.deepEqual(changed.baselineOnly,['fixture'])
+ assert.deepEqual(changed.publishedOnly,['date-only'])
+ assert.throws(() => auditDailyRoundup({...snapshot,publishedIds:['unrecorded']},settings), /captured candidate universe/)
+ assert.throws(() => auditDailyRoundup({...snapshot,candidates:[event,event]},settings), /one candidate/)
+ assert.throws(() => auditDailyRoundup({...snapshot,capturedAt:'2026-12-16T12:00:00Z'},settings), /daily window/)
 })

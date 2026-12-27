@@ -7,7 +7,7 @@ accepted identity scopes and completed dossier evidence are different units.
 | --- | --- | --- |
 | WIKI-I009–I028, grouped official sources | 20 batches, 487 candidate IDs and 548 occurrences in 26 minutes | From the prior I008 receipt to I028. This is elapsed time including unrelated checks between receipts. |
 | WIKI-I005–I105, whole new candidate pass | 101 batches, 2,113 candidate IDs and 2,502 occurrences | About 89 minutes between the first and last newly saved receipts. Work before the first save is outside the interval. The four earlier receipts brought the frozen total to 2,176 candidates and 2,605 occurrences. |
-| Twenty-four two-dossier batches | 48 scoped drafts, median 4m14.5s per pair, range 3m28s–5m36s | Self-reported elapsed time per pair. Workers sometimes ran in parallel. Search phrases are a workload proxy and include issued phrases in one failed mixed search. |
+| Twenty-six two-dossier batches | 52 scoped drafts, median 4m14.5s per pair, range 3m28s–5m36s | Self-reported elapsed time per pair. Workers sometimes ran in parallel. Search phrases are a workload proxy and include issued phrases in one failed mixed search. |
 
 ## Dossier samples
 
@@ -37,6 +37,8 @@ accepted identity scopes and completed dossier evidence are different units.
 | Para snowboard, Wheelchair curling | 4m 04s | 60 |
 | Sledge hockey, Deaf basketball | 3m 54s | 63 |
 | Breaking, Para dance sport | 5m 35s | 38 |
+| Padbol, Football tennis | 3m 55s | 59 |
+| Beach hockey, Quad hockey | 4m 52s | 38 |
 
 Median issued search phrases per pair was 36. Primary sources, local guide
 reuse and direct URL checks vary by subject. Search phrases are different

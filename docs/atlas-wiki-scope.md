@@ -132,7 +132,7 @@ near-match and one archive quality hold. The
 relationships, covering all 56 remaining pairs with identical normalized labels. The [acceptance receipt](data/atlas-wiki-accepted-research-identities.json)
 clears 556 scoped sport and discipline identities for research profiling. That includes
 131 disciplines with a single archive match and 165 additional governed disciplines
-with a reviewed governing or organizer source and no exact archive match. 65 identities have a staged dossier across 56 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
+with a reviewed governing or organizer source and no exact archive match. 70 identities have a staged dossier across 61 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
 preserves prior research outside the frozen denominator. The [sprint canoe format receipt](atlas-dossier-canoe-sprint.md)
 at WIKI-D360 documents a boat class within canoe sprint while its frozen identity remains a format candidate. Production identity and
 publication gates stay closed. These links preserve all candidates and source occurrences. Later
@@ -212,6 +212,11 @@ different acceptance target, so it supplies no like-for-like token or speed comp
 The [Milano Cortina Paralympic edition receipt](atlas-milano-cortina-2026-paralympic-bundle.json)
 stores one 40-market directory and links one dated medal event per sport. Named
 services, audio, highlights and exact-session entitlement are separate fields.
+
+The [affinity rule-source review](atlas-affinity-primary-rules-20261227.md)
+adds current sourced comparisons for MLB/MCC and NFL/rugby union, with holds
+for missing current polo rule bodies. The [audience audit](atlas-audience-sidecar.md)
+compares the daily slate from a dated fixture capture without changing selection.
 
 The [batch benchmark](atlas-wiki-benchmark.md) keeps the wider first review
 interval and 14 measured dossier pairs together.
