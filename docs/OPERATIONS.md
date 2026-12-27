@@ -83,6 +83,11 @@ Backup failures and staleness form one email incident with at most one reminder/
 one recovery message. The R2 monitor checks all listing pages. Every private workflow
 checks current freshness even when an immutable archive makes its upload unnecessary.
 
+A healthy full fixture audit updates its own checkpoint before endpoint checks and
+draft rendering. A subsequent failure still fails and reports the overall run. The
+next scheduled run can use the active window if the last healthy full audit is
+under 18 hours old. A failed or incomplete fixture audit leaves the full check due.
+
 ### Plan limits: watch egress, not calls
 
 Limits checked 2026-12-24. Supabase Free: 5 GB egress and 1 GB log ingestion per month, 500 MB database. Workers Free:

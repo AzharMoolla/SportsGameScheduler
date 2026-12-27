@@ -128,6 +128,7 @@ function mapDbEvent(row, spotlightByEventId = new Map()) {
     leagueId: row.league_id ?? null,
     leagueName: row.leagues?.name ?? '',
     sportKey: row.sports?.key ?? null,
+    sportName: row.sports?.name ?? null,
     gameName: row.sports?.key === 'esports' && typeof meta.videogame_name === 'string'
       ? meta.videogame_name.trim().replace(/\s+/g, ' ') : '',
     sportName: row.sports?.name ?? null,

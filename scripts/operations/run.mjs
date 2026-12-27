@@ -27,9 +27,14 @@ try {
   if (!['dry-run', 'draft'].includes(mode)) throw new Error('Operations only supports dry-run or draft; public publishing needs a separate release.')
   const statePath = path.join(outDir, 'state.json')
   const state = existsSync(statePath) ? JSON.parse(readFileSync(statePath, 'utf8')) : {}
+  const saveState = () => {
+    writeFileSync(`${statePath}.tmp`, JSON.stringify(state, null, 2))
+    renameSync(`${statePath}.tmp`, statePath)
+  }
   const db = createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false } })
   const socialWindow = process.argv.includes('--social-window')
-  if (socialWindow && !process.argv.includes('--health-only')) throw new Error('A social window only supports health checks.')
+  const healthOnly = process.argv.includes('--health-only')
+  if (socialWindow && !healthOnly) throw new Error('A social window only supports health checks.')
   // The scheduled operations run owns the full crawl and fixture audit.
   const seo = socialWindow ? null : await auditPublicSeo()
   if (seo) {
@@ -45,9 +50,13 @@ try {
   if (health.quarantinedLeagues.length) console.log(`::warning title=Stale leagues quarantined::${health.quarantinedLeagues.map(l => `${l.sport}/${l.provider} league ${l.leagueId}: ${l.stale} overdue fixtures`).join('; ')}`)
   if (health.quarantinedRecords) console.log(`::warning title=Fixture records quarantined::${health.quarantinedRecords} record(s) need repair (run fails above ${health.recordLimit}): ${JSON.stringify(health.counts)}. See data-health.json.`)
   if (health.counts['provider-result-unconfirmed']) console.log(`::warning title=Provider results unconfirmed::${health.counts['provider-result-unconfirmed']} older live flags are explicitly unconfirmed and under bounded automatic reconciliation; no final results were invented.`)
+  if (!healthOnly && scope === 'full' && health.ok) {
+    state.lastFullAuditAt = health.checkedAt
+    saveState()
+  }
   if (seo && !seo.ok) throw new Error('Public crawl health failed; inspect seo-health.json before creating promotional drafts.')
   if (!socialWindow && !health.ok) throw new Error('Fixture data health failed; inspect data-health.json before creating promotional drafts.')
-  if (process.argv.includes('--health-only')) {
+  if (healthOnly) {
     writeFileSync(path.join(outDir, 'latest.json'), JSON.stringify({ ok: health.ok, startedAt, checks }, null, 2))
     console.log(`${scope} data health report completed: ${health.eventsChecked} public fixtures, ${health.ok ? 'healthy' : 'findings held back'}.`)
   } else {
@@ -90,9 +99,7 @@ try {
     state.reportWeek = week
   }
   state.lastCompletedAt = new Date().toISOString()
-  if (scope === 'full') state.lastFullAuditAt = health.checkedAt
-  writeFileSync(`${statePath}.tmp`, JSON.stringify(state, null, 2))
-  renameSync(`${statePath}.tmp`, statePath)
+  saveState()
   writeFileSync(path.join(outDir, 'latest.json'), JSON.stringify({ ok: true, startedAt, completedAt: state.lastCompletedAt, mode, checks }, null, 2))
   console.log(`Silbo operations passed: ${checks.length} health checks; ${mode} graphics and reports refreshed.`)
   }
