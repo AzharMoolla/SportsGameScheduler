@@ -105,6 +105,8 @@ test('accepted research identities preserve occurrence provenance and have no pr
   assert.equal(new Set(archiveIds).size, archiveIds.length)
   assert.equal(receipt.records.filter(row => row.dossier).length, receipt.counts.dossiersWithStagedEvidence)
   assert.equal(receipt.counts.fullyVerifiedDossiers, 0)
+  const packByCandidate = new Map(plan.conditionalDossierBatches.flatMap(batch =>
+    batch.candidateIds.map(id => [id, batch.id])))
   for (const row of receipt.records) {
     const candidate = candidates.get(row.candidateId)
     assert.equal(row.label, candidate.label)
@@ -112,10 +114,11 @@ test('accepted research identities preserve occurrence provenance and have no pr
     assert.deepEqual(row.existingArchiveIds, candidate.existingArchiveIds)
     assert.equal(row.canonicalSportId, null)
     assert.equal(row.acceptedFor, 'research_profiling')
+    assert.equal(row.plannedDossierBatchId, packByCandidate.get(row.candidateId))
     if (row.governingEvidence) {
       const evidence = JSON.parse(read('docs/'+row.firstReview))
       const record = evidence.records.find(item => item.candidateId === row.candidateId)
-      assert.equal(record.decision, 'sport_candidate')
+      assert.equal(record.decision, row.scopeType === 'discipline' ? 'discipline_candidate' : 'sport_candidate')
       assert.deepEqual(row.governingEvidence, record.evidenceIds.map(key => evidence.sources[key]))
     }
     if (row.existingRouteKey) {

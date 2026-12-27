@@ -130,9 +130,9 @@ leads, 260 related scopes, seven homonym risks, 14 extension leads, one rejected
 near-match and one archive quality hold. The
 [cross-batch review](data/atlas-wiki-cross-batch-review.json) records 25 scoped candidate
 relationships. The [acceptance receipt](data/atlas-wiki-accepted-research-identities.json)
-clears 153 distinct identities for research profiling, including ten individually scoped
-app routes and 132 additional archive-backed subjects with governing or competition
-evidence. Twenty-five identities have a staged dossier across 23 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
+clears 391 scoped sport and discipline identities for research profiling. That includes
+131 newly admitted disciplines with a single archive match and a governing or organizer
+source. Thirty-three identities have a staged dossier across 30 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
 preserves prior research outside the frozen denominator. Production identity and
 publication gates stay closed. These links preserve all candidates and source occurrences. Later
 evidence remains available through the source/provenance index and the prior 40 follow-up

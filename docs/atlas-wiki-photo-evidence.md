@@ -10,3 +10,18 @@ or other changes, and apply share-alike to adaptations when the license requires
 | Baseball5, `SP-0123`, `WIKI-e55dda9322251d36` | Real play at the launch in the streets of Havana. The photo is from the launch, separate from the San Juan 2026 World Cup. [Individual asset page](https://commons.wikimedia.org/wiki/File:Cuba_Baseball5_game.jpg) | World Baseball Softball Confederation | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Pesäpallo | Jyväskylän Kiri against Oulun Lippo in the 2013 Finnish qualifying series at Hippos, Jyväskylä. [Individual asset page](https://commons.wikimedia.org/wiki/File:Finnish_Baseball_in_Jyvaskyla.jpg) | Kospo75 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | Taekkyeon, `SP-0734`, `WIKI-2a0fe2c337a492cd` | Practitioners at the 2007 Hi! Seoul Festival. Use as a practice or demonstration image. [Individual asset page](https://commons.wikimedia.org/wiki/File:Korean_martial_art-Taekkyeon-01.jpg) | ilovebdt | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+
+## Photo references in staged dossiers
+
+The photo facet records the exact file, creator, source and reuse terms for each
+reference below. Keep historic competition photos labelled with the competition
+and date they actually depict.
+
+[Baseball](atlas-dossier-baseball.md) · [Boccia](atlas-dossier-boccia.md) · [Canoe polo](atlas-dossier-canoe-polo.md) · [Cestoball](atlas-dossier-cestoball.md) · [Crokinole](atlas-dossier-crokinole.md) · [Dragon boat racing](atlas-dossier-dragon-boat-racing.md) · [Fierljeppen](atlas-dossier-fierljeppen.md) · [Fistball](atlas-dossier-fistball.md) · [Floorball](atlas-dossier-floorball.md) · [Go](atlas-dossier-go.md) · [Goalball](atlas-dossier-goalball.md) · [Ice stock sport](atlas-dossier-ice-stock-sport.md) · [Kabaddi](atlas-dossier-kabaddi.md) · [Korfball](atlas-dossier-korfball.md) · [Mölkky](atlas-dossier-molkky.md) · [Netball](atlas-dossier-netball.md) · [Padel](atlas-dossier-padel.md) · [Pétanque](atlas-dossier-petanque.md) · [Powerchair football](atlas-dossier-powerchair-football.md) · [Sepak takraw](atlas-dossier-sepak-takraw.md) · [Ski mountaineering](atlas-dossier-ski-mountaineering.md) · [Tchoukball](atlas-dossier-tchoukball.md) · [Tug of war](atlas-dossier-tug-of-war.md) · [Wheelchair basketball](atlas-dossier-wheelchair-basketball.md) · [Xiangqi](atlas-dossier-xiangqi.md)
+
+**Permission or visual review open.** [Kho kho](atlas-dossier-kho-kho.md) has a
+conflicting image description, and the image identities in [Lapta](atlas-dossier-lapta.md)
+and [Novuss](atlas-dossier-novuss.md) need visual review. [Kilikiti](atlas-dossier-kilikiti.md),
+[Ringball](atlas-dossier-ringball.md) and the [Ringo extension](atlas-dossier-ringo.md)
+retain credited or source-identified leads with permission still open. Existing
+Pesäpallo, Baseball5 and Taekkyeon references remain listed above.
