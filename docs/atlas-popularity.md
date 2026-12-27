@@ -10,6 +10,12 @@ The same article supplies initial country-specific ordering: Canada hockey 58, A
 
 For competitions, seed observations include Premier League, F1, NFL, NBA and ICC Men's Cricket World Cup. A reported fanbase estimate, per-telecast audience and total viewing minutes are separate metric families. The World Cup is a tournament and F1 a series; neither is relabelled a domestic league. An all-league global numeric order is not established by this pass.
 
+The December 27 update adds scoped television measurements for the World Baseball
+Classic and Netball World Cup finals, a Nokia Arena attendance count for the Floorball
+World Championships final, and historical Yle playback starts for the Mölkky finals.
+The latter two use their own units. They support edition-level reporting and leave sport
+and league rank unknown when comparable evidence is missing. [Evidence ledger](data/atlas-popularity.json)
+
 ## How scoring works
 
 - Keep the observed survey percentage as the **interest score, 0–100**, only within its named study, metric, market, population and period. Approximate values stay marked approximate. Unknown is null, never zero.

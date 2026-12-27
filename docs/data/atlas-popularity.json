@@ -5,6 +5,8 @@
   "nextReviewAt": "2027-03-17",
   "globalRankComplete": false,
   "sources": {
+    "molkkyyle2026": {"url":"https://areena.yle.fi/1-78374687","quality":"broadcaster_archive_counter","retrievedAt":"2026-12-27"},
+    "floorball2026": {"url":"https://floorball.sport/czechia-are-new-world-floorball-champions-for-the-first-time-ever/","quality":"organizer_final_report","retrievedAt":"2026-12-27"},
     "wbc2026": {"url":"https://www.mlb.com/news/2026-world-baseball-classic-final-viewership-numbers","quality":"rights_holder_public_measurement_report","retrievedAt":"2026-12-27"},
     "netballfinal2023": {"url":"https://www.img.com/insights/article/the-impact-of-the-netball-world-cup-on-digital-channels","quality":"industry_report","retrievedAt":"2026-12-27"},
     "gwi2025": {"url":"https://www.gwi.com/blog/worlds-most-popular-sports","publishedAt":"2025-08-11","scope":"18-market survey overview","methodologyStatus":"underlying panel, weighting and question harmonization pending","quality":"research_provider_public_summary"},
@@ -38,6 +40,8 @@
   "sportInterestDefaults": {"source":"gwi2025","unit":"percent","period":"2025 article; fieldwork dates pending","population":"see source; denominator review required","retrievedAt":"2026-12-17","usage":"provisional_editorial_research"},
   "corroboration": [{"sport":"soccer","source":"nielsen2025","metric":"reported global fandom percent","value":51,"period":"2025","usage":"corroboration_only_do_not_average"}],
   "competitionAudience": [
+    {"id":"molkky-world-final-2026-yle-starts","sport":"molkky","kind":"tournament_final","source":"molkkyyle2026","metric":"archive_playback_starts","value":62885,"unit":"playback_starts","market":"country_split_unknown","period":"2026-08-16 finals archive counter as of 2026-12-27","platforms":["Yle Areena"],"comparableCohort":null,"caveat":"FINLAND_FACING_SOURCE; UNIQUE_PEOPLE_AND_TERRITORY_SPLIT_UNKNOWN"},
+    {"id":"floorball-wfc-final-2026-attendance","sport":"floorball","kind":"tournament_final","source":"floorball2026","metric":"single_game_venue_attendance","value":12072,"unit":"spectators_in_venue","market":"FI venue","period":"2026-12-13 Nokia Arena final","comparableCohort":null},
     {"id":"wbc-final-2026-us","sport":"baseball","kind":"tournament_final","source":"wbc2026","metric":"average_final_telecast_audience","value":10784000,"unit":"average_viewers","market":"US","period":"2026-03-17","platforms":["FOX","FOX Deportes"],"comparableCohort":null},
     {"id":"wbc-tournament-2026-us","sport":"baseball","kind":"tournament","source":"wbc2026","metric":"average_tournament_telecast_audience","value":1294000,"unit":"average_viewers","market":"US","period":"2026 edition","platforms":["FOX","FS1","FS2"],"comparableCohort":null},
     {"id":"netball-world-cup-final-2023-gb","sport":"netball","kind":"tournament_final","source":"netballfinal2023","metric":"average_final_telecast_audience","value":858000,"unit":"average_viewers","market":"GB","period":"2023 final","platforms":["UK television"],"comparableCohort":null},

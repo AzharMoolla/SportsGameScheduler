@@ -146,6 +146,97 @@ export function discoverReviews(directory,plan,base,inputs) {
   return reviews
 }
 
+const headingsMap={
+  classification:'Classification',sport_or_discipline_scope:'Sport or discipline',governed_family:'Governed family',
+  editorial_remainder:'Editorial grouping',compound_or_ambiguous_scope:'Compound or ambiguous scope'
+}
+const archiveMap={
+  spelling_alias_candidate:'Possible spelling variant',alias_candidate:'Possible alias',related_scope:'Related scope',
+  homonym_risk:'Possible homonym',outside_baseline_lead:'Outside baseline',archive_quality_hold:'Archive quality hold',
+  distinct_from_candidate:'Distinct from candidate'
+}
+const relationMap={
+  repeated_scope:'Repeated scope',alias_candidate:'Possible alias',related_scope:'Related scope',
+  equipment_context:'Equipment context',distinct_fiction_reference:'Fiction reference',heading_context:'Heading context',
+  unresolved_homonym:'Unresolved homonym'
+}
+
+export function reviewSummary({heading,archive,cross,accepted},plan,base,inputs,reviews){
+  function validate(data,stage){
+    check(data.schemaVersion===1 && data.scopeVersion===plan.scopeVersion && data.sourceRevision===base.source.revision &&
+      data.stage===stage && data.publicGitPublicationEligible===true && data.productionEligible===false &&
+      data.importEligible===false && data.publicationEligible===false)
+    for(const part of ['baseline','research-plan']){
+      const file='docs/data/atlas-wiki-'+part+'.json'
+      check(inputs[file] && data.inputs.some(i=>i.file===file && i.sha256===inputs[file]))
+    }
+    if(stage!=='accepted_research_identity_subset')
+      check(data.completedBatchCredit===0 && data.acceptedIdentityCredit===0 && data.researchProfileCredit===0)
+  }
+  validate(heading,'heading_scope_first_review')
+  validate(archive,'archive_difference_first_review')
+  validate(cross,'cross_batch_scope_first_review')
+  const batches=new Map(), origins=new Map()
+  for(const b of plan.reconciliationBatches)
+    if(reviews.has(b.id))for(const id of b.candidateIds)origins.set(id,'atlas-wiki-'+b.id.slice(5).toLowerCase()+'-first-review.json')
+  function aggregate(data,key,labels){
+    const groups=plan.reconciliationBatches.filter(b=>b[key])
+    check(groups.length===data.batchCount && groups.length===data.batches.length)
+    const counts={}
+    for(const group of groups){
+      const batch=data.batches.find(b=>b.batchId===group.id)
+      check(batch && batch.rows.length===group[key].length)
+      const byId=new Map()
+      for(const row of batch.rows){
+        const isArchive=key==='archiveIds'
+        const kind=isArchive?row.kind:row.disposition
+        check(Object.hasOwn(labels,kind))
+        if(isArchive)check(row.canonicalSportId===null)
+        byId.set(isArchive?row.archiveId:row.id,labels[kind])
+        counts[kind]=(counts[kind]||0)+1
+      }
+      const statuses=group[key].map(id=>byId.get(id))
+      check(statuses.every(Boolean))
+      batches.set(group.id,statuses)
+    }
+    if(key==='archiveIds')check(Object.keys(data.counts).length===Object.keys(counts).length &&
+      Object.entries(counts).every(([k,n])=>data.counts[k]===n))
+    return counts
+  }
+  const headings=aggregate(heading,'headingIds',headingsMap)
+  const differences=aggregate(archive,'archiveIds',archiveMap)
+  const total=counts=>Object.values(counts).reduce((a,b)=>a+b,0)
+  check(total(headings)===heading.headingCount && total(differences)===archive.archiveCount)
+  const relationships={}
+  for(const {kind,subjects} of cross.relationships){
+    check(Object.hasOwn(relationMap,kind) && subjects.length>=2 &&
+      subjects.every(s=>origins.has(s.candidateId) && origins.get(s.candidateId)===s.receipt))
+    relationships[kind]=(relationships[kind]||0)+1
+  }
+  const identities=new Set()
+  let staged=0
+  if(accepted!==undefined){
+    validate(accepted,'accepted_research_identity_subset')
+    for(const r of accepted.records){
+      const candidate=base.candidates.find(c=>c.id===r.candidateId)
+      check(candidate && !identities.has(candidate.id) && r.acceptedFor==='research_profiling' &&
+        r.canonicalSportId===null && origins.has(candidate.id) && r.firstReview==='data/'+origins.get(candidate.id) &&
+        r.occurrenceIds.length===candidate.occurrences.length && candidate.occurrences.every(o=>r.occurrenceIds.includes(o.occurrenceId)))
+      identities.add(candidate.id)
+      if(r.dossierEvidenceState==='draft_reviewed_scope_gaps_open' && r.dossier)staged++
+      else check(r.dossierEvidenceState==='pending' && r.dossier===null)
+    }
+    check(accepted.counts.acceptedResearchIdentities===identities.size &&
+      accepted.counts.dossiersWithStagedEvidence===staged && accepted.counts.fullyVerifiedDossiers===0)
+  }
+  return {batches,headings,differences,relationships,acceptedCount:identities.size,staged}
+}
+
+function breakdown(title,counts,labels,file){
+  const rows=Object.entries(counts).map(([key,n])=>'<li>'+labels[key]+' · '+n+'</li>').join('')
+  return '<details><summary>'+title+'</summary><ul class="facetList">'+rows+'</ul><p><a href="data/atlas-wiki-'+file+'-review.json">Open '+file.replaceAll('-',' ')+' receipt (JSON)</a></p></details>'
+}
+
 export function withInventory(template,root) {
   const inputs={}
   const read=part=>{
@@ -161,6 +252,11 @@ export function withInventory(template,root) {
   const {ready,counts}=reviewedRoutes(raw,plan,view,inputs)
   const reviews=discoverReviews(resolve(root,'docs/data'),plan,base,inputs)
   for(const row of ready)if(reviews.has(row.id))row.review=reviews.get(row.id)
+  const hasAccepted=readdirSync(resolve(root,'docs/data')).includes('atlas-wiki-accepted-research-identities.json')
+  const heading=read('heading-review'), difference=read('archive-difference-review'), cross=read('cross-batch-review')
+  const summary=reviewSummary({heading,archive:difference,cross,accepted:hasAccepted?read('accepted-research-identities'):undefined},plan,base,inputs,reviews)
+  for(const row of ready)if(summary.batches.has(row.id))row.statuses=summary.batches.get(row.id)
+  const reviewed=ready.filter(row=>row.review)
   const num=n=>n.toLocaleString('en-US')
   const {blocked,requirements,markets,occurrences,candidates,headings,routes,archive,archiveHits,sourceHits,labels,wikiHits}=view
   const payload=JSON.stringify([ready,blocked]).replaceAll('<','\\u003c')
@@ -168,14 +264,18 @@ export function withInventory(template,root) {
   <div class="sectionhead"><h2 id="inventoryTitle">Release inventory</h2><span class="note">wiki-v1 · Frozen Wikipedia list · Revision 1392518512</span></div>
   <div class="panel">
     <div class="activityBand">
-      <div><b>${num(candidates)}</b> Candidates to review<small>${num(occurrences)} list entries grouped by article or context</small></div>
-      <div><b>${headings}</b> Headings to check<small>Some headings may name additional sports.</small></div>
-      <div><b>0</b> Verified sport profiles<small>Eligible sport total unknown until identities are resolved.</small></div>
+      <div><b>${num(reviewed.reduce((n,r)=>n+r.names.length,0))} / ${num(candidates)}</b> Candidates reviewed once<small>${reviews.size} batches · ${num(reviewed.reduce((n,r)=>n+r.review.occurrences,0))} of ${num(occurrences)} list entries</small></div>
+      <div><b>${hasAccepted?summary.acceptedCount:'—'}</b> Accepted research identities<small>${hasAccepted?summary.staged+' with draft dossier evidence':'Awaiting research identity receipt'}</small></div>
+      <div><b>0</b> Verified sport profiles<small>0 production IDs approved · Eligible sport total unknown</small></div>
     </div>
-    <p>Start by matching the frozen list to Silbo’s existing records. Review aliases, formats and entries that link to multiple sports before counting distinct sports. Local additions outside this list stay in the extension backlog.</p>
+    <p>First reviews flag possible aliases, related sports and unresolved cases. Acceptance for research allows a draft profile. Publication needs a separate review.</p>
+${hasAccepted?'<p><a href="data/atlas-wiki-accepted-research-identities.json">Open research identity receipt (JSON)</a></p>':''}
+    ${breakdown(headings+' headings · '+heading.batchCount+' provisional batches',summary.headings,headingsMap,'heading')}
+    ${breakdown(difference.archiveCount+' archive differences · '+difference.batchCount+' provisional batches',summary.differences,archiveMap,'archive-difference')}
+    ${breakdown(cross.relationships.length+' cross-batch decisions · Provisional',summary.relationships,relationMap,'cross-batch')}
     <details><summary>Existing records · ${routes} app routes retained</summary>
       <p>Exact names help locate evidence. A match cannot establish a complete profile, and a different spelling can hide an existing sport.</p>
-      <ul><li>Archive · ${archiveHits} of ${archive} labels match a candidate, ${archive-archiveHits} need further comparison.</li>
+      <ul><li>Archive · ${archiveHits} of ${archive} labels match a candidate, ${archive-archiveHits} have a provisional comparison.</li>
       <li>List · ${wikiHits} of ${num(candidates)} candidates match an archive label, ${num(candidates-wikiHits)} have no exact match.</li>
       <li>Source registry · ${sourceHits} of ${labels} labels match a candidate.</li></ul>
     </details>
@@ -185,7 +285,7 @@ export function withInventory(template,root) {
     </details>
     <p class="note">Source · Wikipedia contributors, <a href="https://en.wikipedia.org/w/index.php?oldid=1392518512&amp;title=List_of_sports">List of sports</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Names grouped for review.</p>
   </div>
-  <div class="sectionhead" id="batches"><h2>Work queue</h2><span class="note">1 route review completed · 0 identity reviews accepted · 0 profile reviews accepted</span></div>
+  <div class="sectionhead" id="batches"><h2>Work queue</h2><span class="note">1 route review completed · ${ready.length} batches still open · 0 profiles verified</span></div>
   <div class="panel">
     <details id="routeReceipt"><summary>WIKI-APP01 · Complete · ${counts.routes} of ${routes} routes reviewed</summary>
       <p>${counts.sport} individual sport routes · ${counts.family} grouped routes · ${counts.container} containers</p>
@@ -194,7 +294,7 @@ export function withInventory(template,root) {
     </details>
     <div class="queueSwitch"><button aria-pressed="true">Inventory review · ${ready.length} open</button><button aria-pressed="false">Sport profiles · ${blocked.length} blocked</button></div>
     <p id="queueHint"></p>
-    <div class="activityFilters"><input type="search" aria-label="Find a batch" placeholder="Sport, category or batch ID"><select aria-label="Filter batches"></select><button class="btn secondary" id="queueReset">Clear</button></div>
+    <div class="activityFilters"><input type="search" aria-label="Find a batch" placeholder="Sport, status or batch ID"><select aria-label="Filter batches"></select><button class="btn secondary" id="queueReset">Clear</button></div>
     <div id="batchRows"></div>
     <div class="queuePages"><span role="status"></span><button class="btn secondary">Previous</button><button class="btn secondary">Next</button></div>
   </div>
@@ -216,7 +316,7 @@ function mountInventory(queues) {
   function render() {
     const query=key(input.value.trim())
     const matches=queues[mode].filter(r=>(!filter.value||filter.value===(mode?r.category:r.type))&&
-      key([r.id,r.category,r.type,...r.names].join(' ')).includes(query))
+      key([r.id,r.category,r.type,...r.names,...(r.statuses||[])].join(' ')).includes(query))
     const start=page*pageSize
     list.replaceChildren()
     for(const row of matches.slice(start,start+pageSize)){
@@ -229,7 +329,21 @@ function mountInventory(queues) {
       }
       const instruction=document.createElement('p'),names=document.createElement('p')
       instruction.textContent=row.reason
-      names.textContent=row.names.join(' · ')
+      if(row.statuses){
+        const status=document.createElement('small')
+        status.className='firstReview'
+        status.textContent='Provisional review recorded'
+        summary.children[1].append(status)
+        const link=document.createElement('a')
+        link.href='data/atlas-wiki-'+(row.id.startsWith('WIKI-HR')?'heading':'archive-difference')+'-review.json'
+        link.textContent='Open review receipt (JSON)'
+        instruction.append(' ',link)
+        for(const [index,name] of row.names.entries()){
+          const line=document.createElement('span')
+          line.textContent=name+' — '+row.statuses[index]
+          names.append(line,document.createElement('br'))
+        }
+      }else names.textContent=row.names.join(' · ')
       item.append(summary,instruction,names)
       if(row.review){
         const {occurrences,unresolved,photos}=row.review
@@ -263,7 +377,7 @@ function mountInventory(queues) {
     profiles.setAttribute('aria-pressed',String(Boolean(i)))
     panel.querySelector('#queueHint').textContent=i?
       'Provisional packs may merge. Profile work waits for identity, admission and evidence reuse checks.':
-      !nextReview ? 'All candidate batches have a first review. They remain open pending acceptance.' :
+      !nextReview ? 'All candidate batches have a first review. Search by name or status to inspect open decisions.' :
       `Next first review · ${nextReview.id} · ${nextReview.category}. Batches with a first review remain open. Expand a reviewed batch for its receipt.`
     const options=queues[i].map(r=>i?r.category:r.type)
     filter.replaceChildren(new Option(i?'All categories':'All review types',''))

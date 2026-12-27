@@ -4,7 +4,7 @@ import assert from 'node:assert/strict'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { mkdtempSync, rmSync, writeFileSync, readFileSync } from 'node:fs'
-import { inventoryView, withInventory, reviewedRoutes, firstReview, discoverReviews } from './dashboard-inventory.mjs'
+import { inventoryView, withInventory, reviewedRoutes, firstReview, discoverReviews, reviewSummary } from './dashboard-inventory.mjs'
 
 const load=part=>JSON.parse(readFileSync(new URL('../../docs/data/atlas-wiki-'+part+'.json',import.meta.url),'utf8'))
 const plan=load('research-plan'), base=load('baseline'), recon=load('reconciliation')
@@ -17,7 +17,7 @@ test('wiki-v1 counts review units separately from blocked profiles and preserves
   assert.deepEqual([...new Set(v.ready.map(r=>r.type))].map(t=>v.ready.filter(r=>r.type===t).length),[1,105,6,16])
   const html=withInventory('<!--INVENTORY-->',fileURLToPath(new URL('../../',import.meta.url)))
   assert.match(html,/Eligible sport total unknown/)
-  assert.match(html,/0 identity reviews accepted/)
+  assert.match(html,/Accepted research identities/)
   assert.doesNotMatch(html,/576 equivalent|articleUrl|htmlSha256|docs\/data|canonicalSportId|rawHtmlInGit/)
 })
 
@@ -52,7 +52,7 @@ test('route receipt closes only APP01 and leaves the frozen queue intact',()=>{
   const {ready,counts}=reviewedRoutes(raw,plan,frozen,{})
   assert.deepEqual(counts,{routes:20,sport:10,family:8,container:2})
   assert.deepEqual([ready.length,ready[0].id,frozen.ready.length,frozen.ready[0].id],[127,'WIKI-I001',128,'WIKI-APP01'])
-  assert.match(html,/1 route review completed · 0 identity reviews accepted · 0 profile reviews accepted/)
+  assert.match(html,/1 route review completed · 127 batches still open · 0 profiles verified/)
   assert.match(html,/href="data\/atlas-wiki-app-crosswalk-review.json"/)
   assert.doesNotMatch(html,/primaryReferences|rejectedIdentitySuggestions|appSourceCommit/)
   assert.throws(()=>reviewedRoutes(raw.replace('route_coverage_reviewed','pending'),plan,frozen,{}),/Review wiki-v1/)
@@ -109,4 +109,35 @@ test('discover only planned reviews across gaps and reject corrupt or mismatched
   assert.throws(discover,/WIKI-I987/)
   writeFileSync(file,JSON.stringify({...receipt,batchId:batch.id}))
   assert.deepEqual([...discover()],[[batch.id,{occurrences:38,unresolved:3,photos:1}]])
+})
+
+test('provisional decisions cover the frozen batches and cannot grant production credit',()=>{
+  const heading=load('heading-review'), archive=load('archive-difference-review'), cross=load('cross-batch-review')
+  const hashes=Object.fromEntries(heading.inputs.map(i=>[i.file,i.sha256]))
+  const reviews=new Set(plan.reconciliationBatches.filter(b=>b.candidateIds).map(b=>b.id))
+  const render=changes=>reviewSummary({heading,archive,cross,...changes},plan,base,hashes,reviews)
+  const result=render({})
+  assert.equal(result.batches.size,22)
+  assert.deepEqual(result.differences,archive.counts)
+  assert.equal(Object.keys(result.differences).length,7)
+  assert.equal(Object.values(result.relationships).reduce((a,b)=>a+b),25)
+  assert.equal(result.acceptedCount,0)
+  assert.throws(()=>render({heading:{...heading,completedBatchCredit:1}}))
+  assert.throws(()=>render({archive:{...archive,counts:{}}}))
+  assert.throws(()=>render({cross:{...cross,productionEligible:true}}))
+  const missing=structuredClone(archive)
+  missing.batches[0].rows[0].archiveId='unknown'
+  assert.throws(()=>render({archive:missing}))
+  const c=base.candidates.find(c=>c.id===plan.reconciliationBatches[1].candidateIds[0])
+  const record={candidateId:c.id,occurrenceIds:c.occurrences.map(o=>o.occurrenceId),canonicalSportId:null,
+    firstReview:'data/atlas-wiki-i001-first-review.json',acceptedFor:'research_profiling',
+    dossier:'draft.md',dossierEvidenceState:'draft_reviewed_scope_gaps_open'}
+  const accepted={...heading,stage:'accepted_research_identity_subset',records:[record],
+    counts:{acceptedResearchIdentities:1,dossiersWithStagedEvidence:1,fullyVerifiedDossiers:0}}
+  assert.equal(render({accepted}).acceptedCount,1)
+  assert.equal(render({accepted}).staged,1)
+  for(const change of [{canonicalSportId:'live'},{acceptedFor:'publication'},{occurrenceIds:[]}]){
+    assert.throws(()=>render({accepted:{...accepted,records:[{...record,...change}]}}))
+  }
+  assert.throws(()=>render({accepted:{...accepted,records:[record,record]}}))
 })

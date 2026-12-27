@@ -31,3 +31,25 @@ The planner returns the previous observation unchanged and performs zero model c
 `node --test scripts/atlas/refresh-plan.node-test.mjs` covers long-tail reservation, URL alias deduplication, denied rights, retry backoff/rotation, source/host/provider/day quotas, daily-only jitter and conditional validators. The data source rights, provider quotas and source-specific change frequencies still need real measurements before a schedule is enabled.
 
 O01–O04 definitions now have an offline prototype and reproducible synthetic cases. Production refresh acceptance, long-run starvation rates, source change-rate fitting and scheduler atomicity are separate work. This does not authorize activating unreviewed Atlas sources or increasing current live caps.
+
+## Manual follow-ups for the dossier cohort
+
+Use the organizer version and original event ID when an edition publishes a new match
+grid, results book or corrected venue. Preserve each event's calendar precision and recheck
+the published local start near competition day. For example, the [Goalball dossier](atlas-dossier-goalball.md)
+has competition days inside a longer host interval, and the [SkiMo dossier](atlas-dossier-ski-mountaineering.md)
+distinguishes the Open starts from World Cup starts.
+
+Review a future viewing market when the publisher names a new local broadcaster, an exact
+feed or a material access change. Check confirmed destinations and restrictions during the
+final 48 hours where source terms permit. The [Netball](atlas-dossier-netball.md),
+[Korfball](atlas-dossier-korfball.md) and [Dragon boat](atlas-dossier-dragon-boat-racing.md)
+records separate organizer plans from local rights. An expired replay becomes expired without
+a fresh query. A failed retrieval preserves the old evidence and schedules a review only when
+a new source or changed access warrants it.
+
+For completed events, use the official result edition or correction as a trigger and stop
+querying past live rights. The [Chengdu bundle](atlas-world-games-chengdu-2025-bundle.json)
+retains local match times, conflict notes and edition-level broadcast evidence without
+monthly rechecking each country. Media and historical facts are reviewed when permission,
+credit or the historical record changes. These comparisons are staged manual work.
