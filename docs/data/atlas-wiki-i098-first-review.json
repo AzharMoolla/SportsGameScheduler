@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I098",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:41:36.380Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "fil": "https://www.fil-luge.org/en/race-schedule-as-pdf",
+    "wa": "https://www.worldarchery.sport/sport/disciplines",
+    "darts": "https://www.pdc.tv/tournaments/calendar",
+    "ibsa": "https://ibsasport.org/ibsa-world-games",
+    "show": "https://ibsasport.org/sports/showdown/overview/",
+    "lac": "https://www.usalacrosse.com/game/wheelchair-lacrosse",
+    "pickle": "https://usapickleballnationals.com/wheelchair/",
+    "power": "https://fipfa.org/world-cup/",
+    "ipc": "https://www.paralympic.org/sports",
+    "frame": "https://www.paralympic.org/athletics",
+    "winter": "https://www.paralympic.org/nordic-skiing"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-12bf6060ea600958",
+      "sourceLabel": "Sled",
+      "sourceOccurrences": [
+        "WIKI-OCC-2257"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "fil"
+      ],
+      "note": "Equipment description within sliding and sled sports. A named class supplies competition identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-77f44da374feda1d",
+      "sourceLabel": "Barrel jumping",
+      "sourceOccurrences": [
+        "WIKI-OCC-2262"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Identify sanctioned skating history and current competition separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a9c46e0348a9ac08",
+      "sourceLabel": "Target",
+      "sourceOccurrences": [
+        "WIKI-OCC-2266"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "wa"
+      ],
+      "note": "General descriptor applies to multiple disciplines and has no distinct fixture identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9dcb9945448889da",
+      "sourceLabel": "Archery",
+      "sourceOccurrences": [
+        "WIKI-OCC-2271",
+        "WIKI-OCC-2418"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "wa"
+      ],
+      "note": "World Archery scope includes distinct governed disciplines already recorded.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f0b88bf4eb706c16",
+      "sourceLabel": "Darts",
+      "sourceOccurrences": [
+        "WIKI-OCC-2273",
+        "WIKI-OCC-2427"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "darts"
+      ],
+      "note": "PDC publishes dated competitions. Event organizers and discipline variant need explicit scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6dafe4eb523d009a",
+      "sourceLabel": "Audio Darts",
+      "sourceOccurrences": [
+        "WIKI-OCC-2274"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find the adapted ruleset, organizer and dated competition specific to audio darts.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-badf3cf851047079",
+      "sourceLabel": "Blind baseball",
+      "sourceOccurrences": [
+        "WIKI-OCC-2275"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "ibsa"
+      ],
+      "note": "IBSA World Games context supplies a competition lead. Confirm exact event and country federation during dossier work.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9080869a4bcde7b8",
+      "sourceLabel": "Blind inline hockey",
+      "sourceOccurrences": [
+        "WIKI-OCC-2279"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Direct rules and dated competition evidence for the adapted inline variant remain open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1f5731c705aa2889",
+      "sourceLabel": "Showdown",
+      "sourceOccurrences": [
+        "WIKI-OCC-2283"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "show"
+      ],
+      "note": "IBSA identifies a distinct governed sport with international competition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-faf191398977293c",
+      "sourceLabel": "Wheelchair lacrosse",
+      "sourceOccurrences": [
+        "WIKI-OCC-2292"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "lac"
+      ],
+      "note": "USA Lacrosse documents the dedicated adapted discipline.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bd66fef84b443cf3",
+      "sourceLabel": "Wheelchair pickleball",
+      "sourceOccurrences": [
+        "WIKI-OCC-2294"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "pickle"
+      ],
+      "note": "The national championship publishes a separate wheelchair division.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-09dae8f3a3e12f05",
+      "sourceLabel": "Powerchair football",
+      "sourceOccurrences": [
+        "WIKI-OCC-2299"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0008"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "power"
+      ],
+      "note": "FIPFA publishes World Cup history and edition records.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b9a45dbf5be19e0f",
+      "sourceLabel": "Midget wrestling",
+      "sourceOccurrences": [
+        "WIKI-OCC-2311"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Preserve exact frozen wording for audit. Any public label requires contemporary organizer or participant terminology and discipline evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4bea076516732bc4",
+      "sourceLabel": "Para-athletics",
+      "sourceOccurrences": [
+        "WIKI-OCC-2313"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "ipc"
+      ],
+      "note": "The IPC recognizes a distinct program with track and field events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c4a39a6a0dd21e52",
+      "sourceLabel": "Frame running",
+      "sourceOccurrences": [
+        "WIKI-OCC-2314"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "frame"
+      ],
+      "note": "World Para Athletics provides rule and program context for a specific class.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-555ffee775f2a862",
+      "sourceLabel": "Paracanoe",
+      "sourceOccurrences": [
+        "WIKI-OCC-2318"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "ipc"
+      ],
+      "note": "IPC lists Para canoe separately while recognizing multiple equipment classes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-78ae5e749708c0e7",
+      "sourceLabel": "Para-cycling",
+      "sourceOccurrences": [
+        "WIKI-OCC-2320"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "ipc"
+      ],
+      "note": "IPC lists road and track programs within Para cycling.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bdcecd513c968428",
+      "sourceLabel": "Para-equestrian",
+      "sourceOccurrences": [
+        "WIKI-OCC-2322"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "ipc"
+      ],
+      "note": "IPC lists Para equestrian with specific event rules and classification.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b9ca990ef2b35eff",
+      "sourceLabel": "Paralympic football",
+      "sourceOccurrences": [
+        "WIKI-OCC-2324"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "split_required",
+      "evidenceIds": [
+        "ipc",
+        "ibsa"
+      ],
+      "note": "Football identity depends on the code and classification. Blind football and historical codes need separate review.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a5861fac2106f8af",
+      "sourceLabel": "Paralympic Nordic skiing",
+      "sourceOccurrences": [
+        "WIKI-OCC-2327"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "winter"
+      ],
+      "note": "IPC groups Para cross-country and Para biathlon program contexts.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5367142f7b9ae028",
+      "sourceLabel": "Para biathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-2328"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0708"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "winter"
+      ],
+      "note": "IPC gives a separate competition context for Para biathlon.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-616a52bc9c1c2503",
+      "sourceLabel": "Paralympic cross-country skiing",
+      "sourceOccurrences": [
+        "WIKI-OCC-2329"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "winter"
+      ],
+      "note": "IPC lists Para cross-country ski competition distinct from Para biathlon.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2d1c583dbe869525",
+      "sourceLabel": "Paralympic powerlifting",
+      "sourceOccurrences": [
+        "WIKI-OCC-2330"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "ipc"
+      ],
+      "note": "IPC lists Para powerlifting as a distinct competition program.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ecfae071209121c9",
+      "sourceLabel": "Pararowing",
+      "sourceOccurrences": [
+        "WIKI-OCC-2332"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "ipc"
+      ],
+      "note": "IPC lists Para rowing and classification scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a2b2aab7dfa73fe3",
+      "sourceLabel": "Para-strongman",
+      "sourceOccurrences": [
+        "WIKI-OCC-2334"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find a primary circuit and current competition category specific to adaptive strength sport.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}

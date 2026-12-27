@@ -1,0 +1,389 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I099",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:41:36.394Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "surf": "https://isasurf.org/event-calendar/isa-world-championship-series/",
+    "ipc": "https://www.paralympic.org/sports",
+    "beach": "https://worldparavolley.org/disciplines/beach-paravolley/",
+    "snow": "https://www.fis-ski.com/snowboard-park-and-pipe/news/2026-27/2026-27-halfpipe-world-cup-season-preview",
+    "fly": "https://www.fis-ski.com/ski-jumping/news/2025-26/domen-prevc-claims-maiden-individual-world-ski-flying-title",
+    "bob": "https://www.skibob.org/rennkalender/",
+    "park": "https://www.gymnastics.sport/site/events/detail.php?id=18547&type=sport",
+    "foot": "https://www.footbag.jp/FootbagWorlds2026",
+    "high": "https://www.visitscotland.com/things-to-do/events/highland-games",
+    "tug": "https://arisf.sport/event/twif-2026-world-outdoor-championships/",
+    "timber": "https://www.stihl-timbersports.com/en/events/2026/individual-world-championship-2026-2400",
+    "zour": "https://ich.unesco.org/en/RL/pahlevani-and-zoorkhanei-rituals-00378",
+    "nok": "https://carrom.com/products/nok-hockey%C2%AE",
+    "cro": "https://worldcrokinole.com/headline%20news/winner2026.html"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-32b381ee8e8fdbbb",
+      "sourceLabel": "Para surfing",
+      "sourceOccurrences": [
+        "WIKI-OCC-2335"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0711"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "surf"
+      ],
+      "note": "ISA publishes competition-specific Para surfing championships.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-cf051db2903d82c2",
+      "sourceLabel": "Para swimming",
+      "sourceOccurrences": [
+        "WIKI-OCC-2336"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0371"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "ipc"
+      ],
+      "note": "IPC records swimming competition and Para classification scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-85d66ca7fda40628",
+      "sourceLabel": "Paratriathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-2339"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "ipc"
+      ],
+      "note": "IPC lists Para triathlon. Reconcile the IPC spelling and organizer-specific labels.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3749853901472ece",
+      "sourceLabel": "Beach ParaVolley",
+      "sourceOccurrences": [
+        "WIKI-OCC-2342"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "beach"
+      ],
+      "note": "World ParaVolley maintains this dedicated competitive discipline.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6e4f812a89ef87e2",
+      "sourceLabel": "Freestyle snowboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-2344"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "snow"
+      ],
+      "note": "FIS recognizes park-and-pipe snowboard formats in seasonal competition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-94a85619ca5fb1db",
+      "sourceLabel": "Ski flying",
+      "sourceOccurrences": [
+        "WIKI-OCC-2345"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "fly"
+      ],
+      "note": "FIS distinguishes the named championship within ski jumping.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dd4dd970d89c0772",
+      "sourceLabel": "Skibob",
+      "sourceOccurrences": [
+        "WIKI-OCC-2346"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "bob"
+      ],
+      "note": "Same organizer context as Skibobbing. Hold alias merge for identity review.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7be8db7e18d73f20",
+      "sourceLabel": "Skiboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-2352"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "snow"
+      ],
+      "note": "The equipment and adjacent snow sport do not establish skiboarding competition scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-71ececdcf4c5de5c",
+      "sourceLabel": "Free running and jumping",
+      "sourceOccurrences": [
+        "WIKI-OCC-2354"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "park"
+      ],
+      "note": "FIG supplies a parkour event. Verify the broad label’s relationship before resolving it to an existing sport.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7997e0e4ee3baa2a",
+      "sourceLabel": "Freestyle footbag",
+      "sourceOccurrences": [
+        "WIKI-OCC-2355"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "foot"
+      ],
+      "note": "IFPA World Championships recognize named footbag disciplines. Confirm the exact freestyle class by edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d214bc4eecb510cd",
+      "sourceLabel": "Powerbocking",
+      "sourceOccurrences": [
+        "WIKI-OCC-2357"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find a dated organizer and distinguish equipment activity from regulated competition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5b80bdcfe4ba4ed8",
+      "sourceLabel": "High striker",
+      "sourceOccurrences": [
+        "WIKI-OCC-2367"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Fairground machine or challenge label. Organized competition scope remains open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7502ee2594150ae9",
+      "sourceLabel": "Caber toss",
+      "sourceOccurrences": [
+        "WIKI-OCC-2369"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0537"
+      ],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "high"
+      ],
+      "note": "Highland Games program context supports the named competitive event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6ac57c6d2084303f",
+      "sourceLabel": "Sheaf toss",
+      "sourceOccurrences": [
+        "WIKI-OCC-2370"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "high"
+      ],
+      "note": "Recognize a named Highland Games event where listed by an organizer. Regional program differences remain explicit.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6bff6d1362460b4b",
+      "sourceLabel": "Stone put",
+      "sourceOccurrences": [
+        "WIKI-OCC-2371"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "high"
+      ],
+      "note": "The Highland Games event context is distinct from strength stone lifting.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-90a50f47a442f6b8",
+      "sourceLabel": "Tug of war",
+      "sourceOccurrences": [
+        "WIKI-OCC-2380"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0239"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "tug"
+      ],
+      "note": "Sport association calendar lists the 2026 TWIF outdoor championship.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-495a65b7cd5b6d96",
+      "sourceLabel": "Wood splitting",
+      "sourceOccurrences": [
+        "WIKI-OCC-2382",
+        "WIKI-OCC-2577"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "timber"
+      ],
+      "note": "Timbersports is a nearby governed example. Find a direct splitting event or local organizer before deciding the label.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-166ed8394f327796",
+      "sourceLabel": "Zourkhaneh",
+      "sourceOccurrences": [
+        "WIKI-OCC-2383"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "zour"
+      ],
+      "note": "UNESCO documents a traditional ritual and physical practice. Distinguish the venue/tradition term from individual competitive formats.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-fc8cec25cd6b4255",
+      "sourceLabel": "Beer pong",
+      "sourceOccurrences": [
+        "WIKI-OCC-2386"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Identify exact game organizer and eligible competition context before assigning fixture scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6f91013c9f638a48",
+      "sourceLabel": "Carrom Nok Hockey",
+      "sourceOccurrences": [
+        "WIKI-OCC-2388"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "nok"
+      ],
+      "note": "Manufacturer documents the Nok Hockey product. Keep separate from carrom competition and other table hockey.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-60197ae6c7053de7",
+      "sourceLabel": "Connect Four",
+      "sourceOccurrences": [
+        "WIKI-OCC-2390"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Named product and game variant need organized event evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-119a75aa5ac7c615",
+      "sourceLabel": "Crokinole",
+      "sourceOccurrences": [
+        "WIKI-OCC-2391"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "cro"
+      ],
+      "note": "World championship organizer publishes a dated result.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b1ca0dc911e53c1b",
+      "sourceLabel": "Paper football",
+      "sourceOccurrences": [
+        "WIKI-OCC-2395"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "This generic tabletop game requires a dated competition source.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-31301883783665bb",
+      "sourceLabel": "Yahtzee",
+      "sourceOccurrences": [
+        "WIKI-OCC-2398"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Confirm organizer and dated events for the named game before fixture admission.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9cbc4f5d9c5ae10c",
+      "sourceLabel": "Air hockey",
+      "sourceOccurrences": [
+        "WIKI-OCC-2399"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Primary governing and current competition sources remain open.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}

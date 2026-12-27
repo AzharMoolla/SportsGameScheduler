@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I105",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:44:02.679Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "wheel": "https://www.wheeloffortune.com/",
+    "wife": "https://eukonkanto.fi/en/front-page/",
+    "yoyo": "https://iyyf.org/world-yo-yo-contest/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-bd54436272b01c5d",
+      "sourceLabel": "Three-legged race",
+      "sourceOccurrences": [
+        "WIKI-OCC-2599"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "General community event format. Exact competition promoter and date remain open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-243e64811dd33a5c",
+      "sourceLabel": "Ultimate Tazer Ball",
+      "sourceOccurrences": [
+        "WIKI-OCC-2600"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Preserve the exact frozen label as an unresolved historical sport reference.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6aad77dd0c9a4c64",
+      "sourceLabel": "Wheel of Fortune",
+      "sourceOccurrences": [
+        "WIKI-OCC-2602"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "wheel"
+      ],
+      "note": "Official broadcaster title identifies a televised game. Keep the named television contest distinct from general sports fixtures.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1ecb9113898c0907",
+      "sourceLabel": "Wife-carrying",
+      "sourceOccurrences": [
+        "WIKI-OCC-2603"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "wife"
+      ],
+      "note": "Sonkajärvi organizer publishes its 2027 world championships. Record local names and exact season dates.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d1cda6a2718699b1",
+      "sourceLabel": "Yoyoing",
+      "sourceOccurrences": [
+        "WIKI-OCC-2605"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "yoyo"
+      ],
+      "note": "International federation identifies the world contest and competition divisions.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Sonkajärvi World Championships",
+      "pageUrl": "https://eukonkanto.fi/en/front-page/",
+      "creator": null,
+      "description": "Check the organizer gallery for an action photo and source-specific credit.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}
