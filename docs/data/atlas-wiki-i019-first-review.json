@@ -1,0 +1,424 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I019",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:36:05.884Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "class": "https://images.icc-cricket.com/image/upload/prd/ilr4nwhuw3yt0a0vt0by.pdf#page=1",
+    "rules": "https://www.icc-cricket.com/about/cricket/rules-and-regulations/playing-conditions?appview=true",
+    "formats": "https://www.icc-cricket.com/about/cricket/game-formats/the-three-formats",
+    "mcc": "https://www.lords.org/mcc/about-the-laws-of-cricket",
+    "adapt": "https://www.ausport.gov.au/clearinghouse/evidence/modified-sports/cricket",
+    "round": "https://shop.roundersengland.co.uk/collections/rule-books",
+    "gaa": "https://learning.gaa.ie/sites/default/files/GAA%20Rounders%20Rule%20Book.pdf#page=4",
+    "theque": "https://lyon8-2.circo.ac-lyon.fr/spip/IMG/pdf/Education_-_la_citoyennet-_-_contributiton_EPS-2.pdf#page=22",
+    "timeless": "https://www.icc-cricket.com/news/icc-pays-tribute-to-south-africa-cricketer-norman-gordon",
+    "french": "https://www.ausport.gov.au/schools/resource-hub/playing-for-life/french-cricket",
+    "ice": "https://www.cricket-on-ice.com/cricket-on-ice/team-information/",
+    "indoor": "https://worldindoorcricketfederation.com/download/rulebook.pdf#page=4",
+    "ukIndoor": "https://resources.ecb.co.uk/ecb/document/2026/03/26/8ff1a38a-64dc-4fbc-9d17-f4ae29a09a29/11.-Indoor.pdf#page=4",
+    "samoa": "https://www.samoa.travel/discover/our-culture/sport-fitness/",
+    "pacific": "https://www.tepapa.govt.nz/digital-museum/explore-digital-museum/sport-aotearoa-new-zealand-and-pacific/cricket-pacific-style",
+    "kwik": "https://resources.ecb.co.uk/ecb/document/2020/04/06/3943ed65-352e-473c-9af6-3c66dc4842ca/Kwik-Cricket-Rules-for-2020-.pdf#page=1",
+    "lms": "https://www.lastmanstands.com/lms-cricket-rules",
+    "hundred": "https://www.thehundred.com/info/competition-rules",
+    "ten": "https://t10league.com/wp-content/uploads/2025/10/2025-Abu-Dhabi-T10-Guidelines-compressed.pdf#page=1",
+    "para": "https://www.cricket.com.au/news/3870113/victoria-and-new-south-wales-claim-titles-at-national-cricket-inclusion-championships"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-2515fdb1c9be95e8",
+      "sourceLabel": "Rounders",
+      "sourceOccurrences": [
+        "WIKI-OCC-0408"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0132"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "round"
+      ],
+      "note": "Rounders England publishes a rules lead. Keep regional rulesets and international competitions independently scoped.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-fd75926454f38488",
+      "sourceLabel": "GAA rounders",
+      "sourceOccurrences": [
+        "WIKI-OCC-0409"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "gaa"
+      ],
+      "note": "Irish GAA rules establish a distinct governed version. Preserve national competition and division scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-33bb6222f3962376",
+      "sourceLabel": "Thèque",
+      "sourceOccurrences": [
+        "WIKI-OCC-0410"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "theque"
+      ],
+      "note": "French education material documents a traditional striking game. Record school or local variants with source context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-19cf6ecd6aedee8a",
+      "sourceLabel": "Cricket",
+      "sourceOccurrences": [
+        "WIKI-OCC-0411"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "mcc",
+        "formats"
+      ],
+      "note": "Reuse the existing cricket crosswalk. Store the MCC Laws and separate playing conditions for each competition and format.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dc6591259fd0867e",
+      "sourceLabel": "Backyard cricket",
+      "sourceOccurrences": [
+        "WIKI-OCC-0412"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "adapt"
+      ],
+      "note": "Informal play umbrella for many home rule variants. Preserve any evidence by activity and locality.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4fe12d10fa0a93af",
+      "sourceLabel": "Club cricket",
+      "sourceOccurrences": [
+        "WIKI-OCC-0413"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "class"
+      ],
+      "note": "Competition level and organizer scope. Club status alone does not define match format or ranking.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8f7112335b2b732b",
+      "sourceLabel": "First-class cricket",
+      "sourceOccurrences": [
+        "WIKI-OCC-0414"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "class"
+      ],
+      "note": "Official match classification. Link qualifying competitions and matches without treating the label as a league.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c6027963f508fe85",
+      "sourceLabel": "Test cricket",
+      "sourceOccurrences": [
+        "WIKI-OCC-0415"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "formats",
+        "rules"
+      ],
+      "note": "International competition format with separate class and playing-condition scopes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-599ea0ab7254389d",
+      "sourceLabel": "Timeless Test",
+      "sourceOccurrences": [
+        "WIKI-OCC-0416"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "timeless"
+      ],
+      "note": "ICC records historical duration context. Keep as an archival Test variant without inferring current schedules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8370b48ac087a92e",
+      "sourceLabel": "French cricket",
+      "sourceOccurrences": [
+        "WIKI-OCC-0417"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "french"
+      ],
+      "note": "Australian Sports Commission teaches a named informal variant. The label alone does not describe cricket governance in France.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-af6a88016ec3d087",
+      "sourceLabel": "Ice cricket",
+      "sourceOccurrences": [
+        "WIKI-OCC-0418",
+        "WIKI-OCC-2252"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "ice"
+      ],
+      "note": "St. Moritz organizer publishes a named series. Surface, rules and freeze-dependent dates belong to the edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a6ceb6de77530093",
+      "sourceLabel": "Indoor cricket",
+      "sourceOccurrences": [
+        "WIKI-OCC-0419"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0128"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "indoor"
+      ],
+      "note": "World Indoor Cricket Federation rulebook establishes a code. Preserve local indoor adaptations separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5bea7d6cf8a6b3f2",
+      "sourceLabel": "Indoor cricket (UK variant)",
+      "sourceOccurrences": [
+        "WIKI-OCC-0420"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "ukIndoor"
+      ],
+      "note": "ECB’s six-a-side competition uses independently published conditions. Keep it distinct from WICF rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b0353ab994ef48ac",
+      "sourceLabel": "Kilikiti",
+      "sourceOccurrences": [
+        "WIKI-OCC-0421"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0655"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "samoa",
+        "pacific"
+      ],
+      "note": "Samoan tourism and museum sources establish a distinct cultural code. Preserve Samoan and diaspora variants and naming.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8566c5dd2c59a143",
+      "sourceLabel": "Kwik cricket",
+      "sourceOccurrences": [
+        "WIKI-OCC-0422"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "kwik"
+      ],
+      "note": "ECB publishes a development format with dated rules. It is separate from the international eligibility system.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a5c9d165a635c768",
+      "sourceLabel": "Last man stands cricket",
+      "sourceOccurrences": [
+        "WIKI-OCC-0423"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "lms"
+      ],
+      "note": "Promoter publishes a named variation with its own playing rules. Keep leagues and matches edition-specific.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9934d46f1c344292",
+      "sourceLabel": "Limited overs cricket",
+      "sourceOccurrences": [
+        "WIKI-OCC-0424"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "formats",
+        "rules"
+      ],
+      "note": "Umbrella for capped-innings formats. Preserve over count, innings per side and official match classification.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dba42a6fc30f07cb",
+      "sourceLabel": "List A cricket",
+      "sourceOccurrences": [
+        "WIKI-OCC-0425"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "class"
+      ],
+      "note": "Official match classification. Eligibility does not transfer automatically from any 50-over match.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8816bfd133cda64d",
+      "sourceLabel": "ODI",
+      "sourceOccurrences": [
+        "WIKI-OCC-0426"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "formats",
+        "rules"
+      ],
+      "note": "One Day International playing conditions and match status distinguish this from domestic one-day competitions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-18ee45b38320758f",
+      "sourceLabel": "Short form cricket",
+      "sourceOccurrences": [
+        "WIKI-OCC-0427"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "formats",
+        "hundred",
+        "ten"
+      ],
+      "note": "Umbrella label requiring a named playing format before attaching statistics or calendars.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e56d5ee523df9c4c",
+      "sourceLabel": "100-ball cricket",
+      "sourceOccurrences": [
+        "WIKI-OCC-0428"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "hundred"
+      ],
+      "note": "The Hundred offers official conditions for its named competition. Other 100-ball formats need local validation.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-23534a7fc02a1a8c",
+      "sourceLabel": "T10 cricket",
+      "sourceOccurrences": [
+        "WIKI-OCC-0429"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "ten"
+      ],
+      "note": "Abu Dhabi provides named tournament-specific conditions. Keep each competition’s special conditions separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-237af64f451c58e2",
+      "sourceLabel": "Twenty20",
+      "sourceOccurrences": [
+        "WIKI-OCC-0430"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "formats",
+        "rules"
+      ],
+      "note": "Defined match format across multiple competitions. Distinguish T20 and international T20I status.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-df5d83d043434287",
+      "sourceLabel": "T20I",
+      "sourceOccurrences": [
+        "WIKI-OCC-0431"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "formats",
+        "rules"
+      ],
+      "note": "Official international status and conditions. Preserve matches and rankings under their international scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-77c96acb49f2703c",
+      "sourceLabel": "Parasports",
+      "sourceOccurrences": [
+        "WIKI-OCC-0432"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "para"
+      ],
+      "note": "Adaptive and inclusion grouping, with multiple distinct competition rules and classifications.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Kilikiti",
+      "pageUrl": "https://www.tepapa.govt.nz/digital-museum/explore-digital-museum/sport-aotearoa-new-zealand-and-pacific/cricket-pacific-style",
+      "creator": null,
+      "description": "Te Papa entry has Pacific cricket images and object context. Confirm a real match image and its catalogued rights.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

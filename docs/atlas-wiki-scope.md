@@ -71,9 +71,13 @@ records and activities requiring more evidence. [WIKI-I009](data/atlas-wiki-i009
 through [WIKI-I011](data/atlas-wiki-i011-first-review.json) cover fishing, rodeo, and regional
 animal-event contexts. [WIKI-I012](data/atlas-wiki-i012-first-review.json) through
 [WIKI-I016](data/atlas-wiki-i016-first-review.json) cover athletics field, track, road,
-trail, race-walk, relay and combined events. Across all 16 first reviews, 350 candidate IDs
-and 427 source occurrences are unique. Thirty-two candidates require a scope decision or split,
-and 17 photo leads await reuse verification. WIKI-I017 begins ball-game inventory review.
+trail, race-walk, relay and combined events. [WIKI-I017](data/atlas-wiki-i017-first-review.json)
+through [WIKI-I020](data/atlas-wiki-i020-first-review.json) cover baseball, softball,
+cricket and their related, historical and adaptive codes. Across all 20 first reviews,
+450 candidate IDs and 539 source occurrences are unique. 42
+scope decisions or splits and 21 photo permissions remain open. The
+[Baseball5 dossier](atlas-dossier-baseball5.md) adds dated event, venue, rules and
+historical Japan viewing evidence. The tracker identifies the first untouched batch.
 The [two-sided reconciliation](data/atlas-wiki-reconciliation.json) links original SP IDs,
 current app routes and source-registry labels without canonical database merges. It
 includes 224 existing source labels, with 121 exact wiki candidate relationships. Later
