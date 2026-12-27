@@ -674,3 +674,44 @@ test('Dakar replacement edition preserves the official clock and keeps transfer 
   assert.ok(bundle.marketMatrix.every(row => row.playbackVerified === false))
   assert.equal(bundle.productionEligible, false)
 })
+
+test('Four Hills keeps distinct codices, scoring clocks and local delivery evidence', () => {
+  const bundle = JSON.parse(read('docs/atlas-four-hills-2026-27-bundle.json'))
+  const sessions = new Map(bundle.sessions.map(session => [session.codex, session]))
+  assert.equal(bundle.sessions.length, 16)
+  assert.equal(sessions.size, 16)
+  assert.equal(new Set(bundle.sessions.map(session => session.ref)).size, 16)
+  for (const venue of Object.keys(bundle.venues)) {
+    const atVenue = bundle.sessions.filter(session => session.venue === venue)
+    assert.deepEqual(atVenue.map(session => session.category + ':' + session.phase).sort(),
+      ['men:competition', 'men:qualification', 'women:competition', 'women:qualification'])
+  }
+  for (const session of sessions.values()) {
+    assert.equal(session.ref, 'fis:2027:JP:' + session.codex)
+    assert.ok(bundle.sources[session.clockSource] && bundle.sources[session.identitySource])
+    assert.equal(Date.parse(session.scheduledLocal), Date.parse(session.scheduledUtc))
+    assert.equal(session.actualUtc, null)
+  }
+  assert.equal(sessions.get('0332').scheduledUtc, '2026-12-31T13:00:00Z')
+  assert.equal(bundle.knownConflicts.find(conflict => conflict.codex === '0332').alternateCET, '16:00')
+  assert.ok(bundle.editionOnlySegments.every(segment => !segment.createsFixture
+    && !bundle.sessions.some(session => session.day === segment.day)))
+  assert.deepEqual(bundle.marketMatrix.map(market => market.market).sort(),
+    [...plan.viewingMarkets.initialCountryCodes].sort())
+  for (const market of [...bundle.marketMatrix, ...bundle.additionalCountryEvidence]) {
+    for (const offer of market.offers) {
+      assert.ok(bundle.sources[offer.source])
+      assert.ok(offer.codex.every(codex => sessions.has(codex)))
+      assert.equal(offer.playbackVerified, false)
+      if (offer.broadcastBeginsLocal) {
+        assert.ok(Date.parse(offer.broadcastBeginsLocal) <= Date.parse(sessions.get(offer.codex[0]).scheduledUtc))
+      }
+    }
+  }
+  assert.ok(bundle.marketMatrix.every(market => !market.playbackVerified))
+  assert.equal(bundle.marketMatrix.find(market => market.market === 'NG').level, 'country_evidence_open')
+  assert.ok(bundle.marketMatrix.find(market => market.market === 'NO').offers[1].codex
+    .every(codex => sessions.get(codex).venue === 'bischofshofen'))
+  assert.equal(bundle.edition.womenFirstFullTournament, true)
+  assert.equal(bundle.productionEligible, false)
+})

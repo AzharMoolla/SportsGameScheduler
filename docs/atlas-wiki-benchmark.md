@@ -278,3 +278,26 @@ leaving outstanding edition and rights questions open.
 The full court dossier batch took 4m09s for five, 4m for four and 4m47s for the
 last five. The four reopened ball-game profiles excluding T10 took 3m06s. This
 sample captures profile drafting and structured verification with reused sources.
+
+## Motorsport, tabletop, endurance and competition formats
+
+| Scope sample | Candidates | Wall time | Search phrases | Result |
+| --- | ---: | ---: | ---: | --- |
+| Motorsport | 16 | 4m52s | 70 | 15 admissions and one reuse. Eleven exact source links reused. |
+| Endurance and tabletop | 17 | 3m16s | 68 | 15 admissions, one reuse and one hold. Fourteen exact source links reused. |
+| Cue sports, golf and adaptations | 16 | 6m12s | 32 | Six admissions, seven nested and three holds. |
+| Governed formats across seven initial batches | 11 | 2m12s | 58 | Eleven admissions. Ten exact source links reused. |
+
+| Dossier sample | Profiles | Wall time | Search phrases | Evidence reuse |
+| --- | ---: | ---: | ---: | --- |
+| Drag boats, powerboats, autograss and banger racing | 5 | 4m49s | 59 | Prior scope and event evidence reused. |
+| Ultra-triathlon, two rowing forms, slot cars and Mini 4WD | 5 | 2m39s | 33 | 17 existing scope URLs. |
+| Written quiz, sudoku, gomoku and two tabletop football codes | 5 | 2m55s | 43 | 18 exact scope URLs. |
+| Cue-play Goriziana, Crokicurl, Taistelupetankki, Fowling and beach dodgeball | 5 | 4m58s | 24 | Existing rules and edition leads reused. |
+| Time attack, Japanese Auto Race, SuperEnduro, motorcycle drag racing and World Supersport | 5 | 5m19s | 42 | Existing sport and promoter sources supplemented with exact event cards. |
+| Basque stone lifting, aeronautical pentathlon, speedrunning, programming and debate | 5 | 2m56s | 31 | 19 accepted-scope URLs. |
+| Air guitar, competitive eating, drum corps, flair bartending and marching band | 5 | 4m57s | 17 | Prior rule and event sources reused. |
+
+Each combination contributes one disposition per frozen ID. Scope decisions
+and dossier drafts measure different work. A complete 40-market matrix includes
+unknowns and cannot serve as a rights or playback count.

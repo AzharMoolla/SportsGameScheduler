@@ -9,18 +9,18 @@
   "importEligible": false,
   "publicationEligible": false,
   "counts": {
-    "acceptedResearchIdentities": 652,
+    "acceptedResearchIdentities": 699,
     "routeBacked": 10,
-    "dossiersWithStagedEvidence": 652,
+    "dossiersWithStagedEvidence": 699,
     "fullyVerifiedDossiers": 0,
     "archiveBackedCohort": 138,
-    "dossierPacksTouched": 322,
+    "dossierPacksTouched": 338,
     "governingEvidenceCohort": 112,
     "archiveBackedDisciplines": 131,
     "governingEvidenceDisciplineCohort": 165,
     "researchArchiveAliasLinks": 67,
-    "sameScopeWikiCandidateLinks": 9,
-    "followupScopeAdmissions": 83
+    "sameScopeWikiCandidateLinks": 11,
+    "followupScopeAdmissions": 130
   },
   "inputs": [
     {
@@ -8000,7 +8000,25 @@
       "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
       "acceptedFor": "research_profiling",
       "canonicalSportId": null,
-      "plannedDossierBatchId": "WIKI-D296"
+      "plannedDossierBatchId": "WIKI-D296",
+      "sameScopeWikiCandidates": [
+        {
+          "candidateId": "WIKI-13bd0aea63489f9e",
+          "occurrenceIds": [
+            "WIKI-OCC-1581"
+          ],
+          "scopeEvidence": {
+            "usage": "research_scope_only",
+            "firstReview": "data/atlas-wiki-i066-first-review.json",
+            "basis": "The same 2026 FIA Cross-Country Rally Sporting Regulations identify the FIA World Rally-Raid Championship, also listed separately by name. Reuse accepted Rally raid and its archive and existing dossier. Preserve Cross-country rally as an alias for matching sanctioned scope, while narrower event formats remain competition objects with their own types.",
+            "sourceUrls": [
+              "https://www.fia.com/system/files/documents/260623_2026_cross-country_rally_sporting_regulations.pdf#page=71",
+              "https://www.fia.com/events/fia-world-rally-raid-championship/season-2026/2026-fia-world-rally-raid-championship-w2rc",
+              "https://www.fim-moto.com/fileadmin/user_upload/Documents/2026/2026_FIM_W2RC_Sporting_Regulations_260303.pdf"
+            ]
+          }
+        }
+      ]
     },
     {
       "candidateId": "WIKI-bd194bbce0383d3f",
@@ -15451,6 +15469,1342 @@
           }
         }
       ]
+    },
+    {
+      "candidateId": "WIKI-26d7cfaf864344a4",
+      "label": "Drag boat racing",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1512"
+      ],
+      "firstReview": "data/atlas-wiki-i064-first-review.json",
+      "acceptanceBasis": "SDBA documents a separate drag-boat series with boat-class points and season results. NJBA documents its own March 21–22 2026 season opener and class entries. Preserve sanctioner, water venue, class and result precision. Automobile drag racing is related through the timing format.",
+      "reference": "data/atlas-wiki-i064-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://sdba-racing.com/",
+          "https://sdba-racing.com/results-and-points/",
+          "https://www.youtube.com/watch?v=Isvkz_QWm0c",
+          "https://njbaracing.net/register"
+        ]
+      },
+      "dossier": "atlas-dossier-drag-boat-racing.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D286"
+    },
+    {
+      "candidateId": "WIKI-a6671924abedc6c8",
+      "label": "F1 powerboat racing",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1515"
+      ],
+      "firstReview": "data/atlas-wiki-i064-first-review.json",
+      "acceptanceBasis": "The UIM circuit rulebook names Formula 1, and the separate F1H2O championship promoter lists dated competitions with updated results. Class 1 offshore and automobile Formula One use separately scoped codes and results.",
+      "reference": "data/atlas-wiki-i064-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.uim.sport/Documents/RuleBookRelease/RuleBookRelease137/2026%20UIM%20Circuit%20Rulebook%20-%20republished%20on%2005.03.26.pdf",
+          "https://f1h2o.com/insidef1h2o",
+          "https://www.f1h2o.com/calendar/2026"
+        ]
+      },
+      "dossier": "atlas-dossier-f1-powerboat-racing.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D287",
+      "researchTitle": "F1H2O powerboat racing"
+    },
+    {
+      "candidateId": "WIKI-c1c5cd855aeee019",
+      "label": "Class 1 powerboat racing",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1518"
+      ],
+      "firstReview": "data/atlas-wiki-i064-first-review.json",
+      "acceptanceBasis": "UIM issues an Offshore Class 1 regulations edition. UIM's promoter agreement and the APBA announcement jointly specify the offshore championship and North America promotion context. Promotion territory is separate from consumer video rights. Avoid inferring Class 1 participation at every offshore meeting or merging it with Class 2.",
+      "reference": "data/atlas-wiki-i064-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.uim.sport/Documents/RuleBookRelease/RuleBookRelease126/2026%20UIM%20Offshore%20Class%201%20Regulations%20-%20published%20on%2022.12.25.pdf#page=10",
+          "https://www.uim.sport/Documents/pressRelease/pressRelease209/UIM_RWO_Press_Release.docx.pdf#page=1",
+          "https://apba.tracksideapp.com/news/road-monaco-rwo-lands-historic-uim-agreement"
+        ]
+      },
+      "dossier": "atlas-dossier-class-1-powerboat-racing.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D288",
+      "researchTitle": "Offshore Class 1 powerboat racing"
+    },
+    {
+      "candidateId": "WIKI-157a653aef7babb2",
+      "label": "Autograss",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1539"
+      ],
+      "firstReview": "data/atlas-wiki-i065-first-review.json",
+      "acceptanceBasis": "National Autograss publishes discipline and class rules and its 2026 fixtures. York Autograss Club independently dates the Men's Nationals at Border Counties Aug 1–2 2026. Keep classification and sanctioner separate from rallycross, FIA autocross and Folkrace.",
+      "reference": "data/atlas-wiki-i065-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.national-autograss.com/about",
+          "https://www.national-autograss.com/rulebooks",
+          "https://yorkautograssclub.co.uk/event/mens-national-championships-yorkshire-dales/"
+        ]
+      },
+      "dossier": "atlas-dossier-autograss.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D291"
+    },
+    {
+      "candidateId": "WIKI-9902c75f2bec1661",
+      "label": "Banger racing",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1540"
+      ],
+      "firstReview": "data/atlas-wiki-i065-first-review.json",
+      "acceptanceBasis": "ORCi has an edition-specific race code and Spedeworth reports a completed 2026 Unlimited National Bangers Banger World Series round at Aldershot. Preserve the National Bangers scope, independently promoted variants and any demolition-only contests.",
+      "reference": "data/atlas-wiki-i065-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.orci.co.uk/_assets/documents/2026/2026%20national%20bangers%20rules%20final.pdf#page=2",
+          "https://orci.co.uk/news/national-bangers-rules-update-feb-2026",
+          "https://spedeworth.co.uk/news2.php?id=4494"
+        ]
+      },
+      "dossier": "atlas-dossier-banger-racing.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D292"
+    },
+    {
+      "candidateId": "WIKI-2aee007b196e61cb",
+      "label": "Folkrace",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1548"
+      ],
+      "firstReview": "data/atlas-wiki-i065-first-review.json",
+      "acceptanceBasis": "Svenska Bilsportförbundet publishes named Folkrace sporting rules and sanctions the July 13–18 2026 Folkracefestivalen under an event permit. The Swedish rules scope distinguishes it from categories in rallycross and other countries' similar grassroots formats.",
+      "reference": "data/atlas-wiki-i065-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.sbf.se/Regler/Folkrace",
+          "https://lots.sbf.se/Public/Pages/CompetitionInformation/CompetitionInformation.aspx?CompetitionId=16053",
+          "https://www.sbf.se/distrikt/stockholms-bilsportforbund/sportgrenar/sga-sportgren/folkrace"
+        ]
+      },
+      "dossier": "atlas-dossier-folkrace.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D293"
+    },
+    {
+      "candidateId": "WIKI-d261ddbc0ab69ea8",
+      "label": "Hillclimbing",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1549",
+        "WIKI-OCC-1587"
+      ],
+      "firstReview": "data/atlas-wiki-i065-first-review.json",
+      "acceptanceBasis": "The FIA publishes specific hill climb rules and 2026 classification. The Saint-Ursanne organizer confirms its European round Aug 15–16 2026. Use Hillclimbing, hill climb and hillclimb as equivalent names within automobile racing, coalescing both frozen occurrences under the same ID. Exclude cycle hill climbs, off-road motorcycle hill climbs and simulated race classifications.",
+      "reference": "data/atlas-wiki-i065-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.fia.com/regulation/category/738",
+          "https://www.fia.com/events/european-hill-climb-championship/season-2026/2026-standings",
+          "https://www.rangiers.ch/en/articles/2026-registered-drivers"
+        ]
+      },
+      "dossier": "atlas-dossier-automobile-hill-climb.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D293",
+      "researchTitle": "Automobile hill climb"
+    },
+    {
+      "candidateId": "WIKI-c68a21e7518ad541",
+      "label": "Lawn mower racing",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1553",
+        "WIKI-OCC-2571"
+      ],
+      "firstReview": "data/atlas-wiki-i065-first-review.json",
+      "acceptanceBasis": "BLMRA publishes a separate sport ruleset and competition routes. Its timing portal identifies the Aug 8–9 2026 Uckfield 9hr till 9 Race. That race duration is edition-specific and does not imply the traditional 12-hour event ran. Coalesce the two frozen occurrences under one ID.",
+      "reference": "data/atlas-wiki-i065-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.blmra.co.uk/regulations",
+          "https://www.blmra.co.uk/championships",
+          "https://www.alpharacehub.com/blmra/event/395370/details"
+        ]
+      },
+      "dossier": "atlas-dossier-lawn-mower-racing.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D294"
+    },
+    {
+      "candidateId": "WIKI-99d650f842be3e6d",
+      "label": "Mud bogging",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1557"
+      ],
+      "firstReview": "data/atlas-wiki-i065-first-review.json",
+      "acceptanceBasis": "MRA publishes 2026 rules and standings policy, and the independent Bloomsburg promoter publishes event-specific mud bog classes and timed competition sessions. These establish separately organized competitive scope and do not establish MRA sanction for Bloomsburg. Keep fun runs, informal mudding and distinct mud-racing formats separate.",
+      "reference": "data/atlas-wiki-i065-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.mudracersassociation.org/rules",
+          "https://4wheeljamboree.com/wp-content/uploads/sites/10/2026/04/2026-Bloomsburg-Mud-Bog-Rules-Revision-3-30-26.pdf#page=1",
+          "https://4wheeljamboree.com/summer/spectators/schedule/"
+        ]
+      },
+      "dossier": "atlas-dossier-mud-bog-racing.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D295"
+    },
+    {
+      "candidateId": "WIKI-e5847fc3bea45c14",
+      "label": "Regularity rally",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1565"
+      ],
+      "firstReview": "data/atlas-wiki-i066-first-review.json",
+      "acceptanceBasis": "FIA describes its historic regularity rally format and Automobile Club de Monaco publishes event-specific regulations and the 2026 classification. Timed consistency scoring warrants distinct research scope from speed-stage rallying. Preserve one shared event record where an organizer hosts separate classifications in a wider programme.",
+      "reference": "data/atlas-wiki-i066-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://api.fia.com/news/thrr-introduction-fia-historic-regularity-rally",
+          "https://acm.mc/wp-content/uploads/2025/05/REGLEMENT-RH-2026.pdf#page=13",
+          "https://acm.mc/wp-content/uploads/2025/07/CGF.pdf#page=6"
+        ]
+      },
+      "dossier": "atlas-dossier-regularity-rally.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D297"
+    },
+    {
+      "candidateId": "WIKI-dcd77b2c0b696533",
+      "label": "Time attack",
+      "scopeType": "discipline",
+      "existingArchiveIds": [
+        "SP-0553"
+      ],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1572"
+      ],
+      "firstReview": "data/atlas-wiki-i066-first-review.json",
+      "acceptanceBasis": "Global Time Attack and World Time Attack Challenge publish separate organizer rules and meet evidence. Motorsport Australia recognizes Sydney's 2026 event. Reuse existing archive SP-0553. Individual qualifying or fastest-lap statistics within a race belong to their parent competition.",
+      "reference": "data/atlas-wiki-i066-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://globaltimeattack.com/rules/",
+          "https://www2.worldtimeattack.com/competitors",
+          "https://www.worldtimeattack.com/post/wtac-sydney-2026-dates-confirmed",
+          "https://motorsport.org.au/events/girlsontrack/empower/"
+        ]
+      },
+      "dossier": "atlas-dossier-time-attack.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D298"
+    },
+    {
+      "candidateId": "WIKI-eccc583cb04e781a",
+      "label": "Auto Race",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1579"
+      ],
+      "firstReview": "data/atlas-wiki-i066-first-review.json",
+      "acceptanceBasis": "Japan's official Auto Race portal defines the motorcycle sport and supplies the 58th Japanese Championship archive. The frozen article title expressly specifies the Japanese sport. Keep the English generic auto racing phrase out of automatic aliasing.",
+      "reference": "data/atlas-wiki-i066-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://autorace.jp/internationalguide/en/index.html",
+          "https://autorace.jp/documents/sg_senshuken.php",
+          "https://autorace.jp/news/2026/10/27/038869/"
+        ]
+      },
+      "dossier": "atlas-dossier-auto-race.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D299",
+      "researchTitle": "Japanese Auto Race"
+    },
+    {
+      "candidateId": "WIKI-02df47c1faaab160",
+      "label": "Indoor enduro",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1589"
+      ],
+      "firstReview": "data/atlas-wiki-i067-first-review.json",
+      "acceptanceBasis": "The FIM issues a separate SuperEnduro world championship race code, and the promoter verifies a complete arena competition with titles and standings. Its independently codified race and result structure supports a scoped discipline identity. Preserve parent Enduro as related and keep non-FIM EnduroCross series separately attributed.",
+      "reference": "data/atlas-wiki-i067-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.fim-moto.com/fileadmin/2027_FIM_SuperEnduro_World_Championship_Regulations_16.11.2026.pdf#page=1",
+          "https://superenduro.org/history/",
+          "https://superenduro.org/"
+        ]
+      },
+      "dossier": "atlas-dossier-indoor-enduro.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D301",
+      "researchTitle": "SuperEnduro"
+    },
+    {
+      "candidateId": "WIKI-8e9d0beba69230fc",
+      "label": "Motorcycle drag racing",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1592"
+      ],
+      "firstReview": "data/atlas-wiki-i067-first-review.json",
+      "acceptanceBasis": "FIM Europe has a separate code, categories and championship points for drag bikes. Santa Pod hosts its motorcycle European Finals and lists the separate entry categories. The 2026 weather-affected event had official season title declarations without event final winners. Keep the existing NHRA automobile Top Fuel dossier distinct.",
+      "reference": "data/atlas-wiki-i067-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.fim-europe.com/drag-bike/",
+          "https://www.fim-europe.com/dragbike_04_2026/",
+          "https://santapod.co.uk/championships/"
+        ]
+      },
+      "dossier": "atlas-dossier-motorcycle-drag-racing.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D301"
+    },
+    {
+      "candidateId": "WIKI-23b50c641a2601c7",
+      "label": "Supersport racing",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1603"
+      ],
+      "firstReview": "data/atlas-wiki-i067-first-review.json",
+      "acceptanceBasis": "FIM names Supersport as its own championship within shared WorldSBK regulations. The promoter independently publishes WorldSSP dates, grids and scoring, with the Oct 17 2026 Jerez race outcome identified in the correct class. The accepted Superbike dossier explicitly reserves WorldSSP as separate. Keep WorldSSP300, WorldSPB, Superbike and national production bike classes independently scoped.",
+      "reference": "data/atlas-wiki-i067-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.fim-moto.com/fileadmin/2026_FIM_WorldSBK_WorldSSP_WorldSPB_WorldWCR_World_Championship_Regulations_update_10_08.pdf#page=76",
+          "https://prod.worldsbk.com/es/news/2026/10/17/arenas-stamps-his-name-in-p1-in-worldssps-opening-race-at-jerez-alcoba-stages-furious-comeback-for-second-place-at-home/1178624",
+          "https://resources.worldsbk.com/files/results/2026/JER/SSP/002/TEA/TeamStandings.pdf#page=1"
+        ]
+      },
+      "dossier": "atlas-dossier-supersport-racing.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D303",
+      "researchTitle": "World Supersport racing"
+    },
+    {
+      "candidateId": "WIKI-5a9022d862c211ee",
+      "label": "Ultra-triathlon",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1989"
+      ],
+      "firstReview": "data/atlas-wiki-i088-first-review.json",
+      "acceptanceBasis": "IUTA defines longer-distance swim, cycle and run competition with continuous, one-per-day and split formats. Its 31 July 2026 Lensahn Double Ultra Triathlon published men's and women's split results. Keep separate from the existing Triathlon dossier and distinguish Double from Triple and independent promoter distances.",
+      "reference": "data/atlas-wiki-i088-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://iutasport.com/",
+          "https://iutasport.com/about",
+          "https://iutasport.com/race-results/double-utl---2026"
+        ]
+      },
+      "dossier": "atlas-dossier-ultra-triathlon.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D370"
+    },
+    {
+      "candidateId": "WIKI-1f902461cf90bf02",
+      "label": "Gig racing",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1950"
+      ],
+      "firstReview": "data/atlas-wiki-i085-first-review.json",
+      "acceptanceBasis": "CPGA publishes dedicated racing rules. The Isles of Scilly organizer publishes 2026 class results and an announced 30 April–2 May 2027 World Pilot Gig Championships. Keep Cornish fixed-seat crew racing scoped apart from generic gig boats, rowing and coastal beach sprint.",
+      "reference": "data/atlas-wiki-i085-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.cpga.co.uk/about/policies/",
+          "https://www.wpgc.uk/2027-registration.html",
+          "https://www.wpgc.uk/past-results.html",
+          "https://scoreboard.wpgc.uk/"
+        ]
+      },
+      "dossier": "atlas-dossier-cornish-pilot-gig-racing.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D363",
+      "researchTitle": "Cornish pilot gig racing"
+    },
+    {
+      "candidateId": "WIKI-bb80c459848fa83e",
+      "label": "Surfboat",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1952"
+      ],
+      "firstReview": "data/atlas-wiki-i086-first-review.json",
+      "acceptanceBasis": "ASRL and Surf Life Saving sources define a recognized crew racing programme. The 12–15 February 2026 ASRL Open at Wanda Beach distinguishes Open divisions, Masters and the allied Trans-Tasman event. Coogee's own recap provides placing evidence. The hull noun maps to the competition discipline only.",
+      "reference": "data/atlas-wiki-i086-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://asrl.com.au/event-calendar/",
+          "https://www.surflifesaving.com.au/wp-content/uploads/sites/2/2026/01/ASRL_OPEN_2026_ENTRY_CIRCULAR.pdf#page=1",
+          "https://www.wandasurfclub.com/event/2026-asrl-open/",
+          "https://www.coogeesurfclub.com.au/latest-news/coogee-boat-team-at-asrl-open"
+        ]
+      },
+      "dossier": "atlas-dossier-surfboat-racing.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D364",
+      "researchTitle": "Surfboat racing"
+    },
+    {
+      "candidateId": "WIKI-36ea79b264e9aed1",
+      "label": "Slot car racing",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2065"
+      ],
+      "firstReview": "data/atlas-wiki-i090-first-review.json",
+      "acceptanceBasis": "ISRA governs guided-slot model cars, controller-based competition, timed laps and equipment classes. The World Championship in Kotka ran 28 September–10 October 2026, including a ranked F1-32 class won by Raivis Jansons. The Mini 4WD walled-lane programme has a separate promoter, equipment and race system.",
+      "reference": "data/atlas-wiki-i090-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://isra-slot.com/documentation/rulebook/",
+          "https://isra2026.com/index.php",
+          "https://isra-slot.com/history/results/2022-2029/2026-kotka-finland/"
+        ]
+      },
+      "dossier": "atlas-dossier-slot-car-racing.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D382"
+    },
+    {
+      "candidateId": "WIKI-04b239788ad4c04e",
+      "label": "Robot-sumo",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2062"
+      ],
+      "firstReview": "data/atlas-wiki-i090-first-review.json",
+      "acceptanceBasis": "Fuji Soft publishes ring-based scoring rules and a completed 19–20 December 2026 All Japan final at Ryogoku Kokugikan, Tokyo. Preserve 500 g and 3 kg classes and autonomous versus radio-control results as separate divisions. Human Sumo remains a related name with a distinct sport identity.",
+      "reference": "data/atlas-wiki-i090-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.fsi.co.jp/sumo/about/",
+          "https://www.fsi.co.jp/sumo/record/38/alljapan/"
+        ]
+      },
+      "dossier": "atlas-dossier-robot-sumo.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D382"
+    },
+    {
+      "candidateId": "WIKI-e5eba4b0228f3b55",
+      "label": "Robot football",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2063"
+      ],
+      "firstReview": "data/atlas-wiki-i090-first-review.json",
+      "acceptanceBasis": "RoboCup HSL publishes physical autonomous soccer rules and distinct Small, Middle and Large class tables for Incheon 2026, including B-Human 6–0 HTWK Robots in the Middle final. Preserve HSL's official class matches separate from the 5 July full-size 11v11 milestone, RoboCupJunior, simulation and human association football. The frozen remote-control heading does not determine the actual rules.",
+      "reference": "data/atlas-wiki-i090-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://hsl.robocup.org/",
+          "https://hsl.robocup.org/resources/",
+          "https://hsl.robocup.org/robocup-2026/results/",
+          "https://www.robocup.org/news/192"
+        ]
+      },
+      "dossier": "atlas-dossier-robocup-humanoid-football.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D382",
+      "researchTitle": "RoboCup humanoid football"
+    },
+    {
+      "candidateId": "WIKI-af2e294e8a0b002f",
+      "label": "Mini 4WD",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2052"
+      ],
+      "firstReview": "data/atlas-wiki-i090-first-review.json",
+      "acceptanceBasis": "Tamiya's walled-lane rules give this battery-powered model discipline its own race eligibility and inspections. The Tamiya Fair programme names the Mini 4WD World Challenge, Sunday 22 November 2026, distinct from the 21 November Station Championship and the 8 November Japan Cup deciding race. Keep the competition rather than merchandise or appearance judging.",
+      "reference": "data/atlas-wiki-i090-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.tamiya.com/english/tamiyafair2026.html",
+          "https://www.tamiya.com/english/mini4wd/regulation.htm",
+          "https://tamiya.com/japan/mini4wd/japancup.html"
+        ]
+      },
+      "dossier": "atlas-dossier-mini-4wd.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D380"
+    },
+    {
+      "candidateId": "WIKI-e7053b03165c58b3",
+      "label": "Go-Moku",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2153"
+      ],
+      "firstReview": "data/atlas-wiki-i094-first-review.json",
+      "acceptanceBasis": "RIF has distinct international Gomoku rules and rating. The 15–18 August 2026 Gomoku Team World Championship in Yerevan uses Swap 2 and a double round-robin. Preserve game and team rows, and distinguish scored Gomoku from Renju and the existing Go dossier.",
+      "reference": "data/atlas-wiki-i094-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.renju.net/tournament/3565/",
+          "https://www.renju.net/gomokurules/",
+          "https://gomoku.renju.net/tournament/3445/"
+        ]
+      },
+      "dossier": "atlas-dossier-gomoku.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D400",
+      "researchTitle": "Gomoku"
+    },
+    {
+      "candidateId": "WIKI-44861d4f9162eeb8",
+      "label": "Sudoku",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2164"
+      ],
+      "firstReview": "data/atlas-wiki-i094-first-review.json",
+      "acceptanceBasis": "Logic Masters India stages a scored World Sudoku Championship with separate individual and team rounds and knockout playoff rules. The 19th World Sudoku Championship in Kolkata, 11–15 October 2026, has its own round-level official standings. Keep the accompanying World Puzzle Championship as a separate underlying competition.",
+      "reference": "data/atlas-wiki-i094-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://wspc2026.logicmastersindia.com/?g=WSC",
+          "https://wspc2026.logicmastersindia.com/?g=WSCResults",
+          "https://logicmastersindia.com/lmitests/dl.asp?attachmentid=1249#page=80"
+        ]
+      },
+      "dossier": "atlas-dossier-competitive-sudoku.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D402"
+    },
+    {
+      "candidateId": "WIKI-24126de957023444",
+      "label": "Quizzing",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2181"
+      ],
+      "firstReview": "data/atlas-wiki-i095-first-review.json",
+      "acceptanceBasis": "IQA administers a synchronous competition across local venues with eight scored genre papers and one world aggregate. The 6 June 2026 edition listed Victoria Groce first with 191. Distinguish scored IQA results and local venues from generic trivia, personality quizzes and television game shows.",
+      "reference": "data/atlas-wiki-i095-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.worldquizzing.com/wqc/",
+          "https://www.worldquizzing.com/wqc/rules/",
+          "https://www.worldquizzing.com/results/",
+          "https://www.worldquizzing.com/about-us/history/"
+        ]
+      },
+      "dossier": "atlas-dossier-competitive-written-quizzing.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D405"
+    },
+    {
+      "candidateId": "WIKI-d74683e95239c4bc",
+      "label": "Button football",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2410"
+      ],
+      "firstReview": "data/atlas-wiki-i100-first-review.json",
+      "acceptanceBasis": "CBFM publishes domestic button football rules by modality. The 36th Brazilian Individual 12 Toques championship took place 18–21 April 2026 at Guarani FC, Campinas. The federation announced Mundo Botonista coverage. Store 12 Toques and other modalities separately and do not import the FISTF Subbuteo-derived code or ITSF rod table events.",
+      "reference": "data/atlas-wiki-i100-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.cbfm.com.br/confederacao/",
+          "https://www.cbfm.com.br/documentos-oficiais/",
+          "https://www.cbfm.com.br/lancamento-do-brasileiro-12-toques-2026/",
+          "https://www.cbfm.com.br/36o-campeonato-brasileiro-regra-12-toques-2026/"
+        ]
+      },
+      "dossier": "atlas-dossier-brazilian-button-football.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D425",
+      "researchTitle": "Brazilian button football"
+    },
+    {
+      "candidateId": "WIKI-d29c24cf1ca37acf",
+      "label": "Sports table football",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2411"
+      ],
+      "firstReview": "data/atlas-wiki-i100-first-review.json",
+      "acceptanceBasis": "FISTF administers a distinct Subbuteo-derived miniature-player ruleset. The FISTF World Cup was scheduled 5–6 September 2026 at Stade Charléty in Paris. The separate Bologna report identifies Antonio Casin as individual Open champion there. Preserve separate FISTF competitions and scoped search aliases for rod table soccer and Brazilian buttons.",
+      "reference": "data/atlas-wiki-i100-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://fistf.com/about-us/",
+          "https://fistf.com/fistf-downloads/downloads-sports-rules/?tax%5Bwpdmcategory%5D=02-sport-rules",
+          "https://fistf.com/2026/09/02/fistf-world-cup-2026-paris-is-ready-for-a-weekend-of-table-football/",
+          "https://fistf.com/2026/12/13/bologna-celebrates-world-class-international-sports-table-football/"
+        ]
+      },
+      "dossier": "atlas-dossier-fistf-sports-table-football.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D425",
+      "researchTitle": "Sports table football (FISTF)"
+    },
+    {
+      "candidateId": "WIKI-8fb3384434aaae1f",
+      "label": "Table football",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2413"
+      ],
+      "firstReview": "data/atlas-wiki-i100-first-review.json",
+      "acceptanceBasis": "ITSF matchplay uses rod-controlled figures and distinct table models. The World Series Leonhart programme in Saarbrücken distinguishes 14 October 2026 Gold Finals from the 15–18 October main World Series schedule. Preserve both exact competition contexts. Unqualified table football and futebol de mesa need equipment or governing-body evidence for matching.",
+      "reference": "data/atlas-wiki-i100-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://tablesoccer.org/members/",
+          "https://www.tablesoccer.org/rules/",
+          "https://s3.tablesoccer.org/organization/ITSF/education/ITSF_RULES_short_version_A3_en.pdf#page=1",
+          "https://www.tablesoccer.org/member/?id=EUROPE",
+          "https://s3.tablesoccer.org/tournament/DTFB/ZBYNP6/info_package_en.pdf#page=7"
+        ]
+      },
+      "dossier": "atlas-dossier-itsf-foosball.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D425",
+      "researchTitle": "Foosball (ITSF table football)"
+    },
+    {
+      "candidateId": "WIKI-96640a138e693598",
+      "label": "Logrolling",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2575"
+      ],
+      "firstReview": "data/atlas-wiki-i104-first-review.json",
+      "acceptanceBasis": "USLRA identifies professional and amateur logrolling competition at Hayward, Wisconsin, 16–18 July 2026. The host defines falls-based matches and separately defines men's and women's competition scopes. Keep roll competition independent of boom running, chopping and festival-wide standings.",
+      "reference": "data/atlas-wiki-i104-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://uslogrolling.com/event-6448052",
+          "https://uslogrolling.com/USLRA-Rules",
+          "https://lumberjackworldchampionships.com/events/",
+          "https://lumberjackworldchampionships.com/2026/",
+          "https://lumberjackworldchampionships.com/results/"
+        ]
+      },
+      "dossier": "atlas-dossier-logrolling.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D444"
+    },
+    {
+      "candidateId": "WIKI-47f193f49c4e545c",
+      "label": "Woodchopping",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2235",
+        "WIKI-OCC-2381"
+      ],
+      "firstReview": "data/atlas-wiki-i097-first-review.json",
+      "acceptanceBasis": "Use existing SP-0536 via the frozen Wood chopping cross-list. Sydney Royal provides an exact World Championship 375 mm Underhand event on 9 April 2026. STIHL Stuttgart 31 October 2026 shows separate chopping splits in a mixed chopping/sawing programme. Keep pure chopping events and timed cuts distinct from STIHL all-around standings and Logrolling.",
+      "reference": "data/atlas-wiki-i097-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.rasnsw.com.au/competitions/woodchopping--sawing/",
+          "https://www.rasnsw.com.au/globalassets/document-library/rasnsw/competitions/woodchop/competitions_woodchop_2026_catalogue-16.3.26.pdf#page=54",
+          "https://www.stihl-timbersports.com/en/events/2026/individual-world-championship-2026-2400",
+          "https://data.stihl-timbersports.com/Event/2400"
+        ]
+      },
+      "dossier": "atlas-dossier-woodchopping.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D413",
+      "researchTitle": "Competitive woodchopping",
+      "sameScopeWikiCandidates": [
+        {
+          "candidateId": "WIKI-956ea959118103cb",
+          "occurrenceIds": [
+            "WIKI-OCC-2576"
+          ],
+          "scopeEvidence": {
+            "usage": "research_scope_only",
+            "firstReview": "data/atlas-wiki-i104-first-review.json",
+            "basis": "Exact frozen alternate spacing links to existing archive subject SP-0536. Reconcile to Woodchopping research with the same archive anchor. Count no extra research profile or sport, and keep each named event/class separately keyed.",
+            "sourceUrls": [
+              "https://www.rasnsw.com.au/competitions/woodchopping--sawing/",
+              "https://www.stihl-timbersports.com/en/events/2026/individual-world-championship-2026-2400"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "candidateId": "WIKI-803fafd9900668ca",
+      "label": "Goriziana",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0530"
+      ],
+      "firstReview": "data/atlas-wiki-i023-first-review.json",
+      "acceptanceBasis": "Baseline Cue sports scope is matched by explicit Stecca 5/9-birilli rules and a federation's named nine-pin Grand Prix. This repairs the inherited boccette source mismatch without changing identity.",
+      "reference": "data/atlas-wiki-i023-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "format_candidate",
+        "sourceUrls": [
+          "https://www.fibislazio.it/2022/news/nuovo-regolamento-gioco-59-birilli-1-settembre-2022",
+          "https://www.fibistorino.it/news11_12/S_Vincent36_f.htm",
+          "https://www.fibis.info/fibis/dwnload/10d/circol_regolam_gioco_stecca_sett2009.pdf"
+        ]
+      },
+      "dossier": "atlas-dossier-goriziana.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D107",
+      "researchTitle": "Cue-play Goriziana (Stecca 9 Birilli)"
+    },
+    {
+      "candidateId": "WIKI-f4c24b90dd409b97",
+      "label": "Crokicurl",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0545",
+        "WIKI-OCC-2267"
+      ],
+      "firstReview": "data/atlas-wiki-i024-first-review.json",
+      "acceptanceBasis": "Creator project, completed community tournament receipt and a local tournament's published conditions support a distinct named hybrid activity. Admission is bounded to organizer-specific play.",
+      "reference": "data/atlas-wiki-i024-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "format_candidate",
+        "sourceUrls": [
+          "https://www.publiccityarchitecture.com/crokicurl",
+          "https://activateyyc.calgarycommunities.com/willow-ridge-crokicurl-tournament/",
+          "https://www.mcklpoa.ca/events/mcklpoa-official-event/environmental-committee-event/6crokicurl"
+        ]
+      },
+      "dossier": "atlas-dossier-crokicurl.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D110"
+    },
+    {
+      "candidateId": "WIKI-0359515766d16646",
+      "label": "Taistelupetankki",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0551"
+      ],
+      "firstReview": "data/atlas-wiki-i024-first-review.json",
+      "acceptanceBasis": "Separate v1.20 rules and a national organizer responsible for championships establish a distinct Finnish adaptation beyond an informal petanque nickname.",
+      "reference": "data/atlas-wiki-i024-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "format_candidate",
+        "sourceUrls": [
+          "https://www.taistelupetankki.fi/doc/rules/taistelupetankki_pelisaannot.pdf",
+          "https://www.taistelupetankki.fi/page.php?menuid=3"
+        ]
+      },
+      "dossier": "atlas-dossier-taistelupetankki.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D111"
+    },
+    {
+      "candidateId": "WIKI-aa9a196ac4581585",
+      "label": "Fowling",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0563"
+      ],
+      "firstReview": "data/atlas-wiki-i025-first-review.json",
+      "acceptanceBasis": "Promoter publishes a named rules source and a separate scored league with tournament progression. Distinct football-and-pin target activity, not ordinary bowling or American football competition.",
+      "reference": "data/atlas-wiki-i025-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "format_candidate",
+        "sourceUrls": [
+          "https://fowlingwarehouse.com/fowling-rules/",
+          "https://fowlingwarehouse.com/indianapolis/leagues/"
+        ]
+      },
+      "dossier": "atlas-dossier-fowling.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D114"
+    },
+    {
+      "candidateId": "WIKI-9066908126de1c44",
+      "label": "Beach dodgeball",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0569"
+      ],
+      "firstReview": "data/atlas-wiki-i025-first-review.json",
+      "acceptanceBasis": "A named beach-discipline modification document and an organizer's explicit competition adoption support a bounded discipline profile, not merely any dodgeball played on sand.",
+      "reference": "data/atlas-wiki-i025-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "format_candidate",
+        "sourceUrls": [
+          "https://dodgeballaus.com.au/wp-content/uploads/2024/12/Beach-Dodgeball-Rules-World-Dodgeball-WDA-Nov-2024.pdf",
+          "https://dodgeballaus.com.au/2024/12/11/fixtures-event-structure-2024-da-beach-championships/"
+        ]
+      },
+      "dossier": "atlas-dossier-beach-dodgeball.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D115",
+      "researchTitle": "WDA Beach dodgeball"
+    },
+    {
+      "candidateId": "WIKI-42b25206e19b4164",
+      "label": "Farmersgolf",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0584"
+      ],
+      "firstReview": "data/atlas-wiki-i026-first-review.json",
+      "acceptanceBasis": "Distinct published game rules and an actual organizer competition report establish an organized named code, not simply conventional golf using old equipment.",
+      "reference": "data/atlas-wiki-i026-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "format_candidate",
+        "sourceUrls": [
+          "https://boerengolf.nl/boerengolf/spelregels/",
+          "https://boerengolf.nl/2026/09/finale-boerengolf-competitie-oost-zondag-20-september/"
+        ]
+      },
+      "dossier": "atlas-dossier-farmersgolf.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D118"
+    },
+    {
+      "candidateId": "WIKI-f2e67d8b0d954545",
+      "label": "Basque traditional weightlifting",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1966"
+      ],
+      "firstReview": "data/atlas-wiki-i087-first-review.json",
+      "acceptanceBasis": "The frozen link points to the broader rural-sports family, but the weightlifting context and Basque federation's distinct bilingual harri-jasotzea rules resolve to competitive stone lifting. The federation scheduled the Euskadi large-stone title at Asteasu on 19 December 2026 at 18:00 and local reporting gives Gari Garmendia the win. Keep this separate from the other rural strength codes, ceremonial shows and Olympic weightlifting. Use the federation event title and retain the broadcaster's Euskal Herriko spelling as an edition-specific alternate pending exact title verification.",
+      "reference": "data/atlas-wiki-i087-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.etxepare.eus/en/basque-rural-sports",
+          "https://www.herrikirolak.eus/dt_activities/harri-jasotzea/",
+          "https://www.herrikirolak.eus/2026ko-euskadiko-harri-handien-harri-jasotze-txapelketa/",
+          "https://etbon.eus/m/herri-kirolak-6-18301757",
+          "https://28kanala.eus/asteasu/1797847506891-gari-garmendia-eh-ko-harri-handien-txapelketako-garaile"
+        ]
+      },
+      "dossier": "atlas-dossier-basque-stone-lifting.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D366",
+      "researchTitle": "Basque stone lifting (harri-jasotzea)"
+    },
+    {
+      "candidateId": "WIKI-22749be79bd4d42c",
+      "label": "Aeronautical pentathlon",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2002"
+      ],
+      "firstReview": "data/atlas-wiki-i088-first-review.json",
+      "acceptanceBasis": "CISM governs a restricted military sports discipline with a scored aggregate and separate men's and women's classification. Rio 2025 is a completed edition with named CISM individual and team champions. The Carolinas 2027 invitation applies latest MAP regulations and explicitly omits the flying contest from that edition. Maintain edition-specific event lists and public competition facts. Military, Naval and Modern Pentathlon have independent rules and identity.",
+      "reference": "data/atlas-wiki-i088-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.milsport.one/sports/cism-disciplines-world-level-sport/aeronautical-pentathlon",
+          "https://www.milsport.one/news/november-2025-112025/ukraine-and-china-crowned-champions-as-the-61st-cism-wmc-aeronautical-pentathlon-concludes-in-rio-de-janeiro",
+          "https://www.milsport.one/medias/fdvprfiles.php?d=ZmljaGllcnM%3D&f=bXdnMjdfaW52aXRhdGlvbl92OC5wZGY%3D&s=2770b37f289a86b328c992c9df548448#page=44"
+        ]
+      },
+      "dossier": "atlas-dossier-aeronautical-pentathlon.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D371",
+      "researchTitle": "CISM Aeronautical Pentathlon"
+    },
+    {
+      "candidateId": "WIKI-8c6409a61baf6ca4",
+      "label": "Speedrunning",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2078"
+      ],
+      "firstReview": "data/atlas-wiki-i091-first-review.json",
+      "acceptanceBasis": "The GDQ receipt establishes a scheduled showcase run and offers no competitive classification. SpeedGaming's Herndon meeting, 22–25 October 2026, included the independently rule-scoped Super Metroid Map Randomizer onsite tournament. Its organizer bracket specifies group play and elimination racing and provides the exact 2026 event handle. Prefer that handle over SpeedGaming's generic list, whose bracket link resolves to a 2025 event. Champion remains open. Keep any leaderboard record, showcase and scored race distinct, and store title/version/category at run or competition level.",
+      "reference": "data/atlas-wiki-i091-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://tracker.gamesdonequick.com/tracker/run/7983",
+          "https://sglive.speedgaming.org/",
+          "https://speedgaming.challonge.com/sgl26smmap",
+          "https://speedgaming.org/sgl26smmap/"
+        ]
+      },
+      "dossier": "atlas-dossier-competitive-speedrunning-races.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D385",
+      "researchTitle": "Competitive speedrunning races"
+    },
+    {
+      "candidateId": "WIKI-44ebc16e71099eb8",
+      "label": "Competitive programming",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2179",
+        "WIKI-OCC-2218"
+      ],
+      "firstReview": "data/atlas-wiki-i095-first-review.json",
+      "acceptanceBasis": "ICPC specifies eligible university teams of three, accepted solutions, elapsed times and ranking penalties. The 50th World Finals retain the 2026 edition label and the organizer now schedules Dubai for 4–9 April 2027, superseding the host's 15–20 November 2026 announcement. Completed result open. Scope this as academic algorithmic competition. Keep programming projects and exploit contests outside the profile.",
+      "reference": "data/atlas-wiki-i095-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://worldfinals.icpc.global/2026/about/",
+          "https://wf.icpc.global/2026/",
+          "https://mediaoffice.ae/en/news/2026/january/06-01/icpc-international-collegiate-programming"
+        ]
+      },
+      "dossier": "atlas-dossier-icpc-collegiate-programming.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D405",
+      "researchTitle": "ICPC collegiate competitive programming"
+    },
+    {
+      "candidateId": "WIKI-70d0a3d09bf4dc62",
+      "label": "Debating",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2180"
+      ],
+      "firstReview": "data/atlas-wiki-i095-first-review.json",
+      "acceptanceBasis": "The World Universities Debating Council publishes the British Parliamentary judging manual and recognizes distinct Open, ESL and EFL championships. It identifies Sydney's Jack Story and Udai Kamath as 2026 Open champions in Sofia. Ottawa 2027 is 27 December 2026–4 January 2027. Use each edition's designated manual, with the currently published Ottawa update kept separate from Sofia. General public or political debate is outside this sample scope.",
+      "reference": "data/atlas-wiki-i095-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.worlddebating.org/",
+          "https://www.worlddebating.org/wudc-manual",
+          "https://wudc2026.calicotab.com/",
+          "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1036769-sofiya-priema-svetovnoto-parvenstvo-po-universitetski-debati-wudc-2026"
+        ]
+      },
+      "dossier": "atlas-dossier-wudc-british-parliamentary-debating.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D405",
+      "researchTitle": "WUDC British Parliamentary debating"
+    },
+    {
+      "candidateId": "WIKI-88e98296d2236597",
+      "label": "Air guitar",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2538"
+      ],
+      "firstReview": "data/atlas-wiki-i103-first-review.json",
+      "acceptanceBasis": "Organizer rules supply jury scoring and qualification for a formal judged performance title. The Oulu 2026 final ran in two rounds on 28–29 August and named Aapo Rautio winner. The surrounding Delta Life festival has separate shows and audience totals. The programme's August 2027 header is distinct from its retained 2026 schedule.",
+      "reference": "data/atlas-wiki-i103-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://airguitarworldchampionships.com/en/program/",
+          "https://airguitarworldchampionships.com/en/entry/air-guitar-world-championship-world-final-rules/",
+          "https://airguitarworldchampionships.com/en/program/world-final/",
+          "https://airguitarworldchampionships.com/en/the-2026-air-guitar-world-champion-is-aapo-the-angus-rautio/"
+        ]
+      },
+      "dossier": "atlas-dossier-competitive-air-guitar.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D438",
+      "researchTitle": "Competitive air guitar"
+    },
+    {
+      "candidateId": "WIKI-bdcea301183504a0",
+      "label": "Competitive eating",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2543"
+      ],
+      "firstReview": "data/atlas-wiki-i103-first-review.json",
+      "acceptanceBasis": "Major League Eating sanctions named competitions with event-specific product units, scored results, divisions and a contest window. Its 4 July 2026 Nathan's edition at Coney Island identifies Joey Chestnut and Miki Sudo as the men's and women's winners. Keep the authorized competition and record scope independent of informal food challenges and retain spectator-level event facts.",
+      "reference": "data/atlas-wiki-i103-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://majorleagueeating.com/contests/",
+          "https://majorleagueeating.com/contests/1038/",
+          "https://majorleagueeating.com/articles/1046/"
+        ]
+      },
+      "dossier": "atlas-dossier-mle-competitive-eating.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D438",
+      "researchTitle": "MLE competitive eating"
+    },
+    {
+      "candidateId": "WIKI-24e4896b688ff0ee",
+      "label": "Drum and bugle corps",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2549"
+      ],
+      "firstReview": "data/atlas-wiki-i103-first-review.json",
+      "acceptanceBasis": "DCI defines music, visual and general-effect judging and runs formally scored corps classes. Bluecoats won the 8 August 2026 DCI World Championship Finals at Lucas Oil Stadium. Preserve the World Championship and supporting exhibitions and classes separately. Marching music is a useful umbrella, while Bands of America school-band competitors have an independent competition ruleset.",
+      "reference": "data/atlas-wiki-i103-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.dci.org/judging/",
+          "https://www.dci.org/events/2026-dci-world-championship-finals/",
+          "https://www.dci.org/scores/final-scores/2026-dci-world-championship-finals/",
+          "https://www.dci.org/news/gravity-greatness-bluecoats-cap-unbeaten-summer-with-historic-third-championship/"
+        ]
+      },
+      "dossier": "atlas-dossier-dci-drum-and-bugle-corps.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D440",
+      "researchTitle": "DCI competitive drum and bugle corps"
+    },
+    {
+      "candidateId": "WIKI-1c626a5fd8b929cb",
+      "label": "Flair bartending",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2559"
+      ],
+      "firstReview": "data/atlas-wiki-i103-first-review.json",
+      "acceptanceBasis": "WFA governs classified judged events and sets event-tier ranking points. Its 7 December 2026 Flair Zone Hot Pursuit WFA Open at Flair Zone Bartending School in Milan was won by Roman Zapata. Maintain exact judged event results and season rankings separately. Training credentials, service work and unranked showcases have different scope.",
+      "reference": "data/atlas-wiki-i103-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://worldflairassociation.com/about",
+          "https://worldflairassociation.com/scoring-and-classification",
+          "https://worldflairassociation.com/feed/roman-zapata-triumphs-in-milan-flair-zone-competition-hot-pursuit-2026",
+          "https://worldflairassociation.com/world-tour-ranking"
+        ]
+      },
+      "dossier": "atlas-dossier-wfa-flair-bartending.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D442",
+      "researchTitle": "WFA competitive flair bartending"
+    },
+    {
+      "candidateId": "WIKI-1a98bc1c2527826a",
+      "label": "Marching band",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2579"
+      ],
+      "firstReview": "data/atlas-wiki-i104-first-review.json",
+      "acceptanceBasis": "Music for All's Bands of America adjudication and school-band eligibility establish a scored school ensemble code. Avon High School won the 14 November 2026 Grand Nationals final in Indianapolis with 96.850. Qualification-class standings and the overall final use separate records. DCI drum corps and noncompetitive parades have different event rules and eligibility.",
+      "reference": "data/atlas-wiki-i104-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://marching.musicforall.org/adjudication/",
+          "https://marching.musicforall.org/result/2026-grand-national-championships/",
+          "https://marching.musicforall.org/wp-content/uploads/sites/5/2026/11/2026-Grand-Nationals-Finals-Recap.pdf#page=1"
+        ]
+      },
+      "dossier": "atlas-dossier-boa-school-marching-band.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D445",
+      "researchTitle": "BOA competitive school marching band"
+    },
+    {
+      "candidateId": "WIKI-16cd1497a2c50bc1",
+      "label": "Quiz Bowl",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2589"
+      ],
+      "firstReview": "data/atlas-wiki-i104-first-review.json",
+      "acceptanceBasis": "ACF rules define head-to-head team buzzer matches with tossups and bonuses. The 18–19 April 2026 Nationals at University of Maryland, College Park, ranked UC Berkeley A first at 17–0 and Indiana second. ACF's broadcast is labelled Finals, but confirm its actual matchup before linking to the champion. IQA written Quizzing shares a knowledge-competition family but uses individual papers and a distributed global aggregate.",
+      "reference": "data/atlas-wiki-i104-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://acf-quizbowl.com/tournaments/nationals/2026/",
+          "https://acf-quizbowl.com/rules/gameplay/",
+          "https://hsquizbowl.org/db/tournaments/10431/stats/final_standings/",
+          "https://www.youtube.com/watch?v=MMhOhvCDOZw"
+        ]
+      },
+      "dossier": "atlas-dossier-acf-collegiate-quiz-bowl.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D446",
+      "researchTitle": "ACF collegiate Quiz Bowl"
     }
   ]
 }

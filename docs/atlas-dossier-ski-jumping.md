@@ -33,3 +33,38 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Track the two race days as separate competitions and the hill record as its own measurement. A replay replacement must match the same date, women’s large hill and competition round scope.
+
+## 75th Four Hills Tournament, 2026–27
+
+[Edition schedule, country offers and source conflicts](atlas-four-hills-2026-27-bundle.json)
+matches 16 FIS codices to the four host programmes. It includes eight scored
+competitions and eight qualifications, counting the first full women's Four Hills
+as its own trophy standings. Qualifying, the scored first round, and the final
+round use distinct labels. The subsequent final round has no separate scheduled
+clock, and the opening ceremony and two rest days do not create competition rows.
+Keep the Oberstdorf competition at Schattenbergschanze, separate from the
+Heini-Klopfer ski-flying venue.
+
+The Garmisch-Partenkirchen women's competition on December 31 is at **14:00 CET**
+in the host programme and written invitation. The FIS editorial preview lists
+16:00. The exact German and Czech programme listings support the earlier window.
+Verify the final start list on race day.
+[Host programme](https://www.vierschanzentournee.com/en/garmisch-partenkirchen/)
+[FIS preview](https://www.fis-ski.com/ski-jumping/news/2026-27/four-hills-tournament-begins-who-will-claim-the-men-s-golden-eagle-)
+
+The 40-market ledger records exact or edition listings in Germany, Austria,
+Switzerland, Poland and Japan. Norway splits the first three hills and the finale
+between Viaplay and TV 2 in the published schedule, with NRK's radio coverage
+kept separate. Canada and the US have a FIS season-level free streaming channel
+lead. The UK and Ireland have TNT editorial listings with exact coverage still
+open. Czech broadcaster listings appear separately from the panel. Player access
+is unverified. No exact local video offer was located for Nigeria, Ghana, Kenya
+or South Africa. An indexed FIS audio entry and an unscoped video listing remain
+separate leads.
+[Norway schedule](https://www.vg.no/sport/i/GPQXXB/hoppuka-2026-2027-program)
+[FIS North America announcement](https://www.fis-ski.com/inside-fis/news/2026-27/fis-world-cup-enters-new-era-of-broadcast-distribution-in-north-america)
+
+Ackerboy's [historical 2006 Oberstdorf tournament photo](https://commons.wikimedia.org/wiki/File:Schattenberg20061230.jpg)
+has a copyright-holder public-domain release. The bundle retains the reference
+and credit. The organizer's 25,500 expected attendees for the men's opener is
+an event estimate with the broadcast audience still open.
