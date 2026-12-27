@@ -146,7 +146,15 @@ Before enabling automatic selection, compare the new scoring in dry-run against 
 
 Review survey sources quarterly for new editions; replace estimates only when a new observation is published. Check league reports at season end and major audience releases. Review social follower observations monthly using permitted official/API sources, storing each platform separately. Momentum needs a separately licensed/approved source and a short expiry; no daily search scrape is assumed.
 
-The ledger is persistent project data and updates in bounded research passes. Its review dates are reminders, not a claim that a background job is running. Add deterministic validation and a due-review queue before scheduling refresh. Keep old observations to explain changes; do not overwrite history or transfer private fan follows into public audience research.
+Run `node scripts/atlas/audience-review-queue.mjs` to see due and upcoming
+reviews, or pass a UTC date to look ahead. The queue groups references that
+share a report and skips completed single-edition measurements during routine
+refresh. Its initial intervals are 90 days for surveys and 120 days for series
+or league reporting. A planned season release or an unresolved methodology
+question can set an explicit review date. Update each source's review receipt
+after examining it, retaining earlier observations and their fieldwork.
+This is an offline queue for research passes. It performs zero background
+requests and grants no publication or selector eligibility.
 
 Future “least popular” views require explicit measured coverage and comparable small-audience data. A missing source or an unfamiliar sport is not evidence of a tiny following. Use “lesser covered in Silbo” or “under the radar” where global audience cannot be established.
 

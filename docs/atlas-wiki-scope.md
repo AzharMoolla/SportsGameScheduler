@@ -130,7 +130,7 @@ leads, 260 related scopes, seven homonym risks, 14 extension leads, one rejected
 near-match and one archive quality hold. The
 [cross-batch review](data/atlas-wiki-cross-batch-review.json) records 83 scoped candidate
 relationships, covering all 56 remaining pairs with identical normalized labels. The [acceptance receipt](data/atlas-wiki-accepted-research-identities.json)
-clears 576 scoped sport and discipline identities for research profiling. That includes
+clears 577 scoped sport and discipline identities for research profiling. That includes
 131 disciplines with a single archive match and 165 additional governed disciplines
 with a reviewed governing or organizer source and no exact archive match. The
 same receipt links 67 archive aliases to already admitted scopes for research
@@ -144,22 +144,36 @@ skating and wing foiling now have independently sourced competition scopes. The
 Competitive swimming heading uses the
 existing Swimming candidate for a pool racing profile, with its strokes and events recorded
 under the same dossier. The second Wikipedia Blind baseball candidate
-reuses the WBSC profile, with both source occurrences traceable. 300 identities have a staged
-dossier across 178 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
+reuses the WBSC profile, with both source occurrences traceable. 330 identities have a staged
+dossier across 195 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
 preserves prior research outside the frozen denominator. The [sprint canoe format receipt](atlas-dossier-canoe-sprint.md)
 at WIKI-D360 documents a boat class within canoe sprint while its frozen identity remains a format candidate. The [profile queue](../scripts/atlas/wiki-queue.mjs) derives ready draft work
 from accepted candidates and links existing drafts by pack. Run
 `node scripts/atlas/wiki-queue.mjs WIKI-D222` to see one pack, or use the command
 without an ID for all actionable packs. Run `node scripts/atlas/wiki-queue.mjs --scope` for a once-only inventory count that separates admitted subjects, inherited coverage and first review. Use `node scripts/atlas/wiki-queue.mjs --review discipline_candidate` to list first-review-only candidates and their original batches for that decision. The [nested scope review](data/atlas-wiki-nested-scope-review.json)
-links 72 frozen candidates to parent research. It covers track and field,
+links 75 frozen candidates to parent research. It covers track and field,
 gymnastics, motorsport, cricket, competitive pool strokes and race formats,
 CMAS finswimming formats, ICF sprint craft, single sculls, mountain-bike downhill,
-the generic speed-skating family and singles and pairs within figure skating. They use their parent
+the generic speed-skating family, singles, pairs and free skating, and handcycle classes.
+The historical Paralympic football entry points to distinct Blind Football and
+CP Football profiles with edition-specific scope. These entries use their parent
 research scope and preserve their specific event or series identity. Production
 identity and publication gates stay closed. These links preserve all candidates and source occurrences. Later
 evidence remains available through the source/provenance index and the prior 40 follow-up
 IDs. Unmatched existing labels first get alias/heading/format review; genuine extras stay
 in the extension backlog. Reusing an old fact is useful, but earns no new discovery credit.
+
+The [2026/27 darts edition receipt](atlas-darts-2026-27-edition.json) follows one
+PDC championship through 36 timed sessions. It preserves six ordered December
+27 matches without individual start times and identifies official carriers in
+20 markets. The Canadian announcement is corroborated. Poland's PDCTV
+exception, the exact Canadian player URL and playback remain open.
+
+The [diving dossier](atlas-dossier-diving.md) resolves the World Aquatics
+springboard and platform scope. Its Super Final example distinguishes
+qualifying and final scores and records named coverage in 22 panel markets.
+The high-diving calendar, CMAS sport diving and recreational cliff jumping
+remain separate.
 
 The [Formula E season receipt](atlas-formula-e-2027-bundle.json) assigns 21 races to
 13 venues, preserves the two races at each double-header, and records country-specific

@@ -22,7 +22,10 @@
     "rowing_boat_class": 1,
     "mountain_bike_format": 1,
     "ice_skating_family": 1,
-    "figure_skating_discipline": 2
+    "figure_skating_discipline": 2,
+    "para_cycling_equipment_and_class": 1,
+    "figure_skating_segment": 1,
+    "paralympic_sport_history_context": 1
   },
   "inputs": [
     {
@@ -71,7 +74,12 @@
     "uciDownhill": "https://www.uci.org/article/what-is-mountain-bike-downhill/5f2uwAYz9gO6vIQsx5p2US",
     "isuSpeedNames": "https://isu-skating.com/en/news/isu-council-accelerates-skatings-transformation-with-key-decisions-in-lausanne/",
     "isuShortTrack": "https://www.isu-skating.com/en/news/short-track-everything-you-need-to-know/",
-    "isuFigureFormats": "https://www.isu-skating.com/en/news/figure-skating-everything-you-need-to-know/"
+    "isuFigureFormats": "https://www.isu-skating.com/en/news/figure-skating-everything-you-need-to-know/",
+    "uciHandcycle": "https://www.uci.org/article/para-cycling-road-a-brief-history-and-explainer/1zMEDQDpNuzp8TvO9Pjkc2",
+    "isuFreeSkating": "https://www.isu-skating.com/en/figure-skating/news/figure-skating-explained-the-programs-that-make-up-a-competition/",
+    "ipcBlindFootball": "https://www.paralympic.org/blind-football",
+    "ipcCPFootball": "https://www.paralympic.org/news/pre-paralympic-tournament-gives-football-7-teams-warm-rio",
+    "ipcLA28Football": "https://www.paralympic.org/sites/default/files/2026-11/2026_11_06%20LosAngelesQR_v1.13.pdf#page=63"
   },
   "records": [
     {
@@ -1397,6 +1405,70 @@
       "variant": "pairs",
       "sourceRefs": [
         "isuFigureFormats"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-d3104b336b452a9e",
+      "label": "Handcycle",
+      "firstReviewBatch": "WIKI-I070",
+      "firstReviewDecision": "split_required",
+      "occurrences": [
+        "WIKI-OCC-1659",
+        "WIKI-OCC-2321"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": "WIKI-78ae5e749708c0e7",
+      "parentResearchRef": "uci-para-cycling",
+      "recordKind": "para_cycling_equipment_and_class",
+      "researchRef": "uci-handcycle",
+      "variant": "equipment-and-H1-to-H5",
+      "sourceRefs": [
+        "uciHandcycle"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-3314484620cda5f2",
+      "label": "Freeskating",
+      "firstReviewBatch": "WIKI-I076",
+      "firstReviewDecision": "split_required",
+      "occurrences": [
+        "WIKI-OCC-1753"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": "WIKI-d99a3e341d7d488e",
+      "parentResearchRef": "isu-figure-skating",
+      "recordKind": "figure_skating_segment",
+      "researchRef": "isu-free-skating",
+      "variant": "singles-and-pairs-free-program",
+      "sourceRefs": [
+        "isuFreeSkating"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-b9ca990ef2b35eff",
+      "label": "Paralympic football",
+      "firstReviewBatch": "WIKI-I098",
+      "firstReviewDecision": "split_required",
+      "occurrences": [
+        "WIKI-OCC-2324"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "parentResearchRef": "paralympic-games",
+      "recordKind": "paralympic_sport_history_context",
+      "researchRef": "paralympic-football-history",
+      "variant": "separate-coded-competitions-by-edition",
+      "sourceRefs": [
+        "ipcBlindFootball",
+        "ipcCPFootball",
+        "ipcLA28Football"
+      ],
+      "relatedCandidateIds": [
+        "WIKI-80f723d5edb0c7a4",
+        "WIKI-632d20d5b7a2a73f"
       ],
       "canonicalId": null
     }

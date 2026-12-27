@@ -141,9 +141,16 @@ and [tracker](atlas-dashboard.html) for current counts and open work.
 | Disc dog, Agility, Obedience trial and Rally obedience | 4 | 4m27s | 67s | 17 | Reused the AKC source family across three scopes and checked event and rule version separately. |
 | Kiteboarding, Sailing, Land sailing and Hydroplane racing | 4 | 5m38s | 85s | 71 | Shared World Sailing source discovery. Independently checked four results, service scopes and a weather-affected race clock. |
 | Boomerang, Kubb, Tejo and Finnish skittles | 4 | 3m17s | 49s | 21 | Shared the regional precision workflow and kept conflicting edition dates and rule versions open. |
+| Épée, Foil, Sabre and Wheelchair fencing | 4 | 7m44s | 116s | 66 | Shared Hong Kong rules, individual results and edition rights across three disciplines. Cardiff used separate evidence. |
+| Underwater football, Water basketball, Jetsprint and Underwater target sport | 4 | 5m13s | 78s | 67 | A verified recreation session and a cancelled event tested handling of missing event winners. |
+| Irish road bowling, Ten-pin bowling, Bocce volo and Boccette | 4 | 3m03s | 46s | 21 | Used official result sources and kept two dated broadcaster listings separate from current replay access. |
+| Pinball, Mahjong, Scrabble and Backgammon | 4 | 3m12s | 48s | 26 | Used official scores and separated Scrabble standings from its title playoff. |
+| Fencing, Kendo, Karate and Kickboxing | 4 | 5m40s | 85s | 57 | Reused the FIE venue and edition evidence. Resolved a venue conflict and retained exact session and market scopes. |
+| Beach korfball, Indoor netball, Kin-Ball and Power hockey | 4 | 5m24s | 81s | 72 | Checked conflicting media dates and match indicators against official results. |
+| Chess, Chess960, Contract bridge and Shōgi | 4 | 3m05s | 46s | 19 | Reused federation and exact match workflows. Resolved a bridge bulletin score conflict against federation reporting. |
 
 The median two-profile batch above took 3m49s, about 115 seconds per
-profile. The 34 four-profile batches ranged from about 47 to 129 seconds
+profile. The 41 four-profile batches ranged from about 46 to 129 seconds
 per profile and from about 4 to 25 query phrases per profile. Scope and
 source difficulty vary. These figures capture wall time and issued search
 phrases only. Billed tokens and complete retrieval counts were unavailable.

@@ -219,6 +219,7 @@ test('nested sporting objects have one source identity and no duplicate profile 
   verifyInputs(nested)
   const acceptance = load('accepted-research-identities')
   const resolved = new Set(acceptance.records.map(row => row.candidateId))
+  const admitted = new Set(resolved)
   const refs = new Set(), counts = {}
   for (const row of nested.records) {
     const candidate = candidates.get(row.candidateId)
@@ -231,6 +232,10 @@ test('nested sporting objects have one source identity and no duplicate profile 
     assert.ok(row.sourceRefs.length && row.sourceRefs.every(ref => Object.hasOwn(nested.sources, ref)))
     if (row.parentHeadingId) assert.ok(headings.has(row.parentHeadingId))
     if (row.parentCandidateId) assert.ok(candidates.has(row.parentCandidateId))
+    if (row.relatedCandidateIds) {
+      assert.equal(new Set(row.relatedCandidateIds).size, row.relatedCandidateIds.length)
+      for (const target of row.relatedCandidateIds) assert.ok(admitted.has(target) && target !== row.candidateId)
+    }
     const firstReview = load(row.firstReviewBatch.slice(5).toLowerCase()+'-first-review')
     assert.ok(firstReview.records.some(record => record.candidateId === row.candidateId
       && record.decision === (row.firstReviewDecision ?? 'discipline_candidate')))
@@ -292,6 +297,34 @@ test('frozen candidates count once regardless of review, alias and admission his
   }
   for (const entry of [...standalone.records, ...nested.records]) assert.equal(listed.has(entry.candidateId), false)
   assert.throws(() => candidateProgress(baseline, firstReviews, acceptance, standalone, nested, 'typo'), /Unknown first-review decision/)
+})
+
+test('darts session times and regional carrier evidence stay at their verified scopes', () => {
+  const edition = JSON.parse(read('docs/atlas-darts-2026-27-edition.json'))
+  verifyInputs(edition)
+  const sessions = new Map(edition.sessions.map(row => [row.sessionRef, row]))
+  assert.equal(sessions.size, edition.sessions.length)
+  assert.equal(sessions.size, edition.counts.sessions)
+  assert.equal(new Set(edition.sessions.map(row => row.localDate)).size, edition.counts.sessionDays)
+  assert.equal(new Set(edition.sessions.map(row => row.key)).size, edition.counts.sessions)
+  assert.deepEqual(sessions.get('S30').phases, ['3', '4'])
+  assert.equal(sessions.get('S36').scheduledStartUtc, '2027-01-03T20:00:00Z')
+  const orderedMatches = new Set()
+  for (const row of edition.playerOrder) {
+    assert.equal(sessions.get(row.sessionRef).localDate, '2026-12-27')
+    assert.equal(row.scheduledMatchStartUtc, null)
+    assert.equal(row.actualStartUtc, null)
+    orderedMatches.add(row.sessionRef + '/' + row.order)
+  }
+  assert.equal(orderedMatches.size, edition.playerOrder.length)
+  assert.equal(edition.auditedMatch.actualStartUtc, null)
+  assert.equal(sessions.get(edition.auditedMatch.sessionRef).localDate, edition.auditedMatch.date)
+  assert.deepEqual(edition.marketMatrix.map(row => row.market), plan.viewingMarkets.initialCountryCodes)
+  assert.equal(edition.marketMatrix.filter(row => row.announcedProvider).length, edition.counts.marketsWithNamedEditionProvider)
+  assert.equal(edition.marketMatrix.filter(row => row.testedPlayback).length, 0)
+  assert.deepEqual(edition.marketMatrix.filter(row => row.exactProviderSessionEvidence.length).map(row => row.market), ['GB'])
+  assert.equal(edition.marketMatrix.find(row => row.market === 'CA').announcedProvider, 'Premier Sports Canada')
+  assert.equal(edition.marketMatrix.find(row => row.market === 'PL').pdctv, 'conflicting_exclusion')
 })
 
 test('Budapest result-book fixtures and regional access preserve timing and evidence scope', () => {

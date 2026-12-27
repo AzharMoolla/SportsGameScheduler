@@ -111,3 +111,16 @@ ISA surfing, Para judo and Para taekwondo shots still need permission.
 [Boomerang](atlas-dossier-boomerang.md), [Kubb](atlas-dossier-kubb.md),
 [Tejo](atlas-dossier-tejo.md) and [Finnish skittles](atlas-dossier-finnish-skittles.md)
 retain reusable historical photographs of the activities.
+
+[Épée](atlas-dossier-epee.md), [Foil](atlas-dossier-foil.md),
+[Sabre](atlas-dossier-sabre.md), [Wheelchair fencing](atlas-dossier-wheelchair-fencing.md),
+[Fencing](atlas-dossier-fencing.md), [Kendo](atlas-dossier-kendo.md),
+[Karate](atlas-dossier-karate.md), [Kickboxing](atlas-dossier-kickboxing.md)
+and [Diving](atlas-dossier-diving.md) retain licensed action photo references.
+
+[Darts](atlas-dossier-darts.md), [Irish road bowling](atlas-dossier-irish-road-bowling.md),
+[Ten-pin bowling](atlas-dossier-ten-pin-bowling.md), [Bocce volo](atlas-dossier-bocce-volo.md),
+[Mahjong](atlas-dossier-mahjong.md), [Scrabble](atlas-dossier-scrabble.md) and
+[Backgammon](atlas-dossier-backgammon.md) retain reusable historical activity images.
+[Pinball](atlas-dossier-pinball.md) and [Boccette](atlas-dossier-boccette.md) retain
+credited references with still-image permission open.
