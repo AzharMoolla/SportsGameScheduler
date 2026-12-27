@@ -31,7 +31,9 @@
     "football_family_context": 1,
     "walking_family_context": 1,
     "skating_race_family": 1,
-    "aquatic_context": 1
+    "aquatic_context": 1,
+    "archery_equipment_context": 1,
+    "sport_programme_context": 1
   },
   "inputs": [
     {
@@ -98,7 +100,10 @@
     "isuRacingScopes": "https://www.isu-skating.com/en/speed-skating/news/speed-skating-vs-roller-skating-vs-short-track-whats-the-difference/",
     "wseSpeedRules": "https://europe.worldskate.org/wp-content/uploads/WSE_Speed_Rulebook_2026.pdf#page=4",
     "waNaturalCliffs": "https://www.worldaquatics.com/competitions/5398/world-aquatics-high-diving-world-cup-2026-hosted-by-marmeeting",
-    "waAquaticRules": "https://www.worldaquatics.com/rules/competition-regulations"
+    "waAquaticRules": "https://www.worldaquatics.com/rules/competition-regulations",
+    "waTraditional": "https://www.worldarchery.sport/news/202655/traditional-and-longbow-unique-classes-shot-3d-worlds",
+    "usTraditional": "https://www.usarchery.org/about/about",
+    "icfraProgramme": "https://icfra.com/wp-content/uploads/2024/11/WC_Management_15-Sep_2024.pdf#page=4"
   },
   "records": [
     {
@@ -1655,6 +1660,49 @@
       "sourceRefs": [
         "waNaturalCliffs",
         "waAquaticRules"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-58f8f926d3f75b70",
+      "label": "Traditional",
+      "firstReviewBatch": "WIKI-I073",
+      "firstReviewDecision": "split_required",
+      "occurrences": [
+        "WIKI-OCC-1693"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "parentResearchRef": "traditional-archery-equipment-by-organizer",
+      "recordKind": "archery_equipment_context",
+      "researchRef": "traditional-archery-equipment-by-organizer",
+      "variant": "equipment-classes-vary-by-competition",
+      "sourceRefs": [
+        "waTraditional",
+        "usTraditional"
+      ],
+      "relatedCandidateIds": [
+        "WIKI-9dcb9945448889da",
+        "WIKI-8c8e65e42c94e162"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-02e9ab683fa010b9",
+      "label": "ICFRA Palma and F-Class",
+      "firstReviewBatch": "WIKI-I074",
+      "firstReviewDecision": "split_required",
+      "occurrences": [
+        "WIKI-OCC-1719"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": null,
+      "parentResearchRef": "icfra-separate-competition-programmes",
+      "recordKind": "sport_programme_context",
+      "researchRef": "icfra-separate-competition-programmes",
+      "variant": "palma-and-f-class-independent-titles",
+      "sourceRefs": [
+        "icfraProgramme"
       ],
       "canonicalId": null
     }

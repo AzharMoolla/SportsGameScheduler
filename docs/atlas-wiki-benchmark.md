@@ -162,8 +162,16 @@ and [tracker](atlas-dashboard.html) for current counts and open work.
 | Stoolball, Oină, Pärk and Elle | 4 | 3m14s | 49s | 21 | Used domestic evidence and held an AI-generated image out of the real-play asset list. |
 | Australian football, Canadian football, Camogie and Shinty | 4 | 4m14s | 64s | 42 | Verified completed championship finals with relevant local destinations and retained conflicting clock evidence. |
 
+| Bandy, Rinkball, Motoball and Cycleball | 4 | 4m30s | 68s | 18 | Benchmarked official competition sources separately after a common local-language search workflow. |
+| Kart racing, Rallying, Enduro and Sim racing | 4 | 6m44s | 101s | 58 | Separated final stage and series champions and virtual circuit from physical studio. |
+| Basketball, Tennis, Golf and Dodgeball | 4 | 5m35s | 84s | 60 | Corroborated event-level and territory-specific broadcaster routes in major and developing sports. |
+| Jokgu, Peteca, Biribol and Paleta frontón | 4 | 2m51s | 43s | 28 | Used organizer-level primary event evidence and kept scores and photo clearances open where evidence ran out. |
+| Skateboarding, Snowboarding, Roller derby and Modern pentathlon | 4 | 6m24s | 96s | 66 | Cross-checked exact result and media timing across four official federation or league paths. |
+| Tamburello, Valencian pilota, Hornussen and Yukigassen | 4 | 3m00s | 45s | 19 | Retained official results, including a previous completed Yukigassen edition and next scheduled edition. |
+| Flag football, Arena football, International rules football and Ladies’ Gaelic football | 4 | 5m22s | 81s | 51 | Kept rulesets separate and distinguished the historical hybrid result from a 2026 Australian-rules fixture. |
+
 The median two-profile batch above took 3m49s, about 115 seconds per
-profile. The 52 four-profile batches ranged from about 46 to 129 seconds
+profile. The 59 four-profile batches ranged from about 43 to 129 seconds
 per profile and from about 4 to 25 query phrases per profile. Scope and
 source difficulty vary. These figures capture wall time and issued search
 phrases only. Billed tokens and complete retrieval counts were unavailable.

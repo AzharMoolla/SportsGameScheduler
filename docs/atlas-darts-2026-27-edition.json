@@ -35,7 +35,7 @@
     "advertisedBracketMatches": 127,
     "markets": 40,
     "marketsWithNamedEditionProvider": 20,
-    "marketsWithExactProviderSessionEvidence": 1,
+    "marketsWithExactProviderSessionEvidence": 2,
     "marketsWithTestedPlayback": 0
   },
   "sources": {
@@ -51,7 +51,15 @@
     "caTerms": "https://www.premiersports.com/us/content/32/terms-conditions",
     "pastMatch": "https://www.pdc.tv/matches/518579",
     "pastReport": "https://graphql.pdc.tv/news/2026/december/20/2026-27-paddy-power-world-darts-championship-day-ten-latest/",
-    "photo": "https://commons.wikimedia.org/wiki/File:JMcQuill_5.jpg"
+    "photo": "https://commons.wikimedia.org/wiki/File:JMcQuill_5.jpg",
+    "zaDarts": "https://supersport.com/mvptalentsearch/news/17c3042d-abc6-4229-a683-2a8a3b244045/going-bigger-with-littler-the-darts-is-back",
+    "zaChannels": "https://www.dstv.com/en-za/explore/dstv-channels/",
+    "providerGrid": "https://wsd.supersport.com/media/ms_schedule.asp",
+    "ngDartsGrid": "https://www.streamfix.io/en/tv-guide/nigeria",
+    "ngExtra": "https://www.dstv.com/en-ng/new-dstv-packages/stream/premium/",
+    "ngChannelNumbers": "https://dev.supersport.com/generic-sport/news/866c6f5a-b57c-4c35-ab6a-4ad2058f43ce/new-dstv-packages-sport-in-nigeria-explained",
+    "ghExtra": "https://www.dstv.com/en-gh/new-dstv-packages/stream/ultimate/",
+    "keExtra": "https://www.dstv.com/en-ke/new-dstv-packages/stream/ultimate/"
   },
   "sessions": [
     {
@@ -844,8 +852,16 @@
       "countryServiceRoute": null,
       "testedPlayback": false,
       "sourceRefs": [
-        "rights"
-      ]
+        "rights",
+        "providerGrid",
+        "ghExtra"
+      ],
+      "countryPackageLead": {
+        "channel": "SuperSport Extra",
+        "package": "DStv Ultimate Stream",
+        "countryServiceRoute": "https://www.dstv.com/en-gh/new-dstv-packages/stream/ultimate/",
+        "note": "The local package carries the channel. Event and session availability are unverified locally."
+      }
     },
     {
       "market": "ID",
@@ -910,8 +926,16 @@
       "countryServiceRoute": null,
       "testedPlayback": false,
       "sourceRefs": [
-        "rights"
-      ]
+        "rights",
+        "providerGrid",
+        "keExtra"
+      ],
+      "countryPackageLead": {
+        "channel": "SuperSport Extra",
+        "package": "DStv Ultimate Stream",
+        "countryServiceRoute": "https://www.dstv.com/en-ke/new-dstv-packages/stream/ultimate/",
+        "note": "The local package carries the channel. Event and session availability are unverified locally."
+      }
     },
     {
       "market": "KR",
@@ -965,8 +989,30 @@
       "countryServiceRoute": null,
       "testedPlayback": false,
       "sourceRefs": [
-        "rights"
-      ]
+        "rights",
+        "providerGrid",
+        "ngDartsGrid",
+        "ngExtra",
+        "ngChannelNumbers"
+      ],
+      "conditionalLocalRoute": {
+        "evidenceState": "local_secondary_listing_and_primary_package_unresolved_event_mapping",
+        "countryServiceRoute": "https://www.dstv.com/en-ng/new-dstv-packages/stream/premium/",
+        "candidateChannel": "SuperSport Extra 210",
+        "localCatalogChannel": "SuperSport Variety 1",
+        "timezone": "Africa/Lagos",
+        "localStartLead": [
+          {
+            "sessionRef": "S25",
+            "localFrom": "2026-12-27T13:30:00+01:00"
+          },
+          {
+            "sessionRef": "S26",
+            "localFrom": "2026-12-27T20:00:00+01:00"
+          }
+        ],
+        "note": "The PDC identifies SuperSport in South Africa. The provider master schedule lists both sessions on Extra and the local package lists Extra, while a Nigerian TV guide uses the Variety 1 label for both sessions. Hold local activation pending a matching Nigerian first-party programme entry."
+      }
     },
     {
       "market": "NL",
@@ -1094,12 +1140,35 @@
       "market": "ZA",
       "announcedProvider": "SuperSport",
       "pdctv": "general_notice_only",
-      "exactProviderSessionEvidence": [],
-      "countryServiceRoute": null,
+      "exactProviderSessionEvidence": [
+        "S25",
+        "S26"
+      ],
+      "countryServiceRoute": "https://www.dstv.com/en-za/explore/dstv-channels/",
       "testedPlayback": false,
       "sourceRefs": [
-        "rights"
-      ]
+        "rights",
+        "zaDarts",
+        "providerGrid",
+        "zaChannels"
+      ],
+      "providerSessionDetail": {
+        "listingObservedOn": "2026-12-27",
+        "channel": "SuperSport Extra 210",
+        "timezone": "Africa/Johannesburg",
+        "windows": [
+          {
+            "sessionRef": "S25",
+            "localFrom": "2026-12-27T14:30:00+02:00",
+            "localThrough": "2026-12-27T18:30:00+02:00"
+          },
+          {
+            "sessionRef": "S26",
+            "localFrom": "2026-12-27T21:00:00+02:00",
+            "localThrough": "2026-12-28T01:00:00+02:00"
+          }
+        ]
+      }
     }
   ]
 }
