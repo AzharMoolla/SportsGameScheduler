@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I070",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:28:21.395Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "uci": "https://www.uci.org/regulations/3MyLDDrwJCJJ0BGGOFzOat",
+    "bmx": "https://www.uci.org/article/bmx-one-sport-two-amazing-worlds/52W7c8tq3oNrD54Cie8Moq",
+    "bc": "https://www.britishcycling.org.uk/search/article/wcst-Welsh-Cycling-cycle-speedway",
+    "fmb": "https://www.fmbworldtour.com/",
+    "fixed": "https://brotures.global/blogs/store-blog/the-revival-of-fixed-freestyle-4",
+    "hpv": "https://www.hpvwm2023.org/resultate/gesamtwertung.pdf",
+    "guinness": "https://www.guinnessworldrecords.com/world-records/most-people-cycling-underwater",
+    "cars": "https://pedalcarracing.info/",
+    "para": "https://www.paralympic.org/athletics/rules",
+    "ice": "https://www.icebyk.com/ITC.htm",
+    "iuf": "https://unicycling.org/rulebook/",
+    "team": "https://unicycling.org/rulebook/team-sports/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-dcce81cd4ccf5cd3",
+      "sourceLabel": "BMX",
+      "sourceOccurrences": [
+        "WIKI-OCC-1641"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "bmx"
+      ],
+      "note": "UCI groups distinct racing and freestyle disciplines under this heading.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e1b8e15fa65fc836",
+      "sourceLabel": "BMX racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1642"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0428"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "bmx"
+      ],
+      "note": "UCI distinguishes competition racing from judged BMX freestyle.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2a0eeb0441253b73",
+      "sourceLabel": "Freestyle BMX",
+      "sourceOccurrences": [
+        "WIKI-OCC-1643"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "bmx"
+      ],
+      "note": "UCI identifies judged BMX freestyle. Preserve its discipline and format relationships.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-34a639fdd36c0654",
+      "sourceLabel": "Cycle speedway",
+      "sourceOccurrences": [
+        "WIKI-OCC-1647"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0430"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "bc"
+      ],
+      "note": "British Cycling describes this race format on a compact oval track. Keep its identity scoped to cycling.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4805e221e7d26b13",
+      "sourceLabel": "Cyclo-cross",
+      "sourceOccurrences": [
+        "WIKI-OCC-1648"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "uci"
+      ],
+      "note": "UCI gives cyclo-cross a distinct regulations section.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ae5ff8a46db0c27a",
+      "sourceLabel": "Dirt jumping",
+      "sourceOccurrences": [
+        "WIKI-OCC-1649"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "fmb"
+      ],
+      "note": "The FMB World Tour supplies a competitive dirt jump and slopestyle reference. Discipline overlap needs event-level rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d427524fa8d66d93",
+      "sourceLabel": "Downhill mountain biking",
+      "sourceOccurrences": [
+        "WIKI-OCC-1650"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "uci"
+      ],
+      "note": "UCI mountain bike regulations govern downhill within that discipline.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2ebec23226196bc7",
+      "sourceLabel": "Freestyle fixed gear",
+      "sourceOccurrences": [
+        "WIKI-OCC-1651"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "fixed"
+      ],
+      "note": "A specialist participant account documents the scene. Direct recurring organizer evidence remains open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5eaa92e6867893c9",
+      "sourceLabel": "Bike Trials",
+      "sourceOccurrences": [
+        "WIKI-OCC-1652"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "uci"
+      ],
+      "note": "UCI governs trials as a distinct cycling discipline.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4e9be4d3f6840e9e",
+      "sourceLabel": "Mountain biking",
+      "sourceOccurrences": [
+        "WIKI-OCC-1653"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "uci"
+      ],
+      "note": "UCI mountain bike rules encompass multiple formats.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5a6d038daa183dd0",
+      "sourceLabel": "Recumbent bicycle racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1654"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "hpv"
+      ],
+      "note": "Human-powered vehicle championship results provide dated competition evidence for recumbent layouts.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-44f3c95884a74189",
+      "sourceLabel": "Road bicycle racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1655"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "uci"
+      ],
+      "note": "UCI provides distinct road cycling competition rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-de2e897a9e7bc8d4",
+      "sourceLabel": "Track cycling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1656"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0421"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "uci"
+      ],
+      "note": "UCI provides distinct track cycling rules and formats.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-04f7d597157b30f1",
+      "sourceLabel": "Underwater cycling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1657"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "guinness"
+      ],
+      "note": "Record registry documents a mass participation record. Competitive fixture evidence remains open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-898fdf33f97af529",
+      "sourceLabel": "Pedal car racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1658"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "cars"
+      ],
+      "note": "Specialist governing organizer provides pedal car racing information. Preserve distinct vehicle and event identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d3104b336b452a9e",
+      "sourceLabel": "Handcycle",
+      "sourceOccurrences": [
+        "WIKI-OCC-1659",
+        "WIKI-OCC-2321"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "split_required",
+      "evidenceIds": [
+        "uci"
+      ],
+      "note": "Handcycle can identify equipment or a para-cycling class. Establish source context before assigning an event identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-842d2c1adc73d42f",
+      "sourceLabel": "Recumbent tricycle racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1660"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "hpv"
+      ],
+      "note": "Human-powered vehicle championship results distinguish multiwheel layouts. Hold the exact equipment division until event review.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ac1e567c186d46e9",
+      "sourceLabel": "Wheelchair racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1661",
+        "WIKI-OCC-2234",
+        "WIKI-OCC-2295"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "para"
+      ],
+      "note": "World Para Athletics provides governing track and road context. Route canonical scope to para athletics.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dee0e244bef259f4",
+      "sourceLabel": "Icetrack cycling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1662",
+        "WIKI-OCC-2255"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "ice"
+      ],
+      "note": "Specialist site records an ice-cycling concept. Current sanctioning and recurring competition evidence remain open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f55a1aea4f4b978a",
+      "sourceLabel": "Mountain unicycling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1663"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "iuf"
+      ],
+      "note": "IUF rules cover mountain unicycling event formats.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2ae191d3d24dcf11",
+      "sourceLabel": "Street unicycling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1664"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "iuf"
+      ],
+      "note": "IUF street rules distinguish this format from trials and flatland.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2a97c637b79dd873",
+      "sourceLabel": "Unicycling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1665"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "iuf"
+      ],
+      "note": "IUF lists multiple unicycle disciplines and formats.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dfa986d977ee86a4",
+      "sourceLabel": "Unicycle basketball",
+      "sourceOccurrences": [
+        "WIKI-OCC-1666"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "team"
+      ],
+      "note": "IUF groups basketball within team sports. Preserve the equipment-specific identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c3142bd33c87dbd2",
+      "sourceLabel": "Unicycle football",
+      "sourceOccurrences": [
+        "WIKI-OCC-1667"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "team"
+      ],
+      "note": "The IUF team reference supplies adjacent competition scope. Direct rules and organizer evidence for unicycle football remain open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9761e9acdb4cbea9",
+      "sourceLabel": "Unicycle polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-1669"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "team"
+      ],
+      "note": "The IUF team reference supplies adjacent competition scope. Preserve polo until direct organizer evidence is found.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}

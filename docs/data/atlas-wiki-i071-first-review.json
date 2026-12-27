@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I071",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:28:21.397Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "iuf": "https://unicycling.org/rulebook/urban-trials/",
+    "gdansk": "https://pg.edu.pl/en/news/2026-11/international-waterbike-regatta-again-poland-gdansk-tech-invites-you-event-may-2027"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-a72a0c5f132d28f2",
+      "sourceLabel": "Unicycle trials",
+      "sourceOccurrences": [
+        "WIKI-OCC-1670"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "iuf"
+      ],
+      "note": "IUF gives trials its own urban competition rules. Keep the equipment distinction from bicycle trials.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2d20cfc49afaca6e",
+      "sourceLabel": "Pedal boat racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1671"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "gdansk"
+      ],
+      "note": "Host university announces a May 2027 International Waterbike Regatta for human-powered craft. Preserve the distinction from jet-propelled Aquabike.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}

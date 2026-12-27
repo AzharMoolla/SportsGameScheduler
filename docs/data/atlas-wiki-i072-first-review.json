@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I072",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:28:21.399Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "soap": "https://www.redbull.com/mea-en/red-bull-soapbox-race-is-heading-to-amman",
+    "wa": "https://worldathletics.org/disciplines",
+    "isu": "https://www.isu-skating.com/en/speed-skating/events/isu-championships/",
+    "skate": "https://europe.worldskate.org/wp-content/uploads/WSE_Speed_Rulebook_2026.pdf",
+    "atsx": "https://www.icecross.org/en/about/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-39b98ef1a6e7006b",
+      "sourceLabel": "Gravity racer",
+      "sourceOccurrences": [
+        "WIKI-OCC-1672",
+        "WIKI-OCC-2500",
+        "WIKI-OCC-2560"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "soap"
+      ],
+      "note": "Soapbox organizer documents dated gravity-powered racing. The generic racer term can also describe the vehicle.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1b8617e67b61aac4",
+      "sourceLabel": "Running",
+      "sourceOccurrences": [
+        "WIKI-OCC-1673"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "wa"
+      ],
+      "note": "World Athletics distinguishes several running disciplines. Preserve the umbrella label and its separate source contexts.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d09a7fb4e103ee4c",
+      "sourceLabel": "Mascot race",
+      "sourceOccurrences": [
+        "WIKI-OCC-1676"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "The label may cover promotions, charity races or scheduled competition. Verify an organizer and edition before choosing scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-09b9ddf632cb46b1",
+      "sourceLabel": "Skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1677"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "split_required",
+      "evidenceIds": [
+        "isu",
+        "skate"
+      ],
+      "note": "Ice skating and inline skating have distinct governing structures. Avoid routing all generic skating to one sport.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dfc477b7bdd1c478",
+      "sourceLabel": "Inline speed skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1678",
+        "WIKI-OCC-1782"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0442"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "skate"
+      ],
+      "note": "World Skate Europe has a separate speed rulebook covering inline racing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-950c867ec7340f7f",
+      "sourceLabel": "Speed skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1679",
+        "WIKI-OCC-1766",
+        "WIKI-OCC-2261"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "isu"
+      ],
+      "note": "ISU speed skating championships identify the ice discipline and its event formats.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dac730c287011b3a",
+      "sourceLabel": "Ice cross downhill",
+      "sourceOccurrences": [
+        "WIKI-OCC-1680",
+        "WIKI-OCC-1767",
+        "WIKI-OCC-2263"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0511"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "atsx"
+      ],
+      "note": "ATSX publishes championship scope for downhill ice cross, separate from standard speed skating.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}
