@@ -87,9 +87,12 @@ regional and international net games, tennis and volleyball. [WIKI-I041](data/at
 through [WIKI-I044](data/atlas-wiki-i044-first-review.json) cover volleyball variants,
 pelota, Wallball, fives, racketlon and other court and ball games. [WIKI-I045](data/atlas-wiki-i045-first-review.json)
 through [WIKI-I048](data/atlas-wiki-i048-first-review.json) finish the ball-game inventory
-pass, review board sports and begin climbing. Across all 48 first reviews, 1,113 candidate
-IDs and 1,418 source occurrences are unique. There are 162 scope decisions or splits
-and 49 provisional photo leads awaiting specific rights review. The
+pass, review board sports and begin climbing. [WIKI-I049](data/atlas-wiki-i049-first-review.json)
+through [WIKI-I052](data/atlas-wiki-i052-first-review.json) finish the climbing inventory
+pass and begin combat sports, including international wrestling and local traditions.
+Across all 52 first reviews, 1,194 candidate IDs and 1,510 source occurrences are unique.
+There are 176 scope decisions or splits and 53 provisional photo leads awaiting specific
+rights review. The
 [Baseball5 dossier](atlas-dossier-baseball5.md) adds dated event, venue, rules and
 historical Japan viewing evidence. The tracker identifies the first untouched batch.
 [Photo evidence](atlas-wiki-photo-evidence.md) records individual file licenses and credits

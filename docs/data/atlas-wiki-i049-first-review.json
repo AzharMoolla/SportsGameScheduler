@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I049",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:09:21.185Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "can": "https://www.ica-canyoning.org/en/ica-association/about-ica",
+    "fic": "https://ficanyon.org/",
+    "coast": "https://www.nationalcoasteeringcharter.org.uk/",
+    "hike": "https://www.theuiaa.org/uiaa-publishes-new-declaration-on-hiking-climbing-and-mountaineering/",
+    "pole": "https://rwas.wales/wp-content/uploads/2025/06/2025-Pole-Climbing-Schedule-Atodlen-Dringo-Polion-2.pdf",
+    "rope": "https://www.olympedia.org/event_names/323",
+    "sawa": "https://www.japan.travel/national-parks/parks/chichibu-tama-kai/see-and-do/shower-climbing-okutama-and-ootsuki/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-9dcb623844220af3",
+      "sourceLabel": "Canyoning",
+      "sourceOccurrences": [
+        "WIKI-OCC-1192"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "can",
+        "fic"
+      ],
+      "note": "Governing and education associations document the outdoor discipline. Distinguish training, guided trips and actual event competitions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f3ce22b8dfca6ff4",
+      "sourceLabel": "Coasteering",
+      "sourceOccurrences": [
+        "WIKI-OCC-1193"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "coast"
+      ],
+      "note": "National charter documents the coastal outdoor practice. Keep venue and organizer evidence before treating a programme as a sporting event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-23c708fe2e918f62",
+      "sourceLabel": "Hiking",
+      "sourceOccurrences": [
+        "WIKI-OCC-1194",
+        "WIKI-OCC-1880"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "hike"
+      ],
+      "note": "UIAA recognizes a broad outdoor activity. Keep named organized walks, races and competitive variants separately scoped.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6edf160495315d7a",
+      "sourceLabel": "Pole climbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1195"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "pole"
+      ],
+      "note": "Royal Welsh Show publishes a dated climbing competition schedule. Keep it distinct from judged pole sport and other types of ascending.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-99212569638ad94b",
+      "sourceLabel": "Rope climbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1196",
+        "WIKI-OCC-1457"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "rope"
+      ],
+      "note": "Olympedia verifies a discontinued gymnastics event. Other programs need an independent rules source.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-112935411bc9e1b5",
+      "sourceLabel": "Sawanobori",
+      "sourceOccurrences": [
+        "WIKI-OCC-1197"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "sawa"
+      ],
+      "note": "Japan National Tourism Organization documents Japanese stream climbing as an outdoor activity. A named competition remains unverified.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Pole climbing",
+      "pageUrl": "https://rwas.wales/wp-content/uploads/2025/06/2025-Pole-Climbing-Schedule-Atodlen-Dringo-Polion-2.pdf",
+      "creator": null,
+      "description": "Official event schedule identifies the Welsh edition for a targeted contest photo request. Verify credited creator and rights.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}
