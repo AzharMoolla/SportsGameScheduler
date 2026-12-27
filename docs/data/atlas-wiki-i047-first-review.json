@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I047",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:07:01.249Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "isa": "https://isasurf.org/standup-paddle/",
+    "iseries": "https://isasurf.org/event-calendar/isa-world-championship-series/",
+    "ibook": "https://isasurf.org/downloads/ISA_official_rulebook_november_2025_.pdf#page=57",
+    "icf": "https://www.canoeicf.com/disciplines/stand-up-paddling",
+    "wake": "https://www.waterski.ch/pxomedias/pxo/2026_wakeboard_iwwf_v1.pdf#page=7",
+    "surf": "https://iwwf.asia/disciplines/wakesurf/",
+    "winds": "https://www.sailing.org/inside-world-sailing/rules-regulations/racingrules",
+    "class": "https://paris2024.sailing.org/2024/07/19/what-is-an-iqfoil-in-olympic-sailing/",
+    "knee": "https://www.usawaterski.org/kneeboarding"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-e9dae288dcd2f6ba",
+      "sourceLabel": "Standup paddleboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-1160",
+        "WIKI-OCC-1955"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "isa",
+        "icf"
+      ],
+      "note": "ISA and ICF publish distinct governing scopes. Preserve race classes, surfing, competition authority and schedule separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1ca7f32dda7cb9c1",
+      "sourceLabel": "Wakesurfing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1161"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0414"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "surf"
+      ],
+      "note": "IWWF’s regional association identifies the governed wake discipline. Store series and eligibility with their own scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f9a5a354f54507dc",
+      "sourceLabel": "Windsurfing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1162",
+        "WIKI-OCC-1963"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0399"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "winds",
+        "class"
+      ],
+      "note": "World Sailing gives rules and a class example. Preserve type, class and governing organizer for each fixture.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9b41733087297e22",
+      "sourceLabel": "Wakeboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-1163"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0412"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "wake"
+      ],
+      "note": "The national federation publishes a dated IWWF rulebook. Verify boat and cable format rules independently.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-afa9ba4677e2d897",
+      "sourceLabel": "Kneeboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-1164"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "knee"
+      ],
+      "note": "USA Water Ski confirms the tow-sport scope. Keep it distinct from kneeboard surfing or informal participation.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-16252d4d2ba6ca71",
+      "sourceLabel": "Paddleboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-1165"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "iseries",
+        "ibook",
+        "icf"
+      ],
+      "note": "The umbrella includes prone and stand-up forms with separate equipment and programmes. Do not double-count shared tournament dates.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Standup paddleboarding",
+      "pageUrl": "https://isasurf.org/standup-paddle/",
+      "creator": null,
+      "description": "ISA sport coverage contains leads for real paddle sport imagery. Verify a specific asset and its rights.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

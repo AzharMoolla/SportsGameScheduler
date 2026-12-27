@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I048",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:08:23.450Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "wc": "https://www1.ifsc-climbing.org/resources/competitions",
+    "para": "https://www.worldclimbing.com/news/get-to-know-para-climbing",
+    "ice": "https://iceclimbing.sport/resources/",
+    "rules": "https://iceclimbing.sport/wp-content/uploads/2026/11/Annex_2_2027_UIAA_Ice_Climbing_Competition_Regulations-v1.pdf",
+    "nps": "https://www.nps.gov/subjects/climbing/types-of-climbing.htm",
+    "bmc": "https://www.thebmc.co.uk/en/different-types-of-climbing-explained",
+    "words": "https://thebmc.co.uk/en/climbing-how-to-talk-the-talk",
+    "deep": "https://thebmc.co.uk/en/climb-skills-how-to-go-deep-water-soloing",
+    "uiaa": "https://www.theuiaa.org/documents/mountaineering/UIAA_Declaration_Hiking_Climbing_Mountaineering_v1.pdf"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-2330eba109f2c57f",
+      "sourceLabel": "Competition climbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1166"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "wc",
+        "ice"
+      ],
+      "note": "Competitive umbrella. World Climbing and UIAA authorize different events and disciplines.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0f67285050d49c7a",
+      "sourceLabel": "Competition bouldering",
+      "sourceOccurrences": [
+        "WIKI-OCC-1167"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "wc"
+      ],
+      "note": "Organized boulder competition code. Distinguish outdoor bouldering and season-specific scoring.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ac0a1bf2b513fd2c",
+      "sourceLabel": "Competition ice climbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1168",
+        "WIKI-OCC-1171"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0460"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "ice",
+        "rules"
+      ],
+      "note": "UIAA publishes competition rules. Preserve speed and lead event category and dates.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b9d211758930227d",
+      "sourceLabel": "Competition lead climbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1169"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "wc"
+      ],
+      "note": "Organized lead discipline. Preserve event class and edition-specific scoring.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9ccce30f6ac983cf",
+      "sourceLabel": "Competition speed climbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1170"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "wc"
+      ],
+      "note": "Organized speed discipline. Distinguish certified climbs and route specification.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4b4c306d7366dbb8",
+      "sourceLabel": "Dry-tooling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1172"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "rules",
+        "bmc"
+      ],
+      "note": "Technique and format with scoped climbing events. Confirm the exact organizer and whether the route is part of ice climbing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-62e9fd3e5c92a3a1",
+      "sourceLabel": "Mixed climbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1173"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "bmc",
+        "ice"
+      ],
+      "note": "Surface and technique grouping. Maintain competition class and outdoor context separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c6fc197c0d9d86d7",
+      "sourceLabel": "Mountaineering",
+      "sourceOccurrences": [
+        "WIKI-OCC-1174"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "uiaa"
+      ],
+      "note": "UIAA declaration establishes the practice and field. Scope expedition, outdoor achievements and competitive formats separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1e0028923b47778b",
+      "sourceLabel": "Alpine climbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1175"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "uiaa",
+        "bmc"
+      ],
+      "note": "Outdoor discipline context, with several surfaces and objectives. Keep ascents and formal competitions distinct.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9e9601f65ecf526f",
+      "sourceLabel": "Expedition climbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1176"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "uiaa"
+      ],
+      "note": "Organized outdoor expedition context, requiring route and expedition attribution for records.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a0d4166e97899c8b",
+      "sourceLabel": "Paraclimbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1177",
+        "WIKI-OCC-2319"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "para",
+        "wc"
+      ],
+      "note": "World Climbing identifies adaptive classifications and competition. Preserve class and result scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-143bdbf1b52c903b",
+      "sourceLabel": "Rock climbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1178",
+        "WIKI-OCC-2375"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "bmc",
+        "nps"
+      ],
+      "note": "Broad discipline family spanning technical and competitive forms. Keep each subtype relation explicit.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6046cb4b0ebc8a9c",
+      "sourceLabel": "Aid climbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1179"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "nps",
+        "words"
+      ],
+      "note": "Technical style. Distinguish route documentation from any assumed competitive events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5c6aa823af712a0b",
+      "sourceLabel": "Big wall climbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1180"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "nps",
+        "words"
+      ],
+      "note": "Route scale and discipline context, often involving many pitches. Preserve route and era in documentary coverage.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-62557620f7fc4c39",
+      "sourceLabel": "Bouldering",
+      "sourceOccurrences": [
+        "WIKI-OCC-1181"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "bmc",
+        "nps"
+      ],
+      "note": "Activity context includes indoor and outdoor climbing. Keep governed competition equipment and scoring distinct.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-377ad286fc26af76",
+      "sourceLabel": "Deep-water soloing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1182"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "deep"
+      ],
+      "note": "Mountain council defines a named outdoor format. Separately verify any competition organizer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-534bffa3469cc5bf",
+      "sourceLabel": "Multi-pitch climbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1183"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "nps",
+        "words"
+      ],
+      "note": "Route feature and technique grouping. Apply to route-level data unless an organizer defines a named sport programme.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-65daefcd0f5f938b",
+      "sourceLabel": "Sport climbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1184"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "bmc",
+        "wc"
+      ],
+      "note": "Terminology includes protected outdoor routes and a competition umbrella. Preserve qualified meanings.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-596abbc28f4964b9",
+      "sourceLabel": "Traditional climbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1185"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "nps",
+        "bmc"
+      ],
+      "note": "Rock-climbing discipline and protection style. Record precise route and attempt evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8004972e9b1fa19e",
+      "sourceLabel": "Speed climbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1186"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "wc",
+        "words"
+      ],
+      "note": "Time-based objective that can describe record attempts or governed competition. Require the applicable route and rules for results.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-89c04b0ffdb79bfb",
+      "sourceLabel": "Solo climbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1187"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "nps",
+        "bmc"
+      ],
+      "note": "Participation and safety context. Keep rope usage and free solo contexts separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5f3331878e6b0028",
+      "sourceLabel": "Free solo climbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1188"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "nps",
+        "bmc"
+      ],
+      "note": "Specific documentary climbing style. Preserve route and source attribution rather than inferring a formal competition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e791ac7f538804de",
+      "sourceLabel": "Rope solo climbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1189"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "nps",
+        "bmc"
+      ],
+      "note": "An authority for exact terminology and technique scope is needed before linking aliases.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-41a15acf07d8ca21",
+      "sourceLabel": "Top rope climbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1190"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "bmc",
+        "nps"
+      ],
+      "note": "Belay setup and session type. Scored top-rope classifications need organizer confirmation.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f47623f72f456e65",
+      "sourceLabel": "Other",
+      "sourceOccurrences": [
+        "WIKI-OCC-1191"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "uiaa"
+      ],
+      "note": "Editorial heading for additional climbing forms. Preserve each child type without treating this heading as a sport.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Paraclimbing",
+      "pageUrl": "https://www.worldclimbing.com/news/get-to-know-para-climbing",
+      "creator": null,
+      "description": "World Climbing explainer provides event imagery leads. Confirm a specific credited competition photograph and rights.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

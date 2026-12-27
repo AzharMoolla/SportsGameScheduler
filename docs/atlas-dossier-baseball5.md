@@ -22,6 +22,8 @@ permission are separate fields.
 
 ## Viewing coverage
 
+[Staged viewing evidence and 40-market matrix](atlas-viewing-baseball5-2026.json).
+
 | Market | Event and window | State | Destination |
 | --- | --- | --- | --- |
 | JP | Senior World Cup, Dec 8–13, 2026 | Official historical live availability announcement. Current replay availability in Japan is unknown. | [WBSC YouTube](https://www.youtube.com/channel/UC-UXjExO348UiOCxazH69hA), [Japan-specific evidence](https://sports.yahoo.co.jp/official/detail/2026120500011-spnaviow) |

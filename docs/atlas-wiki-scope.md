@@ -85,11 +85,15 @@ Australian and Gaelic football, handball, water polo and hockey. [WIKI-I037](dat
 through [WIKI-I040](data/atlas-wiki-i040-first-review.json) cover lacrosse, polo,
 regional and international net games, tennis and volleyball. [WIKI-I041](data/atlas-wiki-i041-first-review.json)
 through [WIKI-I044](data/atlas-wiki-i044-first-review.json) cover volleyball variants,
-pelota, Wallball, fives, racketlon and other court and ball games. Across all 44 first reviews,
-1,050 candidate IDs and 1,329 source occurrences are unique. There are 155 scope decisions
-or splits and 45 photo permissions open. The
+pelota, Wallball, fives, racketlon and other court and ball games. [WIKI-I045](data/atlas-wiki-i045-first-review.json)
+through [WIKI-I048](data/atlas-wiki-i048-first-review.json) finish the ball-game inventory
+pass, review board sports and begin climbing. Across all 48 first reviews, 1,113 candidate
+IDs and 1,418 source occurrences are unique. There are 162 scope decisions or splits
+and 49 provisional photo leads awaiting specific rights review. The
 [Baseball5 dossier](atlas-dossier-baseball5.md) adds dated event, venue, rules and
 historical Japan viewing evidence. The tracker identifies the first untouched batch.
+[Photo evidence](atlas-wiki-photo-evidence.md) records individual file licenses and credits
+for Baseball5, Pesäpallo and Taekkyeon.
 The [two-sided reconciliation](data/atlas-wiki-reconciliation.json) links original SP IDs,
 current app routes and source-registry labels without canonical database merges. It
 includes 224 existing source labels, with 121 exact wiki candidate relationships. Later
