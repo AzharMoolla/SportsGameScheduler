@@ -55,6 +55,27 @@ J1–J3 combined at 13.2%. NPB and MLB remain together in the first response
 category. The two Japanese surveys describe different questions and samples.
 [Central Research Services](https://crs.or.jp/data/pdf/sports26.pdf), [Japan Sports Agency Q29](https://www.mext.go.jp/sports/content/260313-spt_kensport01-000048203_2.pdf#page=20)
 
+The UK followership study ranks football, Formula 1, tennis and athletics
+first through fourth among its measured categories. The sample was 4,002 UK
+adults in August–September 2025. The source ranks people who followed
+sport at least sometimes through television, news or social media.
+[Followership rankings and methodology](https://www.ey.com/content/dam/ey-unified-site/ey-com/en-uk/newsroom/2025/12/ey-parthenon-uk-sports-engagement-index-december-2025.pdf#page=10)
+
+A German online survey of people aged 16 and over reported around 70%
+interest in football and 27% for esports. Esports placed second among
+under-30s, and the summary leaves its overall rank open. In a different
+study of connected Brazilian women, artistic gymnastics led the reported
+2025 categories at 72%, followed by indoor volleyball at 69%. Swimming,
+beach volleyball and football shared the rounded figure of 64%.
+[German GIK release](https://gik.media/b4p-trends-esports-gaming-2026-neue-spiele-alte-liebe-sportnation-deutschland-in-bewegung/), [IBOPE Repucom report](https://www.iboperepucom.com/media/2026/03/IBOPE-Repucom-Estudo-Women-and-Sports-2026.pdf#page=8)
+
+Roy Morgan's July 2025–June 2026 survey estimated 1.13 million Sydney
+Swans supporters at the top of its AFL ladder and 1.405 million Brisbane
+Broncos supporters at the top of its NRL ladder. Both estimates apply to
+Australians aged 14 and over. Store them as club support and retain the
+published television estimates under a separate metric.
+[AFL release](https://www.roymorgan.com/findings/10329-afl-supporter-ladder-september-2026), [NRL release](https://www.roymorgan.com/findings/10334-nrl-supporters-june-2026)
+
 ## Daily social integration acceptance
 
 Research daily candidates from the existing fixture pool. Reserve the main selection for the strongest evidenced events; keep one deliberate under-the-radar discovery when fresh approved data exists. Cap repeated competitions so a large soccer slate cannot fill every slot. Log selected/rejected candidates, evidence version, ranking components, diversity adjustments and tie-breaks. Preserve the existing post idempotency ledger and platform length/image/freshness gates.

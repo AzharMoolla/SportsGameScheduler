@@ -34,7 +34,8 @@ no newly confirmed published IDs. Collection defaults to off. The workflow
 can request it for an individual manual run or for existing scheduled jobs
 through `SILBO_ROUNDUP_AUDIT_ENABLED`. The audit file uses the existing preview
 artifact and its 14-day retention. The switch has no effect on fixture fetches,
-selection or delivery.
+selection or delivery. A write failure produces a warning and leaves the
+delivery receipt available.
 
 `auditDailyRoundup(snapshot, options)` compares the original published IDs
 with the baseline slate calculated from the same input. It returns the eligible

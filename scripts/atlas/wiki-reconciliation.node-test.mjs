@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import {createHash} from 'node:crypto'
 import {readFileSync} from 'node:fs'
 import test from 'node:test'
+import { profileQueue } from './wiki-queue.mjs'
 
 const read = path => readFileSync(new URL('../../'+path, import.meta.url), 'utf8')
 const load = part => JSON.parse(read('docs/data/atlas-wiki-'+part+'.json'))
@@ -189,6 +190,65 @@ test('standalone sport decisions cover every provisional sport exactly once', ()
     admissions,
     existingProfilesReused: reviewed.size - admissions,
   })
+})
+
+test('nested sporting objects have one source identity and no duplicate profile in the active queue', () => {
+  const nested = load('nested-scope-review')
+  verifyInputs(nested)
+  const acceptance = load('accepted-research-identities')
+  const resolved = new Set(acceptance.records.map(row => row.candidateId))
+  const refs = new Set(), counts = {}
+  for (const row of nested.records) {
+    const candidate = candidates.get(row.candidateId)
+    assert.ok(candidate && !resolved.has(row.candidateId) && !refs.has(row.researchRef), row.candidateId)
+    resolved.add(row.candidateId)
+    refs.add(row.researchRef)
+    assert.equal(row.canonicalId, null)
+    assert.equal(row.label, candidate.label)
+    assert.deepEqual(row.occurrences, candidate.occurrences.map(item => item.occurrenceId))
+    assert.ok(row.sourceRefs.length && row.sourceRefs.every(ref => Object.hasOwn(nested.sources, ref)))
+    if (row.parentHeadingId) assert.ok(headings.has(row.parentHeadingId))
+    if (row.parentCandidateId) assert.ok(candidates.has(row.parentCandidateId))
+    const firstReview = load(row.firstReviewBatch.slice(5).toLowerCase()+'-first-review')
+    assert.ok(firstReview.records.some(record => record.candidateId === row.candidateId && record.decision === 'discipline_candidate'))
+    counts[row.recordKind] = (counts[row.recordKind] ?? 0) + 1
+  }
+  assert.deepEqual(nested.counts, counts)
+  const queue = profileQueue(plan, acceptance)
+  assert.equal(queue.counts.acceptedSubjects, acceptance.counts.acceptedResearchIdentities)
+  assert.equal(queue.counts.subjectsWithoutDrafts + acceptance.counts.dossiersWithStagedEvidence, queue.counts.acceptedSubjects)
+  assert.ok(queue.actionable.every(pack => pack.pending && pack.subjects.some(subject => !subject.dossier)))
+})
+
+test('Budapest result-book fixtures and regional access preserve timing and evidence scope', () => {
+  const receipt = JSON.parse(read('docs/atlas-world-athletics-budapest-2026-bundle.json'))
+  const discipline = new Map(load('nested-scope-review').records.map(row => [row.researchRef, row.candidateId]))
+  assert.deepEqual(receipt.marketMatrix.map(row => row.market), plan.viewingMarkets.initialCountryCodes)
+  assert.equal(receipt.marketMatrix.filter(row => row.verifiedAnnouncedService).length, receipt.marketsWithNamedHistoricalService)
+  assert.equal(receipt.marketMatrix.filter(row => row.regionalLead).length, receipt.marketsWithSecondaryTerritoryLead)
+  const fixtureIds = new Set(receipt.fixtures.map(fixture => fixture.fixtureKey))
+  assert.equal(fixtureIds.size, receipt.edition.fixtureSamples)
+  for (const { market, verifiedAnnouncedService, regionalLead, currentReplayEntitlement } of receipt.marketMatrix) {
+    assert.equal(currentReplayEntitlement, 'unverified')
+    for (const claim of [verifiedAnnouncedService, regionalLead].filter(Boolean)) {
+      assert.ok(claim.sourceRefs.every(ref => Object.hasOwn(receipt.sources, ref)), market)
+    }
+  }
+  for (const fixture of receipt.fixtures) {
+    assert.equal(fixture.frozenCandidateId, discipline.get(fixture.researchRef))
+    assert.equal(fixture.canonicalEventId, null)
+    assert.equal(fixture.startUtc, new Date(fixture.localDate+'T'+fixture.actualLocalStart+':00+02:00').toISOString())
+    assert.ok(receipt.sessions.some(session => fixture.sessionRef === session.ref && fixture.localDate === session.localDate))
+    if (fixture.scheduledLocalStart) assert.ok(Object.hasOwn(receipt.sources, fixture.scheduledSourceRef))
+  }
+  const markets = new Set(receipt.marketMatrix.map(row => row.market))
+  for (const sighting of receipt.fixtureViewing) {
+    assert.ok(fixtureIds.has(sighting.fixtureKey) && markets.has(sighting.market) && Object.hasOwn(receipt.sources, sighting.sourceRef))
+    assert.equal(sighting.currentReplayEntitlement, 'unverified')
+  }
+  const brazil = receipt.fixtureViewing.find(row => row.market === 'BR')
+  assert.equal(brazil.mode, 'historical_exact_final_live_announcement')
+  assert.equal(receipt.fixtures.find(row => row.fixtureKey === brazil.fixtureKey).researchRef, '400m-hurdles')
 })
 
 test('Chengdu territory evidence stays at edition scope and the sample fixtures retain source evidence', () => {

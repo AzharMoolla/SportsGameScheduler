@@ -1,0 +1,924 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "sourceRevision": "1392518512",
+  "stage": "research_child_scope_mapping",
+  "reviewedAt": "2026-12-27",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "counts": {
+    "athletics_discipline": 26,
+    "artistic_apparatus": 8,
+    "rhythmic_apparatus": 4,
+    "single_seater_competition": 11
+  },
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "wa": "https://www.worldathletics.org/en/organisation/documents/book-of-rules",
+    "tech": "https://worldathletics.org/download/download?filename=e7faf2e8-0385-4686-bbd0-acdb5d958e8f.pdf&urlslug=Competition+and+Technical+Rules+%E2%80%93+2026+Edition#page=139",
+    "tokyo": "https://worldathletics.org/en/competitions/world-athletics-championships/world-athletics-championships-tokyo-2025-7190593/news/feature/finals-schedule-tokyo-25",
+    "beijing": "https://www.worldathletics.org/en/news/wch-beijing-27-timetable",
+    "indoor": "https://worldathletics.org/pl/competitions/world-athletics-indoor-championships/world-athletics-indoor-championships-7199326/news/series/wic-kujawy-pomorze-26-day-one-facts-and-figures",
+    "wma": "https://world-masters-athletics.org/wp-content/uploads/2025/12/WMA-Rules-of-Competition-2026.pdf#page=20",
+    "road": "https://www.worldathletics.org/en/disciplines/road-running/half-marathon",
+    "mag": "https://www.worldgymnastics.sport/site/pages/disciplines/app-mag.php",
+    "wag": "https://www.worldgymnastics.sport/site/pages/disciplines/app-wag.php",
+    "rhythmic": "https://www.worldgymnastics.sport/site/pages/disciplines/app-rg.php",
+    "apparatusRules": "https://www.worldgymnastics.sport/publicdir/rules/files/en_1.1%20-%20Technical%20Regulations%202026.pdf#page=59",
+    "singleSeater": "https://api.fia.com/news/single-seater-pathway-set-stellar-2025",
+    "f1": "https://www.fia.com/Regulations/F1",
+    "fe": "https://www.fia.com/news/building-stronger-future-fia-championships-updated-regulations-approved-world-motor-sport",
+    "f3": "https://www.fia.com/events/fia-formula-3-championship/season-2024/fia-formula-3",
+    "student": "https://www.imeche.org/events/formula-student/",
+    "indy": "https://epaddock.indycar.com/rules-policies-regulations",
+    "nxt": "https://www.indynxt.com/Fan-Info/INDY-NXT-101/What-to-Know",
+    "sf": "https://superformula.net/sf3/race_taxonomy/2026/",
+    "sfl": "https://honda.racing/ja/super-formula-lights/calendar/sfl-2026",
+    "regional": "https://motorsports.jaf.or.jp/-/media/1/3375/3379/3400/3462/3463/3479/2026_jaf_sport_reg_race_20260101.pdf",
+    "formulaBeat": "https://formula-beat.com/results/formula-beat/2026-results/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-398b34e502432106",
+      "label": "Long jump",
+      "firstReviewBatch": "WIKI-I012",
+      "occurrences": [
+        "WIKI-OCC-0242"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "long-jump",
+      "variant": "field_horizontal_jump",
+      "sourceRefs": [
+        "wa",
+        "tokyo"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-c6f6244b41464947",
+      "label": "Triple jump",
+      "firstReviewBatch": "WIKI-I012",
+      "occurrences": [
+        "WIKI-OCC-0244"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "triple-jump",
+      "variant": "field_horizontal_jump",
+      "sourceRefs": [
+        "wa",
+        "beijing"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-c4e08da538c9038a",
+      "label": "High jump",
+      "firstReviewBatch": "WIKI-I012",
+      "occurrences": [
+        "WIKI-OCC-0246"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "high-jump",
+      "variant": "field_vertical_jump",
+      "sourceRefs": [
+        "wa",
+        "tokyo"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-045a755520e54805",
+      "label": "Pole vault",
+      "firstReviewBatch": "WIKI-I012",
+      "occurrences": [
+        "WIKI-OCC-0248"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "pole-vault",
+      "variant": "field_vertical_jump",
+      "sourceRefs": [
+        "wa",
+        "tokyo"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-316fa7a600357ed3",
+      "label": "Discus",
+      "firstReviewBatch": "WIKI-I012",
+      "occurrences": [
+        "WIKI-OCC-0251"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "discus-throw",
+      "variant": "field_throw",
+      "sourceRefs": [
+        "wa",
+        "beijing"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-d81ed9069a20d2e6",
+      "label": "Hammer throw",
+      "firstReviewBatch": "WIKI-I012",
+      "occurrences": [
+        "WIKI-OCC-0252"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "hammer-throw",
+      "variant": "field_throw",
+      "sourceRefs": [
+        "wa",
+        "beijing"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-a551dc005db85565",
+      "label": "Javelin",
+      "firstReviewBatch": "WIKI-I012",
+      "occurrences": [
+        "WIKI-OCC-0253"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "javelin-throw",
+      "variant": "field_throw",
+      "sourceRefs": [
+        "wa",
+        "beijing"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-e7deba1d72a70f2d",
+      "label": "Shot put",
+      "firstReviewBatch": "WIKI-I012",
+      "occurrences": [
+        "WIKI-OCC-0254"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "shot-put",
+      "variant": "field_throw",
+      "sourceRefs": [
+        "wa",
+        "tokyo"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-57a92370606e2a17",
+      "label": "Weight throw",
+      "firstReviewBatch": "WIKI-I012",
+      "occurrences": [
+        "WIKI-OCC-0262",
+        "WIKI-OCC-2372"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "weight-throw-wma",
+      "variant": "masters_standalone_or_pentathlon_component",
+      "sourceRefs": [
+        "wma"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-1a2ad807e046b1be",
+      "label": "800 metres",
+      "firstReviewBatch": "WIKI-I013",
+      "occurrences": [
+        "WIKI-OCC-0267"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "800m",
+      "variant": "track_flat",
+      "sourceRefs": [
+        "wa",
+        "beijing"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-12bd4251427c81a6",
+      "label": "1500 metres",
+      "firstReviewBatch": "WIKI-I013",
+      "occurrences": [
+        "WIKI-OCC-0269"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "1500m",
+      "variant": "track_flat",
+      "sourceRefs": [
+        "wa",
+        "beijing"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-bac594e11fc634b1",
+      "label": "Mile run",
+      "firstReviewBatch": "WIKI-I013",
+      "occurrences": [
+        "WIKI-OCC-0271"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "mile-track",
+      "variant": "track_flat",
+      "sourceRefs": [
+        "wa"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-f888108e1c608d45",
+      "label": "3000 metres",
+      "firstReviewBatch": "WIKI-I013",
+      "occurrences": [
+        "WIKI-OCC-0273"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "3000m",
+      "variant": "track_flat",
+      "sourceRefs": [
+        "wa"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-8571cf5b8d8efa15",
+      "label": "5000 metres",
+      "firstReviewBatch": "WIKI-I013",
+      "occurrences": [
+        "WIKI-OCC-0277"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "5000m",
+      "variant": "track_flat",
+      "sourceRefs": [
+        "wa",
+        "beijing"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-cb9ebacfde61866f",
+      "label": "10,000 metres",
+      "firstReviewBatch": "WIKI-I013",
+      "occurrences": [
+        "WIKI-OCC-0278"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "10000m",
+      "variant": "track_flat",
+      "sourceRefs": [
+        "wa",
+        "beijing"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-6e7e229cac49186a",
+      "label": "Half marathon",
+      "firstReviewBatch": "WIKI-I013",
+      "occurrences": [
+        "WIKI-OCC-0282"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "half-marathon-road",
+      "variant": "road_running",
+      "sourceRefs": [
+        "wa",
+        "road"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-6411ca44b63753f7",
+      "label": "60 metres",
+      "firstReviewBatch": "WIKI-I014",
+      "occurrences": [
+        "WIKI-OCC-0309"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "60m-flat",
+      "variant": "track_flat",
+      "sourceRefs": [
+        "wa",
+        "indoor"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-4014336838c77f91",
+      "label": "100 metres",
+      "firstReviewBatch": "WIKI-I014",
+      "occurrences": [
+        "WIKI-OCC-0310"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "100m-flat",
+      "variant": "track_flat",
+      "sourceRefs": [
+        "wa",
+        "beijing"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-d843f9f9a52b6d7b",
+      "label": "200 metres",
+      "firstReviewBatch": "WIKI-I014",
+      "occurrences": [
+        "WIKI-OCC-0311"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "200m-flat",
+      "variant": "track_flat",
+      "sourceRefs": [
+        "wa",
+        "beijing"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-bd2063dd26f7ba73",
+      "label": "400 metres",
+      "firstReviewBatch": "WIKI-I014",
+      "occurrences": [
+        "WIKI-OCC-0313"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "400m-flat",
+      "variant": "track_flat",
+      "sourceRefs": [
+        "wa",
+        "beijing"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-690e317b15518cb3",
+      "label": "4 × 100",
+      "firstReviewBatch": "WIKI-I015",
+      "occurrences": [
+        "WIKI-OCC-0325"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "relay-4x100m",
+      "variant": "track_relay",
+      "sourceRefs": [
+        "wa",
+        "beijing"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-1084dbd70ff93bd0",
+      "label": "4 × 400",
+      "firstReviewBatch": "WIKI-I015",
+      "occurrences": [
+        "WIKI-OCC-0327"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "relay-4x400m",
+      "variant": "track_relay",
+      "sourceRefs": [
+        "wa",
+        "beijing"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-1ee22cd5f787bcbc",
+      "label": "60 metres",
+      "firstReviewBatch": "WIKI-I015",
+      "occurrences": [
+        "WIKI-OCC-0338"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "60m-hurdles",
+      "variant": "track_hurdles",
+      "sourceRefs": [
+        "wa",
+        "tech"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-1822e0bf7af28dd2",
+      "label": "100 metres",
+      "firstReviewBatch": "WIKI-I015",
+      "occurrences": [
+        "WIKI-OCC-0339"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "100m-hurdles",
+      "variant": "track_hurdles",
+      "sourceRefs": [
+        "wa",
+        "tech",
+        "tokyo"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-1a7f11535d643d16",
+      "label": "110 metres",
+      "firstReviewBatch": "WIKI-I015",
+      "occurrences": [
+        "WIKI-OCC-0340"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "110m-hurdles",
+      "variant": "track_hurdles",
+      "sourceRefs": [
+        "wa",
+        "tech",
+        "tokyo"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-fa8520b9190770ba",
+      "label": "400 metres",
+      "firstReviewBatch": "WIKI-I015",
+      "occurrences": [
+        "WIKI-OCC-0341"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_discipline",
+      "researchRef": "400m-hurdles",
+      "variant": "track_hurdles",
+      "sourceRefs": [
+        "wa",
+        "tech",
+        "beijing"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-eca835b1f467e9df",
+      "label": "High bar",
+      "firstReviewBatch": "WIKI-I061",
+      "occurrences": [
+        "WIKI-OCC-1445"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": "WIKI-a9b4dc26c212516d",
+      "recordKind": "artistic_apparatus",
+      "researchRef": "horizontal-bar",
+      "variant": "mens_artistic",
+      "sourceRefs": [
+        "mag",
+        "apparatusRules"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-d44e88b9ebeff5ca",
+      "label": "Parallel bars",
+      "firstReviewBatch": "WIKI-I061",
+      "occurrences": [
+        "WIKI-OCC-1446"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": "WIKI-a9b4dc26c212516d",
+      "recordKind": "artistic_apparatus",
+      "researchRef": "parallel-bars",
+      "variant": "mens_artistic",
+      "sourceRefs": [
+        "mag",
+        "apparatusRules"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-c59f860409494579",
+      "label": "Pommel horse",
+      "firstReviewBatch": "WIKI-I061",
+      "occurrences": [
+        "WIKI-OCC-1447"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": "WIKI-a9b4dc26c212516d",
+      "recordKind": "artistic_apparatus",
+      "researchRef": "pommel-horse",
+      "variant": "mens_artistic",
+      "sourceRefs": [
+        "mag",
+        "apparatusRules"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-324a3d2a2b467431",
+      "label": "Still rings",
+      "firstReviewBatch": "WIKI-I061",
+      "occurrences": [
+        "WIKI-OCC-1448"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": "WIKI-a9b4dc26c212516d",
+      "recordKind": "artistic_apparatus",
+      "researchRef": "still-rings",
+      "variant": "mens_artistic",
+      "sourceRefs": [
+        "mag",
+        "apparatusRules"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-1535a1b0eecac67a",
+      "label": "Balance beam",
+      "firstReviewBatch": "WIKI-I061",
+      "occurrences": [
+        "WIKI-OCC-1450"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": "WIKI-a9b4dc26c212516d",
+      "recordKind": "artistic_apparatus",
+      "researchRef": "balance-beam",
+      "variant": "womens_artistic",
+      "sourceRefs": [
+        "wag",
+        "apparatusRules"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-1ca0f7c93c22761e",
+      "label": "Uneven bars",
+      "firstReviewBatch": "WIKI-I061",
+      "occurrences": [
+        "WIKI-OCC-1451"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": "WIKI-a9b4dc26c212516d",
+      "recordKind": "artistic_apparatus",
+      "researchRef": "uneven-bars",
+      "variant": "womens_artistic",
+      "sourceRefs": [
+        "wag",
+        "apparatusRules"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-6a0bc4dfff6d956e",
+      "label": "Floor",
+      "firstReviewBatch": "WIKI-I061",
+      "occurrences": [
+        "WIKI-OCC-1453"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": "WIKI-a9b4dc26c212516d",
+      "recordKind": "artistic_apparatus",
+      "researchRef": "floor-exercise",
+      "variant": "mens_and_womens_codes_separate",
+      "sourceRefs": [
+        "mag",
+        "wag",
+        "apparatusRules"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-ec0fee5c1632e821",
+      "label": "Vault",
+      "firstReviewBatch": "WIKI-I061",
+      "occurrences": [
+        "WIKI-OCC-1454"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": "WIKI-a9b4dc26c212516d",
+      "recordKind": "artistic_apparatus",
+      "researchRef": "vault",
+      "variant": "mens_and_womens_codes_separate",
+      "sourceRefs": [
+        "mag",
+        "wag",
+        "apparatusRules"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-004d505aa714eae0",
+      "label": "Ball",
+      "firstReviewBatch": "WIKI-I061",
+      "occurrences": [
+        "WIKI-OCC-1459"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": "WIKI-80746445b3bdc2d7",
+      "recordKind": "rhythmic_apparatus",
+      "researchRef": "rhythmic-ball",
+      "variant": "apparatus_individual_or_dated_group_program",
+      "sourceRefs": [
+        "rhythmic"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-b38f3509f554d5b6",
+      "label": "Clubs",
+      "firstReviewBatch": "WIKI-I061",
+      "occurrences": [
+        "WIKI-OCC-1460"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": "WIKI-80746445b3bdc2d7",
+      "recordKind": "rhythmic_apparatus",
+      "researchRef": "rhythmic-clubs",
+      "variant": "apparatus_individual_or_dated_group_program",
+      "sourceRefs": [
+        "rhythmic"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-2854a971ef8c98c8",
+      "label": "Hoop",
+      "firstReviewBatch": "WIKI-I061",
+      "occurrences": [
+        "WIKI-OCC-1461"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": "WIKI-80746445b3bdc2d7",
+      "recordKind": "rhythmic_apparatus",
+      "researchRef": "rhythmic-hoop",
+      "variant": "apparatus_individual_or_dated_group_program",
+      "sourceRefs": [
+        "rhythmic"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-3e3927705fc4a182",
+      "label": "Ribbon",
+      "firstReviewBatch": "WIKI-I061",
+      "occurrences": [
+        "WIKI-OCC-1462"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": "WIKI-80746445b3bdc2d7",
+      "recordKind": "rhythmic_apparatus",
+      "researchRef": "rhythmic-ribbon",
+      "variant": "apparatus_individual_or_dated_group_program",
+      "sourceRefs": [
+        "rhythmic"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-4c9f37f32a89aa87",
+      "label": "Formula One",
+      "firstReviewBatch": "WIKI-I064",
+      "occurrences": [
+        "WIKI-OCC-1521"
+      ],
+      "parentHeadingId": "WIKI-H054",
+      "parentCandidateId": "WIKI-6548d041f1ac8667",
+      "recordKind": "single_seater_competition",
+      "researchRef": "fia-f1",
+      "variant": "series",
+      "sourceRefs": [
+        "f1"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-2c27361b486703f3",
+      "label": "Formula E",
+      "firstReviewBatch": "WIKI-I064",
+      "occurrences": [
+        "WIKI-OCC-1522"
+      ],
+      "parentHeadingId": "WIKI-H054",
+      "parentCandidateId": "WIKI-6548d041f1ac8667",
+      "recordKind": "single_seater_competition",
+      "researchRef": "fia-formula-e",
+      "variant": "world_championship_electric",
+      "sourceRefs": [
+        "fe"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-3e384c0d374db92c",
+      "label": "Formula Two",
+      "firstReviewBatch": "WIKI-I064",
+      "occurrences": [
+        "WIKI-OCC-1523"
+      ],
+      "parentHeadingId": "WIKI-H054",
+      "parentCandidateId": "WIKI-6548d041f1ac8667",
+      "recordKind": "single_seater_competition",
+      "researchRef": "fia-f2",
+      "variant": "series",
+      "sourceRefs": [
+        "singleSeater"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-09c656beb31683b6",
+      "label": "Formula Three",
+      "firstReviewBatch": "WIKI-I064",
+      "occurrences": [
+        "WIKI-OCC-1524"
+      ],
+      "parentHeadingId": "WIKI-H054",
+      "parentCandidateId": "WIKI-6548d041f1ac8667",
+      "recordKind": "single_seater_competition",
+      "researchRef": "fia-f3",
+      "variant": "series",
+      "sourceRefs": [
+        "f3",
+        "singleSeater"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-2156e2a8d9ef16f1",
+      "label": "Formula Student",
+      "firstReviewBatch": "WIKI-I064",
+      "occurrences": [
+        "WIKI-OCC-1527"
+      ],
+      "parentHeadingId": "WIKI-H054",
+      "parentCandidateId": "WIKI-6548d041f1ac8667",
+      "recordKind": "single_seater_competition",
+      "researchRef": "imeche-formula-student",
+      "variant": "student_engineering_competition_scoring_separate",
+      "sourceRefs": [
+        "student"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-c7450574c3f032de",
+      "label": "IndyCar Series",
+      "firstReviewBatch": "WIKI-I064",
+      "occurrences": [
+        "WIKI-OCC-1530"
+      ],
+      "parentHeadingId": "WIKI-H054",
+      "parentCandidateId": "WIKI-6548d041f1ac8667",
+      "recordKind": "single_seater_competition",
+      "researchRef": "indycar",
+      "variant": "series",
+      "sourceRefs": [
+        "indy"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-a609dd167ea95888",
+      "label": "Indy NXT",
+      "firstReviewBatch": "WIKI-I064",
+      "occurrences": [
+        "WIKI-OCC-1531"
+      ],
+      "parentHeadingId": "WIKI-H054",
+      "parentCandidateId": "WIKI-6548d041f1ac8667",
+      "recordKind": "single_seater_competition",
+      "researchRef": "indy-nxt",
+      "variant": "development_series",
+      "sourceRefs": [
+        "nxt"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-03edc65e10f8cbe7",
+      "label": "Super Formula Championship",
+      "firstReviewBatch": "WIKI-I064",
+      "occurrences": [
+        "WIKI-OCC-1532"
+      ],
+      "parentHeadingId": "WIKI-H054",
+      "parentCandidateId": "WIKI-6548d041f1ac8667",
+      "recordKind": "single_seater_competition",
+      "researchRef": "super-formula",
+      "variant": "series",
+      "sourceRefs": [
+        "sf"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-0478e08e15046b76",
+      "label": "Super Formula Lights",
+      "firstReviewBatch": "WIKI-I065",
+      "occurrences": [
+        "WIKI-OCC-1533"
+      ],
+      "parentHeadingId": "WIKI-H054",
+      "parentCandidateId": "WIKI-6548d041f1ac8667",
+      "recordKind": "single_seater_competition",
+      "researchRef": "super-formula-lights",
+      "variant": "development_series",
+      "sourceRefs": [
+        "sfl"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-7a29bd642a4c1bb5",
+      "label": "Formula Regional Japanese Championship",
+      "firstReviewBatch": "WIKI-I065",
+      "occurrences": [
+        "WIKI-OCC-1534"
+      ],
+      "parentHeadingId": "WIKI-H054",
+      "parentCandidateId": "WIKI-6548d041f1ac8667",
+      "recordKind": "single_seater_competition",
+      "researchRef": "formula-regional-japan",
+      "variant": "series",
+      "sourceRefs": [
+        "regional"
+      ],
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-d3b2c169104ec3a3",
+      "label": "Formula Beat",
+      "firstReviewBatch": "WIKI-I065",
+      "occurrences": [
+        "WIKI-OCC-1535"
+      ],
+      "parentHeadingId": "WIKI-H054",
+      "parentCandidateId": "WIKI-6548d041f1ac8667",
+      "recordKind": "single_seater_competition",
+      "researchRef": "formula-beat",
+      "variant": "series",
+      "sourceRefs": [
+        "formulaBeat"
+      ],
+      "canonicalId": null
+    }
+  ]
+}

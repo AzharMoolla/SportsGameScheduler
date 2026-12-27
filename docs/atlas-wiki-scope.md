@@ -138,13 +138,17 @@ lookup, including WPA pool disciplines, Paralympic codes and the four World
 Archery disciplines. This reuses the profile identity and keeps archive records intact.
 The [standalone sport review](data/atlas-wiki-standalone-sport-review.json) resolved
 21 first-pass sport candidates. Thirteen were admitted for research and eight reuse
-a supported existing identity where their scope matches. 93 identities have a staged
-dossier across 73 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
+a supported existing identity where their scope matches. 109 identities have a staged
+dossier across 85 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
 preserves prior research outside the frozen denominator. The [sprint canoe format receipt](atlas-dossier-canoe-sprint.md)
 at WIKI-D360 documents a boat class within canoe sprint while its frozen identity remains a format candidate. The [profile queue](../scripts/atlas/wiki-queue.mjs) derives ready draft work
 from accepted candidates and links existing drafts by pack. Run
 `node scripts/atlas/wiki-queue.mjs WIKI-D222` to see one pack, or use the command
-without an ID for all actionable packs. Production identity and publication gates stay closed. These links preserve all candidates and source occurrences. Later
+without an ID for all actionable packs. The [nested scope review](data/atlas-wiki-nested-scope-review.json)
+links 49 additional frozen candidates as track and field disciplines,
+gymnastics apparatus or motorsport competition series. They use their parent
+research scope and preserve their specific event or series identity. Production
+identity and publication gates stay closed. These links preserve all candidates and source occurrences. Later
 evidence remains available through the source/provenance index and the prior 40 follow-up
 IDs. Unmatched existing labels first get alias/heading/format review; genuine extras stay
 in the extension backlog. Reusing an old fact is useful, but earns no new discovery credit.
@@ -221,6 +225,16 @@ different acceptance target, so it supplies no like-for-like token or speed comp
 The [Milano Cortina Paralympic edition receipt](atlas-milano-cortina-2026-paralympic-bundle.json)
 stores one 40-market directory and links one dated medal event per sport. Named
 services, audio, highlights and exact-session entitlement are separate fields.
+
+The [Budapest athletics receipt](atlas-world-athletics-budapest-2026-bundle.json)
+links twelve finals to one edition, 40 markets and the same official results book.
+Nineteen markets have a named historical service with scopes ranging from a
+single announced final to all three sessions. The results book gives actual
+starts. The original published schedule remains a separate observation. A
+site-header date can conflict with both the organizer announcement and the
+result book, so check those before advancing an event date. The first-party
+report counts 192 million live and delayed broadcast views across the edition
+and 61,671 tickets purchased. Neither metric represents unique people.
 
 The [affinity rule-source review](atlas-affinity-primary-rules-20261227.md)
 adds current sourced comparisons for MLB/MCC and NFL/rugby union, with holds

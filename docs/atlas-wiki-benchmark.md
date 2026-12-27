@@ -7,7 +7,7 @@ accepted identity scopes and completed dossier evidence are different units.
 | --- | --- | --- |
 | WIKI-I009–I028, grouped official sources | 20 batches, 487 candidate IDs and 548 occurrences in 26 minutes | From the prior I008 receipt to I028. This is elapsed time including unrelated checks between receipts. |
 | WIKI-I005–I105, whole new candidate pass | 101 batches, 2,113 candidate IDs and 2,502 occurrences | About 89 minutes between the first and last newly saved receipts. Work before the first save is outside the interval. The four earlier receipts brought the frozen total to 2,176 candidates and 2,605 occurrences. |
-| Thirty-four two-dossier batches | 68 scoped drafts, median 4m14.5s per pair, range 2m03s–6m34s | Self-reported elapsed time per pair. Workers sometimes ran in parallel. Search phrases are a workload proxy and include issued phrases in one failed mixed search. |
+| Forty-two two-dossier batches | 84 scoped drafts, median 4m2.5s per pair, range 1m45s–6m34s | Self-reported elapsed time per pair. Workers sometimes ran in parallel. Search phrases are a workload proxy and include issued phrases in one failed mixed search. |
 
 ## Dossier samples
 
@@ -47,6 +47,14 @@ accepted identity scopes and completed dossier evidence are different units.
 | Kaisa, Miniature golf | 3m 38s | 49 |
 | Ssireum, Capoeira | 3m 38s | 48 |
 | Woodball, Stone skipping | 2m 03s | 9 |
+| Camel racing, Gungdo | 2m 31s | 32 |
+| Gillidanda, Canyoning | 3m 05s | 34 |
+| Slingshotting, Strongman | 2m 13s | 8 |
+| Real Tennis, Road tennis | 3m 04s | 46 |
+| Cricket, Table Cricket | 2m 07s | 7 |
+| Rugby union, American football | 4m 16s | 55 |
+| Artistic gymnastics, Rhythmic gymnastics | 3m 37s | 59 |
+| Water polo, Gaelic football | 1m 45s | 8 |
 
 Median issued search phrases per pair was 38. Primary sources, local guide
 reuse and direct URL checks vary by subject. Search phrases are different

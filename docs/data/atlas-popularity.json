@@ -5,6 +5,11 @@
   "nextReviewAt": "2027-03-17",
   "globalRankComplete": false,
   "sources": {
+    "eyUkFollowership2025": {"url":"https://www.ey.com/content/dam/ey-unified-site/ey-com/en-uk/newsroom/2025/12/ey-parthenon-uk-sports-engagement-index-december-2025.pdf#page=10","methodologyUrl":"https://www.ey.com/content/dam/ey-unified-site/ey-com/en-uk/newsroom/2025/12/ey-parthenon-uk-sports-engagement-index-december-2025.pdf#page=4","quality":"primary_research_provider_public_summary","retrievedAt":"2026-12-27"},
+    "gikSportsDe2026": {"url":"https://gik.media/b4p-trends-esports-gaming-2026-neue-spiele-alte-liebe-sportnation-deutschland-in-bewegung/","quality":"primary_research_provider_public_summary","publishedAt":"2026-05-20","retrievedAt":"2026-12-27"},
+    "ibopeBrazilWomen2025": {"url":"https://www.iboperepucom.com/media/2026/03/IBOPE-Repucom-Estudo-Women-and-Sports-2026.pdf#page=8","quality":"primary_research_provider_public_summary","retrievedAt":"2026-12-27"},
+    "rmAflClubSupport2026": {"url":"https://www.roymorgan.com/findings/10329-afl-supporter-ladder-september-2026","quality":"primary_research_provider_public_summary","retrievedAt":"2026-12-27"},
+    "rmNrlClubSupport2026": {"url":"https://www.roymorgan.com/findings/10334-nrl-supporters-june-2026","quality":"primary_research_provider_public_summary","publishedAt":"2026-09-18","retrievedAt":"2026-12-27"},
     "ipsosFrance2026": {"url":"https://www.ipsos.com/sites/default/files/ct/news/documents/2026-05/enquete-football-2026-rapport-complet.pdf#page=3","quality":"primary_pollster_full_report","requiredCredit":"Étude Ipsos réalisée via l’omnibus Ipsos.Digital","retrievedAt":"2026-12-27"},
     "crsJapan2026": {"url":"https://crs.or.jp/data/pdf/sports26.pdf","quality":"primary_pollster_report","retrievedAt":"2026-12-27"},
     "jsaViewing2025": {"url":"https://www.mext.go.jp/sports/content/260313-spt_kensport01-000048203_2.pdf#page=20","quality":"government_survey_report","retrievedAt":"2026-12-27"},
@@ -64,6 +69,188 @@
     {"id":"icc-mens-cricket-world-cup","sport":"cricket","kind":"tournament","source":"icc2023","metric":"live_viewing_minutes","value":1000000000000,"qualifier":"over","unit":"viewer_minutes","market":"global_claim","period":"2023 edition","comparableCohort":null}
   ],
   "surveyCohorts": [
+    {
+      "id": "sport-followership-uk-ey-2025-08",
+      "source": "eyUkFollowership2025",
+      "market": "GB",
+      "populationGeographicScope": "United Kingdom including Northern Ireland",
+      "fieldwork": {
+        "startMonth": "2025-08",
+        "endMonth": "2025-09"
+      },
+      "population": "UK resident adults 18 and older",
+      "sampleSize": 4002,
+      "metric": "reported followership at least sometimes over the last 12 months",
+      "unit": "publisher ordinal rank",
+      "rankScope": "first eight categories from a ranked table of fifteen among more than 120 sports considered",
+      "observations": [
+        {
+          "subject": "soccer",
+          "order": 1
+        },
+        {
+          "subject": "formula_1",
+          "order": 2
+        },
+        {
+          "subject": "tennis",
+          "order": 3
+        },
+        {
+          "subject": "athletics",
+          "order": 4
+        },
+        {
+          "subject": "boxing",
+          "order": 5
+        },
+        {
+          "subject": "rugby_union",
+          "order": 6
+        },
+        {
+          "subject": "cricket",
+          "order": 7
+        },
+        {
+          "subject": "golf",
+          "order": 8
+        }
+      ],
+      "usage": "internal research only",
+      "caveat": "No audience shares in this table. Formula 1 is a named series in the source categories. Followership includes TV, news and social media."
+    },
+    {
+      "id": "sport-interest-de-gik-2026-02",
+      "source": "gikSportsDe2026",
+      "market": "DE",
+      "fieldwork": {
+        "startMonth": "2026-02",
+        "endMonth": "2026-03"
+      },
+      "population": "German online population aged 16 and older",
+      "sampleSize": 1044,
+      "metric": "published sport-interest shares",
+      "unit": "percent",
+      "rankScope": "partial source release",
+      "observations": [
+        {
+          "subject": "soccer",
+          "value": 70,
+          "approximate": true,
+          "order": 1
+        },
+        {
+          "subject": "esports",
+          "value": 27
+        }
+      ],
+      "usage": "internal research only",
+      "caveat": "Overall esports rank is undisclosed. Second for under-30s is a different reported population."
+    },
+    {
+      "id": "sport-interest-connected-women-br-ibope-2025",
+      "source": "ibopeBrazilWomen2025",
+      "market": "BR",
+      "fieldwork": {
+        "year": 2025
+      },
+      "sampleSize": null,
+      "population": "Brazilian connected women in Sponsorlink 2025, precise fieldwork and sample size open",
+      "metric": "self-reported interest or fandom among women",
+      "unit": "percent",
+      "rankScope": "five named leading modalities in public report",
+      "observations": [
+        {
+          "subject": "artistic_gymnastics",
+          "value": 72,
+          "order": 1
+        },
+        {
+          "subject": "volleyball",
+          "value": 69,
+          "order": 2
+        },
+        {
+          "subject": "swimming",
+          "value": 64,
+          "order": 3
+        },
+        {
+          "subject": "beach_volleyball",
+          "value": 64,
+          "order": 3
+        },
+        {
+          "subject": "soccer",
+          "value": 64,
+          "order": 3
+        }
+      ],
+      "usage": "internal research only",
+      "caveat": "Ties reflect whole-percent reporting. No all-population or audience claim. Questionnaire and reuse clearance pending."
+    },
+    {
+      "id": "club-support-au-roy-morgan-afl-2026-06",
+      "source": "rmAflClubSupport2026",
+      "market": "AU",
+      "fieldwork": {
+        "startMonth": "2025-07",
+        "endMonth": "2026-06"
+      },
+      "population": "Australia residents aged 14 and older",
+      "sampleSize": 59959,
+      "metric": "estimated supporters of named club",
+      "unit": "estimated_people",
+      "usage": "internal research only",
+      "caveat": "Weighted survey estimate, not TV viewership or worldwide club fanbase.",
+      "rankScope": "top three within AFL",
+      "observations": [
+        {
+          "subject": "sydney_swans",
+          "value": 1131000,
+          "order": 1
+        },
+        {
+          "subject": "brisbane_lions",
+          "value": 1065000,
+          "order": 2
+        },
+        {
+          "subject": "collingwood",
+          "value": 920000,
+          "order": 3
+        }
+      ]
+    },
+    {
+      "id": "club-support-au-roy-morgan-nrl-2026-06",
+      "source": "rmNrlClubSupport2026",
+      "market": "AU",
+      "fieldwork": {
+        "startMonth": "2025-07",
+        "endMonth": "2026-06"
+      },
+      "population": "Australia residents aged 14 and older",
+      "sampleSize": 59959,
+      "metric": "estimated supporters of named club",
+      "unit": "estimated_people",
+      "usage": "internal research only",
+      "caveat": "Weighted survey estimate, not TV viewership or worldwide club fanbase.",
+      "rankScope": "top two within NRL",
+      "observations": [
+        {
+          "subject": "brisbane_broncos",
+          "value": 1405000,
+          "order": 1
+        },
+        {
+          "subject": "melbourne_storm",
+          "value": 1081000,
+          "order": 2
+        }
+      ]
+    },
     {
       "id": "sport-usual-following-fr-ipsos-2026-05",
       "source": "ipsosFrance2026",

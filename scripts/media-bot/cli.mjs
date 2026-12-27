@@ -414,7 +414,11 @@ async function runUnlocked(argv) {
       const snapshotTime = snapshot.capturedAt.replaceAll(':', '-')
       const snapshotPlatform = targets.map(target => target.platform).sort().join('-') || 'preview'
       const snapshotName = `roundup-daily-input-${snapshotTime}-${snapshotPlatform}.json`
-      writeFileSync(path.join(opts.outDir, snapshotName), JSON.stringify(snapshot, null, 2)+'\n', { flag: 'wx' })
+      try {
+        writeFileSync(path.join(opts.outDir, snapshotName), JSON.stringify(snapshot, null, 2)+'\n', { flag: 'wx' })
+      } catch {
+        console.warn('[silbo-media-bot] Selection audit snapshot was not saved')
+      }
     }
     const manifestOut = path.join(opts.outDir, `roundup-${opts.mode}.json`)
     writeFileSync(
