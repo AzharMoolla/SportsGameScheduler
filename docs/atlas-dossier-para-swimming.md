@@ -1,0 +1,34 @@
+# Para swimming research dossier
+
+Reviewed 27 December 2026. Accepted candidate `WIKI-cf051db2903d82c2`, frozen
+occurrence `WIKI-OCC-2336`, first review [WIKI-I099](data/atlas-wiki-i099-first-review.json),
+pack `WIKI-D419`. Archive subject `SP-0371`. The sample is men’s 50 m freestyle S9 at the 2026 World Para Swimming European Championships in Kocaeli.
+
+| Facet | Evidence and coverage |
+| --- | --- |
+| Identity | Para swimming groups eligible athletes into sport classes and competitions by stroke, distance and draw. The sample is an S9 men’s freestyle pool final. Its result applies to that class and distance. [World Para Swimming classification](https://www.paralympic.org/swimming/classification) |
+| History | Swimming was part of the inaugural Paralympic Games in Rome in 1960. World Para Swimming dates its European championship series to Reykjavík 2009. [IPC history](https://www.paralympic.org/rome-1960), [World Para Swimming edition preview](https://www.paralympic.org/news/swimming-european-championships-kocaeli-2026-ready-host-best-road-la28) |
+| Rules | S designates freestyle, backstroke and butterfly classes, SB breaststroke and SM individual medley. Classification evaluates how eligible impairments affect the relevant swimming tasks, and rules account for adaptations to starts and finishes. [World Para Swimming classification](https://www.paralympic.org/swimming/classification), [World Para Swimming sport overview](https://www.paralympic.org/swimming/about) |
+| Beginner guide | Read the class and distance together. Watch the reaction at the start, the breakout and the touch. The 50 m freestyle sample has a single length in the long-course programme. [World Para Swimming discipline](https://www.paralympic.org/swimming/about), [Kocaeli programme](https://www.paralympic.org/sites/default/files/2026-05/2026_05_08_%20Kocaeli%202026%20Event%20Programme%20V1.pdf) |
+| Organizations and competitions | World Para Swimming governs and publishes this European championship. Keep the European Championships, World Series and Paralympic programme as distinct events and coverage scopes. [WPS event page](https://www.paralympic.org/swimming/kocaeli-2026), [World Series calendar](https://www.paralympic.org/news/world-para-swimming-reveals-world-series-2026-calendar) |
+| Calendar and precision | The edition ran 7–12 September and this Day 1 final took place on 7 September 2026 in `Europe/Istanbul`. FINP lists 19:48 without identifying a timezone alongside that entry. Keep the result at date/session precision and preserve the time as unnormalised evidence. [WPS edition dates](https://www.paralympic.org/swimming/kocaeli-2026), [FINP stream and race timetable](https://www.finp.it/kocaeli-2026-ndash-european-para-swimming-championships.-dirette-streaming-ufficiali-ndash-paralympics) |
+| Venue | Gebze Olympic Swimming Pool in Kocaeli, Türkiye. Venue-level geolocation is supported. Lane-level video indexing and exact facility coordinates remain open. [WPS venue](https://www.paralympic.org/swimming/kocaeli-2026) |
+| Titles and athletes | Italy’s Simone Barlaam won men’s 50 m freestyle S9 in 24.59 seconds. Store this exact title with its class and gender. The organizer lists a results book. [FINP Day 1 results](https://www.finp.it/europei-kocaeli-2026-partenza-con-il-botto-lrsquoitalia-6-ori-3-argenti-e-1-bronzo-nel-day-1), [Türkiye NPC Day 1 report](https://www.tmpk.org.tr/kocaeli-2026/kocaeli-2026da-ilk-gun-defne-kurt-avrupa-sampiyonu-umut-unluden-gumus-madalya/), [WPS results index](https://www.paralympic.org/swimming/results) |
+| Viewing | World Para Swimming announced YouTube coverage and the Paralympics channel lists a Day 1 finals replay. FINP points to the finals stream and gives the exact race in its Italian guide. A race chapter and current country entitlement are unverified. [WPS coverage preview](https://www.paralympic.org/news/swimming-european-championships-kocaeli-2026-ready-host-best-road-la28), [Day 1 final-session asset](https://www.youtube.com/watch?v=uRfu_Pmkpmc) |
+| Audience | The organiser’s September preview expected over 400 athletes from 38 nations. Store this as anticipated participation. Session attendance, stream viewers and local audience measures are open. [WPS pre-event figures](https://www.paralympic.org/news/swimming-european-championships-kocaeli-2026-ready-host-best-road-la28) |
+| Photo lead | Eponimm photographed the women’s 50 m freestyle S11 first heat at the Paris 2024 Paralympics. Commons lists CC BY 4.0. Keep women’s S11 and the actual edition in the caption, credit the photographer, link the license and indicate changes. The 2026 S9 final photo rights remain open. [Exact race photo](https://commons.wikimedia.org/wiki/File:PG2024-swimming-women-50m-freestyle-S11-heat1-02.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Discovery context | Connect swimming fans through familiar strokes and distances. A race guide can explain class prefixes and show why adjacent finals in the same session may have separate records and adaptations. [World Para Swimming classification](https://www.paralympic.org/swimming/classification) |
+
+## Viewing coverage
+
+Each code in the [40-market panel](data/atlas-wiki-research-plan.json) appears once. Current playback is a separate field from historical coverage or a public listing.
+
+| Markets | Scoped evidence and destination |
+| --- | --- |
+| IT | FINP published a local-language guide with the exact race and linked the Paralympics Day 1 finals stream. This is a historical viewing lead. Current playback and any race chapter remain unknown. [FINP guide](https://www.finp.it/kocaeli-2026-ndash-european-para-swimming-championships.-dirette-streaming-ufficiali-ndash-paralympics), [Day 1 final-session asset](https://www.youtube.com/watch?v=uRfu_Pmkpmc) |
+| TR | The host NPC published exact Day 1 results. IPC coverage supplies the event’s stream lead. A Turkish broadcaster agreement, local replay rights and current playback remain open. [Host NPC results](https://www.tmpk.org.tr/kocaeli-2026/kocaeli-2026da-ilk-gun-defne-kurt-avrupa-sampiyonu-umut-unluden-gumus-madalya/), [WPS coverage](https://www.paralympic.org/news/swimming-european-championships-kocaeli-2026-ready-host-best-road-la28) |
+| AE AR AT AU BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE IN JP KE KR LU MA MX NG NL NO NZ PL PT QA RU SA SE US ZA | Exact local provider, rights or playback remain unknown. Keep the IPC Day 1 finals asset without assigning it to these territories. [Day 1 final-session asset](https://www.youtube.com/watch?v=uRfu_Pmkpmc) |
+
+## Maintenance
+
+Key by edition, session, class, distance, stroke and draw. Keep the Italy schedule timestamp unnormalised until a local-time source resolves it. Revalidate assets before viewer use. Compare future rights at the new edition level.

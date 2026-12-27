@@ -40,12 +40,57 @@ export function profileQueue(plan, acceptance) {
   }
 }
 
+export function candidateProgress(baseline, firstReviews, acceptance, standalone, nested) {
+  const candidateIds = new Set(baseline.candidates.map(row => row.id))
+  const reviews = new Map(firstReviews.flatMap(sheet => sheet.records.map(row => [row.candidateId, row.decision])))
+  if (reviews.size !== candidateIds.size || reviews.size !== firstReviews.reduce((n, sheet) => n + sheet.records.length, 0)
+      || [...reviews.keys()].some(id => !candidateIds.has(id))) {
+    throw new Error('First reviews do not cover each frozen candidate once')
+  }
+
+  const laterStages = new Map()
+  const record = (id, stage) => {
+    if (!candidateIds.has(id) || laterStages.has(id)) throw new Error('Unknown or repeated candidate decision: ' + id)
+    laterStages.set(id, stage)
+  }
+  for (const entry of acceptance.records) {
+    record(entry.candidateId, entry.dossier ? 'admittedWithDraft' : 'admittedAwaitingDraft')
+    for (const alias of entry.sameScopeWikiCandidates ?? []) record(alias.candidateId, 'reusesAdmittedProfile')
+  }
+  const admitted = new Set(acceptance.records.map(entry => entry.candidateId))
+  for (const entry of standalone.records) {
+    if (!admitted.has(entry.acceptedTargetCandidateId)) throw new Error('Missing target for ' + entry.candidateId)
+    if (entry.candidateId !== entry.acceptedTargetCandidateId) record(entry.candidateId, 'reusesAdmittedProfile')
+  }
+  for (const entry of nested.records) record(entry.candidateId, 'retainedWithinParentScope')
+
+  const stages = { admittedWithDraft: 0, admittedAwaitingDraft: 0, reusesAdmittedProfile: 0, retainedWithinParentScope: 0, firstReviewOnly: 0 }
+  const firstReviewOnlyByDecision = {}
+  for (const [id, decision] of reviews) {
+    const stage = laterStages.get(id) ?? 'firstReviewOnly'
+    stages[stage]++
+    if (stage === 'firstReviewOnly') firstReviewOnlyByDecision[decision] = (firstReviewOnlyByDecision[decision] ?? 0) + 1
+  }
+  return { scopeVersion: baseline.scopeVersion, sourceRevision: baseline.source.revision,
+    candidateCount: candidateIds.size, firstReviewBatchCount: firstReviews.length, stages, firstReviewOnlyByDecision }
+}
+
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const queue = profileQueue(load('research-plan'), load('accepted-research-identities'))
+  const plan = load('research-plan')
+  const acceptance = load('accepted-research-identities')
   const filter = process.argv[2]
-  const result = filter === '--all' ? queue
-    : filter ? queue.packs.find(pack => pack.id === filter.toUpperCase())
-      : { counts: queue.counts, packs: queue.actionable }
+  let result
+  if (filter === '--scope') {
+    const firstReviews = plan.reconciliationBatches.filter(batch => batch.candidateIds)
+      .map(batch => load(batch.id.slice(5).toLowerCase() + '-first-review'))
+    result = candidateProgress(load('baseline'), firstReviews, acceptance,
+      load('standalone-sport-review'), load('nested-scope-review'))
+  } else {
+    const queue = profileQueue(plan, acceptance)
+    result = filter === '--all' ? queue
+      : filter ? queue.packs.find(pack => pack.id === filter.toUpperCase())
+        : { counts: queue.counts, packs: queue.actionable }
+  }
   if (!result) throw new Error('Unknown dossier pack: '+filter)
   console.log(JSON.stringify(result, null, 2))
 }

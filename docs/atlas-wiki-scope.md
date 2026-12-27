@@ -140,13 +140,13 @@ The [standalone sport review](data/atlas-wiki-standalone-sport-review.json) reso
 21 first-pass sport candidates. Thirteen were admitted for research and eight reuse
 a supported existing identity where their scope matches. A follow-up added Racewalking,
 Blind baseball and Five-pin bowling. The second Wikipedia Blind baseball candidate
-reuses the WBSC profile, with both source occurrences traceable. 160 identities have a staged
-dossier across 116 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
+reuses the WBSC profile, with both source occurrences traceable. 192 identities have a staged
+dossier across 122 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
 preserves prior research outside the frozen denominator. The [sprint canoe format receipt](atlas-dossier-canoe-sprint.md)
 at WIKI-D360 documents a boat class within canoe sprint while its frozen identity remains a format candidate. The [profile queue](../scripts/atlas/wiki-queue.mjs) derives ready draft work
 from accepted candidates and links existing drafts by pack. Run
 `node scripts/atlas/wiki-queue.mjs WIKI-D222` to see one pack, or use the command
-without an ID for all actionable packs. The [nested scope review](data/atlas-wiki-nested-scope-review.json)
+without an ID for all actionable packs. Run `node scripts/atlas/wiki-queue.mjs --scope` for a once-only inventory count that separates admitted subjects, inherited coverage and first review. The [nested scope review](data/atlas-wiki-nested-scope-review.json)
 links 55 additional frozen candidates as track and field disciplines,
 gymnastics apparatus, motorsport competition series or cricket formats. They use their parent
 research scope and preserve their specific event or series identity. Production

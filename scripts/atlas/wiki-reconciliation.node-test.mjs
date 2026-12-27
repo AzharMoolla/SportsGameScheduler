@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import {createHash} from 'node:crypto'
 import {readFileSync} from 'node:fs'
 import test from 'node:test'
-import { profileQueue } from './wiki-queue.mjs'
+import { candidateProgress, profileQueue } from './wiki-queue.mjs'
 
 const read = path => readFileSync(new URL('../../'+path, import.meta.url), 'utf8')
 const load = part => JSON.parse(read('docs/data/atlas-wiki-'+part+'.json'))
@@ -240,6 +240,22 @@ test('nested sporting objects have one source identity and no duplicate profile 
   assert.equal(queue.counts.acceptedSubjects, acceptance.counts.acceptedResearchIdentities)
   assert.equal(queue.counts.subjectsWithoutDrafts + acceptance.counts.dossiersWithStagedEvidence, queue.counts.acceptedSubjects)
   assert.ok(queue.actionable.every(pack => pack.pending && pack.subjects.some(subject => !subject.dossier)))
+})
+
+test('frozen candidates count once regardless of review, alias and admission history', () => {
+  const firstReviews = plan.reconciliationBatches.filter(batch => batch.candidateIds)
+    .map(batch => load(batch.id.slice(5).toLowerCase() + '-first-review'))
+  const acceptance = load('accepted-research-identities')
+  const standalone = load('standalone-sport-review')
+  const nested = load('nested-scope-review')
+  const result = candidateProgress(baseline, firstReviews, acceptance, standalone, nested)
+  assert.equal(result.candidateCount, candidates.size)
+  assert.equal(Object.values(result.stages).reduce((sum, n) => sum + n, 0), candidates.size)
+  assert.equal(result.stages.admittedWithDraft, acceptance.counts.dossiersWithStagedEvidence)
+  assert.equal(result.stages.admittedWithDraft + result.stages.admittedAwaitingDraft, acceptance.records.length)
+  assert.equal(result.stages.reusesAdmittedProfile, standalone.counts.existingProfilesReused + acceptance.counts.sameScopeWikiCandidateLinks)
+  assert.equal(result.stages.retainedWithinParentScope, nested.records.length)
+  assert.equal(Object.values(result.firstReviewOnlyByDecision).reduce((sum, n) => sum + n, 0), result.stages.firstReviewOnly)
 })
 
 test('Budapest result-book fixtures and regional access preserve timing and evidence scope', () => {

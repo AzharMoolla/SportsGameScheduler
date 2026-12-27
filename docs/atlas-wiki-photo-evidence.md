@@ -51,7 +51,13 @@ and date they actually depict.
 
 [Indoor handball](atlas-dossier-indoor-handball.md) · [Tennikoit](atlas-dossier-tennikoit.md) · [Throwball](atlas-dossier-throwball.md)
 
-[Wheelchair handball](atlas-dossier-wheelchair-handball.md) has credited final photography with reuse permission open.
+[Foot orienteering](atlas-dossier-foot-orienteering.md) · [Freestyle snowboarding](atlas-dossier-freestyle-snowboarding.md) · [Para swimming](atlas-dossier-para-swimming.md) · [Ski orienteering](atlas-dossier-ski-orienteering.md) · [Standup paddleboarding](atlas-dossier-standup-paddleboarding.md) · [Wakeboarding](atlas-dossier-wakeboarding.md) · [Wakesurfing](atlas-dossier-wakesurfing.md) · [Windsurfing](atlas-dossier-windsurfing.md)
+
+[Mountain bike orienteering](atlas-dossier-mountain-bike-orienteering.md), [Para surfing](atlas-dossier-para-surfing.md), [Paratriathlon](atlas-dossier-paratriathlon.md), [Trail orienteering](atlas-dossier-trail-orienteering.md) and [Wheelchair handball](atlas-dossier-wheelchair-handball.md) have scene or photographer leads with reuse permission still open.
+
+[Adventure racing](atlas-dossier-adventure-racing.md) · [Cross triathlon](atlas-dossier-cross-triathlon.md) · [Outrigger canoeing](atlas-dossier-outrigger-canoeing.md) · [Rafting](atlas-dossier-rafting.md) · [Wildwater canoeing](atlas-dossier-wildwater-canoeing.md)
+
+Action-image rights or photographer provenance remain open for [Aquathlon](atlas-dossier-aquathlon.md), [Canoe marathon](atlas-dossier-canoe-marathon.md) and [Winter triathlon](atlas-dossier-winter-triathlon.md).
 
 [3x3 basketball](atlas-dossier-3x3-basketball.md) · [American handball one-wall illustration](atlas-dossier-american-handball.md) · [Candlepin bowling](atlas-dossier-candlepin-bowling.md) · [Cross country running](atlas-dossier-cross-country-running.md) · [Duathlon](atlas-dossier-duathlon.md) · [Five-pin bowling](atlas-dossier-five-pin-bowling.md) · [Futsal](atlas-dossier-futsal.md) · [Gaelic handball](atlas-dossier-gaelic-handball.md) · [Ice hockey](atlas-dossier-ice-hockey.md) · [Indoor volleyball](atlas-dossier-volleyball.md) · [Marathon](atlas-dossier-marathon.md) · [Racewalking](atlas-dossier-racewalking.md) · [Sitting volleyball](atlas-dossier-sitting-volleyball.md) · [Snow volleyball trial](atlas-dossier-snow-volleyball.md) · [Triathlon](atlas-dossier-triathlon.md)
 
@@ -63,3 +69,7 @@ and [Novuss](atlas-dossier-novuss.md) need visual review. [Kilikiti](atlas-dossi
 [Ringball](atlas-dossier-ringball.md) and the [Ringo extension](atlas-dossier-ringo.md)
 retain credited or source-identified leads with permission still open. Existing
 Pesäpallo, Baseball5 and Taekkyeon references remain listed above.
+
+[Association Football](atlas-dossier-association-football.md) · [Beach Soccer](atlas-dossier-beach-soccer.md) · [Rugby League](atlas-dossier-rugby-league.md) · [Indoor Cricket](atlas-dossier-indoor-cricket.md) · [Obstacle Racing](atlas-dossier-obstacle-racing.md) · [Bmx Racing](atlas-dossier-bmx-racing.md) · [Mountain Biking](atlas-dossier-mountain-biking.md) · [Track Cycling](atlas-dossier-track-cycling.md) · [Duckpin Bowling](atlas-dossier-duckpin-bowling.md) · [Shuffleboard](atlas-dossier-shuffleboard.md) · [Bowls](atlas-dossier-bowls.md)
+
+[Raffa](atlas-dossier-raffa.md) has an exact sport-action lead from Bocce Australia. Photographer permission and a reusable licence remain open.

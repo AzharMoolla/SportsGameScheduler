@@ -102,3 +102,24 @@ dated medal events across the same 40 markets.
 
 See the [frozen scope](atlas-wiki-scope.md), [research acceptance receipt](data/atlas-wiki-accepted-research-identities.json)
 and [tracker](atlas-dashboard.html) for current counts and open work.
+
+## Four-profile batches
+
+| Pack | Drafts | Elapsed | Elapsed per profile | Search phrases | What could be shared |
+| --- | ---: | ---: | ---: | ---: | --- |
+| WIKI-D220 board and tow sports | 4 | 3m35s | 54s | 21 | Shared IWWF sources for wakeboarding and wakesurfing. Kept distinct rulebooks and evidence for windsurfing and standup paddleboarding. |
+| WIKI-D309 orienteering | 4 | 3m59s | 60s | 43 | Shared IOF rules, event and result indexes. Individual event and market evidence still needed. |
+| WIKI-D419 adaptive and snow disciplines | 4 | 5m34s | 84s | 75 | Shared Atlas first review, triathlon venue notes and market plan. Separate governing bodies and viewing sources. Five issued phrases were in a failed search call. |
+| Canoe racing, rafting and outrigger | 4 | 4m27s | 67s | 20 | Shared ICF research for canoe marathon and wildwater. World Rafting and IVF required their own results and event sources. |
+| WIKI-D368 and D369 multisport | 4 | 4m10s | 63s | 59 | Shared World Triathlon rules and Abu Dhabi location evidence. Adventure racing needed a separate organizer and jury decision. |
+| Field and indoor team codes | 4 | 6m04s | 91s | 96 | Shared FIFA source discovery across football codes, with separate finals and rights. Rugby league and indoor cricket needed separate governing and viewing evidence. |
+| Obstacle and cycling disciplines | 4 | 4m48s | 72s | 48 | Shared UCI results and rules across three cycling disciplines. Obstacle racing needed separate organizer evidence. |
+| Regional precision and court sports | 4 | 4m51s | 73s | 26 | Shared research and market schema. NDBC, ISA, World Bowls and CBI/USBF evidence stayed separate. |
+
+The median two-profile batch above took 3m49s, about 115 seconds per
+profile. The first eight four-profile batches ranged from 54 to 91 seconds
+per profile and from about 5 to 24 query phrases per profile. Scope and
+source difficulty vary. These figures capture wall time and issued search
+phrases only. Billed tokens and complete retrieval counts were unavailable.
+Continue measuring different shared-source packs before setting a single
+throughput target.
