@@ -125,7 +125,11 @@ six planned batches, including Gymnastics as a heading-only family lead. The
 leads, 260 related scopes, seven homonym risks, 14 extension leads, one rejected
 near-match and one archive quality hold. The
 [cross-batch review](data/atlas-wiki-cross-batch-review.json) records 25 scoped candidate
-relationships. These links preserve candidates and source occurrences for acceptance. Later
+relationships. The [acceptance receipt](data/atlas-wiki-accepted-research-identities.json)
+clears 151 distinct identities for research profiling, including ten individually scoped
+app routes and 132 additional archive-backed subjects with governing or competition
+evidence. Ten identities have a staged dossier. Production identity and
+publication gates stay closed. These links preserve all candidates and source occurrences. Later
 evidence remains available through the source/provenance index and the prior 40 follow-up
 IDs. Unmatched existing labels first get alias/heading/format review; genuine extras stay
 in the extension backlog. Reusing an old fact is useful, but earns no new discovery credit.

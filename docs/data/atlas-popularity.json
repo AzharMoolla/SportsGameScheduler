@@ -1,10 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-27",
   "state": "research_seed_not_live_selector",
   "nextReviewAt": "2027-03-17",
   "globalRankComplete": false,
   "sources": {
+    "wbc2026": {"url":"https://www.mlb.com/news/2026-world-baseball-classic-final-viewership-numbers","quality":"rights_holder_public_measurement_report","retrievedAt":"2026-12-27"},
+    "netballfinal2023": {"url":"https://www.img.com/insights/article/the-impact-of-the-netball-world-cup-on-digital-channels","quality":"industry_report","retrievedAt":"2026-12-27"},
     "gwi2025": {"url":"https://www.gwi.com/blog/worlds-most-popular-sports","publishedAt":"2025-08-11","scope":"18-market survey overview","methodologyStatus":"underlying panel, weighting and question harmonization pending","quality":"research_provider_public_summary"},
     "nielsen2025": {"url":"https://www.nielsen.com/insights/2025/global-sports-report-2025/","quality":"research_provider_public_summary"},
     "pl2025": {"url":"https://resources.premierleague.pulselive.com/premierleague/document/2025/11/17/40ca290f-0ea5-42ff-a9a8-a130ba584940/2024-25-Premier-League-Annual-Report.pdf","quality":"rights_holder_report"},
@@ -36,6 +38,10 @@
   "sportInterestDefaults": {"source":"gwi2025","unit":"percent","period":"2025 article; fieldwork dates pending","population":"see source; denominator review required","retrievedAt":"2026-12-17","usage":"provisional_editorial_research"},
   "corroboration": [{"sport":"soccer","source":"nielsen2025","metric":"reported global fandom percent","value":51,"period":"2025","usage":"corroboration_only_do_not_average"}],
   "competitionAudience": [
+    {"id":"wbc-final-2026-us","sport":"baseball","kind":"tournament_final","source":"wbc2026","metric":"average_final_telecast_audience","value":10784000,"unit":"average_viewers","market":"US","period":"2026-03-17","platforms":["FOX","FOX Deportes"],"comparableCohort":null},
+    {"id":"wbc-tournament-2026-us","sport":"baseball","kind":"tournament","source":"wbc2026","metric":"average_tournament_telecast_audience","value":1294000,"unit":"average_viewers","market":"US","period":"2026 edition","platforms":["FOX","FS1","FS2"],"comparableCohort":null},
+    {"id":"netball-world-cup-final-2023-gb","sport":"netball","kind":"tournament_final","source":"netballfinal2023","metric":"average_final_telecast_audience","value":858000,"unit":"average_viewers","market":"GB","period":"2023 final","platforms":["UK television"],"comparableCohort":null},
+    {"id":"netball-world-cup-final-2023-gb-peak","sport":"netball","kind":"tournament_final","source":"netballfinal2023","metric":"peak_final_telecast_audience","value":1270000,"unit":"peak_viewers","market":"GB","period":"2023 final","platforms":["UK television"],"comparableCohort":null},
     {"id":"premier-league","sport":"soccer","kind":"league","source":"pl2025","metric":"estimated_following","value":1900000000,"unit":"estimated_people","market":"global_claim","period":"2024/25 report","comparableCohort":null},
     {"id":"formula-1","sport":"motorsport","kind":"series","source":"f12025","metric":"estimated_fanbase","value":827000000,"unit":"estimated_people","market":"global_claim","period":"2025","comparableCohort":null},
     {"id":"nfl","sport":"american_football","kind":"league","source":"nfl2025","metric":"average_telecast_window_audience","value":18700000,"unit":"average_viewers","market":"US","period":"2025 regular season","comparableCohort":null,"caveat":"Nielsen methodology changed; not global fanbase"},

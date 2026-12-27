@@ -1,0 +1,131 @@
+import assert from 'node:assert/strict'
+import {createHash} from 'node:crypto'
+import {readFileSync} from 'node:fs'
+import test from 'node:test'
+
+const read = path => readFileSync(new URL('../../'+path, import.meta.url), 'utf8')
+const load = part => JSON.parse(read('docs/data/atlas-wiki-'+part+'.json'))
+const baseline = load('baseline')
+const plan = load('research-plan')
+const reconciliation = load('reconciliation')
+const byId = rows => new Map(rows.map(row => [row.id, row]))
+const candidates = byId(baseline.candidates)
+const headings = byId(plan.inventoryHeadings)
+const archives = byId(reconciliation.archiveCandidates)
+const crosswalk = load('app-crosswalk-review')
+const routes = new Map(crosswalk.records.map(route => [route.routeId, route]))
+
+function verifyInputs(receipt) {
+  assert.equal(receipt.scopeVersion, baseline.scopeVersion)
+  assert.equal(receipt.sourceRevision, baseline.source.revision)
+  for (const key of ['productionEligible','importEligible','publicationEligible']) {
+    assert.equal(receipt[key], false)
+  }
+  assert.ok(receipt.inputs.length >= 2)
+  const files = new Set()
+  for (const {file,sha256} of receipt.inputs) {
+    assert.match(file, /^docs\/data\/atlas-wiki-(baseline|research-plan|reconciliation)\.json$/)
+    assert.ok(!files.has(file), file)
+    files.add(file)
+    const hash = createHash('sha256').update(read(file).replaceAll('\r\n','\n')).digest('hex')
+    assert.equal(sha256, hash, file)
+  }
+}
+
+test('heading review preserves the covered paths and reference IDs', () => {
+  const receipt = load('heading-review')
+  verifyInputs(receipt)
+  const planned = plan.reconciliationBatches.filter(batch => batch.headingIds)
+  assert.deepEqual(receipt.batches.map(batch => batch.batchId), planned.map(batch => batch.id))
+  assert.equal(receipt.headingCount, headings.size)
+  for (const [index,batch] of receipt.batches.entries()) {
+    assert.deepEqual(batch.rows.map(row => row.id), planned[index].headingIds)
+    for (const row of batch.rows) {
+      const heading = headings.get(row.id)
+      assert.equal(row.label, heading.label)
+      assert.deepEqual(row.sectionPath, heading.sectionPath)
+      assert.ok(row.childOccurrences >= 0)
+      for (const id of row.related ?? []) assert.ok(candidates.has(id), id)
+      for (const id of row.archive ?? []) assert.ok(archives.has(id), id)
+      if (row.route) assert.ok(routes.has(row.route), row.route)
+    }
+  }
+})
+
+test('archive comparison covers each unmatched row once and preserves real evidence references', () => {
+  const receipt = load('archive-difference-review')
+  verifyInputs(receipt)
+  const planned = plan.reconciliationBatches.filter(batch => batch.archiveIds)
+  assert.deepEqual(receipt.batches.map(batch => batch.batchId), planned.map(batch => batch.id))
+  assert.equal(receipt.archiveCount, reconciliation.counts.archiveWithoutExactWikiCandidate)
+  const totals = {}
+  for (const [index,batch] of receipt.batches.entries()) {
+    assert.deepEqual(batch.rows.map(row => row.archiveId), planned[index].archiveIds)
+    for (const row of batch.rows) {
+      const archive = archives.get(row.archiveId)
+      assert.equal(archive.wikiCandidateIds.length, 0)
+      assert.equal(row.archiveLabel, archive.label)
+      assert.equal(row.canonicalSportId, null)
+      assert.deepEqual(row.candidateEvidence.map(item => item.id), row.candidateIds)
+      for (const id of row.headingIds) assert.ok(headings.has(id), id)
+      for (const item of row.candidateEvidence) {
+        assert.equal(item.sourceLabel, candidates.get(item.id).label)
+        assert.match(item.receipt, /^atlas-wiki-i\d{3}-first-review\.json$/)
+        const evidence = JSON.parse(read('docs/data/'+item.receipt))
+        assert.ok(evidence.records.some(record => record.candidateId === item.id), item.id)
+      }
+      totals[row.kind] = (totals[row.kind] ?? 0) + 1
+    }
+  }
+  assert.deepEqual(totals, receipt.counts)
+})
+
+test('cross-batch relations link distinct, known candidate pairs', () => {
+  const receipt = load('cross-batch-review')
+  verifyInputs(receipt)
+  const seen = new Set()
+  for (const relation of receipt.relationships) {
+    const ids = relation.subjects.map(subject => subject.candidateId)
+    assert.equal(new Set(ids).size, 2)
+    const key = ids.sort().join(':')
+    assert.ok(!seen.has(key), key)
+    seen.add(key)
+    for (const subject of relation.subjects) {
+      assert.equal(candidates.get(subject.candidateId).label, subject.sourceLabel)
+    }
+  }
+})
+
+test('accepted research identities preserve occurrence provenance and have no production credit', () => {
+  const receipt = load('accepted-research-identities')
+  verifyInputs(receipt)
+  assert.equal(receipt.records.length, receipt.counts.acceptedResearchIdentities)
+  assert.equal(new Set(receipt.records.map(row => row.candidateId)).size, receipt.records.length)
+  const archiveIds = receipt.records.flatMap(row => row.existingArchiveIds)
+  assert.equal(new Set(archiveIds).size, archiveIds.length)
+  assert.equal(receipt.records.filter(row => row.dossier).length, receipt.counts.dossiersWithStagedEvidence)
+  assert.equal(receipt.counts.fullyVerifiedDossiers, 0)
+  for (const row of receipt.records) {
+    const candidate = candidates.get(row.candidateId)
+    assert.equal(row.label, candidate.label)
+    assert.deepEqual(row.occurrenceIds, candidate.occurrences.map(item => item.occurrenceId))
+    assert.deepEqual(row.existingArchiveIds, candidate.existingArchiveIds)
+    assert.equal(row.canonicalSportId, null)
+    assert.equal(row.acceptedFor, 'research_profiling')
+    if (row.governingEvidence) {
+      const evidence = JSON.parse(read('docs/'+row.firstReview))
+      const record = evidence.records.find(item => item.candidateId === row.candidateId)
+      assert.equal(record.decision, 'sport_candidate')
+      assert.deepEqual(row.governingEvidence, record.evidenceIds.map(key => evidence.sources[key]))
+    }
+    if (row.existingRouteKey) {
+      const route = routes.get(row.existingRouteKey)
+      assert.equal(route.scope, 'sport')
+      assert.ok(route.primaryReferences.some(reference => reference.id === row.candidateId))
+    }
+    if (row.dossier) {
+      assert.match(row.dossier, /^atlas-dossier-[a-z0-9-]+\.md$/)
+      assert.ok(read('docs/'+row.dossier).includes(row.candidateId))
+    }
+  }
+})

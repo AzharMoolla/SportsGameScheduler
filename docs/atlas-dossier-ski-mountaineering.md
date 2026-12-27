@@ -1,0 +1,42 @@
+# Ski mountaineering research dossier
+
+First pass reviewed 27 December 2026. Reuses archive subject `SP-0493`,
+candidate `WIKI-3fdec8ea3b53da2c` and occurrence `WIKI-OCC-1831` in
+[WIKI-I078](data/atlas-wiki-i078-first-review.json). The selected competition
+is the January 2027 ISMF World Cup in Courchevel.
+
+| Facet | Evidence and coverage |
+| --- | --- |
+| Identity | Ski mountaineering, SkiMo and French *ski-alpinisme* name the competitive sport in these sources. Recreational ski touring is a related activity. Alpine skiing is a separate competition discipline. Adaptive categories for this stop were unverified. [ISMF federation](https://ismf-ski.com/ismf/), [IOC sport introduction](https://www.olympics.com/ioc/news/ski-mountaineering-explained-your-faqs-answered-ahead-of-skimo-s-olympic-debut-at-milano-cortina-2026) |
+| History and context | A method of winter mountain travel evolved into timed races. Milano Cortina 2026 hosted the Olympic debut with women's sprint, men's sprint and mixed relay. ISMF runs additional formats. [IOC sport introduction](https://www.olympics.com/ioc/news/ski-mountaineering-explained-your-faqs-answered-ahead-of-skimo-s-olympic-debut-at-milano-cortina-2026), [ISMF calendar](https://ismf-ski.com/events-results/calendar/) |
+| Rules | Under the ISMF 2026–27 v4 regulations, vertical is an uphill race. Individual races include climbs and descents and may include uphill sections on foot. Sprint has timed qualifying and head-to-head rounds. Mixed relay pairs a woman and a man. Placings and penalties come from the edition's official results. [ISMF rules v4](https://ismf-ski.com/wp-content/uploads/2026/12/ISMF-Rules-Guidelines_2026-27_white_V4.pdf#page=96), [IOC sport introduction](https://www.olympics.com/ioc/news/ski-mountaineering-explained-your-faqs-answered-ahead-of-skimo-s-olympic-debut-at-milano-cortina-2026) |
+| Beginner guide | Look for transitions in the individual race. Skins grip the snow climbing and come off before the descent. Athletes switch to boots on foot where required. The uphill-only vertical is a simpler first race to follow. [IOC sport introduction](https://www.olympics.com/ioc/news/ski-mountaineering-explained-your-faqs-answered-ahead-of-skimo-s-olympic-debut-at-milano-cortina-2026), [Courchevel programme](https://www.skimo-worldcup.com/program-world-cup-2027/) |
+| Organizations and competitions | ISMF runs World Cups and World Championships. The Courchevel organizer links Courchevel Sports Outdoor and FFME, and lists Open races separately from the World Cup divisions. [ISMF calendar](https://ismf-ski.com/events-results/calendar/), [Courchevel programme](https://www.skimo-worldcup.com/program-world-cup-2027/) |
+| Calendar and precision | January 14–16, 2027. Scheduled World Cup starts in `Europe/Paris` are January 14 vertical at 19:00 women and 20:00 men, and January 16 individual at 10:30 men and 12:15 women. January 15 is course reconnaissance. The federation and organizer agreed when reviewed. No supported reusable data API was verified. [ISMF confirmation](https://ismf-ski.com/events/ismf-courchevel-world-cup-2/), [Local programme](https://www.skimo-worldcup.com/program-world-cup-2027/) |
+| Venues | Both races start at Courchevel Le Praz in the French Alps. The vertical programme names La Croisette at Courchevel 1850. Saturday's awards are at L'Envolée in Le Praz. Model the course per session. [ISMF confirmation](https://ismf-ski.com/events/ismf-courchevel-world-cup-2/), [Local programme](https://www.skimo-worldcup.com/program-world-cup-2027/) |
+| Titles and athletes | In the January 2026 Courchevel vertical, Axelle Gachet-Mollaret of France won in 23:40.5 and Rémi Bonnet of Switzerland won in 20:02.5. These are prior-edition results. The next start list, trophy details and current rankings remain open. [ISMF 2026 race report](https://ismf-ski.com/axelle-and-remi-dominate-again-in-ismf-world-cup-courchevel-vertical-records-stand/), [Official results](https://dataskimo.org/pdf/2026WCcourchevelVR.pdf) |
+| Viewing | The ISMF event notice and on-site programme supplied no verified competition-specific broadcaster, platform or territory terms for January 2027. The US Olympic guide and Boí Taüll World Cup stream refer to separate competitions. [ISMF confirmation](https://ismf-ski.com/events/ismf-courchevel-world-cup-2/), [NBC Olympic guide](https://www.nbcolympics.com/news/how-watch-ski-mountaineering-2026-winter-olympics-tv-and-stream-schedule), [Eurovision Sport Boí Taüll 2026](https://eurovisionsport.com/en/explore/competition/20260131ismfboitaull) |
+| Audience | Francs Jeux reported that the February 2026 Olympic mixed relay reached a peak of 5.3 million viewers on France Télévisions at 45% share and 2.19 million in Italy at 15.18% share. Edition-scoped secondary reporting. Measurement methodology and Courchevel audience remain open. [Francs Jeux](https://www.francsjeux.com/en/2026/03/01/Spectacle-and-audience-figures:-Will-ski-mountaineering-return-to-the-Winter-Olympics-in-2030/110097/) |
+| Photo lead | Jorge Millaruelo photographed the 2017 Font Blanca World Cup individual race. Commons records CC BY-SA 2.0 and verifies the Flickr license. Credit the photographer and link the original and license. Identify changes if adapted and follow ShareAlike. Source and license are verified at file level. [Photo source](https://commons.wikimedia.org/wiki/File:Ski_Mountaineering_World_Cup_Font_Blanca_20170121_072-18_(31610530864).jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| Discovery context | Link alpine skiing fans through technical descending and trail running fans through climbing pace and vertical gain. A guide can compare the two Courchevel formats on the same weekend. A social caption can use 🏔️ and spell out “ski mountaineering.” [Courchevel programme](https://www.skimo-worldcup.com/program-world-cup-2027/) |
+
+## Viewing coverage
+
+| Markets | Event and window | Evidence state | Destination |
+| --- | --- | --- | --- |
+| FR | Courchevel World Cup, January 14–16, 2027 | Host country. Territory rights, live and replay access unknown. | Official programme and venue information only. |
+| Other 39 initial markets | Same edition | Territory rights, live and replay access unknown. | No local destination verified. |
+
+Other market codes are `AE AR AT AU BE BR CA CH CN DE DK EG ES FI GB GH ID IE IN IT JP KE KR LU MA MX NG NL NO NZ PL PT QA RU SA SE TR US ZA`.
+No published rights window, blackouts or access terms were verified for this
+edition.
+
+## Refresh and reuse
+
+- Use the ISMF calendar for discovery, organizer notice for confirmed dates and
+  local programme for revised start times. Keep Open and World Cup sessions
+  separate and use official timing results for placements.
+- Check for a viewing announcement seven days out and again within 48 hours.
+  Expire any confirmed live claim at session end and review replay separately.
+- Recheck rules at the next federation release. Preserve the dated results,
+  audience observation and license evidence with their original scope.
