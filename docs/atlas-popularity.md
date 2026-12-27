@@ -188,3 +188,23 @@ These four objectives extend the Atlas roadmap; Design chat owns dashboard prese
 ## England live-sport survey
 
 The 2025/26 DCMS survey uses two different measures. In Table N1, 54% of all England online respondents aged 16 and over reported watching live football on TV. The combined football row overlaps the men's and women's rows. Among people who attended a live sporting event and answered the sport question, 63% reported attending football. Overall attendance was 30% on a separate general-population base. The ledger stores weighted shares, 95% confidence intervals, source row numbers and the relevant unweighted base. England stays separate from UK-wide results. Rugby and motorsport groups retain the boundaries used in the survey, and none of these values is a league or match rating. [Official report and table release](https://www.gov.uk/government/statistics/community-and-engagement-survey-202526-live-sport-and-gambling)
+
+## Five African market samples
+
+GeoPoll's October 2026 mobile survey reports interest, competition followership
+and viewing habits separately. Football led interest in each of the five samples,
+including Nigeria, Ghana, Kenya and South Africa. Track selected local signals as
+their own observations, including athletics interest in Kenya and basketball interest
+in Nigeria. NBA and local basketball league shares use a basketball-fan subgroup.
+Formula 1 followership uses a separate question. The 2,498 participants are the pooled
+total for seven polls. The unweighted sample skews male and young, with no published
+per-country question base in the public text. The results help prioritise local
+editorial research and do not set national population estimates or fixture ranks.
+[GeoPoll report and methods](https://www.geopoll.com/blog/africa-sports-report-2026/)
+
+AFD, IOC and World Bank research adds a separate Ipsos Senegal survey on sports
+participation, consumption and attendance in nine countries. It distinguishes
+telephone and online samples and uses separate questions from the GeoPoll study.
+Keep it as a source reference for future research. Its publication is licensed CC
+BY-NC-ND 4.0 with additional terms stated in the report.
+[AFD report and licence](https://www.afd.fr/sites/default/files/2026-11/unlocking-the-potential-of-sports-in-africa_web_0.pdf)

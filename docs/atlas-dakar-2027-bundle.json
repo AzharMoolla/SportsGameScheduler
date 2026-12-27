@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "reviewedAt": "2026-12-27",
+  "stage": "edition_programme_and_territory_research",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "publicGitPublicationEligible": true,
+  "edition": {
+    "id": "rally-raid:dakar:2027",
+    "sportCandidateId": "WIKI-dfeecb9f5e5dfbe2",
+    "ordinal": 49,
+    "from": "2027-01-09",
+    "through": "2027-01-23",
+    "hostCountries": [
+      "PT",
+      "MA"
+    ],
+    "stageGroupClockOffset": "+00:00",
+    "sourceRevisionNote": "The updated master schedule supersedes the Saudi route from January 1–15. Courts, city names and start labels follow the current organizer edition. Transit and rest days do not create competition events."
+  },
+  "sources": {
+    "route": "https://www.dakar.com/en/overall-route",
+    "competitorCalendar": "https://competitors.dakar.com/en/calendar",
+    "w2rc": "https://www.worldrallyraidchampionship.com/en/calendar",
+    "relocation": "https://www.dakar.com/en/news/2027/dakar-2027-will-not-take-place-in-saudi-arabia-the-rally-will-return-to-the-kingdom-in-2028-for-its-50th-edition/208356",
+    "oldSaudiStage": "https://www.dakar.com/en/stage-0/classic",
+    "oldAppPage": "https://www.dakar.com/en/mobile-application",
+    "currentAppListing": "https://play.google.com/store/apps/details?id=com.aso.dakar",
+    "oldDistribution": "https://www.dakar.com/en/broadcasters",
+    "fimProgrammeOne": "https://storage-aso.lequipe.fr/ASO/motorSports_ccr/sr-fim-dakar27.pdf#page=9",
+    "fimProgrammeTwo": "https://storage-aso.lequipe.fr/ASO/motorSports_ccr/sr-fim-dakar27.pdf#page=10",
+    "fimClock": "https://storage-aso.lequipe.fr/ASO/motorSports_ccr/sr-fim-dakar27.pdf#page=27",
+    "moroccoTime": "https://www.cg.gov.ma/en/node/13036",
+    "sbs": "https://www.sbs.com.au/sport/how-to-watch-dakar-rally",
+    "rtve": "https://www.rtve.es/descargas/comercial/flyers/nwslttcmercint/NACIONAL/RTVE-OportunidadesComerciales-Dakar2027#page=2",
+    "molotov": "https://www.molotov.tv/fr_fr/p/249750/rallye-rallye-dakar",
+    "flo": "https://www.floracing.com/events/16484192/information",
+    "floGuide": "https://www.floracing.com/articles/16484193-how-to-watch-2027-the-dakar-rally-racing",
+    "tnt": "https://www.tntsports.co.uk/moto/dakar/2027/calendar-results.shtml",
+    "sporttv": "https://www.sporttv.pt/noticias/854474/oficial-rali-dakar-2027-comeca-em-portugal",
+    "super": "https://supersport.com/motorsport/news/9ab7007f-19a9-4793-968f-31a4844cd7d8/dakar-rally-moved-to-portugal-and-morocco-following-houthi-attacks-in-gulf",
+    "photo": "https://commons.wikimedia.org/wiki/File:Rally_Dakar,_en_la_provincia_de_San_Juan.JPG"
+  },
+  "nonCompetitionDays": [
+    {
+      "day": "2027-01-11",
+      "role": "transfer",
+      "fimProgrammeRole": "stage_one_section_two_transit",
+      "rallyClock": "07:00",
+      "start": "Nador Port",
+      "end": "Bouârfa",
+      "createsSeparateStage": false,
+      "source": "fimProgrammeOne"
+    },
+    {
+      "day": "2027-01-17",
+      "role": "rest",
+      "place": "Agadir",
+      "createsSeparateStage": false,
+      "source": "route"
+    }
+  ],
+  "knownConflicts": [
+    {
+      "sources": [
+        "route",
+        "oldSaudiStage",
+        "oldAppPage"
+      ],
+      "decision": "Use current routes, live competition dates and current app store reference. Old Saudi stage detail and official app web copy both remain stale."
+    },
+    {
+      "sources": [
+        "flo",
+        "floGuide"
+      ],
+      "decision": "Flo article names January 8 and listing January 9; keep as distribution evidence and exclude it from competitive date authority."
+    },
+    {
+      "sources": [
+        "fimClock",
+        "moroccoTime"
+      ],
+      "decision": "Offsets are set explicitly from the FIM competition clock. Node 22 runtime tzdata 2025b formatted Jan 12 05:40Z as 06:40 in Africa/Casablanca, so raw runtime-default time-zone conversion cannot determine staging UTC."
+    }
+  ],
+  "mediaReference": {
+    "source": "photo",
+    "author": "EagLau",
+    "license": "CC BY-SA 4.0",
+    "context": "2010 race truck in Argentina, representative prior-edition action",
+    "downloaded": false
+  },
+  "recheck": {
+    "programmeNext": "2027-01-06",
+    "rightsNext": "2027-01-06",
+    "liveStartList": "Check the official start order on each prior competition evening when published",
+    "editorialBoundary": "Link public sources only. Do not collect feed assets or use listings as permission for automation. Calendar start references are schedule labels, not first timed-sector or actual start."
+  },
+  "stages": [
+    {"ref":"dakar-2027:stage:prologue","day":"2027-01-09","routeStart":"Portimão","routeFinish":"Portimão","rallyClock":"07:00","scheduledUtc":"2027-01-09T07:00:00Z","clockScope":"fim_start_of_rally_tcp0","clockSource":"fimProgrammeOne","timedSectionStartUtc":null,"actualStartUtc":null,"exactVenuePoint":null},
+    {"ref":"dakar-2027:stage:01","day":"2027-01-10","routeStart":"Portimão","routeFinish":"Portimão","rallyClock":"06:30","scheduledUtc":"2027-01-10T06:30:00Z","clockScope":"fim_stage_one_section_one_start","clockSource":"fimProgrammeOne","timedSectionStartUtc":null,"actualStartUtc":null,"exactVenuePoint":null},
+    {"ref":"dakar-2027:stage:02","day":"2027-01-12","routeStart":"Bouârfa","routeFinish":"Bouârfa","rallyClock":"05:40","scheduledUtc":"2027-01-12T05:40:00Z","clockScope":"fim_stage_start_from_bivouac","clockSource":"fimProgrammeOne","timedSectionStartUtc":null,"actualStartUtc":null,"exactVenuePoint":null},
+    {"ref":"dakar-2027:stage:03","day":"2027-01-13","routeStart":"Bouârfa","routeFinish":"Bouârfa","rallyClock":"06:20","scheduledUtc":"2027-01-13T06:20:00Z","clockScope":"fim_stage_start_from_bivouac","clockSource":"fimProgrammeOne","timedSectionStartUtc":null,"actualStartUtc":null,"exactVenuePoint":null},
+    {"ref":"dakar-2027:stage:04","day":"2027-01-14","routeStart":"Bouârfa","routeFinish":"Zagora","rallyClock":"05:05","scheduledUtc":"2027-01-14T05:05:00Z","clockScope":"fim_stage_start_from_bivouac","clockSource":"fimProgrammeOne","timedSectionStartUtc":null,"actualStartUtc":null,"exactVenuePoint":null},
+    {"ref":"dakar-2027:stage:05","day":"2027-01-15","routeStart":"Zagora","routeFinish":"Zagora","rallyClock":"05:35","scheduledUtc":"2027-01-15T05:35:00Z","clockScope":"fim_stage_start_from_bivouac","clockSource":"fimProgrammeOne","timedSectionStartUtc":null,"actualStartUtc":null,"exactVenuePoint":null},
+    {"ref":"dakar-2027:stage:06","day":"2027-01-16","routeStart":"Zagora","routeFinish":"Agadir","rallyClock":"05:50","scheduledUtc":"2027-01-16T05:50:00Z","clockScope":"fim_stage_start_from_bivouac","clockSource":"fimProgrammeTwo","timedSectionStartUtc":null,"actualStartUtc":null,"exactVenuePoint":null},
+    {"ref":"dakar-2027:stage:07","day":"2027-01-18","routeStart":"Agadir","routeFinish":"Smara","rallyClock":"04:15","scheduledUtc":"2027-01-18T04:15:00Z","clockScope":"fim_stage_start_from_bivouac","clockSource":"fimProgrammeTwo","timedSectionStartUtc":null,"actualStartUtc":null,"exactVenuePoint":null},
+    {"ref":"dakar-2027:stage:08","day":"2027-01-19","routeStart":"Smara","routeFinish":"Marathon refuge","rallyClock":"06:00","scheduledUtc":"2027-01-19T06:00:00Z","clockScope":"fim_stage_start_from_bivouac","clockSource":"fimProgrammeTwo","timedSectionStartUtc":null,"actualStartUtc":null,"exactVenuePoint":null},
+    {"ref":"dakar-2027:stage:09","day":"2027-01-20","routeStart":"Marathon refuge","routeFinish":"Smara","rallyClock":"07:35","scheduledUtc":"2027-01-20T07:35:00Z","clockScope":"fim_stage_start_from_bivouac","clockSource":"fimProgrammeTwo","timedSectionStartUtc":null,"actualStartUtc":null,"exactVenuePoint":null},
+    {"ref":"dakar-2027:stage:10","day":"2027-01-21","routeStart":"Smara","routeFinish":"Smara","rallyClock":"06:35","scheduledUtc":"2027-01-21T06:35:00Z","clockScope":"fim_stage_start_from_bivouac","clockSource":"fimProgrammeTwo","timedSectionStartUtc":null,"actualStartUtc":null,"exactVenuePoint":null},
+    {"ref":"dakar-2027:stage:11","day":"2027-01-22","routeStart":"Smara","routeFinish":"Marrakech","rallyClock":"06:05","scheduledUtc":"2027-01-22T06:05:00Z","clockScope":"fim_stage_start_from_bivouac","clockSource":"fimProgrammeTwo","timedSectionStartUtc":null,"actualStartUtc":null,"exactVenuePoint":null},
+    {"ref":"dakar-2027:stage:12","day":"2027-01-23","routeStart":"Marrakech","routeFinish":"Marrakech","rallyClock":"06:35","scheduledUtc":"2027-01-23T06:35:00Z","clockScope":"fim_stage_start_from_bivouac","clockSource":"fimProgrammeTwo","timedSectionStartUtc":null,"actualStartUtc":null,"exactVenuePoint":null}
+  ],
+  "marketMatrix": [
+    {"market":"AE","level":"country_evidence_open","playbackVerified":false},
+    {"market":"AR","level":"country_evidence_open","playbackVerified":false},
+    {"market":"AT","level":"country_evidence_open","playbackVerified":false},
+    {"market":"AU","level":"announced_2027_highlights","offer":"SBS On Demand and SBS","source":"sbs","note":"Every stage's extended highlights. On Demand mornings and linear SBS later in the afternoon. Exact programme times and replay expiry open.","playbackVerified":false},
+    {"market":"BE","level":"country_evidence_open","playbackVerified":false},
+    {"market":"BR","level":"country_evidence_open","playbackVerified":false},
+    {"market":"CA","level":"provider_edition_country_hold","offer":"FloSports","source":"flo","note":"2027 edition listing. ASO's Canada pointer is 2025. Subscription, actual country entitlements and race-content type unverified.","playbackVerified":false},
+    {"market":"CH","level":"country_evidence_open","playbackVerified":false},
+    {"market":"CN","level":"country_evidence_open","playbackVerified":false},
+    {"market":"DE","level":"country_evidence_open","playbackVerified":false},
+    {"market":"DK","level":"country_evidence_open","playbackVerified":false},
+    {"market":"EG","level":"country_evidence_open","playbackVerified":false},
+    {"market":"ES","level":"announced_2027_edition","offer":"Teledeporte and RTVE Play","source":"rtve","note":"RTVE's 2027 prospectus names both services. Control dates by the organiser master schedule. Programme material contains a year typo on selected rows.","playbackVerified":false},
+    {"market":"FI","level":"country_evidence_open","playbackVerified":false},
+    {"market":"FR","level":"announced_dated_programme","offer":"L’Équipe via Molotov","source":"molotov","note":"Published 9 January 09:30 France time and 10 January 16:50 as TV programme starts. No assertion of full-field live race coverage.","playbackVerified":false},
+    {"market":"GB","level":"edition_schedule_only","offer":"TNT Sports UK","source":"tnt","note":"2027 calendar results page is an editorial destination. It does not establish TV programming for the new event.","playbackVerified":false},
+    {"market":"GH","level":"country_evidence_open","offer":"SuperSport lead only","source":"super","note":"Country and package scope open.","playbackVerified":false},
+    {"market":"ID","level":"country_evidence_open","playbackVerified":false},
+    {"market":"IE","level":"country_evidence_open","playbackVerified":false},
+    {"market":"IN","level":"country_evidence_open","playbackVerified":false},
+    {"market":"IT","level":"country_evidence_open","playbackVerified":false},
+    {"market":"JP","level":"country_evidence_open","playbackVerified":false},
+    {"market":"KE","level":"country_evidence_open","offer":"SuperSport lead only","source":"super","note":"Country and package scope open.","playbackVerified":false},
+    {"market":"KR","level":"country_evidence_open","playbackVerified":false},
+    {"market":"LU","level":"country_evidence_open","playbackVerified":false},
+    {"market":"MA","level":"host_market_rights_open","offer":null,"source":"route","note":"Host identity and current live-video rights are independent. Official app track data is not evidence of Moroccan TV rights.","playbackVerified":false},
+    {"market":"MX","level":"country_evidence_open","playbackVerified":false},
+    {"market":"NG","level":"country_evidence_open","offer":"SuperSport lead only","source":"super","note":"Regional carrier reporting is not a Nigeria-specific match or edition listing. Do not assign the South African package to Nigeria.","playbackVerified":false},
+    {"market":"NL","level":"country_evidence_open","playbackVerified":false},
+    {"market":"NO","level":"country_evidence_open","playbackVerified":false},
+    {"market":"NZ","level":"country_evidence_open","playbackVerified":false},
+    {"market":"PL","level":"country_evidence_open","playbackVerified":false},
+    {"market":"PT","level":"local_edition_reporting_only","offer":"Sport TV","source":"sporttv","note":"Portugal news confirms the route change. Old directory lists Sport TV for 2025. Current local broadcast end point unverified.","playbackVerified":false},
+    {"market":"QA","level":"country_evidence_open","playbackVerified":false},
+    {"market":"RU","level":"country_evidence_open","playbackVerified":false},
+    {"market":"SA","level":"country_evidence_open","playbackVerified":false},
+    {"market":"SE","level":"country_evidence_open","playbackVerified":false},
+    {"market":"TR","level":"country_evidence_open","playbackVerified":false},
+    {"market":"US","level":"provider_edition_country_hold","offer":"FloSports","source":"flo","note":"2027 exact edition listing has no explicit US scope in the public copy. Historical ASO US listing names a different distribution label.","playbackVerified":false},
+    {"market":"ZA","level":"local_edition_reporting_only","offer":"SuperSport","source":"super","note":"November report confirms edition change. December generic Dakar highlights may be an older edition. No dated 2027 carrier schedule.","playbackVerified":false}
+  ]
+}

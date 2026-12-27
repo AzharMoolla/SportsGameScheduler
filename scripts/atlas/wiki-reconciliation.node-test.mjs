@@ -654,3 +654,23 @@ test('venue comparison never treats a place reference as a reviewed map point', 
   const rosewall = receipt.records.find(venue => venue.key === 'au:sydney:ken-rosewall-arena')
   assert.equal(rosewall.footprintReview.confirmation, 'coordinate_subject_scope_held')
 })
+
+test('Dakar replacement edition preserves the official clock and keeps transfer days out of stage counts', () => {
+  const bundle = JSON.parse(read('docs/atlas-dakar-2027-bundle.json'))
+  assert.equal(bundle.edition.sportCandidateId, 'WIKI-dfeecb9f5e5dfbe2')
+  assert.deepEqual(bundle.edition.hostCountries, ['PT', 'MA'])
+  assert.equal(bundle.edition.stageGroupClockOffset, '+00:00')
+  assert.equal(bundle.stages.length, 13)
+  assert.equal(new Set(bundle.stages.map(stage => stage.ref)).size, 13)
+  assert.ok(bundle.stages.every(stage =>
+    stage.scheduledUtc === stage.day + 'T' + stage.rallyClock + ':00Z'
+      && bundle.sources[stage.clockSource] && stage.timedSectionStartUtc === null
+      && stage.actualStartUtc === null && stage.exactVenuePoint === null))
+  assert.ok(bundle.nonCompetitionDays.every(day => day.createsSeparateStage === false
+    && !bundle.stages.some(stage => stage.day === day.day)))
+  assert.equal(bundle.stages.find(stage => stage.ref.endsWith(':02')).scheduledUtc, '2027-01-12T05:40:00Z')
+  assert.deepEqual(bundle.marketMatrix.map(row => row.market).sort(), [...plan.viewingMarkets.initialCountryCodes].sort())
+  assert.equal(bundle.marketMatrix.find(row => row.market === 'NG').level, 'country_evidence_open')
+  assert.ok(bundle.marketMatrix.every(row => row.playbackVerified === false))
+  assert.equal(bundle.productionEligible, false)
+})

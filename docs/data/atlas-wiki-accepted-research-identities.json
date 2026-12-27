@@ -9,18 +9,18 @@
   "importEligible": false,
   "publicationEligible": false,
   "counts": {
-    "acceptedResearchIdentities": 619,
+    "acceptedResearchIdentities": 652,
     "routeBacked": 10,
-    "dossiersWithStagedEvidence": 616,
+    "dossiersWithStagedEvidence": 652,
     "fullyVerifiedDossiers": 0,
     "archiveBackedCohort": 138,
-    "dossierPacksTouched": 314,
+    "dossierPacksTouched": 322,
     "governingEvidenceCohort": 112,
     "archiveBackedDisciplines": 131,
     "governingEvidenceDisciplineCohort": 165,
     "researchArchiveAliasLinks": 67,
-    "sameScopeWikiCandidateLinks": 6,
-    "followupScopeAdmissions": 50
+    "sameScopeWikiCandidateLinks": 9,
+    "followupScopeAdmissions": 83
   },
   "inputs": [
     {
@@ -5605,7 +5605,24 @@
       "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
       "acceptedFor": "research_profiling",
       "canonicalSportId": null,
-      "plannedDossierBatchId": "WIKI-D426"
+      "plannedDossierBatchId": "WIKI-D426",
+      "sameScopeWikiCandidates": [
+        {
+          "candidateId": "WIKI-a852c34bff6ffa84",
+          "occurrenceIds": [
+            "WIKI-OCC-0961"
+          ],
+          "scopeEvidence": {
+            "usage": "research_scope_only",
+            "firstReview": "data/atlas-wiki-i040-first-review.json",
+            "basis": "Earlier table-volleyball rule receipt identifies the same activity as the already accepted Teqvoly record and completed draft path. Reuse that profile and attach the occurrence.",
+            "sourceUrls": [
+              "https://www.teqvolyaustria.at/wp-content/uploads/2020/01/The-official-rules-and-regulations-of-teqvoly.pdf",
+              "https://www.teqvoly.org/events/competitions"
+            ]
+          }
+        }
+      ]
     },
     {
       "candidateId": "WIKI-660881b0888bac8d",
@@ -14193,8 +14210,8 @@
           "https://tggf.org.tr/karakucak-guresi-2/"
         ]
       },
-      "dossier": null,
-      "dossierEvidenceState": "pending",
+      "dossier": "atlas-dossier-karakucak.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
       "acceptedFor": "research_profiling",
       "canonicalSportId": null,
       "plannedDossierBatchId": "WIKI-D237"
@@ -14220,8 +14237,8 @@
           "https://cadenaser.com/castillayleon/2026/09/16/la-madrilena-maria-cabas-reina-en-el-corro-primera-foranea-en-ser-campeona-de-lucha-leonesa-radio-leon/"
         ]
       },
-      "dossier": null,
-      "dossierEvidenceState": "pending",
+      "dossier": "atlas-dossier-leonese-wrestling.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
       "acceptedFor": "research_profiling",
       "canonicalSportId": null,
       "plannedDossierBatchId": "WIKI-D238"
@@ -14248,8 +14265,8 @@
           "https://ich.unesco.org/en/RL/naadam-the-mongolian-festival-of-the-three-manly-games-00395"
         ]
       },
-      "dossier": null,
-      "dossierEvidenceState": "pending",
+      "dossier": "atlas-dossier-mongolian-wrestling.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
       "acceptedFor": "research_profiling",
       "canonicalSportId": null,
       "plannedDossierBatchId": "WIKI-D239",
@@ -14483,6 +14500,957 @@
       "acceptedFor": "research_profiling",
       "canonicalSportId": null,
       "plannedDossierBatchId": "WIKI-D093"
+    },
+    {
+      "candidateId": "WIKI-730b08d57dc83b7a",
+      "label": "Half-rubber",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0368"
+      ],
+      "firstReview": "data/atlas-wiki-i017-first-review.json",
+      "acceptanceBasis": "Distinct scoring and playing conventions corroborated by the supplier rules, with a named recurring tournament organised by the City of Isle of Palms. The admissions scope is the published Lowcountry competitive format.",
+      "reference": "data/atlas-wiki-i017-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "format_candidate",
+        "sourceUrls": [
+          "https://www.halfrubber.com/rules",
+          "https://www.isleofpalms.gov/recreation/special-events-holiday-activities/half-rubber-tournament"
+        ]
+      },
+      "dossier": "atlas-dossier-half-rubber.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D075",
+      "researchTitle": "Half Rubber (Lowcountry code)"
+    },
+    {
+      "candidateId": "WIKI-91957ad884c8f896",
+      "label": "Corkball",
+      "scopeType": "discipline",
+      "existingArchiveIds": [
+        "SP-0141"
+      ],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0377"
+      ],
+      "firstReview": "data/atlas-wiki-i017-first-review.json",
+      "acceptanceBasis": "The Gateway Corkball Club records its own competitions and publishes a facsimile of historical National Cork Ball Association tournament rules. Keep archival national rules and current club-specific rules distinct.",
+      "reference": "data/atlas-wiki-i017-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "format_candidate",
+        "sourceUrls": [
+          "https://gatewaycorkball.com/",
+          "https://gatewaycorkball.com/wp-content/uploads/2018/03/gateway-hall-of-fame.pdf#page=4"
+        ]
+      },
+      "dossier": "atlas-dossier-corkball.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D076",
+      "researchTitle": "Corkball (St Louis code)"
+    },
+    {
+      "candidateId": "WIKI-7bb85b88b1dd1861",
+      "label": "British baseball",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0404"
+      ],
+      "firstReview": "data/atlas-wiki-i018-first-review.json",
+      "acceptanceBasis": "A National Library of Wales fonds catalogues Welsh Baseball Association rules and competition records and the ITV Cymru/Wales archive records the distinct code in play and its international series. Excludes the modern American code played in Britain.",
+      "reference": "data/atlas-wiki-i018-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://archives.library.wales/index.php/welsh-baseball-archive",
+          "https://www.youtube.com/watch?v=Lk0dVFKtEM8"
+        ]
+      },
+      "dossier": "atlas-dossier-british-baseball.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D082",
+      "researchTitle": "British baseball (Welsh and English traditional code)"
+    },
+    {
+      "candidateId": "WIKI-23534a7fc02a1a8c",
+      "label": "T10 cricket",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0429"
+      ],
+      "firstReview": "data/atlas-wiki-i019-first-review.json",
+      "acceptanceBasis": "The rights-owning organiser describes the ten-over format and its named league. A distinct participating franchise match result corroborates the dated 2026 final. The scope is Abu Dhabi T10 and does not generalise to all ten-over competitions.",
+      "reference": "data/atlas-wiki-i019-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "format_candidate",
+        "sourceUrls": [
+          "https://www.abudhabit10.com/media/abu-dhabi-cricket-sports-hub-signals-global-ambition-for-abu-dhabi-t10-under-abu-dhabi-ownership",
+          "https://unitedtigers.ae/matches/final-2026-11-20"
+        ]
+      },
+      "dossier": "atlas-dossier-t10-cricket.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D087",
+      "researchTitle": "T10 cricket (Abu Dhabi ruleset)"
+    },
+    {
+      "candidateId": "WIKI-118fb6c9a52acba5",
+      "label": "Vigoro",
+      "scopeType": "discipline",
+      "existingArchiveIds": [
+        "SP-0139"
+      ],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0456"
+      ],
+      "firstReview": "data/atlas-wiki-i020-first-review.json",
+      "acceptanceBasis": "Queensland Vigoro Association publishes substantive rules and competition results, and Ipswich's own association names the dated 2027 Junior State Titles. Separate the historic version and unresolved senior results from the modern Queensland code.",
+      "reference": "data/atlas-wiki-i020-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "scope_hold",
+        "sourceUrls": [
+          "https://www.qldvigoro.com.au/our-sport",
+          "https://www.ipswichvigoro.com.au/events/386599",
+          "https://qldvigoro.com.au/sub-associations/gallery/senior-trophy-winners"
+        ]
+      },
+      "dossier": "atlas-dossier-vigoro.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D092",
+      "researchTitle": "Vigoro (Queensland code)"
+    },
+    {
+      "candidateId": "WIKI-65e0804e5340f790",
+      "label": "Freestyle skateboarding",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1139",
+        "WIKI-OCC-1796"
+      ],
+      "firstReview": "data/atlas-wiki-i046-first-review.json",
+      "acceptanceBasis": "WFSA publishes competition judging guidelines that describe routine score components such as artistry, variety and originality. These are guidance, not a mandatory rulebook for every promoter. World Freestyle e.V. ran its separate world championships in Kassel on 14–16 August 2026 and published its finals programme. Separate this identity from street, slalom and roller freestyle.",
+      "reference": "data/atlas-wiki-i046-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://wfsafreestyle.org/resources/",
+          "https://www.world-freestyle.com/en/world-freestyle/",
+          "https://www.youtube.com/watch?v=nb07j16JfAk"
+        ]
+      },
+      "dossier": "atlas-dossier-freestyle-skateboarding.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D216"
+    },
+    {
+      "candidateId": "WIKI-5ee403850bea45c8",
+      "label": "Mountainboarding",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1141",
+        "WIKI-OCC-1799"
+      ],
+      "firstReview": "data/atlas-wiki-i046-first-review.json",
+      "acceptanceBasis": "ATBA-UK’s BoarderX documentation uses a scored qualifying and knockout format, with freestyle tracked separately. Its SwitchBack event at Bugsboarding, Gloucestershire, on 1–2 August 2026 published exact BoarderX finals. Preserve this as the unpowered all-terrain board competition scope.",
+      "reference": "data/atlas-wiki-i046-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://atbauk.org/mountainboard-competitions/",
+          "https://atbauk.org/mountainboard-competitions/event-information/",
+          "https://atbauk.org/switchback-2026/",
+          "https://atbauk.org/switchback-2026-uk-championships-results/"
+        ]
+      },
+      "dossier": "atlas-dossier-mountainboarding.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D216"
+    },
+    {
+      "candidateId": "WIKI-6acd80aeae710870",
+      "label": "Streetboarding",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1143"
+      ],
+      "firstReview": "data/atlas-wiki-i046-first-review.json",
+      "acceptanceBasis": "Streetboard World Series explicitly runs streetboard-specific championships and keeps men’s street and slopestyle score tables separate. Alex Villanueva won the 2025/26 Innsbruck Men Street final at 85.00. Keep scoring within SWS scope and avoid classifying as street skateboarding or treating the series as a global authority over other organizers.",
+      "reference": "data/atlas-wiki-i046-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://streetboardworldseries.org/pages/the-streetboard-world-championships",
+          "https://streetboardworldseries.org/pages/the-ultimate-guide-to-the-streetboard-world-series",
+          "https://streetboardworldseries.org/pages/sws-2025-2026-finals-streetboard-wold-championships-innsbruck"
+        ]
+      },
+      "dossier": "atlas-dossier-streetboarding.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D217"
+    },
+    {
+      "candidateId": "WIKI-fa996848ce27d2b1",
+      "label": "Streetluge",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1144",
+        "WIKI-OCC-1805"
+      ],
+      "firstReview": "data/atlas-wiki-i046-first-review.json",
+      "acceptanceBasis": "World Skate applies a separate Street Luge race finish criterion and the 2026 World Skate Games in Paraguay publish a distinct men's time trial on 4 October and race final at Cerro Lambaré on 5 October. Preserve both results and their stage types. Shared venue and organizer do not merge the discipline with downhill skateboarding.",
+      "reference": "data/atlas-wiki-i046-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.worldskate.org/downhill/about/regulations.html?download=6407%3Askateboarding-downhill-rulebook-2023#page=27",
+          "https://datos.asu26.org.py/resultados/3f693597-a39b-4b33-9f1d-0ad2556ff9d2",
+          "https://results.rolariapp.com/Events/50/Imported?competition=12a45a5f-109a-4fff-93c9-2df3c3d668fc&scope=games"
+        ]
+      },
+      "dossier": "atlas-dossier-street-luge.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D217",
+      "researchTitle": "Street luge"
+    },
+    {
+      "candidateId": "WIKI-db9d2bd1f3f7c0d8",
+      "label": "Snowkiting",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1152",
+        "WIKI-OCC-1499"
+      ],
+      "firstReview": "data/atlas-wiki-i046-first-review.json",
+      "acceptanceBasis": "IKA publishes dedicated SnowKite class rules and separates historical course racing, cross-country and Formula GPS formats. Alto Sangro’s 18–21 February 2027 World Cup is officially announced. Store the division and exact format once published, with no 2027 result assumed. Treat this separately from water kiteboarding.",
+      "reference": "data/atlas-wiki-i046-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://kiteclasses.org/snowkite-class-rules-updated/",
+          "https://kiteclasses.org/back-on-the-powder-ika-snowkite-world-cup-heads-to-alto-sangro/",
+          "https://kiteclasses.org/inaugural-ika-snowkite-worldcup-series-will-feature-course-racing-cross-country-and-formula-gps-in-three-fantastic-locations-2/"
+        ]
+      },
+      "dossier": "atlas-dossier-snowkiting.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D218",
+      "researchTitle": "Competitive snowkiting"
+    },
+    {
+      "candidateId": "WIKI-afa9ba4677e2d897",
+      "label": "Kneeboarding",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1164"
+      ],
+      "firstReview": "data/atlas-wiki-i047-first-review.json",
+      "acceptanceBasis": "USA Water Ski recognizes its American Kneeboard Association discipline with scored slalom, tricks and expression events. The association’s 2026 programme explicitly includes a mixed-experience Pro-Am. The host-attributed listing gives 21–23 August 2026 at Champions Lake, Auburndale. Completion, official individual results and current viewing remain open. Kneeboard surfing has separate World Titles and is outside this tow-sport admission.",
+      "reference": "data/atlas-wiki-i047-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.usawaterski.org/kneeboarding",
+          "https://kneeboardusa.org/",
+          "https://happeningnext.com/event/aka-pro-am-freestyle-kneeboard-competition-eid3a0dku0ir0",
+          "https://kneeboardsurfingworldtitles.com/"
+        ]
+      },
+      "dossier": "atlas-dossier-boat-towed-kneeboarding.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D220",
+      "researchTitle": "Boat-towed kneeboarding"
+    },
+    {
+      "candidateId": "WIKI-2bd026d345a7c6a6",
+      "label": "Aerial hoop",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1470"
+      ],
+      "firstReview": "data/atlas-wiki-i061-first-review.json",
+      "acceptanceBasis": "IPSF recognizes judged apparatus-specific Aerial Hoop Sports, with results separate from Artistic Aerial Hoop and Pole Sport. Veronika Andělová scored 58.6 to win the Junior (Mixed) Aerial Hoop Sports division at the 2026 Prague championship, 27 October–1 November. Shared championship parent with other aerial sports does not duplicate a draw.",
+      "reference": "data/atlas-wiki-i061-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://ipsfsports.org/en/aerial-hoop/aerial-sports/aerial-hoop-sports",
+          "https://ipsfsports.org/en/?id=27&view=category",
+          "https://ipsfsports.org/en/world-pole-aerial/wpac-historical-results/historical-wpac-results/wpac-2026-results?discipline=aerialhoopsports&type=sports"
+        ]
+      },
+      "dossier": "atlas-dossier-aerial-hoop.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D281",
+      "researchTitle": "Competitive Aerial Hoop"
+    },
+    {
+      "candidateId": "WIKI-015f8b71e08d872c",
+      "label": "Aerial silks",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1471"
+      ],
+      "firstReview": "data/atlas-wiki-i061-first-review.json",
+      "acceptanceBasis": "IFAS lists apparatus-specific silks rules and IPSF publishes its own distinct Artistic Aerial Silks divisions. The 2026 Prague IPSF group classification includes a Polish group at 53.8. Record IFAS and IPSF competition codes separately. Neither hoop nor pole results are interchangeable with silks. Alicja Kulińska, Lena Bałaga, Lena Jagiełło, Kalina Stępień and Oliwia Żesławska were the winning line-up.",
+      "reference": "data/atlas-wiki-i061-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://ifassport.org/eng/ifas-rules/",
+          "https://ipsfsports.org/en/?id=27&view=category",
+          "https://ipsfsports.org/en/world-pole-aerial/wpac-historical-results/historical-wpac-results/wpac-2026-results?discipline=artisticaerialsilks&type=artistic"
+        ]
+      },
+      "dossier": "atlas-dossier-aerial-silks.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D281",
+      "researchTitle": "Competitive Aerial Silks"
+    },
+    {
+      "candidateId": "WIKI-9a23c15470014afe",
+      "label": "Para-gymnastics",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1476",
+        "WIKI-OCC-2323"
+      ],
+      "firstReview": "data/atlas-wiki-i062-first-review.json",
+      "acceptanceBasis": "World Gymnastics renamed Para gymnastics to Disability Gymnastics on 8 December 2026 while preserving classification and rules. Its women’s artistic code specifies apparatus awards. British Gymnastics documents a Para-WAG competition under the new official rules on 7 November 2026 at Fenton Manor, with apparatus results reported by the Scottish federation. Distinguish the governing code from co-located domestic disability draws and avoid implying International Paralympic Committee recognition.",
+      "reference": "data/atlas-wiki-i062-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.worldgymnastics.sport/site/news/displaynews.php?urlNews=5013393",
+          "https://www.worldgymnastics.sport/publicdir/rules/files/en_1.3%20Disability%20Women%27s%20Artistic%20Gymnastics%20Code%20of%20Point%202026.pdf#page=3",
+          "https://staticsite.british-gymnastics.org/articles/gymnasts-shine-at-the-2026-disability-british-championships",
+          "https://www.scottishgymnastics.org/british-disability-championships-2026/"
+        ]
+      },
+      "dossier": "atlas-dossier-disability-gymnastics.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D282",
+      "researchTitle": "Disability Gymnastics (artistic competition)"
+    },
+    {
+      "candidateId": "WIKI-c09f37d39a00d4fe",
+      "label": "Cyr wheel",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1491"
+      ],
+      "firstReview": "data/atlas-wiki-i062-first-review.json",
+      "acceptanceBasis": "IRV distinguishes the single-ring apparatus and Cyr-specific artistic and technical scoring. In Göttingen the 2 July 2026 Cyr All Around session gave Carolin Liesegang the senior women’s title at 34.65. Reuse the parent meet from Wheel gymnastics while keeping the single-ring draw distinct from the two-ring Gym Wheel Spiral.",
+      "reference": "data/atlas-wiki-i062-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://wheelgymnastics.sport/code-of-points/cyr-wheel/page/3/",
+          "https://wheelgymnastics.sport/event/2026-wheel-gymnastics-world-championships/",
+          "https://wheelgymnastics.sport/first-medals-awarded-at-the-2026-irv-wheel-gymnastics-world-championships/"
+        ]
+      },
+      "dossier": "atlas-dossier-cyr-wheel.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D284"
+    },
+    {
+      "candidateId": "WIKI-8ab2ac433de6873c",
+      "label": "Kite buggy",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1493"
+      ],
+      "firstReview": "data/atlas-wiki-i063-first-review.json",
+      "acceptanceBasis": "GPA publishes a German kite buggy race classification and national circuit. Its 2026/27 competition material names the 3–4 October 2026 Sankt Peter-Ording stop and links standings. Match a class podium and exact scoring record before promotion. This seated kite-propelled class is separate from general land sailing, standing kite landboarding and water kiteboarding.",
+      "reference": "data/atlas-wiki-i063-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://britishkitesports.org/kitesports-disciplines/kite-buggy/",
+          "https://gpa.de/regattaklassen/",
+          "https://gpa.de/live-ergebnisse/",
+          "https://gpa.de/aktuelle_ergebnisse/"
+        ]
+      },
+      "dossier": "atlas-dossier-kite-buggy-racing.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D285",
+      "researchTitle": "Competitive kite buggy racing"
+    },
+    {
+      "candidateId": "WIKI-71ac1fef9e84a300",
+      "label": "Sport kite",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1500"
+      ],
+      "firstReview": "data/atlas-wiki-i063-first-review.json",
+      "acceptanceBasis": "International Sport Kite Federation organizes competition for two- and four-line acrobatic kites across individuals, pairs and teams. The 2026 Berck-sur-Mer World Kite Cup took place inside the 18–26 April festival with event-specific scored rounds. Keep team precision and ballet competition apart from kitemaking, fighter-kite events, demos and traction kites.",
+      "reference": "data/atlas-wiki-i063-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://iskf.world/",
+          "https://www.cerf-volant-berck.com/uploads/file/cp-affiche-2026.pdf#page=1",
+          "https://www.kite.org/wp-content/uploads/2020/12/2014-aka-sport-kite-appendix-international-kite-rules.pdf#page=10",
+          "https://www.sportkite.org/2026worldkitecup",
+          "https://iskf.world/nos-actualites/the-world-kite-cup-2026"
+        ]
+      },
+      "dossier": "atlas-dossier-sport-kite-flying.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D285",
+      "researchTitle": "Competitive sport kite flying"
+    },
+    {
+      "candidateId": "WIKI-f55a1aea4f4b978a",
+      "label": "Mountain unicycling",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1663"
+      ],
+      "firstReview": "data/atlas-wiki-i070-first-review.json",
+      "acceptanceBasis": "IUF rules and the Unicon 22 official results separate Muni Downhill Expert, Cross Country and Uphill. Steyr 2026 provides ranked draw evidence within the IUF unicycle world championship. Track each Muni class and session separately from urban unicycling, road and track events. The edition’s first date varies by one day between the host and global overview, so promote precise discipline dates from the event schedule.",
+      "reference": "data/atlas-wiki-i070-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://unicycling.org/rulebook/",
+          "https://unicycling.org/unicon/",
+          "https://unicon2026.reg.unicycling-software.com/de/results"
+        ]
+      },
+      "dossier": "atlas-dossier-mountain-unicycling.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D314",
+      "researchTitle": "Mountain unicycling (Muni)"
+    },
+    {
+      "candidateId": "WIKI-e7f0745f8cfeb34a",
+      "label": "Model aerobatics",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-2057"
+      ],
+      "firstReview": "data/atlas-wiki-i090-first-review.json",
+      "acceptanceBasis": "FAI CIAM publishes F3P indoor competition classes and awarded Gernot Bruckmann the F3P-A world title at Widen, 2–8 February 2025. F3P-AFM has a separate result. Admit the frozen general label only for the evidenced indoor F3P scope. Keep the accepted outdoor Swiss RC 3D Aerobatics sample and full-size Competition aerobatics independent.",
+      "reference": "data/atlas-wiki-i090-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.fai.org/sites/default/files/document/file/SC4_volume_CIAM%20F3A%202026.pdf#page=115",
+          "https://www.fai.org/news/bruckmann-aut-wins-sixth-fai-indoor-aerobatic-model-aircraft-world-champion-title"
+        ]
+      },
+      "dossier": "atlas-dossier-indoor-model-aerobatics.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D381",
+      "researchTitle": "Indoor model aerobatics (FAI F3P)"
+    },
+    {
+      "candidateId": "WIKI-1daec6eb58a7409f",
+      "label": "Bolas criollas",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0540"
+      ],
+      "firstReview": "data/atlas-wiki-i024-first-review.json",
+      "acceptanceBasis": "National federation listing plus an organizer's separately named competition regulations support a distinct regional precision-game research identity.",
+      "reference": "data/atlas-wiki-i024-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://cov.com.ve/federaciones/",
+          "https://cnpven.org/wp-content/uploads/2022/06/CartaFundamental_Juego_CNP_2013.pdf"
+        ]
+      },
+      "dossier": "atlas-dossier-bolas-criollas.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D109"
+    },
+    {
+      "candidateId": "WIKI-d8c30783236b359f",
+      "label": "Bolo palma",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0562"
+      ],
+      "firstReview": "data/atlas-wiki-i025-first-review.json",
+      "acceptanceBasis": "National and regional governing sources maintain separately named Bolo Palma rules and circuit conditions. Distinct from generic bowling and other Spanish bolos modalities.",
+      "reference": "data/atlas-wiki-i025-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://febolos.es/especialidad/bolo-palma/?_tipo=reglamentos",
+          "https://maderadeser.com/informacion/reglamentos/"
+        ]
+      },
+      "dossier": "atlas-dossier-bolo-palma.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D113"
+    },
+    {
+      "candidateId": "WIKI-bb51b42765a3ffd8",
+      "label": "Table skittles",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0567"
+      ],
+      "firstReview": "data/atlas-wiki-i025-first-review.json",
+      "acceptanceBasis": "League's own game description and competition destination establish a specific tabletop code. The broad inventory label must retain this qualification.",
+      "reference": "data/atlas-wiki-i025-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.mendiptableskittles.co.uk/how-to-play-table-skittles.html",
+          "https://www.mendiptableskittles.co.uk/league-fixtures-results--table.html"
+        ]
+      },
+      "dossier": "atlas-dossier-table-skittles.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D114",
+      "researchTitle": "Table skittles (Mendip rules)"
+    },
+    {
+      "candidateId": "WIKI-6d21cbe8793dcfcf",
+      "label": "Unicycle basketball",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0628"
+      ],
+      "firstReview": "data/atlas-wiki-i027-first-review.json",
+      "acceptanceBasis": "IUF maintains a distinct basketball section and Unicon explicitly organizes basketball with adopted IUF conditions. Equipment and competition identity justify separate profiling.",
+      "reference": "data/atlas-wiki-i027-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://unicycling.org/rulebook/team-basketball/",
+          "https://www.unicon22.at/en/Competitions/Disciplines/Team-Sports/"
+        ]
+      },
+      "dossier": "atlas-dossier-unicycle-basketball.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D127",
+      "sameScopeWikiCandidates": [
+        {
+          "candidateId": "WIKI-dfa986d977ee86a4",
+          "occurrenceIds": [
+            "WIKI-OCC-1666"
+          ],
+          "scopeEvidence": {
+            "usage": "research_scope_only",
+            "firstReview": "data/atlas-wiki-i070-first-review.json",
+            "basis": "The first review refers to the same IUF team-sport code. IUF basketball and the Unicon event scope agree; reuse the earlier frozen identity through this later category occurrence.",
+            "sourceUrls": [
+              "https://unicycling.org/rulebook/team-basketball/",
+              "https://www.unicon22.at/en/Competitions/Disciplines/Team-Sports/"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "candidateId": "WIKI-2534e5cdb44a330f",
+      "label": "Cornish hurling",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0668"
+      ],
+      "firstReview": "data/atlas-wiki-i029-first-review.json",
+      "acceptanceBasis": "Official local event programme and council's first-party attendance record establish a living named community competition. Irish hurling is a related name collision, not an alias.",
+      "reference": "data/atlas-wiki-i029-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.visitnewquay.org/whats-on/hurling-of-the-silver-ball-at-st-columb-major-p1488133",
+          "https://stcolumbmajor-tc.gov.uk/meeting/full-council-meeting-66/"
+        ]
+      },
+      "dossier": "atlas-dossier-cornish-hurling.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D134",
+      "researchTitle": "Cornish hurling (St Columb Major)"
+    },
+    {
+      "candidateId": "WIKI-a3e9cf188b2e474c",
+      "label": "OzTag",
+      "scopeType": "discipline",
+      "existingArchiveIds": [
+        "SP-0745"
+      ],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0736"
+      ],
+      "firstReview": "data/atlas-wiki-i032-first-review.json",
+      "acceptanceBasis": "Named organizer rules and 2026 Junior Nationals conditions support a distinct recognized competitive format. Reuse existing archive SP-0745.",
+      "reference": "data/atlas-wiki-i032-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://api.oztag.com.au/resources/rules/",
+          "https://api.oztag.com.au/wp-content/uploads/2025/06/2026-Jnr-Nationals-Competition-Manual-FINAL.pdf"
+        ]
+      },
+      "dossier": "atlas-dossier-oztag.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D148"
+    },
+    {
+      "candidateId": "WIKI-bf72fc596816884f",
+      "label": "Unicycle hockey",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0871",
+        "WIKI-OCC-1668"
+      ],
+      "firstReview": "data/atlas-wiki-i037-first-review.json",
+      "acceptanceBasis": "Separately codified IUF hockey and explicit Unicon tournament adoption establish a distinct unicycle team discipline.",
+      "reference": "data/atlas-wiki-i037-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://unicycling.org/rulebook/team-hockey/",
+          "https://www.unicon22.at/en/Competitions/Disciplines/Team-Sports/"
+        ]
+      },
+      "dossier": "atlas-dossier-unicycle-hockey.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D175"
+    },
+    {
+      "candidateId": "WIKI-0a3c22ccb14512da",
+      "label": "Intercrosse",
+      "scopeType": "discipline",
+      "existingArchiveIds": [
+        "SP-0037"
+      ],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0884"
+      ],
+      "firstReview": "data/atlas-wiki-i037-first-review.json",
+      "acceptanceBasis": "Authored international rulebook and a separately branded rules destination support the named code. Reuse archive SP-0037 rather than create a new canonical identity.",
+      "reference": "data/atlas-wiki-i037-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://intercrosse.net/pils/docs/Rulebook_ENG.pdf",
+          "https://intercrosse.cz/en/rules"
+        ]
+      },
+      "dossier": "atlas-dossier-intercrosse.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D177"
+    },
+    {
+      "candidateId": "WIKI-f4fd6ddb7e581150",
+      "label": "Pearl ball",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0914"
+      ],
+      "firstReview": "data/atlas-wiki-i038-first-review.json",
+      "acceptanceBasis": "Government-hosted rules collection and a dated national competition report independently identify the named court sport. Resemblance to basketball does not make it the same code.",
+      "reference": "data/atlas-wiki-i038-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.neac.gov.cn/seac/xwzx/202509/1182585.shtml",
+          "https://www.neac.gov.cn/seac/xxgk/201101/1073066.shtml"
+        ]
+      },
+      "dossier": "atlas-dossier-pearl-ball.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D182",
+      "researchTitle": "Pearl ball (zhenzhuqiu)"
+    },
+    {
+      "candidateId": "WIKI-908039612bf00d0d",
+      "label": "Quidditch",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0916",
+        "WIKI-OCC-2477"
+      ],
+      "firstReview": "data/atlas-wiki-i039-first-review.json",
+      "acceptanceBasis": "IQA explicitly renamed its real-world sport and publishes 2026 rules. Preserve frozen label as historical alias and display qualified current Quadball identity.",
+      "reference": "data/atlas-wiki-i039-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.iqasport.org/play/rulebook/",
+          "https://www.iqasport.org/news/iqa-announces-upcoming-change-of-quidditch-to-quadball/"
+        ]
+      },
+      "dossier": "atlas-dossier-quadball.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D183",
+      "researchTitle": "Quadball (formerly real-world quidditch)"
+    },
+    {
+      "candidateId": "WIKI-235ed76d2507d7f0",
+      "label": "Headis",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0940",
+        "WIKI-OCC-2401"
+      ],
+      "firstReview": "data/atlas-wiki-i039-first-review.json",
+      "acceptanceBasis": "Institutional rules description and first-party participating club competition record establish a named scored activity distinct from ordinary table tennis.",
+      "reference": "data/atlas-wiki-i039-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.dbs-npc.de/files/dateien/Downloads/DBSJugend/Trendsport%20-%20Methodenpapiere/04%20Methodenpapier_Headis_Final.pdf",
+          "https://www.tvfechingen.de/wp-content/uploads/2015/04/20091231-Vereinszeitung.pdf"
+        ]
+      },
+      "dossier": "atlas-dossier-headis.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D187"
+    },
+    {
+      "candidateId": "WIKI-dc7351f7e0417e19",
+      "label": "9-man",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0964"
+      ],
+      "firstReview": "data/atlas-wiki-i040-first-review.json",
+      "acceptanceBasis": "Organizer publishes a separately named nine-player code and linked tournament programme. This is not a generic six-player volleyball division.",
+      "reference": "data/atlas-wiki-i040-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://nacivt.com/tournament-rules",
+          "https://www.mtlnacivt2026.com/tournament"
+        ]
+      },
+      "dossier": "atlas-dossier-nine-man-volleyball.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D192",
+      "researchTitle": "Nine-man volleyball"
+    },
+    {
+      "candidateId": "WIKI-15f947287cd735f8",
+      "label": "Ecuavolley",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0969"
+      ],
+      "firstReview": "data/atlas-wiki-i041-first-review.json",
+      "acceptanceBasis": "Government association-recognition record and municipal organizer competition rules establish an actual named competitive identity beyond a spelling variant of volleyball.",
+      "reference": "data/atlas-wiki-i041-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://www.deporte.gob.ec/wp-content/uploads/downloads/2024/07/Resolucion-Nro.-MD-DM-2024-0975Resolucion-para-otorgar-personeria-juridica-y-aprobar-el-estatuto-de-la-Asociacion-Deportiva-Provincial-de-Ecuavoley-de-Pichincha.pdf",
+          "https://www.loja.gob.ec/files/image/dependencias/deportes/2019/Futbol/reglamento_j.i._2019_-_comdebal.pdf"
+        ]
+      },
+      "dossier": "atlas-dossier-ecuavoley.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D193",
+      "researchTitle": "Ecuavoley"
+    },
+    {
+      "candidateId": "WIKI-80f6e06c3e7736ca",
+      "label": "Beach ParaVolley",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0976"
+      ],
+      "firstReview": "data/atlas-wiki-i041-first-review.json",
+      "acceptanceBasis": "Dedicated governing discipline, current named rules and world championship establish a separate standing adaptive beach code. This earlier first receipt anchors the one proposed admission.",
+      "reference": "data/atlas-wiki-i041-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-27",
+        "previousDecision": "discipline_candidate",
+        "sourceUrls": [
+          "https://worldparavolley.org/disciplines/beach-paravolley/",
+          "https://worldparavolley.org/beach-paravolley-rules-and-regulations/",
+          "https://worldparavolley.org/2025-beach-paravolley-world-chmpionships/"
+        ]
+      },
+      "dossier": "atlas-dossier-standing-beach-paravolley.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D195",
+      "researchTitle": "Standing Beach ParaVolley",
+      "sameScopeWikiCandidates": [
+        {
+          "candidateId": "WIKI-3749853901472ece",
+          "occurrenceIds": [
+            "WIKI-OCC-2342"
+          ],
+          "scopeEvidence": {
+            "usage": "research_scope_only",
+            "firstReview": "data/atlas-wiki-i099-first-review.json",
+            "basis": "Both first reviews cite the identical World ParaVolley discipline destination. There is no evidence that the later ID means beach sitting volleyball or a different ruleset.",
+            "sourceUrls": [
+              "https://worldparavolley.org/disciplines/beach-paravolley/",
+              "https://worldparavolley.org/beach-paravolley-rules-and-regulations/"
+            ]
+          }
+        }
+      ]
     }
   ]
 }

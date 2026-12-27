@@ -265,3 +265,16 @@ unavailable. Use wall time, evidence reuse, search phrases, and cases resolved a
 
 Freshness and confidence remain separate from batch throughput. Each draft must
 name the source and disclose missing clocks, coverage, photos and territory checks.
+
+Later scope passes reviewed sixteen board, gymnastics and kite entries in 3m18s
+with 76 phrases (14 admissions, one nested and one hold, with 11 exact sources
+reused). Sixteen court and ball entries took 4m45s with 19 phrases (14 admissions
+and two alias matches). A third alias, the separate Unicycle basketball listing,
+was verified from its first review without creating a second profile. A focused
+second look located substantive organiser, archive and rules evidence for the five
+previously held bat-and-ball entries. It cleared their scoped identities while
+leaving outstanding edition and rights questions open.
+
+The full court dossier batch took 4m09s for five, 4m for four and 4m47s for the
+last five. The four reopened ball-game profiles excluding T10 took 3m06s. This
+sample captures profile drafting and structured verification with reused sources.

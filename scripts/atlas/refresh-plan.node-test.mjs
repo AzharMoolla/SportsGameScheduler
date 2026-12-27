@@ -37,3 +37,17 @@ test('conditional validators remain attached to exact reviewed source',()=>{
  assert.equal(planRefresh([s('bad',{lastObservedAt:'2026-02-30T00:00:00Z'})],options).selected.length,0)
  assert.deepEqual(planRefresh([base,s('alias',{normalizedUrl:base.normalizedUrl})],options).selected,planRefresh([s('alias',{normalizedUrl:base.normalizedUrl}),base],options).selected)
 })
+
+test('a second alias cannot bypass the source owner cadence, backoff or exhausted budget', () => {
+ const alias = s('mirror', {normalizedUrl:base.normalizedUrl+'#event'})
+ for (const [owner,reason] of [
+  [{...base,lastObservedAt:'2026-12-17T11:00:00Z'},'not_due'],
+  [{...base,retryAfter:'2026-12-17T13:00:00Z'},'backoff'],
+  [{...base,sourceRemaining:0},'source_budget_exhausted_or_unknown'],
+ ]) {
+  const plan = planRefresh([alias,owner],options)
+  assert.deepEqual(plan.selected,[])
+  assert.ok(plan.skipped.some(item=>item.sourceId===owner.sourceId&&item.reason===reason))
+  assert.ok(plan.skipped.some(item=>item.sourceId===alias.sourceId&&item.ownerSourceId===owner.sourceId))
+ }
+})

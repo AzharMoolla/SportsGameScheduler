@@ -69,3 +69,25 @@ Historic distribution, any exact public listing and present user playback are re
 ## Refresh and reuse
 
 Follow the edition and route calendar, then time each class separately from the notice board. Check published highlights and archive retention by territory. Keep results ingestion separate from video and photo reuse rights. Store the governing sport ID, edition/round and exact class or phase as separate keys. Retain the photo credit, original license and edit obligations if the asset is approved for use.
+
+## 2027 Dakar edition
+
+[The new edition receipt](atlas-dakar-2027-bundle.json) records the replacement
+Portugal–Morocco route from January 9–23. It has 13 scheduled FIM starts, counting
+the prologue and 12 stages. January 11 is a transfer and January 17 a rest day.
+The earlier Saudi route and several still-indexed official pages disagree with
+the current master programme. Competitive stage identities follow the revised
+route and separately retain the organiser's class and stage clocks. The scheduled
+start is distinct from any timed sector, crew, ceremony or first completed run.
+
+The FIM competition clock is UTC+0. Morocco restored GMT in September 2026.
+An older Node runtime's Casablanca time-zone data displays a one-hour error for
+a January 2027 test timestamp, so the review stores an explicit source-issued
+UTC offset. [FIM regulations](https://storage-aso.lequipe.fr/ASO/motorSports_ccr/sr-fim-dakar27.pdf#page=27)
+[Moroccan government release](https://www.cg.gov.ma/en/node/13036)
+
+Australia has dated SBS extended highlights, Spain lists Teledeporte/RTVE Play,
+and France has L’Équipe programme listings on Molotov. FloSports has an exact edition
+listing with unresolved local scope. The old country directory is for 2025.
+Nigeria, Ghana, Kenya and South Africa still need 2027 local rights and offer
+evidence. No territory playback verified.

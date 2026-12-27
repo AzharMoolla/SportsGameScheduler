@@ -13,6 +13,16 @@ export function planRefresh(sources,{now=Date.now(),runLimit=4,dayRemaining=0,ho
   const url=normalize(source.normalizedUrl)
   if(!source.sourceId||!url){skip('invalid_source_identity_or_url');continue}
   if(source.permission!=='permitted'||source.access!=='allowed'){skip('rights_or_access_not_allowed');continue}
+  const owner=groups.get(url)
+  if(owner){
+   owner.aliases.push(source.sourceId)
+   skipped.push({sourceId:source.sourceId,reason:'duplicate_fetch_url',ownerSourceId:owner.source.sourceId})
+  }else groups.set(url,{source,aliases:[source.sourceId]})
+ }
+ // Pick the same source owner before evaluating cadence and quotas on every run.
+ // An alias cannot bypass that owner's recent observation, backoff or budget.
+ for(const [url,{source,aliases}] of groups){
+  const skip=reason=>skipped.push({sourceId:source.sourceId,reason})
   if(!integer(source.sourceRemaining)||source.sourceRemaining===0){skip('source_budget_exhausted_or_unknown');continue}
   const observed=timestamp(source.lastObservedAt),attempted=timestamp(source.lastAttemptAt),retry=timestamp(source.retryAfter),near=timestamp(source.nearEventAt)
   if([observed,attempted,retry,near].some(Number.isNaN)||[observed,attempted].some(t=>t!==null&&t>now+5*minute)){skip('invalid_source_timestamps');continue}
@@ -33,15 +43,8 @@ export function planRefresh(sources,{now=Date.now(),runLimit=4,dayRemaining=0,ho
   if(!provider||!integer(hostRemaining[host])||!integer(providerRemaining[provider])){skip('host_or_provider_budget_unknown');continue}
   const overdue=observed===null?100:Math.min(100,Math.max(0,(now-observed)/(cadence*minute)))
   const score=(source.changed===true?1000:0)+(hoursToEvent>=0&&hoursToEvent<=48?500:hoursToEvent>=0&&hoursToEvent<=14*24?200:0)+overdue-Math.min(50,failures*5)
-  const candidate={sourceId:source.sourceId,normalizedUrl:url,host,providerId:provider,score,longtail:source.longtail===true,cadenceMinutes:cadence,sourceRemaining:source.sourceRemaining,aliases:[source.sourceId],validators:source.validators||{},lastObservedAt:source.lastObservedAt??null}
-  if(groups.has(url)){
-   const existing=groups.get(url);existing.aliases.push(source.sourceId)
-   // One URL owns one request. Prefer deterministic source identity; do not
-   // transfer an unreviewed alias's rights, validators or provider quota.
-   skipped.push({sourceId:source.sourceId,reason:'duplicate_fetch_url',ownerSourceId:existing.sourceId})
-  }else groups.set(url,candidate)
+  candidates.push({sourceId:source.sourceId,normalizedUrl:url,host,providerId:provider,score,longtail:source.longtail===true,cadenceMinutes:cadence,sourceRemaining:source.sourceRemaining,aliases,validators:source.validators||{},lastObservedAt:source.lastObservedAt??null})
  }
- candidates.push(...groups.values())
  const sort=(a,b)=>b.score-a.score||a.normalizedUrl.localeCompare(b.normalizedUrl)||a.sourceId.localeCompare(b.sourceId)
  const hosts={...hostRemaining},providers={...providerRemaining},selected=[],usedSources=new Set()
  const select=source=>{
