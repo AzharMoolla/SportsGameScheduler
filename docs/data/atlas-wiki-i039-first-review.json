@@ -1,0 +1,430 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I039",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:57:24.800Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "iqa": "https://www.iqasport.org/play/rulebook/",
+    "iqan": "https://www.iqasport.org/news/iqa-announces-upcoming-change-of-quidditch-to-quadball/",
+    "whirl": "https://www.whirlyball.com/game-on",
+    "bwf": "https://system.bwfbadminton.com/documents/folder_1_81/Statutes/CHAPTER-4---RULES-OF-THE-GAME/SECTION%204.1-%20Laws%20of%20Badminton.pdf",
+    "air": "https://www.uaebadminton.ae/w/airbadminton/airbadminton-guidelines?lang=en",
+    "ball": "https://ballbadmintonindia.com/rules_regulation.php",
+    "para": "https://www.badmintonpanam.org/wp-content/uploads/2022/01/4.1-Para-Badminton-General-Competition-Regulations.pdf",
+    "fist": "https://ifa.fistball.sport/downloads/",
+    "bag": "https://www.footbag.jp/FootbagWorlds2026",
+    "football": "https://futnetworld.com/attachments-download/%26id%3D4%26tk%3D43708c7e17d9cb3f698c75ba7bca662ade5d79ff#page=25",
+    "jian": "https://www.shuttlecock-world.org/shuttlecock",
+    "jok": "https://ijf.imweb.me/23",
+    "mini": "https://bn.org.uk/events/event/7522-bn-naturist-foundation-miniten-taster-fun-day/",
+    "pet": "https://cbpeteca.org.br/wp-content/uploads/2025/08/Regras-Oficiais-de-Peteca.pdf",
+    "pickle": "https://usapickleball.org/rules/",
+    "qian": "https://lex.dk/qianball",
+    "sepak": "https://www.ctstf.org.tw/UpLoad/Ver.1.0_ISTAF_Letter_20240606160334.pdf",
+    "sipa": "https://ncca.gov.ph/about-culture-and-arts/in-focus/traditional-games-in-the-philippines/",
+    "ittf": "https://www.ittf.com/statutes/",
+    "hard": "https://www.usatt.org/usatt-hardbat",
+    "head": "https://www.stb.de/aktuelles/detailansicht/news/headis-ein-trendsporterobert-die-welt/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-3dcca03997572a26",
+      "sourceLabel": "Pushball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0915"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Need institutional archive or rules evidence for the exact named game and era.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-908039612bf00d0d",
+      "sourceLabel": "Quidditch",
+      "sourceOccurrences": [
+        "WIKI-OCC-0916",
+        "WIKI-OCC-2477"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "iqa",
+        "iqan"
+      ],
+      "note": "Link the real-world governing sport Quadball and preserve Quidditch as the historical name in that scope. Keep fictional events out of the live catalogue.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-feb4da26fe9ad8e7",
+      "sourceLabel": "Tennis polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0917"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find a named organiser and exact related term or rules to distinguish the reported toccer format.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d3270aba755b9373",
+      "sourceLabel": "Whirlyball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0919",
+        "WIKI-OCC-1622",
+        "WIKI-OCC-2485"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "whirl"
+      ],
+      "note": "The operator describes a branded venue game. Verify named competition and rules before listing any event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-875b02402488ee25",
+      "sourceLabel": "Badminton",
+      "sourceOccurrences": [
+        "WIKI-OCC-0920",
+        "WIKI-OCC-1078"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0069"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "bwf"
+      ],
+      "note": "Use BWF rules and existing app identity if supported by the crosswalk. Preserve versions, categories and points rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-fcace2beac5a6d1a",
+      "sourceLabel": "AirBadminton",
+      "sourceOccurrences": [
+        "WIKI-OCC-0921"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0117"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "air"
+      ],
+      "note": "National federation documents the outdoor variant. Keep specific environmental and game rules scoped.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2fb2e79b7467417a",
+      "sourceLabel": "Ball badminton",
+      "sourceOccurrences": [
+        "WIKI-OCC-0922",
+        "WIKI-OCC-1079"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0116"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "ball"
+      ],
+      "note": "Indian federation publishes a separate ruleset. The sport and names are distinct from badminton with a shuttlecock.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-588e6a0088dace3c",
+      "sourceLabel": "Para-badminton",
+      "sourceOccurrences": [
+        "WIKI-OCC-0923",
+        "WIKI-OCC-2317"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "para"
+      ],
+      "note": "Published BWF regulations establish a classified sport. Preserve class and date-specific schedules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a64447aa5d416a41",
+      "sourceLabel": "Fistball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0924"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0099"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "fist"
+      ],
+      "note": "International federation publishes governing material. Separately scope indoor, field and age groups.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-34d1e5ef98d86873",
+      "sourceLabel": "Footbag net",
+      "sourceOccurrences": [
+        "WIKI-OCC-0925"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "bag"
+      ],
+      "note": "IFPA event documentation supports governed net competition. Preserve discipline, class and definitions separate from freestyle.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-33cce53735e5fbf6",
+      "sourceLabel": "Football tennis",
+      "sourceOccurrences": [
+        "WIKI-OCC-0926"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "football"
+      ],
+      "note": "UNIF competition rules provide a governing futnet scope. Avoid merging all related foot-tennis and school adaptations.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4cc448ffb6f149d2",
+      "sourceLabel": "Jianzi",
+      "sourceOccurrences": [
+        "WIKI-OCC-0927"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "jian"
+      ],
+      "note": "International federation identifies shuttlecock game disciplines. Preserve folk variants and exact competition spelling.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-664a1bdeb186f303",
+      "sourceLabel": "Jokgu",
+      "sourceOccurrences": [
+        "WIKI-OCC-0928"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "jok"
+      ],
+      "note": "International organizer confirms scope. Keep its scoring, setup and rules distinct from futnet and sepak takraw.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-970df01c51a00325",
+      "sourceLabel": "Jollyball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0929"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Further source required for the named net sport and applicable rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-57f659b92af23d55",
+      "sourceLabel": "Loofball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0930",
+        "WIKI-OCC-2471"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find the exact Nigerian organizer or rulebook and a dated event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-fcb7cd2e529b547c",
+      "sourceLabel": "Miniten",
+      "sourceOccurrences": [
+        "WIKI-OCC-0931",
+        "WIKI-OCC-1105"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "mini"
+      ],
+      "note": "British Naturism lists a named social format and event. Confirm exact playing rules and current programme.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7d80966d5fa64563",
+      "sourceLabel": "Peteca",
+      "sourceOccurrences": [
+        "WIKI-OCC-0932"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0109"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "pet"
+      ],
+      "note": "Brazilian confederation publishes rules. Preserve recreational and governed variations as applicable.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-86bdfa85eb1d862c",
+      "sourceLabel": "Pickleball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0933",
+        "WIKI-OCC-1113"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0075"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "pickle"
+      ],
+      "note": "USA Pickleball publishes rules by edition. Confirm the independent scope of international and professional organizers.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7b80433f4073ebe9",
+      "sourceLabel": "Qianball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0934",
+        "WIKI-OCC-1083"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "qian"
+      ],
+      "note": "Danish lexicon documents a named racquet game. Current rules and fixtures remain to be sourced.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c262f9f16af2f876",
+      "sourceLabel": "Rocball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0935"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find a trusted source for the original competition or school authority. Keep exact context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a69028d278f677ab",
+      "sourceLabel": "Sepak takraw",
+      "sourceOccurrences": [
+        "WIKI-OCC-0936",
+        "WIKI-OCC-2481"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0101"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "sepak"
+      ],
+      "note": "International federation instrument provides governing and scoring evidence. Store team and doubles variants separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c2bf4cd73caf56cd",
+      "sourceLabel": "Sipa",
+      "sourceOccurrences": [
+        "WIKI-OCC-0937"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "sipa"
+      ],
+      "note": "Philippine cultural commission supplies traditional-game context. Preserve distinct local versions independently from organized takraw.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-010715adb1429358",
+      "sourceLabel": "Table tennis",
+      "sourceOccurrences": [
+        "WIKI-OCC-0938",
+        "WIKI-OCC-1117",
+        "WIKI-OCC-2407"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0067"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "ittf"
+      ],
+      "note": "ITTF maintains rules and competition scope. Keep ordinary, para and equipment-restricted formats separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c3e2fe76bbe3dfeb",
+      "sourceLabel": "Hardbat",
+      "sourceOccurrences": [
+        "WIKI-OCC-0939"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "hard"
+      ],
+      "note": "USA Table Tennis establishes a specific equipment-based category. Preserve rules and events at organizer level.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-235ed76d2507d7f0",
+      "sourceLabel": "Headis",
+      "sourceOccurrences": [
+        "WIKI-OCC-0940",
+        "WIKI-OCC-2401"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "head"
+      ],
+      "note": "Regional gymnastics association describes the separate head-only game. Find exact federation or tournament rules for ongoing fixture coverage.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "AirBadminton",
+      "pageUrl": "https://www.uaebadminton.ae/w/airbadminton/airbadminton-guidelines?lang=en",
+      "creator": null,
+      "description": "National federation guidance gives the competition scope and a route to real event photography. Verify actual match asset and rights.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

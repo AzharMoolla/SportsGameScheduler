@@ -1,0 +1,447 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I040",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:58:35.908Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "para": "https://www.ittf.com/para-table-tennis-classification/",
+    "tamb": "https://tamburello-sportverband.de/wp-content/uploads/2022/09/DTSV-Regelwerk-Tambourelli-2022.pdf#page=17",
+    "ano": "https://www.tepapa.govt.nz/assets/76067/1693436488-tuvalu-activity-book.pdf#page=14",
+    "koit": "https://tenniquoits.org/regulations/",
+    "ten": "https://www.world.tennis/en/about-us/governance/rules-and-regulations/?type=rules",
+    "beach": "https://www.world.tennis/en/news-and-media/articles/a-guide-to-beach-tennis/",
+    "fast": "https://www.tennis.com.au/vic/doc/utr-fast4-scoring-format-poster#page=1",
+    "pop": "https://www.poptennis.com/",
+    "ast": "https://www.usopen.org/amp/en_US/news/articles/2026-09-07/para-standing_tennis_invitational_returns_to_the_us_open_for_third_year.html",
+    "wheel": "https://www.itftennis.com/media/13376/2024-itf-wheelchair-regulations.pdf#page=49",
+    "road": "https://ich.unesco.org/en/decisions/21.COM/7.B.39",
+    "soft": "https://softtennis-istf.com/technical-rules/",
+    "wing": "https://production.english-heritage.org.uk/visit/blue-plaques/walter-clopton-wingfield/",
+    "team": "https://www.wtt.com/how-wtt-works",
+    "tb": "https://www.world.tennis/en/tours/tie-break-tens/",
+    "touch": "https://www.touchtennis.com/gb/rules",
+    "teq": "https://cdn.buttercms.com/gvG333LWTSCfV1mJZ8sL#page=49",
+    "teqv": "https://www.teqvolyaustria.at/wp-content/uploads/2020/01/The-official-rules-and-regulations-of-teqvoly.pdf#page=16",
+    "throw": "https://www.throwballindia.org/rules",
+    "volley": "https://www.fivb.com/document-category/official-volleyball-rules/",
+    "nine": "https://nacivt.com/tournament-rules",
+    "volBe": "https://www.fivb.com/beach-volleyball/the-game/official-rules-of-the-games/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-9c21c705e6d1dcd8",
+      "sourceLabel": "Para table tennis",
+      "sourceOccurrences": [
+        "WIKI-OCC-0941",
+        "WIKI-OCC-1118",
+        "WIKI-OCC-2337"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0068"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "para"
+      ],
+      "note": "ITTF publishes official classification. Preserve class and eligibility for each competition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-db2825a77a01ac51",
+      "sourceLabel": "Tambourelli",
+      "sourceOccurrences": [
+        "WIKI-OCC-0942",
+        "WIKI-OCC-1067"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "tamb"
+      ],
+      "note": "German governing body publishes named rules. Keep game identity distinct from other tambourin sports.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-abff65977ff928a5",
+      "sourceLabel": "Te ano",
+      "sourceOccurrences": [
+        "WIKI-OCC-0943"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0657"
+      ],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "ano"
+      ],
+      "note": "Te Papa documents the Tuvaluan game. Preserve cultural, community and edition context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-84a600cd8ac3f523",
+      "sourceLabel": "Tennikoit",
+      "sourceOccurrences": [
+        "WIKI-OCC-0944",
+        "WIKI-OCC-2597"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "koit"
+      ],
+      "note": "World Tenniquoits Federation publishes regulations. Map exact discipline and aliases with rules evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1c84d0a8afe07d0a",
+      "sourceLabel": "Tennis",
+      "sourceOccurrences": [
+        "WIKI-OCC-0945",
+        "WIKI-OCC-1094"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0064"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "ten"
+      ],
+      "note": "Reuse the existing tennis identity. Match competition surface and tournament level with official rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-61eee43dd36ec151",
+      "sourceLabel": "Beach tennis",
+      "sourceOccurrences": [
+        "WIKI-OCC-0946",
+        "WIKI-OCC-1098",
+        "WIKI-OCC-2206"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0066"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "beach"
+      ],
+      "note": "International governing source documents a named sand sport. Preserve draws and separate format rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-921881af19b3e5b7",
+      "sourceLabel": "Deck tennis",
+      "sourceOccurrences": [
+        "WIKI-OCC-0947"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "koit"
+      ],
+      "note": "Tenniquoits material establishes related family context. Verify exact shipboard or recreational rules before mapping.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-17bf78922fed96ea",
+      "sourceLabel": "Fast4 Tennis",
+      "sourceOccurrences": [
+        "WIKI-OCC-0948"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "fast"
+      ],
+      "note": "Tennis Australia describes an exact scoring format. Track changes and organizer-specific application.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9d59795d525450fd",
+      "sourceLabel": "Paddle tennis",
+      "sourceOccurrences": [
+        "WIKI-OCC-0949",
+        "WIKI-OCC-1108"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "pop"
+      ],
+      "note": "Named POP Tennis source supports one successor code. Preserve paddles, court and scoring separately from padel and platform tennis.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3357528e3d7fda62",
+      "sourceLabel": "Parasports",
+      "sourceOccurrences": [
+        "WIKI-OCC-0950"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "wheel",
+        "ast"
+      ],
+      "note": "Tennis-branch grouping for distinct adaptations and eligibility classifications.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0590878887c599ea",
+      "sourceLabel": "Adaptive Standing Tennis",
+      "sourceOccurrences": [
+        "WIKI-OCC-0951",
+        "WIKI-OCC-2301"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "ast"
+      ],
+      "note": "US Open identifies a named invitation event and category. Preserve competitive standing classification and current governing rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a5b1f16aba84477c",
+      "sourceLabel": "Wheelchair tennis",
+      "sourceOccurrences": [
+        "WIKI-OCC-0952",
+        "WIKI-OCC-1095",
+        "WIKI-OCC-2300"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0065"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "wheel"
+      ],
+      "note": "International rules establish the named category. Preserve dated two-bounce and classification rules as applicable.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ee560fe87748fc22",
+      "sourceLabel": "Road tennis",
+      "sourceOccurrences": [
+        "WIKI-OCC-0953",
+        "WIKI-OCC-1087"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "road"
+      ],
+      "note": "UNESCO decision documents the Barbados tradition. Establish current tournament and local rules separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-853fc481ca2f7794",
+      "sourceLabel": "Soft tennis",
+      "sourceOccurrences": [
+        "WIKI-OCC-0954",
+        "WIKI-OCC-1088"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0080"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "soft"
+      ],
+      "note": "International federation publishes independent rules. Preserve its event and full-ball equipment distinctions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6c6bebd3ada1b843",
+      "sourceLabel": "Sphairee",
+      "sourceOccurrences": [
+        "WIKI-OCC-0955",
+        "WIKI-OCC-1115"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "wing"
+      ],
+      "note": "Wingfield archive gives related history. Confirm exact article identity before mapping historic games or promotional names.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bb334e02b44fd15d",
+      "sourceLabel": "Team tennis",
+      "sourceOccurrences": [
+        "WIKI-OCC-0956"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "team"
+      ],
+      "note": "WTT publishes a named team format. Other competitions have separately scoped scoring and lineups.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-31ff19ddc7d457da",
+      "sourceLabel": "Tie Break Tens",
+      "sourceOccurrences": [
+        "WIKI-OCC-0957"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "tb"
+      ],
+      "note": "International tennis organizer documents a named competition format. Keep tiebreak length and individual events scoped.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9ca1b6f414772931",
+      "sourceLabel": "Touchtennis",
+      "sourceOccurrences": [
+        "WIKI-OCC-0958",
+        "WIKI-OCC-1096"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "touch"
+      ],
+      "note": "Organizer publishes independent rules and match format. Preserve the franchise and current sanctioning by edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-cf2a29a3577ec775",
+      "sourceLabel": "Turbo Tennis",
+      "sourceOccurrences": [
+        "WIKI-OCC-0959"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Clarify the exact timing format and organizer before assigning an identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f719daad05021f27",
+      "sourceLabel": "Teqball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0960",
+        "WIKI-OCC-2414"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0104"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "teq"
+      ],
+      "note": "Official rules document a distinct table-based game. Reconfirm publisher endpoint for any production ingestion.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a852c34bff6ffa84",
+      "sourceLabel": "Teqvoly",
+      "sourceOccurrences": [
+        "WIKI-OCC-0961"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "teqv"
+      ],
+      "note": "National association publishes a separate official table-volleyball rules document. Keep unique competition references.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3ff0f1d4e64f2b24",
+      "sourceLabel": "Throwball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0962"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0106"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "throw"
+      ],
+      "note": "Indian federation publishes a named code. Verify national and international fixture sources separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-25d274acb87f7e2d",
+      "sourceLabel": "Volleyball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0963",
+        "WIKI-OCC-2484"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0095"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "volley"
+      ],
+      "note": "FIVB indoor rules on the governing site. Preserve variants and divisions independently.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dc7351f7e0417e19",
+      "sourceLabel": "9-man",
+      "sourceOccurrences": [
+        "WIKI-OCC-0964"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "nine"
+      ],
+      "note": "NACIVT publishes an exact nine-player code and divisions. Keep historical community scope and current programmes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-01e756bd3e32037d",
+      "sourceLabel": "Beach volleyball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0965",
+        "WIKI-OCC-2207"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0096"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "volBe"
+      ],
+      "note": "FIVB publishes separate rules for beach volleyball. Preserve team size and different beach formats.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Road tennis",
+      "pageUrl": "https://ich.unesco.org/en/decisions/21.COM/7.B.39",
+      "creator": null,
+      "description": "UNESCO decision points to the nomination and its event imagery. Check the identified photo, credited shooter and reuse terms.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}
