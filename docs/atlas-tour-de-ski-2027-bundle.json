@@ -1,0 +1,539 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "reviewedAt": "2026-12-27",
+  "stage": "edition_programme_and_territory_research",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "publicGitPublicationEligible": true,
+  "edition": {
+    "id": "cross-country-skiing:tour-de-ski:2027",
+    "sportCandidateId": "WIKI-e4465a6e0087775c",
+    "localFrom": "2027-01-01",
+    "localThrough": "2027-01-10",
+    "hostCountries": [
+      "FR",
+      "DE",
+      "IT"
+    ],
+    "localOffset": "+01:00"
+  },
+  "sources": {
+    "frHost": "https://www.lesrousses.com/fiche/tour-de-ski/",
+    "deHost": "https://www.tour-de-ski.info/weltcup/zeitplan.html",
+    "itHost": "https://www.fiemmeworldcup.com/it/tour-de-ski/programma",
+    "chSeason": "https://www.srf.ch/sport/mehr-sport/allgemein/4-sportarten-im-hauptfokus-das-srf-liveprogramm-ueber-die-festtage-1",
+    "chStage1": "https://www.srf.ch/play/tv/-/video/langlauf-tour-de-ski-1--etappe-in-les-rousses-klassik-sprint-frauen--maenner?urn=urn%3Aswisstxt%3Avideo%3Asrf%3A1855389",
+    "deStage2": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-langlauf-massenstart-frauen-2-januar-2027-100",
+    "deSchedule": "https://presseportal.zdf.de/pressemappe/zdfsportstudio-live-wintersport-saison-20262027",
+    "seStage2": "https://viaplay.se/sport/langd/viaplay-vinter/langd-d-20km-masstart-klassisk/s26122411441466211",
+    "seGuide": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027?lokalmeny=1&mobilmeny=1",
+    "noGuide": "https://www.vg.no/sport/i/3B6Qp0/tour-de-ski-2026-2027-program",
+    "noTV2": "https://kommunikasjon.ntb.no/pressemelding/19113452/slik-blir-vinteren-pa-tv-2-tidenes-satsing?lang=no&publisherId=13318709",
+    "plStage1": "https://www.teleman.pl/program-tv/stacje/Eurosport?date=2027-01-01",
+    "draftSchedule": "https://www.fisi.org/la-bozza-di-calendario-di-coppa-del-mondo-2026-27-novita-nel-tour-de-ski-italia-presente-con-fiemme-e-dobbiaco/",
+    "fisDeveloperPolicy": "https://www.fis-ski.com/inside-fis/document-library/fis-data-access-for-developers",
+    "photo": "https://commons.wikimedia.org/wiki/File:Riitta-Liisa_Roponen_at_Tour_de_Ski.jpg"
+  },
+  "venues": {
+    "lesRousses": {
+      "name": "Stade des Tuffes / Les Rousses",
+      "countryCode": "FR",
+      "timeZone": "Europe/Paris",
+      "source": "frHost"
+    },
+    "oberstdorf": {
+      "name": "Nordic Zentrum Oberstdorf",
+      "countryCode": "DE",
+      "timeZone": "Europe/Berlin",
+      "source": "deHost"
+    },
+    "tesero": {
+      "name": "Lago di Tesero Cross-Country Stadium",
+      "countryCode": "IT",
+      "timeZone": "Europe/Rome",
+      "source": "itHost"
+    },
+    "cermis": {
+      "name": "Alpe Cermis / Olimpia III finish",
+      "countryCode": "IT",
+      "timeZone": "Europe/Rome",
+      "source": "itHost"
+    }
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "date": "2027-01-01",
+      "venue": "lesRousses",
+      "format": "classic sprint",
+      "source": "frHost",
+      "sessions": [
+        {
+          "group": "all",
+          "kind": "qualifying",
+          "local": "2027-01-01T11:45:00+01:00",
+          "utc": "2027-01-01T10:45:00Z",
+          "actualUtc": null
+        },
+        {
+          "group": "all",
+          "kind": "finals_session",
+          "local": "2027-01-01T14:15:00+01:00",
+          "utc": "2027-01-01T13:15:00Z",
+          "actualUtc": null
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "date": "2027-01-02",
+      "venue": "lesRousses",
+      "format": "20 km classic mass start",
+      "source": "frHost",
+      "sessions": [
+        {
+          "group": "women",
+          "kind": "race",
+          "local": "2027-01-02T10:15:00+01:00",
+          "utc": "2027-01-02T09:15:00Z",
+          "actualUtc": null
+        },
+        {
+          "group": "men",
+          "kind": "race",
+          "local": "2027-01-02T14:15:00+01:00",
+          "utc": "2027-01-02T13:15:00Z",
+          "actualUtc": null
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "date": "2027-01-03",
+      "venue": "lesRousses",
+      "format": "15 km freestyle pursuit",
+      "source": "frHost",
+      "sessions": [
+        {
+          "group": "women",
+          "kind": "race",
+          "local": "2027-01-03T13:15:00+01:00",
+          "utc": "2027-01-03T12:15:00Z",
+          "actualUtc": null
+        },
+        {
+          "group": "men",
+          "kind": "race",
+          "local": "2027-01-03T15:30:00+01:00",
+          "utc": "2027-01-03T14:30:00Z",
+          "actualUtc": null
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "date": "2027-01-05",
+      "venue": "oberstdorf",
+      "format": "15 km classic mass start",
+      "source": "deHost",
+      "sessions": [
+        {
+          "group": "men",
+          "kind": "race",
+          "local": "2027-01-05T13:15:00+01:00",
+          "utc": "2027-01-05T12:15:00Z",
+          "actualUtc": null
+        },
+        {
+          "group": "women",
+          "kind": "race",
+          "local": "2027-01-05T15:40:00+01:00",
+          "utc": "2027-01-05T14:40:00Z",
+          "actualUtc": null
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "date": "2027-01-06",
+      "venue": "oberstdorf",
+      "format": "5 km freestyle heat mass start",
+      "source": "deHost",
+      "sessions": [
+        {
+          "group": "women",
+          "kind": "heats_session",
+          "local": "2027-01-06T13:00:00+01:00",
+          "utc": "2027-01-06T12:00:00Z",
+          "actualUtc": null
+        },
+        {
+          "group": "men",
+          "kind": "heats_session",
+          "local": "2027-01-06T15:30:00+01:00",
+          "utc": "2027-01-06T14:30:00Z",
+          "actualUtc": null
+        }
+      ]
+    },
+    {
+      "stage": 6,
+      "date": "2027-01-08",
+      "venue": "tesero",
+      "format": "15 km skiathlon",
+      "source": "itHost",
+      "sessions": [
+        {
+          "group": "women",
+          "kind": "race",
+          "local": "2027-01-08T13:00:00+01:00",
+          "utc": "2027-01-08T12:00:00Z",
+          "actualUtc": null
+        },
+        {
+          "group": "men",
+          "kind": "race",
+          "local": "2027-01-08T15:30:00+01:00",
+          "utc": "2027-01-08T14:30:00Z",
+          "actualUtc": null
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "date": "2027-01-09",
+      "venue": "tesero",
+      "format": "freestyle sprint",
+      "source": "itHost",
+      "sessions": [
+        {
+          "group": "all",
+          "kind": "qualifying",
+          "local": "2027-01-09T12:30:00+01:00",
+          "utc": "2027-01-09T11:30:00Z",
+          "actualUtc": null
+        },
+        {
+          "group": "all",
+          "kind": "finals_session",
+          "local": "2027-01-09T15:00:00+01:00",
+          "utc": "2027-01-09T14:00:00Z",
+          "actualUtc": null
+        }
+      ]
+    },
+    {
+      "stage": 8,
+      "date": "2027-01-10",
+      "venue": "cermis",
+      "format": "10 km freestyle Final Climb mass start",
+      "source": "itHost",
+      "sessions": [
+        {
+          "group": "men",
+          "kind": "race",
+          "local": "2027-01-10T12:35:00+01:00",
+          "utc": "2027-01-10T11:35:00Z",
+          "actualUtc": null
+        },
+        {
+          "group": "women",
+          "kind": "race",
+          "local": "2027-01-10T15:40:00+01:00",
+          "utc": "2027-01-10T14:40:00Z",
+          "actualUtc": null
+        }
+      ]
+    }
+  ],
+  "marketPanel": [
+    {
+      "market": "AE",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "AR",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "AT",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "AU",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "BE",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "BR",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "CA",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "CH",
+      "evidence": [
+        {
+          "provider": "SRF",
+          "source": "chStage1",
+          "stages": [
+            1
+          ],
+          "status": "exact_catalogue_listing"
+        }
+      ],
+      "playback": "unverified"
+    },
+    {
+      "market": "CN",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "DE",
+      "evidence": [
+        {
+          "provider": "ZDF",
+          "source": "deStage2",
+          "stages": [
+            2
+          ],
+          "group": "men",
+          "status": "exact_catalogue_listing",
+          "note": "The page slug contains Frauen, while its displayed title names the men's race. Keep the link held pending an opening-day match check."
+        },
+        {
+          "provider": "ZDF",
+          "source": "deSchedule",
+          "stages": [
+            2,
+            4,
+            5
+          ],
+          "status": "dated_schedule_evidence"
+        }
+      ],
+      "playback": "unverified"
+    },
+    {
+      "market": "DK",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "EG",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "ES",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "FI",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "FR",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "GB",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "GH",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "ID",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "IE",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "IN",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "IT",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "JP",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "KE",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "KR",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "LU",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "MA",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "MX",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "NG",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "NL",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "NO",
+      "evidence": [
+        {
+          "provider": "Viaplay",
+          "source": "noGuide",
+          "stages": [
+            1,
+            2,
+            3
+          ],
+          "status": "country_guide_evidence"
+        },
+        {
+          "provider": "TV 2",
+          "source": "noGuide",
+          "contextSource": "noTV2",
+          "stages": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "status": "country_guide_evidence"
+        }
+      ],
+      "playback": "unverified"
+    },
+    {
+      "market": "NZ",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "PL",
+      "evidence": [
+        {
+          "provider": "Eurosport 1",
+          "source": "plStage1",
+          "stages": [
+            1
+          ],
+          "status": "local_tv_guide_evidence"
+        }
+      ],
+      "playback": "unverified"
+    },
+    {
+      "market": "PT",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "QA",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "RU",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "SA",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "SE",
+      "evidence": [
+        {
+          "provider": "Viaplay",
+          "source": "seStage2",
+          "stages": [
+            2
+          ],
+          "group": "women",
+          "status": "exact_catalogue_listing",
+          "note": "The studio airtime and race start have separate clocks."
+        },
+        {
+          "provider": "Viaplay / Viaplay Sport / TV6",
+          "source": "seGuide",
+          "status": "edition_guide_evidence"
+        }
+      ],
+      "playback": "unverified"
+    },
+    {
+      "market": "TR",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "US",
+      "evidence": [],
+      "playback": "unverified"
+    },
+    {
+      "market": "ZA",
+      "evidence": [],
+      "playback": "unverified"
+    }
+  ],
+  "refresh": {
+    "clockPrecision": "published session",
+    "dayOf": "Revalidate exact session windows before sourcing future watch pages. Keep sprint and heat session starts separate from individual heat starts.",
+    "rights": "Check exact event, territory, service, product entitlement, player status and live/replay window. A national guide or a host venue does not give local viewing rights.",
+    "dedupe": "Use edition, stage, local host, session group and phase. An earlier federation draft named Dobbiaco. Current independent organizer programmes identify Les Rousses, Oberstdorf and Val di Fiemme. Do not ingest obsolete draft stops.",
+    "permission": "No FIS API or feed use. Official developer guidance requires written permission for commercial data use."
+  }
+}

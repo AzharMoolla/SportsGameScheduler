@@ -14,4 +14,13 @@ The prototype validates strict dates/ISO timestamps, supported precision, range 
 
 Run `node --test scripts/atlas/globe-payload.node-test.mjs` for private/stale/repeated eligibility, date-only/live distinction, invalid dates/timezones/windows, unknown location, safe links, withheld internal notes and deterministic caps. Fixtures are synthetic and marked as such; the real 17 December venue snapshot has no verified points ready for this map.
 
+The December 27 [venue crosswalk](atlas-wiki-venue-event-crosswalk.json)
+checks four Wikidata candidate points against named OpenStreetMap footprints.
+Rogers Place, Marchant Crane Centrium and RAC Arena each have a matching
+venue source and a point within the named footprint. The Ken Rosewall Arena
+comparison preserves a point attributed to the parent Sydney tennis centre.
+The footprints are credited to OpenStreetMap contributors. The crosswalk
+retains comparison results and source links. A canonical venue join is
+required before release.
+
 G01 is accepted as a defined and tested projection contract. G02/G06/G07 remain implementation/integration work: source-reviewed production query, local-time filtering, full public response budgets/cache, accessible list data delivery and Design chat rendering still need acceptance. This document does not claim a live event globe has shipped.

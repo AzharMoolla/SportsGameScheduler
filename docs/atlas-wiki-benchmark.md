@@ -195,8 +195,16 @@ and [tracker](atlas-dashboard.html) for current counts and open work.
 | Bareback Bronc Riding, Bull riding, Saddle Bronc Riding and Barrel racing | 4 | 3m54s | 59s | 46 | Four separate results share one NFR Round 10 performance. |
 | Ballon au poing, Frisian handball, Longue paume and Klootschieten | 4 | 2m50s | 43s | 16 | Preserved the exact local result stage and held image-only rank evidence. |
 
+| Escala i corda, Llargues, Galotxa and Raspall | 4 | 4m33s | 68s | 26 | Used federation, municipal and university records. Held mismatched scoring notation. |
+| Legends car racing, Midget car racing, Sprint car racing and Truck racing | 4 | 3m22s | 51s | 53 | Separated exact finals from day archives, other classes and region labels. |
+| Supermoto, Sidecar racing, Motorcycle Trial and Canopy piloting | 4 | 3m41s | 55s | 49 | Separated verified clocks, replay listings and restricted timing records. |
+| Breakaway roping, Steer roping, Steer wrestling and Chuckwagon racing | 4 | 5m57s | 89s | 45 | One shared NFR reference and three separate competition records, with a timing discrepancy held. |
+| Bat and trap, Brännboll, Over-the-line and Pelotica de goma | 4 | 2m56s | 44s | 32 | Held edition-mixed and unsourced historical details and preserved two action-photo gaps. |
+| Cutting, Campdrafting, Tent pegging and Cirit | 4 | 3m45s | 56s | 55 | Preserved exact individual results and held conflicting team rankings. |
+| Collegiate wrestling, GAA rounders, Wheelchair lacrosse and Wheelchair pickleball | 4 | 2m28s | 37s | 19 | Newly admitted governed scopes, with duplicate wheelchair lacrosse occurrences linked to one profile. |
+
 The median two-profile batch above took 3m49s, about 115 seconds per
-profile. The 81 four-profile batches ranged from about 34 to 129 seconds
+profile. The 88 four-profile batches ranged from about 34 to 129 seconds
 per profile and from about 4 to 25 query phrases per profile. Scope and
 source difficulty vary. These figures capture wall time and issued search
 phrases only. Billed tokens and complete retrieval counts were unavailable.

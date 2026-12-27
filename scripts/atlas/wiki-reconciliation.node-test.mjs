@@ -522,6 +522,39 @@ test('Formula E revisions preserve race keys, date precision and territorial sco
   assert.equal(receipt.marketMatrix.find(row => row.market === 'MX').confirmedSeason13, null)
 })
 
+test('Tour de Ski keeps host programme clocks and market-specific coverage separate', () => {
+  const bundle = JSON.parse(read('docs/atlas-tour-de-ski-2027-bundle.json'))
+  const plan = JSON.parse(read('docs/data/atlas-wiki-research-plan.json'))
+  assert.deepEqual(bundle.marketPanel.map(row => row.market), plan.viewingMarkets.initialCountryCodes)
+  assert.equal(bundle.importEligible, false)
+  assert.equal(bundle.productionEligible, false)
+  assert.deepEqual(bundle.stages.map(row => row.stage), [1, 2, 3, 4, 5, 6, 7, 8])
+  assert.equal(bundle.stages.flatMap(row => row.sessions).length, 16)
+  for (const stage of bundle.stages) {
+    assert.equal(stage.source, bundle.venues[stage.venue].source)
+    assert.ok(bundle.sources[stage.source])
+    for (const session of stage.sessions) {
+      assert.ok(session.local.startsWith(stage.date))
+      assert.ok(session.local.endsWith(bundle.edition.localOffset))
+      assert.equal(new Date(session.local).toISOString().replace('.000Z', 'Z'), session.utc)
+      assert.equal(session.actualUtc, null)
+    }
+  }
+  for (const market of bundle.marketPanel) {
+    assert.equal(market.playback, 'unverified')
+    for (const offer of market.evidence) {
+      assert.ok(bundle.sources[offer.source])
+      assert.ok(offer.stages?.every(stage => bundle.stages.some(row => row.stage === stage)) ?? true)
+    }
+  }
+  const norway = bundle.marketPanel.find(row => row.market === 'NO')
+  assert.deepEqual(norway.evidence.map(offer => [offer.provider, offer.stages]), [
+    ['Viaplay', [1, 2, 3]], ['TV 2', [4, 5, 6, 7, 8]],
+  ])
+  assert.equal(bundle.marketPanel.find(row => row.market === 'NG').evidence.length, 0)
+  assert.equal(bundle.stages.at(-1).sessions.find(row => row.group === 'women').utc, '2027-01-10T14:40:00Z')
+})
+
 test('World Juniors preserves edition blackouts, local listings and Alberta clocks', () => {
   const bundle = JSON.parse(read('docs/atlas-world-juniors-2027-bundle.json'))
   const plan = JSON.parse(read('docs/data/atlas-wiki-research-plan.json'))
@@ -575,7 +608,16 @@ test('venue comparison never treats a place reference as a reviewed map point', 
     if (!venue.coordinates) continue
     const point = venue.coordinates
     assert.equal(point.globe, 'Q2')
+    if (venue.footprintReview) {
+      const review = venue.footprintReview
+      assert.equal(venue.independentFootprintReview, true)
+      assert.equal(review.coordinateInside, true)
+      assert.equal(review.source, 'https://www.openstreetmap.org/way/' + review.way)
+      assert.ok(review.version > 0)
+    }
     assert.ok(Math.abs(point.latitude) <= 90 && Math.abs(point.longitude) <= 180)
     assert.match(point.source, /^https:\/\/www\.wikidata\.org\/wiki\/Special:EntityData\/Q\d+\.json\?revision=\d+$/)
   }
+  const rosewall = receipt.records.find(venue => venue.key === 'au:sydney:ken-rosewall-arena')
+  assert.equal(rosewall.footprintReview.confirmation, 'coordinate_subject_scope_held')
 })
