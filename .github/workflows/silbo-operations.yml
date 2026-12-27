@@ -21,6 +21,7 @@ jobs:
     timeout-minutes: 10
     env:
       SILBO_BOT_PUBLISH_MODE: dry-run
+      SILBO_OPERATIONS_SCHEDULED: ${{ github.event_name == 'schedule' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
