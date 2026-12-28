@@ -769,6 +769,38 @@ test('Spengler Cup preserves knockout territory, bracket slots and programme clo
   assert.equal(fixtures.get(11).scheduledPuck.local, '2026-12-31T12:10:00+01:00')
 })
 
+test('Pokljuka rights and domestic airtime preserve race and programme scope', () => {
+  const bundle = JSON.parse(read('docs/atlas-biathlon-pokljuka-2027-bundle.json'))
+  const races = new Map(bundle.events.map(race => [race.id, race]))
+  assert.equal(races.size, 4)
+  assert.deepEqual(bundle.globalStreaming.excludedMarkets, ['FR', 'CH', 'NO', 'FI', 'SE', 'PL', 'RU', 'BY'])
+  for (const market of bundle.exactProgrammes) {
+    assert.equal(new Set(market.programme.map(row => row.raceId)).size, 4)
+    assert.ok(market.programme.every(row => races.has(row.raceId)))
+  }
+  const at = bundle.exactProgrammes.find(market => market.market === 'AT')
+  const delayed = at.programme.find(row => row.mode === 'scheduled_coverage_after_race_start')
+  assert.equal(delayed.clock, '14:50')
+  assert.equal(races.get(delayed.raceId).startsLocal, '2027-01-02T14:10:00+01:00')
+  assert.equal(bundle.productionEligible, false)
+})
+
+test('Lead-in tennis and alpine winter broadcasts retain programme timezone exceptions', () => {
+  const tennis = JSON.parse(read('docs/atlas-brisbane-international-2027-bundle.json'))
+  assert.equal(tennis.edition.wta.from, '2027-01-03')
+  assert.equal(tennis.edition.atp.from, '2027-01-04')
+  assert.ok(tennis.australia.programmes.every(row => row.zone === null && row.utc === null))
+  const alpine = JSON.parse(read('docs/atlas-alpine-bormio-vitranc-2026-27-bundle.json'))
+  for (const offer of alpine.viewing) {
+    assert.ok(alpine.sources[offer.source])
+    assert.ok(alpine.races.find(race => race.codex === offer.codex).sessions.find(session => session.number === offer.session))
+    assert.equal(Date.parse(offer.programmeLocal) || null, Date.parse(offer.programmeUtc) || null)
+  }
+  const bormio = alpine.races.find(race => race.codex === '0024')
+  assert.equal(bormio.sessions[0].scheduledUtc, '2026-12-28T10:30:00Z')
+  assert.equal(alpine.viewing.find(offer => offer.market === 'AT' && offer.codex === '0024').programmeUtc, '2026-12-28T10:10:00Z')
+})
+
 test('venue comparison never treats a place reference as a reviewed map point', () => {
   const receipt = JSON.parse(read('docs/atlas-wiki-venue-event-crosswalk.json'))
   const keys = new Set()

@@ -509,14 +509,22 @@ December 28 edition updates are linked below in order of their first event in th
 
 | Edition | Evidence added | Whole-batch wall time |
 | --- | --- | --- |
+| [Equestrian, Mechelen and Basel](atlas-equestrian-mechelen-basel-2026-27-bundle.json) | Nine competition records across jumping, dressage and driving, with Belgian VRT and Swiss SRF schedules. The Mechelen dressage freestyle stays date-only. | Search and reconciliation ran alongside other batches. |
 | [Big Bash League](atlas-bbl-2026-27-bundle.json) | Ten fixtures matched existing public IDs. Twelve dated programmes in Australia and Great Britain. Five separate regional SuperSport listings and match-level evidence from India, Pakistan and Bangladesh. | 3m17s, 27 search phrases |
+| [Alpine skiing, Bormio and Kranjska Gora](atlas-alpine-bormio-vitranc-2026-27-bundle.json) | Four race IDs and 15 coverage listings in Austria, Germany, France, the United States and Switzerland. A mislabeled US listing for Kranjska Gora is held. | Search and reconciliation ran alongside other batches. |
 | [PDC World Darts Championship](atlas-darts-2026-27-edition.json) | 14 directly dated programmes from Great Britain, Ireland and Australia. SPORT1 lists Germany, Austria and Switzerland. Dutch pay-TV routes have separate evidence. | 3m41s, 24 search phrases |
 | [Four Hills Tournament](atlas-four-hills-2026-27-bundle.json) | Seven Austrian programmes and three German programme updates, including ZDF's corrected men's broadcast clock. | 1m57s, 14 search phrases |
-| [World Juniors](atlas-world-juniors-2027-bundle.json) | Eight upcoming programme listings in Norway, Slovakia, Sweden and Czechia. Three researched games already matched public fixture IDs. Three remain without a match in the public tournament window. | 4m51s, 66 search phrases |
 | [Spengler Cup](atlas-spengler-cup-2026-bundle.json) | Seven exact Sporteurope listings with game-specific territory terms, plus eight Swiss programmes. Canada and the United States have edition announcements. | 4m22s, 66 search phrases |
-| [Tour de Ski](atlas-tour-de-ski-2027-bundle.json) | Nine dated programmes in Austria, Finland, France and Switzerland. US and Italian leads remain open. | Search and reconciliation ran alongside backup work. |
+| [World Juniors](atlas-world-juniors-2027-bundle.json) | Eight upcoming programme listings in Norway, Slovakia, Sweden and Czechia. Three researched games already matched public fixture IDs. Three remain without a match in the public tournament window. | 4m51s, 66 search phrases |
+| [Cyclo-cross, Besançon and Zonhoven](atlas-cyclocross-besancon-zonhoven-2026-27-bundle.json) | Four elite starts and 14 country-scoped viewing rows with separate on-air clocks. Great Britain and Belgian RTBF remain open. | Wall time unavailable. |
 | [United Cup](atlas-united-cup-2027-bundle.json) | Italy's SuperTennis confirms edition coverage and the two group ties have sourced event clocks. Broadcast lead-ins remain open. | At least 2m07s, 23 search phrases |
-
+| [Tour de Ski](atlas-tour-de-ski-2027-bundle.json) | Nine dated programmes in Austria, Finland, France and Switzerland. US and Italian leads remain open. | Search and reconciliation ran alongside backup work. |
 | [New Zealand Nationals lawn bowls](atlas-dossier-bowls.md#release-evidence-follow-up) | The organizer links three edition videos and identifies three additional fixtures. Exact stream clocks and country access remain open. | At least 2m, 11 search phrases |
+| [Brisbane International](atlas-brisbane-international-2027-bundle.json) | Four organizer sessions and four Australian Stan court programmes. The provider clocks lack a timezone. | 2m17s, 23 search phrases |
+| [Pokljuka biathlon](atlas-biathlon-pokljuka-2027-bundle.json) | Four races, four international programme cards and 20 dated domestic assignments across five countries. Austria’s women’s sprint programme starts after the race. | Wall time unavailable. |
+| [PWHL](atlas-pwhl-2026-27-bundle.json) | Five fixtures with Canada and US routes. The current Canadian YouTube list includes the January 2 New York–Vancouver game. | 2m49s, 21 search phrases |
+| [Championship League Snooker Invitational](atlas-championship-league-snooker-2027-bundle.json) | Three groups and seven dated Finland programmes. Matchroom names Great Britain and Ireland’s Table 1 stream. | 2m40s, 32 search phrases |
+| [IBSF Königssee and Winterberg](atlas-ibsf-konigssee-winterberg-2027-bundle.json) | Fourteen starts and seven European classification aliases. Germany and Austria have dated coverage. | Wall time unavailable. |
+| [SA20 opening week](atlas-sa20-2027-bundle.json) | Eight matches and 16 regional SuperSport programme listings. DStv identifies different channels in South Africa and Nigeria. | 3m23s, 28 search phrases |
 
 The edition bundles retain previously collected market evidence and coverage gaps. The December 28 pass verified programme listings and rights announcements. Local playback remains open.

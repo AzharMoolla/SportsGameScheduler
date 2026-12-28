@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "stage": "edition_research",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "publicGitPublicationEligible": true,
+  "reviewedAt": "2026-12-28T05:51:31.575Z",
+  "edition": {
+    "key": "ice-hockey:pwhl:2026-27",
+    "sportCandidateId": "WIKI-e9bf4f98fc5069be",
+    "viewingWindow": {
+      "from": "2027-01-02",
+      "through": "2027-01-05"
+    }
+  },
+  "sources": {
+    "leagueSchedule": "https://www.thepwhl.com/en/schedule/",
+    "sportsnetOtt": "https://watch.sportsnet.ca/event/Ottawa_Boston_233583",
+    "sportsnetSJ": "https://watch.sportsnet.ca/event/San_Jose_Minnesota_233671",
+    "amazonCanada": "https://www.aboutamazon.ca/news/entertainment/how-to-watch-professional-womens-hockey-league-pwhl-on-prime-video-this-2026-27-season",
+    "watchScope": "https://www.thepwhl.com/en/where-to-watch",
+    "globalScope": "https://www.thepwhl.com/en/news/2026/september/09/pwhl-and-scripps-sports-announce-national-us-television-partnership-for-2026-27-season",
+    "nesn": "https://nesn.com/press-room/news/nesn-2026-27-boston-fleet-broadcast-schedule/27dac99202f96e30085f8a6a",
+    "frostScope": "https://www.thepwhl.com/en/teams/minnesota-frost/news/2026/december/02/minnesota-frost-announce-2026-27-season-broadcast-plans-renew-partnership-with-fox-9"
+  },
+  "games": [
+    {
+      "sourceGameId": "404",
+      "sourceGameUrl": "https://www.thepwhl.com/en/stats/game-center/404",
+      "away": "Ottawa Charge",
+      "homeDesignation": "Boston Fleet",
+      "venue": "Capital One Arena, Washington D.C.",
+      "eventStartEastern": "2027-01-02T12:00:00-05:00",
+      "eventStartUtc": "2027-01-02T17:00:00Z",
+      "eventSource": "leagueSchedule L147–154",
+      "offers": [
+        {
+          "country": "CA",
+          "provider": "Sportsnet",
+          "source": "sportsnetOtt",
+          "programmeDate": "2027-01-02",
+          "programmeClockRaw": "5:00 PM",
+          "programmeZone": null,
+          "programmeUtc": null,
+          "gate": "Sign in or subscribe",
+          "limit": "Raw clock agrees with event UTC if interpreted asUTC, but page does not label zone. No inferred normalization."
+        },
+        {
+          "country": "US",
+          "region": "New England",
+          "provider": "NESN",
+          "source": "nesn",
+          "programmeTimeEastern": "2027-01-02T12:00:00-05:00",
+          "accessLimit": "Primary publisher indexed text only; direct body inaccessible",
+          "package": "UNKNOWN"
+        }
+      ],
+      "actualStartUtc": null,
+      "playbackVerified": false,
+      "publicEventId": null
+    },
+    {
+      "sourceGameId": "405",
+      "sourceGameUrl": "https://www.thepwhl.com/en/stats/game-center/405",
+      "away": "New York Sirens",
+      "homeDesignation": "Vancouver Goldeneyes",
+      "venue": "Pacific Coliseum, Vancouver BC",
+      "eventStartEastern": "2027-01-02T19:00:00-05:00",
+      "eventStartUtc": "2027-01-03T00:00:00Z",
+      "eventSource": "leagueSchedule L155–163",
+      "offers": [
+        {
+          "country": "CA",
+          "providers": [
+            "CBC",
+            "CBC Gem"
+          ],
+          "source": "leagueSchedule",
+          "level": "exact league fixture broadcaster assignment; no direct CBC programme body recovered",
+          "programmeBegins": null
+        },
+        {
+          "country": "CA",
+          "providers": [
+            "PWHL YouTube",
+            "thePWHL.com"
+          ],
+          "source": "watchScope",
+          "level": "exact game named in current Canadian eligible list",
+          "package": "UNKNOWN",
+          "programmeBegins": null
+        },
+        {
+          "country": "US",
+          "provider": "ION",
+          "source": "leagueSchedule",
+          "level": "exact league fixture broadcaster assignment; direct ION programme not inspected",
+          "programmeBegins": null
+        }
+      ],
+      "actualStartUtc": null,
+      "playbackVerified": false,
+      "publicEventId": null
+    },
+    {
+      "sourceGameId": "406",
+      "sourceGameUrl": "https://www.thepwhl.com/en/stats/game-center/406",
+      "away": "San Jose Sea Lions",
+      "homeDesignation": "Minnesota Frost",
+      "venue": "Grand Casino Arena, St. Paul MN",
+      "eventStartEastern": "2027-01-03T14:00:00-05:00",
+      "eventStartUtc": "2027-01-03T19:00:00Z",
+      "eventSource": "leagueSchedule L167–176",
+      "offers": [
+        {
+          "country": "CA",
+          "provider": "Sportsnet One / Sportsnet+",
+          "source": "sportsnetSJ",
+          "programmeDate": "2027-01-03",
+          "programmeClockRaw": "7:00 PM",
+          "programmeZone": null,
+          "programmeUtc": null,
+          "gate": "Sign in or subscribe"
+        },
+        {
+          "country": "US",
+          "region": "Minnesota; additional OTA markets named across Iowa, Minnesota, North Dakota, South Dakota and Wisconsin",
+          "provider": "FOX9+ / FOX LOCAL Minnesota",
+          "assignmentSource": "leagueSchedule",
+          "serviceScopeSource": "frostScope",
+          "serviceTerms": "Team release says free with no subscription or fees; individual eligibility not tested",
+          "programmeBegins": null
+        },
+        {
+          "country": "US",
+          "region": "San Francisco Bay Area lead",
+          "provider": "KPIX+",
+          "source": "leagueSchedule",
+          "package": "UNKNOWN",
+          "programmeBegins": null,
+          "serviceGeographyVerified": false
+        }
+      ],
+      "actualStartUtc": null,
+      "playbackVerified": false,
+      "publicEventId": null
+    },
+    {
+      "sourceGameId": "409",
+      "sourceGameUrl": "https://www.thepwhl.com/en/stats/game-center/409",
+      "away": "Detroit Clutch",
+      "homeDesignation": "Hamilton Havoc",
+      "venue": "TD Coliseum, Hamilton ON",
+      "eventStartEastern": "2027-01-05T19:00:00-05:00",
+      "eventStartUtc": "2027-01-06T00:00:00Z",
+      "eventSource": "leagueSchedule L200–209",
+      "offers": [
+        {
+          "country": "CA",
+          "provider": "Prime Video",
+          "source": "amazonCanada",
+          "programmeTimeEastern": "2027-01-05T19:00:00-05:00",
+          "programmeTimeUtc": "2027-01-06T00:00:00Z",
+          "package": "Canadian Prime membership, no additional PWHL fee stated",
+          "programmeLeadInSeparate": null
+        },
+        {
+          "country": "US",
+          "provider": "Scripps FAST Channel",
+          "source": "leagueSchedule",
+          "programmeBegins": null,
+          "serviceDeviceTerms": "UNKNOWN"
+        },
+        {
+          "country": "US",
+          "region": "Detroit",
+          "provider": "The Spot Detroit20",
+          "source": "leagueSchedule",
+          "programmeBegins": null,
+          "package": "UNKNOWN"
+        }
+      ],
+      "actualStartUtc": null,
+      "playbackVerified": false,
+      "publicEventId": null
+    },
+    {
+      "sourceGameId": "410",
+      "sourceGameUrl": "https://www.thepwhl.com/en/stats/game-center/410",
+      "away": "Ottawa Charge",
+      "homeDesignation": "Vancouver Goldeneyes",
+      "venue": "Pacific Coliseum, Vancouver BC",
+      "eventStartEastern": "2027-01-05T21:30:00-05:00",
+      "eventStartUtc": "2027-01-06T02:30:00Z",
+      "eventSource": "leagueSchedule L211–218",
+      "offers": [
+        {
+          "country": "CA",
+          "provider": "Prime Video",
+          "source": "amazonCanada",
+          "programmeTimeEastern": "2027-01-05T21:30:00-05:00",
+          "programmeTimeUtc": "2027-01-06T02:30:00Z",
+          "package": "Canadian Prime membership, no additional PWHL fee stated",
+          "programmeLeadInSeparate": null
+        },
+        {
+          "country": "US",
+          "region": "New England provider scope only",
+          "provider": "NESN",
+          "source": "leagueSchedule",
+          "programmeBegins": null,
+          "package": "UNKNOWN"
+        }
+      ],
+      "actualStartUtc": null,
+      "playbackVerified": false,
+      "publicEventId": null
+    }
+  ],
+  "fixtureMatchStatus": "No matching public PWHL fixture found for the checked team pairs and window.",
+  "rightsScope": {
+    "source": "globalScope",
+    "announced": "2026-09-09",
+    "scope": "The league announces live YouTube and its website for the United States and viewers worldwide outside Canada. Local scheduling and carve-outs still require event-level evidence.",
+    "canada": "The current league page identifies selected Canadian-eligible games, including New York at Vancouver on January 2.",
+    "playbackVerified": false
+  }
+}
