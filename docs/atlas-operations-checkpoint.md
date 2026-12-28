@@ -285,3 +285,9 @@ Cloudflare check continues to use actual archive age before warning.
 [Schedule receipt change](https://github.com/AzharMoolla/silbo-recovery/pull/2) ·
 [Manual archive receipt](https://github.com/AzharMoolla/silbo-recovery/actions/runs/52225897770) ·
 [GitHub scheduled trigger behavior](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
+
+## December 28 morning production check
+
+By 08:18 UTC, all 46 completed Supabase cron records since 05:30 UTC had succeeded. The 05:31 official calendar worker checked three sources and recorded their published rows as unchanged: Australian summer tennis 6, WTA 64 and World Athletics Indoor Tour 81. The separate 05:47 candidate review was a dry run for four feeds. The backup warning state was healthy with no pending alert.
+
+GitHub showed neither the private backup’s Dec 28 scheduled run nor the public operations workflow expected at 06:13 UTC as of the morning check. The three preceding mornings for public operations appeared around 13:00 UTC. This history identifies a schedule delay pattern. The archive receipts and production worker outcomes are the checks for actual backup and data health.
