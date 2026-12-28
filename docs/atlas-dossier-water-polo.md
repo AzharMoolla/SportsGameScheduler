@@ -45,3 +45,13 @@ Recast's published pass or single-session option is not evidence of present enti
 Draft completion was 27 December 2026 at 10:30:04 UTC. Shared active elapsed was 1 minute 45 seconds before structural validation. Local checks confirm 12 facets, 40 unique market codes and no semicolons in each dossier.
 
 Shared pair began 27 December 2026 at 10:28:19 UTC. Eight issued search phrases are listed in the companion [Gaelic-football receipt](atlas-dossier-gaelic-football.md#research-receipt). Reused the affinity primary-source note and World Aquatics regulations URL. Fresh evidence covers the exact final, host venue, regional viewing and credited action file. Only two new Markdown dossiers written. No indexes, UI, production, DB, jobs, spending, outreach or retained media downloads.
+
+## Current season check, December 28
+
+World Aquatics dates Olympic water polo to Paris 1900. Its LA28 guide describes a seven-player team and a 28-second possession clock for the described international format. The rule index lists its November 2026 competition book and a separate Water Polo 4x4 appendix. Exact adoption for July’s senior World Cup Final and the Australian league remains unverified.
+
+The Australian Waterpolo League’s January 21 opening round has eight match IDs, four women’s games and four men’s games across New South Wales and Western Australia. The federation match centre is a live-score destination. The video offer in the overview is for finals. No January video programme or market access is confirmed.
+
+- [World Aquatics Olympic history](https://www.worldaquatics.com/news/3899494/water-polo-at-the-paris-2024-olympics-qualified-noc-quota-positions)
+- [World Aquatics LA28 viewer and qualification guide](https://www.worldaquatics.com/news/4498571/la28-olympic-games-angeles-2028-water-polo-qualification-system-finalised-ioc-world-aquatics)
+- [Australian Waterpolo League opening round research](atlas-australian-waterpolo-league-january-2027-bundle.json)

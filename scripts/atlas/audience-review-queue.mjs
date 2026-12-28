@@ -32,8 +32,11 @@ export function audienceReviewQueue(ledger, asOf) {
   const groups = new Map()
   for (const [sourceId, source] of sources) {
     if (source.reviewAfter == null && !work.has(sourceId)) continue
-    const url = new URL(normalizeUrl(source.url))
-    if (url.username || url.password) throw new Error('Non-public audience source: ' + sourceId)
+    const evidence = new URL(normalizeUrl(source.url))
+    const url = new URL(normalizeUrl(source.reviewUrl ?? source.url))
+    if ([evidence, url].some(address => address.username || address.password)) {
+      throw new Error('Non-public audience source: ' + sourceId)
+    }
     const checked = source.lastReviewedAt ?? source.retrievedAt
     if (checked != null && (!validDay(checked) || checked > asOf)) {
       throw new Error('Invalid audience review date: ' + sourceId)
@@ -46,7 +49,7 @@ export function audienceReviewQueue(ledger, asOf) {
       ? isoDay(Date.parse(checked) + work.get(sourceId).cadence * day)
       : ledger.nextReviewAt)
     // Keep evidence anchors in the task while grouping a single PDF request.
-    const evidenceUrl = url.href
+    const evidenceUrl = evidence.href
     if (/^#page=\d+$/.test(url.hash)) url.hash = ''
     if (!groups.has(url.href)) groups.set(url.href, { url: url.href, reviewAt, references: [] })
     const group = groups.get(url.href)

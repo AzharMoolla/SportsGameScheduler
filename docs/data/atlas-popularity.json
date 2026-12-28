@@ -134,10 +134,13 @@
       "releaseUrl": "https://www.mext.go.jp/sports/b_menu/toukei/chousa04/sports/1415963_00015.htm",
       "methodologyUrl": "https://www.mext.go.jp/sports/content/260324-spt_kensport01-000048203_04.pdf",
       "reusePolicyUrl": "https://www.mext.go.jp/b_menu/1351168.htm",
-      "requiredCredit": "Japan Sports Agency (2026), FY2025 Public Opinion Survey on Participation in Sports, Q29, accessed 2026-12-27. Category labels and observations extracted and translated by Silbo.",
-      "useReview": "Aggregated Q29 numerical facts with attribution and extraction notice. Source artwork, third-party material, respondent data and automated fixture eligibility are outside this review.",
+      "requiredCredit": "Translated and structured by Silbo Sports from Japan Sports Agency (2026), FY2025 Public Opinion Survey on Sports Participation and Related Matters, Q29.",
+      "useReview": "Attributed research tables, translated and structured. No approved live selector joins.",
       "quality": "government_survey_report",
-      "retrievedAt": "2026-12-27"
+      "retrievedAt": "2026-12-27",
+      "questionnaireUrl": "https://www.mext.go.jp/sports/content/20260618-spt_kensport01-000048203_01.pdf#page=10",
+      "lastReviewedAt": "2026-12-28",
+      "reviewUrl": "https://www.mext.go.jp/sports/b_menu/toukei/chousa04/sports/1415963_00001.htm"
     },
     "paraIceUSA2026": {
       "url": "https://www.paralympic.org/news/milano-cortina-2026-most-watched-record-usa",
@@ -2429,70 +2432,230 @@
       "sampleSize": 40000,
       "metric": "watched category on television or internet in prior twelve months, multi-response",
       "unit": "percent of respondents",
-      "rankScope": "first fifteen categories by reported share in Q29, TV/internet column",
+      "rankScope": "26 named Q29 categories, including grouped sports and competitions",
       "observations": [
         {
+          "surveyOption": 1,
           "subject": "professional_baseball_npb_and_mlb_combined",
-          "value": 47.4
+          "sourceScope": "combined_competitions",
+          "value": 47.4,
+          "order": 1,
+          "label": "Professional baseball including NPB and MLB"
         },
         {
+          "surveyOption": 2,
           "subject": "high_school_baseball",
-          "value": 32.5
+          "sourceScope": "competition_segment",
+          "value": 32.5,
+          "order": 2,
+          "label": "High school baseball"
         },
         {
+          "surveyOption": 4,
           "subject": "japan_national_soccer",
-          "value": 27.2
+          "sourceScope": "national_team_segment",
+          "value": 27.2,
+          "order": 3,
+          "label": "Japan national team football"
         },
         {
+          "surveyOption": 19,
           "subject": "marathon_ekiden_combined",
-          "value": 25.6
+          "sourceScope": "combined_disciplines",
+          "value": 25.6,
+          "order": 4,
+          "label": "Marathon and ekiden"
         },
         {
+          "surveyOption": 11,
           "subject": "volleyball_v_league_and_japan_included",
-          "value": 21.1
+          "sourceScope": "combined_competitions",
+          "value": 21.1,
+          "order": 5,
+          "label": "Volleyball including V.League and Japan national team"
         },
         {
+          "surveyOption": 13,
           "subject": "professional_sumo",
-          "value": 20.9
+          "sourceScope": "professional_segment",
+          "value": 20.9,
+          "order": 6,
+          "label": "Professional sumo"
         },
         {
+          "surveyOption": 20,
           "subject": "athletics",
-          "value": 19.7
+          "sourceScope": "sport_scope_as_surveyed",
+          "value": 19.7,
+          "order": 7,
+          "label": "Track and field"
         },
         {
+          "surveyOption": 25,
           "subject": "figure_skating_speed_skating_ice_hockey_combined",
-          "value": 15.4
+          "sourceScope": "combined_sports",
+          "value": 15.4,
+          "order": 8,
+          "label": "Figure skating, speed skating and ice hockey"
         },
         {
+          "surveyOption": 5,
           "subject": "j_league_j1_j2_j3_combined",
-          "value": 13.2
+          "sourceScope": "combined_competitions",
+          "value": 13.2,
+          "order": 9,
+          "label": "J.League (J1, J2 and J3 together)"
         },
         {
+          "surveyOption": 16,
           "subject": "golf",
-          "value": 12.9
+          "sourceScope": "sport",
+          "value": 12.9,
+          "order": 10,
+          "label": "Golf"
         },
         {
+          "surveyOption": 12,
           "subject": "basketball_b_league_and_nba_included",
-          "value": 12.2
+          "sourceScope": "combined_competitions",
+          "value": 12.2,
+          "order": 11,
+          "label": "Basketball including B.League and NBA"
         },
         {
+          "surveyOption": 9,
           "subject": "rugby_domestic_amateur_and_foreign_combined",
-          "value": 9.5
+          "sourceScope": "combined_competitions",
+          "value": 9.5,
+          "order": 12,
+          "label": "Rugby including Top League, university, high school and overseas rugby"
         },
         {
+          "surveyOption": 6,
           "subject": "overseas_soccer",
-          "value": 9.1
+          "sourceScope": "competition_segment",
+          "value": 9.1,
+          "order": 13,
+          "label": "Overseas football"
         },
         {
+          "surveyOption": 3,
           "subject": "other_baseball_and_softball_combined",
-          "value": 8.9
+          "sourceScope": "combined_sports",
+          "value": 8.9,
+          "order": 14,
+          "label": "Other baseball and softball"
         },
         {
+          "surveyOption": 18,
           "subject": "aquatics_swimming_water_polo_diving_artistic_combined",
-          "value": 8.8
+          "sourceScope": "combined_sports",
+          "value": 8.8,
+          "order": 15,
+          "label": "Aquatics including swimming, water polo, diving, artistic swimming and open-water swimming"
+        },
+        {
+          "surveyOption": 14,
+          "subject": "jsa-q29-option-14",
+          "sourceScope": "sport",
+          "value": 8.6,
+          "order": 16,
+          "label": "Tennis"
+        },
+        {
+          "surveyOption": 21,
+          "subject": "jsa-q29-option-21",
+          "sourceScope": "combined_sports",
+          "value": 8.3,
+          "order": 17,
+          "label": "Martial arts including kendo, judo and karate, plus boxing and wrestling"
+        },
+        {
+          "surveyOption": 17,
+          "subject": "jsa-q29-option-17",
+          "sourceScope": "combined_disciplines",
+          "value": 7.2,
+          "order": 18,
+          "label": "Gymnastics and rhythmic gymnastics"
+        },
+        {
+          "surveyOption": 15,
+          "subject": "jsa-q29-option-15",
+          "sourceScope": "sport",
+          "value": 6.4,
+          "order": 19,
+          "label": "Badminton"
+        },
+        {
+          "surveyOption": 24,
+          "subject": "jsa-q29-option-24",
+          "sourceScope": "combined_sports",
+          "value": 6,
+          "order": 20,
+          "label": "Alpine, freestyle, jumping and cross-country skiing, and snowboarding"
+        },
+        {
+          "surveyOption": 10,
+          "subject": "jsa-q29-option-10",
+          "sourceScope": "combined_competitions",
+          "value": 4.3,
+          "order": 21,
+          "label": "American football including NFL and others"
+        },
+        {
+          "surveyOption": 7,
+          "subject": "jsa-q29-option-7",
+          "sourceScope": "competition_segment",
+          "value": 4.2,
+          "order": 22,
+          "label": "Other football"
+        },
+        {
+          "surveyOption": 26,
+          "subject": "jsa-q29-option-26",
+          "sourceScope": "combined_sports",
+          "value": 4.2,
+          "order": 22,
+          "label": "Para sports"
+        },
+        {
+          "surveyOption": 22,
+          "subject": "jsa-q29-option-22",
+          "sourceScope": "combined_sports",
+          "value": 4,
+          "order": 24,
+          "label": "Cycling (excluding keirin), skateboarding, inline skating and similar sports"
+        },
+        {
+          "surveyOption": 23,
+          "subject": "jsa-q29-option-23",
+          "sourceScope": "combined_sports",
+          "value": 3,
+          "order": 25,
+          "label": "Sailing, rowing, canoeing, surfing and other marine sports (excluding motorboat racing)"
+        },
+        {
+          "surveyOption": 8,
+          "subject": "jsa-q29-option-8",
+          "sourceScope": "sport",
+          "value": 2.9,
+          "order": 26,
+          "label": "Futsal"
         }
       ],
-      "caveat": "Answers can overlap. Combined rows stay combined. Anonymous aggregate survey responses do not establish individual league or programme ratings."
+      "caveat": "Answers can overlap. Combined rows stay combined. Anonymous aggregate survey responses do not establish individual league or programme ratings.",
+      "nonSportResponses": [
+        {
+          "surveyOption": 27,
+          "subject": "Other",
+          "value": 0.8
+        },
+        {
+          "surveyOption": 28,
+          "subject": "Did not watch",
+          "value": 35.7
+        }
+      ]
     },
     {
       "id": "sport-favorite-watch-us-gallup-2026-08",
@@ -2770,6 +2933,243 @@
         }
       ],
       "caveat": "Historical chart. The adjacent league and football estimates are close. The report describes more than one survey and does not give the chart-specific numeric sample on page 7."
+    },
+    {
+      "source": "jsaViewing2025",
+      "id": "in-person-sports-jp-jsa-2025-11",
+      "market": "JP",
+      "population": "All 40,000 valid survey respondents, ages 18–79, for each viewing mode and every Q29 row.",
+      "fieldwork": {
+        "start": "2025-11-07",
+        "end": "2025-11-28"
+      },
+      "metric": "past-year reported in-person viewing",
+      "unit": "percent",
+      "rankScope": "26 named Q29 categories, including grouped sports and competitions",
+      "observations": [
+        {
+          "surveyOption": 1,
+          "subject": "professional_baseball_npb_and_mlb_combined",
+          "sourceScope": "combined_competitions",
+          "value": 12.5,
+          "order": 1,
+          "label": "Professional baseball including NPB and MLB"
+        },
+        {
+          "surveyOption": 5,
+          "subject": "j_league_j1_j2_j3_combined",
+          "sourceScope": "combined_competitions",
+          "value": 4.8,
+          "order": 2,
+          "label": "J.League (J1, J2 and J3 together)"
+        },
+        {
+          "surveyOption": 2,
+          "subject": "high_school_baseball",
+          "sourceScope": "competition_segment",
+          "value": 3.2,
+          "order": 3,
+          "label": "High school baseball"
+        },
+        {
+          "surveyOption": 12,
+          "subject": "basketball_b_league_and_nba_included",
+          "sourceScope": "combined_competitions",
+          "value": 2.1,
+          "order": 4,
+          "label": "Basketball including B.League and NBA"
+        },
+        {
+          "surveyOption": 3,
+          "subject": "other_baseball_and_softball_combined",
+          "sourceScope": "combined_sports",
+          "value": 1.7,
+          "order": 5,
+          "label": "Other baseball and softball"
+        },
+        {
+          "surveyOption": 4,
+          "subject": "japan_national_soccer",
+          "sourceScope": "national_team_segment",
+          "value": 1.5,
+          "order": 6,
+          "label": "Japan national team football"
+        },
+        {
+          "surveyOption": 19,
+          "subject": "marathon_ekiden_combined",
+          "sourceScope": "combined_disciplines",
+          "value": 1.5,
+          "order": 6,
+          "label": "Marathon and ekiden"
+        },
+        {
+          "surveyOption": 9,
+          "subject": "rugby_domestic_amateur_and_foreign_combined",
+          "sourceScope": "combined_competitions",
+          "value": 1.4,
+          "order": 8,
+          "label": "Rugby including Top League, university, high school and overseas rugby"
+        },
+        {
+          "surveyOption": 11,
+          "subject": "volleyball_v_league_and_japan_included",
+          "sourceScope": "combined_competitions",
+          "value": 1.3,
+          "order": 9,
+          "label": "Volleyball including V.League and Japan national team"
+        },
+        {
+          "surveyOption": 13,
+          "subject": "professional_sumo",
+          "sourceScope": "professional_segment",
+          "value": 1.3,
+          "order": 9,
+          "label": "Professional sumo"
+        },
+        {
+          "surveyOption": 16,
+          "subject": "golf",
+          "sourceScope": "sport",
+          "value": 1.3,
+          "order": 9,
+          "label": "Golf"
+        },
+        {
+          "surveyOption": 20,
+          "subject": "athletics",
+          "sourceScope": "sport_scope_as_surveyed",
+          "value": 1,
+          "order": 12,
+          "label": "Track and field"
+        },
+        {
+          "surveyOption": 21,
+          "subject": "jsa-q29-option-21",
+          "sourceScope": "combined_sports",
+          "value": 0.9,
+          "order": 13,
+          "label": "Martial arts including kendo, judo and karate, plus boxing and wrestling"
+        },
+        {
+          "surveyOption": 7,
+          "subject": "jsa-q29-option-7",
+          "sourceScope": "competition_segment",
+          "value": 0.8,
+          "order": 14,
+          "label": "Other football"
+        },
+        {
+          "surveyOption": 6,
+          "subject": "overseas_soccer",
+          "sourceScope": "competition_segment",
+          "value": 0.7,
+          "order": 15,
+          "label": "Overseas football"
+        },
+        {
+          "surveyOption": 14,
+          "subject": "jsa-q29-option-14",
+          "sourceScope": "sport",
+          "value": 0.7,
+          "order": 15,
+          "label": "Tennis"
+        },
+        {
+          "surveyOption": 25,
+          "subject": "figure_skating_speed_skating_ice_hockey_combined",
+          "sourceScope": "combined_sports",
+          "value": 0.7,
+          "order": 15,
+          "label": "Figure skating, speed skating and ice hockey"
+        },
+        {
+          "surveyOption": 8,
+          "subject": "jsa-q29-option-8",
+          "sourceScope": "sport",
+          "value": 0.6,
+          "order": 18,
+          "label": "Futsal"
+        },
+        {
+          "surveyOption": 15,
+          "subject": "jsa-q29-option-15",
+          "sourceScope": "sport",
+          "value": 0.5,
+          "order": 19,
+          "label": "Badminton"
+        },
+        {
+          "surveyOption": 18,
+          "subject": "aquatics_swimming_water_polo_diving_artistic_combined",
+          "sourceScope": "combined_sports",
+          "value": 0.5,
+          "order": 19,
+          "label": "Aquatics including swimming, water polo, diving, artistic swimming and open-water swimming"
+        },
+        {
+          "surveyOption": 22,
+          "subject": "jsa-q29-option-22",
+          "sourceScope": "combined_sports",
+          "value": 0.5,
+          "order": 19,
+          "label": "Cycling (excluding keirin), skateboarding, inline skating and similar sports"
+        },
+        {
+          "surveyOption": 23,
+          "subject": "jsa-q29-option-23",
+          "sourceScope": "combined_sports",
+          "value": 0.5,
+          "order": 19,
+          "label": "Sailing, rowing, canoeing, surfing and other marine sports (excluding motorboat racing)"
+        },
+        {
+          "surveyOption": 24,
+          "subject": "jsa-q29-option-24",
+          "sourceScope": "combined_sports",
+          "value": 0.5,
+          "order": 19,
+          "label": "Alpine, freestyle, jumping and cross-country skiing, and snowboarding"
+        },
+        {
+          "surveyOption": 10,
+          "subject": "jsa-q29-option-10",
+          "sourceScope": "combined_competitions",
+          "value": 0.4,
+          "order": 24,
+          "label": "American football including NFL and others"
+        },
+        {
+          "surveyOption": 17,
+          "subject": "jsa-q29-option-17",
+          "sourceScope": "combined_disciplines",
+          "value": 0.4,
+          "order": 24,
+          "label": "Gymnastics and rhythmic gymnastics"
+        },
+        {
+          "surveyOption": 26,
+          "subject": "jsa-q29-option-26",
+          "sourceScope": "combined_sports",
+          "value": 0.4,
+          "order": 24,
+          "label": "Para sports"
+        }
+      ],
+      "nonSportResponses": [
+        {
+          "surveyOption": 27,
+          "subject": "Other",
+          "value": 0.4
+        },
+        {
+          "surveyOption": 28,
+          "subject": "Did not watch",
+          "value": 76
+        }
+      ],
+      "caveat": "National online quota panel, multi-response 12-month recall. Modes remain separate. No gate count, measured viewing or fixture ranking is implied.",
+      "sampleSize": 40000
     }
   ],
   "unresearchedSportsAreUnknown": true,

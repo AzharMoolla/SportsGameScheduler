@@ -10,7 +10,14 @@ test('audience schedules separate survey releases, reporting and historical fact
   assert.equal(due.some(task => task.references.some(r => r.sourceId === 'kpsaKoreaLive2025')), true)
   assert.equal(due.some(task => task.references.some(r => r.sourceId === 'spsgSpainFollowershipLead')), true)
   const tasks = [...due, ...upcoming]
-  assert.ok(tasks.some(task => task.references.some(r => r.sourceId === 'jsaViewing2025' && r.reason === 'new_survey_wave')))
+  const japan = tasks.find(task => task.references.some(r => r.sourceId === 'jsaViewing2025'))
+  assert.equal(japan.url, ledger.sources.jsaViewing2025.reviewUrl)
+  assert.deepEqual(japan.references.filter(row => row.sourceId === 'jsaViewing2025'), [{
+    sourceId: 'jsaViewing2025',
+    evidenceUrl: ledger.sources.jsaViewing2025.url,
+    reviewAt: '2027-03-28',
+    reason: 'new_survey_wave',
+  }])
   assert.ok(tasks.some(task => task.references.some(r => r.sourceId === 'pl2025' && r.reason === 'season_report_release')))
   assert.ok(tasks.every(task => !task.references.some(r => r.sourceId === 'wbc2026')))
 })

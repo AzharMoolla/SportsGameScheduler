@@ -49,3 +49,14 @@ are a separate asset with their own access status.
   access type and replay expiry before recommending a playable link.
 - Keep match attendance separate from paid subscriptions or video
   audience. Maintain file-specific photographer credit and license.
+
+## Current season check, December 28
+
+The NLL’s 2026–27 rulebook retains the 30-second shot clock in Rule 49. Week six has five official fixtures and five exact FloLacrosse listings under the announced global agreement. Canadian TSN and the US Prime Video feeds have separate season roles. Week-six exact programmes on those services remain open. The 2025–26 Finals links above describe that completed edition.
+
+The NLL reported more than one million admissions in 2025–26. TSN and the league reported a 75% year-over-year rise in Canadian 2026 Finals viewership. Keep league admissions, percentage change and a single game's attendance as distinct measures. Neither current source supplies an absolute Finals audience for this comparison.
+
+- [2026–27 NLL rulebook](https://www.nll.com/wp-content/uploads/2026/10/NLL-2026-27-Rulebook.pdf#page=63)
+- [Week six research](atlas-nll-week-six-2027-bundle.json)
+- [FloSports agreement and admissions](https://www.nll.com/news/flosports-and-nll-announce-exclusive-multiyear-global-streaming-partnership/)
+- [TSN agreement and Finals audience change](https://www.nll.com/news/national-lacrosse-league-and-tsn-extend-partnership-and-announce-2026-27-broadcast-schedule/)

@@ -62,3 +62,11 @@ Eighteen issued search phrases across this cohort. Direct opens, PDF clicks, fin
 16. `site.commons.wikimedia.org "Radball" "Author"`
 17. `site.commons.wikimedia.org/wiki/File "bandy" "CC BY-SA" "Own work"`
 18. `site.commons.wikimedia.org/wiki/File "rinkball"`
+
+## Current season check, December 28
+
+FIB identifies written rules in 1882 in England and an early international match between Bury Fen and Haarlem in 1891. For the first January round of the separate Swedish women’s Elitserien, club and league sources establish four scheduled venue clocks. Expressen and Bandypuls are the league’s announced all-match services. The Swedish TV guide lists each fixture. Exact programme lead-ins, domestic service access abroad and a current official FIB rules revision remain open.
+
+- [FIB history](https://worldbandy.com/fib-history/)
+- [Elitserien round 11 research](atlas-bandy-elitserien-dam-january-2027-bundle.json)
+- [Swedish league viewing guide](https://elitserien.se/play/)
