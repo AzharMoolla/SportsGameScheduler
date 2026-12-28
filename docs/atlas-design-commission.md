@@ -61,3 +61,13 @@ The [Atlas work queue](atlas-dashboard.html#work) remains the execution order. A
 | [Netball](atlas-spar-challenge-netball-2027-bundle.json) | The same arena has three women’s Tests and three independent men’s friendlies. Separate those labels and support a watch listing that is pending. A licensed Malawi national-team photo lead is in the bundle. |
 | [Telemark skiing](atlas-telemark-carezza-2027-bundle.json) | The free-heel winter family can distinguish Sprint and Parallel Sprint. Four exact race IDs share two runs each day. The historical photo has an explicit licence and format label. |
 | [Australian WNBL](atlas-wnbl-january-2027-bundle.json) | Reuse basketball art. Use one match to show a dated Australian programme, a different reported tip-off and a territory with only season rights. |
+
+## Box lacrosse, luge and laser tag
+
+The Workshop completed the previous club and rink brief in turn `01a2bc01-8d4b-71c2-8b2b-0d7bfb66af7f`. The next commission, turn `01a2bc10-5658-7e42-b47b-a3396065790b`, requests a small interactive flow from a sport result or suggestion into Learn and Where to watch.
+
+| Research case | Design evidence |
+| --- | --- |
+| [Box lacrosse](atlas-nll-week-six-2027-bundle.json) | Show the new worldwide FloLacrosse agreement and a dated listing. Canada’s TSN and US Prime Video are separate season routes. Historical Toronto Rock–Albany Attack action by TorontoGuy79, CC BY-SA 4.0. [Photo credit](https://commons.wikimedia.org/wiki/File:Maple_Leaf_Gardens_Toronto_Rock_vs_Albany_Attack_8_April_2000.jpg) |
+| [Artificial-track luge](atlas-fil-sigulda-2027-bundle.json) | Keep the qualifier, scored runs and each country’s television listing separate. This photo shows Inārs Kivlenieks after a 2018 Nations Cup run at Sigulda, by Marruciic, CC BY-SA 4.0. [Photo credit](https://commons.wikimedia.org/wiki/File:Inars_Kivlenieks_Sigulda.jpg) |
+| [Zone competition laser tag](atlas-dossier-laser-tag.md) | Use the named Zone circuit in Learn and historical browsing. The public domain reference from Sgt. Ida Irby shows a recreational game briefing. A licensed competition photograph is still open. [Photo credit](https://commons.wikimedia.org/wiki/File:Fort_Bliss_laser_tag_120705-A-WO769-016.jpg) |

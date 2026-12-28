@@ -1,0 +1,863 @@
+{
+  "researchOnly": true,
+  "publicationEligible": false,
+  "asOf": "2026-12-28",
+  "coverage": "Men's rugby league. January rounds of the French Super XIII and the opening round of the Betfred Super League.",
+  "method": "Public federation fixture data, competition and club calendars, and broadcaster match metadata. Schedule and acquisition clocks are checked separately.",
+  "benchmark": {
+    "wallSecondsAtReceiptBuild": 325,
+    "searchPhrases": 54,
+    "competitionFixtureRows": 22,
+    "fixtureRowsWithUnresolvedTiming": 5,
+    "matchSpecificViewingAnnouncements": 5
+  },
+  "competitions": [
+    {
+      "displayName": "Super XIII",
+      "season": "2026-27",
+      "competitionId": 219,
+      "hostCountry": "FR",
+      "division": "Men's senior top division in France",
+      "zone": "Europe/Paris",
+      "source": "https://www.ffr13.fr/competitions/elite1/",
+      "nativeSourceNotes": "Public fixture HTML has var journees and var jsonContent. compet_id, round ID, match ID, national match number, venue ID, date_rencontre and time_rencontre are published in that metadata. Status 4 rows display future competition times. The federation's raw match records are preferred for fixture identity. Timing disagreements block normalized publishable starts.",
+      "postHolidayRestart": {
+        "from": "2027-01-09",
+        "through": "2027-01-10",
+        "source": "https://www.ffr13.fr/super-xiii-carcassonne-prend-les-commandes-albi-realise-le-gros-coup-a-limoux/"
+      },
+      "firstJanuaryKickoffMatchId": 12680,
+      "rounds": [
+        {
+          "round": 9,
+          "id": 5198
+        },
+        {
+          "round": 10,
+          "id": 5199
+        },
+        {
+          "round": 11,
+          "id": 5200
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "9",
+          "roundId": 5198,
+          "home": "Toulouse Olympique Elite",
+          "away": "FC Lézignan XIII",
+          "homeclub": "TOULOUSE OLYMPIQUE",
+          "awayclub": "FC LEZIGNAN XIII",
+          "venue": "STADE  ARNAUNE (MINIMES)",
+          "venueId": 117,
+          "nativeMatchId": 12680,
+          "nativeMatchNumber": "27010936",
+          "zone": "Europe/Paris",
+          "competitionId": 219,
+          "clockRole": "competition kickoff",
+          "scheduledDate": "2027-01-09",
+          "local": "2027-01-09T16:15:00+01:00",
+          "utc": "2027-01-09T15:15:00Z",
+          "federationSchedule": {
+            "date": "2027-01-09",
+            "local": "2027-01-09T16:15:00+01:00",
+            "utc": "2027-01-09T15:15:00Z",
+            "status": 4,
+            "source": "https://www.ffr13.fr/competitions/elite1/"
+          },
+          "corroboration": [],
+          "conflict": null
+        },
+        {
+          "round": "9",
+          "roundId": 5198,
+          "home": "Saint-Estève XIII Catalan",
+          "away": "GRIZZLIES - XIII LIMOUXIN",
+          "homeclub": "ST ESTEVE XIII CATALAN",
+          "awayclub": "XIII LIMOUXIN",
+          "venue": "STADE ALBERT DOMEC",
+          "venueId": 20,
+          "nativeMatchId": 12679,
+          "nativeMatchNumber": "27010957",
+          "zone": "Europe/Paris",
+          "competitionId": 219,
+          "clockRole": "competition kickoff",
+          "scheduledDate": "2027-01-09",
+          "local": "2027-01-09T16:30:00+01:00",
+          "utc": "2027-01-09T15:30:00Z",
+          "federationSchedule": {
+            "date": "2027-01-09",
+            "local": "2027-01-09T16:30:00+01:00",
+            "utc": "2027-01-09T15:30:00Z",
+            "status": 4,
+            "source": "https://www.ffr13.fr/competitions/elite1/"
+          },
+          "corroboration": [
+            "https://limoux13.com/",
+            "https://catalansdragons.com/en/calendrier/"
+          ],
+          "conflict": null
+        },
+        {
+          "round": "9",
+          "roundId": 5198,
+          "home": "Albi RL XIII",
+          "away": "VILLEFRANCHE XIII AVEYRON - SUPER XIII",
+          "homeclub": "ALBI RL XIII",
+          "awayclub": "VILLEFRANCHE XIII AVEYRON",
+          "venue": "STADE MAZICOU",
+          "venueId": 130,
+          "nativeMatchId": 12675,
+          "nativeMatchNumber": "27010999",
+          "zone": "Europe/Paris",
+          "competitionId": 219,
+          "clockRole": "competition kickoff",
+          "scheduledDate": "2027-01-09",
+          "local": "2027-01-09T18:30:00+01:00",
+          "utc": "2027-01-09T17:30:00Z",
+          "federationSchedule": {
+            "date": "2027-01-09",
+            "local": "2027-01-09T18:30:00+01:00",
+            "utc": "2027-01-09T17:30:00Z",
+            "status": 4,
+            "source": "https://www.ffr13.fr/competitions/elite1/"
+          },
+          "corroboration": [],
+          "conflict": null
+        },
+        {
+          "round": "9",
+          "roundId": 5198,
+          "home": "Pia XIII Baroudeur",
+          "away": "RC ST GAUDENS",
+          "homeclub": "LE XIII BAROUDEUR DE PIA",
+          "awayclub": "RC ST GAUDENS XIII",
+          "venue": "STADE DANIEL AMBERT",
+          "venueId": 83,
+          "nativeMatchId": 12678,
+          "nativeMatchNumber": "27010937",
+          "zone": "Europe/Paris",
+          "competitionId": 219,
+          "clockRole": "competition kickoff",
+          "scheduledDate": "2027-01-10",
+          "local": "2027-01-10T15:00:00+01:00",
+          "utc": "2027-01-10T14:00:00Z",
+          "federationSchedule": {
+            "date": "2027-01-10",
+            "local": "2027-01-10T15:00:00+01:00",
+            "utc": "2027-01-10T14:00:00Z",
+            "status": 4,
+            "source": "https://www.ffr13.fr/competitions/elite1/"
+          },
+          "corroboration": [],
+          "conflict": null
+        },
+        {
+          "round": "9",
+          "roundId": 5198,
+          "home": "Carcassonne XIII",
+          "away": "Villeneuve XIII RL",
+          "homeclub": "CARCASSONNE XIII",
+          "awayclub": "VILLENEUVE XIII RL",
+          "venue": "STADE ALBERT DOMEC",
+          "venueId": 20,
+          "nativeMatchId": 12677,
+          "nativeMatchNumber": "27010942",
+          "zone": "Europe/Paris",
+          "competitionId": 219,
+          "clockRole": "competition kickoff",
+          "scheduledDate": "2027-01-10",
+          "local": "2027-01-10T16:30:00+01:00",
+          "utc": "2027-01-10T15:30:00Z",
+          "federationSchedule": {
+            "date": "2027-01-10",
+            "local": "2027-01-10T16:30:00+01:00",
+            "utc": "2027-01-10T15:30:00Z",
+            "status": 4,
+            "source": "https://www.ffr13.fr/competitions/elite1/"
+          },
+          "corroboration": [
+            "https://carcassonne13.fr/billetterie"
+          ],
+          "conflict": null
+        },
+        {
+          "round": "10",
+          "roundId": 5199,
+          "home": "FC Lézignan XIII",
+          "away": "Pia XIII Baroudeur",
+          "homeclub": "FC LEZIGNAN XIII",
+          "awayclub": "LE XIII BAROUDEUR DE PIA",
+          "venue": "STADE DU MOULIN",
+          "venueId": 57,
+          "nativeMatchId": 12681,
+          "nativeMatchNumber": "27011683",
+          "zone": "Europe/Paris",
+          "competitionId": 219,
+          "clockRole": "competition kickoff",
+          "scheduledDate": "2027-01-16",
+          "local": "2027-01-16T17:00:00+01:00",
+          "utc": "2027-01-16T16:00:00Z",
+          "federationSchedule": {
+            "date": "2027-01-16",
+            "local": "2027-01-16T17:00:00+01:00",
+            "utc": "2027-01-16T16:00:00Z",
+            "status": 4,
+            "source": "https://www.ffr13.fr/competitions/elite1/"
+          },
+          "corroboration": [],
+          "conflict": null
+        },
+        {
+          "round": "10",
+          "roundId": 5199,
+          "home": "Villeneuve XIII RL",
+          "away": "SO Avignon XIII",
+          "homeclub": "VILLENEUVE XIII RL",
+          "awayclub": "SO AVIGNON XIII",
+          "venue": "STADE DE LA MYRE MORY",
+          "venueId": 126,
+          "nativeMatchId": 12685,
+          "nativeMatchNumber": "27011625",
+          "zone": "Europe/Paris",
+          "competitionId": 219,
+          "clockRole": "competition kickoff",
+          "scheduledDate": null,
+          "local": null,
+          "utc": null,
+          "federationSchedule": {
+            "date": "2027-01-16",
+            "local": "2027-01-16T18:00:00+01:00",
+            "utc": "2027-01-16T17:00:00Z",
+            "status": 4,
+            "source": "https://www.ffr13.fr/competitions/elite1/"
+          },
+          "corroboration": [],
+          "conflict": {
+            "fields": [
+              "date",
+              "kickoff"
+            ],
+            "reason": "The federation displays Saturday January 16 at 18:00 CET; the away club calendar assigns Sunday January 17 at 15:00 CET and puts a Match en direct button on that fixture. Treize Mondial independently lists January 17 at 15:00 CET. The venue labels used by the federation and away club match.",
+            "alternatives": [
+              {
+                "local": "2027-01-17T15:00:00+01:00",
+                "utc": "2027-01-17T14:00:00Z",
+                "source": "https://soa13.fr/calendrier/"
+              },
+              {
+                "local": "2027-01-17T15:00:00+01:00",
+                "utc": "2027-01-17T14:00:00Z",
+                "source": "https://treizemondial.fr/match/villeneuve-xiii-rl-vs-so-avignon-xiii-journee-10-super-xiii-2026-2027/"
+              }
+            ]
+          }
+        },
+        {
+          "round": "10",
+          "roundId": 5199,
+          "home": "VILLEFRANCHE XIII AVEYRON - SUPER XIII",
+          "away": "Saint-Estève XIII Catalan",
+          "homeclub": "VILLEFRANCHE XIII AVEYRON",
+          "awayclub": "ST ESTEVE XIII CATALAN",
+          "venue": "STADE HENRI LAGARDE",
+          "venueId": 123,
+          "nativeMatchId": 12684,
+          "nativeMatchNumber": "27011616",
+          "zone": "Europe/Paris",
+          "competitionId": 219,
+          "clockRole": "competition kickoff",
+          "scheduledDate": null,
+          "local": null,
+          "utc": null,
+          "federationSchedule": {
+            "date": "2027-01-17",
+            "local": "2027-01-17T15:00:00+01:00",
+            "utc": "2027-01-17T14:00:00Z",
+            "status": 4,
+            "source": "https://www.ffr13.fr/competitions/elite1/"
+          },
+          "corroboration": [],
+          "conflict": {
+            "fields": [
+              "date",
+              "kickoff"
+            ],
+            "reason": "The federation lists January 17 at 15:00 CET. The away club's senior-team calendar lists January 16 and supplies no start.",
+            "alternatives": [
+              {
+                "date": "2027-01-16",
+                "local": null,
+                "utc": null,
+                "source": "https://catalansdragons.com/en/calendrier/"
+              }
+            ]
+          }
+        },
+        {
+          "round": "10",
+          "roundId": 5199,
+          "home": "GRIZZLIES - XIII LIMOUXIN",
+          "away": "Carcassonne XIII",
+          "homeclub": "XIII LIMOUXIN",
+          "awayclub": "CARCASSONNE XIII",
+          "venue": "STADE DE L'AIGUILLE",
+          "venueId": 58,
+          "nativeMatchId": 12682,
+          "nativeMatchNumber": "27011677",
+          "zone": "Europe/Paris",
+          "competitionId": 219,
+          "clockRole": "competition kickoff",
+          "scheduledDate": "2027-01-17",
+          "local": null,
+          "utc": null,
+          "federationSchedule": {
+            "date": "2027-01-17",
+            "local": "2027-01-17T15:30:00+01:00",
+            "utc": "2027-01-17T14:30:00Z",
+            "status": 4,
+            "source": "https://www.ffr13.fr/competitions/elite1/"
+          },
+          "corroboration": [],
+          "conflict": {
+            "fields": [
+              "kickoff"
+            ],
+            "reason": "Carcassonne away ticketing prints 16:30 CET. The Limoux home calendar corroborates the date only.",
+            "alternatives": [
+              {
+                "local": "2027-01-17T16:30:00+01:00",
+                "utc": "2027-01-17T15:30:00Z",
+                "source": "https://carcassonne13.fr/billetterie"
+              },
+              {
+                "date": "2027-01-17",
+                "local": null,
+                "utc": null,
+                "source": "https://limoux13.com/"
+              }
+            ]
+          }
+        },
+        {
+          "round": "10",
+          "roundId": 5199,
+          "home": "RC ST GAUDENS",
+          "away": "Albi RL XIII",
+          "homeclub": "RC ST GAUDENS XIII",
+          "awayclub": "ALBI RL XIII",
+          "venue": "STADE JULES RIBET",
+          "venueId": 107,
+          "nativeMatchId": 12683,
+          "nativeMatchNumber": "27011658",
+          "zone": "Europe/Paris",
+          "competitionId": 219,
+          "clockRole": "competition kickoff",
+          "scheduledDate": "2027-01-17",
+          "local": "2027-01-17T15:30:00+01:00",
+          "utc": "2027-01-17T14:30:00Z",
+          "federationSchedule": {
+            "date": "2027-01-17",
+            "local": "2027-01-17T15:30:00+01:00",
+            "utc": "2027-01-17T14:30:00Z",
+            "status": 4,
+            "source": "https://www.ffr13.fr/competitions/elite1/"
+          },
+          "corroboration": [],
+          "conflict": null
+        },
+        {
+          "round": "11",
+          "roundId": 5200,
+          "home": "Saint-Estève XIII Catalan",
+          "away": "RC ST GAUDENS",
+          "homeclub": "ST ESTEVE XIII CATALAN",
+          "awayclub": "RC ST GAUDENS XIII",
+          "venue": "STADE GILBERT BRUTUS",
+          "venueId": 81,
+          "nativeMatchId": 12690,
+          "nativeMatchNumber": "27013030",
+          "zone": "Europe/Paris",
+          "competitionId": 219,
+          "clockRole": "competition kickoff",
+          "scheduledDate": "2027-01-30",
+          "local": "2027-01-30T16:30:00+01:00",
+          "utc": "2027-01-30T15:30:00Z",
+          "federationSchedule": {
+            "date": "2027-01-30",
+            "local": "2027-01-30T16:30:00+01:00",
+            "utc": "2027-01-30T15:30:00Z",
+            "status": 4,
+            "source": "https://www.ffr13.fr/competitions/elite1/"
+          },
+          "corroboration": [
+            "https://catalansdragons.com/en/calendrier/"
+          ],
+          "conflict": null
+        },
+        {
+          "round": "11",
+          "roundId": 5200,
+          "home": "SO Avignon XIII",
+          "away": "GRIZZLIES - XIII LIMOUXIN",
+          "homeclub": "SO AVIGNON XIII",
+          "awayclub": "XIII LIMOUXIN",
+          "venue": "PARC DES SPORTS",
+          "venueId": 138,
+          "nativeMatchId": 12687,
+          "nativeMatchNumber": "27013097",
+          "zone": "Europe/Paris",
+          "competitionId": 219,
+          "clockRole": "competition kickoff",
+          "scheduledDate": "2027-01-30",
+          "local": null,
+          "utc": null,
+          "federationSchedule": {
+            "date": "2027-01-30",
+            "local": "2027-01-30T18:00:00+01:00",
+            "utc": "2027-01-30T17:00:00Z",
+            "status": 4,
+            "source": "https://www.ffr13.fr/competitions/elite1/"
+          },
+          "corroboration": [],
+          "conflict": {
+            "fields": [
+              "kickoff"
+            ],
+            "reason": "Home team calendar, attendance page and viewing announcement all list 15:00 CET. Federation lists 18:00 CET. The separate 13:00 CET club listing is U19.",
+            "alternatives": [
+              {
+                "local": "2027-01-30T15:00:00+01:00",
+                "utc": "2027-01-30T14:00:00Z",
+                "source": "https://soa13.fr/calendrier/"
+              },
+              {
+                "local": "2027-01-30T15:00:00+01:00",
+                "utc": "2027-01-30T14:00:00Z",
+                "source": "https://soa13.fr/jour-de-match/nos-matchs-en-direct/"
+              },
+              {
+                "local": "2027-01-30T15:00:00+01:00",
+                "utc": "2027-01-30T14:00:00Z",
+                "source": "https://soa13.fr/jour-de-match/infos-pratiques/"
+              }
+            ]
+          }
+        },
+        {
+          "round": "11",
+          "roundId": 5200,
+          "home": "Carcassonne XIII",
+          "away": "VILLEFRANCHE XIII AVEYRON - SUPER XIII",
+          "homeclub": "CARCASSONNE XIII",
+          "awayclub": "VILLEFRANCHE XIII AVEYRON",
+          "venue": "STADE ALBERT DOMEC",
+          "venueId": 20,
+          "nativeMatchId": 12688,
+          "nativeMatchNumber": "27013043",
+          "zone": "Europe/Paris",
+          "competitionId": 219,
+          "clockRole": "competition kickoff",
+          "scheduledDate": "2027-01-30",
+          "local": "2027-01-30T18:00:00+01:00",
+          "utc": "2027-01-30T17:00:00Z",
+          "federationSchedule": {
+            "date": "2027-01-30",
+            "local": "2027-01-30T18:00:00+01:00",
+            "utc": "2027-01-30T17:00:00Z",
+            "status": 4,
+            "source": "https://www.ffr13.fr/competitions/elite1/"
+          },
+          "corroboration": [
+            {
+              "source": "https://carcassonne13.fr/billetterie",
+              "scope": "Fixture and venue only. Club ticketing leaves the date to be confirmed."
+            }
+          ],
+          "conflict": null,
+          "federationScheduleNote": "Carcassonne's ticketing page leaves the date to be confirmed. Federation row is a scheduled January 30 time and should be rechecked before the fixture."
+        },
+        {
+          "round": "11",
+          "roundId": 5200,
+          "home": "Albi RL XIII",
+          "away": "FC Lézignan XIII",
+          "homeclub": "ALBI RL XIII",
+          "awayclub": "FC LEZIGNAN XIII",
+          "venue": "STADE MAZICOU",
+          "venueId": 130,
+          "nativeMatchId": 12686,
+          "nativeMatchNumber": "27013024",
+          "zone": "Europe/Paris",
+          "competitionId": 219,
+          "clockRole": "competition kickoff",
+          "scheduledDate": "2027-01-30",
+          "local": "2027-01-30T18:30:00+01:00",
+          "utc": "2027-01-30T17:30:00Z",
+          "federationSchedule": {
+            "date": "2027-01-30",
+            "local": "2027-01-30T18:30:00+01:00",
+            "utc": "2027-01-30T17:30:00Z",
+            "status": 4,
+            "source": "https://www.ffr13.fr/competitions/elite1/"
+          },
+          "corroboration": [],
+          "conflict": null
+        },
+        {
+          "round": "11",
+          "roundId": 5200,
+          "home": "Pia XIII Baroudeur",
+          "away": "Toulouse Olympique Elite",
+          "homeclub": "LE XIII BAROUDEUR DE PIA",
+          "awayclub": "TOULOUSE OLYMPIQUE",
+          "venue": "STADE DANIEL AMBERT",
+          "venueId": 83,
+          "nativeMatchId": 12689,
+          "nativeMatchNumber": "27013076",
+          "zone": "Europe/Paris",
+          "competitionId": 219,
+          "clockRole": "competition kickoff",
+          "scheduledDate": "2027-01-31",
+          "local": "2027-01-31T15:00:00+01:00",
+          "utc": "2027-01-31T14:00:00Z",
+          "federationSchedule": {
+            "date": "2027-01-31",
+            "local": "2027-01-31T15:00:00+01:00",
+            "utc": "2027-01-31T14:00:00Z",
+            "status": 4,
+            "source": "https://www.ffr13.fr/competitions/elite1/"
+          },
+          "corroboration": [],
+          "conflict": null
+        }
+      ],
+      "viewing": [
+        {
+          "matchId": 12685,
+          "audienceMarket": "FR",
+          "providers": [
+            "Villeneuve XIII RL",
+            "YouTube"
+          ],
+          "mode": "club-listed live",
+          "editionRound": 10,
+          "source": "https://soa13.fr/calendrier/",
+          "channelLanding": "https://www.youtube.com/@leopardsdaquitaine/streams",
+          "routeType": "Named fixture calendar button, generic channel landing",
+          "dateListedByClub": "2027-01-17",
+          "programmeStartLocal": null,
+          "programmeStartUtc": null,
+          "territoryEligibility": "Not published. Club's French audience is evident, geographic availability is unverified.",
+          "timingNote": "See fixture conflict. The listing carries a competition kickoff time only."
+        },
+        {
+          "matchId": 12687,
+          "audienceMarket": "FR",
+          "providers": [
+            "Sporting Olympique Avignon XIII",
+            "YouTube"
+          ],
+          "mode": "club-announced live",
+          "editionRound": 11,
+          "source": "https://soa13.fr/jour-de-match/nos-matchs-en-direct/",
+          "supportingSource": "https://soa13.fr/calendrier/",
+          "channelLanding": "https://www.youtube.com/@SOAVIGNONXIIIOFFICIEL/streams",
+          "routeType": "Named fixture on viewing page and fixture calendar, generic channel landing",
+          "dateListedByClub": "2027-01-30",
+          "programmeStartLocal": null,
+          "programmeStartUtc": null,
+          "territoryEligibility": "Not published. Club's French audience is evident, geographic availability is unverified.",
+          "timingNote": "Club says the live webcast appears minutes before kickoff. No exact stream start or event link. See fixture conflict."
+        }
+      ],
+      "viewingHolds": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "reason": "Super XIII TV launch depended on 5,500 registrations. Current preregistration endpoint did not yield a public launch status and no January programme was verified.",
+          "sources": [
+            "https://www.ffr13.fr/le-xiii-na-jamais-arrete-de-jouer-on-na-plus-de-raison-darreter-de-le-regarder-super-xiii-tv/",
+            "https://signup-tv.ffr13.fr/"
+          ]
+        },
+        {
+          "markets": [
+            "GB",
+            "CA",
+            "AU"
+          ],
+          "reason": "No exact named foreign broadcaster or January territorial eligibility found. The Avignon guide lists several host-club channels; individual fixtures require verified listing and geography before use.",
+          "sources": [
+            "https://soa13.fr/jour-de-match/nos-matchs-en-direct/"
+          ]
+        },
+        {
+          "markets": [
+            "FR"
+          ],
+          "reason": "No current January match picks found for Sport en France, ViàOccitanie or FFRXIII TV. Federation article for June 2026 finals on Rugbyrama is historical.",
+          "sources": [
+            "https://www.ffr13.fr/tv/",
+            "https://www.ffr13.fr/paris-30-ans-apres-le-xiii-revient/"
+          ]
+        }
+      ]
+    },
+    {
+      "displayName": "Betfred Super League",
+      "season": "2027",
+      "nativeCompetitionId": 1,
+      "nativeSeasonId": 600,
+      "hostCountries": [
+        "GB",
+        "FR"
+      ],
+      "division": "Men's senior top division",
+      "source": "https://www.superleague.co.uk/match-centre",
+      "nativeSourceNotes": "The public Match Centre's own lazy-load request (GET ?load=true with HX-Request:true) returns Round 1 IDs, venues and published clock labels. Preview paths are shown because the match centre emits them; direct early-season preview access did not resolve. Use main Match Centre and Sky match URLs for current public references.",
+      "separatePreseasonExample": {
+        "date": "2027-01-15",
+        "home": "Catalans Dragons",
+        "away": "Toulouse Olympique",
+        "venue": "Stade Gilbert Brutus",
+        "zone": "Europe/Paris",
+        "local": "2027-01-15T19:30:00+01:00",
+        "utc": "2027-01-15T18:30:00Z",
+        "source": "https://catalansdragons.com/en/news/les-dragons-face-a-toulouse-en-match-amical/"
+      },
+      "firstScheduledCompetitiveMatchId": 275705,
+      "round": 1,
+      "firstDate": "2027-01-28",
+      "lastDate": "2027-01-31",
+      "bye": "Huddersfield Giants",
+      "fixtures": [
+        {
+          "nativeMatchId": 275705,
+          "skyMatchId": 65530,
+          "home": "Wakefield Trinity",
+          "away": "Leeds Rhinos",
+          "venue": "The DIY Kitchens Stadium",
+          "zone": "Europe/London",
+          "scheduledDate": "2027-01-28",
+          "round": 1,
+          "clockRole": "competition kickoff",
+          "local": "2027-01-28T20:00:00+00:00",
+          "utc": "2027-01-28T20:00:00Z",
+          "source": "https://www.superleague.co.uk/match-centre",
+          "nativePreviewPath": "/match-centre/preview/275705",
+          "skyMatchUrl": "https://www.skysports.com/rugby-league/wakefield-vs-leeds/65530",
+          "skyConfirmed": true,
+          "conflict": null
+        },
+        {
+          "nativeMatchId": 275706,
+          "skyMatchId": 65531,
+          "home": "Catalans Dragons",
+          "away": "Castleford Tigers",
+          "venue": "Stade Gilbert Brutus",
+          "zone": "Europe/Paris",
+          "scheduledDate": "2027-01-29",
+          "round": 1,
+          "clockRole": "competition kickoff",
+          "local": null,
+          "utc": null,
+          "source": "https://www.superleague.co.uk/match-centre",
+          "nativePreviewPath": "/match-centre/preview/275706",
+          "skyMatchUrl": "https://www.skysports.com/rugby-league/catalans-vs-castleford/65531",
+          "skyConfirmed": false,
+          "conflict": {
+            "fields": [
+              "kickoff"
+            ],
+            "reason": "League match centre and opening-round page agree on 17:30 UK (18:30 CET). Host and Sky agree on 18:00 UK (19:00 CET). RFL returns another 18:30 UK-looking table value without an explicit zone for this French venue. Hold the exact start.",
+            "alternatives": [
+              {
+                "local": "2027-01-29T18:30:00+01:00",
+                "utc": "2027-01-29T17:30:00Z",
+                "source": "https://www.superleague.co.uk/match-centre",
+                "supportingSource": "https://www.superleague.co.uk/round-1"
+              },
+              {
+                "local": "2027-01-29T19:00:00+01:00",
+                "utc": "2027-01-29T18:00:00Z",
+                "source": "https://catalansdragons.com/en/calendrier/",
+                "supportingSource": "https://www.skysports.com/rugby-league/catalans-vs-castleford/65531"
+              }
+            ],
+            "unqualifiedSourceTime": {
+              "localText": "18:30",
+              "source": "https://www.rugby-league.com/competitions/pro-national/betfred-super-league"
+            }
+          }
+        },
+        {
+          "nativeMatchId": 275707,
+          "skyMatchId": 65532,
+          "home": "London Broncos",
+          "away": "Wigan Warriors",
+          "venue": "Cherry Red Records Stadium",
+          "zone": "Europe/London",
+          "scheduledDate": "2027-01-29",
+          "round": 1,
+          "clockRole": "competition kickoff",
+          "local": "2027-01-29T20:00:00+00:00",
+          "utc": "2027-01-29T20:00:00Z",
+          "source": "https://www.superleague.co.uk/match-centre",
+          "nativePreviewPath": "/match-centre/preview/275707",
+          "skyMatchUrl": "https://www.skysports.com/rugby-league/london-vs-wigan/65532",
+          "skyConfirmed": true,
+          "conflict": null
+        },
+        {
+          "nativeMatchId": 275708,
+          "skyMatchId": 65533,
+          "home": "Bradford Bulls",
+          "away": "Hull FC",
+          "venue": "Bartercard Odsal Stadium",
+          "zone": "Europe/London",
+          "scheduledDate": "2027-01-30",
+          "round": 1,
+          "clockRole": "competition kickoff",
+          "local": "2027-01-30T15:00:00+00:00",
+          "utc": "2027-01-30T15:00:00Z",
+          "source": "https://www.superleague.co.uk/match-centre",
+          "nativePreviewPath": "/match-centre/preview/275708",
+          "skyMatchUrl": "https://www.skysports.com/rugby-league/bradford-vs-hull/65533",
+          "skyConfirmed": false,
+          "conflict": null
+        },
+        {
+          "nativeMatchId": 275709,
+          "skyMatchId": 65534,
+          "home": "Leigh Leopards",
+          "away": "Toulouse Olympique",
+          "venue": "Leigh Sports Village Stadium",
+          "zone": "Europe/London",
+          "scheduledDate": "2027-01-30",
+          "round": 1,
+          "clockRole": "competition kickoff",
+          "local": "2027-01-30T17:30:00+00:00",
+          "utc": "2027-01-30T17:30:00Z",
+          "source": "https://www.superleague.co.uk/match-centre",
+          "nativePreviewPath": "/match-centre/preview/275709",
+          "skyMatchUrl": "https://www.skysports.com/rugby-league/leigh-vs-toulouse/65534",
+          "skyConfirmed": false,
+          "conflict": null
+        },
+        {
+          "nativeMatchId": 275710,
+          "skyMatchId": 65535,
+          "home": "Warrington Wolves",
+          "away": "Hull KR",
+          "venue": "Halliwell Jones Stadium",
+          "zone": "Europe/London",
+          "scheduledDate": "2027-01-30",
+          "round": 1,
+          "clockRole": "competition kickoff",
+          "local": "2027-01-30T20:00:00+00:00",
+          "utc": "2027-01-30T20:00:00Z",
+          "source": "https://www.superleague.co.uk/match-centre",
+          "nativePreviewPath": "/match-centre/preview/275710",
+          "skyMatchUrl": "https://www.skysports.com/rugby-league/warrington-vs-hull-k-r/65535",
+          "skyConfirmed": true,
+          "conflict": null
+        },
+        {
+          "nativeMatchId": 275711,
+          "skyMatchId": 65536,
+          "home": "York Knights",
+          "away": "St Helens",
+          "venue": "LNER Community Stadium",
+          "zone": "Europe/London",
+          "scheduledDate": "2027-01-31",
+          "round": 1,
+          "clockRole": "competition kickoff",
+          "local": "2027-01-31T15:00:00+00:00",
+          "utc": "2027-01-31T15:00:00Z",
+          "source": "https://www.superleague.co.uk/match-centre",
+          "nativePreviewPath": "/match-centre/preview/275711",
+          "skyMatchUrl": "https://www.skysports.com/rugby-league/york-vs-st-helens/65536",
+          "skyConfirmed": false,
+          "conflict": null
+        }
+      ],
+      "viewing": [
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "matchId": 275705,
+          "programmeId": 65530,
+          "source": "https://www.skysports.com/rugby-league/wakefield-vs-leeds/65530",
+          "supportingSource": "https://www.superleague.co.uk/article/6787/",
+          "mode": "live",
+          "matchKickoffLocal": "2027-01-28T20:00:00+00:00",
+          "matchKickoffUtc": "2027-01-28T20:00:00Z",
+          "programmeStartLocal": null,
+          "programmeStartUtc": null,
+          "channel": "Sky Sports",
+          "channelFeed": null,
+          "timeRoleNote": "The match page displays the kickoff. The separate on-air time and channel feed are unpublished in the source checked."
+        },
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "matchId": 275707,
+          "programmeId": 65532,
+          "source": "https://www.skysports.com/rugby-league/london-vs-wigan/65532",
+          "supportingSource": "https://www.superleague.co.uk/article/6787/",
+          "mode": "live",
+          "matchKickoffLocal": "2027-01-29T20:00:00+00:00",
+          "matchKickoffUtc": "2027-01-29T20:00:00Z",
+          "programmeStartLocal": null,
+          "programmeStartUtc": null,
+          "channel": "Sky Sports",
+          "channelFeed": null,
+          "timeRoleNote": "The match page displays the kickoff. The separate on-air time and channel feed are unpublished in the source checked."
+        },
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "matchId": 275710,
+          "programmeId": 65535,
+          "source": "https://www.skysports.com/rugby-league/warrington-vs-hull-k-r/65535",
+          "supportingSource": "https://www.superleague.co.uk/article/6787/",
+          "mode": "live",
+          "matchKickoffLocal": "2027-01-30T20:00:00+00:00",
+          "matchKickoffUtc": "2027-01-30T20:00:00Z",
+          "programmeStartLocal": null,
+          "programmeStartUtc": null,
+          "channel": "Sky Sports",
+          "channelFeed": null,
+          "timeRoleNote": "The match page displays the kickoff. The separate on-air time and channel feed are unpublished in the source checked."
+        }
+      ],
+      "viewingHolds": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "reason": "For 275706, 275708, 275709 and 275711 the competition says other games will be televised but only identifies a secondary broadcaster generically. DAZN is reported by trade press; no competition or DAZN confirmation and exact listing were found.",
+          "sources": [
+            "https://www.superleague.co.uk/article/6786/super-league-renews-with-sky-sports-",
+            "https://www.loverugbyleague.com/post/dazn-exploring-sale-five-weeks-before-first-super-league-game"
+          ]
+        },
+        {
+          "markets": [
+            "CA",
+            "AU",
+            "FR"
+          ],
+          "reason": "Rogers, Fox Sports Australia and La Dépêche network are named in a 2026 rights announcement. No current January 2027 publisher listing or 2027 country grants found. SuperLeague+ FAQ still describes 2025 inventory and local restrictions.",
+          "sources": [
+            "https://www.superleague.co.uk/article/5781/betfred-super-league-to-be-broadcast-to-largest-audience-ever",
+            "https://www.superleague.co.uk/superleagueplus/faqs"
+          ]
+        }
+      ]
+    }
+  ]
+}
