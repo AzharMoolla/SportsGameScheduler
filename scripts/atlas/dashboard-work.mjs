@@ -22,16 +22,23 @@ function upcomingEditionWork() {
   const heading = '## Upcoming events and country coverage'
   const section = benchmark.split(heading)[1]?.split(/^## /m)[0]
   if (!section) throw new Error('Missing upcoming events section in the Atlas research benchmark')
-  const rows = [...section.matchAll(/^\| \[([^\]]+)\]\(([a-z0-9._#-]+)\) \| ([^|]+) \| [^|]+ \|\r?$/gm)]
+  const rows = [...section.matchAll(/^\| \[([^\]]+)\]\(([a-z0-9._#-]+)\) \| (\d{4}-\d{2}-\d{2}) \| ([^|]+) \| [^|]+ \|\r?$/gm)]
   const linkedRows = section.split(/\r?\n/).filter(line => line.startsWith('| [')).length
   if (!rows.length || rows.length !== linkedRows || new Set(rows.map(([, , href]) => href)).size !== rows.length) {
-    throw new Error('Every upcoming Atlas edition needs one valid and unique link')
+    throw new Error('Every upcoming Atlas edition needs a unique link and a covered date')
+  }
+  const dates = rows.map(([, , , date]) => date)
+  for (const [index, date] of dates.entries()) {
+    const parsed = new Date(`${date}T00:00:00Z`)
+    if (!Number.isFinite(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== date || date < dates[index - 1]) {
+      throw new Error('Invalid or out-of-order Atlas edition date: ' + date)
+    }
   }
   return `<li><strong>Verify upcoming events and where to watch · ${number(rows.length)} recorded batches</strong>
-    <p>Work in event-date order. Each batch records sources and coverage gaps for existing sport profiles.</p>
+    <p>Batches are ordered by the first covered sporting date. Each records sources and coverage gaps for existing sport profiles.</p>
     <details><summary>Show edition research and market findings</summary><ul>
-    ${rows.map(([, title, href, evidence]) =>
-      `<li><a href="${escape(href)}">${escape(title)}</a> · ${escape(evidence)}</li>`).join('')}
+    ${rows.map(([, title, href, date, evidence]) =>
+      `<li><time datetime="${date}">${date}</time> · <a href="${escape(href)}">${escape(title)}</a> · ${escape(evidence)}</li>`).join('')}
     </ul></details><a href="atlas-wiki-benchmark.md#upcoming-events-and-country-coverage">Evidence and timings</a></li>`
 }
 

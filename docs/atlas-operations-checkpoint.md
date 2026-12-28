@@ -293,3 +293,7 @@ By 08:18 UTC, all 46 completed Supabase cron records since 05:30 UTC had succeed
 GitHub showed neither the private backup’s Dec 28 scheduled run nor the public operations workflow expected at 06:13 UTC as of the morning check. The three preceding mornings for public operations appeared around 13:00 UTC. This history identifies a schedule delay pattern. The archive receipts and production worker outcomes are the checks for actual backup and data health.
 
 At 08:41 UTC, the reconciliation queue showed 36 due first checks, 89 due postponements and two due unconfirmed checks. Six rows had a newer attempt and resolved status since 04:30, with the latest attempt at 06:57. The Welsh postponement had been checked once and moved to its future weekly retry. The due queue is moving within the four-request cap.
+
+## December 28 usage follow-up
+
+The Supabase usage page showed 9.009 GB of egress, 2.473 GB of log ingestion and 0.246 GB of database size during the morning follow-up. Relative to 04:47 UTC, the cumulative amounts grew by 0.024 GB of egress and 0.007 GB of log ingestion. These are dashboard increments with hourly reporting lag. They do not isolate the fixture changes or predict the next billing window. The January 6 cycle end and conditional January 20 restriction notice are still visible. [Organization usage](https://supabase.com/dashboard/org/ottsqmypdidmrzhddkmr/usage)

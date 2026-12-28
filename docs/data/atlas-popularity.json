@@ -330,6 +330,28 @@
         "https://www.olympiakomitea.fi/en/current/news/study-the-olympic-team-is-finlands-most-popular-national-team/"
       ],
       "useReview": "Attributed ordinal research only. Original full tables and production use remain open."
+    },
+    "gembaSportNzPassion2022": {
+      "url": "https://sportnz.org.nz/media/equlwwbx/sport-nz-gemba-report-women-s-sport-in-nz-2022.pdf#page=7",
+      "methodologyUrl": "https://sportnz.org.nz/media/equlwwbx/sport-nz-gemba-report-women-s-sport-in-nz-2022.pdf#page=5",
+      "quality": "public_agency_commissioned_survey",
+      "requiredCredit": "Sport New Zealand and Gemba, The Value of Womens Sport, pp. 5 and 7",
+      "retrievedAt": "2026-12-28",
+      "useReview": "Historical attributed research. Automated selection and product reuse remain open."
+    },
+    "imsaDaytona2025": {
+      "url": "https://www.imsa.com/news/2025/february/07/by-the-numbers-diving-into-a-dynamic-2025-rolex-24-at-daytona-weekend",
+      "quality": "organizer_measured_report",
+      "requiredCredit": "IMSA, Rolex 24 at Daytona event reporting",
+      "retrievedAt": "2026-12-28",
+      "useReview": "Attributed research. Automated selection and product reuse remain open."
+    },
+    "imsaDaytona2026": {
+      "url": "https://www.imsa.com/news/2026/february/06/the-numbers-are-in-64th-rolex-24-at-daytona-was-record-setting-in-multiple-ways",
+      "quality": "organizer_measured_report",
+      "requiredCredit": "IMSA, Rolex 24 at Daytona event reporting",
+      "retrievedAt": "2026-12-28",
+      "useReview": "Attributed research. Automated selection and product reuse remain open."
     }
   },
   "sportInterest": [
@@ -1052,6 +1074,41 @@
       "round": "Final",
       "caveat": "Programme rating across 15 monitored markets. Comparison applies to five selected telecasts, with no digital or other-network aggregation.",
       "scheduleSource": "https://gol.conmebol.com/libertadores/pt-br/partidos/lib-2026-0008-palmeiras-estudiantes"
+    },
+    {
+      "id": "imsa-daytona-live-views-2025",
+      "kind": "edition",
+      "sport": "motorsport",
+      "subject": "Rolex 24 at Daytona 2025",
+      "source": "imsaDaytona2025",
+      "metric": "youtube_live_views",
+      "unit": "platform view starts",
+      "market": "international eligible territories",
+      "period": "2025",
+      "value": 2930130,
+      "platforms": [
+        "IMSA YouTube"
+      ],
+      "comparableCohort": "imsa-rolex24-international-youtube-live-2025-26",
+      "caveat": "Live views can include repeats. Replay, US television and unique streamer counts are separate."
+    },
+    {
+      "id": "imsa-daytona-live-views-2026",
+      "kind": "edition",
+      "sport": "motorsport",
+      "subject": "Rolex 24 at Daytona 2026",
+      "source": "imsaDaytona2026",
+      "metric": "youtube_live_views",
+      "unit": "platform view starts",
+      "market": "international eligible territories",
+      "period": "2026",
+      "value": 3800000,
+      "platforms": [
+        "IMSA YouTube"
+      ],
+      "comparableCohort": "imsa-rolex24-international-youtube-live-2025-26",
+      "caveat": "Live views can include repeats. Replay, US television and unique streamer counts are separate.",
+      "reportedPrecision": "rounded"
     }
   ],
   "surveyCohorts": [
@@ -2673,6 +2730,46 @@
         }
       ],
       "caveat": "The published summaries do not give percentage shares. Skiing keeps the publisher’s category. The Olympic Committee reports a separate national-team question."
+    },
+    {
+      "source": "gembaSportNzPassion2022",
+      "id": "nz-gemba-sport-passion-2022",
+      "market": "NZ",
+      "population": "Gemba Insights Program total population reporting base",
+      "fieldwork": {
+        "year": 2022
+      },
+      "metric": "reported passion by sport",
+      "unit": "percent",
+      "rankScope": "five rounded estimates presented by the publisher",
+      "observations": [
+        {
+          "subject": "rugby_union",
+          "value": 38,
+          "order": 1
+        },
+        {
+          "subject": "cricket",
+          "value": 30,
+          "order": 2
+        },
+        {
+          "subject": "rugby_league",
+          "value": 23,
+          "order": 3
+        },
+        {
+          "subject": "soccer",
+          "value": 22,
+          "order": 4
+        },
+        {
+          "subject": "netball",
+          "value": 17,
+          "order": 5
+        }
+      ],
+      "caveat": "Historical chart. The adjacent league and football estimates are close. The report describes more than one survey and does not give the chart-specific numeric sample on page 7."
     }
   ],
   "unresearchedSportsAreUnknown": true,

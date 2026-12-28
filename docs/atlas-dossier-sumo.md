@@ -36,6 +36,16 @@ Selected edition: **2026 November Grand Sumo Tournament, Makuuchi title, Fukuoka
 | PT | U | QA | U | RU | U | SA | U |
 | SE | U | TR | U | US | U | ZA | U |
 
+## January Grand Sumo Tournament, Tokyo
+
+The [January edition bundle](atlas-hatsu-basho-2027-bundle.json) records JSA guide 639 at Ryogoku Kokugikan, January 10 to 24. It preserves doors, the approximate opening bouts and the two upper-division ring-entry clocks on each day. [Official schedule](https://www.sumo.or.jp/Watching/guide/tokyo/schedule/639/)
+
+Fukushima offers live public screenings. London offers same-day English highlights screenings. Canada and US services advertise live sumo as part of their current services, with exact household Hatsu times open. [Fukushima](https://www.event.nhk.or.jp/e-portal/detail.html?id=4974) [London](https://www.japanhouselondon.uk/whats-on/grand-sumo-highlights-at-japan-house-london-jan-2027/)
+
+Japan’s 2026 professional sport preference survey recorded 20.8% for sumo. This is a dated national survey response, separate from broadcast audiences. [Survey](https://crs.or.jp/data/pdf/sports26.pdf)
+
+Eckhard Pecher photographed Hakuho and Dejima in a January tournament bout in 2008. The verified licence is CC BY 3.0. Retain the historical edition and creator when using the photograph. [Photo source](https://commons.wikimedia.org/wiki/File:Hakuho_fight_Jan08.jpg)
+
 ## Research receipt
 
 Shared pair began 27 December 2026 at 10:49:18 UTC. Structural validation finished at 10:51:29 UTC, an active elapsed 2 minutes 11 seconds. Each dossier has 12 facets, 40 unique market codes and no semicolons. Fourteen issued phrases follow. Direct opens, PDF finds and page navigation are additional retrievals. Reused accepted metadata only. No existing Sumo or Kurash dossier found before writing. Dated official sources take priority over dynamic or automated result summaries.

@@ -41,3 +41,14 @@ The [Atlas work queue](atlas-dashboard.html#work) remains the execution order. A
 | [Table tennis](atlas-dossier-table-tennis.md) | Plan a readable bat-and-ball icon with a current competition photo reference. Keep WTT Champions Shanghai and the ITTF Montpellier World Cup separate across search, discovery and watch pages. |
 | [Figure skating](atlas-dossier-figure-skating.md) | Use the licensed World Championships image as a play reference. Make it easy to find short, free and rhythm dance sessions and distinguish senior, junior and synchronized competitions. |
 | [Sled dog racing](atlas-dossier-sled-dog-racing.md) | Use the licensed Kemmerer race reference and an original sled-team icon. The French Alpine edition gives a staged route, dated stops and an exact prologue. Use the source status of each stop for map and watch labels. |
+
+## Further discovery and asset cases
+
+| Sport | Visual and discovery case |
+| --- | --- |
+| [Offshore ocean sailing](atlas-the-ocean-race-2027-bundle.json) | A live route across ports, with the offshore start distinguished from media windows. Previous race reference at the Kiel turn by Mef.ellingen, CC BY-SA 4.0. [Photo source](https://commons.wikimedia.org/wiki/File:Malizia-Seaexplorer_Wendemarke_Kiel.jpg) |
+| [Motor endurance racing](atlas-rolex-24-daytona-2027-bundle.json) | A race card that crosses midnight, links US and Dutch schedules, and explains classes and driver changes. Real 2022 Daytona race action by United Autosports, CC BY-SA 2.0. [Photo source](https://commons.wikimedia.org/wiki/File:The_race_during_the_2022_24_Hours_of_Daytona.jpg) |
+| [Ice swimming](atlas-ice-swimming-oradea-2027-bundle.json) | Outdoor course, lane and distance cues, and date-only event sessions. Historical comparison from the separate 2024 Tallinn Winter Swimming World Championship by Jaan Kynnap, CC BY 4.0. [Photo source](https://commons.wikimedia.org/wiki/File:01_Winter_Swimming_World_Championship_2024_Tallinn.jpg) |
+| [Sumo](atlas-hatsu-basho-2027-bundle.json) | Introduce the ring, rankings and daily cards. Separate ceremonies, first bouts and site-only screenings. Hakuho and Dejima in the 2008 January tournament by Eckhard Pecher, CC BY 3.0. [Photo source](https://commons.wikimedia.org/wiki/File:Hakuho_fight_Jan08.jpg) |
+| [Outdoor field hockey](atlas-dossier-field-hockey.md) | Start from the verified action photograph and explain the shooting circle, penalty corners and shootouts. Connect to other stick-and-ball sports with the rules and surface shown plainly. |
+| [Freestyle snowboarding](atlas-dossier-freestyle-snowboarding.md) | Reuse the existing winter sport family. Use [Snow League](atlas-snow-league-january-2027-bundle.json) and [X Games](atlas-x-games-aspen-2027-bundle.json) to distinguish competition formats, qualifiers and programme clocks. Keep freeski and snowboarding separate. |

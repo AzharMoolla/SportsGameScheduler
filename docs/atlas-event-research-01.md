@@ -39,3 +39,11 @@ All use scope remains unresolved for future automation/republication. This bound
 Photo references remain in the separate media-rights ledgers. The ice-canoe records link to the existing historical photo candidate only; no image is represented as depicting these 2027 races. Viewing availability is unknown for this sample. No photos were downloaded, generated or sent for recurring previews.
 
 Acceptance is a ten-observation staging deliverable with dedupe and uncertainty evidence. Rights clearance, timezone verification, DB identity matching and production import remain unaccepted.
+
+## January Grand Sumo follow-up
+
+The [December 28 research bundle](atlas-hatsu-basho-2027-bundle.json) extends the same January edition with JSA guide 639, 15 days of programme clocks and territory-specific evidence. Date precision at the parent edition remains unchanged. The daily guide distinguishes first bouts, venue doors and ring-entry ceremonies. The Fukushima and London programme windows describe public screenings at those locations.
+
+## Quebec ice canoe follow-up
+
+A [circuit review](atlas-quebec-ice-canoe-2027-bundle.json) extends the existing Rimouski and Carnaval records. Rimouski remains date-only and two circuit detail pages still carry conflicting prior-year dates. The Carnaval race clock remains provisional due to tide and source conflicts. The local audio positions are in-person destinations.
