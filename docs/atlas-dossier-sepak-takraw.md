@@ -44,3 +44,7 @@ does not establish rights or availability for any other Atlas market.
   World Cup announcement is outside the domestic league scope.
 - Recheck the current variant rules with the relevant organizer and retain
   dated fixture results and file-level image attribution once.
+
+## Release evidence follow-up
+
+The December 7 championship fixture clock is approximate at 19:00 ICT. The TrueVisions programme spans 18:00–20:00 Thailand time. The league opens the 2027 circuit February 5–7. A published qualifier score of 17–14 conflicts with the stated scoring rule. Keep the reported score and the rules evidence separate pending correction. [Fixture programme](https://www.takrawthailandleague.com/competition?tab=fixtures) · [TrueVisions listing](https://truevisions.co.th/sports/31885/) · [League announcements](https://www.takrawthailandleague.com/) · [Rules](https://www.takrawthailandleague.com/downloads)

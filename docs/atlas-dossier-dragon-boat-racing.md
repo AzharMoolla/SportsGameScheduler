@@ -24,3 +24,7 @@ Planned live coverage, replay and territory allocation remain unknown in all
 host jurisdiction. A future local announcement should be stored separately from
 mainland China rights. Recheck the edition bulletin after schedule and broadcaster
 announcements, and retain the local date range until heat-level times are issued.
+
+## Release evidence follow-up
+
+The latest Hong Kong 2027 bulletin separates October 16–18 preparations from provisional racing on October 19–24. It lists 500, 200, 1,000 and 2,000 metres and uses Edition 10 rules. Earlier invitation ranges remain historical. The official 2025 primary result page was not accessible in this audit. Exact television or stream listings are open. [Hong Kong organizer bulletin](https://dragonboat.b-cdn.net/wp-content/uploads/2026/12/Bulletin-1-2027-18th-IDBF-WDBRC-Hong-Kong-22Dec26.pdf#page=7) · [Amendment](https://www.dragonboat.sport/news/correction-to-bulletin-1-2027-wdbrc-all-cancer-paddlers-acp-class/) · [Historic result locator](https://idbfchamps.org/2025bra)

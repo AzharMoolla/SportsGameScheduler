@@ -48,3 +48,7 @@ exact match access stay with their territory and competition edition.
   window can be linked. Store replay availability separately.
 - Check new World Netball rule editions, the 2027 tournament report and the
   photo's attribution record at their relevant release or reuse triggers.
+
+## Release evidence follow-up
+
+Sydney 2027’s official schedule supplies opening-day match slots and the September 5 gold-medal final. Nine confirms Australian coverage. PacificAus TV announced free-to-air coverage through participating Pacific broadcasters and Timor-Leste. New Zealand’s appearance as a team does not establish a local offer. Country partner mappings and playback remain open. [Organizer match schedule](https://netball.sport/wp-content/uploads/2026/12/NWC2027-Official-Match-Schedule.pdf#page=1) · [Nine Australia](https://netball.sport/all-64-matches-of-the-netball-world-cup-sydney-2027-to-be-broadcast-on-nine-in-australia/) · [PacificAus agreement](https://netball.sport/pacificaus-tv-to-make-every-game-of-the-netball-world-cup-sydney-2027-available-live-free-to-pacific-and-timor-leste-audiences/)

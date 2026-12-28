@@ -338,7 +338,15 @@ test('darts session times and regional carrier evidence stay at their verified s
   assert.deepEqual(edition.marketMatrix.map(row => row.market), plan.viewingMarkets.initialCountryCodes)
   assert.equal(edition.marketMatrix.filter(row => row.announcedProvider).length, edition.counts.marketsWithNamedEditionProvider)
   assert.equal(edition.marketMatrix.filter(row => row.testedPlayback).length, 0)
-  assert.deepEqual(edition.marketMatrix.filter(row => row.exactProviderSessionEvidence.length).map(row => row.market), ['GB', 'ZA'])
+  assert.deepEqual(edition.marketMatrix.filter(row => row.exactProviderSessionEvidence.length).map(row => row.market), ['GB', 'ID', 'ZA'])
+  const indonesia = edition.marketMatrix.find(row => row.market === 'ID')
+  assert.deepEqual(indonesia.exactProviderSessionEvidence, ['S27', 'S28'])
+  for (const listing of indonesia.providerSessionDetail.windows) {
+    assert.equal(Date.parse(listing.localFrom), Date.parse(sessions.get(listing.sessionRef).scheduledStartUtc))
+    assert.ok(edition.sources[listing.source])
+  }
+  assert.equal(indonesia.providerSessionDetail.windows[1].localFrom.slice(0, 10), '2026-12-29')
+  assert.equal(indonesia.countryServiceRoute, null)
   const southAfrica = edition.marketMatrix.find(row => row.market === 'ZA')
   const evening = southAfrica.providerSessionDetail.windows.find(row => row.sessionRef === 'S30')
   assert.equal(Date.parse(evening.localFrom), Date.parse(sessions.get('S30').scheduledStartUtc))

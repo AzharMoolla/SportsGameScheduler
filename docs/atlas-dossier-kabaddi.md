@@ -40,3 +40,7 @@ Other market codes are `AE AR AT AU BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE
   notice. Distinguish TV channel, streamer, territory, plan and match identity.
 - Check current governing rules and local amendments on publication.
   Retain historic results and asset credit under their original scope.
+
+## Release evidence follow-up
+
+Star Sports published the official historical men’s and women’s final highlights and reported the scores 54–20 and 35–15. Full replays, territory restrictions and measured audience remain open. AKFI lists the Mandya national championships for January 7–10, 2027. Exact individual starts and watch offers remain open. [Men’s highlights](https://www.youtube.com/watch?v=YMclQN_oyLo) · [Women’s highlights](https://www.youtube.com/watch?v=qoM92oMKZcc) · [AKFI calendar](https://amateurkabaddi.org/documents_2026/Updated_Circular_73rd_Senior_National_Kabaddi_Championship_2027_Mens.pdf#page=1)

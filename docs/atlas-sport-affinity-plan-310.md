@@ -164,3 +164,5 @@ Maintain immutable corrections/supersessions/retirements with reviewer, reason, 
 Refresh on source rules/format/identity change, contradiction, licence notice, evidence retirement or wrong-reason review. Event and market-specific rights freshness retain their own existing contracts. These definitions create no jobs. No network, DB, Git/index, UI/media, outreach, models, payments or release action included.
 
 No runtime LLM, embedding service, paid dependency or new model is required by this plan.
+
+A December 28 evidence pass reviewed Baseball–Fastpitch, Cricket–Fastpitch, Rugby Union XV–Sevens and Indoor–Beach Volleyball in both directions. Each uses a different guide prompt and records which rules or expectations do not carry across. The Cricket–Fastpitch comparison now describes batting and fielding roles without assuming unconditional innings alternation. Polo and Water Polo remain a discovery comparison with current rules evidence still open. [Editorial relation records](data/atlas-editorial-affinity.json)
