@@ -73,3 +73,11 @@ The Workshop completed the previous club and rink brief in turn `01a2bc01-8d4b-7
 | [Zone competition laser tag](atlas-dossier-laser-tag.md) | Use the named Zone circuit in Learn and historical browsing. The public domain reference from Sgt. Ida Irby shows a recreational game briefing. A licensed competition photograph is still open. [Photo credit](https://commons.wikimedia.org/wiki/File:Fort_Bliss_laser_tag_120705-A-WO769-016.jpg) |
 
 Turn `01a2bc10-5658-7e42-b47b-a3396065790b` delivered the clickable Learn and Where to watch journey. It connects search and related-sport suggestions to local prototype cases for box lacrosse, luge and Zone competition laser tag. The Workshop reported keyboard, return-navigation and viewport checks at 320, 390 and 1,240 pixels. Photo references stay linked in its asset plan.
+
+## Water polo, bandy and inclusive programmes
+
+Workshop turn `01a2bc26-88d2-7062-b05e-41039a4223db` added a clickable Winter Deaflympics programme study using the existing prototype. It distinguishes the two Super-G medal events in one competition window, simultaneous curling sheets and hockey streams with a later listed opening. Audio, captions, sign-language coverage and replay are left at the source-supported states. The country selector keeps rights separate from schedule clocks. Layout and keyboard checks passed in the Workshop.
+
+The asset plan added water polo, bandy, snowshoe racing and roller basketball with illustrative credits and original icon directions. The Montreal-area snowshoe finish is from an H. Richards postcard in the Pierre Monette/BAnQ collection, with an unidentified photographer and public-domain tags in the US and Canada. No recent event image is attributed to these older reference photographs. [Historical race photo](https://commons.wikimedia.org/wiki/File:Finish_of_a_Snowshoe_Race_M.A.A.A._Grounds_Montreal.jpg)
+
+Workshop turn `01a2bc35-ac00-7861-a490-9c49690c15bc` has the five-fixture World Juniors preview, with existing public event IDs and two named arena points. The request covers an opt-in dated globe sample, fixture links, a unique-event randomizer and two overlapping arena clusters. It keeps the global prototype as a separate design state. [Data preview](atlas-world-juniors-globe-preview.json)

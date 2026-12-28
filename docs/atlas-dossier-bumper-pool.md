@@ -1,0 +1,11 @@
+# Bumper pool
+
+Research candidate `WIKI-675fad71e0e06baf`, scoped to the bumper table format and documented Greenbelt municipal competition. Published table-maker rules describe a cue game whose table bumpers and pockets shape scoring. Their adoption at the Greenbelt events remains unverified.
+
+Greenbelt Recreation Department's holiday programme listed Bumper Pool at 13:00 EST on December 29, 1970, and the local newspaper reported the results by division the next week. Multiple editions establish a named local competition format. A recognized modern competition ladder and a formal relationship to governed Pool are still open.
+
+A starter guide can explain the dedicated table layout by naming the rule source. Current competition schedules, country watch options, measurable audience and cleared action photographs are still open.
+
+- [Table manufacturer's rules](https://uploads-ssl.webflow.com/5a4d1361519d350001b2da95/5a81fee1c88fbf0001e8930c_Bumper%20Pool%20Rules.pdf#page=1)
+- [Greenbelt holiday tournament schedule](https://www.greenbeltnewsreview.com/issues/GNR19701224.pdf#page=1)
+- [Published Greenbelt results](https://www.greenbeltnewsreview.com/issues/GNR19710107.pdf#page=3)

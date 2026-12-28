@@ -34,3 +34,7 @@ programmes. Design owns the eventual controls and wording.
 
 - **Ice hockey and ringette.** Use familiar rink positions and goal play to introduce the rubber ring and the required pass across the blue line. [Ringette Canada](https://nocp.ringette.ca/the-rules-of-the-game/rule-fundamentals-ringette-101/) [NHL rulebook](https://media.nhl.com/site/asset/public/ext/2025-26/2025-26Rules.pdf)
 - **Basketball and netball.** Carry over passing and scoring through a ring. Explain who can attempt a netball goal and how the marked circle changes the play. [World Netball](https://netball.sport/game/netball-explained/) [FIBA](https://about.fiba.basketball/en/our-sport/basketball)
+
+### Regional and discipline comparisons
+
+The shortlist now includes ice hockey with box lacrosse, basketball with roller basketball, bandy with Rinkball, and snowshoe running with cross-country skiing. Each pair names the shared viewing cues and a difference in equipment, surface or playing rules. [Comparison records](data/atlas-editorial-affinity.json)

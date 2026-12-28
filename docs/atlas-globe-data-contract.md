@@ -61,3 +61,9 @@ the list while their map-display gates are open.
 ## December 28 location follow-up
 
 The earlier fixture snapshot predated the arena joins. Production then linked 13 World Juniors fixtures to Rogers Place or Marchant Crane Centrium. A later bounded read confirmed five scheduled public fixtures linked to these venues in the December 28–January 4 window. Both venue rows still lack latitude and longitude. Keep these fixtures in the real upcoming list while the coordinate acceptance gate remains open. The separate Design Workshop globe can test this state with its simulated events. [Arena crosswalk](atlas-wiki-venue-event-crosswalk.json) · [Production migration](https://github.com/AzharMoolla/SportsGameScheduler/pull/45)
+
+## December 28 World Juniors globe rehearsal
+
+The [offline five-fixture snapshot](atlas-world-juniors-globe-preview.json) pairs current public fixture IDs and the IIHF Group A/B cards with two versioned CC0 venue points. Each point was previously checked inside the named building footprint. All five IIHF clocks agree with production at UTC−06:00. The projection produces five scheduled fixture records at two public arena positions and zero observed live events. Database coordinate fields remain empty. Treat the sample as fixed to December 28 at 10:31 UTC. [IIHF fixture schedule](https://www.iihf.com/tournaments/2027/iihf-world-junior-championship-2027/games) · [Alberta Time](https://www.alberta.ca/albertas-new-time-system-abt)
+
+The IIHF already lists additional named group games on December 29–31. A bounded read found no public rows for the active tournament league in that later interval. Its API-Sports job deliberately requests yesterday, today and tomorrow under the provider plan. Verify later arrivals as they enter that window before any separately sourced import. Use an official schedule reference while a canonical Silbo event ID is unavailable.
