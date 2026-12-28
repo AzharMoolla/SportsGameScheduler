@@ -32,6 +32,7 @@ const NO_SCRIPT_CRAWLER = /ExaSearchBot/i
 
 interface Env {
   ASSETS: { fetch: (request: Request | string) => Promise<Response> }
+  CF_VERSION_METADATA?: { id: string }
   SUPABASE_URL: string
   SUPABASE_PUBLISHABLE_KEY: string
 }
@@ -146,12 +147,13 @@ const site = {
         return entityPoster(request, env, path, ctx)
       }
       if (PRIVATE_PATH.test(pathname)) return privateShell(request, env)
-      const cache = typeof caches === 'undefined' ? undefined : (caches as CacheStorage & { default?: Cache }).default
-      // Cache only anonymous public HTML/XML, keyed without tracking/filter parameters.
-      // This response never reads cookies or an account token from the visitor.
-      const cacheKey = new Request(`${ORIGIN}${pathname}?seo-version=programme-1`)
       const cacheable = pathname === '/sitemap.xml' || /^\/(events|leagues|teams|sports|blog)\/[^/]+$/.test(pathname)
-      if (cacheable && cache) {
+      const release = env.CF_VERSION_METADATA?.id
+      const cache = cacheable && release && typeof caches !== 'undefined'
+        ? (caches as CacheStorage & { default?: Cache }).default : undefined
+      // A rendered shell must use the hashed assets from the same Worker release.
+      const cacheKey = new Request(`${ORIGIN}${pathname}?seo-version=${encodeURIComponent(release ?? '')}`)
+      if (cache) {
         const hit = await cache.match(cacheKey)
         if (hit) { const headers = new Headers(hit.headers); headers.set('X-Silbo-SEO-Cache', 'HIT'); return new Response(request.method === 'HEAD' ? null : hit.body, { status: hit.status, headers }) }
       }
