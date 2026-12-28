@@ -28,6 +28,22 @@ function upcomingEditionWork() {
     throw new Error('Every upcoming Atlas edition needs a unique link and a covered date')
   }
   const dates = rows.map(([, , , date]) => date)
+  const titles = new Set()
+  const editionFiles = new Map()
+  for (const [, title, href] of rows) {
+    const normalizedTitle = title.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
+    if (titles.has(normalizedTitle)) throw new Error('Duplicate upcoming Atlas edition title: ' + title)
+    titles.add(normalizedTitle)
+    const file = href.split('#')[0]
+    const contents = readFileSync(new URL('../../docs/' + file, import.meta.url), 'utf8')
+    if (!file.endsWith('.json')) continue
+    const receipt = JSON.parse(contents)
+    const key = receipt.edition?.key ?? receipt.editionId ?? receipt.editionKey
+    if (typeof key !== 'string' || !key) continue
+    const matchingFile = editionFiles.get(key)
+    if (matchingFile) throw new Error(`Atlas edition ${key} is recorded twice in ${matchingFile} and ${file}`)
+    editionFiles.set(key, file)
+  }
   for (const [index, date] of dates.entries()) {
     const parsed = new Date(`${date}T00:00:00Z`)
     if (!Number.isFinite(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== date || date < dates[index - 1]) {
