@@ -47,3 +47,7 @@ country evidence for each new season.
 **Women’s Volleyball Nations League opener Brazil–Italy** runs 2027-06-02 at Brazil, facility not yet confirmed in organizer release. Organizer identifies opening matchup and first competition day. Exact city, court, flight of fixtures, clock and local broadcaster open. [Organizer source 1](https://www.volleyballworld.com/news/vnl-2027-host-countries-revealed-and-the-must-see-matchups-set) [Organizer source 2](https://www.volleyballworld.com/news/bangkok-to-host-the-2027-women-s-vnl-finals)
 
 **2027 Women’s Volleyball Nations League Finals** runs 2027-07-21 to 2027-07-25 at Huamark Indoor Stadium, Bangkok. Final phase dates and venue confirmed. Bracket, matches and local media open. [Organizer source 1](https://www.volleyballworld.com/news/bangkok-to-host-the-2027-women-s-vnl-finals)
+
+## January edition and viewing update
+
+Current January evidence links [individual US women’s league matches](atlas-us-womens-pro-volleyball-january-2027-bundle.json), [CEV Women’s Champions League fixtures](atlas-cev-champions-league-women-january-2027-bundle.json) and [France’s Alterna VOLSTAR round 14](atlas-france-alterna-volstar-january-2027-bundle.json). Preserve the distinct league, gender, season and country rights for each.

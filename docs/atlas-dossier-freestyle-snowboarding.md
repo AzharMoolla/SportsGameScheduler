@@ -34,3 +34,7 @@ Each code in the [40-market panel](data/atlas-wiki-research-plan.json) appears o
 ## Maintenance
 
 Use FIS Olympic event 57902, women’s slopestyle race 24101 and final-stage metadata. Keep a dated postponement and replacement start time. Check each new rights window and dated replay destination. Retain the Olympic and Paralympic event IDs independently.
+
+## January edition and viewing update
+
+The [LAAX Open bundle](atlas-laax-open-2027-bundle.json) separates FIS snowboard and freeski codices and retains Swiss and Austrian channel times independently of competition starts. Keep slopestyle, halfpipe and junior reference imagery correctly labelled.

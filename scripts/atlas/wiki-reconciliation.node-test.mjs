@@ -967,12 +967,12 @@ test('Australian Open keeps main-draw dates, doors, rights and programme claims 
   assert.equal(bundle.localEvent.firstMatchTime, null)
   assert.equal(Date.parse(bundle.localEvent.dayOneGatesOpenLocal), Date.parse(bundle.localEvent.dayOneGatesOpenUtc))
   const markets = new Map(bundle.markets.map(row => [row.market, row]))
-  assert.equal(markets.size, 8)
+  assert.equal(markets.size, 14)
   for (const row of markets.values()) {
     assert.equal(row.playbackVerified, false)
     assert.ok(row.sources.every(source => bundle.sources[source]))
   }
-  for (const code of ['NG', 'ZA', 'IN', 'BR']) assert.equal(markets.get(code).programme.length, 0)
+  for (const code of ['NG', 'ZA', 'IN', 'BR', 'US', 'CA', 'NZ', 'GB', 'IE', 'CN']) assert.equal(markets.get(code).programme.length, 0)
   for (const code of ['JP', 'AU', 'ES', 'DE']) assert.ok(markets.get(code).programme.length)
   const japan = markets.get('JP').programme
   assert.equal(japan.length, 7)

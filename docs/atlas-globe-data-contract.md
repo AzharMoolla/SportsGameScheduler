@@ -57,3 +57,7 @@ have null venue IDs. An offline check keeps the four exact fixtures in
 the list while their map-display gates are open.
 [Alberta project map](https://majorprojects.alberta.ca/details/Rogers-Place-Hockey-Arena/756) ·
 [Hockey Canada programme](https://cdn.hockeycanada.ca/hockey-canada/Team-Canada/Men/Junior/2027/downloads/2027-wjc-can-media-guide.pdf#page=3)
+
+## December 28 location follow-up
+
+The earlier fixture snapshot predated the arena joins. Production then linked 13 World Juniors fixtures to Rogers Place or Marchant Crane Centrium. A later bounded read confirmed five scheduled public fixtures linked to these venues in the December 28–January 4 window. Both venue rows still lack latitude and longitude. Keep these fixtures in the real upcoming list while the coordinate acceptance gate remains open. The separate Design Workshop globe can test this state with its simulated events. [Arena crosswalk](atlas-wiki-venue-event-crosswalk.json) · [Production migration](https://github.com/AzharMoolla/SportsGameScheduler/pull/45)

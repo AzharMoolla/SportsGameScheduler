@@ -57,7 +57,15 @@
     "japanDay1Programme": "https://wod.wowow.co.jp/watch/330078",
     "gbLTA": "https://www.lta.org.uk/fan-zone/grand-slam/australian-open",
     "gbPackage": "https://help.hbomax.com/gb/Answer/Detail/000002560",
-    "frPackage": "https://boutique.canalplus.com/offres/sport/tennis/competitions/open-australie/"
+    "frPackage": "https://boutique.canalplus.com/offres/sport/tennis/competitions/open-australie/",
+    "espnUSCanada2031": "https://ausopen.com/articles/news/australian-open-and-espn-ace-major-broadcast-deal",
+    "tennisCanadaCurrentDirectory": "https://tenniscanadamediacentre.com/where-to-watch/",
+    "espnUpcomingGuide": "https://www.espn.com/watch/schedule/_/type/upcoming",
+    "nzRenewal2026": "https://ausopen.com/articles/news/australian-open-renews-longstanding-broadcast-partnership-sky-new-zealand",
+    "nzThreeNow": "https://www.threenow.co.nz/",
+    "gbTnt2027": "https://www.tntsports.co.uk/tennis/schedule-start-times-main-draw-2027-night-carlos-alcaraz-elena-rybakina-novak-djokovic-jannik-sinner-aryna-sabalenka-coco-gauff-jessica-pegula_sto23354244/story.shtml",
+    "gbIrelandTnt2025": "https://www.tntsports.co.uk/eurosport/eurosport-tnt-sports_sto20072200/story.shtml",
+    "cctvThrough2026": "https://ausopen.com/articles/news/multi-year-broadcast-extension-ao-on-cctv-sports"
   },
   "markets": [
     {
@@ -285,6 +293,77 @@
       ],
       "access": "WOWOW subscription options documented. Exact streaming device and playback entitlement not checked. The link for the first-round streaming programme had a generic public player shell on direct open, so use the dated WOWOW schedule for the window.",
       "playbackVerified": false
+    },
+    {
+      "market": "US",
+      "status": "edition_rights_confirmed_exact_programme_open",
+      "sources": [
+        "espnUSCanada2031",
+        "espnUpcomingGuide"
+      ],
+      "rights": "The tournament’s ESPN agreement includes the 2027 edition in the US through its 2031 term, with linear and digital rights, plus ESPN Deportes in Spanish.",
+      "access": "Check ESPN’s two-week US programme window. Exact service tier and event start times are unverified.",
+      "programme": [],
+      "playbackVerified": false
+    },
+    {
+      "market": "CA",
+      "status": "edition_rights_confirmed_exact_programme_open",
+      "sources": [
+        "espnUSCanada2031",
+        "tennisCanadaCurrentDirectory"
+      ],
+      "rights": "Tennis Australia names TSN and RDS as the Canadian carriers under the agreement through 2031, also listed by Tennis Canada.",
+      "access": "Check current TSN and RDS guide entries separately. Exact linear channels, paid tiers and on-air clocks remain open.",
+      "programme": [],
+      "playbackVerified": false
+    },
+    {
+      "market": "NZ",
+      "status": "edition_rights_confirmed_exact_programme_open",
+      "sources": [
+        "nzRenewal2026",
+        "nzThreeNow"
+      ],
+      "rights": "Tennis Australia’s October 2026 renewal names Sky Sport and Sky Sport Now. New Zealand evening session coverage starts on Three and ThreeNow in 2027.",
+      "access": "Sky customers get a World Feed and dedicated channels. Tennis Australia names every main-draw match live on specified Sky digital products. Three and ThreeNow cover selected evening sessions. Dated programme clocks are open.",
+      "programme": [],
+      "playbackVerified": false
+    },
+    {
+      "market": "GB",
+      "status": "edition_rights_confirmed_exact_programme_open",
+      "sources": [
+        "gbTnt2027"
+      ],
+      "rights": "TNT Sports links Australian Open coverage live on HBO Max in its 2027 edition guide.",
+      "access": "Exact television channel, paid offer and on-air clocks await programme listings.",
+      "programme": [],
+      "playbackVerified": false
+    },
+    {
+      "market": "IE",
+      "status": "prior_rights_current_local_listing_open",
+      "sources": [
+        "gbIrelandTnt2025",
+        "gbTnt2027"
+      ],
+      "rights": "The TNT Sports rights integration announcement included Ireland. The 2027 guide confirms the service for its identified UK context.",
+      "access": "Ireland’s exact 2027 carrier, package and programme listings remain open.",
+      "programme": [],
+      "playbackVerified": false
+    },
+    {
+      "market": "CN",
+      "status": "directory_lead_edition_hold",
+      "sources": [
+        "directory",
+        "cctvThrough2026"
+      ],
+      "rights": "The organiser’s most recent dated CCTV Sports extension found finishes in 2026.",
+      "access": "Current 2027 mainland China partner, exact programme and streaming rights remain open.",
+      "programme": [],
+      "playbackVerified": false
     }
   ],
   "adjacentLeads": [
@@ -306,7 +385,7 @@
       "note": "France Canal+ offer identifies 2027 and Eurosport in its package FAQ. Hero copy instead names Canal+ channels. Verify the dated channel EPG before normalizing the channel. Do not infer African Canal+ carriage."
     }
   ],
-  "scope": "Australian Open 2027 main draw. The eight selected countries retain local evidence for this edition. Rights, programme metadata and playback each use their own evidence.",
+  "scope": "Australian Open 2027 main draw. The fourteen selected countries retain separate rights, programme and playback evidence.",
   "limits": [
     "Fixture teams and match start times require the published order of play.",
     "Provider schedule and published access conditions require local verification before product use."
