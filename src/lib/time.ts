@@ -1,3 +1,4 @@
+import { effectiveTimeZone } from '../../supabase/functions/_shared/civil-time'
 // Time parsing and locale-aware formatting helpers.
 // Formatting goes through Intl so it stays timezone- and locale-correct; do not hand-roll
 // date strings in the UI or exports.
@@ -49,7 +50,7 @@ export function formatDate(date: Date, timeZone: string, opts: TimeFormatOptions
     weekday: 'short',
     month: 'short',
     day: 'numeric',
-    timeZone,
+    timeZone: effectiveTimeZone(timeZone, date),
   }).format(date)
 }
 
@@ -57,7 +58,7 @@ export function formatTime(date: Date, timeZone: string, opts: TimeFormatOptions
   return new Intl.DateTimeFormat(opts.locale ?? defaultLocale(), {
     hour: 'numeric',
     minute: '2-digit',
-    timeZone,
+    timeZone: effectiveTimeZone(timeZone, date),
     timeZoneName: 'short',
     ...(opts.hour12 !== undefined ? { hour12: opts.hour12 } : {}),
   }).format(date)
@@ -72,7 +73,7 @@ export function formatTimeParts(date: Date, timeZone: string, opts: TimeFormatOp
   const parts = new Intl.DateTimeFormat(opts.locale ?? defaultLocale(), {
     hour: 'numeric',
     minute: '2-digit',
-    timeZone,
+    timeZone: effectiveTimeZone(timeZone, date),
     timeZoneName: 'short',
     ...(opts.hour12 !== undefined ? { hour12: opts.hour12 } : {}),
   }).formatToParts(date)
@@ -94,7 +95,7 @@ export function formatLongDate(date: Date, timeZone: string, opts: TimeFormatOpt
     month: 'long',
     day: 'numeric',
     year: 'numeric',
-    timeZone,
+    timeZone: effectiveTimeZone(timeZone, date),
   }).format(date)
 }
 

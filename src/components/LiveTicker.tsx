@@ -1,3 +1,4 @@
+import { effectiveTimeZone } from '../../supabase/functions/_shared/civil-time'
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Pause, Play, Radio } from 'lucide-react'
@@ -14,13 +15,13 @@ const NORMAL_SPEED = 0.55 // px per frame (~33px/s at 60fps)
 
 function dayLabel(date: Date, timeZone: string, locale?: string): string {
   const now = new Date()
-  const fmt = (d: Date) => new Intl.DateTimeFormat(locale || 'en-US', { timeZone, year: 'numeric', month: 'numeric', day: 'numeric' }).format(d)
+  const fmt = (d: Date) => new Intl.DateTimeFormat(locale || 'en-US', { timeZone: effectiveTimeZone(timeZone, d), year: 'numeric', month: 'numeric', day: 'numeric' }).format(d)
   const today = fmt(now)
   const tomorrow = fmt(new Date(now.getTime() + 86_400_000))
   const target = fmt(date)
   if (target === today) return 'Today'
   if (target === tomorrow) return 'Tomorrow'
-  return new Intl.DateTimeFormat(locale || 'en-US', { timeZone, weekday: 'short' }).format(date)
+  return new Intl.DateTimeFormat(locale || 'en-US', { timeZone: effectiveTimeZone(timeZone, date), weekday: 'short' }).format(date)
 }
 
 function TickerItem({ event, timeZone, locale, hour12, duplicate = false }: { duplicate?: boolean; event: TickerEvent; timeZone: string; locale?: string; hour12?: boolean | null }) {

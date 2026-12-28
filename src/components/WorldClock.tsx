@@ -1,3 +1,4 @@
+import { effectiveTimeZone } from '../../supabase/functions/_shared/civil-time'
 import { useAppState } from '../app/state-context'
 import { useNow } from '../lib/useNow'
 
@@ -27,7 +28,7 @@ export function WorldClock() {
         const time = new Intl.DateTimeFormat(prefs.locale || undefined, {
           hour: 'numeric',
           minute: '2-digit',
-          timeZone: slot.zone,
+          timeZone: effectiveTimeZone(slot.zone, nowMs),
           ...(prefs.hour12 !== null ? { hour12: prefs.hour12 } : {}),
         }).format(new Date(nowMs))
         return (

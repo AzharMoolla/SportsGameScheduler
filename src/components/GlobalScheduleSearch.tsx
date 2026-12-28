@@ -1,3 +1,4 @@
+import { effectiveTimeZone } from '../../supabase/functions/_shared/civil-time'
 import { ProgrammeArt } from './ProgrammeArt'
 import { Search, X } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
@@ -84,7 +85,7 @@ export function GlobalScheduleSearch({ reducedEffects = false, theme }: { reduce
             className={`w-full rounded-[2rem] border bg-surface px-5 py-3 text-left shadow-md transition-colors motion-reduce:transition-none ${selected === index ? 'border-primary/60 ring-1 ring-primary/30' : 'border-primary/15 hover:border-primary/40'}`}>
             <ProgrammeArt sportKey={row.sport_key ?? "custom"} />
             <span className="block text-sm font-semibold text-ink">{row.title}</span>
-            <span className="mt-1 block text-xs text-muted">{row.league_name ?? row.sport_key} · {new Intl.DateTimeFormat(prefs.locale || 'en', { month: 'short', day: 'numeric', ...(row.starts_at_tbd ? { timeZone: 'UTC' } : { timeZone: prefs.timezone, hour: 'numeric', minute: '2-digit' }) }).format(new Date(row.starts_at))}{row.starts_at_tbd ? ' · Time TBD' : ''}</span>
+            <span className="mt-1 block text-xs text-muted">{row.league_name ?? row.sport_key} · {new Intl.DateTimeFormat(prefs.locale || 'en', { month: 'short', day: 'numeric', ...(row.starts_at_tbd ? { timeZone: 'UTC' } : { timeZone: effectiveTimeZone(prefs.timezone, new Date(row.starts_at)), hour: 'numeric', minute: '2-digit' }) }).format(new Date(row.starts_at))}{row.starts_at_tbd ? ' · Time TBD' : ''}</span>
           </button>
         </motion.li>)}
       </ul>
