@@ -247,6 +247,7 @@ export function EventDetailPage() {
         ) : (
           <WatchOptionsPanel
             eventId={event.id}
+            exactEventRows={event.exactWatchRows}
             leagueId={event.leagueId}
             leagueName={event.leagueName}
             sportKey={event.sportKey}

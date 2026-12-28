@@ -22,7 +22,7 @@ type ProviderRow = {
   is_active?: boolean
 }
 
-type WatchLinkRow = {
+export type WatchLinkRow = {
   provider_key: string
   label: string | null
   event_id: string | null
@@ -39,6 +39,7 @@ type WatchLinkRow = {
 
 type WatchQuery = {
   eventId?: string | null
+  exactEventRows?: WatchLinkRow[]
   leagueId?: string | null
   leagueName?: string | null
   sportKey?: string | null
@@ -49,7 +50,7 @@ type WatchQuery = {
 const watchRowsCache = new Map<string, { expiresAt: number; promise: Promise<WatchLinkRow[]> }>()
 const pendingEvents = new Map<string, { resolve: (rows: WatchLinkRow[]) => void; reject: (error: unknown) => void }>()
 let eventBatchScheduled = false
-const WATCH_FIELDS = 'provider_key, label, event_id, league_id, country_codes, sport_keys, link_kind, url, priority, starts_at, ends_at, watch_providers(key, name, network, direct_url, priority, is_active)'
+export const WATCH_FIELDS = 'provider_key, label, event_id, league_id, country_codes, sport_keys, link_kind, url, priority, starts_at, ends_at, watch_providers(key, name, network, direct_url, priority, is_active)'
 
 function cachedRows(key: string, fetchRows: () => Promise<WatchLinkRow[]>) {
   const cached = watchRowsCache.get(key)
@@ -441,7 +442,7 @@ async function loadWatchLinkRows(query: WatchQuery): Promise<{ rows: WatchLinkRo
       }
       return rows
     })
-    const exact = query.eventId && /^[0-9a-f-]{36}$/i.test(query.eventId) ? eventRows(query.eventId) : Promise.resolve([])
+    const exact = query.exactEventRows ?? (query.eventId && /^[0-9a-f-]{36}$/i.test(query.eventId) ? eventRows(query.eventId) : [])
     const [commons, events] = await Promise.all([common, exact])
     return { rows: [...commons, ...events], configured: true }
   } catch {
@@ -480,7 +481,7 @@ export function useWatchOptions(query: WatchQuery): { links: WatchOption[]; load
       cancelled = true
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [key])
+  }, [key, query.exactEventRows])
 
   const loading = state.key !== key
   return {

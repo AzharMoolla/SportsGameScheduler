@@ -9,6 +9,7 @@ import type { SupabaseClient } from '@supabase/supabase-js'
 import { useEffect, useState } from 'react'
 import { getSupabaseClient } from '../lib/supabase'
 import { readCache, retryRead, writeCache } from '../lib/resilience'
+import { WATCH_FIELDS, type WatchLinkRow } from './watchLinks'
 
 function timeIsTbd(row: { starts_at: string | null; starts_at_tbd: boolean; provider_key?: string | null; metadata: Record<string, unknown> | null }, sportKey?: string | null) {
   return isUnconfirmedMidnightPlaceholder({ startsAt: row.starts_at, startsAtTbd: row.starts_at_tbd, providerKey: row.provider_key, sportKey, precision: typeof row.metadata?.starts_at_precision === 'string' ? row.metadata.starts_at_precision : null })
@@ -516,6 +517,7 @@ export type EventDetail = LiveEvent & {
   competitors: EventCompetitor[]
   bouts: EventBout[]
   broadcasts: EventBroadcast[]
+  exactWatchRows?: WatchLinkRow[]
 }
 
 type EventDetailRow = Omit<EventRow, 'updated_at' | 'leagues'> & {
@@ -532,6 +534,7 @@ type EventDetailRow = Omit<EventRow, 'updated_at' | 'leagues'> & {
     source_key: string | null
     last_checked_at: string | null
   }>
+  watch_links?: WatchLinkRow[]
   event_bouts: Array<{
     id: string
     bout_order: number | null
@@ -544,6 +547,8 @@ type EventDetailRow = Omit<EventRow, 'updated_at' | 'leagues'> & {
     metadata: Record<string, unknown> | null
   }>
 }
+
+const EVENT_WATCH_LIMIT = 1000
 
 // Full single-event read for the event detail page (the target of calendar "View" links).
 export function useEvent(eventId: string | undefined, liveUpdates = false): { event: EventDetail | null; loading: boolean; configured: boolean; error?: string } {
@@ -582,9 +587,13 @@ export function useEvent(eventId: string | undefined, liveUpdates = false): { ev
             ' venues(name, city, country), sports(key), leagues(name),' +
             ' event_competitors(role, position, competitors(id, name, country, kind, logo_url)),' +
             ' broadcasts(country, channel, stream_url, kind, source_key, last_checked_at),' +
-            ' event_bouts(id, bout_order, weight_class, red_corner_competitor_id, blue_corner_competitor_id, scheduled_rounds, est_start_window, status, metadata)',
+            ' event_bouts(id, bout_order, weight_class, red_corner_competitor_id, blue_corner_competitor_id, scheduled_rounds, est_start_window, status, metadata),' +
+            ` watch_links(${WATCH_FIELDS})`,
           )
           .eq('id', id)
+          .eq('watch_links.is_active', true)
+          .order('id', { referencedTable: 'watch_links', ascending: true })
+          .limit(EVENT_WATCH_LIMIT, { referencedTable: 'watch_links' })
           .order('position', { referencedTable: 'event_competitors', ascending: true })
           .order('bout_order', { referencedTable: 'event_bouts', ascending: true, nullsFirst: false })
           .maybeSingle(),
@@ -686,6 +695,7 @@ export function useEvent(eventId: string | undefined, liveUpdates = false): { ev
           bouts,
           fighterHistory,
           broadcasts,
+          exactWatchRows: r.watch_links && r.watch_links.length < EVENT_WATCH_LIMIT ? r.watch_links : undefined,
         },
       })
     }).catch(() => { if (!cancelled) setState(previous => ({ ...previous, forKey: key, event: previous.forKey === key ? previous.event : null, error: 'Please check your connection and reload. Your saved schedule is preserved.' })) })
