@@ -238,6 +238,25 @@ begin
   assert (select outcome='unconfirmed' from private.event_reconciliation_queue where event_id=untimed);
 end $$;
 `
+const enrollmentWindowChecks = `
+update private.event_reconciliation_queue set next_attempt_at=now()+interval '1 day';
+insert into public.events(provider_key,provider_event_id,status,starts_at,last_checked_at)
+values
+  ('apisports','basketball:190','scheduled',now()-interval '3 days',null),
+  ('apisports','basketball:191','scheduled',now()-interval '3 days',null),
+  ('apisports','basketball:192','scheduled',now()-interval '3 days',null),
+  ('apisports','basketball:193','scheduled',now()-interval '35 days',null),
+  ('apisports','basketball:194','postponed',now()-interval '40 days',now()-interval '8 days'),
+  ('apisports','basketball:195','scheduled',now()-interval '45 days',null),
+  ('apisports','basketball:196','scheduled',now()-interval '45 days 1 hour',null);
+do $$ declare first_claims text[]; second_claims text[]; begin
+  select array_agg(external_id order by external_id) into first_claims from public.claim_event_reconciliations();
+  assert first_claims=array['basketball:190','basketball:191','basketball:192','basketball:194'];
+  select array_agg(external_id order by external_id) into second_claims from public.claim_event_reconciliations();
+  assert second_claims=array['basketball:193','basketball:195'];
+  assert not exists(select 1 from private.event_reconciliation_queue where external_id='basketball:196');
+end $$;
+`
 const sql = 'begin;\n' + seed + migrations.map(readMigration).join('\n') + checks +
   readMigration('20261226081652_bound_event_recovery_backlog.sql') + backlogChecks +
   readMigration('20261228033236_fair_event_reconciliation_retries.sql') + retryAllocationChecks +
@@ -246,7 +265,8 @@ const sql = 'begin;\n' + seed + migrations.map(readMigration).join('\n') + check
   resultObservationChecks + '\nreset role;\n' +
   readMigration('20261228035617_preserve_certified_provider_fixture_observations.sql') +
   certifiedScheduleChecks + readMigration('20261228041831_recheck_postponed_provider_fixtures.sql') +
-  postponedChecks + '\nrollback;'
+  postponedChecks + readMigration('20261228100000_include_older_unqueued_provider_fixtures.sql') +
+  enrollmentWindowChecks + '\nrollback;'
 const container = process.argv[2] ?? 'silbo-ops-qa-20261221'
 execFileSync('docker',['exec','-i',container,'psql','-U','postgres','-v','ON_ERROR_STOP=1'],{input:sql,stdio:['pipe','pipe','inherit']})
 console.log('SQL recovery, alert deduplication, role gates, competitor metadata and official fixture checks passed')
