@@ -9,12 +9,11 @@ test('fight estimates show history, opt-in alerts, and reanchor after a real fin
     league_id:null,kind:'card',sports:{key:'combat_sports'},leagues:{name:'UFC'},venues:null,metadata:{}}
   let finished=false
   await page.route('**/rest/v1/**', route => route.fulfill({ json: [] }))
-  await page.route('**/rest/v1/events?*',r=>r.fulfill({json:[fixture]}))
-  await page.route('**/rest/v1/event_competitors?*',r=>r.fulfill({json:[]}))
-  await page.route('**/rest/v1/competitors?*',r=>r.fulfill({json:[{id:a,name:'Fighter A',country:'CA',logo_url:null},{id:b,name:'Fighter B',country:'US',logo_url:null}]}))
-  await page.route('**/rest/v1/event_bouts?*',r=>r.fulfill({json:[
+  await page.route('**/rest/v1/events?*',r=>r.fulfill({json:[{ ...fixture, event_bouts: [
     {id:'bout-one',bout_order:1,red_corner_competitor_id:a,blue_corner_competitor_id:b,scheduled_rounds:3,status:finished?'finished':'scheduled',metadata:finished?{actual_end_at:new Date(Date.parse(start)+5*60_000).toISOString()}:{}},
-    {id:'bout-two',bout_order:2,red_corner_competitor_id:a,blue_corner_competitor_id:b,scheduled_rounds:5,status:'scheduled',metadata:{main_event:true,card_segment:'main'}}]}))
+    {id:'bout-two',bout_order:2,red_corner_competitor_id:a,blue_corner_competitor_id:b,scheduled_rounds:5,status:'scheduled',metadata:{main_event:true,card_segment:'main'}}],
+  }]}))
+  await page.route('**/rest/v1/competitors?*',r=>r.fulfill({json:[{id:a,name:'Fighter A',country:'CA',logo_url:null},{id:b,name:'Fighter B',country:'US',logo_url:null}]}))
   await page.route('**/rest/v1/rpc/fight_timing_history',r=>r.fulfill({json:[{fighter_id:a,scheduled_rounds:3,result:{duration_seconds:120},metadata:{round_seconds:300}}]}))
   await page.goto(`/events/${id}`)
   await expect(page.getByText(/Uses available recent fight durations/).first()).toBeVisible()

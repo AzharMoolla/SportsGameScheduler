@@ -54,7 +54,7 @@ export function AppStateProvider({ children }: PropsWithChildren) {
     let cancelled = false
     getSupabaseClient().then(async db => {
       if (!db) return
-      await loadEventIdentities(db)
+      if (getFollows().some(follow => follow.targetType === 'event')) await loadEventIdentities(db)
       if (!cancelled) setFollows(current => {
         const normalized = [...new Map(current.map(canonicalFollow).map(f => [`${f.targetType}:${f.targetId}:${f.intent}`, f])).values()]
         saveFollows(normalized)
