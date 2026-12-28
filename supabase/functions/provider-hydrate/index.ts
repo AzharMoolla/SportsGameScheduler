@@ -332,14 +332,6 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
   const inserts: Array<{ pid: string; home?: string; away?: string }> = []
   const unchangedIds: string[] = []
 
-  async function replaceParticipants(eventId: string, home?: string, away?: string) {
-    await supabase.from('event_competitors').delete().eq('event_id', eventId)
-    const links: Array<Record<string, unknown>> = []
-    if (home) links.push({ event_id: eventId, competitor_id: home, role: ctx.sportKey === 'combat_sports' ? 'participant' : 'home', position: 1 })
-    if (away) links.push({ event_id: eventId, competitor_id: away, role: ctx.sportKey === 'combat_sports' ? 'participant' : 'away', position: 2 })
-    if (links.length) await supabase.from('event_competitors').insert(links)
-  }
-
   async function replaceTitleInferredBout(eventId: string, red?: string, blue?: string) {
     if (ctx.sportKey !== 'combat_sports' || !red || !blue) return
     await supabase
@@ -447,57 +439,30 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
       const enrichedCard = enrichment.enriched
       const effectiveStart = enrichment.startsAt
       const mergedMetadata = enrichment.metadata
-      const visibleChange = prior.title !== title || prior.status !== status || prior.starts_at !== iso || prior.payload_hash !== hash || participantChanged || clearOpponentHold
-      if (!visibleChange) {
-        await supabase
-          .from('events')
-          .update({
-            payload_hash: hash,
-            last_checked_at: checkedAt,
-            metadata: mergedMetadata,
-            ...(teamSport && !enrichedCard ? { home_competitor_id: homeId ?? null, away_competitor_id: awayId ?? null } : {}),
-            venue_id: ev.strVenue ? venueMap.get(ev.strVenue) ?? null : null,
-          })
-          .eq('id', prior.id)
-        if (!enrichedCard) {
-          await replaceParticipants(prior.id, homeId, awayId)
-          await replaceTitleInferredBout(prior.id, homeId, awayId)
-        }
-        continue
-      }
-      const timingChange = prior.starts_at !== effectiveStart || prior.status !== status
-      await supabase
-        .from('events')
-        .update({
+      const { data: applied, error } = await supabase.rpc('apply_thesportsdb_fixture_observation', {
+        p_event_id: prior.id,
+        p_expected_version: prior.version,
+        p_expected_payload_hash: prior.payload_hash,
+        p_observation: {
+          provider_event_id: ev.idEvent,
           title,
           status,
           starts_at: effectiveStart,
           starts_at_tbd: enrichedCard ? false : tbd,
           venue_id: ev.strVenue ? venueMap.get(ev.strVenue) ?? null : null,
-          version: prior.version + 1,
-          updated_at: checkedAt,
-          last_checked_at: checkedAt,
+          checked_at: checkedAt,
           payload_hash: hash,
-          source_confidence: 'provider',
           metadata: mergedMetadata,
-          ...(clearOpponentHold ? { visibility: 'public' } : {}),
-          ...(teamSport && !enrichedCard ? { home_competitor_id: homeId ?? null, away_competitor_id: awayId ?? null } : {}),
-        })
-        .eq('id', prior.id)
-      if (timingChange) {
-        await supabase.from('event_status_history').insert({
-          event_id: prior.id,
-          old_status: prior.status,
-          new_status: status,
-          old_starts_at: prior.starts_at,
-          new_starts_at: effectiveStart,
-          source: 'thesportsdb',
-        })
-      }
-      if (!enrichedCard) {
-        await replaceParticipants(prior.id, homeId, awayId)
-        await replaceTitleInferredBout(prior.id, homeId, awayId)
-      }
+          clear_opponent_hold: Boolean(clearOpponentHold),
+          write_team_ids: teamSport && !enrichedCard,
+          replace_participants: !enrichedCard,
+          is_combat: ctx.sportKey === 'combat_sports',
+          home_id: homeId ?? null,
+          away_id: awayId ?? null,
+        },
+      })
+      if (error) throw new Error('Fixture write failed: ' + error.message)
+      if (!applied) throw new Error('Fixture changed during refresh; retry from the latest observation')
       counters.changed += 1
     }
   }
