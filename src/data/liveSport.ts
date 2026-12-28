@@ -518,6 +518,33 @@ export type EventDetail = LiveEvent & {
   broadcasts: EventBroadcast[]
 }
 
+type EventDetailRow = Omit<EventRow, 'updated_at' | 'leagues'> & {
+  canonical_event_id: string | null
+  venues: { name: string; city: string | null; country: string | null } | null
+  sports: { key: string } | null
+  leagues: { name: string } | null
+  event_competitors: Omit<EventCompetitorRow, 'event_id'>[]
+  broadcasts: Array<{
+    country: string
+    channel: string
+    stream_url: string | null
+    kind: string
+    source_key: string | null
+    last_checked_at: string | null
+  }>
+  event_bouts: Array<{
+    id: string
+    bout_order: number | null
+    weight_class: string | null
+    red_corner_competitor_id: string | null
+    blue_corner_competitor_id: string | null
+    scheduled_rounds: number | null
+    est_start_window: string | null
+    status: string
+    metadata: Record<string, unknown> | null
+  }>
+}
+
 // Full single-event read for the event detail page (the target of calendar "View" links).
 export function useEvent(eventId: string | undefined, liveUpdates = false): { event: EventDetail | null; loading: boolean; configured: boolean; error?: string } {
   const [revision, setRevision] = useState(0)
@@ -547,72 +574,41 @@ export function useEvent(eventId: string | undefined, liveUpdates = false): { ev
         setState({ forKey: key, event: null, configured: false })
         return
       }
-      await loadEventIdentities(supabase)
-      const resolvedEventId = canonicalEventId(eventId)
-      const [{ data: row }, { data: comps }, { data: casts }, boutsRes] = await Promise.all([
+      const readEvent = (id: string) => retryRead(() =>
         supabase
           .from('events')
           .select(
-            'id, title, starts_at, starts_at_tbd, provider_key, status, last_checked_at, league_id, kind, metadata, venues(name, city, country), sports(key), leagues(name)',
+            'id, canonical_event_id, title, starts_at, starts_at_tbd, provider_key, status, last_checked_at, league_id, kind, metadata,' +
+            ' venues(name, city, country), sports(key), leagues(name),' +
+            ' event_competitors(role, position, competitors(id, name, country, kind, logo_url)),' +
+            ' broadcasts(country, channel, stream_url, kind, source_key, last_checked_at),' +
+            ' event_bouts(id, bout_order, weight_class, red_corner_competitor_id, blue_corner_competitor_id, scheduled_rounds, est_start_window, status, metadata)',
           )
-          .eq('id', resolvedEventId)
+          .eq('id', id)
+          .order('position', { referencedTable: 'event_competitors', ascending: true })
+          .order('bout_order', { referencedTable: 'event_bouts', ascending: true, nullsFirst: false })
           .maybeSingle(),
-        supabase
-          .from('event_competitors')
-          .select('role, position, competitors(id, name, country, kind, logo_url)')
-          .eq('event_id', resolvedEventId)
-          .order('position', { ascending: true }),
-        supabase.from('broadcasts').select('country, channel, stream_url, kind, source_key, last_checked_at').eq('event_id', resolvedEventId),
-        supabase
-          .from('event_bouts')
-          .select(
-            'id, bout_order, weight_class, red_corner_competitor_id, blue_corner_competitor_id, scheduled_rounds, est_start_window, status, metadata',
-          )
-          .eq('event_id', resolvedEventId)
-          .order('bout_order', { ascending: true, nullsFirst: false }),
-      ])
+      ) as Promise<EventDetailRow | null>
+      let row = await readEvent(canonicalEventId(eventId))
+      // The database enforces one-hop aliases. A cold link needs only its exact target.
+      if (!cancelled && row?.canonical_event_id) row = await readEvent(row.canonical_event_id)
       if (cancelled) return
-      if (!row) {
+      if (!row || row.canonical_event_id) {
         setState({ forKey: key, event: null, configured: true })
         return
       }
-      const r = row as unknown as {
-        provider_key?: string | null
-        id: string
-        title: string
-        starts_at: string | null
-        starts_at_tbd: boolean
-        status: string
-        last_checked_at: string | null
-        league_id: string | null
-        kind: string | null
-        metadata: Record<string, unknown> | null
-        venues: { name: string; city: string | null; country: string | null } | null
-        sports: { key: string } | null
-        leagues: { name: string } | null
-      }
-      const competitors: EventCompetitor[] = (comps ?? []).map((c) => {
-        const person = (c as unknown as { competitors: { id: string; name: string; country: string | null; kind: string | null; logo_url: string | null } }).competitors
-        return {
+      const r = row
+      const competitors: EventCompetitor[] = (r.event_competitors ?? []).flatMap(({ competitors: person, role }) =>
+        person ? [{
           id: person.id,
           name: person.name,
           country: person.country,
           kind: person.kind,
           logoUrl: approvedSportsImage(person.logo_url, person.name),
-          role: (c as unknown as { role: string }).role,
-        }
-      })
-      const rawBouts = (boutsRes.error ? [] : boutsRes.data ?? []) as unknown as Array<{
-        id: string
-        bout_order: number | null
-        weight_class: string | null
-        red_corner_competitor_id: string | null
-        blue_corner_competitor_id: string | null
-        scheduled_rounds: number | null
-        est_start_window: string | null
-        status: string
-        metadata: Record<string, unknown> | null
-      }>
+          role,
+        }] : [],
+      )
+      const rawBouts = r.event_bouts ?? []
       const boutCompetitorIds = [
         ...new Set(
           rawBouts.flatMap((b) => [b.red_corner_competitor_id, b.blue_corner_competitor_id]).filter((id): id is string => Boolean(id)),
@@ -661,12 +657,12 @@ export function useEvent(eventId: string | undefined, liveUpdates = false): { ev
         }
       }
       if (cancelled) return
-      const broadcasts: EventBroadcast[] = (casts ?? []).filter(b => b.source_key !== 'thesportsdb' ||
+      const broadcasts: EventBroadcast[] = (r.broadcasts ?? []).filter(b => b.source_key !== 'thesportsdb' ||
         (b.last_checked_at && Date.parse(b.last_checked_at) >= Date.now() - 48 * 3600_000)).map((b) => ({
-        country: (b as unknown as { country: string }).country,
-        channel: (b as unknown as { channel: string }).channel,
-        streamUrl: (b as unknown as { stream_url: string | null }).stream_url,
-        kind: (b as unknown as { kind: string }).kind,
+        country: b.country,
+        channel: b.channel,
+        streamUrl: b.stream_url,
+        kind: b.kind,
       }))
       setState({
         forKey: key,
