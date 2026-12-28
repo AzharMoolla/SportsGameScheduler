@@ -10,7 +10,7 @@
   "publicationEligible": false,
   "counts": {
     "athletics_discipline": 26,
-    "artistic_apparatus": 8,
+    "artistic_apparatus": 9,
     "rhythmic_apparatus": 4,
     "single_seater_competition": 11,
     "cricket_match_format": 3,
@@ -37,7 +37,7 @@
     "athletics_race_format": 31,
     "competition_family_context": 26,
     "bounded_competition_context": 668,
-    "athletics_field_format": 2,
+    "athletics_field_format": 3,
     "historical_athletics_field_format": 1,
     "athletics_combined_format": 1,
     "athletics_layout_format": 1,
@@ -45,7 +45,7 @@
     "family_context_closure": 96,
     "bounded_context_closure": 41,
     "contextual_scope_closure": 15,
-    "historical_or_editorial_context": 27,
+    "historical_or_editorial_context": 28,
     "athletics_distance_format": 2,
     "contextual_duplicate": 3,
     "performance_and_recreation_context": 1,
@@ -57,7 +57,7 @@
     "canine_draft_qualification_context": 1,
     "regional_cultural_attraction_context": 1,
     "historical_kitesport_competition_context": 1,
-    "legacy_named_board_competition_context": 1,
+    "legacy_named_board_competition_context": 2,
     "kayak_product_history_context": 1,
     "disambiguated_multisport_format_context": 1,
     "historical_baseball_surface_format": 1,
@@ -1566,7 +1566,19 @@
     "water-baseball-multiple-recreation-uses-1": "https://protoball.org/Block%3AEnglish_Baseball_in_Hampshire_on_July_16_1923",
     "water-baseball-multiple-recreation-uses-2": "https://www.balibrary.org/files/1931-06-25.pdf#page=1",
     "water-baseball-multiple-recreation-uses-3": "https://dspace.sunyconnect.suny.edu/bitstreams/a7c3cb50-ac3c-4b49-b179-270e97ba6cc5/download#page=8",
-    "water-baseball-multiple-recreation-uses-4": "https://lifesaving.com.au/app/uploads/SLSQ-Juniors-Activities-300625-Final-1.pdf#page=38"
+    "water-baseball-multiple-recreation-uses-4": "https://lifesaving.com.au/app/uploads/SLSQ-Juniors-Activities-300625-Final-1.pdf#page=38",
+    "hist-whist-1904-hamilton-1": "https://www.themorgan.org/printed-books/167773",
+    "hist-whist-1904-hamilton-2": "https://www.ndl.iitkgp.ac.in/ch_document/ia_loc/iarch_loc/whistsketchesrev00bout",
+    "hist-whist-1904-hamilton-3": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_liberia_ver01/data/sn83030214/00175042337/1904070301/0038.pdf#page=1",
+    "hist-risk-wbc-2009-1": "https://boardgamers.org/yearbook09/print/yearbook.pdf#page=3",
+    "hist-risk-wbc-2009-2": "https://boardgamers.org/yearbook09/print/yearbook.pdf#page=43",
+    "scope-static-trapeze-aerial-star-2026-1": "https://aerialstar.org/documents/ASCCompetitorPacket.pdf#page=36",
+    "scope-static-trapeze-aerial-star-2026-2": "https://www.aerialstar.org/competitions",
+    "scope-static-trapeze-aerial-star-2026-3": "https://aerialstar.org/?p=ASC2026Results",
+    "scope-static-trapeze-aerial-star-2026-4": "https://canadianpoleandaerialchampionship.ca/wp-content/uploads/2025/09/2026-Divisions-and-Levels_rev0_2025-09-12.pdf#page=15",
+    "scope-softball-throw-special-olympics-zug-2026-1": "https://specialolympics.ch/en/start-and-ranking-lists-nsg-2026/results-athletics/",
+    "scope-softball-throw-special-olympics-zug-2026-2": "https://specialolympics.ch/wp-content/uploads/2026/05/nsg26_at_ball-throw_final_results_29.05.26.pdf",
+    "scope-softball-throw-special-olympics-zug-2026-3": "https://www.specialolympics.ie/sites/default/files/2024-10/Sports-Essentials-Athletics-Rules-2024.pdf#page=6"
   },
   "records": [
     {
@@ -23796,6 +23808,84 @@
         "water-baseball-multiple-recreation-uses-4"
       ],
       "scopeBasis": "The sources describe named events in Gosport, a US pool and college programmes, and a Queensland lifesaving activity. Keep each organizer’s evidence scoped. The frozen shooting-sports heading lacks supporting evidence.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-8408ae6c87b1967b",
+      "label": "Whist",
+      "firstReviewBatch": "WIKI-I089",
+      "firstReviewDecision": "format_candidate",
+      "occurrences": [
+        "WIKI-OCC-2029"
+      ],
+      "recordKind": "historical_or_editorial_context",
+      "researchRef": "hist-whist-1904-hamilton",
+      "variant": "American Whist League congress and Hamilton Trophy",
+      "sourceRefs": [
+        "hist-whist-1904-hamilton-1",
+        "hist-whist-1904-hamilton-2",
+        "hist-whist-1904-hamilton-3"
+      ],
+      "scopeBasis": "The Morgan documents the 1891 congress constitution and rules. A contemporary account records Horlick Club winning over Cleveland on July 2, 1904 by the one-trick differential. Current competition and equivalence to Colour Whist remain open.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-acab16aa2051ae58",
+      "label": "Risk",
+      "firstReviewBatch": "WIKI-I094",
+      "firstReviewDecision": "context_candidate",
+      "occurrences": [
+        "WIKI-OCC-2159"
+      ],
+      "recordKind": "legacy_named_board_competition_context",
+      "researchRef": "hist-risk-wbc-2009",
+      "variant": "Physical tabletop Risk at the 2009 World Boardgaming Championships",
+      "sourceRefs": [
+        "hist-risk-wbc-2009-1",
+        "hist-risk-wbc-2009-2"
+      ],
+      "scopeBasis": "BPA documents native event code RSK and Derek Landel first in Lancaster during the August 3–9 convention. Exact game day, house rules and current tabletop tournament remain open. Digital tournaments have separate scope.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-b9558ce796733d6d",
+      "label": "Static trapeze",
+      "firstReviewBatch": "WIKI-I062",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-1487"
+      ],
+      "parentCandidateId": "WIKI-4936289d3dadebf3",
+      "recordKind": "artistic_apparatus",
+      "researchRef": "scope-static-trapeze-aerial-star-2026",
+      "variant": "Aerial Star fixed or swivel trapeze category",
+      "sourceRefs": [
+        "scope-static-trapeze-aerial-star-2026-1",
+        "scope-static-trapeze-aerial-star-2026-2",
+        "scope-static-trapeze-aerial-star-2026-3",
+        "scope-static-trapeze-aerial-star-2026-4"
+      ],
+      "scopeBasis": "The organizer publishes 2026 ranks under standard Trapeze and places flying or swinging trapeze in Specialty. Preserve the July 17–19 result stream and the July 18–19 advance page separately. Routine clocks and a shared standalone code remain open.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-922649ac6cf6a49b",
+      "label": "Softball throw",
+      "firstReviewBatch": "WIKI-I012",
+      "firstReviewDecision": "format_candidate",
+      "occurrences": [
+        "WIKI-OCC-0257",
+        "WIKI-OCC-2316"
+      ],
+      "recordKind": "athletics_field_format",
+      "researchRef": "scope-softball-throw-special-olympics-zug-2026",
+      "variant": "Special Olympics Athletics softball throw",
+      "sourceRefs": [
+        "scope-softball-throw-special-olympics-zug-2026-1",
+        "scope-softball-throw-special-olympics-zug-2026-2",
+        "scope-softball-throw-special-olympics-zug-2026-3"
+      ],
+      "scopeBasis": "Swiss Special Olympics publishes separate division results for the May 29 final. Its governing rules distinguish Softball Throw and Tennis Ball Throw. Keep both original occurrences in one field-event scope with canonical parent and match clock open.",
       "canonicalId": null
     }
   ]
