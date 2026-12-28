@@ -35,7 +35,7 @@
     "archery_equipment_context": 1,
     "sport_programme_context": 1,
     "athletics_race_format": 31,
-    "competition_family_context": 24,
+    "competition_family_context": 25,
     "bounded_competition_context": 659,
     "athletics_field_format": 2,
     "historical_athletics_field_format": 1,
@@ -46,8 +46,13 @@
     "bounded_context_closure": 41,
     "contextual_scope_closure": 15,
     "historical_or_editorial_context": 17,
-    "athletics_distance_format": 1,
-    "contextual_duplicate": 1
+    "athletics_distance_format": 2,
+    "contextual_duplicate": 1,
+    "performance_and_recreation_context": 1,
+    "circus_activity_context": 1,
+    "governed_competition_family_context": 1,
+    "historical_racewalking_distance": 1,
+    "athletic_assessment_context": 1
   },
   "inputs": [
     {
@@ -1441,7 +1446,21 @@
     "wiki-cf4518ae2bc030a2-4": "https://crickethistory.website/single_wicket/single_wicket_checklist_1830-1839.html",
     "wiki-cf4518ae2bc030a2-5": "https://www.badgerscc.org.uk/honours_cup_winners.html",
     "wiki-805dc7f6929155f5-1": "https://www.usatf.org/USATF/media/USATF/PDFS/USATF-Race-Walk-Championships.pdf#page=2",
-    "wiki-805dc7f6929155f5-2": "https://usarw.racewalk.com/wp-content/uploads/2025/12/35-39-Dec-2025.pdf#page=1"
+    "wiki-805dc7f6929155f5-2": "https://usarw.racewalk.com/wp-content/uploads/2025/12/35-39-Dec-2025.pdf#page=1",
+    "wiki-582d17d636955c43-1": "https://ipsfsports.org/en/free-videos/pole-sports/code-of-points-pole",
+    "wiki-582d17d636955c43-2": "https://www.swisspolesportsfederation.com/home/pole-sports/?lang=en",
+    "wiki-75d51bfcd6f5f4d1-1": "https://www.nationalcircus.org.uk/course/acrobalance/",
+    "wiki-75d51bfcd6f5f4d1-2": "https://www.worldgymnastics.sport/site/pages/disciplines/acro-presentation.php",
+    "wiki-9e19419b7a797fed-2": "https://cms.uww.org/disciplines",
+    "wiki-b8fed80fd49cf354-1": "https://koreaskate.or.kr/sports/roller-freestyle/",
+    "wiki-b8fed80fd49cf354-2": "https://europe.worldskate.org/wp-content/uploads/ROLLER_FREESTYLE_EVENT_MANUAL.pdf#page=2",
+    "wiki-b8fed80fd49cf354-3": "https://www.skateaustralia.org.au/news/wsg-roller-freestyle-discretionary-places/",
+    "wiki-b8fed80fd49cf354-4": "https://www.worldskate.org/roller-freestyle/about/regulations.html?download=7546%3Aroller-freestyle-rulebook-2025",
+    "wiki-badca97736946275-1": "https://www.vrwc.org.au/tim-archive/articles/Australian-50mile-record-review.pdf#page=1",
+    "wiki-c48bf2fa332547ad-1": "https://worldathletics.org/women-in-athletics/news/new-balance-indoor-grand-prix-boston-lyles-hobbs-bol",
+    "wiki-c48bf2fa332547ad-2": "https://assets.aws.worldathletics.org/document/684e7413c867d9d6780873f2.pdf#page=73",
+    "wiki-6a8e4e893fe21d28-1": "https://www.nba.com/stats/draft/combine-strength-agility",
+    "wiki-6a8e4e893fe21d28-2": "https://utsports.com/documents/download/2026/3/28/G37_3-29-26_Michigan_NCAATr8.pdf#page=18"
   },
   "records": [
     {
@@ -22793,6 +22812,170 @@
       "canonicalId": null,
       "relatedCandidateIds": [
         "WIKI-52e0986f502d9a9f"
+      ]
+    },
+    {
+      "candidateId": "WIKI-582d17d636955c43",
+      "label": "Pole dance",
+      "firstReviewBatch": "WIKI-I001",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-0025",
+        "WIKI-OCC-1481"
+      ],
+      "parentHeadingId": "WIKI-H001",
+      "parentCandidateId": null,
+      "recordKind": "performance_and_recreation_context",
+      "researchRef": "scope-582d17d636955c43",
+      "variant": "Pole dance performance/recreation context with separate accepted competitive Pole sports reference.",
+      "sourceRefs": [
+        "wiki-582d17d636955c43-1",
+        "wiki-582d17d636955c43-2"
+      ],
+      "scopeBasis": "Both frozen occurrences sit beneath Pole sports, but broad pole dance includes recreational/performance contexts beyond its accepted scored branch. Retain that broader context and route competitive claims only to accepted Pole sports or exact named discipline. This avoids a duplicate umbrella admission without asserting exact alias or total containment.",
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-d71559de6c92b88a"
+      ]
+    },
+    {
+      "candidateId": "WIKI-75d51bfcd6f5f4d1",
+      "label": "Acrobalance",
+      "firstReviewBatch": "WIKI-I001",
+      "firstReviewDecision": "context_candidate",
+      "occurrences": [
+        "WIKI-OCC-0002",
+        "WIKI-OCC-1466"
+      ],
+      "parentHeadingId": "WIKI-H001",
+      "parentCandidateId": "WIKI-2a8b7e1ad7bca4b0",
+      "recordKind": "circus_activity_context",
+      "researchRef": "scope-75d51bfcd6f5f4d1",
+      "variant": "Named partner/group circus activity. Existing Acrobatics is contextual parent, Acrobatic gymnastics is related competitive code.",
+      "sourceRefs": [
+        "wiki-75d51bfcd6f5f4d1-1",
+        "wiki-75d51bfcd6f5f4d1-2"
+      ],
+      "scopeBasis": "National Centre for Circus Arts expressly defines Acrobalance as partner/group circus acrobatics. Place it under already reviewed Acrobatics context. World Gymnastics separately defines the accepted scored Acrobatic Gymnastics scope. Shared practice does not establish identity with the full federation sport.",
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-c7a93fe1bfb9ca8d"
+      ]
+    },
+    {
+      "candidateId": "WIKI-9e19419b7a797fed",
+      "label": "Wrestling",
+      "firstReviewBatch": "WIKI-I050",
+      "firstReviewDecision": "family_context",
+      "occurrences": [
+        "WIKI-OCC-1214",
+        "WIKI-OCC-1860"
+      ],
+      "parentHeadingId": "WIKI-H045",
+      "parentCandidateId": null,
+      "recordKind": "competition_family_context",
+      "researchRef": "scope-9e19419b7a797fed",
+      "variant": "Broad wrestling taxonomy, with competition records attached only to exact accepted styles and authorities.",
+      "sourceRefs": [
+        "wiki-6390c17b69a113da-1",
+        "wiki-9e19419b7a797fed-2"
+      ],
+      "scopeBasis": "UWW explicitly separates Olympic and associated styles. Registry independently accepts Greco-Roman, Freestyle and Collegiate wrestling. Preserve the broad frozen label as discovery family rather than duplicate those sports or give one rule/fixture to every tradition.",
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-1b918e187fd56c35",
+        "WIKI-c23fd67b1295efad",
+        "WIKI-d9c498dc2c870cd9"
+      ]
+    },
+    {
+      "candidateId": "WIKI-b8fed80fd49cf354",
+      "label": "Aggressive inline skating",
+      "firstReviewBatch": "WIKI-I076",
+      "firstReviewDecision": "format_candidate",
+      "occurrences": [
+        "WIKI-OCC-1777"
+      ],
+      "parentHeadingId": "WIKI-H076",
+      "parentCandidateId": "WIKI-89826affe89d1387",
+      "recordKind": "governed_competition_family_context",
+      "researchRef": "scope-b8fed80fd49cf354",
+      "variant": "Roller Freestyle family, Street/Park/Vert differentiated. No separate broad duplicate dossier proposed.",
+      "sourceRefs": [
+        "wiki-b8fed80fd49cf354-1",
+        "wiki-b8fed80fd49cf354-2",
+        "wiki-b8fed80fd49cf354-3",
+        "wiki-b8fed80fd49cf354-4"
+      ],
+      "scopeBasis": "KRSF expressly maps the industry term Aggressive Inline Skating to official Roller Freestyle. WSE and Skate Australia distinguish Street, Park and Vert. Close as named competition-family context under reviewed Inline skating, with accepted Vert as one branch. It is not an exact alias to Vert alone, slalom or Inline speed skating.",
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-ff5238cdc949c32e"
+      ]
+    },
+    {
+      "candidateId": "WIKI-badca97736946275",
+      "label": "50 miles",
+      "firstReviewBatch": "WIKI-I014",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-0305"
+      ],
+      "parentHeadingId": "WIKI-H015",
+      "parentCandidateId": "WIKI-eff12afc071c4b6b",
+      "recordKind": "historical_racewalking_distance",
+      "researchRef": "scope-badca97736946275",
+      "variant": "Historical 50-mile race-walking distance, road and track partitions preserved. No new standalone sport.",
+      "sourceRefs": [
+        "wiki-badca97736946275-1"
+      ],
+      "scopeBasis": "Frozen article is 50 miles race walk. VRWC institutional history supplies an exact named 18 September 1926 NSW road championship and Lewis result 9:20:04, while expressly qualifying its unratified road-record claim and distinguishing a later track championship. Enough for historical distance context under accepted Racewalking. Not ultra-running or a current record ratification.",
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-eff12afc071c4b6b"
+      ]
+    },
+    {
+      "candidateId": "WIKI-c48bf2fa332547ad",
+      "label": "500 metres",
+      "firstReviewBatch": "WIKI-I012",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-0265"
+      ],
+      "parentHeadingId": "WIKI-H012",
+      "parentCandidateId": null,
+      "recordKind": "athletics_distance_format",
+      "researchRef": "scope-c48bf2fa332547ad",
+      "variant": "500 m flat track format under reviewed Athletics heading. Exact Boston evidence is indoor/short track, not proof of every surface or edition.",
+      "sourceRefs": [
+        "wiki-c48bf2fa332547ad-1",
+        "wiki-c48bf2fa332547ad-2"
+      ],
+      "scopeBasis": "World Athletics contemporary report and athlete statistics document identify an exact 500 m indoor race at Boston on 4 February 2023, Bol 1:05.63, described as world indoor best. Resolve as governed Athletics distance, preserving indoor/short-track geometry and no outdoor or world-record equivalence. The existing Running context points to Cross country, which is not an appropriate parent.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-6a8e4e893fe21d28",
+      "label": "Vertical jump",
+      "firstReviewBatch": "WIKI-I012",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-0249"
+      ],
+      "parentHeadingId": "WIKI-H013",
+      "parentCandidateId": null,
+      "recordKind": "athletic_assessment_context",
+      "researchRef": "scope-6a8e4e893fe21d28",
+      "variant": "Vertical-jump measurement and assessment context, sport-specific protocols and results separate.",
+      "sourceRefs": [
+        "wiki-6a8e4e893fe21d28-1",
+        "wiki-6a8e4e893fe21d28-2"
+      ],
+      "scopeBasis": "NBA combine context and university athletics notes establish separately named standing and maximum vertical measurements. This resolves one legitimate assessment use, not a standalone judged Athletics event, High jump alias or universal test protocol. Keep generic frozen term as athletic-assessment context with basketball combine as an example, not its exclusive owner.",
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-5e520dc614e1f16e"
       ]
     }
   ]

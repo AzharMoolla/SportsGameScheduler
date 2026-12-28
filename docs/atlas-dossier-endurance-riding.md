@@ -32,3 +32,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Refresh FEI organiser schedule, local conditions and start notices before each championship. Treat competitive duration, actual start and time-of-day finish as different fields. Keep the next event’s coverage and venue separate from Butheeb 2026.
+
+## Release evidence follow-up
+
+The host and Italian federation list the 2026 championship start at 05:30 GST. The Chilean federation gives 05:45 GST and the beIN scheduling clock applies to its programme. FEI’s event directory names viewing services and regional leads. Verify market entitlements at the broadcaster. The January 22–23, 2027 Butheeb festival remains date-only. [Host start](https://butheeb2026.ae/) · [Italian federation](https://www.fise.it/sport/endurance/news/endurance-azzurri-pronti-per-ledizione-2026-dei-campionati-del-mondo-di-butheeb.html) · [Chilean federation](https://fedech.cl/disciplinas/enduro/como-ver-y-seguir-en-vivo-el-campeonato-mundial-fei-de-enduro-2026/) · [FEI viewing directory](https://www.fei.org/where-watch-longines-fei-jumping-world-cup-2026-2027-wel-and-nal-fei-dressage-world-cup-fei) · [2027 FEI calendar](https://www.uaeerf.ae/en/GetCalendar?Id=340#page=4)

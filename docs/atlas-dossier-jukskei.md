@@ -54,3 +54,7 @@ Shared pair began 27 December 2026 at 10:44:21 UTC. Structural validation finish
 12. `"2026" "Wisconsin" "Dartball" livestream`
 
 Only Jukskei and Dartball Markdown drafts written. No Git, database, UI, production, spending, jobs, outreach or media downloads. Final-table transcription, adopted event rules, exact final timing and territorial viewing remain open. A readable primary score table or genuine broadcast notice is a meaningful reopening trigger.
+
+## Release evidence follow-up
+
+The organizer lists the 2027 South African Senior Championships for March 27–April 2 in Kroonstad. Specific men’s A1 fixtures, starts and viewing remain open. [Organizer schedule](https://www.jukskei.co.za/)

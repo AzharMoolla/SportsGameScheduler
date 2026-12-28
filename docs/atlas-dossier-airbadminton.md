@@ -59,3 +59,7 @@ Seventeen issued search phrases follow. Direct opens, clicks and finds are addit
 15. `site.bossaballsports.com "Turkey" "2009" "Brazil"`
 16. `site.badmintonafrica.com "Five Finals" "2026"`
 17. `site.footbag.org "2026" "Results" "World Footbag"`
+
+## Release evidence follow-up
+
+Badminton Confederation Africa’s amendment places Entebbe 2026 on September 16–19. The official Day 2 archive is an edition lead. The selected mixed doubles final segment and territory remain open. The organizer calendar lists September 23–26 for 2027, with host to be confirmed. [2026 amendment](https://badmintonafrica.com/bca-memo-updates-to-the-bca-events-calendar-2026-and-announcement-of-the-all-africa-senior-championships-2027-host/) · [Day 2 listing](https://www.youtube.com/watch?v=6z3x7LXVTNI) · [Organizer calendar](https://badmintonafrica.com/events-calendar-3/)

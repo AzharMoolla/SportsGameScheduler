@@ -55,3 +55,7 @@ existing Badminton dossier.
   change.
 - Use an accurately labeled historic action photograph and preserve its
   license. Attach any verified 2026 image right to the specific file.
+
+## Release evidence follow-up
+
+The 2027 Bahrain organizer lists January 10–15. The Spanish federation’s listing starts January 9. No January 9 competition session was verified. The official BWF 2026 Day 7 listing proves standing-programme coverage. It leaves the exact SL3 replay segment and local playback open. [Bahrain organizer](https://msra.sportyhq.com/organization/view/158) · [Spanish federation schedule](https://www.badminton.es/calendarevent/92984/Bahrain-Para-Badminton-International-2027) · [BWF archive](https://www.youtube.com/watch?v=eA4IIDZMDZo)

@@ -241,3 +241,7 @@ telephone and online samples and uses separate questions from the GeoPoll study.
 Keep it as a source reference for future research. Its publication is licensed CC
 BY-NC-ND 4.0 with additional terms stated in the report.
 [AFD report and licence](https://www.afd.fr/sites/default/files/2026-11/unlocking-the-potential-of-sports-in-africa_web_0.pdf)
+
+## Brazil Copa Libertadores television sample
+
+The five 2026 TV Globo programmes use IBOPE/Instar’s same household rating measure and monitoring universe of 27,766,950 households across 15 Brazilian markets. The two Flamengo–Cruzeiro matches lead this selected set at 22.2 and 21.0 household rating points. The study window, official match and programme source remain attached to every value. The sample carries no national cross-sport ranking or production selection approval. [IBOPE 2026-08-12](https://www.ibope.com/pt/noticias-e-recursos/audiencia-de-tv-pnt-top-10-10-08-26-a-16-08-26) · [IBOPE 2026-08-19](https://www.ibope.com/pt/noticias-e-recursos/audiencia-de-tv-pnt-top-10-17-08-26-a-23-08-26) · [IBOPE 2026-09-16](https://www.ibope.com/pt/noticias-e-recursos/audiencia-de-tv-pnt-top-10-14-09-26-a-20-09-26) · [IBOPE 2026-10-14](https://www.ibope.com/pt/noticias-e-recursos/audiencia-de-tv-pnt-top-10-12-10-26-a-18-10-26) · [IBOPE 2026-11-28](https://www.ibope.com/pt/noticias-e-recursos/audiencia-de-tv-pnt-top-10-do-ibope-23-11-26-a-29-11-26)

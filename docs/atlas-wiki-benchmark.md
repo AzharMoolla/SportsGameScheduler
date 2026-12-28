@@ -475,3 +475,5 @@ competition photo. [Photo evidence](atlas-wiki-photo-evidence.md)
 Four historical and Para sport dossiers took 3m43s with 37 searches and 46 distinct source locators. The reviews distinguish a dated edition broadcast announcement, an exact Australian replay catalogue and Tokyo edition highlights. None verified in-market playback.
 
 Four winter release reviews took 3m23s and 32 searches. Three cue and racquet reviews took 4m34s and 26 searches. The four-market United Cup pass took 3m31s with 24 search phrases and seven source queries. It recorded two regional channel feeds across ten dated days, separate highlights, and no exact tie playback.
+
+Eight mostly contextual holds took 4m46s and 18 searches. Seven now attach to an existing discipline or heading. Four African and Middle Eastern dossiers took 3m15s and 36 searches. The Brazil audience cohort added five comparable programmes in 3m10s and 50 searches.
