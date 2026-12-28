@@ -66,6 +66,23 @@ Historic rights, provider listings and present local playback have distinct evid
 | US | [NBC/Peacock historic exact final announcement](https://www.nbcolympics.com/news/how-watch-freestyle-skiing-2026-winter-olympics-tv-and-stream-schedule) and named NBC Olympics destination. |
 | ZA | IOC Games-level France Télévisions and Star Times allocations listed for South Africa. |
 
+## Milano Cortina 2026 competition formats
+
+These event references add five separately scored competitions to this profile.
+The time column gives the listed local programme. Venue and edition evidence comes
+from the [Italian Olympic Committee event guide](https://milanocortina2026.coni.it/en/sports/disciplina/87%3AFreestyle_Skiing.html). Retain FIS links as research locators under
+[the FIS source policy](data/atlas-source-policy-overrides.json).
+
+| Format | 2026 date and local clock | Gold | FIS event locator |
+| --- | --- | --- | --- |
+| Aerials | February 18, final programme 13:00 CET | Xu Mengtao (CHN) | [8204](https://www.fis-ski.com/DB/general/results.html?raceid=18351&sectorcode=FS) |
+| Moguls | February 12, exact final start open | Cooper Woods (AUS) | [8195](https://www.fis-ski.com/DB/general/results.html?raceid=18342&sectorcode=FS) |
+| Halfpipe | February 22, first run 10:40 CET | Eileen Gu (CHN) | [8715](https://www.fis-ski.com/DB/general/results.html?raceid=19025&sectorcode=FS) |
+| Slopestyle | February 9, first run 12:30 CET | Mathilde Gremaud (SUI) | [8190](https://www.fis-ski.com/DB/general/results.html?raceid=18337&sectorcode=FS) |
+| Ski cross | February 20, final programme 12:00 CET | Daniela Maier (GER) | [8212](https://www.fis-ski.com/DB/general/results.html?raceid=18358&sectorcode=FS) |
+
+The events took place in Livigno in Europe/Rome (CET). Moguls and aerials used the Aerials & Moguls Park. Ski cross and the freeski events used the Snow Park. Programme-level viewing allocations above do not establish access to each final.
+
 ## Refresh and reuse
 
 Apply [POLICY-FIS-20261227](data/atlas-source-policy-overrides.json) and require written permission for any FIS commercial data integration or redistribution. Refresh event schedules and results via independent Olympic material, and replay status separately. Keep governing identity, exact edition and phase, and territorial assets as distinct records. Retain the photo credit, source and license scope.

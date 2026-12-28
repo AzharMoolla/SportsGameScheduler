@@ -314,6 +314,11 @@ sample captures profile drafting and structured verification with reused sources
 | Windball, Vitilla and Danish longball | 3 | 2m10s | 6 | Nine prior locators reused alongside exact edition checks. |
 | Jallikattu, Tōgyū and Kambala | 3 | 2m12s | 35 | Three first-review URLs and 15 distinct scope and edition locators. |
 | Course landaise and Idi probak | 2 | 2m40s | 13 | Two first-review URLs and nine distinct scope and edition locators. |
+| Power Slap, Pankration, Shoot Boxing and Unifight | 4 | 3m10s | 30 | Four exact first-review locators reused. |
+| Silambam, Chanbara, Gatka and Jōdō | 4 | 4m40s | 35 | Four first-review URLs reused across governance and event checks. |
+| Target competition scope | 11 | 6m55s | 27 | Twenty-six distinct scope and edition locators. Eleven admissions. |
+| First six target competition drafts | 6 | 2m33s | 0 | Reused the audited scope and event receipt. |
+| WCA European Championship finals | 11 | — | — | One public programme payload and one podium page supplied 11 scoped final rows across two first-review batches. |
 
 Each combination contributes one disposition per frozen ID. Scope decisions
 and dossier drafts measure different work. A complete 40-market matrix includes

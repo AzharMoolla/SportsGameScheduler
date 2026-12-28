@@ -27,6 +27,20 @@ The 19:57 EST scheduled API-Sports run produced 21 successful worker receipts
 and checked four entries now marked resolved. The first-attempt backlog fell
 from 50 to 46. Eleven entries are still unconfirmed and due to retry.
 
+A bounded recovery-only request early December 28 UTC returned four exact-ID
+outcomes. Three were confirmed and one was rescheduled on its existing ID.
+The first-attempt backlog fell to 42 without a near-term provider scan.
+
+## Backup rollover
+
+The December 28 run uploaded the encrypted daily archive and its weekly
+copy from one dump, then verified that the archive was fresh. The recovery
+workflow now schedules its first attempt at 00:17 UTC instead of 04:17, with
+four opportunities and the same daily dump cap. The earlier first slot
+allows more time before the 26-hour freshness warning.
+[December 28 backup](https://github.com/AzharMoolla/silbo-recovery/actions/runs/52200737258) ·
+[Recovery schedule change](https://github.com/AzharMoolla/silbo-recovery/pull/1)
+
 ## Usage
 
 The December 27 Supabase dashboard showed 8.941 GB egress against 5 GB,

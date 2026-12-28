@@ -66,7 +66,7 @@ share one 26-hour fixture health report per slot, and its timestamp and coverage
 | `cleanup-past-events`, retention jobs | daily 06:47–07:47 | | Housekeeping |
 | `silbo-operations` (GitHub) | `13 6,18 * * *` | | Crawl + data health + endpoint checks + dry-run drafts |
 | `Silbo social publishing` (GitHub `silbo-buffer-drafts`) | `23 13,17 * * *` | One post per platform per day; second slot is a retry | Daily roundup to Buffer/X/Bluesky |
-| Recovery backup (`AzharMoolla/silbo-recovery`) | `17 4,10,16,22 * * *` | One immutable daily dump; remaining jobs preflight/health only | Encrypted database + Auth archive, with retry opportunities |
+| Recovery backup (`AzharMoolla/silbo-recovery`) | `17 0,4,11,18 * * *` | One immutable daily dump; remaining jobs preflight/health only | Encrypted database + Auth archive, with the first opportunity shortly after UTC midnight |
 
 `private.enqueue_hydration` refuses overlapping batches (160 s across workers) and enforces the daily caps.
 

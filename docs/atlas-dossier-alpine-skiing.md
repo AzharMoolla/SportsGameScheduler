@@ -31,6 +31,23 @@ All 40 initial markets appear once. Current in-market playback was untested.
 - **CH DE DK FI FR IE IT NO SE JP CN KR** — FIS’s general World Cup media guide gives provider leads for these named markets, including SRG-SSR, ARD/ZDF, NENT, L’Équipe, BBC, RAI, J Sports, CCTV and JTBC. Exact race carriage remains open for these entries. [FIS media guide](https://assets.fis-ski.com/f/252177/x/11ef9fc5e2/26_27-howtocovertheworldcup.pdf#page=4)
 - **24 other markets with unknown local video provider and playback** — AE AR AU BE BR EG ES GH ID IN KE LU MA MX NG NL NZ PL PT QA RU SA TR ZA.
 
+## Milano Cortina 2026 competition formats
+
+These event references add five separately scored competitions to this profile.
+The time column gives the listed local programme. Venue and edition evidence comes
+from the [Bormio Olympic venue archive](https://www.bormioski.eu/en/2026-olympics/). Retain FIS links as research locators under
+[the FIS source policy](data/atlas-source-policy-overrides.json).
+
+| Format | 2026 date and local clock | Gold | FIS event locator |
+| --- | --- | --- | --- |
+| Downhill | February 7, 11:30 CET | Franjo von Allmen (SUI) | [0197](https://www.fis-ski.com/DB/general/results.html?raceid=127541&sectorcode=AL) |
+| Super-G | February 11, 11:30 CET | Franjo von Allmen (SUI) | [0199](https://www.fis-ski.com/DB/general/results.html?raceid=127543&sectorcode=AL) |
+| Giant slalom | February 14, first run 10:00 CET | Lucas Pinheiro Braathen (BRA) | [0200](https://www.fis-ski.com/DB/general/results.html?raceid=127544&sectorcode=AL) |
+| Slalom | February 16, first run 10:00 CET | Loïc Meillard (SUI) | [0201](https://www.fis-ski.com/DB/general/results.html?raceid=127545&sectorcode=AL) |
+| Alpine skiing combined | February 9, first run 10:30 CET | Franjo von Allmen and Tanguy Nef (SUI) | [0198](https://www.fis-ski.com/DB/general/results.html?raceid=127542&sectorcode=AL) |
+
+The five samples are the men's events at Bormio. The local clock is Europe/Rome (CET). Keep earlier individual combined results separate from the team format.
+
 ## Refresh and reuse
 
 Key the FIS season, sector, codex and event ID. Keep provider-by-run records. Refresh exact venue/date when provisional calendars change and probe archived run URLs only when access status is useful.
