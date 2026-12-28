@@ -339,6 +339,47 @@ end $$;
 reset role;
 `
 
+const theSportsDbInsertChecks = `
+alter table public.events add column sport_id uuid, add column kind text, add column short_title text;
+alter table public.events add unique (provider_key, provider_event_id);
+set role service_role;
+do $$ declare first_fixture uuid := gen_random_uuid(); second_fixture uuid := gen_random_uuid();
+  home uuid := gen_random_uuid(); away uuid := gen_random_uuid(); sport uuid := gen_random_uuid();
+  row_one jsonb; row_two jsonb;
+begin
+  assert not has_function_privilege('anon','public.insert_thesportsdb_fixture_batch(jsonb)','execute');
+  assert not has_function_privilege('authenticated','public.insert_thesportsdb_fixture_batch(jsonb)','execute');
+  insert into public.competitors(id,sport_id,kind,name) values (home,sport,'person','One'),(away,sport,'person','Two');
+  row_one := jsonb_build_object('id',first_fixture,'sport_id',sport,'provider_event_id','insert-1',
+    'kind','match','title','Fixture one','status','scheduled','starts_at_tbd',true,
+    'home_competitor_id',home,'away_competitor_id',away,'metadata','{}'::jsonb,
+    'last_checked_at',now(),'payload_hash','first','provider_key','other','visibility','private');
+  row_two := row_one || jsonb_build_object('id',second_fixture,'provider_event_id','insert-2','kind','fight_card');
+  begin
+    perform public.insert_thesportsdb_fixture_batch(jsonb_build_array(row_one,
+      row_two || jsonb_build_object('away_competitor_id',gen_random_uuid())));
+    raise exception 'Rejected participant must roll back the entire insert batch';
+  exception when foreign_key_violation then null;
+  end;
+  assert not exists (select 1 from public.events where id in (first_fixture,second_fixture));
+  assert not exists (select 1 from public.event_competitors where event_id in (first_fixture,second_fixture));
+  assert not exists (select 1 from public.event_bouts where event_id in (first_fixture,second_fixture));
+  assert public.insert_thesportsdb_fixture_batch(jsonb_build_array(row_one,row_two))=2;
+  assert (select count(*)=2 from public.events
+    where provider_key='thesportsdb' and visibility='public' and id in (first_fixture,second_fixture));
+  assert (select count(*)=2 from public.event_competitors where event_id=first_fixture and role in ('home','away'));
+  assert (select count(*)=2 from public.event_competitors where event_id=second_fixture and role='participant');
+  assert exists (select 1 from public.event_bouts where event_id=second_fixture
+    and red_corner_competitor_id=home and blue_corner_competitor_id=away and metadata->>'source'='title_inference');
+  begin
+    perform public.insert_thesportsdb_fixture_batch(jsonb_build_array(row_one || jsonb_build_object('id',gen_random_uuid())));
+    raise exception 'Duplicate provider identity must remain protected';
+  exception when unique_violation then null;
+  end;
+  assert (select count(*)=1 from public.events where provider_key='thesportsdb' and provider_event_id='insert-1');
+end $$;
+reset role;
+`
 const sql = 'begin;\n' + seed + migrations.map(readMigration).join('\n') + checks +
   readMigration('20261226081652_bound_event_recovery_backlog.sql') + backlogChecks +
   readMigration('20261228033236_fair_event_reconciliation_retries.sql') + retryAllocationChecks +
@@ -349,7 +390,8 @@ const sql = 'begin;\n' + seed + migrations.map(readMigration).join('\n') + check
   certifiedScheduleChecks + readMigration('20261228041831_recheck_postponed_provider_fixtures.sql') +
   postponedChecks + readMigration('20261228100605_include_older_unqueued_provider_fixtures.sql') +
   enrollmentWindowChecks + readMigration('20261228110637_batch_ics_event_lookups.sql') + icsLookupChecks +
-  readMigration('20261228115712_apply_thesportsdb_fixture_observation.sql') + theSportsDbFixtureChecks + '\nrollback;'
+  readMigration('20261228115712_apply_thesportsdb_fixture_observation.sql') + theSportsDbFixtureChecks +
+  readMigration('20261228121411_insert_thesportsdb_fixture_batch.sql') + theSportsDbInsertChecks + '\nrollback;'
 const container = process.argv[2] ?? 'silbo-ops-qa-20261221'
 execFileSync('docker',['exec','-i',container,'psql','-U','postgres','-v','ON_ERROR_STOP=1'],{input:sql,stdio:['pipe','pipe','inherit']})
-console.log('SQL recovery, alert deduplication, role gates, competitor metadata, official fixtures and atomic observation checks passed')
+console.log('SQL recovery, alert deduplication, role gates, competitor metadata, official fixtures and atomic fixture writes passed')
