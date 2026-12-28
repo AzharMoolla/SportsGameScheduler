@@ -28,6 +28,7 @@ import { faqContent } from '../content/siteContent'
 import { t } from '../lib/i18n'
 import { formatLongDate, formatTime } from '../lib/time'
 import { useNow } from '../lib/useNow'
+import { effectiveTimeZone } from '../../supabase/functions/_shared/civil-time'
 
 const exportPaths = [
   { icon: CalendarDays, titleKey: 'home.export.liveTitle', bodyKey: 'home.export.liveBody' },
@@ -56,13 +57,20 @@ export function HomePage() {
   }, [personalEvents.events, followedTeams, matches, now])
   const [selectedDay, setSelectedDay] = useState('')
   const [browseDays, setBrowseDays] = useState(false)
-  const dateLabel = new Intl.DateTimeFormat(prefs.locale || 'en', {
-    timeZone: prefs.timezone, weekday: 'short', day: 'numeric', month: 'short',
-  })
+  const dateFormatters = new Map<string, Intl.DateTimeFormat>()
+  const dateLabel = (date: Date) => {
+    const timeZone = effectiveTimeZone(prefs.timezone, date)
+    let formatter = dateFormatters.get(timeZone)
+    if (!formatter) {
+      formatter = new Intl.DateTimeFormat(prefs.locale || 'en', { timeZone, weekday: 'short', day: 'numeric', month: 'short' })
+      dateFormatters.set(timeZone, formatter)
+    }
+    return formatter.format(date)
+  }
   const upcoming = activity.events.filter(event => event.startsAt.getTime() > now)
-  const dates = [...new Set(upcoming.map(event => dateLabel.format(event.startsAt)))].slice(0, 3)
+  const dates = [...new Set(upcoming.map(event => dateLabel(event.startsAt)))].slice(0, 3)
   const selected = dates.includes(selectedDay) ? selectedDay : dates[0]
-  const featured = upcoming.filter(event => dateLabel.format(event.startsAt) === selected).slice(0, 2)
+  const featured = upcoming.filter(event => dateLabel(event.startsAt) === selected).slice(0, 2)
   const showPersonal = upcomingEvents.length > 0 && (!browseDays || !featured.length)
   const quickSports = activity.ranked.slice(0,6).flatMap(item => { const sport = getSport(item.sportKey); return sport ? [sport] : [] })
   return (
