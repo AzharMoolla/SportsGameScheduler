@@ -177,6 +177,67 @@ begin
     jsonb_build_array(jsonb_build_object('event_id',cancellation,'status','scheduled')))=0;
 end $$;
 `
+
+const postponedChecks = `
+-- Hold prior test fixtures out of this shortlist.
+update private.event_reconciliation_queue set next_attempt_at=now()+interval '1 day';
+create table public.leagues (id uuid primary key,provider_key text, provider_league_id text);
+do $$ declare c record; postponed uuid; legacy uuid; old uuid; recent uuid; untimed uuid;
+  league uuid := gen_random_uuid(); home uuid := gen_random_uuid(); away uuid := gen_random_uuid();
+  next_clock timestamptz := now()+interval '4 days'; clock_marker timestamptz := now()-interval '3 days';
+begin
+  insert into public.leagues values(league,'apisports','hockey:17');
+  insert into public.competitors(id,sport_id,kind,name,provider_key,provider_competitor_id)
+    values(home,gen_random_uuid(),'team','Home','apisports','hockey:1'),
+          (away,gen_random_uuid(),'team','Away','apisports','hockey:2');
+  insert into public.events(provider_key,provider_event_id,status,starts_at,last_checked_at)
+    values ('apisports','hockey:150','scheduled',now()-interval '10 days',now()-interval '10 days')
+    returning id into postponed;
+  select * into c from public.claim_event_reconciliations() where event_id=postponed;
+  assert c.event_id=postponed;
+  assert public.finish_event_reconciliation(c.event_id,c.lease,'confirmed',
+    '{"external_id":"hockey:150","status":"postponed"}');
+  assert (select status='postponed' and version=2 from public.events where id=postponed);
+  assert (select outcome='postponed' and next_attempt_at=now()+interval '7 days' and lease is null
+    from private.event_reconciliation_queue where event_id=postponed);
+  assert not exists(select 1 from public.claim_event_reconciliations() where event_id=postponed);
+
+  insert into public.events(provider_key,provider_event_id,status,starts_at,last_checked_at,league_id,home_competitor_id,away_competitor_id)
+    values ('apisports','hockey:151','postponed',now()-interval '20 days',now()-interval '9 days',league,home,away)
+    returning id into legacy;
+  insert into public.event_external_ids values(legacy,'apisports','hockey:151');
+  insert into private.event_reconciliation_queue(event_id,external_id,outcome,last_attempt_at)
+    values(legacy,'hockey:151','resolved',now()-interval '9 days');
+  insert into public.events(provider_key,provider_event_id,status,starts_at,last_checked_at)
+    values ('apisports','hockey:152','postponed',now()-interval '50 days',now()-interval '10 days')
+    returning id into old;
+  insert into private.event_reconciliation_queue(event_id,external_id,outcome,last_attempt_at)
+    values(old,'hockey:152','postponed',now()-interval '9 days');
+  insert into public.events(provider_key,provider_event_id,status,starts_at,last_checked_at)
+    values ('apisports','hockey:153','postponed',now()-interval '3 days',now())
+    returning id into recent;
+  select * into c from public.claim_event_reconciliations() where event_id=legacy;
+  assert c.event_id=legacy;
+  assert (select outcome='archived_unconfirmed' from private.event_reconciliation_queue where event_id=old);
+  assert (select outcome='postponed' and next_attempt_at=now()+interval '7 days'
+    from private.event_reconciliation_queue where event_id=recent);
+  assert public.finish_event_reconciliation(c.event_id,c.lease,'rescheduled',
+    jsonb_build_object('external_id','hockey:151','status','scheduled','source_starts_at',next_clock,
+      'provider_league_id','hockey:17','home_provider_id','hockey:1','away_provider_id','hockey:2'));
+  assert (select status='scheduled' and starts_at=next_clock and version=2 from public.events where id=legacy);
+
+  insert into public.events(provider_key,provider_event_id,status,starts_at,starts_at_tbd,metadata)
+    values ('apisports','hockey:154','scheduled',clock_marker,true,'{"official_schedule_window":{"window_start_local_date":"2026-12-25","window_end_local_date":"2026-12-25","replacement_timezone":"UTC"}}')
+    returning id into untimed;
+  select * into c from public.claim_event_reconciliations() where event_id=untimed;
+  assert c.event_id=untimed;
+  assert public.finish_event_reconciliation(c.event_id,c.lease,'confirmed',
+    jsonb_build_object('external_id','hockey:154','status','finished','source_starts_at',clock_marker,
+      'result',jsonb_build_object('home_score',4,'away_score',3,'source','apisports')));
+  assert (select status='scheduled' and starts_at_tbd and not metadata ? 'result' from public.events where id=untimed);
+  assert (select outcome='unconfirmed' from private.event_reconciliation_queue where event_id=untimed);
+end $$;
+`
 const sql = 'begin;\n' + seed + migrations.map(readMigration).join('\n') + checks +
   readMigration('20261226081652_bound_event_recovery_backlog.sql') + backlogChecks +
   readMigration('20261228033236_fair_event_reconciliation_retries.sql') + retryAllocationChecks +
@@ -184,7 +245,8 @@ const sql = 'begin;\n' + seed + migrations.map(readMigration).join('\n') + check
   readMigration('20261227111200_apply_apisports_result_observations.sql') + competitorChecks +
   resultObservationChecks + '\nreset role;\n' +
   readMigration('20261228035617_preserve_certified_provider_fixture_observations.sql') +
-  certifiedScheduleChecks + '\nrollback;'
+  certifiedScheduleChecks + readMigration('20261228041100_recheck_postponed_provider_fixtures.sql') +
+  postponedChecks + '\nrollback;'
 const container = process.argv[2] ?? 'silbo-ops-qa-20261221'
 execFileSync('docker',['exec','-i',container,'psql','-U','postgres','-v','ON_ERROR_STOP=1'],{input:sql,stdio:['pipe','pipe','inherit']})
 console.log('SQL recovery, alert deduplication, role gates, competitor metadata and official fixture checks passed')
