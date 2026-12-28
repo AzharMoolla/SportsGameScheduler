@@ -176,4 +176,5 @@ test('dossier packs project admitted subjects only and reject missing or unsafe 
     assert.throws(()=>render([subject(a,0,path)]))
   }
   assert.throws(()=>render([{...subject(a,0,null),plannedDossierBatchId:b.id}]))
+  assert.throws(()=>render([subject(a,0,file),subject(b,0,file)]), /same dossier/)
 })

@@ -7,6 +7,8 @@ const load = part => JSON.parse(readFileSync(new URL('../../docs/data/atlas-wiki
 export function profileQueue(plan, acceptance) {
   const byCandidate = new Map(acceptance.records.map(row => [row.candidateId, row]))
   if (byCandidate.size !== acceptance.records.length) throw new Error('Duplicate accepted candidate in research queue')
+  const dossiers = acceptance.records.map(row => row.dossier).filter(Boolean)
+  if (new Set(dossiers).size !== dossiers.length) throw new Error('Multiple research identities use the same dossier')
 
   const packs = plan.conditionalDossierBatches.map(batch => {
     const subjects = batch.candidateIds.flatMap(id => {

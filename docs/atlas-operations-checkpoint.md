@@ -48,3 +48,28 @@ The December 27 Supabase dashboard showed 8.941 GB egress against 5 GB,
 The cycle ends January 6. Supabase listed January 20 as the restriction date if
 the organization remains over quota. Judge the sustained rate from daily
 measurements in the next cycle. [Supabase dashboard](https://supabase.com/dashboard/org/ottsqmypdidmrzhddkmr/usage)
+
+## Notification dispatch
+
+The 24 hours reviewed on December 28 contained 288 scheduled notification
+worker receipts, all with zero materialized reminders, changes, claims or
+deliveries. The database held zero channel-enabled preferences and five
+historical sent deliveries. The existing five-minute cron now checks for
+enabled preferences, unsent deliveries or a missing ordinary receipt for the
+UTC day before invoking the worker. It continues to check every five minutes
+and keeps one health run on an idle day. Manual diagnostics are separate.
+
+The production predicate passed nine cases, including both alert channels,
+queue recovery, UTC rollover, and diagnostic isolation. The 01:55 UTC cron
+tick succeeded under the new schedule condition and created zero worker
+receipts. This is the first observed idle skip. The reduced worker invocation,
+request and RPC counts can be measured over subsequent days. The current
+billing totals include usage from before the change.
+[Change and hosted CI](https://github.com/AzharMoolla/SportsGameScheduler/pull/32)
+
+The refreshed December 28 usage totals were 8.947 GB egress against 5 GB,
+2.459 GB log ingestion against 1 GB and 0.245 GB database size against 0.5 GB.
+These differ from the earlier check by 0.006 GB egress and 0.001 GB log
+ingestion. The dashboard still shows a January 6 cycle end and January 20
+restriction date if over quota. The short interval cannot establish the
+long-term rate. [Refreshed usage](https://supabase.com/dashboard/org/ottsqmypdidmrzhddkmr/usage)

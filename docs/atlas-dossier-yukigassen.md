@@ -61,3 +61,19 @@ Four exact admissions and missing dossier paths checked before writing. Italian,
 17. `site.commons.wikimedia.org "Raspall" "Author"`
 18. `site.federtamburello.it "Dossena" "2026" "campione"`
 19. `site.fedpival.es "Open de Frontó" "30" "2026" final`
+
+### 38th edition and division evidence
+
+The [2027 organizer programme](https://www.yukigassen.jp/wp-content/uploads/38th_showashinzan_yukigassen_yoko_v3.pdf#page=1)
+announces February 20–21 at the temporary Showa-Shinzan venue. The junior
+exchange competition is listed at 09:00 JST on February 21 (00:00 UTC).
+Keep it distinct from the main division and general final clocks.
+The 2026 women’s final names team no. 179, ウル虎セブン (Urutora Seven),
+as winner. The General winner remains NMT.
+[Women’s bracket](https://www.yukigassen.jp/wp-content/uploads/37th_Ladies_Final.pdf) ·
+[General bracket](https://www.yukigassen.jp/wp-content/uploads/37th_General_Final.pdf)
+
+Japan has an organizer [video library](https://www.yukigassen.jp/about/movie)
+with labelled programmes from earlier years. The 2027 programme lists
+broadcasters as supporters. An edition-specific live or replay entitlement
+remains open.

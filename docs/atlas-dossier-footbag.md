@@ -44,3 +44,17 @@ Japanese local dates in titles are distinct evidence fields.
   evidence, and record replay windows separately.
 - Preserve the photo's public-domain declaration, creator and review status.
   Keep attendance estimates and platform counts scoped to their source and day.
+
+### Freestyle sessions at the 2026 Worlds
+
+The August 14, 2026 programme at Tsukuba Capio lists the Open Routine
+semifinals at 14:00 JST (05:00 UTC) and the Women's Battle Final at 16:00 JST
+(07:00 UTC). These are scheduled session clocks. The corresponding
+competition scores and actual starts remain open. Keep these judged events
+under the same August 10–15 IFPA championship as the existing profile.
+[Official event schedule](https://www.footbag.jp/FootbagWorlds2026)
+
+The organizer lists a [Friday programme stream](https://www.youtube.com/watch?v=omyG8MCjWLM).
+The listing is edition-specific and local playback, recording expiry and
+entitlement remain open. The December 27 domestic Japanese championships
+are a different edition governed by the [local program](https://www.footbag.jp/jfc/2026/).

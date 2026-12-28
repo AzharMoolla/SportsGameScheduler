@@ -352,3 +352,18 @@ The five bat-and-ball drafts took 1m48s and reused 21 exact links. Six wheels
 and skating drafts took 3m with six new search phrases. Nine court and polo
 drafts took 4m53s with 33 phrases. The six animal profiles took 3m22s,
 with ten phrases and 23 reused scope URLs.
+
+| Final format and family samples | Candidates | Wall time | Search phrases | Applied decisions |
+| --- | ---: | ---: | ---: | --- |
+| Tabletop formats | 15 | 4m37s | 22 | Three admissions, nine nested or recreational modes, three holds. The separate Poker family entry owns the WSOP dossier. |
+| Second animal-event group | 16 | 4m03s | 70 | Twelve admissions, three nested, one hold. The IMBA youth circuit stays in the Bull riding profile. |
+| Court and field codes | 16 | 4m47s | 63 | Nine admissions, six nested, one hold. |
+| Specialty formats | 12 | 2m53s | 79 | Nine admissions, two nested, one hold. Preserve Ski flying and Freestyle footbag in existing profiles. |
+| Winter and mixed formats | 13 | 6m17s | 23 | Nine admissions, three nested, one hold. |
+| Organized target events | 11 | 3m04s | 48 | Five admissions and six nested. |
+| Opening family group | 20 | 1m38s | 9 | Twenty parent or heading placements. Twenty-six already-recorded sources reused. |
+
+Drafting times were 1m52s for three draughts codes, 2m11s for eleven animal
+or rural-competition scopes, 4m45s for nine court and field codes, 1m37s for
+nine specialty profiles, 3m53s for nine winter and mixed formats and 2m13s for
+five organized target profiles. These timings exclude production activation.

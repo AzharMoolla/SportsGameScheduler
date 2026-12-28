@@ -68,3 +68,19 @@ Ackerboy's [historical 2006 Oberstdorf tournament photo](https://commons.wikimed
 has a copyright-holder public-domain release. The bundle retains the reference
 and credit. The organizer's 25,500 expected attendees for the men's opener is
 an event estimate with the broadcast audience still open.
+
+### Individual Ski Flying World Championship
+
+The individual event ran January 23–24, 2026 at the Heini-Klopfer flying hill,
+Oberstdorf, Germany. Domen Prevc won. The FIS third-round sheet marks
+16:30–17:06 CET (15:30–16:06 UTC) on January 24. Keep the round, final
+standings and separate team competition distinct. This championship is
+filed under Ski jumping with its own venue and calendar.
+[FIS result recap](https://www.fis-ski.com/ski-jumping/news/2025-26/domen-prevc-claims-maiden-individual-world-ski-flying-title) ·
+[Official timing sheet](https://medias2.fis-ski.com/pdf/2026/JP/3294/2026JP3294RL3.pdf#page=3)
+
+Austria had an announced ORF programme. Germany has a dated ZDF highlights
+listing. Confirm full event playback, local entitlement and expiry separately.
+This evidence does not permit automated acquisition from the FIS calendar.
+[ORF programme](https://tv.orf.at/stories/skiflug_wm106.html) ·
+[ZDF highlights](https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/skifliegen-wm-tag-eins-highlights-prevc-geiger-100)

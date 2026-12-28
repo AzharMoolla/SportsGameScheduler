@@ -32,3 +32,14 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Attach the bull riding segment and ride results to the single shared parent performance. Keep PBR title, PRCA world title, NFR aggregate and go-round placing separate, with stock pairing and provider scope stored at the correct level.
+
+### IMBA youth circuit
+
+The independently administered [IMBA 2026 finals](https://www.imbabullriding.com/2026-finals-information.html)
+ran September 9–12 at Golden Spike Event Center, Ogden, Utah. The
+[division result](https://www.imbabullriding.com/2026-world-champions.html)
+names Rhett McPherson the Junior champion. The IMBA Junior title is scoped to
+that organizer and division. The exact deciding clock is open. My Local Rodeo
+was identified as the edition stream provider. Current replay and territorial
+playback remain unverified. The official podium photo remains a reference
+while photographer credit and reuse permission are confirmed.

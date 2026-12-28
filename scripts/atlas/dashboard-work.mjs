@@ -2,15 +2,21 @@ const number = value => value.toLocaleString('en-US')
 const escape = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;')
 const order = (a, b) => a.label.localeCompare(b.label, 'en') || a.candidateId.localeCompare(b.candidateId)
 
-function sourceList(rows) {
-  return rows.length ? `<details><summary>See ${number(rows.length)} entries and their first reviews</summary>
-    <ul class="facetList">${[...rows].sort(order).map(row => {
-      const receipt = row.batchId.slice(5).toLowerCase()
-      return `<li><a href="data/atlas-wiki-${receipt}-first-review.json">${escape(row.label)}</a></li>`
-    }).join('')}</ul></details>` : ''
+function sourceList(rows, batches) {
+  const groups = Map.groupBy(rows, row => row.batchId)
+  return `<details><summary>See ${number(rows.length)} entries and their first reviews</summary>
+    ${[...groups].sort(([a], [b]) => a.localeCompare(b)).map(([id, entries]) => {
+      const batch = batches.get(id)
+      if (!batch) throw new Error('Missing research batch ' + id)
+      const receipt = id.slice(5).toLowerCase()
+      return `<p><strong>${escape(batch.category)} · ${escape(id)} · ${number(entries.length)} left</strong></p>
+        <ul class="facetList">${entries.sort(order).map(row =>
+          `<li><a href="data/atlas-wiki-${receipt}-first-review.json">${escape(row.label)}</a></li>`).join('')}</ul>`
+    }).join('')}</details>`
 }
 
-export function renderWorkQueue(scope, accepted, holds, release) {
+export function renderWorkQueue(scope, accepted, holds, release, plan) {
+  const batches = new Map(plan.reconciliationBatches.map(batch => [batch.id, batch]))
   const { stages } = scope
   const groups = [
     ['discipline_candidate', 'Decide which disciplines need their own profile', 'Check governing rules and an exact competition. Reuse the existing profile when the scope matches.'],
@@ -23,7 +29,7 @@ export function renderWorkQueue(scope, accepted, holds, release) {
     const rows = scope.candidates.filter(row => row.decision === decision ||
       (decision === 'family_context' && row.decision === 'context_candidate'))
     listedEntries += rows.length
-    return rows.length ? `<li><strong>${title} · ${number(rows.length)}</strong><p>${description}</p>${sourceList(rows)}</li>` : ''
+    return rows.length ? `<li><strong>${title} · ${number(rows.length)}</strong><p>${description}</p>${sourceList(rows, batches)}</li>` : ''
   }).join('')
   if (listedEntries !== stages.firstReviewOnly || holds.length !== stages.followupUnresolved) {
     throw new Error('An open sport entry is missing from the dashboard work queue')
