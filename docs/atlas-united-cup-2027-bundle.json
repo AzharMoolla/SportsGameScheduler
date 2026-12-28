@@ -56,7 +56,21 @@
     "day3": "https://www.unitedcup.com/en/scores/schedule?day=3",
     "day4": "https://www.unitedcup.com/en/scores/schedule?day=4",
     "day5": "https://www.unitedcup.com/en/scores/schedule?day=5",
-    "day6": "https://www.unitedcup.com/en/scores/schedule?day=6"
+    "day6": "https://www.unitedcup.com/en/scores/schedule?day=6",
+    "organizerDay1": "https://www.unitedcup.com/en/scores/schedule?day=1",
+    "organizerDay2": "https://www.unitedcup.com/en/scores/schedule?day=2",
+    "superSportSchedule": "https://wsd.supersport.com/media/ms_schedule.asp",
+    "dstvNigeriaExistingPackage": "https://www.dstv.com/en-ng/new-dstv-packages/stream/premium/",
+    "dstvNigeriaPackages": "https://www.dstv.com/en-ng/news/151860/new-dstv-packages-nigeria-2026/",
+    "dstvSouthAfricaRename": "https://www.dstv.com/en-za/news/149042/complete-guide-to-new-dstv-packages/",
+    "dstvSouthAfricaCatalogue": "https://www.dstv.com/en-za/explore/dstv-channels/",
+    "tennisChannelOwner": "https://sbgi.net/sports/tennis-channel/",
+    "tennisChannelGenericCup": "https://www.tennischannel.com/tournaments/united-cup",
+    "sonyLIVFaq": "https://www.sonyliv.com/faqs",
+    "tennisTvAlreadyListed": "https://www.tennistv.com/tournaments/united-cup",
+    "nsportsSchedule": "https://nsports.com.br/programacao/",
+    "claroCarriage": "https://www.claro.com.br/amp/stories/tv/assistir-nsports",
+    "samsungCarriage": "https://news.samsung.com/br/samsung-tv-plus-amplia-oferta-esportiva-com-o-lancamento-do-canal-n-sports"
   },
   "counts": {
     "timedTeamTies": 25,
@@ -952,10 +966,11 @@
     {
       "market": "NG",
       "directoryProvider": "SuperSport",
-      "evidenceState": "undated_organizer_directory_lead",
+      "evidenceState": "dated_edition_day_blocks",
       "reviewedSources": [
         "broadcasters",
-        "ngPackage"
+        "ngPackage",
+        "superSportSchedule"
       ],
       "localPlaybackVerified": false
     },
@@ -1062,9 +1077,10 @@
     {
       "market": "ZA",
       "directoryProvider": "SuperSport",
-      "evidenceState": "undated_organizer_directory_lead",
+      "evidenceState": "dated_edition_day_blocks",
       "reviewedSources": [
-        "broadcasters"
+        "broadcasters",
+        "superSportSchedule"
       ],
       "localPlaybackVerified": false
     }
@@ -1148,5 +1164,714 @@
     "The directory has no explicit 2027 edition date. Do not propagate dated corroboration from one country to a whole region.",
     "Resolve official knockout draw participant placeholders on qualification. Session clocks do not set singles or mixed doubles starts.",
     "The 2026 9Now replay and previous-edition rights remain separate. The LTA guide labels Great Britain Group F while the official draw, daily and local schedule put the team in Group D."
-  ]
+  ],
+  "additionalMarketProgrammes": {
+    "checkedAtUtc": "2026-12-28T04:12:10Z",
+    "productionEligible": false,
+    "scope": "Provider day blocks and highlights. Exact match viewing and local playback remain open.",
+    "markets": [
+      {
+        "market": "IN",
+        "timeZone": "Asia/Kolkata",
+        "editionRights": "retained undated official organizer entries for Sony India and Tennis Channel with no quantified sharing or exclusivity",
+        "channel": null,
+        "firstPartyDatedMarketProgramme": false,
+        "exactMatchListing": null,
+        "localPlaybackVerified": false,
+        "platforms": [
+          {
+            "brand": "Tennis Channel International",
+            "scope": "New first-party India market platform evidence from Sinclair. India uses digital subscription and FAST distribution. Generic Cup page supplies no exact Indian rights, telecast or package.",
+            "sourceRefs": [
+              "tennisChannelOwner",
+              "tennisChannelGenericCup"
+            ]
+          },
+          {
+            "brand": "SonyLIV",
+            "scope": "Generic local Sony service FAQ only. An exact 2027 Sony Sports or SonyLIV listing is held.",
+            "sourceRefs": [
+              "sonyLIVFaq"
+            ]
+          }
+        ]
+      },
+      {
+        "market": "NG",
+        "timeZone": "Africa/Lagos",
+        "editionRights": "retained organizer SuperSport plus new first-party country-filtered live blocks on all ten competition days",
+        "channel": {
+          "name": "Variety 1 Africa",
+          "feed": "VR1A"
+        },
+        "firstPartyDatedMarketProgramme": true,
+        "exactMatchListing": null,
+        "localPlaybackVerified": false,
+        "platforms": [
+          {
+            "brand": "DStv",
+            "scope": "Retained Nigeria package lead. Local customer-facing channel alias, number, exact entitlement, TV or streaming inventory and playback are still unverified. Do not inherit South Africa's channel mapping.",
+            "sourceRefs": [
+              "dstvNigeriaExistingPackage",
+              "dstvNigeriaPackages"
+            ]
+          }
+        ]
+      },
+      {
+        "market": "ZA",
+        "timeZone": "Africa/Johannesburg",
+        "editionRights": "retained organizer SuperSport plus new first-party Southern Africa filtered live blocks on all ten competition days",
+        "channel": {
+          "name": "Variety 1",
+          "feed": "VR1"
+        },
+        "firstPartyDatedMarketProgramme": true,
+        "exactMatchListing": null,
+        "localPlaybackVerified": false,
+        "platforms": [
+          {
+            "brand": "DStv",
+            "scope": "DStv South Africa currently says channel 206 SuperSport Football Plus was Variety 1. Preserve the master feed's old label and the retailer's alias separately. The exact programme cross-check in current customer EPG and entitled playback remain open.",
+            "sourceRefs": [
+              "dstvSouthAfricaRename",
+              "dstvSouthAfricaCatalogue"
+            ]
+          }
+        ]
+      },
+      {
+        "market": "BR",
+        "timeZone": "America/Sao_Paulo",
+        "editionRights": "retained undated official N Sports directory lead, date-specific secondary guide repeats the same organizer source",
+        "channel": null,
+        "firstPartyDatedMarketProgramme": false,
+        "exactMatchListing": null,
+        "localPlaybackVerified": false,
+        "platforms": [
+          {
+            "brand": "N Sports",
+            "scope": "First-party programming page supplies no 2027 United Cup listing. Claro carries N Sports according to its generic channel page, and Samsung's historical announcement names free no-login channel 2309. Current service/package and event inventory remain unresolved for these platforms.",
+            "sourceRefs": [
+              "nsportsSchedule",
+              "claroCarriage",
+              "samsungCarriage"
+            ]
+          }
+        ]
+      }
+    ],
+    "clockBasis": {
+      "state": "inferred strongly, timezone label absent in returned rows",
+      "assumed": "SAST/CAT UTC+02:00 programme master clock",
+      "basis": "Both South Africa and Nigeria filters display identical raw times. Under the +02:00 reference, each opens 30 minutes before the Jan 1 Perth programme at 02:00 UTC and Jan 2 Sydney programme at 23:30 UTC on Jan 1. Lagos local rendering subtracts one hour from the grid. Keep raw schedule times and inferred UTC/local fields explicit.",
+      "sourceRefs": [
+        "superSportSchedule",
+        "organizerDay1",
+        "organizerDay2"
+      ]
+    },
+    "superSportDays": [
+      {
+        "day": 1,
+        "live": {
+          "kind": "live tournament day block",
+          "masterCode": "L",
+          "masterGridDate": "2027-01-01",
+          "masterGridStart": "03:30",
+          "masterGridEnd": "17:00",
+          "conditionalUtcFrom": "2027-01-01T01:30:00Z",
+          "conditionalUtcUntil": "2027-01-01T15:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-01T03:30:00+02:00",
+              "until": "2027-01-01T17:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-01T02:30:00+01:00",
+              "until": "2027-01-01T16:00:00+01:00"
+            }
+          }
+        },
+        "highlightPremiere": {
+          "kind": "highlights premiere",
+          "masterCode": "P",
+          "masterGridDate": "2027-01-01",
+          "masterGridStart": "20:30",
+          "masterGridEnd": "21:00",
+          "conditionalUtcFrom": "2027-01-01T18:30:00Z",
+          "conditionalUtcUntil": "2027-01-01T19:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-01T20:30:00+02:00",
+              "until": "2027-01-01T21:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-01T19:30:00+01:00",
+              "until": "2027-01-01T20:00:00+01:00"
+            }
+          }
+        },
+        "highlightRepeat": {
+          "kind": "highlights repeat",
+          "masterCode": "R",
+          "masterGridDate": "2027-01-02",
+          "masterGridStart": "00:30",
+          "masterGridEnd": "01:00",
+          "conditionalUtcFrom": "2027-01-01T22:30:00Z",
+          "conditionalUtcUntil": "2027-01-01T23:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-02T00:30:00+02:00",
+              "until": "2027-01-02T01:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-01T23:30:00+01:00",
+              "until": "2027-01-02T00:00:00+01:00"
+            }
+          }
+        }
+      },
+      {
+        "day": 2,
+        "live": {
+          "kind": "live tournament day block",
+          "masterCode": "L",
+          "masterGridDate": "2027-01-02",
+          "masterGridStart": "01:00",
+          "masterGridEnd": "17:00",
+          "conditionalUtcFrom": "2027-01-01T23:00:00Z",
+          "conditionalUtcUntil": "2027-01-02T15:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-02T01:00:00+02:00",
+              "until": "2027-01-02T17:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-02T00:00:00+01:00",
+              "until": "2027-01-02T16:00:00+01:00"
+            }
+          }
+        },
+        "highlightPremiere": {
+          "kind": "highlights premiere",
+          "masterCode": "P",
+          "masterGridDate": "2027-01-02",
+          "masterGridStart": "20:30",
+          "masterGridEnd": "21:00",
+          "conditionalUtcFrom": "2027-01-02T18:30:00Z",
+          "conditionalUtcUntil": "2027-01-02T19:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-02T20:30:00+02:00",
+              "until": "2027-01-02T21:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-02T19:30:00+01:00",
+              "until": "2027-01-02T20:00:00+01:00"
+            }
+          }
+        },
+        "highlightRepeat": {
+          "kind": "highlights repeat",
+          "masterCode": "R",
+          "masterGridDate": "2027-01-03",
+          "masterGridStart": "00:30",
+          "masterGridEnd": "01:00",
+          "conditionalUtcFrom": "2027-01-02T22:30:00Z",
+          "conditionalUtcUntil": "2027-01-02T23:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-03T00:30:00+02:00",
+              "until": "2027-01-03T01:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-02T23:30:00+01:00",
+              "until": "2027-01-03T00:00:00+01:00"
+            }
+          }
+        }
+      },
+      {
+        "day": 3,
+        "live": {
+          "kind": "live tournament day block",
+          "masterCode": "L",
+          "masterGridDate": "2027-01-03",
+          "masterGridStart": "01:00",
+          "masterGridEnd": "17:00",
+          "conditionalUtcFrom": "2027-01-02T23:00:00Z",
+          "conditionalUtcUntil": "2027-01-03T15:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-03T01:00:00+02:00",
+              "until": "2027-01-03T17:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-03T00:00:00+01:00",
+              "until": "2027-01-03T16:00:00+01:00"
+            }
+          }
+        },
+        "highlightPremiere": {
+          "kind": "highlights premiere",
+          "masterCode": "P",
+          "masterGridDate": "2027-01-03",
+          "masterGridStart": "20:30",
+          "masterGridEnd": "21:00",
+          "conditionalUtcFrom": "2027-01-03T18:30:00Z",
+          "conditionalUtcUntil": "2027-01-03T19:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-03T20:30:00+02:00",
+              "until": "2027-01-03T21:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-03T19:30:00+01:00",
+              "until": "2027-01-03T20:00:00+01:00"
+            }
+          }
+        },
+        "highlightRepeat": {
+          "kind": "highlights repeat",
+          "masterCode": "R",
+          "masterGridDate": "2027-01-04",
+          "masterGridStart": "00:30",
+          "masterGridEnd": "01:00",
+          "conditionalUtcFrom": "2027-01-03T22:30:00Z",
+          "conditionalUtcUntil": "2027-01-03T23:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-04T00:30:00+02:00",
+              "until": "2027-01-04T01:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-03T23:30:00+01:00",
+              "until": "2027-01-04T00:00:00+01:00"
+            }
+          }
+        }
+      },
+      {
+        "day": 4,
+        "live": {
+          "kind": "live tournament day block",
+          "masterCode": "L",
+          "masterGridDate": "2027-01-04",
+          "masterGridStart": "01:00",
+          "masterGridEnd": "17:00",
+          "conditionalUtcFrom": "2027-01-03T23:00:00Z",
+          "conditionalUtcUntil": "2027-01-04T15:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-04T01:00:00+02:00",
+              "until": "2027-01-04T17:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-04T00:00:00+01:00",
+              "until": "2027-01-04T16:00:00+01:00"
+            }
+          }
+        },
+        "highlightPremiere": {
+          "kind": "highlights premiere",
+          "masterCode": "P",
+          "masterGridDate": "2027-01-04",
+          "masterGridStart": "20:30",
+          "masterGridEnd": "21:00",
+          "conditionalUtcFrom": "2027-01-04T18:30:00Z",
+          "conditionalUtcUntil": "2027-01-04T19:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-04T20:30:00+02:00",
+              "until": "2027-01-04T21:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-04T19:30:00+01:00",
+              "until": "2027-01-04T20:00:00+01:00"
+            }
+          }
+        },
+        "highlightRepeat": {
+          "kind": "highlights repeat",
+          "masterCode": "R",
+          "masterGridDate": "2027-01-05",
+          "masterGridStart": "00:30",
+          "masterGridEnd": "01:00",
+          "conditionalUtcFrom": "2027-01-04T22:30:00Z",
+          "conditionalUtcUntil": "2027-01-04T23:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-05T00:30:00+02:00",
+              "until": "2027-01-05T01:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-04T23:30:00+01:00",
+              "until": "2027-01-05T00:00:00+01:00"
+            }
+          }
+        }
+      },
+      {
+        "day": 5,
+        "live": {
+          "kind": "live tournament day block",
+          "masterCode": "L",
+          "masterGridDate": "2027-01-05",
+          "masterGridStart": "01:00",
+          "masterGridEnd": "15:00",
+          "conditionalUtcFrom": "2027-01-04T23:00:00Z",
+          "conditionalUtcUntil": "2027-01-05T13:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-05T01:00:00+02:00",
+              "until": "2027-01-05T15:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-05T00:00:00+01:00",
+              "until": "2027-01-05T14:00:00+01:00"
+            }
+          }
+        },
+        "highlightPremiere": {
+          "kind": "highlights premiere",
+          "masterCode": "P",
+          "masterGridDate": "2027-01-05",
+          "masterGridStart": "20:30",
+          "masterGridEnd": "21:00",
+          "conditionalUtcFrom": "2027-01-05T18:30:00Z",
+          "conditionalUtcUntil": "2027-01-05T19:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-05T20:30:00+02:00",
+              "until": "2027-01-05T21:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-05T19:30:00+01:00",
+              "until": "2027-01-05T20:00:00+01:00"
+            }
+          }
+        },
+        "highlightRepeat": {
+          "kind": "highlights repeat",
+          "masterCode": "R",
+          "masterGridDate": "2027-01-06",
+          "masterGridStart": "00:30",
+          "masterGridEnd": "01:00",
+          "conditionalUtcFrom": "2027-01-05T22:30:00Z",
+          "conditionalUtcUntil": "2027-01-05T23:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-06T00:30:00+02:00",
+              "until": "2027-01-06T01:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-05T23:30:00+01:00",
+              "until": "2027-01-06T00:00:00+01:00"
+            }
+          }
+        }
+      },
+      {
+        "day": 6,
+        "live": {
+          "kind": "live tournament day block",
+          "masterCode": "L",
+          "masterGridDate": "2027-01-06",
+          "masterGridStart": "01:00",
+          "masterGridEnd": "17:00",
+          "conditionalUtcFrom": "2027-01-05T23:00:00Z",
+          "conditionalUtcUntil": "2027-01-06T15:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-06T01:00:00+02:00",
+              "until": "2027-01-06T17:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-06T00:00:00+01:00",
+              "until": "2027-01-06T16:00:00+01:00"
+            }
+          }
+        },
+        "highlightPremiere": {
+          "kind": "highlights premiere",
+          "masterCode": "P",
+          "masterGridDate": "2027-01-06",
+          "masterGridStart": "20:30",
+          "masterGridEnd": "21:00",
+          "conditionalUtcFrom": "2027-01-06T18:30:00Z",
+          "conditionalUtcUntil": "2027-01-06T19:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-06T20:30:00+02:00",
+              "until": "2027-01-06T21:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-06T19:30:00+01:00",
+              "until": "2027-01-06T20:00:00+01:00"
+            }
+          }
+        },
+        "highlightRepeat": {
+          "kind": "highlights repeat",
+          "masterCode": "R",
+          "masterGridDate": "2027-01-07",
+          "masterGridStart": "07:30",
+          "masterGridEnd": "08:00",
+          "conditionalUtcFrom": "2027-01-07T05:30:00Z",
+          "conditionalUtcUntil": "2027-01-07T06:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-07T07:30:00+02:00",
+              "until": "2027-01-07T08:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-07T06:30:00+01:00",
+              "until": "2027-01-07T07:00:00+01:00"
+            }
+          }
+        }
+      },
+      {
+        "day": 7,
+        "live": {
+          "kind": "live tournament day block",
+          "masterCode": "L",
+          "masterGridDate": "2027-01-07",
+          "masterGridStart": "08:00",
+          "masterGridEnd": "15:00",
+          "conditionalUtcFrom": "2027-01-07T06:00:00Z",
+          "conditionalUtcUntil": "2027-01-07T13:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-07T08:00:00+02:00",
+              "until": "2027-01-07T15:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-07T07:00:00+01:00",
+              "until": "2027-01-07T14:00:00+01:00"
+            }
+          }
+        },
+        "highlightPremiere": {
+          "kind": "highlights premiere",
+          "masterCode": "P",
+          "masterGridDate": "2027-01-07",
+          "masterGridStart": "20:30",
+          "masterGridEnd": "21:00",
+          "conditionalUtcFrom": "2027-01-07T18:30:00Z",
+          "conditionalUtcUntil": "2027-01-07T19:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-07T20:30:00+02:00",
+              "until": "2027-01-07T21:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-07T19:30:00+01:00",
+              "until": "2027-01-07T20:00:00+01:00"
+            }
+          }
+        },
+        "highlightRepeat": {
+          "kind": "highlights repeat",
+          "masterCode": "R",
+          "masterGridDate": "2027-01-08",
+          "masterGridStart": "07:30",
+          "masterGridEnd": "08:00",
+          "conditionalUtcFrom": "2027-01-08T05:30:00Z",
+          "conditionalUtcUntil": "2027-01-08T06:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-08T07:30:00+02:00",
+              "until": "2027-01-08T08:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-08T06:30:00+01:00",
+              "until": "2027-01-08T07:00:00+01:00"
+            }
+          }
+        }
+      },
+      {
+        "day": 8,
+        "live": {
+          "kind": "live tournament day block",
+          "masterCode": "L",
+          "masterGridDate": "2027-01-08",
+          "masterGridStart": "08:00",
+          "masterGridEnd": "15:00",
+          "conditionalUtcFrom": "2027-01-08T06:00:00Z",
+          "conditionalUtcUntil": "2027-01-08T13:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-08T08:00:00+02:00",
+              "until": "2027-01-08T15:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-08T07:00:00+01:00",
+              "until": "2027-01-08T14:00:00+01:00"
+            }
+          }
+        },
+        "highlightPremiere": {
+          "kind": "highlights premiere",
+          "masterCode": "P",
+          "masterGridDate": "2027-01-08",
+          "masterGridStart": "20:30",
+          "masterGridEnd": "21:00",
+          "conditionalUtcFrom": "2027-01-08T18:30:00Z",
+          "conditionalUtcUntil": "2027-01-08T19:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-08T20:30:00+02:00",
+              "until": "2027-01-08T21:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-08T19:30:00+01:00",
+              "until": "2027-01-08T20:00:00+01:00"
+            }
+          }
+        },
+        "highlightRepeat": {
+          "kind": "highlights repeat",
+          "masterCode": "R",
+          "masterGridDate": "2027-01-09",
+          "masterGridStart": "00:30",
+          "masterGridEnd": "01:00",
+          "conditionalUtcFrom": "2027-01-08T22:30:00Z",
+          "conditionalUtcUntil": "2027-01-08T23:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-09T00:30:00+02:00",
+              "until": "2027-01-09T01:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-08T23:30:00+01:00",
+              "until": "2027-01-09T00:00:00+01:00"
+            }
+          }
+        }
+      },
+      {
+        "day": 9,
+        "live": {
+          "kind": "live tournament day block",
+          "masterCode": "L",
+          "masterGridDate": "2027-01-09",
+          "masterGridStart": "01:00",
+          "masterGridEnd": "15:00",
+          "conditionalUtcFrom": "2027-01-08T23:00:00Z",
+          "conditionalUtcUntil": "2027-01-09T13:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-09T01:00:00+02:00",
+              "until": "2027-01-09T15:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-09T00:00:00+01:00",
+              "until": "2027-01-09T14:00:00+01:00"
+            }
+          }
+        },
+        "highlightPremiere": {
+          "kind": "highlights premiere",
+          "masterCode": "P",
+          "masterGridDate": "2027-01-09",
+          "masterGridStart": "20:30",
+          "masterGridEnd": "21:00",
+          "conditionalUtcFrom": "2027-01-09T18:30:00Z",
+          "conditionalUtcUntil": "2027-01-09T19:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-09T20:30:00+02:00",
+              "until": "2027-01-09T21:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-09T19:30:00+01:00",
+              "until": "2027-01-09T20:00:00+01:00"
+            }
+          }
+        },
+        "highlightRepeat": {
+          "kind": "highlights repeat",
+          "masterCode": "R",
+          "masterGridDate": "2027-01-10",
+          "masterGridStart": "07:30",
+          "masterGridEnd": "08:00",
+          "conditionalUtcFrom": "2027-01-10T05:30:00Z",
+          "conditionalUtcUntil": "2027-01-10T06:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-10T07:30:00+02:00",
+              "until": "2027-01-10T08:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-10T06:30:00+01:00",
+              "until": "2027-01-10T07:00:00+01:00"
+            }
+          }
+        }
+      },
+      {
+        "day": 10,
+        "live": {
+          "kind": "live tournament day block",
+          "masterCode": "L",
+          "masterGridDate": "2027-01-10",
+          "masterGridStart": "08:00",
+          "masterGridEnd": "15:00",
+          "conditionalUtcFrom": "2027-01-10T06:00:00Z",
+          "conditionalUtcUntil": "2027-01-10T13:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-10T08:00:00+02:00",
+              "until": "2027-01-10T15:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-10T07:00:00+01:00",
+              "until": "2027-01-10T14:00:00+01:00"
+            }
+          }
+        },
+        "highlightPremiere": {
+          "kind": "highlights premiere",
+          "masterCode": "P",
+          "masterGridDate": "2027-01-10",
+          "masterGridStart": "20:30",
+          "masterGridEnd": "21:00",
+          "conditionalUtcFrom": "2027-01-10T18:30:00Z",
+          "conditionalUtcUntil": "2027-01-10T19:00:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-10T20:30:00+02:00",
+              "until": "2027-01-10T21:00:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-10T19:30:00+01:00",
+              "until": "2027-01-10T20:00:00+01:00"
+            }
+          }
+        },
+        "highlightRepeat": {
+          "kind": "highlights repeat",
+          "masterCode": "R",
+          "masterGridDate": "2027-01-11",
+          "masterGridStart": "00:00",
+          "masterGridEnd": "00:30",
+          "conditionalUtcFrom": "2027-01-10T22:00:00Z",
+          "conditionalUtcUntil": "2027-01-10T22:30:00Z",
+          "conditionalLocal": {
+            "ZA": {
+              "from": "2027-01-11T00:00:00+02:00",
+              "until": "2027-01-11T00:30:00+02:00"
+            },
+            "NG": {
+              "from": "2027-01-10T23:00:00+01:00",
+              "until": "2027-01-10T23:30:00+01:00"
+            }
+          }
+        }
+      }
+    ]
+  }
 }

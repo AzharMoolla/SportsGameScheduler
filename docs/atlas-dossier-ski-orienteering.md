@@ -31,3 +31,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Preserve distinct Rusutsu 2026 Sprint Relay and Lillehammer 2027 championship identities. Key within 2026 by discipline, sprint relay format and team class. Attach season-level Team World Cup standings separately. Refresh a new edition from the host schedule and a dated rights notice.
+
+## Release evidence follow-up
+
+The indexed Lillehammer 2027 timetable lists the February 12 relay and February 14 sprint at 09:30 CET. The host names Birkebeineren Stadium. Direct schedule reconfirmation, exact coverage and playback remain open. Keep both race keys separate from Rusutsu 2026. [IOF schedule lead](https://orienteering.sport/event/world-ski-orienteering-championships-2027/welcome-2/) · [Host information](https://www.lillehammerorienteringsklubb.no/about-5)

@@ -370,7 +370,23 @@ test('United Cup preserves local dates, unknown bracket teams and exact-offer sc
   assert.equal(sydney.group, 'D')
   const nig = bundle.marketDirectory.find(row => row.market === 'NG')
   assert.equal(nig.directoryProvider, 'SuperSport')
-  assert.equal(nig.evidenceState, 'undated_organizer_directory_lead')
+  assert.equal(nig.evidenceState, 'dated_edition_day_blocks')
+  const extra = bundle.additionalMarketProgrammes
+  assert.equal(extra.productionEligible, false)
+  assert.equal(extra.superSportDays.length, 10)
+  assert.equal(new Set(extra.superSportDays.map(day => day.live.masterGridDate)).size, 10)
+  assert.deepEqual(extra.markets.filter(market => market.channel).map(market => market.channel.feed), ['VR1A', 'VR1'])
+  for (const market of extra.markets) {
+    assert.equal(market.exactMatchListing, null)
+    assert.equal(market.localPlaybackVerified, false)
+  }
+  for (const day of extra.superSportDays) {
+    assert.equal(day.live.masterCode, 'L')
+    assert.equal(day.highlightPremiere?.masterCode ?? 'P', 'P')
+    assert.equal(day.highlightRepeat?.masterCode ?? 'R', 'R')
+    assert.equal(Date.parse(day.live.conditionalLocal.NG.from), Date.parse(day.live.conditionalLocal.ZA.from))
+    assert.equal(Date.parse(day.live.conditionalLocal.NG.from), Date.parse(day.live.conditionalUtcFrom))
+  }
   assert.deepEqual(bundle.marketDirectory.map(row => row.market), plan.viewingMarkets.initialCountryCodes)
   assert.ok(bundle.marketDirectory.every(row => row.localPlaybackVerified === false))
   assert.equal(bundle.exactOfferSample.find(row => row.market === 'DE').tieKey, null)

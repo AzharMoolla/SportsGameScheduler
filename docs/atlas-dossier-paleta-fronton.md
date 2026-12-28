@@ -70,3 +70,7 @@ Exact accepted identities and missing dossier paths checked before writing. Port
 26. `site.miryang.go.kr "2026" "밀양아리랑배" "족구"`
 27. `"Biribol (3308048192)"`
 28. `"Biriball.jpg" author`
+
+## Release evidence follow-up
+
+The selected competition is January’s Open doubles Final in Nazca. The later 2026 singles videos belong to different tournament and event scopes. The club’s result is the exact documentary destination while the doubles stream and local rights remain open. [Club result](https://crl.pe/noticias/iniciamos-la-temporada-2026-de-paleta-fronton) · [Separate singles video](https://www.youtube.com/watch?v=ES4z8Pz8r74)

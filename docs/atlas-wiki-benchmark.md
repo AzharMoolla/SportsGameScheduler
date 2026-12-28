@@ -473,3 +473,5 @@ educational images from six targets. Each remains distinct from an exact
 competition photo. [Photo evidence](atlas-wiki-photo-evidence.md)
 
 Four historical and Para sport dossiers took 3m43s with 37 searches and 46 distinct source locators. The reviews distinguish a dated edition broadcast announcement, an exact Australian replay catalogue and Tokyo edition highlights. None verified in-market playback.
+
+Four winter release reviews took 3m23s and 32 searches. Three cue and racquet reviews took 4m34s and 26 searches. The four-market United Cup pass took 3m31s with 24 search phrases and seven source queries. It recorded two regional channel feeds across ten dated days, separate highlights, and no exact tie playback.

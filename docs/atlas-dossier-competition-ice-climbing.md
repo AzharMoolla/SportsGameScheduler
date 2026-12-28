@@ -29,3 +29,7 @@ Lead finals, separate from Edmonton's 2024 World Championship and the 2026 Speed
 
 Use the dated official calendar for future stops. Compare the event page and time-stamped
 broadcast announcement before applying local times or publishing a live link.
+
+## Release evidence follow-up
+
+Saas-Fee lists its Lead final for January 23 at 19:00 CET and publishes the final-stream destination. Cheongsong lists separate women’s and men’s Lead finals on January 17 at 14:40 and 16:00 KST. The Cheongsong source announces coverage for the stop. Exact offer, territory availability and playback remain open. [Saas-Fee event](https://iceclimbing.sport/wp-content/uploads/2026/12/UIAA_IWC_2027_Schedule_Saas-Fee.pdf#page=1) · [Saas-Fee published stream](https://www.youtube.com/live/SfiVo-qFcVA) · [Cheongsong event](https://iceclimbing.sport/wp-content/uploads/2026/12/UIAA-IWC-Korea_2027.pdf#page=1) · [UIAA coverage](https://www.theuiaa.org/event/2027-uiaa-ice-climbing-world-cup-cheongsong-south-korea/)

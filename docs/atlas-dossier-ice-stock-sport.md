@@ -42,3 +42,7 @@ delivery by territory.
   territory as soon as official viewing guides appear.
 - Review the applicable edition of IFI rules when guidelines change.
   Retain the individual file's public-domain declaration with its credit.
+
+## Release evidence follow-up
+
+Ritten’s provisional February 28 schedule lists the women’s final at 15:00 CET and men’s final at 16:15 CET on lane 1. The host announces YouTube coverage. Confirm the final draw, individual stream and territorial access when published. [IFI final schedule](https://www.icestock.sport/wp-content/uploads/2026/11/W27AusEM-D-H-Nachwuchs_DE.pdf#page=6) · [Host streaming notice](https://www.rittenarena.com/en/110-calendar?event=124)

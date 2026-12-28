@@ -44,3 +44,7 @@ calendar, final results and event-specific media announcements through the
 organizers and CBC. [Barbados GIS scoring system announcement](https://gisbarbados.gov.bb/blog/2024-road-tennis-open-launched-with-new-scoring-software/),
 [2026 draw correction](https://barbadostoday.bb/2026/08/07/new-draw-for-barbados-road-tennis-open/),
 [NSC](https://nsc.gov.bb/).
+
+## Release evidence follow-up
+
+The Barbados National Sports Council records Griffith’s earlier three-title run ending in 2025. Starcom confirms the fourth title in 2026. The 2026 secondary match account carries a conflicting background streak, so retain the four-title total from those two records and leave the final game scores open. [National Sports Council account](https://nsc.gov.bb/new-era-in-brto/) · [2026 result](https://starcomnetwork.net/blog/2026/10/04/mark-venom-griffith-wins-record-fourth-road-tennis-open-title/)
