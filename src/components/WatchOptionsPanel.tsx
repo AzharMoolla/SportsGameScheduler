@@ -1,11 +1,12 @@
 import { useWatchTerritory } from '../lib/watchTerritory'
 import { ExternalLink } from 'lucide-react'
-import { useWatchOptions } from '../data/watchLinks'
+import { useWatchOptions, type WatchLinkRow } from '../data/watchLinks'
 import { watchBrandStyle } from '../lib/watchBrand'
 import { t } from '../lib/i18n'
 
 type WatchOptionsPanelProps = {
   eventId?: string | null
+  exactEventRows?: WatchLinkRow[]
   leagueId?: string | null
   leagueName?: string | null
   sportKey?: string | null
@@ -34,6 +35,7 @@ const VARIANTS = {
 
 export function WatchOptionsPanel({
   eventId,
+  exactEventRows,
   leagueId,
   leagueName,
   sportKey,
@@ -44,7 +46,7 @@ export function WatchOptionsPanel({
   variant = 'default',
 }: WatchOptionsPanelProps) {
   const { territory: region } = useWatchTerritory(regionCode)
-  const { links, loading } = useWatchOptions({ eventId, leagueId, leagueName, sportKey, regionCode: region, limit })
+  const { links, loading } = useWatchOptions({ eventId, exactEventRows, leagueId, leagueName, sportKey, regionCode: region, limit })
   const styles = VARIANTS[variant]
 
   return (

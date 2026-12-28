@@ -19,6 +19,7 @@ import { useDocumentMeta, useJsonLd } from '../lib/seo'
 import { eventStructuredData } from '../lib/eventStructuredData'
 import { displayedEventStatus } from '../lib/eventLifecycle'
 import { eventWhen } from '../lib/eventWhen'
+import { useNow } from '../lib/useNow'
 
 // A fixture is perishable once finished, or once its start is comfortably past (covers events whose
 // status never flips). 6h grace matches the Worker's window for long formats.
@@ -43,6 +44,7 @@ export function EventDetailPage() {
   const defaultRegion = prefs.broadcastRegion || prefs.regionCode
   const { country: regionCode, territory } = useWatchTerritory(defaultRegion)
   const { event, loading, configured, error } = useEvent(eventId, true)
+  const now = useNow()
 
   useDocumentMeta({
     title: event ? `${event.title} — when & where to watch | Silbo Sports` : 'Event — Silbo Sports',
@@ -125,7 +127,7 @@ export function EventDetailPage() {
             </p>
             <h1 className="text-2xl font-extrabold text-primary">{event.title}</h1>
           </div>
-          <Badge className="shrink-0 whitespace-nowrap" tone={STATUS_TONE[event.status] ?? 'muted'}>{displayedEventStatus(event.status, event.startsAt, undefined, event.metadata)}</Badge>
+          <Badge className="shrink-0 whitespace-nowrap" tone={STATUS_TONE[event.status] ?? 'muted'}>{displayedEventStatus(event.status, event.startsAt, now, event.metadata, event.liveObservedAt)}</Badge>
         </div>
 
         <FinalResult status={event.status} metadata={event.metadata} />
@@ -250,6 +252,7 @@ export function EventDetailPage() {
         ) : (
           <WatchOptionsPanel
             eventId={event.id}
+            exactEventRows={event.exactWatchRows}
             leagueId={event.leagueId}
             leagueName={event.leagueName}
             sportKey={event.sportKey}

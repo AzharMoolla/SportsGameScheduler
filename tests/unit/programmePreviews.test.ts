@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import { previewFor, sportPosters } from '../../scripts/preview-policy'
 import { posterDate, posterText, type PosterData } from '../../worker/preview-layout'
 import worker from '../../worker/index'
@@ -44,5 +44,39 @@ describe('programme link previews', () => {
       SUPABASE_URL: '', SUPABASE_PUBLISHABLE_KEY: '',
     })
     expect(res.status).toBe(404)
+  })
+  it('reads a public event and its scoped performer names in a single call', async () => {
+    const id = 'cdfd0498-ac62-408d-8372-09ce61463a8f'
+    const read = vi.fn<typeof fetch>(async () => Response.json([{
+      id, title: 'Cup final', starts_at: new Date(Date.now() + 86_400_000).toISOString(),
+      venues: { name: 'Rink', country: 'CA' },
+      event_competitors: [{ competitors: { name: 'Edmonton', kind: 'team' } }, { competitors: null }],
+    }]))
+    const tags: string[] = []
+    class TestRewriter {
+      on(selector: string, handler: { element: (el: { append: (html: string) => void }) => void }) {
+        if (selector === 'head') handler.element({ append: html => tags.push(html) })
+        return this
+      }
+      transform(response: Response) { return response }
+    }
+    vi.stubGlobal('fetch', read)
+    vi.stubGlobal('HTMLRewriter', TestRewriter)
+    try {
+      const response = await worker.fetch(new Request('https://silbosports.com/events/' + id), {
+        ASSETS: { fetch: async () => new Response('<html></html>', { headers: { 'Content-Type': 'text/html' } }) },
+        SUPABASE_URL: 'https://database.example', SUPABASE_PUBLISHABLE_KEY: 'fixture-key',
+      })
+      expect(response.status).toBe(200)
+      expect(read).toHaveBeenCalledTimes(1)
+      const query = new URL(String(read.mock.calls[0]?.[0])).searchParams
+      expect(query.get('visibility')).toBe('eq.public')
+      expect(query.get('event_competitors.limit')).toBe('20')
+      expect(query.get('select')).toContain('event_competitors(competitors(name,kind))')
+      expect(tags).toHaveLength(1)
+      expect(tags[0]).toContain('"competitor":[{"@type":"SportsTeam","name":"Edmonton"}]')
+    } finally {
+      vi.unstubAllGlobals()
+    }
   })
 })

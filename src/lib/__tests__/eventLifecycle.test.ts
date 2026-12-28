@@ -25,6 +25,16 @@ it('shows reconciliation uncertainty before the seven-day cutoff and respects a 
 })
 
 describe('event lifecycle', () => {
+  it('expires a stale API-Sports live observation and accepts a recent one', () => {
+    const now = Date.parse('2026-12-28T02:40:00Z')
+    const start = new Date('2026-12-27T23:00:00Z')
+    expect(displayedEventStatus('live', start, now, null, '2026-12-28T00:57:33Z')).toBe('Status unconfirmed')
+    expect(displayedEventStatus('live', start, now, null, '2026-12-28T02:30:00Z')).toBe('live')
+    expect(displayedEventStatus('live', start, now, null, '2026-12-28T03:00:00Z')).toBe('Status unconfirmed')
+    expect(displayedEventStatus('live', start, now, null, null)).toBe('Status unconfirmed')
+    expect(displayedEventStatus('finished', start, now, null, null)).toBe('finished')
+    expect(displayedEventStatus('scheduled', start, now, null, null)).toBe('scheduled')
+  })
   it('keeps live and recently completed events beyond their start, with a 48-hour completion cutoff', () => {
     const filter = scheduleVisibilityFilter(Date.parse('2026-10-08T12:00:00Z'))
     expect(filter).toContain('status.eq.live')

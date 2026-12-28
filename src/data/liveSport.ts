@@ -9,6 +9,7 @@ import type { SupabaseClient } from '@supabase/supabase-js'
 import { useEffect, useState } from 'react'
 import { getSupabaseClient } from '../lib/supabase'
 import { readCache, retryRead, writeCache } from '../lib/resilience'
+import { WATCH_FIELDS, type WatchLinkRow } from './watchLinks'
 
 function timeIsTbd(row: { starts_at: string | null; starts_at_tbd: boolean; provider_key?: string | null; metadata: Record<string, unknown> | null }, sportKey?: string | null) {
   return isUnconfirmedMidnightPlaceholder({ startsAt: row.starts_at, startsAtTbd: row.starts_at_tbd, providerKey: row.provider_key, sportKey, precision: typeof row.metadata?.starts_at_precision === 'string' ? row.metadata.starts_at_precision : null })
@@ -26,6 +27,7 @@ export type LiveEvent = {
   startsAt: Date | null
   startsAtTbd: boolean
   status: string
+  liveObservedAt?: string | null
   kind?: string | null
   metadata?: Record<string, unknown>
   leagueId: string | null
@@ -65,6 +67,7 @@ type EventRow = {
   metadata: Record<string, unknown> | null
   league_id: string | null
   updated_at: string | null
+  last_checked_at: string | null
   venues: { name: string } | null
   leagues: { name: string; logo_url: string | null } | null
 }
@@ -110,7 +113,8 @@ function toCachedEvent(e: LiveEvent): CachedEvent {
   return { ...e, startsAt: e.startsAt ? e.startsAt.toISOString() : null }
 }
 function fromCachedEvent(e: CachedEvent): LiveEvent {
-  return { ...e, startsAt: e.startsAt ? new Date(e.startsAt) : null }
+  const liveObservedAt = e.liveObservedAt === undefined && e.metadata?.source_endpoint ? null : e.liveObservedAt
+  return { ...e, liveObservedAt, startsAt: e.startsAt ? new Date(e.startsAt) : null }
 }
 
 function cachedScheduleToState(canonicalSportKey: string, cached: CachedSchedule): ScheduleState {
@@ -197,7 +201,7 @@ export function useSportSchedule(canonicalSportKey: string): SportSchedule {
         // was pushed out and the page reported "0 upcoming".
         const nowIso = new Date().toISOString()
         const SCHEDULE_SELECT =
-          'id, title, starts_at, starts_at_tbd, provider_key, status, kind, metadata, league_id, updated_at, venues(name), leagues(name, logo_url), sports!inner(key)'
+          'id, title, starts_at, starts_at_tbd, provider_key, status, kind, metadata, league_id, updated_at, last_checked_at, venues(name), leagues(name, logo_url), sports!inner(key)'
         const [upcomingRows, recentRows] = await Promise.all([
           retryRead(() =>
             supabase
@@ -275,6 +279,7 @@ export function useSportSchedule(canonicalSportKey: string): SportSchedule {
           startsAt: row.starts_at ? new Date(row.starts_at) : null,
           startsAtTbd: timeIsTbd(row, canonicalSportKey),
           status: row.status,
+          liveObservedAt: row.provider_key === 'apisports' ? row.last_checked_at ?? null : undefined,
           kind: row.kind,
           metadata: row.metadata ?? {},
           leagueId: row.league_id,
@@ -512,7 +517,38 @@ export type EventDetail = LiveEvent & {
   competitors: EventCompetitor[]
   bouts: EventBout[]
   broadcasts: EventBroadcast[]
+  exactWatchRows?: WatchLinkRow[]
 }
+
+type EventDetailRow = Omit<EventRow, 'updated_at' | 'leagues'> & {
+  canonical_event_id: string | null
+  venues: { name: string; city: string | null; country: string | null } | null
+  sports: { key: string } | null
+  leagues: { name: string } | null
+  event_competitors: Omit<EventCompetitorRow, 'event_id'>[]
+  broadcasts: Array<{
+    country: string
+    channel: string
+    stream_url: string | null
+    kind: string
+    source_key: string | null
+    last_checked_at: string | null
+  }>
+  watch_links?: WatchLinkRow[]
+  event_bouts: Array<{
+    id: string
+    bout_order: number | null
+    weight_class: string | null
+    red_corner_competitor_id: string | null
+    blue_corner_competitor_id: string | null
+    scheduled_rounds: number | null
+    est_start_window: string | null
+    status: string
+    metadata: Record<string, unknown> | null
+  }>
+}
+
+const EVENT_WATCH_LIMIT = 1000
 
 // Full single-event read for the event detail page (the target of calendar "View" links).
 export function useEvent(eventId: string | undefined, liveUpdates = false): { event: EventDetail | null; loading: boolean; configured: boolean; error?: string } {
@@ -543,71 +579,45 @@ export function useEvent(eventId: string | undefined, liveUpdates = false): { ev
         setState({ forKey: key, event: null, configured: false })
         return
       }
-      await loadEventIdentities(supabase)
-      const resolvedEventId = canonicalEventId(eventId)
-      const [{ data: row }, { data: comps }, { data: casts }, boutsRes] = await Promise.all([
+      const readEvent = (id: string) => retryRead(() =>
         supabase
           .from('events')
           .select(
-            'id, title, starts_at, starts_at_tbd, provider_key, status, league_id, kind, metadata, venues(name, city, country), sports(key), leagues(name)',
+            'id, canonical_event_id, title, starts_at, starts_at_tbd, provider_key, status, last_checked_at, league_id, kind, metadata,' +
+            ' venues(name, city, country), sports(key), leagues(name),' +
+            ' event_competitors(role, position, competitors(id, name, country, kind, logo_url)),' +
+            ' broadcasts(country, channel, stream_url, kind, source_key, last_checked_at),' +
+            ' event_bouts(id, bout_order, weight_class, red_corner_competitor_id, blue_corner_competitor_id, scheduled_rounds, est_start_window, status, metadata),' +
+            ` watch_links(${WATCH_FIELDS})`,
           )
-          .eq('id', resolvedEventId)
+          .eq('id', id)
+          .eq('watch_links.is_active', true)
+          .order('id', { referencedTable: 'watch_links', ascending: true })
+          .limit(EVENT_WATCH_LIMIT, { referencedTable: 'watch_links' })
+          .order('position', { referencedTable: 'event_competitors', ascending: true })
+          .order('bout_order', { referencedTable: 'event_bouts', ascending: true, nullsFirst: false })
           .maybeSingle(),
-        supabase
-          .from('event_competitors')
-          .select('role, position, competitors(id, name, country, kind, logo_url)')
-          .eq('event_id', resolvedEventId)
-          .order('position', { ascending: true }),
-        supabase.from('broadcasts').select('country, channel, stream_url, kind, source_key, last_checked_at').eq('event_id', resolvedEventId),
-        supabase
-          .from('event_bouts')
-          .select(
-            'id, bout_order, weight_class, red_corner_competitor_id, blue_corner_competitor_id, scheduled_rounds, est_start_window, status, metadata',
-          )
-          .eq('event_id', resolvedEventId)
-          .order('bout_order', { ascending: true, nullsFirst: false }),
-      ])
+      ) as Promise<EventDetailRow | null>
+      let row = await readEvent(canonicalEventId(eventId))
+      // The database enforces one-hop aliases. A cold link needs only its exact target.
+      if (!cancelled && row?.canonical_event_id) row = await readEvent(row.canonical_event_id)
       if (cancelled) return
-      if (!row) {
+      if (!row || row.canonical_event_id) {
         setState({ forKey: key, event: null, configured: true })
         return
       }
-      const r = row as unknown as {
-        provider_key?: string | null
-        id: string
-        title: string
-        starts_at: string | null
-        starts_at_tbd: boolean
-        status: string
-        league_id: string | null
-        kind: string | null
-        metadata: Record<string, unknown> | null
-        venues: { name: string; city: string | null; country: string | null } | null
-        sports: { key: string } | null
-        leagues: { name: string } | null
-      }
-      const competitors: EventCompetitor[] = (comps ?? []).map((c) => {
-        const person = (c as unknown as { competitors: { id: string; name: string; country: string | null; kind: string | null; logo_url: string | null } }).competitors
-        return {
+      const r = row
+      const competitors: EventCompetitor[] = (r.event_competitors ?? []).flatMap(({ competitors: person, role }) =>
+        person ? [{
           id: person.id,
           name: person.name,
           country: person.country,
           kind: person.kind,
           logoUrl: approvedSportsImage(person.logo_url, person.name),
-          role: (c as unknown as { role: string }).role,
-        }
-      })
-      const rawBouts = (boutsRes.error ? [] : boutsRes.data ?? []) as unknown as Array<{
-        id: string
-        bout_order: number | null
-        weight_class: string | null
-        red_corner_competitor_id: string | null
-        blue_corner_competitor_id: string | null
-        scheduled_rounds: number | null
-        est_start_window: string | null
-        status: string
-        metadata: Record<string, unknown> | null
-      }>
+          role,
+        }] : [],
+      )
+      const rawBouts = r.event_bouts ?? []
       const boutCompetitorIds = [
         ...new Set(
           rawBouts.flatMap((b) => [b.red_corner_competitor_id, b.blue_corner_competitor_id]).filter((id): id is string => Boolean(id)),
@@ -656,12 +666,12 @@ export function useEvent(eventId: string | undefined, liveUpdates = false): { ev
         }
       }
       if (cancelled) return
-      const broadcasts: EventBroadcast[] = (casts ?? []).filter(b => b.source_key !== 'thesportsdb' ||
+      const broadcasts: EventBroadcast[] = (r.broadcasts ?? []).filter(b => b.source_key !== 'thesportsdb' ||
         (b.last_checked_at && Date.parse(b.last_checked_at) >= Date.now() - 48 * 3600_000)).map((b) => ({
-        country: (b as unknown as { country: string }).country,
-        channel: (b as unknown as { channel: string }).channel,
-        streamUrl: (b as unknown as { stream_url: string | null }).stream_url,
-        kind: (b as unknown as { kind: string }).kind,
+        country: b.country,
+        channel: b.channel,
+        streamUrl: b.stream_url,
+        kind: b.kind,
       }))
       setState({
         forKey: key,
@@ -672,6 +682,7 @@ export function useEvent(eventId: string | undefined, liveUpdates = false): { ev
           startsAt: r.starts_at ? new Date(r.starts_at) : null,
           startsAtTbd: timeIsTbd(r, r.sports?.key),
           status: r.status,
+          liveObservedAt: r.provider_key === 'apisports' ? r.last_checked_at ?? null : undefined,
           kind: r.kind,
           metadata: r.metadata ?? {},
           leagueId: r.league_id,
@@ -684,6 +695,7 @@ export function useEvent(eventId: string | undefined, liveUpdates = false): { ev
           bouts,
           fighterHistory,
           broadcasts,
+          exactWatchRows: r.watch_links && r.watch_links.length < EVENT_WATCH_LIMIT ? r.watch_links : undefined,
         },
       })
     }).catch(() => { if (!cancelled) setState(previous => ({ ...previous, forKey: key, event: previous.forKey === key ? previous.event : null, error: 'Please check your connection and reload. Your saved schedule is preserved.' })) })
