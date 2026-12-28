@@ -9,7 +9,8 @@ grant usage on schema private to silbo_backup_reader;
 create table public.events(id uuid primary key default extensions.gen_random_uuid(), provider_key text,
  provider_event_id text,visibility text default 'public',custom_league_id uuid,canonical_event_id uuid,
  status text,starts_at timestamptz,metadata jsonb default '{}',version int default 1,last_checked_at timestamptz,
- updated_at timestamptz,starts_at_tbd boolean,league_id uuid,home_competitor_id uuid,away_competitor_id uuid);
+ updated_at timestamptz,starts_at_tbd boolean,league_id uuid,home_competitor_id uuid,away_competitor_id uuid,
+ title text,payload_hash text);
 grant select, insert, update on public.events to service_role;
 create table public.provider_event_sources(event_id uuid,provider_key text,external_id text,status text,
  starts_at timestamptz,last_seen_at timestamptz,raw_payload jsonb,metadata jsonb);
@@ -257,6 +258,30 @@ do $$ declare first_claims text[]; second_claims text[]; begin
   assert not exists(select 1 from private.event_reconciliation_queue where external_id='basketball:196');
 end $$;
 `
+const icsLookupChecks = `
+grant select on public.event_external_ids to service_role;
+insert into public.events(id,provider_key,provider_event_id,title,payload_hash) values
+  ('01200000-0000-0000-0000-000000000001','ics_feed','fixture:one','Original','first'),
+  ('01200000-0000-0000-0000-000000000002','ics_feed','fixture:two','Linked','second'),
+  ('01200000-0000-0000-0000-000000000003','other','fixture:missing','Other provider','third'),
+  ('01200000-0000-0000-0000-000000000004','ics_feed','fixture:(with punctuation), yes','Legacy direct',null);
+insert into public.event_external_ids(event_id,provider_key,external_id) values
+  ('01200000-0000-0000-0000-000000000002','ics_feed','fixture:one'),
+  ('01200000-0000-0000-0000-000000000002','other','fixture:missing');
+do $$ begin
+  assert not has_function_privilege('anon','public.lookup_ics_event_observations(text[])','execute');
+  assert not has_function_privilege('authenticated','public.lookup_ics_event_observations(text[])','execute');
+end $$;
+set role service_role;
+do $$ declare match_count int; winner text; begin
+  select count(*),max(title) filter (where external_id='fixture:one') into match_count,winner
+  from public.lookup_ics_event_observations(array['fixture:one','fixture:(with punctuation), yes','fixture:missing']);
+  assert match_count=2 and winner='Linked';
+  assert exists(select 1 from public.lookup_ics_event_observations(array['fixture:(with punctuation), yes'])
+    where title='Legacy direct' and payload_hash is null and version=1);
+end $$;
+reset role;
+`
 const sql = 'begin;\n' + seed + migrations.map(readMigration).join('\n') + checks +
   readMigration('20261226081652_bound_event_recovery_backlog.sql') + backlogChecks +
   readMigration('20261228033236_fair_event_reconciliation_retries.sql') + retryAllocationChecks +
@@ -266,7 +291,7 @@ const sql = 'begin;\n' + seed + migrations.map(readMigration).join('\n') + check
   readMigration('20261228035617_preserve_certified_provider_fixture_observations.sql') +
   certifiedScheduleChecks + readMigration('20261228041831_recheck_postponed_provider_fixtures.sql') +
   postponedChecks + readMigration('20261228100605_include_older_unqueued_provider_fixtures.sql') +
-  enrollmentWindowChecks + '\nrollback;'
+  enrollmentWindowChecks + readMigration('20261228110637_batch_ics_event_lookups.sql') + icsLookupChecks + '\nrollback;'
 const container = process.argv[2] ?? 'silbo-ops-qa-20261221'
 execFileSync('docker',['exec','-i',container,'psql','-U','postgres','-v','ON_ERROR_STOP=1'],{input:sql,stdio:['pipe','pipe','inherit']})
 console.log('SQL recovery, alert deduplication, role gates, competitor metadata and official fixture checks passed')
