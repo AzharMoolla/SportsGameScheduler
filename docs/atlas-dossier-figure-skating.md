@@ -35,3 +35,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Use edition, senior class and segment code for the same-session broadcast and scoring keys. Only use segment videos matching the planned date and type. Store technique, results and date updates independently of territorial entitlement review.
+
+## January national championships
+
+[The 2027 US and Canadian evidence](atlas-north-american-figure-skating-nationals-2027-bundle.json) retains 32 competition clocks and distinct junior, senior and development scope. The revised Maverik Center matrix distinguishes venue-programme clocks from the first skating performance. The Skate Canada stream page names the domestic edition and has yet to list an exact programme. The 2025 Worlds photo remains a licensed example of senior singles action.

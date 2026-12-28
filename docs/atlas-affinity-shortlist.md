@@ -1,7 +1,7 @@
 # Sports to explore from a fan's favourites
 
 The [editorial comparison set](data/atlas-editorial-affinity.json) records
-11 sport pairs. Each pair has a shared trait, a meaningful difference and
+14 sport pairs. Each pair has a shared trait, a meaningful difference and
 references to the existing sport research. The three owner examples are
 covered. The polo comparison uses the Argentine outdoor rules and standard
 water polo. The American football comparison uses the NFL rules and rugby union.
@@ -25,3 +25,9 @@ approved mapping to production identities. Fan preference, recommendation
 quality, current fixtures and territorial watch availability each need
 separate evidence. The comparison stays scoped to the cited rulesets and
 programmes. Design owns the eventual controls and wording.
+
+## Additional guide comparisons
+
+- **Ice hockey and floorball.** Explain a goalie, substitution and the team’s stick play. Floorball’s indoor shoes and perforated ball change what a viewer should look for. The ice-hockey equipment example uses the NHL 2025–26 rulebook. [IFF sport guide](https://inside.floorball.sport/our-sport/this-is-floorball/) · [NHL puck rule 13.1](https://media.nhl.com/site/asset/public/ext/2025-26/2025-26Rules.pdf#page=36)
+- **Racquetball and squash.** Start with the shared front-wall return. Explain the squash tin and boundary line, and why a ceiling ball can be part of an IRF racquetball rally. [IRF court guide](https://www.internationalracquetball.com/about-racquetball/) · [World Squash rule 6.2](https://worldsquashofficiating.com/rules-of-squash/)
+- **Foil and épée.** Start with the point and scoring lights. For foil, explain the defined target and priority. For épée, show how whole-body target and the double-hit rule change the scoring. [FIE technical rules, December 2026, t.76–t.83 and t.89–t.94](https://static.fie.org/uploads/42/213753-Technical%20rules%20December%202026%20ang.pdf)

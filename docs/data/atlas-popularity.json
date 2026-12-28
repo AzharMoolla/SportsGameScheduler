@@ -308,6 +308,28 @@
       "retrievedAt": "2026-12-28",
       "methodologyUrl": "https://www.ibope.com/pt/noticias-e-recursos/pesquisa-do-ibope-vai-a-18-mil-lares-para-tracar-perfil-dos-mercados-de-tv",
       "useReview": "Scope limited to attributed research. Publisher redistribution and production reuse remain open."
+    },
+    "twoCirclesCH2026": {
+      "url": "https://twocircles.com/eu/articles/olympic-winter-games-in-focus-among-the-swiss-population/",
+      "quality": "research_publisher_survey_summary",
+      "requiredCredit": "Two Circles, Swiss sports fandom study",
+      "retrievedAt": "2026-12-28",
+      "methodologyUrl": "https://twocircles.com/eu/articles/olympic-winter-games-in-focus-among-the-swiss-population/",
+      "supplementalSources": [
+        "https://twocircles.com/gb/de/articles/olympische-winterspiele-im-fokus-der-schweizer-bevoelkerung/"
+      ],
+      "useReview": "Attributed research only. Production selector use remains open."
+    },
+    "sponsorNavigatorFI2026": {
+      "url": "https://www.biathlon.fi/2026/03/14/olympiamenestys-ja-kotikisat-siivittavat-ampumahiihdon-suosiota-nyt-on-hyva-hetki-aloittaa-harrastus/",
+      "quality": "local_federation_summary_of_market_survey",
+      "requiredCredit": "Sponsor Insight Finland, Sponsor Navigator 2026, reported by the Finnish Biathlon Association",
+      "retrievedAt": "2026-12-28",
+      "supplementalSources": [
+        "https://www.voice.fi/urheilu/he-ovat-suomalaisten-suosikkiurheilijat-tutkimuksen-mukaan",
+        "https://www.olympiakomitea.fi/en/current/news/study-the-olympic-team-is-finlands-most-popular-national-team/"
+      ],
+      "useReview": "Attributed ordinal research only. Original full tables and production use remain open."
     }
   },
   "sportInterest": [
@@ -2545,6 +2567,112 @@
       ],
       "reportedLead": "hockey",
       "caveat": "Sponsor is Canada Soccer. Exact other sport shares are unreported here. An additional 54% at-least-some-interest value comes from a different survey question."
+    },
+    {
+      "source": "twoCirclesCH2026",
+      "market": "CH",
+      "fieldwork": {
+        "status": "not dated in published summary"
+      },
+      "population": "Swiss resident respondents, aligned on age and gender",
+      "sampleSize": 1500,
+      "metric": "reported positive long-term connection",
+      "unit": "published percent of respondents",
+      "id": "ch-two-circles-sport-following-2026",
+      "rankScope": "four reported sport categories",
+      "observations": [
+        {
+          "subject": "soccer",
+          "value": 49
+        },
+        {
+          "subject": "winter_sports",
+          "value": 28,
+          "scope": "multi-sport group, not an individual discipline"
+        },
+        {
+          "subject": "tennis",
+          "value": 25
+        },
+        {
+          "subject": "ice_hockey",
+          "value": 24
+        }
+      ],
+      "caveat": "Partial category list. Shares apply to this source’s own followership question."
+    },
+    {
+      "source": "twoCirclesCH2026",
+      "market": "CH",
+      "fieldwork": {
+        "status": "not dated in published summary"
+      },
+      "population": "Swiss resident respondents, aligned on age and gender",
+      "sampleSize": 1500,
+      "metric": "reported positive long-term connection",
+      "unit": "published percent of respondents",
+      "id": "ch-two-circles-womens-football-competitions-2026",
+      "rankScope": "two women’s club competitions reported on the same basis",
+      "observations": [
+        {
+          "subject": "axa_womens_super_league",
+          "value": 8,
+          "scope": "Swiss domestic league"
+        },
+        {
+          "subject": "uefa_womens_champions_league",
+          "value": 8,
+          "scope": "European club tournament"
+        }
+      ],
+      "caveat": "Tie at the published precision. National-team figures, sport following and avidity are separate."
+    },
+    {
+      "source": "sponsorNavigatorFI2026",
+      "id": "fi-sponsor-navigator-sport-interest-2026",
+      "market": "FI",
+      "fieldwork": {
+        "startMonth": "2026-02",
+        "endMonth": "2026-03"
+      },
+      "population": "Finnish adult online respondents across 62 evaluated sports",
+      "sampleSizeApproximateMinimum": 3100,
+      "metric": "reported sport interest rank",
+      "unit": "ordinal rank only",
+      "rankScope": "six positions reported in public summaries",
+      "observations": [
+        {
+          "subject": "ice_hockey",
+          "value": null,
+          "order": 1
+        },
+        {
+          "subject": "athletics",
+          "value": null,
+          "order": 2
+        },
+        {
+          "subject": "skiing",
+          "value": null,
+          "order": 3
+        },
+        {
+          "subject": "biathlon",
+          "value": null,
+          "order": 4
+        },
+        {
+          "subject": "soccer",
+          "value": null,
+          "order": 5
+        },
+        {
+          "subject": "nordic_combined",
+          "value": null,
+          "order": 6
+        }
+      ],
+      "caveat": "The published summaries do not give percentage shares. Skiing keeps the publisher’s category. The Olympic Committee reports a separate national-team question."
     }
   ],
   "unresearchedSportsAreUnknown": true,

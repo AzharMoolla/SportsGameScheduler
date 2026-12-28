@@ -23,7 +23,10 @@ function upcomingEditionWork() {
   const section = benchmark.split(heading)[1]?.split(/^## /m)[0]
   if (!section) throw new Error('Missing upcoming events section in the Atlas research benchmark')
   const rows = [...section.matchAll(/^\| \[([^\]]+)\]\(([a-z0-9._#-]+)\) \| ([^|]+) \| [^|]+ \|\r?$/gm)]
-  if (!rows.length) throw new Error('The Atlas upcoming events section has no edition records')
+  const linkedRows = section.split(/\r?\n/).filter(line => line.startsWith('| [')).length
+  if (!rows.length || rows.length !== linkedRows || new Set(rows.map(([, , href]) => href)).size !== rows.length) {
+    throw new Error('Every upcoming Atlas edition needs one valid and unique link')
+  }
   return `<li><strong>Verify upcoming events and where to watch · ${number(rows.length)} recorded batches</strong>
     <p>Work in event-date order. Each batch records sources and coverage gaps for existing sport profiles.</p>
     <details><summary>Show edition research and market findings</summary><ul>
@@ -62,7 +65,7 @@ export function renderWorkQueue(scope, accepted, holds, release, plan) {
   <div class="panel">
     <div class="activityBand">
       <div><b>${number(scope.candidateCount)}</b> Sport candidates reviewed</div>
-      <div><b>${number(stages.firstReviewOnly + stages.followupUnresolved)}</b> Entries still to resolve</div>
+      <div><b>${number(stages.firstReviewOnly + stages.followupUnresolved)}</b> Sport identities still to resolve</div>
       <div><b>${number(stages.admittedWithDraft)}</b> Draft sport profiles<small>${number(release.fullyVerified)} fully verified</small></div>
     </div>
     <p>Check live issues first, then start with the first research item that can move. Each sport entry moves through review, drafting and verification. Aliases and formats can reuse an existing profile.</p>

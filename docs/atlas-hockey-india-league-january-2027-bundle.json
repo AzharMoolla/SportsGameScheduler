@@ -1,0 +1,447 @@
+{
+  "researchKey": "atlas-dec28-watch-field-hockey-early-2027",
+  "checkedAtUtc": "2026-12-28T08:33:34Z",
+  "purpose": "Research evidence only",
+  "identity": {
+    "sport": "Field hockey",
+    "profileId": "WIKI-247c8c6d233dbfa4",
+    "packId": "WIKI-D166",
+    "archiveSportId": "SP-0031",
+    "existingDossier": "docs/atlas-dossier-field-hockey.md"
+  },
+  "edition": {
+    "name": "Hero Hockey India League 2027",
+    "season": "2026–27",
+    "providerSeasonYear": "2026",
+    "host": "India",
+    "venue": {
+      "name": "Olympian Balbir Singh Senior International Hockey Stadium",
+      "providerVenueId": 286,
+      "city": "Mohali",
+      "subdivision": "Punjab",
+      "timeZone": "Asia/Kolkata",
+      "utcOffset": "+05:30"
+    },
+    "competitions": [
+      {
+        "key": "men",
+        "providerTournamentId": 1309,
+        "opens": "2027-01-03",
+        "ends": "2027-01-24",
+        "teamCount": 5,
+        "publishedMatchCount": 25,
+        "schedulePdf": "https://hockey-india.b-cdn.net/media/uploads/2026/12/MENS-HERO-HOCKEY-INDIA-LEAGUE-2027-1.pdf"
+      },
+      {
+        "key": "women",
+        "providerTournamentId": 1310,
+        "opens": "2027-01-03",
+        "ends": "2027-01-17",
+        "teamCount": 4,
+        "publishedMatchCount": 13,
+        "schedulePdf": "https://hockey-india.b-cdn.net/media/uploads/2026/12/WOMENS-HERO-HOCKEY-INDIA-LEAGUE-2027.pdf"
+      }
+    ],
+    "evidence": [
+      "https://hockeyindialeague.com/index.php/news/mohali-to-host-hero-hockey-india-league-2027-from-january-3-to-24-fixtures-announced",
+      "https://www.hockeyindialeague.com/matches"
+    ],
+    "status": "confirmed",
+    "fihFallback": "The active current HIL edition meets the assignment. FIH Pro League rights and fixtures were not promoted."
+  },
+  "fixturesScope": {
+    "from": "2027-01-03",
+    "through": "2027-01-09",
+    "coverage": "All 14 organizer-published fixtures through Jan 9, 8 men and 6 women",
+    "stage": "Group",
+    "ticker": "Official HIL match centre fixture links; 200 HTML verified for both opening buttons. Pre-event match-centre text does not establish future live commentary. Separate broadcast ticker or EPG programme unverified."
+  },
+  "scheduleSource": {
+    "provider": "Hockey India League",
+    "fixtureHub": "https://www.hockeyindialeague.com/matches",
+    "publicBrowserScript": "https://www.hockeyindialeague.com/hil-assets/js/view_files/calendar.js?v=1.0.4",
+    "endpoint": "https://www.hockeyindialeague.com/api/fixtures",
+    "method": "POST",
+    "publicReadOnlyQuery": {
+      "season_year": "2026"
+    },
+    "result": "200; returned 38 fixtures for 2026–27. Dates and IDs from official match centre feed, exact local offset and UTC derived.",
+    "corroboration": [
+      "https://hockeyindialeague.com/index.php/news/mohali-to-host-hero-hockey-india-league-2027-from-january-3-to-24-fixtures-announced",
+      "https://indiansportsdesk.com/hockey-india-league-2027-schedule-teams-results/"
+    ],
+    "notes": [
+      "HIL GC in the women’s match centre is the side called Ranchi (HIL) in the 21 December press release.",
+      "Women’s W1 and W4 have identical team pairings and separate official IDs.",
+      "The preliminary November six-men announcement was superseded by December’s definitive five-men competition."
+    ]
+  },
+  "fixtures": [
+    {
+      "matchId": 9144,
+      "tournamentId": 1310,
+      "matchNumber": "W1",
+      "competition": "women",
+      "stage": "Group",
+      "localStart": "2027-01-03T16:00:00+05:30",
+      "utcStart": "2027-01-03T10:30:00Z",
+      "venueId": 286,
+      "home": "APL Pipers",
+      "homeId": 1050,
+      "away": "HIL GC",
+      "awayId": 1092,
+      "officialMatchUrl": "https://www.hockeyindialeague.com/match-center/9144",
+      "programmeLinked": false
+    },
+    {
+      "matchId": 9119,
+      "tournamentId": 1309,
+      "matchNumber": "M1",
+      "competition": "men",
+      "stage": "Group",
+      "localStart": "2027-01-03T18:30:00+05:30",
+      "utcStart": "2027-01-03T13:00:00Z",
+      "venueId": 286,
+      "home": "Hyderabad Toofans",
+      "homeId": 1049,
+      "away": "APL Pipers",
+      "awayId": 1050,
+      "officialMatchUrl": "https://www.hockeyindialeague.com/match-center/9119",
+      "programmeLinked": false
+    },
+    {
+      "matchId": 9145,
+      "tournamentId": 1310,
+      "matchNumber": "W2",
+      "competition": "women",
+      "stage": "Group",
+      "localStart": "2027-01-04T16:00:00+05:30",
+      "utcStart": "2027-01-04T10:30:00Z",
+      "venueId": 286,
+      "home": "Hyderabad Toofans",
+      "homeId": 1049,
+      "away": "JSW Soorma Hockey Club",
+      "awayId": 1051,
+      "officialMatchUrl": "https://www.hockeyindialeague.com/match-center/9145",
+      "programmeLinked": false
+    },
+    {
+      "matchId": 9120,
+      "tournamentId": 1309,
+      "matchNumber": "M2",
+      "competition": "men",
+      "stage": "Group",
+      "localStart": "2027-01-04T18:30:00+05:30",
+      "utcStart": "2027-01-04T13:00:00Z",
+      "venueId": 286,
+      "home": "JSW Soorma Hockey Club",
+      "homeId": 1051,
+      "away": "Tamil Nadu Strikers",
+      "awayId": 1144,
+      "officialMatchUrl": "https://www.hockeyindialeague.com/match-center/9120",
+      "programmeLinked": false
+    },
+    {
+      "matchId": 9146,
+      "tournamentId": 1310,
+      "matchNumber": "W3",
+      "competition": "women",
+      "stage": "Group",
+      "localStart": "2027-01-05T16:00:00+05:30",
+      "utcStart": "2027-01-05T10:30:00Z",
+      "venueId": 286,
+      "home": "Hyderabad Toofans",
+      "homeId": 1049,
+      "away": "APL Pipers",
+      "awayId": 1050,
+      "officialMatchUrl": "https://www.hockeyindialeague.com/match-center/9146",
+      "programmeLinked": false
+    },
+    {
+      "matchId": 9121,
+      "tournamentId": 1309,
+      "matchNumber": "M3",
+      "competition": "men",
+      "stage": "Group",
+      "localStart": "2027-01-05T18:30:00+05:30",
+      "utcStart": "2027-01-05T13:00:00Z",
+      "venueId": 286,
+      "home": "Hyderabad Toofans",
+      "homeId": 1049,
+      "away": "Vedanta Kalinga Lancers",
+      "awayId": 1048,
+      "officialMatchUrl": "https://www.hockeyindialeague.com/match-center/9121",
+      "programmeLinked": false
+    },
+    {
+      "matchId": 9147,
+      "tournamentId": 1310,
+      "matchNumber": "W4",
+      "competition": "women",
+      "stage": "Group",
+      "localStart": "2027-01-06T16:00:00+05:30",
+      "utcStart": "2027-01-06T10:30:00Z",
+      "venueId": 286,
+      "home": "APL Pipers",
+      "homeId": 1050,
+      "away": "HIL GC",
+      "awayId": 1092,
+      "officialMatchUrl": "https://www.hockeyindialeague.com/match-center/9147",
+      "programmeLinked": false
+    },
+    {
+      "matchId": 9122,
+      "tournamentId": 1309,
+      "matchNumber": "M4",
+      "competition": "men",
+      "stage": "Group",
+      "localStart": "2027-01-06T18:30:00+05:30",
+      "utcStart": "2027-01-06T13:00:00Z",
+      "venueId": 286,
+      "home": "APL Pipers",
+      "homeId": 1050,
+      "away": "Tamil Nadu Strikers",
+      "awayId": 1144,
+      "officialMatchUrl": "https://www.hockeyindialeague.com/match-center/9122",
+      "programmeLinked": false
+    },
+    {
+      "matchId": 9148,
+      "tournamentId": 1310,
+      "matchNumber": "W5",
+      "competition": "women",
+      "stage": "Group",
+      "localStart": "2027-01-07T16:00:00+05:30",
+      "utcStart": "2027-01-07T10:30:00Z",
+      "venueId": 286,
+      "home": "JSW Soorma Hockey Club",
+      "homeId": 1051,
+      "away": "HIL GC",
+      "awayId": 1092,
+      "officialMatchUrl": "https://www.hockeyindialeague.com/match-center/9148",
+      "programmeLinked": false
+    },
+    {
+      "matchId": 9123,
+      "tournamentId": 1309,
+      "matchNumber": "M5",
+      "competition": "men",
+      "stage": "Group",
+      "localStart": "2027-01-07T18:30:00+05:30",
+      "utcStart": "2027-01-07T13:00:00Z",
+      "venueId": 286,
+      "home": "Hyderabad Toofans",
+      "homeId": 1049,
+      "away": "JSW Soorma Hockey Club",
+      "awayId": 1051,
+      "officialMatchUrl": "https://www.hockeyindialeague.com/match-center/9123",
+      "programmeLinked": false
+    },
+    {
+      "matchId": 9124,
+      "tournamentId": 1309,
+      "matchNumber": "M6",
+      "competition": "men",
+      "stage": "Group",
+      "localStart": "2027-01-08T18:30:00+05:30",
+      "utcStart": "2027-01-08T13:00:00Z",
+      "venueId": 286,
+      "home": "Vedanta Kalinga Lancers",
+      "homeId": 1048,
+      "away": "Tamil Nadu Strikers",
+      "awayId": 1144,
+      "officialMatchUrl": "https://www.hockeyindialeague.com/match-center/9124",
+      "programmeLinked": false
+    },
+    {
+      "matchId": 9149,
+      "tournamentId": 1310,
+      "matchNumber": "W6",
+      "competition": "women",
+      "stage": "Group",
+      "localStart": "2027-01-09T13:30:00+05:30",
+      "utcStart": "2027-01-09T08:00:00Z",
+      "venueId": 286,
+      "home": "Hyderabad Toofans",
+      "homeId": 1049,
+      "away": "HIL GC",
+      "awayId": 1092,
+      "officialMatchUrl": "https://www.hockeyindialeague.com/match-center/9149",
+      "programmeLinked": false
+    },
+    {
+      "matchId": 9125,
+      "tournamentId": 1309,
+      "matchNumber": "M7",
+      "competition": "men",
+      "stage": "Group",
+      "localStart": "2027-01-09T16:00:00+05:30",
+      "utcStart": "2027-01-09T10:30:00Z",
+      "venueId": 286,
+      "home": "Hyderabad Toofans",
+      "homeId": 1049,
+      "away": "APL Pipers",
+      "awayId": 1050,
+      "officialMatchUrl": "https://www.hockeyindialeague.com/match-center/9125",
+      "programmeLinked": false
+    },
+    {
+      "matchId": 9126,
+      "tournamentId": 1309,
+      "matchNumber": "M8",
+      "competition": "men",
+      "stage": "Group",
+      "localStart": "2027-01-09T18:30:00+05:30",
+      "utcStart": "2027-01-09T13:00:00Z",
+      "venueId": 286,
+      "home": "JSW Soorma Hockey Club",
+      "homeId": 1051,
+      "away": "Vedanta Kalinga Lancers",
+      "awayId": 1048,
+      "officialMatchUrl": "https://www.hockeyindialeague.com/match-center/9126",
+      "programmeLinked": false
+    }
+  ],
+  "viewing": {
+    "confirmed2027Markets": [],
+    "confirmed2027EditionRoutes": 0,
+    "confirmed2027ExactProgrammes": 0,
+    "publishedForMatches": [],
+    "india": {
+      "market": "IN",
+      "status": "rights_leads_only",
+      "coverage": "Men and women researched separately in the same official schedule. No season-specific technical coverage commitment or upcoming programme found for either.",
+      "findings": [
+        {
+          "provider": "Sony Sports Network",
+          "state": "announced_multi_season_rights_lead",
+          "mode": "linear TV",
+          "finding": "League’s December 2024 announcement names a three-year Sony agreement and gives channels for 2024–25. The current season would be the third if unchanged. Sony’s May 2026 company fact sheet names the property. Its 2027 channel, clock, exact feed and online availability remain unverified.",
+          "evidence": [
+            "https://hockeyindialeague.com/news/hil-sony-sports-network-signs-three-year-deal-to-telecast-hockey-india-league",
+            "https://www.sonypicturesnetworks.com/pdf/SPNI_Fact_Sheet_Company_Profile_May_2026.pdf#page=3",
+            "https://hockeyindialeague.com/index.php/news/hero-hockey-india-league-announces-restructured-ownership-and-commercial-model-to-strengthen-long-term-sustainability"
+          ]
+        },
+        {
+          "provider": "Doordarshan / Prasar Bharati",
+          "state": "reported_multi_season_rights_lead",
+          "mode": "linear TV",
+          "finding": "Economic Times reported a three-year nationwide arrangement at the 2024 relaunch and quotes Hockey India’s secretary general. The league’s public Prasar Bharati MoU names 2024–25. A 2027 DD Sports channel, clock or programme remains unverified.",
+          "evidence": [
+            "https://economictimes.indiatimes.com/articleshow/115868519.cms",
+            "https://www.hockeyindialeague.com/news/prasar-bharati-and-hockey-india-sign-mou-to-broadcast-hockey-india-league-2024-25",
+            "https://indiansportsdesk.com/hockey-india-league-2027-schedule-teams-results/"
+          ]
+        },
+        {
+          "provider": "Official HIL YouTube / Waves / SonyLIV",
+          "state": "unresolved_2027_digital",
+          "mode": "streaming",
+          "finding": "HIL’s 2025–26 release identifies league YouTube and Waves. The current official Where to Watch page references a January 2026 banner. No 2027 upcoming stream, provider catalogue, country entitlement, price or blackout confirmed. No SonyLIV carry-forward.",
+          "evidence": [
+            "https://hockeyindialeague.com/news/hockey-india-league-crosses-1-billion-social-media-views-marking-a-historic-milestone",
+            "https://www.hockeyindialeague.com/where-to-watch",
+            "https://indiansportsdesk.com/hockey-india-league-2027-schedule-teams-results/"
+          ]
+        }
+      ],
+      "channelDirectory": {
+        "state": "carriage_only",
+        "provider": "Tata Play Business",
+        "checkedList": "2026-12-24",
+        "channels": [
+          {
+            "name": "DD Sports",
+            "hd": 452,
+            "sd": 453
+          },
+          {
+            "name": "Sony Sports Ten 1",
+            "hd": 470,
+            "sd": 471
+          },
+          {
+            "name": "Sony Sports Ten 3 Hindi",
+            "hd": 475,
+            "sd": 476
+          }
+        ],
+        "finding": "Operator directory numbers for candidate linear services. The directory does not show scheduled Hockey India League content.",
+        "evidence": [
+          "https://www.tataplay.com/cms-assets/compliances/files/2026-12/Channel%20List_24122026.pdf"
+        ]
+      },
+      "additionalChecks": "Checked exact opening pairings, Hindi wording and broadcaster-domain lookups for both divisions."
+    },
+    "international": {
+      "territoriesChecked": [
+        "NL",
+        "BE",
+        "GB",
+        "AU",
+        "AR",
+        "US",
+        "CA"
+      ],
+      "state": "unresolved_2027_rights",
+      "findings": [
+        {
+          "markets": [
+            "NL"
+          ],
+          "finding": "Current participation reporting and general domestic hockey guide. No current programme or local rights award in checked evidence.",
+          "evidence": [
+            "https://www.hockey.nl/nieuws/hil-yibbi-jansen-geveild-voor-28000-euro-felice-albers-voor-25000",
+            "https://www.hockeychamps.nl/en/dossiers/watch-hockey"
+          ]
+        },
+        {
+          "markets": [
+            "AR"
+          ],
+          "finding": "Dated Argentine local coverage reports players and the opening date. It supplies no viewing route.",
+          "evidence": [
+            "https://canalshowsport.com.ar/con-la-presencia-de-jankunas-las-argentinas-que-afrontaran-la-hockey-india-league/"
+          ]
+        },
+        {
+          "markets": [
+            "BE",
+            "GB",
+            "AU",
+            "AR",
+            "US",
+            "CA",
+            "NL"
+          ],
+          "finding": "League published these markets in a historical 2025–26 YouTube audience report. No 2027 market listing or territorial rights guarantee found in current checks.",
+          "evidence": [
+            "https://hockeyindialeague.com/news/hockey-india-league-crosses-1-billion-social-media-views-marking-a-historic-milestone"
+          ]
+        }
+      ]
+    }
+  },
+  "release": {
+    "fixtures": "Candidate 14 metadata rows with independent edition verification",
+    "viewing": "Hold current provider and country-specific publication pending upcoming broadcaster, platform or league confirmation",
+    "suggestedRecheck": "Recheck opening-day programme metadata for both genders when Indian operators and HIL publish their January 3 listings"
+  },
+  "benchmarks": {
+    "startedAtUtc": "2026-12-28T08:29:17Z",
+    "collectedAtUtc": "2026-12-28T08:33:34Z",
+    "wallSecondsAtAssembly": 257,
+    "searchQueries": 46,
+    "searchCountBasis": "Individual submitted discovery queries. Excludes direct opens, find operations, and text-only HTTP reads.",
+    "fixtures": 14,
+    "seasonFixturesRead": 38,
+    "confirmedExactProgrammes": 0,
+    "confirmedEditionViewingMarkets": 0,
+    "playbackTests": 0,
+    "mediaDownloads": 0
+  },
+  "researchOnly": true,
+  "canonicalImportEligible": false,
+  "productPublishEligible": false
+}
