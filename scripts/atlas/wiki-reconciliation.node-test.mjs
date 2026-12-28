@@ -340,7 +340,7 @@ test('darts session times and regional carrier evidence stay at their verified s
   assert.equal(edition.marketMatrix.filter(row => row.testedPlayback).length, 0)
   const exactMarkets = edition.marketMatrix.filter(row => row.exactProviderSessionEvidence.length).map(row => row.market)
   assert.equal(exactMarkets.length, edition.counts.marketsWithExactProviderSessionEvidence)
-  assert.deepEqual(exactMarkets, ['AU', 'DE', 'GB', 'ID', 'IE', 'ZA'])
+  assert.deepEqual(exactMarkets, ['AU', 'DE', 'GB', 'ID', 'IE', 'JP', 'ZA'])
   for (const market of edition.marketMatrix) {
     for (const programme of market.programmeEvidence ?? []) {
       assert.ok(market.exactProviderSessionEvidence.includes(programme.sessionRef))
@@ -365,7 +365,12 @@ test('darts session times and regional carrier evidence stay at their verified s
   const evening = southAfrica.providerSessionDetail.windows.find(row => row.sessionRef === 'S30')
   assert.equal(Date.parse(evening.localFrom), Date.parse(sessions.get('S30').scheduledStartUtc))
   assert.equal(evening.localThrough.slice(0, 10), '2026-12-30')
-  assert.deepEqual(edition.marketMatrix.find(row => row.market === 'JP').exactProviderSessionEvidence, [])
+  const japan = edition.marketMatrix.find(row => row.market === 'JP')
+  assert.deepEqual(japan.exactProviderSessionEvidence, ['S35', 'S36'])
+  for (const listing of japan.programmeEvidence) {
+    assert.equal(Date.parse(sessions.get(listing.sessionRef).scheduledStartUtc) - Date.parse(listing.programmeStartUtc), 15 * 60_000)
+    assert.equal(listing.nativeServiceProgrammeId, null)
+  }
   const nigeria = edition.marketMatrix.find(row => row.market === 'NG')
   assert.deepEqual(nigeria.exactProviderSessionEvidence, [])
   assert.deepEqual(nigeria.conditionalLocalRoute.localStartLead.map(row => row.sessionRef), ['S25', 'S26'])

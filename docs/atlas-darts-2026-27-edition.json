@@ -35,7 +35,7 @@
     "advertisedBracketMatches": 127,
     "markets": 40,
     "marketsWithNamedEditionProvider": 22,
-    "marketsWithExactProviderSessionEvidence": 6,
+    "marketsWithExactProviderSessionEvidence": 7,
     "marketsWithTestedPlayback": 0
   },
   "sources": {
@@ -98,7 +98,8 @@
     "dec28NlGrid": "https://viaplay.com/nl-nl/sport/darts",
     "dec28NlReplay": "https://help.viaplay.com/nl/replay-rewind/",
     "deZattooDated": "https://zattoo.com/de/tv-tipps/sport/darts-wm-livestream",
-    "deSport1QuarterfinalEpg": "https://m.tvspielfilm.de/tv-programm/sendung/darts-pdc-darts-championship,6b11bbd8328b063a1f8870e7.html"
+    "deSport1QuarterfinalEpg": "https://m.tvspielfilm.de/tv-programm/sendung/darts-pdc-darts-championship,6b11bbd8328b063a1f8870e7.html",
+    "jpSpotvDatedRail": "https://www.spotvnow.jp/"
   },
   "sessions": [
     {
@@ -1248,7 +1249,10 @@
       "market": "JP",
       "announcedProvider": "SPOTV NOW",
       "pdctv": "general_notice_only",
-      "exactProviderSessionEvidence": [],
+      "exactProviderSessionEvidence": [
+        "S35",
+        "S36"
+      ],
       "countryServiceRoute": "https://www.spotvnow.jp/",
       "testedPlayback": false,
       "sourceRefs": [
@@ -1256,7 +1260,35 @@
         "jpSelectedCoverage",
         "jpService"
       ],
-      "programmeScope": "Selected edition matches including Japanese-player matches, semifinals and final. The exact December 29 evening session is open."
+      "programmeScope": "Selected edition matches including Japanese-player matches, semifinals and final. The exact December 29 evening session is open.",
+      "programmeEvidence": [
+        {
+          "sessionRef": "S35",
+          "channel": "SPOTV NOW Japan",
+          "localFrom": "2027-01-03T04:15:00+09:00",
+          "timezone": "Asia/Tokyo",
+          "programmeStartUtc": "2027-01-02T19:15:00Z",
+          "sourceRefs": [
+            "jpSpotvDatedRail",
+            "jpSelectedCoverage"
+          ],
+          "nativeServiceProgrammeId": null,
+          "note": "Provider homepage labels use 2026. The weekdays, Jan 3–4 timestamps, named stages, current rail context and SPOTV Japan announcement match the 2026/27 edition. First-party indexed rail shows both clocks; browser-readable direct text view is a generic site shell. No exact package tier, asset ID, other sessions, or inferred PDC TV exclusivity."
+        },
+        {
+          "sessionRef": "S36",
+          "channel": "SPOTV NOW Japan",
+          "localFrom": "2027-01-04T04:45:00+09:00",
+          "timezone": "Asia/Tokyo",
+          "programmeStartUtc": "2027-01-03T19:45:00Z",
+          "sourceRefs": [
+            "jpSpotvDatedRail",
+            "jpSelectedCoverage"
+          ],
+          "nativeServiceProgrammeId": null,
+          "note": "Provider homepage labels use 2026. The weekdays, Jan 3–4 timestamps, named stages, current rail context and SPOTV Japan announcement match the 2026/27 edition. First-party indexed rail shows both clocks; browser-readable direct text view is a generic site shell. No exact package tier, asset ID, other sessions, or inferred PDC TV exclusivity."
+        }
+      ]
     },
     {
       "market": "KE",
