@@ -22,6 +22,11 @@ Sent to Silbo Sports Design Workshop on December 28, 2026. The design deliverabl
 | [Darts](atlas-dossier-darts.md) | Tournament poster treatment, throw or board crop and a small board/throw icon appropriate to the existing selector. |
 | [Curling](atlas-dossier-curling.md) | Stone delivery or sweeping action and a compact silhouette that still reads on both themes. |
 | [Show jumping](atlas-dossier-show-jumping.md) and [dressage](atlas-dossier-dressage.md) | Shared equestrian library with separate action cues and individual identities. |
+| [Wheelchair rugby](atlas-dossier-wheelchair-rugby.md) | Paris 2024 action reference with creator and license. Lead with on-court tactics and wheelchair-specific rule illustrations. Use date-only January rounds for the calendar card. |
+| [Road bicycle racing](atlas-dossier-road-bicycle-racing.md) | Women’s racing action reference, a stage profile and a compact team or course visual. Test [three Adelaide stages](atlas-tour-down-under-women-2027-bundle.json) with different start and finish points. |
+| [Nine-ball](atlas-dossier-nine-ball.md) | Real championship action reference and a readable nine-ball/cue icon. Test separate [edition and table cards](atlas-nineball-taipei-2027-bundle.json) at the same venue. |
+| [Foil](atlas-dossier-foil.md) and [épée](atlas-dossier-epee.md) | Separate equipment and target-area diagrams based on the exact weapons. Use adult competition photo references for the visual system and [relocated junior editions](atlas-fie-junior-january-2027-bundle.json) for the timing and venue states. |
+| [Badminton](atlas-dossier-badminton.md) | Plan a scoring explainer that can change by season. The [2027 Malaysia Open](atlas-bwf-malaysia-open-2027-bundle.json) uses 3×15 and distinguishes scheduled sessions from individual court assignments. |
 
 Use existing ice-hockey art as the entry point for PWHL and Spengler Cup competition-page pilots. The first end-to-end pilot should include a familiar and a niche sport. Record the hero and card crop, small icon, fallback, alt text, creator, source, license and approved uses for each adopted asset. Reuse existing art before commissioning a variant. Begin with concepts and asset specifications. A reviewed Atlas dossier can support design work while release evidence is still open.
 

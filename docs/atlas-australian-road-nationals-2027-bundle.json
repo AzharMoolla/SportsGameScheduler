@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-28",
+  "deliverableId": "WIKI-D313",
+  "sportCandidateId": "WIKI-44f3c95884a74189",
+  "baselinePath": "docs/atlas-dossier-road-bicycle-racing.md",
+  "edition": {
+    "name": "2027 Westbridge Funds Road National Championships",
+    "organizer": "AusCycling",
+    "city": "Perth",
+    "region": "Western Australia",
+    "country": "AU",
+    "timeZone": "Australia/Perth",
+    "dateFromLocal": "2027-01-06",
+    "dateThroughLocal": "2027-01-10",
+    "uciRoadCompetitionId": "81290",
+    "uciRoadCompetitionUrl": "https://www.uci.org/competition-details/2027/ROA/81290",
+    "organizerEventUrl": "https://roadnationals.org.au/the-event",
+    "organizerScheduleUrl": "https://roadnationals.org.au/schedule",
+    "technicalGuideUrl": "https://admin.platform.auscycling.org.au/uploads/2027-road-nats-tech-guide-final-16-dec.pdf",
+    "technicalGuideSha256": "afc9bbd6c002dea7de57b529dc1855f313d6572715f705bf8aab80458a2d3c32",
+    "technicalGuidePages": 48,
+    "note": "Third consecutive Perth edition. The 2026 edition was also in Perth, January 7–11. The 2027 Launceston and Northern Tasmania Junior and Masters championship is separate."
+  },
+  "sourceAuthority": {
+    "clock": "All six AWST (+08:00) starts agree between October 10 provisional web timetable and December technical guide. ITT starts are first rider slot, to follow. Use later start order when released. UCI header gives edition, not individual clocks.",
+    "distance": "Preserve differing organiser numbers. No canonical distance selected when guide and site disagree. General ITT course source is https://roadnationals.org.au/the-event/time-trial; road course page says 13.6 km per lap.",
+    "results": "No actual starts, finish results or rider-level start orders verified."
+  },
+  "fixtures": [
+    {
+      "id": "roadnats-au:2027:itt:elite-women",
+      "discipline": "Individual time trial",
+      "raceClass": "Women Elite",
+      "startLocal": "2027-01-07T13:30:00+08:00",
+      "startUtc": "2027-01-07T05:30:00Z",
+      "venue": "Perth High Performance Centre, Mount Claremont, Bold Park circuit",
+      "sourceUrls": [
+        "https://roadnationals.org.au/schedule/time-trials",
+        "https://admin.platform.auscycling.org.au/uploads/2027-road-nats-tech-guide-final-16-dec.pdf#page=32"
+      ],
+      "startScope": "First category rider, to follow",
+      "classification": "UCI CN",
+      "laps": 3,
+      "lastStartLocal": "14:12",
+      "lastFinishEstimateLocal": "15:00",
+      "distanceKm": {
+        "technicalGuide": 29.3,
+        "scheduleWeb": 28.8,
+        "generalCourseWeb": 29.4
+      }
+    },
+    {
+      "id": "roadnats-au:2027:itt:elite-men",
+      "discipline": "Individual time trial",
+      "raceClass": "Men Elite",
+      "startLocal": "2027-01-07T14:40:00+08:00",
+      "startUtc": "2027-01-07T06:40:00Z",
+      "venue": "Perth High Performance Centre, Mount Claremont, Bold Park circuit",
+      "sourceUrls": [
+        "https://roadnationals.org.au/schedule/time-trials",
+        "https://admin.platform.auscycling.org.au/uploads/2027-road-nats-tech-guide-final-16-dec.pdf#page=32"
+      ],
+      "startScope": "First category rider, to follow",
+      "classification": "UCI CN",
+      "laps": 4,
+      "lastStartLocal": "15:39",
+      "lastFinishEstimateLocal": "16:32",
+      "distanceKm": {
+        "technicalGuide": 39.1,
+        "scheduleWeb": 38.4,
+        "generalCourseWeb": 39.2
+      }
+    },
+    {
+      "id": "roadnats-au:2027:criterium:elite-u23-women",
+      "discipline": "Criterium",
+      "raceClass": "Women Elite and U23",
+      "startLocal": "2027-01-08T16:35:00+08:00",
+      "startUtc": "2027-01-08T08:35:00Z",
+      "venue": "Northbridge street circuit, Perth",
+      "sourceUrls": [
+        "https://roadnationals.org.au/schedule/criteriums",
+        "https://admin.platform.auscycling.org.au/uploads/2027-road-nats-tech-guide-final-16-dec.pdf#page=37"
+      ],
+      "startScope": "Combined field, separate category results",
+      "classification": "AusCycling National Championship",
+      "durationMinutes": 60,
+      "finishLaps": 3,
+      "courseLapKm": 1.2,
+      "finishEstimateLocal": "17:40"
+    },
+    {
+      "id": "roadnats-au:2027:criterium:elite-men",
+      "discipline": "Criterium",
+      "raceClass": "Men Elite",
+      "startLocal": "2027-01-08T18:00:00+08:00",
+      "startUtc": "2027-01-08T10:00:00Z",
+      "venue": "Northbridge street circuit, Perth",
+      "sourceUrls": [
+        "https://roadnationals.org.au/schedule/criteriums",
+        "https://admin.platform.auscycling.org.au/uploads/2027-road-nats-tech-guide-final-16-dec.pdf#page=37"
+      ],
+      "startScope": "Scheduled race start",
+      "classification": "AusCycling National Championship",
+      "durationMinutes": 70,
+      "finishLaps": 3,
+      "courseLapKm": 1.2,
+      "finishEstimateLocal": "19:15"
+    },
+    {
+      "id": "roadnats-au:2027:road-race:elite-u23-women",
+      "discipline": "Road race",
+      "raceClass": "Women Elite and U23",
+      "startLocal": "2027-01-10T11:00:00+08:00",
+      "startUtc": "2027-01-10T03:00:00Z",
+      "venue": "Kings Park and Perth CBD circuit",
+      "sourceUrls": [
+        "https://roadnationals.org.au/schedule/road-races",
+        "https://admin.platform.auscycling.org.au/uploads/2027-road-nats-tech-guide-final-16-dec.pdf#page=40"
+      ],
+      "startScope": "Combined field, separate category results",
+      "classification": "UCI CN",
+      "laps": 8,
+      "firstFinishEstimateLocal": "13:45",
+      "lastFinishEstimateLocal": "14:00",
+      "distanceKm": {
+        "technicalGuide": 108,
+        "scheduleWeb": 109
+      }
+    },
+    {
+      "id": "roadnats-au:2027:road-race:elite-men",
+      "discipline": "Road race",
+      "raceClass": "Men Elite",
+      "startLocal": "2027-01-10T14:50:00+08:00",
+      "startUtc": "2027-01-10T06:50:00Z",
+      "venue": "Kings Park and Perth CBD circuit",
+      "sourceUrls": [
+        "https://roadnationals.org.au/schedule/road-races",
+        "https://admin.platform.auscycling.org.au/uploads/2027-road-nats-tech-guide-final-16-dec.pdf#page=40"
+      ],
+      "startScope": "Scheduled race start",
+      "classification": "UCI CN",
+      "laps": 13,
+      "firstFinishEstimateLocal": "18:40",
+      "lastFinishEstimateLocal": "19:00",
+      "distanceKm": {
+        "technicalGuide": 176,
+        "scheduleWeb": 177
+      }
+    }
+  ],
+  "separateProgramme": {
+    "para": {
+      "uciCompetitionUrl": "https://www.uci.org/competition-details/2027/PRD/81393",
+      "note": "Para UCI title says 2026 but event dates and URL say January 6–10 2027. Keep PRD classes separate from elite road categories.",
+      "timeTrialFirstCategoryStartLocal": "2027-01-07T09:30:00+08:00",
+      "roadRaceFirstCategoryStartLocal": "2027-01-09T06:30:00+08:00",
+      "clockScope": "Opening group clocks only"
+    },
+    "u23MenRoadRace": {
+      "startLocal": "2027-01-09T13:00:00+08:00",
+      "startUtc": "2027-01-09T05:00:00Z",
+      "venue": "Kings Park"
+    },
+    "other": "Family Ride, club races, other age groups, presentations and Gran Fondo have separate non-elite programme rows."
+  },
+  "watch": {
+    "market": "AU",
+    "provider": "SBS On Demand",
+    "access": "Free, Australian-only stream with verified SBS account.",
+    "rightsEvidence": [
+      "https://www.sbs.com.au/aboutus/2026/12/16/rev-up-for-summer-sbs-delivers-a-january-packed-with-world-class-sport/",
+      "https://www.sbs.com.au/sport/how-to-watch-road-cycling-national-championships",
+      "https://www.sbs.com.au/sport/topic/cycling",
+      "https://help.sbs.com.au/hc/en-au/articles/360002023895-Can-I-watch-or-download-SBS-On-Demand-content-outside-Australia",
+      "https://help.sbs.com.au/hc/en-au/articles/5698114022543-How-do-I-create-and-verify-my-SBS-On-Demand-account"
+    ],
+    "linearScope": "Pressroom lists SBS2 and SBS On Demand from Jan 8 and extended highlights on SBS. Generic guide says selected simulcasts. Exact linear channel-to-fixture mapping unverified.",
+    "programmeClockEvidence": "SBS public HTML programme metadata. National sports listing displays AEDT. Venue clocks use AWST. Current asset listings take priority over generic schedule text for programme bounds.",
+    "programmes": [
+      {
+        "name": "Criteriums",
+        "scope": "U23 Men, Elite/U23 Women and Elite Men",
+        "startsAtUtc": "2027-01-08T07:00:00Z",
+        "endsAtUtc": "2027-01-08T12:00:00Z",
+        "startsAtVenueLocal": "2027-01-08T15:00:00+08:00",
+        "endsAtVenueLocal": "2027-01-08T20:00:00+08:00",
+        "sourceUrl": "https://www.sbs.com.au/ondemand/sports-program/westbridge-funds-road-nationals-2027-criteriums-live-stream/2523676739856",
+        "notes": "Exact asset ends 23:00 AEDT. Generic SBS article shows 22:30 with no explicit timezone."
+      },
+      {
+        "name": "U23 Men's Road Race",
+        "scope": "U23 Men, separate race",
+        "startsAtUtc": "2027-01-09T05:00:00Z",
+        "endsAtUtc": "2027-01-09T09:00:00Z",
+        "startsAtVenueLocal": "2027-01-09T13:00:00+08:00",
+        "endsAtVenueLocal": "2027-01-09T17:00:00+08:00",
+        "sourceUrl": "https://www.sbs.com.au/ondemand/sports-program/westbridge-funds-road-nationals-2027-u23-mens-road-race-live-stream/2523679299820"
+      },
+      {
+        "name": "Elite and U23 Women's Road Race",
+        "scope": "Combined field",
+        "startsAtUtc": "2027-01-10T03:00:00Z",
+        "endsAtUtc": "2027-01-10T06:30:00Z",
+        "startsAtVenueLocal": "2027-01-10T11:00:00+08:00",
+        "endsAtVenueLocal": "2027-01-10T14:30:00+08:00",
+        "sourceUrl": "https://www.sbs.com.au/ondemand/sports-program/westbridge-funds-road-nationals-2027-elite-and-u23-womens-road-race-live-stream/2523679811763"
+      },
+      {
+        "name": "Elite Men's Road Race",
+        "scope": "Elite Men",
+        "startsAtUtc": "2027-01-10T07:00:00Z",
+        "endsAtUtc": "2027-01-10T11:30:00Z",
+        "startsAtVenueLocal": "2027-01-10T15:00:00+08:00",
+        "endsAtVenueLocal": "2027-01-10T19:30:00+08:00",
+        "sourceUrl": "https://www.sbs.com.au/ondemand/sports-program/westbridge-funds-road-nationals-2027-elite-mens-road-race-live-stream/2523679811778",
+        "notes": "Announced broadcast starts 10 minutes after the organiser's 14:50 AWST race start."
+      }
+    ],
+    "replayScope": "SBS promises replays and highlights after listed live broadcasts. Exact archive assets and expiry remain open."
+  },
+  "viewingHolds": [
+    {
+      "market": "AU",
+      "providers": [
+        "SBS On Demand",
+        "SBS",
+        "SBS2"
+      ],
+      "scope": "Elite ITT and Para categories",
+      "reason": "Generic guide says every race. Date-specific listings and same edition press release start from January 8. Elite ITT is January 7 and no dated ITT/Para programme was observed."
+    },
+    {
+      "market": "AU",
+      "providers": [
+        "Seven",
+        "7plus",
+        "Fox Sports",
+        "Kayo"
+      ],
+      "scope": "Current RoadNats",
+      "reason": "Seven is confirmed for separate Tour Down Under. Fox Sports and Kayo organiser evidence explicitly described 2026. No exact 2027 offer verified.",
+      "sourceUrls": [
+        "https://roadnationals.org.au/news/2026-guide",
+        "https://tourdownunder.com.au/blog-articles/santos-tour-down-under-to-remain-on-seven-network"
+      ]
+    },
+    {
+      "market": "outside AU",
+      "providers": [
+        "FloBikes",
+        "AusCycling official channels"
+      ],
+      "scope": "Current edition viewing",
+      "reason": "2026 guide names FloBikes international and AusCycling YouTube highlights. Public January 8–10 2027 FloBikes listings show another event, and no named 2027 international country offer or explicitly global stream was verified.",
+      "sourceUrls": [
+        "https://roadnationals.org.au/news/2026-guide",
+        "https://www.flobikes.com/events?date=2027-01-01"
+      ]
+    }
+  ],
+  "recheckTriggers": [
+    "Rider start lists are published",
+    "SBS adds exact time trial, Para, or linear-channel records",
+    "AusCycling posts dated international stream information"
+  ],
+  "playbackVerified": false,
+  "mediaAssetsRetrieved": false,
+  "published": false,
+  "imported": false,
+  "benchmark": {
+    "startedAtUtc": "2026-12-28T08:04:55Z",
+    "finishedAtUtc": "2026-12-28T08:11:00Z",
+    "elapsedWallSeconds": 365,
+    "searchQueries": 36,
+    "plannedPoints": 3,
+    "verifiedPoints": 3,
+    "outcome": "Six dual-source elite clocks and four dated Australian viewing programmes under the existing road-bicycle-racing deliverable.",
+    "additionalSportDossierCredit": false,
+    "tokensAvailable": false
+  },
+  "researchOnly": true,
+  "canonicalImportEligible": false,
+  "productPublishEligible": false
+}

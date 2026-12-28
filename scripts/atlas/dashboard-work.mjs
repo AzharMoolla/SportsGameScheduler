@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs'
+
 const number = value => value.toLocaleString('en-US')
 const escape = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;')
 const order = (a, b) => a.label.localeCompare(b.label, 'en') || a.candidateId.localeCompare(b.candidateId)
@@ -13,6 +15,21 @@ function sourceList(rows, batches) {
         <ul class="facetList">${entries.sort(order).map(row =>
           `<li><a href="data/atlas-wiki-${receipt}-first-review.json">${escape(row.label)}</a></li>`).join('')}</ul>`
     }).join('')}</details>`
+}
+
+function upcomingEditionWork() {
+  const benchmark = readFileSync(new URL('../../docs/atlas-wiki-benchmark.md', import.meta.url), 'utf8')
+  const heading = '## Upcoming events and country coverage'
+  const section = benchmark.split(heading)[1]?.split(/^## /m)[0]
+  if (!section) throw new Error('Missing upcoming events section in the Atlas research benchmark')
+  const rows = [...section.matchAll(/^\| \[([^\]]+)\]\(([a-z0-9._#-]+)\) \| ([^|]+) \| [^|]+ \|\r?$/gm)]
+  if (!rows.length) throw new Error('The Atlas upcoming events section has no edition records')
+  return `<li><strong>Verify upcoming events and where to watch · ${number(rows.length)} recorded batches</strong>
+    <p>Work in event-date order. Each batch records sources and coverage gaps for existing sport profiles.</p>
+    <details><summary>Show edition research and market findings</summary><ul>
+    ${rows.map(([, title, href, evidence]) =>
+      `<li><a href="${escape(href)}">${escape(title)}</a> · ${escape(evidence)}</li>`).join('')}
+    </ul></details><a href="atlas-wiki-benchmark.md#upcoming-events-and-country-coverage">Evidence and timings</a></li>`
 }
 
 export function renderWorkQueue(scope, accepted, holds, release, plan) {
@@ -52,6 +69,7 @@ export function renderWorkQueue(scope, accepted, holds, release, plan) {
     <ol class="workQueue">
       <li><strong>Check live jobs and drain the older fixture backlog</strong><p>Track first attempts and confirmed outcomes. Escalate stalled retries or fresh failures using the production receipts.</p><a href="atlas-operations-checkpoint.md">Latest operations check</a></li>
       <li><strong>Keep Supabase within the plan limits</strong><p>Compare egress and log ingestion after the billing reset. Check for repeat scans or crawler spikes before increasing refresh volume.</p><a href="atlas-operations-checkpoint.md#latest-usage-and-scheduled-refresh">Usage evidence</a></li>
+      ${upcomingEditionWork()}
 ${draftWork}${reviewWork}
       ${pendingVerification ? `<li><strong>Verify draft profiles for release · ${number(pendingVerification)}</strong><p>Check calendars, results, places, country-specific viewing, photo rights and the sport guide. Start with upcoming events and reuse verified evidence across the same edition.</p><p>${number(awaitingReview)} await review. ${number(release.withOpenGaps)} have a review with open evidence. ${release.stale ? number(release.stale) + ' changed since review.' : ''}</p><a href="atlas-wiki-benchmark.md#upcoming-events-and-country-coverage">Upcoming events and country coverage</a> · <a href="#batches">Find a draft by sport</a> · <a href="atlas-wiki-scope.md">Profile evidence and release checks</a></li>` : ''}
       ${holds.length ? `<li><strong>Reopen scope holds when new evidence appears · ${number(holds.length)}</strong><p>Revisit an entry when an organizer publishes its missing rules, event or results.</p><a href="data/atlas-wiki-followup-holds.json">See each open question and its sources</a></li>` : ''}
