@@ -1,0 +1,393 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-28",
+  "researchOnly": true,
+  "playbackTested": false,
+  "sportIdentity": "Alpine skiing WIKI-c3d70cacd8981791 / WIKI-D338 / SP-0477",
+  "event": {
+    "stableId": "AL-2027-62877",
+    "officialEventId": "62877",
+    "title": "Audi FIS Alpine Ski World Cup, Flachau women's night races",
+    "season": "2026–27",
+    "dates": [
+      "2027-01-04",
+      "2027-01-05"
+    ],
+    "venue": "Hermann Maier FIS World Cup Course, Flachau, Austria",
+    "hostTimezone": "Europe/Vienna",
+    "hostMarket": "AT",
+    "sources": [
+      {
+        "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62877&seasoncode=2027",
+        "role": "Verified FIS event page schedules both runs and references two race IDs."
+      },
+      {
+        "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/52257e4c-2837-402e-981e-ed21c4879e12.pdf",
+        "role": "FIS event program update 20 November 2026, exact sports starts from public PDF text."
+      },
+      {
+        "url": "https://www.skiweltcup-flachau.at/en/programme.html",
+        "role": "Organizer programme confirms all starts in venue time and distinguishes January 6 charity event."
+      }
+    ]
+  },
+  "fixtures": [
+    {
+      "raceId": "131654",
+      "codex": "5019",
+      "discipline": "GS",
+      "run": 1,
+      "competitionStart": {
+        "local": "2027-01-04T17:45:00+01:00",
+        "utc": "2027-01-04T16:45:00.000Z"
+      },
+      "source": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131654",
+      "nativeIdScope": "Race-level FIS ID, shared by both runs."
+    },
+    {
+      "raceId": "131654",
+      "codex": "5019",
+      "discipline": "GS",
+      "run": 2,
+      "competitionStart": {
+        "local": "2027-01-04T20:45:00+01:00",
+        "utc": "2027-01-04T19:45:00.000Z"
+      },
+      "source": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131654",
+      "nativeIdScope": "Race-level FIS ID, shared by both runs."
+    },
+    {
+      "raceId": "131655",
+      "codex": "5020",
+      "discipline": "SL",
+      "run": 1,
+      "competitionStart": {
+        "local": "2027-01-05T18:00:00+01:00",
+        "utc": "2027-01-05T17:00:00.000Z"
+      },
+      "source": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131655",
+      "nativeIdScope": "Race-level FIS ID, shared by both runs."
+    },
+    {
+      "raceId": "131655",
+      "codex": "5020",
+      "discipline": "SL",
+      "run": 2,
+      "competitionStart": {
+        "local": "2027-01-05T21:00:00+01:00",
+        "utc": "2027-01-05T20:00:00.000Z"
+      },
+      "source": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131655",
+      "nativeIdScope": "Race-level FIS ID, shared by both runs."
+    }
+  ],
+  "exactMarketProgrammes": [
+    {
+      "market": "AT",
+      "provider": "ORF 1",
+      "kind": "live linear programme",
+      "raceId": "131654",
+      "run": 1,
+      "starts": {
+        "local": "2027-01-04T17:40:00+01:00",
+        "utc": "2027-01-04T16:40:00.000Z"
+      },
+      "ends": {
+        "local": "2027-01-04T18:50:00+01:00",
+        "utc": "2027-01-04T17:50:00.000Z"
+      },
+      "source": "https://tv.orf.at/program/orf1/fisskiwelt4544.html"
+    },
+    {
+      "market": "DE",
+      "provider": "ZDFsportstudio / ZDF streaming",
+      "kind": "live stream editorial start",
+      "raceId": "131654",
+      "run": 1,
+      "starts": {
+        "local": "2027-01-04T17:45:00+01:00",
+        "utc": "2027-01-04T16:45:00.000Z"
+      },
+      "technicalAvailableFromUtc": "2027-01-04T16:35:00.000Z",
+      "source": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-ski-alpin-riesenslalom-frauen-1-lauf-flachau-4-januar-2027-100",
+      "note": "Parsed public ZDF startDate and editorialDate as UTC. availableFrom is a separate availability field; especially SL run 2, whose technical window opens 70 minutes earlier."
+    },
+    {
+      "market": "CZ",
+      "provider": "Česká televize iVysílání / ČT sport",
+      "kind": "dated iVysílání card and external sport-programme match",
+      "raceId": "131654",
+      "run": 1,
+      "starts": {
+        "local": "2027-01-04T17:35:00+01:00",
+        "utc": "2027-01-04T16:35:00.000Z"
+      },
+      "source": "https://www.ceskatelevize.cz/porady/15333815291-svetovy-pohar-v-alpskem-lyzovani/227471291232035/",
+      "mappingSource": "https://ski.climbeur.org/women/watch/",
+      "note": "Native card reads SP Rakousko and gives the play-from date and clock. Round and linear channel mapping comes from the cross-linked programme comparison."
+    },
+    {
+      "market": "US",
+      "provider": "Peacock / NBCSN for select subscribers",
+      "kind": "dated NBC Sports provider schedule",
+      "raceId": "131654",
+      "run": 1,
+      "starts": {
+        "local": "2027-01-04T11:45:00-05:00",
+        "utc": "2027-01-04T16:45:00.000Z"
+      },
+      "source": "https://www.nbcsports.com/olympics/news/how-to-watch-fis-alpine-skiing-world-cup-2026-27-season-broadcast-schedule",
+      "providerCard": "https://www.peacocktv.com/sports/womens-gs-flachau-run-1/d290a128-b4af-3c46-9b68-4cb475c09c7b"
+    },
+    {
+      "market": "AT",
+      "provider": "ORF 1",
+      "kind": "live linear programme",
+      "raceId": "131654",
+      "run": 2,
+      "starts": {
+        "local": "2027-01-04T20:40:00+01:00",
+        "utc": "2027-01-04T19:40:00.000Z"
+      },
+      "ends": {
+        "local": "2027-01-04T21:45:00+01:00",
+        "utc": "2027-01-04T20:45:00.000Z"
+      },
+      "source": "https://tv.orf.at/program/orf1/fisskiwelt4540.html"
+    },
+    {
+      "market": "DE",
+      "provider": "ZDFsportstudio / ZDF streaming",
+      "kind": "live stream editorial start",
+      "raceId": "131654",
+      "run": 2,
+      "starts": {
+        "local": "2027-01-04T20:45:00+01:00",
+        "utc": "2027-01-04T19:45:00.000Z"
+      },
+      "technicalAvailableFromUtc": "2027-01-04T19:35:00.000Z",
+      "source": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-ski-alpin-riesenslalom-frauen-2-lauf-flachau-4-januar-2027-100",
+      "note": "Parsed public ZDF startDate and editorialDate as UTC. availableFrom is a separate availability field; especially SL run 2, whose technical window opens 70 minutes earlier."
+    },
+    {
+      "market": "CZ",
+      "provider": "Česká televize iVysílání / ČT sport",
+      "kind": "dated iVysílání card and external sport-programme match",
+      "raceId": "131654",
+      "run": 2,
+      "starts": {
+        "local": "2027-01-04T20:35:00+01:00",
+        "utc": "2027-01-04T19:35:00.000Z"
+      },
+      "source": "https://www.ceskatelevize.cz/porady/15333815291-svetovy-pohar-v-alpskem-lyzovani/227471291232036/",
+      "mappingSource": "https://ski.climbeur.org/women/watch/",
+      "note": "Native card reads SP Rakousko and gives the play-from date and clock. Round and linear channel mapping comes from the cross-linked programme comparison."
+    },
+    {
+      "market": "US",
+      "provider": "Peacock / NBCSN for select subscribers",
+      "kind": "dated NBC Sports provider schedule",
+      "raceId": "131654",
+      "run": 2,
+      "starts": {
+        "local": "2027-01-04T14:45:00-05:00",
+        "utc": "2027-01-04T19:45:00.000Z"
+      },
+      "source": "https://www.nbcsports.com/olympics/news/how-to-watch-fis-alpine-skiing-world-cup-2026-27-season-broadcast-schedule",
+      "providerCard": "https://www.peacocktv.com/sports/womens-gs-flachau-run-2/7cc4f2e2-ec66-3517-a630-b136c1585552"
+    },
+    {
+      "market": "AT",
+      "provider": "ORF 1",
+      "kind": "live linear programme",
+      "raceId": "131655",
+      "run": 1,
+      "starts": {
+        "local": "2027-01-05T17:55:00+01:00",
+        "utc": "2027-01-05T16:55:00.000Z"
+      },
+      "ends": {
+        "local": "2027-01-05T19:15:00+01:00",
+        "utc": "2027-01-05T18:15:00.000Z"
+      },
+      "source": "https://tv.orf.at/program/orf1/fisskiwelt4552.html"
+    },
+    {
+      "market": "DE",
+      "provider": "ZDFsportstudio / ZDF streaming",
+      "kind": "live stream editorial start",
+      "raceId": "131655",
+      "run": 1,
+      "starts": {
+        "local": "2027-01-05T18:00:00+01:00",
+        "utc": "2027-01-05T17:00:00.000Z"
+      },
+      "technicalAvailableFromUtc": "2027-01-05T16:50:00.000Z",
+      "source": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-ski-alpin-slalom-frauen-1-lauf-flachau-5-januar-2027-100",
+      "note": "Parsed public ZDF startDate and editorialDate as UTC. availableFrom is a separate availability field; especially SL run 2, whose technical window opens 70 minutes earlier."
+    },
+    {
+      "market": "CZ",
+      "provider": "Česká televize iVysílání / ČT sport",
+      "kind": "dated iVysílání card and external sport-programme match",
+      "raceId": "131655",
+      "run": 1,
+      "starts": {
+        "local": "2027-01-05T17:50:00+01:00",
+        "utc": "2027-01-05T16:50:00.000Z"
+      },
+      "source": "https://www.ceskatelevize.cz/porady/15333815291-svetovy-pohar-v-alpskem-lyzovani/227471291232037/",
+      "mappingSource": "https://ski.climbeur.org/women/watch/",
+      "note": "Native card reads SP Rakousko and gives the play-from date and clock. Round and linear channel mapping comes from the cross-linked programme comparison."
+    },
+    {
+      "market": "US",
+      "provider": "Peacock / NBCSN for select subscribers",
+      "kind": "dated NBC Sports provider schedule",
+      "raceId": "131655",
+      "run": 1,
+      "starts": {
+        "local": "2027-01-05T12:00:00-05:00",
+        "utc": "2027-01-05T17:00:00.000Z"
+      },
+      "source": "https://www.nbcsports.com/olympics/news/how-to-watch-fis-alpine-skiing-world-cup-2026-27-season-broadcast-schedule",
+      "providerCard": null
+    },
+    {
+      "market": "AT",
+      "provider": "ORF 1",
+      "kind": "live linear programme",
+      "raceId": "131655",
+      "run": 2,
+      "starts": {
+        "local": "2027-01-05T20:55:00+01:00",
+        "utc": "2027-01-05T19:55:00.000Z"
+      },
+      "ends": {
+        "local": "2027-01-05T22:00:00+01:00",
+        "utc": "2027-01-05T21:00:00.000Z"
+      },
+      "source": "https://tv.orf.at/program/orf1/fisskiwelt4558.html"
+    },
+    {
+      "market": "DE",
+      "provider": "ZDFsportstudio / ZDF streaming",
+      "kind": "live stream editorial start",
+      "raceId": "131655",
+      "run": 2,
+      "starts": {
+        "local": "2027-01-05T21:00:00+01:00",
+        "utc": "2027-01-05T20:00:00.000Z"
+      },
+      "technicalAvailableFromUtc": "2027-01-05T18:50:00.000Z",
+      "source": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-ski-alpin-slalom-frauen-2-lauf-flachau-5-januar-2027-100",
+      "note": "Parsed public ZDF startDate and editorialDate as UTC. availableFrom is a separate availability field; especially SL run 2, whose technical window opens 70 minutes earlier."
+    },
+    {
+      "market": "CZ",
+      "provider": "Česká televize iVysílání / ČT sport",
+      "kind": "dated iVysílání card and external sport-programme match",
+      "raceId": "131655",
+      "run": 2,
+      "starts": {
+        "local": "2027-01-05T20:50:00+01:00",
+        "utc": "2027-01-05T19:50:00.000Z"
+      },
+      "source": "https://www.ceskatelevize.cz/porady/15333815291-svetovy-pohar-v-alpskem-lyzovani/227471291232038/",
+      "mappingSource": "https://ski.climbeur.org/women/watch/",
+      "note": "Native card reads SP Rakousko and gives the play-from date and clock. Round and linear channel mapping comes from the cross-linked programme comparison."
+    },
+    {
+      "market": "US",
+      "provider": "Peacock / NBCSN for select subscribers",
+      "kind": "dated NBC Sports provider schedule",
+      "raceId": "131655",
+      "run": 2,
+      "starts": {
+        "local": "2027-01-05T15:00:00-05:00",
+        "utc": "2027-01-05T20:00:00.000Z"
+      },
+      "source": "https://www.nbcsports.com/olympics/news/how-to-watch-fis-alpine-skiing-world-cup-2026-27-season-broadcast-schedule",
+      "providerCard": null
+    }
+  ],
+  "otherProgrammes": [
+    {
+      "provider": "FIS TV",
+      "raceId": "131654",
+      "run": 1,
+      "starts": {
+        "local": "2027-01-04T17:45:00+01:00",
+        "utc": "2027-01-04T16:45:00.000Z"
+      },
+      "url": "https://watch.fis-ski.com/en/event/ott_event/KYqd2bKksV0xvwQj4O9eN",
+      "territorialStatus": "held; event card has no territory verification in this pass"
+    },
+    {
+      "provider": "FIS TV",
+      "raceId": "131654",
+      "run": 2,
+      "starts": {
+        "local": "2027-01-04T20:45:00+01:00",
+        "utc": "2027-01-04T19:45:00.000Z"
+      },
+      "url": "https://watch.fis-ski.com/en/event/ott_event/MWfFWjWpNlcIwjyX8pDnN",
+      "territorialStatus": "held; event card has no territory verification in this pass"
+    },
+    {
+      "provider": "FIS TV",
+      "raceId": "131655",
+      "run": 1,
+      "starts": {
+        "local": "2027-01-05T18:00:00+01:00",
+        "utc": "2027-01-05T17:00:00.000Z"
+      },
+      "url": "https://watch.fis-ski.com/en/event/ott_event/null",
+      "territorialStatus": "held; event card has no territory verification in this pass"
+    },
+    {
+      "provider": "FIS TV",
+      "raceId": "131655",
+      "run": 2,
+      "starts": {
+        "local": "2027-01-05T21:00:00+01:00",
+        "utc": "2027-01-05T20:00:00.000Z"
+      },
+      "url": "https://watch.fis-ski.com/en/event/ott_event/OvmjPgpDhIbRphx1rNiX-",
+      "territorialStatus": "held; event card has no territory verification in this pass"
+    }
+  ],
+  "secondaryLeads": [
+    {
+      "market": "CH",
+      "provider": "SRF zwei",
+      "scope": "SRF's press report names the live January 5 women's night slalom from 17:45 CET by reference to the preceding day of the January 6 challenge. The press report labels January 6 with an inconsistent weekday. Exact episode card and other runs held.",
+      "url": "https://medien.srf.ch/-/%C2%ABhermann-maier-star-challenge-2027%C2%BB-mit-melanie-oesch-bruno-kernen-sonja-nef-und-vielen-mehr-1"
+    },
+    {
+      "market": "FR and French-speaking CH",
+      "provider": "Eurosport 1 and RTS 2",
+      "scope": "Third-party January 4 Giant Slalom listing gives live 20:30 and 20:35 CET respectively. No first-party card attached.",
+      "url": "https://tv-programme.com/ski-coupe-du-monde-feminine-de-ski-alpin-sport/epreuve-de-flachau-e1186951"
+    },
+    {
+      "market": "CZ",
+      "provider": "Eurosport 1 / HBO Max",
+      "scope": "Secondary public listing gives all four and links provider cards; this receipt uses native ČT links for its verified records and does not open HBO Max.",
+      "url": "https://ski.climbeur.org/women/watch/"
+    }
+  ],
+  "verificationNotes": [
+    "Queue already covers Italy's Val di Fassa and Bormio ski mountaineering. Flachau women's alpine races are separate and had no edition row.",
+    "The U.S. Ski & Snowboard search snapshot has January 5 Peacock entries at 11:45 and 14:45 ET, 15 minutes earlier than NBC Sports. Direct schedule returned a block. NBC editorial provider schedule is retained with the exact named times and no inferred two-start conflict resolution. January 4 matches both sources.",
+    "January 6 charity event and studio programmes excluded from competitive scope. FIS TV territory, January 5 FIS TV run 1 card, and primary FR/IT/CA/GB listings remain held."
+  ],
+  "benchmark": {
+    "startedUtc": "2026-12-28T10:35:12.099Z",
+    "searchPhrases": 39,
+    "method": "Work queue deduplication, official FIS event plus native result references and text programme, organizer event verification, then direct dated broadcaster pages and publication clock reconciliation.",
+    "savedUtc": "2026-12-28T10:38:09.501Z",
+    "elapsedSeconds": 177.4
+  },
+  "publicationEligible": false
+}

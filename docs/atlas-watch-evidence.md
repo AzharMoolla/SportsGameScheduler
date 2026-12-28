@@ -53,6 +53,8 @@ Tests load the actual `docs/atlas-viewing-research-01.json` with its recorded so
 
 All six retain empty current verified-destination lists and productionImportEligible=false. No historical row is transferred to a future edition.
 
+The [January Spain Liga Femenina Endesa case](atlas-lf-endesa-round16-2027-bundle.json) adds eight exact Movistar programme listings. The strict offline resolver keeps them as Spanish announcements and returns unknown territory for a German home-market comparison. The provider’s travel rule concerns users subscribed in Spain. It does not establish a German domestic package. The test also verifies the same dated live listings leave replay coverage open. [Movistar service and travel FAQ](https://www.movistarplus.es/preguntas-frecuentes)
+
 ## Validation and acceptance
 
 Run `node --test scripts/atlas/watch-evidence.node-test.mjs`. Five tests verify positive synthetic evidence; exact subject/market and inclusive local-date windows; blacklist/expiry precedence; another broadcaster surviving a platform-specific blackout; stale/malformed source observations; replay/subnational uncertainty; unsafe URLs/private output; and all six actual research outcomes.

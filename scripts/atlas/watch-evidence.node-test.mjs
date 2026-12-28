@@ -50,6 +50,34 @@ test('six actual research observations remain future announcements or held',()=>
   console.log('Actual research states:',states.map(r=>r.observations[0]?.state||r.state).join(', '))
 })
 
+test('dated Movistar listings do not grant German home-market or replay availability', () => {
+  const bundle = JSON.parse(readFileSync(new URL('../../docs/atlas-lf-endesa-round16-2027-bundle.json', import.meta.url)))
+  const observedAt = '2026-12-28T10:40:00Z'
+  const observedNow = Date.parse(observedAt)
+  const fixtures = bundle.fixtures
+  assert.equal(fixtures.length, 8)
+  for (const fixture of fixtures) {
+    const listing = fixture.watch.find(item => item.provider === 'Movistar Plus+')
+    assert.ok(listing?.publisherProgrammeId)
+    const subject = {kind:'event',researchRef:'feb:' + fixture.nativeId}
+    const offer = {
+      observationId: 'movistar:' + listing.publisherProgrammeId,
+      subject, sourceType:'official_broadcaster', sourceUrl:listing.programmeUrl, observedAt,
+      territory:{includedMarkets:['ES'],subnationalRestrictions:'unknown'},
+      contentKinds:['live'], announcementStatus:'official_announcement_verified',
+      eventLocalStartDate:'2027-01-03',eventLocalEndDateInclusive:'2027-01-03',
+    }
+    const request = {eventRef:subject.researchRef,market:'ES',contentKind:'live',asOfLocalDate:'2026-12-28'}
+    const announced = resolveWatchEvidence([offer],request,{now:observedNow})
+    assert.equal(announced.observations[0].state,'announcement_future')
+    assert.deepEqual(announced.destinations,[])
+    const abroad = resolveWatchEvidence([offer],{...request,market:'DE'},{now:observedNow})
+    assert.equal(abroad.observations[0].reason,'territory_unknown_or_not_evidenced')
+    const replay = resolveWatchEvidence([offer],{...request,contentKind:'replay'},{now:observedNow})
+    assert.equal(replay.observations[0].reason,'content_kind_not_evidenced')
+  }
+})
+
 test('exact pinned QA94 CN counterexample requires separate country service proof',()=>{
   const {integrationCounterexample:c}=JSON.parse(readFileSync(new URL('../../docs/atlas-viewer-watch-markets-validation-94.json',import.meta.url)))
   const out=resolveWatchEvidence(c.rows,c.query,c.options)
