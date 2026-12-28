@@ -341,3 +341,14 @@ unknowns and cannot serve as a rights or playback count.
 
 Search phrases count the requests issued. Wall time includes research and
 receipt preparation. The samples measure research output and source reuse.
+
+| December 28 follow-up scope sample | Candidates | Wall time | Search phrases | Result |
+| --- | ---: | ---: | ---: | --- |
+| Orienteering, wheels and skating | 15 | 5m30s | 24 | Six admissions, seven nested, two holds. Eight exact first-review links reused. |
+| Court codes, basketball and polo | 16 | 8m15s | 92 | Nine admissions, one profile reuse, three nested and three holds after lead review. |
+| First animal-event group | 13 | 4m25s | 81 | Six admissions, four nested and three holds. |
+
+The five bat-and-ball drafts took 1m48s and reused 21 exact links. Six wheels
+and skating drafts took 3m with six new search phrases. Nine court and polo
+drafts took 4m53s with 33 phrases. The six animal profiles took 3m22s,
+with ten phrases and 23 reused scope URLs.

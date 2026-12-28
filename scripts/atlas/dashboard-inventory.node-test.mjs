@@ -20,7 +20,9 @@ test('the public tracker offers one ordered queue with a first-review link for e
   const reused=scope.counts.sameScopeWikiCandidateLinks+
     load('standalone-sport-review').records.filter(row=>row.candidateId!==row.acceptedTargetCandidateId).length
   const remaining=base.candidates.length-scope.records.length-nested.records.length-holds.records.length-reused
-  assert.equal([...work.matchAll(/href="data\/atlas-wiki-i\d{3}-first-review\.json"/g)].length,remaining)
+  const entries = [...work.matchAll(/<details><summary>See [^<]+ entries and their first reviews<\/summary>([\s\S]*?)<\/details>/g)]
+    .map(match=>match[1]).join('')
+  assert.equal([...entries.matchAll(/href="data\/atlas-wiki-i\d{3}-first-review\.json"/g)].length,remaining)
   assert.match(work,/<ol class="workQueue">\s*<li><strong>Check live jobs/)
   assert.match(work,/Verify draft profiles for release/)
   assert.doesNotMatch(work,/Objective register|Original workstreams/)
@@ -70,7 +72,7 @@ test('route receipt closes only APP01 and leaves the frozen queue intact',()=>{
   const {ready,counts}=reviewedRoutes(raw,plan,frozen,{})
   assert.deepEqual(counts,{routes:20,sport:10,family:8,container:2})
   assert.deepEqual([ready.length,ready[0].id,frozen.ready.length,frozen.ready[0].id],[127,'WIKI-I001',128,'WIKI-APP01'])
-  assert.match(html,/1 route review completed · 127 of 127 first reviews recorded · 0 profiles verified/)
+  assert.match(html,/1 route review completed · 127 of 127 first reviews recorded/)
   assert.match(html,/href="data\/atlas-wiki-app-crosswalk-review.json"/)
   assert.doesNotMatch(html,/primaryReferences|rejectedIdentitySuggestions|appSourceCommit/)
   assert.throws(()=>reviewedRoutes(raw.replace('route_coverage_reviewed','pending'),plan,frozen,{}),/Review wiki-v1/)

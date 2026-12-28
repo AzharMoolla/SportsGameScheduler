@@ -23,7 +23,8 @@ Research candidate WIKI-2d716089fe523087 · Objective WIKI-D367 · Reviewed 2026
 
 | Market | Viewing evidence |
 | --- | --- |
-| All 40 markets | No exact territorial entitlement or playback confirmed in the initial panel. Host Switzerland is outside this panel. The SRF 1/App evidence is kept for Switzerland with the August 31, 2025 edition. |
+| CH | SRF 1 and the SRF Sport app announced the August 31, 2025 final live. Current replay availability and expiry remain open. [SRF announcement](https://www.srf.ch/sport/mehr-sport/schwingen/steinstossen-am-esaf-hutmacher-bricht-in-der-quali-21-jaehrigen-rekord) |
+| Other 39 initial markets | No exact territorial entitlement or playback confirmed. |
 
 ## Refresh and reuse
 

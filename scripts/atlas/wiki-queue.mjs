@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
+import { dossierReviewSummary } from './dossier-review.mjs'
 
 const load = part => JSON.parse(readFileSync(new URL('../../docs/data/atlas-wiki-'+part+'.json', import.meta.url), 'utf8'))
 
@@ -128,5 +129,11 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
         : { counts: queue.counts, packs: queue.actionable }
   }
   if (!result) throw new Error('Unknown dossier pack: '+filter)
+  if (filter === '--scope' || result.counts) {
+    const release = dossierReviewSummary(plan, acceptance, file =>
+      readFileSync(new URL('../../docs/' + file, import.meta.url), 'utf8'))
+    if (result.counts) result.counts.fullyVerifiedDossiers = release.fullyVerified
+    result.dossierReleaseReview = release
+  }
   console.log(JSON.stringify(result, null, 2))
 }

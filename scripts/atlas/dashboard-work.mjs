@@ -10,7 +10,7 @@ function sourceList(rows) {
     }).join('')}</ul></details>` : ''
 }
 
-export function renderWorkQueue(scope, accepted, holds) {
+export function renderWorkQueue(scope, accepted, holds, release) {
   const { stages } = scope
   const groups = [
     ['discipline_candidate', 'Decide which disciplines need their own profile', 'Check governing rules and an exact competition. Reuse the existing profile when the scope matches.'],
@@ -32,14 +32,15 @@ export function renderWorkQueue(scope, accepted, holds) {
   const draftWork = needsDraft.length ? `<li><strong>Draft approved sports · ${number(needsDraft.length)}</strong>
     <p>Use the first review and the profile evidence requirements.</p><ul class="facetList">${needsDraft.map(row =>
       `<li><a href="${escape(row.firstReview)}">${escape(row.researchTitle ?? row.label)}</a></li>`).join('')}</ul></li>` : ''
-  const pendingVerification = stages.admittedWithDraft - accepted.counts.fullyVerifiedDossiers
+  const pendingVerification = stages.admittedWithDraft - release.fullyVerified
+  const awaitingReview = stages.admittedWithDraft - release.reviewed - release.stale
   return `<section id="work" aria-labelledby="workTitle">
   <div class="sectionhead"><h2 id="workTitle">Work queue</h2></div>
   <div class="panel">
     <div class="activityBand">
       <div><b>${number(scope.candidateCount)}</b> Sport entries reviewed once</div>
       <div><b>${number(stages.firstReviewOnly + stages.followupUnresolved)}</b> Entries still to resolve</div>
-      <div><b>${number(stages.admittedWithDraft)}</b> Draft sport profiles<small>${number(accepted.counts.fullyVerifiedDossiers)} fully verified</small></div>
+      <div><b>${number(stages.admittedWithDraft)}</b> Draft sport profiles<small>${number(release.fullyVerified)} fully verified</small></div>
     </div>
     <p>Check live issues first, then start with the first research item that can move. Each sport entry moves through review, drafting and verification. Aliases and formats can reuse an existing profile.</p>
     <ol class="workQueue">
@@ -47,7 +48,7 @@ export function renderWorkQueue(scope, accepted, holds) {
       <li><strong>Keep Supabase within the plan limits</strong><p>Compare egress and log ingestion after the billing reset. Check for repeat scans or crawler spikes before increasing refresh volume.</p><a href="atlas-operations-checkpoint.md#usage">Usage evidence</a></li>
 ${draftWork}${reviewWork}
       ${holds.length ? `<li><strong>Resolve documented evidence gaps · ${number(holds.length)}</strong><p>Revisit these entries when an organizer publishes the missing rules, event or results.</p><a href="data/atlas-wiki-followup-holds.json">See each open question and its sources</a></li>` : ''}
-      ${pendingVerification ? `<li><strong>Verify draft profiles for release · ${number(pendingVerification)}</strong><p>Check calendars, results, places, country-specific viewing, photo rights and the sport guide. Start with upcoming events and reuse verified evidence across the same edition.</p><a href="#batches">Find a draft by sport</a> · <a href="atlas-wiki-scope.md">Profile evidence and release checks</a></li>` : ''}
+      ${pendingVerification ? `<li><strong>Verify draft profiles for release · ${number(pendingVerification)}</strong><p>Check calendars, results, places, country-specific viewing, photo rights and the sport guide. Start with upcoming events and reuse verified evidence across the same edition.</p><p>${number(awaitingReview)} await review. ${number(release.withOpenGaps)} have a review with open evidence. ${release.stale ? number(release.stale) + ' changed since review.' : ''}</p><a href="#batches">Find a draft by sport</a> · <a href="atlas-wiki-scope.md">Profile evidence and release checks</a></li>` : ''}
       <li><strong>Add cleared sports and calendars in small batches</strong><p>Match each sport and fixture to its existing database record first. Check source terms, refresh cadence and request budgets before turning on a feed.</p><a href="atlas-refresh-policy.md">Refresh policy</a> · <a href="other-sports-source-map.md">Candidate calendars</a></li>
       <li><strong>Use verified evidence in discovery and social</strong><p>Review audience comparisons before using them in the daily roundup. Validate related-sport suggestions and the live-event location data for the design team.</p><a href="atlas-popularity.md">Audience evidence</a> · <a href="atlas-affinity-primary-rules-20261227.md">Related sports</a> · <a href="atlas-globe-data-contract.md">Globe data</a></li>
     </ol>
