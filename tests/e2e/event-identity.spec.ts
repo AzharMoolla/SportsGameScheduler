@@ -13,7 +13,8 @@ test('a fresh legacy event link reads only the alias and its canonical details',
     if (table === 'events' && (id || url.searchParams.get('canonical_event_id') === 'not.is.null')) {
       fixtureReads.push(id ?? 'alias directory')
     }
-    if (['event_competitors', 'broadcasts', 'event_bouts'].includes(table) && url.searchParams.get('event_id')) {
+    const eventFilter = url.searchParams.get('event_id')
+    if (['event_competitors', 'broadcasts', 'event_bouts', 'watch_links'].includes(table) && eventFilter && eventFilter !== 'is.null') {
       fixtureReads.push(table)
     }
     if (table !== 'events' || !id) return route.fulfill({ json: [] })
@@ -22,11 +23,18 @@ test('a fresh legacy event link reads only the alias and its canonical details',
       id: canonical, canonical_event_id: null, title: 'Canonical match', status: 'scheduled',
       starts_at: '2027-01-07T20:00:00Z', starts_at_tbd: false, metadata: {},
       sports: { key: 'hockey' }, event_bouts: [], broadcasts: [],
+      watch_links: url.searchParams.get('select')?.includes('watch_links(') ? [{
+        provider_key: 'test-provider', label: 'Official match stream', event_id: canonical,
+        league_id: null, country_codes: [], sport_keys: ['hockey'], link_kind: 'official',
+        url: 'https://watch.example.test/match', priority: 1,
+        watch_providers: { key: 'test-provider', name: 'Official TV', direct_url: 'https://watch.example.test/', priority: 1 },
+      }] : undefined,
       event_competitors: [{ role: 'home', competitors: { id: alias, name: 'Home side', kind: 'team' } }],
     }] })
   })
   await page.goto(`/events/${alias}`)
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Canonical match')
+  await expect(page.getByRole('link', { name: 'Official match stream' })).toHaveAttribute('href', 'https://watch.example.test/match')
   expect(fixtureReads).toEqual([`eq.${alias}`, `eq.${canonical}`])
 })
 
