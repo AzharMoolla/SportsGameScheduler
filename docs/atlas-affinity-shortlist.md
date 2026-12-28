@@ -1,7 +1,7 @@
 # Sports to explore from a fan's favourites
 
 The [editorial comparison set](data/atlas-editorial-affinity.json) records
-16 sport pairs. Each pair has a shared trait, a meaningful difference and
+22 sport pairs. Each pair has a shared trait, a meaningful difference and
 references to the existing sport research. The three owner examples are
 covered. The polo comparison uses the Argentine outdoor rules and standard
 water polo. The American football comparison uses the NFL rules and rugby union.
@@ -38,3 +38,5 @@ programmes. Design owns the eventual controls and wording.
 ### Regional and discipline comparisons
 
 The shortlist now includes ice hockey with box lacrosse, basketball with roller basketball, bandy with Rinkball, and snowshoe running with cross-country skiing. Each pair names the shared viewing cues and a difference in equipment, surface or playing rules. [Comparison records](data/atlas-editorial-affinity.json)
+
+Standard netball and indoor korfball share passing to an elevated target. Their different scoring roles give a useful first-watch cue. Indoor volleyball and Nigerian school Loofball share a net-return rhythm while using different contacts. The site prototype can surface those comparisons without changing a viewer’s choices or ranking the sports by popularity. [Comparison records](data/atlas-editorial-affinity.json)
