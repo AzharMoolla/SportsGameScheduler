@@ -1,3 +1,4 @@
+import { effectiveTimeZone } from './civil-time.ts'
 import { ALERT_KIND_COPY, normalizeAlertKind, type AlertCopy, type AlertCopyEvent, type AlertKind } from './alert-copy.ts'
 import { emailButton, escapeEmailHtml as escapeHtml, renderEmailShell, safeEmailUrl } from './email-shell.ts'
 
@@ -130,9 +131,10 @@ export function formatAlertStart(startsAt: string | null | undefined, timezone: 
     return { day, time: 'Time TBD', zone: '', timezone: 'Date only', full: `${day}, time to be confirmed` }
   }
   try {
-    const day = new Intl.DateTimeFormat('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: timezone }).format(date)
-    const time = new Intl.DateTimeFormat('en-US', { hour: 'numeric', minute: '2-digit', hour12: hour12 ?? undefined, timeZone: timezone }).format(date)
-    const zone = new Intl.DateTimeFormat('en-US', { timeZoneName: 'short', timeZone: timezone }).formatToParts(date).find(part => part.type === 'timeZoneName')?.value ?? timezone
+    const displayZone = effectiveTimeZone(timezone, date)
+    const day = new Intl.DateTimeFormat('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: displayZone }).format(date)
+    const time = new Intl.DateTimeFormat('en-US', { hour: 'numeric', minute: '2-digit', hour12: hour12 ?? undefined, timeZone: displayZone }).format(date)
+    const zone = new Intl.DateTimeFormat('en-US', { timeZoneName: 'short', timeZone: displayZone }).formatToParts(date).find(part => part.type === 'timeZoneName')?.value ?? timezone
     return { day, time, zone, timezone, full: `${day}, ${time} ${zone}` }
   } catch {
     return { day: 'UTC', time: date.toUTCString(), zone: 'UTC', timezone: 'UTC', full: date.toUTCString() }

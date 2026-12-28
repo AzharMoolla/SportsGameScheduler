@@ -1,3 +1,4 @@
+import { effectiveTimeZone } from '../../supabase/functions/_shared/civil-time'
 import {
   ArrowRight,
   ChevronLeft,
@@ -252,10 +253,11 @@ export function GlobalEventBoard({ events }: { events: SpotlightEvent[] }) {
   }
   function when(value?: string | null) {
     if (!value) return 'Browse fixtures'
+    const fixture = new Date(value)
     return new Intl.DateTimeFormat(prefs.locale || 'en', {
-      timeZone: prefs.timezone, weekday: 'short', day: 'numeric', month: 'short',
+      timeZone: effectiveTimeZone(prefs.timezone, fixture), weekday: 'short', day: 'numeric', month: 'short',
       hour: 'numeric', minute: '2-digit', hour12: prefs.hour12 ?? undefined,
-    }).format(new Date(value))
+    }).format(fixture)
   }
   return <section aria-label="Featured sports">
     <div className="programme-world">

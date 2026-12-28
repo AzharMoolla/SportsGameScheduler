@@ -1,3 +1,4 @@
+import { effectiveTimeZone } from '../../supabase/functions/_shared/civil-time'
 import { inScheduleRange, isUpcomingScheduleEvent } from '../lib/scheduleRange'
 import {
   BellRing,
@@ -256,7 +257,7 @@ function CompactScheduleRow({
           {item.startsAt && !item.startsAtTbd ? formatTime(item.startsAt, timeZone, timeOptions) : 'Time TBD'}
         </p>
         <p className="mt-0.5 text-[9px] tracking-wide text-muted">
-          {item.startsAt ? new Intl.DateTimeFormat(locale || 'en', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', timeZone: item.startsAtTbd ? 'UTC' : timeZone }).format(item.startsAt) : 'Date TBD'}
+          {item.startsAt ? new Intl.DateTimeFormat(locale || 'en', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', timeZone: item.startsAtTbd ? 'UTC' : effectiveTimeZone(timeZone, item.startsAt) }).format(item.startsAt) : 'Date TBD'}
         </p>
       </div>
       <div className="min-w-0">

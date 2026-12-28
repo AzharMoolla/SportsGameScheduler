@@ -1,3 +1,4 @@
+import { effectiveTimeZone } from '../../supabase/functions/_shared/civil-time'
 // Timezone catalog backed by the browser's own IANA database.
 //
 // The old approach hardcoded ~10 cities and free-typed the rest: typing "Calgary" matched nothing,
@@ -137,7 +138,7 @@ export function timeZoneOptions(): TimeZoneOption[] {
 // Current GMT offset for a zone, e.g. "GMT-6" / "GMT+5:30". Used to make the picker legible.
 export function zoneOffsetLabel(zone: string, at: Date = new Date()): string {
   try {
-    const parts = new Intl.DateTimeFormat('en-US', { timeZone: zone, timeZoneName: 'shortOffset' }).formatToParts(at)
+    const parts = new Intl.DateTimeFormat('en-US', { timeZone: effectiveTimeZone(zone, at), timeZoneName: 'shortOffset' }).formatToParts(at)
     const name = parts.find((p) => p.type === 'timeZoneName')?.value
     if (name) return name.replace('GMT', 'GMT')
   } catch {
