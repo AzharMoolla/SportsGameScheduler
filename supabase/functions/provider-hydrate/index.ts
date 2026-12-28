@@ -1,7 +1,7 @@
 import { authorizeMaintenance } from '../_shared/maintenance-auth.ts'
 import { preserveFinalResult } from '../_shared/result-state.ts'
 import { mergeCombatEnrichment } from '../_shared/combat-enrichment.ts'
-import { theSportsDbStartsAt } from '../_shared/thesportsdb-time.ts'
+import { retainVerifiedDayClock, theSportsDbStartsAt } from '../_shared/thesportsdb-time.ts'
 import { exactTeamFixture, identicalProviderOpponents, type TeamFixtureIdentity } from '../_shared/team-fixture-identity.ts'
 import { expandLeagueIds } from '../_shared/league-identity.ts'
 import { prioritizeObservations } from '../_shared/refresh-priority.ts'
@@ -363,10 +363,10 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
     // A partial target keeps its cursor so the next run replays it idempotently.
     if (Date.now() > deadline - 20_000 || counters.changed >= 80) { incomplete = true; break }
     if (!ev.idEvent) continue
-    const { iso, tbd } = startsAtFor(ev, ctx.sportKey)
+    const prior = existing.get(ev.idEvent)
+    const { iso, tbd, verifiedClock } = retainVerifiedDayClock(startsAtFor(ev, ctx.sportKey), prior)
     const incomingStatus = normalizeStatus(ev.strStatus ?? ev.strPostponed)
     const title = ev.strEvent ?? `${ev.strHomeTeam ?? ''} vs ${ev.strAwayTeam ?? ''}`.trim()
-    const prior = existing.get(ev.idEvent)
     // A reviewed alias observation must not reopen or rewrite the canonical event.
     const knownLink = prior?.canonical_event_id || (!prior ? linkedIds.get(ev.idEvent) : null)
     if (knownLink) { recordLink(ev, knownLink, title, iso); continue }
@@ -387,6 +387,7 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
     const homeScore = validScore(ev.intHomeScore)
     const awayScore = validScore(ev.intAwayScore)
     const incomingMetadata = { round: ev.intRound ?? null, season: ev.strSeason ?? null, source: 'thesportsdb', starts_at_precision: tbd ? 'date' : 'exact',
+      ...(prior?.metadata?.official_schedule_clock ? { official_schedule_clock: verifiedClock } : {}),
       ...(incomingStatus === 'finished' || homeScore !== null || awayScore !== null ? { result: {
         home_score: homeScore, away_score: awayScore, home_team: ev.strHomeTeam ?? null, away_team: ev.strAwayTeam ?? null,
       } } : {}) }

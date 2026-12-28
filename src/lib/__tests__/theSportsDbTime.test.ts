@@ -1,8 +1,23 @@
 import { describe, expect, test } from 'vitest'
-import { isUnconfirmedMidnightPlaceholder, theSportsDbStartsAt } from '../../../supabase/functions/_shared/thesportsdb-time'
+import { isUnconfirmedMidnightPlaceholder, retainVerifiedDayClock, theSportsDbStartsAt } from '../../../supabase/functions/_shared/thesportsdb-time'
 import { eventToVevent } from '../../../supabase/functions/_shared/ics'
 
 describe('TheSportsDB midnight-UTC TBD normalization', () => {
+  test('retains an official day start across placeholder refreshes but accepts a changed date or exact clock', () => {
+    const clock = {
+      scope: 'first_session_of_day', provider_date: '2026-12-28', starts_at: '2026-12-28T12:30:00Z',
+      source_url: 'https://example.test/official-day-programme',
+    }
+    const prior = { starts_at: clock.starts_at, metadata: { official_schedule_clock: clock } }
+    const placeholder = theSportsDbStartsAt({ dateEvent: clock.provider_date }, 'darts')
+    expect(retainVerifiedDayClock(placeholder, prior)).toEqual({ iso: '2026-12-28T12:30:00.000Z', tbd: false, verifiedClock: clock })
+    for (const timing of [
+      theSportsDbStartsAt({ dateEvent: '2026-12-29' }, 'darts'),
+      theSportsDbStartsAt({ dateEvent: clock.provider_date, strTime: '14:00:00' }, 'darts'),
+    ]) expect(retainVerifiedDayClock(timing, prior)).toEqual({ ...timing, verifiedClock: null })
+    expect(retainVerifiedDayClock(placeholder, { ...prior, starts_at: '2026-12-28T12:00:00Z' }))
+      .toEqual({ ...placeholder, verifiedClock: null })
+  })
   test('preserves an explicitly confirmed midnight and accepts timezone-suffixed time fields', () => {
     expect(isUnconfirmedMidnightPlaceholder({ startsAt: '2027-01-18T00:00:00Z', providerKey: 'thesportsdb', sportKey: 'tennis', precision: 'exact' })).toBe(false)
     expect(theSportsDbStartsAt({ dateEvent: '2027-01-18', strTime: '02:00:00Z' }, 'tennis')).toEqual({ iso: '2027-01-18T02:00:00.000Z', tbd: false })
