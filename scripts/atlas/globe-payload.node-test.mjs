@@ -1,5 +1,6 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
+import {readFileSync} from 'node:fs'
 import {globePayload} from './globe-payload.mjs'
 const now=Date.parse('2026-12-17T12:00:00Z')
 const event={canonicalId:'public-1',visibility:'public',permissionStatus:'permitted',identityStatus:'verified',observedAt:'2026-12-17T11:00:00Z',status:'scheduled',precision:'time',startsAt:'2026-12-17T16:00:00Z',timezone:'UTC',sourceUrl:'https://example.org/1',placePrecision:'venue',placeLabel:'Synthetic venue',latitude:0,longitude:0,coordinateStatus:'verified',coordinateEvidence:'synthetic test evidence'}
@@ -94,4 +95,30 @@ test('Alberta’s permanent offset determines the venue and viewer dates at midn
   assert.deepEqual(rejected, [])
   assert.equal(markers[0].timezone, 'America/Edmonton')
   assert.equal(markers[0].localStartDate, '2027-01-08')
+})
+
+test('Alberta fixture checks reuse four canonical IDs and respect their open map gates', () => {
+  const crosswalk = JSON.parse(readFileSync(new URL('../../docs/atlas-wiki-venue-event-crosswalk.json', import.meta.url), 'utf8'))
+  const observedAt = '2026-12-28T02:50:00Z'
+  const inputs = crosswalk.records.flatMap(venue => [
+    ...(venue.publicFixtureEvidence?.fixtures ?? []),
+    ...(venue.eventSourceVenueMatch ? [venue.eventSourceVenueMatch] : []),
+  ].map(fixture => ({
+    ...event,
+    canonicalId:fixture.eventId,
+    startsAt:fixture.startsAt,
+    timezone:'America/Edmonton',
+    sourceUrl:fixture.venueSource ?? fixture.officialSchedule,
+    observedAt,
+    placeLabel:venue.name,
+    longitude:venue.coordinates.longitude,
+    latitude:venue.coordinates.latitude,
+    coordinateStatus:venue.displayPointEligible ? 'verified' : 'unverified',
+  })))
+  const result = globePayload(inputs, {now:Date.parse('2026-12-28T03:00:00Z'), windowHours:24*14})
+  assert.equal(inputs.length, 4)
+  assert.equal(result.markers.length, 0)
+  assert.deepEqual(result.rejected, [])
+  assert.equal(new Set(result.listOnly.map(row=>row.canonicalId)).size, 4)
+  assert.deepEqual(result.listOnly.map(row=>row.placeLabel), ['Marchant Crane Centrium', 'Rogers Place', 'Rogers Place', 'Rogers Place'])
 })

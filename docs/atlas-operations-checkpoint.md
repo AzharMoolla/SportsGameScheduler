@@ -74,6 +74,14 @@ ingestion. The dashboard still shows a January 6 cycle end and January 20
 restriction date if over quota. The short interval cannot establish the
 long-term rate. [Refreshed usage](https://supabase.com/dashboard/org/ottsqmypdidmrzhddkmr/usage)
 
+The daily chart attributes essentially all measured egress to PostgREST on
+both the peak and recent days. It reports 1.526 GB on December 17 and about
+88 MB, 112 MB and 111 MB on December 25–27. The December 28 total was still
+incomplete. Request counts and billing bytes are separate measures. Postgres
+query statistics retained since October 5 identify a repeated public event
+performer lookup that can share the event detail request. The total for that
+query shape is cumulative and cannot be assigned to one billing cycle.
+
 The first six natural ticks after the notification guard all succeeded and
 created zero worker requests. The production check also found zero enabled
 preferences and zero pending deliveries.
@@ -96,3 +104,28 @@ reminders were sent.
 [Panthers page](https://silbosports.com/events/cdfd0498-ac62-408d-8372-09ce61463a8f) ·
 [Islanders page](https://silbosports.com/events/fd8b2c1b-6bea-4841-8b68-37cf8f0f585f) ·
 [Time fix](https://github.com/AzharMoolla/SportsGameScheduler/pull/34)
+
+The public World Athletics Indoor Tour feed returned HTTP 200 with 81
+unique date-only events and a six-hour cache. This probe used the edge feed
+already serving subscribers. The underlying meetings and separate track
+sessions have different precision. [Public calendar](https://silbosports.com/calendars/world-athletics-indoor-2027.ics)
+
+## Event details and provider observation age
+
+Cloudflare version `4aa15707-fea6-4a8c-a39b-31c91599e22d` bundles two production
+changes. An uncached search-engine event page now reads the public event and
+its competitors in one PostgREST request. Two live anonymous comparisons
+returned equivalent event and competitor fields. The embedded JSON added
+21 bytes in each comparison. Total billing impact still needs daily
+measurement. [Request consolidation](https://github.com/AzharMoolla/SportsGameScheduler/pull/35)
+
+The event detail and sport schedule now present Status unconfirmed when
+the last API-Sports live observation is over 60 minutes old. The browser
+probe reproduced this on Switzerland–Norway. Its official 3–2 overtime
+result was already available while the provider's stored live observation
+was old. A fresh closing result stays the province of the fixture provider
+or a separately sourced results correction. The same deployment still
+rendered Edmonton's January 7 start at 19:00 in Edmonton Chromium.
+[Status fix](https://github.com/AzharMoolla/SportsGameScheduler/pull/36) ·
+[Public game](https://silbosports.com/events/2074d13e-53f7-4b8d-b89c-4b3173078456) ·
+[IIHF score](https://www.iihf.com/news-press-releases/swiss-edge-norway-in-ot)

@@ -45,6 +45,16 @@
         "confirmation": "verified_within_named_footprint"
       },
       "independentFootprintReview": true,
+      "governmentProjectPointReview": {
+        "source": "https://majorprojects.alberta.ca/details/Rogers-Place-Hockey-Arena/756",
+        "latitude": 53.5467758178711,
+        "longitude": -113.496971130371,
+        "reportedCrs": "EPSG:4326",
+        "footprintWayVersion": 33,
+        "coordinateInside": true,
+        "wikidataPointInsideSameFootprint": true,
+        "scope": "Both points support building-level placement. Treat the Alberta project pin and Wikidata point as distinct observations. Entrance accuracy and coordinate reuse for the government point remain open."
+      },
       "displayPointEligible": false,
       "canonicalVenueId": null,
       "publicFixtureEvidence": {
@@ -72,6 +82,14 @@
         ],
         "importEligible": false,
         "displayEligible": false
+      },
+      "eventSourceVenueMatch": {
+        "officialSchedule": "https://cdn.hockeycanada.ca/hockey-canada/Team-Canada/Men/Junior/2027/downloads/2027-wjc-can-media-guide.pdf#page=3",
+        "eventId": "841cb06e-cd39-46a3-8f9a-6e13ee39007d",
+        "providerEventId": "hockey:449720",
+        "startsAt": "2026-12-28T23:00:00Z",
+        "existingVenueId": null,
+        "scope": "Hockey Canada names Rogers Place for Canada–Latvia. The matched public WCH U20 event has no venue foreign key. A future reviewed attachment can reuse the existing public event."
       }
     },
     {
@@ -113,7 +131,15 @@
       },
       "independentFootprintReview": true,
       "displayPointEligible": false,
-      "canonicalVenueId": null
+      "canonicalVenueId": null,
+      "eventSourceVenueMatch": {
+        "officialSchedule": "https://cdn.hockeycanada.ca/hockey-canada/Team-Canada/Men/Junior/2027/downloads/2027-wjc-can-media-guide.pdf#page=3",
+        "eventId": "f7cff6a0-1720-4e70-b701-d097b481e591",
+        "providerEventId": "hockey:449719",
+        "startsAt": "2026-12-28T20:30:00Z",
+        "existingVenueId": null,
+        "scope": "Hockey Canada names Marchant Crane Centrium for Slovakia–United States. The matched public WCH U20 event has no venue foreign key. A future reviewed attachment can reuse the existing public event."
+      }
     },
     {
       "key": "au:perth:rac-arena",

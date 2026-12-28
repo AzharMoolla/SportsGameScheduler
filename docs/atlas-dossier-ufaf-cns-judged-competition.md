@@ -1,0 +1,28 @@
+# UFAF Chuck Norris System judged competition research dossier
+
+Reviewed 28 December 2026. Frozen label Chun Kuk Do, candidate `WIKI-b2d1053d8bef7adb`, occurrence WIKI-OCC-1320. First review [WIKI-I054](data/atlas-wiki-i054-first-review.json), pack `WIKI-D253`.
+
+Sample — 2026 UFAF World Championships, Traditional Kata Challenge. Completed.
+
+| Facet | Evidence and coverage |
+| --- | --- |
+| Identity and scope | United Fighting Arts Federation Chuck Norris System judged forms. The event programme also runs separately governed categories and seminars. [UFAF history and naming](https://www.ufaf.org/about_chunkukdo.htm) [UFAF judging and competition directory](https://www.ufaf.org/tournament/index.htm) |
+| Spectator primer | Judges compare individually presented routines in a knockout bracket. The Traditional Kata Challenge has separate divisions and its own placement record. [Traditional Kata Challenge classification](https://www.ufaf.org/tournament/2026-UFAF-World-Championships-Rules.ja.v3.pdf#page=43) |
+| History | UFAF identifies Chun Kuk Do as the name used from 1990 to 2015. Chuck Norris System became the official name again in July 2015. [UFAF history and naming](https://www.ufaf.org/about_chunkukdo.htm) |
+| Rules, terminology and roles | Traditional Kata Challenge is a separate rules category from points-based Traditional Kata. UFAF publishes division eligibility, judge roles and bracket structure. [Traditional Kata Challenge classification](https://www.ufaf.org/tournament/2026-UFAF-World-Championships-Rules.ja.v3.pdf#page=43) [UFAF judging and competition directory](https://www.ufaf.org/tournament/index.htm) |
+| Governance and sources | UFAF owns the competition rules and official programme. The participating school posts its winning round and two local publications report its result. [UFAF world championships event](https://www.ufaf.org/itc_event_shop/index.htm) [Giroux Bros Kata Challenge Round 5 listing](https://www.youtube.com/watch?v=al9ZVxa4RWE) [Fig City News result and Danny Sohmer photo credit](https://www.figcitynews.com/2026/08/giroux-bros-martial-arts-finds-success-at-ufaf-training-conference-world-championships/) |
+| Competitions and leagues | The International Training Conference and World Championships includes the Challenge, separate Traditional Kata standings and additional grand championships. [UFAF world championships event](https://www.ufaf.org/itc_event_shop/index.htm) [UFAF official schedule](https://www.ufaf.org/itc_event_shop/data/schedule.htm) [Fig City News result and Danny Sohmer photo credit](https://www.figcitynews.com/2026/08/giroux-bros-martial-arts-finds-success-at-ufaf-training-conference-world-championships/) |
+| Event and status | Completed at the 16–19 July 2026 edition. The announced Challenge opening round was Friday 17 July 08:00–09:00 Las Vegas time. The final day and actual winning-round clock remain unverified. The broader Sunday Super Grands window is a separate schedule item. [UFAF official schedule](https://www.ufaf.org/itc_event_shop/data/schedule.htm) [Giroux Bros Kata Challenge Round 5 listing](https://www.youtube.com/watch?v=al9ZVxa4RWE) [Fig City News result and Danny Sohmer photo credit](https://www.figcitynews.com/2026/08/giroux-bros-martial-arts-finds-success-at-ufaf-training-conference-world-championships/) |
+| Venue and geography | Rio Hotel and Casino, Las Vegas, Nevada, United States. Exact mat assignment remains open. [UFAF world championships event](https://www.ufaf.org/itc_event_shop/index.htm) |
+| Awards and result | Danny Sohmer won the Traditional Kata Challenge, per his school’s labelled Round 5 winner video and two local reports. A full organizer bracket and final judges’ scores remain open. [Giroux Bros Kata Challenge Round 5 listing](https://www.youtube.com/watch?v=al9ZVxa4RWE) [Fig City News result and Danny Sohmer photo credit](https://www.figcitynews.com/2026/08/giroux-bros-martial-arts-finds-success-at-ufaf-training-conference-world-championships/) [Newton Record event result](https://newtonrecord.com/articles/newtonvilles-giroux-bros-dojo-wins-two-championship-titles-at-ufaf-world-championships-msikigby) |
+| Athletes and audience | The report names Danny Sohmer and distinguishes his second place in Traditional Kata from the Challenge title. Field and viewers remain open. [Fig City News result and Danny Sohmer photo credit](https://www.figcitynews.com/2026/08/giroux-bros-martial-arts-finds-success-at-ufaf-training-conference-world-championships/) |
+| Viewing | Giroux Bros lists its Round 5 video. The source is a participating-school recording. Full bracket coverage and rights remain open. [Giroux Bros Kata Challenge Round 5 listing](https://www.youtube.com/watch?v=al9ZVxa4RWE) |
+| Photo | Fig City News credits Danny Sohmer for edition team and award photos. They are documentary references. A credited action asset suitable for reuse and its license remain open. [Fig City News result and Danny Sohmer photo credit](https://www.figcitynews.com/2026/08/giroux-bros-martial-arts-finds-success-at-ufaf-training-conference-world-championships/) |
+
+## Viewing coverage
+
+The [initial 40-market panel](data/atlas-wiki-research-plan.json) tracks provider listings, territorial rights and playback separately.
+
+| Markets | Scoped evidence and destination |
+| --- | --- |
+| AE, AR, AT, AU, BE, BR, CA, CH, CN, DE, DK, EG, ES, FI, FR, GB, GH, ID, IE, IN, IT, JP, KE, KR, LU, MA, MX, NG, NL, NO, NZ, PL, PT, QA, RU, SA, SE, TR, US, ZA | Participating school lists a Round 5 recording. Exact market playback and transferable rights remain open. [Giroux Bros Kata Challenge Round 5 listing](https://www.youtube.com/watch?v=al9ZVxa4RWE) |

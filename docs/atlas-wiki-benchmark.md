@@ -393,6 +393,9 @@ times cannot be added to estimate elapsed operator time.
 | Yubi lakpi through Newcomb ball | 35 | 3m19s | 42 | 29 placements and six narrow admissions. |
 | Capoeira carioca through Water aerobics | 35 | 2m22s | 42 | 27 placements and eight competition-scope admissions. |
 | Anaerobic exercise through Ski touring | 35 | 2m04s | 27 | 32 placements, one ice hockey alias and two historical Paralympic admissions. |
+| Squash tennis through Danmyé | 35 | 6m41s | 16 | 32 placements and three scoped admissions. |
+| Off-season variants through Sled | 35 | 3m47s | 48 | 31 placements, two admissions and two holds. |
+| Target through Wheel of Fortune | 23 | 1m37s | 28 | 22 placements and one scoped Zurkhaneh admission. One query was reused for archive photo research. |
 
 Three stickball and indoor drafts took 64 seconds using 14 previously sourced
 locator appearances. Five later dossiers took 139 seconds using 15 distinct
@@ -400,3 +403,39 @@ prior locators. The Monster Jam draft took 103 seconds and used four search
 phrases. Dossier timings refer to staging, with evidence gaps retained.
 The six Yubi Lakpi through Hoover-Ball follow-up drafts took 234 seconds and
 used 30 search phrases.
+
+## Ambiguous entries
+
+Each first-pass scope hold receives a bounded second review. A retained hold
+records its missing evidence and a practical reopening trigger. A named
+organizer or results class can support a scoped admission. An activity with
+a recognized parent can close as context while retaining its event leads.
+
+| Sample | Candidates | Wall time | Search phrases | Applied result |
+| --- | ---: | ---: | ---: | --- |
+| Gloving through Single wicket | 35 | 9m16s | 17 | Three admissions, nine context placements and 23 holds. |
+| Tip-and-Run cricket through Beach basketball | 35 | 2m05s | 40 | Two admissions, 21 placements and 12 holds. |
+| Hotshot through Foot hockey | 35 | 3m48s | 57 | Four admissions, one alias, 20 placements and 10 holds. |
+| Hoverboard hockey through Squash-volleyball | 35 | 3m48s | 53 | Four admissions, eight placements and 23 holds. |
+| Table squash through Baguazhang | 35 | 4m48s | 59 | Six admissions, 20 placements and nine holds. |
+| Krav Maga through Schtick | 35 | 7m52s | 15 | Three admissions, three placements and 29 holds. |
+| Seventh scope cohort | 35 | 4m43s | 57 | Seven admissions, 15 placements and 13 holds. |
+| Road skating through Dogic | 35 | 2m38s | 57 | Four admissions, 17 placements and 14 holds. |
+| Ninth scope cohort | 35 | 2m42s | 43 | Seven admissions, 27 placements and one hold. |
+| Three-dimensional chess through Wire loop game | 35 | 4m03s | 67 | Three admissions, two profile reuses, 23 placements and seven holds. |
+| Chariot racing through Brockian Ultra-Cricket | 35 | 4m53s | 30 | Four admissions, 12 placements and 19 holds. |
+| Final scope cohort | 32 | Unmeasured | Unmeasured | Six admissions, 17 placements and nine holds. |
+
+Three sixth-cohort dossiers took 115 seconds using seven distinct source
+URLs already in their receipts and no fresh search. The three fifth-cohort
+dossiers took 172 seconds with 12 fresh search phrases and ten earlier
+source leads reused. Six ninth- and tenth-cohort drafts took 201 seconds
+with 17 fresh search phrases and 15 previously recorded links.
+
+Seven seventh-cohort drafts took 343 seconds with no fresh search phrases.
+The researcher revisited or followed 14 known report, calendar, service
+and result destinations. Three further competition drafts took about
+185 seconds, with 18 search phrases and ten inherited links. After
+deduplication the queue contains 961 admitted scopes with 961 drafts.
+The shared identity for the two shinty–hurling spellings retains evidence
+from both entries.

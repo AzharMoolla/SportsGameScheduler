@@ -47,3 +47,13 @@ without making a map point eligible. The duplicate checks retained both
 existing fixture IDs and added no event records.
 [Alberta clock](https://www.alberta.ca/albertas-new-time-system-abt) ·
 [Regional programme](https://www.sportsnet.ca/nhl/article/sportsnet-announces-2026-27-oilers-schedule/)
+
+The Alberta Major Projects point and the versioned Wikidata point both
+fall inside the named Rogers Place building way. Their distinct positions
+support building-level precision. The December 28 Canada–Latvia and
+Slovakia–United States World Juniors games match existing public event IDs
+at Rogers Place and Marchant Crane Centrium. Both stored event rows still
+have null venue IDs. An offline check keeps the four exact fixtures in
+the list while their map-display gates are open.
+[Alberta project map](https://majorprojects.alberta.ca/details/Rogers-Place-Hockey-Arena/756) ·
+[Hockey Canada programme](https://cdn.hockeycanada.ca/hockey-canada/Team-Canada/Men/Junior/2027/downloads/2027-wjc-can-media-guide.pdf#page=3)

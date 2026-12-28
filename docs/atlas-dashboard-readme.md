@@ -2,6 +2,12 @@
 
 Open [atlas-dashboard.html](atlas-dashboard.html) locally. It is a generated, standalone file with no external scripts, account, analytics or server dependency.
 
+Start in the [work queue](atlas-dashboard.html#work). It orders operations,
+scope review, dossier drafting, evidence verification and downstream
+release work. The records and past programme totals explain the work
+underneath the queue. Use the live counts in the queue for progress toward
+the frozen Wikipedia inventory.
+
 ## Release inventory · wiki-v1
 
 [Review batches](atlas-dashboard.html#batches) checks for atlas-wiki-iNNN-first-review.json in docs/data for each identity batch in the frozen plan at build time. Invalid receipts stop the build. The next review is the first batch without a receipt in plan order. Expand a reviewed row for its receipt and provisional counts. Unresolved counts include scope holds and required splits. First reviews record coverage and earn no identity or profile credit. The completed WIKI-APP01 entry links to the reviewed route receipt. Search by batch ID, sport, category or provisional status. Expand the heading, archive and cross-batch summaries for the decision counts and links to their required review receipts. The optional atlas-wiki-accepted-research-identities.json adds research-only acceptance and draft evidence counts on rebuild. No research receipt grants production credit. Expand any row for the review instruction and names. The offline queue covers 128 batches across app routes, grouped entries, heading contexts and archive differences. The dossier view uses scripts/atlas/wiki-queue.mjs to list only admitted subjects in their planned WIKI-D packs. Packs needing drafts appear first. Filter by category or draft status and expand a pack for its local Markdown links. Packs without admissions contribute only to the 448-pack planning total. Drafts do not count as verified profiles. Aliases can merge and multi-link entries can split. Exact labels help locate records. They do not establish identity, complete profiles or viewing rights.
