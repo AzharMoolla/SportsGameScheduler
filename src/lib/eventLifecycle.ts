@@ -24,11 +24,23 @@ export function finalResultText(status: string, metadata?: Record<string, unknow
   return `Final: ${typeof result?.home_team === 'string' ? result.home_team + ' ' : ''}${home} – ${typeof result?.away_team === 'string' ? result.away_team + ' ' : ''}${away}${penalties}`
 }
 
-export function displayedEventStatus(status: string, startsAt: Date | null, now = Date.now(), metadata?: Record<string, unknown> | null): string {
+export function displayedEventStatus(
+  status: string,
+  startsAt: Date | null,
+  now = Date.now(),
+  metadata?: Record<string, unknown> | null,
+  liveObservedAt?: string | null,
+): string {
   // A stale reconciliation flag must never override a final or other provider decision.
   const reconciliation = metadata?.reconciliation
   if ((status === 'live' || status === 'scheduled') && reconciliation && typeof reconciliation === 'object'
     && 'state' in reconciliation && reconciliation.state === 'unconfirmed') return 'Status unconfirmed'
+  if (status === 'live' && liveObservedAt !== undefined) {
+    const observedAt = liveObservedAt ? Date.parse(liveObservedAt) : NaN
+    if (!Number.isFinite(observedAt) || observedAt < now - 60 * 60_000 || observedAt > now + 5 * 60_000) {
+      return 'Status unconfirmed'
+    }
+  }
   const start = startsAt?.getTime() ?? NaN
   return status === 'live' && (!Number.isFinite(start) || start < now - 7 * 86400_000)
     ? 'Status unconfirmed'

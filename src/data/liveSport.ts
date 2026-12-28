@@ -26,6 +26,7 @@ export type LiveEvent = {
   startsAt: Date | null
   startsAtTbd: boolean
   status: string
+  liveObservedAt?: string | null
   kind?: string | null
   metadata?: Record<string, unknown>
   leagueId: string | null
@@ -65,6 +66,7 @@ type EventRow = {
   metadata: Record<string, unknown> | null
   league_id: string | null
   updated_at: string | null
+  last_checked_at: string | null
   venues: { name: string } | null
   leagues: { name: string; logo_url: string | null } | null
 }
@@ -110,7 +112,8 @@ function toCachedEvent(e: LiveEvent): CachedEvent {
   return { ...e, startsAt: e.startsAt ? e.startsAt.toISOString() : null }
 }
 function fromCachedEvent(e: CachedEvent): LiveEvent {
-  return { ...e, startsAt: e.startsAt ? new Date(e.startsAt) : null }
+  const liveObservedAt = e.liveObservedAt === undefined && e.metadata?.source_endpoint ? null : e.liveObservedAt
+  return { ...e, liveObservedAt, startsAt: e.startsAt ? new Date(e.startsAt) : null }
 }
 
 function cachedScheduleToState(canonicalSportKey: string, cached: CachedSchedule): ScheduleState {
@@ -197,7 +200,7 @@ export function useSportSchedule(canonicalSportKey: string): SportSchedule {
         // was pushed out and the page reported "0 upcoming".
         const nowIso = new Date().toISOString()
         const SCHEDULE_SELECT =
-          'id, title, starts_at, starts_at_tbd, provider_key, status, kind, metadata, league_id, updated_at, venues(name), leagues(name, logo_url), sports!inner(key)'
+          'id, title, starts_at, starts_at_tbd, provider_key, status, kind, metadata, league_id, updated_at, last_checked_at, venues(name), leagues(name, logo_url), sports!inner(key)'
         const [upcomingRows, recentRows] = await Promise.all([
           retryRead(() =>
             supabase
@@ -275,6 +278,7 @@ export function useSportSchedule(canonicalSportKey: string): SportSchedule {
           startsAt: row.starts_at ? new Date(row.starts_at) : null,
           startsAtTbd: timeIsTbd(row, canonicalSportKey),
           status: row.status,
+          liveObservedAt: row.provider_key === 'apisports' ? row.last_checked_at ?? null : undefined,
           kind: row.kind,
           metadata: row.metadata ?? {},
           leagueId: row.league_id,
@@ -549,7 +553,7 @@ export function useEvent(eventId: string | undefined, liveUpdates = false): { ev
         supabase
           .from('events')
           .select(
-            'id, title, starts_at, starts_at_tbd, provider_key, status, league_id, kind, metadata, venues(name, city, country), sports(key), leagues(name)',
+            'id, title, starts_at, starts_at_tbd, provider_key, status, last_checked_at, league_id, kind, metadata, venues(name, city, country), sports(key), leagues(name)',
           )
           .eq('id', resolvedEventId)
           .maybeSingle(),
@@ -579,6 +583,7 @@ export function useEvent(eventId: string | undefined, liveUpdates = false): { ev
         starts_at: string | null
         starts_at_tbd: boolean
         status: string
+        last_checked_at: string | null
         league_id: string | null
         kind: string | null
         metadata: Record<string, unknown> | null
@@ -672,6 +677,7 @@ export function useEvent(eventId: string | undefined, liveUpdates = false): { ev
           startsAt: r.starts_at ? new Date(r.starts_at) : null,
           startsAtTbd: timeIsTbd(r, r.sports?.key),
           status: r.status,
+          liveObservedAt: r.provider_key === 'apisports' ? r.last_checked_at ?? null : undefined,
           kind: r.kind,
           metadata: r.metadata ?? {},
           leagueId: r.league_id,

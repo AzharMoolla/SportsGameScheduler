@@ -1,5 +1,6 @@
 import { ScheduleMark } from '../components/ScheduleMark'
 import { displayedEventStatus } from '../lib/eventLifecycle'
+import { useNow } from '../lib/useNow'
 import { estimateFightCard, fightDiscipline } from '../lib/fightTiming'
 import { FightTimingPanel } from '../components/FightTimingPanel'
 import { FinalResult } from '../components/FinalResult'
@@ -228,6 +229,7 @@ function SportGuideSection({ canonicalKey, sportLabel }: { canonicalKey: string;
 // Live, DB-backed page for every non-soccer sport: banner + league filter + upcoming events,
 // plus an athlete roster for individual sports (tennis/golf/athletics/combat).
 function LiveSportPage({ sport }: { sport: SportInfo }) {
+  const now = useNow()
   const activity = useSportActivity()
   const feature = activity.ranked.find(item=>item.sportKey===sport.canonicalSportKey)
   const { prefs, toggleFollow, followedLeagueIds, followedCompetitorIds, followedEventIds } = useAppState()
@@ -385,6 +387,7 @@ function LiveSportPage({ sport }: { sport: SportInfo }) {
                       <div key={event.id} className="space-y-2">
                         <EventTicket
                           event={event}
+                          now={now}
                           locale={prefs.locale}
                           hour12={prefs.hour12}
                           timeZone={prefs.timezone}
@@ -394,7 +397,7 @@ function LiveSportPage({ sport }: { sport: SportInfo }) {
                           added={addedEventIds.includes(event.id)}
                           onAdd={() => addEventToSchedule(event)}
                         />
-                        {expandedEventId === event.id && <EventQuickDetails eventId={event.id} />}
+                        {expandedEventId === event.id && <EventQuickDetails eventId={event.id} now={now} />}
                       </div>
                     ),
                   )}
@@ -1459,6 +1462,7 @@ function RaceWeekendCard({
 
 function EventTicket({
   event,
+  now,
   locale,
   hour12,
   timeZone,
@@ -1469,6 +1473,7 @@ function EventTicket({
   onAdd,
 }: {
   event: LiveEvent
+  now: number
   locale?: string
   hour12?: boolean | null
   timeZone: string
@@ -1481,7 +1486,7 @@ function EventTicket({
   const opts = { locale, hour12: hour12 ?? undefined }
   const parts = event.title.includes(' vs ') ? event.title.split(' vs ') : null
   const isFightCard = event.sportKey === 'combat_sports'
-  const statusLabel = displayedEventStatus(event.status, event.startsAt, undefined, event.metadata)
+  const statusLabel = displayedEventStatus(event.status, event.startsAt, now, event.metadata, event.liveObservedAt)
 
   return (
     <article
@@ -1595,7 +1600,7 @@ function EventTicket({
   )
 }
 
-function EventQuickDetails({ eventId }: { eventId: string }) {
+function EventQuickDetails({ eventId, now }: { eventId: string; now: number }) {
   const { prefs, followedLeagueIds, toggleFollow } = useAppState()
   const { event, loading, configured } = useEvent(eventId, true)
   const [selectedBoutId, setSelectedBoutId] = useState<string | null>(null)
@@ -1653,7 +1658,7 @@ function EventQuickDetails({ eventId }: { eventId: string }) {
           <p className="font-mono text-[10px] uppercase tracking-wide text-muted">Quick details</p>
           <h4 className="text-base font-bold text-primary">{event.title}</h4>
         </div>
-        <Badge tone={event.status === 'scheduled' ? 'secondary' : event.status === 'finished' ? 'muted' : 'warning'}>{displayedEventStatus(event.status, event.startsAt, undefined, event.metadata)}</Badge>
+        <Badge tone={event.status === 'scheduled' ? 'secondary' : event.status === 'finished' ? 'muted' : 'warning'}>{displayedEventStatus(event.status, event.startsAt, now, event.metadata, event.liveObservedAt)}</Badge>
       </div>
 
       <dl className="grid gap-2 sm:grid-cols-3">
