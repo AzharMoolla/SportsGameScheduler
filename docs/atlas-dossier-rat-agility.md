@@ -5,3 +5,5 @@ Research candidate `WIKI-28683d6c80c4b04e` covers a timed animal-handler show cl
 The SKeY autumn show took place October 18, 2025 at Megaeläin Itäkeskus in Helsinki. Its official class results list Ratsian Tähystää Hyvällä Paikalla first in the champion class with a published time of 24.00 seconds. The exact class start remains open. [Organizer event](https://www.kesyrottayhdistys.fi/tapahtumat/skey-helsinki-18-10-2025/) · [Class results](https://suomen-kesyrottayhdistys-tilastot.webnode.fi/helsinki-18-10-2025-skey/)
 
 A guide can explain the course and the handler's role using the organizer rules. Current class schedules, audience, broadcast and cleared competition photos remain open.
+
+Tomi Tapio photographed an agility seesaw run at the December 9, 2007 Winner dog show and animal fair. The original Flickr upload lists CC BY 2.0. Use as a historical illustration of the activity. The 2025 Helsinki class still needs an exact photo. [Original and licence](https://www.flickr.com/photos/tomitapio/6455717585)

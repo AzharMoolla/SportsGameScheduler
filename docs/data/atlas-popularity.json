@@ -425,6 +425,27 @@
       "requiredCredit": "Ticketmaster and OnePoll, Sports State of Play 2026",
       "retrievedAt": "2026-12-28",
       "useReview": "Attributed research only. Product reuse and exact item methodology are open."
+    },
+    "dwdlAgfDartsDec27": {
+      "url": "https://www.dwdl.de/zahlenzentrale/109094/fulminant_dartswm_schlaegt_bei_juengeren_sogar_den_tatort/",
+      "quality": "trade_reporting_of_agf_scope_provisional_weights",
+      "requiredCredit": "DWDL, AGF SCOPE 1.16, 28 December 2026",
+      "retrievedAt": "2026-12-28",
+      "useReview": "Attributed research only. Product reuse and comparable canonical production joins remain open."
+    },
+    "sport1Darts2026January": {
+      "url": "https://business.sport1.de/ueber-sport1/news/artikel/sport1-erlebt-die-reichweitenstaerkste-darts-wm-der-geschichte-248",
+      "quality": "direct_broadcaster_edition_recap",
+      "requiredCredit": "SPORT1, January 5, 2026",
+      "retrievedAt": "2026-12-28",
+      "useReview": "Attributed research only. December retrospective values differ."
+    },
+    "sport1Darts2026Retrospective": {
+      "url": "https://business.sport1.de/ueber-sport1/news/artikel/darts-wm-auf-live-sport1-269",
+      "quality": "direct_broadcaster_retrospective",
+      "requiredCredit": "SPORT1, December 3, 2026",
+      "retrievedAt": "2026-12-28",
+      "useReview": "Attributed research only. The reconciliation between releases is open."
     }
   },
   "sportInterest": [
@@ -1391,6 +1412,73 @@
       "denominator": "Total Canada P2+ on the reported Bell Media channels plus PPM-encoded live digital streams.",
       "comparableCohort": null,
       "caveat": "Preliminary year-over-year change. Public release does not provide either absolute average."
+    },
+    {
+      "id": "de-agf-pdc-wdc-2026-27-s25-sport1-average",
+      "source": "dwdlAgfDartsDec27",
+      "market": "DE",
+      "sport": "darts",
+      "kind": "session",
+      "subject": "PDC World Darts Championship, December 27 afternoon session",
+      "competitionSessionKey": "pdc-wdc:2026-27:s25",
+      "scheduleSource": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship",
+      "metric": "average_free_to_air_programme_audience",
+      "unit": "average viewers",
+      "value": 850000,
+      "period": "2026-12-27",
+      "platforms": [
+        "SPORT1 free-to-air television"
+      ],
+      "comparableCohort": "de-agf-sport1-pdc-2026-12-27-two-sessions",
+      "caveat": "Same dated report and broadcast outlet. Preliminary weighted AGF SCOPE figures. No whole-tournament, DAZN, or cross-platform inference."
+    },
+    {
+      "id": "de-agf-pdc-wdc-2026-27-s26-sport1-average",
+      "source": "dwdlAgfDartsDec27",
+      "market": "DE",
+      "sport": "darts",
+      "kind": "session",
+      "subject": "PDC World Darts Championship, December 27 evening session",
+      "competitionSessionKey": "pdc-wdc:2026-27:s26",
+      "scheduleSource": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship",
+      "metric": "average_free_to_air_programme_audience",
+      "unit": "average viewers",
+      "value": 1520000,
+      "period": "2026-12-27",
+      "platforms": [
+        "SPORT1 free-to-air television"
+      ],
+      "comparableCohort": "de-agf-sport1-pdc-2026-12-27-two-sessions",
+      "caveat": "Same dated report and broadcast outlet. Preliminary weighted AGF SCOPE figures. No whole-tournament, DAZN, or cross-platform inference."
+    },
+    {
+      "id": "de-sport1-pdc-wdc-2025-26-free-tv-average-report-discrepancy",
+      "source": "sport1Darts2026January",
+      "market": "DE",
+      "sport": "darts",
+      "kind": "tournament",
+      "subject": "2025/26 PDC World Darts Championship on SPORT1",
+      "metric": "average_free_to_air_programme_audience",
+      "unit": "average viewers",
+      "value": null,
+      "period": "2025/26 edition",
+      "platforms": [
+        "SPORT1 free-to-air television"
+      ],
+      "comparableCohort": null,
+      "reportedEstimates": [
+        {
+          "source": "sport1Darts2026January",
+          "value": 733000,
+          "published": "2026-01-05"
+        },
+        {
+          "source": "sport1Darts2026Retrospective",
+          "value": 758000,
+          "published": "2026-12-03"
+        }
+      ],
+      "caveat": "Both SPORT1 releases say aged three and over. The exact revision and measurement-window differences remain unreported. Keep the two estimates unresolved for ranking."
     }
   ],
   "surveyCohorts": [

@@ -156,3 +156,11 @@ The later five-profile photo pass found a new Gateball representative match file
 | [Pistol skiing](atlas-dossier-pistol-skiing.md) | The Norwegian organizer captions a post-race portrait from its 2025 Lygna championship. Finland's RESUL also captions a separately named 2026 relay. Permission remains open for both. [Norwegian organizer](https://www.nrof.no/slik-gikk-nm-i-pistollangrenn-2025/) · [Finnish organizer](https://resul.fi/uutiset/resul-kisat-ampumahiihdon-veteraanien-sm-kilpailujen-yhteydessa/) |
 
 Santa Fe pichenotte images show a separate local lineage. Shatra’s Commons category provides piece graphics; the exact board and competition context are still open. Yak racing still needs a verified race photo; riding images do not establish a race. The Ristynės reference still needs permission or a verified asset before use. [Pichenotte media](https://commons.wikimedia.org/wiki/Category:People_playing_Pichenotte) · [Shatra media](https://commons.wikimedia.org/wiki/Category:Shatra) · [Ristynės cultural reference](https://www.unescoicm.org/en/global_arts/view/44)
+
+### Photo references for newly reviewed guides
+
+| Guide | Photo and reuse scope |
+| --- | --- |
+| [Rat agility](atlas-dossier-rat-agility.md) | Tomi Tapio’s 2007 fair photo shows a seesaw run, CC BY 2.0. Staffan Vilcans has a separate CC BY-SA 2.0 track image. The 2025 Finnish class has no cleared photo. [Original 2007 photo](https://www.flickr.com/photos/tomitapio/6455717585) · [Course reference](https://commons.wikimedia.org/wiki/File:RatAgility.jpg) |
+| [Luta Livre Esportiva](atlas-dossier-luta-livre-esportiva.md) | Gisella Mariana’s 2017 Brazilian Luta Livre photo has CC BY-SA 4.0. The specific scene and competition are open. A separate action file has an unresolved credit chain. [2017 file](https://commons.wikimedia.org/wiki/File:Brazilian_Luta_Livre.jpg) |
+| [Wheelchair rugby](atlas-dossier-wheelchair-rugby.md) | 江戸村のとくぞう’s 2019 Tokyo World Challenge photo has CC BY-SA 4.0. Keep the 2019 event attribution when using it for a general guide. [2019 file](https://commons.wikimedia.org/wiki/File:Wheelchair_rugby_191020b1.jpg) |
