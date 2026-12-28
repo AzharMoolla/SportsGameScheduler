@@ -245,7 +245,7 @@ const sql = 'begin;\n' + seed + migrations.map(readMigration).join('\n') + check
   readMigration('20261227111200_apply_apisports_result_observations.sql') + competitorChecks +
   resultObservationChecks + '\nreset role;\n' +
   readMigration('20261228035617_preserve_certified_provider_fixture_observations.sql') +
-  certifiedScheduleChecks + readMigration('20261228041100_recheck_postponed_provider_fixtures.sql') +
+  certifiedScheduleChecks + readMigration('20261228041831_recheck_postponed_provider_fixtures.sql') +
   postponedChecks + '\nrollback;'
 const container = process.argv[2] ?? 'silbo-ops-qa-20261221'
 execFileSync('docker',['exec','-i',container,'psql','-U','postgres','-v','ON_ERROR_STOP=1'],{input:sql,stdio:['pipe','pipe','inherit']})
