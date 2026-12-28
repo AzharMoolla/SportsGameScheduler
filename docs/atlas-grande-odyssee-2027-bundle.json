@@ -88,7 +88,7 @@
     "exactStart": null
   },
   "viewing": {
-    "state": "unknown_current_edition",
+    "state": "fr_linear_short_form_listed_live_and_stream_held",
     "searchedMarkets": [
       "FR",
       "CH",
@@ -100,9 +100,53 @@
     "tracking": {
       "source": "https://www.grandeodyssee.com/pro-space/mushers/registration",
       "scope": "Organizer lists GPS tracking for racers. No public 2027 tracker URL or live broadcast was verified."
+    },
+    "programmes": {
+      "market": "FR",
+      "provider": "TF1",
+      "format": "New first-run short-form linear race coverage, produced by KCIOP, scheduled for five minutes based on next grid slot. Live race coverage not established.",
+      "eventJoin": "Edition dates overlap both broadcasts. The Jan 9 French municipal stage announcement and independent dated French TV guide identify the sled-dog race. No episode-specific stage or race clock has been inferred.",
+      "joinSources": [
+        "https://www.mairielachapelledabondance.com/La-Grande-Odyssee-Royal-Canin",
+        "https://www.linternaute.com/television/programme-tf1-samedi-9-janvier-2027/"
+      ],
+      "tier": "broadcaster-owned dated linear programme",
+      "timeZone": "Europe/Paris",
+      "listings": [
+        {
+          "episode": 1,
+          "airLocal": "2027-01-09T19:45:00+01:00",
+          "airUtc": "2027-01-09T18:45:00Z",
+          "listingUrl": "https://tf1pro.com/index.php/programmes/diffusion/2027-01-09-1945-la-grande-odyssee-episode-1",
+          "episodeUrl": "https://tf1pro.com/programmes/episode/la-grande-odyssee-episode-1-2",
+          "dayGrid": "https://tf1pro.com/grilles-tv/tf1/jour/2027-01-09"
+        },
+        {
+          "episode": 2,
+          "airLocal": "2027-01-10T10:45:00+01:00",
+          "airUtc": "2027-01-10T09:45:00Z",
+          "listingUrl": "https://tf1pro.com/programmes/diffusion/2027-01-10-1045-la-grande-odyssee-episode-2",
+          "episodeUrl": "https://tf1pro.com/programmes/episode/la-grande-odyssee-episode-2-2",
+          "dayGrid": "https://tf1pro.com/grilles-tv/tf1/jour/2027-01-10"
+        }
+      ],
+      "offer": {
+        "linear": "Native French TF1 grid confirms the specific airtimes. TF1 Pro cards are schedule pages.",
+        "stream": "No title-specific TF1+ online listing verified. General TF1+ website requires a free account, and catalogue availability varies by country.",
+        "geo": "FR only for verified linear metadata. Other markets, replay and stream entitlement remain held.",
+        "accountEvidence": "https://help.tf1.fr/hc/fr/articles/16127012439186-Comment-acc%C3%A9der-%C3%A0-TF1-depuis-un-navigateur-web",
+        "geoEvidence": "https://help.tf1.fr/hc/fr/articles/19337708703634-La-plateforme-TF1-est-elle-disponible-%C3%A0-l-International"
+      },
+      "benchmark": {
+        "startedUtc": "2026-12-28T12:50:55.242Z",
+        "savedUtc": "2026-12-28T12:52:44.554Z",
+        "elapsedSeconds": 109.31,
+        "searchPhraseCount": 39
+      }
     }
   },
   "researchOnly": true,
   "canonicalImportEligible": false,
-  "productPublishEligible": false
+  "productPublishEligible": false,
+  "editionId": "gdo:royal-canin:23"
 }

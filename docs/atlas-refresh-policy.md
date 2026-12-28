@@ -53,3 +53,17 @@ querying past live rights. The [Chengdu bundle](atlas-world-games-chengdu-2025-b
 retains local match times, conflict notes and edition-level broadcast evidence without
 monthly rechecking each country. Media and historical facts are reviewed when permission,
 credit or the historical record changes. These comparisons are staged manual work.
+
+## Recheck triggers from the January edition queue
+
+Plan a refresh for the source and claim that can change. A catalogue in the broadcast chain establishes a locator, and a dated programme establishes an assignment. Record the territory, content type, programme clock and fixture clock independently. Keep the same source competition and fixture IDs when a title, arena, coverage tier or start changes.
+
+| Evidence state | When to check again | What moves the record |
+| --- | --- | --- |
+| An organizer confirms dates but has not published the draw or venue | At the organizer’s stated release or several days before the earliest candidate date | Named fixture or session, venue name and time basis. The Indonesia Futsal Nation Cup stays on the edition window until the new federation publishes the draw. |
+| Governing sources disagree on dates, status or venue | On the newer host circular, then before the earliest credible date | Confirm one competition ID and supersede only the stale claims. FIE keeps the Tbilisi leg on ID 140. Dhaka sepak takraw stays held for competition dates while national federation windows disagree. |
+| Provider confirms season or edition coverage | At the programme-grid horizon. Retry once in the final 48 hours when permitted | Exact match or named session, country, service, programme time and known restrictions. Cricket South Africa’s Pro50 and Pro20 season locator shares one provider check but keeps distinct fixture IDs. |
+| Current market programme confirmed | Once near start if the upstream can change. Recheck immediately after an organizer correction | A new feed, blackout, reschedule, cancellation or expiry. Preserve what viewers in other territories can see independently. |
+| Completed edition with official results | When results, corrections or release rights are published | A result or corrected status, with historical visual and viewing claims cached until a relevant rights change. |
+
+If a source publishes native fixture or venue IDs, retain those and the original ID namespace. Access, reuse permission, canonical alignment and publication approval remain separate gates. A broadcaster logo on a schedule, a season watch page or an older event replay cannot raise the precision of another claim. Search once per underlying publisher and fan out only the facts supported for each edition or territory. This batch policy establishes manual priorities while the shared planner still requires verified source permission and an authoritative request budget before adding new automation.
