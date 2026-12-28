@@ -52,3 +52,12 @@ The [Atlas work queue](atlas-dashboard.html#work) remains the execution order. A
 | [Sumo](atlas-hatsu-basho-2027-bundle.json) | Introduce the ring, rankings and daily cards. Separate ceremonies, first bouts and site-only screenings. Hakuho and Dejima in the 2008 January tournament by Eckhard Pecher, CC BY 3.0. [Photo source](https://commons.wikimedia.org/wiki/File:Hakuho_fight_Jan08.jpg) |
 | [Outdoor field hockey](atlas-dossier-field-hockey.md) | Start from the verified action photograph and explain the shooting circle, penalty corners and shootouts. Connect to other stick-and-ball sports with the rules and surface shown plainly. |
 | [Freestyle snowboarding](atlas-dossier-freestyle-snowboarding.md) | Reuse the existing winter sport family. Use [Snow League](atlas-snow-league-january-2027-bundle.json) and [X Games](atlas-x-games-aspen-2027-bundle.json) to distinguish competition formats, qualifiers and programme clocks. Keep freeski and snowboarding separate. |
+
+## Club, rink and national-team follow-up
+
+| Research case | Design evidence |
+| --- | --- |
+| [Ringette](atlas-nrl-ringette-january-2027-bundle.json) | Reuse the rink family with a distinct ring and straight stick. A watch party has a separate location from its Richmond fixture. The dossier includes real game photography with credit. |
+| [Netball](atlas-spar-challenge-netball-2027-bundle.json) | The same arena has three women’s Tests and three independent men’s friendlies. Separate those labels and support a watch listing that is pending. A licensed Malawi national-team photo lead is in the bundle. |
+| [Telemark skiing](atlas-telemark-carezza-2027-bundle.json) | The free-heel winter family can distinguish Sprint and Parallel Sprint. Four exact race IDs share two runs each day. The historical photo has an explicit licence and format label. |
+| [Australian WNBL](atlas-wnbl-january-2027-bundle.json) | Reuse basketball art. Use one match to show a dated Australian programme, a different reported tip-off and a territory with only season rights. |
