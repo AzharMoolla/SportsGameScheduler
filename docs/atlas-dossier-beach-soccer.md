@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Join by BSWW match slug and separately store StreamWay+ asset ID, time zone, scope and permission. Use draws and stages to prevent duplicate country matchups across divisions. Recheck before exposing a VOD destination or starting research for a new season.
+
+## Release evidence follow-up
+
+FIFA lists El Salvador’s separate second-half 2027 edition and CBF dates the Brazil qualification event February 20–28. Treat those as distinct scopes. The official historical VOD supports the older named event. Future match and territorial playback evidence remain open. [FIFA event notice](https://www.fifa.com/en/articles/el-salvador-host-nation-2027) · [CBF qualification schedule](https://www.cbf.com.br/selecao-brasileira/noticias/beach-soccer/a/el-salvador-recebera-copa-do-mundo-de-beach-soccer-de-2027) · [Historical video listing](https://www.streamwayplus.com/beach-soccer/final-m-216314)

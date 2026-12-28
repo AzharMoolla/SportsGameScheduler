@@ -773,6 +773,20 @@ test('Four Hills keeps distinct codices, scoring clocks and local delivery evide
   assert.equal(bundle.marketMatrix.find(market => market.market === 'NG').level, 'country_evidence_open')
   assert.ok(bundle.marketMatrix.find(market => market.market === 'NO').offers[1].codex
     .every(codex => sessions.get(codex).venue === 'bischofshofen'))
+const pl = bundle.marketMatrix.find(row => row.market === 'PL').programmeEvidence
+  const jp = bundle.marketMatrix.find(row => row.market === 'JP').programmeEvidence
+  assert.equal(pl.programmes.length, 16)
+  assert.equal(jp.programmes.length, 6)
+  assert.equal(jp.programmes.filter(row => row.abema).length, 4)
+  for (const programme of [...pl.programmes, ...jp.programmes]) {
+    assert.equal(Date.parse(programme.eventScheduledLocal), Date.parse(sessions.get(programme.codex).scheduledUtc))
+    assert.equal(programme.eventActualUtc, null)
+  }
+  const conflict = pl.programmes.find(row => row.codex === '0337')
+  assert.equal(conflict.offsetFromEventMinutes, 65)
+  assert.equal(pl.clockConflict.codex, '0337')
+  assert.equal(pl.playbackVerified, false)
+  assert.equal(jp.playbackVerified, false)
   assert.equal(bundle.edition.womenFirstFullTournament, true)
   assert.equal(bundle.productionEligible, false)
 })

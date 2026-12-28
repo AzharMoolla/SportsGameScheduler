@@ -185,3 +185,42 @@ fresh browser sessions showed Rogers Place and Marchant Crane Centrium
 on the respective upcoming event pages. The records have no coordinates.
 [Arena migration](https://github.com/AzharMoolla/SportsGameScheduler/pull/45) ·
 [Atlas source crosswalk](atlas-wiki-venue-event-crosswalk.json)
+
+## December 28 recovery and release checks
+
+The 04:13 UTC schedule worker succeeded with one due provider call. Current
+checks use each source's own due time. In the window beginning at 01:52 UTC,
+40 recorded database cron executions had succeeded by 04:33. Supabase's
+project health advisor returned no notices when checked.
+
+A postponement keeps its existing public event identity and can reopen in
+the reconciliation queue until an exact date, final result or cancellation
+arrives. A repeated postponement gets another check seven days later. Checks
+remain within the existing four-request cap and an age cutoff applies to
+older entries. A rolled-back production queue test selected three first
+checks and one postponement. The actual 04:30 UTC request did the same
+without a broad schedule fetch. It recorded two finals, moved one fixture
+to a replacement date and kept the Welsh rugby fixture postponed until
+its next check on January 4. The scheduled-game queue held 39 first checks
+and two unconfirmed retries afterward. There were 90 due postponements,
+including entries newly surfaced by the fix. The WABA organizer confirms
+January 4 for Brod na Savi–Partizan. The available providers disagree on
+the hour, so the displayed provider time remains uncorroborated.
+[Postponement guard](https://github.com/AzharMoolla/SportsGameScheduler/pull/48) ·
+[WABA schedule](https://waba-league.com/season/schedule-3/) ·
+[Independent Welsh match report](https://pembrokeshire-herald.com/158300/narberth-host-ystrad-rhondda-as-milford-haven-face-whitland/)
+
+The exact watch feed now arrives with the existing event detail response.
+The anonymous API returned identical values for the populated US listing
+when checked through both read shapes. Three fresh production event pages
+made one detail request and zero separate exact watch requests. Common
+watch-directory lookups use their existing cache.
+
+One fresh visit exposed older cached HTML referencing a removed module.
+The live Worker now keys its HTML cache by release and serves the app's
+previous hashed modules for existing tabs. Canada–Latvia loaded its current
+app, the current release repeated cached HTML correctly, and the older
+entry module returned HTTP 200 as JavaScript. The live Cloudflare version
+is `162e267e-fe29-4fa1-b64b-0834aafc4166`.
+[Watch read](https://github.com/AzharMoolla/SportsGameScheduler/pull/47) ·
+[HTML cache fix](https://github.com/AzharMoolla/SportsGameScheduler/pull/50)

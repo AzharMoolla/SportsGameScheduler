@@ -481,3 +481,7 @@ Eight mostly contextual holds took 4m46s and 18 searches. Seven now attach to an
 Four Asia and Oceania release audits took 3m19s and 51 search phrases. The PDC four-market pass took about 3m30s with 47 completed search phrases and added two exact Indonesian programme listings. Brazil, India and Mexico keep their separate platform boundaries.
 
 Reviewing four existing affinity pairs in eight directions took 4m25s, with four searches and nine primary rule locators. The evidence updated one shared-fact statement and recorded distinct guide uses for each direction.
+
+Eight regional scope holds took 4m28s and 23 searches. Seven received precise context placements and one remains held for an exact class. Four Americas championship dossiers took 4m14s with 40 searches, 52 locators and 48 release facets.
+
+A four-market Four Hills viewing pass took 5m38s and 42 searches. It linked 16 Polish programmes, six Japanese fixtures with four additional platform listings, and two markets where exact local coverage remains open.

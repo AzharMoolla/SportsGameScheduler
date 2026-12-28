@@ -37,3 +37,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Refresh on the next IFAF edition announcement and again when its provider schedule identifies exact games. Retain the original region, platform, stage and delivery type separately. Keep final attendance, tournament attendance and viewership in their own fields.
+
+## Release evidence follow-up
+
+The archive confirms the 46–26 result. The original time source uses a CET label during summer. Its unambiguous absolute offset remains open. DAZN’s announced scope and the September Panama programme are separate leads, so keep their exact country and match coverage open. [Historic result](https://usafootball.com/media-center/team-usa-football-s-men-s-national-team-wins-gold-women-claim-silver-at-2026-ifaf-flag-football-world-championships) · [Organizer clock source](https://www.americanfootball.sport/2026/08/15/italy-and-canada-punch-golden-tickets-to-la28-at-ifaf-world-flag-26) · [DAZN announcement](https://dazngroup.com/press-room/dazn-to-broadcast-international-federation-of-american-football-competitions-globally-for-free/) · [Regional programme](https://www.insidethegames.biz/articles/ifaf-confirms-2027-continental-championships-hosts)

@@ -69,3 +69,7 @@ All rows refer to the [WFTDA exact championship announcement](https://wftda.com/
 ## Refresh and reuse
 
 Use WFTDA season edition and G23 as the event key. Keep scheduled time, actual jam clock, final score, commentary language, stream pass and on-demand availability distinct. Refresh the provider record when the organizer publishes an exact archive.
+
+## Release evidence follow-up
+
+The organizer gives October 8–10 for Denver 2027 and supplies the tournament address. The 2025 photo remains held because the uploader declaration and embedded license metadata disagree. Individual fixture clocks and playback are open. [Denver organizer](https://www.denverrollerderby.org/schedules-scores/schedule) · [Photo metadata](https://commons.wikimedia.org/wiki/File:RDWC_2025_-_2025-07-06_-_USA_vs_Australia_-_025.jpg)

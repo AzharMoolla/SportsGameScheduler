@@ -47,3 +47,7 @@ access before making a playback claim.
   separately for every available route.
 - Refresh the tour-specific rulebook and preserve the source of
   competition metrics, photo credit and asset-level license.
+
+## Release evidence follow-up
+
+The PPA retrospectively identifies Championships Court for the Texas mixed final. It reports more than 79 million PBTV minutes across the edition. That total cannot be assigned to this final. The January 2027 Masters lists PBTV and announces January 17 CBS carriage. Exact session and in-market playback remain open. [PPA edition report](https://www.ppatour.com/championship-sunday-standout-stats-from-the-opendoor-pickleball-world-championships/) · [Event programme](https://www.ppatour.com/events/2027/carvana-pickleball-masters/) · [CBS announcement](https://europe.ppatour.com/ppa-tour-and-mlp-took-pro-game-to-new-heights-in-2026/)

@@ -155,7 +155,7 @@ at WIKI-D360 documents a boat class within canoe sprint while its frozen identit
 from accepted candidates and links existing drafts by pack. Run
 `node scripts/atlas/wiki-queue.mjs WIKI-D222` to see one pack, or use the command
 without an ID for all actionable packs. Run `node scripts/atlas/wiki-queue.mjs --scope` for a once-only inventory count that separates admitted subjects, inherited coverage and first review. Use `node scripts/atlas/wiki-queue.mjs --review discipline_candidate` to list first-review-only candidates and their original batches for that decision. The [nested scope review](data/atlas-wiki-nested-scope-review.json)
-links 992 frozen candidates to parent research. The 22 athletics format
+links 999 frozen candidates to parent research. The 22 athletics format
 decisions preserve timed track running, road distances, race walking and
 relays as separate competition objects within athletics. A further 14 athletics
 decisions retain exact distances, standing jumps and aggregate events in their
@@ -366,8 +366,8 @@ admission, alias or parent-scope placement replaces the active hold without crea
 another candidate. [Follow-up hold ledger](data/atlas-wiki-followup-holds.json)
 
 The December 28 checkpoint covers all 2,176 distinct candidate IDs at both
-review stages. The remaining 196 holds have explicit reopening criteria.
-The 26 rows that reuse another profile and the 992 rows kept under a parent
+review stages. The remaining 189 holds have explicit reopening criteria.
+The 26 rows that reuse another profile and the 999 rows kept under a parent
 retain their original candidate and source occurrences. The 962 standalone
 research identities remain the denominator for dossier drafting. Use the
 [ordered tracker](atlas-dashboard.html#work) for current draft and review
