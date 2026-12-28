@@ -352,6 +352,12 @@ locally. JOJ Šport lists Slovakia–United States with a separate half-hour
 pregame studio. TSN/RDS and NHL Network cover the relevant games in Canada
 and the United States. Existing fixture IDs are available for a future
 verified watch-link attachment. Local playback checks remain open.
+ČT lists both games in Czechia, including the separate 21:00 CET programme
+for Slovakia–United States and the midnight-local Canada–Latvia listing.
+SVT provides the exact Slovakia–United States listing in Sweden. Finland's
+HBO Max edition rights and Sweden's Expressen edition rights corroborate
+secondary schedules for other games. Keep those programme leads separate
+from the exact broadcaster destinations.
 
 The tracker distinguishes unresolved follow-up research from first reviews that still
 need a second pass. Follow-up holds carry the exact original candidate ID and review

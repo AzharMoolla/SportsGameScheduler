@@ -56,7 +56,16 @@
     "lvCanadaExact": "https://play.tv3.lv/tiesraides/tv6-lv-2838695/hokejs-u20-pc-kanada---latvija-13086116/",
     "noFederation": "https://www.hockey.no/nyheter/2026/her-er-norges-tropp-til-u20-vm-i-canada/",
     "noSchedule": "https://sportsbasen.no/ishockey-junior-vm-2027/",
-    "noOtherGame": "https://tv.vg.no/video/421169/tsjekkia-norge"
+    "noOtherGame": "https://tv.vg.no/video/421169/tsjekkia-norge",
+    "czSlovakiaUsa": "https://www.ceskatelevize.cz/porady/17976092461-ms-v-lednim-hokeji-u20-muzu-2027-kanada/226471291161314/",
+    "czDec28Guide": "https://www.ceskatelevize.cz/tv-program/28.12.2026/?radit=sestupne",
+    "czCanadaLatvia": "https://sport.ceskatelevize.cz/videostream/ms-v-lednim-hokeji-u20-muzu-2027-kanada-kanada-lotyssko-3718",
+    "seSlovakiaUsa": "https://www.svtplay.se/video/8MyywBp/ishockey-junior-vm/slovakien-usa",
+    "seExpressenRights": "https://api.via.tt.se/pressmeddelande/4686498/expressen-i-stor-hockeysatsning-sander-jvm-och-tre-kronor?lang=sv&publisherId=3236152",
+    "seLatviaSchedule": "https://jvmhockey.se/jvm-spelschema/",
+    "fiEditionRights": "https://press.warnerbrosdiscovery.fi/post/nuorten-mm-kisat-kruunaavat-tv5-n-ja-hbo-maxin-joulu-tammikuun-j",
+    "fiSlovakiaUsaSchedule": "https://www.telsu.fi/jaakiekko-slovakia-yhdysvallat",
+    "fiCanadaLatviaSchedule": "https://www.telsu.fi/latvia"
   },
   "acquisition": {
     "status": "IIHF_site_acquisition_hold",
@@ -114,7 +123,10 @@
     },
     {
       "key": "2026-12-28-group-a-sk-us",
-      "pair": ["SK", "US"],
+      "pair": [
+        "SK",
+        "US"
+      ],
       "round": "group-a",
       "venue": "redDeer",
       "scheduledLocal": "2026-12-28T14:30:00-06:00",
@@ -123,7 +135,10 @@
     },
     {
       "key": "2026-12-28-group-b-ca-lv",
-      "pair": ["CA", "LV"],
+      "pair": [
+        "CA",
+        "LV"
+      ],
       "round": "group-b",
       "venue": "edmonton",
       "scheduledLocal": "2026-12-28T17:00:00-06:00",
@@ -136,12 +151,30 @@
     "basis": "Read-only match on canonical public WCH U20 fixtures, teams, date and exact UTC. All six already exist.",
     "provider": "apisports",
     "byGameKey": {
-      "2026-12-27-group-b-cz-lv": ["bbd38035-774d-43af-a78c-eb287e98956e", "hockey:449715"],
-      "2026-12-27-group-a-sk-se": ["2416da7e-7c4f-4ae9-aacc-cfe906c4a472", "hockey:449716"],
-      "2026-12-27-group-b-ch-no": ["2074d13e-53f7-4b8d-b89c-4b3173078456", "hockey:449717"],
-      "2026-12-27-group-a-de-fi": ["30e5801f-ecd9-4724-9ddf-3774ce7b9fa4", "hockey:449718"],
-      "2026-12-28-group-a-sk-us": ["f7cff6a0-1720-4e70-b701-d097b481e591", "hockey:449719"],
-      "2026-12-28-group-b-ca-lv": ["841cb06e-cd39-46a3-8f9a-6e13ee39007d", "hockey:449720"]
+      "2026-12-27-group-b-cz-lv": [
+        "bbd38035-774d-43af-a78c-eb287e98956e",
+        "hockey:449715"
+      ],
+      "2026-12-27-group-a-sk-se": [
+        "2416da7e-7c4f-4ae9-aacc-cfe906c4a472",
+        "hockey:449716"
+      ],
+      "2026-12-27-group-b-ch-no": [
+        "2074d13e-53f7-4b8d-b89c-4b3173078456",
+        "hockey:449717"
+      ],
+      "2026-12-27-group-a-de-fi": [
+        "30e5801f-ecd9-4724-9ddf-3774ce7b9fa4",
+        "hockey:449718"
+      ],
+      "2026-12-28-group-a-sk-us": [
+        "f7cff6a0-1720-4e70-b701-d097b481e591",
+        "hockey:449719"
+      ],
+      "2026-12-28-group-b-ca-lv": [
+        "841cb06e-cd39-46a3-8f9a-6e13ee39007d",
+        "hockey:449720"
+      ]
     }
   },
   "territoryPolicy": {
@@ -224,6 +257,24 @@
         "gameKey": "2026-12-27-group-b-cz-lv",
         "listedStartLocal": "2026-12-27T19:00:00+01:00",
         "playbackVerified": false
+      },
+      {
+        "provider": "ČT sport / iVysílání",
+        "scope": "Exact event programme. Studio begins 30 minutes before the scheduled game.",
+        "source": "czSlovakiaUsa",
+        "contextSource": "czDec28Guide",
+        "gameKey": "2026-12-28-group-a-sk-us",
+        "broadcastBeginsLocal": "2026-12-28T21:00:00+01:00",
+        "listedStartLocal": "2026-12-28T21:30:00+01:00",
+        "playbackVerified": false
+      },
+      {
+        "provider": "ČT sport Plus",
+        "scope": "Exact broadcaster live listing. Czech viewer date rolls to December 29.",
+        "source": "czCanadaLatvia",
+        "gameKey": "2026-12-28-group-b-ca-lv",
+        "listedStartLocal": "2026-12-29T00:00:00+01:00",
+        "playbackVerified": false
       }
     ],
     "DE": [
@@ -248,6 +299,24 @@
         "source": "fiNotice",
         "productLead": "fiCatalogue",
         "exactPlayer": null
+      },
+      {
+        "provider": "HBO Max Finland",
+        "scope": "WBD confirms all games on HBO Max. Secondary Finnish programme supplies the time. TV5 and exact first-party playback are open.",
+        "source": "fiSlovakiaUsaSchedule",
+        "contextSource": "fiEditionRights",
+        "gameKey": "2026-12-28-group-a-sk-us",
+        "listedStartLocal": "2026-12-28T22:30:00+02:00",
+        "playbackVerified": false
+      },
+      {
+        "provider": "HBO Max Finland",
+        "scope": "WBD confirms all games on HBO Max. Secondary Finnish programme supplies the time. TV5 and exact first-party playback are open.",
+        "source": "fiCanadaLatviaSchedule",
+        "contextSource": "fiEditionRights",
+        "gameKey": "2026-12-28-group-b-ca-lv",
+        "listedStartLocal": "2026-12-29T01:00:00+02:00",
+        "playbackVerified": false
       }
     ],
     "LV": [
@@ -289,6 +358,23 @@
         "contextSource": "seGuide",
         "gameKey": "2026-12-27-group-a-sk-se",
         "broadcastBeginsLocal": "2026-12-27T21:00:00+01:00",
+        "playbackVerified": false
+      },
+      {
+        "provider": "SVT Play / SVT2",
+        "scope": "Exact Swedish event listing. Catalogue states Sweden-only access and a listed availability limit of December 27, 2028.",
+        "source": "seSlovakiaUsa",
+        "gameKey": "2026-12-28-group-a-sk-us",
+        "listedStartLocal": "2026-12-28T21:30:00+01:00",
+        "playbackVerified": false
+      },
+      {
+        "provider": "Expressen / Bonnier News +Allt",
+        "scope": "The published edition deal covers all games. A secondary schedule lists this game. Exact first-party player remains open.",
+        "source": "seLatviaSchedule",
+        "contextSource": "seExpressenRights",
+        "gameKey": "2026-12-28-group-b-ca-lv",
+        "listedStartLocal": "2026-12-29T00:00:00+01:00",
         "playbackVerified": false
       }
     ],

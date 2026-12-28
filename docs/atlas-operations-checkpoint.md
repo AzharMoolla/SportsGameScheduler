@@ -136,3 +136,22 @@ history row. Switzerland's 3–2 overtime score is now stored on the public
 fixture. The original provider observation remains available as provenance.
 [Result correction](https://github.com/AzharMoolla/SportsGameScheduler/pull/37) ·
 [Completed IIHF game report](https://stats.iihf.com/Hydra/781/gameaction_13586.html)
+
+Cloudflare version `254b2c00-9a05-4ede-87d8-93fda65126a7` also combines the
+interactive event detail, competitors, broadcasts and bout records. A fresh
+session saw one detail request for the World Juniors game and one for a
+boxing card. A legacy hockey URL resolved to its existing canonical event
+and also used one detail request after the redirect. These probes requested
+zero full event alias directories. The directory had 484 rows and 52,754
+uncompressed JSON bytes when sampled. Daily billing impact remains open.
+[Data read change](https://github.com/AzharMoolla/SportsGameScheduler/pull/38)
+
+Seven December conflicts were corrected in production. Three fixtures use
+published replacement clocks, three Portuguese fixtures keep the round
+window with the individual kickoff unset, and one cancellation retains its
+historical scheduled slot. All seven preserve the original public fixture
+IDs and recorded one official source observation. Automatic recovery now
+allocates a slot to an overdue retry within the existing four-request cap.
+The rolled-back hosted claim selected three first checks and one overdue
+retry. [Fixture corrections](https://github.com/AzharMoolla/SportsGameScheduler/pull/39) ·
+[Retry allocation](https://github.com/AzharMoolla/SportsGameScheduler/pull/40)

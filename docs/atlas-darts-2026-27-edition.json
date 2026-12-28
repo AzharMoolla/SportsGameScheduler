@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "scopeVersion": "wiki-v1",
   "sourceRevision": "1392518512",
-  "reviewedAt": "2026-12-27",
+  "reviewedAt": "2026-12-28",
   "stage": "edition_sessions_and_territorial_rights_research",
   "publicGitPublicationEligible": true,
   "productionEligible": false,
@@ -34,7 +34,7 @@
     "sessionDays": 20,
     "advertisedBracketMatches": 127,
     "markets": 40,
-    "marketsWithNamedEditionProvider": 20,
+    "marketsWithNamedEditionProvider": 21,
     "marketsWithExactProviderSessionEvidence": 2,
     "marketsWithTestedPlayback": 0
   },
@@ -59,7 +59,11 @@
     "ngExtra": "https://www.dstv.com/en-ng/new-dstv-packages/stream/premium/",
     "ngChannelNumbers": "https://dev.supersport.com/generic-sport/news/866c6f5a-b57c-4c35-ab6a-4ad2058f43ce/new-dstv-packages-sport-in-nigeria-explained",
     "ghExtra": "https://www.dstv.com/en-gh/new-dstv-packages/stream/ultimate/",
-    "keExtra": "https://www.dstv.com/en-ke/new-dstv-packages/stream/ultimate/"
+    "keExtra": "https://www.dstv.com/en-ke/new-dstv-packages/stream/ultimate/",
+    "pdcCurrentOrder": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab-403e8df0=2026-event-info",
+    "zaS30Grid": "https://wsd.supersport.com/media/ms_schedule.asp",
+    "jpSelectedCoverage": "https://prtimes.com/main/html/rd/p/000000056.000075946.html",
+    "jpService": "https://www.spotvnow.jp/"
   },
   "sessions": [
     {
@@ -739,7 +743,8 @@
         "rights",
         "ca",
         "caTerms"
-      ]
+      ],
+      "programmeScope": "Trade report quotes both parties announcing live coverage of every session. The /ca destination redirected to /us in the December 28 check. An exact Canada programme link and local entitlement remain unknown."
     },
     {
       "market": "CH",
@@ -909,14 +914,17 @@
     },
     {
       "market": "JP",
-      "announcedProvider": null,
+      "announcedProvider": "SPOTV NOW",
       "pdctv": "general_notice_only",
       "exactProviderSessionEvidence": [],
-      "countryServiceRoute": null,
+      "countryServiceRoute": "https://www.spotvnow.jp/",
       "testedPlayback": false,
       "sourceRefs": [
-        "rights"
-      ]
+        "rights",
+        "jpSelectedCoverage",
+        "jpService"
+      ],
+      "programmeScope": "Selected edition matches including Japanese-player matches, semifinals and final. The exact December 29 evening session is open."
     },
     {
       "market": "KE",
@@ -1142,7 +1150,8 @@
       "pdctv": "general_notice_only",
       "exactProviderSessionEvidence": [
         "S25",
-        "S26"
+        "S26",
+        "S30"
       ],
       "countryServiceRoute": "https://www.dstv.com/en-za/explore/dstv-channels/",
       "testedPlayback": false,
@@ -1150,7 +1159,8 @@
         "rights",
         "zaDarts",
         "providerGrid",
-        "zaChannels"
+        "zaChannels",
+        "zaS30Grid"
       ],
       "providerSessionDetail": {
         "listingObservedOn": "2026-12-27",
@@ -1166,6 +1176,17 @@
             "sessionRef": "S26",
             "localFrom": "2026-12-27T21:00:00+02:00",
             "localThrough": "2026-12-28T01:00:00+02:00"
+          },
+          {
+            "sessionRef": "S30",
+            "localFrom": "2026-12-29T21:00:00+02:00",
+            "localThrough": "2026-12-30T01:00:00+02:00",
+            "observedOn": "2026-12-28",
+            "source": "zaS30Grid",
+            "programme": "Day 16: Session 2",
+            "listedChannel": "SuperSport Extra (EXTR)",
+            "listingType": "live",
+            "scope": "PDC names SuperSport for South Africa. The master-grid entry supplies the exact programme. Other regional filters did not confirm an exact listing."
           }
         ]
       }

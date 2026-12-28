@@ -339,6 +339,11 @@ test('darts session times and regional carrier evidence stay at their verified s
   assert.equal(edition.marketMatrix.filter(row => row.announcedProvider).length, edition.counts.marketsWithNamedEditionProvider)
   assert.equal(edition.marketMatrix.filter(row => row.testedPlayback).length, 0)
   assert.deepEqual(edition.marketMatrix.filter(row => row.exactProviderSessionEvidence.length).map(row => row.market), ['GB', 'ZA'])
+  const southAfrica = edition.marketMatrix.find(row => row.market === 'ZA')
+  const evening = southAfrica.providerSessionDetail.windows.find(row => row.sessionRef === 'S30')
+  assert.equal(Date.parse(evening.localFrom), Date.parse(sessions.get('S30').scheduledStartUtc))
+  assert.equal(evening.localThrough.slice(0, 10), '2026-12-30')
+  assert.deepEqual(edition.marketMatrix.find(row => row.market === 'JP').exactProviderSessionEvidence, [])
   const nigeria = edition.marketMatrix.find(row => row.market === 'NG')
   assert.deepEqual(nigeria.exactProviderSessionEvidence, [])
   assert.deepEqual(nigeria.conditionalLocalRoute.localStartLead.map(row => row.sessionRef), ['S25', 'S26'])
@@ -638,6 +643,10 @@ test('World Juniors preserves edition blackouts, local listings and Alberta cloc
   assert.equal(new Set(existing.map(([, [, providerId]]) => providerId)).size, games.size)
   const canadaLatvia = bundle.localProviderEvidence.LV.find(offer => offer.source === 'lvCanadaExact')
   assert.equal(canadaLatvia.listedStartLocal.slice(0, 10), '2026-12-29')
+  const czechSlovakiaUsa = bundle.localProviderEvidence.CZ.find(offer => offer.source === 'czSlovakiaUsa')
+  assert.equal(Date.parse(czechSlovakiaUsa.listedStartLocal) - Date.parse(czechSlovakiaUsa.broadcastBeginsLocal), 30 * 60_000)
+  const czechCanadaLatvia = bundle.localProviderEvidence.CZ.find(offer => offer.source === 'czCanadaLatvia')
+  assert.equal(czechCanadaLatvia.listedStartLocal.slice(0, 10), '2026-12-29')
 })
 
 test('venue comparison never treats a place reference as a reviewed map point', () => {
