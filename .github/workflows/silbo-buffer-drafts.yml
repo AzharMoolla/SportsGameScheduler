@@ -1,4 +1,5 @@
 name: Silbo social publishing
+run-name: "Silbo social publishing (${{ github.event.schedule || github.event_name }})"
 
 on:
   workflow_dispatch:
