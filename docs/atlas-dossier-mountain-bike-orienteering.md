@@ -31,3 +31,5 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Deduplicate the race using the Eventor sprint event and ranking event ID with an explicit women’s class. Allow the same timing to support separate World Championship and World Cup awards. Refresh future start times and checkpoint coverage only from the confirmed schedule and keep archived GPS, results and video evidence independent.
+
+Ilan Shacham's photograph identifies Viktor Korchagin at the 2009 Mountain Bike World Orienteering Championships in Israel. Commons verified the Flickr licence, CC BY-SA 2.0. Use as an edition reference while the specific race action remains open. [File and licence](https://commons.wikimedia.org/wiki/File:Viktor_Korchagin_MTB_WOC_2009.jpg) · [Original work](https://www.flickr.com/photos/55821947@N00/3810779945)

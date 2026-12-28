@@ -31,3 +31,5 @@ Each code in the [40-market panel](data/atlas-wiki-research-plan.json) appears o
 ## Maintenance
 
 Use the World Triathlon event and PTS5 women’s programme 678696 for deduplication. Store schedule, elapsed results and webcast observations independently. Track participants by organizer identity and preserve source spelling. Recheck local viewing for a published replay or new edition.
+
+Tânia Rêgo/Agência Brasil's photo identifies Elizabeth Baker in the women's PT5 competition at Rio 2016. The licence is CC BY 3.0 Brazil. Credit both the photographer and agency. The race leg remains unconfirmed and the later Pontevedra edition has its own photo scope. [File and licence](https://commons.wikimedia.org/wiki/File:Elizabeth_Baker_Rio2016c.jpg) · [Original agency caption](https://agenciabrasil.ebc.com.br/rio-2016/foto/2016-09/rio-de-janeiro-provas-de-triatlo-feminino-pt4-pt2-e-pt5-em-copacabana-16)

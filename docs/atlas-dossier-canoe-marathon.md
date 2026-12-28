@@ -70,3 +70,5 @@ Only these four new dossier Markdown files written. No Git, database, UI, produc
 Source overlap is partial, as approved by the lead after inventory inspection. Marathon and Wildwater use Paddle Worldwide's rule index and separate event reporting. Rafting uses World Rafting's event documents, without claiming its rules are identical to IRF rules. Outrigger uses IVF race rules, event records and first-party broadcast notices. Commons is a shared repository, not shared photo permission. Three selected photos have named creators and reusable licences. The marathon action-photo lead is held for missing creator/source provenance. No score, class or title is transferred across profiles.
 
 Open items: adopted rules, actual start, complete exact-race video, territorial playback and cleared image provenance.
+
+Roderikk’s own-work action photo shows crews racing in the annual De Rijp K4 marathon in the Netherlands on October 11, 2008. It is licensed CC BY 3.0. The file documents the local K4 edition. [Original file and licence](https://commons.wikimedia.org/wiki/File:K4_Kayak_Marathon_in_pursuit.jpg)
