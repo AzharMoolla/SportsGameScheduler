@@ -1107,6 +1107,40 @@
       "programmeStartLocal": "2027-01-15T16:00:00+01:00",
       "programmeStartUtc": "2027-01-15T15:00:00Z",
       "clockRole": "published programme start"
+    },
+    {
+      "matchNumber": 153,
+      "markets": [
+        "BR"
+      ],
+      "zone": "America/Sao_Paulo",
+      "type": "live OTT programme listing",
+      "service": "Canal GOAT",
+      "id": "oNV4if5usPQ",
+      "source": "https://canalgoat.com.br/transmissoes/al-nassr-x-al-hilal-saudi-pro-league-01-01-2027/",
+      "programmeStartLocal": "2027-01-01T12:30:00-03:00",
+      "programmeStartUtc": "2027-01-01T15:30:00Z",
+      "clockRole": "provider programme start from guide startDate; visible timestamp and card JSON-LD offset corroborate",
+      "programmeLeadMinutes": 60,
+      "territoryEvidence": "https://www.spl.com.sa/en/broadcasters",
+      "playbackVerified": false
+    },
+    {
+      "matchNumber": 147,
+      "markets": [
+        "BR"
+      ],
+      "zone": "America/Sao_Paulo",
+      "type": "live OTT programme listing",
+      "service": "Canal GOAT",
+      "id": "EqWe76mVz5Y",
+      "source": "https://canalgoat.com.br/transmissoes/al-qadsiah-x-al-khaleej-saudi-pro-league/",
+      "programmeStartLocal": "2027-01-02T13:20:00-03:00",
+      "programmeStartUtc": "2027-01-02T16:20:00Z",
+      "clockRole": "provider programme start from guide startDate; visible timestamp and card JSON-LD offset corroborate",
+      "programmeLeadMinutes": 10,
+      "territoryEvidence": "https://www.spl.com.sa/en/broadcasters",
+      "playbackVerified": false
     }
   ],
   "officialSeasonProviderMap": [
@@ -1693,6 +1727,67 @@
       ],
       "reason": "Secondary OneFootball or YouTube international listings do not establish country access.",
       "source": "https://www.spl.com.sa/en/broadcasters"
+    },
+    {
+      "markets": [
+        "MX"
+      ],
+      "reason": "Dated independent guides point to FOX One on January 1 at the fixture clock. No public FOX-owned Mexico programme timestamp, title card or unique event ID was verified. U.S. FOX Sports catalogue cannot establish Mexican access.",
+      "source": "https://www.spl.com.sa/en/broadcasters",
+      "recheck": [
+        {
+          "date": "2027-01-01",
+          "fixture": "Al Nassr–Al Hilal",
+          "action": "Look for dated FOX One Mexico-owned event metadata or native listing.",
+          "kickoffLocal": "2027-01-01T10:30:00-06:00"
+        },
+        {
+          "date": "2027-01-02",
+          "fixture": "Al Qadsiah–Al Khaleej",
+          "action": "Look for dated FOX One Mexico-owned event metadata or native listing.",
+          "kickoffLocal": "2027-01-02T10:30:00-06:00"
+        },
+        {
+          "date": "2027-01-07",
+          "fixture": "Al Fateh–Al Nassr",
+          "action": "Check the new matchweek once the local schedule is published.",
+          "kickoffLocal": "2027-01-07T10:30:00-06:00"
+        }
+      ]
+    },
+    {
+      "markets": [
+        "AR"
+      ],
+      "reason": "Current organizer selector has no Argentina assignment. Regional generalities and AFC Champions League cards do not establish Saudi league rights.",
+      "source": "https://www.spl.com.sa/en/broadcasters",
+      "recheck": [
+        {
+          "date": "2027-01-01",
+          "action": "Check for a holder-named Argentina entry and provider card for the Riyadh derby."
+        },
+        {
+          "date": "2027-01-07",
+          "action": "Repeat when round 18 local program guides refresh."
+        }
+      ]
+    },
+    {
+      "markets": [
+        "BR"
+      ],
+      "reason": "Receipt proves only the two Canal GOAT selections. Separate Globo, X Sports and any Band exact offer, replay availability, geo playback and actual feed start remain unverified.",
+      "source": "https://www.spl.com.sa/en/broadcasters",
+      "recheck": [
+        {
+          "date": "2027-01-01",
+          "action": "Recheck the Canal GOAT derby listing due to its 60-minute lead over revised kickoff and a same-clock editorial preview."
+        },
+        {
+          "date": "2027-01-02",
+          "action": "Check broadcaster-owned linear schedules if a second distribution route is needed."
+        }
+      ]
     }
   ]
 }
