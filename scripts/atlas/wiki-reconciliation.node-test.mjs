@@ -801,6 +801,35 @@ test('Lead-in tennis and alpine winter broadcasts retain programme timezone exce
   assert.equal(alpine.viewing.find(offer => offer.market === 'AT' && offer.codex === '0024').programmeUtc, '2026-12-28T10:10:00Z')
 })
 
+test('January curling retains the venue-local zone as well as the UTC instant', () => {
+  const bundle = JSON.parse(read('docs/atlas-curling-early-january-2027-bundle.json'))
+  for (const draw of bundle.miyota.draws) {
+    assert.match(draw.local, /[+]09:00$/)
+    assert.equal(Date.parse(draw.local), Date.parse(draw.utc))
+  }
+  for (const session of bundle.lohja.sessions) {
+    assert.match(session.local, /[+]02:00$/)
+    assert.equal(Date.parse(session.local), Date.parse(session.utc))
+  }
+  assert.equal(bundle.miyota.viewing[0].windows[1].start.local, '2027-01-01T15:56:00+09:00')
+  const mooseJaw = bundle.laterEditions.find(edition => edition.timeZone === 'America/Regina')
+  assert.equal(mooseJaw.openingMatches[0].local, '2027-01-07T12:00:00-06:00')
+})
+
+test('January ice hockey and handball preserve exact fixture identity and blackout scope', () => {
+  const hockey = JSON.parse(read('docs/atlas-iihf-womens-u18-2027-bundle.json'))
+  assert.equal(new Set(hockey.fixtures.map(game => game.hockeyCanadaGameId)).size, 12)
+  assert.ok(hockey.fixtures.every(game => Date.parse(game.scheduledPuck.local) === Date.parse(game.scheduledPuck.utc)))
+  assert.ok(hockey.broadcasterPolicy.notAvailableIn.includes('US'))
+  assert.ok(!hockey.broadcasterPolicy.notAvailableIn.includes('FI'))
+  const handball = JSON.parse(read('docs/atlas-ihf-mens-world-championship-2027-bundle.json'))
+  assert.equal(new Set(handball.openingFixtures.map(game => game.nativeId)).size, 28)
+  assert.ok(handball.openingFixtures.every(game => Date.parse(game.startsLocal) === Date.parse(game.startsUtc)))
+  const opener = handball.openingFixtures.find(game => game.nativeId === '307513')
+  assert.equal(opener.startsLocal, '2027-01-13T17:30:00+01:00')
+  assert.equal(handball.productionEligible, false)
+})
+
 test('venue comparison never treats a place reference as a reviewed map point', () => {
   const receipt = JSON.parse(read('docs/atlas-wiki-venue-event-crosswalk.json'))
   const keys = new Set()

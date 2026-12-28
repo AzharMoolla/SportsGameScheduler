@@ -35,3 +35,13 @@ Use WWR edition, gold-medal stage and teams as event key. Track the English and 
 ## Release evidence follow-up
 
 Tokyo’s Asia-Oceania Championship lists tentative June 30–July 4 dates. Brisbane’s Wheelchair Rugby World Cup is October 25–29. Keep the qualification and World Cup as separate events and leave jurisdiction-specific viewing open. [Tokyo organizer](https://worldwheelchair.rugby/author/editorprime/) · [Brisbane organizer](https://worldwheelchair.rugby/2026/10/28/world-wheelchair-rugby-cup-to-shine-alongside-mens-rugby-world-cup-2027-in-brisbane-australia/)
+
+### January calendars
+
+- **Clontarf, Dublin.** Irish Wheelchair Association lists a Senior League round on January 9 at IWA-Sport. Match pairings, exact clocks and online viewing remain open. [Association calendar](https://www.iwa.ie/sport/our-sports/events-calendar/)
+- **Kettering, England.** Great Britain Wheelchair Rugby lists its third Division 1 tournament on January 16–17 at Kettering Arena, with free in-person admission. The arena opens at 08:00 GMT both days. First tip and exact streams remain open. [Tournament page](https://gbwr.org.uk/event/wr-division-1-tournament-3-16-17-january-2027-kettering-arena/)
+- **Tampa, Florida.** USWRA lists the January Jam at All People’s Community Park & Life Center on January 22 as an all-day tournament. The Indian federation separately shows January 24. The full edition window, match clocks and local programme remain open. [USWRA calendar](https://www.uswra.org/event/show/588360035?dy=22&mth=1&yr=2027) · [India calendar](https://wheelchairrugbyindia.com/upcoming-tournaments/)
+
+World Wheelchair Rugby’s qualification timeline lists January 12–17 for the Asian regional event. India’s calendar lists Bali and January 11–17. Hold exact starts pending the host’s draw or incorporated update. The Tokyo championship in June–July is a later event. [Qualification schedule](https://worldwheelchair.rugby/wp-content/uploads/2026/09/Qualification-System-for-2027-WWR-AOC.pdf#page=3) · [India calendar](https://wheelchairrugbyindia.com/upcoming-tournaments/)
+
+The existing AlSepPhoenix competition photo already gives the design team a CC BY 4.0 reference. Gail Leenstra’s separate Australia–Great Britain photo is a CC BY-SA 4.0 alternate from Paris 2024. Caption and license are documented. Crop and product reuse review remain open. [Alternate licensed photo](https://commons.wikimedia.org/wiki/File:Wheelchair_rugby_at_the_2024_Summer_Paralympics_-_Australia_vs_Great_Britain_135.jpg)
