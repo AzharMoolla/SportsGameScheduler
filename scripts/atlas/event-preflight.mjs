@@ -8,7 +8,9 @@ const fingerprint = event => {
 }
 const namespaceKey = event => event.sourceId && event.sourceEventId ? key([event.sourceId,event.sourceEventId]) : null
 const validDate=value=>typeof value==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(value)&&Number.isFinite(Date.parse(value))&&new Date(value).toISOString().slice(0,10)===value
-const similarIdentity=(a,b)=>['sportId','rulesetId','editionId','kind','roundId'].every(field=>a[field]===b[field])&&Array.isArray(a.participantIds)&&Array.isArray(b.participantIds)&&key([...a.participantIds].sort())===key([...b.participantIds].sort())
+const candidateKey = event => Array.isArray(event.participantIds) ? key([
+  event.sportId,event.rulesetId,event.editionId,event.kind,event.roundId,[...event.participantIds].sort(),
+]) : null
 function rejects(event,now){
   if(event.permissionStatus!=='permitted'||event.identityReview!=='approved')return 'source_or_identity_not_approved'
   if(event.visibility!=='public'||event.privateVenue||event.sensitiveVenue)return 'non_public_scope'
@@ -39,11 +41,18 @@ function rejects(event,now){
 }
 export function preflight(batch, existing=[], {now=Date.now()}={}){
   const known=new Map(),candidates=new Map(),seen=new Map()
+  function indexCandidate(event, fp) {
+    const identity = candidateKey(event)
+    if (!candidates.has(identity)) candidates.set(identity, new Map())
+    const datesAndOrders = candidates.get(identity)
+    if (!datesAndOrders.has(fp)) datesAndOrders.set(fp, [])
+    datesAndOrders.get(fp).push(event)
+  }
   for(const event of existing){
     const ns=namespaceKey(event)
     if(ns){if(known.has(ns)&&known.get(ns).canonicalId!==event.canonicalId)throw Error('Conflicting existing external mapping');known.set(ns,event)}
     const fp=fingerprint(event)
-    if(fp){if(!candidates.has(fp))candidates.set(fp,[]);candidates.get(fp).push(event)}
+    if (fp) indexCandidate(event, fp)
   }
   return batch.map(event=>{
     const reason=rejects(event,now)
@@ -56,13 +65,14 @@ export function preflight(batch, existing=[], {now=Date.now()}={}){
       if(['sportId','rulesetId','editionId','kind','roundId'].some(field=>prior[field]!==event[field])||key(prior.participantIds)!==key(event.participantIds))return {recordId:event.recordId,action:'review',reason:'source_uid_identity_conflict',canonicalId:prior.canonicalId}
       return {recordId:event.recordId,action:'update_existing',canonicalId:prior.canonicalId,reason:'exact_external_mapping',writePermitted:false}
     }
-    const fp=fingerprint(event),matches=[...candidates.values()].flat().filter(candidate=>similarIdentity(candidate,event))
+    const fp=fingerprint(event), possible = candidates.get(candidateKey(event))
+    const matches = possible ? [...possible.values()].flat() : []
     if(matches.length)return {recordId:event.recordId,action:'review',reason:'possible_cross_source_duplicate',candidateCanonicalIds:[...new Set(matches.map(item=>item.canonicalId))]}
     if(!fp)return {recordId:event.recordId,action:'review',reason:'incomplete_cross_source_identity'}
     // Reserve locally, so a second provider within this same batch cannot be
     // proposed as another new event. Nothing here performs a database write.
     const stagingId='atlas-event-'+createHash('sha256').update(fp).digest('hex').slice(0,20)
-    candidates.set(fp,[{...event,canonicalId:stagingId}])
+    indexCandidate({...event,canonicalId:stagingId}, fp)
     return {recordId:event.recordId,action:'propose_new',stagingId,writePermitted:false,reason:'no_candidate_in_supplied_snapshot'}
   })
 }

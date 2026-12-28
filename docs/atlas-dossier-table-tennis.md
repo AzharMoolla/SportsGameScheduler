@@ -47,3 +47,7 @@ not establish this World Cup's distribution.
 ## Release evidence follow-up
 
 ITTF’s edition page 3645 is indexed. Direct availability was inconsistent in this pass. The French federation supplies an edition-specific viewing notice for France. Preserve its territorial boundary and leave exact match listings and playback open. [ITTF edition record](https://www.ittf.com/2026/09/17/ittf-announces-2027-world-cup-calendar-montpellier-macao-and-chengdu-to-host/) · [French federation programme](https://www.fftt.com/actualites/competitions/la-coupe-du-monde-individuelle-ittf-de-tennis-de-table-2027-se-jouera-a-montpellier/)
+
+## January edition and design evidence
+
+The [January Shanghai evidence](atlas-wtt-champions-shanghai-2027-bundle.json) records WTT event 3518, provisional session blocks and separate circuit rights. Montpellier’s ITTF World Cup evidence retains its own scope. Chris93’s [Balažová–Pavade 2025 action photo](https://commons.wikimedia.org/wiki/File:SDTT93_october_2025_Balazova-Varady_c._Pavade.jpg) is CC BY 4.0. Credit the creator, retain the photographed event and date, and mark image changes.

@@ -13,3 +13,9 @@ Hardening after independent review additionally rejects impossible ISO calendar 
 Run `node --test scripts/atlas/event-preflight.node-test.mjs`. Tests cover replay, reschedule/canonical ID preservation, two providers in one batch, source identity conflicts, reversed participants, distinct rounds/doubleheaders, rulesets, invalid dates, private scope and fabricated kickoff/live states. The checks passed locally. They do not claim that a production import is race-safe; concurrent inserts must be tested at the eventual transactional writer.
 
 These controls are prerequisites for E03/E04 and C01–C03. No production-completion credit is claimed until source-specific integration and live saved-event acceptance exist.
+
+## December 28 batch-size check
+
+Cross-provider verification looks up candidates by sport, ruleset, edition, event kind, round and the two or more participant IDs. Exact external mappings still enforce the source’s original participant order. Date and participant order are deliberately absent from the cross-provider lookup so that a reschedule or a reversed listing still reaches review.
+
+On Node 22, a date-only synthetic test with 6,000 existing rows and 400 inputs returned identical decisions for both implementations: 100 matched updates, 100 suspected duplicates and 200 new proposals. After warm-up, five alternating runs measured 332–434 ms before the lookup change and 17–24 ms afterward. The comparison times the same preflight function in both runs and includes building the index. It measures local matching, with database traffic and timed timezone validation outside the sample.

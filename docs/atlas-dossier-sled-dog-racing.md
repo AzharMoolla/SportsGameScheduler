@@ -61,3 +61,9 @@ Nineteen issued search phrases follow. Direct opens, clicks and finds are additi
 17. `site.hyrox.com rulebook 2026 2027`
 18. `site.pipa.be "Barbulescu Nicu" "2026" "Barcelona"`
 19. `site.iditarod.com "2026 Race Rules"`
+
+## January French stage race and visual reference
+
+The [2027 La Grande Odyssée evidence](atlas-grande-odyssee-2027-bundle.json) records 13 dated Alpine locations, the 19:00 CET Avoriaz prologue and the next day’s approximate departure window. Public GPS access and country-specific viewing remain open. Coverage announced for the 2026 edition remains historical.
+
+The [Kemmerer Stage Stop Dog Sled Race 2023 photo](https://commons.wikimedia.org/wiki/File:Kemmerer_Stage_Stop_Dog_Sled_Race_2023_-_52663739581.jpg) is credited to strangebiology and has a file-level, Flickr-verified [CC BY 2.0 license](https://creativecommons.org/licenses/by/2.0/). Keep the Wyoming event and year in the caption, link the source and license, and identify any changes.

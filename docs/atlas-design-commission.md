@@ -31,3 +31,13 @@ Sent to Silbo Sports Design Workshop on December 28, 2026. The design deliverabl
 Use existing ice-hockey art as the entry point for PWHL and Spengler Cup competition-page pilots. The first end-to-end pilot should include a familiar and a niche sport. Record the hero and card crop, small icon, fallback, alt text, creator, source, license and approved uses for each adopted asset. Reuse existing art before commissioning a variant. Begin with concepts and asset specifications. A reviewed Atlas dossier can support design work while release evidence is still open.
 
 The [Atlas work queue](atlas-dashboard.html#work) remains the execution order. Add later visual briefs to the same commission when a sport adds enough verified rules, imagery and upcoming-event evidence to guide a useful design.
+
+## Next event types for the asset plan
+
+| Sport | Visual and discovery cases |
+| --- | --- |
+| [Floorball](atlas-dossier-floorball.md) | Show the perforated ball and blade, keep women’s and men’s league assets distinct, and support Finnish Ruutu alongside the separate overseas destination. The documented photo is from the 2022 international tournament. |
+| [Squash](atlas-dossier-squash.md) | Use the historical play reference to plan a glass-court banner, card crop and court icon. Use [New York and Karachi](atlas-squash-tournament-of-champions-2027-bundle.json) to test programme rights and a renamed edition with revised dates. |
+| [Table tennis](atlas-dossier-table-tennis.md) | Plan a readable bat-and-ball icon with a current competition photo reference. Keep WTT Champions Shanghai and the ITTF Montpellier World Cup separate across search, discovery and watch pages. |
+| [Figure skating](atlas-dossier-figure-skating.md) | Use the licensed World Championships image as a play reference. Make it easy to find short, free and rhythm dance sessions and distinguish senior, junior and synchronized competitions. |
+| [Sled dog racing](atlas-dossier-sled-dog-racing.md) | Use the licensed Kemmerer race reference and an original sled-team icon. The French Alpine edition gives a staged route, dated stops and an exact prologue. Use the source status of each stop for map and watch labels. |

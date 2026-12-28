@@ -33,3 +33,7 @@ The WBD announcement’s broader Asia wording concerns the European Championship
 ## Refresh and reuse
 
 Deduplicate on FIE edition 86, event 243, and the individual gold-medal stage. Keep published session slot and observed clock as separate fields. Freeze the completed result and historical broadcaster announcement as archived evidence. Verify a true event replay separately by country, platform and observation date. Recheck each announced edition’s local providers during its event week. A new edition or a different weapon’s event gets its own result and viewing records.
+
+## January edition evidence
+
+The [Fujairah junior and cadet foil schedule](atlas-fie-junior-january-2027-bundle.json) keeps competition and age classes distinct. Exact video programmes remain open. The adult French championship image remains a documented historical reference to the weapon.

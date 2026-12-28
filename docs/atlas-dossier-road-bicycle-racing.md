@@ -40,3 +40,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Key by organizer edition, Women Elite, road race and Tissot programme. Keep equal-time ordering, 12:50 UTC video start and 13:00 UTC race start separately. Prefer exact race and local archive evidence when a provider changes its catalog.
+
+## January edition evidence
+
+The [Australian Road National Championships](atlas-australian-road-nationals-2027-bundle.json) record six exact race starts and four SBS programmes. The [Women’s Tour Down Under](atlas-tour-down-under-women-2027-bundle.json) has three separate stages with rollout and racing clocks and Seven’s Australian coverage. Preserve the photographer, race and date on the existing Amstel photo.

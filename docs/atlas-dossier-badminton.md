@@ -41,3 +41,7 @@ Other market codes are `AE AR AT AU BE BR CA CH DE DK EG ES FI GB GH ID IE IN IT
   country allocation. Confirm playback, package and expiry separately.
 - Recheck any new season's rules before reusing a scoring explainer.
   Store the 21-point result and credited photo with their original editions.
+
+## January edition and design evidence
+
+The [January Malaysia Open evidence](atlas-bwf-malaysia-open-2027-bundle.json) records 13 organizer sessions and Malaysia’s named Astro services. The format changes to 3×15 for the 2027 edition. Hiroki.loh.st photographed Soh Wooi Yik at the 2025 Malaysia Open. The file records [CC BY-SA 4.0 and creator credit](https://commons.wikimedia.org/wiki/File:Soh_Wooi_Yik_PMO2025.jpg). Retain the original event and year in the caption and apply the license to covered adaptations.

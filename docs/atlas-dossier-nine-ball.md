@@ -36,3 +36,7 @@ Initial markets are `AE AR AT AU BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE IN
 
 - Deduplicate by WPA event series, edition, discipline, gender field and match identifier. Store set score, rack score and any shootout separately. Treat variants of name ordering and romanization as aliases tied to athlete IDs where available.
 - Recheck event-specific territory and replay URLs when the next edition publishes. Keep the generic channel, dated table feed and exact matchup video as distinct asset scopes.
+
+## January edition and design evidence
+
+The [January Taipei evidence](atlas-nineball-taipei-2027-bundle.json) keeps the Chinese Taipei Open, youth NXTGEN and World Pool Masters as separate editions. WNT confirms both Masters tables. Finland has a named Viaplay TV slot. Staging retains the exact photo reference above and the youth edition has separate image consent rules.

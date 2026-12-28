@@ -42,3 +42,15 @@ test('live observations expire and malformed ISO calendar dates cannot normalize
   assert.equal(preflight([fold])[0].reason,'ambiguous_local_time')
   assert.equal(preflight([{...fold,offsetDisambiguationEvidence:'Source explicitly specifies EDT UTC-04:00'}])[0].action,'propose_new')
 })
+
+test('cross-provider matching retains every matching canonical ID in original group order', () => {
+  const saved = [
+    {...base, canonicalId:'first', sourceEventId:'1'},
+    {...base, canonicalId:'second', sourceEventId:'2', localDate:'2027-01-02', participantIds:['away','home']},
+    {...base, canonicalId:'third', sourceEventId:'3'},
+    {...base, canonicalId:'different-round', sourceEventId:'4', roundId:'round-2'},
+  ]
+  const [result] = preflight([{...base, sourceId:'another-source', localDate:'2027-01-03'}], saved)
+  assert.equal(result.reason, 'possible_cross_source_duplicate')
+  assert.deepEqual(result.candidateCanonicalIds, ['first','third','second'])
+})
