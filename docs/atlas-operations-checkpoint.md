@@ -155,3 +155,10 @@ allocates a slot to an overdue retry within the existing four-request cap.
 The rolled-back hosted claim selected three first checks and one overdue
 retry. [Fixture corrections](https://github.com/AzharMoolla/SportsGameScheduler/pull/39) ·
 [Retry allocation](https://github.com/AzharMoolla/SportsGameScheduler/pull/40)
+
+The active TheSportsDB worker now keeps a verified first-session clock
+when the same day card returns only a date. It retains the published
+12:30 UTC World Darts start on the original December 28 fixture and
+records the 19:00 session separately in its source receipt. The nine
+deployed function files match the release. The upcoming Darts count was
+one immediately after repair. [Day-clock release](https://github.com/AzharMoolla/SportsGameScheduler/pull/42)

@@ -1,6 +1,6 @@
 # Sports and competition audience baseline
 
-This research snapshot was updated on 27 December 2026. It establishes audience
+This research snapshot was updated on 28 December 2026. It establishes audience
 baselines for daily social selection and future sport-family, market and
 lesser-followed breakdowns. The live publisher still uses its existing selector.
 
@@ -17,6 +17,22 @@ Classic and Netball World Cup finals, a Nokia Arena attendance count for the Flo
 World Championships final, and historical Yle playback starts for the Mölkky finals.
 The latter two use their own units. They support edition-level reporting and leave sport
 and league rank unknown when comparable evidence is missing. [Evidence ledger](data/atlas-popularity.json)
+
+The December 28 update adds twelve observations and three bounded comparisons.
+Use each order only for the named measurement and broadcasts.
+
+| Cohort | Observed audience order |
+| --- | --- |
+| Canadian Numeris unduplicated TV reach, 2026 curling editions | Brier 5.205 million, Scotties 5.088 million, men's worlds 4.756 million, women's worlds 4.176 million. The domestic and world editions carried different round-robin schedules. [Curling Canada, p. 17](https://www.curling.ca/wp-content/uploads/2026/10/CC_AnnualReport.ENG_.FINAL3_.pdf#page=17) |
+| UK Barb ITV/STV network TV-set peak, two 2026 World Cup matches | England–Norway 16.8 million, England–Croatia 15.3 million. The measure includes live viewing and same-day playback on TV sets. [Ofcom, p. 39](https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/multi-sector/media-nations/2026/media-nations-2026-uk-report.pdf?v=423157#page=39) |
+| UK Barb BBC network TV-set peak, two 2026 World Cup matches | England–Argentina 21.5 million, England–Mexico 7.9 million, with the BBC network's own TV-set coverage. [Ofcom, p. 39](https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/multi-sector/media-nations/2026/media-nations-2026-uk-report.pdf?v=423157#page=39) |
+
+Bell's preliminary estimates for the Grey Cup and Super Bowl use different
+reported windows. World Snooker Tour's Masters and World Championship
+figures differ in broadcaster mix and session coverage. All four remain
+unranked. [Grey Cup](https://www.bellmedia.ca/the-lede/press/the-113th-grey-cup-captivates-canada-reaching-10-7-million-unique-viewers-across-tsn-ctv-crave-and-rds/) ·
+[Super Bowl LX](https://www.bellmedia.ca/the-lede/press/6-8-million-viewers-watch-super-bowl-lx-on-tsn-ctv-rds-crave-reaching-nearly-16-million-canadians/) ·
+[Masters final](https://www.wst.tv/news/2026/january/26/increase-in-viewing-figures-for-masters-snooker-with-peak-over-two-million/)
 
 World Juniors audience leads for Canada and Sweden are queued for January 12,
 after the 2027 final and initial reporting window. Bell's prior edition report
