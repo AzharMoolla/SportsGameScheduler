@@ -383,6 +383,34 @@
       "requiredCredit": "Numeris TV Meter, 112th Grey Cup, Total Canada",
       "retrievedAt": "2026-12-28",
       "useReview": "Attributed research only. Store same-day playback scope and keep preliminary or other network versions separate."
+    },
+    "numerisWorldCupCanada2026": {
+      "url": "https://www.numeris.ca/resources/numeris-insights/canadas-world-cup-moment-captured-the-nation",
+      "quality": "measurement_provider_public_report",
+      "requiredCredit": "Numeris, Canada’s World Cup Moment Captured the Nation",
+      "retrievedAt": "2026-12-28",
+      "useReview": "Attributed research only. Product reuse permissions and canonical fixture joins remain open."
+    },
+    "numerisCanadiensPlayoffs2026": {
+      "url": "https://www.numeris.ca/resources/numeris-insights/canadiens-fever-captivated-canada",
+      "quality": "measurement_provider_public_report",
+      "requiredCredit": "Numeris TV Meter, Canadiens Fever Captivated Canada, 2026 NHL Playoffs, rounds 1 to 3",
+      "retrievedAt": "2026-12-28",
+      "useReview": "Attributed research only. Product reuse permissions and canonical fixture joins remain open."
+    },
+    "bellNflSeasonThroughDec2026": {
+      "url": "https://www.bellmedia.ca/the-lede/press/for-the-first-time-ever-crave-is-the-home-of-an-nfl-wild-card-game/",
+      "quality": "broadcaster_preliminary_numeris",
+      "requiredCredit": "Bell Media, preliminary Numeris, Total Canada P2+, season through December 14, 2026",
+      "retrievedAt": "2026-12-28",
+      "useReview": "Attributed research only. Product reuse permissions and canonical fixture joins remain open."
+    },
+    "ormaxIndiaSportsAudience2024": {
+      "url": "https://ormaxmedia.com/insights/stories/678-million-sports-audiences-in-india-game-on.html",
+      "quality": "original_public_survey_summary",
+      "requiredCredit": "Ormax Media, Sports Audience Report 2024",
+      "retrievedAt": "2026-12-28",
+      "useReview": "Historical research only. Item bases, weighting, and product reuse permissions remain open."
     }
   },
   "sportInterest": [
@@ -1250,6 +1278,105 @@
       ],
       "scheduleSource": "https://press.cfl.ca/saskatchewan-and-montreal-to-compete-in-112th-grey-cup",
       "caveat": "Rounded Canadian live plus same-day playback estimate. The reported 10 million reach is a different quantity. The next year’s Bell preliminary figures remain separately sourced."
+    },
+    {
+      "id": "ca-numeris-fifa-2026-match-104-average",
+      "kind": "match",
+      "sport": "soccer",
+      "subject": "2026 FIFA World Cup final, Spain–Argentina",
+      "source": "numerisWorldCupCanada2026",
+      "metric": "average_match_broadcast_audience",
+      "unit": "average viewers",
+      "market": "CA",
+      "period": "2026-07-19",
+      "value": 6400000,
+      "competitionMatchId": "104",
+      "scheduleSource": "https://www.fifa.com/en/articles/final-live-watch-teams-tickets",
+      "comparableCohort": "ca-numeris-2026-fifa-world-cup-selected-match-averages",
+      "denominator": "CTV, CTV2, TSN, TSN2, RDS, RDS2 and select Noovo matches across the tournament. Exact feed-by-feed match breakdown and playback window are open.",
+      "caveat": "Numeris named match averages within this edition. Reach figures are stored independently from average audience."
+    },
+    {
+      "id": "ca-numeris-fifa-2026-match-90-average",
+      "kind": "match",
+      "sport": "soccer",
+      "subject": "2026 FIFA World Cup round of 16, Canada–Morocco",
+      "source": "numerisWorldCupCanada2026",
+      "metric": "average_match_broadcast_audience",
+      "unit": "average viewers",
+      "market": "CA",
+      "period": "2026-07-04",
+      "value": 5400000,
+      "competitionMatchId": "90",
+      "scheduleSource": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/canada-morocco-match-report-highlights",
+      "comparableCohort": "ca-numeris-2026-fifa-world-cup-selected-match-averages",
+      "denominator": "CTV, CTV2, TSN, TSN2, RDS, RDS2 and select Noovo matches across the tournament. Exact feed-by-feed match breakdown and playback window are open.",
+      "caveat": "Numeris named match averages within this edition. Reach figures are stored independently from average audience."
+    },
+    {
+      "id": "ca-numeris-canadiens-playoffs-2026-r1-r3-reach",
+      "kind": "series",
+      "sport": "ice_hockey",
+      "subject": "Montréal Canadiens 2026 NHL playoff run, rounds 1–3",
+      "source": "numerisCanadiensPlayoffs2026",
+      "metric": "cumulative_tv_reach_people",
+      "unit": "viewers reached",
+      "market": "CA",
+      "period": "2026 NHL playoffs, first three rounds",
+      "value": 22000000,
+      "platforms": [
+        "Sportsnet National+",
+        "Sportsnet National ST+",
+        "CBC Total",
+        "TVA Sports+"
+      ],
+      "denominator": "Numeris TV Meter Total Canada, live plus same-day playback, 19 games in the Montréal playoff run.",
+      "comparableCohort": null,
+      "caveat": "Cumulative reach for one team’s three-round run. Whole-league regular-season audience and individual fixture figures are open."
+    },
+    {
+      "id": "ca-bell-nfl-2026-through-dec-14-unique-reach",
+      "kind": "league",
+      "sport": "american_football",
+      "subject": "NFL regular season, Bell Media coverage through December 14",
+      "source": "bellNflSeasonThroughDec2026",
+      "metric": "cumulative_tv_and_encoded_stream_reach_people",
+      "unit": "unique viewers reached",
+      "market": "CA",
+      "period": "2026-09-09 to 2026-12-14",
+      "value": 20600000,
+      "platforms": [
+        "TSN",
+        "CTV",
+        "CTV2",
+        "RDS",
+        "Crave"
+      ],
+      "denominator": "Total Canada P2+ on the reported Bell Media channels plus PPM-encoded live digital streams.",
+      "comparableCohort": null,
+      "caveat": "Preliminary season-to-date cumulative reach. Keep separate from average game audience or other broadcasters’ coverage."
+    },
+    {
+      "id": "ca-bell-nfl-2026-through-dec-14-yoy-average-change",
+      "kind": "league",
+      "sport": "american_football",
+      "subject": "NFL regular season average audience change, Bell Media",
+      "source": "bellNflSeasonThroughDec2026",
+      "metric": "reported_yoy_change_in_average_live_game_audience_percent",
+      "unit": "percent change",
+      "market": "CA",
+      "period": "2026-09-09 to 2026-12-14 vs 2025-09-04 to 2025-12-08",
+      "value": 11,
+      "platforms": [
+        "TSN",
+        "CTV",
+        "CTV2",
+        "RDS",
+        "Crave"
+      ],
+      "denominator": "Total Canada P2+ on the reported Bell Media channels plus PPM-encoded live digital streams.",
+      "comparableCohort": null,
+      "caveat": "Preliminary year-over-year change. Public release does not provide either absolute average."
     }
   ],
   "surveyCohorts": [
@@ -3360,6 +3487,38 @@
         }
       ],
       "caveat": "Event anticipation is a separate response. It neither measures actual audience nor replaces the favourite-sport question."
+    },
+    {
+      "id": "ormax-india-2024-sport-audience-tv-ott",
+      "source": "ormaxIndiaSportsAudience2024",
+      "market": "IN",
+      "fieldwork": {
+        "fromMonth": "2023-11",
+        "throughMonth": "2024-01"
+      },
+      "population": "Urban and rural India, survey-based audience estimates",
+      "sampleSize": 12000,
+      "metric": "watched at least 30 minutes on television or streaming in the previous 12 months",
+      "unit": "estimated people",
+      "rankScope": "Three leading sports of 21 studied. The published 678 million sports audience covers all sports and can overlap individual sports.",
+      "observations": [
+        {
+          "subject": "cricket",
+          "value": 612000000,
+          "order": 1
+        },
+        {
+          "subject": "soccer",
+          "value": 305000000,
+          "order": 2
+        },
+        {
+          "subject": "kabaddi",
+          "value": 280000000,
+          "order": 3
+        }
+      ],
+      "caveat": "Source publication dated March 20, 2024. The public summary leaves item-specific bases and weighting open. Counts are historical estimates and can overlap. Keep away from percentage-based social ranking."
     }
   ],
   "unresearchedSportsAreUnknown": true,
