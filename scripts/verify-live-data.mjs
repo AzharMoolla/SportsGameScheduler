@@ -85,7 +85,7 @@ async function countRows(label, query) {
 }
 
 async function verifySport({ key, minUpcoming, minLeagues }) {
-  const [leagueCount, eventCount, sample] = await Promise.all([
+  const [leagueCount, sample] = await Promise.all([
     countRows(
       `${key} public leagues`,
       supabase
@@ -94,19 +94,9 @@ async function verifySport({ key, minUpcoming, minLeagues }) {
         .eq('sports.key', key)
         .eq('is_public', true),
     ),
-    countRows(
-      `${key} upcoming events`,
-      supabase
-        .from('events')
-        .select('id, sports!inner(key)', { count: 'exact', head: true })
-        .eq('sports.key', key)
-        .eq('visibility', 'public').is('canonical_event_id', null)
-        .neq('status', 'finished')
-        .gte('starts_at', nowIso),
-    ),
     supabase
       .from('events')
-      .select('id, title, starts_at, starts_at_tbd, status, kind, metadata, league_id, venues(name), sports!inner(key)')
+      .select('id, title, starts_at, starts_at_tbd, status, kind, metadata, league_id, venues(name), sports!inner(key)', { count: 'exact' })
       .eq('sports.key', key)
       .eq('visibility', 'public').is('canonical_event_id', null)
       .neq('status', 'finished')
@@ -116,6 +106,10 @@ async function verifySport({ key, minUpcoming, minLeagues }) {
   ])
 
   if (sample.error) throw new Error(`${key} frontend event shape: ${sample.error.message}`)
+  if (!Number.isSafeInteger(sample.count) || sample.count < 0) {
+    throw new Error(`${key} upcoming events: missing or invalid exact count`)
+  }
+  const eventCount = sample.count
 
   const failures = []
   if (leagueCount < minLeagues) failures.push(`leagues ${leagueCount} < ${minLeagues}`)
