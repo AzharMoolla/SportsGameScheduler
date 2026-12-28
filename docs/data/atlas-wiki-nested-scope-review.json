@@ -59,7 +59,14 @@
     "historical_kitesport_competition_context": 1,
     "legacy_named_board_competition_context": 1,
     "kayak_product_history_context": 1,
-    "disambiguated_multisport_format_context": 1
+    "disambiguated_multisport_format_context": 1,
+    "historical_baseball_surface_format": 1,
+    "historical_cricket_match_context": 1,
+    "historical_short_ski_competition_format": 1,
+    "historical_dexterity_event_scope": 1,
+    "school_bat_and_ball_format": 1,
+    "historical_racing_exhibition_context": 1,
+    "fictional_sport_context": 1
   },
   "inputs": [
     {
@@ -1482,7 +1489,26 @@
     "wiki-ab341ce91abeab50-1": "https://www.pivot.no/projects/flyak",
     "wiki-1cf850d17cb45ef2-1": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26539362/aquacycle",
     "wiki-1cf850d17cb45ef2-2": "https://www.usatriathlon.org/about/multisport/disciplines/aquabike",
-    "wiki-1cf850d17cb45ef2-3": "https://triathlon.org/agegroup"
+    "wiki-1cf850d17cb45ef2-3": "https://triathlon.org/agegroup",
+    "ice-baseball-troy": "https://www.lansingburghhistoricalsociety.org/baseball-on-ice",
+    "ice-baseball-mlb": "https://www.mlb.com/cut4/when-america-played-baseball-on-ice-c262554914",
+    "ice-baseball-hall": "https://baseballhall.org/discover-more/stories/short-stops/putting-the-game-on-ice",
+    "pensioner-cricket-archive": "https://ornc.org/news/greenwich-pensioners-cricket/",
+    "pensioner-cricket-times": "https://www.gutenberg.org/files/70769/70769-h/70769-h.htm",
+    "pensioner-cricket-st-albans": "https://www.stalbanshistory.org/social-history/st-albans-through-the-ages/victorian-st-albans-social-history/victorian-pastimes/bizarre-but-true-19th-century-cricket-match",
+    "espn-skiboard-rules": "https://assets.espn.go.com/extreme/winterx00/s/glossaryskiboarding.html",
+    "espn-skiboard-results": "https://assets.espn.go.com/extreme/winterx00/s/slopestyle0205.html",
+    "espn-skiboard-history": "https://a.espncdn.com/extreme/winterx00/medalshistory.html",
+    "dice-stacking-essen-2009-1": "https://www.openpr.de/news/299802/Weltweit-einziges-Turnier-fuer-Dice-Stacker-startet-in-Essen.html",
+    "dice-stacking-essen-2009-2": "https://www.openpr.de/news/312814/Grosser-Turniererfolg-bei-der-3-German-Open-im-Sport-Stacking-und-der-2-Deutsche-Dice-Stacking-Meisterschaft.html",
+    "kick-it-cricket-school-format-1": "https://dspace.mic.ul.ie/mic7/server/api/core/bitstreams/1e278ad6-d828-4d83-ab1e-95d011d580de/content#page=9",
+    "kick-it-cricket-school-format-2": "https://ccbcshropshire.com/wp-content/uploads/2021/04/Spring-Term-Messenger-2021.pdf#page=27",
+    "kick-it-cricket-school-format-3": "https://www.legcricketindia.com/rule-book",
+    "ostrich-mounted-racing-exhibition-1": "https://www.canterburypark.com/nice-weather-on-an-extreme-day/",
+    "ostrich-mounted-racing-exhibition-2": "https://visitvirginiacitynv.com/international-camel-ostrich-races-2/",
+    "ostrich-mounted-racing-exhibition-3": "https://ostrichfestival.com/faq/",
+    "brockian-ultra-cricket-fiction-1": "https://books.google.com/books?id=8QCRffdz99oC&jscmd=SearchWithinVolume2&q=Brockian",
+    "brockian-ultra-cricket-fiction-2": "https://www.panmacmillan.com/authors/douglas-adams/life-the-universe-and-everything/9780330513142"
   },
   "records": [
     {
@@ -23155,6 +23181,142 @@
       "relatedCandidateIds": [
         "WIKI-9ca746588d84396e"
       ]
+    },
+    {
+      "candidateId": "WIKI-594fa416dc67e9b9",
+      "label": "Ice baseball",
+      "firstReviewBatch": "WIKI-I074",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-1737"
+      ],
+      "parentCandidateId": "WIKI-6499a6369ed23b93",
+      "recordKind": "historical_baseball_surface_format",
+      "researchRef": "ice-baseball-historical",
+      "variant": "historical baseball on ice and skates",
+      "sourceRefs": [
+        "ice-baseball-troy",
+        "ice-baseball-mlb",
+        "ice-baseball-hall"
+      ],
+      "scopeBasis": "The Troy Daily Times dated January 11, 1866 reports the January 10 skating park game and 22-14 result after eight innings. MLB documents multiple organized ice-baseball games and an 1887 rules adaptation. The Hall of Fame separately documents the Herschel Island baseball-on-ice league. This supports a historical baseball format.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-56c6ff3a8a867f5e",
+      "label": "One-armed versus one-legged cricket",
+      "firstReviewBatch": "WIKI-I020",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-0435",
+        "WIKI-OCC-2305"
+      ],
+      "parentCandidateId": "WIKI-19cf6ecd6aedee8a",
+      "recordKind": "historical_cricket_match_context",
+      "researchRef": "greenwich-pensioners-cricket-context",
+      "variant": "historical cricket fixtures involving military pensioners",
+      "sourceRefs": [
+        "pensioner-cricket-archive",
+        "pensioner-cricket-times",
+        "pensioner-cricket-st-albans"
+      ],
+      "scopeBasis": "Ashton transcribes August 1796 Times reports naming the Walworth fixture, teams and completed result. The Old Royal Naval College documents recurring Greenwich Pensioners matches and St Albans places another organized match in 1868. Historical cricket context, with no lineage inferred to a modern adaptive code.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-7be8db7e18d73f20",
+      "label": "Skiboarding",
+      "firstReviewBatch": "WIKI-I099",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-2352"
+      ],
+      "parentCandidateId": "WIKI-c4af5deba48eb388",
+      "recordKind": "historical_short_ski_competition_format",
+      "researchRef": "espn-skiboarding-historical",
+      "variant": "Winter X Games short-ski slopestyle",
+      "sourceRefs": [
+        "espn-skiboard-rules",
+        "espn-skiboard-results",
+        "espn-skiboard-history"
+      ],
+      "scopeBasis": "ESPN names a two-short-ski Skiboarding slopestyle competition, with dated Winter X Games results from 1998 to 2000. Retain the frozen Snowboard target as audit provenance and the sports record beneath freestyle skiing. Other historical sanctioning and present governance remain unverified.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-9c39de08bf2b2a98",
+      "label": "Dice stacking",
+      "firstReviewBatch": "WIKI-I080",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-1850"
+      ],
+      "recordKind": "historical_dexterity_event_scope",
+      "researchRef": "dice-stacking-essen-2009",
+      "variant": "Essen dice stacking championship",
+      "sourceRefs": [
+        "dice-stacking-essen-2009-1",
+        "dice-stacking-essen-2009-2"
+      ],
+      "scopeBasis": "The organizer announced and reported the dedicated German Dice Stacking Championship on May 16, 2009. Dice events kept their own results at the shared Essen meeting. Preserve exact historic competition context without treating cup stacking as an alias.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-7c3b0321d9a7385f",
+      "label": "Kick-it cricket",
+      "firstReviewBatch": "WIKI-I020",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-0438"
+      ],
+      "parentCandidateId": "WIKI-19cf6ecd6aedee8a",
+      "recordKind": "school_bat_and_ball_format",
+      "researchRef": "kick-it-cricket-school-format",
+      "variant": "named school kick-and-run game",
+      "sourceRefs": [
+        "kick-it-cricket-school-format-1",
+        "kick-it-cricket-school-format-2",
+        "kick-it-cricket-school-format-3"
+      ],
+      "scopeBasis": "A published lesson plan and a dated inter-house event confirm the exact school competition. Preserve this as a school cricket-learning game. The Leg Cricket federation rules are separate and do not support an alias.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-a6b97ebfe8d54877",
+      "label": "Ostrich racing",
+      "firstReviewBatch": "WIKI-I011",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-0225"
+      ],
+      "recordKind": "historical_racing_exhibition_context",
+      "researchRef": "ostrich-mounted-racing-exhibition",
+      "variant": "historical mounted ostrich racing exhibitions",
+      "sourceRefs": [
+        "ostrich-mounted-racing-exhibition-1",
+        "ostrich-mounted-racing-exhibition-2",
+        "ostrich-mounted-racing-exhibition-3"
+      ],
+      "scopeBasis": "Canterbury Park records a completed four-ostrich exhibition race and names its winner in its 2018 recap. Virginia City lists four show times at its separate 2026 festival. Chandler explicitly excludes races. No general circuit or current championship inferred.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-97a1a89f5242ae85",
+      "label": "Brockian Ultra-Cricket",
+      "firstReviewBatch": "WIKI-I102",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-2533"
+      ],
+      "recordKind": "fictional_sport_context",
+      "researchRef": "brockian-ultra-cricket-fiction",
+      "variant": "fictional sport referenced by Douglas Adams",
+      "sourceRefs": [
+        "brockian-ultra-cricket-fiction-1",
+        "brockian-ultra-cricket-fiction-2"
+      ],
+      "scopeBasis": "The publisher identifies the Douglas Adams title and eBook ISBN. The exact term appears at the linked search-within edition locators PT97 and PT99. Treat this as a literary context reference, with no real sporting match or fixture generated.",
+      "canonicalId": null
     }
   ]
 }

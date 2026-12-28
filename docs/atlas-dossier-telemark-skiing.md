@@ -32,3 +32,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Keep the revised date, starting clock, cancellation of Sprint and sanction identifiers. Refresh during race week when wind prompts a format change. Avoid inheriting rights from the previous World Championships or any Ål coverage.
+
+## Current edition follow-up
+
+The Carezza bundle records four scheduled Sprint race IDs and four shared runs on January 14 and 15. Separate starts by division remain open. The old FIS TV discipline link no longer provides a usable card. The separately licensed Parallel Sprint photo depicts a different format. [Carezza bundle](atlas-telemark-carezza-2027-bundle.json)

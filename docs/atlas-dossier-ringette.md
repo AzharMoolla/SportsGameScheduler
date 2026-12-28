@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Join by year, season, Canadian Ringette Championships, NRL division and gold-medal stage. Recheck broadcaster destination and rights before the next edition. Store the 2018 photo at discipline level and identify its own match.
+
+## Current edition follow-up
+
+The January NRL schedule follows two separate hubs and a standalone league game. Scope the January 9 exhibition independently. The January 30 public watch party in Cochrane and the rink start in Richmond agree in UTC. The club calendar export does not. [January evidence](atlas-nrl-ringette-january-2027-bundle.json)

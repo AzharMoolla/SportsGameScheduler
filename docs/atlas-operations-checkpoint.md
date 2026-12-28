@@ -297,3 +297,7 @@ At 08:41 UTC, the reconciliation queue showed 36 due first checks, 89 due postpo
 ## December 28 usage follow-up
 
 The Supabase usage page showed 9.009 GB of egress, 2.473 GB of log ingestion and 0.246 GB of database size during the morning follow-up. Relative to 04:47 UTC, the cumulative amounts grew by 0.024 GB of egress and 0.007 GB of log ingestion. These are dashboard increments with hourly reporting lag. They do not isolate the fixture changes or predict the next billing window. The January 6 cycle end and conditional January 20 restriction notice are still visible. [Organization usage](https://supabase.com/dashboard/org/ottsqmypdidmrzhddkmr/usage)
+
+The next production count added 11 completed cron records, all successful, through 09:10 UTC. The full morning window observed 57 successes and zero failures.
+
+The live-data verifier now reuses the exact fixture total from each existing one-row sample query. Synthetic runs produced the same report with 49 versus 38 requests. The revised strict check still rejected a three-sport outage and an invalid count. Four bounded production reads confirmed both methods matched on soccer (2,111 fixtures) and baseball (3,861), with one sample each. The change merged at 09:16 UTC. Its first scheduled receipt is pending. [Verifier change and CI](https://github.com/AzharMoolla/SportsGameScheduler/pull/52)
