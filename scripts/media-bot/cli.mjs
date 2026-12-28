@@ -17,6 +17,7 @@ import { isUnconfirmedMidnightPlaceholder } from '../../supabase/functions/_shar
 // Task Scheduler, or GitHub Actions independent of Antigravity.
 
 const root = process.cwd()
+const dailyInputFile = path.join(root, '.cache/operations/daily-roundup-input.json')
 
 function loadPublicSupabaseConfig() {
   const wranglerFile = path.join(root, 'wrangler.jsonc')
@@ -319,6 +320,36 @@ export async function fetchWindowEvents(supabase, horizonDays, now = new Date())
   )
 }
 
+export function freshDailyRoundupInput(snapshot, now) {
+  const capturedAt = new Date(snapshot?.capturedAt ?? NaN)
+  const age = now.getTime() - capturedAt.getTime()
+  if (!(age >= 0 && age <= 5 * 60_000) || !Array.isArray(snapshot.events)) return null
+  if (roundupFingerprint('daily', capturedAt) !== roundupFingerprint('daily', now)) return null
+  // A game can start between preparation and either delivery job.
+  return snapshot.events.filter(event => Date.parse(event.startsAt) >= now.getTime())
+}
+
+function readDailyRoundupInput(now) {
+  if (process.env.SILBO_SHARE_DAILY_ROUNDUP_INPUT !== 'true') return null
+  try {
+    return freshDailyRoundupInput(JSON.parse(readFileSync(dailyInputFile, 'utf8')), now)
+  } catch {
+    // Use the ordinary freshness-gated fetch if the transient handoff is unavailable.
+    return null
+  }
+}
+
+async function prepareDailyRoundupInput() {
+  const { url, key } = loadPublicSupabaseConfig()
+  if (!url || !key) throw new Error('Missing SUPABASE_URL / SUPABASE_PUBLISHABLE_KEY.')
+  const capturedAt = new Date()
+  const heldBack = readHeldBack('dry-run', capturedAt)
+  const supabase = createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false } })
+  const events = (await fetchWindowEvents(supabase, 1, capturedAt)).filter(event => !heldBack.has(event.id))
+  writeFileSync(dailyInputFile, JSON.stringify({ capturedAt: capturedAt.toISOString(), events }), { flag: 'wx' })
+  console.log(`Prepared ${events.length} public fixtures for the daily roundup.`)
+}
+
 async function runUnlocked(argv) {
   const opts = parseArgs(argv)
   const { url, key } = loadPublicSupabaseConfig()
@@ -341,7 +372,10 @@ async function runUnlocked(argv) {
     const horizonMap = { daily: 1, weekly: 7, monthly: 31 }
     const roundupAt = new Date()
     const heldBack = readHeldBack(opts.publishMode, roundupAt)
-    const rawEvents = (await fetchWindowEvents(supabase, horizonMap[opts.mode], roundupAt)).filter(event => !heldBack.has(event.id))
+    const sharedEvents = opts.mode === 'daily' ? readDailyRoundupInput(roundupAt) : null
+    if (sharedEvents !== null) console.log('Using the shared daily fixture input.')
+    const events = sharedEvents ?? await fetchWindowEvents(supabase, horizonMap[opts.mode], roundupAt)
+    const rawEvents = events.filter(event => !heldBack.has(event.id))
     const cardFormat = opts.format
     const selected = selectRoundupEvents(rawEvents, opts.mode)
     if (!selected.length) {
@@ -516,5 +550,6 @@ export async function runMediaBot(argv = process.argv.slice(2)) {
 
 const isDirectRun = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)
 if (isDirectRun) {
-  await runMediaBot()
+  if (process.argv.length === 3 && process.argv[2] === '--prepare-daily-input') await prepareDailyRoundupInput()
+  else await runMediaBot()
 }

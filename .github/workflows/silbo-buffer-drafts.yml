@@ -62,13 +62,21 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run data:health -- --social-window
+      - name: Prepare shared public fixture input
+        if: github.event_name != 'workflow_dispatch' || inputs.mode != 'check'
+        continue-on-error: true
+        env:
+          SILBO_BOT_REQUIRE_SOCIAL_HEALTH: 'true'
+        run: node scripts/media-bot/cli.mjs --prepare-daily-input
       - uses: actions/upload-artifact@v4
         with:
           name: silbo-social-fixture-health
           if-no-files-found: error
           retention-days: 14
           include-hidden-files: true
-          path: .cache/operations/data-health.*
+          path: |
+            .cache/operations/data-health.*
+            .cache/operations/daily-roundup-input.json
   draft:
     needs: [plan, fixture-health]
     if: needs.plan.outputs.needed == 'true'
@@ -117,6 +125,7 @@ jobs:
           SILBO_ROUNDUP_AUDIT: ${{ github.event_name == 'workflow_dispatch' && inputs.audit_snapshot }}
           SILBO_ROUNDUP_AUDIT_THROUGH: ${{ github.event_name == 'schedule' && vars.SILBO_ROUNDUP_AUDIT_THROUGH || '' }}
           SILBO_BOT_REQUIRE_SOCIAL_HEALTH: 'true'
+          SILBO_SHARE_DAILY_ROUNDUP_INPUT: 'true'
           GITHUB_TOKEN: ${{ github.token }}
           SILBO_BOT_APPROVE_PUBLIC_POSTING: ${{ vars.SILBO_BUFFER_PUBLISH_ENABLED }}
           SILBO_X_AUTOMATION_READY: ${{ vars.SILBO_X_AUTOMATION_READY }}
