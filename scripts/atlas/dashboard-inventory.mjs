@@ -1,4 +1,5 @@
 import { candidateProgress, profileQueue } from './wiki-queue.mjs'
+import { renderWorkQueue } from './dashboard-work.mjs'
 import { createHash } from 'node:crypto'
 import { readdirSync, readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
@@ -272,8 +273,9 @@ export function withInventory(template,root) {
   const accepted=hasAccepted?read('accepted-research-identities'):undefined
   const summary=reviewSummary({heading,archive:difference,cross,accepted},plan,base,inputs,reviews)
   const {counts:q,rows:packs}=accepted?dossierView(plan,accepted,new Set(readdirSync(resolve(root,'docs')))):{rows:[]}
+  const holds=accepted?read('followup-holds').records:[]
   const scope=accepted && candidateProgress(base, [...reviews.keys()].map(id=>read(id.slice(5).toLowerCase()+'-first-review')),
-    accepted, read('standalone-sport-review'), read('nested-scope-review'), undefined, read('followup-holds').records)
+    accepted, read('standalone-sport-review'), read('nested-scope-review'), 'first_review_only', holds)
   const recorded=reviews.size+summary.batches.size
   for(const row of ready)if(summary.batches.has(row.id))row.statuses=summary.batches.get(row.id)
   const reviewed=ready.filter(row=>row.review)
@@ -332,6 +334,7 @@ ${hasAccepted?'<p><a href="data/atlas-wiki-accepted-research-identities.json">Op
   <nav class="scopeNav" aria-label="Supporting records"><a href="#research">Earlier follow-ups ↓</a><a href="#programme">Programme ↓</a><a href="#surveys">Coverage ↓</a><a href="#history">Activity history ↓</a></nav>
   </section><script>(${mountInventory.toString()})(${payload})</script>`
   return template.replace('<!--INVENTORY-->',()=>html)
+    .replace('<!--WORK-->',()=>scope?renderWorkQueue(scope,accepted,holds):'')
 }
 
 

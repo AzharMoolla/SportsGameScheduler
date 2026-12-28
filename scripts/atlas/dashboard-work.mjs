@@ -1,0 +1,58 @@
+const number = value => value.toLocaleString('en-US')
+const escape = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;')
+const order = (a, b) => a.label.localeCompare(b.label, 'en') || a.candidateId.localeCompare(b.candidateId)
+
+function sourceList(rows) {
+  return rows.length ? `<details><summary>See ${number(rows.length)} entries and their first reviews</summary>
+    <ul class="facetList">${[...rows].sort(order).map(row => {
+      const receipt = row.batchId.slice(5).toLowerCase()
+      return `<li><a href="data/atlas-wiki-${receipt}-first-review.json">${escape(row.label)}</a></li>`
+    }).join('')}</ul></details>` : ''
+}
+
+export function renderWorkQueue(scope, accepted, holds) {
+  const { stages } = scope
+  const groups = [
+    ['discipline_candidate', 'Decide which disciplines need their own profile', 'Check governing rules and an exact competition. Reuse the existing profile when the scope matches.'],
+    ['format_candidate', 'Place competition formats under the right sport', 'Keep a format under its parent unless it has independently governed competition.'],
+    ['family_context', 'Connect sport families and related entries', 'Link family and context labels to the applicable sport. Keep useful variants and shared source evidence together.'],
+    ['scope_hold', 'Review entries with limited evidence', 'Look for a usable governing or event source. Record what is missing where the scope still cannot be resolved.'],
+  ]
+  let listedEntries = 0
+  const reviewWork = groups.map(([decision, title, description]) => {
+    const rows = scope.candidates.filter(row => row.decision === decision ||
+      (decision === 'family_context' && row.decision === 'context_candidate'))
+    listedEntries += rows.length
+    return rows.length ? `<li><strong>${title} · ${number(rows.length)}</strong><p>${description}</p>${sourceList(rows)}</li>` : ''
+  }).join('')
+  if (listedEntries !== stages.firstReviewOnly || holds.length !== stages.followupUnresolved) {
+    throw new Error('An open sport entry is missing from the dashboard work queue')
+  }
+  const needsDraft = accepted.records.filter(row => !row.dossier)
+  const draftWork = needsDraft.length ? `<li><strong>Draft approved sports · ${number(needsDraft.length)}</strong>
+    <p>Use the first review and the profile evidence requirements.</p><ul class="facetList">${needsDraft.map(row =>
+      `<li><a href="${escape(row.firstReview)}">${escape(row.researchTitle ?? row.label)}</a></li>`).join('')}</ul></li>` : ''
+  const pendingVerification = stages.admittedWithDraft - accepted.counts.fullyVerifiedDossiers
+  return `<section id="work" aria-labelledby="workTitle">
+  <div class="sectionhead"><h2 id="workTitle">Work queue</h2></div>
+  <div class="panel">
+    <div class="activityBand">
+      <div><b>${number(scope.candidateCount)}</b> Sport entries reviewed once</div>
+      <div><b>${number(stages.firstReviewOnly + stages.followupUnresolved)}</b> Entries still to resolve</div>
+      <div><b>${number(stages.admittedWithDraft)}</b> Draft sport profiles<small>${number(accepted.counts.fullyVerifiedDossiers)} fully verified</small></div>
+    </div>
+    <p>Check live issues first, then start with the first research item that can move. Each sport entry moves through review, drafting and verification. Aliases and formats can reuse an existing profile.</p>
+    <ol class="workQueue">
+      <li><strong>Check live jobs and drain the older fixture backlog</strong><p>Track first attempts and confirmed outcomes. Escalate stalled retries or fresh failures using the production receipts.</p><a href="atlas-operations-checkpoint.md">Latest operations check</a></li>
+      <li><strong>Keep Supabase within the plan limits</strong><p>Compare egress and log ingestion after the billing reset. Check for repeat scans or crawler spikes before increasing refresh volume.</p><a href="atlas-operations-checkpoint.md#usage">Usage evidence</a></li>
+${draftWork}${reviewWork}
+      ${holds.length ? `<li><strong>Resolve documented evidence gaps · ${number(holds.length)}</strong><p>Revisit these entries when an organizer publishes the missing rules, event or results.</p><a href="data/atlas-wiki-followup-holds.json">See each open question and its sources</a></li>` : ''}
+      ${pendingVerification ? `<li><strong>Verify draft profiles for release · ${number(pendingVerification)}</strong><p>Check calendars, results, places, country-specific viewing, photo rights and the sport guide. Start with upcoming events and reuse verified evidence across the same edition.</p><a href="#batches">Find a draft by sport</a> · <a href="atlas-wiki-scope.md">Profile evidence and release checks</a></li>` : ''}
+      <li><strong>Add cleared sports and calendars in small batches</strong><p>Match each sport and fixture to its existing database record first. Check source terms, refresh cadence and request budgets before turning on a feed.</p><a href="atlas-refresh-policy.md">Refresh policy</a> · <a href="other-sports-source-map.md">Candidate calendars</a></li>
+      <li><strong>Use verified evidence in discovery and social</strong><p>Review audience comparisons before using them in the daily roundup. Validate related-sport suggestions and the live-event location data for the design team.</p><a href="atlas-popularity.md">Audience evidence</a> · <a href="atlas-affinity-primary-rules-20261227.md">Related sports</a> · <a href="atlas-globe-data-contract.md">Globe data</a></li>
+    </ol>
+    <p class="note">${number(stages.reusesAdmittedProfile)} entries reuse a profile. ${number(stages.retainedWithinParentScope)} are documented under a parent sport.
+    <a href="atlas-wiki-benchmark.md">Research timings</a></p>
+  </div>
+</section>`
+}

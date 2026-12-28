@@ -1,0 +1,36 @@
+# Latest Silbo operations check
+
+Checked December 27, 2026, at 19:47 EST. The [Atlas work queue](atlas-dashboard.html#work) carries the open work.
+
+| Routine | Latest receipt |
+| --- | --- |
+| Database job scheduler | All 380 recorded executions across active jobs in the preceding 26 hours succeeded. The weekly calendar-candidate job last ran December 21 and was due December 28 at 05:47 UTC. |
+| Database HTTP dispatch | All 79 retained responses in the preceding six hours returned HTTP 200, with zero recorded timeouts. |
+| Active source refresh | 70 API targets and four published calendar targets. Zero targets with a nonzero failure count and zero more than 12 hours past their due time. |
+| Provider worker receipts | All 118 recorded sync results in the preceding 26 hours were successful. The receipts cover API-Sports, OpenF1, PandaScore and TheSportsDB. |
+| Fixture audit | The evening active-window audit passed on 2,200 public records with zero duplicate groups and zero quarantined rows. It reported 10 bracket participant placeholders. [Hosted audit](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/52178924458) |
+| Social | December 27 delivered to both X and Bluesky. The second scheduled run skipped delivery after the ledger confirmed both. [Publishing](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/52152700142) · [Retry](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/52174307702) |
+| Backups | The 20:46 UTC check reported a healthy encrypted archive, 19.08 hours old, and suppressed the routine alert. [Health check](https://github.com/AzharMoolla/silbo-recovery/actions/runs/52169098327) |
+| GitHub failures | Two December 27 pull-request CI runs failed. One was a header layout assertion, and one was browser screenshot capture after passing the email presentation assertions. The corrected branches passed their later runs. [Header fix CI](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/52115500561) · [Email fix CI](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/52129380879) |
+
+## Older fixture backlog
+
+50 older scheduled fixtures were due for their first exact-ID check. Another
+11 had an unconfirmed result, 10 of which were due to retry. In the same 26-hour
+window, 14 rows still present in the queue recorded an attempt, including 10
+now marked resolved. The configured ceiling is four queries per scheduled run,
+up to 16 per day across first attempts and retries. Prioritize confirmed
+results and keep unsupported outcomes open. Compare the pending and attempted
+counts after scheduled runs to distinguish a slow queue from a stall.
+
+The 19:57 EST scheduled API-Sports run produced 21 successful worker receipts
+and checked four entries now marked resolved. The first-attempt backlog fell
+from 50 to 46. Eleven entries are still unconfirmed and due to retry.
+
+## Usage
+
+The December 27 Supabase dashboard showed 8.941 GB egress against 5 GB,
+2.458 GB log ingestion against 1 GB, and 0.245 GB database size against 0.5 GB.
+The cycle ends January 6. Supabase listed January 20 as the restriction date if
+the organization remains over quota. Judge the sustained rate from daily
+measurements in the next cycle. [Supabase dashboard](https://supabase.com/dashboard/org/ottsqmypdidmrzhddkmr/usage)

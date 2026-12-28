@@ -291,6 +291,12 @@ and subsequent dossier drafting measurements together.
 
 ## Refactor decisions and verification
 
+The [work queue](atlas-dashboard.html#work) is the active order of work.
+Review batches, profile packs, and earlier programme objectives are supporting
+records. Scope and draft counts are derived from the same frozen sport entries.
+Update each entry's research receipt and regenerate the dashboard to advance
+the queue. The programme ledger tracks its original objectives separately.
+
 The structural problems were overlapping country/sport/history units, implicit evidence
 reuse and a moving worldwide target. One frozen source inventory, explicit relationships,
 one dossier contract and a separate extension backlog address those links. Existing 133

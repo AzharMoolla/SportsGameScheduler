@@ -9,6 +9,24 @@ import { inventoryView, withInventory, reviewedRoutes, firstReview, discoverRevi
 const load=part=>JSON.parse(readFileSync(new URL('../../docs/data/atlas-wiki-'+part+'.json',import.meta.url),'utf8'))
 const plan=load('research-plan'), base=load('baseline'), recon=load('reconciliation')
 
+test('the public tracker offers one ordered queue with a first-review link for every open entry',()=>{
+  const root=fileURLToPath(new URL('../../',import.meta.url))
+  const template=readFileSync(new URL('dashboard.template.html',import.meta.url),'utf8')
+  const html=withInventory(template,root)
+  const work=html.slice(html.indexOf('<section id="work"'),html.indexOf('<details id="atlasRecords"'))
+  const scope=load('accepted-research-identities')
+  const nested=load('nested-scope-review')
+  const holds=load('followup-holds')
+  const reused=scope.counts.sameScopeWikiCandidateLinks+
+    load('standalone-sport-review').records.filter(row=>row.candidateId!==row.acceptedTargetCandidateId).length
+  const remaining=base.candidates.length-scope.records.length-nested.records.length-holds.records.length-reused
+  assert.equal([...work.matchAll(/href="data\/atlas-wiki-i\d{3}-first-review\.json"/g)].length,remaining)
+  assert.match(work,/<ol class="workQueue">\s*<li><strong>Check live jobs/)
+  assert.match(work,/Verify draft profiles for release/)
+  assert.doesNotMatch(work,/Objective register|Original workstreams/)
+  assert.match(html,/<details id="atlasRecords" class="panel">/)
+})
+
 test('wiki-v1 counts review units separately from blocked profiles and preserves both match directions',()=>{
   const v=inventoryView(plan,base,recon)
   assert.deepEqual([v.occurrences,v.candidates,v.headings],[2605,2176,134])

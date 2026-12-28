@@ -128,7 +128,15 @@ td:nth-child(7){max-width:185px}td button{height:36px}#empty{padding:16px}
 .queuePages{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:15px}
 .queuePages span{margin-right:auto;font:13px Mono}
 .queuePages button:disabled{opacity:.55;cursor:default}
+.workQueue{margin:0;padding-left:30px}
+.workQueue>li{padding:12px 0;border-bottom:1px solid var(--rule)}
+.workQueue>li:last-child{border-bottom:0}
+.workQueue p{margin:5px 0}
+.workQueue details{margin:8px 0 0}
+.workQueue .facetList{columns:2}
+#atlasRecords{margin:22px 0}
 @media(max-width:600px){
+.workQueue .facetList{columns:1}
 #inventory .facetList{columns:1}
 #inventory #batchRows summary{display:grid;grid-template-columns:1fr auto auto;gap:4px 10px}
 #batchRows summary span:nth-child(2){grid-row:2;grid-column:1/4}
@@ -153,10 +161,13 @@ td:nth-child(7){max-width:185px}td button{height:36px}#empty{padding:16px}
 <div class="eyebrow"><!--WHISTLE--> Silbo Sports <span>/</span> Programme desk</div>
 <h1>Sports Atlas</h1>
 <div class="headmeta"><span>Release 1</span><span>Sport inventory and profiles</span></div>
-<a class="jump" href="#batches">Review batches ↓</a>
+<a class="jump" href="#work">Open work queue ↓</a>
 </header>
 <div class="stripe"></div>
 <main>
+<!--WORK-->
+<details id="atlasRecords" class="panel">
+<summary>Research archive and original programme records</summary>
 <div id="older" hidden><p>A newer ledger is available. Showing the shared version. Your previous browser edits are saved separately.</p><button class="btn secondary" id="download-old">Export previous edits</button></div>
 <!--INVENTORY-->
 <!--RESEARCH-->
@@ -168,7 +179,7 @@ td:nth-child(7){max-width:185px}td button{height:36px}#empty{padding:16px}
 <div class="card"><div class="label">Blocked</div><div class="value" id="k-blocked">0</div><div class="detail">awaiting resolution</div></div>
 <div class="card"><div class="label">Research benchmark</div><div class="value" id="k-rate">—</div><div class="detail">verified points per active hour</div></div>
 </section>
-<div class="sectionhead"><h2>Workstreams</h2><span class="note">Select a workstream to filter the register.</span></div>
+<div class="sectionhead"><h2>Original workstreams</h2><span class="note">Programme ledger only</span></div>
 <section class="grid">
 <div class="panel"><h3>Progress by workstream</h3><div class="groupgrid" id="groups"></div><div class="legend"><span>Verified</span><span>In progress</span><span>Blocked</span><span>Planned</span></div></div>
 <div class="panel"><h3>Priority allocation</h3><div id="priority"></div><div class="legend">Bar length shows the share of objectives. Points estimate effort.</div><h3 class="nexthead">Next up</h3><div id="next"></div><details><summary>Research benchmark</summary><div id="benchmark" class="emptybench">No verified active-hour benchmark yet. The ten-source trial measured elapsed time only. A rate requires verified points and recorded active hours.</div></details></div>
@@ -186,6 +197,7 @@ td:nth-child(7){max-width:185px}td button{height:36px}#empty{padding:16px}
 <div class="toolbar" style="margin-bottom:10px"><button type="button" class="btn" id="export">Export ledger JSON</button><button class="btn secondary" id="choose-file">Import ledger JSON</button><input id="import" type="file" accept="application/json" hidden><span class="note" style="align-self:center">Edits stay in this browser until exported and placed in docs/atlas-status.json.</span></div>
 <div class="tablewrap"><table><thead><tr><th>ID</th><th>Objective</th><th>Workstream</th><th>Priority</th><th>Size</th><th>Status</th><th>Evidence</th><th>Update</th></tr></thead><tbody id="rows"></tbody></table><p id="empty" hidden>No matches. Try another search or clear the filters.</p></div>
 <p class="foot">Source of truth: <a href="atlas-program.md">Atlas programme</a> and <a href="atlas-status.json">status ledger</a>. Dashboard layout follows Microsoft's guidance to put monitoring measures first and keep detail in a drill-down register. <a href="https://learn.microsoft.com/en-gb/power-BI/create-reports/service-dashboards-design-tips">Power BI guidance</a> · <a href="https://awesomedataviz.com/">Awesome Dataviz directory</a> · <a href="https://accessibility.mass.gov/training/data-vis/index.html">accessible data visualization guidance</a>. No external scripts, analytics or accounts are used.</p>
+</details>
 </main>
 <dialog id="edit-dialog"><form method="dialog" id="edit-form"><h3 id="dialog-title">Update objective</h3><p id="dialog-objective" class="note"></p><label>Status<select id="edit-status"><option value="planned">Planned</option><option value="in_progress">In progress</option><option value="blocked">Blocked</option><option value="verified">Verified</option></select></label><label>Evidence URL or local reference<input id="edit-evidence" type="text" placeholder="Required for verified status"></label><label>Note<input id="edit-note" type="text" placeholder="What changed or what blocks it?"></label><div id="dialog-error" role="alert"></div><div class="actions"><button class="btn secondary" value="cancel">Cancel</button><button class="btn" id="save" value="save">Save update</button></div></form></dialog>
 <script>

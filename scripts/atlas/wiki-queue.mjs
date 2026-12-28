@@ -91,8 +91,13 @@ export function candidateProgress(baseline, firstReviews, acceptance, standalone
     if (stage !== 'firstReviewOnly') continue
     const { decision } = review
     firstReviewOnlyByDecision[decision] = (firstReviewOnlyByDecision[decision] ?? 0) + 1
-    if (reviewDecision === decision) candidates.push({ candidateId: id, ...review })
+    if (reviewDecision === 'first_review_only' || reviewDecision === decision) {
+      candidates.push({ candidateId: id, ...review })
+    }
   }
+  const summary = { scopeVersion: baseline.scopeVersion, sourceRevision: baseline.source.revision,
+    candidateCount: candidateIds.size, firstReviewBatchCount: firstReviews.length, stages, firstReviewOnlyByDecision }
+  if (reviewDecision === 'first_review_only') return { ...summary, candidates }
   if (reviewDecision !== undefined) {
     if (![...reviews.values()].some(review => review.decision === reviewDecision)) {
       throw new Error('Unknown first-review decision: ' + reviewDecision)
@@ -100,8 +105,7 @@ export function candidateProgress(baseline, firstReviews, acceptance, standalone
     return { scopeVersion: baseline.scopeVersion, sourceRevision: baseline.source.revision,
       decision: reviewDecision, candidateCount: candidates.length, candidates }
   }
-  return { scopeVersion: baseline.scopeVersion, sourceRevision: baseline.source.revision,
-    candidateCount: candidateIds.size, firstReviewBatchCount: firstReviews.length, stages, firstReviewOnlyByDecision }
+  return summary
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
