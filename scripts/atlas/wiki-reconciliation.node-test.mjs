@@ -820,3 +820,25 @@ test('Indoor Tour keeps date-only calendar, fixture clocks and territorial progr
   assert.ok(bundle.exactUnscopedOffers.every(offer => offer.playbackVerified === false))
   assert.ok(bundle.markets.every(market => market.playbackVerified === false))
 })
+
+test('Australian Open keeps main-draw dates, doors, rights and programme claims separate', () => {
+  const bundle = JSON.parse(read('docs/atlas-australian-open-2027-bundle.json'))
+  assert.equal(bundle.editionId, 'tennis:australian-open:2027')
+  assert.equal(bundle.productionEligible, false)
+  assert.equal(bundle.localEvent.mainDrawFirstDate, '2027-01-17')
+  assert.equal(bundle.localEvent.mainDrawLastDate, '2027-01-31')
+  assert.equal(bundle.localEvent.firstMatchTime, null)
+  assert.equal(Date.parse(bundle.localEvent.dayOneGatesOpenLocal), Date.parse(bundle.localEvent.dayOneGatesOpenUtc))
+  const markets = new Map(bundle.markets.map(row => [row.market, row]))
+  assert.equal(markets.size, 8)
+  for (const row of markets.values()) {
+    assert.equal(row.playbackVerified, false)
+    assert.ok(row.sources.every(source => bundle.sources[source]))
+  }
+  for (const code of ['NG', 'ZA', 'IN', 'BR']) assert.equal(markets.get(code).programme.length, 0)
+  for (const code of ['JP', 'AU', 'ES', 'DE']) assert.ok(markets.get(code).programme.length)
+  const japan = markets.get('JP').programme
+  assert.equal(japan.length, 7)
+  assert.equal(Date.parse(japan[0].local), Date.parse(japan[0].utc))
+  assert.equal(Date.parse(japan[0].hostEquivalentLocal), Date.parse(japan[0].utc))
+})

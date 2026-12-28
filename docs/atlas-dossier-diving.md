@@ -70,3 +70,7 @@ separate. No current playback or full replay was tested.
 | TR | Eurovision Sport | Unverified |
 | US | NBC Sports | Unverified |
 | ZA | Residual Recast announcement only | Unverified |
+
+## Release evidence follow-up
+
+World Aquatics’ final series page moves the February 25–28 stop to Zapopan from Montréal. Veracruz on March 4–7 is a separate stop. Exact session times, entry lists and local coverage remain open. [Updated World Aquatics calendar](https://www.worldaquatics.com/series/209/world-aquatics-diving-world-cup-2027) · [Earlier calendar record](https://www.worldaquatics.com/news/4336453/diving-events-announcement-world-aquatics-diving-world-cup-hosts-montreal-guadalajara-beijing-2026-2027-junior-championships-croatia)

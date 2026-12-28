@@ -495,3 +495,9 @@ Four companion winter and track dossiers took 2m27s with 18 searches and 48 sour
 Four niche competition dossiers took 2m22s with 29 searches and 51 source locators. The pass upgraded the two existing Chengdu canoe polo final clocks without creating extra fixtures.
 
 The five-profile photo metadata follow-up took 3m23s with 35 searches. It recorded two strengthened action leads and three rights holds. No visual verification was counted.
+
+Four mixed discipline audits took 2m23s with 24 searches and 46 source locators. They corrected a recorded start, separated two official Carrom tournaments and reconciled a World Aquatics host change.
+
+The targeted polo and water polo follow-up took 3m33s with 13 searches and eight primary locators. It updated the two directional guide uses and leaves automated recommendations open.
+
+The Australian Open main-draw pass took 4m04s and 73 searches for eight country records. It distinguishes named Japan sessions, dated Australian and European coverage, India and Brazil rights leads, and the expired SuperSport agreement requiring confirmation in Nigeria and South Africa. [Edition viewing evidence](atlas-australian-open-2027-bundle.json)

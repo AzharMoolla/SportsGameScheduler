@@ -82,3 +82,7 @@ edition heading every time. The December source for the US is separate.
 | TR | ISU day-four stream listed as outside-partner coverage | Unverified |
 | US | NBC | Unverified |
 | ZA | ISU day-four stream listed as outside-partner coverage | Unverified |
+
+## Release evidence follow-up
+
+The official Heerenveen timing sheet records a 16:12 CET 10,000 m segment start, distinct from the 16:06 schedule. It gives no individual pair start. The Kearns host provisionally lists the January 30 men’s A 5,000 m block at 11:56 MST. Peacock and the ISU identify separate broadcast evidence with exact playback still open. [Signed Heerenveen timing](https://media.isuresults.eu/downloads/16_result_men_10000-signerad_20260308161610.pdf#page=1) · [Kearns host schedule](https://utaholympiclegacy.org/event/isu-world-cup-speed-skating-2027/) · [Coverage listing](https://www.isu.org/en/news/where-to-watch-isu-speed-skating-world-cup)

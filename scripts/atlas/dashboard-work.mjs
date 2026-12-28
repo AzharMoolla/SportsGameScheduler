@@ -44,14 +44,14 @@ export function renderWorkQueue(scope, accepted, holds, release, plan) {
   <div class="sectionhead"><h2 id="workTitle">Work queue</h2></div>
   <div class="panel">
     <div class="activityBand">
-      <div><b>${number(scope.candidateCount)}</b> Sport entries reviewed once</div>
+      <div><b>${number(scope.candidateCount)}</b> Sport candidates reviewed</div>
       <div><b>${number(stages.firstReviewOnly + stages.followupUnresolved)}</b> Entries still to resolve</div>
       <div><b>${number(stages.admittedWithDraft)}</b> Draft sport profiles<small>${number(release.fullyVerified)} fully verified</small></div>
     </div>
     <p>Check live issues first, then start with the first research item that can move. Each sport entry moves through review, drafting and verification. Aliases and formats can reuse an existing profile.</p>
     <ol class="workQueue">
       <li><strong>Check live jobs and drain the older fixture backlog</strong><p>Track first attempts and confirmed outcomes. Escalate stalled retries or fresh failures using the production receipts.</p><a href="atlas-operations-checkpoint.md">Latest operations check</a></li>
-      <li><strong>Keep Supabase within the plan limits</strong><p>Compare egress and log ingestion after the billing reset. Check for repeat scans or crawler spikes before increasing refresh volume.</p><a href="atlas-operations-checkpoint.md#usage">Usage evidence</a></li>
+      <li><strong>Keep Supabase within the plan limits</strong><p>Compare egress and log ingestion after the billing reset. Check for repeat scans or crawler spikes before increasing refresh volume.</p><a href="atlas-operations-checkpoint.md#latest-usage-and-scheduled-refresh">Usage evidence</a></li>
 ${draftWork}${reviewWork}
       ${pendingVerification ? `<li><strong>Verify draft profiles for release · ${number(pendingVerification)}</strong><p>Check calendars, results, places, country-specific viewing, photo rights and the sport guide. Start with upcoming events and reuse verified evidence across the same edition.</p><p>${number(awaitingReview)} await review. ${number(release.withOpenGaps)} have a review with open evidence. ${release.stale ? number(release.stale) + ' changed since review.' : ''}</p><a href="#batches">Find a draft by sport</a> · <a href="atlas-wiki-scope.md">Profile evidence and release checks</a></li>` : ''}
       ${holds.length ? `<li><strong>Reopen scope holds when new evidence appears · ${number(holds.length)}</strong><p>Revisit an entry when an organizer publishes its missing rules, event or results.</p><a href="data/atlas-wiki-followup-holds.json">See each open question and its sources</a></li>` : ''}

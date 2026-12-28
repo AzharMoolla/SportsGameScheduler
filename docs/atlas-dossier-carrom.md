@@ -67,3 +67,7 @@ Twenty-one issued search phrases follow. Direct primary, PDF, photo-file and cat
 Two historical activity photos are reusable, Carrom and Table hockey. Guts has a reusable historical team photo, not action. DDC has exact activity-image lead with photographer/licence permission hold. Carrom selected national result is a signed primary sheet whose indexed extraction is available while direct text read was blank. Worlds results and scenic destination imagery were not substituted. No fabricated matches or image credits.
 
 Only four own new Markdown dossiers written. No Git, database, production, UI, spending, jobs, outreach or media downloads. All 40 territorial states stay open and evidence gaps are not completed benchmark points.
+
+## Release evidence follow-up
+
+The state organizer lists the Girgaon ranking event January 16–18 and the Dadar sub-junior championship January 19, 2027. They belong to separate local competition keys. Bracket times and rights remain open. The indexed AICF national result confirms the selected national date range without a final clock. [State organizer calendar](https://maharashtracarromassociation.com/upcoming_tournaments.php) · [National ranking result](https://www.indiancarrom.co.in/wp-content/uploads/2026/10/Results_National-Ranking-Carrom-Tournament-2026_compressed.pdf#page=1)

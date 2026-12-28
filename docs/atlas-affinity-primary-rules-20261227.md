@@ -90,3 +90,5 @@ discovery specificity. Audience overlap and any recommendation score
 remain open. The inspected World Aquatics document had 602 PDF pages,
 40,357,324 bytes and SHA-256
 `5a3a748911f21e9ae8b8af98af1a2f374411d1cda8df98909d5a4f4d7b682965`.
+
+The December 28 pass preserves two directional guide uses for readers interested in how a team creates a scoring chance from possession. The Argentine source supports one field-polo jurisdiction. World Aquatics supports the seven-player pool format and its own possession clocks. Current complete British and U.S. field-polo editions remain open. Review each direction before use. [Related-sport record](data/atlas-editorial-affinity.json)
