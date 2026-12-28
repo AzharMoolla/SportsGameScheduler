@@ -457,3 +457,17 @@ source checks. Rally raid, Ski mountaineering, Chess and Competition lead
 climbing took about 2m24s with 22 search phrases. The reviews record
 conflicting programme clocks separately from official scheduled starts.
 The release review now covers 26 drafts with open evidence.
+
+## Targeted reopening and reference images
+
+| Sample | Candidates | Wall time | Search phrases | Applied result |
+| --- | ---: | ---: | ---: | --- |
+| Bat, board and cue sport holds | 5 | 4m08s | 46 | Single wicket placed within Cricket using historical sources. Four holds have updated reopening evidence. |
+| Ball, racewalking and broomball holds | 7 | 6m00s | 24 | Historical Qianball admitted. The racewalking distance and already represented Moscow occurrence attach to existing scopes. Four holds remain. |
+
+The Qianball dossier took a further 96 seconds with two new searches and
+three inherited locators. Two-pass reconciliation now accounts for all
+2,176 baseline candidates. Four reopened entries changed placement, and
+962 admitted scopes have drafts. The references pass sourced five cleared
+educational images from six targets. Each remains distinct from an exact
+competition photo. [Photo evidence](atlas-wiki-photo-evidence.md)

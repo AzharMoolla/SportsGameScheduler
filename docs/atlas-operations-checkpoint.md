@@ -162,3 +162,26 @@ when the same day card returns only a date. It retains the published
 records the 19:00 session separately in its source receipt. The nine
 deployed function files match the release. The upcoming Darts count was
 one immediately after repair. [Day-clock release](https://github.com/AzharMoolla/SportsGameScheduler/pull/42)
+
+## Official results and arena bindings
+
+Two more historical fixture reports were reconciled against the same
+provider IDs. The Lebanese basketball report supplied the correct home
+order and 78–61 final. The Greek handball federation supplied a replacement
+date and left the clock open. Production verified ten distinct corrected
+API-Sports records across this checkpoint, plus the separate darts event.
+[Historical corrections](https://github.com/AzharMoolla/SportsGameScheduler/pull/43)
+
+The hosted API-Sports reconciliation functions now keep a confirmed
+cancellation and hold result-only observations that cannot be placed
+within an official unclocked date or round window. An exact provider clock
+within the verified scope can update the public schedule. The SQL passed
+PostgreSQL 17 checks and hosted CI. [Observation guard](https://github.com/AzharMoolla/SportsGameScheduler/pull/44)
+
+The 2027 World Juniors schedule now links thirteen existing fixtures to
+their official buildings. Seven use the existing Edmonton arena and
+six use one Red Deer arena record. Production verified the count and
+fresh browser sessions showed Rogers Place and Marchant Crane Centrium
+on the respective upcoming event pages. The records have no coordinates.
+[Arena migration](https://github.com/AzharMoolla/SportsGameScheduler/pull/45) ·
+[Atlas source crosswalk](atlas-wiki-venue-event-crosswalk.json)

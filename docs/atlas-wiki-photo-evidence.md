@@ -1,5 +1,20 @@
 # Atlas game photography checks
 
+December 28 follow-up found credited, licensed references for five later
+profiles. The photographs and illustrated reference depict their own
+events or game contexts. Permission for each sampled edition remains open.
+
+| Profile | Related reference |
+| --- | --- |
+| [Uganda Ludo](atlas-dossier-uganda-ludo-association.md) | Samson Ssemakadde's 2023 league photograph, CC0 1.0. |
+| [Gyeonggi yutnori](atlas-dossier-gyeonggi-yut-championship.md) | Educational reference from the National Institute of Korean Language, CC BY-SA 2.0 Korea. |
+| [Kreischberg snowskating](atlas-dossier-kreischberg-snowskating.md) | Philip Nelson's 2010 Snowskate Open Jam action, CC BY-SA 2.0. |
+| [Indonesia riverboarding](atlas-dossier-riverboarding-2013-indonesia.md) | Alex Koutzoukis's 2006 Kern River image, CC BY-SA 2.5. |
+| [Hind Kesari pehlwani](atlas-dossier-hind-kesari-pehlwani.md) | Nikhil More's 2020 Maharashtra kushti photograph, CC BY-SA 4.0. |
+
+The [Göttingen dossier](atlas-dossier-goettingen-fair-play-beach-basketball.md)
+retains Simon Enslin's credited edition photo as a permission lead.
+
 Checked 27 December 2026 against the individual file pages. These records identify
 the subject, scene, creator and published license for design review. Any eventual
 publication should retain credit and the source and license links, disclose cropping

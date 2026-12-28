@@ -36,7 +36,7 @@
     "sport_programme_context": 1,
     "athletics_race_format": 31,
     "competition_family_context": 24,
-    "bounded_competition_context": 658,
+    "bounded_competition_context": 659,
     "athletics_field_format": 2,
     "historical_athletics_field_format": 1,
     "athletics_combined_format": 1,
@@ -45,7 +45,9 @@
     "family_context_closure": 96,
     "bounded_context_closure": 41,
     "contextual_scope_closure": 15,
-    "historical_or_editorial_context": 17
+    "historical_or_editorial_context": 17,
+    "athletics_distance_format": 1,
+    "contextual_duplicate": 1
   },
   "inputs": [
     {
@@ -1432,7 +1434,14 @@
     "wiki-6195e53f532b62a3-1": "https://www.harrypotter.com/fact-file/magical-miscellany/quidditch",
     "wiki-6195e53f532b62a3-2": "https://www.iqasport.org/",
     "wiki-8214548fd675c2e4-1": "https://www.universalpicturesathome.com/movies/baseketball",
-    "frozen-inventory-revision": "https://en.wikipedia.org/w/index.php?oldid=1392518512&title=List_of_sports"
+    "frozen-inventory-revision": "https://en.wikipedia.org/w/index.php?oldid=1392518512&title=List_of_sports",
+    "wiki-cf4518ae2bc030a2-1": "https://crickethistory.website/single_wicket/laws_1823.html",
+    "wiki-cf4518ae2bc030a2-2": "https://identity.wellcomecollection.org/works/av83e7bk/items?canvas=12&page=2&shouldScrollToCanvas=true",
+    "wiki-cf4518ae2bc030a2-3": "https://ashbycarington.co.uk/wp-content/uploads/2022/07/ACCC-History-FINAL.pdf#page=6",
+    "wiki-cf4518ae2bc030a2-4": "https://crickethistory.website/single_wicket/single_wicket_checklist_1830-1839.html",
+    "wiki-cf4518ae2bc030a2-5": "https://www.badgerscc.org.uk/honours_cup_winners.html",
+    "wiki-805dc7f6929155f5-1": "https://www.usatf.org/USATF/media/USATF/PDFS/USATF-Race-Walk-Championships.pdf#page=2",
+    "wiki-805dc7f6929155f5-2": "https://usarw.racewalk.com/wp-content/uploads/2025/12/35-39-Dec-2025.pdf#page=1"
   },
   "records": [
     {
@@ -22714,6 +22723,77 @@
       ],
       "scopeBasis": "Universal distributor identifies1998comedy film and invented sport. Close as fiction/media context, not actual scored competition.",
       "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-cf4518ae2bc030a2",
+      "label": "Single wicket",
+      "firstReviewBatch": "WIKI-I020",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-0440"
+      ],
+      "parentHeadingId": null,
+      "parentCandidateId": "WIKI-19cf6ecd6aedee8a",
+      "recordKind": "bounded_competition_context",
+      "researchRef": "scope-cf4518ae2bc030a2",
+      "variant": "Historical single-wicket cricket within Cricket",
+      "sourceRefs": [
+        "wiki-cf4518ae2bc030a2-1",
+        "wiki-cf4518ae2bc030a2-2",
+        "wiki-cf4518ae2bc030a2-3",
+        "wiki-cf4518ae2bc030a2-4",
+        "wiki-cf4518ae2bc030a2-5"
+      ],
+      "scopeBasis": "The Marylebone Club’s 1823 single-wicket laws survive in an edition transcribed from a period broadside. A nineteenth-century book held by Wellcome describes single-wicket and ordinary cricket as formats of one game. Ashby Carington Cricket Club reproduces a contemporary account of four Barsby Club players against four from Melton on October 5, 1831 at Melton cricket ground. Badgers CC records a club Single Wicket competition in 1965. Retain the historical format under Cricket. Current fixtures, the Melton score and viewing rights remain open.",
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-19cf6ecd6aedee8a"
+      ]
+    },
+    {
+      "candidateId": "WIKI-805dc7f6929155f5",
+      "label": "100 kilometres",
+      "firstReviewBatch": "WIKI-I014",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-0306"
+      ],
+      "parentHeadingId": "WIKI-H015",
+      "parentCandidateId": "WIKI-eff12afc071c4b6b",
+      "recordKind": "athletics_distance_format",
+      "researchRef": "scope-805dc7f6929155f5",
+      "variant": "Road 100 km race-walking distance within accepted Racewalking. Distinct from 100,000 m track, 100 mile and 100 km ultra-running.",
+      "sourceRefs": [
+        "wiki-805dc7f6929155f5-1",
+        "wiki-805dc7f6929155f5-2"
+      ],
+      "scopeBasis": "Frozen article identity is 100 kilometres race walk. USATF Race Walk championship bid catalogue explicitly lists Open and Masters 100 km. December 2025 ratified masters category separates Road 100 km from Outdoor 100,000 m and 100 mile. This resolves governed distance under accepted Racewalking, not ultrarunning.",
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-eff12afc071c4b6b"
+      ]
+    },
+    {
+      "candidateId": "WIKI-9e1593ecb3fad743",
+      "label": "Moscow broomball",
+      "firstReviewBatch": "WIKI-I097",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-2247"
+      ],
+      "parentHeadingId": "WIKI-H117",
+      "parentCandidateId": "WIKI-d3cfe0d6b737b907",
+      "recordKind": "contextual_duplicate",
+      "researchRef": "scope-9e1593ecb3fad743",
+      "variant": "Existing historical Moscow embassy-league context reused.",
+      "sourceRefs": [
+        "wiki-d3cfe0d6b737b907-1"
+      ],
+      "scopeBasis": "I097 repeats named Moscow league already retained as historical bounded context at I036 WIKI-d3cfe0d6b737b907 under Broomball. Same 2018–2019 embassy-league finals support exact contextual identity. Resolve duplicate occurrence, not a new standalone sport or unrestricted IFBA rules alias.",
+      "canonicalId": null,
+      "relatedCandidateIds": [
+        "WIKI-52e0986f502d9a9f"
+      ]
     }
   ]
 }
