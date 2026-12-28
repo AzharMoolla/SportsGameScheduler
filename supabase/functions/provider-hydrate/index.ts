@@ -329,25 +329,7 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
 
   const kind = kindForSport(ctx.sportKey)
   const toInsert: Array<Record<string, unknown>> = []
-  const inserts: Array<{ pid: string; home?: string; away?: string }> = []
   const unchangedIds: string[] = []
-
-  async function replaceTitleInferredBout(eventId: string, red?: string, blue?: string) {
-    if (ctx.sportKey !== 'combat_sports' || !red || !blue) return
-    await supabase
-      .from('event_bouts')
-      .delete()
-      .eq('event_id', eventId)
-      .contains('metadata', { source: 'title_inference' })
-    await supabase.from('event_bouts').insert({
-      event_id: eventId,
-      red_corner_competitor_id: red,
-      blue_corner_competitor_id: blue,
-      bout_order: 1,
-      status: 'scheduled',
-      metadata: { source: 'title_inference', completeness: 'main_event_only' },
-    })
-  }
 
   let incomplete = false
   for (const ev of prioritizeObservations(raw, ev => startsAtFor(ev, ctx.sportKey).iso, ev => existing.get(ev.idEvent ?? '')?.last_checked_at ?? null)) {
@@ -407,7 +389,6 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
         sport_id: ctx.sportId,
         league_id: ctx.leagueId,
         venue_id: ev.strVenue ? venueMap.get(ev.strVenue) ?? null : null,
-        provider_key: 'thesportsdb',
         provider_event_id: ev.idEvent,
         kind,
         status,
@@ -415,17 +396,13 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
         short_title: (ev.strEventAlternate as string) ?? null,
         starts_at: iso,
         starts_at_tbd: tbd,
-        visibility: 'public',
         home_competitor_id: homeId ?? null,
         away_competitor_id: awayId ?? null,
         metadata,
         payload_hash: hash,
         last_checked_at: checkedAt,
-        source_confidence: 'provider',
       })
-      inserts.push({ pid: ev.idEvent, home: homeId, away: awayId })
       if (teamSport && iso && !tbd) candidates.push({ id: eventId, title, starts_at: iso, home_name: ev.strHomeTeam ?? '', away_name: ev.strAwayTeam ?? '' })
-      counters.events += 1
     } else {
       const clearOpponentHold = prior.metadata?.provider_hold === 'identical_opponents' && homeId && awayId && homeId !== awayId
       if (prior.payload_hash === hash && !participantChanged && !clearOpponentHold) {
@@ -472,27 +449,13 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
     if (error) throw error
   }
 
-  // Batch-insert new events, then their participation rows.
+  // Keep each insert batch and its derived rows in one transaction.
   for (let i = 0; i < toInsert.length; i += 250) {
-    const chunk = toInsert.slice(i, i + 250)
-    const { data, error } = await supabase.from('events').insert(chunk).select('id, provider_event_id')
-    if (error) throw error
-    const idByPid = new Map((data ?? []).map((e) => [e.provider_event_id, e.id]))
-    const links: Array<Record<string, unknown>> = []
-    for (const ins of inserts) {
-      const eventId = idByPid.get(ins.pid)
-      if (!eventId) continue
-      const role = ctx.sportKey === 'combat_sports' ? 'participant' : null
-      if (ins.home) links.push({ event_id: eventId, competitor_id: ins.home, role: role ?? 'home', position: 1 })
-      if (ins.away) links.push({ event_id: eventId, competitor_id: ins.away, role: role ?? 'away', position: 2 })
-    }
-    for (let j = 0; j < links.length; j += 500) {
-      await supabase.from('event_competitors').insert(links.slice(j, j + 500))
-    }
-    for (const ins of inserts) {
-      const eventId = idByPid.get(ins.pid)
-      if (eventId) await replaceTitleInferredBout(eventId, ins.home, ins.away)
-    }
+    const { data: inserted, error } = await supabase.rpc('insert_thesportsdb_fixture_batch', {
+      p_fixtures: toInsert.slice(i, i + 250),
+    })
+    if (error) throw new Error('Fixture insert failed: ' + error.message)
+    counters.events += inserted
   }
   // Linked pending inserts now exist; source mappings can be committed without dangling IDs.
   for (let i = 0; i < sourceLinks.length; i += 200) {
