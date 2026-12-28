@@ -1,7 +1,7 @@
 -- IIHF WM20 Canada 2027, preliminary round Group B, game 7.
 with evidence as (
   select '2074d13e-53f7-4b8d-b89c-4b3173078456'::uuid as event_id,
-    'https://www.iihf.com/tournaments/2027/iihf-world-junior-championship-2027/games/7-sui-nor/results'::text as source_url,
+    'https://stats.iihf.com/Hydra/781/gameaction_13586.html'::text as source_url,
     jsonb_build_object(
       'home_score', 3, 'away_score', 2,
       'home_team', 'Switzerland U20', 'away_team', 'Norway U20',
