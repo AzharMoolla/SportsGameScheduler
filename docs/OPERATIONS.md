@@ -76,6 +76,7 @@ or inaccessible outcomes remain explicitly unconfirmed with bounded retries, not
 finals. Private queue access is service RPC-only; backup-reader SELECT is preserved.
 Live flags come first, followed by first checks and recent games. Older scheduled records stop using provider requests
 after three checks without a result or 45 days of age. Their source status, event ID and saved references are retained.
+Unqueued scheduled and postponed fixtures can enter reconciliation throughout the same 45-day window.
 A failed recovery never stops the normal refresh. See the
 [21 December release](releases/2026-12-21-operations-reliability.md).
 
