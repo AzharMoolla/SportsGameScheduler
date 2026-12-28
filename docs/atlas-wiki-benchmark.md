@@ -323,3 +323,21 @@ sample captures profile drafting and structured verification with reused sources
 Each combination contributes one disposition per frozen ID. Scope decisions
 and dossier drafts measure different work. A complete 40-market matrix includes
 unknowns and cannot serve as a rights or playback count.
+
+## December 28 format samples
+
+| Scope sample | Candidates | Wall time | Search phrases | Result |
+| --- | ---: | ---: | ---: | --- |
+| Football and rugby variants | 16 | 5m02s | 91 | Ten admissions and six nested. Fifteen exact first-review URLs reused. |
+| Folklore, gridiron, Australian football and tennis | 16 | 6m03s | 79 | Six admissions and ten nested. Sixteen exact first-review URLs reused. |
+| Athletics subevents | 11 | 3m06s | 19 | Eleven nested. Flat race and hurdles labels keep their own scopes. |
+| Bat-and-ball formats | 11 | 5m19s | 114 | Five admissions, five nested and one hold. Eleven first-review URLs reused. |
+
+| Dossier sample | Profiles | Wall time | Search phrases | Evidence reuse |
+| --- | ---: | ---: | ---: | --- |
+| World Sevens Football, Swamp Football, Three-Sided Football, OmegaBall and Rugby League Nines | 5 | 2m53s | 10 | Eighteen scope URLs reused. |
+| League Tag, RFL Touch Rugby League, Beach Rugby, RugbyX and Snow Rugby | 5 | 2m38s | 0 | Verified the earlier edition locators directly. |
+| Six community football traditions | 6 | 3m31s | 11 | Reused the first-review and second-pass event links, and distinguished current fixtures from historical results. |
+
+Search phrases count the requests issued. Wall time includes research and
+receipt preparation. The samples measure research output and source reuse.

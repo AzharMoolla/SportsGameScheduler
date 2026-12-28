@@ -66,3 +66,15 @@ baseline replay and a day with comparable audience evidence are counted
 separately. The command runs offline and uses existing research permissions
 and joins. More common sports and competitions appear in the published slate
 only after verified evidence, data coverage and selector policy support them.
+
+### December 27 replay
+
+The first Toronto date had confirmed publications on X and Bluesky. Each
+destination replay matched its own seven published fixture IDs. Each snapshot
+contained 261 captured candidates and 257 eligible rows. The snapshots were
+captured 26 seconds apart and differed in four unselected candidate IDs.
+Replay each destination separately so distinct capture times do not register
+as a conflict within one destination's week. The seven selected fixtures had
+zero approved comparable audience measurements that day. One replayed date
+counts toward the seven-day acceptance window.
+[December 27 delivery and artifacts](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/52152700142)
