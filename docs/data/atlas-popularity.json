@@ -355,6 +355,34 @@
       "requiredCredit": "IMSA, Rolex 24 at Daytona event reporting",
       "retrievedAt": "2026-12-28",
       "useReview": "Attributed research. Automated selection and product reuse remain open."
+    },
+    "teneoIreland2026": {
+      "url": "https://sportforbusiness.com/teneo-index-reveals-changing-nature-of-irelands-sporting-passions/",
+      "quality": "survey_release_partner_reporting",
+      "requiredCredit": "Teneo Sports Advisory and iReach Insights, 2026 Sport and Sponsorship Index",
+      "retrievedAt": "2026-12-28",
+      "useReview": "Research attribution only. Exact questionnaire, fieldwork dates and redistribution terms remain open."
+    },
+    "nineAustralia2026": {
+      "url": "https://www.nineforbrands.com.au/nines-end-of-year-ratings-2026/",
+      "quality": "broadcaster_report_of_oz_tam_voz",
+      "requiredCredit": "Nine for Brands, OzTAM VOZ 2026",
+      "retrievedAt": "2026-12-28",
+      "useReview": "Limited to attributed research, with exact product reuse and common consolidation indicated where verified."
+    },
+    "numerisWorldSeries2025": {
+      "url": "https://www.numeris.ca/resources/numeris-insights/2025-world-series-tv-and-toronto-radio-scores-big-with-blue-jays-fans",
+      "quality": "primary_market_measurement_public_summary",
+      "requiredCredit": "Numeris TV, 2025 World Series",
+      "retrievedAt": "2026-12-28",
+      "useReview": "Attributed research only. Watch time, app splits and publication terms are separate."
+    },
+    "numerisGreyCup2025": {
+      "url": "https://www.numeris.ca/resources/numeris-insights/the-112th-grey-cup-a-nationwide-viewing-event",
+      "quality": "primary_market_measurement_public_summary",
+      "requiredCredit": "Numeris TV Meter, 112th Grey Cup, Total Canada",
+      "retrievedAt": "2026-12-28",
+      "useReview": "Attributed research only. Store same-day playback scope and keep preliminary or other network versions separate."
     }
   },
   "sportInterest": [
@@ -1112,6 +1140,116 @@
       "comparableCohort": "imsa-rolex24-international-youtube-live-2025-26",
       "caveat": "Live views can include repeats. Replay, US television and unique streamer counts are separate.",
       "reportedPrecision": "rounded"
+    },
+    {
+      "id": "au-nine-origin2-2026",
+      "kind": "match",
+      "sport": "rugby_league",
+      "subject": "State of Origin Game II",
+      "source": "nineAustralia2026",
+      "metric": "national_total_tv_average_people",
+      "unit": "average viewers",
+      "market": "AU",
+      "period": "2026",
+      "value": 4336000,
+      "platforms": [
+        "Nine National Total TV"
+      ],
+      "comparableCohort": "au-nine-2026-selected-national-total-tv-average-telecasts",
+      "orderWithinSelectedTelecasts": 1,
+      "caveat": "This order describes four named live sports telecasts in one broadcaster report. Separate reach, BVOD and all-network comparisons."
+    },
+    {
+      "id": "au-nine-nrl-gf-2026",
+      "kind": "match",
+      "sport": "rugby_league",
+      "subject": "NRL Premiership Grand Final",
+      "source": "nineAustralia2026",
+      "metric": "national_total_tv_average_people",
+      "unit": "average viewers",
+      "market": "AU",
+      "period": "2026",
+      "value": 4201000,
+      "platforms": [
+        "Nine National Total TV"
+      ],
+      "comparableCohort": "au-nine-2026-selected-national-total-tv-average-telecasts",
+      "orderWithinSelectedTelecasts": 2,
+      "caveat": "This order describes four named live sports telecasts in one broadcaster report. Separate reach, BVOD and all-network comparisons."
+    },
+    {
+      "id": "au-nine-aopen-men-final-2026",
+      "kind": "match",
+      "sport": "tennis",
+      "subject": "Australian Open men’s final",
+      "source": "nineAustralia2026",
+      "metric": "national_total_tv_average_people",
+      "unit": "average viewers",
+      "market": "AU",
+      "period": "2026",
+      "value": 3471000,
+      "platforms": [
+        "Nine National Total TV"
+      ],
+      "comparableCohort": "au-nine-2026-selected-national-total-tv-average-telecasts",
+      "orderWithinSelectedTelecasts": 3,
+      "caveat": "This order describes four named live sports telecasts in one broadcaster report. Separate reach, BVOD and all-network comparisons."
+    },
+    {
+      "id": "au-nine-melbourne-cup-race-2026",
+      "kind": "race",
+      "sport": "horse_racing",
+      "subject": "Melbourne Cup race",
+      "source": "nineAustralia2026",
+      "metric": "national_total_tv_average_people",
+      "unit": "average viewers",
+      "market": "AU",
+      "period": "2026",
+      "value": 2220000,
+      "platforms": [
+        "Nine National Total TV"
+      ],
+      "comparableCohort": "au-nine-2026-selected-national-total-tv-average-telecasts",
+      "orderWithinSelectedTelecasts": 4,
+      "caveat": "This order describes four named live sports telecasts in one broadcaster report. Separate reach, BVOD and all-network comparisons."
+    },
+    {
+      "id": "ca-numeris-world-series-game7-2025",
+      "kind": "match",
+      "sport": "baseball",
+      "subject": "2025 World Series Game 7, Dodgers–Blue Jays",
+      "source": "numerisWorldSeries2025",
+      "metric": "average_match_broadcast_audience",
+      "unit": "average viewers",
+      "market": "CA",
+      "period": "2025-11-01",
+      "value": 11600000,
+      "platforms": [
+        "Sportsnet"
+      ],
+      "competitionMatchId": "813024",
+      "scheduleSource": "https://www.mlb.com/stories/game/813024",
+      "caveat": "Numeris calls it the highest-rated national programme of the 2025–26 broadcast year. Game reach of 45% is a separate reported metric. Same-day playback window not specified in the public article.",
+      "yearContextSource": "https://www.numeris.ca/resources/numeris-insights/the-year-in-canadian-media-what-audiences-watched-heard-and-streamed"
+    },
+    {
+      "id": "ca-numeris-112th-grey-cup-2025-average",
+      "kind": "match",
+      "sport": "canadian_football",
+      "subject": "112th Grey Cup",
+      "source": "numerisGreyCup2025",
+      "metric": "average_match_broadcast_audience",
+      "unit": "average viewers",
+      "market": "CA",
+      "period": "2025-11-16",
+      "value": 4000000,
+      "platforms": [
+        "TSN+ Com",
+        "CTV Total",
+        "RDS+"
+      ],
+      "scheduleSource": "https://press.cfl.ca/saskatchewan-and-montreal-to-compete-in-112th-grey-cup",
+      "caveat": "Rounded Canadian live plus same-day playback estimate. The reported 10 million reach is a different quantity. The next year’s Bell preliminary figures remain separately sourced."
     }
   ],
   "surveyCohorts": [
@@ -3170,6 +3308,58 @@
       ],
       "caveat": "National online quota panel, multi-response 12-month recall. Modes remain separate. No gate count, measured viewing or fixture ranking is implied.",
       "sampleSize": 40000
+    },
+    {
+      "id": "favorite-sports-ie-teneo-dec2026",
+      "source": "teneoIreland2026",
+      "market": "IE",
+      "fieldwork": {
+        "month": "2026-12"
+      },
+      "population": "Republic of Ireland adults, nationally representative survey with reported quotas by age, gender, region and social class",
+      "sampleSize": 1000,
+      "metric": "favorite sport",
+      "unit": "percent of respondents",
+      "rankScope": "Three leading published responses. Gaelic Games is a grouped category.",
+      "observations": [
+        {
+          "subject": "soccer",
+          "value": 21,
+          "order": 1
+        },
+        {
+          "subject": "gaelic_games_combined",
+          "value": 19,
+          "order": 2
+        },
+        {
+          "subject": "rugby",
+          "value": 12,
+          "order": 3
+        }
+      ],
+      "caveat": "Sources give the December fieldwork month. Respondent wording and uncertainty intervals are unverified. Treat the two-point soccer–Gaelic Games gap with the reported precision."
+    },
+    {
+      "id": "event-anticipation-ie-teneo-dec2026",
+      "source": "teneoIreland2026",
+      "market": "IE",
+      "fieldwork": {
+        "month": "2026-12"
+      },
+      "population": "Republic of Ireland adults in the same Teneo survey",
+      "sampleSize": 1000,
+      "metric": "most anticipated 2027 event",
+      "unit": "percent of respondents",
+      "rankScope": "Highest published choice, with the full scale and all options open.",
+      "observations": [
+        {
+          "subject": "fifa_womens_world_cup_2027",
+          "value": 21,
+          "order": 1
+        }
+      ],
+      "caveat": "Event anticipation is a separate response. It neither measures actual audience nor replaces the favourite-sport question."
     }
   ],
   "unresearchedSportsAreUnknown": true,

@@ -9,3 +9,5 @@ A starter guide can explain the dedicated table layout by naming the rule source
 - [Table manufacturer's rules](https://uploads-ssl.webflow.com/5a4d1361519d350001b2da95/5a81fee1c88fbf0001e8930c_Bumper%20Pool%20Rules.pdf#page=1)
 - [Greenbelt holiday tournament schedule](https://www.greenbeltnewsreview.com/issues/GNR19701224.pdf#page=1)
 - [Published Greenbelt results](https://www.greenbeltnewsreview.com/issues/GNR19710107.pdf#page=3)
+
+The 2009 GLaDOS photo shows a rectangular bumper pool table, licensed CC BY-SA 3.0. This is an equipment reference. A licensed competition action photograph remains open. [File and licence](https://commons.wikimedia.org/wiki/File:Bumper_pool_table.jpg)

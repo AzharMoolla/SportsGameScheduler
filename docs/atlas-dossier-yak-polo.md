@@ -8,3 +8,5 @@ A first guide can introduce cultural context, the teams and the role of the fest
 
 - [Provincial event calendar](https://old.kptourism.com/uploads/images/emagazine/1644051886015-event-calendar-21-22.pdf#page=2)
 - [2019 Broghil final report](https://www.dawn.com/news/1505228/baroghil-festival-ends-with-yak-polo-final)
+
+A licensed sports reference shows the same named festival: Ali Zia’s July 2015 match photograph, CC BY-SA 4.0. Keep its date separate from the 2019 final and check any use of the current edition independently. [File and licence](https://commons.wikimedia.org/wiki/File:Yak_polo_match.jpg)

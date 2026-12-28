@@ -141,3 +141,13 @@ and [Diving](atlas-dossier-diving.md) retain licensed action photo references.
 credited references with still-image permission open.
 
 The later five-profile photo pass found a new Gateball representative match file, credited to Julio D'ias under CC BY 2.0, and stronger caption evidence for Astaga100’s CC BY-SA Trugo file. The Eton fives contact sheet has a noncommercial license, the Rugby fives file needs licence authority and the additional Kolf image has a geographic rights gap. All five remain metadata reviews. [Gateball evidence](atlas-dossier-gateball.md) · [Trugo evidence](atlas-dossier-trugo.md)
+
+## December 28 focused photo pass
+
+| Sport and guide scope | Source and credit |
+| --- | --- |
+| [Wakhi yak polo](atlas-dossier-yak-polo.md) | Ali Zia’s photo depicts a 2015 yak polo match at the Barogil Festival, licensed CC BY-SA 4.0. The scored 2019 Broghil result remains separately attributed. [File and licence](https://commons.wikimedia.org/wiki/File:Yak_polo_match.jpg) |
+| [Tetherball](atlas-dossier-tetherball.md) | Joe Mabel’s 2013 photo shows street-corner play in Georgetown, Seattle, CC BY-SA 3.0. Use it to show how the ball and pole relate. It does not identify a ranked event. [File and licence](https://commons.wikimedia.org/wiki/File:Tetherball_in_Georgetown,_Seattle,_Washington.jpg) |
+| [Bumper pool](atlas-dossier-bumper-pool.md) | GLaDOS’s 2009 photo shows the rectangular bumper-pool table, CC BY-SA 3.0. Use it as an equipment fallback while a verified match photo is open. [File and licence](https://commons.wikimedia.org/wiki/File:Bumper_pool_table.jpg) |
+
+Québec pichenottes still needs a photo of its documented code. File descriptions for a Santa Fe event identify a separate local lineage. Shatra’s Commons category provides piece graphics; the exact board and competition context are still open. Yak racing still needs a verified race photo; riding images do not establish a race. The covered Rocball and Ristynės references need permission or a verified asset before use. [Pichenotte media](https://commons.wikimedia.org/wiki/Category:People_playing_Pichenotte) · [Shatra media](https://commons.wikimedia.org/wiki/Category:Shatra) · [Ristynės cultural reference](https://www.unescoicm.org/en/global_arts/view/44)

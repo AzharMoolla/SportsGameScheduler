@@ -9,3 +9,5 @@ A guide can start with the pole, tether, ball and opposing directions. Current l
 - [Fammatre Elementary's rules](https://fammatre.cambriansd.org/for-students/playground-and-game-rules/tetherball)
 - [Greenbelt holiday tournament schedule](https://www.greenbeltnewsreview.com/issues/GNR19701224.pdf#page=1)
 - [Published Greenbelt results](https://www.greenbeltnewsreview.com/issues/GNR19710107.pdf#page=3)
+
+Joe Mabel’s photo shows recreational tetherball play in Georgetown, Seattle, in 2013 and is licensed CC BY-SA 3.0. It supports the sport guide without conveying an organized edition. [File and licence](https://commons.wikimedia.org/wiki/File:Tetherball_in_Georgetown,_Seattle,_Washington.jpg)
