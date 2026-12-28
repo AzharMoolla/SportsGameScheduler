@@ -439,3 +439,15 @@ and result destinations. Three further competition drafts took about
 deduplication the queue contains 961 admitted scopes with 961 drafts.
 The shared identity for the two shinty–hurling spellings retains evidence
 from both entries.
+
+## Release evidence samples
+
+| Profiles | Measured review | Search phrases | Evidence boundary |
+| --- | --- | ---: | --- |
+| Association football, Basketball, Ice hockey | 4m53s | 43 | Governing and league rules, named country carriers and edition results are scoped to their sources. |
+| Cricket, Baseball, Tennis | About 2m30s | 21 | Scheduled final sessions, league rules and territory-specific audience units. |
+| Golf, Indoor handball | About 2m14s including three dossier corrections | 12 | Last-pairing time and historical broadcaster catalogue checks. |
+| Darts, Snooker, USAA Air Hockey, Gyeonggi Yut | 4m53s | 8 | Twenty-two exact locators reused and dates, editions and permissions checked separately. |
+
+All four samples retained open viewing markets. An evidence review is a
+separate milestone from a fully verified profile.

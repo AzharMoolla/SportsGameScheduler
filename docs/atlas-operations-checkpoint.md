@@ -129,3 +129,10 @@ rendered Edmonton's January 7 start at 19:00 in Edmonton Chromium.
 [Status fix](https://github.com/AzharMoolla/SportsGameScheduler/pull/36) ·
 [Public game](https://silbosports.com/events/2074d13e-53f7-4b8d-b89c-4b3173078456) ·
 [IIHF score](https://www.iihf.com/news-press-releases/swiss-edge-norway-in-ot)
+
+The official IIHF result was subsequently recorded against the same game.
+Production verification found one official source receipt and one status
+history row. Switzerland's 3–2 overtime score is now stored on the public
+fixture. The original provider observation remains available as provenance.
+[Result correction](https://github.com/AzharMoolla/SportsGameScheduler/pull/37) ·
+[Completed IIHF game report](https://stats.iihf.com/Hydra/781/gameaction_13586.html)
