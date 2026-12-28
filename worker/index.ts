@@ -463,19 +463,15 @@ async function eventRevision(row: EventRow) {
 }
 
 async function eventMeta(env: Env, id: string): Promise<Meta | null> {
-  const rows = await supabaseSelect<EventRow>(
+  const rows = await supabaseSelect<EventRow & { event_competitors: EventPerformerRow[] }>(
     env,
-    `events?id=eq.${encodeURIComponent(id)}&visibility=eq.public&select=id,canonical_event_id,custom_league_id,title,game_name:metadata->>videogame_name,starts_at,starts_at_tbd,status,kind,league_id,leagues(name),sports(key),venues(name,city,country)&limit=1`,
+    `events?id=eq.${encodeURIComponent(id)}&visibility=eq.public&select=id,canonical_event_id,custom_league_id,title,game_name:metadata->>videogame_name,starts_at,starts_at_tbd,status,kind,league_id,leagues(name),sports(key),venues(name,city,country),event_competitors(competitors(name,kind))&event_competitors.limit=20&limit=1`,
   )
   const row = rows?.[0]
   if (!row?.title) return null
   if (row.canonical_event_id) return { title: '', description: '', canonical: '', heading: '', summaryHtml: '', redirect: `${ORIGIN}/events/${row.canonical_event_id}` }
   if (row.league_id) row.league_id = canonicalLeagueId(row.league_id)
-  const performerRows = await supabaseSelect<EventPerformerRow>(
-    env,
-    `event_competitors?event_id=eq.${encodeURIComponent(id)}&select=competitors(name,kind)&limit=20`,
-  )
-  const performers = (performerRows ?? []).flatMap((entry) =>
+  const performers = row.event_competitors.flatMap((entry) =>
     entry.competitors?.name ? [{ name: entry.competitors.name, kind: entry.competitors.kind }] : [],
   )
 
