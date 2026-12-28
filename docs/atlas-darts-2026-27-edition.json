@@ -35,7 +35,7 @@
     "advertisedBracketMatches": 127,
     "markets": 40,
     "marketsWithNamedEditionProvider": 22,
-    "marketsWithExactProviderSessionEvidence": 3,
+    "marketsWithExactProviderSessionEvidence": 6,
     "marketsWithTestedPlayback": 0
   },
   "sources": {
@@ -96,7 +96,9 @@
     "dec28NlDates": "https://www.ziggo.nl/entertainment/sport/darts/wk-darts/kijken",
     "dec28NlRounds": "https://www.ziggo.nl/entertainment/sport/darts/wk-darts/michael-van-gerwen-wk-darts",
     "dec28NlGrid": "https://viaplay.com/nl-nl/sport/darts",
-    "dec28NlReplay": "https://help.viaplay.com/nl/replay-rewind/"
+    "dec28NlReplay": "https://help.viaplay.com/nl/replay-rewind/",
+    "deZattooDated": "https://zattoo.com/de/tv-tipps/sport/darts-wm-livestream",
+    "deSport1QuarterfinalEpg": "https://m.tvspielfilm.de/tv-programm/sendung/darts-pdc-darts-championship,6b11bbd8328b063a1f8870e7.html"
   },
   "sessions": [
     {
@@ -901,8 +903,10 @@
       "market": "DE",
       "announcedProvider": "Sport1 and DAZN",
       "pdctv": "explicit_exclusion",
-      "exactProviderSessionEvidence": [],
-      "countryServiceRoute": null,
+      "exactProviderSessionEvidence": [
+        "S33"
+      ],
+      "countryServiceRoute": "https://zattoo.com/de/tv-tipps/sport/darts-wm-livestream",
       "testedPlayback": false,
       "sourceRefs": [
         "rights"
@@ -914,7 +918,25 @@
         ],
         "finding": "SPORT1 corporate release states all sessions live on free TV, SPORT1.de and app in all three countries. New additive allocation in AT and CH beyond baseline DAZN. Germany previously named, newly corroborated. Dated match order is tournament scheduling, not separate provider transmission clocks.",
         "publishedOn": "2026-12-03"
-      }
+      },
+      "programmeEvidence": [
+        {
+          "sessionRef": "S33",
+          "channel": "SPORT1 via Zattoo Germany",
+          "localFrom": "2027-01-01T13:30:00+01:00",
+          "timezone": "Europe/Berlin",
+          "programmeStartUtc": "2027-01-01T12:30:00Z",
+          "sourceRefs": [
+            "deZattooDated",
+            "deSport1QuarterfinalEpg"
+          ],
+          "localUntil": "2027-01-01T17:30:00+01:00",
+          "localCountdownFrom": "2027-01-01T13:00:00+01:00",
+          "secondaryEpgProgrammeId": "6b11bbd8328b063a1f8870e7",
+          "nativeServiceProgrammeId": null,
+          "entitlement": "SPORT1 is listed in every Zattoo package. SPORT1 direct broadcasts are free-to-air per the broadcaster. No retail plan was purchased or tested."
+        }
+      ]
     },
     {
       "market": "DK",

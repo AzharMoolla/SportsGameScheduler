@@ -338,7 +338,9 @@ test('darts session times and regional carrier evidence stay at their verified s
   assert.deepEqual(edition.marketMatrix.map(row => row.market), plan.viewingMarkets.initialCountryCodes)
   assert.equal(edition.marketMatrix.filter(row => row.announcedProvider).length, edition.counts.marketsWithNamedEditionProvider)
   assert.equal(edition.marketMatrix.filter(row => row.testedPlayback).length, 0)
-  assert.deepEqual(edition.marketMatrix.filter(row => row.exactProviderSessionEvidence.length).map(row => row.market), ['AU', 'GB', 'ID', 'IE', 'ZA'])
+  const exactMarkets = edition.marketMatrix.filter(row => row.exactProviderSessionEvidence.length).map(row => row.market)
+  assert.equal(exactMarkets.length, edition.counts.marketsWithExactProviderSessionEvidence)
+  assert.deepEqual(exactMarkets, ['AU', 'DE', 'GB', 'ID', 'IE', 'ZA'])
   for (const market of edition.marketMatrix) {
     for (const programme of market.programmeEvidence ?? []) {
       assert.ok(market.exactProviderSessionEvidence.includes(programme.sessionRef))

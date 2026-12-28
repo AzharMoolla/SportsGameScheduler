@@ -411,6 +411,20 @@
       "requiredCredit": "Ormax Media, Sports Audience Report 2024",
       "retrievedAt": "2026-12-28",
       "useReview": "Historical research only. Item bases, weighting, and product reuse permissions remain open."
+    },
+    "ticketmasterOnePollSportsMx2026": {
+      "url": "https://business.ticketmaster.com.mx/state-of-play-sports/",
+      "quality": "first_party_commissioned_survey_public_summary",
+      "requiredCredit": "Ticketmaster and OnePoll, Sports State of Play 2026",
+      "retrievedAt": "2026-12-28",
+      "useReview": "Attributed research only. Product reuse and exact item methodology are open."
+    },
+    "ticketmasterOnePollSportsDe2026": {
+      "url": "https://business.ticketmaster.de/blog/neue-ticketmaster-studie-zeigt-wie-live-sport-das-reiseverhalten-in-deutschland-verandert/",
+      "quality": "first_party_commissioned_survey_public_summary",
+      "requiredCredit": "Ticketmaster and OnePoll, Sports State of Play 2026",
+      "retrievedAt": "2026-12-28",
+      "useReview": "Attributed research only. Product reuse and exact item methodology are open."
     }
   },
   "sportInterest": [
@@ -3519,6 +3533,127 @@
         }
       ],
       "caveat": "Source publication dated March 20, 2024. The public summary leaves item-specific bases and weighting open. Counts are historical estimates and can overlap. Keep away from percentage-based social ranking."
+    },
+    {
+      "id": "ticketmaster-onepoll-fans-mx-2026",
+      "source": "ticketmasterOnePollSportsMx2026",
+      "market": "MX",
+      "fieldwork": {
+        "from": "2026-02-25",
+        "through": "2026-03-12"
+      },
+      "population": "Sports fans in the market within the 15,000-person Ticketmaster/OnePoll study.",
+      "sampleSize": 2000,
+      "metric": "reported favourite sport mentions",
+      "unit": "percent of surveyed sports fans",
+      "rankScope": "Named leading responses reported for this market. Retain ties and original market wording.",
+      "observations": [
+        {
+          "subject": "soccer",
+          "value": 81
+        },
+        {
+          "subject": "boxing",
+          "value": 43
+        },
+        {
+          "subject": "basketball",
+          "value": 39
+        },
+        {
+          "subject": "american_football",
+          "value": 39
+        }
+      ],
+      "caveat": "The publisher gives the market survey sample. Verbatim question, item-level bases, representative weighting and product reuse remain open. Responses may overlap. Keep each market and question scope separate."
+    },
+    {
+      "id": "ticketmaster-onepoll-fans-gb-2026",
+      "source": "ticketmasterOnePollSportsMx2026",
+      "market": "GB",
+      "fieldwork": {
+        "from": "2026-02-25",
+        "through": "2026-03-12"
+      },
+      "population": "Sports fans in the market within the 15,000-person Ticketmaster/OnePoll study.",
+      "sampleSize": 2000,
+      "metric": "reported preferred sports in the UK cut",
+      "unit": "percent of surveyed sports fans",
+      "rankScope": "Named leading responses reported for this market. Retain ties and original market wording.",
+      "observations": [
+        {
+          "subject": "soccer",
+          "value": 85
+        },
+        {
+          "subject": "tennis",
+          "value": 43
+        },
+        {
+          "subject": "cricket",
+          "value": 34
+        }
+      ],
+      "caveat": "The publisher gives the market survey sample. Verbatim question, item-level bases, representative weighting and product reuse remain open. Responses may overlap. Keep each market and question scope separate."
+    },
+    {
+      "id": "ticketmaster-onepoll-fans-us-2026",
+      "source": "ticketmasterOnePollSportsMx2026",
+      "market": "US",
+      "fieldwork": {
+        "from": "2026-02-25",
+        "through": "2026-03-12"
+      },
+      "population": "Sports fans in the market within the 15,000-person Ticketmaster/OnePoll study.",
+      "sampleSize": 2000,
+      "metric": "reported leading sports in the US cut",
+      "unit": "percent of surveyed sports fans",
+      "rankScope": "Named leading responses reported for this market. Retain ties and original market wording.",
+      "observations": [
+        {
+          "subject": "american_football",
+          "value": 65
+        },
+        {
+          "subject": "basketball",
+          "value": 65
+        },
+        {
+          "subject": "baseball",
+          "value": 55
+        }
+      ],
+      "caveat": "The publisher gives the market survey sample. Verbatim question, item-level bases, representative weighting and product reuse remain open. Responses may overlap. Keep each market and question scope separate.",
+      "corroborationUrl": "https://business.ticketmaster.com/ticketmaster-sport-state-of-play-how-fan-behavior-is-reshaping-live-sport/"
+    },
+    {
+      "id": "ticketmaster-onepoll-fans-de-2026",
+      "source": "ticketmasterOnePollSportsDe2026",
+      "market": "DE",
+      "fieldwork": {
+        "from": "2026-02-25",
+        "through": "2026-03-12"
+      },
+      "population": "Sports fans in the market within the 15,000-person Ticketmaster/OnePoll study.",
+      "sampleSize": 2000,
+      "metric": "reported sport following",
+      "unit": "percent of surveyed sports fans",
+      "rankScope": "Named leading responses reported for this market. Retain ties and original market wording.",
+      "observations": [
+        {
+          "subject": "soccer",
+          "value": 81
+        },
+        {
+          "subject": "handball",
+          "value": 28
+        },
+        {
+          "subject": "tennis",
+          "value": 26
+        }
+      ],
+      "caveat": "The publisher gives the market survey sample. Verbatim question, item-level bases, representative weighting and product reuse remain open. Responses may overlap. Keep each market and question scope separate."
     }
   ],
   "unresearchedSportsAreUnknown": true,
