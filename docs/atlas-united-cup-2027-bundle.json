@@ -1,7 +1,7 @@
 {
   "scopeVersion": "wiki-v1",
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-27",
+  "reviewedAt": "2026-12-28",
   "stage": "edition_tie_and_territory_research",
   "productionEligible": false,
   "importEligible": false,
@@ -70,7 +70,8 @@
     "tennisTvAlreadyListed": "https://www.tennistv.com/tournaments/united-cup",
     "nsportsSchedule": "https://nsports.com.br/programacao/",
     "claroCarriage": "https://www.claro.com.br/amp/stories/tv/assistir-nsports",
-    "samsungCarriage": "https://news.samsung.com/br/samsung-tv-plus-amplia-oferta-esportiva-com-o-lancamento-do-canal-n-sports"
+    "samsungCarriage": "https://news.samsung.com/br/samsung-tv-plus-amplia-oferta-esportiva-com-o-lancamento-do-canal-n-sports",
+    "itSuperTennis": "https://www.supertennis.tv/News/Eventi-internazionali/united-cup-2027-calendario-completo"
   },
   "counts": {
     "timedTeamTies": 25,
@@ -78,7 +79,7 @@
     "uniqueTeams": 18,
     "markets": 40,
     "directoryLeadMarkets": 39,
-    "datedCorroboratedMarkets": 5,
+    "datedCorroboratedMarkets": 6,
     "testedPlaybackMarkets": 0
   },
   "ties": [
@@ -902,9 +903,10 @@
     {
       "market": "IT",
       "directoryProvider": "SuperTennis",
-      "evidenceState": "undated_organizer_directory_lead",
+      "evidenceState": "dated_edition_corroboration",
       "reviewedSources": [
-        "broadcasters"
+        "broadcasters",
+        "itSuperTennis"
       ],
       "localPlaybackVerified": false
     },
@@ -1259,6 +1261,32 @@
             ]
           }
         ]
+      },
+      {
+        "market": "IT",
+        "timeZone": "Europe/Rome",
+        "channel": null,
+        "firstPartyDatedMarketProgramme": false,
+        "editionRights": "SuperTennis announces coverage of the January 1–10 edition. Named group ties have local event clocks. Separate on-air times, access and replay remain open.",
+        "namedTies": [
+          {
+            "tieKey": "tennis:united-cup:2027:2027-01-02:perth:day",
+            "eventLocal": "2027-01-02T03:00:00+01:00",
+            "eventUtc": "2027-01-02T02:00:00Z",
+            "programmeStartLocal": null
+          },
+          {
+            "tieKey": "tennis:united-cup:2027:2027-01-03:perth:night",
+            "eventLocal": "2027-01-03T10:00:00+01:00",
+            "eventUtc": "2027-01-03T09:00:00Z",
+            "programmeStartLocal": null
+          }
+        ],
+        "sourceRefs": [
+          "itSuperTennis"
+        ],
+        "exactMatchListing": null,
+        "localPlaybackVerified": false
       }
     ],
     "clockBasis": {

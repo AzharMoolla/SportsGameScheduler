@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "scopeVersion": "wiki-v1",
-  "reviewedAt": "2026-12-27",
+  "reviewedAt": "2026-12-28",
   "stage": "edition_programme_and_territory_research",
   "productionEligible": false,
   "importEligible": false,
@@ -34,7 +34,18 @@
     "plStage1": "https://www.teleman.pl/program-tv/stacje/Eurosport?date=2027-01-01",
     "draftSchedule": "https://www.fisi.org/la-bozza-di-calendario-di-coppa-del-mondo-2026-27-novita-nel-tour-de-ski-italia-presente-con-fiemme-e-dobbiaco/",
     "fisDeveloperPolicy": "https://www.fis-ski.com/inside-fis/document-library/fis-data-access-for-developers",
-    "photo": "https://commons.wikimedia.org/wiki/File:Riitta-Liisa_Roponen_at_Tour_de_Ski.jpg"
+    "photo": "https://commons.wikimedia.org/wiki/File:Riitta-Liisa_Roponen_at_Tour_de_Ski.jpg",
+    "atOpening": "https://tv.orf.at/livefislan476.html",
+    "atWomenMass": "https://tv.orf.at/livefislan480.html",
+    "atMenMass": "https://tv.orf.at/livefislan478.html",
+    "atWomenPursuit": "https://tv.orf.at/program/orfs/livefislan482.html",
+    "atMenPursuit": "https://tv.orf.at/program/orfs/livefislan512.html",
+    "fiRights": "https://press.viaplaygroup.fi/post/ihan-kaikki-hiihdon-maailmancupit-ja-koko-tour-de-ski-yksinoikeu",
+    "fiTV": "https://www.epressi.com/tiedotteet/urheilu-ja-vapaa-aika/viaplay-tv-tammikuussa-maksuttomia-maistiaisia-tour-de-skista-valioliigasta-ja-nhlsta.html",
+    "frCanal": "https://www.canalplus.com/sport/ski-de-fond-coupe-du-monde-aux-rousses/h/49321487_50025",
+    "chCanal": "https://www.canalplus.com/ch/sport/ski-de-fond-coupe-du-monde-aux-rousses/h/49321487_50025",
+    "usSchedule": "https://www.usskiandsnowboard.org/index.php/follow/all-sports?page=3",
+    "itReported": "https://www.oasport.it/2026/12/calendario-tour-de-ski-2027-orari-e-programma-delle-8-tappe-dove-vederle-in-tv-e-streaming/"
   },
   "venues": {
     "lesRousses": {
@@ -261,7 +272,73 @@
     },
     {
       "market": "AT",
-      "evidence": [],
+      "evidence": [
+        {
+          "provider": "ORF SPORT+",
+          "source": "atOpening",
+          "stages": [
+            1
+          ],
+          "group": "all",
+          "phase": "finals session",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-01T14:10:00+01:00",
+          "programmeUtc": "2027-01-01T13:10:00Z",
+          "note": "ORF lists ORF SPORT+ broadcast time and announces subsequent ORF ON availability in Austria. Replay window is unknown."
+        },
+        {
+          "provider": "ORF SPORT+",
+          "source": "atWomenMass",
+          "stages": [
+            2
+          ],
+          "group": "women",
+          "phase": "race",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-02T10:20:00+01:00",
+          "programmeUtc": "2027-01-02T09:20:00Z",
+          "note": "ORF lists ORF SPORT+ broadcast time and announces subsequent ORF ON availability in Austria. Replay window is unknown. The host publishes 10:15 for the race."
+        },
+        {
+          "provider": "ORF SPORT+",
+          "source": "atMenMass",
+          "stages": [
+            2
+          ],
+          "group": "men",
+          "phase": "race",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-02T14:10:00+01:00",
+          "programmeUtc": "2027-01-02T13:10:00Z",
+          "note": "ORF lists ORF SPORT+ broadcast time and announces subsequent ORF ON availability in Austria. Replay window is unknown."
+        },
+        {
+          "provider": "ORF SPORT+",
+          "source": "atWomenPursuit",
+          "stages": [
+            3
+          ],
+          "group": "women",
+          "phase": "race",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-03T13:15:00+01:00",
+          "programmeUtc": "2027-01-03T12:15:00Z",
+          "note": "ORF lists ORF SPORT+ broadcast time and announces subsequent ORF ON availability in Austria. Replay window is unknown."
+        },
+        {
+          "provider": "ORF SPORT+",
+          "source": "atMenPursuit",
+          "stages": [
+            3
+          ],
+          "group": "men",
+          "phase": "race",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-03T15:25:00+01:00",
+          "programmeUtc": "2027-01-03T14:25:00Z",
+          "note": "ORF lists ORF SPORT+ broadcast time and announces subsequent ORF ON availability in Austria. Replay window is unknown."
+        }
+      ],
       "playback": "unverified"
     },
     {
@@ -294,6 +371,19 @@
             1
           ],
           "status": "exact_catalogue_listing"
+        },
+        {
+          "provider": "Eurosport 1 via CANAL+",
+          "source": "chCanal",
+          "stages": [
+            1
+          ],
+          "group": "all",
+          "phase": "finals session",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-01T14:05:00+01:00",
+          "programmeUtc": "2027-01-01T13:05:00Z",
+          "note": "Territory-facing subscription catalogue. Package eligibility and local playback remain open."
         }
       ],
       "playback": "unverified"
@@ -346,12 +436,59 @@
     },
     {
       "market": "FI",
-      "evidence": [],
+      "evidence": [
+        {
+          "provider": "Viaplay",
+          "source": "fiRights",
+          "status": "edition_guide_evidence",
+          "note": "Viaplay Finland announces exclusive full-tour coverage for the 2026–27 season."
+        },
+        {
+          "provider": "Viaplay TV",
+          "source": "fiTV",
+          "stages": [
+            1
+          ],
+          "group": "all",
+          "phase": "qualifying and studio",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-01T12:15:00+02:00",
+          "programmeUtc": "2027-01-01T10:15:00Z",
+          "note": "Viaplay lists free-to-view selected qualifying studio programmes, channel 21. Calendar uses Finnish winter time."
+        },
+        {
+          "provider": "Viaplay TV",
+          "source": "fiTV",
+          "stages": [
+            7
+          ],
+          "group": "all",
+          "phase": "qualifying and studio",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-09T13:00:00+02:00",
+          "programmeUtc": "2027-01-09T11:00:00Z",
+          "note": "Viaplay lists free-to-view selected qualifying studio programmes, channel 21. Calendar uses Finnish winter time."
+        }
+      ],
       "playback": "unverified"
     },
     {
       "market": "FR",
-      "evidence": [],
+      "evidence": [
+        {
+          "provider": "Eurosport 1 via CANAL+",
+          "source": "frCanal",
+          "stages": [
+            1
+          ],
+          "group": "all",
+          "phase": "finals session",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-01T14:05:00+01:00",
+          "programmeUtc": "2027-01-01T13:05:00Z",
+          "note": "Territory-facing subscription catalogue. Package eligibility and local playback remain open."
+        }
+      ],
       "playback": "unverified"
     },
     {
@@ -381,7 +518,14 @@
     },
     {
       "market": "IT",
-      "evidence": [],
+      "evidence": [
+        {
+          "provider": "Rai Sport and Eurosport",
+          "source": "itReported",
+          "status": "dated_secondary_edition_lead",
+          "note": "OA Sport reports the two carriers for the 2027 edition. Local provider programme and streaming access remain open."
+        }
+      ],
       "playback": "unverified"
     },
     {
@@ -520,7 +664,18 @@
     },
     {
       "market": "US",
-      "evidence": [],
+      "evidence": [
+        {
+          "provider": "FIS YouTube via US Ski & Snowboard schedule",
+          "source": "usSchedule",
+          "stages": [
+            1,
+            2
+          ],
+          "status": "indexed_schedule_lead",
+          "note": "The indexed US federation guide lists January 1 at 08:15 ET for the sprint and January 2 at 04:15 ET for the women’s race. Direct federation page returned 403 during review. Confirm video URLs and US access before promotion."
+        }
+      ],
       "playback": "unverified"
     },
     {

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "scopeVersion": "wiki-v1",
-  "reviewedAt": "2026-12-27",
+  "reviewedAt": "2026-12-28",
   "stage": "edition_programme_and_territory_research",
   "productionEligible": false,
   "importEligible": false,
@@ -66,7 +66,10 @@
     "oberstdorfEventSchedule": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/a266630e-bcf1-44b5-b1d9-23f2c35ca6ef.pdf#page=1",
     "garmischEventSchedule": "https://www.vierschanzentournee.com/en/garmisch-partenkirchen/",
     "innsbruckEventSchedule": "https://www.vierschanzentourneeinnsbruck.com/en/",
-    "bischofshofenEventSchedule": "https://www.skiclub-bischofshofen.at/de/vierschanzentournee/programm/"
+    "bischofshofenEventSchedule": "https://www.skiclub-bischofshofen.at/de/vierschanzentournee/programm/",
+    "orfSchedule": "https://sport.orf.at/stories/3144099/",
+    "zdfWomenQual": "https://www.zdfheute.de/sport/wintersport/video/livestream-live-vierschanzentournee-frauen-qualifikation-28-dezember-2026-100.html",
+    "joynWomen": "https://www.joyn.de/bts/themen/sport/vierschanzentournee202627-das-auftaktspringen-in-oberstdorf-im-kostenlosen-livestream-und-free-tv-236289"
   },
   "venues": {
     "oberstdorf": {
@@ -381,23 +384,85 @@
         {
           "level": "exact_provider_schedule",
           "provider": "ORF ON",
-          "source": "atORF",
+          "source": "orfSchedule",
           "codex": [
             "0327"
           ],
-          "broadcastBeginsLocal": "2026-12-28T13:30:00+01:00",
+          "broadcastBeginsLocal": "2026-12-28T13:25:00+01:00",
+          "timezoneEvidence": "domestic winter-time schedule context",
+          "note": "Current ORF grid lists the programme at 13:25. The 13:30 clock in the earlier ORF story and host programme is the qualification start.",
+          "playbackVerified": false
+        },
+        {
+          "level": "exact_provider_schedule",
+          "provider": "ORF 1",
+          "source": "orfSchedule",
+          "codex": [
+            "0329"
+          ],
+          "broadcastBeginsLocal": "2026-12-28T14:45:00+01:00",
+          "timezoneEvidence": "domestic winter-time schedule context",
+          "note": "Current ORF grid lists 14:45. Earlier editorial material gave 14:10. The organizer event starts at 15:15.",
+          "playbackVerified": false
+        },
+        {
+          "level": "exact_provider_schedule",
+          "provider": "ORF 1",
+          "source": "orfSchedule",
+          "codex": [
+            "0328"
+          ],
+          "broadcastBeginsLocal": "2026-12-28T17:20:00+01:00",
+          "timezoneEvidence": "domestic winter-time schedule context",
           "note": null,
           "playbackVerified": false
         },
         {
           "level": "exact_provider_schedule",
           "provider": "ORF 1",
-          "source": "atORFStart",
+          "source": "orfSchedule",
           "codex": [
-            "0329"
+            "0022"
           ],
-          "broadcastBeginsLocal": null,
-          "note": "ORF has two published TV lead-in descriptions at 14:10 and 14:45. Start of the scored jumps is stable at 15:15.",
+          "broadcastBeginsLocal": "2026-12-29T15:55:00+01:00",
+          "timezoneEvidence": "domestic winter-time schedule context",
+          "note": null,
+          "playbackVerified": false
+        },
+        {
+          "level": "exact_provider_schedule",
+          "provider": "ORF 1",
+          "source": "orfSchedule",
+          "codex": [
+            "0330"
+          ],
+          "broadcastBeginsLocal": "2026-12-31T12:00:00+01:00",
+          "timezoneEvidence": "domestic winter-time schedule context",
+          "note": null,
+          "playbackVerified": false
+        },
+        {
+          "level": "exact_provider_schedule",
+          "provider": "ORF 1",
+          "source": "orfSchedule",
+          "codex": [
+            "0332"
+          ],
+          "broadcastBeginsLocal": "2026-12-31T13:30:00+01:00",
+          "timezoneEvidence": "domestic winter-time schedule context",
+          "note": null,
+          "playbackVerified": false
+        },
+        {
+          "level": "exact_provider_schedule",
+          "provider": "ORF 1",
+          "source": "orfSchedule",
+          "codex": [
+            "0331"
+          ],
+          "broadcastBeginsLocal": "2026-12-31T16:10:00+01:00",
+          "timezoneEvidence": "domestic winter-time schedule context",
+          "note": null,
           "playbackVerified": false
         }
       ],
@@ -481,8 +546,9 @@
           "codex": [
             "0022"
           ],
-          "broadcastBeginsLocal": "2026-12-29T15:00:00+01:00",
-          "note": null,
+          "broadcastBeginsLocal": "2026-12-29T16:00:00+01:00",
+          "timezoneEvidence": "domestic winter-time schedule context",
+          "note": "The page body and URL identify December 29 at 16:00. Older metadata showed a different programme clock or day. The organizer event starts at 16:30.",
           "playbackVerified": false
         },
         {
@@ -504,6 +570,30 @@
             "0330"
           ],
           "broadcastBeginsLocal": null,
+          "note": null,
+          "playbackVerified": false
+        },
+        {
+          "level": "exact_provider_schedule",
+          "provider": "ZDFheute livestream",
+          "source": "zdfWomenQual",
+          "codex": [
+            "0327"
+          ],
+          "broadcastBeginsLocal": "2026-12-28T13:30:00+01:00",
+          "timezoneEvidence": "domestic winter-time schedule context",
+          "note": null,
+          "playbackVerified": false
+        },
+        {
+          "level": "exact_provider_schedule",
+          "provider": "Eurosport1 via Joyn",
+          "source": "joynWomen",
+          "codex": [
+            "0329"
+          ],
+          "broadcastBeginsLocal": "2026-12-28T15:00:00+01:00",
+          "timezoneEvidence": "domestic winter-time schedule context",
           "note": null,
           "playbackVerified": false
         }

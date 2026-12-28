@@ -502,3 +502,21 @@ The targeted polo and water polo follow-up took 3m33s with 13 searches and eight
 
 The Australian Open main-draw pass took 4m04s and 73 searches for eight country records. It distinguishes named Japan sessions, dated Australian and European coverage, India and Brazil rights leads, and the expired SuperSport agreement requiring confirmation in Nigeria and South Africa. [Edition viewing evidence](atlas-australian-open-2027-bundle.json)
 Four final release audits took 2m27s with 18 searches and 51 source locators. They covered 48 release facets and 160 country slots, verified two exact session or match clocks, and kept territorial playback gaps open.
+
+## Upcoming events and country coverage
+
+December 28 edition updates are linked below in order of their first event in this pass. Published competition times, programme times, and country access are tracked separately.
+
+| Edition | Evidence added | Whole-batch wall time |
+| --- | --- | --- |
+| [Big Bash League](atlas-bbl-2026-27-bundle.json) | Ten fixtures matched existing public IDs. Twelve dated programmes in Australia and Great Britain. Five separate regional SuperSport listings and match-level evidence from India, Pakistan and Bangladesh. | 3m17s, 27 search phrases |
+| [PDC World Darts Championship](atlas-darts-2026-27-edition.json) | 14 directly dated programmes from Great Britain, Ireland and Australia. SPORT1 lists Germany, Austria and Switzerland. Dutch pay-TV routes have separate evidence. | 3m41s, 24 search phrases |
+| [Four Hills Tournament](atlas-four-hills-2026-27-bundle.json) | Seven Austrian programmes and three German programme updates, including ZDF's corrected men's broadcast clock. | 1m57s, 14 search phrases |
+| [World Juniors](atlas-world-juniors-2027-bundle.json) | Eight upcoming programme listings in Norway, Slovakia, Sweden and Czechia. Three researched games already matched public fixture IDs. Three remain without a match in the public tournament window. | 4m51s, 66 search phrases |
+| [Spengler Cup](atlas-spengler-cup-2026-bundle.json) | Seven exact Sporteurope listings with game-specific territory terms, plus eight Swiss programmes. Canada and the United States have edition announcements. | 4m22s, 66 search phrases |
+| [Tour de Ski](atlas-tour-de-ski-2027-bundle.json) | Nine dated programmes in Austria, Finland, France and Switzerland. US and Italian leads remain open. | Search and reconciliation ran alongside backup work. |
+| [United Cup](atlas-united-cup-2027-bundle.json) | Italy's SuperTennis confirms edition coverage and the two group ties have sourced event clocks. Broadcast lead-ins remain open. | At least 2m07s, 23 search phrases |
+
+| [New Zealand Nationals lawn bowls](atlas-dossier-bowls.md#release-evidence-follow-up) | The organizer links three edition videos and identifies three additional fixtures. Exact stream clocks and country access remain open. | At least 2m, 11 search phrases |
+
+The edition bundles retain previously collected market evidence and coverage gaps. The December 28 pass verified programme listings and rights announcements. Local playback remains open.

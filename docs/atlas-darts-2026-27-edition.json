@@ -79,7 +79,24 @@
     "pdcPreviewBlackout": "https://www.pdc.tv/news/2026/december/10/2026-27-paddy-power-world-darts-championship-preview",
     "pdcLaterBlackout": "https://help.pdc.tv/news/2026/december/13/Van-Veen---Anderson-progress-with-ruthless-displays/",
     "pdcLaterOmission": "https://www.pdc.tv/news/2026/december/25/merry-christmas-from-the-pdc-/",
-    "pdcTerms": "https://www.pdc.tv/terms-and-conditions"
+    "pdcTerms": "https://www.pdc.tv/terms-and-conditions",
+    "dec28De": "https://business.sport1.de/ueber-sport1/news/artikel/darts-wm-auf-live-sport1-269",
+    "dec28DeOrder": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-spielplan-der-dritten-runde-mit-schindler-springer-hopp-steht-fest",
+    "dec28FoxtelS27": "https://www.foxtel.com.au/tv-guide/grid/2026/12/28/2330",
+    "dec28FoxtelS28": "https://www.foxtel.com.au/tv-guide/grid/2026/12/29/0600",
+    "dec28FoxtelS29": "https://www.foxtel.com.au/tv-guide/grid/2026/12/29/2330",
+    "dec28FoxtelS32": "https://www.foxtel.com.au/tv-guide/grid/2026/12/31/0600",
+    "dec28FoxtelS33": "https://www.foxtel.com.au/tv-guide/grid/2027/01/01/2330",
+    "dec28Kayo": "https://kayosports.com.au/help/s/article/Which-countries-is-Kayo-available-in",
+    "dec28Uk": "https://www.skysports.com/watch/darts-on-sky",
+    "dec28Uk407": "https://helpforum.sky.com/t5/Sky-TV/Happy-Dartmas-Sky-Sports-Home-of-Darts-this-Christmas/ba-p/5432924",
+    "dec28Ie": "https://www.sky.com/ie/tv/sports",
+    "dec28IeNow": "https://www.nowtv.com/ie/help/article/watching-darts-with-now",
+    "dec28Nl": "https://help.viaplay.com/nl/viaplay-tv-viaplay-tv/",
+    "dec28NlDates": "https://www.ziggo.nl/entertainment/sport/darts/wk-darts/kijken",
+    "dec28NlRounds": "https://www.ziggo.nl/entertainment/sport/darts/wk-darts/michael-van-gerwen-wk-darts",
+    "dec28NlGrid": "https://viaplay.com/nl-nl/sport/darts",
+    "dec28NlReplay": "https://help.viaplay.com/nl/replay-rewind/"
   },
   "sessions": [
     {
@@ -706,24 +723,101 @@
     },
     {
       "market": "AT",
-      "announcedProvider": "DAZN",
+      "announcedProvider": "DAZN (PDC directory) and SPORT1 (broadcaster announcement)",
       "pdctv": "explicit_exclusion",
       "exactProviderSessionEvidence": [],
       "countryServiceRoute": null,
       "testedPlayback": false,
       "sourceRefs": [
         "rights"
-      ]
+      ],
+      "localEditionEvidence": {
+        "sourceRefs": [
+          "dec28De",
+          "dec28DeOrder"
+        ],
+        "finding": "SPORT1 corporate release states all sessions live on free TV, SPORT1.de and app in all three countries. New additive allocation in AT and CH beyond baseline DAZN. Germany previously named, newly corroborated. Dated match order is tournament scheduling, not separate provider transmission clocks.",
+        "publishedOn": "2026-12-03"
+      }
     },
     {
       "market": "AU",
       "announcedProvider": "Fox Sports",
       "pdctv": "general_notice_only",
-      "exactProviderSessionEvidence": [],
+      "exactProviderSessionEvidence": [
+        "S27",
+        "S28",
+        "S29",
+        "S32",
+        "S33"
+      ],
       "countryServiceRoute": null,
       "testedPlayback": false,
       "sourceRefs": [
         "rights"
+      ],
+      "localEditionEvidence": {
+        "sourceRefs": [
+          "dec28FoxtelS27",
+          "dec28FoxtelS28",
+          "dec28FoxtelS29",
+          "dec28FoxtelS32",
+          "dec28FoxtelS33",
+          "dec28Kayo"
+        ],
+        "finding": "Five distinct exact Foxtel grid rows labelled live on Fox Sports 507 HD. Eastern-daylight clock conversion only, with separate local date rollovers. Kayo service-level geographic eligibility is not a session-specific package or playback finding."
+      },
+      "programmeEvidence": [
+        {
+          "sessionRef": "S27",
+          "channel": "Fox Sports 507 HD via Foxtel",
+          "localFrom": "2026-12-28T23:30:00+11:00",
+          "timezone": "Australia/Sydney",
+          "programmeStartUtc": "2026-12-28T12:30:00Z",
+          "sourceRefs": [
+            "dec28FoxtelS27"
+          ]
+        },
+        {
+          "sessionRef": "S28",
+          "channel": "Fox Sports 507 HD via Foxtel",
+          "localFrom": "2026-12-29T06:00:00+11:00",
+          "timezone": "Australia/Sydney",
+          "programmeStartUtc": "2026-12-28T19:00:00Z",
+          "sourceRefs": [
+            "dec28FoxtelS28"
+          ]
+        },
+        {
+          "sessionRef": "S29",
+          "channel": "Fox Sports 507 HD via Foxtel",
+          "localFrom": "2026-12-29T23:30:00+11:00",
+          "timezone": "Australia/Sydney",
+          "programmeStartUtc": "2026-12-29T12:30:00Z",
+          "sourceRefs": [
+            "dec28FoxtelS29"
+          ]
+        },
+        {
+          "sessionRef": "S32",
+          "channel": "Fox Sports 507 HD via Foxtel",
+          "localFrom": "2026-12-31T06:00:00+11:00",
+          "timezone": "Australia/Sydney",
+          "programmeStartUtc": "2026-12-30T19:00:00Z",
+          "sourceRefs": [
+            "dec28FoxtelS32"
+          ]
+        },
+        {
+          "sessionRef": "S33",
+          "channel": "Fox Sports 507 HD via Foxtel",
+          "localFrom": "2027-01-01T23:30:00+11:00",
+          "timezone": "Australia/Sydney",
+          "programmeStartUtc": "2027-01-01T12:30:00Z",
+          "sourceRefs": [
+            "dec28FoxtelS33"
+          ]
+        }
       ]
     },
     {
@@ -775,14 +869,22 @@
     },
     {
       "market": "CH",
-      "announcedProvider": "DAZN",
+      "announcedProvider": "DAZN (PDC directory) and SPORT1 (broadcaster announcement)",
       "pdctv": "explicit_exclusion",
       "exactProviderSessionEvidence": [],
       "countryServiceRoute": null,
       "testedPlayback": false,
       "sourceRefs": [
         "rights"
-      ]
+      ],
+      "localEditionEvidence": {
+        "sourceRefs": [
+          "dec28De",
+          "dec28DeOrder"
+        ],
+        "finding": "SPORT1 corporate release states all sessions live on free TV, SPORT1.de and app in all three countries. New additive allocation in AT and CH beyond baseline DAZN. Germany previously named, newly corroborated. Dated match order is tournament scheduling, not separate provider transmission clocks.",
+        "publishedOn": "2026-12-03"
+      }
     },
     {
       "market": "CN",
@@ -804,7 +906,15 @@
       "testedPlayback": false,
       "sourceRefs": [
         "rights"
-      ]
+      ],
+      "localEditionEvidence": {
+        "sourceRefs": [
+          "dec28De",
+          "dec28DeOrder"
+        ],
+        "finding": "SPORT1 corporate release states all sessions live on free TV, SPORT1.de and app in all three countries. New additive allocation in AT and CH beyond baseline DAZN. Germany previously named, newly corroborated. Dated match order is tournament scheduling, not separate provider transmission clocks.",
+        "publishedOn": "2026-12-03"
+      }
     },
     {
       "market": "DK",
@@ -867,13 +977,127 @@
       "pdctv": "explicit_exclusion",
       "exactProviderSessionEvidence": [
         "S25",
-        "S26"
+        "S26",
+        "S27",
+        "S28",
+        "S29",
+        "S31",
+        "S33",
+        "S34",
+        "S35",
+        "S36"
       ],
       "countryServiceRoute": null,
       "testedPlayback": false,
       "sourceRefs": [
         "rights",
         "gb"
+      ],
+      "localEditionEvidence": {
+        "sourceRefs": [
+          "dec28Uk",
+          "dec28Uk407",
+          "gb"
+        ],
+        "finding": "Sky advertises every session on dedicated Sky Sports Darts 407. Sky confirms its EPG F1 label corresponds to temporary Sky Sports Darts. The final at 19:30 GMT is the broadcast start. The organizer session starts at 20:00 GMT. S30/S32 retain 19:00 organizer clock plus all-session published carriage, with separate condensed-grid supplemental slots (e.g. S30 22:30 Main Event) not joined from title alone."
+      },
+      "programmeEvidence": [
+        {
+          "sessionRef": "S27",
+          "channel": "Sky Sports Darts 407",
+          "localFrom": "2026-12-28T12:30:00+00:00",
+          "timezone": "Europe/London",
+          "programmeStartUtc": "2026-12-28T12:30:00Z",
+          "sourceRefs": [
+            "dec28Uk",
+            "dec28Uk407",
+            "gb"
+          ]
+        },
+        {
+          "sessionRef": "S28",
+          "channel": "Sky Sports Main Event",
+          "localFrom": "2026-12-28T19:00:00+00:00",
+          "timezone": "Europe/London",
+          "programmeStartUtc": "2026-12-28T19:00:00Z",
+          "sourceRefs": [
+            "dec28Uk",
+            "dec28Uk407",
+            "gb"
+          ]
+        },
+        {
+          "sessionRef": "S29",
+          "channel": "Sky Sports Darts 407",
+          "localFrom": "2026-12-29T12:30:00+00:00",
+          "timezone": "Europe/London",
+          "programmeStartUtc": "2026-12-29T12:30:00Z",
+          "sourceRefs": [
+            "dec28Uk",
+            "dec28Uk407",
+            "gb"
+          ]
+        },
+        {
+          "sessionRef": "S31",
+          "channel": "Sky Sports Darts 407",
+          "localFrom": "2026-12-30T12:30:00+00:00",
+          "timezone": "Europe/London",
+          "programmeStartUtc": "2026-12-30T12:30:00Z",
+          "sourceRefs": [
+            "dec28Uk",
+            "dec28Uk407",
+            "gb"
+          ]
+        },
+        {
+          "sessionRef": "S33",
+          "channel": "Sky Sports Main Event and Darts 407",
+          "localFrom": "2027-01-01T12:30:00+00:00",
+          "timezone": "Europe/London",
+          "programmeStartUtc": "2027-01-01T12:30:00Z",
+          "sourceRefs": [
+            "dec28Uk",
+            "dec28Uk407",
+            "gb"
+          ]
+        },
+        {
+          "sessionRef": "S34",
+          "channel": "Sky Sports+",
+          "localFrom": "2027-01-01T19:00:00+00:00",
+          "timezone": "Europe/London",
+          "programmeStartUtc": "2027-01-01T19:00:00Z",
+          "sourceRefs": [
+            "dec28Uk",
+            "dec28Uk407",
+            "gb"
+          ]
+        },
+        {
+          "sessionRef": "S35",
+          "channel": "Sky Sports Main Event and Darts 407",
+          "localFrom": "2027-01-02T19:30:00+00:00",
+          "timezone": "Europe/London",
+          "programmeStartUtc": "2027-01-02T19:30:00Z",
+          "sourceRefs": [
+            "dec28Uk",
+            "dec28Uk407",
+            "gb"
+          ]
+        },
+        {
+          "sessionRef": "S36",
+          "channel": "Sky Sports Main Event and Darts 407",
+          "localFrom": "2027-01-03T19:30:00+00:00",
+          "timezone": "Europe/London",
+          "programmeStartUtc": "2027-01-03T19:30:00Z",
+          "sourceRefs": [
+            "dec28Uk",
+            "dec28Uk407",
+            "gb"
+          ]
+        }
       ]
     },
     {
@@ -937,11 +1161,32 @@
       "market": "IE",
       "announcedProvider": "Sky Sports",
       "pdctv": "explicit_exclusion",
-      "exactProviderSessionEvidence": [],
+      "exactProviderSessionEvidence": [
+        "S36"
+      ],
       "countryServiceRoute": null,
       "testedPlayback": false,
       "sourceRefs": [
         "rights"
+      ],
+      "localEditionEvidence": {
+        "sourceRefs": [
+          "dec28Ie",
+          "dec28IeNow"
+        ],
+        "finding": "Sky's localized Ireland package page lists exact S36 at 19:30 GMT. NOW Ireland confirms day/month Sports Membership access for World Championship matches at service scope, not the precise finals player or other reviewed sessions."
+      },
+      "programmeEvidence": [
+        {
+          "sessionRef": "S36",
+          "channel": "Sky Sports",
+          "localFrom": "2027-01-03T19:30:00+00:00",
+          "timezone": "Europe/Dublin",
+          "programmeStartUtc": "2027-01-03T19:30:00Z",
+          "sourceRefs": [
+            "dec28Ie"
+          ]
+        }
       ]
     },
     {
@@ -1107,7 +1352,17 @@
       "testedPlayback": false,
       "sourceRefs": [
         "rights"
-      ]
+      ],
+      "localEditionEvidence": {
+        "sourceRefs": [
+          "dec28Nl",
+          "dec28NlDates",
+          "dec28NlRounds",
+          "dec28NlGrid",
+          "dec28NlReplay"
+        ],
+        "finding": "Viaplay’s localized support lists full World Championship on paid linear Viaplay TV+ via Ziggo 432, Odido 130 and Delta 622. Exact-edition Ziggo index names Viaplay streaming after Christmas and confines free Viaplay TV channel 13 to early rounds in its narrower coverage copy. Direct Ziggo reads failed. Broad generic headline does not justify a free post-Christmas claim. Relative Today in Viaplay calendar is not promoted as dated session evidence, and general 48h replay policy does not establish exact assets."
+      }
     },
     {
       "market": "NO",

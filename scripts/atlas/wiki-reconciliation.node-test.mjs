@@ -338,7 +338,19 @@ test('darts session times and regional carrier evidence stay at their verified s
   assert.deepEqual(edition.marketMatrix.map(row => row.market), plan.viewingMarkets.initialCountryCodes)
   assert.equal(edition.marketMatrix.filter(row => row.announcedProvider).length, edition.counts.marketsWithNamedEditionProvider)
   assert.equal(edition.marketMatrix.filter(row => row.testedPlayback).length, 0)
-  assert.deepEqual(edition.marketMatrix.filter(row => row.exactProviderSessionEvidence.length).map(row => row.market), ['GB', 'ID', 'ZA'])
+  assert.deepEqual(edition.marketMatrix.filter(row => row.exactProviderSessionEvidence.length).map(row => row.market), ['AU', 'GB', 'ID', 'IE', 'ZA'])
+  for (const market of edition.marketMatrix) {
+    for (const programme of market.programmeEvidence ?? []) {
+      assert.ok(market.exactProviderSessionEvidence.includes(programme.sessionRef))
+      assert.ok(programme.sourceRefs.every(source => edition.sources[source]))
+      assert.equal(Date.parse(programme.localFrom), Date.parse(programme.programmeStartUtc))
+    }
+  }
+  const irelandFinal = edition.marketMatrix.find(row => row.market === 'IE').programmeEvidence[0]
+  assert.equal(irelandFinal.sessionRef, 'S36')
+  assert.equal(irelandFinal.programmeStartUtc, '2027-01-03T19:30:00Z')
+  const australiaEvening = edition.marketMatrix.find(row => row.market === 'AU').programmeEvidence.find(row => row.sessionRef === 'S28')
+  assert.equal(australiaEvening.localFrom.slice(0, 10), '2026-12-29')
   const indonesia = edition.marketMatrix.find(row => row.market === 'ID')
   assert.deepEqual(indonesia.exactProviderSessionEvidence, ['S27', 'S28'])
   for (const listing of indonesia.providerSessionDetail.windows) {
@@ -358,6 +370,26 @@ test('darts session times and regional carrier evidence stay at their verified s
   assert.equal(nigeria.countryServiceRoute, null)
   assert.equal(edition.marketMatrix.find(row => row.market === 'CA').announcedProvider, 'Premier Sports Canada')
   assert.equal(edition.marketMatrix.find(row => row.market === 'PL').pdctv, 'conflicting_exclusion')
+})
+
+test('Big Bash keeps regional and exact programme evidence apart', () => {
+  const bundle = JSON.parse(read('docs/atlas-bbl-2026-27-bundle.json'))
+  assert.equal(bundle.productionEligible, false)
+  assert.equal(bundle.importEligible, false)
+  const fixtures = new Map(bundle.fixtures.map(row => [row.id, row]))
+  assert.equal(fixtures.size, bundle.fixtures.length)
+  for (const offer of bundle.programmeEvidence) {
+    assert.ok(fixtures.has(offer.match))
+    assert.ok(offer.sourceRefs.every(source => bundle.sources[source]))
+    assert.equal(offer.playbackVerified, false)
+    if (offer.tier === 'exact_regional_live_grid') {
+      assert.equal(offer.markets.length, 0)
+      assert.match(offer.region, /Southern Africa/)
+    }
+  }
+  const ukOpener = bundle.programmeEvidence.find(row => row.match === 15 && row.markets.includes('GB'))
+  assert.match(ukOpener.broadcastStartReference, /08:10 UTC/)
+  assert.equal(Date.parse(fixtures.get(15).scheduledStartUtc), Date.parse('2026-12-28T08:15:00Z'))
 })
 
 test('United Cup preserves local dates, unknown bracket teams and exact-offer scope', () => {
@@ -397,6 +429,13 @@ test('United Cup preserves local dates, unknown bracket teams and exact-offer sc
   }
   assert.deepEqual(bundle.marketDirectory.map(row => row.market), plan.viewingMarkets.initialCountryCodes)
   assert.ok(bundle.marketDirectory.every(row => row.localPlaybackVerified === false))
+  const italy = extra.markets.find(row => row.market === 'IT')
+  assert.equal(italy.namedTies.length, 2)
+  for (const listing of italy.namedTies) {
+    const tie = bundle.ties.find(row => row.key === listing.tieKey)
+    assert.equal(Date.parse(listing.eventLocal), Date.parse(tie.scheduledStartUtc))
+    assert.equal(listing.programmeStartLocal, null)
+  }
   assert.equal(bundle.exactOfferSample.find(row => row.market === 'DE').tieKey, null)
   assert.equal(bundle.jpOffers.find(row => row.day === 10).publishedReplayThrough, '2027-01-24T23:59:00+09:00')
 })
@@ -619,8 +658,15 @@ test('Tour de Ski keeps host programme clocks and market-specific coverage separ
     for (const offer of market.evidence) {
       assert.ok(bundle.sources[offer.source])
       assert.ok(offer.stages?.every(stage => bundle.stages.some(row => row.stage === stage)) ?? true)
+      if (offer.programmeLocal) {
+        assert.equal(Date.parse(offer.programmeLocal), Date.parse(offer.programmeUtc))
+        assert.equal(offer.programmeLocal.slice(0, 10), bundle.stages.find(row => row.stage === offer.stages[0]).date)
+      }
     }
   }
+  const austrianWomen = bundle.marketPanel.find(row => row.market === 'AT').evidence.find(row => row.source === 'atWomenMass')
+  assert.equal(austrianWomen.programmeUtc, '2027-01-02T09:20:00Z')
+  assert.equal(bundle.stages[1].sessions.find(row => row.group === 'women').utc, '2027-01-02T09:15:00Z')
   const norway = bundle.marketPanel.find(row => row.market === 'NO')
   assert.deepEqual(norway.evidence.map(offer => [offer.provider, offer.stages]), [
     ['Viaplay', [1, 2, 3]], ['TV 2', [4, 5, 6, 7, 8]],
@@ -693,10 +739,34 @@ test('World Juniors preserves edition blackouts, local listings and Alberta cloc
       if (source) assert.ok(bundle.sources[source])
     }
   }
+  const norwayCanada = extra.markets.find(row => row.market === 'NO' && row.gameNumber === 13)
+  assert.equal(norwayCanada.programme.startLocal, '2026-12-30T00:00:00+01:00')
+  assert.equal(extraGames.get(13).scheduledVenueLocal, '2026-12-29T17:00:00-06:00')
+  const swissCzech = extra.markets.find(row => row.market === 'CZ' && row.gameNumber === 11)
+  assert.equal(swissCzech.programme.alternateLinear.listedStart.utc, '2026-12-29T18:15:00Z')
+  assert.equal(extraGames.get(11).scheduledUtc, '2026-12-29T18:00:00Z')
+  assert.equal(extra.markets.find(row => row.market === 'CH' && row.gameNumber === 17).programme, null)
   assert.equal(extraGames.get(15).publicEventId, null)
   assert.equal(extraGames.get(16).publicEventId, null)
   assert.ok(extraGames.get(11).publicEventId)
 
+})
+
+test('Spengler Cup preserves knockout territory, bracket slots and programme clocks', () => {
+  const bundle = JSON.parse(read('docs/atlas-spengler-cup-2026-bundle.json'))
+  assert.deepEqual(bundle.marketMatrix.map(row => row.market), plan.viewingMarkets.initialCountryCodes)
+  assert.equal(bundle.importEligible, false)
+  const fixtures = new Map(bundle.fixtures.map(row => [row.game, row]))
+  assert.equal(fixtures.size, 7)
+  for (const fixture of fixtures.values()) {
+    assert.equal(Date.parse(fixture.scheduledPuck.local), Date.parse(fixture.scheduledPuck.utc))
+    assert.equal(fixture.actualPuckUtc, null)
+    assert.equal(fixture.sportEurope.playbackVerified, false)
+    assert.equal(fixture.sportEurope.countries.includes('CH'), fixture.bracketSlots)
+  }
+  const final = bundle.swissProgrammes.find(row => row.game === 11)
+  assert.equal(final.listedStart.local, '2026-12-31T11:55:00+01:00')
+  assert.equal(fixtures.get(11).scheduledPuck.local, '2026-12-31T12:10:00+01:00')
 })
 
 test('venue comparison never treats a place reference as a reviewed map point', () => {
@@ -777,6 +847,12 @@ test('Four Hills keeps distinct codices, scoring clocks and local delivery evide
       }
     }
   }
+  const austrianORF = bundle.marketMatrix.find(row => row.market === 'AT').offers
+  assert.equal(austrianORF.length, 7)
+  assert.equal(new Set(austrianORF.flatMap(row => row.codex)).size, 7)
+  const germanZDF = bundle.marketMatrix.find(row => row.market === 'DE').offers.find(row => row.source === 'deZDF')
+  assert.equal(germanZDF.broadcastBeginsLocal, '2026-12-29T16:00:00+01:00')
+  assert.equal(sessions.get('0022').scheduledLocal, '2026-12-29T16:30:00+01:00')
   assert.ok(bundle.marketMatrix.every(market => !market.playbackVerified))
   assert.equal(bundle.marketMatrix.find(market => market.market === 'NG').level, 'country_evidence_open')
   assert.ok(bundle.marketMatrix.find(market => market.market === 'NO').offers[1].codex

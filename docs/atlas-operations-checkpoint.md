@@ -263,3 +263,25 @@ The 04:47 UTC Formula 1 worker completed successfully, confirming both the
 cron dispatch and the worker result. December 28 UTC GitHub checks showed
 no new failed jobs at this checkpoint. The backup archive verification was
 manual while the 04:17 scheduled start remained pending.
+
+## December 28 backup trigger investigation
+
+The private repository's default branch and backup workflow were active,
+repository Actions were enabled, and RECOVERY_ENABLED was true. The API
+returned zero scheduled run records for December 28 by 05:42 UTC. The
+00:17 slot first entered main at 01:19 UTC. The 04:17 slot had been configured
+before it was due, and there was still no runner, job or skip record to inspect.
+The current revision completed manually at 04:40 and confirmed both dated
+archives without downloading, dumping or uploading them. This isolates the
+observed miss to the schedule-to-run step. GitHub documents that schedule
+events can arrive late or be dropped. Its API does not expose the individual
+scheduler decision for this missing run.
+
+The workflow now uses four individually named cron expressions with its
+existing UTC clock times. Run titles expose the originating slot and allow
+late starts to be measured from the creation time. A static comparison checks
+that the jobs and UTC slots match the previous configuration. The hourly
+Cloudflare check continues to use actual archive age before warning.
+[Schedule receipt change](https://github.com/AzharMoolla/silbo-recovery/pull/2) ·
+[Manual archive receipt](https://github.com/AzharMoolla/silbo-recovery/actions/runs/52225897770) ·
+[GitHub scheduled trigger behavior](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
