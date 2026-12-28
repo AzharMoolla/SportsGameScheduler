@@ -48,3 +48,7 @@ other IKF events stay with their own editions.
   replay-window observations separate.
 - Preserve the standard and variant rule versions. Revisit notables with dated
   result sheets and audience only when the metric and territory are documented.
+
+## Release evidence follow-up
+
+The 2023 official media pack places the October 29 final at 14:45 Taipei time. The video’s October 28 upload metadata is a separate field. Continental qualifiers and the 2027 host’s final day are recorded without assigning times to unresolved matchups. [Official 2023 schedule](https://korfball.sport/news/media-pack-interviews-squad-lists-and-more-from-the-ikf-world-championship-2023) · [Historic final video](https://www.youtube.com/watch?v=etA6NXqp_nA) · [2027 final schedule](https://www.worldkorfball27.nl/2026/10/15/ticketverkoop-finaledagen-wk-korfbal-2027-van-start/)

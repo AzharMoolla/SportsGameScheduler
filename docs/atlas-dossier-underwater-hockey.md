@@ -32,3 +32,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Join on 2026 Age Group Worlds, Women's U24, final, teams and date. Keep the precise video asset separate from CMAS TV inventory. Re-evaluate when CMAS posts a match-level archive or video window.
+
+## Release evidence follow-up
+
+CMAS and FFESSM identify the 2027 Elite Championships for April 14–24 in Clermont-Ferrand. The organizer announces CMAS TV via More-Sport. Individual match times, in-market availability and playback are open. [2027 organizer dates](https://hockeysub.ffessm.fr/uwh-worlds-2027-general-informations) · [Venue](https://hockeysub.ffessm.fr/uwh-worlds-2027-location) · [Coverage announcement](https://hockeysub.ffessm.fr/uwh-worlds-2027-competition)

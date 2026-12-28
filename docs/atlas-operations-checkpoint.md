@@ -248,3 +248,18 @@ archives already present. It reported a healthy archive 3.42 hours old,
 skipped dumping and uploading, and suppressed a routine alert. The 04:17
 automatic slot had not appeared before this verification.
 [Archive health receipt](https://github.com/AzharMoolla/silbo-recovery/actions/runs/52225897770)
+
+## Latest usage and scheduled refresh
+
+The refreshed Supabase dashboard at 04:47 UTC reported 8.985 GB of egress
+against 5 GB, 2.466 GB of log ingestion against 1 GB, and 0.246 GB of database
+size against 0.5 GB. Compared with the earlier reading, cumulative egress
+increased by 0.038 GB and log ingestion by 0.007 GB. The reporting window
+ends January 6. Supabase shows January 20 as the restriction date if the
+organization remains over quota. The monthly total still includes traffic
+from before the changes. [Usage dashboard](https://supabase.com/dashboard/org/ottsqmypdidmrzhddkmr/usage)
+
+The 04:47 UTC Formula 1 worker completed successfully, confirming both the
+cron dispatch and the worker result. December 28 UTC GitHub checks showed
+no new failed jobs at this checkpoint. The backup archive verification was
+manual while the 04:17 scheduled start remained pending.

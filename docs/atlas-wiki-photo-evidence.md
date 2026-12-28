@@ -139,3 +139,5 @@ and [Diving](atlas-dossier-diving.md) retain licensed action photo references.
 [Backgammon](atlas-dossier-backgammon.md) retain reusable historical activity images.
 [Pinball](atlas-dossier-pinball.md) and [Boccette](atlas-dossier-boccette.md) retain
 credited references with still-image permission open.
+
+The later five-profile photo pass found a new Gateball representative match file, credited to Julio D'ias under CC BY 2.0, and stronger caption evidence for Astaga100’s CC BY-SA Trugo file. The Eton fives contact sheet has a noncommercial license, the Rugby fives file needs licence authority and the additional Kolf image has a geographic rights gap. All five remain metadata reviews. [Gateball evidence](atlas-dossier-gateball.md) · [Trugo evidence](atlas-dossier-trugo.md)

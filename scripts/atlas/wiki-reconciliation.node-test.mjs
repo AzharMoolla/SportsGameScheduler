@@ -449,6 +449,14 @@ test('Chengdu territory evidence stays at edition scope and the sample fixtures 
   const womenFinal = receipt.events.find(event => event.upstreamMatchId === 'W22')
   assert.equal(womenFinal.localDate, '2025-08-13')
   assert.equal(womenFinal.excludedConflictingDate.localDate, '2025-08-12')
+  const canoe = receipt.events.filter(event => event.scheduleCode === 'CPO')
+  assert.deepEqual(canoe.map(event => event.scheduledUtc), ['2025-08-16T11:20:00Z', '2025-08-16T12:00:00Z'])
+  assert.deepEqual(canoe.map(event => event.upstreamMatchScope.category), ['women', 'men'])
+  for (const event of canoe) {
+    assert.equal(event.upstreamMatchScope.number, 24)
+    assert.equal(event.actualStartUtc, null)
+    assert.equal(Date.parse(event.localDate + 'T' + event.localTime + ':00+08:00'), Date.parse(event.scheduledUtc))
+  }
 })
 
 test('Milano Cortina keeps edition routes and exact-event rights separate', () => {

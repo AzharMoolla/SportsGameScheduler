@@ -19,3 +19,7 @@ Edition sample: the two 2025 World Games canoe polo finals in Chengdu.
 | Discovery and editorial | Link water polo through passing, possession and goals, and kayaking through boat control. A short guide can explain how the raised net affects defense. Use the full name canoe polo in captions. |
 
 See the [shared Chengdu 2025 evidence](atlas-world-games-chengdu-2025-bundle.json). Named broadcasters are recorded once for the edition. Match-level coverage, current replay and territory access remain unknown for these 40 markets: AE AR AT AU BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE IN IT JP KE KR LU MA MX NG NL NO NZ PL PT QA RU SA SE TR US ZA.
+
+## Release evidence follow-up
+
+The Chengdu result book lists the women’s Game 24 at 19:20 and the men’s Game 24 at 20:00 China Standard Time. Match numbers repeat across classes. The organizer’s 18:00 preview is the medal-session block. The separate 2026 Duisburg men’s result reverses the Germany–Italy outcome and belongs to its own edition. [Women’s official result sheet](https://swog2025.theworldgames.org/nh/en/Pdf/GetResultbookPdfViewer?filename=Canoe+Polo.pdf&intern=False#page=117) · [Men’s official result sheet](https://swog2025.theworldgames.org/nh/en/Pdf/GetResultbookPdfViewer?filename=Canoe+Polo.pdf&intern=False#page=48) · [2026 Duisburg report](https://paddleworldwide.com/news/germany-clinch-eighth-world-crown-as-italy-deny-home-double-in-duisburg)

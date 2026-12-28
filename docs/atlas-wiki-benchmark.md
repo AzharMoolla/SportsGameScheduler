@@ -491,3 +491,7 @@ Five recent and upcoming sport dossiers took 3m38s, 36 searches and 66 locators.
 Eight further scope holds took 5m18s with 16 searches. Federation competition records admitted Chu shogi at a bounded Japan championship scope. Seven candidates retain explicit holds.
 
 Four companion winter and track dossiers took 2m27s with 18 searches and 48 source locators. The Chu shogi draft took about 90 seconds and two searches after admission.
+
+Four niche competition dossiers took 2m22s with 29 searches and 51 source locators. The pass upgraded the two existing Chengdu canoe polo final clocks without creating extra fixtures.
+
+The five-profile photo metadata follow-up took 3m23s with 35 searches. It recorded two strengthened action leads and three rights holds. No visual verification was counted.

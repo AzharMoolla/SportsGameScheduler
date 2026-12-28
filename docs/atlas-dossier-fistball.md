@@ -42,3 +42,7 @@ different competition.
   individual markets when a relevant broadcast guide appears.
 - Keep existing source records and file-level media credit. Recheck the
   governing edition when rules or a format decision changes.
+
+## Release evidence follow-up
+
+The official Chengdu W22 report corroborates August 13 at 15:30 local and the recorded set splits. The retrospective August 12 statement remains attributed to its source. IFA separately lists the Men’s Worlds for October 12–17, 2027 in Novo Hamburgo. Exact starts and viewing remain open. [W22 official result](https://swog2025.theworldgames.org/nh/en/Pdf/GetResultbookPdfViewer?filename=Fistball.pdf&intern=False#page=91) · [Conflicting retrospective](https://www.theworldgames.org/news/Swiss-Women-s-Fistball-Team-Silver-and-a-Taste-of-Swiss-Chocolate-in-Chengdu-2774) · [IFA 2027 edition](https://ifa.fistball.sport/novo-hamburgo-2027/)
