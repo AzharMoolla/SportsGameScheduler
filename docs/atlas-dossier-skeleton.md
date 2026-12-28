@@ -35,3 +35,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Store the venue/edition once with bobsleigh and keep heat and discipline IDs separate. Track dated schedules, provider catalog claims and observed playback as different evidence. Earlier Cortina videos and same-day mixed team video require checks on date and event identity.
+
+## Release evidence follow-up
+
+Winterberg’s January 29 men’s 10:00 CET block covers both heats. The same starts carry European Championship classification as well as World Cup results. Keep the classifications without doubling event records. The start may change, and local programme rights remain open. [Winterberg programme](https://www.veltins-eisarena.de/veranstaltungen/events/meldungen/ibsf-bob-skeleton-weltcup-2026) · [IBSF season calendar](https://onlinepubblico.fisi.org/competizione/60459)

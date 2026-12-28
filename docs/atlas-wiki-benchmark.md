@@ -485,3 +485,9 @@ Reviewing four existing affinity pairs in eight directions took 4m25s, with four
 Eight regional scope holds took 4m28s and 23 searches. Seven received precise context placements and one remains held for an exact class. Four Americas championship dossiers took 4m14s with 40 searches, 52 locators and 48 release facets.
 
 A four-market Four Hills viewing pass took 5m38s and 42 searches. It linked 16 Polish programmes, six Japanese fixtures with four additional platform listings, and two markets where exact local coverage remains open.
+
+Five recent and upcoming sport dossiers took 3m38s, 36 searches and 66 locators. An Indoor Tour territory pass took 4m17s and 84 search phrases, with one exact US programme and three geographically unresolved programme listings. [Indoor Tour bundle](atlas-world-athletics-indoor-2027-bundle.json)
+
+Eight further scope holds took 5m18s with 16 searches. Federation competition records admitted Chu shogi at a bounded Japan championship scope. Seven candidates retain explicit holds.
+
+Four companion winter and track dossiers took 2m27s with 18 searches and 48 source locators. The Chu shogi draft took about 90 seconds and two searches after admission.

@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Use WWR edition, gold-medal stage and teams as event key. Track the English and Portuguese assets separately with availability dates. Record schedule revisions independently from actual start and avoid transferring IRL or Paralympic viewing rights.
+
+## Release evidence follow-up
+
+Tokyo’s Asia-Oceania Championship lists tentative June 30–July 4 dates. Brisbane’s Wheelchair Rugby World Cup is October 25–29. Keep the qualification and World Cup as separate events and leave jurisdiction-specific viewing open. [Tokyo organizer](https://worldwheelchair.rugby/author/editorprime/) · [Brisbane organizer](https://worldwheelchair.rugby/2026/10/28/world-wheelchair-rugby-cup-to-shine-alongside-mens-rugby-world-cup-2027-in-brisbane-australia/)

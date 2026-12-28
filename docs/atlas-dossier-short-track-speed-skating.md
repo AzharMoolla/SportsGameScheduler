@@ -70,3 +70,7 @@ Treat the host's rest-of-world statement as a historical conditional link.
 | TR | ISU Day 1 stream listed as outside-partner coverage | Unverified |
 | US | [Peacock March 14 session listing](https://www.peacocktv.com/sports/world-st-champs-montreal-1/7b28adbc-7626-3c3f-80e4-1267c3b1c821) | Unverified |
 | ZA | ISU Day 1 stream listed as outside-partner coverage | Unverified |
+
+## Release evidence follow-up
+
+ISU announces Dresden on January 15–17 and Gdańsk on February 5–7. Follow the official event programme for discipline and round clocks. The named ISU watch route is conditional by territory, with exact local listings and replay windows open. [Dresden event](https://www.isu-skating.com/en/news/where-to-watch-the-isu-short-track-european-championships-2027-in-dresden/) · [Gdańsk event](https://www.isu-skating.com/en/short-track/news/isu-short-track-world-tour-gdansk-schedule/) · [Event viewing notes](https://www.isu-skating.com/en/news/where-to-watch-the-isu-short-track-world-tour-2026-K7mQ2xP9vL4nR8sT/)

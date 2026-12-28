@@ -33,3 +33,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Keep the jump and race session clocks together with distinct component IDs. Preserve head-start and ski time in addition to finishing time. Store audio, shared video and local phase-specific schedules independently.
+
+## Release evidence follow-up
+
+The Ramsau official result gives the race start at 14:45 CET and end at 15:13 CET, separate from the scheduled 09:00 jump. Klingenthal lists separate January 9 and 10 competition clocks. Otepää’s January 17 elimination race is a distinct format. Market coverage remains open at fixture scope. [Ramsau result](https://assets.fis-ski.com/DB/v2/download/competition-attachment/b748a2c7-c597-42f7-90c8-d0ace0bcbf21.pdf#page=1) · [Klingenthal timetable](https://weltcup-klingenthal.de/fis-weltcup-nordische-kombination/) · [Otepää format announcement](https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae)

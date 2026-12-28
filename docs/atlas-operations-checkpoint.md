@@ -1,6 +1,6 @@
 # Latest Silbo operations check
 
-Checked December 27, 2026, at 19:47 EST. The [Atlas work queue](atlas-dashboard.html#work) carries the open work.
+Initial audit December 27, 2026, at 19:47 EST. Follow-up receipts are dated below. The [Atlas work queue](atlas-dashboard.html#work) carries the open work.
 
 | Routine | Latest receipt |
 | --- | --- |
@@ -224,3 +224,27 @@ entry module returned HTTP 200 as JavaScript. The live Cloudflare version
 is `162e267e-fe29-4fa1-b64b-0834aafc4166`.
 [Watch read](https://github.com/AzharMoolla/SportsGameScheduler/pull/47) ·
 [HTML cache fix](https://github.com/AzharMoolla/SportsGameScheduler/pull/50)
+
+The next World Juniors result was verified against the official tournament
+table. Finland beat Germany 5–2 in regulation. Production now shows that
+final at the existing Red Deer arena and the existing scheduled time. The
+result has one provider identity and one official history row.
+[Result correction](https://github.com/AzharMoolla/SportsGameScheduler/pull/51) ·
+[IIHF game report](https://stats.iihf.com/Hydra/781/IHM781A08_74_3_0.pdf)
+
+The 05:31 UTC calendar runs on December 25–27 all succeeded. December 25
+processed all four published calendars. December 26 and 27 each processed
+the three daily feeds. Diamond League had already checked in and was next due
+January 1 on its weekly cadence. The Indoor Tour daily runs included
+81 date-only entries on December 27 with zero skipped rows. The live
+calendar and its scheduler receipts agree on the source precision.
+
+In equal 14-minute Supabase log samples at 03:46 and 04:26 UTC, separate
+exact watch reads went from 115 to zero. Event request volume differed
+(320 and 66), so this sample cannot measure billing savings.
+
+A private verification run at 04:40 UTC found the dated daily and weekly
+archives already present. It reported a healthy archive 3.42 hours old,
+skipped dumping and uploading, and suppressed a routine alert. The 04:17
+automatic slot had not appeared before this verification.
+[Archive health receipt](https://github.com/AzharMoolla/silbo-recovery/actions/runs/52225897770)

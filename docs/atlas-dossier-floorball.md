@@ -38,3 +38,7 @@ completed tournament. Czechia's ČT and Tipsport and the other explicitly named
 outside-sample jurisdictions are separate follow-up leads. Retain season-specific
 prices and package notices for history only. Recheck updated IFF and broadcaster
 guides before a future edition.
+
+## Release evidence follow-up
+
+The 2026 final has separate Finnish Yle and Swedish SVT listings. Yle’s published counter measures mutable starts and its description misidentifies an opponent. Use the official fixture to establish the teams. The January 23 club finals have separate fixture clocks and venues, with a shared IFF App rights listing. Exact market playback remains open. [Official final](https://floorball.sport/czechia-are-new-world-floorball-champions-for-the-first-time-ever/) · [Yle listing](https://areena.yle.fi/1-78235193) · [SVT listing](https://www.svtplay.se/innebandy-vm-herrar) · [Men’s club final](https://app.floorball.sport/league-organizer/853) · [Women’s club final](https://floorball.sport/the-race-to-finland-begins-2027-womens-world-floorball-championships-qualification-details/)

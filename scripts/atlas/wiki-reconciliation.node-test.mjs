@@ -790,3 +790,25 @@ const pl = bundle.marketMatrix.find(row => row.market === 'PL').programmeEvidenc
   assert.equal(bundle.edition.womenFirstFullTournament, true)
   assert.equal(bundle.productionEligible, false)
 })
+
+test('Indoor Tour keeps date-only calendar, fixture clocks and territorial programmes scoped', () => {
+  const bundle = JSON.parse(read('docs/atlas-world-athletics-indoor-2027-bundle.json'))
+  assert.equal(bundle.productionEligible, false)
+  assert.equal(bundle.calendar.firstGold, 'belgrade')
+  assert.equal(bundle.calendar.firstWholeSeason.date, '2026-12-05')
+  assert.equal(bundle.meetings.length, new Set(bundle.meetings.map(meet => meet.key)).size)
+  for (const meet of bundle.meetings) {
+    assert.equal(meet.actualStartUtc, null)
+    for (const clock of meet.clocks) {
+      assert.ok(bundle.sources[clock.source])
+      assert.equal(Date.parse(clock.local), Date.parse(clock.utc))
+    }
+  }
+  const namedTerritories = bundle.markets.filter(market => market.exactLocalOffers.length)
+  assert.deepEqual(namedTerritories.map(market => market.market), ['US'])
+  assert.equal(namedTerritories[0].exactLocalOffers[0].fromUtc, '2027-02-06T21:00:00Z')
+  assert.equal(namedTerritories[0].exactLocalOffers[0].meet, 'boston')
+  assert.equal(bundle.exactUnscopedOffers.length, 3)
+  assert.ok(bundle.exactUnscopedOffers.every(offer => offer.playbackVerified === false))
+  assert.ok(bundle.markets.every(market => market.playbackVerified === false))
+})

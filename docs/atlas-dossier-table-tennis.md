@@ -43,3 +43,7 @@ not establish this World Cup's distribution.
   rules and local playback before publishing match watch links.
 - Keep film, match photos and data reuse separate. Retain the
   dated photo credit and distinct 2025 attendance figure with their sources.
+
+## Release evidence follow-up
+
+ITTF’s edition page 3645 is indexed. Direct availability was inconsistent in this pass. The French federation supplies an edition-specific viewing notice for France. Preserve its territorial boundary and leave exact match listings and playback open. [ITTF edition record](https://www.ittf.com/2026/09/17/ittf-announces-2027-world-cup-calendar-montpellier-macao-and-chengdu-to-host/) · [French federation programme](https://www.fftt.com/actualites/competitions/la-coupe-du-monde-individuelle-ittf-de-tennis-de-table-2027-se-jouera-a-montpellier/)

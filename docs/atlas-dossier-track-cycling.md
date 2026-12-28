@@ -38,3 +38,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Key by event edition, women’s team pursuit and finals phase, with the gold and bronze heats individually scoped. Keep the scheduled session start, per-heat clocks and result publication separate. Recheck any dated replay expiry and treat overbroad regional availability as a lead until supported by a territory and exact programme.
+
+## Release evidence follow-up
+
+The Berlin draft programme lists the women’s team pursuit on February 11 at 20:00 CET. Use the UEC edition and exact race record for this provisional clock. Local programme and playback terms are open. [UEC edition](https://www.uec.ch/en/actu/372/berlin-will-host-the-2027-uec-track-elite-euro-champs) · [Berlin provisional timetable](https://www.trackcycling-berlin.com/en/schedule/day-2/)

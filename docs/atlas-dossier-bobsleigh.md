@@ -34,3 +34,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Key on IBSF series, stop date and crew class. Keep heats and crew roster independent from the classification. Use programme changes to update planned times and timing evidence to populate actual clocks. Recheck the heat and territory before republishing a provider link.
+
+## Release evidence follow-up
+
+The Winterberg January 30 men’s two-man block begins at 15:00 CET for both runs. World Cup and European Championship honors share the same competition starts. Prime Video UK lists a historical Cortina heat separately, with the current Winterberg offer unresolved. [Winterberg programme](https://www.veltins-eisarena.de/veranstaltungen/events/meldungen/ibsf-bob-skeleton-weltcup-2026) · [Historical UK listing](https://www.primevideo.com/detail/0T3L2ALDS6AQHTGR2AADPNJR0J?tr=gb)

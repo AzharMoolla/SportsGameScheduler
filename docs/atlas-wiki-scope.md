@@ -130,7 +130,7 @@ leads, 260 related scopes, seven homonym risks, 14 extension leads, one rejected
 near-match and one archive quality hold. The
 [cross-batch review](data/atlas-wiki-cross-batch-review.json) records 84 scoped candidate
 relationships, covering all 56 remaining pairs with identical normalized labels. The [acceptance receipt](data/atlas-wiki-accepted-research-identities.json)
-clears 962 scoped sport and discipline identities for research profiling. That includes
+clears 963 scoped sport and discipline identities for research profiling. That includes
 131 disciplines with a single archive match and 165 additional governed disciplines
 with a reviewed governing or organizer source and no exact archive match. The
 same receipt links 67 archive aliases to already admitted scopes for research
@@ -148,7 +148,7 @@ combine two frozen entries into one research identity. The
 Competitive swimming heading uses the
 existing Swimming candidate for a pool racing profile, with its strokes and events recorded
 under the same dossier. The second Wikipedia Blind baseball candidate
-reuses the WBSC profile, with both source occurrences traceable. 962 identities have a staged
+reuses the WBSC profile, with both source occurrences traceable. 963 identities have a staged
 dossier across 390 planned packs. The [Ringo extension dossier](atlas-dossier-ringo.md)
 preserves prior research outside the frozen denominator. The [sprint canoe format receipt](atlas-dossier-canoe-sprint.md)
 at WIKI-D360 documents a boat class within canoe sprint while its frozen identity remains a format candidate. The [profile queue](../scripts/atlas/wiki-queue.mjs) derives ready draft work
@@ -366,9 +366,9 @@ admission, alias or parent-scope placement replaces the active hold without crea
 another candidate. [Follow-up hold ledger](data/atlas-wiki-followup-holds.json)
 
 The December 28 checkpoint covers all 2,176 distinct candidate IDs at both
-review stages. The remaining 189 holds have explicit reopening criteria.
+review stages. The remaining 188 holds have explicit reopening criteria.
 The 26 rows that reuse another profile and the 999 rows kept under a parent
-retain their original candidate and source occurrences. The 962 standalone
+retain their original candidate and source occurrences. The 963 standalone
 research identities remain the denominator for dossier drafting. Use the
 [ordered tracker](atlas-dashboard.html#work) for current draft and review
 counts as each dossier is attached.

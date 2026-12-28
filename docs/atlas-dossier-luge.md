@@ -35,3 +35,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Use FIL stop, date, women’s singles and individual run keys. Preserve planned and recorded start times. Keep sport or season rights separate from exact full or partial coverage. Recheck when the FIL updates its broadcast PDF or a provider adds a replay.
+
+## Release evidence follow-up
+
+The FIL event programme lists preliminary Sigulda women’s run clocks of 15:39 EET on January 9 and 12:10 EET on January 10. Confirm the final running order and separate local coverage before use. [FIL Sigulda calendar](https://www.fil-luge.org/cdn/uploads/lksf-ielugums-2027-1.pdf#page=5) · [Preliminary programme](https://www.fil-luge.org/cdn/uploads/detailed-schedule-eberspaecher-wc-26-27-status12november.pdf#page=4)
