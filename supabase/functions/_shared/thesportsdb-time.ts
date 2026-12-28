@@ -117,3 +117,22 @@ export function theSportsDbStartsAt(
 
   return { iso: null, tbd: true }
 }
+
+// A published first-session time outranks a date-only observation for the same day.
+export function retainVerifiedDayClock(
+  timing: { iso: string | null; tbd: boolean },
+  prior: { starts_at: string | null; metadata?: Record<string, unknown> | null } | undefined,
+): { iso: string | null; tbd: boolean; verifiedClock: Record<string, unknown> | null } {
+  const evidence = prior?.metadata?.official_schedule_clock
+  if (!evidence || typeof evidence !== 'object' || !prior?.starts_at) return { ...timing, verifiedClock: null }
+  const clock = evidence as Record<string, unknown>
+  const stamp = typeof clock.starts_at === 'string' ? Date.parse(clock.starts_at) : NaN
+  const verified = clock.scope === 'first_session_of_day' && typeof clock.source_url === 'string'
+    && clock.source_url.startsWith('https://') && typeof clock.provider_date === 'string'
+    && Number.isFinite(stamp) && stamp === Date.parse(prior.starts_at)
+  const sameDay = timing.iso === null || timing.iso.slice(0, 10) === clock.provider_date
+  const sameClock = timing.iso !== null && !timing.tbd && Date.parse(timing.iso) === stamp
+  return verified && (timing.tbd && sameDay || sameClock)
+    ? { iso: new Date(stamp).toISOString(), tbd: false, verifiedClock: clock }
+    : { ...timing, verifiedClock: null }
+}
