@@ -9,18 +9,18 @@
   "importEligible": false,
   "publicationEligible": false,
   "counts": {
-    "acceptedResearchIdentities": 871,
+    "acceptedResearchIdentities": 903,
     "routeBacked": 10,
-    "dossiersWithStagedEvidence": 871,
+    "dossiersWithStagedEvidence": 893,
     "fullyVerifiedDossiers": 0,
     "archiveBackedCohort": 138,
-    "dossierPacksTouched": 378,
+    "dossierPacksTouched": 381,
     "governingEvidenceCohort": 112,
     "archiveBackedDisciplines": 131,
     "governingEvidenceDisciplineCohort": 165,
-    "researchArchiveAliasLinks": 68,
-    "sameScopeWikiCandidateLinks": 13,
-    "followupScopeAdmissions": 302
+    "researchArchiveAliasLinks": 69,
+    "sameScopeWikiCandidateLinks": 14,
+    "followupScopeAdmissions": 334
   },
   "inputs": [
     {
@@ -91,7 +91,24 @@
       "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
       "acceptedFor": "research_profiling",
       "canonicalSportId": null,
-      "plannedDossierBatchId": "WIKI-D170"
+      "plannedDossierBatchId": "WIKI-D170",
+      "sameScopeWikiCandidates": [
+        {
+          "candidateId": "WIKI-8deae3bb29fc33e2",
+          "occurrenceIds": [
+            "WIKI-OCC-1760"
+          ],
+          "scopeEvidence": {
+            "usage": "research_scope_only",
+            "firstReview": "data/atlas-wiki-i076-first-review.json",
+            "basis": "Unlinked Hockey occurrence WIKI-OCC-1760 is explicitly beneath Ice skating and the exact receipt points to IIHF. Reuse accepted Ice hockey only for this occurrence. Other frozen Hockey occurrences retain independent review.",
+            "sourceUrls": [
+              "https://www.iihf.com/",
+              "https://support.olympics.com/hc/en-gb/articles/43002667811219-What-sports-are-in-the-Olympic-Winter-Games-Milano-Cortina-2026"
+            ]
+          }
+        }
+      ]
     },
     {
       "candidateId": "WIKI-1c84d0a8afe07d0a",
@@ -19974,7 +19991,110 @@
       "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
       "acceptedFor": "research_profiling",
       "canonicalSportId": null,
-      "plannedDossierBatchId": "WIKI-D180"
+      "plannedDossierBatchId": "WIKI-D180",
+      "releaseReview": {
+        "reviewedOn": "2026-12-28",
+        "dossierSha256": "d20f71615e39cc494f27b8022bdc303246ecfbf744d433323f3bcad0ee98a222",
+        "facets": {
+          "identity": {
+            "state": "verified_current",
+            "finding": "Current St. Moritz and Kitzbühel tournaments establish the mounted snow polo research scope.",
+            "sources": [
+              "https://www.snowpolo-stmoritz.com/tournament-2027/program/",
+              "https://www.kitzbuehel.com/en/all-highlight-events/snow-polo-world-cup/"
+            ]
+          },
+          "overview_history": {
+            "state": "verified_historical",
+            "finding": "St. Moritz places its first event in 1985. Kitzbühel traces its separate series to 2003.",
+            "sources": [
+              "https://www.snowpolo-stmoritz.com/fileadmin/user_upload/2027_Announcement_Snow_Polo_World_Cup_St_Moritz_ENG.pdf#page=3",
+              "https://www.kitzbuehelpolo.com/"
+            ]
+          },
+          "rules_regulations": {
+            "state": "verified_current",
+            "finding": "The St. Moritz organizer explains the 2027 handicap and playing conditions. Rule scope is specific to the edition.",
+            "sources": [
+              "https://www.snowpolo-stmoritz.com/tournament-2027/rules/"
+            ]
+          },
+          "learning": {
+            "state": "verified_current",
+            "finding": "Current organizer explanations define chukkas, handicaps and match roles.",
+            "sources": [
+              "https://www.snowpolo-stmoritz.com/tournament-2027/rules/",
+              "https://www.kitzbuehel.com/en/all-highlight-events/snow-polo-world-cup/"
+            ]
+          },
+          "competitions": {
+            "state": "verified_current",
+            "finding": "Confirmed distinct St. Moritz and Kitzbühel World Cups, with separate finals, classification matches and awards.",
+            "sources": [
+              "https://www.snowpolo-stmoritz.com/tournament-2027/program/",
+              "https://www.kitzbuehel.com/en/all-highlight-events/snow-polo-world-cup/"
+            ]
+          },
+          "calendars": {
+            "state": "unknown_after_bounded_search",
+            "finding": "January 24 St. Moritz final 14:30 CET and January 17 Kitzbühel final 14:15 CET confirmed. Acquisition and reuse permission remain open. The separate medium-goal dates conflict.",
+            "sources": [
+              "https://www.snowpolo-stmoritz.com/tournament-2027/program/",
+              "https://www.kitzbuehel.com/en/all-highlight-events/snow-polo-world-cup/",
+              "https://www.kitzbuehelpolo.com/"
+            ]
+          },
+          "venues": {
+            "state": "unknown_after_bounded_search",
+            "finding": "Lake St. Moritz and Reither Wiese competition sites confirmed. Exact 2027 pitch positions and ice status remain open.",
+            "sources": [
+              "https://www.snowpolo-stmoritz.com/tournament-2027/program/",
+              "https://www.snowpolo-stmoritz.com/location-travel/location-travel/",
+              "https://www.kitzbuehel.com/en/all-highlight-events/snow-polo-world-cup/"
+            ]
+          },
+          "people_trophies": {
+            "state": "verified_historical",
+            "finding": "Confirmed the St. Moritz final result, 6–4 Standing Rock over Flexjet, and its 2026 MVP.",
+            "sources": [
+              "https://www.snowpolo-stmoritz.com/fileadmin/user_upload/2026_Day_3_Snow_Polo_World_Cup_St._Moritz_2026.pdf#page=2"
+            ]
+          },
+          "viewing": {
+            "state": "unknown_after_bounded_search",
+            "finding": "Organizer names PoloLine.TV for 2027 St. Moritz. Kitzbühel Tourism links the Prensa Polo channel. Exact match links and territorial access remain open.",
+            "sources": [
+              "https://www.snowpolo-stmoritz.com/fileadmin/user_upload/2027_Announcement_Snow_Polo_World_Cup_St_Moritz_ENG.pdf#page=3",
+              "https://www.pololine.tv/playlist/st-moritz/",
+              "https://www.kitzbuehel.com/en/all-highlight-events/snow-polo-world-cup/",
+              "https://www.youtube.com/@PrensaPolo"
+            ]
+          },
+          "popularity": {
+            "state": "verified_historical",
+            "finding": "2026 organizer estimate of about 26,000 visits over three days. Stream viewers and exact final audience remain unknown.",
+            "sources": [
+              "https://www.snowpolo-stmoritz.com/fileadmin/user_upload/2026_Day_3_Snow_Polo_World_Cup_St._Moritz_2026.pdf#page=2"
+            ]
+          },
+          "media": {
+            "state": "verified_historical",
+            "finding": "Clément Bucco-Lechat’s photographed 2014 match has CC BY-SA 3.0 with attribution and adaptation terms. Historical sport-level use.",
+            "sources": [
+              "https://commons.wikimedia.org/wiki/File:30th_St._Moritz_Polo_World_Cup_on_Snow_-_20140202_-_Cartier_vs_Ralph_Lauren_18.jpg",
+              "https://creativecommons.org/licenses/by-sa/3.0/"
+            ]
+          },
+          "connections": {
+            "state": "unknown_after_bounded_search",
+            "finding": "The rules support the mounted polo relationship. Editorial review and route acceptance remain open.",
+            "sources": [
+              "https://www.snowpolo-stmoritz.com/tournament-2027/rules/",
+              "https://www.kitzbuehel.com/en/all-highlight-events/snow-polo-world-cup/"
+            ]
+          }
+        }
+      }
     },
     {
       "candidateId": "WIKI-dbcd57ec0744da55",
@@ -21836,6 +21956,1137 @@
       "acceptedFor": "research_profiling",
       "canonicalSportId": null,
       "plannedDossierBatchId": "WIKI-D326"
+    },
+    {
+      "candidateId": "WIKI-14872c979f0b6299",
+      "label": "Stickball",
+      "scopeType": "discipline",
+      "existingArchiveIds": [
+        "SP-0134"
+      ],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0399"
+      ],
+      "firstReview": "data/atlas-wiki-i018-first-review.json",
+      "acceptanceBasis": "Propose only the New York Emperors Stickball League competitive format. Tenement Museum identifies the local street-baseball tradition and NYESL publishes rules, 2026 schedule and archived statistics. Distinct from the Indigenous MBCI series and other similarly named games.",
+      "reference": "data/atlas-wiki-i018-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "family_context",
+        "sourceUrls": [
+          "https://www.tenement.org/blog/remembering-stickball/",
+          "https://www.nystickball.com/rule-of-the-game",
+          "https://www.nystickball.com/events",
+          "https://sports.yahoo.com/articles/nyc-stickball-league-keeps-9-204454347.html",
+          "https://www.youtube.com/watch?v=CNiU120CE-U"
+        ]
+      },
+      "dossier": "atlas-dossier-ny-emperors-stickball.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D081"
+    },
+    {
+      "candidateId": "WIKI-e6fbbcf8dcec3825",
+      "label": "Touch rugby",
+      "scopeType": "discipline",
+      "existingArchiveIds": [
+        "SP-0022"
+      ],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0751"
+      ],
+      "firstReview": "data/atlas-wiki-i032-first-review.json",
+      "acceptanceBasis": "Bounded FIT Touch competition has independently governed playing rules, named international tournament standings and a confirmed host for 2028. Preserve generic touch-rugby as relationship context. RFL Premier Touch Rugby League uses a separately admitted identity.",
+      "reference": "data/atlas-wiki-i032-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "family_context",
+        "sourceUrls": [
+          "https://internationaltouch.org/what-is-touch/the-rules/rules-of-the-game/",
+          "https://www.world.rugby/the-game/beginners-guide/modified?lang=en",
+          "https://www.internationaltouch.org/events/world-cup/2024/mixed%3Afinal-series/",
+          "https://www.internationaltouch.org/news/2023/dec/18/touch-new-zealand-selected-to-host-the-2028-touch-world-cup/"
+        ]
+      },
+      "dossier": "atlas-dossier-fit-touch.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D151"
+    },
+    {
+      "candidateId": "WIKI-2aafce9ba51fc7e7",
+      "label": "Nine-a-side footy",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0789"
+      ],
+      "firstReview": "data/atlas-wiki-i034-first-review.json",
+      "acceptanceBasis": "Admit only Australian Football International’s World 9s code. Its dedicated organizer rules, dates, field divisions and results distinguish it from the broader Australian Football parent and other informal nine-player versions.",
+      "reference": "data/atlas-wiki-i034-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "family_context",
+        "sourceUrls": [
+          "https://www.aflinternational.com/world9s/regulations/",
+          "https://www.aflinternational.com/world9s/fixture/",
+          "https://www.aflinternational.com/world9s/"
+        ]
+      },
+      "dossier": "atlas-dossier-afi-world-9s.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D158"
+    },
+    {
+      "candidateId": "WIKI-6e589284674a2665",
+      "label": "Floor hockey",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0836"
+      ],
+      "firstReview": "data/atlas-wiki-i036-first-review.json",
+      "acceptanceBasis": "Admit tightly scoped Special Olympics Canada Floor Hockey under its distinct official rules. The generic family spans separate floorball, ball hockey and indoor hockey identities. Canada's 2028 organizer explicitly lists floor hockey or floorball, so do not assume the selected code.",
+      "reference": "data/atlas-wiki-i036-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "family_context",
+        "sourceUrls": [
+          "https://resources.specialolympics.org/sports-essentials/sports-and-coaching/floor-hockey",
+          "https://www.specialolympics.ca/media/e2fdpdbu/floor-hockey-rules-en-dec-2025.pdf#page=6",
+          "https://www.specialolympics.ca/sites/default/files/Floor%20Hockey%20-%20Final%20results.pdf#page=1",
+          "https://www.specialolympics.ca/stories-and-news/special-olympics-canada-winter-games-2028/"
+        ]
+      },
+      "dossier": "atlas-dossier-special-olympics-canada-floor-hockey.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D168"
+    },
+    {
+      "candidateId": "WIKI-94ed30a9ad0a5a14",
+      "label": "Indigenous North American stickball",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0879"
+      ],
+      "firstReview": "data/atlas-wiki-i037-first-review.json",
+      "acceptanceBasis": "Narrow admission for Mississippi Band of Choctaw Indians World Series Stickball, with nation-provided competition infrastructure, a separate exact named bracket and results reported by the Choctaw Nation. Keep Indigenous North American as umbrella context and other nations’ traditions, New York street stickball and lacrosse separate.",
+      "reference": "data/atlas-wiki-i037-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "family_context",
+        "sourceUrls": [
+          "https://www.choctawnation.com/about/culture/traditions/stickball/",
+          "https://festival.si.edu/storied-objects/haudenosaunee-lacrosse-stick",
+          "https://choctawindianfair.com/stickball/",
+          "https://biskinik.com/news/world-series-of-stickball-2026/",
+          "https://www.youtube.com/watch?v=CNiU120CE-U"
+        ]
+      },
+      "dossier": "atlas-dossier-choctaw-world-series-stickball.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D176"
+    },
+    {
+      "candidateId": "WIKI-171af1dc1ebd9eb9",
+      "label": "Home Ball",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0911"
+      ],
+      "firstReview": "data/atlas-wiki-i038-first-review.json",
+      "acceptanceBasis": "Promoter defines independently named Hand, Foot and adaptive game scopes. Propose only Home Ball Hand under the current broad candidate, based on named competition archive and a dated recurring edition with its own organizer. Foot and wheelchair events stay separate.",
+      "reference": "data/atlas-wiki-i038-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "family_context",
+        "sourceUrls": [
+          "https://www.home-ball.com/en/our-sports/",
+          "https://www.home-ball.com/home-ball-hand/",
+          "https://www.home-ball.com/tournoi-homeball-hand-jura/",
+          "https://www.home-ball.com/competitions/"
+        ]
+      },
+      "dossier": "atlas-dossier-home-ball-hand.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D182"
+    },
+    {
+      "candidateId": "WIKI-1f9f89b7e7487a34",
+      "label": "Paddle ball",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0989",
+        "WIKI-OCC-1107"
+      ],
+      "firstReview": "data/atlas-wiki-i041-first-review.json",
+      "acceptanceBasis": "Propose only NPA Indoor Four-Wall Paddleball. NPA defines exact rule system and championship, official dated nationals independently corroborated. USPA one-wall paddleball remains distinct and is not covered by this proposal.",
+      "reference": "data/atlas-wiki-i041-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "family_context",
+        "sourceUrls": [
+          "https://www.uspaddleballassociation.com/rules.shtml",
+          "https://paddleball.org/rules.html",
+          "https://npa.paddleball.org/",
+          "https://npa.paddleball.org/wp-content/uploads/2022/05/NPA-Rules-Updated-April-2022.pdf#page=1",
+          "https://blog.proracquetballstats.com/index.php/category/doubles/"
+        ]
+      },
+      "dossier": "atlas-dossier-npa-four-wall-paddleball.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D197"
+    },
+    {
+      "candidateId": "WIKI-1c4f793cdb23f9b7",
+      "label": "Indoor cycling",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1419"
+      ],
+      "firstReview": "data/atlas-wiki-i059-first-review.json",
+      "acceptanceBasis": "UCI establishes a distinct competitive cycling discipline. Indoor exercise and indoor-track cycling remain separate meanings. Physical studio, virtual course and host partnership are separate fields.",
+      "reference": "data/atlas-wiki-i059-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "family_context",
+        "sourceUrls": [
+          "https://www.uci.org/discipline/cycling-esports/5awP766tEGOobRlwSdHBDs",
+          "https://www.uci.org/article/2026-uci-cycling-esports-world-championships-mccarthys-third-win-scierski-breaks-through/1MrybwpWY4J2KDtvSGhMnU",
+          "https://www.uci.org/competition-hub/2026-uci-cycling-esports-world-championships/3msO0yPyOm1Wc02sE09eDt?tab=overview",
+          "https://www.uci.org/pressrelease/surprise-surge-checkpoints-and-route-choices-to-shape-the-final-of-the-2026-uci-cycling-esports-world-championships/7uO4iLf5QDk3642Xt5TrYs"
+        ]
+      },
+      "dossier": "atlas-dossier-uci-cycling-esports.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D273",
+      "researchTitle": "UCI Cycling Esports",
+      "researchArchiveAliases": [
+        {
+          "archiveId": "SP-0435",
+          "label": "Indoor cycling esports",
+          "archiveDifferenceBatchId": "WIKI-X009",
+          "usage": "research_scope_and_search_only"
+        }
+      ]
+    },
+    {
+      "candidateId": "WIKI-4ca6b90cf046c8c5",
+      "label": "Juggling",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1475"
+      ],
+      "firstReview": "data/atlas-wiki-i062-first-review.json",
+      "acceptanceBasis": "WJF formal competition rules and discrete official draws support a narrow sporting profile. Show performance and casual juggling remain discovery contexts.",
+      "reference": "data/atlas-wiki-i062-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "family_context",
+        "sourceUrls": [
+          "https://www.thewjf.com/competition-rules/",
+          "https://www.thewjf.com/wjf22/",
+          "https://www.thewjf.com/wjfejc2026/",
+          "https://www.thewjf.com/wjf23/"
+        ]
+      },
+      "dossier": "atlas-dossier-wjf-judged-juggling.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D282",
+      "researchTitle": "World Juggling Federation judged competition"
+    },
+    {
+      "candidateId": "WIKI-664a6e8b6e48134c",
+      "label": "Kite fighting",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1494"
+      ],
+      "firstReview": "data/atlas-wiki-i063-first-review.json",
+      "acceptanceBasis": "American Kitefliers Association publishes a repeatable named code, event classes and independent results. Limit the scope to this non-cutting official line-touch division. Preserve judging classes and kite making as separate.",
+      "reference": "data/atlas-wiki-i063-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "family_context",
+        "sourceUrls": [
+          "https://www.kite.org/wp-content/uploads/2021/01/kitc.pdf#page=47",
+          "https://www.kite.org/event-calendar/competitions/",
+          "https://www.kite.org/akas-2026-annual-convention-will-be-held-in-muncie-indiana/",
+          "https://www.kite.org/2026-aka-convention-muncie-indiana/"
+        ]
+      },
+      "dossier": "atlas-dossier-aka-line-touch-kite.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D285",
+      "researchTitle": "AKA single-line fighter kite line-touch competition"
+    },
+    {
+      "candidateId": "WIKI-c9507f45c78f14c7",
+      "label": "Personal watercraft",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1519"
+      ],
+      "firstReview": "data/atlas-wiki-i064-first-review.json",
+      "acceptanceBasis": "The UIM Aquabike rulebook and organizer’s distinct circuit-class results support this scoped competition. Generic personal watercraft use and offshore titles remain context.",
+      "reference": "data/atlas-wiki-i064-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "family_context",
+        "sourceUrls": [
+          "https://www.uim.sport/RuleBookReleaseList.aspx",
+          "https://www.uim.sport/Documents/RuleBookRelease/RuleBookRelease120/2026%20UIM%20Aquabike%20Rulebook%20-%20published%20on%2022.12.25.pdf#page=24",
+          "https://www.aquabike.net/events/2026/world-championship-circuit/regione-sardegna-grand-prix-of-italy",
+          "https://www.aquabike.net/results/2026/world-championship-circuit/regione-sardegna-grand-prix-of-italy/overall",
+          "https://aquabike.net/news/2026/stunning-world-champion-win-for-johansson-with-bossche-chavanne-and-al-mulla-also-claiming-2026-titles-in-olbia"
+        ]
+      },
+      "dossier": "atlas-dossier-uim-aquabike-circuit.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D288",
+      "researchTitle": "UIM-ABP Aquabike closed-course racing"
+    },
+    {
+      "candidateId": "WIKI-212edcbef185cf97",
+      "label": "Formula 4",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1525"
+      ],
+      "firstReview": "data/atlas-wiki-i064-first-review.json",
+      "acceptanceBasis": "FIA ladder and official separate Formula 4 World Cup race support a distinct competition tier. Preserve Macau’s shared meeting but use the F4 grid, classification and edition route.",
+      "reference": "data/atlas-wiki-i064-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "family_context",
+        "sourceUrls": [
+          "https://api.fia.com/news/single-seater-pathway-set-stellar-2025",
+          "https://www.fia.com/news/fia-fr-and-fia-f4-world-cups-confirmed-macau-2026",
+          "https://www.fia.com/news/craigie-wins-macau-fia-f4-world-cup-thriller",
+          "https://www.fia.com/news/capacity-entry-lists-confirmed-all-categories-fia-world-cup-weekend-73rd-macau-grand-prix"
+        ]
+      },
+      "dossier": "atlas-dossier-fia-formula-4.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D289",
+      "researchTitle": "FIA Formula 4",
+      "releaseReview": {
+        "reviewedOn": "2026-12-28",
+        "dossierSha256": "ce629c57f2d52cabf312710ee3ea70dbc2227f41b615b9cb2ce95f69833964a6",
+        "facets": {
+          "identity": {
+            "state": "verified_current",
+            "finding": "Verified FIA Formula 4 as a defined feeder class with a separate Macau World Cup.",
+            "sources": [
+              "https://www.fia.com/news/fia-fr-and-fia-f4-world-cups-confirmed-macau-2026"
+            ]
+          },
+          "overview_history": {
+            "state": "verified_historical",
+            "finding": "The inaugural Macau Formula 4 World Cup was held in 2025. The 2026 edition expanded to 24 cars.",
+            "sources": [
+              "https://api.fia.com/news/fia-world-cups-take-centre-stage-iconic-macau-grand-prix"
+            ]
+          },
+          "rules_regulations": {
+            "state": "verified_historical",
+            "finding": "Verified the 2026 Macau World Cup sporting rules at the specific class scope.",
+            "sources": [
+              "https://www.fia.com/regulation/category/2157"
+            ]
+          },
+          "learning": {
+            "state": "verified_historical",
+            "finding": "The official timetable distinguishes qualifying, qualification race and main race.",
+            "sources": [
+              "https://www.fiatcrworldtour.com/images/2026/08_Macau/2026_Timetable_08_TCR_World_Tour_Macau_V1b.pdf#page=5",
+              "https://www.fia.com/regulation/category/2157"
+            ]
+          },
+          "competitions": {
+            "state": "verified_historical",
+            "finding": "FIA and Macao documents identify this class competition separately within the 73rd Macau Grand Prix.",
+            "sources": [
+              "https://www.fia.com/news/fia-fr-and-fia-f4-world-cups-confirmed-macau-2026",
+              "https://www.gcs.gov.mo/news/detail/en/G26KT3RtuR"
+            ]
+          },
+          "calendars": {
+            "state": "unknown_after_bounded_search",
+            "finding": "Verified scheduled start 09:15 local (01:15 UTC), November 22, 2026. Exact actual start and permission for automated acquisition remain open.",
+            "sources": [
+              "https://www.fiatcrworldtour.com/images/2026/08_Macau/2026_Timetable_08_TCR_World_Tour_Macau_V1b.pdf#page=5",
+              "https://cdn.macau.grandprix.gov.mo/uploads/attachment/2026-11/0ef321d36a9bbe5f36d65351c0d14686.pdf#page=1"
+            ]
+          },
+          "venues": {
+            "state": "unknown_after_bounded_search",
+            "finding": "Verified Circuito da Guia as the venue. Verified point coordinates and a canonical venue match remain open.",
+            "sources": [
+              "https://www.fiatcrworldtour.com/images/2026/08_Macau/2026_Timetable_08_TCR_World_Tour_Macau_V1b.pdf#page=5",
+              "https://cdn.macau.grandprix.gov.mo/uploads/attachment/2026-11/0ef321d36a9bbe5f36d65351c0d14686.pdf#page=1"
+            ]
+          },
+          "people_trophies": {
+            "state": "verified_historical",
+            "finding": "Kenzo Craigie won in 51:17.000 over 10 classified laps.",
+            "sources": [
+              "https://cdn.macau.grandprix.gov.mo/uploads/attachment/2026-11/0ef321d36a9bbe5f36d65351c0d14686.pdf#page=1",
+              "https://www.gcs.gov.mo/news/detail/en/G26KT3RtuR"
+            ]
+          },
+          "viewing": {
+            "state": "unknown_after_bounded_search",
+            "finding": "Official exact race replay and host-country coverage announcement found. Country player availability and local carriage remain open.",
+            "sources": [
+              "https://www.youtube.com/watch?v=N3g9u4WN9lQ",
+              "https://www.gov.mo/en/news/411518/"
+            ]
+          },
+          "popularity": {
+            "state": "verified_historical",
+            "finding": "The sports bureau’s 118,200 reported spectators cover the entire four-day meeting. No class-specific ranking evidence.",
+            "sources": [
+              "https://www.macaupostdaily.com/news/30066"
+            ]
+          },
+          "media": {
+            "state": "verified_historical",
+            "finding": "Verified BWard 1997’s actual 2026 British F4 race photo under CC BY 4.0, with British F4 scope.",
+            "sources": [
+              "https://commons.wikimedia.org/wiki/File:British_F4_Race_3_Start_Thruxton_2026.jpg",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ]
+          },
+          "connections": {
+            "state": "unknown_after_bounded_search",
+            "finding": "FIA progression supports the Formula 4–Formula Regional relationship. Editorial review and canonical route acceptance remain open.",
+            "sources": [
+              "https://www.fia.com/news/fia-fr-and-fia-f4-world-cups-confirmed-macau-2026",
+              "https://api.fia.com/news/fia-world-cups-take-centre-stage-iconic-macau-grand-prix"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "candidateId": "WIKI-fc0ba7edccef6bf0",
+      "label": "Formula Regional",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1526"
+      ],
+      "firstReview": "data/atlas-wiki-i064-first-review.json",
+      "acceptanceBasis": "FIA ladder and official separate Formula Regional World Cup race support a distinct intermediate competition class. Shared meeting coverage does not join racing classifications or competition IDs.",
+      "reference": "data/atlas-wiki-i064-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "family_context",
+        "sourceUrls": [
+          "https://api.fia.com/news/single-seater-pathway-set-stellar-2025",
+          "https://www.fia.com/news/fia-fr-and-fia-f4-world-cups-confirmed-macau-2026",
+          "https://api.fia.com/news/kean-nakamura-berta-wins-fia-fr-world-cup-macau",
+          "https://www.fia.com/news/capacity-entry-lists-confirmed-all-categories-fia-world-cup-weekend-73rd-macau-grand-prix"
+        ]
+      },
+      "dossier": "atlas-dossier-fia-formula-regional.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D289",
+      "researchTitle": "FIA Formula Regional",
+      "releaseReview": {
+        "reviewedOn": "2026-12-28",
+        "dossierSha256": "98c4743892cc23d785d53d96f4c87848a50ace16f95f78d78dad88f14fc36325",
+        "facets": {
+          "identity": {
+            "state": "verified_current",
+            "finding": "Verified FIA Formula Regional as a distinct single-seater class and the Macau FR World Cup as its own competition.",
+            "sources": [
+              "https://www.fia.com/news/fia-fr-and-fia-f4-world-cups-confirmed-macau-2026"
+            ]
+          },
+          "overview_history": {
+            "state": "verified_historical",
+            "finding": "The 2026 calendar and rules preserve the previous Formula Regional editions and FIA’s step to Gen2 cars.",
+            "sources": [
+              "https://api.fia.com/news/fia-world-cups-take-centre-stage-iconic-macau-grand-prix"
+            ]
+          },
+          "rules_regulations": {
+            "state": "verified_historical",
+            "finding": "Verified the 2026 Macau World Cup sporting rules at the specific class scope.",
+            "sources": [
+              "https://www.fia.com/regulation/category/107"
+            ]
+          },
+          "learning": {
+            "state": "verified_historical",
+            "finding": "The official timetable distinguishes qualifying, qualification race and main race.",
+            "sources": [
+              "https://www.fiatcrworldtour.com/images/2026/08_Macau/2026_Timetable_08_TCR_World_Tour_Macau_V1b.pdf#page=5",
+              "https://www.fia.com/regulation/category/107"
+            ]
+          },
+          "competitions": {
+            "state": "verified_historical",
+            "finding": "FIA and Macao documents identify this class competition separately within the 73rd Macau Grand Prix.",
+            "sources": [
+              "https://www.fia.com/news/fia-fr-and-fia-f4-world-cups-confirmed-macau-2026",
+              "https://www.gcs.gov.mo/news/detail/en/G26KT3RtuR"
+            ]
+          },
+          "calendars": {
+            "state": "unknown_after_bounded_search",
+            "finding": "Verified scheduled start 15:30 local (07:30 UTC), November 22, 2026. Exact actual start and permission for automated acquisition remain open.",
+            "sources": [
+              "https://www.fiatcrworldtour.com/images/2026/08_Macau/2026_Timetable_08_TCR_World_Tour_Macau_V1b.pdf#page=5",
+              "https://cdn.macau.grandprix.gov.mo/uploads/attachment/2026-11/d9bd569300537fe31799a80437998dd9.pdf#page=1"
+            ]
+          },
+          "venues": {
+            "state": "unknown_after_bounded_search",
+            "finding": "Verified Circuito da Guia as the venue. Verified point coordinates and a canonical venue match remain open.",
+            "sources": [
+              "https://www.fiatcrworldtour.com/images/2026/08_Macau/2026_Timetable_08_TCR_World_Tour_Macau_V1b.pdf#page=5",
+              "https://cdn.macau.grandprix.gov.mo/uploads/attachment/2026-11/d9bd569300537fe31799a80437998dd9.pdf#page=1"
+            ]
+          },
+          "people_trophies": {
+            "state": "verified_historical",
+            "finding": "Kean Nakamura-Berta won in 36:57.245 over 15 classified laps.",
+            "sources": [
+              "https://cdn.macau.grandprix.gov.mo/uploads/attachment/2026-11/d9bd569300537fe31799a80437998dd9.pdf#page=1",
+              "https://www.gcs.gov.mo/news/detail/en/G26KT3RtuR"
+            ]
+          },
+          "viewing": {
+            "state": "unknown_after_bounded_search",
+            "finding": "Official exact race replay and host-country coverage announcement found. Country player availability and local carriage remain open.",
+            "sources": [
+              "https://www.youtube.com/watch?v=96iTW0UxnFI",
+              "https://www.gov.mo/en/news/411518/"
+            ]
+          },
+          "popularity": {
+            "state": "verified_historical",
+            "finding": "The sports bureau’s 118,200 reported spectators cover the entire four-day meeting. No class-specific ranking evidence.",
+            "sources": [
+              "https://www.macaupostdaily.com/news/30066"
+            ]
+          },
+          "media": {
+            "state": "verified_historical",
+            "finding": "Verified Lukas Raich’s 2022 Formula Regional European Championship on-track photo at Spielberg under CC BY-SA 4.0.",
+            "sources": [
+              "https://commons.wikimedia.org/wiki/File:FREC_2022_Spielberg_Monolite_Racing.jpg",
+              "https://creativecommons.org/licenses/by-sa/4.0/"
+            ]
+          },
+          "connections": {
+            "state": "unknown_after_bounded_search",
+            "finding": "FIA progression supports the Formula 4–Formula Regional relationship. Editorial review and canonical route acceptance remain open.",
+            "sources": [
+              "https://www.fia.com/news/fia-fr-and-fia-f4-world-cups-confirmed-macau-2026",
+              "https://api.fia.com/news/fia-world-cups-take-centre-stage-iconic-macau-grand-prix"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "candidateId": "WIKI-c8c1f9a87ba02199",
+      "label": "Noodling",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0167"
+      ],
+      "firstReview": "data/atlas-wiki-i009-first-review.json",
+      "acceptanceBasis": "The City of Pauls Valley's annual scored tournament publishes distinct results categories and named activities. Oklahoma Tourism corroborates the edition and the Oklahoman confirms the result, with KOSU independently documenting recurring competition in 2024. Admission is scoped to the organized tournament, and excludes general fishing methods and how-to content.",
+      "reference": "data/atlas-wiki-i009-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "context_candidate",
+        "sourceUrls": [
+          "https://www.wildlifedepartment.com/fishing/regs/method-take",
+          "https://www.paulsvalley.com/okie-noodling-festival",
+          "https://www.travelok.com/listings/view.profile/id.18164",
+          "https://sports.yahoo.com/articles/see-pictures-26th-annual-okie-145752498.html",
+          "https://www.kosu.org/local-news/2024-06-17/thousands-flock-to-pauls-valley-for-okie-noodling-tournament"
+        ]
+      },
+      "dossier": "atlas-dossier-okie-noodling-tournament.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D035",
+      "researchTitle": "Okie Noodling Tournament"
+    },
+    {
+      "candidateId": "WIKI-6620516c4f363d6c",
+      "label": "Roque",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0533"
+      ],
+      "firstReview": "data/atlas-wiki-i024-first-review.json",
+      "acceptanceBasis": "The National Roque Association’s contemporary published rules and Olympic committee account, supported by Olympedia's edition results, establish historically governed sport competition. Preserve an archive-only identity and separate terrain, results and history from croquet. Modern sanction and fixture status remain open.",
+      "reference": "data/atlas-wiki-i024-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "context_candidate",
+        "sourceUrls": [
+          "https://www.olympedia.org/editions/3/sports/ROQ",
+          "https://upload.wikimedia.org/wikipedia/commons/a/ac/Roque_guide_and_official_rules_governing_the_game_%28IA_roqueguideoffici00nati%29.pdf#page=69",
+          "https://www.olympedia.org/countries/USA/sports/ROQ.1"
+        ]
+      },
+      "dossier": "atlas-dossier-roque.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D108",
+      "researchTitle": "Historical National Roque Association competition"
+    },
+    {
+      "candidateId": "WIKI-14f3d09ebc5786d9",
+      "label": "Monster truck",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1556"
+      ],
+      "firstReview": "data/atlas-wiki-i065-first-review.json",
+      "acceptanceBasis": "Named Monster Jam truck competition has organizer-defined scored categories and completed World Finals titles. Proposed admission is bounded organizer research scope, not vehicle type or every monster-truck show.",
+      "reference": "data/atlas-wiki-i065-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "family_context",
+        "sourceUrls": [
+          "https://www.monsterjam.com/en-gb/monster-jam-101/",
+          "https://www.monsterjam.com/en-us/news/live-blog-monster-jam-world-finals-xxv/"
+        ]
+      },
+      "dossier": "atlas-dossier-monster-jam-truck-competition.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D295",
+      "researchTitle": "Monster Jam truck competition"
+    },
+    {
+      "candidateId": "WIKI-389a13063bc4e840",
+      "label": "Yubi lakpi",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0659"
+      ],
+      "firstReview": "data/atlas-wiki-i028-first-review.json",
+      "acceptanceBasis": "The Manipur inventory establishes Yubi Lakpi. A local report identifies City Club Heirok and a 31st annual event, independently supported as a named competition practice by the Red Cross report for Sanjenbam. Treat the festivals and their events individually.",
+      "reference": "data/atlas-wiki-i028-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "context_candidate",
+        "sourceUrls": [
+          "https://manipur.gov.in/indigenous-games-of-manipur/",
+          "https://www.imphaltimes.com/news/31st-yubi-lakpi-yendamnaba-held-at-heirok-to-mark-sajibu-cheiraoba/amp/",
+          "https://redcrossmanipur.org/first-aid-given-to-yubi-lakpi-competition-by-ircs-imphal-east-district-branch-played-at-sanjenbam/"
+        ]
+      },
+      "dossier": "atlas-dossier-heirok-yubi-lakpi.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D132",
+      "researchTitle": "Heirok Yubi Lakpi"
+    },
+    {
+      "candidateId": "WIKI-3ac89bfa7c66a61c",
+      "label": "Haxey Hood",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0669"
+      ],
+      "firstReview": "data/atlas-wiki-i029-first-review.json",
+      "acceptanceBasis": "Historic BFI footage, radio reporting and the local outlet's separately documented contemporary result establish a recurring named competition with a tangible local prize. Maintain spectator and heritage scope.",
+      "reference": "data/atlas-wiki-i029-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "context_candidate",
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=tztKaIfFqdo",
+          "https://www.doncasterfreepress.co.uk/news/people/haxey-hood-2026-big-crowds-enjoy-annual-mud-sweat-and-beers-contest-5465643",
+          "https://www.hellorayo.co.uk/hits-radio/east-yorkshire/news/haxey-hood-returns-to-lincolnshire-for-2026",
+          "https://www.doncasterfreepress.co.uk/news/photo-display-to-explore-modern-history-of-haxey-hood-9321210"
+        ]
+      },
+      "dossier": "atlas-dossier-haxey-hood.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D134",
+      "researchTitle": "Haxey Hood"
+    },
+    {
+      "candidateId": "WIKI-40997f811c134330",
+      "label": "Pelota purépecha",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0829"
+      ],
+      "firstReview": "data/atlas-wiki-i035-first-review.json",
+      "acceptanceBasis": "CONADE defines the named game and documents an organized indigenous sports meeting. Local Palenque results independently confirm its precisely named edition and classifications. Keep ritual and competition variants separate.",
+      "reference": "data/atlas-wiki-i035-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "context_candidate",
+        "sourceUrls": [
+          "https://indigenas2021.conade.gob.mx/pelota_purepecha.html",
+          "https://www.gob.mx/conade/prensa/michoacan-monarca-absoluto-del-encuentro-nacional-deportivo-indigena-2026?idiom=es",
+          "https://www.cuartopoder.mx/deportes/gran-cierre-con-medallas-doradas-en-palenque/595289"
+        ]
+      },
+      "dossier": "atlas-dossier-pelota-purepecha-national-meeting.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D166",
+      "researchTitle": "Pelota Purépecha at the Mexican national Indigenous sports meeting"
+    },
+    {
+      "candidateId": "WIKI-2bd6263a0fece8db",
+      "label": "Cammag",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0872"
+      ],
+      "firstReview": "data/atlas-wiki-i037-first-review.json",
+      "acceptanceBasis": "Manx heritage identifies the local sport, and dated Manx Radio and 3FM reports independently corroborate the exact organized fixture. Keep only the bounded local contest with its annual venue and historical results tracked separately.",
+      "reference": "data/atlas-wiki-i037-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "context_candidate",
+        "sourceUrls": [
+          "https://www.biosphere.im/news/december-traditions-in-our-biosphere-",
+          "https://www.manxradio.com/community/event/boxing-day-cammag/",
+          "https://www.manxradio.com/news/isle-of-man-news/traditional-boxing-day-cammag-match-takes-place-this-afternoon/",
+          "https://www.three.fm/news/isle-of-man-news/north-or-south-pick-a-side-for-cammag/"
+        ]
+      },
+      "dossier": "atlas-dossier-st-johns-cammag.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D175",
+      "researchTitle": "St John’s Boxing Day Cammag"
+    },
+    {
+      "candidateId": "WIKI-3f36d897bf855ccf",
+      "label": "Chovgan",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0890"
+      ],
+      "firstReview": "data/atlas-wiki-i038-first-review.json",
+      "acceptanceBasis": "UNESCO identifies the Azerbaijan tradition. ICF provides governed, recurring and scored championships with a directly verified domestic broadcaster. Preserve Chovgan, Chovken and Çövkən as scope-qualified names, and keep horse polo separate.",
+      "reference": "data/atlas-wiki-i038-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "context_candidate",
+        "sourceUrls": [
+          "https://ich.unesco.org/en/lists?USL=00905",
+          "https://icfed.org/azerbaijan-crowned-champions-world-chovgan-championship-2026",
+          "https://icfed.org/scoreboards",
+          "https://cbcsport.az/2026/06/07/covk%C9%99n-uzr%C9%99-dunya-cempionatinin-acilis-m%C9%99rasimi-kecirilib/",
+          "https://1news.az/en/news/20260613193509487-Azerbaijan-national-team-becomes-world-champion-in-chovgan"
+        ]
+      },
+      "dossier": "atlas-dossier-ichf-chovken.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D178",
+      "researchTitle": "International Chovken Federation competition"
+    },
+    {
+      "candidateId": "WIKI-f0801ff8bbbea3e5",
+      "label": "Hooverball",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-0971"
+      ],
+      "firstReview": "data/atlas-wiki-i041-first-review.json",
+      "acceptanceBasis": "The presidential archive establishes the game. West Branch's recurring national competitions provide dedicated adult and youth categories, published organizer dates, annual award structure and an independent Presidential Foundation confirmation.",
+      "reference": "data/atlas-wiki-i041-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "context_candidate",
+        "sourceUrls": [
+          "https://hoover.archives.gov/hoovers/history-hoover-ball",
+          "https://www.hooverdays.org/hooverball",
+          "https://hooverpresidentialfoundation.org/hoover-ball/",
+          "https://westbranchiowa.org/wp-content/uploads/2026/01/Packet-6.pdf#page=64"
+        ]
+      },
+      "dossier": "atlas-dossier-hoover-ball-national-championships.md",
+      "dossierEvidenceState": "draft_reviewed_scope_gaps_open",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D194",
+      "researchTitle": "Hoover-Ball National Championships"
+    },
+    {
+      "candidateId": "WIKI-03388c82ea5d90d9",
+      "label": "Hapkido",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1319"
+      ],
+      "firstReview": "data/atlas-wiki-i054-first-review.json",
+      "acceptanceBasis": "WFSH publishes its own competition governance and sanctions the 2026 championship. Scope the record to WFSH sport competition. Other Hapkido federation events and school or historical material retain their own evidence.",
+      "reference": "data/atlas-wiki-i054-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "context_candidate",
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=7C9A6VqNXtw",
+          "https://worldsporthapkido.org/en/reglamentos",
+          "https://worldsporthapkido.org/en",
+          "https://worldsportshapkido.org/wp-content/uploads/2026/08/WORLDHAPKIDO-CHAMPIONSHIP_ENG-0.pdf#page=4",
+          "https://www.worldhapkidochampionships.com/",
+          "https://worldsporthapkido.org/en/galeria"
+        ]
+      },
+      "dossier": null,
+      "dossierEvidenceState": "pending",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D253"
+    },
+    {
+      "candidateId": "WIKI-b2d1053d8bef7adb",
+      "label": "Chun Kuk Do",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1320"
+      ],
+      "firstReview": "data/atlas-wiki-i054-first-review.json",
+      "acceptanceBasis": "UFAF verifies the Chun Kuk Do historical name from 1990–2015 and publishes a Chuck Norris System-specific judged category in its own rules. Limit admission to those competition classes, excluding the ITC’s separately ruled categories and seminars.",
+      "reference": "data/atlas-wiki-i054-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "context_candidate",
+        "sourceUrls": [
+          "https://www.ufaf.org/school_page.asp",
+          "https://www.ufaf.org/about_chunkukdo.htm",
+          "https://www.ufaf.org/tournament/index.htm",
+          "https://www.ufaf.org/itc_event_shop/index.htm",
+          "https://www.ufaf.org/itc_event_shop/data/schedule.htm"
+        ]
+      },
+      "dossier": null,
+      "dossierEvidenceState": "pending",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D253"
+    },
+    {
+      "candidateId": "WIKI-ad53dc49b392a223",
+      "label": "Hwa Rang Do",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1321"
+      ],
+      "firstReview": "data/atlas-wiki-i054-first-review.json",
+      "acceptanceBasis": "WHRDA publishes repeatable ranked judged categories and a separate Hwa Rang Do day. Limit to event programme and spectator classifications. Tae Soo Do and the association’s training workshops remain separate.",
+      "reference": "data/atlas-wiki-i054-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "context_candidate",
+        "sourceUrls": [
+          "https://hwarangdo.com/hwa-rang-do/",
+          "https://hwarangdo.com/championship_events_rules/",
+          "https://hwarangdo.com/2026-whrda-summer-events/"
+        ]
+      },
+      "dossier": null,
+      "dossierEvidenceState": "pending",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D253"
+    },
+    {
+      "candidateId": "WIKI-4183da30d18744d2",
+      "label": "Kalaripayattu",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1324"
+      ],
+      "firstReview": "data/atlas-wiki-i055-first-review.json",
+      "acceptanceBasis": "Ministry recognition of the Indian Kalarippayattu Federation and Khelo India’s formal 2026 youth results support a scoped scored sport profile. Heritage practice and the 38th National Games demonstration retain their own scope.",
+      "reference": "data/atlas-wiki-i055-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "context_candidate",
+        "sourceUrls": [
+          "https://www.keralatourism.org/artforms/kalaripayattu-martial-art-kerala/27/",
+          "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2035317&lang=2&reg=48",
+          "https://youth.kheloindia.gov.in/news-details/16",
+          "https://youth.kheloindia.gov.in/medal-tally",
+          "https://olympic.ind.in/wp-content/uploads/2025/09/1212575083.pdf#page=2"
+        ]
+      },
+      "dossier": null,
+      "dossierEvidenceState": "pending",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D254"
+    },
+    {
+      "candidateId": "WIKI-3d602e368ae1ce5e",
+      "label": "Kuk Sool Won",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1326"
+      ],
+      "firstReview": "data/atlas-wiki-i055-first-review.json",
+      "acceptanceBasis": "WKSA publishes repeatable event classifications and separate results. Limit scope to sanctioned WKSA judged competition and preserve school training and exhibitions as separate event types.",
+      "reference": "data/atlas-wiki-i055-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "context_candidate",
+        "sourceUrls": [
+          "https://kswrogers.com/origin",
+          "https://www.kuksoolwon.com/news/category/results/",
+          "https://www.ksw-glasgow.co.uk/uk-tournament-preparation/",
+          "https://widnesmartialarts.co.uk/tournament-information-2026-u-k-championships/",
+          "https://www.kuksoolwon.com/news/uk-championships-2026-results/"
+        ]
+      },
+      "dossier": null,
+      "dossierEvidenceState": "pending",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D254"
+    },
+    {
+      "candidateId": "WIKI-f56063f4cfe7e07e",
+      "label": "Shorinji Kempo",
+      "scopeType": "discipline",
+      "existingArchiveIds": [
+        "SP-0214"
+      ],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1342"
+      ],
+      "firstReview": "data/atlas-wiki-i055-first-review.json",
+      "acceptanceBasis": "WSKO documents its institutional lineage and official Taikai. Organizer publishes ranked scored performances and distinguishes them from demonstrations and other events. Admit judged Embu within the named Taikai framework.",
+      "reference": "data/atlas-wiki-i055-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "context_candidate",
+        "sourceUrls": [
+          "https://www.shorinjikempo.or.jp/wsko/wsko/about",
+          "https://www.shorinjikempo.or.jp/wsko/competition/past/2023-shorinji-kempo-world-taikai-in-tokyo-japan",
+          "https://www.shorinjikempo-worldtaikai.com/en/%E5%A4%A7%E4%BC%9A%E6%A6%82%E8%A6%81",
+          "https://www.shorinjikempo-worldtaikai.com/"
+        ]
+      },
+      "dossier": null,
+      "dossierEvidenceState": "pending",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D257"
+    },
+    {
+      "candidateId": "WIKI-d986bf535cd93dad",
+      "label": "Pillow Fight Championship",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1381"
+      ],
+      "firstReview": "data/atlas-wiki-i057-first-review.json",
+      "acceptanceBasis": "PFC publishes repeatable ranked event rules and exact official results. Keep PFC’s sanction, exhibition, and recreational uses distinct and carry only spectator classification and event records.",
+      "reference": "data/atlas-wiki-i057-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "context_candidate",
+        "sourceUrls": [
+          "https://fightpfc.com/events/list/?eventDisplay=past",
+          "https://fightpfc.com/rules/",
+          "https://fightpfc.com/hush-presents-pillow-fight-championship-results/",
+          "https://fightpfc.com/pfc-returns-to-espn-with-hush-presents-pillow-fight-championship/",
+          "https://us.espnpressroom.com/press-releases/2025/07/espn8-the-ocho-returns-july-31-august-3-as-the-ultimate-destination-for-seldom-seen-sports-and-absurd-athleticism/",
+          "https://www.youtube.com/watch?v=AM4muoWl_3M"
+        ]
+      },
+      "dossier": null,
+      "dossierEvidenceState": "pending",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D265"
+    },
+    {
+      "candidateId": "WIKI-bd54e8608f85c7bb",
+      "label": "Qwan Ki Do",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1382"
+      ],
+      "firstReview": "data/atlas-wiki-i057-first-review.json",
+      "acceptanceBasis": "Founder Office and national/region sport organizations identify adult and junior editions and scoped ranked results. Confine the record to the governed competition and distinguish instructional school, demos and other federation identities.",
+      "reference": "data/atlas-wiki-i057-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "context_candidate",
+        "sourceUrls": [
+          "https://qwankido-official.com/en/",
+          "https://qkdfi.com/members/",
+          "https://sites.ffkarate.fr/hautemarne/2026/05/26/davy-herter-vice-champion-du-monde-de-qwan-ki-do-en-roumanie/",
+          "https://www.ville-jacou.fr/actualite/le-club-de-qwan-ki-do-brille-au-championnat-du-monde/"
+        ]
+      },
+      "dossier": null,
+      "dossierEvidenceState": "pending",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D265"
+    },
+    {
+      "candidateId": "WIKI-84ed8fda083c7df3",
+      "label": "Dartchery",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1689"
+      ],
+      "firstReview": "data/atlas-wiki-i073-first-review.json",
+      "acceptanceBasis": "The International Paralympic Committee identifies Dartchery as a named medal sport distinct from Para archery at Rome 1960 and establishes an independent Tokyo 1964 results classification. Scope is archival-only and no operating details or current fixtures are inferred.",
+      "reference": "data/atlas-wiki-i073-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "context_candidate",
+        "sourceUrls": [
+          "https://www.worldarchery.sport/news/201032/did-you-know-what-exactly-dartchery",
+          "https://www.paralympic.org/rome-1960",
+          "https://www.paralympic.org/tokyo-1964/results",
+          "https://www.paralympic.org/tokyo-1964/results/dartchery",
+          "https://www.paralympic.org/tokyo-1964/results/dartchery/mixed-pairs-open"
+        ]
+      },
+      "dossier": null,
+      "dossierEvidenceState": "pending",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D320"
+    },
+    {
+      "candidateId": "WIKI-1046bbf38f78ee6a",
+      "label": "Ice sledge racing",
+      "scopeType": "discipline",
+      "existingArchiveIds": [],
+      "existingRouteKey": null,
+      "occurrenceIds": [
+        "WIKI-OCC-1830",
+        "WIKI-OCC-2307"
+      ],
+      "firstReview": "data/atlas-wiki-i078-first-review.json",
+      "acceptanceBasis": "IPC edition catalogue classifies this as a distinct timed medal sport independent of Para ice hockey. The exact archived event and earlier IPC edition support a narrow archival-only sport identity.",
+      "reference": "data/atlas-wiki-i078-first-review.json",
+      "additionalScopeEvidence": {
+        "reviewedOn": "2026-12-28",
+        "previousDecision": "context_candidate",
+        "sourceUrls": [
+          "https://www.paralympicheritage.org.uk/ice-sledge-speed-racing",
+          "https://www.paralympic.org/nagano-1998/results/ice-sledge-speed-skating",
+          "https://www.paralympic.org/nagano-1998/results/skating/women-s-1500-m-lw10",
+          "https://www.paralympic.org/lillehammer-1994",
+          "https://www.paralympic.org/sites/default/files/2026-03/IPC%20Media%20Guide%20-%20Milano%20Cortina%202026%20Paralympic%20Games.pdf#page=14"
+        ]
+      },
+      "dossier": null,
+      "dossierEvidenceState": "pending",
+      "acceptedFor": "research_profiling",
+      "canonicalSportId": null,
+      "plannedDossierBatchId": "WIKI-D342"
     }
   ]
 }

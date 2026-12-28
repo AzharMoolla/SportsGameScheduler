@@ -55,3 +55,43 @@ test('conflicting canonical rows are held in either arrival order; exact repeats
   assert.equal(held.markers.length,0)
   assert.equal(JSON.stringify(held).includes('sensitive-group'),false)
 })
+
+test('viewer day follows exact instants and preserves undated source-calendar labels', () => {
+  const tokyo = {...event, canonicalId:'tokyo', startsAt:'2026-12-18T01:00:00Z', timezone:'Asia/Tokyo'}
+  const midnight = {...event, canonicalId:'outside-toronto-day', startsAt:'2026-12-18T05:00:00Z'}
+  const range = {...event, canonicalId:'untimed', precision:'range', startsAt:null,
+    localStartDate:'2026-12-16', localEndDate:'2026-12-18', latitude:null}
+  const viewerDay = {date:'2026-12-17', timeZone:'America/Toronto'}
+  const result = globePayload([tokyo, midnight, range], {now, viewerDay})
+  assert.deepEqual(result.markers.map(row => row.canonicalId), ['tokyo'])
+  assert.equal(result.markers[0].localStartDate, '2026-12-18')
+  assert.equal(result.listOnly[0].startsAt, null)
+  assert.equal(result.listOnly[0].status, 'scheduled')
+  assert.equal(result.viewerDay.untimedBasis, 'event_local_label')
+  assert.equal(result.rejected[0].reason, 'outside_viewer_day')
+})
+
+test('viewer day uses the named timezone across a daylight saving fold', () => {
+  const before = Date.parse('2026-11-01T01:00:00Z')
+  const first = {...event, canonicalId:'first', observedAt:'2026-11-01T00:00:00Z',
+    startsAt:'2026-11-01T01:30:00-04:00', timezone:'America/New_York'}
+  const second = {...first, canonicalId:'second', startsAt:'2026-11-01T01:30:00-05:00'}
+  const viewerDay = {date:'2026-11-01', timeZone:'America/New_York'}
+  assert.deepEqual(globePayload([second, first], {now:before, viewerDay})
+    .markers.map(row => row.canonicalId), ['first', 'second'])
+  for (const bad of [{...viewerDay,date:'2026-02-30'}, {...viewerDay,date:'2026-11-03'},
+    {...viewerDay,timeZone:'Not/AZone'}, {...viewerDay,timeZone:'+03:00'}]) {
+    assert.throws(() => globePayload([first], {now:before, viewerDay:bad}))
+  }
+})
+
+test('Alberta’s permanent offset determines the venue and viewer dates at midnight', () => {
+  const before = Date.parse('2027-01-08T05:45:00Z')
+  const eventAtMidnight = {...event, observedAt:'2027-01-08T05:30:00Z',
+    startsAt:'2027-01-08T06:15:00Z', timezone:'America/Edmonton', localStartDate:'2027-01-08'}
+  const viewerDay = {date:'2027-01-08', timeZone:'Canada/Mountain'}
+  const {markers, rejected} = globePayload([eventAtMidnight], {now:before, viewerDay})
+  assert.deepEqual(rejected, [])
+  assert.equal(markers[0].timezone, 'America/Edmonton')
+  assert.equal(markers[0].localStartDate, '2027-01-08')
+})

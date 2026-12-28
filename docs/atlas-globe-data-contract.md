@@ -6,7 +6,7 @@ G01 contract, 17 December 2026. The Design chat owns all globe rendering, pages,
 
 Private/custom/sensitive venue records are rejected and their IDs are suppressed from diagnostics. Missing coordinates or unreviewed points remain in listOnly with an explicit reason; no centroid is substituted. Source/identity approval fields are upstream assertions that need a real reviewed registry and RLS-protected query at eventual integration. This projection cannot independently establish rights, provenance or source currency from the network.
 
-The request window is a finite number from one hour to 30 days. Each marker/list collection is capped at 500 rows, sorted by event start and canonical ID; counts and truncation are explicit. The window uses UTC instants for timed events and a date-level broad window for date-only entries, whose exact start remains unknown. A local-day filter is a separate future query contract, not inferred from the viewer's IP.
+The request window is a finite number from one hour to 30 days. Each marker/list collection is capped at 500 rows, sorted by event start and canonical ID; counts and truncation are explicit. The window uses UTC instants for timed events and a date-level broad window for date-only entries, whose exact start remains unknown. The optional viewer calendar day uses a supplied timezone.
 
 A scheduled event is never promoted to live by wall-clock arithmetic. A live marker requires an exact-time event, a separate source live-state observation within 15 minutes, at most five minutes clock tolerance, a start that is not in the future, and a bounded seven-day maximum live span in this prototype. Long-duration multi-day competitions need a reviewed source-specific live-span policy instead of relaxing this guard globally.
 
@@ -23,4 +23,27 @@ The footprints are credited to OpenStreetMap contributors. The crosswalk
 retains comparison results and source links. A canonical venue join is
 required before release.
 
-G01 is accepted as a defined and tested projection contract. G02/G06/G07 remain implementation/integration work: source-reviewed production query, local-time filtering, full public response budgets/cache, accessible list data delivery and Design chat rendering still need acceptance. This document does not claim a live event globe has shipped.
+G01 is accepted as a defined and tested projection contract. G02/G06/G07 remain implementation/integration work: source-reviewed production query, full public response budgets/cache, accessible list data delivery and Design chat rendering still need acceptance. This document does not claim a live event globe has shipped.
+
+## Viewer calendar and first public fixture join
+
+A caller can supply a viewerDay with an ISO calendar date and a named
+timezone. The date must be in the configured rolling window. Exact-time
+events qualify by the viewer’s date while keeping the venue’s date on their
+original fields. Date-only events and ranges match their published calendar
+labels. They supply no inferred UTC instant or live state. An invalid zone or
+out-of-window date fails closed. Tests cover date rollover, timed
+versus untimed results, and the two distinct instants of a daylight-saving
+fold. This is an offline date-filtering contract; production query and design
+acceptance remain pending.
+
+The [venue comparison](atlas-wiki-venue-event-crosswalk.json) records two
+existing NHL fixtures at Rogers Place. Both stored UTC instants agree with
+the event dates and local clocks on the official venue page when using
+Alberta’s permanent UTC−06 time. Both have a Sportsnet West listing in the
+dated season release. Exact present entitlement and playability remain open.
+The venue row lacks location fields. The observed fixture joins are staged
+without making a map point eligible. The duplicate checks retained both
+existing fixture IDs and added no event records.
+[Alberta clock](https://www.alberta.ca/albertas-new-time-system-abt) ·
+[Regional programme](https://www.sportsnet.ca/nhl/article/sportsnet-announces-2026-27-oilers-schedule/)

@@ -73,3 +73,26 @@ These differ from the earlier check by 0.006 GB egress and 0.001 GB log
 ingestion. The dashboard still shows a January 6 cycle end and January 20
 restriction date if over quota. The short interval cannot establish the
 long-term rate. [Refreshed usage](https://supabase.com/dashboard/org/ottsqmypdidmrzhddkmr/usage)
+
+The first six natural ticks after the notification guard all succeeded and
+created zero worker requests. The production check also found zero enabled
+preferences and zero pending deliveries.
+
+## Alberta fixture times
+
+The public Edmonton Oilers pages now render 19:00 January 7 against Florida
+and 14:30 January 9 against the Islanders in America/Edmonton. Both match the
+Rogers Place schedule and use the original stored UTC instants. Alberta uses
+UTC−06 year-round from November 1, 2026. The shared conversion compensates
+for that change on runtimes with older timezone data.
+
+The [hosted CI](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/52207882735)
+and strict live-data build passed. Cloudflare version
+`905b85fc-e2fd-4fb4-b9f5-0c8db387bb2f` served the exact fixture pages
+in an Edmonton Chromium session. The notification function is active at
+version 19 with nine deployed source files checked against main. No test
+reminders were sent.
+[Alberta rules](https://www.alberta.ca/albertas-new-time-system-abt) ·
+[Panthers page](https://silbosports.com/events/cdfd0498-ac62-408d-8372-09ce61463a8f) ·
+[Islanders page](https://silbosports.com/events/fd8b2c1b-6bea-4841-8b68-37cf8f0f585f) ·
+[Time fix](https://github.com/AzharMoolla/SportsGameScheduler/pull/34)

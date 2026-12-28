@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "scopeVersion": "wiki-v1",
-  "reviewedAt": "2026-12-27",
-  "stage": "day2_fixtures_and_territory_research",
+  "reviewedAt": "2026-12-28",
+  "stage": "days_2_and_3_fixtures_and_territory_research",
   "productionEligible": false,
   "importEligible": false,
   "publicationEligible": false,
@@ -35,6 +35,8 @@
     "clock": "https://www.alberta.ca/albertas-new-time-system-abt",
     "schedule": "https://wjra.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/schedule/tournament?tournament=true",
     "day2": "https://www.nhl.com/news/world-junior-championship-2027-schedule-results-television-tv",
+    "hostGuide": "https://cdn.hockeycanada.ca/hockey-canada/Team-Canada/Men/Junior/2027/downloads/2027-wjc-can-media-guide.pdf#page=3",
+    "hostBroadcast": "https://www.hockeycanada.ca/en-ca/news/165887-nr055-en",
     "hostTerms": "https://www.iihf.com/terms-and-conditions",
     "streamTerms": "https://iihftv.helpscoutdocs.com/article/179-territory-terms",
     "streamHome": "https://iihf.tv/",
@@ -48,7 +50,10 @@
     "deNotice": "https://www.presseportal.de/pm/147981/6415020",
     "deCatalogue": "https://sporteurope.tv/en/u20-eishockey-wm-2027/deutschland-vs-finnland-magentasport",
     "skNotice": "https://jojsport.joj.sk/clanok/hokej/ms-v-hokeji-u20/1305069-ms-v-hokeji-do-20-rokov-2027-na-joj-sport-kompletny-program-vysledky-a-tabulky",
+    "skPregame": "https://jojsport.joj.sk/clanok/hokej/1305024-hokej-je-na-jojke-aj-pocas-sviatkov-joj-sport-startuje-ms-hracov-do-20-rokov",
     "lvTv6": "https://tv3.lv/tv6/programma/2026-12-27/",
+    "lvTeamCoverage": "https://tv3.lv/sports/hokejs/latvijas-u20-hokeja-izlase-pasaules-cempionata-visas-speles-tiesraide-tv6-un-tv3-lv/",
+    "lvCanadaExact": "https://play.tv3.lv/tiesraides/tv6-lv-2838695/hokejs-u20-pc-kanada---latvija-13086116/",
     "noFederation": "https://www.hockey.no/nyheter/2026/her-er-norges-tropp-til-u20-vm-i-canada/",
     "noSchedule": "https://sportsbasen.no/ishockey-junior-vm-2027/",
     "noOtherGame": "https://tv.vg.no/video/421169/tsjekkia-norge"
@@ -106,8 +111,39 @@
       "scheduledLocal": "2026-12-27T19:30:00-06:00",
       "scheduledUtc": "2026-12-28T01:30:00Z",
       "actualUtc": null
+    },
+    {
+      "key": "2026-12-28-group-a-sk-us",
+      "pair": ["SK", "US"],
+      "round": "group-a",
+      "venue": "redDeer",
+      "scheduledLocal": "2026-12-28T14:30:00-06:00",
+      "scheduledUtc": "2026-12-28T20:30:00Z",
+      "actualUtc": null
+    },
+    {
+      "key": "2026-12-28-group-b-ca-lv",
+      "pair": ["CA", "LV"],
+      "round": "group-b",
+      "venue": "edmonton",
+      "scheduledLocal": "2026-12-28T17:00:00-06:00",
+      "scheduledUtc": "2026-12-28T23:00:00Z",
+      "actualUtc": null
     }
   ],
+  "existingFixtureMatches": {
+    "checkedOn": "2026-12-28",
+    "basis": "Read-only match on canonical public WCH U20 fixtures, teams, date and exact UTC. All six already exist.",
+    "provider": "apisports",
+    "byGameKey": {
+      "2026-12-27-group-b-cz-lv": ["bbd38035-774d-43af-a78c-eb287e98956e", "hockey:449715"],
+      "2026-12-27-group-a-sk-se": ["2416da7e-7c4f-4ae9-aacc-cfe906c4a472", "hockey:449716"],
+      "2026-12-27-group-b-ch-no": ["2074d13e-53f7-4b8d-b89c-4b3173078456", "hockey:449717"],
+      "2026-12-27-group-a-de-fi": ["30e5801f-ecd9-4724-9ddf-3774ce7b9fa4", "hockey:449718"],
+      "2026-12-28-group-a-sk-us": ["f7cff6a0-1720-4e70-b701-d097b481e591", "hockey:449719"],
+      "2026-12-28-group-b-ca-lv": ["841cb06e-cd39-46a3-8f9a-6e13ee39007d", "hockey:449720"]
+    }
+  },
   "territoryPolicy": {
     "provider": "IIHF.tv",
     "source": "streamTerms",
@@ -174,8 +210,8 @@
     "CA": [
       {
         "provider": "TSN / RDS",
-        "scope": "national edition broadcaster names",
-        "source": "day2",
+        "scope": "Hockey Canada confirms TSN and RDS television coverage for all 29 games.",
+        "source": "hostBroadcast",
         "productLead": "caApp",
         "exactPlayer": null
       }
@@ -222,6 +258,15 @@
         "gameKey": "2026-12-27-group-b-cz-lv",
         "listedStartLocal": "2026-12-27T20:00:00+02:00",
         "playbackVerified": false
+      },
+      {
+        "provider": "TV6 / TV3 Play",
+        "scope": "Latvian broadcaster’s exact Canada–Latvia stream listing. The Riga viewer date is December 29.",
+        "source": "lvCanadaExact",
+        "contextSource": "lvTeamCoverage",
+        "gameKey": "2026-12-28-group-b-ca-lv",
+        "listedStartLocal": "2026-12-29T01:00:00+02:00",
+        "playbackVerified": false
       }
     ],
     "NO": [
@@ -253,12 +298,22 @@
         "scope": "dated broadcaster edition guide",
         "source": "skNotice",
         "exactPlayer": null
+      },
+      {
+        "provider": "JOJ Šport",
+        "scope": "Slovak broadcaster lists the USA game and its separate pregame studio interval.",
+        "source": "skNotice",
+        "contextSource": "skPregame",
+        "gameKey": "2026-12-28-group-a-sk-us",
+        "broadcastBeginsLocal": "2026-12-28T21:00:00+01:00",
+        "listedStartLocal": "2026-12-28T21:30:00+01:00",
+        "playbackVerified": false
       }
     ],
     "US": [
       {
         "provider": "NHL Network",
-        "scope": "exclusive US announcement lists all four December 27 fixtures with telecast times",
+        "scope": "exclusive US announcement lists all six December 27 and 28 fixtures with Eastern telecast times",
         "source": "usSchedule",
         "exactPlayer": null
       }
@@ -269,6 +324,6 @@
     "fixtureStartKind": "scheduled",
     "unknownLocalReplacementFor": [],
     "rightsRecheck": "Refresh the policy before use and check the same edition, country and exact fixture after puck drop. Existing other-season tables may have different blackout markets. Verify every player and access requirement in its intended market before exposing a watch link.",
-    "joinGate": "Match edition, group, teams and UTC with existing provider identities before intake."
+    "joinGate": "Reuse the recorded existing fixture IDs for any accepted attachment. Authenticate data and viewing evidence before publication. Other dates require the same duplicate check."
   }
 }

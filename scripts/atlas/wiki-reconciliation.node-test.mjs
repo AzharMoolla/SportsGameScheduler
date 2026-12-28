@@ -260,10 +260,14 @@ test('pool strokes, race formats and swimming techniques reuse the pool research
   assert.equal(pool?.dossier, 'atlas-dossier-swimming.md')
   assert.equal(pool?.plannedDossierBatchId, 'WIKI-D412')
   const shapes = load('nested-scope-review').records
-  const poolFormats = shapes.filter(row => row.parentCandidateId === pool.candidateId)
+  const poolFormats = shapes.filter(row => row.parentCandidateId === pool.candidateId
+    && ['pool_swimming_format', 'pool_swimming_technique'].includes(row.recordKind))
   assert.deepEqual(poolFormats.map(row => row.variant), ['backstroke', 'breaststroke', 'butterfly',
     'freestyle', 'individual-medley', 'medley-relay', 'front-crawl'])
   assert.equal(poolFormats.find(row => row.variant === 'front-crawl').recordKind, 'pool_swimming_technique')
+  const strokes = shapes.find(row => row.candidateId === 'WIKI-2d511da697e75172')
+  assert.equal(strokes.parentCandidateId, pool.candidateId)
+  assert.equal(strokes.variant, 'swimming-stroke-family')
   assert.ok(shapes.filter(row => row.recordKind === 'finswimming_format')
     .every(row => row.parentResearchRef === 'cmas-finswimming' && row.parentCandidateId === null))
   const matrix = read('docs/' + pool.dossier).split('## Viewing review')[1].split('## Bulk source receipt')[0]
@@ -603,7 +607,7 @@ test('World Juniors preserves edition blackouts, local listings and Alberta cloc
   assert.equal(bundle.importEligible, false)
   assert.equal(bundle.publicationEligible, false)
   const games = new Map(bundle.eventSlice.map(game => [game.key, game]))
-  assert.equal(games.size, 4)
+  assert.equal(games.size, 6)
   for (const game of games.values()) {
     assert.ok(game.scheduledLocal.endsWith(bundle.edition.timeBasis.offset))
     assert.equal(new Date(game.scheduledLocal).toISOString().replace('.000Z', 'Z'), game.scheduledUtc)
@@ -628,6 +632,12 @@ test('World Juniors preserves edition blackouts, local listings and Alberta cloc
   }
   assert.ok(Object.values(bundle.localProviderEvidence).every(offers => offers.length))
   assert.equal(games.get('2026-12-27-group-a-de-fi').scheduledUtc, '2026-12-28T01:30:00Z')
+  const existing = Object.entries(bundle.existingFixtureMatches.byGameKey)
+  assert.deepEqual(existing.map(([gameKey]) => gameKey).sort(), [...games.keys()].sort())
+  assert.equal(new Set(existing.map(([, [fixtureId]]) => fixtureId)).size, games.size)
+  assert.equal(new Set(existing.map(([, [, providerId]]) => providerId)).size, games.size)
+  const canadaLatvia = bundle.localProviderEvidence.LV.find(offer => offer.source === 'lvCanadaExact')
+  assert.equal(canadaLatvia.listedStartLocal.slice(0, 10), '2026-12-29')
 })
 
 test('venue comparison never treats a place reference as a reviewed map point', () => {

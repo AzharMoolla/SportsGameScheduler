@@ -1,8 +1,29 @@
-// Pure data prototype for the Design chat. No live endpoint, geocoder or UI.
-export function globePayload(events,{now=Date.now(),windowHours=24,limit=500}={}){
+import { effectiveTimeZone } from '../../supabase/functions/_shared/civil-time.ts'
+
+// Pure data projection for the Design chat.
+export function globePayload(events,{now=Date.now(),windowHours=24,limit=500,viewerDay}={}){
   if(!Number.isFinite(now)||!Number.isFinite(windowHours)||windowHours<1||windowHours>24*30||!Number.isInteger(limit)||limit<1||limit>500)throw Error('Invalid bounded globe request')
   const validDate=value=>typeof value==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(value)&&Number.isFinite(Date.parse(value))&&new Date(value).toISOString().slice(0,10)===value
   const validTimestamp=value=>typeof value==='string'&&/^\d{4}-\d{2}-\d{2}T([01]\d|2[0-3]):[0-5]\d:[0-5]\d(?:\.\d{1,3})?(?:Z|[+-]([01]\d|2[0-3]):[0-5]\d)$/.test(value)&&validDate(value.slice(0,10))&&Number.isFinite(Date.parse(value))
+  const dateFormatters = new Map()
+  function localDateIn(timestamp, timeZone) {
+    const zone = effectiveTimeZone(timeZone, timestamp)
+    if (!dateFormatters.has(zone)) {
+      dateFormatters.set(zone, new Intl.DateTimeFormat('en-CA', {timeZone:zone, year:'numeric', month:'2-digit', day:'2-digit'}))
+    }
+    const parts = Object.fromEntries(dateFormatters.get(zone).formatToParts(timestamp).map(part => [part.type, part.value]))
+    return [parts.year, parts.month, parts.day].join('-')
+  }
+  const horizon = now + windowHours * 3600_000
+  if (viewerDay !== undefined) {
+    const {date, timeZone} = viewerDay ?? {}
+    if (!validDate(date) || typeof timeZone !== 'string' || !/^[A-Za-z_]+(?:\/[A-Za-z0-9_+-]+)*$/.test(timeZone)) {
+      throw Error('Viewer day requires an ISO date and named timezone')
+    }
+    const today = localDateIn(now, timeZone)
+    const lastDay = localDateIn(horizon, timeZone)
+    if (date < today || date > lastDay) throw Error('Viewer day is outside the globe window')
+  }
   const markers=[],listOnly=[],rejected=[]
   // A conflicting repeated canonical ID must not publish whichever row happened
   // to arrive first. Identical repeats collapse; conflicting facts hold the group.
@@ -36,10 +57,23 @@ export function globePayload(events,{now=Date.now(),windowHours=24,limit=500}={}
     if(!reason&&!timed&&(!validDate(event.localStartDate)||(event.precision==='range'&&(!validDate(event.localEndDate)||event.localEndDate<event.localStartDate))))reason='invalid_date'
     let localStartDate=event.localStartDate||null
     if(!reason&&timed){
-      if(!event.timezone||!/^\d{4}-\d{2}-\d{2}T([01]\d|2[0-3]):[0-5]\d:[0-5]\d(?:\.\d{1,3})?(?:Z|[+-]([01]\d|2[0-3]):[0-5]\d)$/.test(event.startsAt||'')||!validDate(event.startsAt.slice(0,10)))reason='invalid_time'
-      else try{const p=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:event.timezone,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date(start)).map(p=>[p.type,p.value]));const derived=[p.year,p.month,p.day].join('-');if(event.localStartDate&&event.localStartDate!==derived)reason='local_date_mismatch';else localStartDate=derived}catch{reason='invalid_timezone'}
+      if (!event.timezone || !validTimestamp(event.startsAt)) reason = 'invalid_time'
+      else try {
+        const derived = localDateIn(start, event.timezone)
+        if (event.localStartDate && event.localStartDate !== derived) reason = 'local_date_mismatch'
+        else localStartDate = derived
+      } catch { reason = 'invalid_timezone' }
     }
-    if(!reason&&(!Number.isFinite(start)||(!timed&&!Number.isFinite(end))||start>now+windowHours*3600_000||(timed&&event.status!=='live'&&start<now)||(!timed&&end<=now)))reason='outside_window_or_invalid_date'
+    const outsideRollingWindow = timed ? start > horizon || (event.status !== 'live' && start < now)
+      : !viewerDay && (start > horizon || end <= now)
+    if (!reason && (!Number.isFinite(start) || (!timed && !Number.isFinite(end)) || outsideRollingWindow)) {
+      reason = 'outside_window_or_invalid_date'
+    }
+    if (!reason && viewerDay) {
+      const matchesDay = timed ? localDateIn(start, viewerDay.timeZone) === viewerDay.date
+        : localStartDate <= viewerDay.date && (event.precision === 'range' ? event.localEndDate : localStartDate) >= viewerDay.date
+      if (!matchesDay) reason = 'outside_viewer_day'
+    }
     // Never infer live from date/time. Pulse eligibility needs its own fresh
     // status observation, and only exact-time events can carry it.
     const liveObserved=Date.parse(event.liveStateObservedAt)
@@ -53,5 +87,6 @@ export function globePayload(events,{now=Date.now(),windowHours=24,limit=500}={}
   }
   const sort=(a,b)=>a.sortAt-b.sortAt||a.canonicalId.localeCompare(b.canonicalId)
   const clean=row=>{const {sortAt,...rest}=row;return rest}
-  return {generatedAt:new Date(now).toISOString(),windowHours,markers:markers.sort(sort).slice(0,limit).map(clean),listOnly:listOnly.sort(sort).slice(0,limit).map(clean),rejected,counts:{eligibleMarkers:markers.length,eligibleListOnly:listOnly.length,rejected:rejected.length},truncated:markers.length>limit||listOnly.length>limit,maxRowsPerCollection:limit}
+  return {generatedAt:new Date(now).toISOString(),windowHours,
+    ...(viewerDay ? { viewerDay:{date:viewerDay.date,timeZone:viewerDay.timeZone,untimedBasis:'event_local_label'} } : {}), markers:markers.sort(sort).slice(0,limit).map(clean),listOnly:listOnly.sort(sort).slice(0,limit).map(clean),rejected,counts:{eligibleMarkers:markers.length,eligibleListOnly:listOnly.length,rejected:rejected.length},truncated:markers.length>limit||listOnly.length>limit,maxRowsPerCollection:limit}
 }

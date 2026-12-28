@@ -367,3 +367,36 @@ Drafting times were 1m52s for three draughts codes, 2m11s for eleven animal
 or rural-competition scopes, 4m45s for nine court and field codes, 1m37s for
 nine specialty profiles, 3m53s for nine winter and mixed formats and 2m13s for
 five organized target profiles. These timings exclude production activation.
+
+## Family and context review
+
+The frozen family queue closed at 267 distinct candidates across eleven
+cohorts. Small samples reused exact first-review receipts and retained named
+leads under their supported scope. Cohorts ran in parallel, so their wall
+times cannot be added to estimate elapsed operator time.
+
+| Family sample | Candidates | Wall time | Search phrases | Applied result |
+| --- | ---: | ---: | ---: | --- |
+| School, playground and related codes | 25 | 1m47s | 12 | 23 contextual placements, one dossier admission and one hold. |
+| Regional and equipment families | 25 | 5m24s | 48 | 25 contextual placements. |
+| Touch, nine-a-side and floor hockey | 25 | 2m14s | 20 | 22 placements and three dossier admissions. |
+| Stickball and indoor variants | 25 | 1m57s | 18 | 22 placements and three dossier admissions. |
+| Longboarding through Eskrima | 25 | 5m11s | 38 | 25 placements. 24 distinct first-review locators reused. |
+| Guns through Formula Regional | 25 | 4m08s | 22 | 19 placements and six scoped admissions. |
+| American open-wheel through competitive archery | 27 | 5m37s | 5 | 26 placements and one Monster Jam admission. |
+| Final targets, trials and puzzle families | 70 | 12m39s across three cohorts | 8 | 70 placements. The target and military entries carry classification only. |
+
+| Context sample | Candidates | Wall time | Search phrases | Applied result |
+| --- | ---: | ---: | ---: | --- |
+| Adagio through Pigeon-shooting | 35 | 3m01s | 20 | 33 placements, Okie Noodling admission and one hold. |
+| Alligator wrestling through Woggabaliri | 35 | 2m10s | 20 | 34 placements and one historical Roque admission. |
+| Yubi lakpi through Newcomb ball | 35 | 3m19s | 42 | 29 placements and six narrow admissions. |
+| Capoeira carioca through Water aerobics | 35 | 2m22s | 42 | 27 placements and eight competition-scope admissions. |
+| Anaerobic exercise through Ski touring | 35 | 2m04s | 27 | 32 placements, one ice hockey alias and two historical Paralympic admissions. |
+
+Three stickball and indoor drafts took 64 seconds using 14 previously sourced
+locator appearances. Five later dossiers took 139 seconds using 15 distinct
+prior locators. The Monster Jam draft took 103 seconds and used four search
+phrases. Dossier timings refer to staging, with evidence gaps retained.
+The six Yubi Lakpi through Hoover-Ball follow-up drafts took 234 seconds and
+used 30 search phrases.
