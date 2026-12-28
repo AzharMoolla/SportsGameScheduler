@@ -65,7 +65,14 @@
     "seLatviaSchedule": "https://jvmhockey.se/jvm-spelschema/",
     "fiEditionRights": "https://press.warnerbrosdiscovery.fi/post/nuorten-mm-kisat-kruunaavat-tv5-n-ja-hbo-maxin-joulu-tammikuun-j",
     "fiSlovakiaUsaSchedule": "https://www.telsu.fi/jaakiekko-slovakia-yhdysvallat",
-    "fiCanadaLatviaSchedule": "https://www.telsu.fi/latvia"
+    "fiCanadaLatviaSchedule": "https://www.telsu.fi/latvia",
+    "deTelekom": "https://www.presseportal.de/pm/147981/6415020",
+    "deSportEurope": "https://sporteurope.tv/u20-eishockey-wm-2027/deutschland-vs-slowakei-magentasport",
+    "lvTV3RightsAndProgramme": "https://tv3.lv/sports/hokejs/latvijas-u20-hokeja-izlase-pasaules-cempionata-visas-speles-tiesraide-tv6-un-tv3-lv/",
+    "lvTV6ExactGuide": "https://tv3.lv/tv6/programma/2026-12-30/",
+    "skJOJMatchGuide": "https://jojsport.joj.sk/clanok/hokej/ms-v-hokeji-u20/1305069-ms-v-hokeji-do-20-rokov-2027-na-joj-sport-kompletny-program-vysledky-a-tabulky",
+    "skJOJStudio": "https://jojsport.joj.sk/clanok/hokej/1299704-ms-u20-na-joj-sport-od-26-12-2026-program-slovenskej-reprezentacie",
+    "iihfTerritory": "https://iihftv.helpscoutdocs.com/article/179-territory-terms"
   },
   "acquisition": {
     "status": "IIHF_site_acquisition_hold",
@@ -411,5 +418,159 @@
     "unknownLocalReplacementFor": [],
     "rightsRecheck": "Refresh the policy before use and check the same edition, country and exact fixture after puck drop. Existing other-season tables may have different blackout markets. Verify every player and access requirement in its intended market before exposing a watch link.",
     "joinGate": "Reuse the recorded existing fixture IDs for any accepted attachment. Authenticate data and viewing evidence before publication. Other dates require the same duplicate check."
+  },
+  "additionalProgrammeEvidence": {
+    "checkedAtUtc": "2026-12-28T04:01:56Z",
+    "scheduleSource": "day2",
+    "records": [
+      {
+        "iihfGameNumber": 15,
+        "group": "B",
+        "teams": [
+          "NOR",
+          "LAT"
+        ],
+        "scheduledVenueLocal": "2026-12-30T13:00:00-06:00",
+        "scheduledUtc": "2026-12-30T19:00:00Z",
+        "arena": "Rogers Place, Edmonton",
+        "publicEventId": null,
+        "fixtureMatchStatus": "no_matching_public_fixture_at_review"
+      },
+      {
+        "iihfGameNumber": 16,
+        "group": "A",
+        "teams": [
+          "GER",
+          "SVK"
+        ],
+        "scheduledVenueLocal": "2026-12-30T16:30:00-06:00",
+        "scheduledUtc": "2026-12-30T22:30:00Z",
+        "arena": "Marchant Crane Centrium, Red Deer",
+        "publicEventId": null,
+        "fixtureMatchStatus": "no_matching_public_fixture_at_review"
+      },
+      {
+        "iihfGameNumber": 11,
+        "group": "B",
+        "teams": [
+          "SUI",
+          "CZE"
+        ],
+        "scheduledVenueLocal": "2026-12-29T12:00:00-06:00",
+        "scheduledUtc": "2026-12-29T18:00:00Z",
+        "arena": "Rogers Place, Edmonton",
+        "publicEventId": "ab4443d3-2bab-48fc-8ef8-d5365033b21a",
+        "fixtureMatchStatus": "existing_public_exact"
+      }
+    ],
+    "markets": [
+      {
+        "market": "DE",
+        "timeZone": "Europe/Berlin",
+        "gameNumber": 16,
+        "selection": "new_exact_primary_programme",
+        "puckLocal": "2026-12-30T23:30:00+01:00",
+        "localRights": {
+          "provider": "MagentaSport / MagentaTV",
+          "status": "official German event rights with exact match named",
+          "source": "deTelekom",
+          "scope": "All German preliminary games, selected knockout games, possible German relegation game, live free on named service."
+        },
+        "programme": {
+          "channel": "MagentaSport",
+          "startLocal": "2026-12-30T23:30:00+01:00",
+          "startUtc": "2026-12-30T22:30:00Z",
+          "mode": "announced live",
+          "source": "deTelekom",
+          "sourceAccess": "Publisher release readable",
+          "accessCommercialTerms": "Free per announcement. Exact MagentaSport player, required account and local playback open."
+        },
+        "otherOffer": {
+          "channel": "SportEurope",
+          "mode": "exact upcoming paid catalogue item",
+          "priceShown": "EUR 6.90 pay per view",
+          "source": "deSportEurope",
+          "clockHeld": "21:30 displayed without a verified timezone. Use organizer/Telekom match clock. Local sales eligibility not verified."
+        },
+        "holds": [
+          "The browsed MagentaSport tournament landing page describes 2025/26 in Minnesota. It cannot supply a 2027 player.",
+          "German IIHF.tv Top Division playback is blacked out. Exact MagentaSport player and replay remain open."
+        ],
+        "playbackVerified": false
+      },
+      {
+        "market": "LV",
+        "timeZone": "Europe/Riga",
+        "gameNumber": 15,
+        "selection": "new_exact_primary_programme",
+        "puckLocal": "2026-12-30T21:00:00+02:00",
+        "localRights": {
+          "provider": "TV6 / tv3.lv",
+          "status": "official Latvian team broadcast announcement naming exact matchup",
+          "source": "lvTV3RightsAndProgramme",
+          "scope": "All Latvia games announced live on TV6 and tv3.lv."
+        },
+        "programme": {
+          "channel": "TV6",
+          "startLocal": "2026-12-30T21:00:00+02:00",
+          "startUtc": "2026-12-30T19:00:00Z",
+          "mode": "linear live listing, online live announced for Latvia games",
+          "source": "lvTV6ExactGuide",
+          "sourceAccess": "Indexed text from first-party daily guide and news release. Direct unauthenticated detail fetch from this environment was blocked.",
+          "accessCommercialTerms": "Package and geo unverified. No exact live-player URL enrolled for this game."
+        },
+        "holds": [
+          "Exact player, current Latvia playback and full replay expiry open.",
+          "Latvian IIHF.tv Top Division playback is blacked out."
+        ],
+        "playbackVerified": false
+      },
+      {
+        "market": "SK",
+        "timeZone": "Europe/Bratislava",
+        "gameNumber": 16,
+        "selection": "supplemental_exact_programme",
+        "puckLocal": "2026-12-30T23:30:00+01:00",
+        "localRights": {
+          "provider": "JOJ Šport",
+          "status": "official dated tournament broadcaster programme names this game",
+          "source": "skJOJMatchGuide",
+          "scope": "Exact German game listed live on JOJ Šport."
+        },
+        "programme": {
+          "channel": "JOJ Šport",
+          "startLocal": "2026-12-30T23:00:00+01:00",
+          "startUtc": "2026-12-30T22:00:00Z",
+          "mode": "live studio, puck scheduled 30 minutes later",
+          "source": "skJOJStudio",
+          "sourceAccess": "Direct schedule article readable.",
+          "accessCommercialTerms": "Exact JOJ Play item, package, replay and current playback open."
+        },
+        "holds": [
+          "IIHF.tv Top Division blackout applies to Slovakia."
+        ],
+        "playbackVerified": false
+      },
+      {
+        "market": "CH",
+        "timeZone": "Europe/Zurich",
+        "gameNumber": 11,
+        "selection": "hold_exact_first_party_programme",
+        "puckLocal": "2026-12-29T19:00:00+01:00",
+        "localRights": {
+          "provider": "IIHF.tv",
+          "status": "edition policy only",
+          "source": "iihfTerritory",
+          "scope": "Switzerland absent from the exact edition and division blackout list. No exact player or market offer confirmed."
+        },
+        "programme": null,
+        "holds": [
+          "No dated first-party Swiss programme confirmation, exact player, access conditions or playback verified."
+        ],
+        "playbackVerified": false
+      }
+    ],
+    "productionEligible": false,
+    "playbackVerified": false
   }
 }

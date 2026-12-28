@@ -471,3 +471,5 @@ three inherited locators. Two-pass reconciliation now accounts for all
 962 admitted scopes have drafts. The references pass sourced five cleared
 educational images from six targets. Each remains distinct from an exact
 competition photo. [Photo evidence](atlas-wiki-photo-evidence.md)
+
+Four historical and Para sport dossiers took 3m43s with 37 searches and 46 distinct source locators. The reviews distinguish a dated edition broadcast announcement, an exact Australian replay catalogue and Tokyo edition highlights. None verified in-market playback.

@@ -647,6 +647,24 @@ test('World Juniors preserves edition blackouts, local listings and Alberta cloc
   assert.equal(Date.parse(czechSlovakiaUsa.listedStartLocal) - Date.parse(czechSlovakiaUsa.broadcastBeginsLocal), 30 * 60_000)
   const czechCanadaLatvia = bundle.localProviderEvidence.CZ.find(offer => offer.source === 'czCanadaLatvia')
   assert.equal(czechCanadaLatvia.listedStartLocal.slice(0, 10), '2026-12-29')
+  const extra = bundle.additionalProgrammeEvidence
+  assert.equal(extra.productionEligible, false)
+  assert.equal(extra.playbackVerified, false)
+  assert.ok(bundle.sources[extra.scheduleSource])
+  const extraGames = new Map(extra.records.map(game => [game.iihfGameNumber, game]))
+  for (const offer of extra.markets) {
+    const game = extraGames.get(offer.gameNumber)
+    assert.equal(Date.parse(offer.puckLocal), Date.parse(game.scheduledUtc))
+    assert.equal(Date.parse(game.scheduledVenueLocal), Date.parse(game.scheduledUtc))
+    assert.equal(offer.playbackVerified, false)
+    for (const source of [offer.localRights?.source, offer.programme?.source, offer.otherOffer?.source]) {
+      if (source) assert.ok(bundle.sources[source])
+    }
+  }
+  assert.equal(extraGames.get(15).publicEventId, null)
+  assert.equal(extraGames.get(16).publicEventId, null)
+  assert.ok(extraGames.get(11).publicEventId)
+
 })
 
 test('venue comparison never treats a place reference as a reviewed map point', () => {
