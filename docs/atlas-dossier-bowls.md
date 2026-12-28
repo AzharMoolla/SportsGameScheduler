@@ -39,3 +39,9 @@ Selected award: **2026 World Bowls Series Finals, Men's Singles, Aiden Takarua o
 ## Research receipt
 
 Part of the four-profile pass recorded in [Duckpin bowling receipt](atlas-dossier-duckpin-bowling.md#research-receipt). Venue precision comes from the adopted conditions, not guessed synonymy. Present video access and territorial entitlement remain open.
+
+## Release evidence follow-up
+
+**Summerset National Open Women’s Singles opening match Boyd–Kelly** runs 2027-01-02 at Glen Eden Bowling Club, Auckland. Local published start 08:30 NZDT, January 1 19:30 UTC. Bowls NZ publishes edition channel, no match-specific video asset found. [Organizer source 1](https://www.bowlsnewzealand.co.nz/news/boyd-returns-as-womens-bowls-stars-gather-in-auckland) [Organizer source 2](https://www.bowlsnewzealand.co.nz/news/six-titles-eight-days-summerset-nationals-set-to-ignite-2027)
+
+**World Bowls Championship** runs 2027-07-20 to 2027-08-01 at Victoria Park, Royal Leamington Spa, England. Official date range and host greens, exact draw clocks and TV open. [Organizer source 1](https://www.worldbowls.com/event/2027-world-bowls-championship/)

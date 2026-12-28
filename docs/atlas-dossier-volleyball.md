@@ -41,3 +41,9 @@ precision. Keep separate provider, market, asset type, evidence date, engine
 entitlement and rights-window fields. The historical 2026 final needs no live
 poll. Check asset windows before publishing a viewer link and revalidate the
 country evidence for each new season.
+
+## Release evidence follow-up
+
+**Women’s Volleyball Nations League opener Brazil–Italy** runs 2027-06-02 at Brazil, facility not yet confirmed in organizer release. Organizer identifies opening matchup and first competition day. Exact city, court, flight of fixtures, clock and local broadcaster open. [Organizer source 1](https://www.volleyballworld.com/news/vnl-2027-host-countries-revealed-and-the-must-see-matchups-set) [Organizer source 2](https://www.volleyballworld.com/news/bangkok-to-host-the-2027-women-s-vnl-finals)
+
+**2027 Women’s Volleyball Nations League Finals** runs 2027-07-21 to 2027-07-25 at Huamark Indoor Stadium, Bangkok. Final phase dates and venue confirmed. Bracket, matches and local media open. [Organizer source 1](https://www.volleyballworld.com/news/bangkok-to-host-the-2027-women-s-vnl-finals)

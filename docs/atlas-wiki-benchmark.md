@@ -501,3 +501,4 @@ Four mixed discipline audits took 2m23s with 24 searches and 46 source locators.
 The targeted polo and water polo follow-up took 3m33s with 13 searches and eight primary locators. It updated the two directional guide uses and leaves automated recommendations open.
 
 The Australian Open main-draw pass took 4m04s and 73 searches for eight country records. It distinguishes named Japan sessions, dated Australian and European coverage, India and Brazil rights leads, and the expired SuperSport agreement requiring confirmation in Nigeria and South Africa. [Edition viewing evidence](atlas-australian-open-2027-bundle.json)
+Four final release audits took 2m27s with 18 searches and 51 source locators. They covered 48 release facets and 160 country slots, verified two exact session or match clocks, and kept territorial playback gaps open.

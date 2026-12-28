@@ -54,3 +54,7 @@ generic destinations are leads where a final-specific allocation is missing.
   Recheck current access at the exact match URL before publishing it.
 - Preserve current stadium naming, photo context and edition-level
   audience independently. Store match-specific metrics when published.
+
+## Release evidence follow-up
+
+**FIH women’s Pro League match 20 Argentina–India** runs 2027-02-10 at Estadio Mundialista Luciana Aymar, Rosario, Argentina. FIH match ID 23263. FIH schedule labels displayed time as TV time with centre pass ten minutes later, and direct locator shows 00:00 with unresolved clock semantics. Publish day precision until confirmed. [Organizer source 1](https://tms.fih.ch/matches/23263) [Organizer source 2](https://www.fih.hockey/events/fih-pro-league/news/argentina-and-belgium-make-early-statements-at-fih-hockey-pro-league-2026-27) [Organizer source 3](https://www.fih.hockey/events/fih-pro-league/schedule-fixtures-results)

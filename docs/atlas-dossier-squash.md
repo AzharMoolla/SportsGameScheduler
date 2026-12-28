@@ -35,3 +35,7 @@ Initial markets are `AE AR AT AU BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE IN
 - Keep dates and results as historical evidence. Deduplicate by organizer series, edition and round or organizer match ID. Preserve the English date conflict as source provenance.
 - Check the organizer's next edition on announcement, at draw publication and at finals. Recheck an archive when an exact replay link is published or is needed for an editorial feature.
 - Track playback kind, match scope, distributor, country and expiry separately. Use the highlighted video only as an asset-level audience input.
+
+## Release evidence follow-up
+
+**Sprott Tournament of Champions** runs 2027-01-21 to 2027-01-28 at Grand Central Terminal, New York. January 28 both singles finals session 23 at 19:00 EST, January 29 00:00 UTC. Individual clocks open. SQUASHTV and partners announced for the edition. [Organizer source 1](https://tocsquash.com/2027schedule/) [Organizer source 2](https://tocsquash.com/news-posts/draws-announced-for-2027-tournament-of-champions-as-orfi-seeks-first-new-york-title-whilst-asal-aims-for-two-in-a-row/)
