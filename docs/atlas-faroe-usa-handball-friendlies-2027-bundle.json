@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "stage": "verified_host_clocks_and_market_gaps",
+  "reviewedAt": "2026-12-29T13:04:47Z",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "publicGitPublicationEligible": true,
+  "edition": {
+    "key": "handball:faroe-islands-usa-friendlies:2027",
+    "sportCandidateId": "WIKI-8f3fdc8081bc49b8",
+    "name": "Faroe Islands–United States men’s handball friendlies",
+    "localFrom": "2027-01-09",
+    "localThrough": "2027-01-10",
+    "hostMarket": "FO",
+    "timeZone": "Atlantic/Faroe",
+    "relatedEdition": "indoor-handball:mens-ihf-world-championship:2027"
+  },
+  "sources": {
+    "federation": "https://hsf.fo/hm-fyrireikingar-moti-usa/",
+    "venueEvent": "https://tjarnir.fo/event/foroyar-usa/",
+    "venueDirections": "https://tjarnir.fo/finn-okkum/",
+    "venueFootprint": "https://api.openstreetmap.org/api/0.6/way/1365575297/full.json",
+    "independentVenueIdentity": "https://www.faroeislands2027.fo/en/venues/basketball-arena",
+    "tickets": "https://atgongumerki.tjarnir.fo/fo/632/event/1698/",
+    "usCamp": "https://www.usateamhandball.org/usath-events",
+    "localPublicBroadcasterReporting": "https://www.uf.fo/greinar/2026/12/01/hita-upp-til-hm-imoti-usa"
+  },
+  "venue": {
+    "name": "Við Tjarnir",
+    "locality": "Hoyvík",
+    "municipality": "Tórshavn",
+    "territory": "FO",
+    "coordinates": null,
+    "footprintCandidate": {
+      "latitude": 62.043958,
+      "longitude": -6.793446,
+      "method": "OSM way 1365575297 v2 centroid with point-in-footprint verification",
+      "credit": "© OpenStreetMap contributors",
+      "reviewState": "hold_display_point",
+      "finding": "The two official directions pages link to the same nonmatching exterior map pin. Confirm against an independent building footprint before display."
+    }
+  },
+  "fixtures": [
+    {
+      "key": "handball:faroe-islands-usa-friendlies:2027:2027-01-09",
+      "teams": [
+        "FAR",
+        "USA"
+      ],
+      "startsLocal": "2027-01-09T19:00:00+00:00",
+      "startsUtc": "2027-01-09T19:00:00Z",
+      "precision": "scheduled_time",
+      "actualStartUtc": null,
+      "nativeMatchId": null,
+      "silboEventId": null
+    },
+    {
+      "key": "handball:faroe-islands-usa-friendlies:2027:2027-01-10",
+      "teams": [
+        "FAR",
+        "USA"
+      ],
+      "startsLocal": "2027-01-10T16:00:00+00:00",
+      "startsUtc": "2027-01-10T16:00:00Z",
+      "precision": "scheduled_time",
+      "actualStartUtc": null,
+      "nativeMatchId": null,
+      "silboEventId": null
+    }
+  ],
+  "inPerson": {
+    "market": "FO",
+    "state": "official_venue_ticket_route",
+    "source": "venueEvent",
+    "access": "Venue lists seated and standing tickets. Availability and exact ticket allocation per fixture remain open."
+  },
+  "markets": [
+    {
+      "market": "FO",
+      "remoteViewing": "open",
+      "evidence": "Kringvarp Føroya news item reports on the friendlies and contains no broadcast slot.",
+      "sources": [
+        "localPublicBroadcasterReporting"
+      ]
+    },
+    {
+      "market": "US",
+      "remoteViewing": "open",
+      "evidence": "USA Team Handball confirms the away camp in the national calendar. The camp entry has no programme or broadcaster rights.",
+      "sources": [
+        "usCamp"
+      ]
+    }
+  ],
+  "canonicalCheck": "A bounded Silbo handball read found no matching public event. Keep both dates separate and retain the source identity until a verified provider match exists.",
+  "refreshPolicy": "Recheck the two federations and local broadcaster during the week of play and 24 hours before each start. Update the venue point only when the source discrepancy is resolved."
+}
