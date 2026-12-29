@@ -479,6 +479,8 @@ type Target = {
   next_season: string | null
   priority: number
   failure_count: number
+  published_window_from: string | null
+  published_window_through: string | null
 }
 
 async function updateTarget(id: Target['id'], values: Record<string, unknown>) {
@@ -496,7 +498,10 @@ async function scheduleNext(target: Target, failures: number, extra: Record<stri
     if (error) throw error
     nextEventAt = data?.[0]?.starts_at ?? null
   }
-  const wait = refreshIntervalMs({ nextEventAt, priority: target.priority, failures })
+  const wait = refreshIntervalMs({
+    nextEventAt, priority: target.priority, failures,
+    publishedWindow: { from: target.published_window_from, through: target.published_window_through },
+  })
   await updateTarget(target.id, { ...extra, failure_count: failures, next_due_at: new Date(Date.now() + wait).toISOString() })
 }
 
@@ -553,7 +558,7 @@ Deno.serve(async (req) => {
 
   let targetQuery = supabase
     .from('provider_targets')
-    .select('id, provider_league_id, sport_key, expected_name, current_season, verified_at, teams_synced_at, events_synced_at, next_synced_at, next_season, priority, failure_count')
+    .select('id, provider_league_id, sport_key, expected_name, current_season, verified_at, teams_synced_at, events_synced_at, next_synced_at, next_season, priority, failure_count, published_window_from, published_window_through')
     .eq('provider_key', 'thesportsdb')
     .eq('is_active', true)
     .order(body.future ? 'next_season_due_at' : 'next_due_at', { ascending: true, nullsFirst: true })
