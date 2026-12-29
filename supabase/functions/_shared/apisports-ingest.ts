@@ -35,10 +35,17 @@ export async function ingestApiSportsGames(
     leagueMap.set(game.league.id,canonicalLeagueId(row.id))
   }
   const seeds=[...new Map(games.flatMap(game=>[game.home,game.away]).map(team=>[team.id,team])).values()]
-  const competitorRows=seeds.map(team=>({sport_id:sport.id,kind:'team',name:team.name,provider_key:'apisports',provider_competitor_id:team.id}))
   // Names and identity only: importing provider logos requires a separate media-rights review.
-  const competitors=check(await db.from('competitors').upsert(competitorRows,{onConflict:'provider_key,provider_competitor_id'}).select('id,provider_competitor_id'))??[]
-  const competitorMap=new Map(competitors.map(row=>[row.provider_competitor_id,row.id]))
+  const competitorMap = new Map<string, string>()
+  for (let offset = 0; offset < seeds.length; offset += 500) {
+    const teams = seeds.slice(offset, offset + 500).map(team => ({ external_id: team.id, name: team.name }))
+    const competitors = check(await db.rpc('resolve_apisports_team_identifiers', {
+      p_sport_id: sport.id,
+      p_teams: teams,
+    })) ?? []
+    for (const row of competitors) competitorMap.set(row.provider_competitor_id, row.id)
+  }
+  if (competitorMap.size !== seeds.length) throw new Error('Team write returned incomplete identities')
   const from=new Date(Date.parse(`${date}T00:00:00Z`)-12*3600000).toISOString()
   const to=new Date(Date.parse(`${date}T00:00:00Z`)+36*3600000).toISOString()
   const existing=check(await db.from('events')

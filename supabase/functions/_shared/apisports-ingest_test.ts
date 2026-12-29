@@ -22,6 +22,14 @@ for (const sample of cases) Deno.test(sample.name,async()=>{
     provider_event_id:'basketball:1',status:sample.status,last_checked_at:sample.checked,result:null,
     result_source_url:sample.official?'https://example.test/official-result':null}
   const db={rpc:(name:string,args:Record<string,unknown>)=>{
+    if (name === 'resolve_apisports_team_identifiers') {
+      const teams = args.p_teams as Array<Record<string, unknown>>
+      if (args.p_sport_id !== 'sport' || teams.length !== 2 || teams[0].external_id !== 'basketball:1'
+          || teams[1].external_id !== 'basketball:2' || teams[0].name !== 'Home' || teams[1].name !== 'Away') {
+        throw new Error('Unexpected competitor identities')
+      }
+      return Promise.resolve({data:[{id:'home',provider_competitor_id:'basketball:1'},{id:'away',provider_competitor_id:'basketball:2'}],error:null})
+    }
     calls.push({name,args});return Promise.resolve({data:1,error:null})
   },from:(table:string)=>{
     let operation='select'
@@ -31,7 +39,7 @@ for (const sample of cases) Deno.test(sample.name,async()=>{
       single:()=>Promise.resolve({data:{id:'sport'},error:null}),
       upsert:(payload:Record<string,unknown>)=>{operation='upsert';writes.push({table,operation,payload});return builder},
       update:(payload:Record<string,unknown>)=>{operation='update';writes.push({table,operation,payload});return builder},
-      then:(resolve:(value:unknown)=>unknown)=>Promise.resolve({error:null,data:table==='leagues'?[{id:'league',name:'NBA',provider_key:'apisports',provider_league_id:'basketball:12'}]:table==='competitors'?[{id:'home',provider_competitor_id:'basketball:1'},{id:'away',provider_competitor_id:'basketball:2'}]:table==='events'&&operation==='select'&&!sample.outOfWindow?[old]:table==='event_external_ids'&&operation==='select'?[{event_id:'existing',external_id:'basketball:1'}]:[]}).then(resolve),
+      then:(resolve:(value:unknown)=>unknown)=>Promise.resolve({error:null,data:table==='leagues'?[{id:'league',name:'NBA',provider_key:'apisports',provider_league_id:'basketball:12'}]:table==='events'&&operation==='select'&&!sample.outOfWindow?[old]:table==='event_external_ids'&&operation==='select'?[{event_id:'existing',external_id:'basketball:1'}]:[]}).then(resolve),
     }
     return builder
   }} as unknown as Parameters<typeof ingestApiSportsGames>[0]
@@ -41,6 +49,7 @@ for (const sample of cases) Deno.test(sample.name,async()=>{
   if(!sample.outOfWindow && freshness?.payload.last_checked_at!==observation) throw new Error('In-window checks must use the actual observation time')
   if(projection.length!==1 || projection[0].includes('*') || !projection[0].includes('result:metadata->result')) throw new Error('Candidate read returned extra metadata')
   if(writes.some(w=>w.table==='events'&&w.operation==='upsert')) throw new Error('An existing event was sent as a full row')
+  if(writes.some(w=>w.table==='competitors')) throw new Error('A team was sent as a full row')
   const sourceWrites = writes.filter(write => write.table === 'provider_event_sources')
   const sourceAttachments = calls.filter(call => call.name === 'attach_apisports_staged_fixture_sources')
   if (sample.cached) {
