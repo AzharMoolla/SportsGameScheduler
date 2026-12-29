@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "researchDate": "2026-12-28",
+  "researchDate": "2026-12-29",
   "edition": {
     "competition": "Liga Endesa 2026/27",
     "sport": "Basketball",
@@ -49,8 +49,8 @@
       "utc": "2027-01-02T20:00:00Z",
       "timeZone": "Europe/Madrid",
       "role": "tip-off in official published schedule",
-      "venue": null,
-      "city": null,
+      "venue": "Movistar Arena",
+      "city": "Madrid",
       "venueCountry": "ES"
     },
     {
@@ -148,7 +148,17 @@
     "officialTerritoryGuide": "https://acb.com/es/liga/noticias/donde-ver-la-liga-endesa-2026-27-en-cada-pais-146099",
     "daznRights": "https://dazngroup.com/press-room/dazn-to-exclusively-broadcast-acb-competitions-for-the-next-five-years/",
     "tvGaliciaSeason": "https://crtvg.gal/w/tvg-reforza-a-informaci%C3%B3n-de-proximidade-e-a-presenza-no-territorio-galego-na-nova-temporada",
-    "tvGaliciaSecondaryFixture": "https://www.partidostv.com/canales/tvg"
+    "tvGaliciaSecondaryFixture": "https://www.partidostv.com/canales/tvg",
+    "realMadridVenue": "https://movistararena.es/programacion/evento/real-madrid-vs-laguna-tenerife-jornada-16-liga-endesa-26-27",
+    "realMadridMovistarProgramme": "https://www.movistarplus.es/deportes/baloncesto/liga-endesa-26-27/real-madrid-la-laguna-tenerife/ficha?tipo=E&id=4392283",
+    "movistarDAZNBaloncestoJan2": "https://www.movistarplus.es/programacion-tv/dazba/2027-01-02",
+    "daznSpainJan2": "https://epg.discovery.indazn.com/eu/v1/Epg?date=2027-01-02&country=es&languageCode=es&openBrowse=true&timeZoneOffset=60",
+    "daznSpainJan3": "https://epg.discovery.indazn.com/eu/v1/Epg?date=2027-01-03&country=es&languageCode=es&openBrowse=true&timeZoneOffset=60",
+    "brazilBasketballTVHelp": "https://www.dazn.com/pt-BR/help/articles/16720013918493-basketballtv-na-dazn",
+    "mexicoBasketballTVHelp": "https://www.dazn.com/es-MX/help/articles/16720013918493-basketballtv-en-dazn",
+    "fibaBasketballTVLaunch": "https://www.fiba.basketball/en/news/dazn-and-fiba-unveil-the-new-home-of-basketball-basketballtv",
+    "basketTVLegacy": "https://basket.tv/",
+    "basquetPassCatalogue": "https://www.basquetpass.tv/"
   },
   "watch": {
     "accepted": [
@@ -174,6 +184,23 @@
           "role": "separately published guide time, unified airtime unresolved",
           "source": "https://www.movistarplus.es/deportes/baloncesto/donde-ver?pr%5B661ea284c349882a6b22b53d%5D=order%3DEV"
         }
+      },
+      {
+        "market": "ES",
+        "provider": "Movistar Plus+",
+        "product": "DAZN Baloncesto",
+        "mode": "live",
+        "acbFixtureId": "105512",
+        "programmeId": "4392283",
+        "local": "2027-01-02T20:51:00+01:00",
+        "utc": "2027-01-02T19:51:00Z",
+        "timeZone": "Europe/Madrid",
+        "role": "scheduled linear programme start, nine minutes before tip-off",
+        "source": "https://www.movistarplus.es/deportes/baloncesto/liga-endesa-26-27/real-madrid-la-laguna-tenerife/ficha?tipo=E&id=4392283",
+        "corroboration": [
+          "https://www.movistarplus.es/programacion-tv/dazba/2027-01-02"
+        ],
+        "access": "Subscription prompt on programme page. Package eligibility and playback unverified."
       },
       {
         "market": "ES",
@@ -279,15 +306,134 @@
       }
     ],
     "holds": [
-      "Round-specific cards and airtimes for DAZN, Basket.TV, BasketballTV, DSports, Mexico broadcasters and TVG/AGalega were not verified. Provider catalogue metadata and official season rights remain attached separately.",
+      "Basket.TV, BasketballTV, DSports, Mexico linear providers and TVG/AGalega round-specific access remain unverified. DAZN Spain catalogue titles, clocks and IDs establish listings only.",
       "No individual replay card or window verified. DAZN season rights announcement includes on-demand coverage in general.",
       "No named Movistar linear subchannel verified for the two confirmed Plan Libre offers."
+    ],
+    "daznSpainCatalogue": {
+      "market": "ES",
+      "provider": "DAZN Spain",
+      "competitionId": "6j5h07ex45at2psbahsly28vc",
+      "epgSources": [
+        "https://epg.discovery.indazn.com/eu/v1/Epg?date=2027-01-02&country=es&languageCode=es&openBrowse=true&timeZoneOffset=60",
+        "https://epg.discovery.indazn.com/eu/v1/Epg?date=2027-01-03&country=es&languageCode=es&openBrowse=true&timeZoneOffset=60"
+      ],
+      "status": "Upcoming market-specific metadata. Tiles report VideoType Vod, no MediaStartTime and no free-view flag. Exact live or replay playback remains unverified.",
+      "listings": [
+        {
+          "acbFixtureId": "105510",
+          "epgTileId": "Epg:7b24e6g47c5yrp3y038fd7nuo",
+          "eventId": "1q3hrhimq9k1s1j38xcepvkgyk",
+          "listedStartUtc": "2027-01-02T17:00:00Z",
+          "providerEventStartUtc": "2027-01-02T17:00:00Z"
+        },
+        {
+          "acbFixtureId": "105511",
+          "epgTileId": "Epg:t2kkwms3c74tfpmd7b5eqxee",
+          "eventId": "1bkbdebn2l9qm581ixbk1d6e00",
+          "listedStartUtc": "2027-01-02T18:30:00Z",
+          "providerEventStartUtc": "2027-01-02T18:30:00Z"
+        },
+        {
+          "acbFixtureId": "105512",
+          "epgTileId": "Epg:nhhyhvsib4eqspsfqsnefngz",
+          "eventId": "1obw8kgb7yhqp13m269kmxiwgh",
+          "listedStartUtc": "2027-01-02T20:00:00Z",
+          "providerEventStartUtc": "2027-01-02T20:00:00Z"
+        },
+        {
+          "acbFixtureId": "105513",
+          "epgTileId": "Epg:640ltuk43bqu2im0qvv8dp91g",
+          "eventId": "rug0eepuif1p016buc8w3iyk24",
+          "listedStartUtc": "2027-01-03T11:00:00Z",
+          "providerEventStartUtc": "2027-01-03T11:00:00Z"
+        },
+        {
+          "acbFixtureId": "105514",
+          "epgTileId": "Epg:c6e9r4lhb2la0ilczlfi1mprj",
+          "eventId": "thb0n7j7vkpz0c7aikm7p8wfw0",
+          "listedStartUtc": "2027-01-03T11:00:00Z",
+          "providerEventStartUtc": "2027-01-03T11:00:00Z"
+        },
+        {
+          "acbFixtureId": "105515",
+          "epgTileId": "Epg:1ur4b3zcgb06czm1dnpnkf46z",
+          "eventId": "hvysshkrp097015919xlu5mtc5",
+          "listedStartUtc": "2027-01-03T11:30:00Z",
+          "providerEventStartUtc": "2027-01-03T11:30:00Z"
+        },
+        {
+          "acbFixtureId": "105516",
+          "epgTileId": "Epg:axv5l6oco66335ys0prb2v1q4",
+          "eventId": "xm923cps3gor010tf8n5vagcsw",
+          "listedStartUtc": "2027-01-03T16:00:00Z",
+          "providerEventStartUtc": "2027-01-03T16:00:00Z"
+        },
+        {
+          "acbFixtureId": "105517",
+          "epgTileId": "Epg:dl7xbhcvo0z6ktsps7t38ryhv",
+          "eventId": "vq45ug8i1cjb010qrbe4ecn1pu",
+          "listedStartUtc": "2027-01-03T17:00:00Z",
+          "providerEventStartUtc": "2027-01-03T17:00:00Z"
+        },
+        {
+          "acbFixtureId": "105518",
+          "epgTileId": "Epg:3d2iflcwr3wl48d8bwymqhhih",
+          "eventId": "14plokuljhczmd88khqhyv7tw0",
+          "listedStartUtc": "2027-01-03T17:30:00Z",
+          "providerEventStartUtc": "2027-01-03T18:00:00Z",
+          "note": "Combined Barça–Baskonia + La Prórroga listing starts 30 minutes before the provider event start and ACB tip-off."
+        }
+      ]
+    },
+    "latinAmericaCatalogueChecks": [
+      {
+        "market": "AR",
+        "routes": [
+          "Basket.TV / Basquet Pass legacy redirect",
+          "DSports"
+        ],
+        "matchedFixtures": 0,
+        "datedDaznEpg": [
+          "https://epg.discovery.indazn.com/eu/v1/Epg?date=2027-01-02&country=ar&languageCode=es&openBrowse=true&timeZoneOffset=-180",
+          "https://epg.discovery.indazn.com/eu/v1/Epg?date=2027-01-03&country=ar&languageCode=es&openBrowse=true&timeZoneOffset=-180"
+        ],
+        "note": "The general DAZN Argentina EPG returned no Liga Endesa matches. DSports public programme access did not resolve an exact round card. Basquet Pass names the league on its landing page."
+      },
+      {
+        "market": "BR",
+        "routes": [
+          "Basket.TV / Basquet Pass legacy redirect",
+          "DAZN BasketballTV"
+        ],
+        "matchedFixtures": 0,
+        "datedDaznEpg": [
+          "https://epg.discovery.indazn.com/eu/v1/Epg?date=2027-01-02&country=br&languageCode=pt&openBrowse=true&timeZoneOffset=-180",
+          "https://epg.discovery.indazn.com/eu/v1/Epg?date=2027-01-03&country=br&languageCode=pt&openBrowse=true&timeZoneOffset=-180"
+        ],
+        "note": "DAZN Brazil lists Liga Endesa in its standalone BasketballTV catalogue. The general market EPG returned no Liga Endesa matches."
+      },
+      {
+        "market": "MX",
+        "routes": [
+          "TVC Deportes",
+          "Fox Sports",
+          "DAZN BasketballTV product catalogue"
+        ],
+        "matchedFixtures": 0,
+        "datedDaznEpg": [
+          "https://epg.discovery.indazn.com/eu/v1/Epg?date=2027-01-02&country=mx&languageCode=es&openBrowse=true&timeZoneOffset=-360",
+          "https://epg.discovery.indazn.com/eu/v1/Epg?date=2027-01-03&country=mx&languageCode=es&openBrowse=true&timeZoneOffset=-360"
+        ],
+        "note": "DAZN Mexico lists Liga Endesa in its standalone BasketballTV catalogue. The general market EPG returned no Liga Endesa matches. No dated first-party TVC Deportes or Fox Sports match listing surfaced."
+      }
     ]
   },
   "notes": [
     "ACB season schedule explicitly publishes all nine tip-off clocks. Current calendar and preview template render time placeholders for this round. The Valencia and UCAM team reports independently confirm tip-off for the two Movistar fixtures.",
     "Movistar's Obradoiro detail card displays 18:00, while the broadcaster's separate basketball guide shows 17:51. Both listings are retained. Breogán lists 11:51 across sources, nine minutes before tip-off.",
-    "No exact Atlas duplicate found. Movistar's simultaneous women's Liga Femenina Endesa listing and the men's Jornada 15 and EuroLeague fixtures are distinct."
+    "No exact Atlas duplicate found. Movistar's simultaneous women's Liga Femenina Endesa listing and the men's Jornada 15 and EuroLeague fixtures are distinct.",
+    "The first-party Movistar Arena and Movistar Plus+ sources confirm the venue and separate broadcast clock for Real Madrid–Tenerife. Venue local CET labels preserve all original UTC instants."
   ],
   "benchmark": {
     "wallSeconds": 94,

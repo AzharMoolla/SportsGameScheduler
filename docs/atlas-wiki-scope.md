@@ -404,7 +404,7 @@ edition keys, known provider fixture IDs and named match locators. A repeated
 key can be two references to one game. Check the referenced rows and attach
 verified schedule and viewing evidence to the existing fixture.
 
-At the December 29 checkpoint, the audit read 236 index entries. It verified
+At the December 29 checkpoint, the audit read 237 index entries. It verified
 78 explicit edition keys, including named editions within grouped receipts,
 and found zero repetitions among 545 recognized fixture keys from 39 receipts.
 The grouped-receipt check found and resolved Winterthur's repeated FIE edition ID.
@@ -414,7 +414,7 @@ still need manual namespace review. Programme IDs, unscoped provider numbers and
 claims need their own evidence. Every unkeyed fixture needs a provider
 namespace and a canonical database match before import.
 
-The checkpoint has 998 research drafts, 117 reviewed profiles and 32 exact
-identity holds. Thirty-one profiles meet their scoped evidence requirements.
+The checkpoint has 998 research drafts, 118 reviewed profiles and 26 exact
+identity holds. Thirty-two profiles meet their scoped evidence requirements.
 Use the tracker to find the remaining identity and profile gaps. [Identity
 scope](data/atlas-wiki-nested-scope-review.json) · [Work queue](atlas-dashboard.html#work)

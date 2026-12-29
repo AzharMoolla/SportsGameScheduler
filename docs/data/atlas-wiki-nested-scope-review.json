@@ -43,7 +43,7 @@
     "athletics_layout_format": 1,
     "wca_event_format": 11,
     "family_context_closure": 96,
-    "bounded_context_closure": 121,
+    "bounded_context_closure": 127,
     "contextual_scope_closure": 15,
     "historical_or_editorial_context": 36,
     "athletics_distance_format": 2,
@@ -1797,7 +1797,22 @@
     "brazil-vale-tudo-competition-history-2": "https://revistas.ufrj.br/index.php/Recorde/article/download/48970/26614/137258#page=6",
     "brazil-vale-tudo-competition-history-3": "https://www.sherdog.com/events/IVC-1-Real-Fight-Tournament-271",
     "shoot-wrestling-promotion-history-1": "https://www.pancrase.co.jp/data/result/1993/0921.html",
-    "shoot-wrestling-promotion-history-2": "https://www.shooto-mma.com/schedule/?id=122"
+    "shoot-wrestling-promotion-history-2": "https://www.shooto-mma.com/schedule/?id=122",
+    "sojutsu-japanese-school-umbrella-1": "https://hozoin.org/2026/07/14/4yari-nara/",
+    "sojutsu-japanese-school-umbrella-2": "https://shunpukan.jp/blog/sojutsu4ryuha2026/",
+    "sojutsu-japanese-school-umbrella-3": "https://www.nipponbudokan.or.jp/activities/budo/kobudo-demonstration/",
+    "jittejutsu-historical-museum-context-1": "https://www.meiji.ac.jp/museum/annual/6t5h7p00000curqk-att/annual2023.pdf#page=73",
+    "jittejutsu-historical-museum-context-2": "https://www.iai.gr.jp/ikkakuryu/",
+    "bojutsu-japanese-heritage-context-1": "https://www.nipponbudokan.or.jp/wp/wp-content/uploads/2026/11/r8_enbu_naiyou.pdf#page=2",
+    "bojutsu-japanese-heritage-context-2": "https://www.chikubujimaryu.net/article/519898189.html",
+    "bojutsu-japanese-heritage-context-3": "https://nihonkobudokyoukai.org/martialarts/069/",
+    "hojojutsu-edo-exhibition-archive-1": "https://www.meiji.ac.jp/museum/news/2022/6t5h7p00003fk93m.html",
+    "hojojutsu-edo-exhibition-archive-2": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002477836",
+    "shurikenjutsu-heritage-and-modern-contest-context-1": "https://nihonkobudokyoukai.org/martialarts/075/",
+    "shurikenjutsu-heritage-and-modern-contest-context-2": "https://shuriken.ninja-official.com/aichi-iwate-2026/",
+    "gyokushin-jujutsu-attributed-lineage-1": "https://aikidojournal.com/2002/11/18/interview-with-minoru-mochizuki-1/",
+    "gyokushin-jujutsu-attributed-lineage-2": "https://gyokushinryu-aikido.jimdofree.com/%E7%8E%89%E5%BF%83%E6%B5%81%E5%90%88%E6%B0%97%E9%81%93%E3%81%A8%E3%81%AF/",
+    "gyokushin-jujutsu-attributed-lineage-3": "https://www.usgraf.org/history"
   },
   "records": [
     {
@@ -25779,6 +25794,117 @@
         "shoot-wrestling-promotion-history-2"
       ],
       "scopeBasis": "Pancrase and Shooto each publish their own event records. Their results establish promotion-specific history. A separate exact-label governing source would be required to establish a shared competition identity.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-385016b2066e55e0",
+      "label": "Sōjutsu",
+      "firstReviewBatch": "WIKI-I057",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-1385"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "sojutsu-japanese-school-umbrella",
+      "variant": "Japanese martial heritage with separate schools",
+      "sourceRefs": [
+        "sojutsu-japanese-school-umbrella-1",
+        "sojutsu-japanese-school-umbrella-2",
+        "sojutsu-japanese-school-umbrella-3"
+      ],
+      "scopeBasis": "Two organizers document distinct schools appearing at the July 12, 2026 Nara demonstration. The February 2027 Nippon Budōkan program also lists separate entries. A competitive class and results would be a separate identity check.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-b6ec5ce8f2a9b764",
+      "label": "Jittejutsu",
+      "firstReviewBatch": "WIKI-I056",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-1369"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "jittejutsu-historical-museum-context",
+      "variant": "Historical name documented in the Fukuoka lineage archive",
+      "sourceRefs": [
+        "jittejutsu-historical-museum-context-1",
+        "jittejutsu-historical-museum-context-2"
+      ],
+      "scopeBasis": "Meiji University Museum dates an associated Ikkaku-ryū document to 1867. That source establishes an individual historical lineage. A dated named competition and results remain open.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-bfd6ed94fa2580b8",
+      "label": "Bōjutsu",
+      "firstReviewBatch": "WIKI-I057",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-1389"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "bojutsu-japanese-heritage-context",
+      "variant": "Japanese historical umbrella and modern cultural demonstrations",
+      "sourceRefs": [
+        "bojutsu-japanese-heritage-context-1",
+        "bojutsu-japanese-heritage-context-2",
+        "bojutsu-japanese-heritage-context-3"
+      ],
+      "scopeBasis": "Nippon Budōkan and Chikubujima-ryū list a February 1, 2026 demonstration. The heritage association records broader schools with distinct named scopes. A separately scored competition remains open.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-5943684b1038e037",
+      "label": "Hojōjutsu",
+      "firstReviewBatch": "WIKI-I056",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-1365"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "hojojutsu-edo-exhibition-archive",
+      "variant": "Historical museum exhibit scope",
+      "sourceRefs": [
+        "hojojutsu-edo-exhibition-archive-1",
+        "hojojutsu-edo-exhibition-archive-2"
+      ],
+      "scopeBasis": "Meiji University Museum documents the Edo-era item in a 2022 exhibition. The National Diet Library catalogues a separate associated historical record. An organizer-sanctioned competition and dated results were not established.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-3a95931251f9343f",
+      "label": "Shurikenjutsu",
+      "firstReviewBatch": "WIKI-I057",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-1383"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "shurikenjutsu-heritage-and-modern-contest-context",
+      "variant": "Historical umbrella and separately named modern qualifier",
+      "sourceRefs": [
+        "shurikenjutsu-heritage-and-modern-contest-context-1",
+        "shurikenjutsu-heritage-and-modern-contest-context-2"
+      ],
+      "scopeBasis": "The heritage association records a historical lineage. A separate organizer advertises modern qualifier dates under its own event name. Completed official results and exact historical-school attribution remain open.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-4dec7e5e1bcf378c",
+      "label": "Gyokushin-ryū Jujutsu",
+      "firstReviewBatch": "WIKI-I050",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-1206"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "gyokushin-jujutsu-attributed-lineage",
+      "variant": "Historical lineage attributed to Mochizuki and Oshima",
+      "sourceRefs": [
+        "gyokushin-jujutsu-attributed-lineage-1",
+        "gyokushin-jujutsu-attributed-lineage-2",
+        "gyokushin-jujutsu-attributed-lineage-3"
+      ],
+      "scopeBasis": "A first-person archive names Oshima and places the training period around 1924 in Mochizuki’s recollection. The later school distinguishes its identity from the historical antecedent. Current continuity and sanctioned competition need separate evidence.",
       "canonicalId": null
     }
   ]
