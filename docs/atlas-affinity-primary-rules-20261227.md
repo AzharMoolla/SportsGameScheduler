@@ -92,3 +92,5 @@ remain open. The inspected World Aquatics document had 602 PDF pages,
 `5a3a748911f21e9ae8b8af98af1a2f374411d1cda8df98909d5a4f4d7b682965`.
 
 The December 28 pass preserves two directional guide uses for readers interested in how a team creates a scoring chance from possession. The Argentine source supports one field-polo jurisdiction. World Aquatics supports the seven-player pool format and its own possession clocks. Current complete British and U.S. field-polo editions remain open. Review each direction before use. [Related-sport record](data/atlas-editorial-affinity.json)
+
+The December 29 editorial review adds two rules-backed guide pairs. Pétanque and New Zealand Indoor Bowls share closest-to-jack scoring with distinct delivery and surfaces. Kabaddi and rugby union pair two ways of defending space and stopping an attack, with the timed raid and the continuing rugby phase clearly described. Each direction has its own reader cue and limit in the evidence ledger. [Related-sport record](data/atlas-editorial-affinity.json)

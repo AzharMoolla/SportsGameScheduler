@@ -300,6 +300,10 @@ These sources are seeded as `source_providers` with `source_type = curated`. The
 
 ## Source Notes
 
+### FIS snow sports
+
+The official FIS developer API documents a single calendar ZIP for selected disciplines and the event list. An HTTP header check on December 29 returned 200, application/zip, and approximately 376 KB. FIS directs integrators to this download and recommends local caching. Its public policy requires written permission for commercial use, including subscription services. Live timing and results have their own access terms. Keep Silbo's scheduled ingestion off until written permission and scope are recorded. One download can be compared with existing event identities by season, sector and codex before any import. [Public API documentation](https://api.fis-ski.com/documentation/public) · [Calendar export](https://api.fis-ski.com/data-feeds/calendar) · [FIS data access policy](https://www.fis-ski.com/inside-fis/document-library/fis-data-access-for-developers)
+
 - ICC official ECAL fixture list: https://icc.ecal.com/
 - Six Nations official ECAL calendar: https://sixnationsrugby.ecal.com/
 - Six Nations article confirming ECAL sync across competitions: https://www.sixnationsrugby.com/en/m6n/news/dont-miss-a-moment-add-fixtures-to-your-calendar
