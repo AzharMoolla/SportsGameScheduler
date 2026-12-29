@@ -404,9 +404,9 @@ edition keys, known provider fixture IDs and named match locators. A repeated
 key can be two references to one game. Check the referenced rows and attach
 verified schedule and viewing evidence to the existing fixture.
 
-At the December 29 checkpoint, the audit read 230 index entries. It verified
-61 explicit edition keys and found zero repetitions among 452 recognized
-fixture keys from 34 receipts. Added namespaces cover named MLB, Hockey Canada,
+At the December 29 checkpoint, the audit read 231 index entries. It verified
+62 explicit edition keys and found zero repetitions among 459 recognized
+fixture keys from 35 receipts. Added namespaces cover named MLB, Hockey Canada,
 LFH, CBV and WNBL fixture IDs and official scheduled IBU race URLs. Other receipts
 still need manual namespace review. Programme IDs, unscoped provider numbers and varying venue or date
 claims need their own evidence. Every unkeyed fixture needs a provider

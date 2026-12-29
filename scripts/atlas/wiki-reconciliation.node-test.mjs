@@ -873,6 +873,31 @@ test('venue comparison never treats a place reference as a reviewed map point', 
   }
   const rosewall = receipt.records.find(venue => venue.key === 'au:sydney:ken-rosewall-arena')
   assert.equal(rosewall.footprintReview.confirmation, 'coordinate_subject_scope_held')
+  const deployed = receipt.records.filter(venue => venue.productionPointEvidence)
+  assert.equal(deployed.length, 2)
+  for (const venue of deployed) {
+    const evidence = venue.productionPointEvidence
+    assert.equal(evidence.publicVenueId, venue.hostedArenaJoin.publicArenaVenueId)
+    assert.equal(evidence.migration, '20261229090600')
+    assert.equal(evidence.latitude, venue.coordinates.latitude)
+    assert.equal(evidence.longitude, venue.coordinates.longitude)
+  }
+})
+
+test('Korfbal Challenge fixture clocks survive mismatched Eyecons catalogue clocks', () => {
+  const receipt = JSON.parse(read('docs/atlas-korfbal-challenge-2026-bundle.json'))
+  assert.equal(receipt.fixtures.length, 9)
+  assert.equal(new Set(receipt.fixtures.map(fixture => fixture.watch.programId)).size, 9)
+  assert.equal(receipt.fixtures.filter(fixture => fixture.sourceMatchUrl).length, 7)
+  assert.equal(receipt.review.territorialRightsConfirmed, 0)
+  assert.ok(receipt.fixtures.every(fixture => !fixture.watch.playbackVerified &&
+    Date.parse(fixture.utcStart) === Date.parse(fixture.localStart)))
+  assert.deepEqual(receipt.fixtures.filter(fixture => fixture.clockHold).map(fixture => [
+    fixture.watch.programId, fixture.utcStart, fixture.watch.programmeLocalStart,
+  ]), [
+    ['8189', '2026-12-29T16:45:00Z', '2026-12-29T17:30:00+01:00'],
+    ['8193', '2026-12-30T18:00:00Z', '2026-12-30T17:30:00+01:00'],
+  ])
 })
 
 test('Dakar replacement edition preserves the official clock and keeps transfer days out of stage counts', () => {

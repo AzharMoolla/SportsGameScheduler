@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "scopeVersion": "wiki-v1",
-  "reviewedAt": "2026-12-28",
+  "reviewedAt": "2026-12-29",
   "stage": "edition_programme_and_territory_research",
   "productionEligible": false,
   "importEligible": false,
@@ -44,7 +44,10 @@
     "photo": "https://commons.wikimedia.org/wiki/File:Rally_Dakar,_en_la_provincia_de_San_Juan.JPG",
     "fiaSportingRegulations": "https://storage-aso.lequipe.fr/ASO/motorSports_ccr/dakar-2027-fia-supplementary-regulations.pdf#page=10",
     "zaPrologueHighlights": "https://wsd.supersport.com/media/ms_schedule.asp?selChan=0&selDate=2027-01-09&selDays=7&selRegion=1&selSport=0&selType=",
-    "zaDstvMotorsport": "https://www.dstv.com/en-za/explore/dstv-channels/"
+    "zaDstvMotorsport": "https://www.dstv.com/en-za/explore/dstv-channels/",
+    "sbsOnDemandDakar": "https://www.sbs.com.au/ondemand/sports-series/dakar-rally-2027/season-2027",
+    "jpDakar": "https://www.jsports.co.jp/motor/dakar/",
+    "ziggoDakar": "https://www.ziggo.nl/entertainment/sport/dakar"
   },
   "nonCompetitionDays": [
     {
@@ -299,10 +302,10 @@
     },
     {
       "market": "AU",
-      "level": "announced_2027_highlights",
+      "level": "dated_domestic_highlights_programmes",
       "offer": "SBS On Demand and SBS",
       "source": "sbs",
-      "note": "Every stage's extended highlights. On Demand mornings and linear SBS later in the afternoon. Exact programme times and replay expiry open.",
+      "note": "15 timed linear highlight and recap programmes. Season catalogued on SBS On Demand with unspecified morning per-programme clock.",
       "playbackVerified": false
     },
     {
@@ -407,8 +410,11 @@
     },
     {
       "market": "JP",
-      "level": "country_evidence_open",
-      "playbackVerified": false
+      "level": "dated_domestic_highlights_programmes",
+      "playbackVerified": false,
+      "offer": "J SPORTS 3 and J SPORTS On Demand",
+      "source": "jpDakar",
+      "note": "14 first-run dated programmes with separate linear and online IDs. Account entitlement and playback remain unverified."
     },
     {
       "market": "KE",
@@ -451,8 +457,11 @@
     },
     {
       "market": "NL",
-      "level": "country_evidence_open",
-      "playbackVerified": false
+      "level": "announced_named_edition_local_carrier",
+      "playbackVerified": false,
+      "offer": "RTL GP on RTL 7 and Videoland, plus Eurosport and HBO with Sport add-on",
+      "source": "ziggoDakar",
+      "note": "Ziggo's 2027 Netherlands guide names RTL 7 and Videoland for the current edition and separately specifies highlights on Eurosport and HBO with its Sport add-on. Exact programme clocks, live race format and playback remain open."
     },
     {
       "market": "NO",
@@ -598,6 +607,440 @@
         "rawStatus": "P",
         "notes": "Schedule itself is region-level; ZA mapping uses DStv South Africa channel 215. Timezone +02:00 normalized on the existing regional-grid convention. Programme explicitly describes highlights, with separate R rows. Package entitlement held.",
         "playbackVerified": false
+      },
+      {
+        "market": "AU",
+        "provider": "SBS",
+        "evidence": "exact dated edition linear programme guide",
+        "format": "Extended highlights",
+        "programmeTimeZone": "Australia/Sydney",
+        "sourceUrls": [
+          "https://www.sbs.com.au/sport/how-to-watch-dakar-rally",
+          "https://www.sbs.com.au/ondemand/sports-series/dakar-rally-2027/season-2027"
+        ],
+        "coverage": "13 stage highlights plus two recaps. SBS On Demand lists the season and announces morning availability.",
+        "programmes": [
+          {
+            "localDate": "2027-01-10",
+            "programmeTitle": "Prologue",
+            "stageRef": "dakar-2027:stage:prologue",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-10T17:00:00+11:00",
+            "programmeEndLocal": "2027-01-10T18:00:00+11:00",
+            "programmeStartUtc": "2027-01-10T06:00:00Z",
+            "programmeEndUtc": "2027-01-10T07:00:00Z"
+          },
+          {
+            "localDate": "2027-01-11",
+            "programmeTitle": "Stage 1",
+            "stageRef": "dakar-2027:stage:01",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-11T17:00:00+11:00",
+            "programmeEndLocal": "2027-01-11T18:00:00+11:00",
+            "programmeStartUtc": "2027-01-11T06:00:00Z",
+            "programmeEndUtc": "2027-01-11T07:00:00Z"
+          },
+          {
+            "localDate": "2027-01-12",
+            "programmeTitle": "Prologue + Stage 1 Recap",
+            "stageRef": null,
+            "kind": "recap",
+            "programmeStartLocal": "2027-01-12T17:00:00+11:00",
+            "programmeEndLocal": "2027-01-12T18:00:00+11:00",
+            "programmeStartUtc": "2027-01-12T06:00:00Z",
+            "programmeEndUtc": "2027-01-12T07:00:00Z"
+          },
+          {
+            "localDate": "2027-01-13",
+            "programmeTitle": "Stage 2",
+            "stageRef": "dakar-2027:stage:02",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-13T17:00:00+11:00",
+            "programmeEndLocal": "2027-01-13T18:00:00+11:00",
+            "programmeStartUtc": "2027-01-13T06:00:00Z",
+            "programmeEndUtc": "2027-01-13T07:00:00Z"
+          },
+          {
+            "localDate": "2027-01-14",
+            "programmeTitle": "Stage 3",
+            "stageRef": "dakar-2027:stage:03",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-14T17:00:00+11:00",
+            "programmeEndLocal": "2027-01-14T18:00:00+11:00",
+            "programmeStartUtc": "2027-01-14T06:00:00Z",
+            "programmeEndUtc": "2027-01-14T07:00:00Z"
+          },
+          {
+            "localDate": "2027-01-15",
+            "programmeTitle": "Stage 4",
+            "stageRef": "dakar-2027:stage:04",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-15T17:00:00+11:00",
+            "programmeEndLocal": "2027-01-15T18:00:00+11:00",
+            "programmeStartUtc": "2027-01-15T06:00:00Z",
+            "programmeEndUtc": "2027-01-15T07:00:00Z"
+          },
+          {
+            "localDate": "2027-01-16",
+            "programmeTitle": "Stage 5",
+            "stageRef": "dakar-2027:stage:05",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-16T17:00:00+11:00",
+            "programmeEndLocal": "2027-01-16T18:00:00+11:00",
+            "programmeStartUtc": "2027-01-16T06:00:00Z",
+            "programmeEndUtc": "2027-01-16T07:00:00Z"
+          },
+          {
+            "localDate": "2027-01-17",
+            "programmeTitle": "Stage 6",
+            "stageRef": "dakar-2027:stage:06",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-17T17:00:00+11:00",
+            "programmeEndLocal": "2027-01-17T18:00:00+11:00",
+            "programmeStartUtc": "2027-01-17T06:00:00Z",
+            "programmeEndUtc": "2027-01-17T07:00:00Z"
+          },
+          {
+            "localDate": "2027-01-18",
+            "programmeTitle": "Week One Recap",
+            "stageRef": null,
+            "kind": "recap",
+            "programmeStartLocal": "2027-01-18T17:00:00+11:00",
+            "programmeEndLocal": "2027-01-18T18:00:00+11:00",
+            "programmeStartUtc": "2027-01-18T06:00:00Z",
+            "programmeEndUtc": "2027-01-18T07:00:00Z"
+          },
+          {
+            "localDate": "2027-01-19",
+            "programmeTitle": "Stage 7",
+            "stageRef": "dakar-2027:stage:07",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-19T17:00:00+11:00",
+            "programmeEndLocal": "2027-01-19T18:00:00+11:00",
+            "programmeStartUtc": "2027-01-19T06:00:00Z",
+            "programmeEndUtc": "2027-01-19T07:00:00Z"
+          },
+          {
+            "localDate": "2027-01-20",
+            "programmeTitle": "Stage 8",
+            "stageRef": "dakar-2027:stage:08",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-20T17:00:00+11:00",
+            "programmeEndLocal": "2027-01-20T18:00:00+11:00",
+            "programmeStartUtc": "2027-01-20T06:00:00Z",
+            "programmeEndUtc": "2027-01-20T07:00:00Z"
+          },
+          {
+            "localDate": "2027-01-21",
+            "programmeTitle": "Stage 9",
+            "stageRef": "dakar-2027:stage:09",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-21T17:00:00+11:00",
+            "programmeEndLocal": "2027-01-21T18:00:00+11:00",
+            "programmeStartUtc": "2027-01-21T06:00:00Z",
+            "programmeEndUtc": "2027-01-21T07:00:00Z"
+          },
+          {
+            "localDate": "2027-01-22",
+            "programmeTitle": "Stage 10",
+            "stageRef": "dakar-2027:stage:10",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-22T17:00:00+11:00",
+            "programmeEndLocal": "2027-01-22T18:00:00+11:00",
+            "programmeStartUtc": "2027-01-22T06:00:00Z",
+            "programmeEndUtc": "2027-01-22T07:00:00Z"
+          },
+          {
+            "localDate": "2027-01-23",
+            "programmeTitle": "Stage 11",
+            "stageRef": "dakar-2027:stage:11",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-23T17:00:00+11:00",
+            "programmeEndLocal": "2027-01-23T18:00:00+11:00",
+            "programmeStartUtc": "2027-01-23T06:00:00Z",
+            "programmeEndUtc": "2027-01-23T07:00:00Z"
+          },
+          {
+            "localDate": "2027-01-24",
+            "programmeTitle": "Stage 12",
+            "stageRef": "dakar-2027:stage:12",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-24T17:00:00+11:00",
+            "programmeEndLocal": "2027-01-24T18:00:00+11:00",
+            "programmeStartUtc": "2027-01-24T06:00:00Z",
+            "programmeEndUtc": "2027-01-24T07:00:00Z"
+          }
+        ],
+        "programmeIds": "No per-programme ID exposed by the dated tabs.",
+        "notes": "All 15 dates have 17:00–18:00 AEDT linear slots. SBS advertises early-morning catch-up with no exact per-item time or assigned replay expiration."
+      },
+      {
+        "market": "JP",
+        "provider": "J SPORTS 3 and J SPORTS On Demand",
+        "evidence": "exact dated first-party linear and online programme listings",
+        "format": "Daily highlights",
+        "programmeTimeZone": "Asia/Tokyo",
+        "sourceUrls": [
+          "https://www.jsports.co.jp/motor/dakar/",
+          "https://www.jsports.co.jp/search/ondemand/?genre=motor&keyword=&op_vold=0&p=1",
+          "https://www.jsports.co.jp/search/ondemand/?genre=motor&keyword=&op_vold=0&p=2"
+        ],
+        "coverage": "14 distinct first-run programmes. 13 stage highlights and a rest-day show.",
+        "programmes": [
+          {
+            "contentDate": "2027-01-09",
+            "stageRef": "dakar-2027:stage:prologue",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-10T00:00:00+09:00",
+            "programmeEndLocal": "2027-01-10T01:00:00+09:00",
+            "programmeStartUtc": "2027-01-09T15:00:00Z",
+            "programmeEndUtc": "2027-01-09T16:00:00Z",
+            "linear": {
+              "channel": "J SPORTS 3",
+              "programmeId": "113602_3316372",
+              "eventCard": "https://www.jsports.co.jp/program_guide/05/06/113602_3316372/"
+            },
+            "scheduledOnline": {
+              "programmeId": "113602-L",
+              "eventCard": "https://jod.jsports.co.jp/p/motor/dakar/113602-L/"
+            }
+          },
+          {
+            "contentDate": "2027-01-10",
+            "stageRef": "dakar-2027:stage:01",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-11T00:00:00+09:00",
+            "programmeEndLocal": "2027-01-11T01:00:00+09:00",
+            "programmeStartUtc": "2027-01-10T15:00:00Z",
+            "programmeEndUtc": "2027-01-10T16:00:00Z",
+            "linear": {
+              "channel": "J SPORTS 3",
+              "programmeId": "113603_3316387",
+              "eventCard": "https://www.jsports.co.jp/program_guide/05/06/113603_3316387/"
+            },
+            "scheduledOnline": {
+              "programmeId": "113603-L",
+              "eventCard": "https://jod.jsports.co.jp/p/motor/dakar/113603-L/"
+            }
+          },
+          {
+            "contentDate": "2027-01-12",
+            "stageRef": "dakar-2027:stage:02",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-13T00:00:00+09:00",
+            "programmeEndLocal": "2027-01-13T01:00:00+09:00",
+            "programmeStartUtc": "2027-01-12T15:00:00Z",
+            "programmeEndUtc": "2027-01-12T16:00:00Z",
+            "linear": {
+              "channel": "J SPORTS 3",
+              "programmeId": "113605_3316425",
+              "eventCard": "https://www.jsports.co.jp/program_guide/05/06/113605_3316425/"
+            },
+            "scheduledOnline": {
+              "programmeId": "113605-L",
+              "eventCard": "https://jod.jsports.co.jp/p/motor/dakar/113605-L/"
+            }
+          },
+          {
+            "contentDate": "2027-01-13",
+            "stageRef": "dakar-2027:stage:03",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-14T00:00:00+09:00",
+            "programmeEndLocal": "2027-01-14T01:00:00+09:00",
+            "programmeStartUtc": "2027-01-13T15:00:00Z",
+            "programmeEndUtc": "2027-01-13T16:00:00Z",
+            "linear": {
+              "channel": "J SPORTS 3",
+              "programmeId": "113606_3316444",
+              "eventCard": "https://www.jsports.co.jp/program_guide/05/06/113606_3316444/"
+            },
+            "scheduledOnline": {
+              "programmeId": "113606-L",
+              "eventCard": "https://jod.jsports.co.jp/p/motor/dakar/113606-L/"
+            }
+          },
+          {
+            "contentDate": "2027-01-14",
+            "stageRef": "dakar-2027:stage:04",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-15T00:00:00+09:00",
+            "programmeEndLocal": "2027-01-15T01:00:00+09:00",
+            "programmeStartUtc": "2027-01-14T15:00:00Z",
+            "programmeEndUtc": "2027-01-14T16:00:00Z",
+            "linear": {
+              "channel": "J SPORTS 3",
+              "programmeId": "113607_3316460",
+              "eventCard": "https://www.jsports.co.jp/program_guide/05/06/113607_3316460/"
+            },
+            "scheduledOnline": {
+              "programmeId": "113607-L",
+              "eventCard": "https://jod.jsports.co.jp/p/motor/dakar/113607-L/"
+            }
+          },
+          {
+            "contentDate": "2027-01-15",
+            "stageRef": "dakar-2027:stage:05",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-16T00:00:00+09:00",
+            "programmeEndLocal": "2027-01-16T01:00:00+09:00",
+            "programmeStartUtc": "2027-01-15T15:00:00Z",
+            "programmeEndUtc": "2027-01-15T16:00:00Z",
+            "linear": {
+              "channel": "J SPORTS 3",
+              "programmeId": "113608_3316477",
+              "eventCard": "https://www.jsports.co.jp/program_guide/05/06/113608_3316477/"
+            },
+            "scheduledOnline": {
+              "programmeId": "113608-L",
+              "eventCard": "https://jod.jsports.co.jp/p/motor/dakar/113608-L/"
+            }
+          },
+          {
+            "contentDate": "2027-01-16",
+            "stageRef": "dakar-2027:stage:06",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-17T00:00:00+09:00",
+            "programmeEndLocal": "2027-01-17T01:00:00+09:00",
+            "programmeStartUtc": "2027-01-16T15:00:00Z",
+            "programmeEndUtc": "2027-01-16T16:00:00Z",
+            "linear": {
+              "channel": "J SPORTS 3",
+              "programmeId": "113609_3316495",
+              "eventCard": "https://www.jsports.co.jp/program_guide/05/06/113609_3316495/"
+            },
+            "scheduledOnline": {
+              "programmeId": "113609-L",
+              "eventCard": "https://jod.jsports.co.jp/p/motor/dakar/113609-L/"
+            }
+          },
+          {
+            "contentDate": "2027-01-17",
+            "stageRef": null,
+            "kind": "rest-day highlights",
+            "programmeStartLocal": "2027-01-18T00:00:00+09:00",
+            "programmeEndLocal": "2027-01-18T01:00:00+09:00",
+            "programmeStartUtc": "2027-01-17T15:00:00Z",
+            "programmeEndUtc": "2027-01-17T16:00:00Z",
+            "linear": {
+              "channel": "J SPORTS 3",
+              "programmeId": "113610_3316513",
+              "eventCard": "https://www.jsports.co.jp/program_guide/05/06/113610_3316513/"
+            },
+            "scheduledOnline": {
+              "programmeId": "113610-L",
+              "eventCard": "https://jod.jsports.co.jp/p/motor/dakar/113610-L/"
+            }
+          },
+          {
+            "contentDate": "2027-01-18",
+            "stageRef": "dakar-2027:stage:07",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-19T00:00:00+09:00",
+            "programmeEndLocal": "2027-01-19T01:00:00+09:00",
+            "programmeStartUtc": "2027-01-18T15:00:00Z",
+            "programmeEndUtc": "2027-01-18T16:00:00Z",
+            "linear": {
+              "channel": "J SPORTS 3",
+              "programmeId": "113611_3316532",
+              "eventCard": "https://www.jsports.co.jp/program_guide/05/06/113611_3316532/"
+            },
+            "scheduledOnline": {
+              "programmeId": "113611-L",
+              "eventCard": "https://jod.jsports.co.jp/p/motor/dakar/113611-L/"
+            }
+          },
+          {
+            "contentDate": "2027-01-19",
+            "stageRef": "dakar-2027:stage:08",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-20T00:00:00+09:00",
+            "programmeEndLocal": "2027-01-20T01:00:00+09:00",
+            "programmeStartUtc": "2027-01-19T15:00:00Z",
+            "programmeEndUtc": "2027-01-19T16:00:00Z",
+            "linear": {
+              "channel": "J SPORTS 3",
+              "programmeId": "113612_3316554",
+              "eventCard": "https://www.jsports.co.jp/program_guide/05/06/113612_3316554/"
+            },
+            "scheduledOnline": {
+              "programmeId": "113612-L",
+              "eventCard": "https://jod.jsports.co.jp/p/motor/dakar/113612-L/"
+            }
+          },
+          {
+            "contentDate": "2027-01-20",
+            "stageRef": "dakar-2027:stage:09",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-21T00:50:00+09:00",
+            "programmeEndLocal": "2027-01-21T01:50:00+09:00",
+            "programmeStartUtc": "2027-01-20T15:50:00Z",
+            "programmeEndUtc": "2027-01-20T16:50:00Z",
+            "linear": {
+              "channel": "J SPORTS 3",
+              "programmeId": "113613_3316577",
+              "eventCard": "https://www.jsports.co.jp/program_guide/05/06/113613_3316577/"
+            },
+            "scheduledOnline": {
+              "programmeId": "113613-L",
+              "eventCard": "https://jod.jsports.co.jp/p/motor/dakar/113613-L/"
+            }
+          },
+          {
+            "contentDate": "2027-01-21",
+            "stageRef": "dakar-2027:stage:10",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-22T00:00:00+09:00",
+            "programmeEndLocal": "2027-01-22T01:00:00+09:00",
+            "programmeStartUtc": "2027-01-21T15:00:00Z",
+            "programmeEndUtc": "2027-01-21T16:00:00Z",
+            "linear": {
+              "channel": "J SPORTS 3",
+              "programmeId": "113614_3316602",
+              "eventCard": "https://www.jsports.co.jp/program_guide/05/06/113614_3316602/"
+            },
+            "scheduledOnline": {
+              "programmeId": "113614-L",
+              "eventCard": "https://jod.jsports.co.jp/p/motor/dakar/113614-L/"
+            }
+          },
+          {
+            "contentDate": "2027-01-22",
+            "stageRef": "dakar-2027:stage:11",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-23T00:00:00+09:00",
+            "programmeEndLocal": "2027-01-23T01:00:00+09:00",
+            "programmeStartUtc": "2027-01-22T15:00:00Z",
+            "programmeEndUtc": "2027-01-22T16:00:00Z",
+            "linear": {
+              "channel": "J SPORTS 3",
+              "programmeId": "113615_3316620",
+              "eventCard": "https://www.jsports.co.jp/program_guide/05/06/113615_3316620/"
+            },
+            "scheduledOnline": {
+              "programmeId": "113615-L",
+              "eventCard": "https://jod.jsports.co.jp/p/motor/dakar/113615-L/"
+            }
+          },
+          {
+            "contentDate": "2027-01-23",
+            "stageRef": "dakar-2027:stage:12",
+            "kind": "stage highlights",
+            "programmeStartLocal": "2027-01-24T00:00:00+09:00",
+            "programmeEndLocal": "2027-01-24T01:00:00+09:00",
+            "programmeStartUtc": "2027-01-23T15:00:00Z",
+            "programmeEndUtc": "2027-01-23T16:00:00Z",
+            "linear": {
+              "channel": "J SPORTS 3",
+              "programmeId": "113616_3316636",
+              "eventCard": "https://www.jsports.co.jp/program_guide/05/06/113616_3316636/"
+            },
+            "scheduledOnline": {
+              "programmeId": "113616-L",
+              "eventCard": "https://jod.jsports.co.jp/p/motor/dakar/113616-L/"
+            }
+          }
+        ],
+        "notes": "All selected linear event pages were matched to their edition and schedule. The provider search catalogue supplies scheduled online cards with the same clocks. Two anonymous direct player requests returned HTTP 403. Account eligibility, playback, and any separate archival time remain open. The older Loule label on J SPORTS is retained only as provenance. Organizer Portimao controls the prologue and stage 1."
       }
     ],
     "localizedProviderDestinations": [
