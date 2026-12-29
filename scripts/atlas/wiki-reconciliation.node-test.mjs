@@ -847,6 +847,13 @@ test('January ice hockey and handball preserve exact fixture identity and blacko
   assert.ok(handball.openingFixtures.every(game => Date.parse(game.startsLocal) === Date.parse(game.startsUtc)))
   const opener = handball.openingFixtures.find(game => game.nativeId === '307513')
   assert.equal(opener.startsLocal, '2027-01-13T17:30:00+01:00')
+  const preliminary = [...handball.openingFixtures, ...handball.linkedLaterFixtures]
+  assert.equal(preliminary.length, 48)
+  assert.ok(preliminary.every(game => Date.parse(game.startsLocal) === Date.parse(game.startsUtc)))
+  for (const group of 'ABCDEFGH') assert.equal(preliminary.filter(game => game.group === group).length, 6)
+  assert.equal(handball.bracketSchedule.length, 64)
+  assert.equal(new Set([...preliminary, ...handball.bracketSchedule].map(game => game.nativeId)).size, 112)
+  assert.ok(handball.bracketSchedule.every(game => game.startsLocal === null && game.startsUtc === null && game.startPrecision === 'date_only'))
   assert.equal(handball.productionEligible, false)
 })
 
