@@ -47,7 +47,8 @@
     "zaDstvMotorsport": "https://www.dstv.com/en-za/explore/dstv-channels/",
     "sbsOnDemandDakar": "https://www.sbs.com.au/ondemand/sports-series/dakar-rally-2027/season-2027",
     "jpDakar": "https://www.jsports.co.jp/motor/dakar/",
-    "ziggoDakar": "https://www.ziggo.nl/entertainment/sport/dakar"
+    "ziggoDakar": "https://www.ziggo.nl/entertainment/sport/dakar",
+    "superZaSchedule": "https://supersport.com/apix/guide/v6/tvguide?countryCode=za&startDateTime=2027-01-09&endDateTime=2027-01-17&removeCompletedEvents=true"
   },
   "nonCompetitionDays": [
     {
@@ -521,10 +522,10 @@
     },
     {
       "market": "ZA",
-      "level": "dated_prologue_highlights_only",
-      "offer": "SuperSport",
-      "source": "super",
-      "note": "Southern Africa schedule lists the prologue highlight programme. DStv South Africa channel 215 is the local carrier route. Exact package and live race coverage remain open.",
+      "level": "dated_stage_highlights_premiere_schedule",
+      "offer": "SuperSport Motorsport / DStv Premium",
+      "source": "superZaSchedule",
+      "note": "14 dated SuperSport highlights premieres, including the January 17 rest-day show. The opening prologue and Stage 1 clocks and channel are independently verified in the ZA-specific provider guide.",
       "playbackVerified": false
     }
   ],
@@ -1169,12 +1170,14 @@
           "SuperSport",
           "DStv"
         ],
-        "status": "current-editorial-motorsport-schedule-does-not-reach-rally",
+        "status": "whole_stage_live_and_digital_access_open",
         "sourceUrls": [
           "https://supersport.com/motorsport/news/9ab7007f-19a9-4793-968f-31a4844cd7d8/dakar-rally-moved-to-portugal-and-morocco-following-houthi-attacks-in-gulf",
-          "https://wsd.supersport.com/media/ms_schedule.asp"
+          "https://wsd.supersport.com/media/ms_schedule.asp",
+          "https://supersport.com/apix/guide/v6/tvguide?countryCode=za&startDateTime=2027-01-09&endDateTime=2027-01-17&removeCompletedEvents=true",
+          "https://www.dstv.com/en-za/news/149042/complete-guide-to-new-dstv-packages/"
         ],
-        "notes": "Public SuperSport schedule snapshot reached December 29 only. Treat route reporting and December archival highlights as editorial, not January carriage."
+        "notes": "Current South Africa highlight premieres and selected repeats are recorded separately. Whole-stage live coverage, a per-stage digital archive and playback remain unverified."
       },
       {
         "market": "NG",
@@ -1480,5 +1483,307 @@
       "searchPhrases": 17,
       "elapsedSeconds": 122
     }
+  },
+  "southAfricaHighlights2027": {
+    "id": "dakar-2027-za-supersport-highlights",
+    "editionId": "rally-raid:dakar:2027",
+    "market": "ZA",
+    "provider": "SuperSport on DStv",
+    "researchDate": "2026-12-29",
+    "researchOnly": true,
+    "publicationEligible": false,
+    "playbackVerified": false,
+    "sources": {
+      "southernAfricaFirstWeek": "https://wsd.supersport.com/media/ms_schedule.asp?selChan=0&selDate=2027-01-09&selDays=7&selRegion=1&selSport=0&selType=",
+      "southernAfricaSecondWeek": "https://wsd.supersport.com/media/ms_schedule.asp?selChan=0&selDate=2027-01-16&selDays=8&selRegion=1&selSport=0&selType=",
+      "southernAfricaClosingCheck": "https://wsd.supersport.com/media/ms_schedule.asp?selChan=0&selDate=2027-01-23&selDays=2&selRegion=1&selSport=0&selType=",
+      "southAfricaGuide": "https://supersport.com/apix/guide/v6/tvguide?countryCode=za&startDateTime=2027-01-09&endDateTime=2027-01-17&removeCompletedEvents=true",
+      "dstvChannelLineup": "https://www.dstv.com/en-za/explore/dstv-channels/",
+      "dstvPackageAnnouncement": "https://www.dstv.com/en-za/news/149042/complete-guide-to-new-dstv-packages/"
+    },
+    "marketEvidence": "The regional schedule selector explicitly says Southern Africa. In the South Africa-specific guide, the opening slots match and show channel 215. DStv South Africa independently identifies channel 215 and names Dakar in Premium, supporting the ZA join. No other territory is inferred from the region.",
+    "packageEvidence": {
+      "package": "DStv Premium",
+      "source": "https://www.dstv.com/en-za/news/149042/complete-guide-to-new-dstv-packages/",
+      "providerGuideTag": "DSTV_NOW",
+      "scope": "Current distributor package statement and guide metadata. Account entitlement and streaming playback were not tested."
+    },
+    "clockEvidence": "Southern Africa programme text uses local South Africa clocks. The country-specific API explicitly supplies utcStart and utcEnd, and the confirmed opening pairs establish SAST (+02:00) for the text guide's clock conversion. The API fields named start and end contain local clock digits with a Z suffix.",
+    "channel": {
+      "name": "SuperSport Motorsport",
+      "number": 215,
+      "guideCode": "E30",
+      "guideChannelId": "48678ec9-6003-498b-9896-8cd65c227569"
+    },
+    "additionalRepeatChannel": {
+      "name": "SuperSport Grandstand",
+      "number": 201,
+      "guideCode": "SH4",
+      "guideChannelId": "7cfb679a-8dfe-417e-95af-60e6fb0d490c"
+    },
+    "premiereCount": 14,
+    "competitiveStageHighlightsCount": 13,
+    "premiere": [
+      {
+        "episode": "Prologue",
+        "stageRef": "dakar-2027:stage:prologue",
+        "role": "stage_highlights_premiere",
+        "localStart": "2027-01-09T22:00:00+02:00",
+        "localEnd": "2027-01-09T23:00:00+02:00",
+        "utcStart": "2027-01-09T20:00:00Z",
+        "utcEnd": "2027-01-09T21:00:00Z",
+        "source": "southernAfricaFirstWeek",
+        "southAfricaGuideCorroboration": {
+          "source": "southAfricaGuide",
+          "programmeTitle": "Dakar HL '27: Prologue",
+          "isLive": false,
+          "rawStart": "2027-01-09T22:00:00.000Z",
+          "rawEnd": "2027-01-09T23:00:00.000Z"
+        }
+      },
+      {
+        "episode": "Stage 1",
+        "stageRef": "dakar-2027:stage:01",
+        "role": "stage_highlights_premiere",
+        "localStart": "2027-01-10T22:00:00+02:00",
+        "localEnd": "2027-01-10T23:00:00+02:00",
+        "utcStart": "2027-01-10T20:00:00Z",
+        "utcEnd": "2027-01-10T21:00:00Z",
+        "source": "southernAfricaFirstWeek",
+        "southAfricaGuideCorroboration": {
+          "source": "southAfricaGuide",
+          "programmeTitle": "Dakar HL '27: Stage 1",
+          "isLive": false,
+          "rawStart": "2027-01-10T22:00:00.000Z",
+          "rawEnd": "2027-01-10T23:00:00.000Z"
+        }
+      },
+      {
+        "episode": "Stage 2",
+        "stageRef": "dakar-2027:stage:02",
+        "role": "stage_highlights_premiere",
+        "localStart": "2027-01-12T22:00:00+02:00",
+        "localEnd": "2027-01-12T23:00:00+02:00",
+        "utcStart": "2027-01-12T20:00:00Z",
+        "utcEnd": "2027-01-12T21:00:00Z",
+        "source": "southernAfricaFirstWeek"
+      },
+      {
+        "episode": "Stage 3",
+        "stageRef": "dakar-2027:stage:03",
+        "role": "stage_highlights_premiere",
+        "localStart": "2027-01-13T22:00:00+02:00",
+        "localEnd": "2027-01-13T23:00:00+02:00",
+        "utcStart": "2027-01-13T20:00:00Z",
+        "utcEnd": "2027-01-13T21:00:00Z",
+        "source": "southernAfricaFirstWeek"
+      },
+      {
+        "episode": "Stage 4",
+        "stageRef": "dakar-2027:stage:04",
+        "role": "stage_highlights_premiere",
+        "localStart": "2027-01-14T22:00:00+02:00",
+        "localEnd": "2027-01-14T23:00:00+02:00",
+        "utcStart": "2027-01-14T20:00:00Z",
+        "utcEnd": "2027-01-14T21:00:00Z",
+        "source": "southernAfricaFirstWeek"
+      },
+      {
+        "episode": "Stage 5",
+        "stageRef": "dakar-2027:stage:05",
+        "role": "stage_highlights_premiere",
+        "localStart": "2027-01-15T22:00:00+02:00",
+        "localEnd": "2027-01-15T23:00:00+02:00",
+        "utcStart": "2027-01-15T20:00:00Z",
+        "utcEnd": "2027-01-15T21:00:00Z",
+        "source": "southernAfricaFirstWeek"
+      },
+      {
+        "episode": "Stage 6",
+        "stageRef": "dakar-2027:stage:06",
+        "role": "stage_highlights_premiere",
+        "localStart": "2027-01-16T22:00:00+02:00",
+        "localEnd": "2027-01-16T23:00:00+02:00",
+        "utcStart": "2027-01-16T20:00:00Z",
+        "utcEnd": "2027-01-16T21:00:00Z",
+        "source": "southernAfricaSecondWeek"
+      },
+      {
+        "episode": "Rest Day",
+        "stageRef": null,
+        "role": "rest_day_highlights_premiere",
+        "localStart": "2027-01-17T22:00:00+02:00",
+        "localEnd": "2027-01-17T23:00:00+02:00",
+        "utcStart": "2027-01-17T20:00:00Z",
+        "utcEnd": "2027-01-17T21:00:00Z",
+        "source": "southernAfricaSecondWeek"
+      },
+      {
+        "episode": "Stage 7",
+        "stageRef": "dakar-2027:stage:07",
+        "role": "stage_highlights_premiere",
+        "localStart": "2027-01-18T22:00:00+02:00",
+        "localEnd": "2027-01-18T23:00:00+02:00",
+        "utcStart": "2027-01-18T20:00:00Z",
+        "utcEnd": "2027-01-18T21:00:00Z",
+        "source": "southernAfricaSecondWeek"
+      },
+      {
+        "episode": "Stage 8",
+        "stageRef": "dakar-2027:stage:08",
+        "role": "stage_highlights_premiere",
+        "localStart": "2027-01-19T22:00:00+02:00",
+        "localEnd": "2027-01-19T23:00:00+02:00",
+        "utcStart": "2027-01-19T20:00:00Z",
+        "utcEnd": "2027-01-19T21:00:00Z",
+        "source": "southernAfricaSecondWeek"
+      },
+      {
+        "episode": "Stage 9",
+        "stageRef": "dakar-2027:stage:09",
+        "role": "stage_highlights_premiere",
+        "localStart": "2027-01-20T22:00:00+02:00",
+        "localEnd": "2027-01-20T23:00:00+02:00",
+        "utcStart": "2027-01-20T20:00:00Z",
+        "utcEnd": "2027-01-20T21:00:00Z",
+        "source": "southernAfricaSecondWeek"
+      },
+      {
+        "episode": "Stage 10",
+        "stageRef": "dakar-2027:stage:10",
+        "role": "stage_highlights_premiere",
+        "localStart": "2027-01-21T22:00:00+02:00",
+        "localEnd": "2027-01-21T23:00:00+02:00",
+        "utcStart": "2027-01-21T20:00:00Z",
+        "utcEnd": "2027-01-21T21:00:00Z",
+        "source": "southernAfricaSecondWeek"
+      },
+      {
+        "episode": "Stage 11",
+        "stageRef": "dakar-2027:stage:11",
+        "role": "stage_highlights_premiere",
+        "localStart": "2027-01-22T22:00:00+02:00",
+        "localEnd": "2027-01-22T23:00:00+02:00",
+        "utcStart": "2027-01-22T20:00:00Z",
+        "utcEnd": "2027-01-22T21:00:00Z",
+        "source": "southernAfricaSecondWeek"
+      },
+      {
+        "episode": "Stage 12",
+        "stageRef": "dakar-2027:stage:12",
+        "role": "stage_highlights_premiere",
+        "localStart": "2027-01-23T22:00:00+02:00",
+        "localEnd": "2027-01-23T23:00:00+02:00",
+        "utcStart": "2027-01-23T20:00:00Z",
+        "utcEnd": "2027-01-23T21:00:00Z",
+        "source": "southernAfricaSecondWeek"
+      }
+    ],
+    "selectedRepeats": [
+      {
+        "stageRef": "dakar-2027:stage:prologue",
+        "channelNumber": 201,
+        "role": "scheduled_linear_repeat",
+        "programmeTitle": "Dakar HL '27: Prologue",
+        "localStart": "2027-01-10T01:00:00+02:00",
+        "localEnd": "2027-01-10T02:00:00+02:00",
+        "utcStart": "2027-01-09T23:00:00Z",
+        "utcEnd": "2027-01-10T00:00:00Z",
+        "source": "southAfricaGuide"
+      },
+      {
+        "stageRef": "dakar-2027:stage:prologue",
+        "channelNumber": 215,
+        "role": "scheduled_linear_repeat",
+        "programmeTitle": "Dakar HL '27: Prologue",
+        "localStart": "2027-01-10T02:00:00+02:00",
+        "localEnd": "2027-01-10T03:00:00+02:00",
+        "utcStart": "2027-01-10T00:00:00Z",
+        "utcEnd": "2027-01-10T01:00:00Z",
+        "source": "southAfricaGuide"
+      },
+      {
+        "stageRef": "dakar-2027:stage:prologue",
+        "channelNumber": 215,
+        "role": "scheduled_linear_repeat",
+        "programmeTitle": "Dakar HL '27: Prologue",
+        "localStart": "2027-01-10T06:00:00+02:00",
+        "localEnd": "2027-01-10T07:00:00+02:00",
+        "utcStart": "2027-01-10T04:00:00Z",
+        "utcEnd": "2027-01-10T05:00:00Z",
+        "source": "southAfricaGuide"
+      },
+      {
+        "stageRef": "dakar-2027:stage:prologue",
+        "channelNumber": 215,
+        "role": "scheduled_linear_repeat",
+        "programmeTitle": "Dakar HL '27: Prologue",
+        "localStart": "2027-01-10T11:00:00+02:00",
+        "localEnd": "2027-01-10T12:00:00+02:00",
+        "utcStart": "2027-01-10T09:00:00Z",
+        "utcEnd": "2027-01-10T10:00:00Z",
+        "source": "southAfricaGuide"
+      },
+      {
+        "stageRef": "dakar-2027:stage:prologue",
+        "channelNumber": 215,
+        "role": "scheduled_linear_repeat",
+        "programmeTitle": "Dakar HL '27: Prologue",
+        "localStart": "2027-01-10T16:00:00+02:00",
+        "localEnd": "2027-01-10T17:00:00+02:00",
+        "utcStart": "2027-01-10T14:00:00Z",
+        "utcEnd": "2027-01-10T15:00:00Z",
+        "source": "southAfricaGuide"
+      },
+      {
+        "stageRef": "dakar-2027:stage:prologue",
+        "channelNumber": 215,
+        "role": "scheduled_linear_repeat",
+        "programmeTitle": "Dakar HL '27: Prologue",
+        "localStart": "2027-01-10T20:00:00+02:00",
+        "localEnd": "2027-01-10T21:00:00+02:00",
+        "utcStart": "2027-01-10T18:00:00Z",
+        "utcEnd": "2027-01-10T19:00:00Z",
+        "source": "southAfricaGuide"
+      },
+      {
+        "stageRef": "dakar-2027:stage:01",
+        "channelNumber": 215,
+        "role": "scheduled_linear_repeat",
+        "programmeTitle": "Dakar HL: Stage 1",
+        "localStart": "2027-01-11T01:00:00+02:00",
+        "localEnd": "2027-01-11T02:00:00+02:00",
+        "utcStart": "2027-01-10T23:00:00Z",
+        "utcEnd": "2027-01-11T00:00:00Z",
+        "source": "southernAfricaFirstWeek"
+      },
+      {
+        "stageRef": "dakar-2027:stage:12",
+        "channelNumber": 215,
+        "role": "scheduled_linear_repeat",
+        "programmeTitle": "Dakar HL: Stage 12",
+        "localStart": "2027-01-24T06:00:00+02:00",
+        "localEnd": "2027-01-24T07:00:00+02:00",
+        "utcStart": "2027-01-24T04:00:00Z",
+        "utcEnd": "2027-01-24T05:00:00Z",
+        "source": "southernAfricaClosingCheck"
+      }
+    ],
+    "sourceConflicts": [
+      {
+        "source": "https://supersport.com/apix/guide/v6/tvguide?countryCode=za&startDateTime=2027-01-09&endDateTime=2027-01-17&removeCompletedEvents=true",
+        "scope": "2027 prologue and Stage 1 synopsis",
+        "note": "The current edition titles and dated highlight rows align with the organizer. The provider synopsis recycles Saudi Arabia/Yanbu; organizer Portimão and Morocco control route facts."
+      },
+      {
+        "source": "https://supersport.com/apix/guide/v6/tvguide?countryCode=za&startDateTime=2027-01-09&endDateTime=2027-01-17&removeCompletedEvents=true",
+        "scope": "January 9 21:00 SAST generic Dakar Event",
+        "note": "The ZA-specific guide titles this Dakar HL '26: Event. Excluded from the 2027 coverage, even though the plain text grid omits the year."
+      }
+    ],
+    "scopeGuard": "January 11 is a transfer day with Stage 1 repeats. January 17 rest-day highlights have no stage reference. No exact programme ID is exposed in these guides. Channel identifiers identify stations. Highlights and repeats describe television scheduling and do not establish timed-section starts, whole-stage live video or on-demand playback.",
+    "timeZone": "Africa/Johannesburg",
+    "guideLegend": "P identifies a premiere in the text schedule. R identifies a scheduled repeat. No individual public programme ID is exposed.",
+    "commonPremiereTitle": "Dakar HL"
   }
 }
