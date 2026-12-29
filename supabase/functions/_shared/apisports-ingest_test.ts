@@ -3,7 +3,7 @@ import { ingestApiSportsGames } from './apisports-ingest.ts'
 const cases = [
   {name:'unchanged observation refreshes only the check time', checked:'2026-12-12T22:00:00Z', status:'scheduled', short:'NS', official:false, changes:false},
   {name:'new provider final is sent as a partial result change', checked:'2026-12-12T22:00:00Z', status:'scheduled', short:'FT', official:false, changes:true},
-  {name:'older cached final cannot overwrite a more recent status', checked:'2026-12-12T23:30:00Z', status:'scheduled', short:'FT', official:false, changes:false},
+  {name:'older cached final cannot overwrite a more recent status', checked:'2026-12-12T23:30:00Z', status:'scheduled', short:'FT', official:false, changes:false, cached:true},
   {name:'late live period cannot reopen a finished event', checked:'2026-12-12T22:00:00Z', status:'finished', short:'OT', official:false, changes:false},
   {name:'provider final cannot replace an official result', checked:'2026-12-12T22:00:00Z', status:'finished', short:'AP', official:true, changes:false},
   {name:'a known rescheduled fixture outside the date window keeps its identity', checked:'2026-12-12T22:00:00Z', status:'scheduled', short:'NS', official:false, changes:false, outOfWindow:true, retimed:true},
@@ -36,22 +36,41 @@ for (const sample of cases) Deno.test(sample.name,async()=>{
     return builder
   }} as unknown as Parameters<typeof ingestApiSportsGames>[0]
   const observation=sample.retimed&&sample.short==='FT'?'2026-12-13T14:00:00.000Z':'2026-12-12T23:00:00.000Z'
-  const result=await ingestApiSportsGames(db,'basketball','basketball','2026-12-13',[raw],observation)
+  const result=await ingestApiSportsGames(db,'basketball','basketball','2026-12-13',[raw],observation,sample.cached?'cached':'staged')
   const freshness=writes.find(w=>w.table==='events'&&w.operation==='update')
   if(!sample.outOfWindow && freshness?.payload.last_checked_at!==observation) throw new Error('In-window checks must use the actual observation time')
   if(projection.length!==1 || projection[0].includes('*') || !projection[0].includes('result:metadata->result')) throw new Error('Candidate read returned extra metadata')
   if(writes.some(w=>w.table==='events'&&w.operation==='upsert')) throw new Error('An existing event was sent as a full row')
+  const sourceWrites = writes.filter(write => write.table === 'provider_event_sources')
+  const sourceAttachments = calls.filter(call => call.name === 'attach_apisports_staged_fixture_sources')
+  if (sample.cached) {
+    const replayed = sourceWrites[0]?.payload as unknown as Array<Record<string, unknown>> | undefined
+    if (sourceWrites.length !== 1 || replayed?.[0]?.raw_payload !== raw || sourceAttachments.length) {
+      throw new Error('Cached replay must preserve the source payload')
+    }
+  } else if (sample.outOfWindow) {
+    if (sourceWrites.length || sourceAttachments.length) throw new Error('Existing out-of-window sources use the retiming path')
+  } else {
+    const args = sourceAttachments[0]?.args
+    const sources = args?.p_sources as Array<Record<string, unknown>> | undefined
+    if (sourceWrites.length || sourceAttachments.length !== 1 || args?.p_observed_at !== observation
+        || sources?.[0]?.external_id !== 'basketball:1' || sources[0].event_id !== 'existing'
+        || 'raw_payload' in sources[0]) {
+      throw new Error('Staged attachment must send only canonical identity and source fields')
+    }
+  }
+  const fixtureCalls = calls.filter(call => call.name !== 'attach_apisports_staged_fixture_sources')
   const expectedChanges=Number(sample.changes||sample.retimed||false)
-  if(result.updated!==expectedChanges || calls.length!==expectedChanges) throw new Error('Unexpected fixture change')
+  if(result.updated!==expectedChanges || fixtureCalls.length!==expectedChanges) throw new Error('Unexpected fixture change')
   if(sample.changes){
-    const [call]=calls
+    const [call]=fixtureCalls
     const p=call.args.p_observations as Array<Record<string,unknown>>
     const keys=Object.keys(p[0]).sort().join(',')
     if(call.name!=='apply_apisports_result_observations' || call.args.p_observed_at!==observation || keys!=='event_id,result,status'
         || p[0].event_id!=='existing' || p[0].status!=='finished')throw new Error('Incorrect partial result payload')
   }
   if(sample.retimed){
-    const [call]=calls
+    const [call]=fixtureCalls
     const [patch]=call.args.p_observations as Array<Record<string,unknown>>
     if(call.name!=='apply_apisports_fixture_time_observations' || call.args.p_observed_at!==observation
       || patch.event_id!=='existing' || patch.provider_id!=='basketball:1' || patch.league_id!=='league'

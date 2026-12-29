@@ -39,7 +39,7 @@ Deno.serve(async req => {
         const observations=(data??[]).map(row=>Date.parse(row.last_seen_at))
         if(observations.some(stamp=>!Number.isFinite(stamp))) throw new Error('Cached sources lack observation times')
         const observedAt=observations.length ? new Date(Math.min(...observations)).toISOString() : new Date().toISOString()
-        const counts=await ingestApiSportsGames(db,endpoint,sport,date,(data??[]).map(row=>row.raw_payload),observedAt)
+        const counts=await ingestApiSportsGames(db,endpoint,sport,date,(data??[]).map(row=>row.raw_payload),observedAt,'cached')
         output.push({endpoint,date,status:'cached_success',...counts})
         continue
       }
@@ -65,6 +65,7 @@ Deno.serve(async req => {
         }
         const rows=Array.isArray(json.response)?json.response:[]
         if(body.sample){output.push({endpoint,date,records:rows.length,example:rows[0]??null});continue}
+        const observedAt=new Date().toISOString()
         const sources=rows.flatMap((raw:Record<string,unknown>)=>{
           const game=(raw.game??raw) as Record<string,unknown>
           if(game.id==null) return []
@@ -78,13 +79,13 @@ Deno.serve(async req => {
           const league=raw.league as {id?:number}|undefined
           return [{provider_key:'apisports',external_id:`${endpoint}:${game.id}`,sport_key:sport,
             provider_league_id:league?.id==null?null:`${endpoint}:${league.id}`,normalized_title:normalizeText(title),
-            starts_at:stamp,raw_payload:raw,metadata:{endpoint,queried_date:date},last_seen_at:new Date().toISOString()}]
+            starts_at:stamp,raw_payload:raw,metadata:{endpoint,queried_date:date},last_seen_at:observedAt}]
         })
         if(sources.length){
           const {error}=await db.from('provider_event_sources').upsert(sources,{onConflict:'provider_key,external_id'})
           if(error) throw error
         }
-        const counts=await ingestApiSportsGames(db,endpoint,sport,date,rows)
+        const counts=await ingestApiSportsGames(db,endpoint,sport,date,rows,observedAt,'staged')
         const {error}=await db.from('provider_sync_runs').insert({provider_key:'apisports',sport_key:sport,
           status:'success',fetched_count:rows.length,changed_count:counts.created+counts.updated,started_at:started,finished_at:new Date().toISOString()})
         if(error) throw error

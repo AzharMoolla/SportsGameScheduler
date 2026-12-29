@@ -3,7 +3,15 @@ import { normalizeApiSportsGame, sameApiSportsResult, apiSportsResultMetadata } 
 import { normalizeText } from './provider-reconcile.ts'
 import { canonicalLeagueId } from './league-identity.ts'
 
-export async function ingestApiSportsGames(db:SupabaseClient,endpoint:string,sportKey:string,date:string,raw:Record<string,unknown>[],observedAt=new Date().toISOString()) {
+export async function ingestApiSportsGames(
+  db: SupabaseClient,
+  endpoint: string,
+  sportKey: string,
+  date: string,
+  raw: Record<string, unknown>[],
+  observedAt: string,
+  sourceMode: 'staged' | 'cached',
+) {
   if(!Number.isFinite(Date.parse(observedAt))) throw new Error('Invalid source observation time')
   // MMA records remain source evidence until card grouping/order has been verified.
   if(endpoint==='mma') return {created:0,updated:0,linked:0,staged:raw.length}
@@ -109,10 +117,28 @@ export async function ingestApiSportsGames(db:SupabaseClient,endpoint:string,spo
   if(participants.length) check(await db.from('event_competitors').upsert(participants,{onConflict:'event_id,competitor_id'}))
   if(links.length) check(await db.from('event_external_ids').upsert(links,{onConflict:'provider_key,external_id'}))
   const byIdentity=new Map(links.map(row=>[row.external_id,row.event_id]))
-  const sourceUpdates=games.filter(game=>byIdentity.has(game.id)).map(game=>({provider_key:'apisports',external_id:game.id,
-    event_id:byIdentity.get(game.id),sport_key:sportKey,provider_league_id:game.league.id,normalized_title:normalizeText(game.title),
-    starts_at:game.startsAt,status:game.status,raw_payload:raw.find(row=>normalizeApiSportsGame(endpoint,row)?.id===game.id)??{},
-    metadata:{endpoint,queried_date:date},last_seen_at:observedAt}))
-  if(sourceUpdates.length) check(await db.from('provider_event_sources').upsert(sourceUpdates,{onConflict:'provider_key,external_id'}))
+  const sourceUpdates = games.filter(game => byIdentity.has(game.id)).map(game => ({
+    external_id: game.id,
+    event_id: byIdentity.get(game.id),
+    provider_league_id: game.league.id,
+    normalized_title: normalizeText(game.title),
+    starts_at: game.startsAt,
+    status: game.status,
+  }))
+  if (sourceMode === 'staged') {
+    for (let offset = 0; offset < sourceUpdates.length; offset += 1000) {
+      check(await db.rpc('attach_apisports_staged_fixture_sources', {
+        p_observed_at: observedAt,
+        p_sources: sourceUpdates.slice(offset, offset + 1000),
+      }))
+    }
+  } else if (sourceUpdates.length) {
+    const replayedSources = sourceUpdates.map(source => ({
+      ...source, provider_key: 'apisports', sport_key: sportKey,
+      raw_payload: raw.find(row => normalizeApiSportsGame(endpoint, row)?.id === source.external_id) ?? {},
+      metadata: { endpoint, queried_date: date }, last_seen_at: observedAt,
+    }))
+    check(await db.from('provider_event_sources').upsert(replayedSources, { onConflict: 'provider_key,external_id' }))
+  }
   return {created:newEvents.length,updated:updated+retimed,linked,staged:raw.length-games.length}
 }
