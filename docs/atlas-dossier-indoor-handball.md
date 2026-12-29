@@ -1,6 +1,6 @@
 # Indoor handball research dossier
 
-Reviewed 27 December 2026. **Indoor handball** is admitted candidate
+Reviewed 29 December 2026. **Indoor handball** is admitted candidate
 `WIKI-8f3fdc8081bc49b8`, with archive subject `SP-0056`, existing
 route `handball` and frozen occurrences `WIKI-OCC-0812` and
 `WIKI-OCC-2463`, under `WIKI-I035`. Attach to pack `WIKI-D163`.
@@ -42,6 +42,29 @@ replay remain open wherever a row gives only an edition lead.
 | PL | EHF names Eurosport and TVP for the edition. Exact final allocation and replay remain open. |
 | PT | [RTP Play](https://www.rtp.pt/play/p16278/e906188/andebol-ehf-campeonato-da-europa-de-andebol-masculino) lists Denmark versus Germany as the exact final. |
 | AE AR AU BE BR CA CN EG GB GH ID IE IN IT JP KE KR LU MA MX NG NL NZ QA RU SA TR US ZA | No local rights or current exact replay were verified. The [EHFTV final-weekend offer](https://ehfeuro.eurohandball.com/women/2024/news/en/where-to-watch-the-mens-ehf-euro-2026-final-weekend/) had potential territorial restrictions. |
+
+## 2027 Men's IHF World Championship viewing
+
+The championship runs January 13–31 in Germany under IHF edition
+263667. The [edition receipt](atlas-ihf-mens-world-championship-2027-bundle.json)
+links fixtures to country-specific evidence. The times below are scheduled
+throw-offs.
+
+| Market | Verified scope |
+| --- | --- |
+| HR | RTL Hrvatska names RTL and Voyo for the edition. Its announcement gives Croatia–Chile (307539) on January 14 at 20:30 CET in Munich. Voyo has a tournament page and requires a subscription. Exact programme, broadcast start and playback remain open. [RTL rights and fixture](https://www.rtl.hr/tv-emisije/vrijeme-je-za-rukomet/rukomet-ostaje-doma-rtl-hrvatska-osigurala-ekskluzivna-prava-za-svjetska-rukometna-prvenstva-do-2031.html), [Voyo tournament](https://voyo.rtl.hr/sport/svjetsko-rukometno-prvenstvo-2027), [Subscription terms](https://voyo.rtl.hr/sadrzaji/faq) |
+| NO | The Norwegian federation assigns Norway–Qatar on January 14 (307563) and Sweden–Norway on January 18 (307571) to TV3 and Viaplay, and Norway–Greece on January 16 (307567) to TV 2 and Play. All three are scheduled at 20:30 CET in Kiel. Exact programme links, air times and playback remain open. [Norwegian federation](https://www.handball.no/nyheter/2026/12/handballgutta-dette-er-anderssons-forste-vm-tropp/) |
+| SE | The Swedish federation names Viaplay for Sweden's three group matches. Swedish Viaplay's indexed package copy lists the January 13–31 edition in paid Medium and Total. Exact programme links and broadcast starts remain open. [Swedish federation](https://handbollslandslaget.se/herr/sveriges-bruttotrupp-till-vm-inskickad/), [Viaplay package copy](https://viaplay.se/sport/handboll/handbolls-em) |
+
+## Croatian World Championship audience
+
+For the February 2, 2025 IHF Men's World Championship final between
+Croatia and Denmark, RTL reports nearly 1.8 million viewers and more
+than 70% Croatian TV audience share in the total-population cohort,
+citing AGB Nielsen. The release gives a rounded count and leaves the
+viewer threshold and aggregation method unspecified. Use this as historical
+local audience evidence for that final. [IHF match report](https://www.ihf.info/sites/default/files/competitions/7c2253d6-1efd-4495-b237-6171c39fac97/pdf/108PBP.PDF#page=1),
+[RTL measurement release](https://www.rtl.hr/tv-emisije/vrijeme-je-za-rukomet/rekordna-gledanost-rukometnog-finala-na-rtl-u-utakmica-hrvatska-danska-najgledaniji-je-televizijski-program-u-proteklih-godinu-dana.html).
 
 ## Maintenance
 

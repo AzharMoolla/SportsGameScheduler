@@ -675,6 +675,48 @@
       "requiredCredit": "World Bowls Tour, 2026 Scottish International Open audience note.",
       "retrievedAt": "2026-12-29",
       "useReview": "Attributed historical measures. Production and reuse review remain open."
+    },
+    "tennisAustraliaAo2022QuadFinalAudience": {
+      "url": "https://wheelchair.tennis.com.au/media/2020/united-by-play-ao-2022-by-the-numbers.pdf#page=3",
+      "quality": "organizer_reports_broadcaster_peak",
+      "requiredCredit": "Tennis Australia, United by Play Australian Open 2022 audience report, page 3, Nine.",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Attributed historical exact-event peak. No reuse in live selection approved."
+    },
+    "rtlHandballWorldFinal2025Hr": {
+      "url": "https://www.rtl.hr/tv-emisije/vrijeme-je-za-rukomet/rekordna-gledanost-rukometnog-finala-na-rtl-u-utakmica-hrvatska-danska-najgledaniji-je-televizijski-program-u-proteklih-godinu-dana.html",
+      "quality": "broadcaster_reports_agb_nielsen",
+      "requiredCredit": "RTL Croatia, 2025 IHF Men's World Championship final, AGB Nielsen.",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Historical, directional fixture evidence with published approximate boundaries."
+    },
+    "lequipeBiathlonFrench2025": {
+      "url": "https://www.lequipe.fr/Medias/Actualites/Un-million-de-telespectateurs-de-moyenne-pour-la-saison-de-biathlon-sur-la-chaine-l-equipe/1549251",
+      "quality": "broadcaster_reports_mediametrie",
+      "requiredCredit": "La chaine L'Equipe, Mediametrie, 2025 end-of-season audience report.",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Attributed historic research only; no automated selection."
+    },
+    "lequipeBiathlonLenzerheide2025": {
+      "url": "https://www.lequipe.fr/Medias/Actualites/Audience-record-pour-la-chaine-l-equipe-en-2025/1630190",
+      "quality": "broadcaster_audience_report",
+      "requiredCredit": "La chaine L'Equipe, annual 2025 audience results.",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Attributed historic research only."
+    },
+    "wpvSittingWorldCupFacebook2025": {
+      "url": "https://worldparavolley.org/wp-content/uploads/2026/11/WPV-Report-2026-FINAL.pdf#page=59",
+      "quality": "governing_body_platform_report",
+      "requiredCredit": "World ParaVolley annual report, page 59, Fort Wayne World Cup reporting window.",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Attributed historical observations; no production review."
+    },
+    "pveSittingHangzhouFinal2026": {
+      "url": "https://pve-web.dataproject.com/MatchStatistics.aspx?mID=909&ID=53&CID=150&PID=100&type=LegList",
+      "quality": "official_match_report",
+      "requiredCredit": "ParaVolley Europe scoring portal, Hangzhou final match 909.",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Attributed historical observations; no production review."
     }
   },
   "sportInterest": [
@@ -5155,6 +5197,182 @@
       ],
       "caveat": "YouTube duration measure, separate from all-platform views.",
       "kind": "edition",
+      "comparableCohort": null,
+      "use": "directional_research_only"
+    },
+    {
+      "id": "ao2022-au-wheelchair-quad-singles-final-nine-peak",
+      "source": "tennisAustraliaAo2022QuadFinalAudience",
+      "sport": "wheelchair-tennis",
+      "market": "AU",
+      "competition": "Australian Open 2022 Wheelchair Championships",
+      "subject": "Quad singles final, Sam Schroder vs Dylan Alcott",
+      "metric": "peak_tv_viewers",
+      "value": 1447000,
+      "unit": "peak viewers",
+      "period": "2022-01-27",
+      "platforms": [
+        "Nine"
+      ],
+      "caveat": "Exact final. Deduplicated reach, average audience, viewer method and coverage of other editions remain open.",
+      "kind": "match",
+      "comparableCohort": null,
+      "use": "directional_research_only"
+    },
+    {
+      "id": "ihf-2025-world-men-final-hr-rtl-viewers",
+      "source": "rtlHandballWorldFinal2025Hr",
+      "sport": "indoor-handball",
+      "market": "HR",
+      "competition": "IHF Men's World Championship 2025",
+      "subject": "Final, Croatia vs Denmark",
+      "period": "2025-02-02",
+      "metric": "reported_tv_viewers",
+      "value": 1800000,
+      "unit": "reported viewers",
+      "precision": "just_below_reported_value",
+      "platforms": [
+        "RTL"
+      ],
+      "caveat": "RTL cites AGB Nielsen, total population. The published values are approximate or bounded. Aggregation and time-window definitions remain open.",
+      "kind": "match",
+      "comparableCohort": null,
+      "use": "directional_research_only"
+    },
+    {
+      "id": "ihf-2025-world-men-final-hr-rtl-share",
+      "source": "rtlHandballWorldFinal2025Hr",
+      "sport": "indoor-handball",
+      "market": "HR",
+      "competition": "IHF Men's World Championship 2025",
+      "subject": "Final, Croatia vs Denmark",
+      "period": "2025-02-02",
+      "metric": "tv_audience_share",
+      "value": 70,
+      "unit": "percent of television audience",
+      "precision": "greater_than_reported_value",
+      "platforms": [
+        "RTL"
+      ],
+      "caveat": "RTL cites AGB Nielsen, total population. The published values are approximate or bounded. Aggregation and time-window definitions remain open.",
+      "kind": "match",
+      "comparableCohort": null,
+      "use": "directional_research_only"
+    },
+    {
+      "id": "biathlon-fr-lequipe-oslo-2025-womens",
+      "source": "lequipeBiathlonFrench2025",
+      "sport": "biathlon",
+      "market": "FR",
+      "competition": "IBU World Cup Oslo Holmenkollen",
+      "subject": "Women's 12.5 km mass start",
+      "period": "2025-03-23",
+      "metric": "average_tv_viewers",
+      "value": 1558000,
+      "unit": "reported average viewers",
+      "platforms": [
+        "La chaine L'Equipe"
+      ],
+      "matchUrl": "https://www.biathlonworld.com/results/BT2425SWRLCP09SWMS",
+      "caveat": "French broadcaster television average for the specified race. Exact playback window and panel denominator are open.",
+      "kind": "race",
+      "comparableCohort": "lequipe-biathlon-oslo-2025-mass-start-fr",
+      "use": "directional_research_only"
+    },
+    {
+      "id": "biathlon-fr-lequipe-oslo-2025-mens",
+      "source": "lequipeBiathlonFrench2025",
+      "sport": "biathlon",
+      "market": "FR",
+      "competition": "IBU World Cup Oslo Holmenkollen",
+      "subject": "Men's 15 km mass start",
+      "period": "2025-03-23",
+      "metric": "average_tv_viewers",
+      "value": 1453000,
+      "unit": "reported average viewers",
+      "platforms": [
+        "La chaine L'Equipe"
+      ],
+      "matchUrl": "https://www.biathlonworld.com/results/BT2425SWRLCP09SMMS",
+      "caveat": "French broadcaster television average for the specified race. Exact playback window and panel denominator are open.",
+      "kind": "race",
+      "comparableCohort": "lequipe-biathlon-oslo-2025-mass-start-fr",
+      "use": "directional_research_only"
+    },
+    {
+      "id": "biathlon-fr-lequipe-lenzerheide-2025-womens",
+      "source": "lequipeBiathlonLenzerheide2025",
+      "sport": "biathlon",
+      "market": "FR",
+      "competition": "IBU World Championships Lenzerheide",
+      "subject": "Women's 12.5 km mass start",
+      "period": "2025-02-23",
+      "metric": "average_tv_viewers",
+      "value": 1900000,
+      "unit": "reported average viewers",
+      "platforms": [
+        "La chaine L'Equipe"
+      ],
+      "matchUrl": "https://www.biathlonworld.com/results/BT2425SWRLCH__SWMS",
+      "caveat": "French broadcaster television average for the specified race. Exact playback window and panel denominator are open.",
+      "kind": "race",
+      "comparableCohort": null,
+      "use": "directional_research_only"
+    },
+    {
+      "id": "fort-wayne-wpv-facebook-views-2025",
+      "source": "wpvSittingWorldCupFacebook2025",
+      "sport": "sitting-volleyball",
+      "market": null,
+      "competition": "2025 Sitting Volleyball World Cup",
+      "subject": "Fort Wayne Facebook reporting window",
+      "period": "2025-10-06/2025-11-02",
+      "metric": "video_views",
+      "value": 679300,
+      "unit": "Facebook views",
+      "platforms": [
+        "World ParaVolley Facebook"
+      ],
+      "caveat": "Event reporting period, with no individual match or territory allocation.",
+      "kind": "edition",
+      "comparableCohort": null,
+      "use": "directional_research_only"
+    },
+    {
+      "id": "fort-wayne-wpv-facebook-unique-2025",
+      "source": "wpvSittingWorldCupFacebook2025",
+      "sport": "sitting-volleyball",
+      "market": null,
+      "competition": "2025 Sitting Volleyball World Cup",
+      "subject": "Fort Wayne Facebook reporting window",
+      "period": "2025-10-06/2025-11-02",
+      "metric": "unique_viewers",
+      "value": 200100,
+      "unit": "approximate unique Facebook viewers",
+      "platforms": [
+        "World ParaVolley Facebook"
+      ],
+      "caveat": "Approximate published figure during the reporting window, reported separately from video views.",
+      "kind": "edition",
+      "comparableCohort": null,
+      "use": "directional_research_only"
+    },
+    {
+      "id": "hangzhou-sitting-men-final-attendance-2026",
+      "source": "pveSittingHangzhouFinal2026",
+      "sport": "sitting-volleyball",
+      "market": "CN",
+      "competition": "2026 Sitting Volleyball World Championships",
+      "subject": "Men's final, Iran vs Bosnia and Herzegovina",
+      "period": "2026-07-17",
+      "metric": "attendance",
+      "value": 100,
+      "unit": "reported spectators",
+      "platforms": [
+        "Court 1 venue"
+      ],
+      "caveat": "Attendance in the official score sheet; market field identifies the venue country.",
+      "kind": "match",
       "comparableCohort": null,
       "use": "directional_research_only"
     }

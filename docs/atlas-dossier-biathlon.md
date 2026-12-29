@@ -1,6 +1,6 @@
 # Biathlon
 
-Atlas identity `WIKI-c6f92e35c46d277c` · research batch `WIKI-D327` · evidence checked 2026-12-27.
+Atlas identity `WIKI-c6f92e35c46d277c` · research batch `WIKI-D327` · evidence checked 2026-12-29.
 
 ## First-pass dossier
 
@@ -36,3 +36,9 @@ The exact Eurovision Sport catalog entry provides a shared research source. Loca
 ## Refresh and reuse
 
 Use IBU race `BT2627SWRLCP03SWMS` as the fixture key. Retain the official local clock, UTC, scheduled slot and result separately. Update rights for each destination with edition or series scope and archive exact catalog links when the replay publication window closes.
+
+## January race and French audience evidence
+
+The [January Pokljuka receipt](atlas-biathlon-pokljuka-2027-bundle.json) joins four race IDs to the host and federation schedules. The starts are 11:25 and 14:10 CET January 2, then 11:35 and 14:15 CET January 3. The official video items and local programmes have separately listed starts and territorial scope. [Host schedule](https://www.bled.si/sl/prireditve/lavita-ibu-svetovni-pokal-v-biatlonu-2027-pokljuka/lavita-ibu-svetovni-pokal-v-biatlonu-2027-pokljuka/) · [IBU calendar](https://www.biathlonworld.com/calendar?CupLevel=1&EventId=BT2627SWRLCP04&SeasonId=2627)
+
+L'Equipe reported an average 1.9 million French viewers for its 2025 Lenzerheide women's World Championship mass start. Its separately reported Oslo World Cup mass-start programmes on March 23 drew 1.558 million for women and 1.453 million for men, citing Mediametrie. The average of one million viewers per race refers to the channel's full 2024–25 season. Keep the season mean and the separate edition sample outside the day-specific Oslo comparison. [Lenzerheide report](https://www.lequipe.fr/Medias/Actualites/Audience-record-pour-la-chaine-l-equipe-en-2025/1630190) · [IBU Lenzerheide race](https://www.biathlonworld.com/results/BT2425SWRLCH__SWMS) · [Oslo ratings](https://www.lequipe.fr/Medias/Actualites/Un-million-de-telespectateurs-de-moyenne-pour-la-saison-de-biathlon-sur-la-chaine-l-equipe/1549251) · [IBU women's race](https://www.biathlonworld.com/results/BT2425SWRLCP09SWMS) · [IBU men's race](https://www.biathlonworld.com/results/BT2425SWRLCP09SMMS)

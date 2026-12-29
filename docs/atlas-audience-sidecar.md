@@ -78,3 +78,7 @@ as a conflict within one destination's week. The seven selected fixtures had
 zero approved comparable audience measurements that day. One replayed date
 counts toward the seven-day acceptance window.
 [December 27 delivery and artifacts](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/52152700142)
+
+### December 28 replay
+
+Both destinations captured 235 candidates, with 233 eligible for selection. Each replay returned the same seven newly published IDs in the same order. The capture revision matched the GitHub run for each date. Running the exact selector source from each captured revision independently reproduced the December 27 and 28 results for both destinations. Each destination now has two of seven matching Toronto dates. Zero selected fixtures had an approved audience comparison. The existing capture setting expires after the January 2 Toronto date. [December 28 delivery and artifacts](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/52408054377)
