@@ -67,6 +67,25 @@
       "cadence": "rolling recent-addition bundles; no guaranteed polling/SLA verified",
       "temporalCoverage": "completed ball-by-ball records; publisher lists latest additions played 2026-12-16",
       "remainingGate": "select format-specific license; pin any later sample; withheld-match gap; do not infer future fixtures",
+      "followUp": {
+        "checkedAt": "2026-12-29T11:29:00Z",
+        "endpoint": "https://cricsheet.org/downloads/recently_played_7_json.zip",
+        "checkedSourceFreshness": "2026-12-21T23:45:41Z",
+        "lastMatchDate": "2026-12-21",
+        "format": "JSON ZIP in memory with LICENSE.txt",
+        "byteCount": 384543,
+        "matchCount": 60,
+        "bigBashMatchCount": 7,
+        "latestBigBashMatchNumber": 8,
+        "smallerArchive": {
+          "url": "https://cricsheet.org/downloads/recently_played_2_json.zip",
+          "byteCount": 158439,
+          "lastModified": "2026-12-21T23:45:41Z",
+          "method": "HEAD"
+        },
+        "productionUse": "Historical match identity, venue aliases and completed results research. Recent archive lacked the December 28 and 29 Big Bash fixtures when checked. Developer documents no delivery guarantee. Do not schedule continuous live requests or treat the rolling interval as freshness.",
+        "upstreamCadence": "https://cricsheet.org/contact/"
+      },
       "productionImportEligible": false
     },
     {

@@ -2,7 +2,7 @@
 
 Owner direction, 17 December 2026. **Sports Atlas** is the broad programme; “World Athletics Indoor Tour calendar” names one existing official date feed. This document is a backlog, not a claim that the research, rights, globe or guides have shipped. Visual and interaction work belongs to the **Silbo Design chat**. This team owns source evidence, data, rights, operations, editorial research and acceptance contracts.
 
-**Scope clarification:** the owner's research Parts1–3 are starter material, not the research boundary. The133 milestones below are supported by an expanding worldwide research queue, initially248 country/area surveys plus independently discovered sporting jurisdictions and deeper sport/competition work. See [worldwide expansion method](atlas-global-expansion-method.md) and [country/area queue](data/atlas-global-expansion-queue.json). Exhausting the starter sources is not global coverage.
+**Current release scope.** Wiki-v1 uses the frozen Wikipedia *List of sports* revision as the denominator for sport identities. Existing Silbo sports and archived labels are reconciled against that same inventory. Order new work through the [Atlas work queue](atlas-dashboard.html#work), starting with production reliability and then near-term fixtures and local viewing, identity exceptions, and sport-profile evidence. The 133 programme milestones track delivery separately. The original Parts 1–3 and 248 country and area surveys supply sources for league, venue and territory research. [Frozen scope](atlas-wiki-scope.md) · [Country and area research](data/atlas-global-expansion-queue.json)
 
 ## North star and truth rules
 

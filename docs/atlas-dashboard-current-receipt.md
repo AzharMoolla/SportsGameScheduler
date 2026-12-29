@@ -1,4 +1,6 @@
-# Current research tracker · 20 December 2026
+# Research tracker acceptance snapshot · 20 December 2026
+
+For current progress and the next item to work on, open the [Atlas work queue](atlas-dashboard.html#work). This receipt records the December 20 dashboard checks and their inputs.
 
 Isolated browser tests finished. The public summary at 22:48 UTC (SHA256 94fc4cfc9425ce4200cb05a1b9e1b8103d6ffe1a072af8767d4a38feec469c89) supplies eight groups for 205–305. The research owner stages the summary with the combined checkpoint. Regenerate after summary updates. No changes to the prior run ledger or closing records.
 

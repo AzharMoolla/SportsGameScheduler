@@ -22,7 +22,8 @@
     "menArchive": "https://archive.blackcaps.co.nz/Events/Super_Smash_2026-27.html",
     "womenArchive": "https://archive.blackcaps.co.nz/Events/Womens_Super_Smash_2026-27.html",
     "nzDecemberSchedule": "https://helptvnz.zendesk.com/hc/en-us/articles/64641044558105-Sport-Schedule-December-2026",
-    "nzJanuarySchedule": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027"
+    "nzJanuarySchedule": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027",
+    "tvnzCricketEventIndex": "https://www.tvnz.co.nz/sport/cricket"
   },
   "bench": {
     "scheduleRows": 64,
@@ -35,7 +36,8 @@
     "directBroadcastSchedules": 22,
     "epgConflicts": 2,
     "exactWillowScorecards": 3,
-    "productionLeagueCheck": "no exact public Super Smash league name matched"
+    "productionLeagueCheck": "no exact public Super Smash league name matched",
+    "exactTvnzWomenLiveEventCards": 2
   },
   "marketEvidence": [
     {
@@ -257,7 +259,21 @@
           "utc": "2026-12-30T04:00:00Z"
         },
         "status": "dated_programme",
-        "playbackVerified": false
+        "playbackVerified": false,
+        "exactLiveEvent": {
+          "market": "NZ",
+          "service": "TVNZ+",
+          "title": "Northern Brave (W) v Central Hinds",
+          "url": "https://www.tvnz.co.nz/player/liveevent/northern-brave-v-central-hinds",
+          "providerBroadcastEventId": "https://www.tvnz.co.nz/liveevent/northern-brave-v-central-hinds#broadcastevent",
+          "providerIdRole": "Schema.org BroadcastEvent URI",
+          "mode": "scheduled_live_stream",
+          "broadcasterStartUtc": "2026-12-30T00:50:00Z",
+          "broadcasterEndUtc": "2026-12-30T04:00:00Z",
+          "publishedMetadataExpiresUtc": "2026-12-30T19:00:00Z",
+          "access": "TVNZ+ help describes a free ad-funded service. The individual player label flags NZ-only and isAccessibleForFree false. Preserve the difference in metadata, with no paid-entitlement or replay claim.",
+          "playbackVerified": false
+        }
       },
       "marketCandidate": {
         "market": "IN",
@@ -471,7 +487,21 @@
           "utc": "2027-01-02T02:30:00Z"
         },
         "status": "dated_programme",
-        "playbackVerified": false
+        "playbackVerified": false,
+        "exactLiveEvent": {
+          "market": "NZ",
+          "service": "TVNZ+",
+          "title": "Wellington Blaze v Sparks",
+          "url": "https://www.tvnz.co.nz/player/liveevent/wellington-blaze-v-sparks",
+          "providerBroadcastEventId": "https://www.tvnz.co.nz/liveevent/wellington-blaze-v-sparks#broadcastevent",
+          "providerIdRole": "Schema.org BroadcastEvent URI",
+          "mode": "scheduled_live_stream",
+          "broadcasterStartUtc": "2027-01-01T23:20:00Z",
+          "broadcasterEndUtc": "2027-01-02T02:30:00Z",
+          "publishedMetadataExpiresUtc": "2027-01-02T17:30:00Z",
+          "access": "TVNZ+ help describes a free ad-funded service. The individual player label flags NZ-only and isAccessibleForFree false. Preserve the difference in metadata, with no paid-entitlement or replay claim.",
+          "playbackVerified": false
+        }
       }
     },
     {
@@ -1464,5 +1494,46 @@
         "playbackVerified": false
       }
     }
-  ]
+  ],
+  "womenViewingFollowup": {
+    "researchedOn": "2026-12-29",
+    "localDateWindow": [
+      "2026-12-29",
+      "2027-01-03"
+    ],
+    "source": "https://www.tvnz.co.nz/sport/cricket",
+    "confirmedFixtureRefs": [
+      "super-smash:2026-27:women:2:northern-brave-w:central-hinds",
+      "super-smash:2026-27:women:3:wellington-blaze:sparks"
+    ],
+    "note": "Both domestic programme windows agree with the TVNZ+ BroadcastEvent entities. Each starts ten minutes before first ball. The Wellington programme is labeled Friday January 1 in a UTC display and takes place Saturday January 2 local time.",
+    "holds": [
+      {
+        "provider": "NZC YouTube",
+        "source": "https://www.youtube.com/channel/UCuKowzPg2-A0FcmyPa3yWug/streams",
+        "fixtureRefs": [
+          "super-smash:2026-27:women:2:canterbury-magicians:auckland-hearts",
+          "super-smash:2026-27:women:2:sparks:wellington-blaze",
+          "super-smash:2026-27:women:3:northern-brave-w:auckland-hearts",
+          "super-smash:2026-27:women:3:central-hinds:canterbury-magicians"
+        ],
+        "note": "The organizer assigns these matches to the public channel. The indexed official channel returned opening-round videos and no exact current match card for these fixtures. Territorial availability remains open."
+      },
+      {
+        "market": "IN",
+        "provider": "Prime Video / Sony LIV",
+        "fixtureRef": "super-smash:2026-27:women:2:northern-brave-w:central-hinds",
+        "note": "Both existing indexed alternate catalogue URLs returned HTTP 404 in an unauthenticated direct request. No equivalent direct Sony LIV match card or live mode verified."
+      },
+      {
+        "markets": [
+          "US",
+          "CA"
+        ],
+        "provider": "Willow TV",
+        "source": "https://www.willow.tv/cricket-schedule/upcoming-series/women",
+        "note": "The current women's schedule has no matching Super Smash programme; separate men's scorecards cannot establish women's coverage."
+      }
+    ]
+  }
 }
