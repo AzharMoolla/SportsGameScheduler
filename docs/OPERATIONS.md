@@ -66,7 +66,7 @@ share one 26-hour fixture health report per slot, and its timestamp and coverage
 | `cleanup-past-events`, retention jobs | daily 06:47–07:47 | | Housekeeping |
 | `silbo-operations` (GitHub) | `13 6,18 * * *` | | Crawl + data health + endpoint checks + dry-run drafts |
 | `Silbo social publishing` (GitHub `silbo-buffer-drafts`) | `23 13,17 * * *` | One post per platform per day; second slot is a retry | Daily roundup to Buffer/X/Bluesky |
-| Recovery backup (`AzharMoolla/silbo-recovery`) | `17 4,10,16,22 * * *` | One immutable daily dump; remaining jobs preflight/health only | Encrypted database + Auth archive, with retry opportunities |
+| Recovery backup (`AzharMoolla/silbo-recovery`) | 00:17, 04:17, 11:17 and 18:17 UTC | One immutable daily dump. Later completed runs verify an existing fresh archive. | Encrypted database + Auth archive, with retry opportunities |
 
 `private.enqueue_hydration` refuses overlapping batches (160 s across workers) and enforces the daily caps.
 
@@ -74,11 +74,14 @@ API-Sports also reconciles up to four older unresolved game IDs per invocation, 
 the existing endpoint request ledger. Confirmed outcomes update the original ID. Missing
 or inaccessible outcomes remain explicitly unconfirmed with bounded retries, not invented
 finals. Private queue access is service RPC-only; backup-reader SELECT is preserved.
-Live flags come first, followed by first checks and recent games. Older scheduled records stop using provider requests
+Live flags come first. When both groups have eligible rows, the four-claim batch normally leaves room for three first checks and one due retry. First checks from the previous seven days keep precedence. Eligible rows within three days of the archive deadline move ahead of other older rows in their group. Older scheduled records stop using provider requests
 after three checks without a result or 45 days of age. Their source status, event ID and saved references are retained.
 Unqueued scheduled and postponed fixtures can enter reconciliation throughout the same 45-day window.
+A confirmed postponement can be rechecked after seven days while it remains in the window.
 A failed recovery never stops the normal refresh. See the
 [21 December release](releases/2026-12-21-operations-reliability.md).
+
+Check a delayed backup by comparing the cron expression in the GitHub run title with its actual start time, then confirm the object verification receipt and the age of the latest verified archive. A late run can succeed by confirming an existing archive without making a new dump. The independent archive-age check determines whether a warning is due. [Recovery workflow](https://github.com/AzharMoolla/silbo-recovery/actions/workflows/backup.yml)
 
 Backup failures and staleness form one email incident with at most one reminder/day and
 one recovery message. The R2 monitor checks all listing pages. Every private workflow
