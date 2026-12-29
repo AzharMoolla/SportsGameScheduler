@@ -35,3 +35,7 @@ Initial markets are `AE AR AT AU BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE IN
 
 - Reconcile by organizer, edition, gender field, discipline and native match ID. Retain the ceremony in parent metadata and store rack scores separately from sets.
 - Update the next edition on guide publication and rule, venue or broadcast changes. Verify any dated local listing before adding explicit market entitlement.
+
+## English eight-ball tournament follow-up
+
+Ultimate Pool uses International 8-Ball rules. The 2026 Taom Pro Cup provides a separate example with 32 entrants in eight groups, each sending one player to the quarterfinals. The draw has 31 bracket slots from December 27–30 and publishes the stage targets from seven frames in the groups to 13 in the final. The organizer and its scoring service name Royal Sports Lounge in Farnworth, Bolton. The four December 29–30 programme blocks have exact UK Prime and Australian Foxtel evidence, with matching dated listings on Irish TNT Sports. Keep the credited St. Louis and Bagram research distinct from this edition. [Taom Pro Cup receipt](atlas-ultimate-pool-taom-pro-cup-2026-bundle.json) · [Ultimate Pool rules](https://www.ultimatepoolgroup.com/rules)
