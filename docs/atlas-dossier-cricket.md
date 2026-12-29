@@ -54,6 +54,12 @@ The directly inspected document is [MCC Laws of Cricket, 2017 Code fourth editio
 
 NL's named NOS offer covers Netherlands matches, so it alone proves no India v New Zealand final grant. TR's regional categorization is unresolved. Brazil's selected Portuguese linear matches do not establish a Portuguese final feed, while the Latin America digital offer is separately stated. ICC's free USA-team-match promotion does not make this final free on Willow. Current production links remain unchanged.
 
+## Current fixture and viewing example
+
+Perth Scorchers–Sydney Thunder, BBL Match 17, is scheduled for December 30 at 16:15 AWST (08:15 UTC) at Optus Stadium. The club confirms Australian video on Seven, 7plus, Foxtel and Kayo, plus audio on SEN and ABC Sport. Seven’s window begins 15 minutes before first ball. India has a separate FanCode match listing. Current playback remains open. [Perth Scorchers announcement](https://www.perthscorchers.com.au/news/4628945/scorchers-eye-thunder-showdown) · [Edition receipt](atlas-bbl-2026-27-bundle.json)
+
+Cricket and baseball share batting, delivery and fielding. Cricket scores runs between wickets and through boundaries or extras. Baseball scores by advancing around the bases and reaching home plate. These differences support a beginner comparison in either direction. [MLB scoring glossary](https://www.mlb.com/glossary/standard-stats/run) · [MCC Law 18](#mcc-source-receipt) · [Editorial evidence](data/atlas-editorial-affinity.json)
+
 ## Research receipt
 
 Draft completion was 27 December 2026 at 10:27:37 UTC. Shared active elapsed was 2 minutes 7 seconds before structural validation. Local checks confirm 12 facets and 40 distinct market codes in each dossier.

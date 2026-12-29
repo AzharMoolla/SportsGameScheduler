@@ -65,3 +65,9 @@ contexts. The March 2026 market matrix does not extend to future WBC editions.
 - Review governing rules when WBSC or WBCI publishes a new edition. Collect
   audience measurements with country, metric and platform fields. Carry the
   action photo's source and creator credit with any asset reuse.
+
+## Current fixture and viewing example
+
+Tigres del Licey–Águilas Cibaeñas, LIDOM game `876314`, is scheduled for January 2 at 19:30 in Santo Domingo (23:30 UTC). The club’s Spanish and English programme cards start 30 minutes before first pitch. Their player metadata includes Canada, Great Britain and Nigeria. MLB.TV lists a separate subscription route. Country access, package eligibility and playback remain distinct checks. [Edition receipt](atlas-lidom-round-robin-2027-bundle.json) · [MLB.TV schedule](https://www.mlb.com/live-stream-games/lidom/2026-schedule)
+
+[The cricket profile](atlas-dossier-cricket.md#current-fixture-and-viewing-example) supports a beginner comparison of batting and fielding. Baseball tracks advancement around four bases. Cricket uses runs between wickets, boundaries and extras. [MLB scoring glossary](https://www.mlb.com/glossary/standard-stats/run) · [Editorial evidence](data/atlas-editorial-affinity.json)
