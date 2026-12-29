@@ -75,14 +75,17 @@
       "city": "Calgary",
       "country": "CA",
       "timezone": "America/Edmonton",
-      "kickoffLocal": null,
-      "kickoffUtc": null,
-      "kickoffState": "conflicting_official_listings",
+      "kickoffLocal": "2027-01-02T19:00:00-06:00",
+      "kickoffUtc": "2027-01-03T01:00:00Z",
+      "kickoffState": "verified_scheduled_league_club_and_venue_clock",
+      "localTimeRule": "Alberta Time (ABT) remains UTC−06:00 after November 1, 2026.",
+      "localTimeRuleSource": "https://www.alberta.ca/albertas-new-time-system-abt",
       "kickoffEvidence": [
         {
           "scope": "NLL central schedule and native game detail, plus the current Halifax visiting-club schedule",
-          "local": "2027-01-02T18:00:00-07:00",
+          "local": "2027-01-02T19:00:00-06:00",
           "utc": "2027-01-03T01:00:00Z",
+          "leagueListingLocal": "2027-01-02T20:00:00-05:00",
           "visitorListingLocal": "2027-01-02T21:00:00-04:00",
           "sources": [
             "https://www.nll.com/news/2026-27-nll-regular-season-schedule/",
@@ -92,8 +95,8 @@
         },
         {
           "scope": "Calgary home team and venue event listings",
-          "local": "2027-01-02T19:00:00-07:00",
-          "utc": "2027-01-03T02:00:00Z",
+          "local": "2027-01-02T19:00:00-06:00",
+          "utc": "2027-01-03T01:00:00Z",
           "sources": [
             "https://calgaryroughnecks.com/schedule",
             "https://calgaryroughnecks.com/watch",
@@ -106,7 +109,7 @@
           }
         }
       ],
-      "nextClockReview": "Check the competition and carrier within 24 hours of the earlier candidate. Keep date-only status until the organizer or current source convergence resolves the 18:00 and 19:00 Calgary listings.",
+      "nextClockReview": "Check the current competition and exact carrier card within 24 hours of kickoff. The provider's broader fan guide still lists a different programme clock.",
       "broadcast": {
         "provider": "FloLacrosse",
         "programmeId": "16247237",
@@ -224,5 +227,5 @@
       "notUniquePeople": true
     }
   ],
-  "refresh": "Recheck the Calgary kickoff and FloLacrosse clock conflict before publication. Reuse the global rights statement across the five games. For Vancouver at Buffalo, club listings corroborate Flo and local AM, while a station release's CW23 claim conflicts with the club's two viewing grids. Hold CW23 and streaming of the local radio audio until confirmed. The two FloLacrosse alias pairs share public metadata and programme clocks with their numeric counterparts. Count one programme per fixture."
+  "refresh": "Recheck the Calgary exact FloLacrosse card before kickoff. Its current clock matches the Alberta Time fixture; the broad fan guide lists a later time. Reuse the global rights statement across the five games. For Vancouver at Buffalo, club listings corroborate Flo and local AM, while a station release's CW23 claim conflicts with the club's two viewing grids. Hold CW23 and streaming of the local radio audio until confirmed. The two FloLacrosse alias pairs share public metadata and programme clocks with their numeric counterparts. Count one programme per fixture."
 }

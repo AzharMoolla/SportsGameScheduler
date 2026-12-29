@@ -630,6 +630,51 @@
       "requiredCredit": "FIB, Men A Pori final, Profixio 32525869.",
       "retrievedAt": "2026-12-29",
       "useReview": "Historical match attendance; no current audience extension."
+    },
+    "mitofskyMexicoFootball2026": {
+      "url": "https://drive.google.com/file/d/1wVgYT0BNwqbjoP3YlXj0-IMBa_mtmLYb/view?usp=sharing",
+      "releaseUrl": "https://www.mitofsky.mx/post/la-aficion-al-futbol-mexicano-2026",
+      "reviewUrl": "https://www.mitofsky.mx/post/la-aficion-al-futbol-mexicano-2026",
+      "quality": "primary_pollster_public_report",
+      "requiredCredit": "MITOFSKY for Ovaciones, La Aficion al Futbol Mexicano 2026, pages 3, 7, 17, 20-21.",
+      "observedOn": "2026-12-29",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Attributed historical estimates and translated labels. Product reuse and daily selection remain open."
+    },
+    "sterNlShortTrack5002026": {
+      "url": "https://adscan.ster.nl/nieuws/de-impact-van-de-goudste-spelen-ooit/",
+      "quality": "public_broadcaster_audience_report",
+      "requiredCredit": "Ster, Dutch Olympic television observations, 27 February 2026.",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Attributed historical event research. No automated selection."
+    },
+    "nosNlShortTrack10002022": {
+      "url": "https://over.nos.nl/nieuws/zeven-op-de-tien-nederlanders-beleven-spelen-bij-de-nos-2/",
+      "quality": "public_broadcaster_audience_report",
+      "requiredCredit": "NOS, Beijing Olympic coverage audience, 21 February 2022.",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Attributed historical event research. No automated selection."
+    },
+    "worldBowlsKualaLumpur2026Final": {
+      "url": "https://www.youtube.com/watch?v=RvwfPDm0RZY",
+      "quality": "official_video_platform_metadata",
+      "requiredCredit": "World Bowls TV, 2026 World Bowls Series men's final asset.",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Attributed historical measures. Production and reuse review remain open."
+    },
+    "bowlsEnglandCommonwealthAudience2022": {
+      "url": "https://www.bowlsengland.com/wp-content/uploads/2026/10/World-Bowls-Championship-2027-Partnership-Opportunities.pdf#page=8",
+      "quality": "governing_body_reports_broadcaster_reach",
+      "requiredCredit": "Bowls England, World Bowls Championship 2027 partnership information, p. 8.",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Attributed historical measures. Production and reuse review remain open."
+    },
+    "wbtScotlandOpenAudience2026": {
+      "url": "https://theworldbowlstour.org/scottish-international-open-viewership-impact/",
+      "quality": "organizer_reports_platform_metrics",
+      "requiredCredit": "World Bowls Tour, 2026 Scottish International Open audience note.",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Attributed historical measures. Production and reuse review remain open."
     }
   },
   "sportInterest": [
@@ -4998,6 +5043,120 @@
         "Pori venue"
       ],
       "caveat": "Match report attendance. Deduplication and ticket scanning method not stated."
+    },
+    {
+      "id": "milano-2026-nl-men-500-final",
+      "source": "sterNlShortTrack5002026",
+      "sport": "short-track-speed-skating",
+      "market": "NL",
+      "competition": "Milano Cortina 2026 Olympic Winter Games",
+      "subject": "Men's short track 500 m medal result",
+      "metric": "reported_tv_viewers",
+      "value": 3300000,
+      "unit": "people, rounded as reported",
+      "period": "2026-02-18",
+      "platforms": [
+        "NOS television"
+      ],
+      "caveat": "Ster ties the television result to the silver and bronze medal pair. NOS confirms the distance and date. The TV measurement window, average and peak are unspecified.",
+      "kind": "race",
+      "comparableCohort": null,
+      "use": "directional_research_only"
+    },
+    {
+      "id": "beijing-2022-nl-women-1000-quarterfinal",
+      "source": "nosNlShortTrack10002022",
+      "sport": "short-track-speed-skating",
+      "market": "NL",
+      "competition": "Beijing 2022 Olympic Winter Games",
+      "subject": "Women's short track 1000 m quarterfinal",
+      "metric": "reported_tv_viewers",
+      "value": 1100000,
+      "unit": "people, rounded as reported",
+      "period": "2022-02-11",
+      "platforms": [
+        "NOS television"
+      ],
+      "caveat": "NOS gives the viewer count for the quarterfinal broadcast. Specific race and exact average/peak method were unreported.",
+      "kind": "race",
+      "comparableCohort": null,
+      "use": "directional_research_only"
+    },
+    {
+      "id": "wb-series-kuala-lumpur-2026-men-final-youtube-views",
+      "source": "worldBowlsKualaLumpur2026Final",
+      "sport": "bowls",
+      "market": null,
+      "competition": "2026 World Bowls Series Finals",
+      "subject": "Men's final official video asset",
+      "period": "2026-12-04",
+      "metric": "video_views",
+      "value": 54876,
+      "unit": "video views",
+      "platforms": [
+        "World Bowls TV YouTube"
+      ],
+      "caveat": "Listed count as observed on December 29, 2026. Viewer territory and unique reach unspecified.",
+      "kind": "match",
+      "comparableCohort": null,
+      "use": "directional_research_only"
+    },
+    {
+      "id": "cwg2022-lawn-bowls-bbc-gb-15min-reach",
+      "source": "bowlsEnglandCommonwealthAudience2022",
+      "sport": "bowls",
+      "market": "GB",
+      "competition": "2022 Commonwealth Games",
+      "subject": "Lawn bowls edition coverage",
+      "period": "2022-07-29/2022-08-06",
+      "metric": "15_minute_reach",
+      "value": 5000000,
+      "unit": "reported viewers watching at least 15 minutes",
+      "platforms": [
+        "BBC"
+      ],
+      "caveat": "Rounded 2022 edition viewing as reported by Bowls England in a later document. No single fixture allocation.",
+      "kind": "edition",
+      "comparableCohort": null,
+      "use": "directional_research_only"
+    },
+    {
+      "id": "wbt-scottish-international-open-2026-views",
+      "source": "wbtScotlandOpenAudience2026",
+      "sport": "bowls",
+      "market": null,
+      "competition": "2026 Scottish International Open",
+      "subject": "World Bowls Tour October 25 to 29 edition",
+      "period": "2026-10-25/2026-10-29",
+      "metric": "video_views",
+      "value": 895000,
+      "unit": "platform views",
+      "platforms": [
+        "WBT reported streaming platforms"
+      ],
+      "caveat": "Combined platform count, with no cross-platform deduplication documented.",
+      "kind": "edition",
+      "comparableCohort": null,
+      "use": "directional_research_only"
+    },
+    {
+      "id": "wbt-scottish-international-open-2026-youtube-hours",
+      "source": "wbtScotlandOpenAudience2026",
+      "sport": "bowls",
+      "market": null,
+      "competition": "2026 Scottish International Open",
+      "subject": "World Bowls Tour October 25 to 29 edition",
+      "period": "2026-10-25/2026-10-29",
+      "metric": "watch_hours",
+      "value": 162708,
+      "unit": "watch hours",
+      "platforms": [
+        "World Bowls Tour YouTube"
+      ],
+      "caveat": "YouTube duration measure, separate from all-platform views.",
+      "kind": "edition",
+      "comparableCohort": null,
+      "use": "directional_research_only"
     }
   ],
   "surveyCohorts": [
@@ -7436,6 +7595,264 @@
       ],
       "printedPercentSum": 99.7,
       "caveat": "Club preference is a historical survey response, not a measure of attendance, media consumption, unique fandom totals or current popularity. Report point estimates as printed, including zero, and avoid precise rankings where survey uncertainty matters. A published 0.0% is the sample’s rounded response, not missing data or zero real fans."
+    },
+    {
+      "id": "mitofsky-mx-2026-sport-mixed-interest",
+      "source": "mitofskyMexicoFootball2026",
+      "market": "MX",
+      "fieldwork": {
+        "from": "2026-01-09",
+        "through": "2026-01-11"
+      },
+      "method": "National MITOFSKY survey with estimates weighted by inverse selection probability. Reported whole-sample margin is 2.8 percentage points at 95% confidence. Field mode and response rate were unreported.",
+      "entityType": "sport",
+      "population": "Mexican citizens residing in Mexico and described by the pollster as older than 18 years.",
+      "sampleSize": 1200,
+      "metric": "Likes watching, playing or keeping up with a sport",
+      "unit": "Percent of all respondents",
+      "rankScope": "Eight named sports on survey page 3. Keep each percent with the broader OR question.",
+      "observations": [
+        {
+          "subject": "Soccer",
+          "value": 59.3
+        },
+        {
+          "subject": "Boxing",
+          "value": 46.2
+        },
+        {
+          "subject": "Basketball",
+          "value": 40.4
+        },
+        {
+          "subject": "Baseball",
+          "value": 31.9
+        },
+        {
+          "subject": "Lucha libre",
+          "value": 31.2
+        },
+        {
+          "subject": "Motorsport",
+          "value": 28.2
+        },
+        {
+          "subject": "American football",
+          "value": 23.9
+        },
+        {
+          "subject": "Tennis",
+          "value": 21.3
+        }
+      ],
+      "caveat": "Mixed interest includes participation. It cannot estimate unique viewers, fixture audiences or comparable follow-only rank."
+    },
+    {
+      "id": "mitofsky-mx-2026-league-country-interest",
+      "source": "mitofskyMexicoFootball2026",
+      "market": "MX",
+      "fieldwork": {
+        "from": "2026-01-09",
+        "through": "2026-01-11"
+      },
+      "method": "National MITOFSKY survey with estimates weighted by inverse selection probability. Reported whole-sample margin is 2.8 percentage points at 95% confidence. Field mode and response rate were unreported.",
+      "entityType": "competition_family",
+      "population": "Self-identified football fans within the national sample.",
+      "sampleSize": null,
+      "parentSampleSize": 1200,
+      "metric": "Interested in following a national domestic league grouping",
+      "unit": "Percent of football fans reporting interest",
+      "rankScope": "Seven country labels on page 20. They remain league groupings with no inferred top-flight identifier.",
+      "observations": [
+        {
+          "subject": "Mexico",
+          "value": 79.7
+        },
+        {
+          "subject": "Spain",
+          "value": 44.1
+        },
+        {
+          "subject": "Brazil",
+          "value": 33.8
+        },
+        {
+          "subject": "Germany",
+          "value": 32.7
+        },
+        {
+          "subject": "Argentina",
+          "value": 32.7
+        },
+        {
+          "subject": "England",
+          "value": 32.4
+        },
+        {
+          "subject": "Italy",
+          "value": 30.1
+        }
+      ],
+      "caveat": "The responses can overlap. The denominator size and uncertainty for football fans are unreported. No measured viewing."
+    },
+    {
+      "id": "mitofsky-mx-2026-club-preference",
+      "source": "mitofskyMexicoFootball2026",
+      "market": "MX",
+      "fieldwork": {
+        "from": "2026-01-09",
+        "through": "2026-01-11"
+      },
+      "method": "National MITOFSKY survey with estimates weighted by inverse selection probability. Reported whole-sample margin is 2.8 percentage points at 95% confidence. Field mode and response rate were unreported.",
+      "entityType": "club",
+      "population": "Self-identified football fans within the national sample.",
+      "sampleSize": null,
+      "parentSampleSize": 1200,
+      "metric": "Preferred Mexican football club",
+      "unit": "Percent of football fans",
+      "rankScope": "Eighteen club shares on page 7, ordered for research using the published percentages. Source omission of residuals retained.",
+      "observations": [
+        {
+          "subject": "América",
+          "value": 21.1
+        },
+        {
+          "subject": "Chivas",
+          "value": 16.7
+        },
+        {
+          "subject": "Cruz Azul",
+          "value": 12
+        },
+        {
+          "subject": "Pumas",
+          "value": 7.1
+        },
+        {
+          "subject": "Toluca",
+          "value": 6.1
+        },
+        {
+          "subject": "Monterrey",
+          "value": 4.2
+        },
+        {
+          "subject": "Tigres",
+          "value": 3.6
+        },
+        {
+          "subject": "León",
+          "value": 2.2
+        },
+        {
+          "subject": "Atlas",
+          "value": 1.8
+        },
+        {
+          "subject": "Santos",
+          "value": 1.6
+        },
+        {
+          "subject": "Necaxa",
+          "value": 1.5
+        },
+        {
+          "subject": "Puebla",
+          "value": 0.7
+        },
+        {
+          "subject": "San Luis",
+          "value": 0.7
+        },
+        {
+          "subject": "Xolos",
+          "value": 0.3
+        },
+        {
+          "subject": "Pachuca",
+          "value": 0.2
+        },
+        {
+          "subject": "Querétaro",
+          "value": 0.2
+        },
+        {
+          "subject": "Juárez",
+          "value": 0.1
+        },
+        {
+          "subject": "Mazatlán",
+          "value": 0.1
+        }
+      ],
+      "caveat": "Keep club labels and distinct fan denominators. No residual share is inferred. The source's printed ordering is not used where it conflicts with numeric shares."
+    },
+    {
+      "id": "mitofsky-mx-2026-femenil-national",
+      "source": "mitofskyMexicoFootball2026",
+      "market": "MX",
+      "fieldwork": {
+        "from": "2026-01-09",
+        "through": "2026-01-11"
+      },
+      "method": "National MITOFSKY survey with estimates weighted by inverse selection probability. Reported whole-sample margin is 2.8 percentage points at 95% confidence. Field mode and response rate were unreported.",
+      "entityType": "league",
+      "population": "Mexican citizens residing in Mexico and described by the pollster as older than 18 years.",
+      "sampleSize": 1200,
+      "metric": "Very or somewhat interested in following games or results",
+      "unit": "Percent of national respondents",
+      "rankScope": "One women's professional league, separately displayed denominators on pages 17–18.",
+      "observations": [
+        {
+          "subject": "Liga MX Femenil",
+          "value": 46.2
+        }
+      ],
+      "caveat": "Interest in following games or results. The 2026 publisher summary describes a decline while the 2025 and 2026 chart estimates differ in the opposite direction. Trend remains open. Page 18 confirms the rounded cross-section estimates.",
+      "residualResponses": [
+        {
+          "label": "No interest",
+          "value": 51.8
+        },
+        {
+          "label": "Unlabeled chart remainder",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "mitofsky-mx-2026-femenil-football-fans",
+      "source": "mitofskyMexicoFootball2026",
+      "market": "MX",
+      "fieldwork": {
+        "from": "2026-01-09",
+        "through": "2026-01-11"
+      },
+      "method": "National MITOFSKY survey with estimates weighted by inverse selection probability. Reported whole-sample margin is 2.8 percentage points at 95% confidence. Field mode and response rate were unreported.",
+      "entityType": "league",
+      "population": "Self-identified football fans within the national sample.",
+      "sampleSize": null,
+      "parentSampleSize": 1200,
+      "metric": "Very or somewhat interested in following games or results",
+      "unit": "Percent of self-identified football fans",
+      "rankScope": "One women's professional league, separately displayed denominators on pages 17–18.",
+      "observations": [
+        {
+          "subject": "Liga MX Femenil",
+          "value": 60.3
+        }
+      ],
+      "caveat": "Interest in following games or results. The 2026 publisher summary describes a decline while the 2025 and 2026 chart estimates differ in the opposite direction. Trend remains open. Page 18 confirms the rounded cross-section estimates.",
+      "residualResponses": [
+        {
+          "label": "No interest",
+          "value": 37.5
+        },
+        {
+          "label": "Unlabeled chart remainder",
+          "value": 2.2
+        }
+      ]
     }
   ],
   "unresearchedSportsAreUnknown": true,

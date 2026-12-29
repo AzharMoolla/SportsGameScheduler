@@ -34,7 +34,7 @@ function upcomingEditionWork(asOf) {
     <a href="atlas-wiki-benchmark.md#upcoming-events-and-country-coverage">Evidence and timings</a></li>`
 }
 
-export function renderWorkQueue(scope, accepted, holds, dossierQueue, plan, asOf) {
+export function renderWorkQueue(scope, accepted, holds, dossierQueue, plan, asOf, audienceCohorts) {
   const batches = new Map(plan.reconciliationBatches.map(batch => [batch.id, batch]))
   const { summary: release, profiles } = dossierQueue
   const requirementTitles = new Map(plan.requirements.map(row => [row.id, row.title]))
@@ -83,7 +83,7 @@ ${draftWork}${reviewWork}
         <a href="atlas-wiki-benchmark.md#upcoming-events-and-country-coverage">Upcoming events and country coverage</a> · <a href="#batches">Find a draft by sport</a> · <a href="atlas-wiki-scope.md">Profile evidence and release checks</a></li>` : ''}
       ${holds.length ? `<li><strong>Reopen scope holds when new evidence appears · ${number(holds.length)}</strong><p>Revisit an entry when an organizer publishes its missing rules, event or results.</p><a href="data/atlas-wiki-followup-holds.json">See each open question and its sources</a></li>` : ''}
       <li><strong>Add cleared sports and calendars in small batches</strong><p>Match each sport and fixture to its existing database record first. Check source terms, refresh cadence and request budgets before turning on a feed.</p><a href="atlas-refresh-policy.md">Refresh policy</a> · <a href="other-sports-source-map.md">Candidate calendars</a></li>
-      <li><strong>Use verified evidence in discovery and social</strong><p>Review audience comparisons before using them in the daily roundup. Validate related-sport suggestions and the live-event location data for the design team.</p><a href="atlas-popularity.md">Audience evidence</a> · <a href="atlas-affinity-primary-rules-20261227.md">Related sports</a> · <a href="atlas-globe-data-contract.md">Globe data</a> · <a href="atlas-design-commission.md">Design and visuals</a></li>
+      <li><strong>Use verified evidence in discovery and social</strong><p>${number(audienceCohorts)} comparable audience groups have research rankings. Verify which measures and markets qualify for the daily roundup. Validate related-sport suggestions and live-event locations for the design team.</p><a href="atlas-popularity.md#query-the-audience-rankings">Audience evidence and rankings</a> · <a href="atlas-affinity-primary-rules-20261227.md">Related sports</a> · <a href="atlas-globe-data-contract.md">Globe data</a> · <a href="atlas-design-commission.md">Design and visuals</a></li>
     </ol>
     <p class="note">${number(stages.reusesAdmittedProfile)} entries reuse a profile. ${number(stages.retainedWithinParentScope)} are documented under a parent sport.
     <a href="atlas-wiki-benchmark.md">Research timings</a></p>

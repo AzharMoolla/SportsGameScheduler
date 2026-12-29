@@ -55,7 +55,7 @@
         "https://rockymountainrage.ca/",
         "https://www.richmond.ca/parks-recreation/centres/richmond-ice.htm"
       ],
-      "note": "BC Thunder provides four of its venue clocks. Rage provides an additional two displayed club-zone clocks. The league’s full list and the total feature broadcast game count are unavailable. Continental winter Pacific Standard Time corrects BC Thunder's generic “PDT” label."
+      "note": "BC Thunder provides four of its venue clocks. Rage provides an additional two displayed club-zone clocks. The league’s full list and the total feature broadcast game count are unavailable. Richmond uses year-round Pacific Time (PCT), UTC-07:00. The club's PDT label has the same offset."
     }
   ],
   "viewing": [
@@ -68,8 +68,8 @@
       "venue": "3–11 Bow Street Common, Cochrane, AB T4C 2N1",
       "venueSource": "https://thecanadianbrewhouse.com/locations/cochrane/",
       "clock": {
-        "local": "2027-01-30T12:00:00-07:00",
-        "utc": "2027-01-30T19:00:00Z",
+        "local": "2027-01-30T12:00:00-06:00",
+        "utc": "2027-01-30T18:00:00Z",
         "zone": "America/Edmonton"
       },
       "note": "On-site screening begins at the stated match time; no player or feed verified. The bar's older named event page reports December 5 separately."
@@ -145,7 +145,7 @@
   ],
   "timeSourceConflict": {
     "source": "https://rockymountainrage.ca/schedule/",
-    "note": "The Rage website's add-to-calendar links use a fixed -06:00 and include decorative seconds. Those timestamps shift the explicitly labeled Alberta fixture and independently corroborated Richmond fixture one hour early. Retain the club event UID as identifier and use the published civil clock with IANA zone; do not import the raw UTC from those endpoints. Two additional Richmond games from this club carry only a provisional conversion from the Alberta calendar display, pending a rink-side listing."
+    "note": "The Rage add-to-calendar links use fixed UTC-06:00 for the Alberta display and include decorative seconds. The offset is correct for the current Alberta display. Retain the club UID and use the published minute in the corresponding civil time. Two additional Richmond starts are converted from Alberta and still need a rink-local listing."
   },
   "held": [
     {
@@ -174,8 +174,8 @@
       "arena": "Collicutt Centre, Red Deer, AB",
       "classification": "West teams exhibition at Friends on Ice",
       "clock": {
-        "local": "2027-01-09T16:15:00-07:00",
-        "utc": "2027-01-09T23:15:00Z",
+        "local": "2027-01-09T16:15:00-06:00",
+        "utc": "2027-01-09T22:15:00Z",
         "zone": "America/Edmonton"
       },
       "status": "published_club_fixture",
@@ -196,8 +196,8 @@
       "arena": "East Twin Arenas, Calgary, AB",
       "classification": "NRL West clubs single feature game at Esso Golden Ring",
       "clock": {
-        "local": "2027-01-16T18:00:00-07:00",
-        "utc": "2027-01-17T01:00:00Z",
+        "local": "2027-01-16T18:00:00-06:00",
+        "utc": "2027-01-17T00:00:00Z",
         "zone": "America/Edmonton"
       },
       "status": "published_club_fixture",
@@ -217,8 +217,8 @@
       "arena": "Richmond Ice Centre – Stadium",
       "classification": "NRL West hub fixture",
       "clock": {
-        "local": "2027-01-30T11:00:00-08:00",
-        "utc": "2027-01-30T19:00:00Z",
+        "local": "2027-01-30T11:00:00-07:00",
+        "utc": "2027-01-30T18:00:00Z",
         "zone": "America/Vancouver"
       },
       "status": "published_club_fixture",
@@ -239,8 +239,8 @@
       "arena": "Richmond Ice Centre – Stadium",
       "classification": "NRL West hub fixture",
       "clock": {
-        "local": "2027-01-30T17:00:00-08:00",
-        "utc": "2027-01-31T01:00:00Z",
+        "local": "2027-01-30T17:00:00-07:00",
+        "utc": "2027-01-31T00:00:00Z",
         "zone": "America/Vancouver"
       },
       "status": "published_club_fixture",
@@ -259,8 +259,8 @@
       "arena": "Richmond Ice Centre",
       "classification": "NRL West hub fixture",
       "clock": {
-        "local": "2027-01-30T19:00:00-08:00",
-        "utc": "2027-01-31T03:00:00Z",
+        "local": "2027-01-30T19:00:00-07:00",
+        "utc": "2027-01-31T02:00:00Z",
         "zone": "America/Vancouver"
       },
       "status": "provisional_venue_time_from_club_zone",
@@ -279,8 +279,8 @@
       "arena": "Richmond Ice Centre – Stadium",
       "classification": "NRL West hub fixture",
       "clock": {
-        "local": "2027-01-31T10:00:00-08:00",
-        "utc": "2027-01-31T18:00:00Z",
+        "local": "2027-01-31T10:00:00-07:00",
+        "utc": "2027-01-31T17:00:00Z",
         "zone": "America/Vancouver"
       },
       "status": "published_club_fixture",
@@ -299,8 +299,8 @@
       "arena": "Richmond Ice Centre",
       "classification": "NRL West hub fixture",
       "clock": {
-        "local": "2027-01-31T12:00:00-08:00",
-        "utc": "2027-01-31T20:00:00Z",
+        "local": "2027-01-31T12:00:00-07:00",
+        "utc": "2027-01-31T19:00:00Z",
         "zone": "America/Vancouver"
       },
       "status": "provisional_venue_time_from_club_zone",
@@ -319,8 +319,8 @@
       "arena": "Richmond Ice Centre – Stadium",
       "classification": "NRL West hub fixture",
       "clock": {
-        "local": "2027-01-31T16:00:00-08:00",
-        "utc": "2027-02-01T00:00:00Z",
+        "local": "2027-01-31T16:00:00-07:00",
+        "utc": "2027-01-31T23:00:00Z",
         "zone": "America/Vancouver"
       },
       "status": "published_club_fixture",
@@ -356,5 +356,18 @@
     "licence": "CC BY-SA 3.0",
     "scope": "Historical 2012 league photo. No 2027 fixture attribution.",
     "mediaRetrieved": false
+  },
+  "civilTimeRules": {
+    "Alberta": {
+      "offset": "UTC-06:00",
+      "from": "2026-11-01",
+      "source": "https://www.alberta.ca/albertas-new-time-system-abt"
+    },
+    "RichmondBritishColumbia": {
+      "offset": "UTC-07:00",
+      "from": "2026-11-01",
+      "source": "https://news.gov.bc.ca/releases/2026CITZ0009-001073"
+    },
+    "scope": "The local clocks remain as announced. UTC conversion uses each province's permanent time. The two Richmond clocks derived from Rage Alberta listings still await a separate rink-local source."
   }
 }

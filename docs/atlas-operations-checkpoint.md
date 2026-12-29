@@ -381,3 +381,11 @@ The 07:13 UTC TheSportsDB run completed in about three seconds with 20 fetched f
 API-Sports imported three additional IIHF group fixtures. Their IDs, teams and UTC times match the official schedule. The merged arena update and an independent production query confirmed game 14 at Marchant Crane Centrium, game 15 at Rogers Place and game 16 at Marchant Crane Centrium. Three existing event rows were enriched. The migration history records version `20261229070000`. [Venue PR and checks](https://github.com/AzharMoolla/SportsGameScheduler/pull/64)
 
 GitHub registered the December 29 00:17 backup slot at 07:06 UTC. The workflow verified the existing overnight archive and skipped a second dump under its freshness policy. The recovery control still showed no incident or queued warning. The 04:17 slot had no run at the 07:31 check. [Backup run](https://github.com/AzharMoolla/silbo-recovery/actions/runs/52469855137)
+
+The 07:59 UTC database check had 352 completed schedules in the previous 24 hours, all successful. Recovery was healthy with no pending warning. The 04:17 private backup had no run at the 07:58 check.
+
+### Permanent Pacific Time in British Columbia
+
+The stored Canucks–Islanders UTC instant matched the NHL schedule. A live Vancouver browser rendered the old UTC−08 winter time. The site now uses British Columbia's year-round UTC−07 on runtimes with outdated time-zone data. The merged change passed 372 local unit and 127 desktop browser checks, plus hosted CI. Cloudflare version `76f19155-6c7f-40f9-ad69-8249f6704f0f` rendered Vancouver at 19:00 on January 5 and 20:00 on January 9. Los Angeles rendered the January 5 game at 18:00 and Edmonton rendered its January 7 game at 19:00. The existing UTC rows are unchanged. [Fix](https://github.com/AzharMoolla/SportsGameScheduler/pull/65) · [B.C. time rules](https://news.gov.bc.ca/releases/2026CITZ0009-001073) · [Canucks–Islanders](https://silbosports.com/events/a5c554c9-507c-4499-b24d-a35f4976d38b) · [Canucks–Panthers](https://silbosports.com/events/19dd6e86-ca37-4fc1-932f-4f5141653042)
+
+The `notifications` edge bundle is active at version 20. An independent bundle read matched nine source files, with only the civil-time module updated from the previous deployed version. Existing authentication and the production notification guard are intact. No notification was sent for testing.

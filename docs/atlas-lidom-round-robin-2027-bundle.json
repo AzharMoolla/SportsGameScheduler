@@ -131,6 +131,31 @@
       "role": "current_lmp_playoff_dates_report",
       "url": "https://diariodelyaqui.azurewebsites.net/deportes/lmp-iniciara-sus-playoffs-el-2-de-enero-yaquis-cerrara-temporada-regular-con-baile-de-la-brissa/150593",
       "detail": "Reports playoff dates starting January 2. MLB StatsAPI at intake has unnamed first-round slot rows, without usable human kickoff clock or venue."
+    },
+    {
+      "role": "official_team_scheduled_event_search",
+      "url": "https://www.youtube.com/channel/UCodG7MOVMjh3lpV47EUTnMA/search?query=round%20robin",
+      "detail": "Official Tigres del Licey upcoming Round Robin entries. Keep their language variants separate and join only exact dates against the existing footprint."
+    },
+    {
+      "role": "official_team_exact_scheduled_video_card",
+      "url": "https://www.youtube.com/watch?v=RWVbGIr0S00",
+      "detail": "Direct club card lists the date, teams, semifinal round, presentation language and programme start. Public player metadata supplies the country-code list before airtime."
+    },
+    {
+      "role": "official_team_exact_scheduled_video_card",
+      "url": "https://www.youtube.com/watch?v=o1ObviGRqnw",
+      "detail": "Direct club card lists the date, teams, semifinal round, presentation language and programme start. Public player metadata supplies the country-code list before airtime."
+    },
+    {
+      "role": "official_team_exact_scheduled_video_card",
+      "url": "https://www.youtube.com/watch?v=RS3zC5OrG3c",
+      "detail": "Direct club card lists the date, teams, semifinal round, presentation language and programme start. Public player metadata supplies the country-code list before airtime."
+    },
+    {
+      "role": "official_team_exact_scheduled_video_card",
+      "url": "https://www.youtube.com/watch?v=edUreW1r-mE",
+      "detail": "Direct club card lists the date, teams, semifinal round, presentation language and programme start. Public player metadata supplies the country-code list before airtime."
     }
   ],
   "fixtures": [
@@ -152,7 +177,8 @@
       "matchCentre": "https://www.mlb.com/gameday/876313",
       "sourceUrls": [
         "https://statsapi.mlb.com/api/v1/schedule?sportId=17&startDate=2027-01-01&endDate=2027-01-06&hydrate=broadcasts(all)",
-        "https://www.mlb.com/live-stream-games/lidom/2026-schedule"
+        "https://www.mlb.com/live-stream-games/lidom/2026-schedule",
+        "https://lidom.com/estadisticas/juego/876313?ins=previa&sec=boxscore"
       ],
       "programmes": [
         {
@@ -195,7 +221,8 @@
           ],
           "details": "Thirty minutes before every Estrellas home game is an organizer-published pregame rule. Computed from scheduled first pitch. No dated TV card."
         }
-      ]
+      ],
+      "organizerGameCentre": "https://lidom.com/estadisticas/juego/876313?ins=previa&sec=boxscore"
     },
     {
       "id": "lidom-2026-27-rr-mlb-876314",
@@ -216,7 +243,8 @@
       "sourceUrls": [
         "https://statsapi.mlb.com/api/v1/schedule?sportId=17&startDate=2027-01-01&endDate=2027-01-06&hydrate=broadcasts(all)",
         "https://www.mlb.com/live-stream-games/lidom/2026-schedule",
-        "https://aguilas.com.do/calendar/"
+        "https://aguilas.com.do/calendar/",
+        "https://lidom.com/estadisticas/juego/876314?ins=previa&sec=boxscore"
       ],
       "programmes": [
         {
@@ -245,8 +273,45 @@
           "sourceUrls": [
             "https://www.licey.com/con-latido-glorioso-en-el-pecho-licey-despierta-su-mistica-para-la-batalla/"
           ]
+        },
+        {
+          "market": null,
+          "marketBasis": "clubYoutubeDelivery",
+          "provider": "Tigres del Licey official YouTube",
+          "state": "verified_exact_club_card_scheduled_live",
+          "programmeId": "RWVbGIr0S00",
+          "programmeIdNamespace": "YouTube video ID",
+          "programmeStartLocal": "2027-01-02T19:00:00-04:00",
+          "programmeStartUtc": "2027-01-02T23:00:00Z",
+          "language": "es",
+          "watchRoute": "https://www.youtube.com/watch?v=RWVbGIr0S00",
+          "watchRouteKind": "official_scheduled_video_card",
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=RWVbGIr0S00",
+            "https://lidom.com/estadisticas/juego/876314?ins=previa&sec=boxscore"
+          ],
+          "details": "Official card language label and scheduled start. The broadcast card starts 30 minutes before the fixture. Actual playback and replay availability have not been verified."
+        },
+        {
+          "market": null,
+          "marketBasis": "clubYoutubeDelivery",
+          "provider": "Tigres del Licey official YouTube",
+          "state": "verified_exact_club_card_scheduled_live",
+          "programmeId": "o1ObviGRqnw",
+          "programmeIdNamespace": "YouTube video ID",
+          "programmeStartLocal": "2027-01-02T19:00:00-04:00",
+          "programmeStartUtc": "2027-01-02T23:00:00Z",
+          "language": "en",
+          "watchRoute": "https://www.youtube.com/watch?v=o1ObviGRqnw",
+          "watchRouteKind": "official_scheduled_video_card",
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=o1ObviGRqnw",
+            "https://lidom.com/estadisticas/juego/876314?ins=previa&sec=boxscore"
+          ],
+          "details": "Official card language label and scheduled start. The broadcast card starts 30 minutes before the fixture. Actual playback and replay availability have not been verified."
         }
-      ]
+      ],
+      "organizerGameCentre": "https://lidom.com/estadisticas/juego/876314?ins=previa&sec=boxscore"
     },
     {
       "id": "lidom-2026-27-rr-mlb-876302",
@@ -267,7 +332,8 @@
       "sourceUrls": [
         "https://statsapi.mlb.com/api/v1/schedule?sportId=17&startDate=2027-01-01&endDate=2027-01-06&hydrate=broadcasts(all)",
         "https://www.mlb.com/live-stream-games/lidom/2026-schedule",
-        "https://aguilas.com.do/calendar/"
+        "https://aguilas.com.do/calendar/",
+        "https://lidom.com/estadisticas/juego/876302?ins=previa&sec=boxscore"
       ],
       "programmes": [
         {
@@ -299,7 +365,8 @@
             "https://aguiluchos.com/wp-content/uploads/2026/11/Boletin-de-Prensa-No.33-Aguilas-Cibaenas-Serie-Regular-2026-27.pdf#page=9"
           ]
         }
-      ]
+      ],
+      "organizerGameCentre": "https://lidom.com/estadisticas/juego/876302?ins=previa&sec=boxscore"
     },
     {
       "id": "lidom-2026-27-rr-mlb-876301",
@@ -319,7 +386,8 @@
       "matchCentre": "https://www.mlb.com/gameday/876301",
       "sourceUrls": [
         "https://statsapi.mlb.com/api/v1/schedule?sportId=17&startDate=2027-01-01&endDate=2027-01-06&hydrate=broadcasts(all)",
-        "https://www.mlb.com/live-stream-games/lidom/2026-schedule"
+        "https://www.mlb.com/live-stream-games/lidom/2026-schedule",
+        "https://lidom.com/estadisticas/juego/876301?ins=previa&sec=boxscore"
       ],
       "programmes": [
         {
@@ -350,7 +418,8 @@
             "https://www.escogido.com/wp-content/uploads/2026/11/BOLETIN-25-Escogido-BBC-SR-2026-27.pdf#page=1"
           ]
         }
-      ]
+      ],
+      "organizerGameCentre": "https://lidom.com/estadisticas/juego/876301?ins=previa&sec=boxscore"
     },
     {
       "id": "lidom-2026-27-rr-mlb-876304",
@@ -371,7 +440,8 @@
       "sourceUrls": [
         "https://statsapi.mlb.com/api/v1/schedule?sportId=17&startDate=2027-01-01&endDate=2027-01-06&hydrate=broadcasts(all)",
         "https://www.mlb.com/live-stream-games/lidom/2026-schedule",
-        "https://aguilas.com.do/calendar/"
+        "https://aguilas.com.do/calendar/",
+        "https://lidom.com/estadisticas/juego/876304?ins=previa&sec=boxscore"
       ],
       "programmes": [
         {
@@ -414,7 +484,8 @@
           ],
           "details": "Thirty minutes before every Estrellas home game is an organizer-published pregame rule. Computed from scheduled first pitch. No dated TV card."
         }
-      ]
+      ],
+      "organizerGameCentre": "https://lidom.com/estadisticas/juego/876304?ins=previa&sec=boxscore"
     },
     {
       "id": "lidom-2026-27-rr-mlb-876303",
@@ -434,7 +505,8 @@
       "matchCentre": "https://www.mlb.com/gameday/876303",
       "sourceUrls": [
         "https://statsapi.mlb.com/api/v1/schedule?sportId=17&startDate=2027-01-01&endDate=2027-01-06&hydrate=broadcasts(all)",
-        "https://www.mlb.com/live-stream-games/lidom/2026-schedule"
+        "https://www.mlb.com/live-stream-games/lidom/2026-schedule",
+        "https://lidom.com/estadisticas/juego/876303?ins=previa&sec=boxscore"
       ],
       "programmes": [
         {
@@ -463,8 +535,45 @@
           "sourceUrls": [
             "https://www.licey.com/con-latido-glorioso-en-el-pecho-licey-despierta-su-mistica-para-la-batalla/"
           ]
+        },
+        {
+          "market": null,
+          "marketBasis": "clubYoutubeDelivery",
+          "provider": "Tigres del Licey official YouTube",
+          "state": "verified_exact_club_card_scheduled_live",
+          "programmeId": "RS3zC5OrG3c",
+          "programmeIdNamespace": "YouTube video ID",
+          "programmeStartLocal": "2027-01-04T16:30:00-04:00",
+          "programmeStartUtc": "2027-01-04T20:30:00Z",
+          "language": "es",
+          "watchRoute": "https://www.youtube.com/watch?v=RS3zC5OrG3c",
+          "watchRouteKind": "official_scheduled_video_card",
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=RS3zC5OrG3c",
+            "https://lidom.com/estadisticas/juego/876303?ins=previa&sec=boxscore"
+          ],
+          "details": "Official card language label and scheduled start. The broadcast card starts 30 minutes before the fixture. Actual playback and replay availability have not been verified."
+        },
+        {
+          "market": null,
+          "marketBasis": "clubYoutubeDelivery",
+          "provider": "Tigres del Licey official YouTube",
+          "state": "verified_exact_club_card_scheduled_live",
+          "programmeId": "edUreW1r-mE",
+          "programmeIdNamespace": "YouTube video ID",
+          "programmeStartLocal": "2027-01-04T16:30:00-04:00",
+          "programmeStartUtc": "2027-01-04T20:30:00Z",
+          "language": "en",
+          "watchRoute": "https://www.youtube.com/watch?v=edUreW1r-mE",
+          "watchRouteKind": "official_scheduled_video_card",
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=edUreW1r-mE",
+            "https://lidom.com/estadisticas/juego/876303?ins=previa&sec=boxscore"
+          ],
+          "details": "Official card language label and scheduled start. The broadcast card starts 30 minutes before the fixture. Actual playback and replay availability have not been verified."
         }
-      ]
+      ],
+      "organizerGameCentre": "https://lidom.com/estadisticas/juego/876303?ins=previa&sec=boxscore"
     },
     {
       "id": "lidom-2026-27-rr-mlb-876305",
@@ -484,7 +593,8 @@
       "matchCentre": "https://www.mlb.com/gameday/876305",
       "sourceUrls": [
         "https://statsapi.mlb.com/api/v1/schedule?sportId=17&startDate=2027-01-01&endDate=2027-01-06&hydrate=broadcasts(all)",
-        "https://www.mlb.com/live-stream-games/lidom/2026-schedule"
+        "https://www.mlb.com/live-stream-games/lidom/2026-schedule",
+        "https://lidom.com/estadisticas/juego/876305?ins=previa&sec=boxscore"
       ],
       "programmes": [
         {
@@ -515,7 +625,8 @@
             "https://www.escogido.com/wp-content/uploads/2026/11/BOLETIN-25-Escogido-BBC-SR-2026-27.pdf#page=1"
           ]
         }
-      ]
+      ],
+      "organizerGameCentre": "https://lidom.com/estadisticas/juego/876305?ins=previa&sec=boxscore"
     },
     {
       "id": "lidom-2026-27-rr-mlb-876306",
@@ -536,7 +647,8 @@
       "sourceUrls": [
         "https://statsapi.mlb.com/api/v1/schedule?sportId=17&startDate=2027-01-01&endDate=2027-01-06&hydrate=broadcasts(all)",
         "https://www.mlb.com/live-stream-games/lidom/2026-schedule",
-        "https://aguilas.com.do/calendar/"
+        "https://aguilas.com.do/calendar/",
+        "https://lidom.com/estadisticas/juego/876306?ins=previa&sec=boxscore"
       ],
       "programmes": [
         {
@@ -568,7 +680,8 @@
             "https://aguiluchos.com/wp-content/uploads/2026/11/Boletin-de-Prensa-No.33-Aguilas-Cibaenas-Serie-Regular-2026-27.pdf#page=9"
           ]
         }
-      ]
+      ],
+      "organizerGameCentre": "https://lidom.com/estadisticas/juego/876306?ins=previa&sec=boxscore"
     }
   ],
   "marketEvidence": [
@@ -576,7 +689,7 @@
       "market": "DO",
       "provider": "Club domestic channels",
       "state": "verified_season_team_coverage_event_cards_held",
-      "detail": "Season-level official or club-attributed home coverage for all four clubs. Competition-day provider cards not yet verified. Estrellas pregame is an organizer-published relative rule.",
+      "detail": "Season-level official or club-attributed home coverage for all four clubs. Exact league game pages render a shared home-team affiliate list. Individual linear schedules still need a named programme source. Tigres del Licey YouTube cards are recorded separately. Estrellas pregame is an organizer-published relative rule.",
       "sources": [
         "https://www.licey.com/con-latido-glorioso-en-el-pecho-licey-despierta-su-mistica-para-la-batalla/",
         "https://www.escogido.com/leones-realizan-lanzamiento-de-temporada-2026-2027-en-busca-del-tricampeonato/",
@@ -631,7 +744,7 @@
       "market": "CA",
       "provider": "MLB.TV / other local television",
       "state": "hold_no_country_scope",
-      "detail": "Exact games are listed by primary provider, but no public January 2027 Canada licence, Canada match card or applicable winter-ball geography was confirmed. Regular MLB product access does not resolve it.",
+      "detail": "Exact games are listed by primary provider, but no public January 2027 Canada licence, Canada match card or applicable winter-ball geography was confirmed. Regular MLB product access does not resolve it. This hold applies to MLB.TV and local distributors. Separately, provider metadata lists this territory on two Tigres del Licey club fixtures.",
       "sources": [
         "https://www.mlb.com/live-stream-games/lidom/2026-schedule",
         "https://statsapi.mlb.com/api/v1/schedule?sportId=17&startDate=2027-01-01&endDate=2027-01-06&hydrate=broadcasts(all)"
@@ -641,18 +754,77 @@
       "market": "GB",
       "provider": "MLB.TV / other local television",
       "state": "hold_no_country_scope",
-      "detail": "Exact games are listed by primary provider, but no public January 2027 United Kingdom licence, UK match card or applicable winter-ball geography was confirmed.",
+      "detail": "Exact games are listed by primary provider, but no public January 2027 United Kingdom licence, UK match card or applicable winter-ball geography was confirmed. This hold applies to MLB.TV and local distributors. Separately, provider metadata lists this territory on two Tigres del Licey club fixtures.",
       "sources": [
         "https://www.mlb.com/live-stream-games/lidom/2026-schedule",
         "https://statsapi.mlb.com/api/v1/schedule?sportId=17&startDate=2027-01-01&endDate=2027-01-06&hydrate=broadcasts(all)"
+      ]
+    },
+    {
+      "market": "CA",
+      "provider": "Tigres del Licey official YouTube",
+      "state": "verified_card_and_provider_listed_territory",
+      "gamePks": [
+        876314,
+        876303
+      ],
+      "detail": "Four scheduled links cover two games with English and Spanish cards. Territory is listed in public video metadata, with playback and blackouts still unverified.",
+      "sources": [
+        "https://www.youtube.com/watch?v=RWVbGIr0S00",
+        "https://www.youtube.com/watch?v=o1ObviGRqnw",
+        "https://www.youtube.com/watch?v=RS3zC5OrG3c",
+        "https://www.youtube.com/watch?v=edUreW1r-mE"
+      ]
+    },
+    {
+      "market": "GB",
+      "provider": "Tigres del Licey official YouTube",
+      "state": "verified_card_and_provider_listed_territory",
+      "gamePks": [
+        876314,
+        876303
+      ],
+      "detail": "Four scheduled links cover two games with English and Spanish cards. Territory is listed in public video metadata, with playback and blackouts still unverified.",
+      "sources": [
+        "https://www.youtube.com/watch?v=RWVbGIr0S00",
+        "https://www.youtube.com/watch?v=o1ObviGRqnw",
+        "https://www.youtube.com/watch?v=RS3zC5OrG3c",
+        "https://www.youtube.com/watch?v=edUreW1r-mE"
+      ]
+    },
+    {
+      "market": "NG",
+      "provider": "MLB.TV / other local television",
+      "state": "hold_no_country_scope",
+      "detail": "No Nigerian MLB.TV winter-ball entitlement or other January broadcaster listing confirmed. This hold applies to MLB.TV and local distributors. Separately, provider metadata lists this territory on two Tigres del Licey club fixtures.",
+      "sources": [
+        "https://www.mlb.com/live-stream-games/lidom/2026-schedule",
+        "https://statsapi.mlb.com/api/v1/schedule?sportId=17&startDate=2027-01-01&endDate=2027-01-06&hydrate=broadcasts(all)"
+      ]
+    },
+    {
+      "market": "NG",
+      "provider": "Tigres del Licey official YouTube",
+      "state": "verified_card_and_provider_listed_territory",
+      "gamePks": [
+        876314,
+        876303
+      ],
+      "detail": "Four scheduled links cover two games with English and Spanish cards. Territory is listed in public video metadata, with playback and blackouts still unverified.",
+      "sources": [
+        "https://www.youtube.com/watch?v=RWVbGIr0S00",
+        "https://www.youtube.com/watch?v=o1ObviGRqnw",
+        "https://www.youtube.com/watch?v=RS3zC5OrG3c",
+        "https://www.youtube.com/watch?v=edUreW1r-mE"
       ]
     }
   ],
   "holds": [
     "No exact January 2–5 named Televisión Dominicana programme. Jan 4 generic entry cannot be disambiguated, and times from its selectable guide are not fixture start times.",
-    "No country-scoped MLB.TV entitlements proved for DO, US, PR, CA or GB. Separate season coverage tends to live on terrestrial/cable affiliates.",
-    "Future feed language is unspecified. MLB metadata shows en while secondary articles report Spanish. No commentary track assumed.",
-    "Mexico LMP was screened but omitted from fixtures since Jan 2 first-round slots have seed placeholders and venues or game clocks unconfirmed. No WBC, Caribbean Series, LBPRC, or Dominican-Puerto Rican exhibition rights adopted."
+    "No country-scoped MLB.TV entitlements proved for DO, US, PR, CA, GB or NG. Tigres del Licey YouTube viewing metadata is independent.",
+    "The MLB feed language remains unspecified. An en metadata value and secondary Spanish-language descriptions do not identify the delivered commentary. Exact club YouTube card languages are independently labeled.",
+    "Mexico LMP was screened but omitted from fixtures since Jan 2 first-round slots have seed placeholders and venues or game clocks unconfirmed. No WBC, Caribbean Series, LBPRC, or Dominican-Puerto Rican exhibition rights adopted.",
+    "The LIDOM game pages show a reusable home-team affiliate listing. Keep its domestic channels separate from an exact linear EPG. The two Tigres del Licey games are the only new precise club video matches in this eight-game window."
   ],
   "benchmark": {
     "startedAtUtc": "2026-12-28T09:33:00Z",
@@ -764,8 +936,271 @@
     ],
     "countryHolds": [
       "CA",
-      "GB"
-    ]
+      "GB",
+      "NG"
+    ],
+    "exactClubScheduledVideoCards": 4,
+    "fixturesWithExactClubScheduledVideoCards": 2,
+    "clubVideoCountryCodeCount": 249
   },
-  "importEligible": false
+  "importEligible": false,
+  "clubYoutubeDelivery": {
+    "checkedDate": "2026-12-29",
+    "provider": "Tigres del Licey official YouTube",
+    "channelId": "UCodG7MOVMjh3lpV47EUTnMA",
+    "availabilityState": "provider_listed_before_airtime",
+    "providerCountryCodeCount": 249,
+    "providerCountryCodes": [
+      "AD",
+      "AE",
+      "AF",
+      "AG",
+      "AI",
+      "AL",
+      "AM",
+      "AO",
+      "AQ",
+      "AR",
+      "AS",
+      "AT",
+      "AU",
+      "AW",
+      "AX",
+      "AZ",
+      "BA",
+      "BB",
+      "BD",
+      "BE",
+      "BF",
+      "BG",
+      "BH",
+      "BI",
+      "BJ",
+      "BL",
+      "BM",
+      "BN",
+      "BO",
+      "BQ",
+      "BR",
+      "BS",
+      "BT",
+      "BV",
+      "BW",
+      "BY",
+      "BZ",
+      "CA",
+      "CC",
+      "CD",
+      "CF",
+      "CG",
+      "CH",
+      "CI",
+      "CK",
+      "CL",
+      "CM",
+      "CN",
+      "CO",
+      "CR",
+      "CU",
+      "CV",
+      "CW",
+      "CX",
+      "CY",
+      "CZ",
+      "DE",
+      "DJ",
+      "DK",
+      "DM",
+      "DO",
+      "DZ",
+      "EC",
+      "EE",
+      "EG",
+      "EH",
+      "ER",
+      "ES",
+      "ET",
+      "FI",
+      "FJ",
+      "FK",
+      "FM",
+      "FO",
+      "FR",
+      "GA",
+      "GB",
+      "GD",
+      "GE",
+      "GF",
+      "GG",
+      "GH",
+      "GI",
+      "GL",
+      "GM",
+      "GN",
+      "GP",
+      "GQ",
+      "GR",
+      "GS",
+      "GT",
+      "GU",
+      "GW",
+      "GY",
+      "HK",
+      "HM",
+      "HN",
+      "HR",
+      "HT",
+      "HU",
+      "ID",
+      "IE",
+      "IL",
+      "IM",
+      "IN",
+      "IO",
+      "IQ",
+      "IR",
+      "IS",
+      "IT",
+      "JE",
+      "JM",
+      "JO",
+      "JP",
+      "KE",
+      "KG",
+      "KH",
+      "KI",
+      "KM",
+      "KN",
+      "KP",
+      "KR",
+      "KW",
+      "KY",
+      "KZ",
+      "LA",
+      "LB",
+      "LC",
+      "LI",
+      "LK",
+      "LR",
+      "LS",
+      "LT",
+      "LU",
+      "LV",
+      "LY",
+      "MA",
+      "MC",
+      "MD",
+      "ME",
+      "MF",
+      "MG",
+      "MH",
+      "MK",
+      "ML",
+      "MM",
+      "MN",
+      "MO",
+      "MP",
+      "MQ",
+      "MR",
+      "MS",
+      "MT",
+      "MU",
+      "MV",
+      "MW",
+      "MX",
+      "MY",
+      "MZ",
+      "NA",
+      "NC",
+      "NE",
+      "NF",
+      "NG",
+      "NI",
+      "NL",
+      "NO",
+      "NP",
+      "NR",
+      "NU",
+      "NZ",
+      "OM",
+      "PA",
+      "PE",
+      "PF",
+      "PG",
+      "PH",
+      "PK",
+      "PL",
+      "PM",
+      "PN",
+      "PR",
+      "PS",
+      "PT",
+      "PW",
+      "PY",
+      "QA",
+      "RE",
+      "RO",
+      "RS",
+      "RU",
+      "RW",
+      "SA",
+      "SB",
+      "SC",
+      "SD",
+      "SE",
+      "SG",
+      "SH",
+      "SI",
+      "SJ",
+      "SK",
+      "SL",
+      "SM",
+      "SN",
+      "SO",
+      "SR",
+      "SS",
+      "ST",
+      "SV",
+      "SX",
+      "SY",
+      "SZ",
+      "TC",
+      "TD",
+      "TF",
+      "TG",
+      "TH",
+      "TJ",
+      "TK",
+      "TL",
+      "TM",
+      "TN",
+      "TO",
+      "TR",
+      "TT",
+      "TV",
+      "TW",
+      "TZ",
+      "UA",
+      "UG",
+      "UM",
+      "US",
+      "UY",
+      "UZ",
+      "VA",
+      "VC",
+      "VE",
+      "VG",
+      "VI",
+      "VN",
+      "VU",
+      "WF",
+      "WS",
+      "YE",
+      "YT",
+      "ZA",
+      "ZM",
+      "ZW"
+    ],
+    "scope": "These four cards have identical availableCountries lists before airtime. CA, GB, NG, DO, US and PR are listed. No play or blackout testing was performed. Club-card metadata does not establish MLB.TV rights, Televisión Dominicana coverage or a blanket LIDOM license."
+  }
 }

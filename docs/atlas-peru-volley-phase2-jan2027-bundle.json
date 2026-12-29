@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "researchDate": "2026-12-28",
+  "researchDate": "2026-12-29",
   "edition": {
     "sport": "Indoor volleyball",
     "division": "Senior women's national top flight",
@@ -25,45 +25,50 @@
       "teamB": "Olva Latino",
       "local": "2027-01-02T14:45:00-05:00",
       "utc": "2027-01-02T19:45:00Z",
-      "clockRole": "published fixture start in dated match coverage",
-      "federationNativeId": null,
-      "federationClock": null
+      "clockRole": "federation_published_fixture_start",
+      "federationNativeId": "12117",
+      "federationClock": "14:45",
+      "federationUrl": "https://fpv.org.pe/event/regatas-lima-olva-latino-3/"
     },
     {
       "teamA": "Universidad San Martín de Porres",
       "teamB": "Atlético Atenea",
       "local": "2027-01-02T17:00:00-05:00",
       "utc": "2027-01-02T22:00:00Z",
-      "clockRole": "published fixture start in dated match coverage",
+      "clockRole": "federation_published_fixture_start",
       "federationNativeId": "12091",
-      "federationClock": "TBD"
+      "federationClock": "17:00",
+      "federationUrl": "https://fpv.org.pe/event/usmp-atletico-atenea-3/"
     },
     {
       "teamA": "Universitario de Deportes",
       "teamB": "Deportivo Soan",
       "local": "2027-01-02T19:00:00-05:00",
       "utc": "2027-01-03T00:00:00Z",
-      "clockRole": "published fixture start in dated match coverage",
-      "federationNativeId": null,
-      "federationClock": null
+      "clockRole": "federation_published_fixture_start",
+      "federationNativeId": "12119",
+      "federationClock": "19:00",
+      "federationUrl": "https://fpv.org.pe/event/universitario-soan-6/"
     },
     {
       "teamA": "Circolo Sportivo Italiano",
       "teamB": "Rebaza Acosta",
       "local": "2027-01-03T16:30:00-05:00",
       "utc": "2027-01-03T21:30:00Z",
-      "clockRole": "published fixture start in dated match coverage",
-      "federationNativeId": null,
-      "federationClock": null
+      "clockRole": "federation_published_fixture_start",
+      "federationNativeId": "12121",
+      "federationClock": "16:30",
+      "federationUrl": "https://fpv.org.pe/event/circolo-s-i-rebaza-acosta-2/"
     },
     {
       "teamA": "Alianza Lima",
       "teamB": "Deportivo Géminis",
       "local": "2027-01-03T18:30:00-05:00",
       "utc": "2027-01-03T23:30:00Z",
-      "clockRole": "published fixture start in dated match coverage",
-      "federationNativeId": null,
-      "federationClock": null
+      "clockRole": "federation_published_fixture_start",
+      "federationNativeId": "12123",
+      "federationClock": "18:30",
+      "federationUrl": "https://fpv.org.pe/event/alianza-lima-geminis-6/"
     }
   ],
   "sources": {
@@ -79,7 +84,13 @@
     "matchListing": "https://www.futbolperuano.com/liga-voley/LNSV/resultados",
     "latinaGeneric": "https://www.latina.pe/vivo/latina4/",
     "federationGeneric": "https://fpv.org.pe/",
-    "oldRound": "https://fpv.org.pe/calendar/fecha-1-segunda-etapa-25-26/"
+    "oldRound": "https://fpv.org.pe/calendar/fecha-1-segunda-etapa-25-26/",
+    "latinaLive": "https://www.latina.pe/vivo/",
+    "latinaSeasonReplayCatalogue": "https://www.latina.pe/programas/liga-peruana-de-voley-betsson-202627/",
+    "federationYoutube": "https://www.youtube.com/channel/UCSV698PHrhetEIRzDiHIisQ",
+    "federationLiveLinkDestination": "https://voleysur.org/v3/index.php",
+    "currentScheduleCrossCheck": "https://elcomercio.pe/deporte-total/voley/liga-peruana-de-voley-conoce-la-programacion-de-la-primera-fecha-de-la-fase-2-del-torneo-alianza-lima-voley-noticia/",
+    "conflictingScheduleReport": "https://libero.pe/deportes/voley/2026/12/28/liga-peruana-de-voley-programacion-oficial-de-primera-jornada-de-fase-2-horario-oficial-2531368"
   },
   "watch": {
     "accepted": [
@@ -99,7 +110,14 @@
           "https://ahora.com.pe/deportes/liga-peruana-voley-fecha-1-fase-2-programacion"
         ],
         "programmeId": null,
-        "airStart": null
+        "airStart": null,
+        "federationNativeIds": [
+          "12117",
+          "12091",
+          "12119",
+          "12121",
+          "12123"
+        ]
       },
       {
         "market": "PE",
@@ -110,27 +128,41 @@
           "Latina app"
         ],
         "coverage": "all five Fecha 1 matches",
-        "evidence": "round-specific Peruvian reporting",
+        "evidence": "Round-specific Peruvian reporting identifies all five fixtures for Latina's live web and app. The broadcaster's main live page is a channel-level entry point.",
         "sources": [
           "https://www.infobae.com/peru/deportes/2026/12/24/asi-se-jugara-la-fecha-1-por-la-fase-2-de-la-liga-peruana-de-voley-20262027-partidos-horarios-y-canal-tv-del-reinicio-del-torneo/",
           "https://ahora.com.pe/deportes/liga-peruana-voley-fecha-1-fase-2-programacion"
         ],
         "programmeId": null,
-        "airStart": null
+        "airStart": null,
+        "federationNativeIds": [
+          "12117",
+          "12091",
+          "12119",
+          "12121",
+          "12123"
+        ],
+        "url": "https://www.latina.pe/vivo/",
+        "urlRole": "broadcaster_live_channel_landing"
       }
     ],
     "holds": [
       {
         "market": "PE",
         "mode": "individual programme records and air clocks",
-        "reason": "Publisher generic programme page has recurring league entries. No dated match cards or independent air starts located.",
-        "source": "https://www.latina.pe/vivo/latina4/"
+        "reason": "Latina's official live page is channel-level. Its current-season catalogue contains Phase 1 on-demand clips and full past matches. No exact Phase 2 Fecha 1 live card, independent air clock, replay or replay window was found.",
+        "source": "https://www.latina.pe/vivo/",
+        "additionalSource": "https://www.latina.pe/programas/liga-peruana-de-voley-betsson-202627/"
       },
       {
         "market": "PE and international",
         "mode": "federation streaming and replay",
-        "reason": "Federation lists a general live service. No dated round-level offer, replay window or territory found.",
-        "source": "https://fpv.org.pe/"
+        "reason": "The FPV homepage's generic live button opens the South American confederation homepage. Searches of FPV's official YouTube channel surfaced older rounds and clips. January Fecha 1 individual streams and territorial availability remain unverified.",
+        "source": "https://fpv.org.pe/",
+        "additionalSources": [
+          "https://voleysur.org/v3/index.php",
+          "https://www.youtube.com/channel/UCSV698PHrhetEIRzDiHIisQ"
+        ]
       },
       {
         "market": "outside PE",
@@ -140,10 +172,10 @@
     ]
   },
   "notes": [
-    "The federation has a current USMP–Atlético Atenea event page with a TBD time and an underlying midnight placeholder. The 17:00 local start is from dated reports. Four current native match IDs remain unverified.",
-    "The federation's linked Decagonal Fecha 1 submenu still resolves to the 25/26 edition. The linked Data Project match page currently shows first-stage contests. Use current program reporting for the five January clocks.",
-    "Recent coverage records a scheduling-method objection. Later coverage still lists these five fixtures and no replacement schedule was found.",
-    "No exact Atlas docs or cache duplicate found."
+    "The current federation season calendar and five canonical fixture pages now publish all starts at minute precision. Individual page HTML identifies each federation-native ID. Raw timestamps have varying seconds while the displayed times are whole minutes.",
+    "The advertised WordPress event API returns 404 for the five matched event IDs during this check. Use the canonical fixture pages and current federation season calendar as working schedule references.",
+    "A December 28 report lists different opening matchups from the federation's current fixture pages. El Comercio's December 28 report and Agencia Andina agree with the federation's five fixtures. Keep the conflicting report as a rejected schedule source.",
+    "Current domestic viewing evidence stays at the channel-route level. Programme IDs, broadcast times, overseas rights and playback are unverified."
   ],
   "benchmark": {
     "wallSeconds": 103,

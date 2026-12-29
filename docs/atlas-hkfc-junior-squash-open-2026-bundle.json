@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28",
+  "checkedAt": "2026-12-29",
   "researchOnly": true,
   "publicationEligible": false,
   "sport": "Squash",
@@ -232,16 +232,124 @@
     "earlierDateCard": "https://www.youtube.com/watch?v=KyPtiJpIAi4"
   },
   "watch": {
-    "state": "December 29 fixture and market evidence held",
+    "state": "Two completed federation court programmes with seven named finals and one round-robin slot. Per-match video offsets and in-market playback remain unverified.",
     "december28Evidence": {
       "provider": "Squash Association of Hong Kong, China YouTube",
       "court": 7,
       "scope": "public publisher metadata describes December 28 court programme",
       "rightTerritory": null
+    },
+    "december29Evidence": {
+      "observedAt": "2026-12-29T08:03:00Z",
+      "provider": "Squash Association of Hong Kong, China official YouTube",
+      "metadataScopes": {
+        "countryCount": 249,
+        "panelSample": [
+          "AU",
+          "CA",
+          "GB",
+          "HK",
+          "IN",
+          "JP",
+          "NG",
+          "US"
+        ],
+        "scope": "Provider lists the same count and illustrated countries on both public asset pages. The retained sample concerns player availability metadata. Actual local playback and separate local carriage remain open."
+      },
+      "courts": [
+        {
+          "court": 6,
+          "programmeId": "2fxZ9Y-N1yQ",
+          "programmeUrl": "https://www.youtube.com/watch?v=2fxZ9Y-N1yQ",
+          "status": "publisher_reports_stream_ended",
+          "observedStreamStartUtc": "2026-12-29T01:40:22Z",
+          "observedStreamEndUtc": "2026-12-29T05:44:09Z",
+          "listedViewCount": {
+            "value": 1100,
+            "scope": "One archive asset as observed; includes the whole session",
+            "uniqueViewers": false
+          },
+          "publishedMatchSlots": [
+            {
+              "scope": "Girls U13 final",
+              "scheduledLocal": "2026-12-29T09:45:00+08:00",
+              "scheduledUtc": "2026-12-29T01:45:00.000Z",
+              "actualStartUtc": null,
+              "nativeMatchId": null
+            },
+            {
+              "scope": "Boys U13 final",
+              "scheduledLocal": "2026-12-29T10:30:00+08:00",
+              "scheduledUtc": "2026-12-29T02:30:00.000Z",
+              "actualStartUtc": null,
+              "nativeMatchId": null
+            },
+            {
+              "scope": "Girls U15 final",
+              "scheduledLocal": "2026-12-29T11:15:00+08:00",
+              "scheduledUtc": "2026-12-29T03:15:00.000Z",
+              "actualStartUtc": null,
+              "nativeMatchId": null
+            },
+            {
+              "scope": "Boys U15 final",
+              "scheduledLocal": "2026-12-29T12:00:00+08:00",
+              "scheduledUtc": "2026-12-29T04:00:00.000Z",
+              "actualStartUtc": null,
+              "nativeMatchId": null
+            }
+          ]
+        },
+        {
+          "court": 7,
+          "programmeId": "w46r0A0DeIM",
+          "programmeUrl": "https://www.youtube.com/watch?v=w46r0A0DeIM",
+          "status": "publisher_reports_stream_ended",
+          "observedStreamStartUtc": "2026-12-29T01:40:26Z",
+          "observedStreamEndUtc": "2026-12-29T05:45:15Z",
+          "listedViewCount": {
+            "value": 1515,
+            "scope": "One archive asset as observed; includes the whole session",
+            "uniqueViewers": false
+          },
+          "publishedMatchSlots": [
+            {
+              "scope": "Girls U17 final",
+              "scheduledLocal": "2026-12-29T09:45:00+08:00",
+              "scheduledUtc": "2026-12-29T01:45:00.000Z",
+              "actualStartUtc": null,
+              "nativeMatchId": null
+            },
+            {
+              "scope": "Boys U17 final",
+              "scheduledLocal": "2026-12-29T10:30:00+08:00",
+              "scheduledUtc": "2026-12-29T02:30:00.000Z",
+              "actualStartUtc": null,
+              "nativeMatchId": null
+            },
+            {
+              "scope": "Girls U19 round-robin",
+              "scheduledLocal": "2026-12-29T11:15:00+08:00",
+              "scheduledUtc": "2026-12-29T03:15:00.000Z",
+              "actualStartUtc": null,
+              "nativeMatchId": null
+            },
+            {
+              "scope": "Boys U19 final",
+              "scheduledLocal": "2026-12-29T12:00:00+08:00",
+              "scheduledUtc": "2026-12-29T04:00:00.000Z",
+              "actualStartUtc": null,
+              "nativeMatchId": null
+            }
+          ],
+          "additionalProgramme": "Award ceremony after the listed slots; exact time unverified."
+        }
+      ]
     }
   },
   "notes": [
     "Court, time, and category identify only a slot in the official programme. No player personal records were retained.",
-    "The HKFC sampled rows list Position 16, round 4. Championship final assignments were not inferred from this live scoreboard."
+    "The HKFC sampled rows list Position 16, round 4. Championship final assignments were not inferred from this live scoreboard.",
+    "Official broadcaster descriptions clarify the scope of the eight Court 6 and 7 slots. The raw federation grid uses the source's Position 16 draw label. Store the court programme separately and do not duplicate it as eight match replays. No youth names or actual result rows were retained."
   ]
 }

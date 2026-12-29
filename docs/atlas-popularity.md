@@ -4,6 +4,12 @@ This research snapshot was updated on 28 December 2026. It establishes audience
 baselines for daily social selection and future sport-family, market and
 lesser-followed breakdowns. The live publisher still uses its existing selector.
 
+## Query the audience rankings
+
+Run `node scripts/atlas/audience-cohort-ranks.mjs MX` for the Mexico research rankings, or omit the market to see every ranked group. Each result names the metric, scope and original source. The query reads the same ledger as the tracker. Ties keep the same rank. A poll with published places and no percentages retains its original order and empty values. If part of a group lacks figures or published places, the affected labels appear separately. Single observations stay available in the ledger as context.
+
+Only observations with a documented comparison group can appear together. A market filter never borrows a result from another market. Group membership does not make the observation suitable for a current daily post. For lower-audience editorial examples, describe the bottom of the named sample and its metric. [Audience ledger](data/atlas-popularity.json)
+
 ## First usable rankings
 
 The seed ledger is `docs/data/atlas-popularity.json`. GWI's August 2025 article gives an 18-market survey view: soccer 49%, basketball about 40%, swimming/badminton 31%, table tennis 29%, gymnastics 25%, athletics 24%, boxing 23%. Volleyball and tennis are described only approximately, with different denominator wording; preserve that uncertainty rather than invent exact scores. These are interest/following/watch indicators from a sampled population, not billions of unique worldwide viewers. This is a partial ranking among collected records, not an exhaustive world top ten.
@@ -311,3 +317,9 @@ Liga F reports 7.5 million cumulative television viewers for 2025/26 and 11.2% g
 Arcom reports the daily maximum French television audience among individuals aged four and over using Médiamétrie data. The ledger holds 18 Olympic and 11 Paralympic observations in separate groups. Swimming led the Olympic observations at 14.9 million on August 2. Para athletics on September 1 and blind football on September 7 both show 5.2 million at the chart's precision. Keep unknown or omitted days open. The chart describes daily maxima with sport labels. It supplies neither a unique audience total nor a basis to rank the sports overall. [Arcom daily chart, p. 16](https://www.arcom.fr/sites/default/files/2025-01/Arcom-Bilan-diffusion-audiovisuelle-numerique-des-jeux-olympiques-paralympiques-paris-2024..pdf#page=16)
 
 The 2026 Pori men's Bandy final has historical Finnish measurements with distinct units. The organizer reports 190,000 average Yle TV2 viewers and a peak of 387,000. Yle Areena lists 104,246 video starts for item 1-76567461. The official match protocol reports 3,000 venue spectators. [Finnish federation report](https://www.finbandy.fi/fi/jaapallo-nakyi-ja-kuului-mm-turnauksen-aikana/) · [Yle item](https://areena.yle.fi/1-76567461) · [Match protocol](https://worldbandy.com/wp-content/uploads/2026/01/Game-Report-32525869-Profixio.pdf)
+
+## Mexico football fandom and league interest
+
+MITOFSKY sampled 1,200 Mexican citizens residing in Mexico on January 9–11, 2026. Among football fans, 79.7% expressed interest in following Mexican leagues, 44.1% Spanish leagues and 33.8% Brazilian leagues. These are country groupings. The separate club choice question puts América (21.1%) ahead of Chivas (16.7%) and Cruz Azul (12.0%). The football-fan subgroup size is unpublished. A broader sport-interest question combines watching, playing and keeping up with the sport, and has its own cohort.
+
+Interest in following Liga MX Femenil games or results was 46.2% nationally and 60.3% among football fans. The prior chart and publisher's summary leave the direction of change unresolved. The cohorts keep their separate denominators and preserve the released point estimates as historical evidence. [Publisher survey](https://www.mitofsky.mx/post/la-aficion-al-futbol-mexicano-2026) · [Published 2026 report](https://drive.google.com/file/d/1wVgYT0BNwqbjoP3YlXj0-IMBa_mtmLYb/view?usp=sharing)

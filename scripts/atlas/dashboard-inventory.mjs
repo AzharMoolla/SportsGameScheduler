@@ -1,6 +1,7 @@
 import { candidateProgress, profileQueue } from './wiki-queue.mjs'
 import { renderWorkQueue } from './dashboard-work.mjs'
 import { dossierReleaseQueue } from './dossier-review.mjs'
+import { audienceCohortRanks } from './audience-cohort-ranks.mjs'
 import { createHash } from 'node:crypto'
 import { readdirSync, readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
@@ -276,6 +277,7 @@ export function withInventory(template,root) {
   const {counts:q,rows:packs}=accepted?dossierView(plan,accepted,new Set(readdirSync(resolve(root,'docs')))):{rows:[]}
   const holds=accepted?read('followup-holds').records:[]
   const release=accepted?dossierReleaseQueue(plan,accepted,file=>readFileSync(resolve(root,'docs',file),'utf8')):undefined
+  const audience=audienceCohortRanks(JSON.parse(readFileSync(resolve(root,'docs/data/atlas-popularity.json'),'utf8')))
   const scope=accepted && candidateProgress(base, [...reviews.keys()].map(id=>read(id.slice(5).toLowerCase()+'-first-review')),
     accepted, read('standalone-sport-review'), read('nested-scope-review'), 'first_review_only', holds)
   const recorded=reviews.size+summary.batches.size
@@ -336,7 +338,7 @@ ${hasAccepted?'<p><a href="data/atlas-wiki-accepted-research-identities.json">Op
   <nav class="scopeNav" aria-label="Supporting records"><a href="#research">Earlier follow-ups ↓</a><a href="#programme">Programme ↓</a><a href="#surveys">Coverage ↓</a><a href="#history">Activity history ↓</a></nav>
   </section><script>(${mountInventory.toString()})(${payload})</script>`
   return template.replace('<!--INVENTORY-->',()=>html)
-    .replace('<!--WORK-->',()=>scope?renderWorkQueue(scope,accepted,holds,release,plan,new Date().toISOString().slice(0,10)):'')
+    .replace('<!--WORK-->',()=>scope?renderWorkQueue(scope,accepted,holds,release,plan,new Date().toISOString().slice(0,10),audience.cohorts.length):'')
 }
 
 
