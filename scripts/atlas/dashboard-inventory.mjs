@@ -336,7 +336,7 @@ ${hasAccepted?'<p><a href="data/atlas-wiki-accepted-research-identities.json">Op
   <nav class="scopeNav" aria-label="Supporting records"><a href="#research">Earlier follow-ups ↓</a><a href="#programme">Programme ↓</a><a href="#surveys">Coverage ↓</a><a href="#history">Activity history ↓</a></nav>
   </section><script>(${mountInventory.toString()})(${payload})</script>`
   return template.replace('<!--INVENTORY-->',()=>html)
-    .replace('<!--WORK-->',()=>scope?renderWorkQueue(scope,accepted,holds,release,plan):'')
+    .replace('<!--WORK-->',()=>scope?renderWorkQueue(scope,accepted,holds,release,plan,new Date().toISOString().slice(0,10)):'')
 }
 
 

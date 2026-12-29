@@ -43,7 +43,7 @@
     "athletics_layout_format": 1,
     "wca_event_format": 11,
     "family_context_closure": 96,
-    "bounded_context_closure": 49,
+    "bounded_context_closure": 51,
     "contextual_scope_closure": 15,
     "historical_or_editorial_context": 36,
     "athletics_distance_format": 2,
@@ -1622,7 +1622,14 @@
     "golf-cue-game-1": "https://www.kriso.lt/billiards-official-rules-records-book-2008-db-9781878493187.html",
     "golf-cue-game-2": "https://thepoolshoppe.ca/help-centre/games-to-play/",
     "golf-cue-game-3": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/completehandbook02brun/completehandbook02brun.pdf#page=124",
-    "golf-cue-game-4": "https://oregonnews.uoregon.edu/lccn/sn96088460/1926-02-27/ed-1/seq-2.pdf#page=1"
+    "golf-cue-game-4": "https://oregonnews.uoregon.edu/lccn/sn96088460/1926-02-27/ed-1/seq-2.pdf#page=1",
+    "historical-turbo-tennis-1": "https://www.theguardian.com/media/2007/jul/10/broadcasting.tennis",
+    "historical-turbo-tennis-2": "https://www.independent.co.uk/sport/tennis/henman-has-a-shot-at-grand-finale-with-croatians-in-chaos-402508.html",
+    "historical-turbo-tennis-3": "https://betting.betfair.com/tennis/event-preview/betfair-turbo-tennis-spanish-s-271007.html",
+    "historical-turbo-tennis-4": "https://www.aragondigital.es/articulo/deportes/david-ferrer-gana-betfair-turbo-tennis-zaragoza/20071027225600609975.html",
+    "butts-up-playground-folklore-1": "https://archives.lib.byu.edu/repositories/ltpsc/archival_objects/ref829_ro7",
+    "butts-up-playground-folklore-2": "https://folklore.usc.edu/tag/wallball/",
+    "butts-up-playground-folklore-3": "https://resources.finalsite.net/images/v1690225181/nmusdus/ezwodp0igkwuilrvfswk/Andersen2023-2024Handbook_EnglishFINAL.pdf#page=14"
   },
   "records": [
     {
@@ -24245,6 +24252,46 @@
         "WIKI-54f3d1e60fbfe60a",
         "WIKI-98e706514a7ab06c"
       ]
+    },
+    {
+      "candidateId": "WIKI-cf2a29a3577ec775",
+      "label": "Turbo Tennis",
+      "firstReviewBatch": "WIKI-I040",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-0959"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "historical-turbo-tennis",
+      "variant": "2007 London and Zaragoza timed tennis exhibitions",
+      "sourceRefs": [
+        "historical-turbo-tennis-1",
+        "historical-turbo-tennis-2",
+        "historical-turbo-tennis-3",
+        "historical-turbo-tennis-4"
+      ],
+      "scopeBasis": "Contemporary result sources preserve two distinct one-day editions and scorelines. Attach to Tennis as an exhibition format. A later fast format or current league requires its own evidence.",
+      "canonicalId": null,
+      "parentCandidateId": "WIKI-1c84d0a8afe07d0a"
+    },
+    {
+      "candidateId": "WIKI-a10db93f8c73e05e",
+      "label": "Butts Up",
+      "firstReviewBatch": "WIKI-I042",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-1004"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "butts-up-playground-folklore",
+      "variant": "Documented playground wall-ball folklore",
+      "sourceRefs": [
+        "butts-up-playground-folklore-1",
+        "butts-up-playground-folklore-2",
+        "butts-up-playground-folklore-3"
+      ],
+      "scopeBasis": "BYU archival material and USC folklore independently document the name. Andersen Elementary lists the playground variant separately in its school handbook. This is recreational context with no verified governed competition.",
+      "canonicalId": null
     }
   ]
 }

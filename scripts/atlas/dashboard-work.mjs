@@ -17,17 +17,24 @@ function sourceList(rows, batches) {
     }).join('')}</details>`
 }
 
-function upcomingEditionWork() {
+function upcomingEditionWork(asOf) {
   const rows = readEditionIndex()
-  return `<li><strong>Verify upcoming events and where to watch · ${number(rows.length)} recorded batches</strong>
-    <p>Batches are ordered by the first covered sporting date. Each records sources and coverage gaps for existing sport profiles.</p>
-    <details><summary>Show edition research and market findings</summary><ul>
-    ${rows.map(({ title, href, date, evidence }) =>
+  const firstDay = Date.parse(asOf)
+  const nextWeek = new Date(firstDay + 7 * 86_400_000).toISOString().slice(0, 10)
+  const due = rows.filter(row => row.date >= asOf && row.date < nextWeek)
+  const later = rows.filter(row => row.date >= nextWeek)
+  const earlier = rows.filter(row => row.date < asOf).reverse()
+  const section = (title, items) => items.length ? `<details><summary>${title} · ${number(items.length)}</summary><ul>
+    ${items.map(({ title, href, date, evidence }) =>
       `<li><time datetime="${date}">${date}</time> · <a href="${escape(href)}">${escape(title)}</a> · ${escape(evidence)}</li>`).join('')}
-    </ul></details><a href="atlas-wiki-benchmark.md#upcoming-events-and-country-coverage">Evidence and timings</a></li>`
+    </ul></details>` : ''
+  return `<li><strong>Verify upcoming events and where to watch · ${number(rows.length)} recorded batches</strong>
+    <p>The first group uses the first covered sporting date between ${asOf} and ${new Date(firstDay + 6 * 86_400_000).toISOString().slice(0, 10)}. Check each receipt for coverage across more dates.</p>
+    ${section('Next seven days', due)}${section('Later dates', later)}${section('Earlier start dates', earlier)}
+    <a href="atlas-wiki-benchmark.md#upcoming-events-and-country-coverage">Evidence and timings</a></li>`
 }
 
-export function renderWorkQueue(scope, accepted, holds, dossierQueue, plan) {
+export function renderWorkQueue(scope, accepted, holds, dossierQueue, plan, asOf) {
   const batches = new Map(plan.reconciliationBatches.map(batch => [batch.id, batch]))
   const { summary: release, profiles } = dossierQueue
   const requirementTitles = new Map(plan.requirements.map(row => [row.id, row.title]))
@@ -67,7 +74,7 @@ export function renderWorkQueue(scope, accepted, holds, dossierQueue, plan) {
     <ol class="workQueue">
       <li><strong>Check live jobs and drain the older fixture backlog</strong><p>Track first attempts and confirmed outcomes. Escalate stalled retries or fresh failures using the production receipts.</p><a href="atlas-operations-checkpoint.md">Latest operations check</a></li>
       <li><strong>Keep Supabase within the plan limits</strong><p>Compare egress and log ingestion after the billing reset. Check for repeat scans or crawler spikes before increasing refresh volume.</p><a href="atlas-operations-checkpoint.md#current-supabase-usage">Usage evidence</a></li>
-      ${upcomingEditionWork()}
+      ${upcomingEditionWork(asOf)}
 ${draftWork}${reviewWork}
       ${pendingVerification ? `<li><strong>Verify draft profiles for release · ${number(pendingVerification)}</strong><p>Check calendars, results, places, country-specific viewing, photo rights and the sport guide. Start with upcoming events and reuse verified evidence across the same edition.</p><p>${number(awaitingReview)} await review. ${number(release.withOpenGaps)} have a review with open evidence. ${release.stale ? number(release.stale) + ' changed since review.' : ''}</p>
         ${openProfiles.length ? `<details><summary>See reviewed profiles with gaps</summary><ul class="facetList">${openProfiles.map(row =>

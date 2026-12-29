@@ -80,12 +80,14 @@
       "kickoffState": "conflicting_official_listings",
       "kickoffEvidence": [
         {
-          "scope": "NLL central schedule and native game detail",
+          "scope": "NLL central schedule and native game detail, plus the current Halifax visiting-club schedule",
           "local": "2027-01-02T18:00:00-07:00",
           "utc": "2027-01-03T01:00:00Z",
+          "visitorListingLocal": "2027-01-02T21:00:00-04:00",
           "sources": [
             "https://www.nll.com/news/2026-27-nll-regular-season-schedule/",
-            "https://www.nll.com/game/736693250/halifax-thunderbirds-vs-calgary-roughnecks/2027-01-02/"
+            "https://www.nll.com/game/736693250/halifax-thunderbirds-vs-calgary-roughnecks/2027-01-02/",
+            "https://www.halifaxthunderbirds.com/schedule/game-schedule"
           ]
         },
         {
@@ -94,10 +96,17 @@
           "utc": "2027-01-03T02:00:00Z",
           "sources": [
             "https://calgaryroughnecks.com/schedule",
+            "https://calgaryroughnecks.com/watch",
             "https://scotiabanksaddledome.com/events/calgary-roughnecks-vs-halifax-thunderbirds-2027-01-02-700-pm/"
-          ]
+          ],
+          "visitorLaunchAnnouncement": {
+            "local": "2027-01-02T22:00:00-04:00",
+            "scope": "Superseded on the current visiting-club schedule",
+            "source": "https://www.halifaxthunderbirds.com/news/detail/thunderbirds-announce-2026-27-schedule"
+          }
         }
       ],
+      "nextClockReview": "Check the competition and carrier within 24 hours of the earlier candidate. Keep date-only status until the organizer or current source convergence resolves the 18:00 and 19:00 Calgary listings.",
       "broadcast": {
         "provider": "FloLacrosse",
         "programmeId": "16247237",
