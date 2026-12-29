@@ -16,8 +16,9 @@ const MAX_HOURS = 30 * 24
 export const MAJOR_PRIORITY = 100
 export const NICHE_PRIORITY = 500
 
-export function refreshIntervalMs({ format = 'api', nextEventAt = null, priority = 100, failures = 0, now = Date.now() }: {
+export function refreshIntervalMs({ format = 'api', nextEventAt = null, priority = 100, failures = 0, now = Date.now(), publishedWindow }: {
   format?: SourceFormat; nextEventAt?: string | null; priority?: number; failures?: number; now?: number
+  publishedWindow?: { from: string | null; through: string | null }
 }): number {
   const until = nextEventAt ? Date.parse(nextEventAt) - now : NaN
   // Nothing published yet: major leagues get a look every three days, the rest weekly.
@@ -26,7 +27,14 @@ export function refreshIntervalMs({ format = 'api', nextEventAt = null, priority
   const reach = priority >= NICHE_PRIORITY ? 2 : 1
   // API: 1 h, 4 h, 16 h, 64 h... PDF: about 2 days, 9 days, 30 days.
   if (failures > 0) return Math.min(MAX_HOURS, FORMAT_FLOOR_HOURS[format] / 6 * 4 ** Math.min(failures - 1, 6)) * HOUR
-  return Math.min(MAX_HOURS, Math.max(FORMAT_FLOOR_HOURS[format], byEvent * reach)) * HOUR
+  const floor = FORMAT_FLOOR_HOURS[format] * HOUR
+  const regular = Math.min(MAX_HOURS, Math.max(FORMAT_FLOOR_HOURS[format], byEvent * reach)) * HOUR
+  const from = Date.parse(publishedWindow?.from ?? '')
+  const through = Date.parse(publishedWindow?.through ?? '')
+  if (!(from < through && now < through)) return regular
+  // Keep an announced tournament in rotation even when its fixture feed temporarily runs empty.
+  if (now >= from) return Math.min(regular, Math.max(floor, 6 * reach * HOUR))
+  return Math.min(regular, Math.max(floor, from - now))
 }
 
 // "2026" -> "2027", "2026-2027" -> "2027-2028".

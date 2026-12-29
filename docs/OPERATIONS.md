@@ -89,6 +89,12 @@ confirmed start or date. Only final and cancelled statuses close a result check.
 existing fixture identity, start precision and saved references remain intact.
 [Result recovery](https://github.com/AzharMoolla/SportsGameScheduler/pull/73)
 
+A verified competition date range can keep the existing provider target in rotation
+when its fixture feed goes quiet. Store the organizer URL alongside the start and
+expiry. The API keeps its six-hour minimum and existing request limit, and error
+backoff still applies. The current PDC World Championship window expires at
+04:00 UTC on January 4. Quiet-season intervals resume automatically.
+
 Check a delayed backup by comparing the cron expression in the GitHub run title with its actual start time, then confirm the object verification receipt and the age of the latest verified archive. A late run can succeed by confirming an existing archive without making a new dump. The independent archive-age check determines whether a warning is due. [Recovery workflow](https://github.com/AzharMoolla/silbo-recovery/actions/workflows/backup.yml)
 
 Backup failures and staleness form one email incident with at most one reminder/day and

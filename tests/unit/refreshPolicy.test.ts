@@ -54,3 +54,19 @@ it('distinguishes identical provider teams from unassigned playoff slots', () =>
   expect(identicalProviderOpponents('chargers', 'chiefs')).toBe(false)
   expect(identicalProviderOpponents(null, null)).toBe(false)
 })
+
+it('keeps an announced competition in rotation when the feed is empty', () => {
+  const publishedWindow = { from: at(-1), through: at(2) }
+  expect(hours({ priority: 202, publishedWindow })).toBe(6)
+  expect(hours({ priority: 500, publishedWindow })).toBe(12)
+  expect(hours({ format: 'ics', publishedWindow })).toBe(24)
+  expect(hours({ publishedWindow, failures: 4 })).toBe(64)
+})
+
+it('resumes the quiet cadence after the published window and anticipates its start', () => {
+  expect(hours({ publishedWindow: { from: at(-4), through: at(0) } })).toBe(168)
+  expect(hours({ publishedWindow: { from: at(2), through: at(3) } })).toBe(48)
+  expect(hours({ publishedWindow: { from: at(0.01), through: at(2) } })).toBe(6)
+  expect(hours({ publishedWindow: { from: at(3), through: at(2) } })).toBe(168)
+  expect(hours({ publishedWindow: { from: null, through: at(1) } })).toBe(168)
+})
