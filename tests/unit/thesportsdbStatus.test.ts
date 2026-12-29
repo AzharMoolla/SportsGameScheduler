@@ -13,6 +13,10 @@ describe('TheSportsDB fixture statuses', () => {
     expect(normalizeTheSportsDbStatus('', 'No')).toBe('scheduled')
   })
 
+  it('recognizes the explicit PST provider status with a no-valued legacy flag', () => {
+    expect(normalizeTheSportsDbStatus('PST', 'no')).toBe('postponed')
+  })
+
   it('preserves exact known final and live statuses', () => {
     expect(normalizeTheSportsDbStatus('FT', 'Yes')).toBe('finished')
     expect(normalizeTheSportsDbStatus('2nd half', 'No')).toBe('live')

@@ -81,6 +81,14 @@ A confirmed postponement can be rechecked after seven days while it remains in t
 A failed recovery never stops the normal refresh. See the
 [21 December release](releases/2026-12-21-operations-reliability.md).
 
+TheSportsDB can recheck two recent unresolved public fixtures at 01:13 and 13:13 UTC.
+The regular refresh runs first and recovery uses its remaining request and time budget.
+Fixtures enter after 36 hours and age out after ten days. An unconfirmed lookup can retry
+after 36 hours. An update requires the same provider event ID, provider league and
+confirmed start or date. Only final and cancelled statuses close a result check. The
+existing fixture identity, start precision and saved references remain intact.
+[Result recovery](https://github.com/AzharMoolla/SportsGameScheduler/pull/73)
+
 Check a delayed backup by comparing the cron expression in the GitHub run title with its actual start time, then confirm the object verification receipt and the age of the latest verified archive. A late run can succeed by confirming an existing archive without making a new dump. The independent archive-age check determines whether a warning is due. [Recovery workflow](https://github.com/AzharMoolla/silbo-recovery/actions/workflows/backup.yml)
 
 Backup failures and staleness form one email incident with at most one reminder/day and
