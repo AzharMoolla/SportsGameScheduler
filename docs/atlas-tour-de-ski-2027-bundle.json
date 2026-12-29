@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "scopeVersion": "wiki-v1",
-  "reviewedAt": "2026-12-28",
+  "reviewedAt": "2026-12-29",
   "stage": "edition_programme_and_territory_research",
   "productionEligible": false,
   "importEligible": false,
@@ -45,7 +45,27 @@
     "frCanal": "https://www.canalplus.com/sport/ski-de-fond-coupe-du-monde-aux-rousses/h/49321487_50025",
     "chCanal": "https://www.canalplus.com/ch/sport/ski-de-fond-coupe-du-monde-aux-rousses/h/49321487_50025",
     "usSchedule": "https://www.usskiandsnowboard.org/index.php/follow/all-sports?page=3",
-    "itReported": "https://www.oasport.it/2026/12/calendario-tour-de-ski-2027-orari-e-programma-delle-8-tappe-dove-vederle-in-tv-e-streaming/"
+    "itReported": "https://www.oasport.it/2026/12/calendario-tour-de-ski-2027-orari-e-programma-delle-8-tappe-dove-vederle-in-tv-e-streaming/",
+    "fisNative": "https://www.fis-ski.com/db/general/live.html?sectorcode=cc",
+    "fisiDated": "https://www.fisi.org/il-programma-delle-gare-settimanali-partono-tour-de-ski-di-sci-di-fondo-e-quattro-trampolini-di-salto-con-gli-sci/",
+    "usNationalSchedule": "https://www.usskiandsnowboard.org/follow/cross-country",
+    "fisNorthAmerica": "https://fis100.fis-ski.com/inside-fis/news/2026-27/fis-world-cup-enters-new-era-of-broadcast-distribution-in-north-america",
+    "seStage1Finals": "https://viaplay.se/sport/langd/viaplay-vinter/langd-d/h-sprint-klassisk/s26122268093660353",
+    "seStage3Women": "https://viaplay.se/sport/langd/viaplay-vinter/langd-d-15km-jaktstart-fristil/s26122811095815052",
+    "seStage1Prologue": "https://viaplay.se/sport/langd/viaplay-vinter/langd-d/h-sprint-klassisk/s26122278814341826",
+    "seStage2Men": "https://viaplay.se/sport/langd/viaplay-vinter/langd-h-20km-masstart-klassisk/s26122873358919265",
+    "raiEpgJan03": "https://www.raiplay.it/palinsesto/app/rai-sport/03-01-2027.json",
+    "raiEpgJan01": "https://www.raiplay.it/palinsesto/app/rai-sport/01-01-2027.json",
+    "raiEpgJan02": "https://www.raiplay.it/palinsesto/app/rai-sport/02-01-2027.json",
+    "raiEpgJan05": "https://www.raiplay.it/palinsesto/app/rai-sport/05-01-2027.json",
+    "raiEpgJan06": "https://www.raiplay.it/palinsesto/app/rai-sport/06-01-2027.json",
+    "raiEpgJan04": "https://www.raiplay.it/palinsesto/app/rai-sport/04-01-2027.json",
+    "raiChannel": "https://www.raiplay.it/dirette/raisport",
+    "usSprintFinals": "https://www.youtube.com/watch?v=zzeeylhhLxo",
+    "usMassWomen": "https://www.youtube.com/watch?v=nY_YESZlbfs",
+    "usMassMen": "https://www.youtube.com/watch?v=zhHL6e2s_FY",
+    "usPursuitWomen": "https://www.youtube.com/watch?v=eBo5JUOMBQ0",
+    "usPursuitMen": "https://www.youtube.com/watch?v=4IOZyZYskjc"
   },
   "venues": {
     "lesRousses": {
@@ -358,7 +378,14 @@
     },
     {
       "market": "CA",
-      "evidence": [],
+      "evidence": [
+        {
+          "provider": "Ski & Snowboard World Cup FAST and CBC / CBC Gem",
+          "source": "fisNorthAmerica",
+          "status": "season_distribution_evidence",
+          "note": "FIS names these Canadian season routes. No exact Canadian Tour de Ski programme or playback was verified."
+        }
+      ],
       "playback": "unverified"
     },
     {
@@ -520,13 +547,335 @@
       "market": "IT",
       "evidence": [
         {
-          "provider": "Rai Sport and Eurosport",
+          "provider": "Rai Sport",
+          "source": "raiEpgJan01",
+          "programmeId": "ContentItem-31dcc366-024f-4dba-986f-86e078dc8f96",
+          "programmeIdNamespace": "RaiPlay ContentItem",
+          "stages": [
+            1
+          ],
+          "group": "all",
+          "phase": "finals session",
+          "airing": "scheduled_race_window",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-01T14:15:00+01:00",
+          "programmeUtc": "2027-01-01T13:15:00Z",
+          "programmeDuration": "01:45:00",
+          "programmeUrl": "https://www.raiplay.it/dirette/raisport/Sci-di-Fondo-Coppa-del-Mondo-Les-Rousses-Sprint---t-Classica-31dcc366-024f-4dba-986f-86e078dc8f96.html"
+        },
+        {
+          "provider": "Rai Sport",
+          "source": "raiEpgJan02",
+          "programmeId": "ContentItem-d1989200-fe54-4578-9eb3-e586830a0c24",
+          "programmeIdNamespace": "RaiPlay ContentItem",
+          "stages": [
+            2
+          ],
+          "group": "women",
+          "phase": "race",
+          "airing": "scheduled_race_window",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-02T10:25:00+01:00",
+          "programmeUtc": "2027-01-02T09:25:00Z",
+          "programmeDuration": "01:00:00",
+          "programmeUrl": "https://www.raiplay.it/dirette/raisport/Sci-di-Fondo-Coppa-del-Mondo-Les-Rousses-20-km-Mass-Start-femminile---t-Classica-d1989200-fe54-4578-9eb3-e586830a0c24.html"
+        },
+        {
+          "provider": "Rai Sport",
+          "source": "raiEpgJan02",
+          "programmeId": "ContentItem-1026871d-eb15-4ca2-ab05-5eee09e9526e",
+          "programmeIdNamespace": "RaiPlay ContentItem",
+          "stages": [
+            2
+          ],
+          "group": "men",
+          "phase": "race",
+          "airing": "scheduled_race_window",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-02T14:10:00+01:00",
+          "programmeUtc": "2027-01-02T13:10:00Z",
+          "programmeDuration": "01:05:00",
+          "programmeUrl": "https://www.raiplay.it/dirette/raisport/Sci-di-Fondo-Coppa-del-Mondo-Les-Rousses-20-km-Mass-Start-maschile---t-Classica-1026871d-eb15-4ca2-ab05-5eee09e9526e.html"
+        },
+        {
+          "provider": "Rai Sport",
+          "source": "raiEpgJan03",
+          "programmeId": "ContentItem-93228fd2-3ff6-49a7-b56e-d16a2051043d",
+          "programmeIdNamespace": "RaiPlay ContentItem",
+          "stages": [
+            3
+          ],
+          "group": "women",
+          "phase": "race",
+          "airing": "scheduled_delayed",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-03T14:10:00+01:00",
+          "programmeUtc": "2027-01-03T13:10:00Z",
+          "programmeDuration": "00:50:00",
+          "programmeUrl": "https://www.raiplay.it/dirette/raisport/Sci-di-Fondo-Coppa-del-Mondo-Tour-de-Ski-Les-Rousses-15-km-Inseguimento-femminile---t-Libera-93228fd2-3ff6-49a7-b56e-d16a2051043d.html",
+          "note": "The Rai Sport programme starts after the currently listed race start. Listed for the stated local market. Package entitlement and playback remain unverified."
+        },
+        {
+          "provider": "Rai Sport",
+          "source": "raiEpgJan03",
+          "programmeId": "ContentItem-a5c76622-6d9e-4487-99fd-2f57a849a42e",
+          "programmeIdNamespace": "RaiPlay ContentItem",
+          "stages": [
+            3
+          ],
+          "group": "men",
+          "phase": "race",
+          "airing": "scheduled_race_window",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-03T15:30:00+01:00",
+          "programmeUtc": "2027-01-03T14:30:00Z",
+          "programmeDuration": "00:50:00",
+          "programmeUrl": "https://www.raiplay.it/dirette/raisport/Sci-di-Fondo-Coppa-del-Mondo-Tour-de-Ski-Les-Rousses-15-km-Inseguimento-maschile---t-Libera-a5c76622-6d9e-4487-99fd-2f57a849a42e.html"
+        },
+        {
+          "provider": "Rai Sport",
+          "source": "raiEpgJan05",
+          "programmeId": "ContentItem-3cf67436-c4cf-40af-8bac-2972fb3f4c14",
+          "programmeIdNamespace": "RaiPlay ContentItem",
+          "stages": [
+            4
+          ],
+          "group": "men",
+          "phase": "race",
+          "airing": "scheduled_race_window",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-05T13:15:00+01:00",
+          "programmeUtc": "2027-01-05T12:15:00Z",
+          "programmeDuration": "00:50:00",
+          "programmeUrl": "https://www.raiplay.it/dirette/raisport/Sci-di-Fondo-Coppa-del-Mondo-Tour-de-Ski-Oberstdorf-15-km-Mass-Start-maschile---t-Classica-3cf67436-c4cf-40af-8bac-2972fb3f4c14.html"
+        },
+        {
+          "provider": "Rai Sport",
+          "source": "raiEpgJan05",
+          "programmeId": "ContentItem-bb7d7519-692d-4979-94f7-2198455edc4b",
+          "programmeIdNamespace": "RaiPlay ContentItem",
+          "stages": [
+            4
+          ],
+          "group": "women",
+          "phase": "race",
+          "airing": "scheduled_race_window",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-05T15:40:00+01:00",
+          "programmeUtc": "2027-01-05T14:40:00Z",
+          "programmeDuration": "00:50:00",
+          "programmeUrl": "https://www.raiplay.it/dirette/raisport/Sci-di-Fondo-Coppa-del-Mondo-Tour-de-Ski-Oberstdorf-15-km-Mass-Start-femminile---t-Classica-bb7d7519-692d-4979-94f7-2198455edc4b.html"
+        },
+        {
+          "provider": "Rai Sport",
+          "source": "raiEpgJan06",
+          "programmeId": "ContentItem-a5c5716c-85fb-4329-8ef8-29d46b318c48",
+          "programmeIdNamespace": "RaiPlay ContentItem",
+          "stages": [
+            5
+          ],
+          "group": "men",
+          "phase": "race",
+          "airing": "scheduled_race_window",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-06T15:30:00+01:00",
+          "programmeUtc": "2027-01-06T14:30:00Z",
+          "programmeDuration": "00:55:00",
+          "programmeUrl": "https://www.raiplay.it/dirette/raisport/Sci-di-Fondo-Coppa-del-Mondo-Tour-de-Ski-Oberstdorf-5-km-Mass-Start-maschile---t-Libera-a5c5716c-85fb-4329-8ef8-29d46b318c48.html"
+        },
+        {
+          "provider": "Rai Sport",
+          "source": "raiEpgJan06",
+          "programmeId": "ContentItem-e6c58cab-316d-483d-94f9-5188f7c0d6b4",
+          "programmeIdNamespace": "RaiPlay ContentItem",
+          "stages": [
+            5
+          ],
+          "group": "women",
+          "phase": "race",
+          "airing": "scheduled_delayed",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-06T21:30:00+01:00",
+          "programmeUtc": "2027-01-06T20:30:00Z",
+          "programmeDuration": "00:55:00",
+          "programmeUrl": "https://www.raiplay.it/dirette/raisport/Sci-di-Fondo-Coppa-del-Mondo-Tour-de-Ski-Oberstdorf-5-km-Mass-Start-femminile---t-Libera-e6c58cab-316d-483d-94f9-5188f7c0d6b4.html",
+          "note": "The Rai Sport programme starts after the currently listed race start. Listed for the stated local market. Package entitlement and playback remain unverified."
+        },
+        {
+          "provider": "Discovery+",
+          "source": "fisiDated",
+          "stages": [
+            1,
+            2,
+            3
+          ],
+          "status": "dated_federation_service_assignment",
+          "note": "The Italian federation names streaming for Les Rousses. Discovery+ programme IDs, exact streaming airtimes and access remain open."
+        },
+        {
+          "provider": "Eurosport",
           "source": "itReported",
           "status": "dated_secondary_edition_lead",
-          "note": "OA Sport reports the two carriers for the 2027 edition. Local provider programme and streaming access remain open."
+          "note": "OA Sport reports edition coverage. Eurosport remains separate from the exact Rai Sport listings."
         }
       ],
-      "playback": "unverified"
+      "playback": "unverified",
+      "repeatProgrammes": [
+        {
+          "provider": "Rai Sport",
+          "source": "raiEpgJan02",
+          "programmeId": "ContentItem-66a3691d-7e94-497b-8950-1c517228566d",
+          "programmeIdNamespace": "RaiPlay ContentItem",
+          "stages": [
+            1
+          ],
+          "group": "all",
+          "phase": "finals session",
+          "airing": "scheduled_repeat",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-02T00:35:00+01:00",
+          "programmeUtc": "2027-01-01T23:35:00Z",
+          "programmeDuration": "01:45:00",
+          "programmeUrl": "https://www.raiplay.it/dirette/raisport/Sci-di-Fondo-Coppa-del-Mondo-202627---Les-Rousses-Sprint-MleFle-a-tecn-Classica-66a3691d-7e94-497b-8950-1c517228566d.html"
+        },
+        {
+          "provider": "Rai Sport",
+          "source": "raiEpgJan02",
+          "programmeId": "ContentItem-8480f1a0-255e-4708-845d-796361a34dfb",
+          "programmeIdNamespace": "RaiPlay ContentItem",
+          "stages": [
+            2
+          ],
+          "group": "women",
+          "phase": "race",
+          "airing": "scheduled_repeat",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-02T19:30:00+01:00",
+          "programmeUtc": "2027-01-02T18:30:00Z",
+          "programmeDuration": "01:00:00",
+          "programmeUrl": "https://www.raiplay.it/dirette/raisport/Sci-di-Fondo-Coppa-del-Mondo-202627---Les-Rousses-20-km-Mass-Start-Femminile-a-tecn-Classica-8480f1a0-255e-4708-845d-796361a34dfb.html"
+        },
+        {
+          "provider": "Rai Sport",
+          "source": "raiEpgJan02",
+          "programmeId": "ContentItem-012083ad-f612-4bc6-a2ac-61a0a26a973e",
+          "programmeIdNamespace": "RaiPlay ContentItem",
+          "stages": [
+            2
+          ],
+          "group": "men",
+          "phase": "race",
+          "airing": "scheduled_repeat",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-02T20:30:00+01:00",
+          "programmeUtc": "2027-01-02T19:30:00Z",
+          "programmeDuration": "01:05:00",
+          "programmeUrl": "https://www.raiplay.it/dirette/raisport/Sci-di-Fondo-Coppa-del-Mondo-202627---Les-Rousses-20-km-Mass-Start-Maschile-a-tecn-Classica-012083ad-f612-4bc6-a2ac-61a0a26a973e.html"
+        },
+        {
+          "provider": "Rai Sport",
+          "source": "raiEpgJan03",
+          "programmeId": "ContentItem-99c5e786-6c42-4b40-a57a-92fbda0e6b3b",
+          "programmeIdNamespace": "RaiPlay ContentItem",
+          "stages": [
+            2
+          ],
+          "group": "women",
+          "phase": "race",
+          "airing": "scheduled_repeat",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-03T07:30:00+01:00",
+          "programmeUtc": "2027-01-03T06:30:00Z",
+          "programmeDuration": "01:00:00",
+          "programmeUrl": "https://www.raiplay.it/dirette/raisport/Sci-di-Fondo-Coppa-del-Mondo-202627---Les-Rousses-20-km-Mass-Start-Femminile-a-tecn-Classica-99c5e786-6c42-4b40-a57a-92fbda0e6b3b.html"
+        },
+        {
+          "provider": "Rai Sport",
+          "source": "raiEpgJan03",
+          "programmeId": "ContentItem-71915cce-2f73-431f-bf67-87904d8d44ef",
+          "programmeIdNamespace": "RaiPlay ContentItem",
+          "stages": [
+            2
+          ],
+          "group": "men",
+          "phase": "race",
+          "airing": "scheduled_repeat",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-03T08:30:00+01:00",
+          "programmeUtc": "2027-01-03T07:30:00Z",
+          "programmeDuration": "01:05:00",
+          "programmeUrl": "https://www.raiplay.it/dirette/raisport/Sci-di-Fondo-Coppa-del-Mondo-202627---Les-Rousses-20-km-Mass-Start-Maschile-a-tecn-Classica-71915cce-2f73-431f-bf67-87904d8d44ef.html"
+        },
+        {
+          "provider": "Rai Sport",
+          "source": "raiEpgJan04",
+          "programmeId": "ContentItem-f377250f-20ba-4186-b3cd-8d16f5c24858",
+          "programmeIdNamespace": "RaiPlay ContentItem",
+          "stages": [
+            3
+          ],
+          "group": "women",
+          "phase": "race",
+          "airing": "scheduled_repeat",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-04T23:00:00+01:00",
+          "programmeUtc": "2027-01-04T22:00:00Z",
+          "programmeDuration": "00:50:00",
+          "programmeUrl": "https://www.raiplay.it/dirette/raisport/Sci-di-Fondo-Coppa-del-Mondo-202627---Les-Rousses-15-km-Inseguimento-Femminile-a-tecn-Libera-f377250f-20ba-4186-b3cd-8d16f5c24858.html"
+        },
+        {
+          "provider": "Rai Sport",
+          "source": "raiEpgJan04",
+          "programmeId": "ContentItem-e538bebe-1b9a-4932-98d0-bf75504ba1d9",
+          "programmeIdNamespace": "RaiPlay ContentItem",
+          "stages": [
+            3
+          ],
+          "group": "men",
+          "phase": "race",
+          "airing": "scheduled_repeat",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-04T23:50:00+01:00",
+          "programmeUtc": "2027-01-04T22:50:00Z",
+          "programmeDuration": "00:50:00",
+          "programmeUrl": "https://www.raiplay.it/dirette/raisport/Sci-di-Fondo-Coppa-del-Mondo-202627---Les-Rousses-15-km-Inseguimento-Maschile-a-tecn-Libera-e538bebe-1b9a-4932-98d0-bf75504ba1d9.html"
+        },
+        {
+          "provider": "Rai Sport",
+          "source": "raiEpgJan06",
+          "programmeId": "ContentItem-d47bb20b-0df2-479b-a540-28e2fc75cfbf",
+          "programmeIdNamespace": "RaiPlay ContentItem",
+          "stages": [
+            4
+          ],
+          "group": "men",
+          "phase": "race",
+          "airing": "scheduled_repeat",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-06T06:00:00+01:00",
+          "programmeUtc": "2027-01-06T05:00:00Z",
+          "programmeDuration": "00:50:00",
+          "programmeUrl": "https://www.raiplay.it/dirette/raisport/Sci-di-Fondo-Coppa-del-Mondo-202627---Oberstdorf-Tour-de-Ski-15-km-Mass-Start-Maschile-a-tecn-Classica-d47bb20b-0df2-479b-a540-28e2fc75cfbf.html"
+        },
+        {
+          "provider": "Rai Sport",
+          "source": "raiEpgJan06",
+          "programmeId": "ContentItem-ba820630-b5bd-41e0-b857-9882b507b38b",
+          "programmeIdNamespace": "RaiPlay ContentItem",
+          "stages": [
+            4
+          ],
+          "group": "women",
+          "phase": "race",
+          "airing": "scheduled_repeat",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-06T06:50:00+01:00",
+          "programmeUtc": "2027-01-06T05:50:00Z",
+          "programmeDuration": "00:50:00",
+          "programmeUrl": "https://www.raiplay.it/dirette/raisport/Sci-di-Fondo-Coppa-del-Mondo-202627---Oberstdorf-Tour-de-Ski-15-km-Mass-Start-Femminile-a-tecn-Classica-ba820630-b5bd-41e0-b857-9882b507b38b.html"
+        }
+      ],
+      "note": "Primary schedule, delayed airings and repeats use the native Rai Sport programme clock. Exact pages do not establish in-market playback or future replay rights. Rai’s channel route is https://www.raiplay.it/dirette/raisport."
     },
     {
       "market": "JP",
@@ -640,14 +989,89 @@
       "market": "SE",
       "evidence": [
         {
-          "provider": "Viaplay",
+          "provider": "Viaplay Vinter",
+          "source": "seStage1Prologue",
+          "programmeId": "s26122278814341826",
+          "programmeIdNamespace": "Viaplay programme",
+          "stages": [
+            1
+          ],
+          "group": "all",
+          "phase": "qualifying prologue",
+          "airing": "scheduled_live_qualifying",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-01T11:40:00+01:00",
+          "programmeUtc": "2027-01-01T10:40:00Z",
+          "programmeEndUtc": "2027-01-01T12:30:00Z",
+          "note": "Viaplay provides the programme start in UTC. Listed for the stated local market. Package entitlement and playback remain unverified."
+        },
+        {
+          "provider": "Viaplay Vinter",
+          "source": "seStage1Finals",
+          "programmeId": "s26122268093660353",
+          "programmeIdNamespace": "Viaplay programme",
+          "stages": [
+            1
+          ],
+          "group": "all",
+          "phase": "finals session",
+          "airing": "scheduled_live_window",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-01T14:10:00+01:00",
+          "programmeUtc": "2027-01-01T13:10:00Z",
+          "programmeEndUtc": "2027-01-01T15:30:00Z",
+          "note": "Viaplay provides the programme start in UTC. Listed for the stated local market. Package entitlement and playback remain unverified."
+        },
+        {
+          "provider": "Viaplay Vinter",
           "source": "seStage2",
+          "programmeId": "s26122411441466211",
+          "programmeIdNamespace": "Viaplay programme",
           "stages": [
             2
           ],
           "group": "women",
+          "phase": "race window",
+          "airing": "scheduled_live_window",
           "status": "exact_catalogue_listing",
-          "note": "The studio airtime and race start have separate clocks."
+          "programmeLocal": "2027-01-02T10:00:00+01:00",
+          "programmeUtc": "2027-01-02T09:00:00Z",
+          "programmeEndUtc": "2027-01-02T11:15:00Z",
+          "note": "Viaplay provides the programme start in UTC. Listed for the stated local market. Package entitlement and playback remain unverified."
+        },
+        {
+          "provider": "Viaplay Vinter",
+          "source": "seStage2Men",
+          "programmeId": "s26122873358919265",
+          "programmeIdNamespace": "Viaplay programme",
+          "stages": [
+            2
+          ],
+          "group": "men",
+          "phase": "studio and race window",
+          "airing": "scheduled_studio_and_race_window",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-02T13:45:00+01:00",
+          "programmeUtc": "2027-01-02T12:45:00Z",
+          "programmeEndUtc": "2027-01-02T15:00:00Z",
+          "note": "Viaplay provides the programme start in UTC. Listed for the stated local market. Package entitlement and playback remain unverified."
+        },
+        {
+          "provider": "Viaplay Vinter",
+          "source": "seStage3Women",
+          "programmeId": "s26122811095815052",
+          "programmeIdNamespace": "Viaplay programme",
+          "stages": [
+            3
+          ],
+          "group": "women",
+          "phase": "race window",
+          "airing": "scheduled_live_window",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-03T13:15:00+01:00",
+          "programmeUtc": "2027-01-03T12:15:00Z",
+          "programmeEndUtc": "2027-01-03T13:40:00Z",
+          "note": "Viaplay provides the programme start in UTC. Listed for the stated local market. Package entitlement and playback remain unverified."
         },
         {
           "provider": "Viaplay / Viaplay Sport / TV6",
@@ -666,14 +1090,89 @@
       "market": "US",
       "evidence": [
         {
-          "provider": "FIS YouTube via US Ski & Snowboard schedule",
-          "source": "usSchedule",
+          "provider": "Ski & Snowboard World Cup on YouTube",
+          "source": "usSprintFinals",
+          "scheduleSource": "usNationalSchedule",
+          "programmeId": "zzeeylhhLxo",
+          "programmeIdNamespace": "YouTube video",
           "stages": [
-            1,
+            1
+          ],
+          "group": "all",
+          "phase": "finals session",
+          "airing": "scheduled_race_window",
+          "status": "country_schedule_with_exact_provider_card",
+          "programmeLocal": "2027-01-01T08:15:00-05:00",
+          "programmeUtc": "2027-01-01T13:15:00Z",
+          "note": "Times are those published by U.S. Ski & Snowboard. Exact pages carry matching FIS channel titles. No playback test."
+        },
+        {
+          "provider": "Ski & Snowboard World Cup on YouTube",
+          "source": "usMassWomen",
+          "scheduleSource": "usNationalSchedule",
+          "programmeId": "nY_YESZlbfs",
+          "programmeIdNamespace": "YouTube video",
+          "stages": [
             2
           ],
-          "status": "indexed_schedule_lead",
-          "note": "The indexed US federation guide lists January 1 at 08:15 ET for the sprint and January 2 at 04:15 ET for the women’s race. Direct federation page returned 403 during review. Confirm video URLs and US access before promotion."
+          "group": "women",
+          "phase": "race window",
+          "airing": "scheduled_race_window",
+          "status": "country_schedule_with_exact_provider_card",
+          "programmeLocal": "2027-01-02T04:15:00-05:00",
+          "programmeUtc": "2027-01-02T09:15:00Z",
+          "note": "Times are those published by U.S. Ski & Snowboard. Exact pages carry matching FIS channel titles. No playback test."
+        },
+        {
+          "provider": "Ski & Snowboard World Cup on YouTube",
+          "source": "usMassMen",
+          "scheduleSource": "usNationalSchedule",
+          "programmeId": "zhHL6e2s_FY",
+          "programmeIdNamespace": "YouTube video",
+          "stages": [
+            2
+          ],
+          "group": "men",
+          "phase": "race window",
+          "airing": "scheduled_race_window",
+          "status": "country_schedule_with_exact_provider_card",
+          "programmeLocal": "2027-01-02T08:15:00-05:00",
+          "programmeUtc": "2027-01-02T13:15:00Z",
+          "note": "Times are those published by U.S. Ski & Snowboard. Exact pages carry matching FIS channel titles. No playback test."
+        },
+        {
+          "provider": "Ski & Snowboard World Cup on YouTube",
+          "source": "usPursuitWomen",
+          "scheduleSource": "usNationalSchedule",
+          "programmeId": "eBo5JUOMBQ0",
+          "programmeIdNamespace": "YouTube video",
+          "stages": [
+            3
+          ],
+          "group": "women",
+          "phase": "race window",
+          "airing": "scheduled_race_window",
+          "status": "country_schedule_with_exact_provider_card",
+          "programmeLocal": "2027-01-03T07:15:00-05:00",
+          "programmeUtc": "2027-01-03T12:15:00Z",
+          "note": "Times are those published by U.S. Ski & Snowboard. Exact pages carry matching FIS channel titles. No playback test."
+        },
+        {
+          "provider": "Ski & Snowboard World Cup on YouTube",
+          "source": "usPursuitMen",
+          "scheduleSource": "usNationalSchedule",
+          "programmeId": "4IOZyZYskjc",
+          "programmeIdNamespace": "YouTube video",
+          "stages": [
+            3
+          ],
+          "group": "men",
+          "phase": "race window",
+          "airing": "scheduled_race_window",
+          "status": "country_schedule_with_exact_provider_card",
+          "programmeLocal": "2027-01-03T09:30:00-05:00",
+          "programmeUtc": "2027-01-03T14:30:00Z",
+          "note": "Times are those published by U.S. Ski & Snowboard. Exact pages carry matching FIS channel titles. No playback test."
         }
       ],
       "playback": "unverified"
@@ -690,5 +1189,217 @@
     "rights": "Check exact event, territory, service, product entitlement, player status and live/replay window. A national guide or a host venue does not give local viewing rights.",
     "dedupe": "Use edition, stage, local host, session group and phase. An earlier federation draft named Dobbiaco. Current independent organizer programmes identify Les Rousses, Oberstdorf and Val di Fiemme. Do not ingest obsolete draft stops.",
     "permission": "No FIS API or feed use. Official developer guidance requires written permission for commercial data use."
+  },
+  "fisNativeSchedule": {
+    "source": "fisNative",
+    "seasonCode": 2027,
+    "codexNamespace": "FIS Cross-Country season 2027 codex",
+    "scope": "Native races linked to the existing host sessions. Keep host clocks and source differences. These IDs do not identify individual heat starts.",
+    "races": [
+      {
+        "codex": "0581",
+        "stage": 1,
+        "group": "women",
+        "phase": "qualifying",
+        "reportedCompetitionLocal": "2027-01-01T11:45:00+01:00",
+        "competitionLocal": "2027-01-01T11:45:00+01:00",
+        "competitionUtc": "2027-01-01T10:45:00Z",
+        "state": "consistent_with_host_session"
+      },
+      {
+        "codex": "0024",
+        "stage": 1,
+        "group": "men",
+        "phase": "qualifying",
+        "reportedCompetitionLocal": "2027-01-01T11:45:00+01:00",
+        "competitionLocal": "2027-01-01T11:45:00+01:00",
+        "competitionUtc": "2027-01-01T10:45:00Z",
+        "state": "consistent_with_host_session"
+      },
+      {
+        "codex": "0026",
+        "stage": 1,
+        "group": "women",
+        "phase": "finals_session",
+        "reportedCompetitionLocal": "2027-01-01T02:15:00+01:00",
+        "competitionLocal": null,
+        "competitionUtc": null,
+        "state": "unresolved_individual_clock",
+        "note": "FIS live HTML carries 02:15 CET for the individual women’s final. The venue, organizer and FISI list a 14:15 combined finals session. Keep the individual women’s final clock unresolved."
+      },
+      {
+        "codex": "0025",
+        "stage": 1,
+        "group": "men",
+        "phase": "finals_session",
+        "reportedCompetitionLocal": "2027-01-01T14:15:00+01:00",
+        "competitionLocal": "2027-01-01T14:15:00+01:00",
+        "competitionUtc": "2027-01-01T13:15:00Z",
+        "state": "consistent_with_host_session"
+      },
+      {
+        "codex": "0027",
+        "stage": 2,
+        "group": "women",
+        "phase": "race",
+        "reportedCompetitionLocal": "2027-01-02T10:25:00+01:00",
+        "competitionLocal": "2027-01-02T10:25:00+01:00",
+        "competitionUtc": "2027-01-02T09:25:00Z",
+        "state": "conflicting_published_clocks",
+        "note": "FIS live HTML and FISI list 10:25 CET. The host and US federation schedule still display the equivalent of 10:15 CET. Preserve both race observations and the separate provider airtimes."
+      },
+      {
+        "codex": "0028",
+        "stage": 2,
+        "group": "men",
+        "phase": "race",
+        "reportedCompetitionLocal": "2027-01-02T14:15:00+01:00",
+        "competitionLocal": "2027-01-02T14:15:00+01:00",
+        "competitionUtc": "2027-01-02T13:15:00Z",
+        "state": "conflicting_published_clocks",
+        "note": "FISI lists 15:15 CET. FIS live HTML and the host agree on 14:15 CET, also supported by a Rai Sport 14:10 programme."
+      },
+      {
+        "codex": "0029",
+        "stage": 3,
+        "group": "women",
+        "phase": "race",
+        "reportedCompetitionLocal": "2027-01-03T13:20:00+01:00",
+        "competitionLocal": "2027-01-03T13:20:00+01:00",
+        "competitionUtc": "2027-01-03T12:20:00Z",
+        "state": "conflicting_published_clocks",
+        "note": "FIS live HTML and FISI list 13:20 CET. The host and US federation schedule show the equivalent of 13:15 CET."
+      },
+      {
+        "codex": "0030",
+        "stage": 3,
+        "group": "men",
+        "phase": "race",
+        "reportedCompetitionLocal": "2027-01-03T15:30:00+01:00",
+        "competitionLocal": "2027-01-03T15:30:00+01:00",
+        "competitionUtc": "2027-01-03T14:30:00Z",
+        "state": "consistent_with_host_session"
+      },
+      {
+        "codex": "0031",
+        "stage": 4,
+        "group": "men",
+        "phase": "race",
+        "reportedCompetitionLocal": "2027-01-05T13:15:00+01:00",
+        "competitionLocal": "2027-01-05T13:15:00+01:00",
+        "competitionUtc": "2027-01-05T12:15:00Z",
+        "state": "consistent_with_host_session"
+      },
+      {
+        "codex": "0582",
+        "stage": 4,
+        "group": "women",
+        "phase": "race",
+        "reportedCompetitionLocal": "2027-01-05T15:40:00+01:00",
+        "competitionLocal": "2027-01-05T15:40:00+01:00",
+        "competitionUtc": "2027-01-05T14:40:00Z",
+        "state": "consistent_with_host_session"
+      },
+      {
+        "codex": "0032",
+        "stage": 5,
+        "group": "women",
+        "phase": "heats_session",
+        "reportedCompetitionLocal": "2027-01-06T13:00:00+01:00",
+        "competitionLocal": "2027-01-06T13:00:00+01:00",
+        "competitionUtc": "2027-01-06T12:00:00Z",
+        "state": "consistent_with_host_session"
+      },
+      {
+        "codex": "0033",
+        "stage": 5,
+        "group": "men",
+        "phase": "heats_session",
+        "reportedCompetitionLocal": "2027-01-06T15:30:00+01:00",
+        "competitionLocal": "2027-01-06T15:30:00+01:00",
+        "competitionUtc": "2027-01-06T14:30:00Z",
+        "state": "consistent_with_host_session"
+      },
+      {
+        "codex": "0583",
+        "stage": 6,
+        "group": "women",
+        "phase": "race",
+        "reportedCompetitionLocal": "2027-01-08T13:00:00+01:00",
+        "competitionLocal": "2027-01-08T13:00:00+01:00",
+        "competitionUtc": "2027-01-08T12:00:00Z",
+        "state": "consistent_with_host_session"
+      },
+      {
+        "codex": "0034",
+        "stage": 6,
+        "group": "men",
+        "phase": "race",
+        "reportedCompetitionLocal": "2027-01-08T15:30:00+01:00",
+        "competitionLocal": "2027-01-08T15:30:00+01:00",
+        "competitionUtc": "2027-01-08T14:30:00Z",
+        "state": "consistent_with_host_session"
+      },
+      {
+        "codex": "0035",
+        "stage": 7,
+        "group": "women",
+        "phase": "qualifying",
+        "reportedCompetitionLocal": "2027-01-09T12:30:00+01:00",
+        "competitionLocal": "2027-01-09T12:30:00+01:00",
+        "competitionUtc": "2027-01-09T11:30:00Z",
+        "state": "consistent_with_host_session"
+      },
+      {
+        "codex": "0036",
+        "stage": 7,
+        "group": "men",
+        "phase": "qualifying",
+        "reportedCompetitionLocal": "2027-01-09T12:30:00+01:00",
+        "competitionLocal": "2027-01-09T12:30:00+01:00",
+        "competitionUtc": "2027-01-09T11:30:00Z",
+        "state": "consistent_with_host_session"
+      },
+      {
+        "codex": "0037",
+        "stage": 7,
+        "group": "women",
+        "phase": "finals_session",
+        "reportedCompetitionLocal": "2027-01-09T15:00:00+01:00",
+        "competitionLocal": "2027-01-09T15:00:00+01:00",
+        "competitionUtc": "2027-01-09T14:00:00Z",
+        "state": "consistent_with_host_session"
+      },
+      {
+        "codex": "0038",
+        "stage": 7,
+        "group": "men",
+        "phase": "finals_session",
+        "reportedCompetitionLocal": "2027-01-09T15:00:00+01:00",
+        "competitionLocal": "2027-01-09T15:00:00+01:00",
+        "competitionUtc": "2027-01-09T14:00:00Z",
+        "state": "consistent_with_host_session"
+      },
+      {
+        "codex": "0040",
+        "stage": 8,
+        "group": "men",
+        "phase": "race",
+        "reportedCompetitionLocal": "2027-01-10T12:35:00+01:00",
+        "competitionLocal": "2027-01-10T12:35:00+01:00",
+        "competitionUtc": "2027-01-10T11:35:00Z",
+        "state": "consistent_with_host_session"
+      },
+      {
+        "codex": "0039",
+        "stage": 8,
+        "group": "women",
+        "phase": "race",
+        "reportedCompetitionLocal": "2027-01-10T15:40:00+01:00",
+        "competitionLocal": "2027-01-10T15:40:00+01:00",
+        "competitionUtc": "2027-01-10T14:40:00Z",
+        "state": "consistent_with_host_session"
+      }
+    ]
   }
 }

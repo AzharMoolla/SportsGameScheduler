@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
-import { dossierReviewSummary } from './dossier-review.mjs'
+import { dossierReleaseQueue, dossierReviewSummary } from './dossier-review.mjs'
 
 const load = part => JSON.parse(readFileSync(new URL('../../docs/data/atlas-wiki-'+part+'.json', import.meta.url), 'utf8'))
 
@@ -36,7 +36,6 @@ export function profileQueue(plan, acceptance) {
       packsWithAllCurrentAdmissionsDrafted: allDrafted.length,
       acceptedSubjects: accepted,
       subjectsWithoutDrafts: actionable.reduce((count, pack) => count + pack.pending, 0),
-      fullyVerifiedDossiers: acceptance.counts.fullyVerifiedDossiers,
     },
     actionable,
     packs,
@@ -115,8 +114,17 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const plan = load('research-plan')
   const acceptance = load('accepted-research-identities')
   const filter = process.argv[2]
+  const readDossier = file => readFileSync(new URL('../../docs/' + file, import.meta.url), 'utf8')
   let result
-  if (filter === '--scope' || filter === '--review') {
+  if (filter === '--release') {
+    const facet = process.argv[3]
+    const release = dossierReleaseQueue(plan, acceptance, readDossier)
+    if (facet && !Object.hasOwn(release.openByFacet, facet)) throw new Error('Unknown release facet: ' + facet)
+    result = {
+      ...release,
+      profiles: facet ? release.profiles.filter(profile => profile.gaps.some(gap => gap.id === facet)) : release.profiles,
+    }
+  } else if (filter === '--scope' || filter === '--review') {
     const reviewDecision = process.argv[3]
     if (filter === '--review' && !reviewDecision) throw new Error('Usage: wiki-queue.mjs --review <first-review decision>')
     const firstReviews = plan.reconciliationBatches.filter(batch => batch.candidateIds)
@@ -132,8 +140,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   }
   if (!result) throw new Error('Unknown dossier pack: '+filter)
   if (filter === '--scope' || result.counts) {
-    const release = dossierReviewSummary(plan, acceptance, file =>
-      readFileSync(new URL('../../docs/' + file, import.meta.url), 'utf8'))
+    const release = dossierReviewSummary(plan, acceptance, readDossier)
     if (result.counts) result.counts.fullyVerifiedDossiers = release.fullyVerified
     result.dossierReleaseReview = release
   }

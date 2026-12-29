@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "competition": "National Lacrosse League",
   "sport": "Box lacrosse",
   "season": "2026/27",
@@ -60,20 +60,48 @@
     {
       "nativeId": "736693250",
       "fixtureUrl": "https://www.nll.com/game/736693250/halifax-thunderbirds-vs-calgary-roughnecks/2027-01-02/",
-      "fixtureUrlState": "linked from official schedule, individual detail fetch unverified",
+      "fixtureUrlState": "official game detail and schedule",
       "date": "2027-01-02",
       "venue": "WestJet Field at Scotiabank Saddledome",
       "city": "Calgary",
       "country": "CA",
       "timezone": "America/Edmonton",
-      "kickoffLocal": "2027-01-02T18:00:00-07:00",
-      "kickoffUtc": "2027-01-03T01:00:00Z",
+      "kickoffLocal": null,
+      "kickoffUtc": null,
+      "kickoffState": "conflicting_official_listings",
+      "kickoffEvidence": [
+        {
+          "scope": "NLL central schedule and native game detail",
+          "local": "2027-01-02T18:00:00-07:00",
+          "utc": "2027-01-03T01:00:00Z",
+          "sources": [
+            "https://www.nll.com/news/2026-27-nll-regular-season-schedule/",
+            "https://www.nll.com/game/736693250/halifax-thunderbirds-vs-calgary-roughnecks/2027-01-02/"
+          ]
+        },
+        {
+          "scope": "Calgary home team and venue event listings",
+          "local": "2027-01-02T19:00:00-07:00",
+          "utc": "2027-01-03T02:00:00Z",
+          "sources": [
+            "https://calgaryroughnecks.com/schedule",
+            "https://scotiabanksaddledome.com/events/calgary-roughnecks-vs-halifax-thunderbirds-2027-01-02-700-pm/"
+          ]
+        }
+      ],
       "broadcast": {
         "provider": "FloLacrosse",
         "programmeId": "16247237",
         "programmeUrl": "https://www.flolacrosse.com/events/16247237/information",
+        "programmeAlias": {
+          "id": "2bWEwMCiBZ2bYLKZ",
+          "url": "https://www.flolacrosse.com/events/2bWEwMCiBZ2bYLKZ/information"
+        },
         "programmeStartEt": "2027-01-02T20:00:00-05:00",
         "programmeStartUtc": "2027-01-03T01:00:00Z",
+        "programmeStartState": "published_event_card_with_conflicting_guide",
+        "programmeGuideStartEt": "2027-01-02T21:00:00-05:00",
+        "programmeGuideSource": "https://www.flolacrosse.com/articles/16323289-calgary-roughnecks-2026-27-fan-guide",
         "territoryScope": "organizer-announced worldwide agreement",
         "playbackVerified": false
       }
@@ -93,6 +121,10 @@
         "provider": "FloLacrosse",
         "programmeId": "16247238",
         "programmeUrl": "https://www.flolacrosse.com/events/16247238/information",
+        "programmeAlias": {
+          "id": "2AeUuvUxuXl0duyg",
+          "url": "https://www.flolacrosse.com/events/2AeUuvUxuXl0duyg/information"
+        },
         "programmeStartEt": "2027-01-02T20:00:00-05:00",
         "programmeStartUtc": "2027-01-03T01:00:00Z",
         "territoryScope": "organizer-announced worldwide agreement",
@@ -174,5 +206,5 @@
       "notUniquePeople": true
     }
   ],
-  "refresh": "Recheck only programme changes or local linear add-ons before the round. Reuse the global rights statement for all five programmes without country-by-country replay."
+  "refresh": "Recheck the Calgary kickoff and FloLacrosse clock conflict before publication. Reuse the global rights statement across the five games and update local linear or package offers when exact cards appear. The two FloLacrosse alias pairs share public page metadata and programme clocks with their numeric counterparts. Count one programme per fixture."
 }

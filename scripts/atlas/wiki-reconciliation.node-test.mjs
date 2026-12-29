@@ -116,7 +116,6 @@ test('accepted research identities preserve occurrence provenance and have no pr
   let linkedWikiAliases = 0
   let laterAdmissions = 0
   assert.equal(receipt.records.filter(row => row.dossier).length, receipt.counts.dossiersWithStagedEvidence)
-  assert.equal(receipt.counts.fullyVerifiedDossiers, 0)
   const packByCandidate = new Map(plan.conditionalDossierBatches.flatMap(batch =>
     batch.candidateIds.map(id => [id, batch.id])))
   for (const row of receipt.records) {

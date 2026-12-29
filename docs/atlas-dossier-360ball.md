@@ -1,0 +1,7 @@
+# 360ball
+
+Research candidate `WIKI-68ac055bc10431e9` covers the circular-court racket game developed by Mark and John Collins in South Africa. Singles or pairs share the court and return the ball off a concave central disc. Two contacts precede the return, and the publisher's linked Spanish explanation describes sets to 21. The layouts include enclosed, open and beach courts. [360BALL España](https://360ball.es/) · [APEFADAL rules and history](https://apefadal.es/wp-content/uploads/2023/06/Fichas-JDA-073-360ball.pdf#page=1)
+
+The Knysna 360Ball Club's eight-week Super Six League scheduled its Kickbutt Cup final for August 26, 2011, at 18:30 local time at the Sawtooth Building in Thesen Islands Harbour Town. That edition used a best-of-five final with games to 21. The final result remains open. [Knysna-Plett Herald programme](https://www.knysnaplettherald.com/Sport/Article/Other/360ball-kickbutt-finals-20170710)
+
+Marina d'Or hosted a separate Spain–France challenge on October 18, 2014 in Oropesa del Mar, Spain. The announcement gives a 10:00 local programme start, 11 pairs entered and two round-robin pools with single-set matches. A later report confirms the event took place and credits the publisher's competition photo. Draw and results availability, photo reuse, future calendars and viewing offers remain open. [Local programme](https://www.castelloninformacion.com/marina-dor-360-ball/) · [Post-event report and photo reference](https://historico.elsalvador.com/historico/279301/se-disputo-el-primer-torneo-internacional-de-360-ball.html)

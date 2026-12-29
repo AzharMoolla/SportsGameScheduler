@@ -7,10 +7,12 @@ export function dossierDigest(markdown) {
   return createHash('sha256').update(markdown.replaceAll('\r\n', '\n')).digest('hex')
 }
 
-export function dossierReviewSummary(plan, accepted, readDossier) {
+export function dossierReleaseQueue(plan, accepted, readDossier) {
   const required = plan.requirements.map(facet => facet.id)
   const summary = { reviewed: 0, fullyVerified: 0, withOpenGaps: 0, stale: 0 }
-  for (const { candidateId, dossier, releaseReview } of accepted.records) {
+  const profiles = []
+  const openByFacet = Object.fromEntries(required.map(id => [id, 0]))
+  for (const { candidateId, label, researchTitle, dossier, releaseReview } of accepted.records) {
     if (!releaseReview) continue
     const { reviewedOn, dossierSha256, facets } = releaseReview
     if (!dossier || !/^atlas-dossier-[a-z0-9-]+\.md$/.test(dossier) ||
@@ -24,13 +26,26 @@ export function dossierReviewSummary(plan, accepted, readDossier) {
         })) {
       throw new Error('Invalid dossier release review for ' + candidateId)
     }
+    const profile = { candidateId, title: researchTitle ?? label, dossier, reviewedOn }
     if (dossierSha256 !== dossierDigest(readDossier(dossier))) {
       summary.stale++
+      profiles.push({ ...profile, state: 'stale', gaps: [] })
       continue
     }
+    const gaps = required.filter(id => !verifiedStates.has(facets[id].state))
+      .map(id => ({ ...facets[id], id }))
+    for (const gap of gaps) openByFacet[gap.id]++
     summary.reviewed++
-    if (required.every(id => verifiedStates.has(facets[id].state))) summary.fullyVerified++
+    if (!gaps.length) summary.fullyVerified++
     else summary.withOpenGaps++
+    profiles.push({ ...profile, state: gaps.length ? 'open' : 'verified', gaps })
   }
-  return summary
+  const rank = { open: 0, stale: 1, verified: 2 }
+  profiles.sort((a, b) => rank[a.state] - rank[b.state] || a.gaps.length - b.gaps.length ||
+    a.reviewedOn.localeCompare(b.reviewedOn) || a.candidateId.localeCompare(b.candidateId))
+  return { summary, openByFacet, profiles }
+}
+
+export function dossierReviewSummary(plan, accepted, readDossier) {
+  return dossierReleaseQueue(plan, accepted, readDossier).summary
 }

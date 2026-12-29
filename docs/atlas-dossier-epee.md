@@ -1,6 +1,6 @@
 # Épée
 
-Atlas identity `WIKI-df3ed551f1d3dba1` · research batch `WIKI-D269` · evidence checked 2026-12-27.
+Atlas identity `WIKI-df3ed551f1d3dba1` · research batch `WIKI-D269` · evidence checked 2026-12-29.
 
 ## First-pass dossier
 
@@ -36,4 +36,6 @@ Deduplicate on FIE edition 86, event 241, and the individual gold-medal stage. K
 
 ## January edition evidence
 
-The [Winterthur junior and cadet épée schedule](atlas-fie-junior-january-2027-bundle.json) retains the FIE edition ID after relocation from Udine. Separate published phase clocks from exact finals. Exact broadcasts remain open. The adult 2013 Worlds final image is a licensed historical reference.
+The [Winterthur junior and cadet épée schedule](atlas-fie-winterthur-epee-2027-bundle.json) keeps FIE tournament 137 after relocation from Basel and Udine. The organizer’s map marks Sporthalle WIN4 STRATOS separately from AXA Arena. LV Winterthur confirms competition in STRATOS from January 7–10 and three fencing installations in the athletics club’s sprint lane. The mapped building is at Grüzefeldstrasse 38 (47.49360, 8.74867). The invitation separately gives No. 34 for event access. Spectator entrance, individual piste assignments, exact finals clocks and broadcasts remain open. [Official map](https://static.fie.org/uploads/42/213829-FIE_World%20Cup_Invitation_Winterthur_Junior_WC_V1.0.pdf#page=5), [LV Winterthur](https://lvw.ch/), [Resident club address](https://yellowwinterthur.ch/contact), [Stratos building map](https://mapcarta.com/W1535737679)
+
+The [Cairo junior and cadet épée schedule](atlas-fie-cairo-junior-cadet-epee-2027-bundle.json) records six native FIE events in edition 142 from January 21–24. The organizer published four individual starts and a shared team block at The Club – New Capital, with a venue pin. Hall entrance, piste assignments and exact broadcasts remain open. [FIE event](https://fie.org/tournaments/2027/142), [Official venue](https://static.fie.org/uploads/42/212134-Epee%20Cairo%20WC%2027112026.docx.pdf#page=4)

@@ -490,6 +490,34 @@
       "retrievedAt": "2026-12-29",
       "reviewUrl": "https://hockeyindialeague.com/news",
       "useReview": "Historical league-reported indicators. Date boundaries, panel methodology and production reuse remain open."
+    },
+    "laaxHalfpipe2024": {
+      "url": "https://laaxopen.com/en/laax-open-2024-halfpipe-snowboard/",
+      "quality": "organizer_post_event_attendance_report",
+      "requiredCredit": "LAAX Open, snowboard halfpipe night final report",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Attributed research only. Counting approach and reuse for automated selection remain open."
+    },
+    "laaxHalfpipe2025": {
+      "url": "https://laaxopen.com/wp-content/uploads/2025/01/LAAXOPEN_2025_HALFPIPE_EN_PR_18.01.2025.pdf#page=1",
+      "quality": "organizer_post_event_attendance_report",
+      "requiredCredit": "LAAX Open, snowboard halfpipe night final report",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Attributed research only. Counting approach and reuse for automated selection remain open."
+    },
+    "raiAuditelOlympicLuge2026": {
+      "url": "https://www.raipubblicita.it/multimedia/report_mico-2026/raipubblicita_olimpiadi_milano_cortina_2026_ascolti17022026_english.pdf#page=11",
+      "quality": "broadcaster_report_of_auditel",
+      "requiredCredit": "Rai Pubblicità, Milano Cortina 2026, Auditel average individuals, page 11",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Attributed historical venue-sport programme measurement. Rights for redistribution and automated use remain open."
+    },
+    "fideGame13Youtube2026": {
+      "url": "https://www.youtube.com/watch?v=aGN2HJmBmEA",
+      "quality": "official_channel_public_video_counter",
+      "requiredCredit": "FIDE YouTube",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Public platform counter snapshot only. Repeat views and markets are not separated."
     }
   },
   "sportInterest": [
@@ -1875,6 +1903,139 @@
         "Television, panel and channel split unstated"
       ],
       "caveat": "The release provides percentage growth without either absolute audience baseline."
+    },
+    {
+      "id": "ch-laax-halfpipe-2024-attendance",
+      "source": "laaxHalfpipe2024",
+      "kind": "event",
+      "sport": "freestyle-snowboarding",
+      "subject": "Swiss LAAX Open halfpipe night final 2024",
+      "competition": "FIS Snowboard World Cup, LAAX Open",
+      "metric": "venue_attendance_lower_bound",
+      "value": 15000,
+      "unit": "reported spectators on site",
+      "market": "CH venue",
+      "period": "2024-01-20",
+      "platforms": [
+        "Crap Sogn Gion"
+      ],
+      "comparableCohort": null,
+      "use": "directional_research_only",
+      "caveat": "An organizer crowd report for a single session. The basis excludes neither repeat visits nor other nearby attendance and is not a media-audience measure."
+    },
+    {
+      "id": "ch-laax-halfpipe-2025-attendance",
+      "source": "laaxHalfpipe2025",
+      "kind": "event",
+      "sport": "freestyle-snowboarding",
+      "subject": "Swiss LAAX Open halfpipe night final 2025",
+      "competition": "FIS Snowboard World Cup, LAAX Open",
+      "metric": "venue_attendance_organizer_estimate",
+      "value": 12000,
+      "unit": "reported spectators on site",
+      "market": "CH venue",
+      "period": "2025-01-18",
+      "platforms": [
+        "Crap Sogn Gion"
+      ],
+      "comparableCohort": null,
+      "use": "directional_research_only",
+      "caveat": "An organizer crowd report for a single session. The basis excludes neither repeat visits nor other nearby attendance and is not a media-audience measure."
+    },
+    {
+      "id": "it-rai-2026-olympic-luge-womens-singles",
+      "kind": "event",
+      "source": "raiAuditelOlympicLuge2026",
+      "sport": "luge",
+      "market": "IT",
+      "competition": "Milano Cortina 2026 Olympic Winter Games",
+      "subject": "Women’s singles",
+      "metric": "broadcast_programme_amr_individuals",
+      "value": 1906000,
+      "unit": "reported average individuals",
+      "period": "2026-02-10",
+      "platforms": [
+        "Rai"
+      ],
+      "comparableCohort": "italy-rai-auditel-milano-cortina-2026-selected-luge",
+      "use": "directional_research_only",
+      "caveat": "Rai audience table for the named competition programme. Measurement window and group-specific coverage are not fully stated. No international or season projection."
+    },
+    {
+      "id": "it-rai-2026-olympic-luge-womens-doubles",
+      "kind": "event",
+      "source": "raiAuditelOlympicLuge2026",
+      "sport": "luge",
+      "market": "IT",
+      "competition": "Milano Cortina 2026 Olympic Winter Games",
+      "subject": "Women’s doubles",
+      "metric": "broadcast_programme_amr_individuals",
+      "value": 2589000,
+      "unit": "reported average individuals",
+      "period": "2026-02-11",
+      "platforms": [
+        "Rai"
+      ],
+      "comparableCohort": "italy-rai-auditel-milano-cortina-2026-selected-luge",
+      "use": "directional_research_only",
+      "caveat": "Rai audience table for the named competition programme. Measurement window and group-specific coverage are not fully stated. No international or season projection."
+    },
+    {
+      "id": "it-rai-2026-olympic-luge-mens-doubles",
+      "kind": "event",
+      "source": "raiAuditelOlympicLuge2026",
+      "sport": "luge",
+      "market": "IT",
+      "competition": "Milano Cortina 2026 Olympic Winter Games",
+      "subject": "Men’s doubles",
+      "metric": "broadcast_programme_amr_individuals",
+      "value": 2526000,
+      "unit": "reported average individuals",
+      "period": "2026-02-11",
+      "platforms": [
+        "Rai"
+      ],
+      "comparableCohort": "italy-rai-auditel-milano-cortina-2026-selected-luge",
+      "use": "directional_research_only",
+      "caveat": "Rai audience table for the named competition programme. Measurement window and group-specific coverage are not fully stated. No international or season projection."
+    },
+    {
+      "id": "it-rai-2026-olympic-luge-relay",
+      "kind": "event",
+      "source": "raiAuditelOlympicLuge2026",
+      "sport": "luge",
+      "market": "IT",
+      "competition": "Milano Cortina 2026 Olympic Winter Games",
+      "subject": "Team relay",
+      "metric": "broadcast_programme_amr_individuals",
+      "value": 2768000,
+      "unit": "reported average individuals",
+      "period": "2026-02-12",
+      "platforms": [
+        "Rai"
+      ],
+      "comparableCohort": "italy-rai-auditel-milano-cortina-2026-selected-luge",
+      "use": "directional_research_only",
+      "caveat": "Rai audience table for the named competition programme. Measurement window and group-specific coverage are not fully stated. No international or season projection."
+    },
+    {
+      "id": "fide-2026-game-13-youtube-view-snapshot-20261229",
+      "kind": "match",
+      "source": "fideGame13Youtube2026",
+      "sport": "chess",
+      "market": "country_split_unknown",
+      "competition": "2026 FIDE World Chess Championship",
+      "subject": "Game 13, Javokhir Sindarov vs Gukesh Dommaraju",
+      "metric": "video_platform_views_as_of_date",
+      "value": 2397265,
+      "unit": "reported video views",
+      "period": "2026-12-29",
+      "platforms": [
+        "FIDE YouTube"
+      ],
+      "comparableCohort": null,
+      "use": "directional_research_only",
+      "caveat": "Mixed live and replay video consumption may be included. No unique audience, time distribution or territory attribution."
     }
   ],
   "surveyCohorts": [

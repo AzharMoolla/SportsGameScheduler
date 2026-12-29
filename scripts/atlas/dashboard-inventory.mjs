@@ -230,7 +230,7 @@ export function reviewSummary({heading,archive,cross,accepted},plan,base,inputs,
       else check(r.dossierEvidenceState==='pending' && r.dossier===null)
     }
     check(accepted.counts.acceptedResearchIdentities===identities.size &&
-      accepted.counts.dossiersWithStagedEvidence===staged && accepted.counts.fullyVerifiedDossiers===0)
+      accepted.counts.dossiersWithStagedEvidence===staged)
   }
   return {batches,headings,differences,relationships,acceptedCount:identities.size,staged}
 }

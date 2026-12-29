@@ -1,6 +1,6 @@
 # Chess research dossier
 
-Reviewed December 27, 2026. Accepted candidate `WIKI-58b1bfac7d83aa85`, batch `WIKI-D392`. Canonical binding null. [Accepted identities](data/atlas-wiki-accepted-research-identities.json)
+First reviewed December 27, 2026, with evidence updated December 29. Accepted candidate `WIKI-58b1bfac7d83aa85`, batch `WIKI-D392`. Canonical binding null. [Accepted identities](data/atlas-wiki-accepted-research-identities.json)
 
 Selected award: **2026 FIDE World Championship, Javokhir Sindarov 7½–5½ Gukesh D, clinched December 10**.
 
@@ -14,9 +14,9 @@ Selected award: **2026 FIDE World Championship, Javokhir Sindarov 7½–5½ Guke
 | Calendar and precision | Game 13 December 10, 2026, scheduled 15:00 CET, Europe/Zurich. Match finished with one game unplayed. November 22–December 12 is the overall event window and includes ceremonies, not proof of fourteen played games. [Exact round page](https://worldchampionship.fide.com/game13) |
 | Venues | Fondation Martin Bodmer, Cologny, near Geneva, Switzerland. CERN closing ceremony is not the playing venue. [Primary venue and result](https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/) |
 | Titles and athletes | Javokhir Sindarov drew Game 13 against Gukesh D, clinching 7½–5½. FIDE fact sheet says 68 moves, while several secondary reports say 69, so move count is not required as a normalized match field. [Official fact sheet](https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/) |
-| Viewing | Official round page has broadcast pointer, and FIDE result report explicitly names FIDE YouTube commentary. Official FIDE aftermovie also exists. These identify event media, not all-country current replay entitlement. [Round route](https://worldchampionship.fide.com/game13), [Primary viewing notice](https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/) |
-| Audience | No audited selected-match audience retained. Video views and federation following do not establish unique broadcast viewers. |
-| Photo lead | Elmer B. Domingo, two people playing Chess, October 5, 2020, CC BY-SA 4.0. Credit creator, link licence, identify edits and preserve compatible share-alike terms. Actual historical recreational play, not Sindarov or Geneva 2026. [Activity photo](https://commons.wikimedia.org/wiki/File:2_guys_playing_chess.jpg) |
+| Viewing | FIDE lists the exact Game 13 video. The Lichess archive provides the exact round and board. Current video playback and territorial entitlement remain open. [FIDE video](https://www.youtube.com/watch?v=aGN2HJmBmEA), [Lichess board](https://lichess.org/broadcast/fide-world-chess-championship-2026/game-13/S4C6oJ1k/KZhwFyVX), [Official round](https://worldchampionship.fide.com/game13) |
+| Audience | FIDE’s exact Game 13 upload displayed 2,397,265 YouTube views on December 29, 2026. This is a cumulative platform count at observation. Unique viewers, live peak and country breakdown remain open. [FIDE video](https://www.youtube.com/watch?v=aGN2HJmBmEA) |
+| Real-play image | Vysotsky’s photograph shows Gukesh Dommaraju playing Max Warmerdam in round seven of the Tata Steel Masters on January 20, 2024. Credit Vysotsky (Wikimedia) under CC BY-SA 4.0, identify edits and use a compatible license for distributed adaptations. Caption the 2024 tournament and round. [Photo and credit](https://commons.wikimedia.org/wiki/File:TataSteelChess2024-20.jpg), [Official match](https://tatasteelchess.com/en/game/45), [License](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Discovery context | Editorial relation to Shōgi uses turn-based board decisions. Captures, promotion and game rules remain distinct. No psychological-fit assertion or approved affinity edge. |
 
 ## Forty-market viewing split
@@ -35,6 +35,10 @@ Selected award: **2026 FIDE World Championship, Javokhir Sindarov 7½–5½ Guke
 | NL | U | NO | U | NZ | U | PL | U |
 | PT | U | QA | U | RU | U | SA | U |
 | SE | U | TR | U | US | U | ZA | U |
+
+## January edition evidence
+
+The [Hammamet Arab Chess Championship programme](atlas-arab-chess-hammamet-2026-bundle.json) records timed play from January 5–13, 2027. The organizer’s venue page places competition at Vincci Saphir Palace. Its technical regulations name Diar El Medina for play and Saphir Palace for accommodations. The competition pin remains open. FIDE lists the separate arbiters’ seminar as cancelled. [Organizer venue](https://fte.ovh/arabe/venue.php?lang=en), [Technical regulations](https://fte.ovh/arabe/images/techregulations.pdf#page=3), [FIDE seminar notice](https://arbiters.fide.com/news/event/fide-arbiters-seminar-in-hammamet-tun)
 
 ## Research receipt
 

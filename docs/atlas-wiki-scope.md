@@ -383,6 +383,13 @@ dossier text changes, the review returns to the queue for confirmation.
 A review establishes evidence at its recorded scope. Import and publication
 require their existing approvals and checks.
 
+Run `node scripts/atlas/wiki-queue.mjs --release` from the repository to see
+reviewed profiles ordered by fewest remaining requirements, with source links
+and findings under each open item. Add a requirement ID such as `viewing` or
+`media` to work through a shared gap across profiles. A stale review needs
+confirmation against the latest draft before its findings contribute to these
+counts. Every item keeps its existing candidate ID and dossier.
+
 The Hakone pilot confirms the competition scope, rules, Japan viewing
 announcements and action photo license. The review keeps live playback,
 other viewing markets, source reuse permission and precise location evidence
