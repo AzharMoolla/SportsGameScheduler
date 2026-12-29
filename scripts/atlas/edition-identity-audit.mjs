@@ -10,7 +10,14 @@ const identities = {
   optaMatchId: 'opta-match',
   supersportMatchId: 'supersport-match',
   fotMobMatchId: 'fotmob-match',
+  gamePk: 'mlb-game',
+  hockeyCanadaGameId: 'hockey-canada-game',
 }
+const explicitNamespaces = new Map([
+  ['MLB StatsAPI gamePk', 'mlb-game'],
+  ['LFH public fixture data-match-id', 'lfh-match'],
+  ['CBV ChampionshipMatch_ID', 'cbv-match'],
+])
 const fixtureLinks = [
   'fixtureUrl', 'matchUrl', 'officialFixtureUrl', 'officialMatchUrl', 'nativeMatchUrl',
   'hostGameSummaryUrl', 'organizerMatchUrl', 'sourceMatchUrl', 'sourceGameUrl', 'fisRaceUrl', 'officialRaceUrl',
@@ -24,6 +31,16 @@ function fixtureKeys(row) {
       keys.push(`${namespace}:${id}`)
     }
   }
+  const declaredNamespace = explicitNamespaces.get(row.nativeIdNamespace)
+  if (declaredNamespace && /^\d+$/.test(row.nativeId)) {
+    keys.push(`${declaredNamespace}:${row.nativeId}`)
+  }
+  // IBU competition URLs carry the race ID. Programme rows can refer to it
+  // but only official scheduled race rows participate in the fixture join.
+  const ibuSource = typeof row.source === 'string' && typeof row.startsUtc === 'string'
+    ? row.source.match(/^https:\/\/www\.biathlonworld\.com\/(?:[a-z]{2}\/)?(?:results|startlist)\/(BT\d{4}[A-Z0-9_]+)\/?(?:[?#].*)?$/)
+    : null
+  if (ibuSource) keys.push(`ibu-race:${ibuSource[1]}`)
   for (const field of fixtureLinks) {
     if (typeof row[field] !== 'string') continue
     try {

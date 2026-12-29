@@ -43,7 +43,7 @@
     "athletics_layout_format": 1,
     "wca_event_format": 11,
     "family_context_closure": 96,
-    "bounded_context_closure": 63,
+    "bounded_context_closure": 69,
     "contextual_scope_closure": 15,
     "historical_or_editorial_context": 36,
     "athletics_distance_format": 2,
@@ -1664,7 +1664,21 @@
     "kenjutsu-named-heritage-2": "https://nihonkobudokyoukai.org/martialarts/029/",
     "battojutsu-named-heritage-1": "https://www.nipponbudokan.or.jp/activities/budo/kobudo-demonstration/",
     "battojutsu-named-heritage-2": "https://nihonkobudokyoukai.org/martialarts/049/",
-    "battojutsu-named-heritage-3": "https://nihonkobudokyoukai.org/martialarts/048/"
+    "battojutsu-named-heritage-3": "https://nihonkobudokyoukai.org/martialarts/048/",
+    "one-goal-street-handball-context-1": "https://fr.linkedin.com/posts/hicham-hammadi-21a90122a_onegoal4x4-handballstreet-bouaye-activity-7472554860412928000-2bU5",
+    "one-goal-street-handball-context-2": "https://fr.linkedin.com/posts/gwenvael-le-tallec_handballstreet-onegoal4x4-handballurbain-activity-7480893082645942273-RTQN",
+    "one-goal-street-handball-context-3": "https://www.ouest-france.fr/sport/handball/inspire-du-basket-3x3-le-4x4-handball-street-one-goal-va-connaitre-son-premier-tournoi-a-bouaye-2eac1168-76e7-11f1-90a3-2506c8b46853",
+    "oxford-ring-goal-historical-1": "https://en.wikisource.org/wiki/Page:EB1911_-_Volume_23.djvu/368",
+    "crab-soccer-school-tournament-1": "https://cres.camden.k12.ga.us/o/cres/article/1937716",
+    "crab-soccer-school-tournament-2": "https://www.playworks.org/game-library/crab-soccer/",
+    "wissa-kite-skate-historical-1": "https://puri.ee/kalender/",
+    "wissa-kite-skate-historical-2": "https://sport.err.ee/82054/video-eesti-talisurfaritele-vortsjarvel-toimunud-mm-ilt-kuld-kolm-hobedat-ja-kaks-pronksi",
+    "weissensee-underwater-hockey-historical-1": "https://taucher.net/diveinside-zweite_wm_im____eishockey_unter_eis____am_kaerntner_weissensee-kaz5134",
+    "weissensee-underwater-hockey-historical-2": "https://www.zeit.de/sport/2013-02/fs-unterwasser-eishockey",
+    "weissensee-underwater-hockey-historical-3": "https://www.tt.com/artikel/30717708/unterwassereishockey-oesterreich-holt-em-titel",
+    "paddlesport-diving-recreation-1": "https://www.scubaeducators.org/kayak/",
+    "paddlesport-diving-recreation-2": "https://americanwatersports.org/",
+    "paddlesport-diving-recreation-3": "https://www.scubadiving.com/training/basic-skills/kayak-diving"
   },
   "records": [
     {
@@ -24561,6 +24575,121 @@
       ],
       "scopeBasis": "The shared Budokan exhibition category preserves the named schools and the exact distinct label. Scored competition is unverified for this scope.",
       "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-dce9352931b4e554",
+      "label": "One goal 4x4",
+      "firstReviewBatch": "WIKI-I035",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-0815"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "one-goal-street-handball-context",
+      "variant": "Scored Street Handball variant",
+      "sourceRefs": [
+        "one-goal-street-handball-context-1",
+        "one-goal-street-handball-context-2",
+        "one-goal-street-handball-context-3"
+      ],
+      "scopeBasis": "Founder and collaborator report the same first tournament in Bouaye and eight participating teams. The contemporary local article gives a scheduled edition time. Exact score, standings and subsequent recurrence remain open.",
+      "canonicalId": null,
+      "parentCandidateId": "WIKI-8f3fdc8081bc49b8"
+    },
+    {
+      "candidateId": "WIKI-21aa71e50117e5da",
+      "label": "Ring-goal",
+      "firstReviewBatch": "WIKI-I036",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-0859",
+        "WIKI-OCC-2441",
+        "WIKI-OCC-2591"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "oxford-ring-goal-historical",
+      "variant": "Historical Oxford Ring-goal game",
+      "sourceRefs": [
+        "oxford-ring-goal-historical-1"
+      ],
+      "scopeBasis": "The 1911 encyclopedia documents the exact historical game and its approximate origins at Keble College. Contemporary scored competitions and later name equivalence remain open.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-e81887cf5cae564d",
+      "label": "Crab soccer",
+      "firstReviewBatch": "WIKI-I030",
+      "firstReviewDecision": "format_candidate",
+      "occurrences": [
+        "WIKI-OCC-0705"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "crab-soccer-school-tournament",
+      "variant": "School and recreational play",
+      "sourceRefs": [
+        "crab-soccer-school-tournament-1",
+        "crab-soccer-school-tournament-2"
+      ],
+      "scopeBasis": "A school confirms its December 2024 scored classroom competition and local format. Playworks documents a separate recreational ruleset. Governing competition outside the school remains open.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-1e5af06633cf79d8",
+      "label": "Kite ice skating",
+      "firstReviewBatch": "WIKI-I063",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-1495"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "wissa-kite-skate-historical",
+      "variant": "Historical WISSA skate class",
+      "sourceRefs": [
+        "wissa-kite-skate-historical-1",
+        "wissa-kite-skate-historical-2"
+      ],
+      "scopeBasis": "The Estonian host federation lists an exact skate course class. ERR independently confirms that the edition ended February 12, 2016. The separate mixed ski/skate result survives, while the skate-only standings and current edition remain unverified.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-848d7952e356a97e",
+      "label": "Underwater ice hockey",
+      "firstReviewBatch": "WIKI-I037",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-0870",
+        "WIKI-OCC-1899"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "weissensee-underwater-hockey-historical",
+      "variant": "Historical Weissensee under-ice competition",
+      "sourceRefs": [
+        "weissensee-underwater-hockey-historical-1",
+        "weissensee-underwater-hockey-historical-2",
+        "weissensee-underwater-hockey-historical-3"
+      ],
+      "scopeBasis": "February 15–16, 2013 world championship and February 15, 2020 European championship are separate dated Austrian editions. The 2013 final finished Austria 9–6 Germany. The modern calendar and promoter rules remain unverified. Keep separate from CMAS pool hockey.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-29bd63b96ca817e8",
+      "label": "Canoe and kayak diving",
+      "firstReviewBatch": "WIKI-I085",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-1929"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "paddlesport-diving-recreation",
+      "variant": "Paddlesport access to recreational scuba diving",
+      "sourceRefs": [
+        "paddlesport-diving-recreation-1",
+        "paddlesport-diving-recreation-2",
+        "paddlesport-diving-recreation-3"
+      ],
+      "scopeBasis": "Two training organizations document recreational instruction and an independent diving publication documents practitioner-led trips. Keep as a scuba access context. Scored competition and a spectator calendar remain unverified.",
+      "canonicalId": null,
+      "parentCandidateId": "WIKI-947e8ccfa722b8d2"
     }
   ]
 }

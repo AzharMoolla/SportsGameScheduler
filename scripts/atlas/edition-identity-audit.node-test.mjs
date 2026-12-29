@@ -30,3 +30,21 @@ test('fixture audit finds repeated league identities and ignores programme and g
   assert.deepEqual(report.repeatedKeys.map(row => row.key), ['fixture-url:https://example.com/game/123', 'floorball-ibis:123'])
   assert.deepEqual(report.repeatedKeys[1].references.map(row => row.file), ['one.json', 'two.json'])
 })
+
+test('fixture audit joins explicit provider namespaces and scheduled IBU races', () => {
+  const race = 'BT2627SWRLCP04SMSP'
+  const report = auditEditionIdentities([
+    { file: 'one.json', receipt: {
+      fixtures: [{ gamePk: 99 }, { hockeyCanadaGameId: 99 },
+        { source: `https://www.biathlonworld.com/startlist/${race}`, startsUtc: '2027-01-02T10:25:00Z' }],
+    } },
+    { file: 'two.json', receipt: {
+      fixtures: [{ nativeId: '99', nativeIdNamespace: 'MLB StatsAPI gamePk' },
+        { nativeId: 99, nativeIdNamespace: 'Another schedule' }],
+      viewing: [{ raceId: race, source: `https://www.biathlonworld.com/startlist/${race}` }],
+    } },
+  ])
+  assert.equal(report.fixtureObservations, 4)
+  assert.equal(report.distinctFixtureKeys, 3)
+  assert.deepEqual(report.repeatedKeys.map(row => row.key), ['mlb-game:99'])
+})

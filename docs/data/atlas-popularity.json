@@ -717,6 +717,34 @@
       "requiredCredit": "ParaVolley Europe scoring portal, Hangzhou final match 909.",
       "retrievedAt": "2026-12-29",
       "useReview": "Attributed historical observations; no production review."
+    },
+    "ipcNielsenParis2024ParaSwimming": {
+      "url": "https://www.paralympic.org/news/global-broadcast-coverage-paris-2024-new-benchmarks",
+      "quality": "organizer_report_of_nielsen_sports",
+      "requiredCredit": "International Paralympic Committee and Nielsen Sports, Paris 2024 global broadcast report.",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Historical edition facts only. Cumulative audience and distribution volume use different metrics."
+    },
+    "iwbfOttawa2026Women": {
+      "url": "https://www.youtube.com/watch?v=YQJkBjfgkH8",
+      "quality": "official_video_listing_counter",
+      "requiredCredit": "IWBF official YouTube, Ottawa 2026 title game.",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Historic asset metadata and rounded counters. Automated selection was not reviewed."
+    },
+    "iwbfOttawa2026Men": {
+      "url": "https://www.youtube.com/watch?v=yEAkMi933bI",
+      "quality": "official_video_listing_counter",
+      "requiredCredit": "IWBF official YouTube, Ottawa 2026 title game.",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Historic asset metadata and rounded counters. Automated selection was not reviewed."
+    },
+    "cbcOttawa2026Women": {
+      "url": "https://www.youtube.com/watch?v=oNC54ZD0jqQ",
+      "quality": "official_video_listing_counter",
+      "requiredCredit": "CBC Sports official YouTube, Ottawa 2026 title game.",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Historic asset metadata and rounded counters. Automated selection was not reviewed."
     }
   },
   "sportInterest": [
@@ -5372,6 +5400,104 @@
         "Court 1 venue"
       ],
       "caveat": "Attendance in the official score sheet; market field identifies the venue country.",
+      "kind": "match",
+      "comparableCohort": null,
+      "use": "directional_research_only"
+    },
+    {
+      "id": "paris-2024-para-swimming-cumulative-tv",
+      "source": "ipcNielsenParis2024ParaSwimming",
+      "sport": "para-swimming",
+      "market": null,
+      "competition": "Paris 2024 Paralympic Games",
+      "subject": "Para swimming coverage across ten days",
+      "period": "2024-08-29/2024-09-07",
+      "metric": "cumulative_tv_viewers",
+      "value": 1300000000,
+      "unit": "rounded cumulative audience",
+      "platforms": [
+        "TV coverage measured by Nielsen Sports"
+      ],
+      "caveat": "Worldwide edition coverage. Cumulative audience can repeat viewers across windows. No unique audience, single race or country-level measure.",
+      "kind": "edition",
+      "comparableCohort": null,
+      "use": "directional_research_only"
+    },
+    {
+      "id": "paris-2024-para-swimming-coverage-hours",
+      "source": "ipcNielsenParis2024ParaSwimming",
+      "sport": "para-swimming",
+      "market": null,
+      "competition": "Paris 2024 Paralympic Games",
+      "subject": "Para swimming coverage across ten days",
+      "period": "2024-08-29/2024-09-07",
+      "metric": "broadcast_hours",
+      "value": 860,
+      "unit": "hours of coverage",
+      "platforms": [
+        "TV coverage measured by Nielsen Sports"
+      ],
+      "caveat": "Worldwide edition coverage. Cumulative audience can repeat viewers across windows. No unique audience, single race or country-level measure.",
+      "kind": "edition",
+      "comparableCohort": null,
+      "use": "directional_research_only"
+    },
+    {
+      "id": "ottawa-2026-women-iwbf",
+      "source": "iwbfOttawa2026Women",
+      "competition": "2026 IWBF Wheelchair Basketball World Championships",
+      "sport": "wheelchair-basketball",
+      "market": null,
+      "subject": "Ottawa women's final (IWBF asset)",
+      "metric": "video_views",
+      "value": 12500,
+      "unit": "approximate video views at check",
+      "period": "2026-09-19",
+      "platforms": [
+        "IWBF official YouTube"
+      ],
+      "observedOn": "2026-12-29",
+      "caveat": "One exact asset count, not unique or territorial audience. The CBC market identifies the publisher's Canadian rights scope, not where the viewers were.",
+      "kind": "match",
+      "comparableCohort": null,
+      "use": "directional_research_only"
+    },
+    {
+      "id": "ottawa-2026-men-iwbf",
+      "source": "iwbfOttawa2026Men",
+      "competition": "2026 IWBF Wheelchair Basketball World Championships",
+      "sport": "wheelchair-basketball",
+      "market": null,
+      "subject": "Ottawa men's final (IWBF asset)",
+      "metric": "video_views",
+      "value": 21300,
+      "unit": "approximate video views at check",
+      "period": "2026-09-19",
+      "platforms": [
+        "IWBF official YouTube"
+      ],
+      "observedOn": "2026-12-29",
+      "caveat": "One exact asset count, not unique or territorial audience. The CBC market identifies the publisher's Canadian rights scope, not where the viewers were.",
+      "kind": "match",
+      "comparableCohort": null,
+      "use": "directional_research_only"
+    },
+    {
+      "id": "ottawa-2026-women-cbc",
+      "source": "cbcOttawa2026Women",
+      "competition": "2026 IWBF Wheelchair Basketball World Championships",
+      "sport": "wheelchair-basketball",
+      "market": "CA",
+      "subject": "Ottawa women's final (CBC asset)",
+      "metric": "video_views",
+      "value": 1200,
+      "unit": "approximate video views at check",
+      "period": "2026-09-19",
+      "platforms": [
+        "CBC Sports official YouTube"
+      ],
+      "observedOn": "2026-12-29",
+      "caveat": "One exact asset count, not unique or territorial audience. The CBC market identifies the publisher's Canadian rights scope, not where the viewers were.",
       "kind": "match",
       "comparableCohort": null,
       "use": "directional_research_only"

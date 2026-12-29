@@ -27,11 +27,15 @@
           "India site",
           "global site"
         ],
-        "finding": "Separate edition-level catalogue page, with an English audio label and a January 3 release date. Both pages returned HTTP 200 and exposed no public fixture or episode card. The Hindi 10-second promo is a distinct child record. The release date is a catalogue label. Match appointments, live status, service entitlement, country rights and price remain open.",
+        "finding": "The India and global public catalogue pages returned the same English-audio 2027 collection and one embedded season record with zero listed episodes or webisodes. The page labels January 3 as a release date. No individual programme, live availability, service entitlement, price or territory is established. The separately verified Hindi promo remains a different record.",
         "sources": [
           "https://www.zee5.com/tv-shows/details/hero-hockey-indian-league-2027/0-6-4z51126274",
           "https://www.zee5.com/global/tv-shows/details/hero-hockey-indian-league-2027/0-6-4z51126274"
-        ]
+        ],
+        "providerSeasonId": "0-2-5z51126284",
+        "providerSeasonIdNamespace": "ZEE5 embedded season record",
+        "catalogueEpisodeCount": 0,
+        "catalogueLiveState": false
       },
       {
         "provider": "ZEE5",
@@ -39,16 +43,69 @@
         "date": "2027-01-03",
         "promoId": "0-1-6z51126285",
         "finding": "ZEE5's India and global catalogue surfaces carry the same 10-second Hindi promotional item. The global catalogue path establishes no viewing entitlement. Individual live programmes, countries, clock and price remain open.",
-        "sources": ["https://www.zee5.com/collections/coming-up-next/0-8-3z5878436", "https://www.zee5.com/global/collections/coming-up-next/0-8-3z5878436", "https://www.zee5.com/global/sports/games/match-clips/0-6-4z51126274/desh-ka-khel-desh-ki-league-hero-hockey-india-league/0-1-6z51126285"]
+        "sources": [
+          "https://www.zee5.com/collections/coming-up-next/0-8-3z5878436",
+          "https://www.zee5.com/global/collections/coming-up-next/0-8-3z5878436",
+          "https://www.zee5.com/global/sports/games/match-clips/0-6-4z51126274/desh-ka-khel-desh-ki-league-hero-hockey-india-league/0-1-6z51126285"
+        ]
       },
       {
-        "providers": ["Doordarshan", "Zee"],
+        "providers": [
+          "Doordarshan",
+          "Zee"
+        ],
         "state": "current_edition_secondary_report",
         "finding": "An auction report names Doordarshan and Zee. No original broadcaster announcement or exact December-checked match assignment was verified. This is a lead alongside the older Sony announcement and prior-season DD Sports evidence.",
         "source": "https://www.hindustantimes.com/sports/hockey/manpreet-singh-tops-trimmed-hil-mini-auction-101796645722881.html"
       }
     ],
-    "marketHolds": ["IN", "GB", "US", "CA", "NL", "BE", "AU", "AR"]
+    "marketHolds": [
+      "IN",
+      "GB",
+      "US",
+      "CA",
+      "NL",
+      "BE",
+      "AU",
+      "AR"
+    ],
+    "openingProgrammeRecheck": {
+      "checkedDate": "2026-12-29",
+      "gameIds": [
+        9144,
+        9119,
+        9145,
+        9120
+      ],
+      "summary": "The public league calendar reconfirmed the opening fixtures and all 38 match IDs and nominal clocks. Exact opening watch routes, rights and programme start times remain unverified.",
+      "checks": [
+        {
+          "provider": "ZEE5",
+          "result": "current_edition_shell_only",
+          "sources": [
+            "https://www.zee5.com/tv-shows/details/hero-hockey-indian-league-2027/0-6-4z51126274",
+            "https://www.zee5.com/global/tv-shows/details/hero-hockey-indian-league-2027/0-6-4z51126274"
+          ]
+        },
+        {
+          "provider": "Hockey India League official YouTube",
+          "result": "no_exact_upcoming_2027_cards",
+          "detail": "Date-specific and matchup channel searches surfaced no upcoming stream. The official Where to Watch page still serves its January 2026 banner.",
+          "sources": [
+            "https://www.youtube.com/channel/UCayKI-mKcWhWQZLPQBZR-dA/search?query=2027",
+            "https://www.hockeyindialeague.com/where-to-watch"
+          ]
+        },
+        {
+          "provider": "DD Sports",
+          "result": "exact_epg_held",
+          "detail": "Public channel guide examined carried generic brand text and did not extend to a date-specific Jan 3 or Jan 4 match listing.",
+          "sources": [
+            "https://www.channelschedule.com/channel/dd-sports-schedule"
+          ]
+        }
+      ]
+    }
   },
   "identity": {
     "sport": "Field hockey",

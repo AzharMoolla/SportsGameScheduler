@@ -67,7 +67,13 @@
           "medium": "streaming",
           "access": "free-to-watch subject to BBC account and applicable TV Licence",
           "landingUrl": "https://www.bbc.co.uk/iplayer/categories/sport/featured",
-          "routeScope": "League assigns iPlayer to this match. BBC landing page is a general sport destination. Programme URL and BBC broadcast start remain unverified."
+          "routeScope": "PWR assigns iPlayer live coverage. The exact BBC programme record shows the next-day Red Button repeat. The January 2 live stream clock and player remain held.",
+          "programmeReference": {
+            "programmeId": "m0036nkr",
+            "programmeUrl": "https://www.bbc.co.uk/programmes/m0036nkr",
+            "iplayerCandidatePath": "https://www.bbc.co.uk/iplayer/episode/m0036nkr",
+            "iplayerPlayerStatus": "redirects_to_bbc_programme_page_before_airtime"
+          }
         }
       ]
     },
@@ -295,7 +301,13 @@
           "medium": "streaming",
           "access": "free-to-watch subject to BBC account and applicable TV Licence",
           "landingUrl": "https://www.bbc.co.uk/iplayer/categories/sport/featured",
-          "routeScope": "League assigns iPlayer to this match. BBC landing page is a general sport destination. Programme URL and BBC broadcast start remain unverified."
+          "routeScope": "PWR assigns iPlayer live coverage. BBC independently schedules the Red Button programme at 14:50 GMT and repeat at 21:00 GMT. The iPlayer path currently resolves to the programme information page.",
+          "programmeReference": {
+            "programmeId": "m0036w6r",
+            "programmeUrl": "https://www.bbc.co.uk/programmes/m0036w6r",
+            "iplayerCandidatePath": "https://www.bbc.co.uk/iplayer/episode/m0036w6r",
+            "iplayerPlayerStatus": "redirects_to_bbc_programme_page_before_airtime"
+          }
         }
       ]
     }
@@ -321,19 +333,93 @@
         "https://www.wheresthematch.com/live-rugby-union-on-tnt-sports/"
       ],
       "evidence": "TVRadar attributes its programme times to Sky and Virgin Media listings and gives 12:00–14:30 on TNT Sports 1. Where's the Match names Gloucester Hartpury versus Exeter and TNT Sports 1 at the 12:15 kickoff. The organizer and TNT confirm the 12:15 kickoff independently. The noon TV guide start is a separately sourced media clock."
+    },
+    {
+      "matchId": 295054,
+      "market": "GB",
+      "channel": "BBC Red Button One / HD",
+      "programmeId": "m0036nkr",
+      "programmeIdNamespace": "BBC PIPS programme ID",
+      "programmeTitle": "Trailfinders v Saracens",
+      "mode": "repeat",
+      "clock": {
+        "local": "2027-01-03T10:00:00+00:00",
+        "utc": "2027-01-03T10:00:00Z",
+        "zone": "Europe/London"
+      },
+      "programmeEnd": {
+        "local": "2027-01-03T12:10:00+00:00",
+        "utc": "2027-01-03T12:10:00Z",
+        "zone": "Europe/London"
+      },
+      "precision": "dated first-party broadcaster programme window",
+      "sources": [
+        "https://www.bbc.co.uk/programmes/m0036nkr",
+        "https://www.bbc.co.uk/programmes/m001mnb5/broadcasts/upcoming"
+      ],
+      "evidence": "BBC schedule labels this airing as a repeat."
+    },
+    {
+      "matchId": 295061,
+      "market": "GB",
+      "channel": "BBC Red Button One / HD",
+      "programmeId": "m0036w6r",
+      "programmeIdNamespace": "BBC PIPS programme ID",
+      "programmeTitle": "Harlequins v Gloucester-Hartpury",
+      "mode": "scheduled_live",
+      "clock": {
+        "local": "2027-01-10T14:50:00+00:00",
+        "utc": "2027-01-10T14:50:00Z",
+        "zone": "Europe/London"
+      },
+      "programmeEnd": {
+        "local": "2027-01-10T17:00:00+00:00",
+        "utc": "2027-01-10T17:00:00Z",
+        "zone": "Europe/London"
+      },
+      "precision": "dated first-party broadcaster programme window",
+      "sources": [
+        "https://www.bbc.co.uk/programmes/m0036w6r",
+        "https://www.bbc.co.uk/programmes/m001mnb5/broadcasts/upcoming"
+      ],
+      "evidence": "The BBC marks the 14:50 airing as the original broadcast. Scheduled first whistle remains 15:00 GMT."
+    },
+    {
+      "matchId": 295061,
+      "market": "GB",
+      "channel": "BBC Red Button One / HD",
+      "programmeId": "m0036w6r",
+      "programmeIdNamespace": "BBC PIPS programme ID",
+      "programmeTitle": "Harlequins v Gloucester-Hartpury",
+      "mode": "repeat",
+      "clock": {
+        "local": "2027-01-10T21:00:00+00:00",
+        "utc": "2027-01-10T21:00:00Z",
+        "zone": "Europe/London"
+      },
+      "programmeEnd": {
+        "local": "2027-01-10T23:15:00+00:00",
+        "utc": "2027-01-10T23:15:00Z",
+        "zone": "Europe/London"
+      },
+      "precision": "dated first-party broadcaster programme window",
+      "sources": [
+        "https://www.bbc.co.uk/programmes/m0036w6r",
+        "https://www.bbc.co.uk/programmes/m001mnb5/broadcasts/upcoming"
+      ],
+      "evidence": "BBC schedule labels this airing as a repeat."
     }
   ],
   "otherSecondaryLeads": [
     {
       "matchId": 295061,
       "market": "GB",
-      "claim": "BBC Red Button and BBC Sport site in addition to iPlayer",
+      "claim": "BBC Sport site match stream",
       "sources": [
-        "https://theline-up.co.uk/free-to-watch?channel=bbc",
         "https://www.wheresthematch.com/tv/home.asp?favteams=1&sportid=3&wt=10"
       ],
       "status": "secondary only",
-      "evidence": "The league logo confirms BBC iPlayer. The Red Button/website subroute has not been independently verified from a BBC programme page."
+      "evidence": "The separate BBC Sport site stream remains unverified. Red Button is now supported by the BBC programme guide."
     }
   ],
   "international": {
@@ -343,13 +429,13 @@
     },
     "currentGenericChannel": {
       "url": "https://www.youtube.com/@ThePWROfficial/streams",
-      "scope": "The official channel catalogue schedules all four Round 6 fixtures and publishes their feed-start epochs. The two matches assigned domestically to BBC iPlayer and TNT Sports have exact assets on that catalogue with geography unspecified. The other two match centres expressly assign the channel in the UK. Round 7 has only a channel landing route verified.",
+      "scope": "Four exact Round 6 direct cards have known pre-event country metadata with card-specific omissions. Round 7 has league and channel landing routes only.",
       "channelListingSource": "https://www.youtube.com/channel/UCnc_nfnY-t4w4X-p-YOhK2g"
     },
     "heldMarkets": [
       {
         "market": "CA",
-        "reason": "No current territorial broadcaster schedule located. Canada's OnTheBox views treat PWR YouTube as expected. Toronto is named in the earlier global release. TSN access via web search was blocked by its robots policy.",
+        "reason": "Round 6 official cards list this market in their provider metadata. Independent local broadcaster offers, actual playback and exact Round 7 streams remain unverified.",
         "leads": [
           "https://onthebox.tv/ca/rugby/competitions/premiership-womens-rugby",
           "https://www.thepwr.com/the-pwr-goes-global"
@@ -357,7 +443,7 @@
       },
       {
         "market": "US",
-        "reason": "No dated U.S. provider rights verified. The current independent U.S. club schedule flags the exact January matches as TBA. A December 2026 report suggests all four were on YouTube for one earlier round, while another limits its U.S. claims to two and conditions them on region. FloRugby listings for Gallagher PREM concern the men's competition.",
+        "reason": "Round 6 official cards list this market in their provider metadata. Independent local broadcaster offers, actual playback and exact Round 7 streams remain unverified.",
         "leads": [
           "https://rugbyfancentral.com/jaecoo-pwr/teams/trailfinders-women/",
           "https://rugbyfancentral.com/jaecoo-pwr-round-5-usa-players-2026/",
@@ -366,11 +452,11 @@
       },
       {
         "market": "AU",
-        "reason": "No current local PWR broadcaster programme or explicit January stream entitlement found. Stan Sport's Gallagher PREM listing concerns men's rugby."
+        "reason": "Round 6 official cards list this market in their provider metadata. Independent local broadcaster offers, actual playback and exact Round 7 streams remain unverified."
       },
       {
         "market": "NZ",
-        "reason": "No current local PWR broadcaster programme or January named-market match offer found. Auckland is named in an earlier global release. The separate New Zealand men's PREM rights do not apply.",
+        "reason": "Round 6 official cards list this market in their provider metadata. Independent local broadcaster offers, actual playback and exact Round 7 streams remain unverified.",
         "leads": [
           "https://www.thepwr.com/the-pwr-goes-global"
         ]
@@ -388,14 +474,14 @@
     "tntMatchSelection": "https://www.tntsports.co.uk/rugby/fixtures-released-saracens-leicester-tigers-exeter-chiefs-bristol-bears-gloucester-hartpury-loughborough-lightning-harlequins-trailfinders-sale_sto23325360/story.shtml",
     "tntSeasonDistribution": "https://media.wbdsports.com/post/tnt-sports-built-different-for-domestic-rugby",
     "hboUkDistribution": "https://help.hbomax.com/gb/Answer/Detail/000002560",
-    "fixtureListsIndependent": "https://theline-up.co.uk/pwr"
+    "fixtureListsIndependent": "https://theline-up.co.uk/pwr",
+    "bbcProgrammeSeriesUpcoming": "https://www.bbc.co.uk/programmes/m001mnb5/broadcasts/upcoming"
   },
   "held": [
-    "TNT numbered channel and programme start for January 9",
-    "First-party BBC match asset links and programme start",
-    "Canadian, U.S., Australian and New Zealand exact availability",
-    "Actual whistle times",
-    "Round 7 stream starts and exact CA, US, AU and NZ PWR YouTube authorization"
+    "TNT numbered channel and independently published provider clock for January 9, and separate HBO Max exact assets",
+    "January 2 BBC live streaming clock and usable iPlayer player on both BBC fixtures",
+    "Actual whistle times, video playback and replay windows",
+    "Round 7 standalone YouTube cards, start times and regional availability"
   ],
   "exclusions": [
     "Men's Gallagher PREM and PREM Rugby Cup",
@@ -415,8 +501,12 @@
         "precision": "provider-scheduled stream start"
       },
       "assetId": "YyAt4L_tHGM",
-      "sourceUrl": "https://www.youtube.com/@ThePWROfficial/streams",
-      "market": null
+      "sourceUrl": "https://www.youtube.com/watch?v=YyAt4L_tHGM",
+      "market": null,
+      "discoverySource": "https://www.youtube.com/@ThePWROfficial/streams",
+      "assetIdNamespace": "YouTube video ID",
+      "state": "official_scheduled_live_card",
+      "availabilityGroup": "exceptBritainIreland"
     },
     {
       "matchId": 295056,
@@ -429,8 +519,12 @@
         "precision": "provider-scheduled stream start"
       },
       "assetId": "vTnj-SEJlg4",
-      "sourceUrl": "https://www.youtube.com/@ThePWROfficial/streams",
-      "market": null
+      "sourceUrl": "https://www.youtube.com/watch?v=vTnj-SEJlg4",
+      "market": null,
+      "discoverySource": "https://www.youtube.com/@ThePWROfficial/streams",
+      "assetIdNamespace": "YouTube video ID",
+      "state": "official_scheduled_live_card",
+      "availabilityGroup": "exceptBritainIrelandAndDependencies"
     },
     {
       "matchId": 295055,
@@ -443,8 +537,12 @@
         "precision": "provider-scheduled stream start"
       },
       "assetId": "SFLTKwC5h-c",
-      "sourceUrl": "https://www.youtube.com/@ThePWROfficial/streams",
-      "market": "GB"
+      "sourceUrl": "https://www.youtube.com/watch?v=SFLTKwC5h-c",
+      "market": "GB",
+      "discoverySource": "https://www.youtube.com/@ThePWROfficial/streams",
+      "assetIdNamespace": "YouTube video ID",
+      "state": "official_scheduled_live_card",
+      "availabilityGroup": "allListed"
     },
     {
       "matchId": 295057,
@@ -457,11 +555,295 @@
         "precision": "provider-scheduled stream start"
       },
       "assetId": "JACT2WWJzuY",
-      "sourceUrl": "https://www.youtube.com/@ThePWROfficial/streams",
-      "market": "GB"
+      "sourceUrl": "https://www.youtube.com/watch?v=JACT2WWJzuY",
+      "market": "GB",
+      "discoverySource": "https://www.youtube.com/@ThePWROfficial/streams",
+      "assetIdNamespace": "YouTube video ID",
+      "state": "official_scheduled_live_card",
+      "availabilityGroup": "allListed"
     }
   ],
   "researchOnly": true,
   "canonicalImportEligible": false,
-  "productPublishEligible": false
+  "productPublishEligible": false,
+  "officialPwrStreamCountryMetadata": {
+    "checkedDate": "2026-12-29",
+    "channelId": "UCnc_nfnY-t4w4X-p-YOhK2g",
+    "baseProviderCountryCodes": [
+      "AD",
+      "AE",
+      "AF",
+      "AG",
+      "AI",
+      "AL",
+      "AM",
+      "AO",
+      "AQ",
+      "AR",
+      "AS",
+      "AT",
+      "AU",
+      "AW",
+      "AX",
+      "AZ",
+      "BA",
+      "BB",
+      "BD",
+      "BE",
+      "BF",
+      "BG",
+      "BH",
+      "BI",
+      "BJ",
+      "BL",
+      "BM",
+      "BN",
+      "BO",
+      "BQ",
+      "BR",
+      "BS",
+      "BT",
+      "BV",
+      "BW",
+      "BY",
+      "BZ",
+      "CA",
+      "CC",
+      "CD",
+      "CF",
+      "CG",
+      "CH",
+      "CI",
+      "CK",
+      "CL",
+      "CM",
+      "CN",
+      "CO",
+      "CR",
+      "CU",
+      "CV",
+      "CW",
+      "CX",
+      "CY",
+      "CZ",
+      "DE",
+      "DJ",
+      "DK",
+      "DM",
+      "DO",
+      "DZ",
+      "EC",
+      "EE",
+      "EG",
+      "EH",
+      "ER",
+      "ES",
+      "ET",
+      "FI",
+      "FJ",
+      "FK",
+      "FM",
+      "FO",
+      "FR",
+      "GA",
+      "GB",
+      "GD",
+      "GE",
+      "GF",
+      "GG",
+      "GH",
+      "GI",
+      "GL",
+      "GM",
+      "GN",
+      "GP",
+      "GQ",
+      "GR",
+      "GS",
+      "GT",
+      "GU",
+      "GW",
+      "GY",
+      "HK",
+      "HM",
+      "HN",
+      "HR",
+      "HT",
+      "HU",
+      "ID",
+      "IE",
+      "IL",
+      "IM",
+      "IN",
+      "IO",
+      "IQ",
+      "IR",
+      "IS",
+      "IT",
+      "JE",
+      "JM",
+      "JO",
+      "JP",
+      "KE",
+      "KG",
+      "KH",
+      "KI",
+      "KM",
+      "KN",
+      "KP",
+      "KR",
+      "KW",
+      "KY",
+      "KZ",
+      "LA",
+      "LB",
+      "LC",
+      "LI",
+      "LK",
+      "LR",
+      "LS",
+      "LT",
+      "LU",
+      "LV",
+      "LY",
+      "MA",
+      "MC",
+      "MD",
+      "ME",
+      "MF",
+      "MG",
+      "MH",
+      "MK",
+      "ML",
+      "MM",
+      "MN",
+      "MO",
+      "MP",
+      "MQ",
+      "MR",
+      "MS",
+      "MT",
+      "MU",
+      "MV",
+      "MW",
+      "MX",
+      "MY",
+      "MZ",
+      "NA",
+      "NC",
+      "NE",
+      "NF",
+      "NG",
+      "NI",
+      "NL",
+      "NO",
+      "NP",
+      "NR",
+      "NU",
+      "NZ",
+      "OM",
+      "PA",
+      "PE",
+      "PF",
+      "PG",
+      "PH",
+      "PK",
+      "PL",
+      "PM",
+      "PN",
+      "PR",
+      "PS",
+      "PT",
+      "PW",
+      "PY",
+      "QA",
+      "RE",
+      "RO",
+      "RS",
+      "RU",
+      "RW",
+      "SA",
+      "SB",
+      "SC",
+      "SD",
+      "SE",
+      "SG",
+      "SH",
+      "SI",
+      "SJ",
+      "SK",
+      "SL",
+      "SM",
+      "SN",
+      "SO",
+      "SR",
+      "SS",
+      "ST",
+      "SV",
+      "SX",
+      "SY",
+      "SZ",
+      "TC",
+      "TD",
+      "TF",
+      "TG",
+      "TH",
+      "TJ",
+      "TK",
+      "TL",
+      "TM",
+      "TN",
+      "TO",
+      "TR",
+      "TT",
+      "TV",
+      "TW",
+      "TZ",
+      "UA",
+      "UG",
+      "UM",
+      "US",
+      "UY",
+      "UZ",
+      "VA",
+      "VC",
+      "VE",
+      "VG",
+      "VI",
+      "VN",
+      "VU",
+      "WF",
+      "WS",
+      "YE",
+      "YT",
+      "ZA",
+      "ZM",
+      "ZW"
+    ],
+    "groups": {
+      "allListed": {
+        "listedCountryCodeCount": 249,
+        "omittedFromBaseCodes": []
+      },
+      "exceptBritainIreland": {
+        "listedCountryCodeCount": 247,
+        "omittedFromBaseCodes": [
+          "GB",
+          "IE"
+        ]
+      },
+      "exceptBritainIrelandAndDependencies": {
+        "listedCountryCodeCount": 243,
+        "omittedFromBaseCodes": [
+          "GB",
+          "GG",
+          "GI",
+          "IE",
+          "IM",
+          "JE"
+        ]
+      }
+    },
+    "scope": "The metadata is per Round 6 card before airtime. Omitted codes are absent from that card's public availableCountries array. Listed countries do not establish successful playback, future replay or any other round."
+  }
 }
