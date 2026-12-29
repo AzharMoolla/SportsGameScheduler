@@ -404,9 +404,9 @@ edition keys, known provider fixture IDs and named match locators. A repeated
 key can be two references to one game. Check the referenced rows and attach
 verified schedule and viewing evidence to the existing fixture.
 
-At the December 29 checkpoint, the audit read 232 index entries. It verified
-77 explicit edition keys, including named editions within grouped receipts,
-and found zero repetitions among 469 recognized fixture keys from 37 receipts.
+At the December 29 checkpoint, the audit read 233 index entries. It verified
+78 explicit edition keys, including named editions within grouped receipts,
+and found zero repetitions among 507 recognized fixture keys from 39 receipts.
 The grouped-receipt check found and resolved Winterthur's repeated FIE edition ID.
 Added namespaces cover named MLB, Hockey Canada, LFH, CBV, WNBL and WKBL fixture
 IDs and official scheduled IBU race URLs. Other receipts

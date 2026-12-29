@@ -1,0 +1,1468 @@
+{
+  "asOfUtc": "2026-12-29T09:57:43.001Z",
+  "schemaVersion": 1,
+  "editionId": "nzc:super-smash:2026-27",
+  "competition": "Smith&Smith Super Smash",
+  "sport": "T20 cricket",
+  "market": "NZ",
+  "timezone": "Pacific/Auckland",
+  "researchOnly": true,
+  "publicationEligible": false,
+  "importEligible": false,
+  "dateRange": {
+    "from": "2026-12-27",
+    "to": "2027-01-30"
+  },
+  "sources": {
+    "organizer": "https://www.nzc.nz/super-smash-back-to-where-it-began/",
+    "fullSchedule": "https://www.nzc.nz/media/jtgfd3gt/super-smash-schedule-2627.pdf",
+    "liveChannel": "https://www.youtube.com/channel/UCuKowzPg2-A0FcmyPa3yWug",
+    "groupStageScoring": "https://scoring.nzc.nz/fixtures",
+    "roundTwo": "https://www.nzc.nz/super-smash-round-two-ready/",
+    "menArchive": "https://archive.blackcaps.co.nz/Events/Super_Smash_2026-27.html",
+    "womenArchive": "https://archive.blackcaps.co.nz/Events/Womens_Super_Smash_2026-27.html",
+    "nzDecemberSchedule": "https://helptvnz.zendesk.com/hc/en-us/articles/64641044558105-Sport-Schedule-December-2026",
+    "nzJanuarySchedule": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027"
+  },
+  "bench": {
+    "scheduleRows": 64,
+    "dedupedFixtureRefs": 64,
+    "exactArchiveMatches": 6,
+    "regularFixtures": 60,
+    "eliminationAndGrandFinals": 4,
+    "organizerLinearAssignments": 24,
+    "organizerStreamAssignments": 40,
+    "directBroadcastSchedules": 22,
+    "epgConflicts": 2,
+    "exactWillowScorecards": 3,
+    "productionLeagueCheck": "no exact public Super Smash league name matched"
+  },
+  "marketEvidence": [
+    {
+      "market": "NZ",
+      "level": "edition_rights_and_dated_programmes",
+      "description": "NZC lists 24 free TVNZ games and 40 official YouTube streams. TVNZ+ uses a free account in New Zealand. One date and one clock conflict are excluded from the confirmed schedule count.",
+      "accessSource": "https://helptvnz.zendesk.com/hc/en-us/articles/360024994471-Do-I-have-to-pay-to-watch-TVNZ",
+      "seasonSource": "https://www.nzc.nz/smithsmith-joins-the-super-smash/"
+    },
+    {
+      "market": "IN",
+      "level": "first_party_season_catalogues_with_exact_asset_evidence",
+      "service": "Sony LIV",
+      "sources": [
+        "https://www.sonyliv.com/sports/cricket-men-s-super-smash-2026-27-1790006744",
+        "https://www.sonyliv.com/sports/cricket-women-s-super-smash-2026-27-1790006745"
+      ],
+      "description": "Separate men's and women's catalogs, plus an exact opening women's event indexed. January individual cards, live rights outside India and signed-in playback remain open."
+    },
+    {
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "level": "publisher_scorecards_rights_unverified",
+      "service": "Willow TV",
+      "source": "https://www.willow.tv/cricket-series/13347/super-smash-2026-27/matches",
+      "description": "The exact Dec 30 scorecards expose their UTC start. Treat as fixture metadata. Check current consumer video and country access separately."
+    },
+    {
+      "market": "CA",
+      "level": "older_atn_rights_lead",
+      "service": "ATN",
+      "source": "https://asiantelevision.com/news-detail.php?id_news=254",
+      "description": "An older broad NZ Cricket agreement and prior editions are leads. A current 2026–27 consumer programme was unverified."
+    }
+  ],
+  "holds": [
+    "Use official NZC match dates as canonical. The TVNZ Northern Brave men vs Central Stags entry has Dec 27 against the organizer's Dec 30 match. A separate Willow Dec 30 scorecard agrees with the organizer's competition time.",
+    "The TVNZ January 17 Northern Brave women vs Wellington Blaze slot starts 3h35 after the official first ball and matches the men's broadcast clock. Mode and inclusion are unverified.",
+    "The latest playoff pairings depend on standings. Tournament slots have scheduled clocks, with entrants awaiting qualification.",
+    "All other panel markets and currently signed-in playback remain open. The domestic YouTube channel listing does not establish worldwide availability."
+  ],
+  "fixtures": [
+    {
+      "ref": "super-smash:2026-27:women:1:auckland-hearts:northern-brave-w",
+      "round": 1,
+      "gender": "women",
+      "date": "2026-12-27",
+      "home": "Auckland Hearts",
+      "away": "Northern Brave (W)",
+      "venue": "Kennards Hire Community Oval",
+      "city": "Auckland",
+      "scheduledStart": {
+        "local": "2026-12-27T12:30:00+13:00",
+        "utc": "2026-12-26T23:30:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/64641044558105-Sport-Schedule-December-2026",
+        "route": "TVNZ+ & DUKE",
+        "start": {
+          "local": "2026-12-27T12:20:00+13:00",
+          "utc": "2026-12-26T23:20:00Z"
+        },
+        "end": {
+          "local": "2026-12-27T15:30:00+13:00",
+          "utc": "2026-12-27T02:30:00Z"
+        },
+        "status": "dated_programme",
+        "playbackVerified": false
+      },
+      "archiveMatchId": "wtt10069",
+      "sourceMatchUrl": "https://archive.blackcaps.co.nz/Scorecards/1462/1462506.html",
+      "sonyLivProgramme": {
+        "id": "1090560657",
+        "url": "https://www.sonyliv.com/live-sport/women-s-super-smash-2026-27-1790006745/cricket-auckland-hearts-vs-northern-brave-27-dec-2026-1090560657",
+        "scope": "exact historical event catalogue label",
+        "cardDateNote": "The local fixture day is December 27. The indexed Sony title displays December 26, while its event route carries December 27. Exact programme timezone and current access remain open."
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:men:1:auckland-aces:northern-brave-m",
+      "round": 1,
+      "gender": "men",
+      "date": "2026-12-27",
+      "home": "Auckland Aces",
+      "away": "Northern Brave (M)",
+      "venue": "Kennards Hire Community Oval",
+      "city": "Auckland",
+      "scheduledStart": {
+        "local": "2026-12-27T16:15:00+13:00",
+        "utc": "2026-12-27T03:15:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/64641044558105-Sport-Schedule-December-2026",
+        "route": "TVNZ+ & DUKE",
+        "start": {
+          "local": "2026-12-27T16:05:00+13:00",
+          "utc": "2026-12-27T03:05:00Z"
+        },
+        "end": {
+          "local": "2026-12-27T19:40:00+13:00",
+          "utc": "2026-12-27T06:40:00Z"
+        },
+        "status": "dated_programme",
+        "playbackVerified": false
+      },
+      "archiveMatchId": "tt17889",
+      "sourceMatchUrl": "https://archive.blackcaps.co.nz/Scorecards/1462/1462474.html"
+    },
+    {
+      "ref": "super-smash:2026-27:women:1:central-hinds:wellington-blaze",
+      "round": 1,
+      "gender": "women",
+      "date": "2026-12-27",
+      "home": "Central Hinds",
+      "away": "Wellington Blaze",
+      "venue": "Fitzherbert Park",
+      "city": "Palmerston North",
+      "scheduledStart": {
+        "local": "2026-12-27T12:00:00+13:00",
+        "utc": "2026-12-26T23:00:00Z"
+      },
+      "domesticSchedule": "NZC YouTube",
+      "archiveMatchId": "wtt10070",
+      "sourceMatchUrl": "https://archive.blackcaps.co.nz/Scorecards/1462/1462505.html"
+    },
+    {
+      "ref": "super-smash:2026-27:men:1:central-stags:wellington-firebirds",
+      "round": 1,
+      "gender": "men",
+      "date": "2026-12-27",
+      "home": "Central Stags",
+      "away": "Wellington Firebirds",
+      "venue": "Fitzherbert Park",
+      "city": "Palmerston North",
+      "scheduledStart": {
+        "local": "2026-12-27T15:45:00+13:00",
+        "utc": "2026-12-27T02:45:00Z"
+      },
+      "domesticSchedule": "NZC YouTube",
+      "archiveMatchId": "tt17890",
+      "sourceMatchUrl": "https://archive.blackcaps.co.nz/Scorecards/1462/1462473.html"
+    },
+    {
+      "ref": "super-smash:2026-27:women:1:sparks:canterbury-magicians",
+      "round": 1,
+      "gender": "women",
+      "date": "2026-12-27",
+      "home": "Sparks",
+      "away": "Canterbury Magicians",
+      "venue": "Molyneux Park",
+      "city": "Alexandra",
+      "scheduledStart": {
+        "local": "2026-12-27T12:30:00+13:00",
+        "utc": "2026-12-26T23:30:00Z"
+      },
+      "domesticSchedule": "NZC YouTube",
+      "archiveMatchId": "wtt10071",
+      "sourceMatchUrl": "https://archive.blackcaps.co.nz/Scorecards/1462/1462507.html",
+      "publisherReplay": {
+        "url": "https://www.youtube.com/watch?v=0x6Lqjnvkx0",
+        "provider": "New Zealand Cricket",
+        "scope": "exact historical fixture metadata",
+        "countryPlaybackVerified": false
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:men:1:volts:canterbury-kings",
+      "round": 1,
+      "gender": "men",
+      "date": "2026-12-27",
+      "home": "Volts",
+      "away": "Canterbury Kings",
+      "venue": "Molyneux Park",
+      "city": "Alexandra",
+      "scheduledStart": {
+        "local": "2026-12-27T16:20:00+13:00",
+        "utc": "2026-12-27T03:20:00Z"
+      },
+      "domesticSchedule": "NZC YouTube",
+      "archiveMatchId": "tt17891",
+      "sourceMatchUrl": "https://archive.blackcaps.co.nz/Scorecards/1462/1462475.html",
+      "publisherReplay": {
+        "url": "https://www.youtube.com/watch?v=FxwFk3Gln-M",
+        "provider": "New Zealand Cricket",
+        "scope": "exact historical fixture metadata",
+        "countryPlaybackVerified": false
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:women:2:northern-brave-w:central-hinds",
+      "round": 2,
+      "gender": "women",
+      "date": "2026-12-30",
+      "home": "Northern Brave (W)",
+      "away": "Central Hinds",
+      "venue": "Seddon Park",
+      "city": "Hamilton",
+      "scheduledStart": {
+        "local": "2026-12-30T14:00:00+13:00",
+        "utc": "2026-12-30T01:00:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/64641044558105-Sport-Schedule-December-2026",
+        "route": "TVNZ+ & DUKE",
+        "start": {
+          "local": "2026-12-30T13:50:00+13:00",
+          "utc": "2026-12-30T00:50:00Z"
+        },
+        "end": {
+          "local": "2026-12-30T17:00:00+13:00",
+          "utc": "2026-12-30T04:00:00Z"
+        },
+        "status": "dated_programme",
+        "playbackVerified": false
+      },
+      "marketCandidate": {
+        "market": "IN",
+        "service": "Prime Video Sony LIV channel",
+        "titleMatchedIds": [
+          "0G3656AYEREUS70H1K2XX6QIP2",
+          "0GWP0VX7PG4RI8XLK4FAXQEQQN"
+        ],
+        "catalogueLinks": [
+          "https://www.primevideo.com/detail/0G3656AYEREUS70H1K2XX6QIP2?tr=in",
+          "https://www.primevideo.com/detail/0GWP0VX7PG4RI8XLK4FAXQEQQN?tr=in"
+        ],
+        "scope": "two indexed cards for one fixture; treat as alternate catalogue references while direct guest access and live versus replay status remain open"
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:men:2:northern-brave-m:central-stags",
+      "round": 2,
+      "gender": "men",
+      "date": "2026-12-30",
+      "home": "Northern Brave (M)",
+      "away": "Central Stags",
+      "venue": "Seddon Park",
+      "city": "Hamilton",
+      "scheduledStart": {
+        "local": "2026-12-30T17:45:00+13:00",
+        "utc": "2026-12-30T04:45:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/64641044558105-Sport-Schedule-December-2026",
+        "route": "TVNZ+ & DUKE",
+        "start": {
+          "local": "2026-12-27T17:35:00+13:00",
+          "utc": "2026-12-27T04:35:00Z"
+        },
+        "end": {
+          "local": "2026-12-27T21:10:00+13:00",
+          "utc": "2026-12-27T08:10:00Z"
+        },
+        "status": "provider_date_conflict",
+        "playbackVerified": false
+      },
+      "northAmericanCatalogue": {
+        "provider": "Willow TV",
+        "matchId": "175877",
+        "url": "https://www.willow.tv/live-cricket-scorecard/175877/nd-vs-cen-6th-match-super-smash-2026-27",
+        "publishedStartUtc": "2026-12-30T04:45:00Z",
+        "scope": "public scorecard and fixture metadata; video and country entitlement unverified"
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:women:2:canterbury-magicians:auckland-hearts",
+      "round": 2,
+      "gender": "women",
+      "date": "2026-12-30",
+      "home": "Canterbury Magicians",
+      "away": "Auckland Hearts",
+      "venue": "Hagley Oval",
+      "city": "Christchurch",
+      "scheduledStart": {
+        "local": "2026-12-30T12:00:00+13:00",
+        "utc": "2026-12-29T23:00:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:men:2:canterbury-kings:auckland-aces",
+      "round": 2,
+      "gender": "men",
+      "date": "2026-12-30",
+      "home": "Canterbury Kings",
+      "away": "Auckland Aces",
+      "venue": "Hagley Oval",
+      "city": "Christchurch",
+      "scheduledStart": {
+        "local": "2026-12-30T15:45:00+13:00",
+        "utc": "2026-12-30T02:45:00Z"
+      },
+      "domesticSchedule": "NZC YouTube",
+      "northAmericanCatalogue": {
+        "provider": "Willow TV",
+        "matchId": "175861",
+        "url": "https://www.willow.tv/live-cricket-scorecard/175861/cntbry-vs-akl-4th-match-super-smash-2026-27",
+        "publishedStartUtc": "2026-12-30T02:45:00Z",
+        "scope": "public scorecard and fixture metadata; video and country entitlement unverified"
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:women:2:sparks:wellington-blaze",
+      "round": 2,
+      "gender": "women",
+      "date": "2026-12-30",
+      "home": "Sparks",
+      "away": "Wellington Blaze",
+      "venue": "Molyneux Park",
+      "city": "Alexandra",
+      "scheduledStart": {
+        "local": "2026-12-30T12:30:00+13:00",
+        "utc": "2026-12-29T23:30:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:men:2:volts:wellington-firebirds",
+      "round": 2,
+      "gender": "men",
+      "date": "2026-12-30",
+      "home": "Volts",
+      "away": "Wellington Firebirds",
+      "venue": "Molyneux Park",
+      "city": "Alexandra",
+      "scheduledStart": {
+        "local": "2026-12-30T16:20:00+13:00",
+        "utc": "2026-12-30T03:20:00Z"
+      },
+      "domesticSchedule": "NZC YouTube",
+      "northAmericanCatalogue": {
+        "provider": "Willow TV",
+        "matchId": "175871",
+        "url": "https://www.willow.tv/live-cricket-scorecard/175871/otg-vs-wel-5th-match-super-smash-2026-27",
+        "publishedStartUtc": "2026-12-30T03:20:00Z",
+        "scope": "public scorecard and fixture metadata; video and country entitlement unverified"
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:women:3:northern-brave-w:auckland-hearts",
+      "round": 3,
+      "gender": "women",
+      "date": "2027-01-02",
+      "home": "Northern Brave (W)",
+      "away": "Auckland Hearts",
+      "venue": "Seddon Park",
+      "city": "Hamilton",
+      "scheduledStart": {
+        "local": "2027-01-02T12:00:00+13:00",
+        "utc": "2027-01-01T23:00:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:men:3:northern-brave-m:auckland-aces",
+      "round": 3,
+      "gender": "men",
+      "date": "2027-01-02",
+      "home": "Northern Brave (M)",
+      "away": "Auckland Aces",
+      "venue": "Seddon Park",
+      "city": "Hamilton",
+      "scheduledStart": {
+        "local": "2027-01-02T15:45:00+13:00",
+        "utc": "2027-01-02T02:45:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:women:3:central-hinds:canterbury-magicians",
+      "round": 3,
+      "gender": "women",
+      "date": "2027-01-02",
+      "home": "Central Hinds",
+      "away": "Canterbury Magicians",
+      "venue": "Pukekura Park",
+      "city": "New Plymouth",
+      "scheduledStart": {
+        "local": "2027-01-02T12:00:00+13:00",
+        "utc": "2027-01-01T23:00:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:men:3:central-stags:canterbury-kings",
+      "round": 3,
+      "gender": "men",
+      "date": "2027-01-02",
+      "home": "Central Stags",
+      "away": "Canterbury Kings",
+      "venue": "Pukekura Park",
+      "city": "New Plymouth",
+      "scheduledStart": {
+        "local": "2027-01-02T15:45:00+13:00",
+        "utc": "2027-01-02T02:45:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:women:3:wellington-blaze:sparks",
+      "round": 3,
+      "gender": "women",
+      "date": "2027-01-02",
+      "home": "Wellington Blaze",
+      "away": "Sparks",
+      "venue": "Cello Basin Reserve",
+      "city": "Wellington",
+      "scheduledStart": {
+        "local": "2027-01-02T12:30:00+13:00",
+        "utc": "2027-01-01T23:30:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027",
+        "route": "TVNZ+ & DUKE",
+        "start": {
+          "local": "2027-01-02T12:20:00+13:00",
+          "utc": "2027-01-01T23:20:00Z"
+        },
+        "end": {
+          "local": "2027-01-02T15:30:00+13:00",
+          "utc": "2027-01-02T02:30:00Z"
+        },
+        "status": "dated_programme",
+        "playbackVerified": false
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:men:3:wellington-firebirds:volts",
+      "round": 3,
+      "gender": "men",
+      "date": "2027-01-02",
+      "home": "Wellington Firebirds",
+      "away": "Volts",
+      "venue": "Cello Basin Reserve",
+      "city": "Wellington",
+      "scheduledStart": {
+        "local": "2027-01-02T16:15:00+13:00",
+        "utc": "2027-01-02T03:15:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027",
+        "route": "TVNZ+ & DUKE",
+        "start": {
+          "local": "2027-01-02T16:05:00+13:00",
+          "utc": "2027-01-02T03:05:00Z"
+        },
+        "end": {
+          "local": "2027-01-02T19:40:00+13:00",
+          "utc": "2027-01-02T06:40:00Z"
+        },
+        "status": "dated_programme",
+        "playbackVerified": false
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:women:4:auckland-hearts:central-hinds",
+      "round": 4,
+      "gender": "women",
+      "date": "2027-01-04",
+      "home": "Auckland Hearts",
+      "away": "Central Hinds",
+      "venue": "Kennards Hire Community Oval",
+      "city": "Auckland",
+      "scheduledStart": {
+        "local": "2027-01-04T12:40:00+13:00",
+        "utc": "2027-01-03T23:40:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:men:4:auckland-aces:central-stags",
+      "round": 4,
+      "gender": "men",
+      "date": "2027-01-04",
+      "home": "Auckland Aces",
+      "away": "Central Stags",
+      "venue": "Kennards Hire Community Oval",
+      "city": "Auckland",
+      "scheduledStart": {
+        "local": "2027-01-04T16:25:00+13:00",
+        "utc": "2027-01-04T03:25:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:women:4:wellington-blaze:northern-brave-w",
+      "round": 4,
+      "gender": "women",
+      "date": "2027-01-04",
+      "home": "Wellington Blaze",
+      "away": "Northern Brave (W)",
+      "venue": "Cello Basin Reserve",
+      "city": "Wellington",
+      "scheduledStart": {
+        "local": "2027-01-04T11:00:00+13:00",
+        "utc": "2027-01-03T22:00:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:men:4:wellington-firebirds:northern-brave-m",
+      "round": 4,
+      "gender": "men",
+      "date": "2027-01-04",
+      "home": "Wellington Firebirds",
+      "away": "Northern Brave (M)",
+      "venue": "Cello Basin Reserve",
+      "city": "Wellington",
+      "scheduledStart": {
+        "local": "2027-01-04T15:00:00+13:00",
+        "utc": "2027-01-04T02:00:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:women:4:canterbury-magicians:sparks",
+      "round": 4,
+      "gender": "women",
+      "date": "2027-01-04",
+      "home": "Canterbury Magicians",
+      "away": "Sparks",
+      "venue": "Hagley Oval",
+      "city": "Christchurch",
+      "scheduledStart": {
+        "local": "2027-01-04T14:00:00+13:00",
+        "utc": "2027-01-04T01:00:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027",
+        "route": "TVNZ+ & DUKE",
+        "start": {
+          "local": "2027-01-04T13:50:00+13:00",
+          "utc": "2027-01-04T00:50:00Z"
+        },
+        "end": {
+          "local": "2027-01-04T17:00:00+13:00",
+          "utc": "2027-01-04T04:00:00Z"
+        },
+        "status": "dated_programme",
+        "playbackVerified": false
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:men:4:canterbury-kings:volts",
+      "round": 4,
+      "gender": "men",
+      "date": "2027-01-04",
+      "home": "Canterbury Kings",
+      "away": "Volts",
+      "venue": "Hagley Oval",
+      "city": "Christchurch",
+      "scheduledStart": {
+        "local": "2027-01-04T17:45:00+13:00",
+        "utc": "2027-01-04T04:45:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027",
+        "route": "TVNZ+ & DUKE",
+        "start": {
+          "local": "2027-01-04T17:35:00+13:00",
+          "utc": "2027-01-04T04:35:00Z"
+        },
+        "end": {
+          "local": "2027-01-04T21:10:00+13:00",
+          "utc": "2027-01-04T08:10:00Z"
+        },
+        "status": "dated_programme",
+        "playbackVerified": false
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:women:5:wellington-blaze:central-hinds",
+      "round": 5,
+      "gender": "women",
+      "date": "2027-01-07",
+      "home": "Wellington Blaze",
+      "away": "Central Hinds",
+      "venue": "Cello Basin Reserve",
+      "city": "Wellington",
+      "scheduledStart": {
+        "local": "2027-01-07T12:30:00+13:00",
+        "utc": "2027-01-06T23:30:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027",
+        "route": "TVNZ+ & DUKE",
+        "start": {
+          "local": "2027-01-07T12:20:00+13:00",
+          "utc": "2027-01-06T23:20:00Z"
+        },
+        "end": {
+          "local": "2027-01-07T15:30:00+13:00",
+          "utc": "2027-01-07T02:30:00Z"
+        },
+        "status": "dated_programme",
+        "playbackVerified": false
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:men:5:wellington-firebirds:central-stags",
+      "round": 5,
+      "gender": "men",
+      "date": "2027-01-07",
+      "home": "Wellington Firebirds",
+      "away": "Central Stags",
+      "venue": "Cello Basin Reserve",
+      "city": "Wellington",
+      "scheduledStart": {
+        "local": "2027-01-07T16:15:00+13:00",
+        "utc": "2027-01-07T03:15:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027",
+        "route": "TVNZ+ & DUKE",
+        "start": {
+          "local": "2027-01-07T16:05:00+13:00",
+          "utc": "2027-01-07T03:05:00Z"
+        },
+        "end": {
+          "local": "2027-01-07T19:40:00+13:00",
+          "utc": "2027-01-07T06:40:00Z"
+        },
+        "status": "dated_programme",
+        "playbackVerified": false
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:women:5:canterbury-magicians:northern-brave-w",
+      "round": 5,
+      "gender": "women",
+      "date": "2027-01-07",
+      "home": "Canterbury Magicians",
+      "away": "Northern Brave (W)",
+      "venue": "Hagley Oval",
+      "city": "Christchurch",
+      "scheduledStart": {
+        "local": "2027-01-07T12:00:00+13:00",
+        "utc": "2027-01-06T23:00:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:men:5:canterbury-kings:northern-brave-m",
+      "round": 5,
+      "gender": "men",
+      "date": "2027-01-07",
+      "home": "Canterbury Kings",
+      "away": "Northern Brave (M)",
+      "venue": "Hagley Oval",
+      "city": "Christchurch",
+      "scheduledStart": {
+        "local": "2027-01-07T15:45:00+13:00",
+        "utc": "2027-01-07T02:45:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:women:5:sparks:auckland-hearts",
+      "round": 5,
+      "gender": "women",
+      "date": "2027-01-07",
+      "home": "Sparks",
+      "away": "Auckland Hearts",
+      "venue": "University of Otago Oval",
+      "city": "Dunedin",
+      "scheduledStart": {
+        "local": "2027-01-07T12:30:00+13:00",
+        "utc": "2027-01-06T23:30:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:men:5:volts:auckland-aces",
+      "round": 5,
+      "gender": "men",
+      "date": "2027-01-07",
+      "home": "Volts",
+      "away": "Auckland Aces",
+      "venue": "University of Otago Oval",
+      "city": "Dunedin",
+      "scheduledStart": {
+        "local": "2027-01-07T16:20:00+13:00",
+        "utc": "2027-01-07T03:20:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:women:6:central-hinds:auckland-hearts",
+      "round": 6,
+      "gender": "women",
+      "date": "2027-01-10",
+      "home": "Central Hinds",
+      "away": "Auckland Hearts",
+      "venue": "Saxton Oval",
+      "city": "Nelson",
+      "scheduledStart": {
+        "local": "2027-01-10T12:00:00+13:00",
+        "utc": "2027-01-09T23:00:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:men:6:central-stags:auckland-aces",
+      "round": 6,
+      "gender": "men",
+      "date": "2027-01-10",
+      "home": "Central Stags",
+      "away": "Auckland Aces",
+      "venue": "Saxton Oval",
+      "city": "Nelson",
+      "scheduledStart": {
+        "local": "2027-01-10T15:45:00+13:00",
+        "utc": "2027-01-10T02:45:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:women:6:canterbury-magicians:wellington-blaze",
+      "round": 6,
+      "gender": "women",
+      "date": "2027-01-10",
+      "home": "Canterbury Magicians",
+      "away": "Wellington Blaze",
+      "venue": "Hagley Oval",
+      "city": "Christchurch",
+      "scheduledStart": {
+        "local": "2027-01-10T14:00:00+13:00",
+        "utc": "2027-01-10T01:00:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027",
+        "route": "TVNZ+ & DUKE",
+        "start": {
+          "local": "2027-01-10T13:50:00+13:00",
+          "utc": "2027-01-10T00:50:00Z"
+        },
+        "end": {
+          "local": "2027-01-10T17:00:00+13:00",
+          "utc": "2027-01-10T04:00:00Z"
+        },
+        "status": "dated_programme",
+        "playbackVerified": false
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:men:6:canterbury-kings:wellington-firebirds",
+      "round": 6,
+      "gender": "men",
+      "date": "2027-01-10",
+      "home": "Canterbury Kings",
+      "away": "Wellington Firebirds",
+      "venue": "Hagley Oval",
+      "city": "Christchurch",
+      "scheduledStart": {
+        "local": "2027-01-10T17:45:00+13:00",
+        "utc": "2027-01-10T04:45:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027",
+        "route": "TVNZ+ & DUKE",
+        "start": {
+          "local": "2027-01-10T17:35:00+13:00",
+          "utc": "2027-01-10T04:35:00Z"
+        },
+        "end": {
+          "local": "2027-01-10T21:10:00+13:00",
+          "utc": "2027-01-10T08:10:00Z"
+        },
+        "status": "dated_programme",
+        "playbackVerified": false
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:women:6:sparks:northern-brave-w",
+      "round": 6,
+      "gender": "women",
+      "date": "2027-01-10",
+      "home": "Sparks",
+      "away": "Northern Brave (W)",
+      "venue": "University of Otago Oval",
+      "city": "Dunedin",
+      "scheduledStart": {
+        "local": "2027-01-10T12:30:00+13:00",
+        "utc": "2027-01-09T23:30:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:men:6:volts:northern-brave-m",
+      "round": 6,
+      "gender": "men",
+      "date": "2027-01-10",
+      "home": "Volts",
+      "away": "Northern Brave (M)",
+      "venue": "University of Otago Oval",
+      "city": "Dunedin",
+      "scheduledStart": {
+        "local": "2027-01-10T16:20:00+13:00",
+        "utc": "2027-01-10T03:20:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:women:7:auckland-hearts:wellington-blaze",
+      "round": 7,
+      "gender": "women",
+      "date": "2027-01-14",
+      "home": "Auckland Hearts",
+      "away": "Wellington Blaze",
+      "venue": "Kennards Hire Community Oval",
+      "city": "Auckland",
+      "scheduledStart": {
+        "local": "2027-01-14T12:40:00+13:00",
+        "utc": "2027-01-13T23:40:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:men:7:auckland-aces:wellington-firebirds",
+      "round": 7,
+      "gender": "men",
+      "date": "2027-01-14",
+      "home": "Auckland Aces",
+      "away": "Wellington Firebirds",
+      "venue": "Kennards Hire Community Oval",
+      "city": "Auckland",
+      "scheduledStart": {
+        "local": "2027-01-14T16:25:00+13:00",
+        "utc": "2027-01-14T03:25:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:women:7:northern-brave-w:sparks",
+      "round": 7,
+      "gender": "women",
+      "date": "2027-01-14",
+      "home": "Northern Brave (W)",
+      "away": "Sparks",
+      "venue": "Bay Oval",
+      "city": "Mt Maunganui",
+      "scheduledStart": {
+        "local": "2027-01-14T12:00:00+13:00",
+        "utc": "2027-01-13T23:00:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:men:7:northern-brave-m:volts",
+      "round": 7,
+      "gender": "men",
+      "date": "2027-01-14",
+      "home": "Northern Brave (M)",
+      "away": "Volts",
+      "venue": "Bay Oval",
+      "city": "Mt Maunganui",
+      "scheduledStart": {
+        "local": "2027-01-14T15:45:00+13:00",
+        "utc": "2027-01-14T02:45:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:women:7:canterbury-magicians:central-hinds",
+      "round": 7,
+      "gender": "women",
+      "date": "2027-01-14",
+      "home": "Canterbury Magicians",
+      "away": "Central Hinds",
+      "venue": "Hagley Oval",
+      "city": "Christchurch",
+      "scheduledStart": {
+        "local": "2027-01-14T14:00:00+13:00",
+        "utc": "2027-01-14T01:00:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027",
+        "route": "TVNZ+ & DUKE",
+        "start": {
+          "local": "2027-01-14T13:50:00+13:00",
+          "utc": "2027-01-14T00:50:00Z"
+        },
+        "end": {
+          "local": "2027-01-14T17:00:00+13:00",
+          "utc": "2027-01-14T04:00:00Z"
+        },
+        "status": "dated_programme",
+        "playbackVerified": false
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:men:7:canterbury-kings:central-stags",
+      "round": 7,
+      "gender": "men",
+      "date": "2027-01-14",
+      "home": "Canterbury Kings",
+      "away": "Central Stags",
+      "venue": "Hagley Oval",
+      "city": "Christchurch",
+      "scheduledStart": {
+        "local": "2027-01-14T17:45:00+13:00",
+        "utc": "2027-01-14T04:45:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027",
+        "route": "TVNZ+ & DUKE",
+        "start": {
+          "local": "2027-01-14T17:35:00+13:00",
+          "utc": "2027-01-14T04:35:00Z"
+        },
+        "end": {
+          "local": "2027-01-14T21:10:00+13:00",
+          "utc": "2027-01-14T08:10:00Z"
+        },
+        "status": "dated_programme",
+        "playbackVerified": false
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:women:8:auckland-hearts:canterbury-magicians",
+      "round": 8,
+      "gender": "women",
+      "date": "2027-01-17",
+      "home": "Auckland Hearts",
+      "away": "Canterbury Magicians",
+      "venue": "Kennards Hire Community Oval",
+      "city": "Auckland",
+      "scheduledStart": {
+        "local": "2027-01-17T12:40:00+13:00",
+        "utc": "2027-01-16T23:40:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:men:8:auckland-aces:canterbury-kings",
+      "round": 8,
+      "gender": "men",
+      "date": "2027-01-17",
+      "home": "Auckland Aces",
+      "away": "Canterbury Kings",
+      "venue": "Kennards Hire Community Oval",
+      "city": "Auckland",
+      "scheduledStart": {
+        "local": "2027-01-17T16:25:00+13:00",
+        "utc": "2027-01-17T03:25:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:women:8:northern-brave-w:wellington-blaze",
+      "round": 8,
+      "gender": "women",
+      "date": "2027-01-17",
+      "home": "Northern Brave (W)",
+      "away": "Wellington Blaze",
+      "venue": "Seddon Park",
+      "city": "Hamilton",
+      "scheduledStart": {
+        "local": "2027-01-17T14:00:00+13:00",
+        "utc": "2027-01-17T01:00:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027",
+        "route": "TVNZ+",
+        "start": {
+          "local": "2027-01-17T17:35:00+13:00",
+          "utc": "2027-01-17T04:35:00Z"
+        },
+        "end": {
+          "local": "2027-01-17T21:10:00+13:00",
+          "utc": "2027-01-17T08:10:00Z"
+        },
+        "status": "provider_clock_conflict",
+        "playbackVerified": false
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:men:8:northern-brave-m:wellington-firebirds",
+      "round": 8,
+      "gender": "men",
+      "date": "2027-01-17",
+      "home": "Northern Brave (M)",
+      "away": "Wellington Firebirds",
+      "venue": "Seddon Park",
+      "city": "Hamilton",
+      "scheduledStart": {
+        "local": "2027-01-17T17:45:00+13:00",
+        "utc": "2027-01-17T04:45:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027",
+        "route": "TVNZ+ & DUKE",
+        "start": {
+          "local": "2027-01-17T17:35:00+13:00",
+          "utc": "2027-01-17T04:35:00Z"
+        },
+        "end": {
+          "local": "2027-01-17T21:10:00+13:00",
+          "utc": "2027-01-17T08:10:00Z"
+        },
+        "status": "dated_programme",
+        "playbackVerified": false
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:women:8:central-hinds:sparks",
+      "round": 8,
+      "gender": "women",
+      "date": "2027-01-17",
+      "home": "Central Hinds",
+      "away": "Sparks",
+      "venue": "Pukekura Park",
+      "city": "New Plymouth",
+      "scheduledStart": {
+        "local": "2027-01-17T12:00:00+13:00",
+        "utc": "2027-01-16T23:00:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:men:8:central-stags:volts",
+      "round": 8,
+      "gender": "men",
+      "date": "2027-01-17",
+      "home": "Central Stags",
+      "away": "Volts",
+      "venue": "Pukekura Park",
+      "city": "New Plymouth",
+      "scheduledStart": {
+        "local": "2027-01-17T15:45:00+13:00",
+        "utc": "2027-01-17T02:45:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:women:9:auckland-hearts:sparks",
+      "round": 9,
+      "gender": "women",
+      "date": "2027-01-21",
+      "home": "Auckland Hearts",
+      "away": "Sparks",
+      "venue": "Kennards Hire Community Oval",
+      "city": "Auckland",
+      "scheduledStart": {
+        "local": "2027-01-21T12:30:00+13:00",
+        "utc": "2027-01-20T23:30:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027",
+        "route": "TVNZ+ & DUKE",
+        "start": {
+          "local": "2027-01-21T12:20:00+13:00",
+          "utc": "2027-01-20T23:20:00Z"
+        },
+        "end": {
+          "local": "2027-01-21T15:30:00+13:00",
+          "utc": "2027-01-21T02:30:00Z"
+        },
+        "status": "dated_programme",
+        "playbackVerified": false
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:men:9:auckland-aces:volts",
+      "round": 9,
+      "gender": "men",
+      "date": "2027-01-21",
+      "home": "Auckland Aces",
+      "away": "Volts",
+      "venue": "Kennards Hire Community Oval",
+      "city": "Auckland",
+      "scheduledStart": {
+        "local": "2027-01-21T16:15:00+13:00",
+        "utc": "2027-01-21T03:15:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027",
+        "route": "TVNZ+ & DUKE",
+        "start": {
+          "local": "2027-01-21T16:05:00+13:00",
+          "utc": "2027-01-21T03:05:00Z"
+        },
+        "end": {
+          "local": "2027-01-21T19:40:00+13:00",
+          "utc": "2027-01-21T06:40:00Z"
+        },
+        "status": "dated_programme",
+        "playbackVerified": false
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:women:9:central-hinds:northern-brave-w",
+      "round": 9,
+      "gender": "women",
+      "date": "2027-01-21",
+      "home": "Central Hinds",
+      "away": "Northern Brave (W)",
+      "venue": "McLean Park",
+      "city": "Napier",
+      "scheduledStart": {
+        "local": "2027-01-21T12:45:00+13:00",
+        "utc": "2027-01-20T23:45:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:men:9:central-stags:northern-brave-m",
+      "round": 9,
+      "gender": "men",
+      "date": "2027-01-21",
+      "home": "Central Stags",
+      "away": "Northern Brave (M)",
+      "venue": "McLean Park",
+      "city": "Napier",
+      "scheduledStart": {
+        "local": "2027-01-21T16:30:00+13:00",
+        "utc": "2027-01-21T03:30:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:women:9:wellington-blaze:canterbury-magicians",
+      "round": 9,
+      "gender": "women",
+      "date": "2027-01-21",
+      "home": "Wellington Blaze",
+      "away": "Canterbury Magicians",
+      "venue": "Cello Basin Reserve",
+      "city": "Wellington",
+      "scheduledStart": {
+        "local": "2027-01-21T11:00:00+13:00",
+        "utc": "2027-01-20T22:00:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:men:9:wellington-firebirds:canterbury-kings",
+      "round": 9,
+      "gender": "men",
+      "date": "2027-01-21",
+      "home": "Wellington Firebirds",
+      "away": "Canterbury Kings",
+      "venue": "Cello Basin Reserve",
+      "city": "Wellington",
+      "scheduledStart": {
+        "local": "2027-01-21T15:00:00+13:00",
+        "utc": "2027-01-21T02:00:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:women:10:northern-brave-w:canterbury-magicians",
+      "round": 10,
+      "gender": "women",
+      "date": "2027-01-24",
+      "home": "Northern Brave (W)",
+      "away": "Canterbury Magicians",
+      "venue": "Seddon Park",
+      "city": "Hamilton",
+      "scheduledStart": {
+        "local": "2027-01-24T14:00:00+13:00",
+        "utc": "2027-01-24T01:00:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027",
+        "route": "TVNZ+",
+        "start": {
+          "local": "2027-01-24T13:50:00+13:00",
+          "utc": "2027-01-24T00:50:00Z"
+        },
+        "end": {
+          "local": "2027-01-24T17:00:00+13:00",
+          "utc": "2027-01-24T04:00:00Z"
+        },
+        "status": "dated_programme",
+        "playbackVerified": false
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:men:10:northern-brave-m:canterbury-kings",
+      "round": 10,
+      "gender": "men",
+      "date": "2027-01-24",
+      "home": "Northern Brave (M)",
+      "away": "Canterbury Kings",
+      "venue": "Seddon Park",
+      "city": "Hamilton",
+      "scheduledStart": {
+        "local": "2027-01-24T17:45:00+13:00",
+        "utc": "2027-01-24T04:45:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027",
+        "route": "TVNZ+ & DUKE",
+        "start": {
+          "local": "2027-01-24T17:35:00+13:00",
+          "utc": "2027-01-24T04:35:00Z"
+        },
+        "end": {
+          "local": "2027-01-24T21:10:00+13:00",
+          "utc": "2027-01-24T08:10:00Z"
+        },
+        "status": "dated_programme",
+        "playbackVerified": false
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:women:10:sparks:central-hinds",
+      "round": 10,
+      "gender": "women",
+      "date": "2027-01-24",
+      "home": "Sparks",
+      "away": "Central Hinds",
+      "venue": "University of Otago Oval",
+      "city": "Dunedin",
+      "scheduledStart": {
+        "local": "2027-01-24T12:00:00+13:00",
+        "utc": "2027-01-23T23:00:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:men:10:volts:central-stags",
+      "round": 10,
+      "gender": "men",
+      "date": "2027-01-24",
+      "home": "Volts",
+      "away": "Central Stags",
+      "venue": "University of Otago Oval",
+      "city": "Dunedin",
+      "scheduledStart": {
+        "local": "2027-01-24T16:00:00+13:00",
+        "utc": "2027-01-24T03:00:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:women:10:wellington-blaze:auckland-hearts",
+      "round": 10,
+      "gender": "women",
+      "date": "2027-01-25",
+      "home": "Wellington Blaze",
+      "away": "Auckland Hearts",
+      "venue": "Cello Basin Reserve",
+      "city": "Wellington",
+      "scheduledStart": {
+        "local": "2027-01-25T11:00:00+13:00",
+        "utc": "2027-01-24T22:00:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:men:10:wellington-firebirds:auckland-aces",
+      "round": 10,
+      "gender": "men",
+      "date": "2027-01-25",
+      "home": "Wellington Firebirds",
+      "away": "Auckland Aces",
+      "venue": "Cello Basin Reserve",
+      "city": "Wellington",
+      "scheduledStart": {
+        "local": "2027-01-25T15:00:00+13:00",
+        "utc": "2027-01-25T02:00:00Z"
+      },
+      "domesticSchedule": "NZC YouTube"
+    },
+    {
+      "ref": "super-smash:2026-27:women:elimination:womens-2:womens-3",
+      "round": "elimination",
+      "gender": "women",
+      "date": "2027-01-28",
+      "home": "Women's 2",
+      "away": "Women's 3",
+      "venue": "Kennards Hire Community Oval",
+      "city": "Auckland",
+      "scheduledStart": {
+        "local": "2027-01-28T12:30:00+13:00",
+        "utc": "2027-01-27T23:30:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027",
+        "route": "TVNZ+ & DUKE",
+        "start": {
+          "local": "2027-01-28T12:20:00+13:00",
+          "utc": "2027-01-27T23:20:00Z"
+        },
+        "end": {
+          "local": "2027-01-28T15:30:00+13:00",
+          "utc": "2027-01-28T02:30:00Z"
+        },
+        "status": "dated_programme",
+        "playbackVerified": false
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:men:elimination:mens-2:mens-3",
+      "round": "elimination",
+      "gender": "men",
+      "date": "2027-01-28",
+      "home": "Men's 2",
+      "away": "Men's 3",
+      "venue": "Kennards Hire Community Oval",
+      "city": "Auckland",
+      "scheduledStart": {
+        "local": "2027-01-28T16:15:00+13:00",
+        "utc": "2027-01-28T03:15:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027",
+        "route": "TVNZ+ & DUKE",
+        "start": {
+          "local": "2027-01-28T16:05:00+13:00",
+          "utc": "2027-01-28T03:05:00Z"
+        },
+        "end": {
+          "local": "2027-01-28T19:40:00+13:00",
+          "utc": "2027-01-28T06:40:00Z"
+        },
+        "status": "dated_programme",
+        "playbackVerified": false
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:women:grand-final:womens-1:winner-of-2-v-3",
+      "round": "grand-final",
+      "gender": "women",
+      "date": "2027-01-30",
+      "home": "Women's 1",
+      "away": "Winner of 2 v 3",
+      "venue": "Kennards Hire Community Oval",
+      "city": "Auckland",
+      "scheduledStart": {
+        "local": "2027-01-30T12:30:00+13:00",
+        "utc": "2027-01-29T23:30:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027",
+        "route": "TVNZ+ & DUKE",
+        "start": {
+          "local": "2027-01-30T12:20:00+13:00",
+          "utc": "2027-01-29T23:20:00Z"
+        },
+        "end": {
+          "local": "2027-01-30T15:30:00+13:00",
+          "utc": "2027-01-30T02:30:00Z"
+        },
+        "status": "dated_programme",
+        "playbackVerified": false
+      }
+    },
+    {
+      "ref": "super-smash:2026-27:men:grand-final:mens-1:winner-of-2-v-3",
+      "round": "grand-final",
+      "gender": "men",
+      "date": "2027-01-30",
+      "home": "Men's 1",
+      "away": "Winner of 2 v 3",
+      "venue": "Kennards Hire Community Oval",
+      "city": "Auckland",
+      "scheduledStart": {
+        "local": "2027-01-30T16:15:00+13:00",
+        "utc": "2027-01-30T03:15:00Z"
+      },
+      "domesticSchedule": "TVNZ",
+      "domesticProgramme": {
+        "service": "TVNZ",
+        "source": "https://helptvnz.zendesk.com/hc/en-us/articles/65190967008281-Sport-Schedule-January-2027",
+        "route": "TVNZ+ & DUKE",
+        "start": {
+          "local": "2027-01-30T16:05:00+13:00",
+          "utc": "2027-01-30T03:05:00Z"
+        },
+        "end": {
+          "local": "2027-01-30T19:40:00+13:00",
+          "utc": "2027-01-30T06:40:00Z"
+        },
+        "status": "dated_programme",
+        "playbackVerified": false
+      }
+    }
+  ]
+}

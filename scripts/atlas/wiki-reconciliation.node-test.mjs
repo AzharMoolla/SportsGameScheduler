@@ -910,6 +910,33 @@ test('PGA Tour round join keeps expected tee guidance apart from the disputed pr
   assert.ok(receipt.viewing.every(offer => !offer.exactProgramme && !offer.playbackVerified))
 })
 
+test('Super Smash keeps the two competition categories and EPG conflicts separate', () => {
+  const receipt = JSON.parse(read('docs/atlas-nzc-super-smash-2026-27-bundle.json'))
+  const fixtures = receipt.fixtures
+  assert.equal(new Set(fixtures.map(row => row.ref)).size, 64)
+  assert.equal(fixtures.filter(row => row.gender === 'women').length, 32)
+  assert.equal(fixtures.filter(row => row.sourceMatchUrl).length, 6)
+  assert.equal(fixtures.filter(row => row.domesticProgramme?.status === 'dated_programme').length, 22)
+  assert.deepEqual(fixtures.filter(row => row.domesticProgramme?.status.endsWith('_conflict'))
+    .map(row => [row.date, row.domesticProgramme.status]), [
+    ['2026-12-30', 'provider_date_conflict'],
+    ['2027-01-17', 'provider_clock_conflict'],
+  ])
+  for (const row of fixtures) assert.equal(Date.parse(row.scheduledStart.local), Date.parse(row.scheduledStart.utc))
+})
+
+test('Fort Wayne reconciles full round robin pairings and keeps bracket entrants open', () => {
+  const receipt = JSON.parse(read('docs/atlas-curling-early-january-2027-bundle.json'))
+  const fortWayne = receipt.laterEditions.find(row => row.country === 'US' && row.eventId === '50')
+  const draw = fortWayne.drawFixtures
+  assert.equal(new Set(draw.map(row => row.matchId)).size, 32)
+  const pool = draw.filter(row => row.stage === 'round robin')
+  assert.equal(new Set(pool.map(row => [...row.teams].sort().join('|'))).size, 28)
+  assert.ok(draw.filter(row => row.stage !== 'round robin').every(row => row.teams === null))
+  assert.equal(draw.find(row => row.matchId === '5616').utc, '2027-01-07T19:00:00Z')
+  assert.equal(draw.find(row => row.matchId === '5646').utc, '2027-01-11T00:00:00Z')
+})
+
 test('Dakar replacement edition preserves the official clock and keeps transfer days out of stage counts', () => {
   const bundle = JSON.parse(read('docs/atlas-dakar-2027-bundle.json'))
   assert.equal(bundle.edition.sportCandidateId, 'WIKI-dfeecb9f5e5dfbe2')

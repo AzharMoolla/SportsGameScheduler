@@ -1737,6 +1737,76 @@
       "verifiedPlayback": false,
       "replayAvailability": null
     },
+    "IT": {
+      "provider": "DAZN Italy",
+      "source": "https://www.dazn.com/it-IT/schedule",
+      "sportCatalogue": "https://www.dazn.com/it-IT/sport/Sport:3e7e88y5uktwvipmq7gh0407s",
+      "level": "Four dated upcoming programme listings verified in the Italian provider guide and its public schedule data.",
+      "timezone": "Europe/Rome",
+      "language": "it",
+      "providerProgrammeIdNamespace": "DAZN EPG tile Id",
+      "providerEventIdNamespace": "DAZN catalogue EventId",
+      "access": {
+        "status": "subscription_catalogue",
+        "rawEntitlementIds": [
+          "base_dazn_content",
+          "a_a"
+        ],
+        "isFreeToView": false,
+        "isPlayForFree": false,
+        "corroboration": "https://www.hwupgrade.it/news/web/dazn-sport-in-diretta-durante-le-feste-serie-b-mondiale-di-freccette-e-il-ritorno-della-serie-a_163977.html",
+        "note": "Italian reporting on the DAZN holiday schedule also identifies the January rounds as subscriber-only. Mapping the raw codes to a current consumer plan and playback remain unverified."
+      },
+      "programmes": [
+        {
+          "sessionRef": "S33",
+          "rawLabel": "World Darts Championship | Quarti di finale, Sessione 1",
+          "programmeStartUtc": "2027-01-01T12:30:00Z",
+          "programmeStartLocal": "2027-01-01T13:30:00+01:00",
+          "providerProgrammeId": "Epg:5g5r7svby6qsitbazejaomaze",
+          "providerEventId": "egjiv9dp0kp350n0khf1xi5ho",
+          "scheduleData": "https://epg.discovery.indazn.com/eu/v1/Epg?date=2027-01-01&country=it&languageCode=it&openBrowse=true&timeZoneOffset=60",
+          "listedProgrammePath": "/it-IT/home/egjiv9dp0kp350n0khf1xi5ho/5g5r7svby6qsitbazejaomaze",
+          "guestCardStatus": 404
+        },
+        {
+          "sessionRef": "S34",
+          "rawLabel": "World Darts Championship | Quarti di finale, Sessione 2",
+          "programmeStartUtc": "2027-01-01T19:00:00Z",
+          "programmeStartLocal": "2027-01-01T20:00:00+01:00",
+          "providerProgrammeId": "Epg:4gzyxwuvnpv380goy9jcnzuyz",
+          "providerEventId": "eljfq0bjq4nkpjigpwtjqgpcb",
+          "scheduleData": "https://epg.discovery.indazn.com/eu/v1/Epg?date=2027-01-01&country=it&languageCode=it&openBrowse=true&timeZoneOffset=60",
+          "listedProgrammePath": "/it-IT/home/eljfq0bjq4nkpjigpwtjqgpcb/4gzyxwuvnpv380goy9jcnzuyz",
+          "guestCardStatus": 404
+        },
+        {
+          "sessionRef": "S35",
+          "rawLabel": "World Darts Championship | Semifinali",
+          "programmeStartUtc": "2027-01-02T19:30:00Z",
+          "programmeStartLocal": "2027-01-02T20:30:00+01:00",
+          "providerProgrammeId": "Epg:4u02iqqagjbu80gj0ad36iefz",
+          "providerEventId": "d8zswpjkfrq7ysqd5rmmmib61",
+          "scheduleData": "https://epg.discovery.indazn.com/eu/v1/Epg?date=2027-01-02&country=it&languageCode=it&openBrowse=true&timeZoneOffset=60",
+          "listedProgrammePath": "/it-IT/home/d8zswpjkfrq7ysqd5rmmmib61/4u02iqqagjbu80gj0ad36iefz",
+          "guestCardStatus": 404
+        },
+        {
+          "sessionRef": "S36",
+          "rawLabel": "World Darts Championship | Finale",
+          "programmeStartUtc": "2027-01-03T20:00:00Z",
+          "programmeStartLocal": "2027-01-03T21:00:00+01:00",
+          "providerProgrammeId": "Epg:anetsdkm5mtbrmpvbedz5yyln",
+          "providerEventId": "25mdpyzna8blf9jy2dgv6xlf7",
+          "scheduleData": "https://epg.discovery.indazn.com/eu/v1/Epg?date=2027-01-03&country=it&languageCode=it&openBrowse=true&timeZoneOffset=60",
+          "listedProgrammePath": "/it-IT/home/25mdpyzna8blf9jy2dgv6xlf7/anetsdkm5mtbrmpvbedz5yyln",
+          "guestCardStatus": 404
+        }
+      ],
+      "replayAvailability": null,
+      "verifiedPlayback": false,
+      "note": "Use the Italian schedule as the viewing locator. Its four exact tile paths returned HTTP 404 in direct guest requests. The source lists upcoming Start and EventStartTime, which agree with the organizer competition starts. MediaStartTime and End are empty. ExpirationDate describes the upcoming catalogue row and does not establish replay availability."
+    },
     "superSport": {
       "provider": "SuperSport",
       "guide": "https://supersport.com/tv-guide",
