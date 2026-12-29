@@ -7,7 +7,7 @@
   "publicationEligible": false,
   "publicGitPublicationEligible": true,
   "editionId": "tennis:australian-open:2027",
-  "reviewedAt": "2026-12-28T04:54:11Z",
+  "reviewedAt": "2026-12-29T12:33:41Z",
   "localEvent": {
     "venue": "Melbourne Park, Melbourne, Australia",
     "timeZone": "Australia/Melbourne",
@@ -22,7 +22,27 @@
     "dayOneGatesOpenUtc": "2027-01-16T22:00:00Z",
     "dayOneGatesSource": "dayOneGate",
     "firstMatchTime": null,
-    "orderOfPlayNote": "AO states schedule is released around 18:00 AEDT on the day before play. Main-draw participant-level timings not verified. January 30 and 31 singles finals dates have date precision only in this receipt."
+    "orderOfPlayNote": "AO says the individual order of play is released around 18:00 AEDT on the day before play. The WTA publishes a provisional women’s singles final clock. The men’s singles final retains date precision in this receipt.",
+    "finalStageClocks": [
+      {
+        "label": "Women’s singles final",
+        "date": "2027-01-30",
+        "precision": "provisional_scheduled",
+        "announcedLocal": "2027-01-30T19:30:00+11:00",
+        "announcedUtc": "2027-01-30T08:30:00Z",
+        "source": "wtaPreviewFinalClock",
+        "actualStartUtc": null
+      },
+      {
+        "label": "Men’s singles final",
+        "date": "2027-01-31",
+        "precision": "date_only",
+        "announcedLocal": null,
+        "announcedUtc": null,
+        "source": "calendar",
+        "actualStartUtc": null
+      }
+    ]
   },
   "sources": {
     "calendar": "https://ausopen.com/articles/news/australian-open-2027-dates-announced",
@@ -65,7 +85,8 @@
     "nzThreeNow": "https://www.threenow.co.nz/",
     "gbTnt2027": "https://www.tntsports.co.uk/tennis/schedule-start-times-main-draw-2027-night-carlos-alcaraz-elena-rybakina-novak-djokovic-jannik-sinner-aryna-sabalenka-coco-gauff-jessica-pegula_sto23354244/story.shtml",
     "gbIrelandTnt2025": "https://www.tntsports.co.uk/eurosport/eurosport-tnt-sports_sto20072200/story.shtml",
-    "cctvThrough2026": "https://ausopen.com/articles/news/multi-year-broadcast-extension-ao-on-cctv-sports"
+    "cctvThrough2026": "https://ausopen.com/articles/news/multi-year-broadcast-extension-ao-on-cctv-sports",
+    "wtaPreviewFinalClock": "https://www.wtatennis.com/news/4623711/australian-swing-2027-preview-everything-you-need-to-know-dates-draws-prize-money"
   },
   "markets": [
     {

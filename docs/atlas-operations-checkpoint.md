@@ -447,3 +447,11 @@ The refreshed 12:14 UTC view showed **9.191 / 5 GB uncached egress**, **2.522 / 
 ## December 29 12:13 UTC provider check
 
 The first normal TheSportsDB run after the activity-window release succeeded with 502 observations and four changed rows. It checked both restored darts day IDs and retained their exact 12:30 UTC starts. The PDC target advanced its next check to 18:13 UTC under the active competition window. No January championship day IDs were present. The PGA Tour target became due eight seconds after this run began and remained due for the 13:13 UTC rotation.
+
+## December 29 API-Sports write reduction
+
+Version 21 became active at 12:32 UTC. It stages the original provider record once and uses a smaller second request to attach the canonical fixture. The RPC checks the staged timestamp and canonical provider identity before updating and is executable only by the service role. Existing cached replay keeps its raw source. The isolated database case verified that raw JSON and metadata survived, repeat attachment had no effect, and an older observation and mismatched identity were ignored.
+
+All seven deployed files matched main. Hosted CI and 12 focused local tests passed. A sample of six real handball fixtures measured 7,095 bytes in the earlier second request and 1,480 in the replacement. The measurement covers request JSON. The first scheduled run on the new bundle is at 12:57 UTC. [Change and CI](https://github.com/AzharMoolla/SportsGameScheduler/pull/79)
+
+GitHub registered the December 29 backup's 04:17 slot at 12:32 UTC, eight hours and 15 minutes late. The job reconfirmed the overnight encrypted archive at 10.66 hours old and suppressed the routine alert under the current freshness policy. [Scheduled verification](https://github.com/AzharMoolla/silbo-recovery/actions/runs/52521346001)
