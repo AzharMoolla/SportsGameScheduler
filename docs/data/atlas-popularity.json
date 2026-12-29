@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "state": "research_seed_not_live_selector",
   "nextReviewAt": "2027-03-17",
   "globalRankComplete": false,
@@ -468,6 +468,20 @@
       "requiredCredit": "Indikator Politik Indonesia, November 13, 2022, pp. 4 and 30",
       "retrievedAt": "2026-12-28",
       "useReview": "Attributed historical research. Current preference, exact football-club joins and product reuse remain open."
+    },
+    "ligaFSeason202526": {
+      "url": "https://ligaf.es/noticia/liga-f-crece-un-112-de-audiencia-y-alcanza-los-75-millones-de-espectadores-acumulados-en-la-temporada-20252026",
+      "quality": "league_publisher_audience_report",
+      "requiredCredit": "Liga F",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Attributed historical audience. Measurement universe and counting method were not published."
+    },
+    "ligaFClasico20260329": {
+      "url": "https://ligaf.es/noticia/liga-f-marca-un-record-historico-de-audiencia-con-el-duelo-real-madrid-fc-barcelona",
+      "quality": "league_publisher_audience_report",
+      "requiredCredit": "Liga F",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Attributed historical simulcast. One reported reach value conflicts with the later league summary."
     }
   },
   "sportInterest": [
@@ -1695,6 +1709,85 @@
       "use": "directional_research_only",
       "publishedNationwideMinusRegionalSum": 5403,
       "caveat": "Publisher gives a common comparison table. Game overlap, averaging, panel, exact year limits and licensed product use remain open. The values cannot be summed as national league reach."
+    },
+    {
+      "market": "ES",
+      "sport": "soccer",
+      "competition": "Liga F Moeve",
+      "comparableCohort": null,
+      "use": "directional_research_only",
+      "id": "es-ligaf-2025-26-cumulative-tv-audience",
+      "source": "ligaFSeason202526",
+      "kind": "league",
+      "subject": "Liga F Moeve",
+      "metric": "television_audience_cumulative",
+      "unit": "reported viewers",
+      "value": 7500000,
+      "period": "2025/26 season",
+      "platforms": [
+        "Spanish television, operator mix not enumerated"
+      ],
+      "caveat": "League reports 11.2 percent growth from the prior season. Metric and window must not be applied to a single fixture."
+    },
+    {
+      "market": "ES",
+      "sport": "soccer",
+      "competition": "Liga F Moeve",
+      "comparableCohort": null,
+      "use": "directional_research_only",
+      "kind": "match",
+      "subject": "Real Madrid CF vs FC Barcelona",
+      "providerEventId": "202622175",
+      "fixtureSource": "https://ligaf.es/partido/real-madrid-cf-femenino/fc-barcelona-femenino/202622175",
+      "period": "2026-03-29",
+      "platforms": [
+        "Teledeporte",
+        "TV3",
+        "DAZN",
+        "Movistar"
+      ],
+      "id": "es-ligaf-clasico-20260329-average",
+      "source": "ligaFClasico20260329",
+      "metric": "simulcast_average_viewers",
+      "unit": "average viewers",
+      "value": 685335,
+      "caveat": "Same value in the July summary. Historical headliner only, with panel and comparable slate unstated."
+    },
+    {
+      "market": "ES",
+      "sport": "soccer",
+      "competition": "Liga F Moeve",
+      "comparableCohort": null,
+      "use": "conflicting_reports_research_only",
+      "kind": "match",
+      "subject": "Real Madrid CF vs FC Barcelona",
+      "providerEventId": "202622175",
+      "fixtureSource": "https://ligaf.es/partido/real-madrid-cf-femenino/fc-barcelona-femenino/202622175",
+      "period": "2026-03-29",
+      "platforms": [
+        "Teledeporte",
+        "TV3",
+        "DAZN",
+        "Movistar"
+      ],
+      "id": "es-ligaf-clasico-20260329-reach",
+      "source": "ligaFClasico20260329",
+      "metric": "simulcast_unique_reach",
+      "unit": "reported unique viewers",
+      "value": null,
+      "caveat": "Both league releases describe the same fixture and coverage. The 8,000 difference remains unresolved.",
+      "reportedEstimates": [
+        {
+          "source": "ligaFClasico20260329",
+          "value": 2098354,
+          "published": "2026-03-31"
+        },
+        {
+          "source": "ligaFSeason202526",
+          "value": 2090354,
+          "published": "2026-07-03"
+        }
+      ]
     }
   ],
   "surveyCohorts": [
