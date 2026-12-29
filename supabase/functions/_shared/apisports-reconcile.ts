@@ -14,8 +14,9 @@ export function reconciliationObservation(endpoint:string,externalId:string,rows
   }
 }
 
-export async function reconcileApiSportsEvents(db:SupabaseClient,key:string,deadline:number) {
-  const {data:claims,error}=await db.rpc('claim_event_reconciliations')
+export async function reconcileApiSportsEvents(db:SupabaseClient,key:string,deadline:number,expiringOnly=false) {
+  const procedure=expiringOnly?'claim_expiring_apisports_reconciliations':'claim_event_reconciliations'
+  const {data:claims,error}=await db.rpc(procedure)
   if(error)throw error
   const output=[]
   for(const claim of claims??[]){

@@ -1,4 +1,4 @@
-import { reconciliationObservation } from './apisports-reconcile.ts'
+import { reconcileApiSportsEvents, reconciliationObservation } from './apisports-reconcile.ts'
 
 const fixture = {
   id: 42,
@@ -30,5 +30,21 @@ Deno.test('Exact-ID recovery accepts a future Not Started listing with an explic
   }
   if (reconciliationObservation('basketball', 'basketball:42', [row, row])) {
     throw new Error('A repeated provider ID must be held for review')
+  }
+})
+
+Deno.test('Midpoint recovery claims only expiring fixtures and skips provider calls when empty', async () => {
+  const procedures: string[] = []
+  const db = {
+    rpc(name: string) {
+      procedures.push(name)
+      return Promise.resolve({ data: [], error: null })
+    },
+  } as unknown as Parameters<typeof reconcileApiSportsEvents>[0]
+
+  await reconcileApiSportsEvents(db, 'test-key', Date.now() + 100_000, true)
+  await reconcileApiSportsEvents(db, 'test-key', Date.now() + 100_000)
+  if (procedures.join(',') !== 'claim_expiring_apisports_reconciliations,claim_event_reconciliations') {
+    throw new Error('The midpoint and ordinary jobs must use different claim scopes')
   }
 })

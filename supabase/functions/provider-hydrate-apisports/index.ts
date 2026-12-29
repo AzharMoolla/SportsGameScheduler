@@ -21,12 +21,17 @@ Deno.serve(async req => {
   if(!key) return Response.json({ok:false,error:'APISPORTS_KEY is missing'},{status:503})
   const db=createClient(Deno.env.get('SUPABASE_URL')!,Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!)
   const body=await req.json().catch(()=>({}))
+  const reconcileOnly=body.reconcile_only===true
   const deadline=Date.now()+100000
   const output=[]
   // Repairing old games must never stop today's schedule from refreshing.
-  const reconciliations=body.cached||body.sample?[]:await reconcileApiSportsEvents(db,key,deadline)
+  const reconciliations=body.cached||body.sample?[]:await reconcileApiSportsEvents(
+    db,key,deadline,reconcileOnly&&body.expiring_only===true)
     .catch(error=>[{outcome:'failed',error:String(error).replaceAll(key,'[redacted]').slice(0,300)}])
-  if(body.reconcile_only===true)return Response.json({ok:true,reconciliations})
+  if(reconcileOnly){
+    const ok=!reconciliations.some(result=>result.outcome==='failed')
+    return Response.json({ok,reconciliations},{status:ok?200:500})
+  }
   for(const [endpoint,host,sport] of endpoints){
     // The free plans permit yesterday/today/tomorrow. Never query outside that window.
     for(const offset of (body.sample ? [0] : [-1,0,1])){
