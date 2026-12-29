@@ -75,6 +75,21 @@ test('fixture audit joins explicit provider namespaces and scheduled IBU races',
   assert.deepEqual(report.repeatedKeys.map(row => row.key), ['mlb-game:99'])
 })
 
+test('World Athletics competition IDs require a matching federation locator', () => {
+  const id = '7244492'
+  const meeting = {
+    worldAthleticsCompetitionId: id,
+    worldAthleticsCompetitionSource: 'https://worldathletics.org/competition/calendar-results/results/' + id,
+  }
+  const report = auditEditionIdentities([
+    { file: 'one.json', receipt: { meetings: [meeting] } },
+    { file: 'two.json', receipt: { meetings: [meeting] } },
+    { file: 'three.json', receipt: { programmes: [{ ...meeting, worldAthleticsCompetitionSource: 'https://example.com/' }] } },
+  ])
+  assert.equal(report.fixtureObservations, 2)
+  assert.deepEqual(report.repeatedKeys.map(row => row.key), ['world-athletics-competition:7244492'])
+})
+
 test('WNBL audits official game centre UUIDs without counting viewing receipts', () => {
   const id = '69fdab6c-7351-11f1-8280-41ccd118dd05'
   const gameCentre = `https://schedule.wnbl.com.au/match?league=WNBL&match=${id}&year=2026`

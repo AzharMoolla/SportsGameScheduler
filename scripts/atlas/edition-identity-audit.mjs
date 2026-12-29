@@ -75,6 +75,11 @@ function fixtureKeys(row) {
       row.fixtureUrl === `https://fpp.assyssoftware.es/intranet/web/partido.asp?id=${row.fppMatchCenterId}`) {
     keys.push(`fpp-rink-hockey-match:${row.fppMatchCenterId}`)
   }
+  const worldAthleticsId = row.worldAthleticsCompetitionId
+  if (typeof worldAthleticsId === 'string' && /^\d{7}$/.test(worldAthleticsId) &&
+      row.worldAthleticsCompetitionSource === `https://worldathletics.org/competition/calendar-results/results/${worldAthleticsId}`) {
+    keys.push(`world-athletics-competition:${worldAthleticsId}`)
+  }
   for (const field of fixtureLinks) {
     if (typeof row[field] !== 'string') continue
     try {

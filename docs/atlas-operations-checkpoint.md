@@ -1,6 +1,6 @@
 # Latest Silbo operations check
 
-Initial audit December 27, 2026, at 19:47 EST. Follow-up receipts are dated below. The [Atlas work queue](atlas-dashboard.html#work) carries the open work.
+Start with the [December 29 operating receipts](#december-29-late-morning-release) and the [current usage measurements](#current-supabase-usage). The [Atlas work queue](atlas-dashboard.html#work) carries the open work. Earlier dated receipts start with the December 27 audit at 19:47 EST.
 
 | Routine | Latest receipt |
 | --- | --- |
@@ -425,3 +425,25 @@ At 11:14 UTC the BBL organizer still showed the Hobart–Stars fixture in progre
 At 11:22 UTC the older-result fallback was deployed as TheSportsDB hydrator version 38. Production migration `20261229111300` provides a private claim and result receipt. An independent read matched all eleven bundle files, verified that anonymous clients cannot claim records, confirmed the backup reader can read the new table, and returned zero claims outside the two allotted hours. The regular refresh runs first. Recovery takes at most two claims at 01:13 or 13:13 UTC with existing budget and time remaining, for fixtures 36 hours to ten days old. Unconfirmed fixtures become eligible again after 36 hours. The first natural recovery window after deployment is 13:13 UTC. Its two leading preflight IDs were `2633091`, with a provider final, and `2655114`, with no provider terminal status. [Merged result fallback](https://github.com/AzharMoolla/SportsGameScheduler/pull/73)
 
 The private backup archive remained verified and the alert state stayed clear at 11:19 UTC. GitHub still had no registered run for the 04:17 slot. The 11:17 slot had no run on its initial check. The 00:17 slot's 07:06 arrival had already independently verified the day’s archive. Native run registration and archive freshness are separate checks. [Backup workflow](https://github.com/AzharMoolla/silbo-recovery/actions/workflows/backup.yml)
+
+## December 29 late-morning release
+
+| Check | Observed result |
+| --- | --- |
+| Supabase scheduler | 352 successful and zero failed completed entries in the 24 hours ending at 11:55 UTC. The latest runtime receipt is distinct from hosted GitHub CI. |
+| TheSportsDB | Version 40 deploys the verified postpone and cancellation values, bounded older-result checks, and normal near-event polling during sourced tournament windows. All 11 deployed files matched main. The active PDC window ends January 4 at 04:00 UTC. Automatic result recovery first runs naturally at 13:13 UTC. [Result recovery](https://github.com/AzharMoolla/SportsGameScheduler/pull/73) · [Window policy](https://github.com/AzharMoolla/SportsGameScheduler/pull/77) |
+| Public teams | One PostgREST request now supplies team schedule metadata. Across nine replayed teams the ordered fixture payload matched, database requests fell from 17 to nine, and decoded response bodies fell from 60,106 to 50,952 bytes. The live Liverpool and Toronto Maple Leafs requests returned HTTP 200 with an initial cache miss and then a hit. Cloudflare version ec36cd9a-aa00-4627-94bc-5807d226b847. [Worker change](https://github.com/AzharMoolla/SportsGameScheduler/pull/75) |
+| Reconciled data | Darts provider days 2941342 and 2941343 were restored with verified 12:30 UTC first-session times and source receipts retaining the later sessions. Cricket Australia and a second scorecard confirmed BBL Match 16 finished. Silbo kept the existing event, venue and 08:15 UTC clock. [Production evidence and changes](https://github.com/AzharMoolla/SportsGameScheduler/pull/76) |
+| Backup | The verified 01:53 UTC archive was independently rechecked by the delayed 00:17 run at 07:06 UTC. The 04:17 and 11:17 native GitHub runs were still absent at 12:06 UTC. The independent 11:19 UTC incident read was clear. [Archive verification](https://github.com/AzharMoolla/silbo-recovery/actions/runs/52469855137) |
+| Alerts and CI | The latest failed GitHub repository jobs in the checked history relate to CI on December 27. The latest failed scheduled operations run was December 24 and stopped on fixture data health. The corrected branches and current main passed their later builds. [Recent main CI](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/52515412079) |
+| Indoor athletics calendar | Cloudflare version 05e7c0fd-52e7-47b0-ba57-e97b9ee4dbaf serves 81 federation IDs. The Luxembourg and Karlsruhe UIDs retain their original values and now give 15:00 UTC on January 17 and February 7. The other 79 entries retain date precision. The next ordinary Supabase calendar refresh is December 30 at 05:31 UTC, so the database still has the earlier date-only entries. [Calendar change](https://github.com/AzharMoolla/SportsGameScheduler/pull/78) · [Live calendar](https://silbosports.com/calendars/world-athletics-indoor-2027.ics) |
+
+## Current Supabase usage
+
+At 09:20 UTC on December 29 the organization dashboard showed **9.176 / 5 GB uncached egress**, **2.518 / 1 GB log ingestion**, and **0.249 / 0.5 GB database size**. Since the 07:24 check that was an increase of 0.014 GB egress and 0.002 GB log ingestion. The billing cycle ends January 6. The dashboard lists January 20 as the restriction date if the organization remains over the plan limits. These cumulative totals use hourly reporting. [Organization usage](https://supabase.com/dashboard/org/ottsqmypdidmrzhddkmr/usage)
+
+The refreshed 12:14 UTC view showed **9.191 / 5 GB uncached egress**, **2.522 / 1 GB log ingestion**, and **0.249 / 0.5 GB database size**. Total log query usage was 45.699 / 100 GB. Since 09:20, reported egress increased by 0.015 GB and ingestion by 0.004 GB. The short observation remains subject to hourly reporting lag. [Organization usage](https://supabase.com/dashboard/org/ottsqmypdidmrzhddkmr/usage)
+
+## December 29 12:13 UTC provider check
+
+The first normal TheSportsDB run after the activity-window release succeeded with 502 observations and four changed rows. It checked both restored darts day IDs and retained their exact 12:30 UTC starts. The PDC target advanced its next check to 18:13 UTC under the active competition window. No January championship day IDs were present. The PGA Tour target became due eight seconds after this run began and remained due for the 13:13 UTC rotation.
