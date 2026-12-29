@@ -18,6 +18,7 @@ const explicitNamespaces = new Map([
   ['LFH public fixture data-match-id', 'lfh-match'],
   ['CBV ChampionshipMatch_ID', 'cbv-match'],
 ])
+const matchUuid = /^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i
 const fixtureLinks = [
   'fixtureUrl', 'matchUrl', 'officialFixtureUrl', 'officialMatchUrl', 'nativeMatchUrl',
   'hostGameSummaryUrl', 'organizerMatchUrl', 'sourceMatchUrl', 'sourceGameUrl', 'fisRaceUrl', 'officialRaceUrl',
@@ -34,6 +35,14 @@ function fixtureKeys(row) {
   const declaredNamespace = explicitNamespaces.get(row.nativeIdNamespace)
   if (declaredNamespace && /^\d+$/.test(row.nativeId)) {
     keys.push(`${declaredNamespace}:${row.nativeId}`)
+  }
+  if (row.gameCentre && URL.canParse(row.gameCentre)) {
+    const url = new URL(row.gameCentre)
+    const match = url.searchParams.get('match')
+    if (url.origin === 'https://schedule.wnbl.com.au' && url.pathname === '/match' &&
+        url.searchParams.get('league') === 'WNBL' && matchUuid.test(match) && match === row.officialId) {
+      keys.push(`wnbl-match:${match.toLowerCase()}`)
+    }
   }
   // IBU competition URLs carry the race ID. Programme rows can refer to it
   // but only official scheduled race rows participate in the fixture join.

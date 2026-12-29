@@ -43,7 +43,7 @@
     "athletics_layout_format": 1,
     "wca_event_format": 11,
     "family_context_closure": 96,
-    "bounded_context_closure": 69,
+    "bounded_context_closure": 71,
     "contextual_scope_closure": 15,
     "historical_or_editorial_context": 36,
     "athletics_distance_format": 2,
@@ -1678,7 +1678,13 @@
     "weissensee-underwater-hockey-historical-3": "https://www.tt.com/artikel/30717708/unterwassereishockey-oesterreich-holt-em-titel",
     "paddlesport-diving-recreation-1": "https://www.scubaeducators.org/kayak/",
     "paddlesport-diving-recreation-2": "https://americanwatersports.org/",
-    "paddlesport-diving-recreation-3": "https://www.scubadiving.com/training/basic-skills/kayak-diving"
+    "paddlesport-diving-recreation-3": "https://www.scubadiving.com/training/basic-skills/kayak-diving",
+    "golfcross-playing-format-1": "https://www.golfcross.com/game/rules",
+    "golfcross-playing-format-2": "https://www.golfcross.com/introduction/history",
+    "golfcross-playing-format-3": "https://www.leprogres.fr/ain/2016/10/17/le-golfcross-c-est-le-golf-aux-allures-de-rugby",
+    "sholo-guti-physical-rural-context-1": "https://barciknews.com/archives/19447",
+    "sholo-guti-physical-rural-context-2": "https://ejournals.ncert.gov.in/index.php/jie/article/view/3110",
+    "sholo-guti-physical-rural-context-3": "https://comcomgames.com/rules/16-beads"
   },
   "records": [
     {
@@ -24690,6 +24696,45 @@
       "scopeBasis": "Two training organizations document recreational instruction and an independent diving publication documents practitioner-led trips. Keep as a scuba access context. Scored competition and a spectator calendar remain unverified.",
       "canonicalId": null,
       "parentCandidateId": "WIKI-947e8ccfa722b8d2"
+    },
+    {
+      "candidateId": "WIKI-4eaa305ae372160e",
+      "label": "GolfCross",
+      "firstReviewBatch": "WIKI-I026",
+      "firstReviewDecision": "format_candidate",
+      "occurrences": [
+        "WIKI-OCC-0589"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "golfcross-playing-format",
+      "variant": "Golf variant with an informal scored event",
+      "sourceRefs": [
+        "golfcross-playing-format-1",
+        "golfcross-playing-format-2",
+        "golfcross-playing-format-3"
+      ],
+      "scopeBasis": "The rules publisher specifies stroke play and records the May 19, 2001 Braemar Station launch. A firsthand account documents an informal two-hole contest and one participant’s two-stroke finish. The contest date, venue, final ranking and evidence for a formal series remain open.",
+      "canonicalId": null,
+      "parentCandidateId": "WIKI-d1112d414a10c30a"
+    },
+    {
+      "candidateId": "WIKI-e1634bea6597d3e5",
+      "label": "Sholo Guti",
+      "firstReviewBatch": "WIKI-I094",
+      "firstReviewDecision": "context_candidate",
+      "occurrences": [
+        "WIKI-OCC-2161"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "sholo-guti-physical-rural-context",
+      "variant": "Rural and classroom board play",
+      "sourceRefs": [
+        "sholo-guti-physical-rural-context-1",
+        "sholo-guti-physical-rural-context-2",
+        "sholo-guti-physical-rural-context-3"
+      ],
+      "scopeBasis": "The BARCIK community report names a group that organizes seasonal Sholo Guti in Baluakanda, Bangladesh. The NCERT study documents a separate physical classroom example in West Bengal. Preserve that scope separately from the named digital rules. Dated scored tournament results remain open.",
+      "canonicalId": null
     }
   ]
 }

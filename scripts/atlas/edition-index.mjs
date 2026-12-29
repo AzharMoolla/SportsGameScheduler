@@ -1,13 +1,18 @@
 import { readFileSync } from 'node:fs'
 
+function isDate(value) {
+  const date = new Date(`${value}T00:00:00Z`)
+  return Number.isFinite(date.getTime()) && date.toISOString().slice(0, 10) === value
+}
+
 export function readEditionIndex(readDocument = name =>
   readFileSync(new URL('../../docs/' + name, import.meta.url), 'utf8')) {
   const benchmark = readDocument('atlas-wiki-benchmark.md')
   const heading = '## Upcoming events and country coverage'
   const section = benchmark.split(heading)[1]?.split(/^## /m)[0]
   if (!section) throw new Error('Missing upcoming events section in the Atlas research benchmark')
-  const rows = [...section.matchAll(/^\| \[([^\]]+)\]\(([a-z0-9._#-]+)\) \| (\d{4}-\d{2}-\d{2}) \| ([^|]+) \| [^|]+ \|\r?$/gm)]
-    .map(([, title, href, date, evidence]) => ({ title, href, date, evidence }))
+  const rows = [...section.matchAll(/^\| \[([^\]]+)\]\(([a-z0-9._#-]+)\) \| (\d{4}-\d{2}-\d{2})(?: to (\d{4}-\d{2}-\d{2}))? \| ([^|]+) \| [^|]+ \|\r?$/gm)]
+    .map(([, title, href, date, through, evidence]) => ({ title, href, date, through: through ?? date, evidence }))
   const linkedRows = section.split(/\r?\n/).filter(line => line.startsWith('| [')).length
   if (!rows.length || rows.length !== linkedRows) {
     throw new Error('Every upcoming Atlas edition needs a link and a covered date')
@@ -17,11 +22,10 @@ export function readEditionIndex(readDocument = name =>
   const titles = new Set()
   const editionFiles = new Map()
   for (const [index, row] of rows.entries()) {
-    const { title, href, date } = row
+    const { title, href, date, through } = row
     const normalizedTitle = title.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
-    const parsedDate = new Date(`${date}T00:00:00Z`)
-    if (!Number.isFinite(parsedDate.getTime()) || parsedDate.toISOString().slice(0, 10) !== date || date < rows[index - 1]?.date) {
-      throw new Error('Invalid or out-of-order Atlas edition date: ' + date)
+    if (!isDate(date) || !isDate(through) || through < date || date < rows[index - 1]?.date) {
+      throw new Error(`Invalid or out-of-order Atlas edition date range: ${date} to ${through}`)
     }
     if (titles.has(normalizedTitle) || links.has(href)) throw new Error('Duplicate upcoming Atlas edition title or link: ' + title)
     titles.add(normalizedTitle)

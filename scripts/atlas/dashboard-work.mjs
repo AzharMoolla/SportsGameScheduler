@@ -21,16 +21,16 @@ function upcomingEditionWork(asOf) {
   const rows = readEditionIndex()
   const firstDay = Date.parse(asOf)
   const nextWeek = new Date(firstDay + 7 * 86_400_000).toISOString().slice(0, 10)
-  const due = rows.filter(row => row.date >= asOf && row.date < nextWeek)
+  const due = rows.filter(row => row.through >= asOf && row.date < nextWeek)
   const later = rows.filter(row => row.date >= nextWeek)
-  const earlier = rows.filter(row => row.date < asOf).reverse()
+  const earlier = rows.filter(row => row.through < asOf).reverse()
   const section = (title, items) => items.length ? `<details><summary>${title} · ${number(items.length)}</summary><ul>
-    ${items.map(({ title, href, date, evidence }) =>
-      `<li><time datetime="${date}">${date}</time> · <a href="${escape(href)}">${escape(title)}</a> · ${escape(evidence)}</li>`).join('')}
+    ${items.map(({ title, href, date, through, evidence }) =>
+      `<li><time datetime="${date}">${date}</time>${through === date ? '' : ` to <time datetime="${through}">${through}</time>`} · <a href="${escape(href)}">${escape(title)}</a> · ${escape(evidence)}</li>`).join('')}
     </ul></details>` : ''
   return `<li><strong>Verify upcoming events and where to watch · ${number(rows.length)} recorded batches</strong>
-    <p>The first group uses the first covered sporting date between ${asOf} and ${new Date(firstDay + 6 * 86_400_000).toISOString().slice(0, 10)}. Check each receipt for coverage across more dates.</p>
-    ${section('Next seven days', due)}${section('Later dates', later)}${section('Earlier start dates', earlier)}
+    <p>The first group includes date ranges overlapping ${asOf} to ${new Date(firstDay + 6 * 86_400_000).toISOString().slice(0, 10)}. Receipts give the specific competition dates and viewing evidence.</p>
+    ${section('Next seven days', due)}${section('Later dates', later)}${section('Earlier covered dates', earlier)}
     <a href="atlas-wiki-benchmark.md#upcoming-events-and-country-coverage">Evidence and timings</a></li>`
 }
 
