@@ -1,7 +1,7 @@
 {
   "scopeVersion": "wiki-v1",
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-28",
+  "reviewedAt": "2026-12-29T12:29:51Z",
   "stage": "edition_tie_and_territory_research",
   "productionEligible": false,
   "importEligible": false,
@@ -80,7 +80,28 @@
     "gbSkyUnitedCupJan07": "https://www.skysports.com/watch/liveonsky/more/tennis/20270107",
     "gbSkyUnitedCupJan10": "https://www.skysports.com/watch/liveonsky/more/tennis/20270110",
     "usDirectvDay1": "https://www.directv.com/guide/SPORT/2027-United-Cup-Tennis-Day-1-Group-Stage-CRO-v-KAZ-POL-v-SUI-160547b0-6dcf-371d-2837-375030519188",
-    "usDirectvDay2": "https://www.directv.com/guide/SPORT/2027-United-Cup-Tennis-Day-2-Group-Stage-USA-v-KAZ-FRA-v-GBR-CZE-v-GRE-9852cd0f-19f1-8ffd-a55e-1adac114176b"
+    "usDirectvDay2": "https://www.directv.com/guide/SPORT/2027-United-Cup-Tennis-Day-2-Group-Stage-USA-v-KAZ-FRA-v-GBR-CZE-v-GRE-9852cd0f-19f1-8ffd-a55e-1adac114176b",
+    "esRtveSpainArgentina": "https://www.rtve.es/play/videos/directo/canales-lineales/tenis-united-cup-grupo-f-espana-argentina/",
+    "esRtveBelgiumSpain": "https://www.rtve.es/play/videos/directo/tenis-belgica-espana-united-cup-grupo-f/",
+    "esRtveGuide": "https://www.rtve.es/play/videos/directo/deportes/",
+    "esRtveAccount": "https://www.rtve.es/rtve/20260209/preguntas-frecuentes-sobre-rtve-play/16930366.shtml",
+    "frCanalTennis": "https://www.canalplus.com/sport/tennis",
+    "frCanalDay1": "https://www.canalplus.com/sport/1-er-jour/h/49583629_50009",
+    "frCanalFranceGB": "https://www.canalplus.com/sport/groupe-d-france-grande-bretagne/h/49531664_50009",
+    "frCanalFranceAustralia": "https://www.canalplus.com/sport/groupe-d-france-australie/h/49531660_50009",
+    "frCanalSemi1": "https://www.canalplus.com/sport/demi-finale/h/49531850_50009",
+    "frCanalSemi2": "https://www.canalplus.com/sport/demi-finale/h/49532100_50009",
+    "frCanalFinal": "https://www.canalplus.com/sport/finale/h/49534316_50009",
+    "krEna1": "https://www.enasports.co.kr/broadcasting/schedule_ajax.php?date=20270101",
+    "krEna2": "https://www.enasports.co.kr/broadcasting/schedule_ajax.php?date=20270102",
+    "krEna3": "https://www.enasports.co.kr/broadcasting/schedule_ajax.php?date=20270103",
+    "krEnaChannels": "https://www.enasports.co.kr/broadcasting/channel.php",
+    "trBeinGuide": "https://beinsports.com.tr/haber/bu-hafta-hangi-mac-hangi-kanalda-23",
+    "trBeinEntitlement": "https://destek.digiturk.com.tr/soru/bc/bein_connect/paket_urun_islemleri/paket-cerigimi-nasil-ogrenirim",
+    "idBeinCup": "https://connect-id.beinsports.com/en/competition/united-cup",
+    "idBeinPackage": "https://support.connect-id.beinsports.com/hc/id/articles/360031971152-Paket-beIN-SPORTS-CONNECT-ada-apa-saja",
+    "arTyCPlay": "https://play.tycsports.com/",
+    "arTyCAccess": "https://play.tycsports.com/ayuda.html"
   },
   "counts": {
     "timedTeamTies": 25,
@@ -735,9 +756,11 @@
     {
       "market": "AR",
       "directoryProvider": "TyC Sports",
-      "evidenceState": "undated_organizer_directory_lead",
+      "evidenceState": "directory_lead_current_programme_hold",
       "reviewedSources": [
-        "broadcasters"
+        "broadcasters",
+        "arTyCPlay",
+        "arTyCAccess"
       ],
       "localPlaybackVerified": false
     },
@@ -839,9 +862,13 @@
     {
       "market": "ES",
       "directoryProvider": "Tennis Channel and TVE",
-      "evidenceState": "undated_organizer_directory_lead",
+      "evidenceState": "dated_two_named_rtve_play_programmes",
       "reviewedSources": [
-        "broadcasters"
+        "broadcasters",
+        "esRtveGuide",
+        "esRtveSpainArgentina",
+        "esRtveBelgiumSpain",
+        "esRtveAccount"
       ],
       "localPlaybackVerified": false
     },
@@ -857,9 +884,15 @@
     {
       "market": "FR",
       "directoryProvider": "Eurosport France",
-      "evidenceState": "undated_organizer_directory_lead",
+      "evidenceState": "dated_canal_plus_bein_programmes",
       "reviewedSources": [
-        "broadcasters"
+        "broadcasters",
+        "frCanalTennis",
+        "frCanalFranceGB",
+        "frCanalFranceAustralia",
+        "frCanalSemi1",
+        "frCanalSemi2",
+        "frCanalFinal"
       ],
       "localPlaybackVerified": false
     },
@@ -886,9 +919,11 @@
     {
       "market": "ID",
       "directoryProvider": "beIN Sports",
-      "evidenceState": "undated_organizer_directory_lead",
+      "evidenceState": "dated_paid_edition_catalogue_time_zone_open",
       "reviewedSources": [
-        "broadcasters"
+        "broadcasters",
+        "idBeinCup",
+        "idBeinPackage"
       ],
       "localPlaybackVerified": false
     },
@@ -942,9 +977,13 @@
     {
       "market": "KR",
       "directoryProvider": "Sky K",
-      "evidenceState": "undated_organizer_directory_lead",
+      "evidenceState": "dated_six_ena_sports_linear_programmes",
       "reviewedSources": [
-        "broadcasters"
+        "broadcasters",
+        "krEna1",
+        "krEna2",
+        "krEna3",
+        "krEnaChannels"
       ],
       "localPlaybackVerified": false
     },
@@ -1815,9 +1854,11 @@
     {
       "market": "TR",
       "directoryProvider": "TRT",
-      "evidenceState": "undated_organizer_directory_lead",
+      "evidenceState": "dated_fourteen_bein_sports_ties",
       "reviewedSources": [
-        "broadcasters"
+        "broadcasters",
+        "trBeinGuide",
+        "trBeinEntitlement"
       ],
       "localPlaybackVerified": false
     },
@@ -4473,5 +4514,340 @@
     },
     "officialTieProgrammeClocksUnchanged": true,
     "localizedPlaybackVerified": false
+  },
+  "regionalProgrammeFollowup": {
+    "reviewedAt": "2026-12-29T12:29:51Z",
+    "researchedMarkets": 6,
+    "tieScopedProgrammeCount": 27,
+    "separateGenericProgrammeCount": 1,
+    "marketRows": [
+      {
+        "market": "ES",
+        "access": "RTVE Play is free. The current FAQ says the optional free account is available and access without registering is possible. No event-specific login test.",
+        "programmeType": "official_named_live_programme",
+        "programmes": [
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:sydney:night",
+            "broadcastStartLocal": "2027-01-04T07:25:00+01:00",
+            "broadcastStartUtc": "2027-01-04T06:25:00Z",
+            "broadcasterListing": "RTVE Play",
+            "source": "esRtveSpainArgentina"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-06:sydney:day",
+            "broadcastStartLocal": "2027-01-06T00:25:00+01:00",
+            "broadcastStartUtc": "2027-01-05T23:25:00Z",
+            "broadcasterListing": "RTVE Play",
+            "source": "esRtveBelgiumSpain"
+          }
+        ],
+        "localPlaybackVerified": false
+      },
+      {
+        "market": "FR",
+        "access": "CANAL+ lists the named programmes on beIN SPORTS 2 with a subscription prompt. Precise channel entitlement and live availability require the relevant offer.",
+        "programmeType": "dated_distributor_listing",
+        "programmes": [
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:sydney:day",
+            "broadcastStartLocal": "2027-01-02T00:30:00+01:00",
+            "broadcastStartUtc": "2027-01-01T23:30:00Z",
+            "broadcasterListing": "CANAL+ / beIN SPORTS 2",
+            "source": "frCanalFranceGB"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-05:sydney:night",
+            "broadcastStartLocal": "2027-01-05T07:30:00+01:00",
+            "broadcastStartUtc": "2027-01-05T06:30:00Z",
+            "broadcasterListing": "CANAL+ / beIN SPORTS 2",
+            "source": "frCanalFranceAustralia"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-09:sydney:day",
+            "broadcastStartLocal": "2027-01-09T00:30:00+01:00",
+            "broadcastStartUtc": "2027-01-08T23:30:00Z",
+            "broadcasterListing": "CANAL+ / beIN SPORTS 2",
+            "source": "frCanalSemi1"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-09:sydney:night",
+            "broadcastStartLocal": "2027-01-09T07:30:00+01:00",
+            "broadcastStartUtc": "2027-01-09T06:30:00Z",
+            "broadcasterListing": "CANAL+ / beIN SPORTS 2",
+            "source": "frCanalSemi2"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-10:sydney:night",
+            "broadcastStartLocal": "2027-01-10T07:30:00+01:00",
+            "broadcastStartUtc": "2027-01-10T06:30:00Z",
+            "broadcasterListing": "CANAL+ / beIN SPORTS 2",
+            "source": "frCanalFinal"
+          }
+        ],
+        "genericProgramme": {
+          "label": "Day 1",
+          "localClock": "2027-01-01T02:30:00+01:00",
+          "broadcastStartUtc": "2027-01-01T01:30:00Z",
+          "broadcasterListing": "CANAL+ / beIN SPORTS MAX 4",
+          "source": "frCanalDay1",
+          "tieRef": null
+        },
+        "localPlaybackVerified": false
+      },
+      {
+        "market": "KR",
+        "access": "ENA SPORTS points to channel 202 on skylife, 70 on Genie TV, 980 on B tv and 112 on U+tv, among other operators. Package and streaming access are open.",
+        "programmeType": "official_linear_live_guide",
+        "programmes": [
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-01:perth:day",
+            "broadcastStartLocal": "2027-01-01T10:50:00+09:00",
+            "broadcastStartUtc": "2027-01-01T01:50:00Z",
+            "broadcasterListing": "ENA SPORTS",
+            "source": "krEna1",
+            "continuationLocal": "2027-01-01T13:40:00+09:00",
+            "delivery": "linear_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-01:perth:night",
+            "broadcastStartLocal": "2027-01-01T17:50:00+09:00",
+            "broadcastStartUtc": "2027-01-01T08:50:00Z",
+            "broadcasterListing": "ENA SPORTS",
+            "source": "krEna1",
+            "continuationLocal": "2027-01-01T21:00:00+09:00",
+            "delivery": "linear_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:sydney:day",
+            "broadcastStartLocal": "2027-01-02T08:20:00+09:00",
+            "broadcastStartUtc": "2027-01-01T23:20:00Z",
+            "broadcasterListing": "ENA SPORTS",
+            "source": "krEna2",
+            "continuationLocal": "2027-01-02T11:00:00+09:00",
+            "delivery": "linear_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:perth:night",
+            "broadcastStartLocal": "2027-01-02T17:50:00+09:00",
+            "broadcastStartUtc": "2027-01-02T08:50:00Z",
+            "broadcasterListing": "ENA SPORTS",
+            "source": "krEna2",
+            "continuationLocal": "2027-01-02T21:00:00+09:00",
+            "delivery": "linear_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:sydney:day",
+            "broadcastStartLocal": "2027-01-03T08:20:00+09:00",
+            "broadcastStartUtc": "2027-01-02T23:20:00Z",
+            "broadcasterListing": "ENA SPORTS",
+            "source": "krEna3",
+            "continuationLocal": "2027-01-03T11:00:00+09:00",
+            "delivery": "linear_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:perth:night",
+            "broadcastStartLocal": "2027-01-03T17:50:00+09:00",
+            "broadcastStartUtc": "2027-01-03T08:50:00Z",
+            "broadcasterListing": "ENA SPORTS",
+            "source": "krEna3",
+            "continuationLocal": "2027-01-03T21:00:00+09:00",
+            "delivery": "linear_live"
+          }
+        ],
+        "localPlaybackVerified": false
+      },
+      {
+        "market": "TR",
+        "access": "beIN lists named singles and mixed doubles by channel or beIN CONNECT. Determine actual subscription entitlement from the local account and package. Source coverage in this receipt ends January 4.",
+        "programmeType": "official_schedule_with_order_of_play",
+        "programmes": [
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-01:perth:day",
+            "broadcastStartLocal": "2027-01-01T05:00:00+03:00",
+            "broadcastStartUtc": "2027-01-01T02:00:00Z",
+            "broadcasterListing": "beIN SPORTS MAX 1",
+            "source": "trBeinGuide",
+            "delivery": "linear_channel_guide",
+            "mixedDoubles": {
+              "followsSingles": true,
+              "broadcasterListing": "beIN SPORTS MAX 1"
+            }
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-01:perth:night",
+            "broadcastStartLocal": "2027-01-01T12:00:00+03:00",
+            "broadcastStartUtc": "2027-01-01T09:00:00Z",
+            "broadcasterListing": "beIN SPORTS MAX 1",
+            "source": "trBeinGuide",
+            "delivery": "linear_channel_guide",
+            "mixedDoubles": {
+              "followsSingles": true,
+              "broadcasterListing": "beIN SPORTS MAX 1"
+            }
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:sydney:day",
+            "broadcastStartLocal": "2027-01-02T02:30:00+03:00",
+            "broadcastStartUtc": "2027-01-01T23:30:00Z",
+            "broadcasterListing": "beIN CONNECT",
+            "source": "trBeinGuide",
+            "delivery": "subscription_stream_guide",
+            "mixedDoubles": {
+              "followsSingles": true,
+              "broadcasterListing": "beIN CONNECT"
+            }
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:perth:day",
+            "broadcastStartLocal": "2027-01-02T05:00:00+03:00",
+            "broadcastStartUtc": "2027-01-02T02:00:00Z",
+            "broadcasterListing": "beIN CONNECT",
+            "source": "trBeinGuide",
+            "delivery": "subscription_stream_guide",
+            "mixedDoubles": {
+              "followsSingles": true,
+              "broadcasterListing": "beIN CONNECT"
+            }
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:sydney:night",
+            "broadcastStartLocal": "2027-01-02T09:30:00+03:00",
+            "broadcastStartUtc": "2027-01-02T06:30:00Z",
+            "broadcasterListing": "beIN SPORTS MAX 1",
+            "source": "trBeinGuide",
+            "delivery": "linear_channel_guide",
+            "mixedDoubles": {
+              "followsSingles": true,
+              "broadcasterListing": "beIN SPORTS MAX 1"
+            }
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:perth:night",
+            "broadcastStartLocal": "2027-01-02T12:00:00+03:00",
+            "broadcastStartUtc": "2027-01-02T09:00:00Z",
+            "broadcasterListing": "beIN SPORTS MAX 2",
+            "source": "trBeinGuide",
+            "delivery": "linear_channel_guide",
+            "mixedDoubles": {
+              "followsSingles": true,
+              "broadcasterListing": "beIN CONNECT"
+            }
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:sydney:day",
+            "broadcastStartLocal": "2027-01-03T02:30:00+03:00",
+            "broadcastStartUtc": "2027-01-02T23:30:00Z",
+            "broadcasterListing": "beIN SPORTS MAX 2",
+            "source": "trBeinGuide",
+            "delivery": "linear_channel_guide",
+            "mixedDoubles": {
+              "followsSingles": true,
+              "broadcasterListing": "beIN SPORTS MAX 2"
+            }
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:perth:day",
+            "broadcastStartLocal": "2027-01-03T05:00:00+03:00",
+            "broadcastStartUtc": "2027-01-03T02:00:00Z",
+            "broadcasterListing": "beIN SPORTS MAX 1",
+            "source": "trBeinGuide",
+            "delivery": "linear_channel_guide",
+            "mixedDoubles": {
+              "followsSingles": true,
+              "broadcasterListing": "beIN SPORTS MAX 1"
+            }
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:sydney:night",
+            "broadcastStartLocal": "2027-01-03T09:30:00+03:00",
+            "broadcastStartUtc": "2027-01-03T06:30:00Z",
+            "broadcasterListing": "beIN SPORTS MAX 2",
+            "source": "trBeinGuide",
+            "delivery": "linear_channel_guide",
+            "mixedDoubles": {
+              "followsSingles": true,
+              "broadcasterListing": "beIN SPORTS MAX 2"
+            }
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:perth:night",
+            "broadcastStartLocal": "2027-01-03T12:00:00+03:00",
+            "broadcastStartUtc": "2027-01-03T09:00:00Z",
+            "broadcasterListing": "beIN SPORTS MAX 1",
+            "source": "trBeinGuide",
+            "delivery": "linear_channel_guide",
+            "mixedDoubles": {
+              "followsSingles": true,
+              "broadcasterListing": "beIN SPORTS MAX 1"
+            }
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:sydney:day",
+            "broadcastStartLocal": "2027-01-04T02:30:00+03:00",
+            "broadcastStartUtc": "2027-01-03T23:30:00Z",
+            "broadcasterListing": "beIN CONNECT",
+            "source": "trBeinGuide",
+            "delivery": "subscription_stream_guide",
+            "mixedDoubles": {
+              "followsSingles": true,
+              "broadcasterListing": "beIN CONNECT"
+            }
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:perth:day",
+            "broadcastStartLocal": "2027-01-04T05:00:00+03:00",
+            "broadcastStartUtc": "2027-01-04T02:00:00Z",
+            "broadcasterListing": "beIN CONNECT",
+            "source": "trBeinGuide",
+            "delivery": "subscription_stream_guide",
+            "mixedDoubles": {
+              "followsSingles": true,
+              "broadcasterListing": "beIN CONNECT"
+            }
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:sydney:night",
+            "broadcastStartLocal": "2027-01-04T09:30:00+03:00",
+            "broadcastStartUtc": "2027-01-04T06:30:00Z",
+            "broadcasterListing": "beIN SPORTS MAX 2",
+            "source": "trBeinGuide",
+            "delivery": "linear_channel_guide",
+            "mixedDoubles": {
+              "followsSingles": true,
+              "broadcasterListing": "beIN SPORTS MAX 2"
+            }
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:perth:night",
+            "broadcastStartLocal": "2027-01-04T12:00:00+03:00",
+            "broadcastStartUtc": "2027-01-04T09:00:00Z",
+            "broadcasterListing": "beIN SPORTS MAX 1",
+            "source": "trBeinGuide",
+            "delivery": "linear_channel_guide",
+            "mixedDoubles": {
+              "followsSingles": true,
+              "broadcasterListing": "beIN SPORTS MAX 1"
+            }
+          }
+        ],
+        "localPlaybackVerified": false
+      },
+      {
+        "market": "ID",
+        "access": "The Indonesian beIN SPORTS CONNECT competition page advertises live coverage. Its Indonesian support page lists paid packages covering tennis.",
+        "programmeType": "paid_edition_catalogue",
+        "programmes": [],
+        "clockHold": "Provider labels day/night with rendered times and no explicit timezone in the reviewed representation. Keep the competition catalogue link and do not match individual ties or adopt those clocks.",
+        "localPlaybackVerified": false
+      },
+      {
+        "market": "AR",
+        "access": "The organizer lists TyC Sports. TyC Play help describes Argentina linear stream access with a cable operator login. The active guide reviewed did not establish a 2027 dated programme.",
+        "programmeType": "directory_lead",
+        "programmes": [],
+        "localPlaybackVerified": false
+      }
+    ],
+    "invalidation": "Recheck the public country listings within 24 hours before the first covered broadcast and if the organizer changes a tie. For subscribed services keep the territory, entitlement and playback as separately reviewed facts. Do not infer exclusivity, adjacent country rights or coverage beyond listed programmes."
   }
 }
