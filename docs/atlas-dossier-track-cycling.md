@@ -43,13 +43,15 @@ Key by event edition, women’s team pursuit and finals phase, with the gold and
 
 ### Berlin 2027 European Championships
 
+The [edition receipt](atlas-uec-track-elite-berlin-2027-bundle.json) records ten provisional session windows, UCI calendar ID 80865 and the verified Velodrom building footprint. The EBU catalogue lists this edition. The agreement identifies territory leads to check when dated broadcaster programmes appear. [EBU rights catalogue](https://sportsrightscatalogue.ebu.ch/home)
+
 UEC edition 295 identifies February 10–14 at Velodrom Berlin,
 Paul-Heyse-Straße 26, 10407 Berlin. The organizer gives the following
 provisional women's team pursuit clocks in Europe/Berlin. The technical
 guide identifies the February 11 finals block as the 4 km bronze and gold
 rides. The host timetable gives one start for the block.
 [UEC edition 295](https://www.uec.ch/en/event/295/2027-uec-track-elite-european-championships),
-[UEC technical guide, p. 14](https://www.uec.ch/resources/2027%20events/track%20elite/2027_UEC_Track_Elite_European%20Championships_Berlin%28GER%29_Technical%20Guide_v261125.pdf#page=14)
+[UEC technical guide, p. 15](https://www.uec.ch/resources/2027%20events/track%20elite/2027_UEC_Track_Elite_European%20Championships_Berlin%28GER%29_Technical%20Guide_v261227.pdf#page=15)
 
 | Date | Phase | CET | UTC | Organizer |
 | --- | --- | --- | --- | --- |

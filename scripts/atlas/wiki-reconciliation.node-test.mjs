@@ -680,9 +680,21 @@ test('Tour de Ski keeps host programme clocks and market-specific coverage separ
   assert.equal(austrianWomen.programmeUtc, '2027-01-02T09:20:00Z')
   assert.equal(bundle.stages[1].sessions.find(row => row.group === 'women').utc, '2027-01-02T09:15:00Z')
   const norway = bundle.marketPanel.find(row => row.market === 'NO')
-  assert.deepEqual(norway.evidence.map(offer => [offer.provider, offer.stages]), [
+  assert.deepEqual(norway.evidence.filter(offer => offer.status === 'country_guide_evidence').map(offer => [offer.provider, offer.stages]), [
     ['Viaplay', [1, 2, 3]], ['TV 2', [4, 5, 6, 7, 8]],
   ])
+  const norwegianWindows = norway.evidence.filter(offer => offer.source === 'noLinearGuide')
+  assert.equal(norwegianWindows.length, 6)
+  assert.equal(norwegianWindows[0].scheduledAirtime.utc, '2027-01-01T10:40:00Z')
+  const czechProgrammes = bundle.additionalMarketPanel.find(row => row.market === 'CZ').evidence
+  assert.equal(czechProgrammes.length, 14)
+  const czechLive = bundle.additionalMarketPanel[0].onlineProgrammes
+  assert.equal(czechLive.length, 7)
+  assert.equal(czechLive.filter(row => !czechProgrammes.some(linear => linear.programmeId === row.programmeId)).length, 2)
+  const czechWomen = czechProgrammes.find(row => row.programmeId === '227471291251002')
+  assert.equal(czechWomen.listedPlayerAvailability.availableFromUtc, '2027-01-02T09:20:00Z')
+  assert.equal(czechWomen.linearAirings[0].utc, '2027-01-02T17:15:00Z')
+  assert.equal(czechWomen.linearAirings[1].utc, '2027-01-03T02:20:00Z')
   assert.equal(bundle.marketPanel.find(row => row.market === 'NG').evidence.length, 0)
   assert.equal(bundle.stages.at(-1).sessions.find(row => row.group === 'women').utc, '2027-01-10T14:40:00Z')
 })
@@ -762,6 +774,16 @@ test('World Juniors preserves edition blackouts, local listings and Alberta cloc
   assert.equal(extraGames.get(16).publicEventId, 'd194a021-b8f3-4797-a98c-95d1331e3345')
   assert.equal(extraGames.get(17).publicEventId, null)
   assert.equal(extraGames.get(18).publicEventId, null)
+  const czechPlayoffs = bundle.playoffViewingEvidence.slots.filter(slot => slot.programmes.CZ?.live)
+  assert.deepEqual(czechPlayoffs.map(slot => slot.gameNumber), [22, 23, 24, 25, 26, 27, 28, 29])
+  for (const slot of czechPlayoffs) {
+    const offer = slot.programmes.CZ.live
+    assert.equal(offer.startUtc, slot.scheduledUtc)
+    assert.equal(Date.parse(offer.startLocal), Date.parse(offer.startUtc))
+  }
+  const czechFinal = czechPlayoffs.at(-1).programmes.CZ
+  assert.notEqual(czechFinal.recording.programmeId, czechFinal.live.programmeId)
+  assert.equal(czechFinal.recording.startLocal, '2027-01-06T10:10:00+01:00')
   assert.ok(extraGames.get(11).publicEventId)
 
 })
@@ -995,10 +1017,17 @@ test('Four Hills keeps distinct codices, scoring clocks and local delivery evide
       assert.ok(offer.codex.every(codex => sessions.has(codex)))
       assert.equal(offer.playbackVerified, false)
       if (offer.broadcastBeginsLocal) {
-        assert.ok(Date.parse(offer.broadcastBeginsLocal) <= Date.parse(sessions.get(offer.codex[0]).scheduledUtc))
+        const airing = Date.parse(offer.broadcastBeginsLocal)
+        const event = Date.parse(sessions.get(offer.codex[0]).scheduledUtc)
+        if (offer.mode === 'recorded_linear') assert.ok(airing > event)
+        else assert.ok(airing <= event)
       }
     }
   }
+  const czechAirings = bundle.additionalCountryEvidence.find(row => row.market === 'CZ').offers
+  assert.equal(czechAirings.filter(row => row.mode === 'listed_live').length, 5)
+  assert.equal(new Set(czechAirings.map(row => row.programmeId)).size, 7)
+  assert.ok(czechAirings.filter(row => row.coverage === 'second_round_only').every(row => row.mode === 'recorded_linear'))
   const austrianORF = bundle.marketMatrix.find(row => row.market === 'AT').offers
   assert.equal(austrianORF.length, 7)
   assert.equal(new Set(austrianORF.flatMap(row => row.codex)).size, 7)
