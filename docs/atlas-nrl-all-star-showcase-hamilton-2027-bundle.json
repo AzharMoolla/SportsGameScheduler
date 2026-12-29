@@ -1,0 +1,91 @@
+{
+  "schema": "atlas-research-receipt-v1",
+  "asOf": "2026-12-29",
+  "atlasSubject": {
+    "acceptedCandidateId": "WIKI-28427e0c3d46c177",
+    "archiveSubjectId": "SP-0042",
+    "dossier": "docs/atlas-dossier-ringette.md"
+  },
+  "dedupe": "The February Hamilton showcase is one edition, also called the NRL Super Series in the earlier AWSN announcement. Keep it separate from January regular-season hubs, the February 13 Metcalfe showcase game and the Halifax Canadian Ringette Championships. No fixture records were created from the three-game aggregate.",
+  "edition": {
+    "key": "nrl-all-star-showcase-hamilton-2027",
+    "keyScope": "Atlas edition key. No organizer-native edition or fixture identifier verified.",
+    "name": "2027 National Ringette League All-Star Showcase",
+    "alternateNames": ["NRL Super Series"],
+    "organizer": "Ringette Canada",
+    "competition": "National Ringette League",
+    "city": "Hamilton",
+    "province": "ON",
+    "country": "CA",
+    "venue": "Gateway Arena",
+    "timeZone": "America/Toronto",
+    "datePrecision": "edition_date_range",
+    "firstEditionDate": "2027-02-19",
+    "lastEditionDate": "2027-02-21",
+    "firstCompetitionDate": null,
+    "firstCompetitionDatePrecision": "unverified",
+    "gameCount": 3,
+    "sides": ["Team Athena", "Team Annabelle"],
+    "announcedParticipants": 38,
+    "source": "https://www.ringette.ca/news/national-ringette-league-announces-2027-all-star-showcase-participants/"
+  },
+  "viewing": {
+    "status": "confirmed_edition_live_plan",
+    "provider": "All Women’s Sports Network (AWSN)",
+    "gamesAnnounced": 3,
+    "broadcastDates": ["2027-02-20", "2027-02-21"],
+    "geographicScope": "The organizer states more than 65 countries, without naming territories for the showcase.",
+    "sources": [
+      "https://www.ringette.ca/news/national-ringette-league-announces-2027-all-star-showcase-participants/",
+      "https://www.awsn.tv/post/all-women-s-sports-network-and-national-ringette-league-announce-broadcast-partnership-renewal-for-2"
+    ],
+    "marketRoutes": [
+      {
+        "countries": ["CA"],
+        "status": "season_route_confirmed_showcase_epg_unknown",
+        "route": "Pluto TV AWSN free ad-supported channel",
+        "directory": "https://www.awsn.tv/wheretowatch",
+        "sources": [
+          "https://www.ringette.ca/news/national-ringette-league-expands-awsn-partnership-for-second-season/",
+          "https://www.ringette.ca/news/all-womens-sports-network-and-ringette-canada-partner-to-bring-live-television-coverage-of-the-national-ringette-league-to-global-audiences/",
+          "https://www.newswire.ca/news-releases/pluto-tv-and-all-women-s-sports-network-forge-global-partnership-to-launch-a-new-fast-channel-with-over-2-500-hours-of-live-womens-sports-annually-838870562.html"
+        ]
+      },
+      {
+        "countries": ["GB", "US"],
+        "status": "channel_carriage_confirmed_showcase_epg_unknown",
+        "route": "Pluto TV AWSN free ad-supported channel",
+        "sources": [
+          "https://www.newswire.ca/news-releases/pluto-tv-and-all-women-s-sports-network-forge-global-partnership-to-launch-a-new-fast-channel-with-over-2-500-hours-of-live-womens-sports-annually-838870562.html",
+          "https://pluto.tv/us/watch/live-tv/21612/"
+        ]
+      }
+    ],
+    "publication": {
+      "currentEvidence": "Provider and dated edition coverage announcement only. Authorized provider directories may be referenced as channel routes. Publish individual watch links only after matching a provider destination to the game and viewer territory.",
+      "restream": "Require explicit rights-holder authorization before embedding, simulcasting or redistributing any video. The network announcement and free channel carriage establish neither those permissions nor a replay window."
+    }
+  },
+  "held": [
+    {
+      "key": "showcase-fixture-schedule",
+      "reason": "The organizer published an edition window and two teams for the three games, with individual dates, clocks and fixture IDs pending. AWSN's first programme date is separate from first competition date.",
+      "recheck": "Organizer game and fan activation schedule."
+    },
+    {
+      "key": "showcase-territory-and-programme-destinations",
+      "reason": "Named country channel carriage does not verify the showcase EPG, playable event URL, access restrictions or replay in those countries. All other Atlas markets remain unverified.",
+      "recheck": "Broadcaster schedule and distributor EPG near 20 February."
+    },
+    {
+      "key": "showcase-on-site-admission",
+      "reason": "Gateway Arena is the organizer-named venue. The linked announcements provide no verified ticket offer or public screening separate from the live event.",
+      "recheck": "Organizer ticketing announcement."
+    },
+    {
+      "key": "showcase-restream-and-replay-rights",
+      "reason": "Embed, redistribution and replay rights for Silbo are unverified.",
+      "recheck": "Rights-holder permission or official published terms for the specific asset."
+    }
+  ]
+}

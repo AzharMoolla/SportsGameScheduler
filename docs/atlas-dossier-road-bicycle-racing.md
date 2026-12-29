@@ -1,6 +1,6 @@
 # Road bicycle racing
 
-Atlas identity `WIKI-44f3c95884a74189` · research batch `WIKI-D313` · evidence checked 2026-12-27.
+Atlas identity `WIKI-44f3c95884a74189` · research batch `WIKI-D313` · evidence checked 2026-12-29.
 
 [Frozen review](data/atlas-wiki-i070-first-review.json), [Accepted identities](data/atlas-wiki-accepted-research-identities.json), [UCI regulations](https://www.uci.org/regulations/3MyLDDrwJCJJ0BGGOFzOat)
 
@@ -31,7 +31,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 - **AT BE CH DE ES FI FR IT LU NL NO PL PT SE TR** — Same-day matrix explicitly names these in at least one European service area or a national listing. Examples include ZDF Sport in Germany, France 3, NPO 1 in the Netherlands, TV2 Sport 2 Norway, RTP 2/RTP Play and RTS/RSI/SRF variants in Switzerland. Current provider playback and specific entitlements remain open. [UCI matrix](https://assets.ctfassets.net/761l7gh5x5an/clJGdjK0uiQIpyC7Dnnkh/a542bc75a04b4c3ab898ff998cf1eb82/2026_Road_WCHs_BroadcastIntentions_2609.pdf)
 - **DK** — TV2 listed in the edition press notice. Keep listing separate from exact-race confirmation. [UCI press notice](https://www.uci.org/pressrelease/where-to-watch-the-2026-uci-road-world-championships/1HHCW3cJYj4gE6UM70aqvU)
 - **AU JP** — Stan Sport listed by edition and reported for this race in Australia, J Sports 4 explicitly named for this race in Japan. [Australian watch guide](https://www.cyclingnews.com/cycling-culture/streaming/watch-uci-road-world-championships-2026/), [UCI matrix](https://assets.ctfassets.net/761l7gh5x5an/clJGdjK0uiQIpyC7Dnnkh/a542bc75a04b4c3ab898ff998cf1eb82/2026_Road_WCHs_BroadcastIntentions_2609.pdf)
-- **GH KE NG ZA** — SuperSport regional scope explicitly includes these territories. Exact provider playback open. [UCI matrix](https://assets.ctfassets.net/761l7gh5x5an/clJGdjK0uiQIpyC7Dnnkh/a542bc75a04b4c3ab898ff998cf1eb82/2026_Road_WCHs_BroadcastIntentions_2609.pdf)
+- **GH KE NG ZA** — The race-specific UCI matrix lists SuperSport Extra live in all four markets. It also lists GH, KE and NG in the UCI YouTube live stream territories for the September 26 Montréal Women's Elite Road Race. Current playback remains open. [UCI matrix](https://assets.ctfassets.net/761l7gh5x5an/clJGdjK0uiQIpyC7Dnnkh/a542bc75a04b4c3ab898ff998cf1eb82/2026_Road_WCHs_BroadcastIntentions_2609.pdf)
 - **AE EG MA QA SA** — The Women Elite race’s Abu Dhabi Sports TV entry lists these markets with TBC status. [UCI matrix](https://assets.ctfassets.net/761l7gh5x5an/clJGdjK0uiQIpyC7Dnnkh/a542bc75a04b4c3ab898ff998cf1eb82/2026_Road_WCHs_BroadcastIntentions_2609.pdf)
 - **AR BR MX** — DirecTV for Argentina and Brazil and ESPN for Mexico were listed TBC for the Women Elite race. [UCI matrix](https://assets.ctfassets.net/761l7gh5x5an/clJGdjK0uiQIpyC7Dnnkh/a542bc75a04b4c3ab898ff998cf1eb82/2026_Road_WCHs_BroadcastIntentions_2609.pdf)
 - **CN ID IN KR NZ** — Named in the exact-race UCI YouTube territory list. Access conditions and present playback remain open. [UCI matrix](https://assets.ctfassets.net/761l7gh5x5an/clJGdjK0uiQIpyC7Dnnkh/a542bc75a04b4c3ab898ff998cf1eb82/2026_Road_WCHs_BroadcastIntentions_2609.pdf#page=6)
@@ -44,3 +44,5 @@ Key by organizer edition, Women Elite, road race and Tissot programme. Keep equa
 ## January edition evidence
 
 The [Australian Road National Championships](atlas-australian-road-nationals-2027-bundle.json) record six exact race starts and four SBS programmes. The [Women’s Tour Down Under](atlas-tour-down-under-women-2027-bundle.json) has three separate stages with rollout and racing clocks and Seven’s Australian coverage. Preserve the photographer, race and date on the existing Amstel photo.
+
+The [Oceania Road Championships](atlas-oceania-road-championships-adelaide-2027-bundle.json) record three formats and 12 provisional field starts in South Australia. AusCycling and the organizer place the road races on January 16. The UCI event page groups them under January 15, and the festival schedule differs from the organizer on all four January 16 start times. Australia has SBS coverage for the road races and criteriums, with time-trial highlights announced. Keep the January 16 SBS guide and On Demand card windows individually sourced. Viewing in GB, CA, US, NL, NG and NZ remains open for this edition. [AusCycling schedule](https://auscycling.org.au/events/2027-psl-sa-kick-it), [UCI edition](https://www.uci.org/competition-details/2027/ROA/81284), [SBS programme guide](https://www.sbs.com.au/sport/how-to-watch-provelo-super-league)

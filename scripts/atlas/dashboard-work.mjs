@@ -58,8 +58,11 @@ function upcomingEditionWork() {
     </ul></details><a href="atlas-wiki-benchmark.md#upcoming-events-and-country-coverage">Evidence and timings</a></li>`
 }
 
-export function renderWorkQueue(scope, accepted, holds, release, plan) {
+export function renderWorkQueue(scope, accepted, holds, dossierQueue, plan) {
   const batches = new Map(plan.reconciliationBatches.map(batch => [batch.id, batch]))
+  const { summary: release, profiles } = dossierQueue
+  const requirementTitles = new Map(plan.requirements.map(row => [row.id, row.title]))
+  const openProfiles = profiles.filter(row => row.state !== 'verified')
   const { stages } = scope
   const groups = [
     ['discipline_candidate', 'Decide which disciplines need their own profile', 'Check governing rules and an exact competition. Reuse the existing profile when the scope matches.'],
@@ -97,7 +100,11 @@ export function renderWorkQueue(scope, accepted, holds, release, plan) {
       <li><strong>Keep Supabase within the plan limits</strong><p>Compare egress and log ingestion after the billing reset. Check for repeat scans or crawler spikes before increasing refresh volume.</p><a href="atlas-operations-checkpoint.md#current-supabase-usage">Usage evidence</a></li>
       ${upcomingEditionWork()}
 ${draftWork}${reviewWork}
-      ${pendingVerification ? `<li><strong>Verify draft profiles for release · ${number(pendingVerification)}</strong><p>Check calendars, results, places, country-specific viewing, photo rights and the sport guide. Start with upcoming events and reuse verified evidence across the same edition.</p><p>${number(awaitingReview)} await review. ${number(release.withOpenGaps)} have a review with open evidence. ${release.stale ? number(release.stale) + ' changed since review.' : ''}</p><a href="atlas-wiki-benchmark.md#upcoming-events-and-country-coverage">Upcoming events and country coverage</a> · <a href="#batches">Find a draft by sport</a> · <a href="atlas-wiki-scope.md">Profile evidence and release checks</a></li>` : ''}
+      ${pendingVerification ? `<li><strong>Verify draft profiles for release · ${number(pendingVerification)}</strong><p>Check calendars, results, places, country-specific viewing, photo rights and the sport guide. Start with upcoming events and reuse verified evidence across the same edition.</p><p>${number(awaitingReview)} await review. ${number(release.withOpenGaps)} have a review with open evidence. ${release.stale ? number(release.stale) + ' changed since review.' : ''}</p>
+        ${openProfiles.length ? `<details><summary>See reviewed profiles with gaps</summary><ul class="facetList">${openProfiles.map(row =>
+          `<li><a href="${escape(row.dossier)}">${escape(row.title)}</a> · ${row.state === 'stale' ? 'Review evidence changed' :
+            row.gaps.map(gap => escape(requirementTitles.get(gap.id) ?? gap.id)).join(', ')}</li>`).join('')}</ul></details>` : ''}
+        <a href="atlas-wiki-benchmark.md#upcoming-events-and-country-coverage">Upcoming events and country coverage</a> · <a href="#batches">Find a draft by sport</a> · <a href="atlas-wiki-scope.md">Profile evidence and release checks</a></li>` : ''}
       ${holds.length ? `<li><strong>Reopen scope holds when new evidence appears · ${number(holds.length)}</strong><p>Revisit an entry when an organizer publishes its missing rules, event or results.</p><a href="data/atlas-wiki-followup-holds.json">See each open question and its sources</a></li>` : ''}
       <li><strong>Add cleared sports and calendars in small batches</strong><p>Match each sport and fixture to its existing database record first. Check source terms, refresh cadence and request budgets before turning on a feed.</p><a href="atlas-refresh-policy.md">Refresh policy</a> · <a href="other-sports-source-map.md">Candidate calendars</a></li>
       <li><strong>Use verified evidence in discovery and social</strong><p>Review audience comparisons before using them in the daily roundup. Validate related-sport suggestions and the live-event location data for the design team.</p><a href="atlas-popularity.md">Audience evidence</a> · <a href="atlas-affinity-primary-rules-20261227.md">Related sports</a> · <a href="atlas-globe-data-contract.md">Globe data</a> · <a href="atlas-design-commission.md">Design and visuals</a></li>

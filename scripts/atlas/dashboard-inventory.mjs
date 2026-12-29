@@ -1,6 +1,6 @@
 import { candidateProgress, profileQueue } from './wiki-queue.mjs'
 import { renderWorkQueue } from './dashboard-work.mjs'
-import { dossierReviewSummary } from './dossier-review.mjs'
+import { dossierReleaseQueue } from './dossier-review.mjs'
 import { createHash } from 'node:crypto'
 import { readdirSync, readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
@@ -275,7 +275,7 @@ export function withInventory(template,root) {
   const summary=reviewSummary({heading,archive:difference,cross,accepted},plan,base,inputs,reviews)
   const {counts:q,rows:packs}=accepted?dossierView(plan,accepted,new Set(readdirSync(resolve(root,'docs')))):{rows:[]}
   const holds=accepted?read('followup-holds').records:[]
-  const release=accepted?dossierReviewSummary(plan,accepted,file=>readFileSync(resolve(root,'docs',file),'utf8')):undefined
+  const release=accepted?dossierReleaseQueue(plan,accepted,file=>readFileSync(resolve(root,'docs',file),'utf8')):undefined
   const scope=accepted && candidateProgress(base, [...reviews.keys()].map(id=>read(id.slice(5).toLowerCase()+'-first-review')),
     accepted, read('standalone-sport-review'), read('nested-scope-review'), 'first_review_only', holds)
   const recorded=reviews.size+summary.batches.size
@@ -295,7 +295,7 @@ export function withInventory(template,root) {
     <div class="activityBand">
       <div><b>${num(reviewed.reduce((n,r)=>n+r.names.length,0))} / ${num(candidates)}</b> Candidates reviewed once<small>${reviews.size} batches · ${num(reviewed.reduce((n,r)=>n+r.review.occurrences,0))} of ${num(occurrences)} list entries</small></div>
       <div><b>${hasAccepted?summary.acceptedCount:'—'}</b> Accepted research identities<small>${hasAccepted?summary.staged+' with draft dossier evidence':'Awaiting research identity receipt'}</small></div>
-      <div><b>${release?.fullyVerified??0}</b> Verified sport profiles<small>0 production IDs approved · Eligible sport total unknown</small></div>
+      <div><b>${release?.summary.fullyVerified??0}</b> Verified sport profiles<small>0 production IDs approved · Eligible sport total unknown</small></div>
     </div>
     ${scope?'<p>'+num(scope.stages.firstReviewOnly)+' first review only · '+num(scope.stages.followupUnresolved)+' unresolved after follow-up · '+num(scope.stages.reusesAdmittedProfile)+' reuse a profile · '+num(scope.stages.retainedWithinParentScope)+' retained under a parent. <a href="data/atlas-wiki-followup-holds.json">Open follow-up holds</a></p>':''}
     <p>First reviews flag possible aliases, related sports and unresolved cases. Acceptance for research allows a draft profile. Publication needs a separate review.</p>

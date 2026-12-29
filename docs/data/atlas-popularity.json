@@ -518,6 +518,41 @@
       "requiredCredit": "FIDE YouTube",
       "retrievedAt": "2026-12-29",
       "useReview": "Public platform counter snapshot only. Repeat views and markets are not separated."
+    },
+    "nosNmoWinterGames2026": {
+      "url": "https://nos.nl/artikel/2602737-ruim-11-5-miljoen-kijkers-voor-olympische-spelen-meeste-kijkers-bij-race-kok",
+      "quality": "broadcaster_report_of_national_measurement",
+      "requiredCredit": "NOS and NMO Kijken",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Separate Dutch race-moment and average-programme figures."
+    },
+    "ardWinterSportsReport2025": {
+      "url": "https://www.ard.de/die-ard/aufgaben-der-ard/transparenz/sport-in-der-ard-100.html",
+      "quality": "broadcaster_transparency_report",
+      "requiredCredit": "ARD Sport transparency report",
+      "retrievedAt": "2026-12-29",
+      "useReview": "German broadcaster results by discipline. No independent viewing geography."
+    },
+    "fisNordicCombinedChannels2526": {
+      "url": "https://www.fis-ski.com/nordic-combined/news/2025-26/updates-from-the-nordic-combined-committee",
+      "quality": "governing_body_season_report",
+      "requiredCredit": "FIS Nordic Combined Committee",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Scoped to official discipline channels. Social reach does not measure live viewing."
+    },
+    "ringetteCanadaParticipation2526": {
+      "url": "https://www.ringette.ca/wp-content/uploads/2026/08/2025-26-Impact-Report-EN.pdf#page=9",
+      "quality": "governing_body_season_report",
+      "requiredCredit": "Ringette Canada Impact Report 2025–26, page 9",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Registration and club team counts in Canada. No viewer interpretation."
+    },
+    "worldBoxLacrosseUtica2024": {
+      "url": "https://worldlacrosse.sport/2024-world-lacrosse-box-championships-conclude-after-10-days-in-utica-new-york/",
+      "quality": "governing_body_edition_report",
+      "requiredCredit": "World Lacrosse",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Separate in-person attendance and streaming consumption for the dual championships."
     }
   },
   "sportInterest": [
@@ -2036,6 +2071,158 @@
       "comparableCohort": null,
       "use": "directional_research_only",
       "caveat": "Mixed live and replay video consumption may be included. No unique audience, time distribution or territory attribution."
+    },
+    {
+      "id": "nl-nos-2026-olympic-long-track-w500-moment",
+      "kind": "race",
+      "source": "nosNmoWinterGames2026",
+      "sport": "long-track-speed-skating",
+      "market": "NL",
+      "competition": "Milano Cortina 2026 Olympic Winter Games",
+      "subject": "Women’s 500 m, Femke Kok race moment",
+      "metric": "reported_race_moment_viewers",
+      "value": 4700000,
+      "unit": "approximate reported viewers",
+      "period": "2026-02-15",
+      "platforms": [
+        "NOS"
+      ],
+      "comparableCohort": null,
+      "use": "directional_research_only",
+      "caveat": "The source labels a race moment. Unspecified observation interval and no unique audience projection."
+    },
+    {
+      "id": "nl-nos-2026-olympic-long-track-m1000-programme",
+      "kind": "race",
+      "source": "nosNmoWinterGames2026",
+      "sport": "long-track-speed-skating",
+      "market": "NL",
+      "competition": "Milano Cortina 2026 Olympic Winter Games",
+      "subject": "Men’s 1,000 m broadcast",
+      "metric": "average_national_telecast_audience",
+      "value": 4100000,
+      "unit": "approximate average viewers",
+      "period": "2026-02-11",
+      "platforms": [
+        "NOS"
+      ],
+      "comparableCohort": null,
+      "use": "directional_research_only",
+      "caveat": "NOS reports a programme average. Separate from race-moment audience."
+    },
+    {
+      "id": "de-ard-2024-25-nordic-combined-viewers",
+      "kind": "series",
+      "source": "ardWinterSportsReport2025",
+      "sport": "nordic-combined",
+      "market": "DE",
+      "competition": "ARD winter sport coverage",
+      "subject": "Nordic combined 2024–25 coverage",
+      "metric": "broadcaster_reported_sport_viewers",
+      "value": 1254000,
+      "unit": "reported viewers",
+      "period": "2024–25",
+      "platforms": [
+        "ARD"
+      ],
+      "comparableCohort": null,
+      "use": "directional_research_only",
+      "caveat": "ARD table gives 15.1% share separately and does not specify the aggregation denominator. No national extrapolation."
+    },
+    {
+      "id": "fis-2025-26-nordic-combined-social-reach",
+      "kind": "series",
+      "source": "fisNordicCombinedChannels2526",
+      "sport": "nordic-combined",
+      "market": "country_split_unknown",
+      "competition": "FIS Nordic Combined",
+      "subject": "Official discipline social channels",
+      "metric": "social_channel_reach",
+      "value": 81300000,
+      "unit": "reported social reach",
+      "period": "2025–26",
+      "platforms": [
+        "FIS Nordic Combined social channels"
+      ],
+      "comparableCohort": null,
+      "use": "directional_research_only",
+      "caveat": "Instagram and Facebook account for 88% combined. No unique audience or live viewing inference."
+    },
+    {
+      "id": "ca-ringette-2025-26-registered-athletes",
+      "kind": "series",
+      "source": "ringetteCanadaParticipation2526",
+      "sport": "ringette",
+      "market": "CA",
+      "competition": "Ringette Canada",
+      "subject": "Registered national athletes",
+      "metric": "registered_athletes",
+      "value": 33985,
+      "unit": "registered athletes",
+      "period": "2025–26",
+      "platforms": [
+        "Ringette Canada"
+      ],
+      "comparableCohort": null,
+      "use": "directional_research_only",
+      "caveat": "Participant count by the national organization. No audience extrapolation."
+    },
+    {
+      "id": "ca-ringette-2025-26-registered-teams",
+      "kind": "series",
+      "source": "ringetteCanadaParticipation2526",
+      "sport": "ringette",
+      "market": "CA",
+      "competition": "Ringette Canada",
+      "subject": "Registered national teams",
+      "metric": "registered_teams",
+      "value": 2388,
+      "unit": "registered teams",
+      "period": "2025–26",
+      "platforms": [
+        "Ringette Canada"
+      ],
+      "comparableCohort": null,
+      "use": "directional_research_only",
+      "caveat": "Teams, not participants or spectators."
+    },
+    {
+      "id": "utica-2024-world-box-lacrosse-attendance",
+      "kind": "edition",
+      "source": "worldBoxLacrosseUtica2024",
+      "sport": "box-lacrosse",
+      "market": "US",
+      "competition": "2024 World Lacrosse Box Championships",
+      "subject": "131 games across dual championships in Utica",
+      "metric": "edition_venue_attendance",
+      "value": 33978,
+      "unit": "reported attendances",
+      "period": "2024-09-29",
+      "platforms": [
+        "Event venues"
+      ],
+      "comparableCohort": null,
+      "use": "directional_research_only",
+      "caveat": "Men’s and women’s competition combined. Repeat attendance is not identified."
+    },
+    {
+      "id": "utica-2024-world-box-lacrosse-wl-tv-minutes",
+      "kind": "edition",
+      "source": "worldBoxLacrosseUtica2024",
+      "sport": "box-lacrosse",
+      "market": "country_split_unknown",
+      "competition": "2024 World Lacrosse Box Championships",
+      "subject": "WL TV streamed edition content",
+      "metric": "edition_streamed_minutes_lower_bound",
+      "value": 1300000,
+      "unit": "streamed minutes, exceeded",
+      "period": "2024-09-29",
+      "platforms": [
+        "WL TV"
+      ],
+      "comparableCohort": null,
+      "use": "directional_research_only",
+      "caveat": "Separate from the 26 games on ESPN platforms. No unique reach or average digital audience."
     }
   ],
   "surveyCohorts": [

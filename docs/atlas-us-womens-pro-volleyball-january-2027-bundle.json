@@ -1,6 +1,6 @@
 {
   "schema": "atlas-bounded-research-v1",
-  "asOfUtc": "2026-12-28T08:20:02Z",
+  "asOfUtc": "2026-12-29T06:55:26Z",
   "benchmark": {
     "startUtc": "2026-12-28T08:15:43Z",
     "evidenceCompleteUtc": "2026-12-28T08:20:02Z",
@@ -456,7 +456,8 @@
         "broadcastRelease": "https://www.lovb.com/news/lovb-pro-announces-2026-27-broadcast-schedule",
         "decemberSeasonOpening": "https://www.lovb.com/pro-101",
         "january1UsProgramme": "https://www.usanetwork.com/usa-insider/how-to-watch-lovb-season-on-usa-network-fandango-see-full-schedule",
-        "january3TeamVenue": "https://www.lovb.com/press-releases/lovb-houston-announce-2026-27-schedule-presented-by-seatgeek"
+        "january3TeamVenue": "https://www.lovb.com/press-releases/lovb-houston-announce-2026-27-schedule-presented-by-seatgeek",
+        "january3UsProgrammeCatalog": "https://www.espn.com/watch/catalog/92ad15de-377f-388e-9de9-abfd00635ed0/league-one-volleyball/"
       },
       "fixtures": [
         {
@@ -541,13 +542,15 @@
               "country": "US",
               "provider": "ESPN+",
               "mode": "live stream",
-              "viewerEntry": "https://go.web.plus.espn.com/dO2YRj",
-              "viewerEntryType": "official provider entry",
+              "viewerEntry": "https://www.espn.com/watch/player/_/id/3e974f91-3bcd-4992-87e7-28203bb490d2",
+              "viewerEntryType": "exact official provider programme",
+              "providerProgrammeId": "3e974f91-3bcd-4992-87e7-28203bb490d2",
+              "providerProgrammeSource": "https://www.espn.com/watch/catalog/92ad15de-377f-388e-9de9-abfd00635ed0/league-one-volleyball/",
               "rightsSource": "https://www.lovb.com/news/lovb-pro-announces-2026-27-broadcast-schedule",
               "eventAssignmentSource": "https://www.lovb.com/schedule/2026-27",
-              "programmeStartET": null,
-              "programmeStartUtc": null,
-              "scope": "US alternate matches the public LOVB schedule's stream rule for this game"
+              "programmeStartET": "2027-01-03T18:00:00-05:00",
+              "programmeStartUtc": "2027-01-03T23:00:00Z",
+              "scope": "The United States ESPN catalogue lists this exact upcoming game under ESPN+. Catalogue and link metadata checked without account or playback. Replay availability remains open."
             },
             {
               "territory": "international viewers outside the US",
@@ -570,7 +573,7 @@
       ],
       "notes": [
         "This season opened in December, making Jan 1 and Jan 3 the first calendar-year fixtures only. The current league schedule's public page payload explicitly restricts the default live stream in the US for both fixtures and lists the alternative providers. It records a separate US VOD restriction for the Jan 3 fixture; no VOD is claimed.",
-        "The league's current official international announcement and match payload name YouTube; this is a different league and YouTube channel from MLV. USA Network's independent dated schedule confirms Jan 1 Fandango at 20:00 ET. Jan 3 has match-level ESPN+ assignment and exact first serve but no separate authenticated ESPN programme schedule clock in primary evidence."
+        "The league's international announcement and match payload name the LOVB YouTube channel. USA Network's dated schedule confirms Jan 1 Fandango at 20:00 ET. ESPN's public US catalogue and structured metadata identify the Jan 3 ESPN+ programme at 18:00 ET, matching the scheduled first serve. League match and broadcaster programme IDs are distinct."
       ]
     }
   ],

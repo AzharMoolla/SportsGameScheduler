@@ -115,3 +115,5 @@ The turn stopped at the Workshop's usage limit before it produced a verified upd
 ## Snowboard and luge profile samples
 
 Snowboard discovery can compare the rails and landings of slopestyle with a halfpipe run. Luge viewing can present the Sigulda race clock, Austrian stream start and later television clock. Use the credited historical photos in the dossiers and retain edition and category labels. The Hanoi gloving case remains in the research queue pending an exact bracket time and credible image source. [Freestyle snowboarding](atlas-dossier-freestyle-snowboarding.md) · [Luge](atlas-dossier-luge.md) · [Sigulda programme](atlas-fil-sigulda-2027-bundle.json) · [Gloving](atlas-dossier-gloving.md)
+
+The Workshop subsequently delivered Showdown and ice-climbing guides and updated the interactive globe with simulated live pulses, denser place coverage and reduced-motion behaviour. Workshop turn `01a2c090-f6d9-7fd1-be14-ade9a36b182e` has the snowboard and luge art and guide commission. Tabletop baseball and Fuzzball remain queued as discovery briefs.

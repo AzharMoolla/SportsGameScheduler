@@ -1,6 +1,6 @@
 # Volleyball research dossier
 
-Reviewed 27 December 2026. The frozen `Volleyball` subject covers the indoor
+Reviewed 29 December 2026. The frozen `Volleyball` subject covers the indoor
 six-a-side code here. Accepted archive subject `SP-0095`, candidate
 `WIKI-25d274acb87f7e2d`, occurrences `WIKI-OCC-0963` and `WIKI-OCC-2484`,
 first review [WIKI-I040](data/atlas-wiki-i040-first-review.json), pack `WIKI-D192`.
@@ -51,3 +51,5 @@ country evidence for each new season.
 ## January edition and viewing update
 
 Current January evidence links [individual US women’s league matches](atlas-us-womens-pro-volleyball-january-2027-bundle.json), [CEV Women’s Champions League fixtures](atlas-cev-champions-league-women-january-2027-bundle.json) and [France’s Alterna VOLSTAR round 14](atlas-france-alterna-volstar-january-2027-bundle.json). Preserve the distinct league, gender, season and country rights for each.
+
+On 3 January 2027, LOVB Miami visits LOVB Houston at Berry Center in Cypress, Texas. The league schedules first serve at 17:00 CST, 23:00 UTC. ESPN’s US catalogue lists the exact ESPN+ programme at 18:00 EST, also 23:00 UTC. It provides a direct programme entry. LOVB separately assigns its official YouTube channel for international viewing. The individual international stream, current playback and replay availability remain open. [League fixture](https://www.lovb.com/2027/schedule/270103-mia-htx) · [ESPN catalogue](https://www.espn.com/watch/catalog/92ad15de-377f-388e-9de9-abfd00635ed0/league-one-volleyball/) · [Exact US programme](https://www.espn.com/watch/player/_/id/3e974f91-3bcd-4992-87e7-28203bb490d2) · [LOVB international schedule](https://www.lovb.com/news/lovb-pro-announces-2026-27-broadcast-schedule)

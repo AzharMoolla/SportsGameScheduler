@@ -1,5 +1,5 @@
 {
-  "scope": "First January 2027 women's Nordic Combined World Cup round. Women's ski-jump and cross-country component clocks and selected programme markets.",
+  "scope": "First January 2027 women's Nordic Combined World Cup round. Women's competition clocks and selected programme markets, with companion men's programming for the same FIS event.",
   "selection": {
     "reason": "FIS incorporated the women's field into the full Four Hills Tournament this season after three Two Nights Tour editions. Atlas already has a 2026/27 Four Hills bundle including women, so this receipt uses the separate women's Nordic Combined calendar.",
     "pivots": {
@@ -176,9 +176,36 @@
   "viewing": [
     {
       "market": "DE",
-      "tier": "Exact programme card",
-      "provider": "ARD Sportschau / ARD Mediathek",
+      "tier": "Exact livestream card for January 10 and broadcaster-authored partner linear schedule for January 9",
+      "provider": "ARD Sportschau / Das Erste / ARD Mediathek",
       "programmes": [
+        {
+          "title": "Men's competition jump, Das Erste linear segment",
+          "programmeClock": {
+            "local": "2027-01-09T09:30:00+01:00",
+            "utc": "2027-01-09T08:30:00Z"
+          },
+          "source": "https://calovo.de/e/ard-daserste/sportschau/sportschau-01-2027",
+          "note": "ARD-authored partner calendar within a multisport broadcast. The January 9 linear listings carry no exact online stream link."
+        },
+        {
+          "title": "Women's 5 km pursuit, approximate Das Erste linear segment",
+          "programmeClock": {
+            "local": "2027-01-09T13:00:00+01:00",
+            "utc": "2027-01-09T12:00:00Z"
+          },
+          "source": "https://calovo.de/e/ard-daserste/sportschau/sportschau-01-2027",
+          "note": "The indicative linear slot precedes the revised FIS start by 45 minutes. Confirm timing and live status with ARD."
+        },
+        {
+          "title": "Men's 10 km pursuit, approximate Das Erste linear segment",
+          "programmeClock": {
+            "local": "2027-01-09T13:30:00+01:00",
+            "utc": "2027-01-09T12:30:00Z"
+          },
+          "source": "https://calovo.de/e/ard-daserste/sportschau/sportschau-01-2027",
+          "note": "The linear slot is indicative. Exact online stream and playback remain open."
+        },
         {
           "title": "Klingenthal Nordic Combined women and men livestream",
           "programmeClock": {
@@ -186,19 +213,29 @@
             "utc": "2027-01-10T08:45:00Z"
           },
           "source": "https://www.ardmediathek.de/video/sportschau-wintersport/nordische-kombination-der-frauen-und-maenner/das-erste/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvNDIxMWIyNjItMDI2Yi00YmFkLTgzMTMtMjUyMTg5MjI4YTVm",
-          "note": "This is the combined programme opening. Women's phase inclusion is named but the card does not specify separate phases or a full-day feed."
+          "note": "This is the opening of the joint women's and men's stream. Individual phase coverage and full-day availability remain open."
         }
       ],
       "sources": [
         "https://www.ardmediathek.de/video/sportschau-wintersport/nordische-kombination-der-frauen-und-maenner/das-erste/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvNDIxMWIyNjItMDI2Yi00YmFkLTgzMTMtMjUyMTg5MjI4YTVm",
-        "https://www.sportschau.de/wintersport/nordische-kombination/nordische-kombination-der-frauen-und-maenner,livestream-noko-klingenthal-100.html"
+        "https://www.sportschau.de/wintersport/nordische-kombination/nordische-kombination-der-frauen-und-maenner,livestream-noko-klingenthal-100.html",
+        "https://calovo.de/e/ard-daserste/sportschau/sportschau-01-2027"
       ]
     },
     {
       "market": "AT",
       "tier": "Exact programme cards",
-      "provider": "ORF SPORT+",
+      "provider": "ORF SPORT+ (women) / ORF 1 (men's jumping)",
       "programmes": [
+        {
+          "title": "Men's live jump programme, ORF 1",
+          "programmeClock": {
+            "local": "2027-01-09T09:20:00+01:00",
+            "utc": "2027-01-09T08:20:00Z"
+          },
+          "source": "https://tv.orf.at/fisnordisc1202.html",
+          "note": "Men's FIS Codex 0016. The host's competition jump time is 09:30 CET."
+        },
         {
           "title": "Women's jump programme",
           "programmeClock": {
@@ -216,6 +253,15 @@
           },
           "source": "https://tv.orf.at/livefisnok134.html",
           "note": "45 minutes before revised FIS race start. Exact listing, full live coverage pending confirmation."
+        },
+        {
+          "title": "Men's live jump programme, ORF 1",
+          "programmeClock": {
+            "local": "2027-01-10T09:20:00+01:00",
+            "utc": "2027-01-10T08:20:00Z"
+          },
+          "source": "https://tv.orf.at/fisnordisc1206.html",
+          "note": "Men's FIS Codex 0017. The host's competition jump time is 09:30 CET."
         },
         {
           "title": "Women's jump programme",
@@ -236,8 +282,10 @@
           "note": "65 minutes after FIS race start. Provider format is IC and allows time delay; FIS sport format is Gundersen. Treat as an exact programme listing with live race coverage unconfirmed."
         }
       ],
-      "availability": "Each card announces on-demand availability in Austria on ORF ON after first airing.",
+      "availability": "Each card announces on-demand availability in Austria on ORF ON after first airing. Live men's pursuit coverage and actual playback remain open.",
       "sources": [
+        "https://tv.orf.at/fisnordisc1202.html",
+        "https://tv.orf.at/fisnordisc1206.html",
         "https://tv.orf.at/livefisnok136.html",
         "https://tv.orf.at/livefisnok134.html",
         "https://tv.orf.at/livefisnok138.html",
@@ -371,11 +419,14 @@
     "city": "https://www.klingenthal.de/DE/Wintersportzentrum/Sportkalender/index.html",
     "ard": "https://www.ardmediathek.de/video/sportschau-wintersport/nordische-kombination-der-frauen-und-maenner/das-erste/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvNDIxMWIyNjItMDI2Yi00YmFkLTgzMTMtMjUyMTg5MjI4YTVm",
     "sportschau": "https://www.sportschau.de/wintersport/nordische-kombination/nordische-kombination-der-frauen-und-maenner,livestream-noko-klingenthal-100.html",
+    "ard09linear": "https://calovo.de/e/ard-daserste/sportschau/sportschau-01-2027",
     "sportschauSportsSchedule": "https://www.sportschau.de/live-und-ergebnisse/nordische-kombination/to16249/nordische-kombination-2026-2027/kalender",
     "orf09jump": "https://tv.orf.at/livefisnok136.html",
     "orf09cc": "https://tv.orf.at/livefisnok134.html",
     "orf10jump": "https://tv.orf.at/livefisnok138.html",
     "orf10cc": "https://tv.orf.at/livezvfisn124.html",
+    "orf09MensJump": "https://tv.orf.at/fisnordisc1202.html",
+    "orf10MensJump": "https://tv.orf.at/fisnordisc1206.html",
     "viaplay": "https://www.epressi.com/tiedotteet/urheilu-ja-vapaa-aika/viaplay-tv-tammikuussa-maksuttomia-maistiaisia-tour-de-skista-valioliigasta-ja-nhlsta.html",
     "norFederation": "https://www.skiforbundet.no/om/nyheter/2026/12/slik-ser-du-ski-pa-tv-i-vinter/",
     "norCarrier": "https://api.kommunikasjon.ntb.no/pressemelding/19113452/slik-blir-vinteren-pa-tv-2-tidenes-satsing?lang=no&publisherId=13318709"

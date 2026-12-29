@@ -1,6 +1,6 @@
 # Pickleball research dossier
 
-Reviewed 27 December 2026. **Pickleball** is admitted candidate
+Reviewed 29 December 2026. **Pickleball** is admitted candidate
 `WIKI-86bdfa85eb1d862c`, with archive subject `SP-0075` and frozen
 occurrences `WIKI-OCC-0933` and `WIKI-OCC-1113`, under
 `WIKI-I039`. Attach to pack `WIKI-D186`. The sample is the mixed
@@ -50,4 +50,15 @@ access before making a playback claim.
 
 ## Release evidence follow-up
 
-The PPA retrospectively identifies Championships Court for the Texas mixed final. It reports more than 79 million PBTV minutes across the edition. That total cannot be assigned to this final. The January 2027 Masters lists PBTV and announces January 17 CBS carriage. Exact session and in-market playback remain open. [PPA edition report](https://www.ppatour.com/championship-sunday-standout-stats-from-the-opendoor-pickleball-world-championships/) · [Event programme](https://www.ppatour.com/events/2027/carvana-pickleball-masters/) · [CBS announcement](https://europe.ppatour.com/ppa-tour-and-mlp-took-pro-game-to-new-heights-in-2026/)
+The PPA identifies Championship Court for the Texas mixed final. The more than 79 million PickleballTV minutes cited above cover the full Texas edition. [PPA final recap](https://www.ppatour.com/championship-sunday-standout-stats-from-the-opendoor-pickleball-world-championships/)
+
+### January 2027 Carvana Pickleball Masters
+
+The PPA major runs January 11–17 at Mission Hills Country Club in Rancho Mirage, California. The PPA's January 17 finals session lists gates at 10:00 PST (18:00 UTC) and first serve at 11:00 PST (19:00 UTC), using `America/Los_Angeles`. Those times apply to the session. The individual finals order and start times remain open. The official registration listing and event page differ on the qualifying day, so pro qualifying stays unresolved. Tixr lists in-person admission for the edition. [PPA event programme](https://www.ppatour.com/events/2027/carvana-pickleball-masters/) · [Official registration](https://pickleballtournaments.com/tournaments/2bd19523-7b38-43c0-a596-11e15a6b193b) · [Official ticket listing](https://www.tixr.com/groups/ppa/events/carvana-pickleball-masters-204325)
+
+| Market | Current edition viewing evidence |
+| --- | --- |
+| US | The PPA names PickleballTV for live coverage of every court. PickleballTV offers a free linear channel and identifies all-court coverage as a subscription feature. Its support page identifies the US as the service territory. The joint PPA/MLP announcement names CBS for January 17. Hold the CBS on-air window, the free channel's event window, direct court assets and playback. [PPA event programme](https://www.ppatour.com/events/2027/carvana-pickleball-masters/) · [PickleballTV access tiers](https://pickleballtv.com/) · [Provider territory guidance](https://pickleballtv.freshdesk.com/support/solutions/articles/153000218453-is-pickleballtv-available-outside-the-us-) · [CBS announcement](https://majorleaguepickleball.com/news/ppa-tour-and-mlp-took-pro-game-to-new-heights-in-2026) |
+| Other panel markets | The registration listing names the PPA Streamed Courts YouTube channel for additional courts. Country rights, direct January court links and playback remain open. The provider's US service guidance applies to PickleballTV itself. [Official registration](https://pickleballtournaments.com/tournaments/2bd19523-7b38-43c0-a596-11e15a6b193b) · [Provider territory guidance](https://pickleballtv.freshdesk.com/support/solutions/articles/153000218453-is-pickleballtv-available-outside-the-us-) |
+
+Recheck the PPA order of play and CBS listing before January 17. Verify territory and access for each direct destination before listing it as a match stream. Embedding or restreaming requires authorization for the specific asset.

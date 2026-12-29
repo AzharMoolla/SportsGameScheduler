@@ -60,3 +60,7 @@ The NLL reported more than one million admissions in 2025–26. TSN and the leag
 - [Week six research](atlas-nll-week-six-2027-bundle.json)
 - [FloSports agreement and admissions](https://www.nll.com/news/flosports-and-nll-announce-exclusive-multiyear-global-streaming-partnership/)
 - [TSN agreement and Finals audience change](https://www.nll.com/news/national-lacrosse-league-and-tsn-extend-partnership-and-announce-2026-27-broadcast-schedule/)
+
+World Lacrosse recorded 33,978 attendances across the 131-game 2024 World Box Championships in Utica and over 1.3 million minutes streamed on WL TV. The edition included men's and women's tournaments. Twenty-six U.S. ESPN platform broadcasts are a distribution count. Keep attendance, minutes and distribution separate. These figures do not measure an individual 2026 NLL Finals telecast. [World Lacrosse edition report](https://worldlacrosse.sport/2024-world-lacrosse-box-championships-conclude-after-10-days-in-utica-new-york/)
+
+Buffalo's broadcast slate lists 1520 AM alongside the exact January 2 Vancouver game at 19:00 EST. Local audio webcast and any CW23 simulcast remain open. [Club broadcast slate](https://bandits.com/bandits-announce-2026-27-broadcast-schedule/) · [Club watch grid](https://bandits.com/watch/)

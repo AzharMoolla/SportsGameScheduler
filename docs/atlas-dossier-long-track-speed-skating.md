@@ -90,3 +90,9 @@ The official Heerenveen timing sheet records a 16:12 CET 10,000 m segment start,
 ## January competition update
 
 The [2027 Kearns World Cup](atlas-isu-world-cup-speed-skating-kearns-2027-bundle.json) records 14 Division A clocks and seven markets with named edition routes. Germany has two approximate ZDF recaps. The venue and ISU disagree on Sunday’s Division B start.
+
+NOS published direct Dutch live sessions for January 29 and 30 competition dates, airing January 30 at 01:30 and 19:00 CET. The later programme includes the men's 5,000 m and provisionally lists it at 19:55 CET. The venue lists 11:56 MST, equivalent to 19:56 CET, so the programme and organizer timing stay separate. NOS lists January 31 at 19:00 CET in its schedule and a direct page is still open. [Friday local competition](https://nos.nl/livestream/2642718-schaatsen-wereldbeker-salt-lake-city-nacht-van-vrijdag-op-zaterdag) · [Saturday local competition](https://nos.nl/livestream/2642719-schaatsen-wereldbeker-salt-lake-city) · [NOS schedule](https://nos.nl/artikel/2493824-dit-is-er-de-komende-tijd-bij-nos-sport-te-zien)
+
+## Audience evidence
+
+NOS, citing NMO Kijken, reported about 4.7 million people watched Femke Kok's Olympic women's 500 m race moment on February 15, 2026. Its February 11 men's 1,000 m broadcast averaged about 4.1 million viewers. Store the race-moment and average-programme measures separately. Both apply to Dutch viewing around Milano Cortina. [NOS audience report](https://nos.nl/artikel/2602737-ruim-11-5-miljoen-kijkers-voor-olympische-spelen-meeste-kijkers-bij-race-kok)

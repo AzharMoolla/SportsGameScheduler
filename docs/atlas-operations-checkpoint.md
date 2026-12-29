@@ -371,3 +371,5 @@ Earlier GitHub failures separated into an optional email screenshot capture fail
 ### December 29 follow-up
 
 At 06:29 UTC the rolling 24-hour scheduler sample contained 352 completed runs and zero failures. The 06:13 UTC TheSportsDB run recorded 40 fetched observations, zero changes and success. The recovery control had no active incident or pending warning. GitHub still showed no executions for the December 29 00:17 or 04:17 UTC slots at the check. The most recent verified archive was the one uploaded overnight at 01:53 UTC. [Private backup history](https://github.com/AzharMoolla/silbo-recovery/actions/workflows/backup.yml)
+
+The scheduled 06:57 UTC API-Sports worker checked four fixtures older than 30 days. It confirmed two handball results and moved them to finished. One basketball postponement remains on its recheck schedule. One other basketball fixture remains scheduled with an unconfirmed outcome. This stayed within the four-request cap. The completed 06:57 database schedule row reported success.

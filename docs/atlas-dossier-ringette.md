@@ -1,6 +1,6 @@
 # Ringette research dossier
 
-Reviewed 27 December 2026. Accepted candidate `WIKI-28427e0c3d46c177`, archive subject `SP-0042`,
+Reviewed 29 December 2026. Accepted candidate `WIKI-28427e0c3d46c177`, archive subject `SP-0042`,
 Frozen occurrences `WIKI-OCC-0853`, `WIKI-OCC-1764`, `WIKI-OCC-2251`, `WIKI-OCC-2478` and `WIKI-OCC-2592`. First review [WIKI-I036](data/atlas-wiki-i036-first-review.json), pack `WIKI-D171`.
 Sample: 2026 Canadian Ringette Championships, National Ringette League gold-medal game.
 
@@ -16,7 +16,8 @@ Sample: 2026 Canadian Ringette Championships, National Ringette League gold-meda
 | Venue | Nepean Sportsplex, Pad 1, Yzerman Arena, Ottawa, Ontario. [Official game destination](https://www.youtube.com/watch?v=GrxJAacSQC0) |
 | Honours and results | Waterloo Wildfire defeated BC Thunder 6–1 to win its first national title in the NRL division. [Federation result](https://www.ringette.ca/news/crc-day-6-april-4-2026/) |
 | Athletes and teams | The 2026 final was Waterloo Wildfire’s first gold-medal game appearance and BC Thunder’s first since its 2012 gold. The NRL championship trophy honours Mary May Simon. Player scoring should use the exact final scoresheet or replay scoreboard. [Federation preview](https://www.ringette.ca/news/crc-day-5-april-3-2026/) |
-| Viewing and audience | Ringette Canada published the exact final archive. The federation documented All Women’s Sports Network on Pluto TV in Canada for the two NRL medal games, alongside approved edition destinations. Its published figure of over 33,000 athletes refers to national participation. Comparable final audience remains open. [Exact final archive](https://www.youtube.com/watch?v=GrxJAacSQC0) · [Organizer viewing guide](https://www.crc-ccr.ca/wheretowatch) · [Canadian participation](https://www.ringette.ca/news/crc-day-6-april-4-2026/) |
+| Viewing | Ringette Canada published the exact 2026 final archive and documented AWSN on Pluto TV in Canada for the two NRL medal games. The federation confirmed AWSN for all three games of the February 2027 Hamilton All-Star Showcase. AWSN lists live coverage on 20–21 February. Direct showcase programme links, starts and country availability remain open. [Exact 2026 final archive](https://www.youtube.com/watch?v=GrxJAacSQC0) · [2026 organizer viewing guide](https://www.crc-ccr.ca/wheretowatch) · [2027 showcase evidence](atlas-nrl-all-star-showcase-hamilton-2027-bundle.json) |
+| Popularity and audience | Ringette Canada recorded 33,985 registered athletes and 2,388 teams in Canada in 2025–26, with registered athletes up 0.97% from 2024–25. Its 2025–26 federation-wide digital figures include 5.1 million YouTube impressions, more than 56,000 followers, 347,593 interactions and 32 engaged countries. Live viewership, attendance and a comparable sport ranking remain open. [Participation](https://www.ringette.ca/wp-content/uploads/2026/08/2025-26-Impact-Report-EN.pdf#page=9) · [Online reach](https://www.ringette.ca/wp-content/uploads/2026/08/2025-26-Impact-Report-EN.pdf#page=11) |
 | Image and rights | The Austrian Canadian, identified as Pascal Werlberger in the photo metadata. Jocelyne Landry and Josee Doiron playing against Richmond Hill Lightning in a 2018 NRL game. CC BY-SA 4.0. [Wikimedia Commons asset and licence](https://commons.wikimedia.org/wiki/File:Atlantic_Attack_Ringette_Team.jpg) |
 
 ## Viewing coverage
@@ -35,3 +36,5 @@ Join by year, season, Canadian Ringette Championships, NRL division and gold-med
 ## Current edition follow-up
 
 The January NRL schedule follows two separate hubs and a standalone league game. Scope the January 9 exhibition independently. The January 30 public watch party in Cochrane and the rink start in Richmond agree in UTC. The club calendar export does not. [January evidence](atlas-nrl-ringette-january-2027-bundle.json)
+
+The Hamilton NRL All-Star Showcase runs 19–21 February 2027. AWSN confirmed live programming for 20–21 February, and the federation named Team Athena and Team Annabelle as the two sides for all three games. Canada has an AWSN channel route via Pluto TV. Verify regional listings and exact destinations before publishing fixture watch links. The organizer has yet to publish individual game dates and clocks. [Hamilton showcase evidence](atlas-nrl-all-star-showcase-hamilton-2027-bundle.json)
