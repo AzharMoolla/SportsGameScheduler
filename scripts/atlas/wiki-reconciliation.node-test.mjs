@@ -900,6 +900,16 @@ test('Korfbal Challenge fixture clocks survive mismatched Eyecons catalogue cloc
   ])
 })
 
+test('PGA Tour round join keeps expected tee guidance apart from the disputed provider time', () => {
+  const receipt = JSON.parse(read('docs/atlas-pga-tour-american-express-2027-bundle.json'))
+  assert.equal(new Set(receipt.rounds.map(round => round.publicEventId)).size, 4)
+  assert.ok(receipt.rounds.every(round => round.officialExactStartUtc === null &&
+    Date.parse(round.approximateFirstTeeLocal) === Date.parse(round.approximateFirstTeeUtc)))
+  const final = receipt.rounds.find(round => round.round === 4)
+  assert.equal(Date.parse(final.storedProviderStartUtc) - Date.parse(final.approximateFirstTeeUtc), 3_600_000)
+  assert.ok(receipt.viewing.every(offer => !offer.exactProgramme && !offer.playbackVerified))
+})
+
 test('Dakar replacement edition preserves the official clock and keeps transfer days out of stage counts', () => {
   const bundle = JSON.parse(read('docs/atlas-dakar-2027-bundle.json'))
   assert.equal(bundle.edition.sportCandidateId, 'WIKI-dfeecb9f5e5dfbe2')

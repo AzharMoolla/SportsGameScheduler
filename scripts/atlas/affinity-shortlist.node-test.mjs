@@ -41,3 +41,12 @@ test('multiple distinct favorites produce a ranked candidate with each reason', 
   assert.ok(affinityShortlist(dataset.bridges, [baseball]).some(row => row.sportId === cricket))
   assert.deepEqual(affinityShortlist(dataset.bridges, ['unknown-sport']), [])
 })
+
+test('Freeflyball discovery explains three distinct favorites using their own evidence', () => {
+  const favorites = ['WIKI-69f692c2632633d2', 'WIKI-b6790bf05d087eb3', 'WIKI-5e520dc614e1f16e']
+  const [sport] = affinityShortlist(dataset.bridges, favorites)
+  assert.equal(sport.sportId, 'WIKI-8d7cbd8e5dc40fc6')
+  assert.equal(sport.matchingLikedSports, 3)
+  assert.deepEqual(sport.comparisons.map(row => row.likedSportId).sort(), favorites.sort())
+  assert.ok(sport.comparisons.every(row => row.evidenceRefs.includes('atlas-dossier-freeflyball.md')))
+})

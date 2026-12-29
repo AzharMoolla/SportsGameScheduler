@@ -43,7 +43,7 @@
     "athletics_layout_format": 1,
     "wca_event_format": 11,
     "family_context_closure": 96,
-    "bounded_context_closure": 88,
+    "bounded_context_closure": 93,
     "contextual_scope_closure": 15,
     "historical_or_editorial_context": 36,
     "athletics_distance_format": 2,
@@ -1724,7 +1724,19 @@
     "hoverboard-hockey-context-2": "https://www.youtube.com/watch?v=NI13WtXy9Rk",
     "gravity-racer-equipment-umbrella-1": "https://www.soapboxderby.org/2026-champs/",
     "gravity-racer-equipment-umbrella-2": "https://www.speeddown.eu/calendar/",
-    "gravity-racer-equipment-umbrella-3": "https://www.speeddown.eu/results/"
+    "gravity-racer-equipment-umbrella-3": "https://www.speeddown.eu/results/",
+    "american-snooker-nmt-ladder-1": "https://www.14dot1.com/NMT_BAC/homepage.html",
+    "american-snooker-nmt-ladder-2": "https://www.14dot1.com/BAC_rules/american_snooker.html",
+    "short-assize-historical-chess-1": "https://upload.wikimedia.org/wikipedia/commons/2/2f/A_History_of_Chess.pdf",
+    "short-assize-historical-chess-2": "https://ludii.games/details.php?keyword=Short+Assize",
+    "short-assize-historical-chess-3": "https://ludii.games/variantDetails.php?keyword=Short+Assize&variant=1333",
+    "pyraminx-crystal-equipment-context-1": "https://www.cs.brandeis.edu/~storer/JimPuzzles/RUBIK/PyraminxCrystal/PyraminxCrystal.pdf#page=1",
+    "pyraminx-crystal-equipment-context-2": "https://recenttoys.com/wp-content/uploads/2024/07/rt_2024_autumn-winter_uk-catalogue_30mb-1.pdf#page=26",
+    "reversi-historical-and-alias-context-1": "https://othelloclub.com/flipsight/rules/reversi-and-go-bang-1890.pdf#page=10",
+    "reversi-historical-and-alias-context-2": "https://www.worldothello.org/news/47/reversi-versus-othello",
+    "reversi-historical-and-alias-context-3": "https://www.ffothello.org/othello/",
+    "pennsylvania-schoolyard-handball-context-1": "https://scholarworks.iu.edu/journals/index.php/cfr/article/view/25193",
+    "pennsylvania-schoolyard-handball-context-2": "https://scholarworks.iu.edu/journals/index.php/cfr/article/download/25193/31055/59469#page=4"
   },
   "records": [
     {
@@ -25098,6 +25110,101 @@
         "gravity-racer-equipment-umbrella-3"
       ],
       "scopeBasis": "The sanctioned ISBD Akron derby and FISD Villa Basilica round have separate calendars and code structures. Preserve each organizer’s rules and results. A new class requires rules and a scored competition linked to the exact sanctioning organization.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-08094bcfe4937edc",
+      "label": "American snooker",
+      "firstReviewBatch": "WIKI-I022",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-0496"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "american-snooker-nmt-ladder",
+      "variant": "American Snooker under verified local rules",
+      "sourceRefs": [
+        "american-snooker-nmt-ladder-1",
+        "american-snooker-nmt-ladder-2"
+      ],
+      "scopeBasis": "The New Mexico Tech Billy Aardd’s Club publishes its rules and requires three recent games to join the American Snooker ladder. Hold a BCA national rule edition and observed dated ladder scores.",
+      "canonicalId": null,
+      "parentCandidateId": "WIKI-54f3d1e60fbfe60a"
+    },
+    {
+      "candidateId": "WIKI-94a57c09465a5583",
+      "label": "Short assize",
+      "firstReviewBatch": "WIKI-I093",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-2134"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "short-assize-historical-chess",
+      "variant": "Historical Chess variant in cited manuscripts",
+      "sourceRefs": [
+        "short-assize-historical-chess-1",
+        "short-assize-historical-chess-2",
+        "short-assize-historical-chess-3"
+      ],
+      "scopeBasis": "Murray documents the variant and reproduces a reconstruction associated with Dresden O/59 and BnF français 143. Ludii details reconstructive scope. Present-day competition and exact manuscript chronology remain open.",
+      "canonicalId": null,
+      "parentCandidateId": "WIKI-58b1bfac7d83aa85"
+    },
+    {
+      "candidateId": "WIKI-052e734923b83940",
+      "label": "Pyraminx Crystal",
+      "firstReviewBatch": "WIKI-I090",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-2047"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "pyraminx-crystal-equipment-context",
+      "variant": "2008 dodecahedral mechanical puzzle equipment",
+      "sourceRefs": [
+        "pyraminx-crystal-equipment-context-1",
+        "pyraminx-crystal-equipment-context-2"
+      ],
+      "scopeBasis": "The frozen Dodecahedron placement matches the archived 2008 Meffert design. Recent Toys uses the same label for a transparent triangular anniversary object. A timed event linked to the specific equipment would support a competitive identity.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-ba336885277efb92",
+      "label": "Reversi",
+      "firstReviewBatch": "WIKI-I094",
+      "firstReviewDecision": "discipline_candidate",
+      "occurrences": [
+        "WIKI-OCC-2158",
+        "WIKI-OCC-2396"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "reversi-historical-and-alias-context",
+      "variant": "Historical Waterman–Jaques code and modern Othello alias usage",
+      "sourceRefs": [
+        "reversi-historical-and-alias-context-1",
+        "reversi-historical-and-alias-context-2",
+        "reversi-historical-and-alias-context-3"
+      ],
+      "scopeBasis": "Keep the documented historical game and its distinction from Annexation. The other frozen occurrence explicitly uses Othello as an alias. Preserve this search relationship with no transfer of rules, results or dates.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-25895c560668ab52",
+      "label": "Suicide (game)",
+      "firstReviewBatch": "WIKI-I042",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-1013"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "pennsylvania-schoolyard-handball-context",
+      "variant": "Documented Pennsylvania playground handball name",
+      "sourceRefs": [
+        "pennsylvania-schoolyard-handball-context-1",
+        "pennsylvania-schoolyard-handball-context-2"
+      ],
+      "scopeBasis": "Indiana University archives a dated May 11, 1992 field observation and distinguishes the recorded local name from Wall Ball. Keep historical schoolyard context pending any independent organizer or governed competition evidence.",
       "canonicalId": null
     }
   ]

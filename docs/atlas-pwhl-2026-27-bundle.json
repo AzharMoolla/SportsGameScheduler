@@ -23,7 +23,16 @@
     "watchScope": "https://www.thepwhl.com/en/where-to-watch",
     "globalScope": "https://www.thepwhl.com/en/news/2026/september/09/pwhl-and-scripps-sports-announce-national-us-television-partnership-for-2026-27-season",
     "nesn": "https://nesn.com/press-room/news/nesn-2026-27-boston-fleet-broadcast-schedule/27dac99202f96e30085f8a6a",
-    "frostScope": "https://www.thepwhl.com/en/teams/minnesota-frost/news/2026/december/02/minnesota-frost-announce-2026-27-season-broadcast-plans-renew-partnership-with-fox-9"
+    "frostScope": "https://www.thepwhl.com/en/teams/minnesota-frost/news/2026/december/02/minnesota-frost-announce-2026-27-season-broadcast-plans-renew-partnership-with-fox-9",
+    "cbcSirensVancouver": "https://www.cbc.ca/player/play/video/9.7467601",
+    "cbcSportsSchedule": "https://www.cbc.ca/sports/streaming-schedule",
+    "cbcSportsScheduleData": "https://www.cbc.ca/sports-content/v11/includes/json/schedules/broadcast_schedule.json",
+    "cbcGemAccess": "https://play.google.com/store/apps/details?gl=ca&id=ca.cbc.android.cbctv",
+    "sirensBroadcastSchedule": "https://www.thepwhl.com/en/teams/new-york-sirens/news/2026/december/04/msg-networks-to-return-as-broadcast-partner-for-new-york-sirens-2026-27-season",
+    "ionChannelFinder": "https://iontelevision.com/find-us",
+    "ionSchedule": "https://iontelevision.com/schedule",
+    "ionSportsAccess": "https://scripps.com/press-releases/ion-readies-inaugural-pwhl-saturday-game-of-the-week-coverage-announces-2026-27-broadcast-talent/",
+    "pwhlYoutubeChannel": "https://www.youtube.com/@thepwhlofficial/streams"
   },
   "games": [
     {
@@ -77,9 +86,20 @@
             "CBC",
             "CBC Gem"
           ],
-          "source": "leagueSchedule",
-          "level": "exact league fixture broadcaster assignment; no direct CBC programme body recovered",
-          "programmeBegins": null
+          "source": "cbcSirensVancouver",
+          "level": "exact CBC Sports player listing and dated network schedule. CBC Gem retains league assignment.",
+          "programmeTimeEastern": "2027-01-02T19:00:00-05:00",
+          "programmeTimeVenue": "2027-01-02T16:00:00-08:00",
+          "programmeUtc": "2027-01-03T00:00:00Z",
+          "programmeId": "9.7467601",
+          "programmeIdNamespace": "CBC player content ID",
+          "scheduleEntryId": "19719e95-50a4-4be1-9f62-827226121feb",
+          "scheduleEntryIdNamespace": "CBC Sports broadcast schedule ID",
+          "scheduleSource": "cbcSportsSchedule",
+          "scheduleDataSource": "cbcSportsScheduleData",
+          "organizerCarriageSource": "leagueSchedule",
+          "accessLimit": "Future CBC Sports player page marked coming up. CBC Gem is a Canadian service and provides free programming. The standalone Gem asset, sign-in requirement for this exact player and playback remain unverified.",
+          "serviceAccessSource": "cbcGemAccess"
         },
         {
           "country": "CA",
@@ -90,19 +110,47 @@
           "source": "watchScope",
           "level": "exact game named in current Canadian eligible list",
           "package": "UNKNOWN",
-          "programmeBegins": null
+          "programmeBegins": null,
+          "accessLimit": "Exact league eligibility and scheduled match clock are listed for Canada. Exact YouTube card, PWHL player and playback remain unverified."
         },
         {
           "country": "US",
           "provider": "ION",
-          "source": "leagueSchedule",
-          "level": "exact league fixture broadcaster assignment; direct ION programme not inspected",
-          "programmeBegins": null
+          "source": "sirensBroadcastSchedule",
+          "level": "exact dated club broadcast timetable and league fixture broadcaster assignment. Direct ION game card held.",
+          "programmeTimeEastern": "2027-01-02T19:00:00-05:00",
+          "programmeTimeVenue": "2027-01-02T16:00:00-08:00",
+          "programmeUtc": "2027-01-03T00:00:00Z",
+          "organizerCarriageSource": "leagueSchedule",
+          "accessSource": "ionSportsAccess",
+          "findChannelSource": "ionChannelFinder",
+          "directGuideSource": "ionSchedule",
+          "accessLimit": "ION’s national US service publishes over-the-air, pay TV and free ad-supported distribution. Availability varies by service and location. Exact ION programme ID and playback remain unverified."
+        },
+        {
+          "territory": "US and worldwide outside Canada",
+          "providers": [
+            "PWHL YouTube",
+            "thePWHL.com"
+          ],
+          "source": "globalScope",
+          "channelSource": "pwhlYoutubeChannel",
+          "level": "Current regular-season rights announcement covers every game. Exact fixture programme URL and country playback held.",
+          "checkedMarkets": [
+            "US",
+            "GB",
+            "AU",
+            "BR",
+            "MX",
+            "ZA"
+          ],
+          "package": "League-announced free route"
         }
       ],
       "actualStartUtc": null,
       "playbackVerified": false,
-      "publicEventId": null
+      "publicEventId": null,
+      "viewingEvidenceRecheckedAt": "2026-12-29"
     },
     {
       "sourceGameId": "406",
