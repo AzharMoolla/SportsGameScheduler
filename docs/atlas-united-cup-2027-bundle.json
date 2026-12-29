@@ -74,7 +74,13 @@
     "itSuperTennis": "https://www.supertennis.tv/News/Eventi-internazionali/united-cup-2027-calendario-completo",
     "gbNamedFrance": "https://www.skysports.com/watch/tennis-on-sky",
     "ptSportTvGuide": "https://www.sporttv.pt/guia",
-    "ptSportTvMarket": "https://www.sporttv.pt/perguntas-frequentes"
+    "ptSportTvMarket": "https://www.sporttv.pt/perguntas-frequentes",
+    "caTsnDated": "https://www.tsn.ca/tennis/article/2027-united-cup-tennis-schedule/",
+    "gbSkyUnitedCupJan04": "https://www.skysports.com/watch/liveonsky/more/tennis/20270104",
+    "gbSkyUnitedCupJan07": "https://www.skysports.com/watch/liveonsky/more/tennis/20270107",
+    "gbSkyUnitedCupJan10": "https://www.skysports.com/watch/liveonsky/more/tennis/20270110",
+    "usDirectvDay1": "https://www.directv.com/guide/SPORT/2027-United-Cup-Tennis-Day-1-Group-Stage-CRO-v-KAZ-POL-v-SUI-160547b0-6dcf-371d-2837-375030519188",
+    "usDirectvDay2": "https://www.directv.com/guide/SPORT/2027-United-Cup-Tennis-Day-2-Group-Stage-USA-v-KAZ-FRA-v-GBR-CZE-v-GRE-9852cd0f-19f1-8ffd-a55e-1adac114176b"
   },
   "counts": {
     "timedTeamTies": 25,
@@ -776,10 +782,11 @@
     {
       "market": "CA",
       "directoryProvider": "TSN and RDS",
-      "evidenceState": "undated_organizer_directory_lead",
+      "evidenceState": "dated_tsn_edition_session_and_world_feed_programmes",
       "reviewedSources": [
         "broadcasters",
-        "caMirror"
+        "caMirror",
+        "caTsnDated"
       ],
       "localPlaybackVerified": false
     },
@@ -2662,5 +2669,823 @@
         }
       }
     ]
+  },
+  "northAmericaAndSkyProgrammeDelta": {
+    "observedOn": "2026-12-29",
+    "productionEligible": false,
+    "localPlaybackVerified": false,
+    "CA": {
+      "provider": "TSN",
+      "source": "caTsnDated",
+      "timezone": "America/Toronto",
+      "timeBasis": "The table gives unlabelled wall clocks. The Eastern Standard Time interpretation aligns all 20 timed group and Perth quarterfinal tie starts to a ten-minute lead over organizer clocks. Overnight times are on the following Canadian date.",
+      "tieCoverageWithDatedClock": 24,
+      "worldFeed": [
+        {
+          "rawLabel": "Day #1 (World Feed)",
+          "network": "TSN Premium",
+          "programmeLocal": "2026-12-31T20:30:00-05:00",
+          "programmeStartUtc": "2027-01-01T01:30:00Z",
+          "nativeProgrammeId": null
+        },
+        {
+          "rawLabel": "Day #2 (World Feed)",
+          "network": "TSN Premium",
+          "programmeLocal": "2027-01-01T18:00:00-05:00",
+          "programmeStartUtc": "2027-01-01T23:00:00Z",
+          "nativeProgrammeId": null
+        },
+        {
+          "rawLabel": "Day #3 (World Feed)",
+          "network": "TSN Premium",
+          "programmeLocal": "2027-01-02T18:00:00-05:00",
+          "programmeStartUtc": "2027-01-02T23:00:00Z",
+          "nativeProgrammeId": null
+        },
+        {
+          "rawLabel": "Day #4 (World Feed)",
+          "network": "TSN Premium",
+          "programmeLocal": "2027-01-03T18:00:00-05:00",
+          "programmeStartUtc": "2027-01-03T23:00:00Z",
+          "nativeProgrammeId": null
+        },
+        {
+          "rawLabel": "Day #5 (World Feed)",
+          "network": "TSN Premium",
+          "programmeLocal": "2027-01-04T18:00:00-05:00",
+          "programmeStartUtc": "2027-01-04T23:00:00Z",
+          "nativeProgrammeId": null
+        },
+        {
+          "rawLabel": "Day #6 (World Feed)",
+          "network": "TSN Premium",
+          "programmeLocal": "2027-01-05T18:00:00-05:00",
+          "programmeStartUtc": "2027-01-05T23:00:00Z",
+          "nativeProgrammeId": null
+        }
+      ],
+      "sessionProgrammes": [
+        {
+          "rawLabel": "Day #1 - Perth",
+          "network": "TSN Premium",
+          "programmeLocal": "2026-12-31T20:50:00-05:00",
+          "programmeStartUtc": "2027-01-01T01:50:00Z",
+          "nativeProgrammeId": null,
+          "namedOrBracketTieCoverage": [
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-01:perth:day",
+              "programmeLocal": "2026-12-31T20:50:00-05:00",
+              "programmeStartUtc": "2027-01-01T01:50:00Z",
+              "scheduledTieStartUtc": "2027-01-01T02:00:00Z"
+            },
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-01:perth:night",
+              "programmeLocal": "2027-01-01T03:50:00-05:00",
+              "programmeStartUtc": "2027-01-01T08:50:00Z",
+              "scheduledTieStartUtc": "2027-01-01T09:00:00Z"
+            }
+          ]
+        },
+        {
+          "rawLabel": "Day #2 - Sydney",
+          "network": "TSN Premium",
+          "programmeLocal": "2027-01-01T18:20:00-05:00",
+          "programmeStartUtc": "2027-01-01T23:20:00Z",
+          "nativeProgrammeId": null,
+          "namedOrBracketTieCoverage": [
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-02:sydney:day",
+              "programmeLocal": "2027-01-01T18:20:00-05:00",
+              "programmeStartUtc": "2027-01-01T23:20:00Z",
+              "scheduledTieStartUtc": "2027-01-01T23:30:00Z"
+            },
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-02:sydney:night",
+              "programmeLocal": "2027-01-02T01:20:00-05:00",
+              "programmeStartUtc": "2027-01-02T06:20:00Z",
+              "scheduledTieStartUtc": "2027-01-02T06:30:00Z"
+            }
+          ]
+        },
+        {
+          "rawLabel": "Day #2 - Perth",
+          "network": "TSN Premium",
+          "programmeLocal": "2027-01-01T20:50:00-05:00",
+          "programmeStartUtc": "2027-01-02T01:50:00Z",
+          "nativeProgrammeId": null,
+          "namedOrBracketTieCoverage": [
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-02:perth:day",
+              "programmeLocal": "2027-01-01T20:50:00-05:00",
+              "programmeStartUtc": "2027-01-02T01:50:00Z",
+              "scheduledTieStartUtc": "2027-01-02T02:00:00Z"
+            },
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-02:perth:night",
+              "programmeLocal": "2027-01-02T03:50:00-05:00",
+              "programmeStartUtc": "2027-01-02T08:50:00Z",
+              "scheduledTieStartUtc": "2027-01-02T09:00:00Z"
+            }
+          ]
+        },
+        {
+          "rawLabel": "Day #3 - Sydney",
+          "network": "TSN Premium",
+          "programmeLocal": "2027-01-02T18:20:00-05:00",
+          "programmeStartUtc": "2027-01-02T23:20:00Z",
+          "nativeProgrammeId": null,
+          "namedOrBracketTieCoverage": [
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-03:sydney:day",
+              "programmeLocal": "2027-01-02T18:20:00-05:00",
+              "programmeStartUtc": "2027-01-02T23:20:00Z",
+              "scheduledTieStartUtc": "2027-01-02T23:30:00Z"
+            },
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-03:sydney:night",
+              "programmeLocal": "2027-01-03T01:20:00-05:00",
+              "programmeStartUtc": "2027-01-03T06:20:00Z",
+              "scheduledTieStartUtc": "2027-01-03T06:30:00Z"
+            }
+          ]
+        },
+        {
+          "rawLabel": "Day #3 - Perth",
+          "network": "TSN Premium",
+          "programmeLocal": "2027-01-02T20:50:00-05:00",
+          "programmeStartUtc": "2027-01-03T01:50:00Z",
+          "nativeProgrammeId": null,
+          "namedOrBracketTieCoverage": [
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-03:perth:day",
+              "programmeLocal": "2027-01-02T20:50:00-05:00",
+              "programmeStartUtc": "2027-01-03T01:50:00Z",
+              "scheduledTieStartUtc": "2027-01-03T02:00:00Z"
+            },
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-03:perth:night",
+              "programmeLocal": "2027-01-03T03:50:00-05:00",
+              "programmeStartUtc": "2027-01-03T08:50:00Z",
+              "scheduledTieStartUtc": "2027-01-03T09:00:00Z"
+            }
+          ]
+        },
+        {
+          "rawLabel": "Day #4 - Sydney",
+          "network": "TSN Premium",
+          "programmeLocal": "2027-01-03T18:20:00-05:00",
+          "programmeStartUtc": "2027-01-03T23:20:00Z",
+          "nativeProgrammeId": null,
+          "namedOrBracketTieCoverage": [
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-04:sydney:day",
+              "programmeLocal": "2027-01-03T18:20:00-05:00",
+              "programmeStartUtc": "2027-01-03T23:20:00Z",
+              "scheduledTieStartUtc": "2027-01-03T23:30:00Z"
+            },
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-04:sydney:night",
+              "programmeLocal": "2027-01-04T01:20:00-05:00",
+              "programmeStartUtc": "2027-01-04T06:20:00Z",
+              "scheduledTieStartUtc": "2027-01-04T06:30:00Z"
+            }
+          ]
+        },
+        {
+          "rawLabel": "Day #4 - Perth",
+          "network": "TSN Premium",
+          "programmeLocal": "2027-01-03T20:50:00-05:00",
+          "programmeStartUtc": "2027-01-04T01:50:00Z",
+          "nativeProgrammeId": null,
+          "namedOrBracketTieCoverage": [
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-04:perth:day",
+              "programmeLocal": "2027-01-03T20:50:00-05:00",
+              "programmeStartUtc": "2027-01-04T01:50:00Z",
+              "scheduledTieStartUtc": "2027-01-04T02:00:00Z"
+            },
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-04:perth:night",
+              "programmeLocal": "2027-01-04T03:50:00-05:00",
+              "programmeStartUtc": "2027-01-04T08:50:00Z",
+              "scheduledTieStartUtc": "2027-01-04T09:00:00Z"
+            }
+          ]
+        },
+        {
+          "rawLabel": "Day #5 - Sydney",
+          "network": "TSN Premium",
+          "programmeLocal": "2027-01-04T18:20:00-05:00",
+          "programmeStartUtc": "2027-01-04T23:20:00Z",
+          "nativeProgrammeId": null,
+          "namedOrBracketTieCoverage": [
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-05:sydney:day",
+              "programmeLocal": "2027-01-04T18:20:00-05:00",
+              "programmeStartUtc": "2027-01-04T23:20:00Z",
+              "scheduledTieStartUtc": "2027-01-04T23:30:00Z"
+            },
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-05:sydney:night",
+              "programmeLocal": "2027-01-05T01:20:00-05:00",
+              "programmeStartUtc": "2027-01-05T06:20:00Z",
+              "scheduledTieStartUtc": "2027-01-05T06:30:00Z"
+            }
+          ]
+        },
+        {
+          "rawLabel": "Day #5 - Perth",
+          "network": "TSN Premium",
+          "programmeLocal": "2027-01-04T20:50:00-05:00",
+          "programmeStartUtc": "2027-01-05T01:50:00Z",
+          "nativeProgrammeId": null,
+          "namedOrBracketTieCoverage": [
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-05:perth:day",
+              "programmeLocal": "2027-01-04T20:50:00-05:00",
+              "programmeStartUtc": "2027-01-05T01:50:00Z",
+              "scheduledTieStartUtc": "2027-01-05T02:00:00Z"
+            }
+          ]
+        },
+        {
+          "rawLabel": "Day #6 - Sydney",
+          "network": "TSN Premium",
+          "programmeLocal": "2027-01-05T18:20:00-05:00",
+          "programmeStartUtc": "2027-01-05T23:20:00Z",
+          "nativeProgrammeId": null,
+          "namedOrBracketTieCoverage": [
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-06:sydney:day",
+              "programmeLocal": "2027-01-05T18:20:00-05:00",
+              "programmeStartUtc": "2027-01-05T23:20:00Z",
+              "scheduledTieStartUtc": "2027-01-05T23:30:00Z"
+            }
+          ]
+        },
+        {
+          "rawLabel": "Day #6 - Perth (Quarterfinals)",
+          "network": "TSN Premium",
+          "programmeLocal": "2027-01-05T20:50:00-05:00",
+          "programmeStartUtc": "2027-01-06T01:50:00Z",
+          "nativeProgrammeId": null,
+          "namedOrBracketTieCoverage": [
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-06:perth:day",
+              "programmeLocal": "2027-01-05T20:50:00-05:00",
+              "programmeStartUtc": "2027-01-06T01:50:00Z",
+              "scheduledTieStartUtc": "2027-01-06T02:00:00Z"
+            },
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-06:perth:night",
+              "programmeLocal": "2027-01-06T03:50:00-05:00",
+              "programmeStartUtc": "2027-01-06T08:50:00Z",
+              "scheduledTieStartUtc": "2027-01-06T09:00:00Z"
+            }
+          ]
+        },
+        {
+          "rawLabel": "Quarterfinals",
+          "network": "TSN5",
+          "programmeLocal": "2027-01-07T01:00:00-05:00",
+          "programmeStartUtc": "2027-01-07T06:00:00Z",
+          "nativeProgrammeId": null,
+          "namedOrBracketTieCoverage": [
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-07:sydney:night",
+              "programmeLocal": "2027-01-07T01:00:00-05:00",
+              "programmeStartUtc": "2027-01-07T06:00:00Z",
+              "scheduledTieStartUtc": "2027-01-07T06:30:00Z"
+            }
+          ]
+        },
+        {
+          "rawLabel": "Quarterfinals",
+          "network": "TSN5",
+          "programmeLocal": "2027-01-08T01:00:00-05:00",
+          "programmeStartUtc": "2027-01-08T06:00:00Z",
+          "nativeProgrammeId": null,
+          "namedOrBracketTieCoverage": [
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-08:sydney:night",
+              "programmeLocal": "2027-01-08T01:00:00-05:00",
+              "programmeStartUtc": "2027-01-08T06:00:00Z",
+              "scheduledTieStartUtc": "2027-01-08T06:30:00Z"
+            }
+          ]
+        },
+        {
+          "rawLabel": "Semifinals",
+          "network": "TSN3",
+          "programmeLocal": "2027-01-08T18:00:00-05:00",
+          "programmeStartUtc": "2027-01-08T23:00:00Z",
+          "nativeProgrammeId": null,
+          "namedOrBracketTieCoverage": [
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-09:sydney:day",
+              "programmeLocal": "2027-01-08T18:00:00-05:00",
+              "programmeStartUtc": "2027-01-08T23:00:00Z",
+              "scheduledTieStartUtc": "2027-01-08T23:30:00Z"
+            },
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-09:sydney:night",
+              "programmeLocal": null,
+              "programmeStartUtc": null,
+              "scheduledTieStartUtc": "2027-01-09T06:30:00Z"
+            }
+          ]
+        },
+        {
+          "rawLabel": "Final",
+          "network": "TSN3",
+          "programmeLocal": "2027-01-10T01:00:00-05:00",
+          "programmeStartUtc": "2027-01-10T06:00:00Z",
+          "nativeProgrammeId": null,
+          "namedOrBracketTieCoverage": [
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-10:sydney:night",
+              "programmeLocal": "2027-01-10T01:00:00-05:00",
+              "programmeStartUtc": "2027-01-10T06:00:00Z",
+              "scheduledTieStartUtc": "2027-01-10T06:30:00Z"
+            }
+          ]
+        }
+      ],
+      "notes": "The second semifinal shares a named TSN3 row and has no separate broadcaster clock. RDS retains organiser directory evidence. Exact entitlements, playback and replay windows are open."
+    },
+    "GB": {
+      "provider": "Sky Sports",
+      "timezone": "Europe/London",
+      "namedChannelAppointments": [
+        {
+          "rawLabel": "United Cup Tennis: Croatia v Kazakhstan",
+          "channel": "Sky Sports+",
+          "localFrom": "2027-01-01T01:30:00+00:00",
+          "programmeStartUtc": "2027-01-01T01:30:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-01:perth:day",
+          "scheduledTieStartUtc": "2027-01-01T02:00:00Z",
+          "offsetFromTieMinutes": -30,
+          "startScope": "at_or_before_scheduled_tie_start"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Croatia v Kazakhstan",
+          "channel": "Sky Sports Tennis",
+          "localFrom": "2027-01-01T01:30:00+00:00",
+          "programmeStartUtc": "2027-01-01T01:30:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-01:perth:day",
+          "scheduledTieStartUtc": "2027-01-01T02:00:00Z",
+          "offsetFromTieMinutes": -30,
+          "startScope": "at_or_before_scheduled_tie_start"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Croatia v Kazakhstan",
+          "channel": "Sky Sports Main Event",
+          "localFrom": "2027-01-01T05:30:00+00:00",
+          "programmeStartUtc": "2027-01-01T05:30:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-01:perth:day",
+          "scheduledTieStartUtc": "2027-01-01T02:00:00Z",
+          "offsetFromTieMinutes": 210,
+          "startScope": "after_scheduled_tie_start_live_continuity_unverified"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Poland v Switzerland",
+          "channel": "Sky Sports Main Event",
+          "localFrom": "2027-01-01T09:00:00+00:00",
+          "programmeStartUtc": "2027-01-01T09:00:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-01:perth:night",
+          "scheduledTieStartUtc": "2027-01-01T09:00:00Z",
+          "offsetFromTieMinutes": 0,
+          "startScope": "at_or_before_scheduled_tie_start"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Poland v Switzerland",
+          "channel": "Sky Sports Tennis",
+          "localFrom": "2027-01-01T09:00:00+00:00",
+          "programmeStartUtc": "2027-01-01T09:00:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-01:perth:night",
+          "scheduledTieStartUtc": "2027-01-01T09:00:00Z",
+          "offsetFromTieMinutes": 0,
+          "startScope": "at_or_before_scheduled_tie_start"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Italy v Denmark",
+          "channel": "Sky Sports+",
+          "localFrom": "2027-01-02T02:00:00+00:00",
+          "programmeStartUtc": "2027-01-02T02:00:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-02:perth:day",
+          "scheduledTieStartUtc": "2027-01-02T02:00:00Z",
+          "offsetFromTieMinutes": 0,
+          "startScope": "at_or_before_scheduled_tie_start"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Italy v Denmark",
+          "channel": "Sky Sports Main Event",
+          "localFrom": "2027-01-02T05:00:00+00:00",
+          "programmeStartUtc": "2027-01-02T05:00:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-02:perth:day",
+          "scheduledTieStartUtc": "2027-01-02T02:00:00Z",
+          "offsetFromTieMinutes": 180,
+          "startScope": "after_scheduled_tie_start_live_continuity_unverified"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Italy v Denmark",
+          "channel": "Sky Sports Tennis",
+          "localFrom": "2027-01-02T05:00:00+00:00",
+          "programmeStartUtc": "2027-01-02T05:00:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-02:perth:day",
+          "scheduledTieStartUtc": "2027-01-02T02:00:00Z",
+          "offsetFromTieMinutes": 180,
+          "startScope": "after_scheduled_tie_start_live_continuity_unverified"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Czechia v Greece",
+          "channel": "Sky Sports Main Event",
+          "localFrom": "2027-01-02T06:30:00+00:00",
+          "programmeStartUtc": "2027-01-02T06:30:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-02:sydney:night",
+          "scheduledTieStartUtc": "2027-01-02T06:30:00Z",
+          "offsetFromTieMinutes": 0,
+          "startScope": "at_or_before_scheduled_tie_start"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Czechia v Greece",
+          "channel": "Sky Sports+",
+          "localFrom": "2027-01-02T06:30:00+00:00",
+          "programmeStartUtc": "2027-01-02T06:30:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-02:sydney:night",
+          "scheduledTieStartUtc": "2027-01-02T06:30:00Z",
+          "offsetFromTieMinutes": 0,
+          "startScope": "at_or_before_scheduled_tie_start"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Czechia v Greece",
+          "channel": "Sky Sports Tennis",
+          "localFrom": "2027-01-02T06:30:00+00:00",
+          "programmeStartUtc": "2027-01-02T06:30:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-02:sydney:night",
+          "scheduledTieStartUtc": "2027-01-02T06:30:00Z",
+          "offsetFromTieMinutes": 0,
+          "startScope": "at_or_before_scheduled_tie_start"
+        },
+        {
+          "rawLabel": "United Cup Tennis: USA v Kazakhstan",
+          "channel": "Sky Sports+",
+          "localFrom": "2027-01-02T09:00:00+00:00",
+          "programmeStartUtc": "2027-01-02T09:00:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-02:perth:night",
+          "scheduledTieStartUtc": "2027-01-02T09:00:00Z",
+          "offsetFromTieMinutes": 0,
+          "startScope": "at_or_before_scheduled_tie_start"
+        },
+        {
+          "rawLabel": "United Cup Tennis: USA v Kazakhstan",
+          "channel": "Sky Sports Tennis",
+          "localFrom": "2027-01-02T12:00:00+00:00",
+          "programmeStartUtc": "2027-01-02T12:00:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-02:perth:night",
+          "scheduledTieStartUtc": "2027-01-02T09:00:00Z",
+          "offsetFromTieMinutes": 180,
+          "startScope": "after_scheduled_tie_start_live_continuity_unverified"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Belgium v Argentina",
+          "channel": "Sky Sports Tennis",
+          "localFrom": "2027-01-02T23:00:00+00:00",
+          "programmeStartUtc": "2027-01-02T23:00:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-03:sydney:day",
+          "scheduledTieStartUtc": "2027-01-02T23:30:00Z",
+          "offsetFromTieMinutes": -30,
+          "startScope": "at_or_before_scheduled_tie_start"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Belgium v Argentina",
+          "channel": "Sky Sports Main Event",
+          "localFrom": "2027-01-03T00:45:00+00:00",
+          "programmeStartUtc": "2027-01-03T00:45:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-03:sydney:day",
+          "scheduledTieStartUtc": "2027-01-02T23:30:00Z",
+          "offsetFromTieMinutes": 75,
+          "startScope": "after_scheduled_tie_start_live_continuity_unverified"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Germany v Switzerland",
+          "channel": "Sky Sports+",
+          "localFrom": "2027-01-03T00:45:00+00:00",
+          "programmeStartUtc": "2027-01-03T00:45:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-03:perth:day",
+          "scheduledTieStartUtc": "2027-01-03T02:00:00Z",
+          "offsetFromTieMinutes": -75,
+          "startScope": "at_or_before_scheduled_tie_start"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Germany v Switzerland",
+          "channel": "Sky Sports Main Event",
+          "localFrom": "2027-01-03T05:00:00+00:00",
+          "programmeStartUtc": "2027-01-03T05:00:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-03:perth:day",
+          "scheduledTieStartUtc": "2027-01-03T02:00:00Z",
+          "offsetFromTieMinutes": 180,
+          "startScope": "after_scheduled_tie_start_live_continuity_unverified"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Germany v Switzerland",
+          "channel": "Sky Sports Tennis",
+          "localFrom": "2027-01-03T05:00:00+00:00",
+          "programmeStartUtc": "2027-01-03T05:00:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-03:perth:day",
+          "scheduledTieStartUtc": "2027-01-03T02:00:00Z",
+          "offsetFromTieMinutes": 180,
+          "startScope": "after_scheduled_tie_start_live_continuity_unverified"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Australia v Great Britain",
+          "channel": "Sky Sports Main Event",
+          "localFrom": "2027-01-03T06:30:00+00:00",
+          "programmeStartUtc": "2027-01-03T06:30:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-03:sydney:night",
+          "scheduledTieStartUtc": "2027-01-03T06:30:00Z",
+          "offsetFromTieMinutes": 0,
+          "startScope": "at_or_before_scheduled_tie_start"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Australia v Great Britain",
+          "channel": "Sky Sports Tennis",
+          "localFrom": "2027-01-03T06:30:00+00:00",
+          "programmeStartUtc": "2027-01-03T06:30:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-03:sydney:night",
+          "scheduledTieStartUtc": "2027-01-03T06:30:00Z",
+          "offsetFromTieMinutes": 0,
+          "startScope": "at_or_before_scheduled_tie_start"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Canada v Italy",
+          "channel": "Sky Sports+",
+          "localFrom": "2027-01-03T12:00:00+00:00",
+          "programmeStartUtc": "2027-01-03T12:00:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-03:perth:night",
+          "scheduledTieStartUtc": "2027-01-03T09:00:00Z",
+          "offsetFromTieMinutes": 180,
+          "startScope": "after_scheduled_tie_start_live_continuity_unverified"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Canada v Italy",
+          "channel": "Sky Sports Tennis",
+          "localFrom": "2027-01-03T12:00:00+00:00",
+          "programmeStartUtc": "2027-01-03T12:00:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-03:perth:night",
+          "scheduledTieStartUtc": "2027-01-03T09:00:00Z",
+          "offsetFromTieMinutes": 180,
+          "startScope": "after_scheduled_tie_start_live_continuity_unverified"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Czechia v Hungary",
+          "channel": "Sky Sports Tennis",
+          "localFrom": "2027-01-03T23:00:00+00:00",
+          "programmeStartUtc": "2027-01-03T23:00:00Z",
+          "source": "gbNamedFrance",
+          "tieKey": "tennis:united-cup:2027:2027-01-04:sydney:day",
+          "scheduledTieStartUtc": "2027-01-03T23:30:00Z",
+          "offsetFromTieMinutes": -30,
+          "startScope": "at_or_before_scheduled_tie_start"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Czechia v Hungary",
+          "channel": "Sky Sports+",
+          "localFrom": "2027-01-04T00:00:00+00:00",
+          "programmeStartUtc": "2027-01-04T00:00:00Z",
+          "source": "gbSkyUnitedCupJan04",
+          "tieKey": "tennis:united-cup:2027:2027-01-04:sydney:day",
+          "scheduledTieStartUtc": "2027-01-03T23:30:00Z",
+          "offsetFromTieMinutes": 30,
+          "startScope": "after_scheduled_tie_start_live_continuity_unverified"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Poland v Germany",
+          "channel": "Sky Sports Main Event",
+          "localFrom": "2027-01-04T05:00:00+00:00",
+          "programmeStartUtc": "2027-01-04T05:00:00Z",
+          "source": "gbSkyUnitedCupJan04",
+          "tieKey": "tennis:united-cup:2027:2027-01-04:perth:day",
+          "scheduledTieStartUtc": "2027-01-04T02:00:00Z",
+          "offsetFromTieMinutes": 180,
+          "startScope": "after_scheduled_tie_start_live_continuity_unverified"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Poland v Germany",
+          "channel": "Sky Sports Tennis",
+          "localFrom": "2027-01-04T05:00:00+00:00",
+          "programmeStartUtc": "2027-01-04T05:00:00Z",
+          "source": "gbSkyUnitedCupJan04",
+          "tieKey": "tennis:united-cup:2027:2027-01-04:perth:day",
+          "scheduledTieStartUtc": "2027-01-04T02:00:00Z",
+          "offsetFromTieMinutes": 180,
+          "startScope": "after_scheduled_tie_start_live_continuity_unverified"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Spain v Argentina",
+          "channel": "Sky Sports Tennis",
+          "localFrom": "2027-01-04T06:30:00+00:00",
+          "programmeStartUtc": "2027-01-04T06:30:00Z",
+          "source": "gbSkyUnitedCupJan04",
+          "tieKey": "tennis:united-cup:2027:2027-01-04:sydney:night",
+          "scheduledTieStartUtc": "2027-01-04T06:30:00Z",
+          "offsetFromTieMinutes": 0,
+          "startScope": "at_or_before_scheduled_tie_start"
+        },
+        {
+          "rawLabel": "United Cup Tennis: USA v Croatia",
+          "channel": "Sky Sports Tennis",
+          "localFrom": "2027-01-04T12:00:00+00:00",
+          "programmeStartUtc": "2027-01-04T12:00:00Z",
+          "source": "gbSkyUnitedCupJan04",
+          "tieKey": "tennis:united-cup:2027:2027-01-04:perth:night",
+          "scheduledTieStartUtc": "2027-01-04T09:00:00Z",
+          "offsetFromTieMinutes": 180,
+          "startScope": "after_scheduled_tie_start_live_continuity_unverified"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Greece v Hungary",
+          "channel": "Sky Sports Tennis",
+          "localFrom": "2027-01-04T23:00:00+00:00",
+          "programmeStartUtc": "2027-01-04T23:00:00Z",
+          "source": "gbSkyUnitedCupJan04",
+          "tieKey": "tennis:united-cup:2027:2027-01-05:sydney:day",
+          "scheduledTieStartUtc": "2027-01-04T23:30:00Z",
+          "offsetFromTieMinutes": -30,
+          "startScope": "at_or_before_scheduled_tie_start"
+        },
+        {
+          "rawLabel": "United Cup Tennis: Belgium v Spain",
+          "channel": "Sky Sports Tennis",
+          "localFrom": "2027-01-05T23:00:00+00:00",
+          "programmeStartUtc": "2027-01-05T23:00:00Z",
+          "source": "gbSkyUnitedCupJan04",
+          "tieKey": "tennis:united-cup:2027:2027-01-06:sydney:day",
+          "scheduledTieStartUtc": "2027-01-05T23:30:00Z",
+          "offsetFromTieMinutes": -30,
+          "startScope": "at_or_before_scheduled_tie_start"
+        }
+      ],
+      "additionalEditionChannelAppointments": [
+        {
+          "rawLabel": "United Cup Tennis",
+          "channel": "Sky Sports+",
+          "localFrom": "2027-01-05T03:00:00+00:00",
+          "programmeStartUtc": "2027-01-05T03:00:00Z",
+          "source": "gbSkyUnitedCupJan04"
+        },
+        {
+          "rawLabel": "United Cup Tennis",
+          "channel": "Sky Sports Main Event",
+          "localFrom": "2027-01-05T05:00:00+00:00",
+          "programmeStartUtc": "2027-01-05T05:00:00Z",
+          "source": "gbSkyUnitedCupJan04"
+        },
+        {
+          "rawLabel": "United Cup Tennis",
+          "channel": "Sky Sports Tennis",
+          "localFrom": "2027-01-05T05:00:00+00:00",
+          "programmeStartUtc": "2027-01-05T05:00:00Z",
+          "source": "gbSkyUnitedCupJan04"
+        },
+        {
+          "rawLabel": "United Cup Tennis",
+          "channel": "Sky Sports Tennis",
+          "localFrom": "2027-01-06T02:00:00+00:00",
+          "programmeStartUtc": "2027-01-06T02:00:00Z",
+          "source": "gbSkyUnitedCupJan04"
+        },
+        {
+          "rawLabel": "United Cup Tennis",
+          "channel": "Sky Sports Tennis",
+          "localFrom": "2027-01-07T06:00:00+00:00",
+          "programmeStartUtc": "2027-01-07T06:00:00Z",
+          "source": "gbSkyUnitedCupJan07"
+        },
+        {
+          "rawLabel": "United Cup Tennis",
+          "channel": "Sky Sports Main Event",
+          "localFrom": "2027-01-08T06:30:00+00:00",
+          "programmeStartUtc": "2027-01-08T06:30:00Z",
+          "source": "gbSkyUnitedCupJan07"
+        },
+        {
+          "rawLabel": "United Cup Tennis",
+          "channel": "Sky Sports Tennis",
+          "localFrom": "2027-01-08T06:30:00+00:00",
+          "programmeStartUtc": "2027-01-08T06:30:00Z",
+          "source": "gbSkyUnitedCupJan07"
+        },
+        {
+          "rawLabel": "United Cup Tennis",
+          "channel": "Sky Sports Main Event",
+          "localFrom": "2027-01-08T23:00:00+00:00",
+          "programmeStartUtc": "2027-01-08T23:00:00Z",
+          "source": "gbSkyUnitedCupJan07"
+        },
+        {
+          "rawLabel": "United Cup Tennis",
+          "channel": "Sky Sports Tennis",
+          "localFrom": "2027-01-08T23:00:00+00:00",
+          "programmeStartUtc": "2027-01-08T23:00:00Z",
+          "source": "gbSkyUnitedCupJan07"
+        },
+        {
+          "rawLabel": "United Cup Tennis",
+          "channel": "Sky Sports Main Event",
+          "localFrom": "2027-01-09T06:00:00+00:00",
+          "programmeStartUtc": "2027-01-09T06:00:00Z",
+          "source": "gbSkyUnitedCupJan07"
+        },
+        {
+          "rawLabel": "United Cup Tennis",
+          "channel": "Sky Sports Tennis",
+          "localFrom": "2027-01-09T06:00:00+00:00",
+          "programmeStartUtc": "2027-01-09T06:00:00Z",
+          "source": "gbSkyUnitedCupJan07"
+        },
+        {
+          "rawLabel": "United Cup Tennis",
+          "channel": "Sky Sports Tennis",
+          "localFrom": "2027-01-10T06:00:00+00:00",
+          "programmeStartUtc": "2027-01-10T06:00:00Z",
+          "source": "gbSkyUnitedCupJan07"
+        }
+      ],
+      "note": "Generic appointments leave the court, session and tie open. Named appointments after a tie start can be channel joins or delayed coverage. The previously recorded named France–Great Britain and generic venue rows retain their original scope."
+    },
+    "US": {
+      "provider": "DIRECTV via Tennis Channel",
+      "delayedProgrammes": [
+        {
+          "source": "usDirectvDay1",
+          "rawLabel": "Day 1 Group Stage CRO v. KAZ & POL v. SUI",
+          "network": "Tennis Channel",
+          "providerProgrammeId": "EP067188410028",
+          "programmeStartUtc": "2027-01-01T15:00:00Z",
+          "programmeEndUtc": "2027-01-01T23:00:00Z",
+          "viewingScope": "Delayed-window compilation. Airing starts after scheduled starts of all named ties.",
+          "namedTies": [
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-01:perth:day",
+              "scheduledTieStartUtc": "2027-01-01T02:00:00Z"
+            },
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-01:perth:night",
+              "scheduledTieStartUtc": "2027-01-01T09:00:00Z"
+            }
+          ]
+        },
+        {
+          "source": "usDirectvDay2",
+          "rawLabel": "Day 2 Group Stage USA v. KAZ, FRA v. GBR & CZE v. GRE",
+          "network": "Tennis Channel",
+          "providerProgrammeId": "EP067188410030",
+          "programmeStartUtc": "2027-01-02T15:00:00Z",
+          "programmeEndUtc": "2027-01-02T23:00:00Z",
+          "viewingScope": "Delayed-window compilation. Airing starts after scheduled starts of all named ties.",
+          "namedTies": [
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-02:perth:night",
+              "scheduledTieStartUtc": "2027-01-02T09:00:00Z"
+            },
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-02:sydney:day",
+              "scheduledTieStartUtc": "2027-01-01T23:30:00Z"
+            },
+            {
+              "tieKey": "tennis:united-cup:2027:2027-01-02:sydney:night",
+              "scheduledTieStartUtc": "2027-01-02T06:30:00Z"
+            }
+          ]
+        }
+      ],
+      "note": "The two delayed airings are separate from the existing exact Prime Video listing for Poland–Switzerland. No new exact live tie card is claimed."
+    },
+    "NG": {
+      "note": "The existing SuperSport country-guide evidence covers the edition days. No new fixture-specific programme is claimed."
+    }
   }
 }

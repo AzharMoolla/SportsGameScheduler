@@ -3,7 +3,7 @@
   "scopeVersion": "wiki-v1",
   "sourceRevision": "1392518512",
   "stage": "research_child_scope_mapping",
-  "reviewedAt": "2026-12-27",
+  "reviewedAt": "2026-12-29",
   "publicGitPublicationEligible": true,
   "productionEligible": false,
   "importEligible": false,
@@ -43,7 +43,7 @@
     "athletics_layout_format": 1,
     "wca_event_format": 11,
     "family_context_closure": 96,
-    "bounded_context_closure": 42,
+    "bounded_context_closure": 45,
     "contextual_scope_closure": 15,
     "historical_or_editorial_context": 36,
     "athletics_distance_format": 2,
@@ -1604,7 +1604,14 @@
     "teleboard-equipment-3": "https://www.alpinecarving.com/board_models.html",
     "toccer-creator-2024": "https://tangled.org/ronbronson.com/dev-site/blob/main/projects/toccer.html",
     "toccer-creator-credit": "https://speakerdeck.com/ronbronson/the-shotgun-marriage-integrating-a-web-team-to-your-marketing-department",
-    "toccer-2005-post": "https://forums.operationsports.com/fofc/archive/index.php/t-40995.html"
+    "toccer-2005-post": "https://forums.operationsports.com/fofc/archive/index.php/t-40995.html",
+    "canadian-144-1": "https://sthonoredeshenley.com/upload/sthonoredeshenley/editor/asset/2008/info%20shenley%20novembre%202011.pdf#page=1",
+    "canadian-144-2": "https://www.fmjd.org/downloads/variants/Checkers_families_and_rules_28-9-2018.pdf",
+    "pacu-itiak-1": "https://repositori.kemendikdasmen.go.id/21322/1/Album%20Penetapan%20WBTB%202020.pdf#page=38",
+    "pacu-itiak-2": "https://infosumbar.net/wisata/inilah-dia-flying-duck-alias-pacu-itiak/",
+    "pacu-itiak-3": "https://www.bacalahnews.com/berita/42708/pemko-payakumbuh-dorong-wisata-budaya-melalui-event-saku-taba-aua-kuniang",
+    "atlanta-unicycle-polo-1": "https://www.legacy.atlantajugglers.org/2003/2003%20article.htm",
+    "atlanta-unicycle-polo-2": "https://unicycling.org/rulebook/team-sports/"
   },
   "records": [
     {
@@ -24083,6 +24090,61 @@
         "toccer-2005-post"
       ],
       "scopeBasis": "The creator records Toccer and the tennis polo label for an experimental camp game. A 2005 contemporaneous discussion gives the gathering and name vote. It only proposes a later event, and the creator reported in 2024 that no collegiate match had taken place. Preserve this as game context; independently verified scored competition remains open.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-a0833dc73533a78e",
+      "label": "Canadian",
+      "firstReviewBatch": "WIKI-I094",
+      "firstReviewDecision": "format_candidate",
+      "occurrences": [
+        "WIKI-OCC-2146"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "canadian-144",
+      "variant": "Canadian 144-square draughts",
+      "sourceRefs": [
+        "canadian-144-1",
+        "canadian-144-2"
+      ],
+      "scopeBasis": "The fourth annual Beauce/Amiante championship in October 2011 included Canadian 144-square and international 100-square competitions. The municipal bulletin does not split medals by ruleset. Retain the Canadian rules context in the draughts family and leave a current schedule open.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-c3cbaaccdd44f9e3",
+      "label": "Flying duck race",
+      "firstReviewBatch": "WIKI-I011",
+      "firstReviewDecision": "context_candidate",
+      "occurrences": [
+        "WIKI-OCC-0224"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "pacu-itiak",
+      "variant": "Pacu Itiak in West Sumatra",
+      "sourceRefs": [
+        "pacu-itiak-1",
+        "pacu-itiak-2",
+        "pacu-itiak-3"
+      ],
+      "scopeBasis": "National heritage documentation identifies Pacu Itiak as a regional cultural competition. Contemporary reporting names the 2012 Tanjuang Haro series stop. The 2026 cultural presentation has no official competition results. Keep a historical and cultural record.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-9761e9acdb4cbea9",
+      "label": "Unicycle polo",
+      "firstReviewBatch": "WIKI-I070",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-1669"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "atlanta-unicycle-polo",
+      "variant": "Atlanta unicycle polo",
+      "sourceRefs": [
+        "atlanta-unicycle-polo-1",
+        "atlanta-unicycle-polo-2"
+      ],
+      "scopeBasis": "Atlanta Jugglers reports a physical four-a-side game at its February 2, 2003 festival. The format uses a lightweight ball, croquet mallets and street hockey goals. The score and current sanction remain open. Retain the local unicycle game context.",
       "canonicalId": null
     }
   ]

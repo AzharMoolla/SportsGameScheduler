@@ -1,6 +1,6 @@
 # Floorball research dossier
 
-Reviewed 27 December 2026. Candidate `WIKI-5fe4cefad980fa90` [WIKI review](data/atlas-wiki-i036-first-review.json)
+Reviewed 29 December 2026. Candidate `WIKI-5fe4cefad980fa90` [WIKI review](data/atlas-wiki-i036-first-review.json)
 and archive `SP-0044`. Competition sample: 2026 Men's World Floorball
 Championships in Tampere, Finland, an edition separate from the Chengdu World Games.
 
@@ -45,4 +45,9 @@ The 2026 final has separate Finnish Yle and Swedish SVT listings. Yle’s publis
 
 ## Upcoming Finnish F-liiga fixtures
 
-[Six league match centres and Ruutu programmes](atlas-fliiga-new-year-2026-27-bundle.json) cover December 29 through January 3. Men’s and women’s fixtures stay distinct. Keep the competition clock, Ruutu’s programme start and the earlier point at which the provider says the page is available. F-liiga TV has a separate overseas destination with country entitlement open.
+[Six league match centres and Ruutu programmes](atlas-fliiga-new-year-2026-27-bundle.json) cover December 29 through January 3. Men’s and women’s fixtures stay distinct. Keep the competition clock, Ruutu’s programme start and the earlier point at which the provider says the page is available. The Finnish federation names Ruutu for both divisions. Ruutu documents EU travel access for Finland residents who verify residence with a Finnish payment card. F-liiga TV lists both divisions and makes league-match subscriptions available outside Finland. Exact overseas cards, country exceptions and playback remain open. [Finnish federation guide](https://salibandy.fi/info-2/lahetykset/lahetysten-abc/) · [Ruutu travel policy](https://asiakastuki.ruutu.fi/article/157-katselu-ulkomailla) · [F-liiga TV provider listing](https://play.google.com/store/apps/details?hl=fi&id=com.fliigatv.mobile)
+
+## January fixtures in Sweden and Switzerland
+
+- **SE · Svenska Superligan men, January 3**. Pixbo IBK–Linköping IBK is scheduled at 20:00 CET (19:00 UTC) at Scandinavium in Göteborg. The Gothia Cup opening ceremony starts at 19:30 CET. The Swedish federation’s Innebandy Play lists the exact SSL match and a planned 19:50 CET programme (18:50 UTC). In-market playback and access outside Sweden remain open. [Venue programme](https://gotevent.se/en/events/opening-ceremony-of-gothia-cup-innebandy/) · [Club fixture](https://linkopinginnebandy.se/matcher) · [Innebandy Play match](https://play.innebandy.se/pixboibk-herr/games/g/pzrkfsjk) · [Provider schedule](https://play.innebandy.se/ssl/games/event/ssl-svenska-superligan-herrar-sibf-5fb69543-95b2-4b61-985b-92b5e3534197)
+- **CH · Nationalliga B men, January 16**. Ad Astra Obwalden–Unihockey Basel Regio is scheduled at 18:00 CET (17:00 UTC) in Dreifachhalle, Sarnen. Swiss Sport TV lists a free exact web stream with a 17:50 CET start (16:50 UTC) in its programme metadata. Playback, viewing outside Switzerland and linear carriage remain open. [League schedule hosted by Ticino Unihockey](https://www.ticinounihockey.ch/site/vendor/suhv/demo.php?c=league&gid=1&lid=112) · [Swiss Sport TV programme](https://swiss-sport.tv/video/f7622e27-04a4-4b06-b155-d2183dcd580f) · [Free livestream listing](https://swiss-sport.tv/sport/floorball)

@@ -903,5 +903,376 @@
     ],
     "limits": "December 30 and 31 sit beyond this provider window. Use the published IIHF schedule for later group games until public canonical IDs can be independently matched.",
     "checkedApproxUtc": "2026-12-28T13:00Z"
+  },
+  "playoffViewingEvidence": {
+    "observedOn": "2026-12-29",
+    "productionEligible": false,
+    "playbackVerified": false,
+    "competitionSchedule": "schedule",
+    "competitionCrossCheck": "playoffIihfSchedule",
+    "clockBasis": {
+      "competition": "Published Alberta time UTC−06:00",
+      "broadcast": "Eastern Standard Time UTC−05:00",
+      "dateKey": "Venue-local competition day. Evening play can roll over on the UTC calendar."
+    },
+    "identifierBasis": "gameNumber and hostGameSummaryId identify Hockey Canada bracket slots. DIRECTV programmeId identifies the carrier episode. These are separate from any canonical fixture ID.",
+    "bracketRule": "Hockey Canada reserves QF4 and SF2 for Canada if it qualifies. Team pairings are pending. Gold and bronze bracket positions follow the two numbered semifinals.",
+    "sources": {
+      "caTsnPlayoffSchedule": "https://www.tsn.ca/hockey-canada/article/canadian-hockey-on-tsn-national-broadcast-schedule-2/",
+      "playoffIihfSchedule": "https://www.iihf.com/tournaments/2027/iihf-world-junior-championship-2027/games",
+      "caRdsEditionContext": "https://www.bellmedia.ca/advertising-sales/opportunities/iihf-world-junior-championship/",
+      "caTsnWatch": "https://www.tsn.ca/live/schedule"
+    },
+    "territoryNotes": {
+      "CA": "TSN national broadcast schedule supplies nine dated game windows. The three published 20:00 ET programmes start 30 minutes before puck time. Do not reuse those TSN clocks for RDS. RDS retains edition rights evidence with exact feed timing open.",
+      "US": "NHL Network publishes eight live playoff windows. DIRECTV's public NHL Network carrier catalogue corroborates the same eight clocks and supplies native IDs. The January 2 relegation game does not appear in NHL Network's published live list. Local subscription and playback remain open.",
+      "GB": "IIHF.tv edition policy lists no UK blackout. No separately verified local programme link, playback or package.",
+      "NG": "IIHF.tv edition policy lists no Nigerian blackout. No separately verified local programme link, playback or package."
+    },
+    "slots": [
+      {
+        "gameNumber": 21,
+        "hostGameSummaryId": "5823",
+        "hostGameSummaryUrl": "https://www.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/game-summary/5823",
+        "round": "relegation",
+        "ordinal": null,
+        "venue": "edmonton",
+        "bracketPositions": [
+          "5A",
+          "5B"
+        ],
+        "teams": null,
+        "scheduledLocal": "2027-01-02T10:00:00-06:00",
+        "scheduledUtc": "2027-01-02T16:00:00Z",
+        "actualStartUtc": null,
+        "programmes": {
+          "CA": {
+            "source": "caTsnPlayoffSchedule",
+            "networks": [
+              "TSN4"
+            ],
+            "localFrom": "2027-01-02T11:00:00-05:00",
+            "programmeStartUtc": "2027-01-02T16:00:00Z",
+            "offsetFromPuckTimeMinutes": 0,
+            "programmeId": null
+          },
+          "US": null
+        }
+      },
+      {
+        "gameNumber": 22,
+        "hostGameSummaryId": "5824",
+        "hostGameSummaryUrl": "https://www.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/game-summary/5824",
+        "round": "quarterfinal",
+        "ordinal": 1,
+        "venue": "redDeer",
+        "bracketPositions": null,
+        "teams": null,
+        "scheduledLocal": "2027-01-02T12:00:00-06:00",
+        "scheduledUtc": "2027-01-02T18:00:00Z",
+        "actualStartUtc": null,
+        "programmes": {
+          "CA": {
+            "source": "caTsnPlayoffSchedule",
+            "networks": [
+              "TSN1",
+              "TSN5"
+            ],
+            "localFrom": "2027-01-02T13:00:00-05:00",
+            "programmeStartUtc": "2027-01-02T18:00:00Z",
+            "offsetFromPuckTimeMinutes": 0,
+            "programmeId": null
+          },
+          "US": {
+            "source": "usSchedule",
+            "network": "NHL Network",
+            "localFrom": "2027-01-02T13:00:00-05:00",
+            "programmeStartUtc": "2027-01-02T18:00:00Z",
+            "carrier": {
+              "provider": "DIRECTV",
+              "programmeId": "EP066952280025",
+              "programmeEndUtc": "2027-01-02T20:30:00Z",
+              "catalogueUrl": "https://www.directv.com/guide/SPORT/2027-IIHF-World-Junior-Championship-Quarterfinal-Teams-TBA-318ae92b-156c-e87b-8743-a8a12f8d4c03"
+            }
+          }
+        }
+      },
+      {
+        "gameNumber": 23,
+        "hostGameSummaryId": "5825",
+        "hostGameSummaryUrl": "https://www.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/game-summary/5825",
+        "round": "quarterfinal",
+        "ordinal": 2,
+        "venue": "edmonton",
+        "bracketPositions": null,
+        "teams": null,
+        "scheduledLocal": "2027-01-02T14:30:00-06:00",
+        "scheduledUtc": "2027-01-02T20:30:00Z",
+        "actualStartUtc": null,
+        "programmes": {
+          "CA": {
+            "source": "caTsnPlayoffSchedule",
+            "networks": [
+              "TSN4",
+              "TSN5"
+            ],
+            "localFrom": "2027-01-02T15:30:00-05:00",
+            "programmeStartUtc": "2027-01-02T20:30:00Z",
+            "offsetFromPuckTimeMinutes": 0,
+            "programmeId": null
+          },
+          "US": {
+            "source": "usSchedule",
+            "network": "NHL Network",
+            "localFrom": "2027-01-02T15:30:00-05:00",
+            "programmeStartUtc": "2027-01-02T20:30:00Z",
+            "carrier": {
+              "provider": "DIRECTV",
+              "programmeId": "EP066952280026",
+              "programmeEndUtc": "2027-01-02T23:00:00Z",
+              "catalogueUrl": "https://www.directv.com/guide/SPORT/2027-IIHF-World-Junior-Championship-Quarterfinal-Teams-TBA-ad720aa6-fdba-a5fd-d7d7-8aecad9b63fc"
+            }
+          }
+        }
+      },
+      {
+        "gameNumber": 24,
+        "hostGameSummaryId": "5826",
+        "hostGameSummaryUrl": "https://www.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/game-summary/5826",
+        "round": "quarterfinal",
+        "ordinal": 3,
+        "venue": "redDeer",
+        "bracketPositions": null,
+        "teams": null,
+        "scheduledLocal": "2027-01-02T17:00:00-06:00",
+        "scheduledUtc": "2027-01-02T23:00:00Z",
+        "actualStartUtc": null,
+        "programmes": {
+          "CA": {
+            "source": "caTsnPlayoffSchedule",
+            "networks": [
+              "TSN1",
+              "TSN5"
+            ],
+            "localFrom": "2027-01-02T18:00:00-05:00",
+            "programmeStartUtc": "2027-01-02T23:00:00Z",
+            "offsetFromPuckTimeMinutes": 0,
+            "programmeId": null
+          },
+          "US": {
+            "source": "usSchedule",
+            "network": "NHL Network",
+            "localFrom": "2027-01-02T18:00:00-05:00",
+            "programmeStartUtc": "2027-01-02T23:00:00Z",
+            "carrier": {
+              "provider": "DIRECTV",
+              "programmeId": "EP066952280027",
+              "programmeEndUtc": "2027-01-03T01:30:00Z",
+              "catalogueUrl": "https://www.directv.com/guide/SPORT/2027-IIHF-World-Junior-Championship-Quarterfinal-Teams-TBA-9976fdd1-a415-a395-8db0-abcf2e7a011b"
+            }
+          }
+        }
+      },
+      {
+        "gameNumber": 25,
+        "hostGameSummaryId": "5827",
+        "hostGameSummaryUrl": "https://www.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/game-summary/5827",
+        "round": "quarterfinal",
+        "ordinal": 4,
+        "venue": "edmonton",
+        "bracketPositions": null,
+        "teams": null,
+        "scheduledLocal": "2027-01-02T19:30:00-06:00",
+        "scheduledUtc": "2027-01-03T01:30:00Z",
+        "actualStartUtc": null,
+        "programmes": {
+          "CA": {
+            "source": "caTsnPlayoffSchedule",
+            "networks": [
+              "TSN1",
+              "TSN4",
+              "TSN5"
+            ],
+            "localFrom": "2027-01-02T20:00:00-05:00",
+            "programmeStartUtc": "2027-01-03T01:00:00Z",
+            "offsetFromPuckTimeMinutes": -30,
+            "programmeId": null
+          },
+          "US": {
+            "source": "usSchedule",
+            "network": "NHL Network",
+            "localFrom": "2027-01-02T20:30:00-05:00",
+            "programmeStartUtc": "2027-01-03T01:30:00Z",
+            "carrier": {
+              "provider": "DIRECTV",
+              "programmeId": "EP066952280028",
+              "programmeEndUtc": "2027-01-03T04:00:00Z",
+              "catalogueUrl": "https://www.directv.com/guide/SPORT/2027-IIHF-World-Junior-Championship-Quarterfinal-Teams-TBA-fce2fd5f-b659-4157-428d-a8d094696dad"
+            }
+          }
+        }
+      },
+      {
+        "gameNumber": 26,
+        "hostGameSummaryId": "5828",
+        "hostGameSummaryUrl": "https://www.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/game-summary/5828",
+        "round": "semifinal",
+        "ordinal": 1,
+        "venue": "edmonton",
+        "bracketPositions": null,
+        "teams": null,
+        "scheduledLocal": "2027-01-04T15:30:00-06:00",
+        "scheduledUtc": "2027-01-04T21:30:00Z",
+        "actualStartUtc": null,
+        "programmes": {
+          "CA": {
+            "source": "caTsnPlayoffSchedule",
+            "networks": [
+              "TSN1",
+              "TSN3",
+              "TSN4"
+            ],
+            "localFrom": "2027-01-04T16:30:00-05:00",
+            "programmeStartUtc": "2027-01-04T21:30:00Z",
+            "offsetFromPuckTimeMinutes": 0,
+            "programmeId": null
+          },
+          "US": {
+            "source": "usSchedule",
+            "network": "NHL Network",
+            "localFrom": "2027-01-04T16:30:00-05:00",
+            "programmeStartUtc": "2027-01-04T21:30:00Z",
+            "carrier": {
+              "provider": "DIRECTV",
+              "programmeId": "EP066952280029",
+              "programmeEndUtc": "2027-01-05T00:00:00Z",
+              "catalogueUrl": "https://www.directv.com/guide/SPORT/2027-IIHF-World-Junior-Championship-Semifinal-Teams-TBA-263e7b3e-27d2-6d13-20a1-529cd3077076"
+            }
+          }
+        }
+      },
+      {
+        "gameNumber": 27,
+        "hostGameSummaryId": "5829",
+        "hostGameSummaryUrl": "https://www.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/game-summary/5829",
+        "round": "semifinal",
+        "ordinal": 2,
+        "venue": "edmonton",
+        "bracketPositions": null,
+        "teams": null,
+        "scheduledLocal": "2027-01-04T19:30:00-06:00",
+        "scheduledUtc": "2027-01-05T01:30:00Z",
+        "actualStartUtc": null,
+        "programmes": {
+          "CA": {
+            "source": "caTsnPlayoffSchedule",
+            "networks": [
+              "TSN1",
+              "TSN3",
+              "TSN4"
+            ],
+            "localFrom": "2027-01-04T20:00:00-05:00",
+            "programmeStartUtc": "2027-01-05T01:00:00Z",
+            "offsetFromPuckTimeMinutes": -30,
+            "programmeId": null
+          },
+          "US": {
+            "source": "usSchedule",
+            "network": "NHL Network",
+            "localFrom": "2027-01-04T20:30:00-05:00",
+            "programmeStartUtc": "2027-01-05T01:30:00Z",
+            "carrier": {
+              "provider": "DIRECTV",
+              "programmeId": "EP066952280030",
+              "programmeEndUtc": "2027-01-05T04:00:00Z",
+              "catalogueUrl": "https://www.directv.com/guide/SPORT/2027-IIHF-World-Junior-Championship-Semifinal-Teams-TBA-420c2ddc-bfa7-da2b-c926-611cbc851f0d"
+            }
+          }
+        }
+      },
+      {
+        "gameNumber": 28,
+        "hostGameSummaryId": "5830",
+        "hostGameSummaryUrl": "https://www.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/game-summary/5830",
+        "round": "bronze medal",
+        "ordinal": null,
+        "venue": "edmonton",
+        "bracketPositions": [
+          "L26",
+          "L27"
+        ],
+        "teams": null,
+        "scheduledLocal": "2027-01-05T15:30:00-06:00",
+        "scheduledUtc": "2027-01-05T21:30:00Z",
+        "actualStartUtc": null,
+        "programmes": {
+          "CA": {
+            "source": "caTsnPlayoffSchedule",
+            "networks": [
+              "TSN1",
+              "TSN4",
+              "TSN5"
+            ],
+            "localFrom": "2027-01-05T16:30:00-05:00",
+            "programmeStartUtc": "2027-01-05T21:30:00Z",
+            "offsetFromPuckTimeMinutes": 0,
+            "programmeId": null
+          },
+          "US": {
+            "source": "usSchedule",
+            "network": "NHL Network",
+            "localFrom": "2027-01-05T16:30:00-05:00",
+            "programmeStartUtc": "2027-01-05T21:30:00Z",
+            "carrier": {
+              "provider": "DIRECTV",
+              "programmeId": "EP066952280031",
+              "programmeEndUtc": "2027-01-06T00:00:00Z",
+              "catalogueUrl": "https://www.directv.com/guide/SPORT/2027-IIHF-World-Junior-Championship-Bronze-Medal-Match-Teams-TBA-697eacbc-a894-c5ef-c067-ea185800f026"
+            }
+          }
+        }
+      },
+      {
+        "gameNumber": 29,
+        "hostGameSummaryId": "5831",
+        "hostGameSummaryUrl": "https://www.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/game-summary/5831",
+        "round": "gold medal",
+        "ordinal": null,
+        "venue": "edmonton",
+        "bracketPositions": [
+          "W26",
+          "W27"
+        ],
+        "teams": null,
+        "scheduledLocal": "2027-01-05T19:30:00-06:00",
+        "scheduledUtc": "2027-01-06T01:30:00Z",
+        "actualStartUtc": null,
+        "programmes": {
+          "CA": {
+            "source": "caTsnPlayoffSchedule",
+            "networks": [
+              "TSN1",
+              "TSN4"
+            ],
+            "localFrom": "2027-01-05T20:00:00-05:00",
+            "programmeStartUtc": "2027-01-06T01:00:00Z",
+            "offsetFromPuckTimeMinutes": -30,
+            "programmeId": null
+          },
+          "US": {
+            "source": "usSchedule",
+            "network": "NHL Network",
+            "localFrom": "2027-01-05T20:30:00-05:00",
+            "programmeStartUtc": "2027-01-06T01:30:00Z",
+            "carrier": {
+              "provider": "DIRECTV",
+              "programmeId": "EP066952280032",
+              "programmeEndUtc": "2027-01-06T04:30:00Z",
+              "catalogueUrl": "https://www.directv.com/guide/SPORT/2027-IIHF-World-Junior-Championship-Gold-Medal-Match-Teams-TBA-da9ba8f2-184b-f6bf-4f78-757cbef75f53"
+            }
+          }
+        }
+      }
+    ]
   }
 }

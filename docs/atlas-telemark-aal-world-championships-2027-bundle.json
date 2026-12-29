@@ -1,0 +1,128 @@
+{
+  "asOf": "2026-12-29",
+  "scope": "2027 FIS Telemark World Championships at Ål Skisenter. Competition dates, native race identities and event-level live video offers.",
+  "edition": {
+    "sport": "Telemark skiing",
+    "atlasIdentity": "WIKI-ad936b9bf02c988b",
+    "researchBatch": "WIKI-D342",
+    "archiveAlias": "SP-0487",
+    "competition": "FIS Telemark World Championships",
+    "categoryCode": "WSC",
+    "seasonCode": "2027",
+    "fisSectorCode": "TM",
+    "fisEventId": "64361",
+    "eventWindow": {"startDate": "2027-02-16", "endDate": "2027-02-21"},
+    "competitionDates": ["2027-02-17", "2027-02-18", "2027-02-19", "2027-02-20"],
+    "venue": {
+      "name": "Ål Skisenter",
+      "locality": "Ål",
+      "region": "Hallingdal",
+      "country": "NO",
+      "timeZone": "Europe/Oslo",
+      "offset": "+01:00"
+    }
+  },
+  "sources": {
+    "fisCompetitionDatabase": "https://www.fis-ski.com/DB/general/event-details.html?eventid=64361&seasoncode=2027&sectorcode=TM",
+    "fisBroadcastAnnouncement": "https://www.fis-ski.com/telemark/news/2026-27/telemark-goes-global-world-championships-2027-in-al-to-be-live-on-fis-tv",
+    "norwegianFederationAnnouncement": "https://www.skiforbundet.no/telemark/nyhetsarkiv/2026/12/verdenseliten-kommer-til-al/",
+    "norwegianFederationTvGuide": "https://www.skiforbundet.no/om/nyheter/2026/12/slik-ser-du-ski-pa-tv-i-vinter/",
+    "localOrganizer": "https://www.aalil.no/next/blog/post/289626/vm-telemark-og-bama-alpinfestival-i-aal-skisenter?ispage=true",
+    "italianFederationCalendarMirror": "https://onlinepubblico.fisi.org/competizione/58482"
+  },
+  "sportingSchedule": {
+    "sourceRoles": {
+      "fisCompetitionDatabase": "Native sport event, race IDs, codices, categories and database schedule. Local clock fields were blank.",
+      "fisBroadcastAnnouncement": "FIS event-wide live distribution and editorial format-by-day schedule. No individual air or start clocks.",
+      "norwegianFederationAnnouncement": "Organizer and national federation confirmation of venue, event window and editorial format-by-day schedule.",
+      "localOrganizer": "Independent support for the February 16–21 event window.",
+      "italianFederationCalendarMirror": "Secondary federation schedule consistent with the FIS database on the disputed dates. Its separate team rows do not establish additional native FIS races."
+    },
+    "formats": [
+      {
+        "format": "Classic",
+        "status": "Date corroborated, sporting start pending",
+        "competitionDate": "2027-02-17",
+        "raceRows": [
+          {"codex": "8517", "raceId": "1823", "genderCode": "W", "categoryCode": "WSC"},
+          {"codex": "8518", "raceId": "1824", "genderCode": "M", "categoryCode": "WSC"}
+        ]
+      },
+      {
+        "format": "Team Parallel Sprint",
+        "status": "Format date disputed, sporting start pending",
+        "competitionDate": null,
+        "publishedDates": {
+          "fisCompetitionDatabase": "2027-02-18",
+          "italianFederationCalendarMirror": "2027-02-18",
+          "fisBroadcastAnnouncement": "2027-02-19",
+          "norwegianFederationAnnouncement": "2027-02-19"
+        },
+        "raceRows": [
+          {"codex": "8520", "raceId": "1826", "genderCode": "A", "categoryCode": "WSC"}
+        ]
+      },
+      {
+        "format": "Sprint",
+        "status": "Format date disputed, sporting start pending",
+        "competitionDate": null,
+        "publishedDates": {
+          "fisCompetitionDatabase": "2027-02-19",
+          "italianFederationCalendarMirror": "2027-02-19",
+          "fisBroadcastAnnouncement": "2027-02-18",
+          "norwegianFederationAnnouncement": "2027-02-18"
+        },
+        "raceRows": [
+          {"codex": "8521", "raceId": "1827", "genderCode": "W", "categoryCode": "WSC"},
+          {"codex": "8522", "raceId": "1828", "genderCode": "M", "categoryCode": "WSC"}
+        ]
+      },
+      {
+        "format": "Individual Parallel Sprint",
+        "status": "Date corroborated, sporting start pending",
+        "competitionDate": "2027-02-20",
+        "raceRows": [
+          {"codex": "8523", "raceId": "1829", "genderCode": "W", "categoryCode": "WSC"},
+          {"codex": "8524", "raceId": "1830", "genderCode": "M", "categoryCode": "WSC"},
+          {"codex": "8535", "raceId": "1841", "genderCode": "M", "categoryCode": "QUA"},
+          {"codex": "8536", "raceId": "1842", "genderCode": "W", "categoryCode": "QUA"}
+        ]
+      }
+    ],
+    "exactSportingStartClocks": [],
+    "notes": "FIS and the Norwegian federation corroborate four competition days. The published order of Sprint and Team Parallel Sprint varies by source. Retain the broad date window while the two format dates are unresolved. Qualification and championship rows carry distinct native IDs."
+  },
+  "viewing": {
+    "scope": "Live video announcements for the 2027 Ål edition, with no individual programme card or playback verification.",
+    "routes": [
+      {
+        "territory": "Worldwide",
+        "provider": "FIS TV",
+        "mode": "Live video",
+        "scope": "FIS says every race will be live without geo-blocking. The Norwegian federation confirms the edition dates and FIS TV carriage.",
+        "source": "fisBroadcastAnnouncement",
+        "corroboratingSources": ["norwegianFederationAnnouncement", "norwegianFederationTvGuide"],
+        "platform": "https://watch.fis-ski.com/en/"
+      },
+      {
+        "markets": ["CA", "US"],
+        "provider": "Ski & Snowboard World Cup",
+        "mode": "Additional live video channel",
+        "scope": "FIS explicitly names the channel for Canada and the United States. Exact listings for individual distributors remain unverified.",
+        "source": "fisBroadcastAnnouncement",
+        "channelDistributionBackground": "https://fis100.fis-ski.com/inside-fis/news/2026-27/fis-world-cup-enters-new-era-of-broadcast-distribution-in-north-america"
+      }
+    ],
+    "exactProgrammeCards": [],
+    "exactBroadcastClocks": [],
+    "qualificationFeedScope": "No distinct qualification programme card verified.",
+    "archiveAndReplay": "Unverified"
+  },
+  "nextCheck": "Reconcile the two format dates against the final host programme and FIS database. Revisit FIS TV and the named North American channel during race week for exact live cards and air clocks.",
+  "researchOnly": true,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "playbackVerified": false,
+  "mediaRetrieved": false
+}
