@@ -413,3 +413,9 @@ IDs and official scheduled IBU race URLs. Other receipts
 still need manual namespace review. Programme IDs, unscoped provider numbers and varying venue or date
 claims need their own evidence. Every unkeyed fixture needs a provider
 namespace and a canonical database match before import.
+
+Seven additional labels were resolved to bounded context records, leaving 48
+identity holds. Synchronized skating brings the reviewed total to 114
+profiles. Canada and Sweden have dated viewing listings with local entitlement
+and playback open. [Identity scope](data/atlas-wiki-nested-scope-review.json) ·
+[Synchronized skating](atlas-dossier-synchronized-skating.md)
