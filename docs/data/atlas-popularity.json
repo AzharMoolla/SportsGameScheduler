@@ -822,6 +822,20 @@
       "requiredCredit": "Channel 4 Sport, Milano Cortina 2026 Para alpine downhill finals stream",
       "retrievedAt": "2026-12-29",
       "useReview": "Attributed research evidence. Automated selection and product use remain open."
+    },
+    "bell2026WorldJuniors": {
+      "url": "https://www.bellmedia.ca/advertising-sales/opportunities/iihf-world-junior-championship/",
+      "quality": "broadcaster_prior_edition_aggregate",
+      "requiredCredit": "Bell Media, 2026 World Juniors audience overview",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Historical attributed fact. Research only, with product reuse and selector promotion open."
+    },
+    "astroSepakTakraw2025": {
+      "url": "https://acm-cms-assets.eco.astro.com.my/acm/media/corporate/fy26/q3fy26-analyst-presentation-final.pdf#page=20",
+      "quality": "broadcaster_investor_deck_public_summary",
+      "requiredCredit": "Astro, 3Q FY26 Results of 10 December 2025, p. 20",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Two attributed factual observations. Comparison and selector activation remain open."
     }
   },
   "sportInterest": [
@@ -6354,6 +6368,78 @@
       "observedOn": "2026-12-29",
       "caveat": "French-speaking Québec television sample age 2+. The peak coverage quarter-hour is not the exact final’s full-game mean or national reach.",
       "kind": "programme",
+      "use": "directional_research_only"
+    },
+    {
+      "id": "2026-wjc-bell-ca-average",
+      "metric": "mean_broadcast_audience",
+      "value": 1200000,
+      "unit": "viewers",
+      "caveat": "Bell’s marketing page states a tournament-level average. It does not define the playback window, precise network aggregation or game inclusion.",
+      "source": "bell2026WorldJuniors",
+      "competition": "IIHF World Junior Championship",
+      "sport": "ice-hockey",
+      "market": "CA",
+      "subject": "2026 World Juniors, prior edition aggregate",
+      "period": "2026 IIHF World Junior Championship edition",
+      "platforms": [],
+      "observedOn": "2026-12-29",
+      "kind": "edition",
+      "use": "directional_research_only"
+    },
+    {
+      "id": "2026-wjc-bell-ca-reach",
+      "metric": "unique_reach",
+      "value": 10800000,
+      "unit": "people reached",
+      "caveat": "Bell reports Canada tournament reach. The duration threshold and network aggregation are unspecified.",
+      "source": "bell2026WorldJuniors",
+      "competition": "IIHF World Junior Championship",
+      "sport": "ice-hockey",
+      "market": "CA",
+      "subject": "2026 World Juniors, prior edition aggregate",
+      "period": "2026 IIHF World Junior Championship edition",
+      "platforms": [],
+      "observedOn": "2026-12-29",
+      "kind": "edition",
+      "use": "directional_research_only"
+    },
+    {
+      "id": "2025-stl-astro-my-season-tv",
+      "subject": "2025 Malaysian Sepaktakraw League season",
+      "metric": "season_tv_audience_basis_unspecified",
+      "value": 6300000,
+      "unit": "reported TV viewers",
+      "kind": "edition",
+      "caveat": "Broadcaster reports a season TV viewer total. The unit is not independently confirmed as unique reach.",
+      "source": "astroSepakTakraw2025",
+      "competition": "Malaysian Sepaktakraw League",
+      "sport": "sepak-takraw",
+      "market": "MY",
+      "period": "2025 STL season",
+      "platforms": [
+        "Astro TV reporting scope"
+      ],
+      "observedOn": "2026-12-29",
+      "use": "directional_research_only"
+    },
+    {
+      "id": "2025-stl-astro-my-perak-kelantan-peak",
+      "subject": "Perak–Kelantan in the 2025 Malaysian Sepaktakraw League",
+      "metric": "peak_tv_audience_basis_unspecified",
+      "value": 328000,
+      "unit": "reported peak rating",
+      "kind": "match",
+      "caveat": "Broadcaster supplies no exact match date, channel set or peak sampling window. The fixture remains research-only.",
+      "source": "astroSepakTakraw2025",
+      "competition": "Malaysian Sepaktakraw League",
+      "sport": "sepak-takraw",
+      "market": "MY",
+      "period": "2025 STL season",
+      "platforms": [
+        "Astro TV reporting scope"
+      ],
+      "observedOn": "2026-12-29",
       "use": "directional_research_only"
     }
   ],

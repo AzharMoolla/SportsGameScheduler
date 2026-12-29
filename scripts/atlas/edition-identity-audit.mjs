@@ -55,6 +55,16 @@ function fixtureKeys(row) {
     ? row.source.match(/^https:\/\/www\.biathlonworld\.com\/(?:[a-z]{2}\/)?(?:results|startlist)\/(BT\d{4}[A-Z0-9_]+)\/?(?:[?#].*)?$/)
     : null
   if (ibuSource) keys.push(`ibu-race:${ibuSource[1]}`)
+  const nzcArchive = /^https:\/\/archive\.blackcaps\.co\.nz\/Scorecards\/\d+\/\d+\.html$/
+  if (nzcArchive.test(row.sourceMatchUrl) && /^w?tt\d+$/.test(row.archiveMatchId)) {
+    keys.push(`nzc-t20-archive-match:${row.archiveMatchId}`)
+  }
+  const usCurling = typeof row.sourceMatchUrl === 'string'
+    ? row.sourceMatchUrl.match(/^https:\/\/uscaeventofficiating\.com\/event\/(\d+)\/draw\/(\d+)\/?$/)
+    : null
+  if (usCurling && usCurling[2] === row.matchId) {
+    keys.push(`usa-curling-event-draw:${usCurling[1]}:${usCurling[2]}`)
+  }
   for (const field of fixtureLinks) {
     if (typeof row[field] !== 'string') continue
     try {

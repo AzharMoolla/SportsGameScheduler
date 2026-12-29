@@ -99,3 +99,21 @@ test('WKBL audit keys matches individually and ignores the shared schedule day',
   assert.equal(report.distinctFixtureKeys, 2)
   assert.deepEqual(report.repeatedKeys.map(row => row.key), ['wkbl-datalab-match:04701054'])
 })
+
+test('NZC archive and USA Curling identities require the corresponding fixture locators', () => {
+  const archive = (directory, id) => ({
+    archiveMatchId: id, sourceMatchUrl: `https://archive.blackcaps.co.nz/Scorecards/${directory}/1462506.html`,
+  })
+  const draw = eventId => ({
+    matchId: '5615', sourceMatchUrl: `https://uscaeventofficiating.com/event/${eventId}/draw/5615`,
+  })
+  const report = auditEditionIdentities([
+    { file: 'one.json', receipt: { fixtures: [archive(1462, 'wtt10069'), draw(50)] } },
+    { file: 'two.json', receipt: {
+      fixtures: [archive(1463, 'wtt10069'), draw(51), { matchId: '5615' }, { archiveMatchId: 'wtt10069' }],
+    } },
+  ])
+  assert.equal(report.fixtureObservations, 4)
+  assert.equal(report.distinctFixtureKeys, 7)
+  assert.deepEqual(report.repeatedKeys.map(row => row.key), ['nzc-t20-archive-match:wtt10069'])
+})

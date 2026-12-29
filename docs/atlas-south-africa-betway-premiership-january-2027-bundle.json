@@ -15,7 +15,11 @@
     "guide": "https://supersport.com/tv-guide",
     "rights": "https://psl.co.za/news/article/5615114-canal-group-announces-extension-of-ps",
     "dstvSouthAfrica": "https://www.dstv.com/en-za/news/150009/super-tuesday-on-supersport/",
-    "dstvDrCongo": "https://www.dstv.com/en-cd/news/147235/footballs-biggest-leagues-return-to-supersport-on-dstv/"
+    "dstvDrCongo": "https://www.dstv.com/en-cd/news/147235/footballs-biggest-leagues-return-to-supersport-on-dstv/",
+    "dstvNigeriaCurrentSeason": "https://www.dstv.com/en-ng/news/147221/footballs-biggest-leagues-return-to-supersport-on-dstv/",
+    "dstvNigeriaCurrentPackages": "https://www.dstv.com/en-ng/news/151860/new-dstv-packages-nigeria-2026/",
+    "sundownsHomeFixtureList": "https://sundownsfc.co.za/2026-27-fixtures/",
+    "sundownsLoftusVenue": "https://sundownsfc.co.za/venue/loftus-versfeld/"
   },
   "method": "PSL fixture-table dates and local 24-hour clocks matched by home/away, date and UTC to broadcaster fixture-feed rows. The league's public fixture HTML did not expose its own match IDs. SuperSport supplies a scorecard UUID and numeric fixture event ID on every listed January row; those identify matches and are not EPG programme IDs. The publisher guide's unauthenticated country-filtered programme JSON supplies airtime and channel. Its start is market wall time with a misleading Z suffix; the UTC field determines the instant, checked against the market's display zone. DR Congo display corresponds to Kinshasa, not both national time zones. Separate programme IDs are absent.",
   "fixtures": [
@@ -33,7 +37,12 @@
       "supersportMatchId": "4d9a9343-867c-4426-84fb-91da54d7ccae",
       "supersportFixtureEventId": "2674091",
       "matchSource": "https://www.psl.co.za/matchcentre?type=fixtures",
-      "fixtureCard": "https://supersport.com/football/match/4d9a9343-867c-4426-84fb-91da54d7ccae"
+      "fixtureCard": "https://supersport.com/football/match/4d9a9343-867c-4426-84fb-91da54d7ccae",
+      "venueCorroboration": [
+        "sundownsHomeFixtureList",
+        "sundownsLoftusVenue"
+      ],
+      "venueReconciliation": "The host club’s fixture and venue pages agree on Loftus Versfeld; a secondary listing with a different stadium has lower precedence. Use the visible 19:30 local match clock, with no second-level precision inferred from the host webpage’s date-sort string."
     },
     {
       "date": "2027-01-05",
@@ -1356,7 +1365,11 @@
         "markets": [
           "NG"
         ],
-        "note": "Nigeria’s live fixture row again says Channel To Be Announced."
+        "note": "Nigeria’s live fixture row says Channel To Be Announced. DStv Nigeria announces Betway Premiership on SuperSport for 2026–27 at season level. Its November package changes do not assign the January 5 programme, channel or entitlement.",
+        "sourceRefs": [
+          "dstvNigeriaCurrentSeason",
+          "dstvNigeriaCurrentPackages"
+        ]
       },
       {
         "markets": [
