@@ -78,80 +78,59 @@ const criticalSports = [
 // or count an empty lane as verified paid coverage. See the Oct 22 billing release.
 const optionalSports = ['tennis', 'athletics', 'cycling', 'cricket', 'volleyball', 'handball', 'olympic_sports', 'snooker']
 
-async function countRows(label, query) {
-  const { count, error } = await query
-  if (error) throw new Error(`${label}: ${error.message}`)
-  return count ?? 0
+const criticalKeys = criticalSports.map(sport => sport.key)
+const query = supabase
+  .from('sports')
+  .select(`
+    key,
+    public_leagues:leagues(count),
+    upcoming:events(count),
+    sample:events(id, title, starts_at, starts_at_tbd, status, kind, metadata, league_id, venues(name), sports!inner(key))
+  `)
+  .in('key', [...criticalKeys, ...optionalSports])
+  .eq('public_leagues.is_public', true)
+  .in('sample.sports.key', criticalKeys)
+  .order('starts_at', { referencedTable: 'sample', ascending: true })
+  .limit(1, { referencedTable: 'sample' })
+  .abortSignal(AbortSignal.timeout(30_000))
+
+// Keep the exact count and the frontend-shaped sample in the same public scope.
+for (const relation of ['upcoming', 'sample']) {
+  query
+    .eq(`${relation}.visibility`, 'public')
+    .is(`${relation}.canonical_event_id`, null)
+    .neq(`${relation}.status`, 'finished')
+    .gte(`${relation}.starts_at`, nowIso)
 }
 
-async function verifySport({ key, minUpcoming, minLeagues }) {
-  const [leagueCount, sample] = await Promise.all([
-    countRows(
-      `${key} public leagues`,
-      supabase
-        .from('leagues')
-        .select('id, sports!inner(key)', { count: 'exact', head: true })
-        .eq('sports.key', key)
-        .eq('is_public', true),
-    ),
-    supabase
-      .from('events')
-      .select('id, title, starts_at, starts_at_tbd, status, kind, metadata, league_id, venues(name), sports!inner(key)', { count: 'exact' })
-      .eq('sports.key', key)
-      .eq('visibility', 'public').is('canonical_event_id', null)
-      .neq('status', 'finished')
-      .gte('starts_at', nowIso)
-      .order('starts_at', { ascending: true })
-      .limit(1),
-  ])
+const { data, error } = await query
+if (error) throw new Error(`Could not verify public sport coverage: ${error.message}`)
+const coverageBySport = new Map(data.map(row => [row.key, row]))
 
-  if (sample.error) throw new Error(`${key} frontend event shape: ${sample.error.message}`)
-  if (!Number.isSafeInteger(sample.count) || sample.count < 0) {
-    throw new Error(`${key} upcoming events: missing or invalid exact count`)
+function countsFor(key) {
+  const row = coverageBySport.get(key)
+  if (!row) return { key, leagueCount: 0, eventCount: 0 }
+  const leagueCount = row.public_leagues?.[0]?.count
+  const eventCount = row.upcoming?.[0]?.count
+  if (![leagueCount, eventCount].every(count => Number.isSafeInteger(count) && count >= 0)) {
+    throw new Error(`${key}: missing or invalid exact counts`)
   }
-  const eventCount = sample.count
+  return { key, leagueCount, eventCount }
+}
+
+const criticalResults = criticalSports.map(({ key, minUpcoming, minLeagues }) => {
+  const counts = countsFor(key)
+  const { leagueCount, eventCount } = counts
+  const sample = coverageBySport.get(key)?.sample
 
   const failures = []
   if (leagueCount < minLeagues) failures.push(`leagues ${leagueCount} < ${minLeagues}`)
   if (eventCount < minUpcoming) failures.push(`upcoming ${eventCount} < ${minUpcoming}`)
-  if (eventCount > 0 && !sample.data?.length) failures.push('count is nonzero but sample read returned no rows')
+  if (eventCount > 0 && !sample?.length) failures.push('count is nonzero but sample read returned no rows')
+  return { ...counts, ok: failures.length === 0, failures }
+})
 
-  return { key, leagueCount, eventCount, ok: failures.length === 0, failures }
-}
-
-async function verifyOptionalSport(key) {
-  const [leagueCount, eventCount] = await Promise.all([
-    countRows(
-      `${key} optional public leagues`,
-      supabase
-        .from('leagues')
-        .select('id, sports!inner(key)', { count: 'exact', head: true })
-        .eq('sports.key', key)
-        .eq('is_public', true),
-    ),
-    countRows(
-      `${key} optional upcoming events`,
-      supabase
-        .from('events')
-        .select('id, sports!inner(key)', { count: 'exact', head: true })
-        .eq('sports.key', key)
-        .eq('visibility', 'public').is('canonical_event_id', null)
-        .neq('status', 'finished')
-        .gte('starts_at', nowIso),
-    ),
-  ])
-  return { key, leagueCount, eventCount }
-}
-
-const criticalResults = []
-for (const sport of criticalSports) {
-  criticalResults.push(await verifySport(sport))
-}
-
-const optionalResults = []
-for (const sport of optionalSports) {
-  optionalResults.push(await verifyOptionalSport(sport))
-}
+const optionalResults = optionalSports.map(countsFor)
 
 for (const row of criticalResults) {
   const icon = row.ok ? 'ok' : 'low'
