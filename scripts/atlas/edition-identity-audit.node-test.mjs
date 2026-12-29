@@ -90,6 +90,26 @@ test('World Athletics competition IDs require a matching federation locator', ()
   assert.deepEqual(report.repeatedKeys.map(row => row.key), ['world-athletics-competition:7244492'])
 })
 
+test('Canadian ringette and IHF links identify exact fixtures across receipts', () => {
+  const ringette = {
+    officialGameUrl: 'https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160690',
+  }
+  const handball = {
+    nativeId: '307513',
+    source: 'https://www.ihf.info/competitions/men/308/2027-world-championship/263667/match-center/307513',
+  }
+  const report = auditEditionIdentities([
+    { file: 'one.json', receipt: { fixtures: [ringette, handball] } },
+    { file: 'two.json', receipt: { fixtures: [ringette, handball, { ...handball, nativeId: '307514' }] } },
+    { file: 'viewing.json', receipt: { programmes: [{ source: handball.source }] } },
+  ])
+  assert.equal(report.fixtureObservations, 4)
+  assert.deepEqual(report.repeatedKeys.map(row => row.key), [
+    'fixture-url:' + ringette.officialGameUrl,
+    'ihf-match:307513',
+  ])
+})
+
 test('WNBL audits official game centre UUIDs without counting viewing receipts', () => {
   const id = '69fdab6c-7351-11f1-8280-41ccd118dd05'
   const gameCentre = `https://schedule.wnbl.com.au/match?league=WNBL&match=${id}&year=2026`

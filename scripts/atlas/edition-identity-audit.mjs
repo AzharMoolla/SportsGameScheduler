@@ -20,7 +20,7 @@ const explicitNamespaces = new Map([
 ])
 const matchUuid = /^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i
 const fixtureLinks = [
-  'fixtureUrl', 'matchUrl', 'officialFixtureUrl', 'officialMatchUrl', 'nativeMatchUrl',
+  'fixtureUrl', 'matchUrl', 'officialFixtureUrl', 'officialMatchUrl', 'officialGameUrl', 'nativeMatchUrl',
   'hostGameSummaryUrl', 'organizerMatchUrl', 'sourceMatchUrl', 'sourceGameUrl', 'fisRaceUrl', 'officialRaceUrl',
 ]
 
@@ -80,6 +80,10 @@ function fixtureKeys(row) {
       row.worldAthleticsCompetitionSource === `https://worldathletics.org/competition/calendar-results/results/${worldAthleticsId}`) {
     keys.push(`world-athletics-competition:${worldAthleticsId}`)
   }
+  const ihfMatch = typeof row.source === 'string'
+    ? row.source.match(/^https:\/\/www\.ihf\.info\/competitions\/(?:men|women)\/\d+\/[a-z0-9-]+\/\d+\/match-center\/(\d+)$/)
+    : null
+  if (ihfMatch && row.nativeId === ihfMatch[1]) keys.push(`ihf-match:${row.nativeId}`)
   for (const field of fixtureLinks) {
     if (typeof row[field] !== 'string') continue
     try {
