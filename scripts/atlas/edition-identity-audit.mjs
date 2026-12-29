@@ -1,0 +1,87 @@
+import { pathToFileURL } from 'node:url'
+import { readEditionIndex } from './edition-index.mjs'
+import { normalizeUrl } from './reconcile-sources.mjs'
+
+const identities = {
+  publicEventId: 'silbo-public-event',
+  iBISMatchId: 'floorball-ibis',
+  cevMatchId: 'cev-match',
+  splMatchId: 'saudi-pro-league-match',
+  optaMatchId: 'opta-match',
+  supersportMatchId: 'supersport-match',
+  fotMobMatchId: 'fotmob-match',
+}
+const fixtureLinks = [
+  'fixtureUrl', 'matchUrl', 'officialFixtureUrl', 'officialMatchUrl', 'nativeMatchUrl',
+  'hostGameSummaryUrl', 'organizerMatchUrl', 'sourceMatchUrl', 'sourceGameUrl', 'fisRaceUrl', 'officialRaceUrl',
+]
+
+function fixtureKeys(row) {
+  const keys = []
+  for (const [field, namespace] of Object.entries(identities)) {
+    const id = row[field]
+    if ((typeof id === 'string' && /^[\w:-]+$/.test(id)) || Number.isSafeInteger(id)) {
+      keys.push(`${namespace}:${id}`)
+    }
+  }
+  for (const field of fixtureLinks) {
+    if (typeof row[field] !== 'string') continue
+    try {
+      const url = new URL(normalizeUrl(row[field]))
+      if (!url.username && !url.password && ![...url.searchParams.keys()].some(
+        name => /token|password|secret|session|credential|signature|^key$|^auth$/i.test(name))) {
+        keys.push('fixture-url:' + url.href)
+      }
+    } catch {
+      // Invalid or sensitive URLs do not participate in the public audit.
+    }
+  }
+  return new Set(keys)
+}
+
+export function auditEditionIdentities(rows) {
+  const byKey = new Map()
+  const sourcesWithFixtureKeys = new Set()
+  const keyedEditions = rows.filter(row => row.editionKey).length
+  let fixtureObservations = 0
+
+  for (const { file, receipt } of rows) {
+    function visit(node, path = '') {
+      if (!node || typeof node !== 'object') return
+      if (Array.isArray(node)) {
+        node.forEach((item, index) => visit(item, `${path}[${index}]`))
+        return
+      }
+      const keys = fixtureKeys(node)
+      if (keys.size) {
+        fixtureObservations++
+        sourcesWithFixtureKeys.add(file)
+        for (const key of keys) {
+          if (!byKey.has(key)) byKey.set(key, [])
+          byKey.get(key).push({ file, path: path || '.' })
+        }
+      }
+      for (const [key, child] of Object.entries(node)) visit(child, path ? path + '.' + key : key)
+    }
+    visit(receipt)
+  }
+
+  const repeatedKeys = [...byKey].filter(([, references]) => references.length > 1)
+    .map(([key, references]) => ({ key, references }))
+    .sort((a, b) => a.key.localeCompare(b.key))
+  return {
+    indexedEditions: rows.length,
+    keyedEditions,
+    jsonReceipts: rows.filter(row => row.receipt).length,
+    sourcesWithFixtureKeys: sourcesWithFixtureKeys.size,
+    fixtureObservations,
+    distinctFixtureKeys: byKey.size,
+    repeatedKeys,
+    rule: 'Repeated keys require canonical fixture reuse. Programme IDs and generic native IDs lack a safe cross-edition join.',
+    productionWrites: 0,
+  }
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  console.log(JSON.stringify(auditEditionIdentities(readEditionIndex()), null, 2))
+}

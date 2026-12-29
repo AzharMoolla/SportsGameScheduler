@@ -1,11 +1,15 @@
 {
-  "asOfUtc": "2026-12-28",
+  "asOfUtc": "2026-12-29",
   "sources": {
     "usMatrix": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/usafs.sidearmsports.com/documents/2026/12/15/2027_Maverik_Center_Matrix_Schedule.pdf#page=1",
     "usVenue": "https://maverikcenter.com/events/month/2027-01/",
+    "usResults": "https://results.usfigureskating.org/events/2027/37050-us-championships",
     "usNBC": "https://www.nbcsports.com/pressbox/press-releases/nbc-sports-and-u-s-figure-skating-announce-2026-27-schedule-peacock-streams-every-event-live",
+    "usBroadcasterGuide": "https://www.nbcsports.com/olympics/news/figure-skating-tv-schedule-streaming-how-to-watch",
     "usGuide": "https://www.sportsmediawatch.com/tv-schedules/figure-skating-tv-schedule/",
     "usJunior": "https://usfigureskating.org/news/2026/12/1/compete-tickets-to-2027-us-junior-and-development-team-championships-on-sale-now.aspx",
+    "jpJsportsUsNationals": "https://www.jsports.co.jp/skate/usFigureSkating/",
+    "jpJsportsChannel": "https://www.jsports.co.jp/program/jsports4/",
     "caFed": "https://skatecanada.ca/event/2027-canadian-national-skating-championships/",
     "caMatrix": "https://skatecanada.ca/wp-content/uploads/2026/12/2027-Canadian-Championships-Schedule-As-of-December-15.pdf#page=1",
     "caStream": "https://streaming.skatecanada.ca/schedule/skcan-2027-canadian-national-skating-championships-2027-de7abfa3"
@@ -14,6 +18,11 @@
     "US": {
       "name": "U.S. Figure Skating Championships",
       "key": "figure-skating:usfs:senior-national:2027",
+      "officialResults": {
+        "eventId": "37050",
+        "source": "usResults",
+        "scope": "Portal covers January 6–12. Retain the January 7–10 senior competition dates from the Maverik schedule. Results portal segment clocks are still pending."
+      },
       "dates": [
         "2027-01-07",
         "2027-01-10"
@@ -220,7 +229,7 @@
       "edition": "US",
       "market": "US",
       "source": "usNBC",
-      "scope": "Announced edition coverage NBC, NBCSN and Peacock. Broadcaster session slots remain open.",
+      "scope": "Announced edition coverage NBC, NBCSN and Peacock. NBC's session guide has yet to publish a senior nationals card. The secondary guide lists Peacock men's free at Jan 10 14:45 EST, which matches the organizer's 12:45 MST competition start.",
       "destination": "https://www.peacocktv.com/sports"
     },
     {
@@ -228,6 +237,176 @@
       "market": "CA",
       "source": "caStream",
       "scope": "Organiser domestic edition page. Site has no playable or timed listing yet."
+    },
+    {
+      "edition": "US",
+      "market": "JP",
+      "provider": "J SPORTS 4 and J SPORTS On Demand",
+      "source": "jpJsportsUsNationals",
+      "scope": "Seven verified current senior live linear listings and correspondingly named live-stream offers on the provider's edition hub. Live-stream programme links and times are listed publicly. Playback, replay and exhibition timing remain unverified.",
+      "timeZone": "Asia/Tokyo",
+      "scheduleHistory": {
+        "cardId": "113991_4285975",
+        "source": "https://www.jsports.co.jp/program_guide/06/05/113991_4285975/",
+        "phase": "Men free",
+        "status": "Earlier linear listing superseded by the current channel-filtered grid",
+        "local": "2027-01-11T04:35:00+09:00",
+        "utc": "2027-01-10T19:35:00.000Z",
+        "endLocal": "2027-01-11T09:00:00+09:00",
+        "endUtc": "2027-01-11T00:00:00.000Z"
+      },
+      "programmes": [
+        {
+          "programme": "Pairs short",
+          "phases": [
+            "Pairs short"
+          ],
+          "linear": {
+            "cardId": "113985_4286393",
+            "source": "https://www.jsports.co.jp/program_guide/06/05/113985_4286393/",
+            "local": "2027-01-08T04:55:00+09:00",
+            "utc": "2027-01-07T19:55:00.000Z",
+            "endLocal": "2027-01-08T07:15:00+09:00",
+            "endUtc": "2027-01-07T22:15:00.000Z"
+          },
+          "stream": {
+            "source": "https://jod.jsports.co.jp/p/winter/skate_others/113985-L",
+            "local": "2027-01-08T04:55:00+09:00",
+            "utc": "2027-01-07T19:55:00.000Z",
+            "endLocal": "2027-01-08T08:15:00+09:00",
+            "endUtc": "2027-01-07T23:15:00.000Z"
+          }
+        },
+        {
+          "programme": "Rhythm dance",
+          "phases": [
+            "Rhythm dance"
+          ],
+          "linear": {
+            "cardId": "113986_4286392",
+            "source": "https://www.jsports.co.jp/program_guide/06/05/113986_4286392/",
+            "local": "2027-01-08T07:15:00+09:00",
+            "utc": "2027-01-07T22:15:00.000Z",
+            "endLocal": "2027-01-08T09:30:00+09:00",
+            "endUtc": "2027-01-08T00:30:00.000Z"
+          },
+          "stream": {
+            "source": "https://jod.jsports.co.jp/p/winter/skate_others/113986-L",
+            "local": "2027-01-08T07:15:00+09:00",
+            "utc": "2027-01-07T22:15:00.000Z",
+            "endLocal": "2027-01-08T10:30:00+09:00",
+            "endUtc": "2027-01-08T01:30:00.000Z"
+          }
+        },
+        {
+          "programme": "Women short",
+          "phases": [
+            "Women short"
+          ],
+          "linear": {
+            "cardId": "113987_4286395",
+            "source": "https://www.jsports.co.jp/program_guide/06/05/113987_4286395/",
+            "local": "2027-01-08T11:15:00+09:00",
+            "utc": "2027-01-08T02:15:00.000Z",
+            "endLocal": "2027-01-08T14:00:00+09:00",
+            "endUtc": "2027-01-08T05:00:00.000Z"
+          },
+          "stream": {
+            "source": "https://jod.jsports.co.jp/p/winter/skate_others/113987-L",
+            "local": "2027-01-08T11:15:00+09:00",
+            "utc": "2027-01-08T02:15:00.000Z",
+            "endLocal": "2027-01-08T15:00:00+09:00",
+            "endUtc": "2027-01-08T06:00:00.000Z"
+          }
+        },
+        {
+          "programme": "Men short and women free",
+          "phases": [
+            "Men short group 1",
+            "Women free group 1",
+            "Men short groups 2 and 3",
+            "Women free groups 2 and 3"
+          ],
+          "linear": {
+            "cardId": "113988_4286399",
+            "source": "https://www.jsports.co.jp/program_guide/06/05/113988_4286399/",
+            "local": "2027-01-09T06:00:00+09:00",
+            "utc": "2027-01-08T21:00:00.000Z",
+            "endLocal": "2027-01-09T13:30:00+09:00",
+            "endUtc": "2027-01-09T04:30:00.000Z"
+          },
+          "stream": {
+            "source": "https://jod.jsports.co.jp/p/winter/skate_others/113988-L",
+            "local": "2027-01-09T06:00:00+09:00",
+            "utc": "2027-01-08T21:00:00.000Z",
+            "endLocal": "2027-01-09T14:14:00+09:00",
+            "endUtc": "2027-01-09T05:14:00.000Z"
+          }
+        },
+        {
+          "programme": "Free dance",
+          "phases": [
+            "Free dance"
+          ],
+          "linear": {
+            "cardId": "114010_4286402",
+            "source": "https://www.jsports.co.jp/program_guide/06/05/114010_4286402/",
+            "local": "2027-01-10T05:30:00+09:00",
+            "utc": "2027-01-09T20:30:00.000Z",
+            "endLocal": "2027-01-10T08:30:00+09:00",
+            "endUtc": "2027-01-09T23:30:00.000Z"
+          },
+          "stream": {
+            "source": "https://jod.jsports.co.jp/p/winter/skate_others/114010-L",
+            "local": "2027-01-10T05:30:00+09:00",
+            "utc": "2027-01-09T20:30:00.000Z",
+            "endLocal": "2027-01-10T09:30:00+09:00",
+            "endUtc": "2027-01-10T00:30:00.000Z"
+          }
+        },
+        {
+          "programme": "Pairs free",
+          "phases": [
+            "Pairs free"
+          ],
+          "linear": {
+            "cardId": "114009_4286403",
+            "source": "https://www.jsports.co.jp/program_guide/06/05/114009_4286403/",
+            "local": "2027-01-10T10:35:00+09:00",
+            "utc": "2027-01-10T01:35:00.000Z",
+            "endLocal": "2027-01-10T13:30:00+09:00",
+            "endUtc": "2027-01-10T04:30:00.000Z"
+          },
+          "stream": {
+            "source": "https://jod.jsports.co.jp/p/winter/skate_others/114009-L",
+            "local": "2027-01-10T10:35:00+09:00",
+            "utc": "2027-01-10T01:35:00.000Z",
+            "endLocal": "2027-01-10T14:30:00+09:00",
+            "endUtc": "2027-01-10T05:30:00.000Z"
+          }
+        },
+        {
+          "programme": "Men free",
+          "phases": [
+            "Men free"
+          ],
+          "linear": {
+            "cardId": "113991_4286408",
+            "source": "https://www.jsports.co.jp/program_guide/06/05/113991_4286408/",
+            "local": "2027-01-11T04:45:00+09:00",
+            "utc": "2027-01-10T19:45:00.000Z",
+            "endLocal": "2027-01-11T08:30:00+09:00",
+            "endUtc": "2027-01-10T23:30:00.000Z"
+          },
+          "stream": {
+            "source": "https://jod.jsports.co.jp/p/winter/skate_others/113991-L",
+            "local": "2027-01-11T04:45:00+09:00",
+            "utc": "2027-01-10T19:45:00.000Z",
+            "endLocal": "2027-01-11T09:30:00+09:00",
+            "endUtc": "2027-01-11T00:30:00.000Z"
+          }
+        }
+      ]
     }
   ],
   "separateUSJunior": {

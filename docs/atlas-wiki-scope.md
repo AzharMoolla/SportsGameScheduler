@@ -394,3 +394,19 @@ The Hakone pilot confirms the competition scope, rules, Japan viewing
 announcements and action photo license. The review keeps live playback,
 other viewing markets, source reuse permission and precise location evidence
 open. The related claims and their sources are in the same research identity.
+
+## Checking fixture identities before import
+
+Run `node scripts/atlas/edition-identity-audit.mjs` from the repository to
+check the edition index and find fixture references that require reuse.
+The audit reads the same edition links as the dashboard. It compares explicit
+edition keys, known provider fixture IDs and named match locators. A repeated
+key can be two references to one game. Check the referenced rows and attach
+verified schedule and viewing evidence to the existing fixture.
+
+At the December 29 checkpoint, the audit read 222 index entries. It verified
+57 explicit edition keys and found zero repetitions among 331 recognized
+fixture keys from 25 receipts. Other receipts still need manual namespace
+review. Programme IDs, unscoped provider numbers and varying venue or date
+claims need their own evidence. Every unkeyed fixture needs a provider
+namespace and a canonical database match before import.

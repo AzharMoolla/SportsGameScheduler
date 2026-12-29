@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs'
+import { readEditionIndex } from './edition-index.mjs'
 
 const number = value => value.toLocaleString('en-US')
 const escape = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;')
@@ -18,42 +18,11 @@ function sourceList(rows, batches) {
 }
 
 function upcomingEditionWork() {
-  const benchmark = readFileSync(new URL('../../docs/atlas-wiki-benchmark.md', import.meta.url), 'utf8')
-  const heading = '## Upcoming events and country coverage'
-  const section = benchmark.split(heading)[1]?.split(/^## /m)[0]
-  if (!section) throw new Error('Missing upcoming events section in the Atlas research benchmark')
-  const rows = [...section.matchAll(/^\| \[([^\]]+)\]\(([a-z0-9._#-]+)\) \| (\d{4}-\d{2}-\d{2}) \| ([^|]+) \| [^|]+ \|\r?$/gm)]
-  const linkedRows = section.split(/\r?\n/).filter(line => line.startsWith('| [')).length
-  if (!rows.length || rows.length !== linkedRows || new Set(rows.map(([, , href]) => href)).size !== rows.length) {
-    throw new Error('Every upcoming Atlas edition needs a unique link and a covered date')
-  }
-  const dates = rows.map(([, , , date]) => date)
-  const titles = new Set()
-  const editionFiles = new Map()
-  for (const [, title, href] of rows) {
-    const normalizedTitle = title.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
-    if (titles.has(normalizedTitle)) throw new Error('Duplicate upcoming Atlas edition title: ' + title)
-    titles.add(normalizedTitle)
-    const file = href.split('#')[0]
-    const contents = readFileSync(new URL('../../docs/' + file, import.meta.url), 'utf8')
-    if (!file.endsWith('.json')) continue
-    const receipt = JSON.parse(contents)
-    const key = receipt.edition?.key ?? receipt.editionId ?? receipt.editionKey
-    if (typeof key !== 'string' || !key) continue
-    const matchingFile = editionFiles.get(key)
-    if (matchingFile) throw new Error(`Atlas edition ${key} is recorded twice in ${matchingFile} and ${file}`)
-    editionFiles.set(key, file)
-  }
-  for (const [index, date] of dates.entries()) {
-    const parsed = new Date(`${date}T00:00:00Z`)
-    if (!Number.isFinite(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== date || date < dates[index - 1]) {
-      throw new Error('Invalid or out-of-order Atlas edition date: ' + date)
-    }
-  }
+  const rows = readEditionIndex()
   return `<li><strong>Verify upcoming events and where to watch · ${number(rows.length)} recorded batches</strong>
     <p>Batches are ordered by the first covered sporting date. Each records sources and coverage gaps for existing sport profiles.</p>
     <details><summary>Show edition research and market findings</summary><ul>
-    ${rows.map(([, title, href, date, evidence]) =>
+    ${rows.map(({ title, href, date, evidence }) =>
       `<li><time datetime="${date}">${date}</time> · <a href="${escape(href)}">${escape(title)}</a> · ${escape(evidence)}</li>`).join('')}
     </ul></details><a href="atlas-wiki-benchmark.md#upcoming-events-and-country-coverage">Evidence and timings</a></li>`
 }

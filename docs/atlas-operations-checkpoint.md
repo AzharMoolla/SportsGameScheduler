@@ -362,6 +362,8 @@ Both December 28 roundups used the shared daily input and durable state confirme
 
 The December 29 04:56 UTC usage dashboard showed 9.156 GB egress against 5 GB, 2.515 GB log ingestion against 1 GB and 0.248 GB database size against 0.5 GB. Since the December 28 12:11 UTC reading, billed totals increased by 0.122 GB of egress and 0.034 GB of logs. That period crosses multiple rollouts and cannot isolate individual changes. Both cumulative allowances remain exceeded for the cycle ending January 6. [Organization usage](https://supabase.com/dashboard/org/ottsqmypdidmrzhddkmr/usage)
 
+At about 07:24 UTC the usage dashboard read 9.162 GB egress, 2.516 GB log ingestion and 0.248 GB database size. The displayed billing increments since the prior reading were 0.006 GB egress and 0.001 GB log ingestion. The service reports up to an hour of reporting lag. The January 20 restriction notice remains conditional on the organization staying over quota. [Current billing window](https://supabase.com/dashboard/org/ottsqmypdidmrzhddkmr/usage#egress)
+
 ### Scheduled verification
 
 The 05:31 UTC official calendar job succeeded. The active Australian summer tennis, WTA and World Athletics Indoor Tour sources recorded unchanged counts of 6, 64 and 81. All three advanced their next check to December 30. Diamond League remained due January 1 and had zero recorded failures. This validates the live unchanged path. The changed-payload cost comparison remains the controlled benchmark. The refreshed sample contained 355 completed database scheduler records and zero failures. A separate query found 149 public future date-only rows from these three calendars, with no repeated provider IDs or exact title-and-time pairs within a source.
@@ -377,3 +379,5 @@ The scheduled 06:57 UTC API-Sports worker checked four fixtures older than 30 da
 The 07:13 UTC TheSportsDB run completed in about three seconds with 20 fetched fixture observations and no changed rows. The 07:13 UTC sample still showed zero failed database schedules over 24 hours.
 
 API-Sports imported three additional IIHF group fixtures. Their IDs, teams and UTC times match the official schedule. The merged arena update and an independent production query confirmed game 14 at Marchant Crane Centrium, game 15 at Rogers Place and game 16 at Marchant Crane Centrium. Three existing event rows were enriched. The migration history records version `20261229070000`. [Venue PR and checks](https://github.com/AzharMoolla/SportsGameScheduler/pull/64)
+
+GitHub registered the December 29 00:17 backup slot at 07:06 UTC. The workflow verified the existing overnight archive and skipped a second dump under its freshness policy. The recovery control still showed no incident or queued warning. The 04:17 slot had no run at the 07:31 check. [Backup run](https://github.com/AzharMoolla/silbo-recovery/actions/runs/52469855137)

@@ -1,6 +1,6 @@
 # Figure skating
 
-Atlas identity `WIKI-d99a3e341d7d488e` · research batch `WIKI-D004` · evidence checked 2026-12-27.
+Atlas identity `WIKI-d99a3e341d7d488e` · research batch `WIKI-D004` · evidence checked 2026-12-29.
 
 [Frozen review](data/atlas-wiki-i001-first-review.json), [Accepted identities](data/atlas-wiki-accepted-research-identities.json), [Federation reference](https://www.isu.org/en/inside-isu/about)
 
@@ -38,4 +38,9 @@ Use edition, senior class and segment code for the same-session broadcast and sc
 
 ## January national championships
 
-[The 2027 US and Canadian evidence](atlas-north-american-figure-skating-nationals-2027-bundle.json) retains 32 competition clocks and distinct junior, senior and development scope. The revised Maverik Center matrix distinguishes venue-programme clocks from the first skating performance. The Skate Canada stream page names the domestic edition and has yet to list an exact programme. The 2025 Worlds photo remains a licensed example of senior singles action.
+[The 2027 U.S. and Canadian evidence](atlas-north-american-figure-skating-nationals-2027-bundle.json) retains 32 competition clocks across senior and junior events. The U.S. development competition has a separate schedule record. The Maverik Center matrix distinguishes event blocks from competition starts.
+
+- **U.S. senior nationals, January 7–10**. The men's free skate is scheduled for January 10 at 12:45 MST (19:45 UTC). The national federation's official results event is `37050`. NBC, NBCSN and Peacock are announced for the edition. The NBC session guide had yet to publish an exact senior nationals listing. [Organizer schedule](https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/usafs.sidearmsports.com/documents/2026/12/15/2027_Maverik_Center_Matrix_Schedule.pdf#page=1) · [Results portal](https://results.usfigureskating.org/events/2027/37050-us-championships) · [NBC viewing guide](https://www.nbcsports.com/olympics/news/figure-skating-tv-schedule-streaming-how-to-watch)
+- **Japan viewing for U.S. senior nationals**. J SPORTS 4 and J SPORTS On Demand list seven live programme blocks. The January 10 men's free skate airs January 11 from 04:45 to 08:30 JST on J SPORTS 4 and streams from 04:45 to 09:30 JST. The live offers are scheduled. Playback and replay access remain untested. [J SPORTS viewing hub](https://www.jsports.co.jp/skate/usFigureSkating/) · [Men's free skate linear listing](https://www.jsports.co.jp/program_guide/06/05/113991_4286408/)
+- **Canadian senior nationals**. Skate Canada schedules the men's free skate for January 17 at 12:00 EST (17:00 UTC). The federation stream hub identifies the edition. The individual session offer and Canadian broadcast schedule are still open. [Skate Canada schedule](https://skatecanada.ca/wp-content/uploads/2026/12/2027-Canadian-Championships-Schedule-As-of-December-15.pdf#page=1) · [Federation stream hub](https://streaming.skatecanada.ca/schedule/skcan-2027-canadian-national-skating-championships-2027-de7abfa3)
+- **European Championships in Lausanne, January 27–31**. The existing edition evidence includes nine exact Japanese J SPORTS 4 television programmes. The men's free skate is scheduled for January 30 at 18:00 CET (17:00 UTC), with Japanese coverage from January 31 at 01:50 JST (16:50 UTC January 30). [Lausanne edition evidence](atlas-isu-figure-europeans-lausanne-2027-bundle.json) · [ISU schedule](https://www.isu-skating.com/en/figure-skating/news/isu-figure-skating-european-championships-2027-event-schedule/) · [J SPORTS listing](https://www.jsports.co.jp/program_guide/06/05/114000_4286235/)

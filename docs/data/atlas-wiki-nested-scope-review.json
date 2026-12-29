@@ -43,7 +43,7 @@
     "athletics_layout_format": 1,
     "wca_event_format": 11,
     "family_context_closure": 96,
-    "bounded_context_closure": 45,
+    "bounded_context_closure": 49,
     "contextual_scope_closure": 15,
     "historical_or_editorial_context": 36,
     "athletics_distance_format": 2,
@@ -1611,7 +1611,18 @@
     "pacu-itiak-2": "https://infosumbar.net/wisata/inilah-dia-flying-duck-alias-pacu-itiak/",
     "pacu-itiak-3": "https://www.bacalahnews.com/berita/42708/pemko-payakumbuh-dorong-wisata-budaya-melalui-event-saku-taba-aua-kuniang",
     "atlanta-unicycle-polo-1": "https://www.legacy.atlantajugglers.org/2003/2003%20article.htm",
-    "atlanta-unicycle-polo-2": "https://unicycling.org/rulebook/team-sports/"
+    "atlanta-unicycle-polo-2": "https://unicycling.org/rulebook/team-sports/",
+    "korea-snow-tube-races-1": "https://kto.visitkorea.or.kr/upload/flexer/upload/ktobiz/20151215/4f26748b-a31c-11e5-8948-334bcffb8a46.hwp.files/Sections1.html",
+    "korea-snow-tube-races-2": "https://fakharhyu.blogspot.com/2015/01/snow-tube-race-festival.html",
+    "korea-snow-tube-races-3": "https://chrismichrobinkorea.blogspot.com/2015/01/snow-tubing.html",
+    "killer-pool-1": "https://stotfoldcc.com/killer-pool/",
+    "killer-pool-2": "https://www.pqbilliards.com/schedule/happy-bear-bar-phu-quoc-pool-billiard-tournaments-dec-11-2026/",
+    "chicago-rail-pool-1": "https://www.loc.gov/item/10008407/",
+    "chicago-rail-pool-2": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/completehandbook02brun/completehandbook02brun.pdf#page=78",
+    "golf-cue-game-1": "https://www.kriso.lt/billiards-official-rules-records-book-2008-db-9781878493187.html",
+    "golf-cue-game-2": "https://thepoolshoppe.ca/help-centre/games-to-play/",
+    "golf-cue-game-3": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/completehandbook02brun/completehandbook02brun.pdf#page=124",
+    "golf-cue-game-4": "https://oregonnews.uoregon.edu/lccn/sn96088460/1926-02-27/ed-1/seq-2.pdf#page=1"
   },
   "records": [
     {
@@ -24146,6 +24157,94 @@
       ],
       "scopeBasis": "Atlanta Jugglers reports a physical four-a-side game at its February 2, 2003 festival. The format uses a lightweight ball, croquet mallets and street hockey goals. The score and current sanction remain open. Retain the local unicycle game context.",
       "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-d2832a0002304072",
+      "label": "Snow tubing",
+      "firstReviewBatch": "WIKI-I079",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-1846"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "korea-snow-tube-races",
+      "variant": "Snow tubing festival races",
+      "sourceRefs": [
+        "korea-snow-tube-races-1",
+        "korea-snow-tube-races-2",
+        "korea-snow-tube-races-3"
+      ],
+      "scopeBasis": "Korea Tourism Organization identifies separate 2015 Yongpyong and 2016 High1 festival races. Earlier firsthand High1 accounts report ordered heats and medals. Preserve festival format context, with exact start times, official standings and an independent rule authority open.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-32439bfb8774a351",
+      "label": "Killer",
+      "firstReviewBatch": "WIKI-I022",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-0493"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "killer-pool",
+      "variant": "Killer pool",
+      "sourceRefs": [
+        "killer-pool-1",
+        "killer-pool-2"
+      ],
+      "scopeBasis": "Stotfold's club documents lives-based pool competition, dated rounds and results in January 2026. Phú Quốc publishes a distinct three-lives format for December 2026. Keep club rules and results in the existing Pool family and do not treat one club version as universal.",
+      "canonicalId": null,
+      "parentCandidateId": "WIKI-98e706514a7ab06c",
+      "relatedCandidateIds": [
+        "WIKI-98e706514a7ab06c"
+      ]
+    },
+    {
+      "candidateId": "WIKI-b993187a8fa87dcf",
+      "label": "Chicago",
+      "firstReviewBatch": "WIKI-I022",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-0489"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "chicago-rail-pool",
+      "variant": "Chicago rail-layout pool",
+      "sourceRefs": [
+        "chicago-rail-pool-1",
+        "chicago-rail-pool-2"
+      ],
+      "scopeBasis": "The historical Brunswick handbook describes Chicago pool with the balls on the rails and lowest-ball first contact under Fifteen-ball rules. It prints Rotation separately. Preserve this named historical Pool format and hold later title or competition equivalence.",
+      "canonicalId": null,
+      "parentCandidateId": "WIKI-98e706514a7ab06c",
+      "relatedCandidateIds": [
+        "WIKI-98e706514a7ab06c"
+      ]
+    },
+    {
+      "candidateId": "WIKI-f0eec9082fd3cb6e",
+      "label": "Golf pool",
+      "firstReviewBatch": "WIKI-I022",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-0499"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "golf-cue-game",
+      "variant": "Golf cue-game variants",
+      "sourceRefs": [
+        "golf-cue-game-1",
+        "golf-cue-game-2",
+        "golf-cue-game-3",
+        "golf-cue-game-4"
+      ],
+      "scopeBasis": "A BCA contents index identifies Golf among snooker games. Modern playing guidance describes ordered pockets with a personal object ball. Brunswick gives a historical shared-ball format; a 1926 report documents a local played example. Keep the contexts linked to Snooker and Pocket Billiards without merging their rules.",
+      "canonicalId": null,
+      "parentCandidateId": "WIKI-54f3d1e60fbfe60a",
+      "relatedCandidateIds": [
+        "WIKI-54f3d1e60fbfe60a",
+        "WIKI-98e706514a7ab06c"
+      ]
     }
   ]
 }

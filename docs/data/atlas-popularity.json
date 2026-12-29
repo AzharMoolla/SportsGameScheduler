@@ -567,6 +567,41 @@
       "requiredCredit": "Norwegian Ski Federation, 2024–25 report, page 13",
       "retrievedAt": "2026-12-29",
       "useReview": "Historical World Cup stop, separate from 2027 Worlds. Per-race and unique-audience measurement are unspecified."
+    },
+    "jsbbRegisteredTeams2025": {
+      "url": "https://jsbb.or.jp/outline/teams/",
+      "quality": "official_public_record",
+      "requiredCredit": "Japan Rubber Baseball Association",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Registration across 47 branches. Organizational counts measure participation."
+    },
+    "jsbbEmperorsCupFinal2026": {
+      "url": "https://www.youtube.com/watch?v=865SRO8SECY",
+      "quality": "official_public_record",
+      "requiredCredit": "JSBB YouTube and channel catalogue",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Channel list rounded to 59K. No unique viewers, live window or territory inference."
+    },
+    "wtPontevedraPara2026Video": {
+      "url": "https://www.youtube.com/watch?v=fXeh-t3B0WQ",
+      "quality": "official_public_record",
+      "requiredCredit": "World Triathlon YouTube",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Full individual session across classes. Unspecified repeat consumption, time and geographic split."
+    },
+    "wtPontevedraPts5Women2026": {
+      "url": "https://triathlon.org/timing/678696",
+      "quality": "official_public_record",
+      "requiredCredit": "World Triathlon timing",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Nine finishers from seven national federations. Location identifies host, not audience."
+    },
+    "ipcParisPts5Women2024": {
+      "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/triathlon/women-s-pts5",
+      "quality": "official_public_record",
+      "requiredCredit": "International Paralympic Committee",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Ten finishers from eight National Paralympic Committees. Location identifies host, not audience."
     }
   },
   "sportInterest": [
@@ -4213,6 +4248,101 @@
       "comparableCohort": null,
       "use": "directional_research_only",
       "caveat": "Television data cover two races. Venue and television figures measure different populations."
+    },
+    {
+      "id": "jp-jsbb-2025-registered-teams",
+      "source": "jsbbRegisteredTeams2025",
+      "sport": "japanese-rubber-ball-baseball",
+      "market": "JP",
+      "competition": "Japan Rubber Baseball Association",
+      "subject": "FY2025 prefectural branch registered teams",
+      "metric": "registered_teams",
+      "value": 30239,
+      "unit": "registered teams",
+      "period": "2025",
+      "platforms": [
+        "JSBB register"
+      ],
+      "caveat": "Registration across 47 branches. Organizational counts measure participation.",
+      "kind": "series",
+      "comparableCohort": null,
+      "use": "directional_research_only"
+    },
+    {
+      "id": "jp-jsbb-2026-emperors-cup-final-youtube-20261229",
+      "source": "jsbbEmperorsCupFinal2026",
+      "sport": "japanese-rubber-ball-baseball",
+      "market": "country_split_unknown",
+      "competition": "2026 Emperor’s Cup rubber-ball baseball",
+      "subject": "September 23 final",
+      "metric": "video_platform_views_as_of_date",
+      "value": 59000,
+      "unit": "approximate displayed video views",
+      "period": "2026-12-29",
+      "platforms": [
+        "JSBB YouTube"
+      ],
+      "caveat": "Channel list rounded to 59K. No unique viewers, live window or territory inference.",
+      "kind": "event",
+      "comparableCohort": null,
+      "use": "directional_research_only"
+    },
+    {
+      "id": "pontevedra-2026-paratriathlon-individual-youtube-20261229",
+      "source": "wtPontevedraPara2026Video",
+      "sport": "paratriathlon",
+      "market": "country_split_unknown",
+      "competition": "2026 World Triathlon Para Championships",
+      "subject": "September 25 individual session",
+      "metric": "video_platform_views_as_of_date",
+      "value": 32787,
+      "unit": "reported video views",
+      "period": "2026-12-29",
+      "platforms": [
+        "World Triathlon YouTube"
+      ],
+      "caveat": "Full individual session across classes. Unspecified repeat consumption, time and geographic split.",
+      "kind": "session",
+      "comparableCohort": null,
+      "use": "directional_research_only"
+    },
+    {
+      "id": "pontevedra-2026-para-womens-pts5-finishers",
+      "source": "wtPontevedraPts5Women2026",
+      "sport": "paratriathlon",
+      "market": "ES",
+      "competition": "2026 World Triathlon Para Championships",
+      "subject": "Women’s PTS5 official classified finishers",
+      "metric": "official_classified_finishers",
+      "value": 9,
+      "unit": "classified finishers",
+      "period": "2026-09-25",
+      "platforms": [
+        "World Triathlon timing"
+      ],
+      "caveat": "Nine finishers from seven national federations. Location identifies host, not audience.",
+      "kind": "race",
+      "comparableCohort": null,
+      "use": "directional_research_only"
+    },
+    {
+      "id": "paris-2024-para-womens-pts5-finishers",
+      "source": "ipcParisPts5Women2024",
+      "sport": "paratriathlon",
+      "market": "FR",
+      "competition": "Paris 2024 Paralympic Games",
+      "subject": "Women’s PTS5 official classified finishers",
+      "metric": "official_classified_finishers",
+      "value": 10,
+      "unit": "classified finishers",
+      "period": "2024-09-02",
+      "platforms": [
+        "IPC results"
+      ],
+      "caveat": "Ten finishers from eight National Paralympic Committees. Location identifies host, not audience.",
+      "kind": "race",
+      "comparableCohort": null,
+      "use": "directional_research_only"
     }
   ],
   "surveyCohorts": [
