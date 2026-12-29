@@ -37,7 +37,10 @@
     "usaESPNPartnerContentCatalogue": "https://plus.espn.com/soccer",
     "nzSkyGuide": "https://tvguide.sky.co.nz/",
     "auNetwork10Football": "https://10.com.au/football",
-    "sydneyOfficialTicketSeller": "https://www.ticketmaster.com.au/sydney-fc-tickets/artist/1055548?camefrom=cfc_au_blog"
+    "sydneyOfficialTicketSeller": "https://www.ticketmaster.com.au/sydney-fc-tickets/artist/1055548?camefrom=cfc_au_blog",
+    "mncVisionSchedule": "https://www.mncvision.id/schedule/table",
+    "mncVisionSpotv": "https://www.mncvision.id/channel/detail/307/spotv/1",
+    "mncVisionSpotvHd": "https://www.mncvision.id/channel/detail/427/spotv-hd/1"
   },
   "fixtures": [
     {
@@ -698,7 +701,8 @@
       ],
       "note": "These examples had no named partner exclusion on the checked matrix. No individual match listing or airtime verified."
     },
-    "otherNamedSeasonPartners": "Warner Bros. Discovery in GB/IE, Sportdigital/Scooore in DE/AT/CH, Canal Gol Brasil, Leisu Sports in China, Hong Kong MyTV, Macau Cable, SPOTV across its listed Southeast Asian markets and Japan, PacificAusTV in named Pacific markets, Dubai Sports in named MENA markets, and Maincast in Ukraine. Scope can vary by game, provider and live versus delayed. No additional dated first-party programme ID or exact air window verified."
+    "otherNamedSeasonPartners": "Warner Bros. Discovery in GB/IE, Sportdigital/Scooore in DE/AT/CH, Canal Gol Brasil, Leisu Sports in China, Hong Kong MyTV, Macau Cable, SPOTV across its listed Southeast Asian markets and Japan, PacificAusTV in named Pacific markets, Dubai Sports in named MENA markets, and Maincast in Ukraine. Scope can vary by game, provider and live versus delayed. Exact dates and airtimes are verified where individual market records document them.",
+    "ID": "MNC Vision lists five live and seven delayed SPOTV slots across January 1–3. Each slot has separate SD and HD programme IDs. Package eligibility and playback are unverified."
   },
   "benchmark": {
     "wallSeconds": 270,
@@ -711,5 +715,295 @@
     "officialDatedAudioOperatorRows": 6,
     "providerScheduleClockVariance": 1
   },
-  "publicationEligible": false
+  "publicationEligible": false,
+  "indonesiaMncVision": {
+    "market": "ID",
+    "provider": "MNC Vision",
+    "status": "first-party exact linear guide and programme cards",
+    "guideSource": "https://www.mncvision.id/schedule/table",
+    "guideQuery": {
+      "method": "POST",
+      "fields": {
+        "search_model": "channel",
+        "af0rmelement": "aformelement",
+        "fdate": "YYYY-MM-DD",
+        "fchannel": "307 or 427",
+        "submit": "Cari"
+      }
+    },
+    "timeZone": "Asia/Jakarta",
+    "channels": [
+      {
+        "number": 307,
+        "name": "SPOTV",
+        "source": "https://www.mncvision.id/channel/detail/307/spotv/1"
+      },
+      {
+        "number": 427,
+        "name": "SPOTV HD",
+        "source": "https://www.mncvision.id/channel/detail/427/spotv-hd/1"
+      }
+    ],
+    "window": [
+      "2027-01-01",
+      "2027-01-03"
+    ],
+    "access": "The league's overseas matrix names SPOTV in Indonesia. The dated cards verify MNC Vision linear scheduling on both signals. Package entitlement, SPOTV NOW, other streaming partners and playback are unverified.",
+    "matchScope": "Five January fixtures have a live slot. Seven separately scheduled delayed slots include two airings of the December 31 Central Coast–Melbourne City fixture. Simultaneous channel variants share one slot.",
+    "programmeIdNamespace": "MNC Vision schedule detail",
+    "listings": [
+      {
+        "aplFixtureId": "4xn3alxu1p4uzxwbsyuqjum1g",
+        "title": "A-League Men: AKL Vs ADL (L)",
+        "mode": "scheduled_live_linear",
+        "startLocal": "2027-01-01T10:55:00+07:00",
+        "startUtc": "2027-01-01T03:55:00Z",
+        "endLocal": "2027-01-01T13:00:00+07:00",
+        "endUtc": "2027-01-01T06:00:00Z",
+        "signals": [
+          {
+            "channel": 307,
+            "programmeId": "20270101105500307",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270101105500307/A-League-Men-AKL-Vs-ADL-L"
+          },
+          {
+            "channel": 427,
+            "programmeId": "20270101105500427",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270101105500427/A-League-Men-AKL-Vs-ADL-L"
+          }
+        ]
+      },
+      {
+        "aplFixtureId": "4y046scp2d9u8q604ue0183ro",
+        "title": "A-League Men: WSW Vs MAC (L)",
+        "mode": "scheduled_live_linear",
+        "startLocal": "2027-01-01T14:55:00+07:00",
+        "startUtc": "2027-01-01T07:55:00Z",
+        "endLocal": "2027-01-01T17:00:00+07:00",
+        "endUtc": "2027-01-01T10:00:00Z",
+        "signals": [
+          {
+            "channel": 307,
+            "programmeId": "20270101145500307",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270101145500307/A-League-Men-WSW-Vs-MAC-L"
+          },
+          {
+            "channel": 427,
+            "programmeId": "20270101145500427",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270101145500427/A-League-Men-WSW-Vs-MAC-L"
+          }
+        ]
+      },
+      {
+        "aplFixtureId": "4xa7h8owk4mm751yw543lh250",
+        "title": "A-League Men: CCM Vs MCY",
+        "mode": "scheduled_delayed_linear",
+        "startLocal": "2027-01-01T19:30:00+07:00",
+        "startUtc": "2027-01-01T12:30:00Z",
+        "endLocal": "2027-01-01T21:30:00+07:00",
+        "endUtc": "2027-01-01T14:30:00Z",
+        "signals": [
+          {
+            "channel": 307,
+            "programmeId": "20270101193000307",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270101193000307/A-League-Men-CCM-Vs-MCY"
+          },
+          {
+            "channel": 427,
+            "programmeId": "20270101193000427",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270101193000427/A-League-Men-CCM-Vs-MCY"
+          }
+        ]
+      },
+      {
+        "aplFixtureId": "4xn3alxu1p4uzxwbsyuqjum1g",
+        "title": "A-League Men: AKL Vs ADL",
+        "mode": "scheduled_delayed_linear",
+        "startLocal": "2027-01-02T06:30:00+07:00",
+        "startUtc": "2027-01-01T23:30:00Z",
+        "endLocal": "2027-01-02T08:30:00+07:00",
+        "endUtc": "2027-01-02T01:30:00Z",
+        "signals": [
+          {
+            "channel": 307,
+            "programmeId": "20270102063000307",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270102063000307/A-League-Men-AKL-Vs-ADL"
+          },
+          {
+            "channel": 427,
+            "programmeId": "20270102063000427",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270102063000427/A-League-Men-AKL-Vs-ADL"
+          }
+        ]
+      },
+      {
+        "aplFixtureId": "4ycty2191vr21my0k755jq2hg",
+        "title": "A-League Men: WEL Vs NEW (L)",
+        "mode": "scheduled_live_linear",
+        "startLocal": "2027-01-02T10:55:00+07:00",
+        "startUtc": "2027-01-02T03:55:00Z",
+        "endLocal": "2027-01-02T13:00:00+07:00",
+        "endUtc": "2027-01-02T06:00:00Z",
+        "signals": [
+          {
+            "channel": 307,
+            "programmeId": "20270102105500307",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270102105500307/A-League-Men-WEL-Vs-NEW-L"
+          },
+          {
+            "channel": 427,
+            "programmeId": "20270102105500427",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270102105500427/A-League-Men-WEL-Vs-NEW-L"
+          }
+        ]
+      },
+      {
+        "aplFixtureId": "4ypqvi3431wbg8y5i8m932gb8",
+        "title": "A-League Men: SYD Vs BRI (L)",
+        "mode": "scheduled_live_linear",
+        "startLocal": "2027-01-02T15:40:00+07:00",
+        "startUtc": "2027-01-02T08:40:00Z",
+        "endLocal": "2027-01-02T17:45:00+07:00",
+        "endUtc": "2027-01-02T10:45:00Z",
+        "signals": [
+          {
+            "channel": 307,
+            "programmeId": "20270102154000307",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270102154000307/A-League-Men-SYD-Vs-BRI-L"
+          },
+          {
+            "channel": 427,
+            "programmeId": "20270102154000427",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270102154000427/A-League-Men-SYD-Vs-BRI-L"
+          }
+        ]
+      },
+      {
+        "aplFixtureId": "4y046scp2d9u8q604ue0183ro",
+        "title": "A-League Men: WSW Vs MAC",
+        "mode": "scheduled_delayed_linear",
+        "startLocal": "2027-01-02T20:00:00+07:00",
+        "startUtc": "2027-01-02T13:00:00Z",
+        "endLocal": "2027-01-02T22:00:00+07:00",
+        "endUtc": "2027-01-02T15:00:00Z",
+        "signals": [
+          {
+            "channel": 307,
+            "programmeId": "20270102200000307",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270102200000307/A-League-Men-WSW-Vs-MAC"
+          },
+          {
+            "channel": 427,
+            "programmeId": "20270102200000427",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270102200000427/A-League-Men-WSW-Vs-MAC"
+          }
+        ]
+      },
+      {
+        "aplFixtureId": "4xn3alxu1p4uzxwbsyuqjum1g",
+        "title": "A-League Men: AKL Vs ADL",
+        "mode": "scheduled_delayed_linear",
+        "startLocal": "2027-01-03T08:30:00+07:00",
+        "startUtc": "2027-01-03T01:30:00Z",
+        "endLocal": "2027-01-03T10:30:00+07:00",
+        "endUtc": "2027-01-03T03:30:00Z",
+        "signals": [
+          {
+            "channel": 307,
+            "programmeId": "20270103083000307",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270103083000307/A-League-Men-AKL-Vs-ADL"
+          },
+          {
+            "channel": 427,
+            "programmeId": "20270103083000427",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270103083000427/A-League-Men-AKL-Vs-ADL"
+          }
+        ]
+      },
+      {
+        "aplFixtureId": "4z2hbstsboxv7972fdzu1zswk",
+        "title": "A-League Men: MVC Vs PER (L)",
+        "mode": "scheduled_live_linear",
+        "startLocal": "2027-01-03T12:55:00+07:00",
+        "startUtc": "2027-01-03T05:55:00Z",
+        "endLocal": "2027-01-03T15:00:00+07:00",
+        "endUtc": "2027-01-03T08:00:00Z",
+        "signals": [
+          {
+            "channel": 307,
+            "programmeId": "20270103125500307",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270103125500307/A-League-Men-MVC-Vs-PER-L"
+          },
+          {
+            "channel": 427,
+            "programmeId": "20270103125500427",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270103125500427/A-League-Men-MVC-Vs-PER-L"
+          }
+        ]
+      },
+      {
+        "aplFixtureId": "4ycty2191vr21my0k755jq2hg",
+        "title": "A-League Men: WEL Vs NEW",
+        "mode": "scheduled_delayed_linear",
+        "startLocal": "2027-01-03T17:00:00+07:00",
+        "startUtc": "2027-01-03T10:00:00Z",
+        "endLocal": "2027-01-03T19:00:00+07:00",
+        "endUtc": "2027-01-03T12:00:00Z",
+        "signals": [
+          {
+            "channel": 307,
+            "programmeId": "20270103170000307",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270103170000307/A-League-Men-WEL-Vs-NEW"
+          },
+          {
+            "channel": 427,
+            "programmeId": "20270103170000427",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270103170000427/A-League-Men-WEL-Vs-NEW"
+          }
+        ]
+      },
+      {
+        "aplFixtureId": "4ypqvi3431wbg8y5i8m932gb8",
+        "title": "A-League Men: SYD Vs BRI",
+        "mode": "scheduled_delayed_linear",
+        "startLocal": "2027-01-03T19:00:00+07:00",
+        "startUtc": "2027-01-03T12:00:00Z",
+        "endLocal": "2027-01-03T21:00:00+07:00",
+        "endUtc": "2027-01-03T14:00:00Z",
+        "signals": [
+          {
+            "channel": 307,
+            "programmeId": "20270103190000307",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270103190000307/A-League-Men-SYD-Vs-BRI"
+          },
+          {
+            "channel": 427,
+            "programmeId": "20270103190000427",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270103190000427/A-League-Men-SYD-Vs-BRI"
+          }
+        ]
+      },
+      {
+        "aplFixtureId": "4xa7h8owk4mm751yw543lh250",
+        "title": "A-League Men: CCM Vs MCY",
+        "mode": "scheduled_delayed_linear",
+        "startLocal": "2027-01-03T23:00:00+07:00",
+        "startUtc": "2027-01-03T16:00:00Z",
+        "endLocal": "2027-01-04T00:25:00+07:00",
+        "endUtc": "2027-01-03T17:25:00Z",
+        "signals": [
+          {
+            "channel": 307,
+            "programmeId": "20270103230000307",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270103230000307/A-League-Men-CCM-Vs-MCY"
+          },
+          {
+            "channel": 427,
+            "programmeId": "20270103230000427",
+            "programmeUrl": "https://www.mncvision.id/schedule/detail/20270103230000427/A-League-Men-CCM-Vs-MCY"
+          }
+        ]
+      }
+    ]
+  }
 }

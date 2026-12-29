@@ -86,6 +86,8 @@
     "federationGeneric": "https://fpv.org.pe/",
     "oldRound": "https://fpv.org.pe/calendar/fecha-1-segunda-etapa-25-26/",
     "latinaLive": "https://www.latina.pe/vivo/",
+    "latinaMainSignal": "https://www.latina.pe/vivo/latina/",
+    "latinaMainSignalWeeklyGuide": "https://www.latina.pe/_files/jsons/signals/data_signal_0.json",
     "latinaSeasonReplayCatalogue": "https://www.latina.pe/programas/liga-peruana-de-voley-betsson-202627/",
     "federationYoutube": "https://www.youtube.com/channel/UCSV698PHrhetEIRzDiHIisQ",
     "federationLiveLinkDestination": "https://voleysur.org/v3/index.php",
@@ -97,38 +99,13 @@
       {
         "market": "PE",
         "provider": "Latina Televisión",
-        "mode": "live broadcast",
-        "outlets": [
-          "Latina canal 2 (señal abierta)",
-          "Latina HD canal 702"
-        ],
-        "coverage": "all five Fecha 1 matches",
-        "evidence": "round-specific Peruvian reporting attributes the programme to Latina",
-        "sources": [
-          "https://libero.pe/deportes/voley/2026/12/25/segunda-etapa-liga-peruana-de-voley-programacion-oficial-de-fecha-1-de-fase-2-295750",
-          "https://www.infobae.com/peru/deportes/2026/12/24/asi-se-jugara-la-fecha-1-por-la-fase-2-de-la-liga-peruana-de-voley-20262027-partidos-horarios-y-canal-tv-del-reinicio-del-torneo/",
-          "https://ahora.com.pe/deportes/liga-peruana-voley-fecha-1-fase-2-programacion"
-        ],
-        "programmeId": null,
-        "airStart": null,
-        "federationNativeIds": [
-          "12117",
-          "12091",
-          "12119",
-          "12121",
-          "12123"
-        ]
-      },
-      {
-        "market": "PE",
-        "provider": "Latina Televisión",
         "mode": "live digital",
         "outlets": [
           "Latina web",
           "Latina app"
         ],
         "coverage": "all five Fecha 1 matches",
-        "evidence": "Round-specific Peruvian reporting identifies all five fixtures for Latina's live web and app. The broadcaster's main live page is a channel-level entry point.",
+        "evidence": "Round-specific Peruvian reporting identifies all five fixtures for Latina's live web and app. The landing page confirms a channel route. A dedicated digital schedule and playback remain unverified, and the dated main-signal guide conflicts with reports of linear carriage.",
         "sources": [
           "https://www.infobae.com/peru/deportes/2026/12/24/asi-se-jugara-la-fecha-1-por-la-fase-2-de-la-liga-peruana-de-voley-20262027-partidos-horarios-y-canal-tv-del-reinicio-del-torneo/",
           "https://ahora.com.pe/deportes/liga-peruana-voley-fecha-1-fase-2-programacion"
@@ -146,6 +123,60 @@
         "urlRole": "broadcaster_live_channel_landing"
       }
     ],
+    "mainSignalGuideConflict": {
+      "market": "PE",
+      "provider": "Latina Televisión",
+      "outletsPreviouslyReported": [
+        "Latina canal 2 (señal abierta)",
+        "Latina HD canal 702"
+      ],
+      "state": "hold_linear_carriage",
+      "checkedOn": "2026-12-29",
+      "guideLastModifiedUtc": "2026-12-29T10:49:01Z",
+      "timeZone": "America/Lima",
+      "source": "https://www.latina.pe/_files/jsons/signals/data_signal_0.json",
+      "sourceMapping": "The JSON's current-day lineup agrees with the first-party Latina main-signal page. Its weekly rows explicitly date both match days.",
+      "reportedSources": [
+        "https://libero.pe/deportes/voley/2026/12/25/segunda-etapa-liga-peruana-de-voley-programacion-oficial-de-fecha-1-de-fase-2-295750",
+        "https://www.infobae.com/peru/deportes/2026/12/24/asi-se-jugara-la-fecha-1-por-la-fase-2-de-la-liga-peruana-de-voley-20262027-partidos-horarios-y-canal-tv-del-reinicio-del-torneo/",
+        "https://ahora.com.pe/deportes/liga-peruana-voley-fecha-1-fase-2-programacion"
+      ],
+      "comparisonAtFixtureStart": [
+        {
+          "federationNativeId": "12117",
+          "listedTitle": "SOMOS VOLEY",
+          "guideStartLocal": "2027-01-02T14:15:00-05:00",
+          "guideEndLocal": "2027-01-02T15:00:00-05:00",
+          "note": "The title names no matchup, and the guide schedules film programming immediately afterward."
+        },
+        {
+          "federationNativeId": "12091",
+          "listedTitle": "CLASICOS ANIMADOS",
+          "guideStartLocal": "2027-01-02T16:15:00-05:00",
+          "guideEndLocal": "2027-01-02T17:45:00-05:00"
+        },
+        {
+          "federationNativeId": "12119",
+          "listedTitle": "CINE FAMILIAR",
+          "guideStartLocal": "2027-01-02T17:45:00-05:00",
+          "guideEndLocal": "2027-01-02T19:15:00-05:00"
+        },
+        {
+          "federationNativeId": "12121",
+          "listedTitle": "CINE EXPLOSIVO",
+          "guideStartLocal": "2027-01-03T15:15:00-05:00",
+          "guideEndLocal": "2027-01-03T16:45:00-05:00"
+        },
+        {
+          "federationNativeId": "12123",
+          "listedTitle": "CINE MILLONARIO",
+          "guideStartLocal": "2027-01-03T18:00:00-05:00",
+          "guideEndLocal": "2027-01-03T20:00:00-05:00"
+        }
+      ],
+      "nextCheck": "2027-01-02",
+      "note": "The guide can change. No separate digital channel, replay, programme ID or playback verified."
+    },
     "holds": [
       {
         "market": "PE",
@@ -175,7 +206,7 @@
     "The current federation season calendar and five canonical fixture pages now publish all starts at minute precision. Individual page HTML identifies each federation-native ID. Raw timestamps have varying seconds while the displayed times are whole minutes.",
     "The advertised WordPress event API returns 404 for the five matched event IDs during this check. Use the canonical fixture pages and current federation season calendar as working schedule references.",
     "A December 28 report lists different opening matchups from the federation's current fixture pages. El Comercio's December 28 report and Agencia Andina agree with the federation's five fixtures. Keep the conflicting report as a rejected schedule source.",
-    "Current domestic viewing evidence stays at the channel-route level. Programme IDs, broadcast times, overseas rights and playback are unverified."
+    "Peruvian reports point to a digital channel route. Latina's current main-signal January 2–3 lineup leaves linear carriage unresolved. Programme IDs, match airtimes, overseas rights and playback are unverified."
   ],
   "benchmark": {
     "wallSeconds": 103,
