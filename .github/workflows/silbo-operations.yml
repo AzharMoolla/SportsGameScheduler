@@ -1,10 +1,12 @@
 name: Silbo operations
+run-name: "Silbo operations (${{ github.event.schedule || github.event_name }})"
 
 on:
   workflow_dispatch:
   schedule:
     # Twice a day is enough to notice an outage; a longer list only repeats the same failure email.
-    - cron: '13 6,18 * * *'
+    - cron: '13 6 * * *'
+    - cron: '13 18 * * *'
 
 permissions:
   contents: read

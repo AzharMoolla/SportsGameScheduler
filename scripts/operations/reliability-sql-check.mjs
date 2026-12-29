@@ -9,7 +9,8 @@ grant usage on schema private to silbo_backup_reader;
 create table public.events(id uuid primary key default extensions.gen_random_uuid(), provider_key text,
  provider_event_id text,visibility text default 'public',custom_league_id uuid,canonical_event_id uuid,
  status text,starts_at timestamptz,metadata jsonb default '{}',version int default 1,last_checked_at timestamptz,
- updated_at timestamptz,starts_at_tbd boolean,league_id uuid,home_competitor_id uuid,away_competitor_id uuid);
+ updated_at timestamptz,starts_at_tbd boolean,league_id uuid,home_competitor_id uuid,away_competitor_id uuid,
+ title text,payload_hash text);
 grant select, insert, update on public.events to service_role;
 create table public.provider_event_sources(event_id uuid,provider_key text,external_id text,status text,
  starts_at timestamptz,last_seen_at timestamptz,raw_payload jsonb,metadata jsonb);
@@ -238,6 +239,147 @@ begin
   assert (select outcome='unconfirmed' from private.event_reconciliation_queue where event_id=untimed);
 end $$;
 `
+const enrollmentWindowChecks = `
+update private.event_reconciliation_queue set next_attempt_at=now()+interval '1 day';
+insert into public.events(provider_key,provider_event_id,status,starts_at,last_checked_at)
+values
+  ('apisports','basketball:190','scheduled',now()-interval '3 days',null),
+  ('apisports','basketball:191','scheduled',now()-interval '3 days',null),
+  ('apisports','basketball:192','scheduled',now()-interval '3 days',null),
+  ('apisports','basketball:193','scheduled',now()-interval '35 days',null),
+  ('apisports','basketball:194','postponed',now()-interval '40 days',now()-interval '8 days'),
+  ('apisports','basketball:195','scheduled',now()-interval '45 days',null),
+  ('apisports','basketball:196','scheduled',now()-interval '45 days 1 hour',null);
+do $$ declare first_claims text[]; second_claims text[]; begin
+  select array_agg(external_id order by external_id) into first_claims from public.claim_event_reconciliations();
+  assert first_claims=array['basketball:190','basketball:191','basketball:192','basketball:194'];
+  select array_agg(external_id order by external_id) into second_claims from public.claim_event_reconciliations();
+  assert second_claims=array['basketball:193','basketball:195'];
+  assert not exists(select 1 from private.event_reconciliation_queue where external_id='basketball:196');
+end $$;
+`
+const icsLookupChecks = `
+grant select on public.event_external_ids to service_role;
+insert into public.events(id,provider_key,provider_event_id,title,payload_hash) values
+  ('01200000-0000-0000-0000-000000000001','ics_feed','fixture:one','Original','first'),
+  ('01200000-0000-0000-0000-000000000002','ics_feed','fixture:two','Linked','second'),
+  ('01200000-0000-0000-0000-000000000003','other','fixture:missing','Other provider','third'),
+  ('01200000-0000-0000-0000-000000000004','ics_feed','fixture:(with punctuation), yes','Legacy direct',null);
+insert into public.event_external_ids(event_id,provider_key,external_id) values
+  ('01200000-0000-0000-0000-000000000002','ics_feed','fixture:one'),
+  ('01200000-0000-0000-0000-000000000002','other','fixture:missing');
+do $$ begin
+  assert not has_function_privilege('anon','public.lookup_ics_event_observations(text[])','execute');
+  assert not has_function_privilege('authenticated','public.lookup_ics_event_observations(text[])','execute');
+end $$;
+set role service_role;
+do $$ declare match_count int; winner text; begin
+  select count(*),max(title) filter (where external_id='fixture:one') into match_count,winner
+  from public.lookup_ics_event_observations(array['fixture:one','fixture:(with punctuation), yes','fixture:missing']);
+  assert match_count=2 and winner='Linked';
+  assert exists(select 1 from public.lookup_ics_event_observations(array['fixture:(with punctuation), yes'])
+    where title='Legacy direct' and payload_hash is null and version=1);
+end $$;
+reset role;
+`
+const theSportsDbFixtureChecks = `
+alter table public.events add column venue_id uuid, add column source_confidence text;
+create table public.event_competitors (
+  event_id uuid references public.events(id), competitor_id uuid references public.competitors(id),
+  role text not null, position integer not null, unique (event_id, competitor_id)
+);
+create table public.event_bouts (
+  event_id uuid references public.events(id), red_corner_competitor_id uuid references public.competitors(id),
+  blue_corner_competitor_id uuid references public.competitors(id), bout_order integer,
+  status text not null, metadata jsonb not null
+);
+grant select, insert, delete on public.event_competitors, public.event_bouts to service_role;
+grant select, insert on public.event_status_history to service_role;
+set role service_role;
+do $$ declare fixture uuid; home uuid := gen_random_uuid(); away uuid := gen_random_uuid();
+  sport uuid := gen_random_uuid(); incoming jsonb;
+begin
+  assert not has_function_privilege('anon','public.apply_thesportsdb_fixture_observation(uuid,integer,text,jsonb)','execute');
+  assert not has_function_privilege('authenticated','public.apply_thesportsdb_fixture_observation(uuid,integer,text,jsonb)','execute');
+  insert into public.competitors(id,sport_id,kind,name) values (home,sport,'team','Home'),(away,sport,'team','Away');
+  insert into public.events(provider_key,provider_event_id,status,starts_at,starts_at_tbd,title,payload_hash)
+    values ('thesportsdb','fixture-1','scheduled','2026-12-31T10:30Z',false,'Original','before') returning id into fixture;
+  insert into public.event_competitors values (fixture,home,'home',1);
+  incoming := jsonb_build_object(
+    'provider_event_id','fixture-1','title','Changed','status','postponed',
+    'starts_at','2026-12-31T10:30Z','starts_at_tbd',false,'checked_at',now(),
+    'payload_hash','after','metadata','{}'::jsonb,'replace_participants',true,
+    'home_id',home,'away_id',away
+  );
+  begin
+    perform public.apply_thesportsdb_fixture_observation(fixture,1,'before',
+      incoming || jsonb_build_object('away_id',gen_random_uuid()));
+    raise exception 'Rejected participant must roll back the revision';
+  exception when foreign_key_violation then null;
+  end;
+  assert (select title='Original' and version=1 and payload_hash='before' from public.events where id=fixture);
+  assert not exists(select 1 from public.event_status_history where event_id=fixture);
+  assert (select count(*)=1 from public.event_competitors where event_id=fixture and competitor_id=home);
+  assert not public.apply_thesportsdb_fixture_observation(fixture,1,'wrong hash',incoming);
+  assert not public.apply_thesportsdb_fixture_observation(fixture,1,'before',incoming || '{"provider_event_id":"wrong"}');
+  assert public.apply_thesportsdb_fixture_observation(fixture,1,'before',incoming || '{"write_team_ids":true}');
+  assert (select title='Changed' and version=2 and status='postponed' and away_competitor_id=away
+    from public.events where id=fixture);
+  assert (select count(*)=2 from public.event_competitors where event_id=fixture);
+  assert not public.apply_thesportsdb_fixture_observation(fixture,1,'before',incoming);
+  assert (select count(*)=1 from public.event_status_history where event_id=fixture and new_status='postponed');
+  assert not public.apply_thesportsdb_fixture_observation(fixture,2,'after',
+    incoming || jsonb_build_object('checked_at',now()-interval '1 second'));
+  insert into public.event_bouts values (fixture,home,away,1,'scheduled','{"source":"reviewed-card"}');
+  assert public.apply_thesportsdb_fixture_observation(fixture,2,'after',
+    incoming || '{"title":"Reviewed card retained","payload_hash":"third","is_combat":true,"replace_participants":false}');
+  assert (select count(*)=1 from public.event_bouts where event_id=fixture and metadata->>'source'='reviewed-card');
+  assert (select count(*)=2 from public.event_competitors where event_id=fixture);
+end $$;
+reset role;
+`
+
+const theSportsDbInsertChecks = `
+alter table public.events add column sport_id uuid, add column kind text, add column short_title text;
+alter table public.events add unique (provider_key, provider_event_id);
+set role service_role;
+do $$ declare first_fixture uuid := gen_random_uuid(); second_fixture uuid := gen_random_uuid();
+  home uuid := gen_random_uuid(); away uuid := gen_random_uuid(); sport uuid := gen_random_uuid();
+  row_one jsonb; row_two jsonb;
+begin
+  assert not has_function_privilege('anon','public.insert_thesportsdb_fixture_batch(jsonb)','execute');
+  assert not has_function_privilege('authenticated','public.insert_thesportsdb_fixture_batch(jsonb)','execute');
+  insert into public.competitors(id,sport_id,kind,name) values (home,sport,'person','One'),(away,sport,'person','Two');
+  row_one := jsonb_build_object('id',first_fixture,'sport_id',sport,'provider_event_id','insert-1',
+    'kind','match','title','Fixture one','status','scheduled','starts_at_tbd',true,
+    'home_competitor_id',home,'away_competitor_id',away,'metadata','{}'::jsonb,
+    'last_checked_at',now(),'payload_hash','first','provider_key','other','visibility','private');
+  row_two := row_one || jsonb_build_object('id',second_fixture,'provider_event_id','insert-2','kind','fight_card');
+  begin
+    perform public.insert_thesportsdb_fixture_batch(jsonb_build_array(row_one,
+      row_two || jsonb_build_object('away_competitor_id',gen_random_uuid())));
+    raise exception 'Rejected participant must roll back the entire insert batch';
+  exception when foreign_key_violation then null;
+  end;
+  assert not exists (select 1 from public.events where id in (first_fixture,second_fixture));
+  assert not exists (select 1 from public.event_competitors where event_id in (first_fixture,second_fixture));
+  assert not exists (select 1 from public.event_bouts where event_id in (first_fixture,second_fixture));
+  assert public.insert_thesportsdb_fixture_batch(jsonb_build_array(row_one,row_two))=2;
+  assert (select count(*)=2 from public.events
+    where provider_key='thesportsdb' and visibility='public' and id in (first_fixture,second_fixture));
+  assert (select count(*)=2 from public.event_competitors where event_id=first_fixture and role in ('home','away'));
+  assert (select count(*)=2 from public.event_competitors where event_id=second_fixture and role='participant');
+  assert exists (select 1 from public.event_bouts where event_id=second_fixture
+    and red_corner_competitor_id=home and blue_corner_competitor_id=away and metadata->>'source'='title_inference');
+  begin
+    perform public.insert_thesportsdb_fixture_batch(jsonb_build_array(row_one || jsonb_build_object('id',gen_random_uuid())));
+    raise exception 'Duplicate provider identity must remain protected';
+  exception when unique_violation then null;
+  end;
+  assert (select count(*)=1 from public.events where provider_key='thesportsdb' and provider_event_id='insert-1');
+end $$;
+reset role;
+`
 const sql = 'begin;\n' + seed + migrations.map(readMigration).join('\n') + checks +
   readMigration('20261226081652_bound_event_recovery_backlog.sql') + backlogChecks +
   readMigration('20261228033236_fair_event_reconciliation_retries.sql') + retryAllocationChecks +
@@ -246,7 +388,10 @@ const sql = 'begin;\n' + seed + migrations.map(readMigration).join('\n') + check
   resultObservationChecks + '\nreset role;\n' +
   readMigration('20261228035617_preserve_certified_provider_fixture_observations.sql') +
   certifiedScheduleChecks + readMigration('20261228041831_recheck_postponed_provider_fixtures.sql') +
-  postponedChecks + '\nrollback;'
+  postponedChecks + readMigration('20261228100605_include_older_unqueued_provider_fixtures.sql') +
+  enrollmentWindowChecks + readMigration('20261228110637_batch_ics_event_lookups.sql') + icsLookupChecks +
+  readMigration('20261228115712_apply_thesportsdb_fixture_observation.sql') + theSportsDbFixtureChecks +
+  readMigration('20261228121411_insert_thesportsdb_fixture_batch.sql') + theSportsDbInsertChecks + '\nrollback;'
 const container = process.argv[2] ?? 'silbo-ops-qa-20261221'
 execFileSync('docker',['exec','-i',container,'psql','-U','postgres','-v','ON_ERROR_STOP=1'],{input:sql,stdio:['pipe','pipe','inherit']})
-console.log('SQL recovery, alert deduplication, role gates, competitor metadata and official fixture checks passed')
+console.log('SQL recovery, alert deduplication, role gates, competitor metadata, official fixtures and atomic fixture writes passed')

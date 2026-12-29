@@ -1,6 +1,6 @@
 import { expect, it, vi } from 'vitest'
 import { pendingPlatforms } from './roundup-plan.mjs'
-import { coversDailyRoundup } from './cli.mjs'
+import { coversDailyRoundup, freshDailyRoundupInput } from './cli.mjs'
 
 it('checks Toronto delivery dates, skips sent platforms and keeps outstanding platforms eligible', async () => {
   const now = new Date('2026-12-26T02:00:00Z')
@@ -19,4 +19,18 @@ it('requires a complete health report covering the entire publishing window', ()
   expect(coversDailyRoundup(report, new Date('2026-12-26T13:00:00Z'))).toBe(true)
   expect(coversDailyRoundup(report, new Date('2026-12-26T15:00:00Z'))).toBe(false)
   expect(coversDailyRoundup({ ...report, findings: undefined }, new Date('2026-12-26T13:00:00Z'))).toBe(false)
+})
+
+it('reuses fresh input for both destinations and omits fixtures that already started', () => {
+  const snapshot = { capturedAt: '2026-12-28T13:00:00Z', events: [
+    { id: 'started', startsAt: '2026-12-28T13:01:00Z' },
+    { id: 'upcoming', startsAt: '2026-12-28T13:10:00Z' },
+  ] }
+  for (const time of ['13:02:00', '13:03:00']) {
+    expect(freshDailyRoundupInput(snapshot, new Date(`2026-12-28T${time}Z`))).toEqual([snapshot.events[1]])
+  }
+  expect(freshDailyRoundupInput(snapshot, new Date('2026-12-28T13:05:01Z'))).toBeNull()
+  expect(freshDailyRoundupInput(snapshot, new Date('2026-12-28T12:59:59Z'))).toBeNull()
+  expect(freshDailyRoundupInput({ ...snapshot, events: null }, new Date('2026-12-28T13:01:00Z'))).toBeNull()
+  expect(freshDailyRoundupInput({ ...snapshot, capturedAt: '2026-12-29T04:58:00Z' }, new Date('2026-12-29T05:00:00Z'))).toBeNull()
 })

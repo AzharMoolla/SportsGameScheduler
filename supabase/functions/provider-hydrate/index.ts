@@ -70,7 +70,7 @@ class PartialTarget extends BudgetSpent {}
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
-type Counters = { calls: number; leaguesVerified: number; teams: number; events: number; changed: number; linked: number; ambiguous: number }
+type Counters = { calls: number; leaguesVerified: number; teams: number; fetched: number; events: number; changed: number; linked: number; ambiguous: number }
 
 function makeApi(counters: Counters) {
   return async function api(path: string): Promise<Record<string, unknown>> {
@@ -254,6 +254,7 @@ async function ensureVenues(names: string[]): Promise<Map<string, string>> {
 }
 
 async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadline = Infinity) {
+  counters.fetched += raw.length
   const teamSport = ['soccer','basketball','hockey','american_football'].includes(ctx.sportKey)
   if (teamSport) raw = raw.filter(event => !identicalProviderOpponents(event.idHomeTeam, event.idAwayTeam))
   if (!raw.length) return
@@ -329,33 +330,7 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
 
   const kind = kindForSport(ctx.sportKey)
   const toInsert: Array<Record<string, unknown>> = []
-  const inserts: Array<{ pid: string; home?: string; away?: string }> = []
   const unchangedIds: string[] = []
-
-  async function replaceParticipants(eventId: string, home?: string, away?: string) {
-    await supabase.from('event_competitors').delete().eq('event_id', eventId)
-    const links: Array<Record<string, unknown>> = []
-    if (home) links.push({ event_id: eventId, competitor_id: home, role: ctx.sportKey === 'combat_sports' ? 'participant' : 'home', position: 1 })
-    if (away) links.push({ event_id: eventId, competitor_id: away, role: ctx.sportKey === 'combat_sports' ? 'participant' : 'away', position: 2 })
-    if (links.length) await supabase.from('event_competitors').insert(links)
-  }
-
-  async function replaceTitleInferredBout(eventId: string, red?: string, blue?: string) {
-    if (ctx.sportKey !== 'combat_sports' || !red || !blue) return
-    await supabase
-      .from('event_bouts')
-      .delete()
-      .eq('event_id', eventId)
-      .contains('metadata', { source: 'title_inference' })
-    await supabase.from('event_bouts').insert({
-      event_id: eventId,
-      red_corner_competitor_id: red,
-      blue_corner_competitor_id: blue,
-      bout_order: 1,
-      status: 'scheduled',
-      metadata: { source: 'title_inference', completeness: 'main_event_only' },
-    })
-  }
 
   let incomplete = false
   for (const ev of prioritizeObservations(raw, ev => startsAtFor(ev, ctx.sportKey).iso, ev => existing.get(ev.idEvent ?? '')?.last_checked_at ?? null)) {
@@ -415,7 +390,6 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
         sport_id: ctx.sportId,
         league_id: ctx.leagueId,
         venue_id: ev.strVenue ? venueMap.get(ev.strVenue) ?? null : null,
-        provider_key: 'thesportsdb',
         provider_event_id: ev.idEvent,
         kind,
         status,
@@ -423,17 +397,13 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
         short_title: (ev.strEventAlternate as string) ?? null,
         starts_at: iso,
         starts_at_tbd: tbd,
-        visibility: 'public',
         home_competitor_id: homeId ?? null,
         away_competitor_id: awayId ?? null,
         metadata,
         payload_hash: hash,
         last_checked_at: checkedAt,
-        source_confidence: 'provider',
       })
-      inserts.push({ pid: ev.idEvent, home: homeId, away: awayId })
       if (teamSport && iso && !tbd) candidates.push({ id: eventId, title, starts_at: iso, home_name: ev.strHomeTeam ?? '', away_name: ev.strAwayTeam ?? '' })
-      counters.events += 1
     } else {
       const clearOpponentHold = prior.metadata?.provider_hold === 'identical_opponents' && homeId && awayId && homeId !== awayId
       if (prior.payload_hash === hash && !participantChanged && !clearOpponentHold) {
@@ -447,57 +417,30 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
       const enrichedCard = enrichment.enriched
       const effectiveStart = enrichment.startsAt
       const mergedMetadata = enrichment.metadata
-      const visibleChange = prior.title !== title || prior.status !== status || prior.starts_at !== iso || prior.payload_hash !== hash || participantChanged || clearOpponentHold
-      if (!visibleChange) {
-        await supabase
-          .from('events')
-          .update({
-            payload_hash: hash,
-            last_checked_at: checkedAt,
-            metadata: mergedMetadata,
-            ...(teamSport && !enrichedCard ? { home_competitor_id: homeId ?? null, away_competitor_id: awayId ?? null } : {}),
-            venue_id: ev.strVenue ? venueMap.get(ev.strVenue) ?? null : null,
-          })
-          .eq('id', prior.id)
-        if (!enrichedCard) {
-          await replaceParticipants(prior.id, homeId, awayId)
-          await replaceTitleInferredBout(prior.id, homeId, awayId)
-        }
-        continue
-      }
-      const timingChange = prior.starts_at !== effectiveStart || prior.status !== status
-      await supabase
-        .from('events')
-        .update({
+      const { data: applied, error } = await supabase.rpc('apply_thesportsdb_fixture_observation', {
+        p_event_id: prior.id,
+        p_expected_version: prior.version,
+        p_expected_payload_hash: prior.payload_hash,
+        p_observation: {
+          provider_event_id: ev.idEvent,
           title,
           status,
           starts_at: effectiveStart,
           starts_at_tbd: enrichedCard ? false : tbd,
           venue_id: ev.strVenue ? venueMap.get(ev.strVenue) ?? null : null,
-          version: prior.version + 1,
-          updated_at: checkedAt,
-          last_checked_at: checkedAt,
+          checked_at: checkedAt,
           payload_hash: hash,
-          source_confidence: 'provider',
           metadata: mergedMetadata,
-          ...(clearOpponentHold ? { visibility: 'public' } : {}),
-          ...(teamSport && !enrichedCard ? { home_competitor_id: homeId ?? null, away_competitor_id: awayId ?? null } : {}),
-        })
-        .eq('id', prior.id)
-      if (timingChange) {
-        await supabase.from('event_status_history').insert({
-          event_id: prior.id,
-          old_status: prior.status,
-          new_status: status,
-          old_starts_at: prior.starts_at,
-          new_starts_at: effectiveStart,
-          source: 'thesportsdb',
-        })
-      }
-      if (!enrichedCard) {
-        await replaceParticipants(prior.id, homeId, awayId)
-        await replaceTitleInferredBout(prior.id, homeId, awayId)
-      }
+          clear_opponent_hold: Boolean(clearOpponentHold),
+          write_team_ids: teamSport && !enrichedCard,
+          replace_participants: !enrichedCard,
+          is_combat: ctx.sportKey === 'combat_sports',
+          home_id: homeId ?? null,
+          away_id: awayId ?? null,
+        },
+      })
+      if (error) throw new Error('Fixture write failed: ' + error.message)
+      if (!applied) throw new Error('Fixture changed during refresh; retry from the latest observation')
       counters.changed += 1
     }
   }
@@ -507,27 +450,13 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
     if (error) throw error
   }
 
-  // Batch-insert new events, then their participation rows.
+  // Keep each insert batch and its derived rows in one transaction.
   for (let i = 0; i < toInsert.length; i += 250) {
-    const chunk = toInsert.slice(i, i + 250)
-    const { data, error } = await supabase.from('events').insert(chunk).select('id, provider_event_id')
-    if (error) throw error
-    const idByPid = new Map((data ?? []).map((e) => [e.provider_event_id, e.id]))
-    const links: Array<Record<string, unknown>> = []
-    for (const ins of inserts) {
-      const eventId = idByPid.get(ins.pid)
-      if (!eventId) continue
-      const role = ctx.sportKey === 'combat_sports' ? 'participant' : null
-      if (ins.home) links.push({ event_id: eventId, competitor_id: ins.home, role: role ?? 'home', position: 1 })
-      if (ins.away) links.push({ event_id: eventId, competitor_id: ins.away, role: role ?? 'away', position: 2 })
-    }
-    for (let j = 0; j < links.length; j += 500) {
-      await supabase.from('event_competitors').insert(links.slice(j, j + 500))
-    }
-    for (const ins of inserts) {
-      const eventId = idByPid.get(ins.pid)
-      if (eventId) await replaceTitleInferredBout(eventId, ins.home, ins.away)
-    }
+    const { data: inserted, error } = await supabase.rpc('insert_thesportsdb_fixture_batch', {
+      p_fixtures: toInsert.slice(i, i + 250),
+    })
+    if (error) throw new Error('Fixture insert failed: ' + error.message)
+    counters.events += inserted
   }
   // Linked pending inserts now exist; source mappings can be committed without dangling IDs.
   for (let i = 0; i < sourceLinks.length; i += 200) {
@@ -556,6 +485,11 @@ type Target = {
   failure_count: number
 }
 
+async function updateTarget(id: Target['id'], values: Record<string, unknown>) {
+  const { error } = await supabase.from('provider_targets').update(values).eq('id', id)
+  if (error) throw error
+}
+
 async function scheduleNext(target: Target, failures: number, extra: Record<string, unknown> = {}) {
   let nextEventAt: string | null = null
   if (!failures) {
@@ -567,9 +501,7 @@ async function scheduleNext(target: Target, failures: number, extra: Record<stri
     nextEventAt = data?.[0]?.starts_at ?? null
   }
   const wait = refreshIntervalMs({ nextEventAt, priority: target.priority, failures })
-  const { error } = await supabase.from('provider_targets')
-    .update({ ...extra, failure_count: failures, next_due_at: new Date(Date.now() + wait).toISOString() }).eq('id', target.id)
-  if (error) throw error
+  await updateTarget(target.id, { ...extra, failure_count: failures, next_due_at: new Date(Date.now() + wait).toISOString() })
 }
 
 function stale(ts: string | null, ttl: number, now: number) {
@@ -584,16 +516,19 @@ Deno.serve(async (req) => {
     return Response.json({ ok: false, error: 'THESPORTSDB_API_KEY not configured' }, { status: 500 })
   }
 
-  const counters: Counters = { calls: 0, leaguesVerified: 0, teams: 0, events: 0, changed: 0, linked: 0, ambiguous: 0 }
+  const counters: Counters = { calls: 0, leaguesVerified: 0, teams: 0, fetched: 0, events: 0, changed: 0, linked: 0, ambiguous: 0 }
   const api = makeApi(counters)
   const now = Date.now()
   const body = await req.json().catch(() => ({})) as { sportKey?: string; providerLeagueId?: string; future?: boolean }
 
-  const { data: run } = await supabase
+  const { data: run, error: startError } = await supabase
     .from('provider_sync_runs')
     .insert({ provider_key: 'thesportsdb', sport_key: 'multi', status: 'running' })
     .select('id')
     .single()
+  if (startError || !run) {
+    return Response.json({ ok: false, error: 'Could not start provider run receipt' }, { status: 503 })
+  }
 
   let targetQuery = supabase
     .from('provider_targets')
@@ -663,10 +598,7 @@ Deno.serve(async (req) => {
         )
         await ensureVenues(teams.map((t) => t.strStadium ?? '').filter(Boolean) as string[])
         counters.teams += teams.length
-        await supabase
-          .from('provider_targets')
-          .update({ teams_synced_at: new Date().toISOString(), last_status: 'teams_synced' })
-          .eq('id', target.id)
+        await updateTarget(target.id, { teams_synced_at: new Date().toISOString(), last_status: 'teams_synced' })
       }
 
       // 3. Full season events (the bulk; one API call per league-season).
@@ -683,10 +615,7 @@ Deno.serve(async (req) => {
           // re-synced the same heavy leagues, spent its budget, and never reached the targets
           // behind them, which then aged past the 48h data-health error.
           const syncedAt = new Date().toISOString()
-          await supabase
-            .from('provider_targets')
-            .update({ events_synced_at: syncedAt, next_synced_at: syncedAt, last_status: `season_synced:${events.length}` })
-            .eq('id', target.id)
+          await updateTarget(target.id, { events_synced_at: syncedAt, next_synced_at: syncedAt, last_status: `season_synced:${events.length}` })
           // Around a season change the next fixtures belong to the following season, which this call
           // did not return. Fetch them too, and roll the target over once the old season is finished.
           const today = new Date(now).toISOString().slice(0, 10)
@@ -696,10 +625,10 @@ Deno.serve(async (req) => {
             const nextEvents = (nextJson.events as RawEvent[] | null) ?? []
             await upsertEvents(ctx, nextEvents, counters, now + 100_000)
             if (!upcoming && target.next_season && nextEvents.some(e => e.strSeason === target.next_season)) {
-              await supabase.from('provider_targets').update({
+              await updateTarget(target.id, {
                 current_season: target.next_season, next_season: followingSeason(target.next_season),
                 next_season_synced_at: null, next_season_due_at: null, events_synced_at: null, last_status: `season_rolled:${target.next_season}`,
-              }).eq('id', target.id)
+              })
             }
           }
         } else {
@@ -708,24 +637,18 @@ Deno.serve(async (req) => {
           const nextJson = await api(`eventsnextleague.php?id=${target.provider_league_id}`)
           const nextEvents = (nextJson.events as RawEvent[] | null) ?? []
           await upsertEvents(ctx, nextEvents, counters, now + 100_000)
-          await supabase
-            .from('provider_targets')
-            .update({
-              events_synced_at: new Date().toISOString(),
-              next_synced_at: new Date().toISOString(),
-              last_status: `season_empty_used_next:${nextEvents.length}`,
-            })
-            .eq('id', target.id)
+          await updateTarget(target.id, {
+            events_synced_at: new Date().toISOString(),
+            next_synced_at: new Date().toISOString(),
+            last_status: `season_empty_used_next:${nextEvents.length}`,
+          })
         }
       } else if (stale(target.next_synced_at, NEXT_TTL_MS, now)) {
         // 4. Warm delta: just the next upcoming fixtures (cheap, catches time/status changes).
         const json = await api(`eventsnextleague.php?id=${target.provider_league_id}`)
         const events = (json.events as RawEvent[] | null) ?? []
         await upsertEvents(ctx, events, counters, now + 100_000)
-        await supabase
-          .from('provider_targets')
-          .update({ next_synced_at: new Date().toISOString(), last_status: `next_synced:${events.length}` })
-          .eq('id', target.id)
+        await updateTarget(target.id, { next_synced_at: new Date().toISOString(), last_status: `next_synced:${events.length}` })
       }
       await scheduleNext(target, 0, { last_error: null })
      } catch (targetError) {
@@ -744,9 +667,9 @@ Deno.serve(async (req) => {
          continue
        }
        if (targetError instanceof PartialTarget) {
-         await supabase.from('provider_targets')
-           .update({ next_synced_at: new Date().toISOString(), next_due_at: new Date(Date.now() + 3600_000).toISOString(), last_status: 'partial_season' })
-           .eq('id', target.id)
+         await updateTarget(target.id, {
+           next_synced_at: new Date().toISOString(), next_due_at: new Date(Date.now() + 3600_000).toISOString(), last_status: 'partial_season',
+         })
          throw targetError
        }
        if (targetError instanceof RateLimited || targetError instanceof BudgetSpent) throw targetError
@@ -757,24 +680,27 @@ Deno.serve(async (req) => {
     if (error instanceof RateLimited) stopped = 'rate_limited'
     else if (error instanceof BudgetSpent) stopped = 'budget'
     else {
-      await supabase
+      const { error: receiptError } = await supabase
         .from('provider_sync_runs')
-        .update({ status: 'failed', error: safeError(error), fetched_count: counters.events, changed_count: counters.changed, finished_at: new Date().toISOString() })
-        .eq('id', run!.id)
-      return Response.json({ ok: false, error: safeError(error), counters }, { status: 500 })
+        .update({ status: 'failed', error: safeError(error), fetched_count: counters.fetched, changed_count: counters.changed, finished_at: new Date().toISOString() })
+        .eq('id', run.id)
+      return Response.json({ ok: false, error: safeError(error), receiptSaved: !receiptError, counters }, { status: 500 })
     }
   }
 
-  await supabase
+  const { error: receiptError } = await supabase
     .from('provider_sync_runs')
     .update({
       status: 'success',
-      fetched_count: counters.events,
+      fetched_count: counters.fetched,
       changed_count: counters.changed,
       error: stopped === 'done' ? null : `stopped: ${stopped}`,
       finished_at: new Date().toISOString(),
     })
-    .eq('id', run!.id)
+    .eq('id', run.id)
+  if (receiptError) {
+    return Response.json({ ok: false, error: 'Could not finish provider run receipt', counters }, { status: 503 })
+  }
 
   return Response.json({ ok: true, stopped, counters })
 })

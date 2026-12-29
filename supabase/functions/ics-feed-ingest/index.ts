@@ -28,6 +28,7 @@ type SourceTarget = {
 }
 
 type ExistingEvent = {
+  external_id: string
   id: string
   title: string
   status: string
@@ -76,37 +77,18 @@ function eventStatusFromIcs(status: IcsFeedEvent['status']) {
   return status === 'tentative' ? 'scheduled' : status
 }
 
-async function upsertIcsEvent(target: SourceTarget, sportId: string, event: IcsFeedEvent) {
+async function readExistingEvents(externalIds: string[]): Promise<ExistingEvent[]> {
+  const { data, error } = await supabase.rpc('lookup_ics_event_observations', { external_ids: externalIds })
+  if (error) throw error
+  return (data ?? []) as ExistingEvent[]
+}
+
+async function upsertIcsEvent(target: SourceTarget, sportId: string, event: IcsFeedEvent, existing: ExistingEvent | undefined) {
   if (!event.startsAt) return { skipped: true, changed: false }
 
   const providerKey = 'ics_feed'
   const externalId = externalIcsId(target.target_key, event.uid)
   const eventHash = await hashIcsEvent(event)
-
-  const { data: linked } = await supabase
-    .from('event_external_ids')
-    .select('event_id')
-    .eq('provider_key', providerKey)
-    .eq('external_id', externalId)
-    .maybeSingle()
-
-  let existing: ExistingEvent | null = null
-  if (linked?.event_id) {
-    const { data } = await supabase
-      .from('events')
-      .select('id, title, status, starts_at, starts_at_tbd, version, payload_hash')
-      .eq('id', linked.event_id)
-      .maybeSingle()
-    existing = data as ExistingEvent | null
-  } else {
-    const { data } = await supabase
-      .from('events')
-      .select('id, title, status, starts_at, starts_at_tbd, version, payload_hash')
-      .eq('provider_key', providerKey)
-      .eq('provider_event_id', externalId)
-      .maybeSingle()
-    existing = data as ExistingEvent | null
-  }
 
   const checkedAt = new Date().toISOString()
   const metadata = {
@@ -146,8 +128,11 @@ async function upsertIcsEvent(target: SourceTarget, sportId: string, event: IcsF
     }
     if (visibleChange) updatePayload.updated_at = checkedAt
 
-    const { error } = await supabase.from('events').update(updatePayload).eq('id', existing.id)
+    const update = supabase.from('events').update(updatePayload).eq('id', existing.id).eq('version', existing.version)
+    const guarded = existing.payload_hash === null ? update.is('payload_hash', null) : update.eq('payload_hash', existing.payload_hash)
+    const { data: updated, error } = await guarded.select('id').maybeSingle()
     if (error) throw error
+    if (!updated) throw new Error('Calendar event changed during refresh; retry the source')
 
     if (existing.starts_at !== event.startsAt || existing.status !== nextStatus) {
       await supabase.from('event_status_history').insert({
@@ -309,10 +294,21 @@ Deno.serve(async (req) => {
 
       let changed = 0
       let skipped = 0
-      for (const event of parsed.events) {
-        const result = await upsertIcsEvent(target, sport.id, event)
-        if (result.skipped) skipped += 1
-        if (result.changed) changed += 1
+      for (let i = 0; i < parsed.events.length; i += 100) {
+        const batch = parsed.events.slice(i, i + 100)
+        const ids = batch.map(event => externalIcsId(target.target_key, event.uid))
+        const existing = new Map((await readExistingEvents(ids)).map(row => [row.external_id, row]))
+        const visited = new Set<string>()
+        for (const [index, event] of batch.entries()) {
+          const externalId = ids[index]
+          let prior = existing.get(externalId)
+          // Imported aliases can share a fixture. Refresh its observation after the earlier write.
+          if (prior && visited.has(prior.id)) [prior] = await readExistingEvents([externalId])
+          if (prior) visited.add(prior.id)
+          const result = await upsertIcsEvent(target, sport.id, event, prior)
+          if (result.skipped) skipped += 1
+          if (result.changed) changed += 1
+        }
       }
 
       await updateTarget(target.id, {

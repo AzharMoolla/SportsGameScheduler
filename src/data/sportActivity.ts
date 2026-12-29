@@ -77,10 +77,22 @@ export function useSportActivity() {
   const [state, setState] = useState<{ events: ActivityEvent[]; loading: boolean; error: boolean }>({ events: cache?.events ?? [], loading: !cache, error: false })
   useEffect(() => {
     let cancelled = false
-    const refresh = () => loadActivity().then(events => { if (!cancelled) setState({ events, loading: false, error: false }) }).catch(() => { if (!cancelled) setState({ events: [], loading: false, error: true }) })
-    void refresh()
-    const timer = setInterval(refresh,300000)
-    return () => { cancelled = true; clearInterval(timer) }
+    const refresh = () => {
+      if (document.visibilityState !== 'visible') return
+      void loadActivity().then(events => {
+        if (!cancelled) setState({ events, loading: false, error: false })
+      }).catch(() => {
+        if (!cancelled) setState({ events: [], loading: false, error: true })
+      })
+    }
+    refresh()
+    const timer = setInterval(refresh, 300000)
+    document.addEventListener('visibilitychange', refresh)
+    return () => {
+      cancelled = true
+      clearInterval(timer)
+      document.removeEventListener('visibilitychange', refresh)
+    }
   }, [])
   return { ...state, events: state.events.filter(event=>isPromotableEvent(event,now)), ranked: rankActiveSports(state.events,now), now }
 }
