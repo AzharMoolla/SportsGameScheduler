@@ -396,5 +396,77 @@
     "Confirm broadcaster programme IDs, playback packages and exact global match links inside their market. Resolve any regional exceptions from local operator.",
     "Check for club-issued replacement date on the round 9 postponed match. Do not move it to the different opponent fixture.",
     "Keep proposed 10 Drama selections and uncorroborated local programme details on hold."
-  ]
+  ],
+  "providerCrosswalk": {
+    "checkedDate": "2026-12-29",
+    "provider": "TheSportsDB",
+    "leagueKey": "thesportsdb:4805",
+    "leagueSource": "https://www.thesportsdb.com/league/4805-australian-a-league-women",
+    "canonicalProductionEnrollment": false,
+    "observedVenueConflictCount": 3,
+    "observedKickoffConflictCount": 1,
+    "matches": [
+      {
+        "aplMatchId": "axtbzl5isa15w6wo79082309g",
+        "externalId": "2580944",
+        "providerStartUtc": "2026-12-31T05:50:00Z",
+        "providerVenue": "polytec Stadium",
+        "conflicts": [
+          "kickoff_35_minutes_late"
+        ],
+        "providerStatus": "NS",
+        "source": "https://www.thesportsdb.com/event/2580944"
+      },
+      {
+        "aplMatchId": "ay38mt6nxzpx87w6474odcydw",
+        "externalId": "2580945",
+        "providerStartUtc": "2027-01-01T06:00:00Z",
+        "providerVenue": "No.2 Sportsground",
+        "conflicts": [
+          "venue_conflict"
+        ],
+        "providerStatus": "NS",
+        "source": "https://www.thesportsdb.com/event/2580945"
+      },
+      {
+        "aplMatchId": "ayedewulqyis0pmg1qg949tlg",
+        "externalId": "2580946",
+        "providerStartUtc": "2027-01-02T05:50:00Z",
+        "providerVenue": "WIN Stadium",
+        "conflicts": [
+          "venue_conflict"
+        ],
+        "providerStatus": "NS",
+        "source": "https://www.thesportsdb.com/event/2580946"
+      },
+      {
+        "aplMatchId": "ayphi330950cnr2g8o975op3o",
+        "externalId": "2580947",
+        "providerStartUtc": "2027-01-02T06:00:00Z",
+        "providerVenue": "McKellar Park",
+        "conflicts": [],
+        "providerStatus": "NS",
+        "source": "https://www.thesportsdb.com/event/2580947"
+      },
+      {
+        "aplMatchId": "az0ksog70fq0fnfmukhefzjtg",
+        "externalId": "2580948",
+        "providerStartUtc": "2027-01-02T07:00:00Z",
+        "providerVenue": "Marconi Stadium",
+        "conflicts": [
+          "venue_conflict"
+        ],
+        "providerStatus": "NS",
+        "source": "https://www.thesportsdb.com/event/2580948"
+      }
+    ],
+    "relatedRound9": {
+      "externalId": "2580942",
+      "providerStatus": "PST",
+      "providerPostponedFlag": "no",
+      "source": "https://www.thesportsdb.com/event/2580942",
+      "clubConfirmation": "https://wellingtonphoenix.com/news/fixture-update-2/"
+    },
+    "decision": "The organizer fixture and local club sources establish the five match clocks and venues. Confirm the vendor corrections before accepting this league as a production feed."
+  }
 }
