@@ -2,6 +2,7 @@ import { authorizeMaintenance } from '../_shared/maintenance-auth.ts'
 import { preserveFinalResult } from '../_shared/result-state.ts'
 import { mergeCombatEnrichment } from '../_shared/combat-enrichment.ts'
 import { retainVerifiedDayClock, theSportsDbStartsAt } from '../_shared/thesportsdb-time.ts'
+import { normalizeTheSportsDbStatus } from '../_shared/thesportsdb-status.ts'
 import { exactTeamFixture, identicalProviderOpponents, type TeamFixtureIdentity } from '../_shared/team-fixture-identity.ts'
 import { expandLeagueIds } from '../_shared/league-identity.ts'
 import { prioritizeObservations } from '../_shared/refresh-priority.ts'
@@ -89,15 +90,6 @@ function makeApi(counters: Counters) {
 type RawEvent = Record<string, string | null>
 
 type CompetitorSeed = { id: string; name: string; badge?: string | null; country?: string | null; kind?: 'team' | 'person' }
-
-function normalizeStatus(raw: string | null | undefined): string {
-  const s = (raw ?? '').toLowerCase()
-  if (/finish|full time|\bft\b|\baet\b|ended|final/.test(s)) return 'finished'
-  if (/postpon/.test(s)) return 'postponed'
-  if (/cancel|abandon/.test(s)) return 'cancelled'
-  if (/live|in play|1st|2nd|half|quarter|\bq[1-4]\b|\bht\b|\bin[1-9]\b|\bs[1-5]\b/.test(s)) return 'live'
-  return 'scheduled'
-}
 
 function startsAtFor(ev: RawEvent, sportKey?: string): { iso: string | null; tbd: boolean } {
   return theSportsDbStartsAt(ev, sportKey)
@@ -340,7 +332,7 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
     if (!ev.idEvent) continue
     const prior = existing.get(ev.idEvent)
     const { iso, tbd, verifiedClock } = retainVerifiedDayClock(startsAtFor(ev, ctx.sportKey), prior)
-    const incomingStatus = normalizeStatus(ev.strStatus ?? ev.strPostponed)
+    const incomingStatus = normalizeTheSportsDbStatus(ev.strStatus, ev.strPostponed)
     const title = ev.strEvent ?? `${ev.strHomeTeam ?? ''} vs ${ev.strAwayTeam ?? ''}`.trim()
     // A reviewed alias observation must not reopen or rewrite the canonical event.
     const knownLink = prior?.canonical_event_id || (!prior ? linkedIds.get(ev.idEvent) : null)
