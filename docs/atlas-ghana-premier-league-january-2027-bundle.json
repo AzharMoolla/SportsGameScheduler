@@ -1,6 +1,6 @@
 {
   "scope": "Ghana Premier League Matchweek 17, first January round of the 2026/27 season.",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "researchOnly": true,
   "canonicalImportEligible": false,
   "publicationEligible": false,
@@ -11,10 +11,17 @@
   "sources": {
     "leagueFixtures": "https://www.gpl.com.gh/fixtures",
     "leagueMatchIndex": "https://www.gpl.com.gh/matches",
-    "federationPreview": "https://www.ghanafa.org/ghana-premier-league-rolls-through-christmas-as-first-round-heads-for-finish?amp=1",
+    "federationPreview": "https://www.ghanafa.org/ghana-premier-league-rolls-through-christmas-as-first-round-heads-for-finish",
     "leagueWatchGuide": "https://gpl.com.gh/watch",
     "leaguePartners": "https://gpl.com.gh/about/partners",
-    "providerHomepage": "https://adesaplus.com/"
+    "providerHomepage": "https://adesaplus.com/",
+    "medeamaMatch": "https://www.medeamasc.org/fixtures/hearts-of-oak-20270103",
+    "mediaGeneralSelection": "https://3news.com/sports/football/kotoko-hearts-live-tv3-christmas-weekend",
+    "mediaGeneralPublisher": "https://3news.com/about-us",
+    "providerCompetitionCatalogue": "https://adesaplus.com/gpl",
+    "providerLiveGuide": "https://adesaplus.com/live",
+    "providerTerms": "https://adesaplus.com/terms",
+    "leagueTerms": "https://www.gpl.com.gh/legal/terms"
   },
   "fixtures": [
     {
@@ -65,9 +72,20 @@
       "localDate": "2027-01-03",
       "leagueLocalClock": "15:00",
       "federationLocalClock": "17:00",
-      "kickoffUtc": null,
-      "clockState": "held_publisher_conflict",
-      "broadcastAnnouncement": "GFA identifies this as the live match, without naming a channel in the current preview."
+      "homeClubLocalClock": "17:00",
+      "localKickoff": "2027-01-03T17:00:00+00:00",
+      "kickoffUtc": "2027-01-03T17:00:00Z",
+      "clockState": "federation_and_home_club_corroborated_league_display_conflict",
+      "clockEvidence": {
+        "selectedSources": [
+          "https://www.ghanafa.org/ghana-premier-league-rolls-through-christmas-as-first-round-heads-for-finish",
+          "https://www.medeamasc.org/fixtures/hearts-of-oak-20270103",
+          "https://3news.com/sports/football/kotoko-hearts-live-tv3-christmas-weekend"
+        ],
+        "conflictingSource": "https://www.gpl.com.gh/matches/pe74yfpiihxqzr5qfzv5n6xi/medeama-sc-vs-hearts-of-oak",
+        "rationale": "The federation explicitly gives 17:00 for this live fixture. The home club's exact fixture detail and Media General's dated preview agree. The league event page still displays 15:00 GMT."
+      },
+      "broadcastAnnouncement": "The GFA and Media General's 3News both announce this exact match live. The January paragraph leaves the channel and programme start time unspecified."
     },
     {
       "nativeId": "f2po579htmnkl9huotbg769a",
@@ -142,9 +160,12 @@
       "providers": [
         "TV3 Ghana",
         "Onua TV",
-        "Adesa+"
+        "Adesa+",
+        "MaxTV"
       ],
-      "source": "https://gpl.com.gh/watch"
+      "source": "https://gpl.com.gh/watch",
+      "additionalSource": "https://gpl.com.gh/about/partners",
+      "detail": "The league watch guide lists TV3 Ghana, Onua TV and Adesa+. The league's partners page also names MaxTV for Ghana. These are competition-level relationships."
     },
     {
       "market": "GH",
@@ -155,13 +176,36 @@
       "destination": "https://ghsportslive.com/",
       "programmeClock": null,
       "playbackVerified": false
+    },
+    {
+      "market": "GH",
+      "kind": "match_live_announced_channel_pending",
+      "fixtureNativeId": "pe74yfpiihxqzr5qfzv5n6xi",
+      "announcedBy": "Media General / 3News",
+      "provider": null,
+      "programmeId": null,
+      "programmeClock": null,
+      "destination": null,
+      "playbackVerified": false,
+      "sources": [
+        "https://3news.com/sports/football/kotoko-hearts-live-tv3-christmas-weekend",
+        "https://3news.com/about-us",
+        "https://www.ghanafa.org/ghana-premier-league-rolls-through-christmas-as-first-round-heads-for-finish"
+      ],
+      "detail": "The provider-group article announces Medeama–Hearts live on Jan 3 and gives a 17:00 kickoff. Its named TV3, Onua TV and Adesa+ routes apply expressly to the Dec 26–27 games covered earlier in the article."
     }
   ],
   "holds": [
     {
       "market": "GH",
       "scope": "Matchweek 17 exact TV and paid pass cards",
-      "reason": "GFA names one match for live coverage. The league's match page lists radio only and its watch guide has no January 3 paid-pass card. The same pairing had a dated TV selection last season that does not apply."
+      "reason": "Media General and the GFA announce the Jan 3 live selection. No exact channel, televised programme clock, paid pass or Adesa+ match item was visible in the current guide or catalogue. The same-pairing past-season entry is excluded.",
+      "checkedSources": [
+        "https://gpl.com.gh/watch",
+        "https://adesaplus.com/gpl",
+        "https://adesaplus.com/live",
+        "https://3news.com/sports/football/kotoko-hearts-live-tv3-christmas-weekend"
+      ]
     },
     {
       "markets": [
@@ -171,8 +215,12 @@
         "US"
       ],
       "scope": "current round exact local coverage",
-      "reason": "No official January programme or country entitlement found."
+      "reason": "No official January programme or named country entitlement found. Adesa+ and league terms permit geographic limits, without an event-level market list.",
+      "checkedSources": [
+        "https://adesaplus.com/terms",
+        "https://www.gpl.com.gh/legal/terms"
+      ]
     }
   ],
-  "refresh": "Recheck the match page and the dated GFA TV selection 72 hours ahead, then once inside 24 hours for any still-disputed clock or newly announced exact route."
+  "refresh": "Recheck dedicated GFA TV selection, club notice, league match page and Adesa+ fixture catalogue 72 hours ahead, then once inside 24 hours for a newly announced channel, rights scope or schedule change."
 }

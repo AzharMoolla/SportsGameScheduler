@@ -1158,6 +1158,85 @@
       "programmeLeadMinutes": 10,
       "marketSource": "https://www.primevideo.com/-/es/region/na/channel/6ab6607f-5c40-4ef3-8a27-a14e5087ab53?language=es&tr=mx",
       "accessNote": "Prime Video labels the event upcoming and the guest view unavailable. Subscription, local playback and replay are unverified.",
+      "playbackVerified": false,
+      "currentListingEvidence": {
+        "source": "https://www.primevideo.com/-/es/detail/0F9W5YD4IAWPKQFSREY0PBZ5AH?jic=116%7CCgxjYWxpZW50ZXR2bXgSDHN1YnNjcmlwdGlvbho5YW16bjEuZHYuY2hhbm5lbFRpZXIuNjllODRiZDUtMGE1NS00MzA3LTlkMjAtNzVkY2VkOWU5MTJm&tr=mx",
+        "checkedOn": "2026-12-29",
+        "state": "indexed exact provider listing, direct anonymous request returns HTTP 404",
+        "detail": "Indexed Spanish Mexico storefront text still prints the exact teams, FOX One 5 and 10:20 CST on Jan 1. It reports video unavailable. Direct anonymous response does not establish in-market access or national blackout."
+      }
+    },
+    {
+      "matchNumber": 153,
+      "markets": [
+        "US"
+      ],
+      "zone": "America/New_York",
+      "type": "dated live programme in carrier catalogue",
+      "service": "FOX Sports 2 via Fubo US",
+      "id": "EP012010551158",
+      "idNamespace": "Fubo public programme episode ID",
+      "source": "https://www.fubo.tv/welcome/matches/EP012010551158",
+      "programmeStartLocal": "2027-01-01T11:15:00-05:00",
+      "programmeStartUtc": "2027-01-01T16:15:00Z",
+      "clockRole": "published programme start",
+      "programmeLeadMinutes": 15,
+      "accessNote": "The Fubo public schedule labels this a new live showing. Account package, access and replay remain unverified.",
+      "playbackVerified": false
+    },
+    {
+      "matchNumber": 153,
+      "markets": [
+        "US"
+      ],
+      "zone": "America/New_York",
+      "type": "dated live programme in carrier catalogue",
+      "service": "FOX Deportes via Fubo US",
+      "id": "EP046305941023",
+      "idNamespace": "Fubo public programme episode ID",
+      "source": "https://www.fubo.tv/welcome/matches/EP046305941023",
+      "programmeStartLocal": "2027-01-01T11:30:00-05:00",
+      "programmeStartUtc": "2027-01-01T16:30:00Z",
+      "clockRole": "published programme start",
+      "programmeLeadMinutes": 0,
+      "accessNote": "The Fubo public schedule labels this a new live showing. Account package, access and replay remain unverified.",
+      "playbackVerified": false
+    },
+    {
+      "matchNumber": 147,
+      "markets": [
+        "US"
+      ],
+      "zone": "America/New_York",
+      "type": "dated live programme in carrier catalogue",
+      "service": "FOX Soccer Plus via Fubo US",
+      "id": "EP012010551156",
+      "idNamespace": "Fubo public programme episode ID",
+      "source": "https://www.fubo.tv/welcome/matches/EP012010551156",
+      "programmeStartLocal": "2027-01-02T11:15:00-05:00",
+      "programmeStartUtc": "2027-01-02T16:15:00Z",
+      "clockRole": "published programme start",
+      "programmeLeadMinutes": 15,
+      "accessNote": "The Fubo public schedule labels this a new live showing. Account package, access and replay remain unverified.",
+      "playbackVerified": false,
+      "metadataConflict": "Fubo's descriptive venue differs from the current league schedule and the parallel FOX Deportes Fubo card. Fixture venue remains Aramco Stadium."
+    },
+    {
+      "matchNumber": 147,
+      "markets": [
+        "US"
+      ],
+      "zone": "America/New_York",
+      "type": "dated live programme in carrier catalogue",
+      "service": "FOX Deportes via Fubo US",
+      "id": "EP046305941015",
+      "idNamespace": "Fubo public programme episode ID",
+      "source": "https://www.fubo.tv/welcome/matches/EP046305941015",
+      "programmeStartLocal": "2027-01-02T11:30:00-05:00",
+      "programmeStartUtc": "2027-01-02T16:30:00Z",
+      "clockRole": "published programme start",
+      "programmeLeadMinutes": 0,
+      "accessNote": "The Fubo public schedule labels this a new live showing. Account package, access and replay remain unverified.",
       "playbackVerified": false
     }
   ],
@@ -1728,8 +1807,8 @@
       "markets": [
         "US"
       ],
-      "reason": "FOX announced broadly in Americas and third-party derby feed names FS2 and FOX Deportes. No US FOX-owned dated listing verified. SPL selector's FOX row names MX and specified Central American markets.",
-      "source": "https://streamradar.soccer/en/match/5835986/al-nassr-vs-al-hilal/"
+      "reason": "Fubo US has two exact live scheduled programmes for each of the Jan 1 and Jan 2 selections in this receipt. Direct FOX player cards, package access and playback are unverified.",
+      "source": "https://www.fubo.tv/welcome/matches/EP012010551158"
     },
     {
       "markets": [
@@ -1750,7 +1829,7 @@
       "markets": [
         "MX"
       ],
-      "reason": "The Mexico Prime Video FOX One storefront now has the January 1 derby listing. Guest playback is unavailable in the spot check. Other FOX One games, subscription eligibility and replay remain open.",
+      "reason": "The Prime Video Mexico derby listing remains visible in indexed provider text. Direct anonymous access returned HTTP 404 at recheck. No additional provider-owned Mexico card, subscription eligibility or replay verified.",
       "source": "https://www.spl.com.sa/en/broadcasters",
       "recheck": [
         {
@@ -1771,7 +1850,7 @@
       "markets": [
         "AR"
       ],
-      "reason": "Current organizer selector has no Argentina assignment. Regional generalities and AFC Champions League cards do not establish Saudi league rights.",
+      "reason": "The organizer selector has no Argentina assignment. The Fox Sports claim in a third-party guide derives from a general Wikipedia rights list, while two scoped guides leave January 1–2 unconfirmed. No local rights-holder programme, time or playable event link was verified.",
       "source": "https://www.spl.com.sa/en/broadcasters",
       "recheck": [
         {
@@ -1782,6 +1861,13 @@
           "date": "2027-01-07",
           "action": "Repeat when round 18 local program guides refresh."
         }
+      ],
+      "checkedSources": [
+        "https://foxsports.com.ar/",
+        "https://prensa.mediapro.tv/esp/noticias_detalle.php?id=10391",
+        "https://eventglobe.app/watch/saudi-pro-league",
+        "https://dondeverpartidos.com/ar/donde-ver/liga-saudi/",
+        "https://whichchannel.tv/football/saudi-arabia/saudi-professional-league/watch/argentina/"
       ]
     },
     {

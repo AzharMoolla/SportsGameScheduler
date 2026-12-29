@@ -1,6 +1,6 @@
 # Torball research dossier
 
-Reviewed 27 December 2026. Accepted candidate `WIKI-1094bf09d143eabf`,
+Reviewed 29 December 2026. Accepted candidate `WIKI-1094bf09d143eabf`,
 frozen occurrences `WIKI-OCC-0819` and `WIKI-OCC-2281`. First review [WIKI-I035](data/atlas-wiki-i035-first-review.json), pack `WIKI-D164`.
 The sample is the international Salzburger Stier club tournament final in Salzburg on 9 May 2026. The registry has no archive match for this sport.
 
@@ -26,7 +26,49 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 | Markets | Scoped evidence and destination |
 | --- | --- |
 | AT | SBSV supplies the exact match result and local venue. No exact Salzburg live or replay destination was verified. The June livestream is a different tournament and provides no coverage evidence for Salzburg. [Host result](https://www.bsv-salzburg.at/community/aktuelles/details/torballturnier-in-salzburg/), [Separate June stream](https://www.youtube.com/watch?v=75rogyR4OE4) |
-| AE AR AU BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE IN IT JP KE KR LU MA MX NG NL NO NZ PL PT QA RU SA SE TR US ZA | Exact local broadcast, stream and replay are unknown. The Austrian host report is an event results source. [Host result](https://www.bsv-salzburg.at/community/aktuelles/details/torballturnier-in-salzburg/) |
+| IT | FISPIC announced live streaming of the separate Italian Cup knockout weekend and lists the programme cards below. Current guest playback, additional countries and match offsets remain open. [Federation notice](https://fispic.it/coppa-italia-di-torball-fase-finale-a-torino/) |
+| FR | ANICES lists three distinct domestic and invitational dates below. Standalone broadcasts, ticket links and exact match clocks remain open. [Participating club agenda](https://anices.fr/agenda-handisport/) |
+| AE AR AU BE BR CA CH CN DE DK EG ES FI GB GH ID IE IN JP KE KR LU MA MX NG NL NO NZ PL PT QA RU SA SE TR US ZA | Exact local broadcast, stream and replay are unknown. The Austrian host report is an event results source. [Host result](https://www.bsv-salzburg.at/community/aktuelles/details/torballturnier-in-salzburg/) |
+
+## Italian Cup 2025–26
+
+The federation programme assigns nine group matches to Saturday May 30
+and the semifinals and best-of-three final to Sunday May 31 in Turin.
+Alto Adige beat Reggina two games to one. Reggina won 4–1 in game one
+and Alto Adige won 3–1 and 2–1 in the remaining games.
+[Programme and announced carriage](https://fispic.it/coppa-italia-di-torball-fase-finale-a-torino/) ·
+[Final scores](https://www.comitatoparalimpico.it/comunicazione/attivita/notizie/dall-italia/torball-alto-adige-vince-la-coppa-italia.html)
+
+The federation channel lists three separate assets. At the December 29
+check the channel displayed 343 views for the group programme,
+255 for the knockout programme and 66 for the awards. Direct watch pages
+asked for sign-in. Views are asset counters. Audience geography,
+unique viewers and match-specific viewing times remain open.
+[Federation channel](https://www.youtube.com/channel/UCYeLdBM01TOFgnD7ntkKF-Q/streams) ·
+[Group programme](https://www.youtube.com/watch?v=TbZVEogvKXE) ·
+[Knockout programme](https://www.youtube.com/watch?v=bCkj6flgiXk) ·
+[Awards](https://www.youtube.com/watch?v=cjQ5o6qyIZE)
+
+The technical rules modified September 24, 2026 specify three players,
+throws beneath the three cords and two five-minute halves. The Italian
+implementation notes are scoped to FISPIC-recognized competitions.
+The earlier Cup was already completed when the amendment was issued.
+[FISPIC technical rules](https://fispic.it/wp-content/uploads/2026/09/Regolamento-Tecnico-Torball.pdf#page=7)
+
+## 2027 French dates
+
+| Competition | Published local window | Place |
+| --- | --- | --- |
+| Women’s first-division first leg | January 30, 08:00–17:00 CET (07:00–16:00 UTC) | Nice |
+| Men’s second-division first leg | February 6, date only | Reims |
+| 17th international men’s tournament | April 24, 08:00–17:00 CEST (06:00–15:00 UTC) | Nice |
+
+ANICES publishes calendar windows for two events and a date-only entry
+for Reims. Individual fixture clocks, venues inside the cities and
+territorial viewing remain open.
+[Nice women](https://anices.fr/calendrier/matchs-aller-championnat-de-france-de-torball-feminin/) ·
+[Reims men](https://anices.fr/calendrier/matchs-aller-championnat-de-france-de-torball-masculin-d2/) ·
+[Nice invitational](https://anices.fr/calendrier/17eme-tournoi-international-de-torball-masculin/)
 
 ## Maintenance
 
