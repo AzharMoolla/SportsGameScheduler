@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "scopeVersion": "wiki-v1",
-  "reviewedAt": "2026-12-28T04:42:17Z",
+  "reviewedAt": "2026-12-29T11:59:50Z",
   "stage": "edition_calendar_and_territory_research",
   "productionEligible": false,
   "importEligible": false,
@@ -16,6 +16,7 @@
     "infront": "https://www.infront.sport/sports-media-rights/portfolio/athletics/world-athletics-indoor-tour",
     "waPlus": "https://worldathletics.org/news/news/world-athletics-plus-launch-home-fans",
     "waWatchGuidance": "https://worldathletics.org/watch/%5BpageSlug%5D",
+    "waTourWatchHub": "https://www.worldathletics.org/en/competitions/world-athletics-indoor-tour/where-to-watch",
     "belgradeHost": "https://meetings.saf.rs/",
     "belgradeTimetable": "https://meetings.saf.rs/timetable/",
     "belgradeTickets": "https://tickets.rs/event/12_belgrade_indoor_meeting_2027_30131",
@@ -34,7 +35,14 @@
     "bostonTimetable": "https://www.nbindoorgrandprix.com/events-results/",
     "karlsruheHost": "https://meeting-karlsruhe.de/news/jetzt-tickets-fuer-das-init-indoor-meeting-karlsruhe-2027-sichern/",
     "karlsruhePriorSWR": "https://meeting-karlsruhe.de/news/karlsruhe-und-das-init-indoor-meeting-ist-bereit-fuer-vier-stunden-leichtathletik-der-weltklasse-swr-uebertraegt-per-live-stream/",
+    "karlsruheKmeCoverage": "https://www.karlsruhe-erleben.de/veranstaltungen/init-indoor-meeting",
+    "karlsruheKmePublisher": "https://www.karlsruhe-erleben.de/impressum",
+    "karlsruheOrganizerPublisher": "https://meeting-karlsruhe.de/impressum/",
+    "karlsruheHostViewerLink": "https://meeting-karlsruhe.de/indoor-meeting/",
+    "karlsruheSWRRetiredLink": "https://www.swr.de/sport/media/video-livestream-indoor-meeting-karlsruhe-100.html",
     "luxSponsor": "https://cmcm.lu/en/events/all-events/cmcm-luxembourg-indoor-meeting",
+    "luxFederation": "https://www.fla.lu/fr/calendrier/cmcm-luxembourg-indoor-meeting",
+    "luxVenue": "https://www.coque.lu/de/evenements/cmcm-luxembourg-indoor-meeting-2027",
     "luxPriorEA": "https://www.rieti2026.com/news/european-athletics-to-stream-20-world-athletics-indoor-tour-events-in-2026",
     "priorFloTerritories": "https://www.flotrack.org/articles/6870407-flotrack-to-broadcast-five-world-indoor-tour-meets",
     "priorUSBelgradeSecondary": "https://world-track.org/2026/02/how-to-watch-the-2026-belgrade-indoor-meeting-live-stream-results-and-schedule/",
@@ -56,16 +64,33 @@
       "bronze": 14,
       "challenger": 27
     },
-    "atlasDateFeedPolicy": "The Atlas calendar identifies date shells. Null discipline/session times in the shell remain null until independently scoped evidence is ingested. No date-shell timestamp means midnight competition."
+    "atlasDateFeedPolicy": "The Atlas calendar identifies date shells. Null discipline/session times in the shell remain null until independently scoped evidence is ingested. No date-shell timestamp means midnight competition.",
+    "nativeMeetingIdSource": "liveCalendar",
+    "nativeMeetingIdNamespace": "World Athletics competition ID"
   },
   "organiserStreaming": {
     "provider": "World Athletics+",
     "scope": "General Gold series watch policy. Free registered stream on supported device categories where eligible. Event-specific territory exclusions or alternate local stations may apply.",
     "sources": [
       "waPlus",
-      "waWatchGuidance"
+      "waWatchGuidance",
+      "waTourWatchHub"
     ],
+    "viewerCalendarSource": "liveCalendar",
     "currentBelgradeWatchListFound": false,
+    "editionCalendarProgrammeLinks": {
+      "source": "liveCalendar",
+      "checkedOn": "2026-12-29",
+      "meetingsWithNoPrimaryWatchLink": [
+        "luxembourg",
+        "belgrade",
+        "ostrava",
+        "madrid",
+        "boston",
+        "karlsruhe"
+      ],
+      "scope": "The current calendar data has no primary watch link for these six entries. This does not establish country availability or supersede organizer coverage announcements."
+    },
     "localEntitlementsVerified": false,
     "playbackVerified": false
   },
@@ -82,6 +107,7 @@
   "meetings": [
     {
       "key": "luxembourg",
+      "worldAthleticsCompetitionId": "7244492",
       "name": "CMCM Luxembourg Indoor Meeting",
       "tier": "Silver",
       "date": "2027-01-17",
@@ -101,6 +127,21 @@
           "utc": "2027-01-17T19:00:00Z",
           "source": "luxSponsor",
           "note": null
+        },
+        {
+          "kind": "doors_open",
+          "local": "2027-01-17T14:00:00+01:00",
+          "utc": "2027-01-17T13:00:00Z",
+          "source": "luxVenue",
+          "note": null
+        },
+        {
+          "kind": "published_international_meeting_start",
+          "local": "2027-01-17T16:00:00+01:00",
+          "utc": "2027-01-17T15:00:00Z",
+          "source": "luxFederation",
+          "corroboration": "luxVenue",
+          "note": "The venue identifies 16:00 as the international meeting start. The federation lists disciplines by category and has not posted individual discipline times."
         }
       ],
       "actualStartUtc": null,
@@ -108,6 +149,7 @@
     },
     {
       "key": "belgrade",
+      "worldAthleticsCompetitionId": "7240618",
       "name": "12th Belgrade Indoor Meeting",
       "tier": "Gold",
       "date": "2027-01-27",
@@ -139,13 +181,14 @@
         }
       ],
       "sourceGaps": [
-        "The host timetable page was empty in the accessible public text.",
+        "The host timetable page currently links only to TIMETABLE-BIM26 for the 2026 edition. The 2027 organizer invitation and ticket times remain distinct.",
         "FloTrack article has a January 26 line. Its event page, programme and news listing all show January 27, matching the host.",
         "FloTrack information page venue line gives Promenada. The federation host and national tourism office identify Banjica Athletic Hall. Retain organizer venue."
       ]
     },
     {
       "key": "ostrava",
+      "worldAthleticsCompetitionId": "7238588",
       "name": "Czech Indoor Gala",
       "tier": "Gold",
       "date": "2027-02-02",
@@ -186,6 +229,7 @@
     },
     {
       "key": "madrid",
+      "worldAthleticsCompetitionId": "7240482",
       "name": "World Indoor Tour Gold Madrid",
       "tier": "Gold",
       "date": "2027-02-04",
@@ -205,6 +249,7 @@
     },
     {
       "key": "boston",
+      "worldAthleticsCompetitionId": "7242139",
       "name": "New Balance Indoor Grand Prix",
       "tier": "Gold",
       "date": "2027-02-06",
@@ -245,6 +290,7 @@
     },
     {
       "key": "karlsruhe",
+      "worldAthleticsCompetitionId": "7242037",
       "name": "INIT Indoor Meeting Karlsruhe",
       "tier": "Gold",
       "date": "2027-02-07",
@@ -258,9 +304,16 @@
           "utc": "2027-02-07T15:00:00Z",
           "source": "karlsruheHost",
           "note": "Event window only. Headline has 2026 typo, body repeatedly identifies and dates 2027."
+        },
+        {
+          "kind": "organiser_announced_stream_start",
+          "local": "2027-02-07T16:00:00+01:00",
+          "utc": "2027-02-07T15:00:00Z",
+          "source": "karlsruheKmeCoverage",
+          "note": "KME names the SWR live stream. The first discipline and end of broadcast are pending."
         }
       ],
-      "viewing": "Historic SWR coverage identifies a possible source to recheck. No exact 2027 German programme confirmed."
+      "viewing": "The organizer lists current February 7 SWR coverage. Individual SWR, ARD Mediathek and YouTube programme pages remain open."
     }
   ],
   "markets": [
@@ -273,10 +326,73 @@
     },
     {
       "market": "DE",
-      "status": "territory_open",
+      "status": "organiser_announced_karlsruhe_live_stream",
       "exactLocalOffers": [],
       "historicalLead": "karlsruhePriorSWR",
-      "basis": "Historic SWR Karlsruhe carriage and exact current host date found. No current German programme or country availability found for the checked meets.",
+      "basis": "Karlsruhe Marketing und Event GmbH, the meeting organizer, names the date, live start and three public SWR destinations on its jointly operated city portal. The Germany listing represents the announced domestic route. Exact rights outside Germany and operator programme IDs remain open.",
+      "playbackVerified": false,
+      "announcedServiceOffers": [
+        {
+          "meet": "karlsruhe",
+          "providers": [
+            "SWR"
+          ],
+          "mode": "organiser_announced_scheduled_live_stream",
+          "fromLocal": "2027-02-07T16:00:00+01:00",
+          "fromUtc": "2027-02-07T15:00:00Z",
+          "untilLocal": null,
+          "untilUtc": null,
+          "source": "karlsruheKmeCoverage",
+          "publicationDate": "2026-12-23",
+          "viewerRoutes": [
+            {
+              "service": "SWR website",
+              "url": "https://www.swr.de",
+              "type": "service_homepage"
+            },
+            {
+              "service": "ARD Mediathek",
+              "url": "https://www.ardmediathek.de",
+              "type": "service_homepage"
+            },
+            {
+              "service": "SWR YouTube",
+              "url": "https://www.youtube.com/SWR",
+              "type": "official_channel_homepage"
+            }
+          ],
+          "programmeId": null,
+          "programmeUrl": null,
+          "accountDeviceStatus": "The organizer links service and channel homepages. The event page's older SWR link returned HTTP 410. The edition-specific card, cross-border availability, account requirements and playback remain unverified."
+        }
+      ]
+    },
+    {
+      "market": "IN",
+      "status": "territory_open",
+      "exactLocalOffers": [],
+      "basis": "No dated India-specific Indoor Tour carriage surfaced in searches covering FanCode, Sony LIV and JioHotstar. Federation references to the 2028 Indoor Championships in India concern a different competition.",
+      "playbackVerified": false
+    },
+    {
+      "market": "BR",
+      "status": "territory_open",
+      "exactLocalOffers": [],
+      "basis": "Portuguese-language searches and checks for current ESPN Brazil coverage turned up no dated local offer for these meetings. The international Infront package does not identify a Brazil viewer route.",
+      "playbackVerified": false
+    },
+    {
+      "market": "JP",
+      "status": "territory_open",
+      "exactLocalOffers": [],
+      "basis": "Japanese-language and provider-focused searches found no dated local offer for these meetings. Check the federation's individual watch guide when posted.",
+      "playbackVerified": false
+    },
+    {
+      "market": "ZA",
+      "status": "territory_open",
+      "exactLocalOffers": [],
+      "basis": "SuperSport-specific searches found no exact current South Africa programme for the checked meetings. International distribution alone does not grant local access.",
       "playbackVerified": false
     },
     {
@@ -356,11 +472,27 @@
     },
     {
       "check": "Boston watch page for outside-US channel scope and full competition timetable",
-      "window": "January 2027"
+      "window": "January 2027",
+      "coveragePublicationSource": "bostonWatch"
     },
     {
-      "check": "Czech and German provider schedules for Ostrava and Karlsruhe",
-      "window": "Near the meetings"
+      "check": "FLA date-specific discipline timetable and any current Luxembourg or European Athletics viewing announcement",
+      "window": "Before 17 January",
+      "source": "luxFederation"
+    },
+    {
+      "check": "ČT sport date-specific guide for Ostrava and SWR, ARD Mediathek and SWR YouTube event cards for Karlsruhe",
+      "window": "Near the meetings",
+      "sources": [
+        "ostravaCTSportNews",
+        "karlsruheKmeCoverage",
+        "karlsruheHostViewerLink"
+      ]
+    },
+    {
+      "check": "World Athletics per-meeting primary watch link and named viewer territory for India, Brazil, Japan and South Africa",
+      "window": "When the individual meet guide is published",
+      "source": "liveCalendar"
     }
   ],
   "acquisition": "Public programme and organizer metadata only. No media downloaded or played, no partner API called, and no permission to embed, scrape, republish, or import was established."

@@ -18,8 +18,8 @@ separate calendar observations.
 | Titles and athletes | Indonesia led the medal table by golds, with three gold and one silver. Muhamad Syafa won BC1 men's, Handayani Handayani won BC1 women's, and Indonesia won the BC1/2 team event. Hiu Lam Yeung of Hong Kong won BC2 women's. Keep these winners scoped to the corresponding divisions and leave medal hardware details open. [World Boccia results narrative](https://www.worldboccia.com/2026/09/09/seoul-confirms-the-boccia-world-is-changing/), [IPC medal report](https://www.paralympic.org/news/indonesia-breakthrough-boccia-seoul-2026) |
 | Viewing | World Boccia's August 27 notice names SOOP for Korea and T Sports 7 for Thailand, with eight SOOP court destinations for other territories. Japan Boccia maps two August 31 medal matches to their feeds. SOOP Court 1 was offline in the December 29 check and its station showed no registered content. Exact Seoul replays and 2027 viewing remain open. [World Boccia rights notice](https://www.worldboccia.com/2026/08/27/how-to-watch-and-follow-the-world-boccia-championships/), [Japan federation schedule](https://www.japan-boccia.com/news/players/p2kx1u32p/), [SOOP Court 1 station](https://www.sooplive.com/station/worldboccia) |
 | Audience | The opening report's 504 delegates across 48 countries include athletes and officials. The host's 498 athletes and 47 nations use a different scope. Streams Charts reports four SOOP Korea Court 1 streams at 41 average concurrent viewers over 9h 20m on August 30, 102 over 10h 50m on August 31, 47 over 4h on September 2 and 76 over 9h 40m on September 3. These are entire streams with viewer geography unknown. Separately, IPC's Nielsen Sports release reports 70% growth in cumulative Boccia TV audience at Paris 2024. The release gives no absolute Boccia audience count. [Opening report](https://view.asiae.co.kr/en/article/2026082713070900642), [Seoul host figures](https://bocciaseoul2026.com/seoul2026), [Court 1 measurements](https://streamscharts.com/channels/worldboccia?platform=afreecatv), [Metric definitions](https://streamscharts.com/methodology), [IPC broadcast report](https://www.paralympic.org/news/global-broadcast-coverage-paris-2024-new-benchmarks) |
-| Photo | Reuse `IMG-005`, the action photo of Karen Stewart playing Boccia at the Sydney 2000 Paralympics. Credit Jeff Crow / Sport the library and the Australian Paralympic Committee according to the individual file. Its CC BY-SA 3.0 grant has recorded Wikimedia VRT confirmation. Keep any crop and usage review alongside attribution. [Existing photo record](atlas-image-research-01.md), [Licensed individual file](https://commons.wikimedia.org/wiki/File:221000_-_Boccia_Karen_Stewart_action_-_3b_-_Sydney_2000_match_photo.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
-| Discovery and editorial use | Recommend Boccia alongside other precision sports through placement, blocking and scoring measured to a target. A guide can show one end without treating sport classes or ramp support as interchangeable with bocce. Use the written sport name and competition category in captions and preserve the three distinct Indonesian gold categories in an event recap. [IPC sport explanation](https://www.paralympic.org/boccia), [Existing guide](atlas-guide-research-02.md), [Edition medal report](https://www.paralympic.org/news/indonesia-breakthrough-boccia-seoul-2026) |
+| Photo | Reuse `IMG-005`, the action photo of Karen Stewart playing Boccia at the Sydney 2000 Paralympics. Credit Jeff Crow / Sport the library and the Australian Paralympic Committee according to the individual file. Its CC BY-SA 3.0 grant is recorded on the individual file under Wikimedia VRT ticket 2011071410007461. Credit the named rights holder and photographer, include the source and licence, and mark adaptations and apply ShareAlike where required. The file summary and generation metadata say October 22, while the embedded title says October 21. Use the Sydney 2000 event label until the day can be confirmed. [Existing photo record](atlas-image-research-01.md), [Licensed individual file](https://commons.wikimedia.org/wiki/File:221000_-_Boccia_Karen_Stewart_action_-_3b_-_Sydney_2000_match_photo.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| Discovery and editorial use | For [lawn bowls fans](atlas-dossier-bowls.md), suggest Boccia if they enjoy protecting a scoring position and counting balls nearest the jack. Bowls uses biased bowls on a rink. Boccia uses coloured balls on a smooth court and class-specific equipment, delivery methods and support roles. [World Bowls guide](https://www.worldbowls.com/the-sport-of-bowls/) A guide can show one end without treating sport classes or ramp support as interchangeable with bocce. Use the written sport name and competition category in captions and preserve the three distinct Indonesian gold categories in an event recap. [IPC sport explanation](https://www.paralympic.org/boccia), [Existing guide](atlas-guide-research-02.md), [Edition medal report](https://www.paralympic.org/news/indonesia-breakthrough-boccia-seoul-2026) |
 
 ## Viewing coverage
 
@@ -56,11 +56,16 @@ in `Asia/Seoul` (KST, UTC+9). Actual starts and native fixture IDs remain open.
 
 [Japan federation schedule](https://www.japan-boccia.com/news/players/p2kx1u32p/) and
 [August 31 results](https://www.japan-boccia.com/news/players/arby6y9ay7wr/).
-The BCMS report gives August 30 for the women's BC1 medals. Japan Boccia's
-day-before schedule and same-day result give August 31. Mexico's sports
-commission likewise dates the men's BC1 final to August 31, while the
-BCMS medal summary lists August 28. Keep the discrepancies until an
-organizer fixture export resolves the report fields.
+The BCMS report gives August 30 for the women's BC1 medals and August 28
+for Wai Yan Vivian Lau's BC4 bronze. Japan Boccia's day-before schedule
+and same-day results give August 31 for both fixtures. The Korean
+Paralympic Committee independently put the individual finals session
+on August 31. Mexico's sports commission likewise dates the men's BC1
+final to August 31, while BCMS lists August 28. Keep the BCMS summary
+dates in the source receipt and use the Japanese schedule for the two
+named scheduled starts. Reopen match timing if the organizer issues a
+fixture export with IDs and actual starts.
+[Korean Paralympic Committee newsletter](https://kpcnewsletter.stibee.com/p/122).
 [BCMS medal summary](https://www.fedpc.org/wp-content/uploads/Event-Report-_-BCMS-2.pdf#page=8),
 [Mexico result notice](https://www.gob.mx/conade/prensa/eduardo-sanchez-hace-historia-en-seul-2026-con-plata-mundial-para-el-boccia-de-mexico?idiom=es).
 
@@ -85,6 +90,53 @@ organizer fixture export resolves the report fields.
   [AlterGo sport page](https://defisportif.com/en/athletes-en/competitive-sports/international-sports/boccia-world-open-tournament/),
   [AlterGo general calendar](https://defisportif.com/wp-content/uploads/2026/12/Horaire_general_des_competitions_DSA_2027.pdf),
   [City of Montréal venue](https://montreal.ca/en/places/arena-maurice-richard).
+
+### Montréal 2027 organizer day cards
+
+Four AlterGo day cards explicitly identify 2027 and Aréna Maurice-Richard.
+Times are local EDT in `America/Toronto`. The organizer publishes these
+as programme windows. Individual match clocks and actual starts remain
+open.
+
+| Date | Organizer window | UTC | Source |
+| --- | --- | --- | --- |
+| April 25 | 09:00–19:30 | April 25, 13:00–23:30 | [Day 4](https://defisportif.com/en/competition/world-boccia-cup-2/) |
+| April 27 | 09:00–17:00 | April 27, 13:00–21:00 | [Day 6](https://defisportif.com/en/competition/boccia-world-open-invividual-3/) |
+| April 28 | 09:00–19:00 | April 28, 13:00–23:00 | [Day 7](https://defisportif.com/en/competition/boccia-world-open-invividual-2/) |
+| April 29 | 09:00–18:00 | April 29, 13:00–22:00 | [Day 8](https://defisportif.com/en/competition/boccia-world-open-invividual/) |
+
+Some organizer pages and cached copies still show 2026 schedules. The
+April 25, 27 and 28 day cards reuse [BCMS 364](https://worldboccia.io/event/364).
+The organizer's May 1, 2026 historical day card explicitly links the same
+route as 2026 results. Hold its use for 2027 without a matching BCMS edition.
+[AlterGo 2026 results card](https://defisportif.com/en/competition/world-boccia-cup-3/).
+Keep the World Boccia April 22–30 window, AlterGo general
+calendar April 22–29 and sport-specific April 24–29 separately labelled.
+The Canadian live and replay offer remains open. Boccia Canada's
+CBC Sports announcement applies to 2024. [Historical broadcaster notice](https://bocciacanada.ca/en/news/article/cbc-sports-provides-live-streaming-coverage-of-the-2024-world-boccia-cup-in-montreal-from-april-30-today-may-5/)
+
+Recheck the four dated windows against AlterGo's current page bodies and
+reopen match-level scheduling when World Boccia or the organizer
+publishes a 2027 fixture list with its own edition identifier. An
+organizer webcast or a Canadian provider's dated programme is needed for
+2027 consumer viewing.
+
+### Toyota draw and viewing
+
+Japan Boccia's corrected November 15 draw identifies preliminary group
+positions for all eight individual classes. For example, Seoul women's
+BC1 finalist Hiromi Endo appears in BC1 women's group A at position 2 and
+Seoul women's BC4 bronze-match participant Mayumi Iwai appears in BC4
+women's group A at position 1. Positions do not establish exact opponents,
+court assignments or match clocks. The organizer labels the January
+2027 Sky Hall Toyota championship free to attend. Its January 18, 2026
+Court 1 webcast covers the separate 27th championship on its second day.
+Current remote coverage for January 2027 remains open. Review again when
+Japan Boccia posts the tournament match schedule or a dated consumer
+stream. [Organizer and corrected draw](https://www.japan-boccia.com/tournament/hvmvejfwx/),
+[Free spectator listing](https://www.japan-boccia.com/tournament/),
+[2026 day-two viewer notice](https://www.japan-boccia.com/news/tournament/29kknvjrkwcl/),
+[2026 Court 1 programme](https://www.youtube.com/live/Hg4JIyzLcHo)
 
 ## Maintenance
 

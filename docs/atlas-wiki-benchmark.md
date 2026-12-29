@@ -486,7 +486,7 @@ Eight regional scope holds took 4m28s and 23 searches. Seven received precise co
 
 A four-market Four Hills viewing pass took 5m38s and 42 searches. It linked 16 Polish programmes, six Japanese fixtures with four additional platform listings, and two markets where exact local coverage remains open.
 
-Five recent and upcoming sport dossiers took 3m38s, 36 searches and 66 locators. An Indoor Tour territory pass took 4m17s and 84 search phrases, with one exact US programme and three geographically unresolved programme listings. [Indoor Tour bundle](atlas-world-athletics-indoor-2027-bundle.json)
+Five recent and upcoming sport dossiers took 3m38s, 36 searches and 66 locators. An Indoor Tour territory pass took 4m17s and 84 search phrases, with one exact US programme and three geographically unresolved programme listings. The latest 3m35s pass used 34 searches and 33 direct checks. It adds six official meeting IDs, Karlsruhe’s producer service and schedule, and Luxembourg’s local start. [Indoor Tour bundle](atlas-world-athletics-indoor-2027-bundle.json)
 
 Eight further scope holds took 5m18s with 16 searches. Federation competition records admitted Chu shogi at a bounded Japan championship scope. Seven candidates retain explicit holds.
 
@@ -887,3 +887,9 @@ A historical pass used 51 searches in 1m44s to scope six additional frozen label
 Six Japanese historical and lineage entries received context decisions after 2m15s and 50 searches. Four are documented by museum or formal demonstration archives. The current Footvolley pass records the Brazilian organizer’s dates, the scoped rules and a replay from a separate completed competition. [Context decisions](data/atlas-wiki-nested-scope-review.json) · [Footvolley](atlas-dossier-footvolley.md)
 
 Another six historical and institutional scope decisions took 1m53s and 58 searches. The pinned Wikipedia footnote resolved Squash-volleyball as a volleyball warm-up, and two independent venue or archival checks narrowed Three-ball and Backyard Wrestling. These provide context records. They still require direct rules or standings to support a separate competition claim. [Scope decisions](data/atlas-wiki-nested-scope-review.json)
+
+### December 29 rules, records and viewing reconciliation
+
+Pétanque’s two upcoming French editions and the NZ Indoor Bowls national programme reuse their existing wiki dossiers. The Pétanque organizer and producer supply January session clocks and a historical final card. NZ Indoor Bowls adds date ranges, a confirmed facility, and its publisher’s 2026 Masters final card. A reviewed nearest-jack comparison connects the two sports at the guide level. No duplicate profile or provider fixture was created. [Pétanque](atlas-dossier-petanque.md) · [NZ Indoor Bowls](atlas-dossier-new-zealand-indoor-bowls.md) · [Related-sport evidence](data/atlas-editorial-affinity.json)
+
+Boccia’s Montréal organizer session cards and Japan’s corrected preliminary draw support the calendar facet. The older result system link has no 2027 fixture binding. The pass took 3m12s and 46 searches. A 3m04s, 69-search native-language and archive pass closed grass surfing as a bounded recreation context and recorded three other exact-name holds. [Boccia](atlas-dossier-boccia.md) · [Scope decisions](data/atlas-wiki-nested-scope-review.json) · [Remaining holds](data/atlas-wiki-followup-holds.json)

@@ -1035,6 +1035,11 @@ test('Indoor Tour keeps date-only calendar, fixture clocks and territorial progr
   assert.deepEqual(namedTerritories.map(market => market.market), ['US'])
   assert.equal(namedTerritories[0].exactLocalOffers[0].fromUtc, '2027-02-06T21:00:00Z')
   assert.equal(namedTerritories[0].exactLocalOffers[0].meet, 'boston')
+  const [karlsruhe] = bundle.markets.find(market => market.market === 'DE').announcedServiceOffers
+  assert.equal(karlsruhe.meet, 'karlsruhe')
+  assert.equal(karlsruhe.fromUtc, '2027-02-07T15:00:00Z')
+  assert.equal(karlsruhe.programmeId, null)
+  assert.equal(karlsruhe.programmeUrl, null)
   assert.equal(bundle.exactUnscopedOffers.length, 3)
   assert.ok(bundle.exactUnscopedOffers.every(offer => offer.playbackVerified === false))
   assert.ok(bundle.markets.every(market => market.playbackVerified === false))

@@ -79,3 +79,13 @@ Issued search phrases, 33 across the cohort, excluding opens/finds/clicks:
 - `site.apcefpr.com.br "2026" "Sinuca Brasileira" "Marcelo"`
 - `site.ffbillard.com "2026" "libre" "Oissel" "vidéo"`
 - `"Sinuca brasileira" "fotografia" licença`
+
+## December 29 law, calendar and viewing review
+
+NZIB’s April 10, 2026 notice confirms the 2026 Laws reprint and identifies the exact 2025 AGM amendments. The notice covers ending and re-bowling of the jack and the use of a registered guide for visually impaired bowlers. The 2026 championship conditions separately govern timed games. The Otago Open’s event-specific additions remain open. [2026 law-book notice](https://www.nzindoorbowls.co.nz/newsarticle/164601?newsCarouselId=2315246) · [National championship conditions](https://www.sporty.co.nz/2026nationalchamps)
+
+The 2027 federation programme sets the NZ Island Championships for June 5–7 in Invercargill, Southland, and the National Open and Masters Championships for June 12–19 at TSB Hub, Hāwera. Entries are March 9–April 30. Calendar entries are local date ranges, with no derived midnight UTC or event starts. The council confirms the Hāwera facility. The September 3–5 interprovincial tournament has six regional venues, so it cannot be represented by one precise pin. [NZIB programme](https://www.nzindoorbowls.co.nz/events-tournaments/nzib-annual-programme) · [Official event calendar image](https://prodcdn.sporty.co.nz/cms/23303/1424522/1452107/f7b7033a-d3eb-4e9e-9400-86c06e29937b_wo.png?t=639321711446530000) · [TSB Hub](https://www.southtaranaki.com/our-facilities/tsb-hub/functions-and-events)
+
+The NZIB Matside channel’s named 2026 National Championship Masters Singles Final has exact public catalogue ID j4tl0rAIgos. The national tournament and the Otago Open are separate. The player-level name, geolocation playback, replay entitlement and the 2027 Hāwera stream remain open. Check the federation’s event bulletin and Matside’s dated card before the 2027 tournament. [Masters final programme](https://www.youtube.com/watch?v=j4tl0rAIgos) · [Matside publisher catalogue](https://www.youtube.com/channel/UCDbMlqRCt8KiW-CORSn4cSA)
+
+Pétanque makes a rules-backed discovery comparison for jack placement: both award a point per ball closer than the opponent’s nearest, while NZIB delivers biased bowls across a mat instead of throwing boules. Each ruleset and venue stays independently tagged. [NZIB scoring](https://www.nzindoorbowls.co.nz/get-involved/how-to-play) · [FIPJP standard rules](https://fipjp.org/images/2021/reglements/Official_Rules_Petanque-En.pdf)
