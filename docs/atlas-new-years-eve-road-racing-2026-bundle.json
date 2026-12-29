@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOfUtc": "2026-12-28",
+  "asOfUtc": "2026-12-29",
   "sportScope": "road athletics",
   "editions": [
     {
@@ -12,61 +12,182 @@
       "city": "São Paulo",
       "country": "BR",
       "timezone": "America/Sao_Paulo",
-      "clockState": "prior published schedule; hot-weather review pending",
-      "reviewDueUtc": "2026-12-28T21:00:00Z",
-      "scheduleReviewSource": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/27/sao-silvestre-pode-ter-mudancas-na-programacao-devido-ao-calor-intenso-em-sao-paulo.amp.htm",
+      "clockState": "organizer heat revision published 2026-12-28",
       "governingBodySource": "https://cbat.org.br/noticia/107592/nota-oficial-101-corrida-internacional-de-sao-silvestre",
-      "provisionalClocks": [
-        {
-          "phase": "racing wheelchairs",
-          "local": "2026-12-31T07:25:00-03:00",
-          "utc": "2026-12-31T10:25:00.000Z",
-          "source": "https://www.saosilvestre.com.br/regulamento/"
-        },
-        {
-          "phase": "women elite",
-          "local": "2026-12-31T07:40:00-03:00",
-          "utc": "2026-12-31T10:40:00.000Z",
-          "source": "https://www.saosilvestre.com.br/regulamento/"
-        },
-        {
-          "phase": "men elite",
-          "local": "2026-12-31T08:05:00-03:00",
-          "utc": "2026-12-31T11:05:00.000Z",
-          "source": "https://www.saosilvestre.com.br/regulamento/"
-        },
-        {
-          "phase": "other para athletes",
-          "local": "2026-12-31T08:06:00-03:00",
-          "utc": "2026-12-31T11:06:00.000Z",
-          "source": "https://www.saosilvestre.com.br/regulamento/"
-        },
-        {
-          "phase": "premium group",
-          "local": "2026-12-31T08:07:00-03:00",
-          "utc": "2026-12-31T11:07:00.000Z",
-          "source": "https://www.saosilvestre.com.br/regulamento/"
-        },
-        {
-          "phase": "general group first wave",
-          "local": "2026-12-31T08:08:00-03:00",
-          "utc": "2026-12-31T11:08:00.000Z",
-          "source": "https://www.saosilvestre.com.br/regulamento/"
-        }
-      ],
       "viewing": [
         {
           "market": "BR",
+          "provider": "TV Globo",
+          "scope": "event's licensed domestic broadcaster with corroborated dated live programme schedule",
+          "source": "https://noticiasdatv.uol.com.br/noticia/televisao/mudanca-de-horario-da-sao-silvestre-obriga-globo-a-ajustar-grade-as-pressas-161462",
+          "programmeClockCorroboration": "https://blup.lineup.tv.br/tv-globo-transmite-101a-corrida-de-sao-silvestre-nesta-quinta-feira/",
+          "eventRoleSource": "https://abcagora.com.br/2026/12/28/sao-silvestre-antecipa-largada-calor/",
+          "programmeStartLocal": "2026-12-31T05:50:00-03:00",
+          "programmeStartUtc": "2026-12-31T08:50:00.000Z",
+          "followingLocalNewsSlotLocal": "2026-12-31T07:20:00-03:00",
+          "followingLocalNewsSlotUtc": "2026-12-31T10:20:00.000Z",
+          "programmeId": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "BR",
           "provider": "TV Gazeta",
-          "scope": "event organiser transmission partner",
+          "scope": "event organizer transmission partner with official general live channel",
           "source": "https://www.saosilvestre.com.br/",
-          "programmeStart": null
+          "thisEditionLiveCorroboration": "https://www.infomoney.com.br/brasil/corrida-sao-silvestre-como-assistir-horario-ruas-bloqueadas/",
+          "watchRoute": "https://www.tvgazeta.com.br/aovivo/",
+          "watchRouteKind": "direct broadcaster live channel landing",
+          "programmeClockCheckedAt": "https://www.tvgazeta.com.br/grade/",
+          "programmeStart": null,
+          "programmeId": null,
+          "playbackVerified": false
+        },
+        {
+          "market": "BR",
+          "provider": "Globoplay",
+          "scope": "current edition domestic simulcast reported by multiple outlets",
+          "source": "https://www.infomoney.com.br/brasil/corrida-sao-silvestre-como-assistir-horario-ruas-bloqueadas/",
+          "corroboration": "https://maquinadoesporte.com.br/running/101a-corrida-internacional-de-sao-silvestre-estreia-novo-seculo-com-nove-parceiros-e-desafio-climatico/",
+          "watchRoute": "https://globoplay.globo.com/tv-globo/ao-vivo/6120663/",
+          "watchRouteKind": "provider TV Globo channel landing",
+          "programmeStart": null,
+          "programmeId": null,
+          "playbackVerified": false
         }
       ],
       "holds": [
-        "Globo is shown as an accredited station or media support in event material. Its exact 2026 broadcast and Globoplay rights remain unconfirmed.",
-        "Secondary SporTV2 16:00 listing is in the afternoon and carries no established live status.",
-        "International entitlement and programme clocks remain open."
+        "The revised TV Globo start is corroborated by published media schedules. A broadcaster-owned dated event card and precise feed-end time remain unverified.",
+        "TV Gazeta and Globoplay have channel landings. Their edition-specific cards, start clocks, access and playback remain unverified.",
+        "The third-party SporTV2 16:00 to 17:30 afternoon listing is a separate lead. The broadcaster's schedule and the programme's replay or other format were not verified.",
+        "No current edition-specific foreign operator, country entitlement or international stream was confirmed."
+      ],
+      "scheduleRevision": {
+        "decisionDate": "2026-12-28",
+        "reason": "The organizer advanced all start waves in response to the heat forecast.",
+        "source": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-101-edicao-antecipa-largadas-calor-novos-horarios/",
+        "organizerPost": "https://www.instagram.com/p/DhgHpW0Bueg/",
+        "organizerPostEvidence": "The event production partner links and embeds the post. Its contents were verified from the partner's published text and the official release reproduced by ge.",
+        "corroboration": [
+          "https://ge.globo.com/atletismo/noticia/2026/12/28/sao-silvestre-antecipa-largadas-de-olho-na-onda-de-calor-em-sao-paulo-confira-horarios.ghtml",
+          "https://cetsp.com.br/noticias/2026/12/27/cet-monta-operacao-especial-de-transito-para-a-101a-corrida-internacional-de-sao-silvestre-(1).aspx"
+        ],
+        "previousReviewDueUtc": "2026-12-28T21:00:00Z",
+        "previousReviewSource": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/27/sao-silvestre-pode-ter-mudancas-na-programacao-devido-ao-calor-intenso-em-sao-paulo.amp.htm",
+        "previousPublishedClocks": [
+          {
+            "phase": "racing wheelchairs",
+            "local": "2026-12-31T07:25:00-03:00",
+            "utc": "2026-12-31T10:25:00.000Z",
+            "source": "https://www.saosilvestre.com.br/regulamento/"
+          },
+          {
+            "phase": "women elite",
+            "local": "2026-12-31T07:40:00-03:00",
+            "utc": "2026-12-31T10:40:00.000Z",
+            "source": "https://www.saosilvestre.com.br/regulamento/"
+          },
+          {
+            "phase": "men elite",
+            "local": "2026-12-31T08:05:00-03:00",
+            "utc": "2026-12-31T11:05:00.000Z",
+            "source": "https://www.saosilvestre.com.br/regulamento/"
+          },
+          {
+            "phase": "other para athletes",
+            "local": "2026-12-31T08:06:00-03:00",
+            "utc": "2026-12-31T11:06:00.000Z",
+            "source": "https://www.saosilvestre.com.br/regulamento/"
+          },
+          {
+            "phase": "premium group",
+            "local": "2026-12-31T08:07:00-03:00",
+            "utc": "2026-12-31T11:07:00.000Z",
+            "source": "https://www.saosilvestre.com.br/regulamento/"
+          },
+          {
+            "phase": "general group first wave",
+            "local": "2026-12-31T08:08:00-03:00",
+            "utc": "2026-12-31T11:08:00.000Z",
+            "source": "https://www.saosilvestre.com.br/regulamento/"
+          }
+        ]
+      },
+      "clocks": [
+        {
+          "phase": "racing wheelchairs",
+          "local": "2026-12-31T05:50:00-03:00",
+          "utc": "2026-12-31T08:50:00.000Z",
+          "source": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-101-edicao-antecipa-largadas-calor-novos-horarios/"
+        },
+        {
+          "phase": "women elite",
+          "local": "2026-12-31T06:00:00-03:00",
+          "utc": "2026-12-31T09:00:00.000Z",
+          "source": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-101-edicao-antecipa-largadas-calor-novos-horarios/"
+        },
+        {
+          "phase": "men elite",
+          "local": "2026-12-31T06:10:00-03:00",
+          "utc": "2026-12-31T09:10:00.000Z",
+          "source": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-101-edicao-antecipa-largadas-calor-novos-horarios/"
+        },
+        {
+          "phase": "premium group",
+          "local": "2026-12-31T06:13:00-03:00",
+          "utc": "2026-12-31T09:13:00.000Z",
+          "source": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-101-edicao-antecipa-largadas-calor-novos-horarios/"
+        },
+        {
+          "phase": "other para athletes",
+          "local": "2026-12-31T06:13:00-03:00",
+          "utc": "2026-12-31T09:13:00.000Z",
+          "source": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-101-edicao-antecipa-largadas-calor-novos-horarios/"
+        },
+        {
+          "phase": "blue wave, even side",
+          "local": "2026-12-31T06:15:00-03:00",
+          "utc": "2026-12-31T09:15:00.000Z",
+          "source": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-101-edicao-antecipa-largadas-calor-novos-horarios/"
+        },
+        {
+          "phase": "blue wave, odd side",
+          "local": "2026-12-31T06:25:00-03:00",
+          "utc": "2026-12-31T09:25:00.000Z",
+          "source": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-101-edicao-antecipa-largadas-calor-novos-horarios/"
+        },
+        {
+          "phase": "green wave, even side",
+          "local": "2026-12-31T06:40:00-03:00",
+          "utc": "2026-12-31T09:40:00.000Z",
+          "source": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-101-edicao-antecipa-largadas-calor-novos-horarios/"
+        },
+        {
+          "phase": "green wave, odd side",
+          "local": "2026-12-31T06:50:00-03:00",
+          "utc": "2026-12-31T09:50:00.000Z",
+          "source": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-101-edicao-antecipa-largadas-calor-novos-horarios/"
+        },
+        {
+          "phase": "red wave, even side",
+          "local": "2026-12-31T07:10:00-03:00",
+          "utc": "2026-12-31T10:10:00.000Z",
+          "source": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-101-edicao-antecipa-largadas-calor-novos-horarios/"
+        },
+        {
+          "phase": "red wave, odd side",
+          "local": "2026-12-31T07:25:00-03:00",
+          "utc": "2026-12-31T10:25:00.000Z",
+          "source": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-101-edicao-antecipa-largadas-calor-novos-horarios/"
+        }
+      ],
+      "finishCutoff": {
+        "local": "2026-12-31T10:25:00-03:00",
+        "utc": "2026-12-31T13:25:00.000Z",
+        "source": "https://ge.globo.com/atletismo/noticia/2026/12/28/sao-silvestre-antecipa-largadas-de-olho-na-onda-de-calor-em-sao-paulo-confira-horarios.ghtml"
+      },
+      "followUpSources": [
+        "https://www.guiadetv.com/programa/corrida-internacional-sao-silvestre/7db30c4741",
+        "https://www.tvgazeta.com.br/grade/"
       ]
     },
     {

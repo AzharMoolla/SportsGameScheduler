@@ -153,17 +153,98 @@
         ],
         "scope": "Selected games. Jan 1 broadcast begins after the 13:15 JST final start and the planned 15:55 awards start. Programme format, exact Jan 1 game and replay scope remain open.",
         "dec31MatchNote": "Organizer names Ueno vs Kim E.J. for coverage; that match starts 09:00 JST.",
-        "dec31Evidence": "https://newyearcurling-miyota.jp/interview/scueno_interview_2027/"
+        "dec31Evidence": "https://newyearcurling-miyota.jp/interview/scueno_interview_2027/",
+        "carrierProgramme": {
+          "provider": "J:COM",
+          "channel": "BS Asahi 4K",
+          "id": "1022591",
+          "idNamespace": "J:COM programme guide ID",
+          "url": "https://tvguide.myjcom.jp/program/1022591/",
+          "coverage": "This page's exact Japan guide entry is for January 1. Same window as the broadcaster's schedule. Actual programme format and replay remain unverified.",
+          "window": {
+            "start": {
+              "local": "2027-01-01T15:56:00+09:00",
+              "utc": "2027-01-01T06:56:00Z"
+            },
+            "end": {
+              "local": "2027-01-01T18:00:00+09:00",
+              "utc": "2027-01-01T09:00:00Z"
+            }
+          }
+        }
       },
       {
         "market": null,
-        "provider": "Organizer sheet streams / YouTube",
-        "status": "announced generic event route",
+        "provider": "Curling Stadium Japan on YouTube",
+        "status": "four exact public stream cards and organizer-linked channel",
         "urls": [
+          "https://newyearcurling-miyota.jp/matchresults2027/",
           "https://newyearcurling-miyota.jp/schedule2027/",
-          "https://newyearcurling-miyota.jp/about/ticket2027/"
+          "https://www.youtube.com/@curlingstadiumjapan2653/streams"
         ],
-        "scope": "Sheet A simple stream, Sheet B TV/stream target. Exact video URLs, geo and access conditions unverified."
+        "scope": "The organizer links the channel. The four public December 29 cards were matched by title and publisher metadata and mapped to the organizer's schedule with a sheet-level guide. Availability, separate stream starts, replay playback and country entitlements remain unverified.",
+        "programmes": [
+          {
+            "drawNumber": 1,
+            "sheet": "A",
+            "match": "Kim J.Y. vs McMakin",
+            "fixtureStartLocal": "2026-12-29T10:30:00+09:00",
+            "fixtureStartUtc": "2026-12-29T01:30:00Z",
+            "programmeId": "4YBLhwFXQPA",
+            "programmeIdNamespace": "YouTube video ID",
+            "url": "https://www.youtube.com/watch?v=4YBLhwFXQPA",
+            "format": "fixed-camera sheet feed",
+            "status": "public card for completed draw",
+            "programmeStartUtc": null,
+            "playbackVerified": false,
+            "sheetAssignmentSource": "https://curling-navi.info/2027/newyear/date.html"
+          },
+          {
+            "drawNumber": 1,
+            "sheet": "B",
+            "match": "Tsuchiya vs Ueno",
+            "fixtureStartLocal": "2026-12-29T10:30:00+09:00",
+            "fixtureStartUtc": "2026-12-29T01:30:00Z",
+            "programmeId": "n6R5C-o3fsQ",
+            "programmeIdNamespace": "YouTube video ID",
+            "url": "https://www.youtube.com/watch?v=n6R5C-o3fsQ",
+            "format": "programme sheet stream",
+            "status": "public card for completed draw",
+            "programmeStartUtc": null,
+            "playbackVerified": false,
+            "sheetAssignmentSource": "https://curling-navi.info/2027/newyear/date.html"
+          },
+          {
+            "drawNumber": 2,
+            "sheet": "A",
+            "match": "Nakamura vs Kim E.J.",
+            "fixtureStartLocal": "2026-12-29T14:30:00+09:00",
+            "fixtureStartUtc": "2026-12-29T05:30:00Z",
+            "programmeId": "-SM4NmovOnI",
+            "programmeIdNamespace": "YouTube video ID",
+            "url": "https://www.youtube.com/watch?v=-SM4NmovOnI",
+            "format": "fixed-camera sheet feed",
+            "status": "public card for completed draw",
+            "programmeStartUtc": null,
+            "playbackVerified": false,
+            "sheetAssignmentSource": "https://curling-navi.info/2027/newyear/date.html"
+          },
+          {
+            "drawNumber": 2,
+            "sheet": "B",
+            "match": "Ichiyama vs Suzuki",
+            "fixtureStartLocal": "2026-12-29T14:30:00+09:00",
+            "fixtureStartUtc": "2026-12-29T05:30:00Z",
+            "programmeId": "iDUlrNpVMGs",
+            "programmeIdNamespace": "YouTube video ID",
+            "url": "https://www.youtube.com/watch?v=iDUlrNpVMGs",
+            "format": "programme sheet stream",
+            "status": "public card for completed draw",
+            "programmeStartUtc": null,
+            "playbackVerified": false,
+            "sheetAssignmentSource": "https://curling-navi.info/2027/newyear/date.html"
+          }
+        ]
       },
       {
         "markets": [
@@ -173,7 +254,8 @@
           "KR",
           "NZ"
         ],
-        "status": "no domestic route verified"
+        "status": "no domestic route verified",
+        "note": "Country-specific local routes and entitlements remain open. The event-linked YouTube channel and public cards do not establish regional access."
       }
     ]
   },
@@ -408,7 +490,8 @@
         "provider": "The Curling Channel",
         "tier": "World Curling edition in season package",
         "url": "https://worldcurling.org/curlingchannel/",
-        "coverage": "Live/on-demand. No universal geo evidence."
+        "coverage": "World Curling links the 2027 event's viewing through The Curling Channel and mentions event passes. Coverage is expressly subject to broadcast availability. No exact programme identifier, session playback or new national route was verified.",
+        "editionPreview": "https://worldcurling.org/2026/12/wmdcc2027-preview/"
       },
       {
         "markets": [
@@ -541,5 +624,32 @@
     "Lohja on Jan 4 for confirmed local programme and local rights notices on approved separate origins.",
     "Before Rock League, Fort Wayne and Deaflympics starts for provider EPG and exact linked assets."
   ],
-  "playbackVerified": false
+  "playbackVerified": false,
+  "mayflower": {
+    "editionKey": "mayflower-curling-club:mens-womens-club-playdowns:2027",
+    "name": "Mayflower Men's and Women's Curling Club Playdowns",
+    "country": "CA",
+    "venue": "Mayflower Curling Club",
+    "city": "Timberlea, Nova Scotia",
+    "timeZone": "America/Halifax",
+    "dateRange": [
+      "2027-01-02",
+      "2027-01-03"
+    ],
+    "fixtureDateBasis": "Club registration date range. The home calendar displays midnight and provides no independently confirmed draw start.",
+    "sources": [
+      "https://mayflowercc.com/index.php/component/eventbooking/120-2027-mayflower-men-and-women-club-playdowns",
+      "https://mayflowercc.com/index.php/13-club-info"
+    ],
+    "viewing": {
+      "market": "CA",
+      "provider": "Mayflower Curling Club on YouTube",
+      "tier": "exact edition host streaming announcement",
+      "url": "https://www.youtube.com/@MayflowerCC/streams",
+      "eventStreamScope": "Club lists every game and sheet for both days.",
+      "programmeIds": [],
+      "playbackVerified": false,
+      "accessHolds": "Individual draw times, player cards and country availability remain unverified."
+    }
+  }
 }

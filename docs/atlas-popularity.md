@@ -327,3 +327,7 @@ Interest in following Liga MX Femenil games or results was 46.2% nationally and 
 ### France Télévisions Paralympic women’s team programmes
 
 Arcom’s selected seven programmes compare goalball, sitting volleyball and wheelchair basketball on France 2 and France 3. The ledger keeps one figure per programme and measure, with three separate comparison groups for mean viewers, peak viewers and television share. Goalball France–South Korea leads the published mean and peak figures at 2.7 million and 3.4 million. France–Canada leads television share at 23.8%. This table was selected by average audience and covers individual programmes. It leaves overall sport following and low-audience ranks outside its scope. [Arcom, page 24](https://www.arcom.fr/sites/default/files/2025-01/Arcom-Rapport-sur-la-place-des-femmes-dans-les-medias-audiovisuels-et-numeriques-durant-les-Jeux-de-Paris-2024.pdf#page=24)
+
+### Post-Games following in France
+
+The INJEP and CRÉDOC post-Games survey recorded 4,504 people aged 15 and over. Para swimming led the printed Paralympic disciplines at 22%, followed by blind football at 18% and Para athletics at 15%. The cohort uses the same question and denominator for all 21 printed labels, including the five sports tied at 2%. The report titles the chart Top 20. The findings describe self-reported Paris 2024 following in France. [Question and chart](https://www.credoc.fr/download/pdf/Sou/Sou2025-5011.pdf#page=41) · [Survey methods](https://www.credoc.fr/download/pdf/Sou/Sou2025-5011.pdf#page=4)

@@ -34,8 +34,8 @@
     "sessionDays": 20,
     "advertisedBracketMatches": 127,
     "markets": 40,
-    "marketsWithNamedEditionProvider": 22,
-    "marketsWithExactProviderSessionEvidence": 7,
+    "marketsWithNamedEditionProvider": 23,
+    "marketsWithExactProviderSessionEvidence": 8,
     "marketsWithTestedPlayback": 0
   },
   "sources": {
@@ -99,7 +99,8 @@
     "dec28NlReplay": "https://help.viaplay.com/nl/replay-rewind/",
     "deZattooDated": "https://zattoo.com/de/tv-tipps/sport/darts-wm-livestream",
     "deSport1QuarterfinalEpg": "https://m.tvspielfilm.de/tv-programm/sendung/darts-pdc-darts-championship,6b11bbd8328b063a1f8870e7.html",
-    "jpSpotvDatedRail": "https://www.spotvnow.jp/"
+    "jpSpotvDatedRail": "https://www.spotvnow.jp/",
+    "daznSpainFinalRoundsNotice": "https://dazngroup.com/press-room/el-mundial-de-dardos-llega-gratis-a-dazn-para-inaugurar-2027-con-tres-dias-de-maxima-emocion/"
   },
   "sessions": [
     {
@@ -963,14 +964,21 @@
     },
     {
       "market": "ES",
-      "announcedProvider": null,
+      "announcedProvider": "DAZN Spain",
       "pdctv": "general_notice_only",
-      "exactProviderSessionEvidence": [],
-      "countryServiceRoute": null,
+      "exactProviderSessionEvidence": [
+        "S33",
+        "S34",
+        "S35",
+        "S36"
+      ],
+      "countryServiceRoute": "https://www.dazn.com/es-ES/sport/Sport:3e7e88y5uktwvipmq7gh0407s",
       "testedPlayback": false,
       "sourceRefs": [
-        "rights"
-      ]
+        "rights",
+        "daznSpainFinalRoundsNotice"
+      ],
+      "januaryFinalRoundsEvidencePath": "januaryFinalRoundsViewing.ES"
     },
     {
       "market": "FI",
@@ -1689,34 +1697,45 @@
     "ES": {
       "provider": "DAZN Spain",
       "source": "https://www.dazn.com/es-ES/sport/Sport:3e7e88y5uktwvipmq7gh0407s",
-      "level": "Official Spanish provider sport catalogue carries four named edition tiles.",
+      "level": "Four provider-announced Spanish live programme starts on the existing DAZN catalogue tiles.",
       "catalogueProgrammes": [
         {
           "sessionRef": "S33",
           "rawLabel": "Cuartos de final | Sesión 1",
           "cataloguePath": "/es-ES/home/egjiv9dp0kp350n0khf1xi5ho/5rekrqqp57ihd7s74cllwleut",
-          "programmeStartUtc": null
+          "programmeStartUtc": "2027-01-01T12:30:00Z",
+          "programmeStartLocal": "2027-01-01T13:30:00+01:00"
         },
         {
           "sessionRef": "S34",
           "rawLabel": "Cuartos de final | Sesión 2",
           "cataloguePath": "/es-ES/home/eljfq0bjq4nkpjigpwtjqgpcb/9le4ssngbp138hrfjkto4f48e",
-          "programmeStartUtc": null
+          "programmeStartUtc": "2027-01-01T19:00:00Z",
+          "programmeStartLocal": "2027-01-01T20:00:00+01:00"
         },
         {
           "sessionRef": "S35",
           "rawLabel": "Semifinales",
           "cataloguePath": "/es-ES/home/d8zswpjkfrq7ysqd5rmmmib61/62gsndttbbzrc9e38od6dssrr",
-          "programmeStartUtc": null
+          "programmeStartUtc": "2027-01-02T19:30:00Z",
+          "programmeStartLocal": "2027-01-02T20:30:00+01:00"
         },
         {
           "sessionRef": "S36",
           "rawLabel": "Final",
           "cataloguePath": "/es-ES/home/25mdpyzna8blf9jy2dgv6xlf7/2hghx542zj9cw21tctgrm1z7b",
-          "programmeStartUtc": null
+          "programmeStartUtc": "2027-01-03T20:00:00Z",
+          "programmeStartLocal": "2027-01-03T21:00:00+01:00"
         }
       ],
-      "note": "Use the verified provider sport catalogue as source. Tile links returned 404 on unauthenticated direct fetch. Hold direct playback URLs, air times and any free or paid access claims."
+      "note": "Catalogue links were observed earlier. Earlier guest requests returned HTTP 404, so the verified service catalogue and dated provider announcement are the usable locators. The marked times are programme starts and agree with the organizer schedule. Direct guest playback, account acceptance and replay are unverified.",
+      "announcement": "https://dazngroup.com/press-room/el-mundial-de-dardos-llega-gratis-a-dazn-para-inaugurar-2027-con-tres-dias-de-maxima-emocion/",
+      "announcementDate": "2026-12-28",
+      "access": "Free registered account. The provider requires a free email registration.",
+      "language": "es",
+      "timeZone": "Europe/Madrid",
+      "verifiedPlayback": false,
+      "replayAvailability": null
     },
     "superSport": {
       "provider": "SuperSport",
@@ -1955,7 +1974,21 @@
           "placeholderChannel": "Channel To Be Announced",
           "namedChannel": null,
           "viewingRoute": null,
-          "note": "Current Nigerian guide provides the two date windows. The local channel, streaming access and package remain unknown."
+          "note": "Current Nigerian guide provides the two date windows. The local channel, streaming access and package remain unknown.",
+          "latestCheck": {
+            "date": "2026-12-29",
+            "source": "https://supersport.com/apix/guide/v6/tvguide?countryCode=ng&startDateTime=2026-12-29&endDateTime=2027-01-04&removeCompletedEvents=true",
+            "uniqueEarlierPlaceholderRows": 5,
+            "duplicateRowsDropped": 1,
+            "sessions": [
+              "S29",
+              "S30",
+              "S31",
+              "S32",
+              "S33"
+            ],
+            "status": "five dated windows have only the TBC placeholder and no named local offer"
+          }
         },
         "broadGuide": [
           {

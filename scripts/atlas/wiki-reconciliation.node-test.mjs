@@ -339,7 +339,7 @@ test('darts session times and regional carrier evidence stay at their verified s
   assert.equal(edition.marketMatrix.filter(row => row.testedPlayback).length, 0)
   const exactMarkets = edition.marketMatrix.filter(row => row.exactProviderSessionEvidence.length).map(row => row.market)
   assert.equal(exactMarkets.length, edition.counts.marketsWithExactProviderSessionEvidence)
-  assert.deepEqual(exactMarkets, ['AU', 'DE', 'GB', 'ID', 'IE', 'JP', 'ZA'])
+  assert.deepEqual(exactMarkets, ['AU', 'DE', 'ES', 'GB', 'ID', 'IE', 'JP', 'ZA'])
   for (const market of edition.marketMatrix) {
     for (const programme of market.programmeEvidence ?? []) {
       assert.ok(market.exactProviderSessionEvidence.includes(programme.sessionRef))
@@ -374,6 +374,12 @@ test('darts session times and regional carrier evidence stay at their verified s
   assert.deepEqual(nigeria.exactProviderSessionEvidence, [])
   assert.deepEqual(nigeria.conditionalLocalRoute.localStartLead.map(row => row.sessionRef), ['S25', 'S26'])
   assert.equal(nigeria.countryServiceRoute, null)
+  const spain = edition.januaryFinalRoundsViewing.ES
+  assert.deepEqual(spain.catalogueProgrammes.map(row => row.sessionRef), ['S33', 'S34', 'S35', 'S36'])
+  for (const listing of spain.catalogueProgrammes) {
+    assert.equal(Date.parse(listing.programmeStartLocal), Date.parse(listing.programmeStartUtc))
+    assert.equal(listing.programmeStartUtc, sessions.get(listing.sessionRef).scheduledStartUtc)
+  }
   assert.equal(edition.marketMatrix.find(row => row.market === 'CA').announcedProvider, 'Premier Sports Canada')
   assert.equal(edition.marketMatrix.find(row => row.market === 'PL').pdctv, 'conflicting_exclusion')
 })
