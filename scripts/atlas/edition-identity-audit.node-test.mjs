@@ -21,6 +21,23 @@ test('edition index uses a reviewed through date when a batch covers later fixtu
   assert.throws(() => readEditionIndex(lookup('2027-02-29')), /date range/)
 })
 
+test('edition index safeguards individual edition keys in a shared research batch', () => {
+  const heading = '## Upcoming events and country coverage\n'
+  const batch = '| [Road racing](batch.json) | 2026-12-31 | Two cities. | 1m |\n'
+  const update = '| [One race update](race.json) | 2027-01-01 | New watch lead. | 1m |\n'
+  const receipt = JSON.stringify({ editions: [{ editionKey: 'race:city-1:2026' },
+    { editionKey: 'race:city-2:2026' }, { key: 'unscoped-key' }] })
+  const lookup = text => file => ({
+    'atlas-wiki-benchmark.md': heading + text,
+    'batch.json': receipt,
+    'race.json': '{"editionId":"race:city-2:2026"}',
+  })[file]
+  const rows = readEditionIndex(lookup(batch))
+  assert.equal(rows.length, 1)
+  assert.equal(auditEditionIdentities(rows).keyedEditions, 2)
+  assert.throws(() => readEditionIndex(lookup(batch + update)), /race:city-2:2026 is recorded twice/)
+})
+
 test('fixture audit finds repeated league identities and ignores programme and generic IDs', () => {
   const one = { file: 'one.json', editionKey: 'a', receipt: {
     fixtures: [{ iBISMatchId: '123', fixtureUrl: 'https://example.com/game/123?utm_source=a' }],
@@ -68,4 +85,17 @@ test('WNBL audits official game centre UUIDs without counting viewing receipts',
   assert.equal(report.fixtureObservations, 1)
   assert.equal(report.distinctFixtureKeys, 1)
   assert.equal(report.repeatedKeys.length, 0)
+})
+
+test('WKBL audit keys matches individually and ignores the shared schedule day', () => {
+  const fixture = id => ({
+    officialRowDateId: '20270102', nativeMatchId: id, nativeMatchIdNamespace: 'WKBL DataLab game ID',
+    nativeMatchSource: `https://datalab.wkbl.or.kr/gameinfo?id=${id}`,
+  })
+  const report = auditEditionIdentities([
+    { file: 'one.json', receipt: { fixtures: [fixture('04701053'), fixture('04701054')] } },
+    { file: 'two.json', receipt: { fixtures: [fixture('04701054')] } },
+  ])
+  assert.equal(report.distinctFixtureKeys, 2)
+  assert.deepEqual(report.repeatedKeys.map(row => row.key), ['wkbl-datalab-match:04701054'])
 })

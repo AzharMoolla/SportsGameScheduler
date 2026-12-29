@@ -1,0 +1,28 @@
+# Freeflyball research dossier
+
+Reviewed 29 December 2026. The frozen Freeflyball identity is
+`WIKI-8d7cbd8e5dc40fc6`, occurrence `WIKI-OCC-0800`, in `WIKI-D160`.
+Brazilian broadcaster and municipal evidence attest to the physical sport.
+The sampled competition is the São José exhibition in February 2022.
+
+| Facet | Evidence and coverage |
+| --- | --- |
+| Identity | Freeflyball is a football-derived team court game that uses aerial passes and a raised goal. The sport promoter and City of Santos name the same format. [Sport promoter](https://freeflyball.com/) · [City of Santos](https://www.santos.sp.gov.br/?q=node/168285) |
+| History and context | The City of Santos identifies Ricardo Medina as creator and describes his inspiration from Pelé and Coutinho's combinations. The earliest verified event in this dossier is the February 2022 São José exhibition. Exact invention and first public play dates remain open. [City of Santos](https://www.santos.sp.gov.br/?q=node/168285) · [Exhibition report](https://ge.globo.com/sc/noticia/2022/02/28/sao-jose-recebe-primeira-partida-de-exibicao-de-freeflyball.ghtml) |
+| Rules | Santos reports five per side, hands and arms excluded, a 30-second possession limit and four distance-based scoring zones. The 2022 report gives a raised goal two metres above the playing surface. A controlling rule edition and exact scoring bonuses remain open. [Municipal explainer](https://www.santos.sp.gov.br/?q=node/168285) · [2022 exhibition report](https://ge.globo.com/sc/noticia/2022/02/28/sao-jose-recebe-primeira-partida-de-exibicao-de-freeflyball.ghtml) |
+| Beginner guide | Watch players keep an aerial passing move going, create distance from the goal and then try to score a fly. Scoring changes with position and the complexity of the move, as described in the public examples. [Municipal explainer](https://www.santos.sp.gov.br/?q=node/168285) |
+| Organizations and competitions | The 2022 exhibition series was announced and one completed game is documented. The promoter's National League and the early 2023 target remain plans without a verified season schedule or results. Santos's 2025 Arena Fast was a demonstration programme with clinics and talks. [Promoter](https://freeflyball.com/) · [Exhibition report](https://ge.globo.com/sc/noticia/2022/02/28/sao-jose-recebe-primeira-partida-de-exibicao-de-freeflyball.ghtml) · [Santos tourism programme](https://turismosantos.com.br/en/node/21071) |
+| Calendar and precision | São José took place Friday February 25, 2022, at Centro Multiuso. A contemporaneous listing gives 21:00 BRT, equivalent to February 26 00:00 UTC. Treat it as the advertised start pending an actual timestamp. No current fixture was found. [Advance listing](https://www.marcounoesporte.com.br/sao-jose-sera-sede-de-partida-de-freeflyball-na-proxima-sexta-feira-25/) · [Completed exhibition report](https://ge.globo.com/sc/noticia/2022/02/28/sao-jose-recebe-primeira-partida-de-exibicao-de-freeflyball.ghtml) |
+| Venue | Centro Multiuso de São José, Santa Catarina, hosted the 2022 exhibition. Novo Quebra-Mar in Santos, São Paulo, hosted a separate 2025 demonstration. Both are place references with no reviewed exact venue coordinates. [São José city venue document, p. 5](https://saojose.sc.gov.br/wp-content/uploads/2022/07/APRESENTACAO-FUNESJ.pdf#page=5) · [City of Santos](https://www.santos.sp.gov.br/?q=node/168285) |
+| Titles and people | Ricardo Medina is the documented creator. Sportv's separate clip names Mico Leão Dourado and Arara Azul. The 12–10 highlight title lacks a verified join to the São José game. Exhibition result, trophy and official player records remain open. [City of Santos](https://www.santos.sp.gov.br/?q=node/168285) · [Sportv highlight listing](https://www.youtube.com/watch?v=x1aFkp-8yp4) |
+| Viewing | The Feb 25 exhibition's historical Brazilian SporTV transmission is documented. Exact programme ID, original runtime and current replay are open. The other 39 countries in the initial market panel retain unresolved local viewing. [Broadcaster report](https://ge.globo.com/sc/noticia/2022/02/28/sao-jose-recebe-primeira-partida-de-exibicao-de-freeflyball.ghtml) · [Market panel](data/atlas-wiki-research-plan.json) |
+| Audience | The promoter makes a launch audience claim without a measurement period or denominator. A broadcaster report confirms transmission but supplies no audience figures. Hold ranking pending dated quantitative evidence. [Sport promoter](https://freeflyball.com/) · [Broadcaster report](https://ge.globo.com/sc/noticia/2022/02/28/sao-jose-recebe-primeira-partida-de-exibicao-de-freeflyball.ghtml) |
+| Photo lead | The ge report has an event image captioned as the São José exhibition and credited “Divulgação.” Creator, exact pictured teams and reuse terms remain open. Record the story locator for commissioning and obtain written rights before reuse. [Event photo caption](https://ge.globo.com/sc/noticia/2022/02/28/sao-jose-recebe-primeira-partida-de-exibicao-de-freeflyball.ghtml) |
+| Discovery | Connect to association football and footvolley through aerial control, with a separate comparison to basketball's possession clock and scoring geography. Keep Freeflyball's raised goal and scoring distinct. [Municipal explainer](https://www.santos.sp.gov.br/?q=node/168285) |
+
+## Refresh
+
+Recheck a current organizer schedule after a dated fixture or rulebook
+announcement. Verify the original SporTV programme, venue point and actual
+result before promoting the historical game further. A channel highlight and
+an exhibition photo do not establish a watch offer or a rights-cleared image.

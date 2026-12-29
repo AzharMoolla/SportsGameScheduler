@@ -36,6 +36,11 @@ function fixtureKeys(row) {
   if (declaredNamespace && /^\d+$/.test(row.nativeId)) {
     keys.push(`${declaredNamespace}:${row.nativeId}`)
   }
+  if (row.nativeMatchIdNamespace === 'WKBL DataLab game ID' &&
+      /^\d{8}$/.test(row.nativeMatchId) &&
+      row.nativeMatchSource === `https://datalab.wkbl.or.kr/gameinfo?id=${row.nativeMatchId}`) {
+    keys.push(`wkbl-datalab-match:${row.nativeMatchId}`)
+  }
   if (row.gameCentre && URL.canParse(row.gameCentre)) {
     const url = new URL(row.gameCentre)
     const match = url.searchParams.get('match')
@@ -68,7 +73,8 @@ function fixtureKeys(row) {
 export function auditEditionIdentities(rows) {
   const byKey = new Map()
   const sourcesWithFixtureKeys = new Set()
-  const keyedEditions = rows.filter(row => row.editionKey).length
+  const keyedEditions = rows.reduce((count, row) => count +
+    (row.editionKeys?.length ?? Number(Boolean(row.editionKey))), 0)
   let fixtureObservations = 0
 
   for (const { file, receipt } of rows) {

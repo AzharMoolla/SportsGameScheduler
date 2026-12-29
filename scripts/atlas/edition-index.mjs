@@ -35,11 +35,15 @@ export function readEditionIndex(readDocument = name =>
     if (!row.file.endsWith('.json')) continue
     row.receipt = JSON.parse(contents)
     const key = row.receipt.edition?.key ?? row.receipt.editionId ?? row.receipt.editionKey
-    if (typeof key !== 'string' || !key) continue
-    const matchingFile = editionFiles.get(key)
-    if (matchingFile) throw new Error(`Atlas edition ${key} is recorded twice in ${matchingFile} and ${row.file}`)
-    editionFiles.set(key, row.file)
-    row.editionKey = key
+    if (typeof key === 'string' && key) row.editionKey = key
+    const children = Array.isArray(row.receipt.editions) ? row.receipt.editions : []
+    row.editionKeys = [row.editionKey, ...children.map(edition => edition?.editionKey)]
+      .filter(editionKey => typeof editionKey === 'string' && editionKey)
+    for (const editionKey of row.editionKeys) {
+      const matchingFile = editionFiles.get(editionKey)
+      if (matchingFile) throw new Error(`Atlas edition ${editionKey} is recorded twice in ${matchingFile} and ${row.file}`)
+      editionFiles.set(editionKey, row.file)
+    }
   }
   return rows
 }

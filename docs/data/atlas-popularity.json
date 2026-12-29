@@ -808,6 +808,13 @@
       "requiredCredit": "FIS Vuokatti 2026 Para cross-country sprint session",
       "retrievedAt": "2026-12-29",
       "useReview": "Attributed research evidence. Automated selection and product reuse remain open."
+    },
+    "cbcRadioCanadaParalympics2026": {
+      "url": "https://presse.radio-canada.ca/corporatif/14511/10-millions-de-personnes-au-canada-ont-suivi-les-jeux-paralympiques-d-hiver-de-milano-cortina-a-cbc-radio-canada/",
+      "quality": "broadcaster_edition_release",
+      "requiredCredit": "CBC/Radio-Canada, Milano Cortina 2026 Paralympic Winter Games audience release",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Attributed research evidence. Product and automated use remain open."
     }
   },
   "sportInterest": [
@@ -1179,14 +1186,34 @@
       "value": 1200000,
       "unit": "average_viewers",
       "market": "US",
-      "period": "2026-03-15",
+      "period": "2026-03-15 11:00–13:00 EDT",
       "platforms": [
         "NBC",
         "Peacock",
         "CNBC"
       ],
       "comparableCohort": null,
-      "caveat": "ROUNDED_2026_FINAL_MEASUREMENT; NO_GLOBAL_RANK"
+      "caveat": "NBCUniversal U.S. Total Audience Delivery. Rounded average over NBC, Peacock and CNBC window. Keep the final peak and venue count separate.",
+      "use": "directional_research_only"
+    },
+    {
+      "id": "ipc-para-ice-hockey-final-2026-us-peak",
+      "sport": "para_ice_hockey",
+      "kind": "tournament_final",
+      "source": "paraIceUSA2026",
+      "metric": "peak_final_linear_and_stream_audience",
+      "value": 1400000,
+      "unit": "peak_viewers",
+      "market": "US",
+      "period": "2026-03-15 12:45–13:00 EDT",
+      "platforms": [
+        "NBC",
+        "Peacock",
+        "CNBC"
+      ],
+      "comparableCohort": null,
+      "caveat": "Rounded NBCUniversal U.S. Total Audience Delivery peak, for the final 15-minute measurement window.",
+      "use": "directional_research_only"
     },
     {
       "id": "ipc-para-ice-hockey-final-2026-venue",
@@ -1198,13 +1225,15 @@
       "unit": "spectators_in_venue",
       "market": "IT venue",
       "period": "2026-03-15 Milano Santagiulia Ice Hockey Arena",
-      "comparableCohort": null
+      "comparableCohort": null,
+      "caveat": "Attendance reported for the exact gold-medal match at Milano Santagiulia Ice Hockey Arena. No broadcast audience inference.",
+      "use": "directional_research_only"
     },
     {
       "id": "ipc-milano-cortina-2026-ca-stream-count",
       "sport": null,
       "kind": "multisport_edition",
-      "source": "paraIceWPIH2026",
+      "source": "cbcRadioCanadaParalympics2026",
       "metric": "broadcaster_edition_stream_count",
       "value": 1630000,
       "unit": "streams",
@@ -1215,7 +1244,8 @@
         "Radio-Canada"
       ],
       "comparableCohort": null,
-      "caveat": "BROADCASTER_WIDER_GAMES_COVERAGE; NOT_FINAL_ONLY_OR_UNIQUE_VIEWERS"
+      "caveat": "This is the broadcaster’s Games-wide stream count across digital properties. The broadcaster describes the gold game among the most popular digital events without an exact game count.",
+      "use": "directional_research_only"
     },
     {
       "id": "molkky-world-final-2026-yle-starts",

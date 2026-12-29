@@ -43,7 +43,7 @@
     "athletics_layout_format": 1,
     "wca_event_format": 11,
     "family_context_closure": 96,
-    "bounded_context_closure": 85,
+    "bounded_context_closure": 88,
     "contextual_scope_closure": 15,
     "historical_or_editorial_context": 36,
     "athletics_distance_format": 2,
@@ -1718,7 +1718,13 @@
     "dart-golf-multiple-formats-1": "https://dolfdarts.com/history",
     "dart-golf-multiple-formats-2": "https://www.2ilp.ca/dart-golf",
     "dogic-equipment-context-1": "https://www.cs.brandeis.edu/~storer/JimPuzzles/RUBIK/Dogic/Notes/MeffertsPageDogic2.pdf#page=2",
-    "dogic-equipment-context-2": "https://www.worldcubeassociation.org/regulations/#article-9-events"
+    "dogic-equipment-context-2": "https://www.worldcubeassociation.org/regulations/#article-9-events",
+    "hoverboard-racing-equipment-1": "https://www.asilazio.it/eventi-manifestazioni/hoverboard-race",
+    "hoverboard-hockey-context-1": "https://www.lesfetessurprises.com/animation-evenement/jeux/hoverboard-et-hockey/",
+    "hoverboard-hockey-context-2": "https://www.youtube.com/watch?v=NI13WtXy9Rk",
+    "gravity-racer-equipment-umbrella-1": "https://www.soapboxderby.org/2026-champs/",
+    "gravity-racer-equipment-umbrella-2": "https://www.speeddown.eu/calendar/",
+    "gravity-racer-equipment-umbrella-3": "https://www.speeddown.eu/results/"
   },
   "records": [
     {
@@ -25035,6 +25041,63 @@
         "dogic-equipment-context-2"
       ],
       "scopeBasis": "The manufacturer archive identifies the geometry and Hungarian patent HU214709. Competition browsing found no exact independent Dogic event or WCA class. Retain equipment history with event and viewing hold.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-b5986fac2b95ec2a",
+      "label": "Hoverboarding",
+      "firstReviewBatch": "WIKI-I046",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-1132",
+        "WIKI-OCC-1614"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "hoverboard-racing-equipment",
+      "variant": "Self-balancing scooter class with a historical timed skills event lead",
+      "sourceRefs": [
+        "hoverboard-racing-equipment-1"
+      ],
+      "scopeBasis": "ASI Lazio published the planned September 22–23, 2018 Rome championship for the two-wheel self-balancing hoverboard format. Scored results and actual competition completion remain open. Reopen a competitive class when an adopted ruleset and played competition can be linked.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-c8b6197e2ab9214e",
+      "label": "Hoverboard hockey",
+      "firstReviewBatch": "WIKI-I036",
+      "firstReviewDecision": "scope_hold",
+      "occurrences": [
+        "WIKI-OCC-0840"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "hoverboard-hockey-context",
+      "variant": "Recreational hoverboard hockey format",
+      "sourceRefs": [
+        "hoverboard-hockey-context-1",
+        "hoverboard-hockey-context-2"
+      ],
+      "scopeBasis": "A French activity organizer describes hockey sticks and a puck on a hoverboard, and separate Razor media show a recreation example. Keep context without a competition identity until an organizer connects dated scores and an equipment ruleset.",
+      "canonicalId": null
+    },
+    {
+      "candidateId": "WIKI-39b98ef1a6e7006b",
+      "label": "Gravity racer",
+      "firstReviewBatch": "WIKI-I072",
+      "firstReviewDecision": "format_candidate",
+      "occurrences": [
+        "WIKI-OCC-1672",
+        "WIKI-OCC-2500",
+        "WIKI-OCC-2560"
+      ],
+      "recordKind": "bounded_context_closure",
+      "researchRef": "gravity-racer-equipment-umbrella",
+      "variant": "Gravity racing equipment and multiple competition series",
+      "sourceRefs": [
+        "gravity-racer-equipment-umbrella-1",
+        "gravity-racer-equipment-umbrella-2",
+        "gravity-racer-equipment-umbrella-3"
+      ],
+      "scopeBasis": "The sanctioned ISBD Akron derby and FISD Villa Basilica round have separate calendars and code structures. Preserve each organizer’s rules and results. A new class requires rules and a scored competition linked to the exact sanctioning organization.",
       "canonicalId": null
     }
   ]
