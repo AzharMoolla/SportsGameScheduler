@@ -758,8 +758,10 @@ test('World Juniors preserves edition blackouts, local listings and Alberta cloc
   assert.equal(swissCzech.programme.alternateLinear.listedStart.utc, '2026-12-29T18:15:00Z')
   assert.equal(extraGames.get(11).scheduledUtc, '2026-12-29T18:00:00Z')
   assert.equal(extra.markets.find(row => row.market === 'CH' && row.gameNumber === 17).programme, null)
-  assert.equal(extraGames.get(15).publicEventId, null)
-  assert.equal(extraGames.get(16).publicEventId, null)
+  assert.equal(extraGames.get(15).publicEventId, '50e7a24f-c803-48ae-b049-b82b09ba5c76')
+  assert.equal(extraGames.get(16).publicEventId, 'd194a021-b8f3-4797-a98c-95d1331e3345')
+  assert.equal(extraGames.get(17).publicEventId, null)
+  assert.equal(extraGames.get(18).publicEventId, null)
   assert.ok(extraGames.get(11).publicEventId)
 
 })

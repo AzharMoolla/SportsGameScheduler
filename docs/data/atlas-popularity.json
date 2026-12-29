@@ -850,6 +850,34 @@
       "requiredCredit": "Krav Maga – FFK, 2026 French Championship, Combat Libre, cage 2",
       "retrievedAt": "2026-12-29",
       "useReview": "Research observation only. The search index crawl was about two weeks before review."
+    },
+    "wstWorld2022Tv": {
+      "url": "https://www.wst.tv/news/2022/may/06/world-snooker-championship-attracts-huge-audience/",
+      "quality": "organizer_public_broadcaster_audience_summary",
+      "requiredCredit": "World Snooker Tour, 6 May 2022",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Attributed historical research. Commercial reuse of a feed and social activation remain open."
+    },
+    "wstWorld2023Tv": {
+      "url": "https://www.wst.tv/news/2023/may/05/crucible-final-peaks-at-3-6-million-on-bbc-two/",
+      "quality": "organizer_public_broadcaster_audience_summary",
+      "requiredCredit": "World Snooker Tour, 5 May 2023",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Attributed historical research. Commercial reuse of a feed and social activation remain open."
+    },
+    "wstWorld2026Tv": {
+      "url": "https://www.wst.tv/news/2026/may/07/world-snooker-championship-final-hits-peak-audience-of-4-million/",
+      "quality": "organizer_public_broadcaster_audience_summary",
+      "requiredCredit": "World Snooker Tour, 7 May 2026",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Attributed historical research. Commercial reuse of a feed and social activation remain open."
+    },
+    "wstUK2025Tv": {
+      "url": "https://www.wst.tv/news/2025/december/15/strong-viewing-figures-on-bbc-and-tnt-sports-for-snooker-s-victorian-plumbing-uk-championship/",
+      "quality": "organizer_public_broadcaster_audience_summary",
+      "requiredCredit": "World Snooker Tour, 15 December 2025",
+      "retrievedAt": "2026-12-29",
+      "useReview": "Attributed historical research. Commercial reuse of a feed and social activation remain open."
     }
   },
   "sportInterest": [
@@ -6493,6 +6521,145 @@
       "observedOn": "2026-12-29",
       "use": "directional_research_only",
       "caveat": "Public platform count when indexed. Includes any mixed live and replay viewing and may include repeat views. Geography, unique audience and actual viewing window are unknown. Keep the individual video scope."
+    },
+    {
+      "id": "wst-world-final-bbc-2022",
+      "kind": "match",
+      "sport": "snooker",
+      "competition": "World Snooker Championship",
+      "subject": "O’Sullivan–Trump, 2022 World Championship final",
+      "source": "wstWorld2022Tv",
+      "metric": "final_session_bbc_peak_viewers",
+      "unit": "viewers",
+      "value": 4500000,
+      "market": "GB",
+      "period": "2022-05-02 final session",
+      "platforms": [
+        "BBC Two"
+      ],
+      "observedOn": "2026-12-29",
+      "use": "directional_research_only",
+      "caveat": "BBC-only measurement from organizer reporting.",
+      "comparableCohort": "gb-world-snooker-final-bbc-peak"
+    },
+    {
+      "id": "wst-world-final-bbc-2023",
+      "kind": "match",
+      "sport": "snooker",
+      "competition": "World Snooker Championship",
+      "subject": "Brecel–Selby, 2023 World Championship final",
+      "source": "wstWorld2023Tv",
+      "metric": "final_session_bbc_peak_viewers",
+      "unit": "viewers",
+      "value": 3600000,
+      "market": "GB",
+      "period": "2023-05-01 final session",
+      "platforms": [
+        "BBC Two"
+      ],
+      "observedOn": "2026-12-29",
+      "use": "directional_research_only",
+      "caveat": "BBC-only measurement from organizer reporting.",
+      "comparableCohort": "gb-world-snooker-final-bbc-peak"
+    },
+    {
+      "id": "wst-world-final-bbc-2026",
+      "kind": "match",
+      "sport": "snooker",
+      "competition": "World Snooker Championship",
+      "subject": "Wu–Murphy, 2026 World Championship final",
+      "source": "wstWorld2026Tv",
+      "metric": "final_session_bbc_peak_viewers",
+      "unit": "viewers",
+      "value": 3900000,
+      "market": "GB",
+      "period": "2026-05-04 final session",
+      "platforms": [
+        "BBC"
+      ],
+      "observedOn": "2026-12-29",
+      "use": "directional_research_only",
+      "caveat": "Organizer reports 3.9 million for BBC within the separate four-million total peak.",
+      "comparableCohort": "gb-world-snooker-final-bbc-peak"
+    },
+    {
+      "id": "wst-world-final-total-2026",
+      "kind": "match",
+      "sport": "snooker",
+      "competition": "World Snooker Championship",
+      "subject": "Wu–Murphy, 2026 World Championship final combined peak",
+      "source": "wstWorld2026Tv",
+      "metric": "final_session_combined_tv_peak",
+      "unit": "viewers",
+      "value": 4000000,
+      "market": "GB",
+      "period": "2026-05-04 final session",
+      "platforms": [
+        "BBC",
+        "TNT Sports"
+      ],
+      "observedOn": "2026-12-29",
+      "use": "directional_research_only",
+      "caveat": "Combined published peak. BBC is included, so adding the BBC-only record would double count."
+    },
+    {
+      "id": "wst-world-edition-reach-2026",
+      "kind": "edition",
+      "sport": "snooker",
+      "competition": "World Snooker Championship",
+      "subject": "2026 World Championship UK reach",
+      "source": "wstWorld2026Tv",
+      "metric": "edition_unique_audience_reach",
+      "unit": "viewers",
+      "value": 16300000,
+      "market": "GB",
+      "period": "2026 World Championship edition",
+      "platforms": [
+        "WST reported UK championship reach"
+      ],
+      "observedOn": "2026-12-29",
+      "use": "directional_research_only",
+      "caveat": "Whole tournament reach. Different scope and unit from final-session peak or iPlayer stream starts."
+    },
+    {
+      "id": "wst-uk-final-bbc-2024",
+      "kind": "match",
+      "sport": "snooker",
+      "competition": "UK Snooker Championship",
+      "subject": "2024 UK Championship final",
+      "source": "wstUK2025Tv",
+      "metric": "final_session_bbc_peak_viewers",
+      "unit": "viewers",
+      "value": 1730000,
+      "market": "GB",
+      "period": "2024 championship final evening",
+      "platforms": [
+        "BBC"
+      ],
+      "observedOn": "2026-12-29",
+      "use": "directional_research_only",
+      "caveat": "The 2025 organizer report provides the preceding year’s comparable measure.",
+      "comparableCohort": "gb-uk-snooker-final-bbc-peak"
+    },
+    {
+      "id": "wst-uk-final-bbc-2025",
+      "kind": "match",
+      "sport": "snooker",
+      "competition": "UK Snooker Championship",
+      "subject": "2025 UK Championship final",
+      "source": "wstUK2025Tv",
+      "metric": "final_session_bbc_peak_viewers",
+      "unit": "viewers",
+      "value": 1740000,
+      "market": "GB",
+      "period": "2025 championship final evening",
+      "platforms": [
+        "BBC"
+      ],
+      "observedOn": "2026-12-29",
+      "use": "directional_research_only",
+      "caveat": "Organizer reports the same measure for both UK Championship finals.",
+      "comparableCohort": "gb-uk-snooker-final-bbc-peak"
     }
   ],
   "surveyCohorts": [

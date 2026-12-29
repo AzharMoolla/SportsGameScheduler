@@ -414,10 +414,9 @@ still need manual namespace review. Programme IDs, unscoped provider numbers and
 claims need their own evidence. Every unkeyed fixture needs a provider
 namespace and a canonical database match before import.
 
-The checkpoint has 998 research drafts, 119 reviewed profiles and 15 exact
-identity holds. Thirty-three profiles meet their scoped evidence requirements.
-Use the tracker to find the remaining identity and profile gaps. [Identity
-scope](data/atlas-wiki-nested-scope-review.json) · [Work queue](atlas-dashboard.html#work)
+The work queue shows the current draft, review and identity counts from the
+research registry. Open each review for the exact scope, dates and remaining
+gaps. [Identity scope](data/atlas-wiki-nested-scope-review.json) · [Work queue](atlas-dashboard.html#work)
 
 For a frozen entry without a linked article, read any footnote attached to the
 exact occurrence before searching by name. The frozen Squash-volleyball entry

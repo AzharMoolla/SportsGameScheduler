@@ -53,3 +53,9 @@ can differ for men and women.
   round schedule. Capture archive entitlement and expiry only with local or
   provider evidence. Preserve highlights and full replays under their own asset
   types.
+
+## World Cup rounds 8 and 9
+
+Besançon and Zonhoven have separate organizers’ race clocks and four direct UCI players. Player metadata lists Nigeria and New Zealand on all four. Japan is listed on both women’s streams and excluded for both men’s streams, with a separate J SPORTS option. Canada and the United States are excluded on the UCI players and have FloBikes catalogue evidence. The feed list is dated and still needs a playback check for each relevant territory. [Round evidence](atlas-cyclocross-besancon-zonhoven-2026-27-bundle.json)
+
+A cross-country mountain biking fan can watch the course transitions and look for where the lead changes through corners and obstacles. Cyclo-cross courses frequently involve dismounts and run-ups. The XCO sample uses longer technical climbs and descents and a separate competition rule code. [UCI cyclo-cross](https://www.uci.org/article/about-cyclo-cross/CI8sJ5b2dPCpHZ2pjDK4d) · [UCI mountain bike](https://www.uci.org/article/about-mountain-bike/63zj9qQf0JiGHwXwee13uz)
