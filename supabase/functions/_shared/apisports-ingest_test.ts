@@ -50,6 +50,18 @@ for (const sample of cases) Deno.test(sample.name,async()=>{
   if(projection.length!==1 || projection[0].includes('*') || !projection[0].includes('result:metadata->result')) throw new Error('Candidate read returned extra metadata')
   if(writes.some(w=>w.table==='events'&&w.operation==='upsert')) throw new Error('An existing event was sent as a full row')
   if(writes.some(w=>w.table==='competitors')) throw new Error('A team was sent as a full row')
+  const participantCalls = calls.filter(call => call.name === 'apply_apisports_fixture_participants')
+  if (sample.outOfWindow) {
+    if (participantCalls.length) throw new Error('Out-of-window fixtures must keep their participant list')
+  } else {
+    const rows = participantCalls[0]?.args.p_participants as Array<Record<string, unknown>> | undefined
+    if (participantCalls.length !== 1 || rows?.length !== 2
+        || rows[0].event_id !== 'existing' || rows[0].competitor_id !== 'home' || rows[0].role !== 'home' || rows[0].position !== 1
+        || rows[1].event_id !== 'existing' || rows[1].competitor_id !== 'away' || rows[1].role !== 'away' || rows[1].position !== 2) {
+      throw new Error('Incorrect API-Sports fixture participants')
+    }
+  }
+  if (writes.some(write => write.table === 'event_competitors')) throw new Error('Participants must use the guarded write')
   const sourceWrites = writes.filter(write => write.table === 'provider_event_sources')
   const sourceAttachments = calls.filter(call => call.name === 'attach_apisports_staged_fixture_sources')
   if (sample.cached) {
@@ -68,7 +80,8 @@ for (const sample of cases) Deno.test(sample.name,async()=>{
       throw new Error('Staged attachment must send only canonical identity and source fields')
     }
   }
-  const fixtureCalls = calls.filter(call => call.name !== 'attach_apisports_staged_fixture_sources')
+  const fixtureCalls = calls.filter(call => call.name !== 'attach_apisports_staged_fixture_sources'
+    && call.name !== 'apply_apisports_fixture_participants')
   const expectedChanges=Number(sample.changes||sample.retimed||false)
   if(result.updated!==expectedChanges || fixtureCalls.length!==expectedChanges) throw new Error('Unexpected fixture change')
   if(sample.changes){

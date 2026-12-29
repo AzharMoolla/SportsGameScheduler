@@ -121,7 +121,11 @@ export async function ingestApiSportsGames(
     check(await db.from('events').update({last_checked_at:observedAt}).in('id',checkedIds.slice(offset,offset+200))
       .or(`last_checked_at.is.null,last_checked_at.lt.${observedAt}`))
   }
-  if(participants.length) check(await db.from('event_competitors').upsert(participants,{onConflict:'event_id,competitor_id'}))
+  for (let offset = 0; offset < participants.length; offset += 1000) {
+    check(await db.rpc('apply_apisports_fixture_participants', {
+      p_participants: participants.slice(offset, offset + 1000),
+    }))
+  }
   if(links.length) check(await db.from('event_external_ids').upsert(links,{onConflict:'provider_key,external_id'}))
   const byIdentity=new Map(links.map(row=>[row.external_id,row.event_id]))
   const sourceUpdates = games.filter(game => byIdentity.has(game.id)).map(game => ({
