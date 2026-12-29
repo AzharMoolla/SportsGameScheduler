@@ -74,7 +74,12 @@
     "esEurosportGarmisch": "https://www.eurosport.es/saltos-de-esqui/garmisch-partenkirchen/2026-2027/cuatro-trampolines-2026-2027-garmisch-partenkirchen-como-ver-directo-online-streaming-eurosport-hbo-max-horario-fechas-saltos-de-esqui-femenino-masculino_sto23368078/story.shtml",
     "esHBOMaxSports": "https://www.max.com/es/es/sports",
     "itEurosportHolidayGuide": "https://www.eurosport.it/sport-invernali-1/programma-settimana-sport-invernali-28-dicembre-3-gennaio-sci-alpino-tra-bormio-austria-e-kranjska-gora-ma-anche-tour-de-ski-e-tournee-4-trampolini_sto23368086/story.shtml",
-    "itRaiSport": "https://www.raiplay.it/dirette/raisport"
+    "itRaiSport": "https://www.raiplay.it/dirette/raisport",
+    "fiViaplayJan2": "https://content.viaplay.fi/pcdash-fi/urheilu/talviurheilu?date=2027-01-02",
+    "fiViaplayJan3": "https://content.viaplay.fi/pcdash-fi/urheilu/talviurheilu?date=2027-01-03",
+    "fiViaplayHolidayPress": "https://www.epressi.com/tiedotteet/media/joulunajan-huippu-urheilut-viaplaylla-tour-de-ski-yksinoikeudella-ja-nhlaa-seka-valioliigaa-parhaaseen-katseluaikaan.html",
+    "fiViaplayFreeToAir": "https://www.epressi.com/tiedotteet/urheilu-ja-vapaa-aika/viaplay-tv-tammikuussa-maksuttomia-maistiaisia-tour-de-skista-valioliigasta-ja-nhlsta.html",
+    "fiTelsuJan3": "https://www.telsu.fi/sunnuntai/viaplay_3_urheilu"
   },
   "venues": {
     "oberstdorf": {
@@ -928,9 +933,150 @@
     },
     {
       "market": "FI",
-      "level": "country_evidence_open",
-      "offers": [],
-      "playbackVerified": false
+      "level": "exact_provider_schedule",
+      "offers": [
+        {
+          "level": "exact_provider_schedule",
+          "provider": "Viaplay Finland",
+          "source": "fiViaplayJan2",
+          "codex": [
+            "0333",
+            "0335",
+            "0334",
+            "0025"
+          ],
+          "broadcastBeginsLocal": null,
+          "note": "Four individual live catalogue cards. Their respective digital, linear and competition clocks are in programme evidence.",
+          "playbackVerified": false
+        }
+      ],
+      "playbackVerified": false,
+      "programmeEvidence": {
+        "reviewedOn": "2026-12-29",
+        "scope": "Innsbruck, January 2–3. Viaplay Finland streaming and separate dated linear channel assignments.",
+        "timeZone": "Europe/Helsinki",
+        "sourceKeys": [
+          "fiViaplayJan2",
+          "fiViaplayJan3",
+          "fiViaplayHolidayPress",
+          "fiViaplayFreeToAir",
+          "fiTelsuJan3"
+        ],
+        "rights": "Viaplay Finland's announcement identifies Innsbruck as exclusive to Viaplay. The branded TV services are part of that offer. Viaplay TV's free terrestrial allocation is confirmed for the women's competition only.",
+        "access": "All four stream cards are marked live and prompt for sign-in with a sports-package route. Playback and subscriber entitlement were not tested. The reported catalogue expiry does not establish a playable replay.",
+        "streams": [
+          {
+            "codex": "0333",
+            "session": "women qualification",
+            "title": "Keski-Euroopan mäkiviikko | Innsbruck | Karsinta",
+            "programmeId": "S26122872908755062",
+            "programmePage": "https://viaplay.fi/urheilu/makihyppy/viaplay-talvi/makihyppy-n-suurmaki/s26122872908755062",
+            "programmeMetadata": "https://content.viaplay.fi/pcdash-fi/urheilu/makihyppy/viaplay-talvi/makihyppy-n-suurmaki/s26122872908755062",
+            "broadcastBeginsLocal": "2027-01-02T14:20:00+02:00",
+            "broadcastBeginsUtc": "2027-01-02T12:20:00Z",
+            "broadcastEndsLocal": "2027-01-02T16:00:00+02:00",
+            "broadcastEndsUtc": "2027-01-02T14:00:00Z",
+            "eventBeginsUtc": "2027-01-02T12:30:00Z",
+            "offsetFromEventMinutes": -10,
+            "providerHillLabel": "Bergisel Sprungschanze HS 128",
+            "playbackVerified": false
+          },
+          {
+            "codex": "0335",
+            "session": "women competition",
+            "title": "Keski-Euroopan mäkiviikko | Innsbruck",
+            "programmeId": "S26122843902605719",
+            "programmePage": "https://viaplay.fi/urheilu/makihyppy/viaplay-talvi/makihyppy-n-suurmaki/s26122843902605719",
+            "programmeMetadata": "https://content.viaplay.fi/pcdash-fi/urheilu/makihyppy/viaplay-talvi/makihyppy-n-suurmaki/s26122843902605719",
+            "broadcastBeginsLocal": "2027-01-02T16:20:00+02:00",
+            "broadcastBeginsUtc": "2027-01-02T14:20:00Z",
+            "broadcastEndsLocal": "2027-01-02T18:30:00+02:00",
+            "broadcastEndsUtc": "2027-01-02T16:30:00Z",
+            "eventBeginsUtc": "2027-01-02T14:30:00Z",
+            "offsetFromEventMinutes": -10,
+            "providerHillLabel": "Bergisel Sprungschanze HS 128",
+            "playbackVerified": false
+          },
+          {
+            "codex": "0334",
+            "session": "men qualification",
+            "title": "Keski-Euroopan mäkiviikko | Innsbruck | Karsinta",
+            "programmeId": "S26122847747793623",
+            "programmePage": "https://viaplay.fi/urheilu/makihyppy/viaplay-talvi/makihyppy-m-suurmaki/s26122847747793623",
+            "programmeMetadata": "https://content.viaplay.fi/pcdash-fi/urheilu/makihyppy/viaplay-talvi/makihyppy-m-suurmaki/s26122847747793623",
+            "broadcastBeginsLocal": "2027-01-02T18:35:00+02:00",
+            "broadcastBeginsUtc": "2027-01-02T16:35:00Z",
+            "broadcastEndsLocal": "2027-01-02T20:20:00+02:00",
+            "broadcastEndsUtc": "2027-01-02T18:20:00Z",
+            "eventBeginsUtc": "2027-01-02T16:45:00Z",
+            "offsetFromEventMinutes": -10,
+            "providerHillLabel": "Bergisel Sprungschanze HS 130",
+            "playbackVerified": false
+          },
+          {
+            "codex": "0025",
+            "session": "men competition",
+            "title": "Keski-Euroopan mäkiviikko | Innsbruck",
+            "programmeId": "S26122913346160763",
+            "programmePage": "https://viaplay.fi/urheilu/makihyppy/viaplay-talvi/makihyppy-m-suurmaki/s26122913346160763",
+            "programmeMetadata": "https://content.viaplay.fi/pcdash-fi/urheilu/makihyppy/viaplay-talvi/makihyppy-m-suurmaki/s26122913346160763",
+            "broadcastBeginsLocal": "2027-01-03T17:25:00+02:00",
+            "broadcastBeginsUtc": "2027-01-03T15:25:00Z",
+            "broadcastEndsLocal": "2027-01-03T20:00:00+02:00",
+            "broadcastEndsUtc": "2027-01-03T18:00:00Z",
+            "eventBeginsUtc": "2027-01-03T15:30:00Z",
+            "offsetFromEventMinutes": -5,
+            "providerHillLabel": "Bergisel Sprungschanze HS 130",
+            "playbackVerified": false
+          }
+        ],
+        "linearListings": [
+          {
+            "codex": "0335",
+            "channels": [
+              "Viaplay 3 Urheilu",
+              "Viaplay TV (free-to-air terrestrial channel 21)"
+            ],
+            "broadcastBeginsLocal": "2027-01-02T16:30:00+02:00",
+            "broadcastBeginsUtc": "2027-01-02T14:30:00Z",
+            "source": "fiViaplayHolidayPress",
+            "programmeId": null,
+            "note": "Operator's January free-to-air release independently confirms the women's competition on its antenna feed."
+          },
+          {
+            "codex": "0334",
+            "channels": [
+              "Viaplay 3 Urheilu"
+            ],
+            "broadcastBeginsLocal": "2027-01-02T18:40:00+02:00",
+            "broadcastBeginsUtc": "2027-01-02T16:40:00Z",
+            "source": "fiViaplayHolidayPress",
+            "programmeId": null,
+            "note": "Linear listing starts five minutes before the organizer's qualification."
+          },
+          {
+            "codex": "0025",
+            "channels": [
+              "Viaplay 3 Urheilu"
+            ],
+            "broadcastBeginsLocal": "2027-01-03T17:20:00+02:00",
+            "broadcastBeginsUtc": "2027-01-03T15:20:00Z",
+            "source": "fiViaplayHolidayPress",
+            "programmeId": null,
+            "note": "Viaplay Talvi studio starts at 17:20 EET. The separate 17:30 EET competition slot comes from the Finnish linear guide.",
+            "competitionSlot": {
+              "startLocal": "2027-01-03T17:30:00+02:00",
+              "startUtc": "2027-01-03T15:30:00Z",
+              "source": "fiTelsuJan3"
+            }
+          }
+        ],
+        "holds": [
+          "No January 2 women's qualification linear assignment was verified. The verified Finnish live catalogue card remains available as listing evidence.",
+          "The Finnish men's cards label Bergisel HS 130. Existing organizer/FIS hill data retain source priority; card titles and timing match Innsbruck.",
+          "No exact Bischofshofen January 5 card was returned in the dated winter catalogue. The edition-level press announcement is insufficient for an exact offer."
+        ]
+      }
     },
     {
       "market": "FR",

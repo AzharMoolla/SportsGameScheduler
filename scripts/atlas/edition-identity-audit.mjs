@@ -65,6 +65,16 @@ function fixtureKeys(row) {
   if (usCurling && usCurling[2] === row.matchId) {
     keys.push(`usa-curling-event-draw:${usCurling[1]}:${usCurling[2]}`)
   }
+  // Club pairs appear twice on double-header dates. The league's match ID
+  // survives URL suffixes and distinguishes the women's and men's games.
+  const aplMatch = /^https:\/\/aleagues\.com\.au\/match\/a-league-(?:men|women)\/[a-z0-9-]+\/?$/
+  if (aplMatch.test(row.nativeMatchUrl) && /^[a-z0-9]{25}$/.test(row.nativeId)) {
+    keys.push(`apl-match:${row.nativeId}`)
+  }
+  if (typeof row.fixtureUrl === 'string' && /^\d+$/.test(row.fppMatchCenterId) &&
+      row.fixtureUrl === `https://fpp.assyssoftware.es/intranet/web/partido.asp?id=${row.fppMatchCenterId}`) {
+    keys.push(`fpp-rink-hockey-match:${row.fppMatchCenterId}`)
+  }
   for (const field of fixtureLinks) {
     if (typeof row[field] !== 'string') continue
     try {

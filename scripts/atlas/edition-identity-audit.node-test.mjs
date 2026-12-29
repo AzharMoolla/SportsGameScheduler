@@ -117,3 +117,17 @@ test('NZC archive and USA Curling identities require the corresponding fixture l
   assert.equal(report.distinctFixtureKeys, 7)
   assert.deepEqual(report.repeatedKeys.map(row => row.key), ['nzc-t20-archive-match:wtt10069'])
 })
+
+test('A-League double-headers keep separate fixture IDs and detect URL aliases', () => {
+  const fixture = (league, suffix, nativeId) => ({
+    nativeId, nativeMatchUrl: `https://aleagues.com.au/match/a-league-${league}/sydney-vs-brisbane-roar-02-01-2027${suffix}/`,
+  })
+  const women = 'ayedewulqyis0pmg1qg949tlg'
+  const men = '4ypqvi3431wbg8y5i8m932gb8'
+  const report = auditEditionIdentities([
+    { file: 'round.json', receipt: { fixtures: [fixture('women', '-2', women), fixture('men', '', men)] } },
+    { file: 'followup.json', receipt: { fixtures: [fixture('women', '-3', women)] } },
+  ])
+  assert.equal(report.distinctFixtureKeys, 5)
+  assert.deepEqual(report.repeatedKeys.map(row => row.key), [`apl-match:${women}`])
+})

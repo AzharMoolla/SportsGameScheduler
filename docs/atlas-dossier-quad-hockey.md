@@ -48,3 +48,22 @@ before copying footage or embedding a player.
   or national footprint and store replay availability and expiry separately.
 - Attach old research to `SP-0045` only as a related archive scope.
   Recheck the World Skate Rink Hockey rule edition when it changes.
+
+## January 2027 competition and viewing
+
+### January 2 men’s Campeonato Placard in Portugal
+
+The Federação de Patinagem de Portugal (FPP) lists fourth-round match 28, SC Tomar (SCT / UP TOMAR) vs Sporting CP, in competition `493`. The scheduled start is January 2 at **18:00 WET (18:00 UTC)** in `Europe/Lisbon`. The federation links statistics record `18287`. The specialist match card `110394` corroborates the matchup and clock and names Pavilhão Municipal Patrícia Sampaio, Tomar. The municipality identifies this as the renovated municipal pavilion. No coordinates have been verified. [FPP competition calendar](https://hp.fpp.pt/Competicao/493), [FPP agenda](https://hp.fpp.pt/agenda), [Federation-linked statistics](https://fpp.assyssoftware.es/intranet/web/partido.asp?id=18287), [Exact venue and match record](https://www.hoqueipatins.pt/evento/110394/), [Tomar municipal facilities](https://www.cm-tomar.pt/index.php/viver/desporto)
+
+The Portuguese FPP TV service lists this exact fixture as scheduled live at **17:55 WET (17:55 UTC)** using programme ID `9960895B07BD4723826AA36AD712C8E6023000`. Record it as the Portugal-facing published programme. Playback, package or access terms, replay, and availability outside Portugal are unverified. [FPP TV exact programme](https://tv.fpp.pt/live?l=9960895B07BD4723826AA36AD712C8E6023000)
+
+### January 16 women’s WSE Champions League
+
+The January 16 organizer schedule lists women’s group-stage round 3 in Spain and France. The later round report confirms #10 Generali HC Palau–SL Benfica at **19:30 CET (18:30 UTC)**, #11 Nantes LAV–Esneca Fraga at **17:30 CET (16:30 UTC)** and #12 Martinelia Manlleu–Orkla Bigues i Riells at **19:00 CET (18:00 UTC)**. Preserve the organizer’s identity discrepancy for #09 at **19:15 CET (18:15 UTC)**. The master schedule gives Telecable Gijón–Vila-sana, while the December update gives Gijón–Manlleu and lists Manlleu again in #12. The specialist card supports Vila-sana, pending publisher reconciliation. Hold the #09 fixture identity and match-level routing. [Organizer master schedule](https://europe.worldskate.org/the-complete-schedule-of-the-wse-rink-hockey-european-cups/), [Organizer round update](https://europe.worldskate.org/benfica-and-vila-sana-remain-the-two-leaders/), [Specialist #09 card](https://www.hoqueipatins.pt/evento/109771/), [Existing staging bundle](atlas-wse-women-rink-hockey-january-2027-bundle.json)
+
+WSE announced all round matches on WSE TV and its official YouTube channel. That is competition-round coverage. Exact programme URLs and confirmed local January coverage in Spain, France, and Portugal remain pending. The previous round's December 12 Benfica–Bigues i Riells listing at 21:00 WET named Benfica TV for that fixture, and the organizer issued an exact highlight. These are December records. [WSE TV competition hub](https://europe.worldskate.tv/sports/rink-hockey/2026-2027/champions-league-women), [WSE official YouTube](https://www.youtube.com/channel/UCjUBgw3RIYYbivfVcXP83Yg), [December organizer coverage](https://europe.worldskate.org/second-round-for-wse-champions-league-women/), [December exact highlight](https://www.youtube.com/watch?v=U9uOXEYOvSg)
+
+### Participation and digital audience baselines
+
+- **Spain, 2024** · The Real Federación Española de Patinaje reports **24,846 rink hockey licences** (18,152 male, 6,694 female) and **236 clubs**. The breakdown includes referees, coaches and other roles. Rank it only within compatible federation licence cohorts. [RFEP discipline and licence table](https://fep.es/admin/acuerdos/docs/Licencias2024-web.pdf#page=1)
+- **Organizer YouTube, historical** · WSE Rink Hockey TV’s December 14, 2026 video `U9uOXEYOvSg`, an exact highlight of Benfica’s 5–4 win over Bigues i Riells on December 12, showed **163 cumulative views** in the December 29 accessible index. Market, unique viewers, live viewing and attendance are unverified. Store it as a dated highlight observation separate from the Spain participation cohort. [WSE highlight](https://www.youtube.com/watch?v=U9uOXEYOvSg)
