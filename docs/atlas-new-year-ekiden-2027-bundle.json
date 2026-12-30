@@ -35,7 +35,7 @@
     { "provider": "TBS", "access": "Japan nationwide terrestrial TV, 28 stations", "startsLocal": "2027-01-01T08:30:00+09:00", "endsLocal": "2027-01-01T14:30:00+09:00", "programmeUrl": "https://www.tbs.co.jp/newyearekiden/outline/" },
     { "provider": "TBS", "access": "Kanto-region terrestrial TV pre-show", "startsLocal": "2027-01-01T07:30:00+09:00", "endsLocal": "2027-01-01T08:30:00+09:00", "programmeUrl": "https://www.pref.gunma.jp/site/houdou/787822.html" },
     { "provider": "Gunma TV", "access": "Gunma terrestrial TV", "startsLocal": "2027-01-01T08:30:00+09:00", "endsLocal": "2027-01-01T14:30:00+09:00", "programmeUrl": "https://www.pref.gunma.jp/site/houdou/787822.html" },
-    { "provider": "TVer", "access": "Japan only, free", "startsLocal": "2027-01-01T07:30:00+09:00", "programmeUrl": "https://tver.jp/series/srjpbz7tk3", "status": "scheduled on TVer series and live-sport guide, direct video page held" },
+    { "provider": "TVer", "access": "Japan only, free", "startsLocal": "2027-01-01T07:30:00+09:00", "startsUtc": "2026-12-31T22:30:00Z", "programmeId": "ley50mn7pg", "programmeUrl": "https://tver.jp/live/special/ley50mn7pg", "status": "publisher_page_scheduled", "verification": "After the guest application loaded, the page named New Year Ekiden 2027 and January 1 at 07:30 JST. End time and actual playback remain open." },
     { "provider": "Radiko / TBS Radio", "access": "Japan only, station area or eligible paid plan", "startsLocal": "2027-01-01T08:45:00+09:00", "endsLocal": "2027-01-01T09:00:00+09:00", "programmeUrl": "https://radiko.jp/mobile/events/14410856", "segment": "pre-show" },
     { "provider": "Radiko / TBS Radio", "access": "Japan only, station area or eligible paid plan", "startsLocal": "2027-01-01T09:00:00+09:00", "endsLocal": "2027-01-01T11:00:00+09:00", "programmeUrl": "https://radiko.jp/mobile/events/14410857-1", "segment": "main coverage part 1" },
     { "provider": "Radiko / TBS Radio", "access": "Japan only, station area or eligible paid plan", "startsLocal": "2027-01-01T11:00:00+09:00", "endsLocal": "2027-01-01T13:00:00+09:00", "programmeUrl": "https://radiko.jp/mobile/events/14410857-2", "segment": "main coverage part 2" },
@@ -45,13 +45,10 @@
     "https://help.tver.jp/hc/ja/articles/5106803908633",
     "https://help.radiko.jp/--67aeb821095dd84936fc30c3",
     "https://help.radiko.jp/--67aeb8229351af0ebb231103",
-    "https://tver.jp/tags/sports?type=live"
+    "https://tver.jp/tags/sports?type=live",
+    "https://tver.jp/series/srjpbz7tk3"
   ],
   "heldViewingLeads": [
-    {
-      "url": "https://tver.jp/live/special/ley50mn7pg",
-      "finding": "An external lead points to this TVer special ID. A direct guest read only returned the app shell. Use the verified programme guide and series until TVer confirms the join."
-    },
     {
       "url": "https://tver.jp/live/simul/lepi25ltv0",
       "finding": "This separate 08:30 simulcast guide card contains an explicit no real-time distribution notice. Keep it as provenance and use the separate 07:30 special listing for the streaming lead."

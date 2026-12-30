@@ -41,3 +41,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Join by USTA event edition, men's singles draw, two-player fixture and final round. Track later rights and the doubles and adaptive draws separately. Recheck subscription destinations as the next tournament approaches.
+
+## A related sport for tennis viewers
+
+Padel retains familiar point, game and set language and rewards moving with a doubles partner. The serve is underarm, and players can return the ball after it bounces in the court and rebounds off the glass. A two-way guide can compare the same court-position decision before introducing each sport's service and boundary rules. Keep special event formats, such as Hexagon Cup tie-breaks, in their own guide. [FFT rules primer](https://essonne.fft.fr/padel) · [LTA comparison](https://www.lta.org.uk/play/ways-to-play/padel/padel-vs-tennis) · [ITF rules](https://www.itftennis.com/media/7221/2026-rules-of-tennis-english.pdf#page=1)

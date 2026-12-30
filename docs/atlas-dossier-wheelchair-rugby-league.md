@@ -47,3 +47,7 @@ The provider announcement confirms every wheelchair match in its named internati
 ## Licensed historical photo
 
 Fleets photographed Nathan Collins as the England wheelchair rugby league team celebrated at Old Trafford in 2022. Use this as a portrait or celebration reference. Preserve the credit, identify the earlier edition, link CC BY-SA 4.0 and apply its adaptation terms. The Wollongong action photograph remains permission-gated. [Portrait provenance and license](https://commons.wikimedia.org/wiki/File:England_wheelchair_rugby_league_team_celebrating_at_Old_Trafford_(Nathan_Collins).jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+## Historical audience baseline
+
+The Rugby Football League reports 639,830 average viewers and a peak of 1,303,600 for England–France in Manchester on November 18, 2022. It separately records 4,526 spectators. Preserve the official RLWC2021 edition name and 2022 playing date. The ledger compares the TV measures only with the other matches reported on the same page. Wollongong's 2026 exact final figures remain open. [RFL annual report](https://www.rugby-league.com/uploads/docs/Annual%20Report%202022.pdf#page=27) · [RFL exact match and crowd](https://www.rugby-league.com/article/61257/england-wheelchair-win-the-rugby-league-world-cup)
