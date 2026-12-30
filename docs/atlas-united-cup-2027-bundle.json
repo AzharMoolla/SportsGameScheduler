@@ -101,7 +101,18 @@
     "idBeinCup": "https://connect-id.beinsports.com/en/competition/united-cup",
     "idBeinPackage": "https://support.connect-id.beinsports.com/hc/id/articles/360031971152-Paket-beIN-SPORTS-CONNECT-ada-apa-saja",
     "arTyCPlay": "https://play.tycsports.com/",
-    "arTyCAccess": "https://play.tycsports.com/ayuda.html"
+    "arTyCAccess": "https://play.tycsports.com/ayuda.html",
+    "czOneplayDay1": "https://www.oneplaysport.cz/program?date=2027-01-01",
+    "czOneplayDay2": "https://www.oneplaysport.cz/program?date=2027-01-02",
+    "czOneplayDay3": "https://www.oneplaysport.cz/program?date=2027-01-03",
+    "czOneplayDay4": "https://www.oneplaysport.cz/program?date=2027-01-04",
+    "czOneplayExtraSport": "https://www.oneplay.cz/faq/20-obsah/234-jake-sportovni-kanaly-mohu-sledovat-v-ramci-planu-extra-sport",
+    "czIdnesPremierSport": "https://tvprogram.idnes.cz/premier-sport-1",
+    "plOlympicGuide": "https://olimpijski.pl/sprawdz-gdzie-ogladac-sport-w-tym-tygodniu/",
+    "plJan4TradeGuide": "https://satinfo24.pl/united-cup-2027-gdzie-ogladac-mecze/",
+    "plJan4PolsatTeleman": "https://m.teleman.pl/stations/Polsat-Sport?date=2027-01-04",
+    "plJan4SportsGuide": "https://tvsportowe.pl/news/2026-12-29/polska-niemcy-w-united-cup-transmisje-od-3-00",
+    "plBoxGoSports": "https://polsatboxgo.pl/pakiety/sport"
   },
   "counts": {
     "timedTeamTies": 25,
@@ -109,7 +120,7 @@
     "uniqueTeams": 18,
     "markets": 40,
     "directoryLeadMarkets": 39,
-    "datedCorroboratedMarkets": 7,
+    "datedCorroboratedMarkets": 8,
     "testedPlaybackMarkets": 0
   },
   "ties": [
@@ -1055,9 +1066,11 @@
     {
       "market": "PL",
       "directoryProvider": "Polsat",
-      "evidenceState": "undated_organizer_directory_lead",
+      "evidenceState": "dated_country_guide_with_named_channels",
       "reviewedSources": [
-        "broadcasters"
+        "broadcasters",
+        "plOlympicGuide",
+        "plJan4TradeGuide"
       ],
       "localPlaybackVerified": false
     },
@@ -4516,9 +4529,9 @@
     "localizedPlaybackVerified": false
   },
   "regionalProgrammeFollowup": {
-    "reviewedAt": "2026-12-29T12:29:51Z",
-    "researchedMarkets": 6,
-    "tieScopedProgrammeCount": 27,
+    "reviewedAt": "2026-12-30",
+    "researchedMarkets": 8,
+    "tieScopedProgrammeCount": 90,
     "separateGenericProgrammeCount": 1,
     "marketRows": [
       {
@@ -4845,6 +4858,1003 @@
         "access": "The organizer lists TyC Sports. TyC Play help describes Argentina linear stream access with a cable operator login. The active guide reviewed did not establish a 2027 dated programme.",
         "programmeType": "directory_lead",
         "programmes": [],
+        "localPlaybackVerified": false
+      },
+      {
+        "market": "CZ",
+        "access": "Oneplay includes Premier Sport 1 in Extra Sport. The organiser lists Premier Sport as the Czech broadcaster. Exact player links, subscription entitlement and playback remain open.",
+        "programmeType": "dated_carrier_owned_guide_by_tie",
+        "programmes": [
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-01:perth:night",
+            "broadcastStartLocal": "2027-01-01T10:00:00+01:00",
+            "broadcastStartUtc": "2027-01-01T09:00:00Z",
+            "broadcastEndLocal": "2027-01-01T12:00:00+01:00",
+            "broadcastEndUtc": "2027-01-01T11:00:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay1",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-01:perth:night",
+            "broadcastStartLocal": "2027-01-01T12:00:00+01:00",
+            "broadcastStartUtc": "2027-01-01T11:00:00Z",
+            "broadcastEndLocal": "2027-01-01T14:00:00+01:00",
+            "broadcastEndUtc": "2027-01-01T13:00:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay1",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-01:perth:night",
+            "broadcastStartLocal": "2027-01-01T14:00:00+01:00",
+            "broadcastStartUtc": "2027-01-01T13:00:00Z",
+            "broadcastEndLocal": "2027-01-01T17:00:00+01:00",
+            "broadcastEndUtc": "2027-01-01T16:00:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay1",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:sydney:day",
+            "broadcastStartLocal": "2027-01-02T00:30:00+01:00",
+            "broadcastStartUtc": "2027-01-01T23:30:00Z",
+            "broadcastEndLocal": "2027-01-02T02:30:00+01:00",
+            "broadcastEndUtc": "2027-01-02T01:30:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay2",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:sydney:day",
+            "broadcastStartLocal": "2027-01-02T02:30:00+01:00",
+            "broadcastStartUtc": "2027-01-02T01:30:00Z",
+            "broadcastEndLocal": "2027-01-02T04:30:00+01:00",
+            "broadcastEndUtc": "2027-01-02T03:30:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay2",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:sydney:day",
+            "broadcastStartLocal": "2027-01-02T04:30:00+01:00",
+            "broadcastStartUtc": "2027-01-02T03:30:00Z",
+            "broadcastEndLocal": "2027-01-02T07:30:00+01:00",
+            "broadcastEndUtc": "2027-01-02T06:30:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay2",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:sydney:night",
+            "broadcastStartLocal": "2027-01-02T07:30:00+01:00",
+            "broadcastStartUtc": "2027-01-02T06:30:00Z",
+            "broadcastEndLocal": "2027-01-02T09:30:00+01:00",
+            "broadcastEndUtc": "2027-01-02T08:30:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay2",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:sydney:night",
+            "broadcastStartLocal": "2027-01-02T09:30:00+01:00",
+            "broadcastStartUtc": "2027-01-02T08:30:00Z",
+            "broadcastEndLocal": "2027-01-02T11:30:00+01:00",
+            "broadcastEndUtc": "2027-01-02T10:30:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay2",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:sydney:night",
+            "broadcastStartLocal": "2027-01-02T11:30:00+01:00",
+            "broadcastStartUtc": "2027-01-02T10:30:00Z",
+            "broadcastEndLocal": "2027-01-02T14:00:00+01:00",
+            "broadcastEndUtc": "2027-01-02T13:00:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay2",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:sydney:day",
+            "broadcastStartLocal": "2027-01-03T00:30:00+01:00",
+            "broadcastStartUtc": "2027-01-02T23:30:00Z",
+            "broadcastEndLocal": "2027-01-03T02:30:00+01:00",
+            "broadcastEndUtc": "2027-01-03T01:30:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay3",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:sydney:day",
+            "broadcastStartLocal": "2027-01-03T02:30:00+01:00",
+            "broadcastStartUtc": "2027-01-03T01:30:00Z",
+            "broadcastEndLocal": "2027-01-03T04:30:00+01:00",
+            "broadcastEndUtc": "2027-01-03T03:30:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay3",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:sydney:day",
+            "broadcastStartLocal": "2027-01-03T04:30:00+01:00",
+            "broadcastStartUtc": "2027-01-03T03:30:00Z",
+            "broadcastEndLocal": "2027-01-03T07:30:00+01:00",
+            "broadcastEndUtc": "2027-01-03T06:30:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay3",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:sydney:night",
+            "broadcastStartLocal": "2027-01-03T07:30:00+01:00",
+            "broadcastStartUtc": "2027-01-03T06:30:00Z",
+            "broadcastEndLocal": "2027-01-03T09:30:00+01:00",
+            "broadcastEndUtc": "2027-01-03T08:30:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay3",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:sydney:night",
+            "broadcastStartLocal": "2027-01-03T09:30:00+01:00",
+            "broadcastStartUtc": "2027-01-03T08:30:00Z",
+            "broadcastEndLocal": "2027-01-03T11:30:00+01:00",
+            "broadcastEndUtc": "2027-01-03T10:30:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay3",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:sydney:night",
+            "broadcastStartLocal": "2027-01-03T11:30:00+01:00",
+            "broadcastStartUtc": "2027-01-03T10:30:00Z",
+            "broadcastEndLocal": "2027-01-03T14:00:00+01:00",
+            "broadcastEndUtc": "2027-01-03T13:00:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay3",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:sydney:day",
+            "broadcastStartLocal": "2027-01-04T00:30:00+01:00",
+            "broadcastStartUtc": "2027-01-03T23:30:00Z",
+            "broadcastEndLocal": "2027-01-04T02:30:00+01:00",
+            "broadcastEndUtc": "2027-01-04T01:30:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay4",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:sydney:day",
+            "broadcastStartLocal": "2027-01-04T02:30:00+01:00",
+            "broadcastStartUtc": "2027-01-04T01:30:00Z",
+            "broadcastEndLocal": "2027-01-04T04:30:00+01:00",
+            "broadcastEndUtc": "2027-01-04T03:30:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay4",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:sydney:day",
+            "broadcastStartLocal": "2027-01-04T04:30:00+01:00",
+            "broadcastStartUtc": "2027-01-04T03:30:00Z",
+            "broadcastEndLocal": "2027-01-04T07:30:00+01:00",
+            "broadcastEndUtc": "2027-01-04T06:30:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay4",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:sydney:night",
+            "broadcastStartLocal": "2027-01-04T07:30:00+01:00",
+            "broadcastStartUtc": "2027-01-04T06:30:00Z",
+            "broadcastEndLocal": "2027-01-04T09:30:00+01:00",
+            "broadcastEndUtc": "2027-01-04T08:30:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay4",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:sydney:night",
+            "broadcastStartLocal": "2027-01-04T09:30:00+01:00",
+            "broadcastStartUtc": "2027-01-04T08:30:00Z",
+            "broadcastEndLocal": "2027-01-04T11:30:00+01:00",
+            "broadcastEndUtc": "2027-01-04T10:30:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay4",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_live"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:sydney:night",
+            "broadcastStartLocal": "2027-01-04T11:30:00+01:00",
+            "broadcastStartUtc": "2027-01-04T10:30:00Z",
+            "broadcastEndLocal": "2027-01-04T14:00:00+01:00",
+            "broadcastEndUtc": "2027-01-04T13:00:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay4",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_live"
+          }
+        ],
+        "laterSameTieAirings": [
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:sydney:day",
+            "broadcastStartLocal": "2027-01-02T14:00:00+01:00",
+            "broadcastStartUtc": "2027-01-02T13:00:00Z",
+            "broadcastEndLocal": "2027-01-02T16:00:00+01:00",
+            "broadcastEndUtc": "2027-01-02T15:00:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay2",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_replay"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:sydney:day",
+            "broadcastStartLocal": "2027-01-02T16:00:00+01:00",
+            "broadcastStartUtc": "2027-01-02T15:00:00Z",
+            "broadcastEndLocal": "2027-01-02T18:00:00+01:00",
+            "broadcastEndUtc": "2027-01-02T17:00:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay2",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_replay"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:sydney:day",
+            "broadcastStartLocal": "2027-01-02T18:00:00+01:00",
+            "broadcastStartUtc": "2027-01-02T17:00:00Z",
+            "broadcastEndLocal": "2027-01-02T20:00:00+01:00",
+            "broadcastEndUtc": "2027-01-02T19:00:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay2",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_replay"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:sydney:night",
+            "broadcastStartLocal": "2027-01-02T20:00:00+01:00",
+            "broadcastStartUtc": "2027-01-02T19:00:00Z",
+            "broadcastEndLocal": "2027-01-02T22:00:00+01:00",
+            "broadcastEndUtc": "2027-01-02T21:00:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay2",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_replay"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:sydney:night",
+            "broadcastStartLocal": "2027-01-02T22:00:00+01:00",
+            "broadcastStartUtc": "2027-01-02T21:00:00Z",
+            "broadcastEndLocal": "2027-01-03T00:00:00+01:00",
+            "broadcastEndUtc": "2027-01-02T23:00:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay2",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_replay"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:sydney:day",
+            "broadcastStartLocal": "2027-01-03T14:00:00+01:00",
+            "broadcastStartUtc": "2027-01-03T13:00:00Z",
+            "broadcastEndLocal": "2027-01-03T16:00:00+01:00",
+            "broadcastEndUtc": "2027-01-03T15:00:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay3",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_replay"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:sydney:day",
+            "broadcastStartLocal": "2027-01-03T16:00:00+01:00",
+            "broadcastStartUtc": "2027-01-03T15:00:00Z",
+            "broadcastEndLocal": "2027-01-03T18:00:00+01:00",
+            "broadcastEndUtc": "2027-01-03T17:00:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay3",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_replay"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:sydney:day",
+            "broadcastStartLocal": "2027-01-03T18:00:00+01:00",
+            "broadcastStartUtc": "2027-01-03T17:00:00Z",
+            "broadcastEndLocal": "2027-01-03T20:00:00+01:00",
+            "broadcastEndUtc": "2027-01-03T19:00:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay3",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_replay"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:sydney:night",
+            "broadcastStartLocal": "2027-01-03T20:00:00+01:00",
+            "broadcastStartUtc": "2027-01-03T19:00:00Z",
+            "broadcastEndLocal": "2027-01-03T22:00:00+01:00",
+            "broadcastEndUtc": "2027-01-03T21:00:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay3",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_replay"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:sydney:night",
+            "broadcastStartLocal": "2027-01-03T22:00:00+01:00",
+            "broadcastStartUtc": "2027-01-03T21:00:00Z",
+            "broadcastEndLocal": "2027-01-04T00:30:00+01:00",
+            "broadcastEndUtc": "2027-01-03T23:30:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay3",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_replay"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:sydney:day",
+            "broadcastStartLocal": "2027-01-04T14:00:00+01:00",
+            "broadcastStartUtc": "2027-01-04T13:00:00Z",
+            "broadcastEndLocal": "2027-01-04T16:00:00+01:00",
+            "broadcastEndUtc": "2027-01-04T15:00:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay4",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_replay"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:sydney:day",
+            "broadcastStartLocal": "2027-01-04T16:00:00+01:00",
+            "broadcastStartUtc": "2027-01-04T15:00:00Z",
+            "broadcastEndLocal": "2027-01-04T18:00:00+01:00",
+            "broadcastEndUtc": "2027-01-04T17:00:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay4",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_replay"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:sydney:day",
+            "broadcastStartLocal": "2027-01-04T18:00:00+01:00",
+            "broadcastStartUtc": "2027-01-04T17:00:00Z",
+            "broadcastEndLocal": "2027-01-04T20:00:00+01:00",
+            "broadcastEndUtc": "2027-01-04T19:00:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay4",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_replay"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:sydney:night",
+            "broadcastStartLocal": "2027-01-04T20:00:00+01:00",
+            "broadcastStartUtc": "2027-01-04T19:00:00Z",
+            "broadcastEndLocal": "2027-01-04T22:00:00+01:00",
+            "broadcastEndUtc": "2027-01-04T21:00:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay4",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_replay"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:sydney:night",
+            "broadcastStartLocal": "2027-01-04T22:00:00+01:00",
+            "broadcastStartUtc": "2027-01-04T21:00:00Z",
+            "broadcastEndLocal": "2027-01-05T00:00:00+01:00",
+            "broadcastEndUtc": "2027-01-04T23:00:00Z",
+            "broadcasterListing": "Premier Sport 1",
+            "source": "czOneplayDay4",
+            "delivery": "carrier_owned_linear_guide",
+            "mode": "listed_replay"
+          }
+        ],
+        "clockHold": "First windows align with the advertised competition start. Later blocks give programme boundaries and do not establish individual match starts.",
+        "localPlaybackVerified": false,
+        "corroboratingGuide": "czIdnesPremierSport"
+      },
+      {
+        "market": "PL",
+        "access": "The organizer names Polsat. The country guides identify Polsat and Eleven channels. Polsat Box Go is a paid sports route. Specific streaming rights and playback are unverified.",
+        "programmeType": "dated_local_guide_channels_by_segment",
+        "programmes": [
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-01:perth:day",
+            "segment": "first_singles_listing",
+            "broadcastStartLocal": "2027-01-01T03:00:00+01:00",
+            "broadcastStartUtc": "2027-01-01T02:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1",
+              "Polsat Sport Premium 1",
+              "Eleven Sports 1",
+              "ELEVEN EXTRA"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-01:perth:day",
+            "segment": "second_singles_listing",
+            "broadcastStartLocal": "2027-01-01T05:00:00+01:00",
+            "broadcastStartUtc": "2027-01-01T04:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1",
+              "Polsat Sport Premium 1",
+              "Eleven Sports 1",
+              "ELEVEN EXTRA"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-01:perth:day",
+            "segment": "mixed_doubles_listing",
+            "broadcastStartLocal": "2027-01-01T07:00:00+01:00",
+            "broadcastStartUtc": "2027-01-01T06:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1",
+              "Polsat Sport Premium 1",
+              "Eleven Sports 1",
+              "ELEVEN EXTRA"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-01:perth:night",
+            "segment": "first_singles_listing",
+            "broadcastStartLocal": "2027-01-01T10:00:00+01:00",
+            "broadcastStartUtc": "2027-01-01T09:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1",
+              "Polsat Sport Premium 1",
+              "Eleven Sports 1",
+              "ELEVEN EXTRA"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-01:perth:night",
+            "segment": "second_singles_listing",
+            "broadcastStartLocal": "2027-01-01T12:00:00+01:00",
+            "broadcastStartUtc": "2027-01-01T11:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1",
+              "Polsat Sport Premium 1",
+              "Eleven Sports 1",
+              "ELEVEN EXTRA"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-01:perth:night",
+            "segment": "mixed_doubles_listing",
+            "broadcastStartLocal": "2027-01-01T14:00:00+01:00",
+            "broadcastStartUtc": "2027-01-01T13:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1",
+              "Polsat Sport Premium 1",
+              "Eleven Sports 1",
+              "ELEVEN EXTRA"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:sydney:day",
+            "segment": "first_singles_listing",
+            "broadcastStartLocal": "2027-01-02T00:30:00+01:00",
+            "broadcastStartUtc": "2027-01-01T23:30:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 2",
+              "Eleven Sports 2"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:sydney:day",
+            "segment": "second_singles_listing",
+            "broadcastStartLocal": "2027-01-02T02:30:00+01:00",
+            "broadcastStartUtc": "2027-01-02T01:30:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 2",
+              "Eleven Sports 2"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:sydney:day",
+            "segment": "mixed_doubles_listing",
+            "broadcastStartLocal": "2027-01-02T04:30:00+01:00",
+            "broadcastStartUtc": "2027-01-02T03:30:00Z",
+            "broadcasterListings": [
+              "Eleven Sports 2"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:perth:day",
+            "segment": "first_singles_listing",
+            "broadcastStartLocal": "2027-01-02T03:00:00+01:00",
+            "broadcastStartUtc": "2027-01-02T02:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1",
+              "Polsat Sport Premium 1",
+              "Eleven Sports 1",
+              "ELEVEN EXTRA"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:perth:day",
+            "segment": "second_singles_listing",
+            "broadcastStartLocal": "2027-01-02T05:00:00+01:00",
+            "broadcastStartUtc": "2027-01-02T04:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1",
+              "Eleven Sports 1",
+              "ELEVEN EXTRA"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:perth:day",
+            "segment": "mixed_doubles_listing",
+            "broadcastStartLocal": "2027-01-02T07:00:00+01:00",
+            "broadcastStartUtc": "2027-01-02T06:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1",
+              "Eleven Sports 1",
+              "ELEVEN EXTRA"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:sydney:night",
+            "segment": "first_singles_listing",
+            "broadcastStartLocal": "2027-01-02T07:30:00+01:00",
+            "broadcastStartUtc": "2027-01-02T06:30:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 2",
+              "Eleven Sports 2"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:sydney:night",
+            "segment": "second_singles_listing",
+            "broadcastStartLocal": "2027-01-02T09:30:00+01:00",
+            "broadcastStartUtc": "2027-01-02T08:30:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 2",
+              "Eleven Sports 2"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:sydney:night",
+            "segment": "mixed_doubles_listing",
+            "broadcastStartLocal": "2027-01-02T11:30:00+01:00",
+            "broadcastStartUtc": "2027-01-02T10:30:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 2",
+              "Eleven Sports 2"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:perth:night",
+            "segment": "first_singles_listing",
+            "broadcastStartLocal": "2027-01-02T10:00:00+01:00",
+            "broadcastStartUtc": "2027-01-02T09:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1",
+              "Eleven Sports 1",
+              "ELEVEN EXTRA"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:perth:night",
+            "segment": "second_singles_listing",
+            "broadcastStartLocal": "2027-01-02T12:00:00+01:00",
+            "broadcastStartUtc": "2027-01-02T11:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 2",
+              "Eleven Sports 1",
+              "ELEVEN EXTRA"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-02:perth:night",
+            "segment": "mixed_doubles_listing",
+            "broadcastStartLocal": "2027-01-02T14:00:00+01:00",
+            "broadcastStartUtc": "2027-01-02T13:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 2",
+              "Eleven Sports 1",
+              "ELEVEN EXTRA"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:sydney:day",
+            "segment": "first_singles_listing",
+            "broadcastStartLocal": "2027-01-03T00:30:00+01:00",
+            "broadcastStartUtc": "2027-01-02T23:30:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 2",
+              "Eleven Sports 2"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:sydney:day",
+            "segment": "second_singles_listing",
+            "broadcastStartLocal": "2027-01-03T02:30:00+01:00",
+            "broadcastStartUtc": "2027-01-03T01:30:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 2",
+              "Eleven Sports 2"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:sydney:day",
+            "segment": "mixed_doubles_listing",
+            "broadcastStartLocal": "2027-01-03T04:30:00+01:00",
+            "broadcastStartUtc": "2027-01-03T03:30:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 2",
+              "Eleven Sports 2"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:perth:day",
+            "segment": "first_singles_listing",
+            "broadcastStartLocal": "2027-01-03T03:00:00+01:00",
+            "broadcastStartUtc": "2027-01-03T02:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1",
+              "Eleven Sports 1"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:perth:day",
+            "segment": "second_singles_listing",
+            "broadcastStartLocal": "2027-01-03T05:00:00+01:00",
+            "broadcastStartUtc": "2027-01-03T04:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1",
+              "Eleven Sports 1"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:perth:day",
+            "segment": "mixed_doubles_listing",
+            "broadcastStartLocal": "2027-01-03T07:00:00+01:00",
+            "broadcastStartUtc": "2027-01-03T06:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1",
+              "Eleven Sports 1"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:sydney:night",
+            "segment": "first_singles_listing",
+            "broadcastStartLocal": "2027-01-03T07:30:00+01:00",
+            "broadcastStartUtc": "2027-01-03T06:30:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 2",
+              "Eleven Sports 2"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:sydney:night",
+            "segment": "second_singles_listing",
+            "broadcastStartLocal": "2027-01-03T09:30:00+01:00",
+            "broadcastStartUtc": "2027-01-03T08:30:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 2",
+              "Eleven Sports 2"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:sydney:night",
+            "segment": "mixed_doubles_listing",
+            "broadcastStartLocal": "2027-01-03T11:30:00+01:00",
+            "broadcastStartUtc": "2027-01-03T10:30:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 2",
+              "Eleven Sports 2"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:perth:night",
+            "segment": "first_singles_listing",
+            "broadcastStartLocal": "2027-01-03T10:00:00+01:00",
+            "broadcastStartUtc": "2027-01-03T09:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1",
+              "Eleven Sports 1"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:perth:night",
+            "segment": "second_singles_listing",
+            "broadcastStartLocal": "2027-01-03T12:00:00+01:00",
+            "broadcastStartUtc": "2027-01-03T11:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1",
+              "Eleven Sports 1"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-03:perth:night",
+            "segment": "mixed_doubles_listing",
+            "broadcastStartLocal": "2027-01-03T14:00:00+01:00",
+            "broadcastStartUtc": "2027-01-03T13:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1",
+              "Eleven Sports 1"
+            ],
+            "source": "plOlympicGuide",
+            "corroboratingGuides": [],
+            "delivery": "national_olympic_committee_dated_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:sydney:day",
+            "segment": "first_singles_listing",
+            "broadcastStartLocal": "2027-01-04T00:30:00+01:00",
+            "broadcastStartUtc": "2027-01-03T23:30:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 2"
+            ],
+            "source": "plJan4TradeGuide",
+            "corroboratingGuides": [],
+            "delivery": "secondary_dated_channel_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:sydney:day",
+            "segment": "second_singles_listing",
+            "broadcastStartLocal": "2027-01-04T02:30:00+01:00",
+            "broadcastStartUtc": "2027-01-04T01:30:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 2"
+            ],
+            "source": "plJan4TradeGuide",
+            "corroboratingGuides": [],
+            "delivery": "secondary_dated_channel_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:sydney:day",
+            "segment": "mixed_doubles_listing",
+            "broadcastStartLocal": "2027-01-04T04:30:00+01:00",
+            "broadcastStartUtc": "2027-01-04T03:30:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 2"
+            ],
+            "source": "plJan4TradeGuide",
+            "corroboratingGuides": [],
+            "delivery": "secondary_dated_channel_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:perth:day",
+            "segment": "first_singles_listing",
+            "broadcastStartLocal": "2027-01-04T03:00:00+01:00",
+            "broadcastStartUtc": "2027-01-04T02:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1",
+              "Eleven Sports 1"
+            ],
+            "source": "plJan4TradeGuide",
+            "corroboratingGuides": [
+              "plJan4SportsGuide"
+            ],
+            "delivery": "secondary_dated_channel_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:perth:day",
+            "segment": "second_singles_listing",
+            "broadcastStartLocal": "2027-01-04T05:00:00+01:00",
+            "broadcastStartUtc": "2027-01-04T04:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1",
+              "Eleven Sports 1"
+            ],
+            "source": "plJan4TradeGuide",
+            "corroboratingGuides": [
+              "plJan4SportsGuide"
+            ],
+            "delivery": "secondary_dated_channel_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:perth:day",
+            "segment": "mixed_doubles_listing",
+            "broadcastStartLocal": "2027-01-04T07:00:00+01:00",
+            "broadcastStartUtc": "2027-01-04T06:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1",
+              "Eleven Sports 1"
+            ],
+            "source": "plJan4TradeGuide",
+            "corroboratingGuides": [
+              "plJan4SportsGuide"
+            ],
+            "delivery": "secondary_dated_channel_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:sydney:night",
+            "segment": "first_singles_listing",
+            "broadcastStartLocal": "2027-01-04T07:30:00+01:00",
+            "broadcastStartUtc": "2027-01-04T06:30:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 2"
+            ],
+            "source": "plJan4TradeGuide",
+            "corroboratingGuides": [],
+            "delivery": "secondary_dated_channel_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:sydney:night",
+            "segment": "second_singles_listing",
+            "broadcastStartLocal": "2027-01-04T09:30:00+01:00",
+            "broadcastStartUtc": "2027-01-04T08:30:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 2"
+            ],
+            "source": "plJan4TradeGuide",
+            "corroboratingGuides": [],
+            "delivery": "secondary_dated_channel_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:sydney:night",
+            "segment": "mixed_doubles_listing",
+            "broadcastStartLocal": "2027-01-04T11:30:00+01:00",
+            "broadcastStartUtc": "2027-01-04T10:30:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 2"
+            ],
+            "source": "plJan4TradeGuide",
+            "corroboratingGuides": [],
+            "delivery": "secondary_dated_channel_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:perth:night",
+            "segment": "first_singles_listing",
+            "broadcastStartLocal": "2027-01-04T10:00:00+01:00",
+            "broadcastStartUtc": "2027-01-04T09:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1"
+            ],
+            "source": "plJan4TradeGuide",
+            "corroboratingGuides": [
+              "plJan4PolsatTeleman"
+            ],
+            "delivery": "secondary_dated_channel_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:perth:night",
+            "segment": "second_singles_listing",
+            "broadcastStartLocal": "2027-01-04T12:00:00+01:00",
+            "broadcastStartUtc": "2027-01-04T11:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1"
+            ],
+            "source": "plJan4TradeGuide",
+            "corroboratingGuides": [
+              "plJan4PolsatTeleman"
+            ],
+            "delivery": "secondary_dated_channel_guide"
+          },
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-04:perth:night",
+            "segment": "mixed_doubles_listing",
+            "broadcastStartLocal": "2027-01-04T14:00:00+01:00",
+            "broadcastStartUtc": "2027-01-04T13:00:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1"
+            ],
+            "source": "plJan4TradeGuide",
+            "corroboratingGuides": [
+              "plJan4PolsatTeleman"
+            ],
+            "delivery": "secondary_dated_channel_guide"
+          }
+        ],
+        "additionalProgrammes": [
+          {
+            "tieRef": "tennis:united-cup:2027:2027-01-01:perth:night",
+            "kind": "studio_pre_show",
+            "broadcastStartLocal": "2027-01-01T09:30:00+01:00",
+            "broadcastStartUtc": "2027-01-01T08:30:00Z",
+            "broadcasterListings": [
+              "Polsat Sport 1",
+              "ELEVEN EXTRA"
+            ],
+            "source": "plOlympicGuide"
+          }
+        ],
+        "clockHold": "The January 2 04:30 CET Polsat Sport 2 mixed-doubles listing omits the teams. One secondary source files France–Great Britain under January 1. The date and matchup on that Polsat block remain held.",
         "localPlaybackVerified": false
       }
     ],

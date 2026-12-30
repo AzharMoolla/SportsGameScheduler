@@ -64,6 +64,8 @@ Nineteen issued search phrases follow. Direct opens, clicks and finds are additi
 
 ## January French stage race and visual reference
 
-The [2027 La Grande Odyssée evidence](atlas-grande-odyssee-2027-bundle.json) records 13 dated Alpine locations, the 19:00 CET Avoriaz prologue and the next day’s approximate departure window. Public GPS access and country-specific viewing remain open. Coverage announced for the 2026 edition remains historical.
+The [2027 La Grande Odyssée evidence](atlas-grande-odyssee-2027-bundle.json) records 13 organizer stage pages for January 7–19, the 19:00 CET Avoriaz prologue and the January 8 first departure at 13:00 CET. TF1 schedules six short programmes for France. Live race video, public GPS access and other territories remain open.
+
+Presse Agence reported nearly 70,000 spectators along the route in 2026. The organizer describes more than 60,000 spectators along the route in a typical year. Use the dated figure as approximate historical on-site attendance. The reports do not establish unique visitors, broadcast reach or a cross-sport rank. [Presse Agence](https://presseagence.fr/lyon-la-grande-odyssee-2027-les-meilleurs-chiens-de-traineau-au-monde-attendus-pour-un-defi-spectaculaire/) · [Organizer](https://www.grandeodyssee.com/l-evenement)
 
 The [Kemmerer Stage Stop Dog Sled Race 2023 photo](https://commons.wikimedia.org/wiki/File:Kemmerer_Stage_Stop_Dog_Sled_Race_2023_-_52663739581.jpg) is credited to strangebiology and has a file-level, Flickr-verified [CC BY 2.0 license](https://creativecommons.org/licenses/by/2.0/). Keep the Wyoming event and year in the caption, link the source and license, and identify any changes.

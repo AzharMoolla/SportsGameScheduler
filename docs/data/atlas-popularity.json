@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "state": "research_seed_not_live_selector",
   "nextReviewAt": "2027-03-17",
   "globalRankComplete": false,
   "sources": {
+    "grandeOdysseeAttendance2026": {
+      "url": "https://presseagence.fr/lyon-la-grande-odyssee-2027-les-meilleurs-chiens-de-traineau-au-monde-attendus-pour-un-defi-spectaculaire/",
+      "quality": "dated_press_report_of_event_attendance",
+      "requiredCredit": "Presse Agence, La Grande Odyssée 2027 preview and 2026 attendance retrospective",
+      "retrievedAt": "2026-12-30",
+      "useReview": "Attributed historical estimate. Counting method and production reuse remain open."
+    },
     "curlingCanadaReach2026": {
       "url": "https://www.curling.ca/wp-content/uploads/2026/10/CC_AnnualReport.ENG_.FINAL3_.pdf#page=17",
       "quality": "federation_report_of_numeris",
@@ -1064,6 +1071,23 @@
     }
   ],
   "competitionAudience": [
+    {
+      "id": "fr-grande-odyssee-2026-reported-route-attendance",
+      "source": "grandeOdysseeAttendance2026",
+      "kind": "event",
+      "sport": "sled-dog-racing",
+      "subject": "La Grande Odyssée Royal Canin 2026",
+      "competition": "La Grande Odyssée Royal Canin",
+      "metric": "reported_event_attendance",
+      "value": 70000,
+      "unit": "approximate spectators along route",
+      "market": "FR venue",
+      "period": "2026 edition",
+      "platforms": ["Alpine route"],
+      "comparableCohort": null,
+      "use": "directional_research_only",
+      "caveat": "The report says nearly 70,000. It gives no counting method or unique-visitor figure. This is neither TV reach nor a popularity rank."
+    },
     {
       "id": "ca-curling-2026-brier-tv-reach",
       "sport": "curling",
