@@ -111,6 +111,24 @@ test('edition index safeguards individual edition keys in a shared research batc
   assert.throws(() => readEditionIndex(lookup(batch + update)), /race:city-2:2026 is recorded twice/)
 })
 
+test('edition index joins legacy scoped aliases while leaving venue and provider IDs local', () => {
+  const heading = '## Upcoming events and country coverage\n'
+  const first = '| [Regional series](one.json) | 2027-01-01 | Several races. | One source |\n'
+  const next = '| [Update](two.json) | 2027-01-02 | One race. | One source |\n'
+  const lookup = text => file => ({
+    'atlas-wiki-benchmark.md': heading + text,
+    'one.json': JSON.stringify({ edition: { id: 'ski-jumping:four-hills:2027' }, editions: [
+      { key: 'mountain:tour:stage-7' }, { id: 'road-racing:city:2027' },
+      { id: '63035' }, { key: 'aspen' },
+    ] }),
+    'two.json': '{"editionKey":"mountain:tour:stage-7"}',
+  })[file]
+  assert.deepEqual(readEditionIndex(lookup(first))[0].editionKeys, [
+    'ski-jumping:four-hills:2027', 'mountain:tour:stage-7', 'road-racing:city:2027',
+  ])
+  assert.throws(() => readEditionIndex(lookup(first + next)), /mountain:tour:stage-7 is recorded twice/)
+})
+
 test('grouped edition coverage accepts separate windows and rejects overlap or an inconsistent outer range', () => {
   const windows = [
     { date: '2027-01-09', through: '2027-01-11' },

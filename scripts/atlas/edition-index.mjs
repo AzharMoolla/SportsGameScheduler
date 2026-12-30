@@ -13,6 +13,12 @@ function monthBounds(month) {
   return { date, through: end.toISOString().slice(0, 10), month }
 }
 
+function scopedEditionKey(...candidates) {
+  // Older receipts used generic field names for both edition keys and provider-local IDs.
+  return candidates.find(candidate => typeof candidate === 'string' &&
+    /^(?:[a-z0-9][a-z0-9_-]*:){2,}[a-z0-9][a-z0-9_-]*$/.test(candidate))
+}
+
 export function readEditionIndex(readDocument = name =>
   readFileSync(new URL('../../docs/' + name, import.meta.url), 'utf8')) {
   const benchmark = readDocument('atlas-wiki-benchmark.md')
@@ -55,10 +61,13 @@ export function readEditionIndex(readDocument = name =>
       }
       row.coveredWindows = windows
     }
-    const key = row.receipt.edition?.key ?? row.receipt.editionId ?? row.receipt.editionKey
+    const edition = row.receipt.edition
+    const key = edition?.key ?? row.receipt.editionId ?? row.receipt.editionKey ?? edition?.editionKey ??
+      scopedEditionKey(edition?.id)
     if (typeof key === 'string' && key) row.editionKey = key
     const children = Array.isArray(row.receipt.editions) ? row.receipt.editions : []
-    row.editionKeys = [row.editionKey, ...children.map(edition => edition?.editionKey)]
+    row.editionKeys = [row.editionKey, ...children.map(child =>
+      child?.editionKey ?? scopedEditionKey(child?.key, child?.id))]
       .filter(editionKey => typeof editionKey === 'string' && editionKey)
     for (const editionKey of row.editionKeys) {
       const matchingFile = editionFiles.get(editionKey)

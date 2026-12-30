@@ -117,8 +117,9 @@ function fixtureKeys(row, ibsfRace) {
 export function auditEditionIdentities(rows) {
   const byKey = new Map()
   const sourcesWithFixtureKeys = new Set()
-  const keyedEditions = rows.reduce((count, row) => count +
-    (row.editionKeys?.length ?? Number(Boolean(row.editionKey))), 0)
+  const keysPerBatch = rows.map(row => row.editionKeys?.length ?? Number(Boolean(row.editionKey)))
+  const keyedEditions = keysPerBatch.reduce((count, keys) => count + keys, 0)
+  const batchesWithEditionKeys = keysPerBatch.filter(keys => keys > 0).length
   let fixtureObservations = 0
 
   for (const { file, receipt } of rows) {
@@ -171,6 +172,8 @@ export function auditEditionIdentities(rows) {
   return {
     indexedEditions: rows.length,
     keyedEditions,
+    batchesWithEditionKeys,
+    batchesWithoutEditionKeys: rows.length - batchesWithEditionKeys,
     jsonReceipts: rows.filter(row => row.receipt).length,
     sourcesWithFixtureKeys: sourcesWithFixtureKeys.size,
     fixtureObservations,
