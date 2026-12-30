@@ -61,14 +61,27 @@ export async function ingestApiSportsGames(
   if (competitorMap.size !== seeds.length) throw new Error('Team write returned incomplete identities')
   const from=new Date(Date.parse(`${date}T00:00:00Z`)-12*3600000).toISOString()
   const to=new Date(Date.parse(`${date}T00:00:00Z`)+36*3600000).toISOString()
-  const existing=check(await db.from('events')
+  const identities=check(await db.from('event_external_ids').select('external_id,event_id').eq('provider_key','apisports').in('external_id',games.map(game=>game.id)))??[]
+  const identityMap=new Map(identities.map(row=>[row.external_id,row.event_id]))
+  const candidates = () => db.from('events')
     .select('id,provider_key,provider_event_id,league_id,title,starts_at,status,last_checked_at,result:metadata->result,result_source_url:metadata->>result_source_url')
     .eq('sport_id',sportId).eq('visibility','public').is('canonical_event_id',null).is('custom_league_id',null)
     .in('provider_key',['thesportsdb','apisports','pandascore','openf1','apisports_f1','ics'])
-    .gte('starts_at',from).lte('starts_at',to).limit(1000))??[]
-  if(existing.length===1000) throw new Error('Candidate window needs pagination before importing')
-  const identities=check(await db.from('event_external_ids').select('external_id,event_id').eq('provider_key','apisports').in('external_id',games.map(game=>game.id)))??[]
-  const identityMap=new Map(identities.map(row=>[row.external_id,row.event_id]))
+    .gte('starts_at',from).lte('starts_at',to)
+  const unlinkedGame = games.some(game => !identityMap.has(game.id))
+  const existing = []
+  if (unlinkedGame) {
+    const window = check(await candidates().limit(1000)) ?? []
+    if (window.length === 1000) throw new Error('Candidate window needs pagination before importing')
+    existing.push(...window)
+  } else {
+    // Bound URL length while retaining the same status, visibility and time-window checks.
+    const eventIds = [...new Set(identityMap.values())]
+    for (let offset = 0; offset < eventIds.length; offset += 125) {
+      const matches = check(await candidates().in('id',eventIds.slice(offset, offset + 125))) ?? []
+      existing.push(...matches)
+    }
+  }
   const newEvents:Record<string,unknown>[]=[]
   const resultChanges:Record<string,unknown>[]=[]
   const startChanges:Record<string,unknown>[]=[]
