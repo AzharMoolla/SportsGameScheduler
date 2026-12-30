@@ -42,6 +42,8 @@ The federation named Kristín Embla Guðjónsdóttir and Hákon Gunnarsson its 2
 
 A first-watch recommendation can pair Glíma and Gouren through standing throws and clothing grips. The Icelandic rules specify a belt and its grips. In Gouren the wrestlers grip a reinforced jacket and follow different fall and scoring rules. [GLÍ belt specifications](https://glima.is/wp-content/uploads/2025/10/Reglugerdir-GLI-2023.pdf#page=14) · [Fédération de Gouren](https://www.gouren.bzh/gouren/presentation)
 
+The 2026 Cup used the Reyðarfjörður sports hall with a published 13:00 GMT start. January 2027 still has town and date only. GLÍ published a 34-position bout order for the April 2026 title meet, and RÚV reported the result in text. GLÍ also recorded 38 school competitors and 11 teams at separate competitions on February 28, 2026. These measure participation in their own events. [2026 Cup result and hall](https://glima.is/bikarglima-islands-2026-urslit-og-myndir/) · [2026 Cup schedule](https://www.hsk.is/web/default.cfm?brid=0&id=6790&lang=1&page=vidburdir) · [Bout order](https://glima.is/islandsgliman-2026-keppnisrod/) · [RÚV results report](https://www.ruv.is/frettir/ithrottir/2026-04-11-hakon-og-kristin-embla-vordu-glimutitla-sina-472473) · [Schools](https://glima.is/grunnskolamot-2026-urslit/) · [Teams](https://glima.is/sveitaglima-islands-yngri-en-16-ara-urslit/)
+
 ## Refresh and reuse
 
 Use edition, federation, men’s or women’s category and tournament date. Keep whole-meet anchors separate from exact bout timing or match media. Recheck official competition notices and results each edition and add Icelandic broadcast evidence at source.

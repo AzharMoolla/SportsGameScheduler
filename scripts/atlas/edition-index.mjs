@@ -34,6 +34,15 @@ export function readEditionIndex(readDocument = name =>
     const contents = readDocument(row.file)
     if (!row.file.endsWith('.json')) continue
     row.receipt = JSON.parse(contents)
+    if (Object.hasOwn(row.receipt, 'coveredWindows')) {
+      const windows = row.receipt.coveredWindows
+      if (!Array.isArray(windows) || windows[0]?.date !== date || windows.at(-1)?.through !== through ||
+          !windows.every((window, index) => isDate(window?.date) && isDate(window.through) &&
+            window.date <= window.through && (!index || window.date > windows[index - 1].through))) {
+        throw new Error('Invalid Atlas coverage windows in ' + row.file)
+      }
+      row.coveredWindows = windows
+    }
     const key = row.receipt.edition?.key ?? row.receipt.editionId ?? row.receipt.editionKey
     if (typeof key === 'string' && key) row.editionKey = key
     const children = Array.isArray(row.receipt.editions) ? row.receipt.editions : []

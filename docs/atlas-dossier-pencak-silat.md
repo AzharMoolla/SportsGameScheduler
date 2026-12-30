@@ -69,3 +69,5 @@ Atlas identity `WIKI-38b00c625bc31503` · research batch `WIKI-D256` · evidence
 ## Refresh and reuse
 
 Use edition 21 and record class, age and arena separately. Freeze December as the verified host edition and keep stale November text as a source discrepancy. Use official bout sheets or timestamped video before assigning the exact final to a specific stream.
+
+India's third Khelo India Beach Games in Diu is a separate January 9–14, 2027 edition. The host catalogue lists 16 Pencak Silat medal events. The competition room, individual bout schedule and domestic stream remain open. Gunawan Kartapranata's CC BY-SA 3.0 photograph documents a women's match at the 2011 Southeast Asian Games in Jakarta and can illustrate the sport with its historical caption. [Diu edition evidence](atlas-khelo-india-beach-games-2027-bundle.json) · [Image and licence](https://commons.wikimedia.org/wiki/File:Women_Pencak_Silat_Match_Indonesia_vs_Malaysia.jpg)

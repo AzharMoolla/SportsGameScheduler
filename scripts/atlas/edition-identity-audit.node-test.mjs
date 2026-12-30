@@ -82,6 +82,19 @@ test('edition index safeguards individual edition keys in a shared research batc
   assert.throws(() => readEditionIndex(lookup(batch + update)), /race:city-2:2026 is recorded twice/)
 })
 
+test('grouped edition coverage accepts separate windows and rejects overlap or an inconsistent outer range', () => {
+  const windows = [
+    { date: '2027-01-09', through: '2027-01-11' },
+    { date: '2027-02-20', through: '2027-02-21' },
+  ]
+  const lookup = coveredWindows => file => file === 'atlas-wiki-benchmark.md'
+    ? '## Upcoming events and country coverage\n| [League](league.json) | 2027-01-09 to 2027-02-21 | Two windows. | 1m |\n'
+    : JSON.stringify({ coveredWindows })
+  assert.deepEqual(readEditionIndex(lookup(windows))[0].coveredWindows, windows)
+  assert.throws(() => readEditionIndex(lookup([{ ...windows[0], through: '2027-02-20' }, windows[1]])), /coverage windows/)
+  assert.throws(() => readEditionIndex(lookup([windows[1]])), /coverage windows/)
+})
+
 test('fixture audit finds repeated league identities and ignores programme and generic IDs', () => {
   const one = { file: 'one.json', editionKey: 'a', receipt: {
     fixtures: [{ iBISMatchId: '123', fixtureUrl: 'https://example.com/game/123?utm_source=a' }],

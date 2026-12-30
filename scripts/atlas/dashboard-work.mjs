@@ -17,18 +17,29 @@ function sourceList(rows, batches) {
     }).join('')}</details>`
 }
 
+function nextCoveredWindow(row, asOf) {
+  return (row.coveredWindows ?? [row]).find(window => window.through >= asOf)
+}
+
 function upcomingEditionWork(rows, asOf) {
   const firstDay = Date.parse(asOf)
   const nextWeek = new Date(firstDay + 7 * 86_400_000).toISOString().slice(0, 10)
-  const due = rows.filter(row => row.through >= asOf && row.date < nextWeek)
-  const later = rows.filter(row => row.date >= nextWeek)
-  const earlier = rows.filter(row => row.through < asOf).reverse()
+  const next = [], earlier = []
+  for (const row of rows) {
+    const window = nextCoveredWindow(row, asOf)
+    if (window) next.push({ ...row, date: window.date, through: window.through })
+    else earlier.push({ ...row, date: row.coveredWindows?.at(-1).date ?? row.date })
+  }
+  next.sort((a, b) => a.date.localeCompare(b.date))
+  earlier.sort((a, b) => b.through.localeCompare(a.through))
+  const due = next.filter(row => row.date < nextWeek)
+  const later = next.filter(row => row.date >= nextWeek)
   const section = (title, items) => items.length ? `<details><summary>${title} · ${number(items.length)}</summary><ul>
     ${items.map(({ title, href, date, through, evidence }) =>
       `<li><time datetime="${date}">${date}</time>${through === date ? '' : ` to <time datetime="${through}">${through}</time>`} · <a href="${escape(href)}">${escape(title)}</a> · ${escape(evidence)}</li>`).join('')}
     </ul></details>` : ''
   return `<li><strong>Verify upcoming events and where to watch · ${number(rows.length)} recorded batches</strong>
-    <p>The first group includes date ranges overlapping ${asOf} to ${new Date(firstDay + 6 * 86_400_000).toISOString().slice(0, 10)}. Receipts give the specific competition dates and viewing evidence.</p>
+    <p>The first group includes date windows overlapping ${asOf} to ${new Date(firstDay + 6 * 86_400_000).toISOString().slice(0, 10)}. Receipts give the specific competition dates and viewing evidence. Grouped receipts show the next date window when it is recorded separately.</p>
     ${section('Next seven days', due)}${section('Later dates', later)}${section('Earlier covered dates', earlier)}
     <a href="atlas-wiki-benchmark.md#upcoming-events-and-country-coverage">Evidence and timings</a></li>`
 }
@@ -38,7 +49,8 @@ export function prioritizeDossierWork(records, profiles, editions, asOf) {
   const byPack = Map.groupBy(records.filter(row => row.plannedDossierBatchId), row => row.plannedDossierBatchId)
   const nextEdition = new Map()
   for (const row of editions) {
-    if (row.through < asOf) continue
+    const window = nextCoveredWindow(row, asOf)
+    if (!window) continue
     const { receipt } = row
     const edition = receipt?.edition
     const packIds = [receipt?.dossierPack, edition?.dossierPack, edition?.plannedDossierBatchId]
@@ -48,7 +60,9 @@ export function prioritizeDossierWork(records, profiles, editions, asOf) {
       ...(Array.isArray(receipt?.sportCandidateIds) ? receipt.sportCandidateIds : []),
       ...(Array.isArray(edition?.sports) ? edition.sports.map(sport => sport.candidateId) : [])]
     for (const id of ids) {
-      if (id && !nextEdition.has(id)) nextEdition.set(id, row)
+      if (id && (!nextEdition.has(id) || window.date < nextEdition.get(id).date)) {
+        nextEdition.set(id, { ...row, date: window.date, through: window.through })
+      }
     }
   }
 
@@ -100,7 +114,7 @@ export function renderWorkQueue(scope, accepted, holds, dossierQueue, plan, asOf
     <p>Check live issues first, then start with the first research item that can move. Each sport entry moves through review, drafting and verification. Aliases and formats can reuse an existing profile.</p>
     <ol class="workQueue">
       <li><strong>Check live jobs and drain the older fixture backlog</strong><p>Track first attempts and confirmed outcomes. Escalate stalled retries or fresh failures using the production receipts.</p><a href="atlas-operations-checkpoint.md">Latest operations check</a></li>
-      <li><strong>Keep Supabase within the plan limits</strong><p>Compare egress and log ingestion after the billing reset. Check for repeat scans or crawler spikes before increasing refresh volume.</p><a href="atlas-operations-checkpoint.md#current-supabase-usage">Usage evidence</a></li>
+      <li><strong>Keep Supabase within the plan limits</strong><p>Compare egress and log ingestion after the billing reset. Check for repeat scans or crawler spikes before increasing refresh volume.</p><a href="atlas-operations-checkpoint.md#current-supabase-usage">Usage evidence</a> · <a href="atlas-monthly-operating-cost.md">Monthly cost and checkup estimate</a></li>
       ${upcomingEditionWork(editions, asOf)}
 ${draftWork}${reviewWork}
       ${pendingVerification ? `<li><strong>Verify draft profiles for release · ${number(pendingVerification)}</strong><p>Check calendars, results, places, country-specific viewing, photo rights and the sport guide. Start with upcoming events and reuse verified evidence across the same edition.</p><p>${number(awaitingReview)} await review. ${number(release.withOpenGaps)} have a review with open evidence. ${release.stale ? number(release.stale) + ' changed since review.' : ''}</p>

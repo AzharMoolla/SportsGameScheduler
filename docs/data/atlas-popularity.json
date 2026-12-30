@@ -991,6 +991,34 @@
       "retrievedAt": "2026-12-30",
       "reviewAfter": "2027-01-04",
       "useReview": "Attributed historical facts for research. Automated selection reuse is open."
+    },
+    "tleagueHsinchuMen1278": {
+      "url": "https://tleague.jp/schedule/detail.php?id=1278",
+      "quality": "organizer_reported_event_metric",
+      "requiredCredit": "T.League official Hsinchu men’s match card",
+      "retrievedAt": "2026-12-30",
+      "useReview": "Attributed historical evidence. Cross-event comparison and automated selection remain open."
+    },
+    "tleagueHsinchuWomen1279": {
+      "url": "https://tleague.jp/schedule/detail.php?id=1279",
+      "quality": "organizer_reported_event_metric",
+      "requiredCredit": "T.League official Hsinchu women’s match card",
+      "retrievedAt": "2026-12-30",
+      "useReview": "Attributed historical evidence. Cross-event comparison and automated selection remain open."
+    },
+    "gliSchools2026": {
+      "url": "https://glima.is/grunnskolamot-2026-urslit/",
+      "quality": "organizer_reported_event_metric",
+      "requiredCredit": "Glímusamband Íslands schools results",
+      "retrievedAt": "2026-12-30",
+      "useReview": "Attributed historical evidence. Cross-event comparison and automated selection remain open."
+    },
+    "gliTeam2026": {
+      "url": "https://glima.is/sveitaglima-islands-yngri-en-16-ara-urslit/",
+      "quality": "organizer_reported_event_metric",
+      "requiredCredit": "Glímusamband Íslands junior team results",
+      "retrievedAt": "2026-12-30",
+      "useReview": "Attributed historical evidence. Cross-event comparison and automated selection remain open."
     }
   },
   "sportInterest": [
@@ -1114,6 +1142,82 @@
     }
   ],
   "competitionAudience": [
+    {
+      "id": "is-glima-2026-under16-teams",
+      "source": "gliTeam2026",
+      "kind": "event",
+      "sport": "glima",
+      "subject": "2026 under-16 team Glíma",
+      "competition": "Sveitaglíma Íslands yngri en 16 ára",
+      "metric": "team_count",
+      "value": 11,
+      "unit": "teams",
+      "market": "IS",
+      "period": "2026-02-28",
+      "platforms": [
+        "venue"
+      ],
+      "comparableCohort": null,
+      "use": "directional_research_only",
+      "caveat": "Team entries at the separate under-16 competition. The number of unique participants, spectator attendance and viewership remain unknown."
+    },
+    {
+      "id": "is-glima-2026-schools-competitors",
+      "source": "gliSchools2026",
+      "kind": "event",
+      "sport": "glima",
+      "subject": "2026 Glíma schools competition",
+      "competition": "Grunnskólamót",
+      "metric": "participant_count",
+      "value": 38,
+      "unit": "competitors",
+      "market": "IS",
+      "period": "2026-02-28",
+      "platforms": [
+        "venue"
+      ],
+      "comparableCohort": null,
+      "use": "directional_research_only",
+      "caveat": "Competition participation. Spectator attendance and viewership remain unknown."
+    },
+    {
+      "id": "tw-tleague-hsinchu-2026-womens-1279-admissions",
+      "source": "tleagueHsinchuWomen1279",
+      "kind": "event",
+      "sport": "table-tennis",
+      "subject": "Hsinchu women’s match 1279",
+      "competition": "Nojima T.League",
+      "metric": "single_game_venue_attendance",
+      "value": 5124,
+      "unit": "reported match admissions",
+      "market": "TW",
+      "period": "2026-07-25",
+      "platforms": [
+        "venue"
+      ],
+      "comparableCohort": null,
+      "use": "directional_research_only",
+      "caveat": "Keep the match count separate from the men’s match, doubleheader unique attendance and broadcast audience."
+    },
+    {
+      "id": "tw-tleague-hsinchu-2026-mens-1278-admissions",
+      "source": "tleagueHsinchuMen1278",
+      "kind": "event",
+      "sport": "table-tennis",
+      "subject": "Hsinchu men’s match 1278",
+      "competition": "Nojima T.League",
+      "metric": "single_game_venue_attendance",
+      "value": 6881,
+      "unit": "reported match admissions",
+      "market": "TW",
+      "period": "2026-07-25",
+      "platforms": [
+        "venue"
+      ],
+      "comparableCohort": null,
+      "use": "directional_research_only",
+      "caveat": "Keep the match count separate from the women’s match, doubleheader unique attendance and broadcast audience."
+    },
     {
       "id": "knkv-korfbal-league-2023-24-viewing-hours",
       "source": "knkvMedia202324",

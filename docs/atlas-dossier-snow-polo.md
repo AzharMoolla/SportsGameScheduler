@@ -66,6 +66,10 @@ Territory status is scoped to the sampled event. A public catalogue entry record
 | US | Exact event rights and current local playback open. |
 | ZA | Exact event rights and current local playback open. |
 
+## January live discovery and images
+
+The January calendar groups the races by separate venue and weekend. It records 21 match clocks at the two main events and three named Friday pairings on Lake St. Moritz. Keep the medium-goal opener on hold. Giancarlo Cattaneo / FotoSwiss's CC BY-SA 4.0 photograph is a second historic St. Moritz image from January 2019. Retain the photographed year and creator credit. [January match and viewing evidence](atlas-snow-polo-january-2027-bundle.json) · [2019 image and licence](https://commons.wikimedia.org/wiki/File:Snow_Polo_World_Cup_St._Moritz_2019_2.jpg)
+
 ## Refresh and reuse
 
 Verify the programme and lake status seven days before St. Moritz and again on match day. Recheck both stream listings within 24 hours of their finals. The separate Kitzbühel Polo Cup has conflicting January 7 and January 8 start dates across official sources. Resolve the date before creating exact fixtures. [Kitzbühel organizer](https://www.kitzbuehelpolo.com/), [Kitzbühel tourism](https://www.kitzbuehel.com/en/all-highlight-events/snow-polo-world-cup/).

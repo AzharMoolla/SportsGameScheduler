@@ -31,6 +31,19 @@ test('the same evidence queue brings upcoming first reviews and open profiles fo
   ])
 })
 
+test('the next edition follows the covered window across a break in fixtures', () => {
+  const profile = { candidateId: 'a', label: 'Table Tennis', dossier: 'table-tennis.md' }
+  const league = {
+    file: 'league.json', date: '2027-01-09', through: '2027-02-21', receipt: { sportCandidateId: 'a' },
+    coveredWindows: [{ date: '2027-01-09', through: '2027-01-11' }, { date: '2027-02-20', through: '2027-02-21' }],
+  }
+  const cup = { file: profile.dossier, date: '2027-01-20', through: '2027-01-20' }
+  assert.equal(prioritizeDossierWork([profile], [], [league, cup], '2027-01-10')[0].nextEdition.date, '2027-01-09')
+  assert.equal(prioritizeDossierWork([profile], [], [league, cup], '2027-01-12')[0].nextEdition.file, cup.file)
+  assert.equal(prioritizeDossierWork([profile], [], [league, cup], '2027-01-21')[0].nextEdition.date, '2027-02-20')
+  assert.deepEqual(prioritizeDossierWork([profile], [], [league, cup], '2027-02-22'), [])
+})
+
 test('the public tracker offers one ordered queue with a first-review link for every open entry',()=>{
   const root=fileURLToPath(new URL('../../',import.meta.url))
   const template=readFileSync(new URL('dashboard.template.html',import.meta.url),'utf8')
