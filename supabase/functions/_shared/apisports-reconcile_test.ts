@@ -33,6 +33,16 @@ Deno.test('Exact-ID recovery accepts a future Not Started listing with an explic
   }
 })
 
+Deno.test('Exact-ID recovery closes a scored handball award without a replacement start', () => {
+  const awarded = { ...fixture, status: { short: 'AW', long: 'Awarded' }, scores: { home: 12, away: 0 } }
+  const observation = reconciliationObservation('handball', 'handball:42', [awarded])
+  if (observation?.status !== 'finished' || observation.source_starts_at !== null
+    || observation.result?.home_score !== 12 || observation.result?.away_score !== 0
+    || observation.result?.ending !== 'awarded') {
+    throw new Error('An awarded result should close the game without retiming it')
+  }
+})
+
 Deno.test('Midpoint recovery claims only expiring fixtures and skips provider calls when empty', async () => {
   const procedures: string[] = []
   const db = {

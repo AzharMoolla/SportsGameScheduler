@@ -9,7 +9,8 @@ export function reconciliationObservation(endpoint:string,externalId:string,rows
     && !(game.status==='scheduled' && game.startConfirmed && Date.parse(game.startsAt)>Date.now()))return null
   return {
     external_id:externalId, status:game.status, ...apiSportsResultMetadata(game), raw_payload:raw,
-    source_starts_at:game.startsAt, provider_league_id:game.league.id,
+    source_starts_at:game.result?.ending==='awarded' ? null : game.startsAt,
+    provider_league_id:game.league.id,
     home_provider_id:game.home.id, away_provider_id:game.away.id,
   }
 }
