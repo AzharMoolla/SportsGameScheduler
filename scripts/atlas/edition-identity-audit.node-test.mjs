@@ -1,7 +1,43 @@
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
 import test from 'node:test'
 import { auditEditionIdentities } from './edition-identity-audit.mjs'
 import { readEditionIndex } from './edition-index.mjs'
+
+test('Women’s Premier League audit joins exact native and club fixture locators', () => {
+  const nativeGuid = '10514d40-cdf3-41f5-8953-0e5872418d14'
+  const leagueMatchCentre = 'https://www.wplt20.com/matches/' + nativeGuid + '/rcb-vs-mi'
+  const clubLocator = {
+    id: 'dcwmin01232027276074',
+    url: 'https://www.mumbaiindians.com/scores/dc-vs-mi-match-dcwmin01232027276074',
+  }
+  const receipt = { fixtures: [{ nativeGuid, leagueMatchCentre }, { clubLocator }],
+    programmes: [{ nativeGuid, programmeId: clubLocator.id }] }
+  const report = auditEditionIdentities([{ file: 'one', receipt }, { file: 'two', receipt: {
+    fixtures: [{ nativeGuid, leagueMatchCentre }, { clubLocator },
+      { nativeGuid: 'mismatched', leagueMatchCentre }, { clubLocator: { ...clubLocator, id: 'mismatched' } }],
+  } }])
+  assert.equal(report.fixtureObservations, 4)
+  assert.deepEqual(report.repeatedKeys.map(row => row.key), [
+    'mumbai-indians-match:' + clubLocator.id,
+    'wpl-match:' + nativeGuid,
+  ])
+})
+
+test('Women’s Premier League viewing retains channel names and market clocks', () => {
+  const bundle = JSON.parse(readFileSync(new URL('../../docs/atlas-wpl-2027-bundle.json', import.meta.url), 'utf8'))
+  const listings = bundle.fixtures.flatMap(fixture => fixture.programmes)
+  const sky = listings.filter(listing => listing.market === 'GB')
+  assert.equal(sky.length, 20)
+  assert.deepEqual([...new Set(sky.map(listing => listing.channel))].sort(), [
+    'Sky Sports Cricket', 'Sky Sports Main Event', 'Sky Sports Mix', 'Sky Sports+',
+  ])
+  assert.equal(new Set(sky.map(listing => listing.utc + '|' + listing.channel)).size, sky.length)
+  const nepal = listings.filter(listing => listing.market === 'NP')
+  assert.equal(nepal.length, 1)
+  assert.equal(nepal[0].local, '2027-01-14T19:45:00+05:45')
+  assert.equal(Date.parse(nepal[0].local), Date.parse(nepal[0].utc))
+})
 
 test('edition index retains one ordered, keyed receipt and rejects repeated editions', () => {
   const heading = '## Upcoming events and country coverage\n'

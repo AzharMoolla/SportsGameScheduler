@@ -27,6 +27,8 @@ and league rank unknown when comparable evidence is missing. [Evidence ledger](d
 The December 28 update adds twelve observations and three bounded comparisons.
 Use each order only for the named measurement and broadcasts.
 
+The December 30 additions keep Dutch Korfbal League viewing hours and three Austrian Olympic snowboard cross TV measures as standalone historical observations. KNKV recorded 263,363 viewing hours for the 2023–24 season. ORF reported 302,000 average viewers, a 351,000 peak and 36% share for its February 12, 2026 men’s programme. Each uses its own metric and date. No comparative or daily-selection rank follows from these records. [KNKV annual figures](https://magazine.korfbal.nl/jaarverslag_2023-2024/jaarcijfers-2023-2024.html) · [ORF release](https://www.ots.at/presseaussendung/OTS_20260213_OTS0049/olympia-26-im-orf-bis-zu-717000-sahen-medaillen-regen-fuer-oesterreich)
+
 | Cohort | Observed audience order |
 | --- | --- |
 | Canadian Numeris unduplicated TV reach, 2026 curling editions | Brier 5.205 million, Scotties 5.088 million, men's worlds 4.756 million, women's worlds 4.176 million. The domestic and world editions carried different round-robin schedules. [Curling Canada, p. 17](https://www.curling.ca/wp-content/uploads/2026/10/CC_AnnualReport.ENG_.FINAL3_.pdf#page=17) |

@@ -140,10 +140,9 @@
       "utc": "2027-01-04T11:00:00Z",
       "session": "day",
       "outlets": [
-        "Viaplay TV",
-        "Viaplay"
+        "Viaplay TV"
       ],
-      "terrestrial": "not confirmed by primary release",
+      "terrestrial": "Linear Viaplay TV release. The separate app-card schedule has its own start clock and group evidence.",
       "sourceRefs": [
         "viaplayDecPress"
       ],
@@ -161,10 +160,9 @@
       "utc": "2027-01-04T16:30:00Z",
       "session": "evening",
       "outlets": [
-        "Viaplay TV",
-        "Viaplay"
+        "Viaplay TV"
       ],
-      "terrestrial": "not confirmed by primary release",
+      "terrestrial": "Linear Viaplay TV release. The separate app-card schedule has its own start clock and group evidence.",
       "sourceRefs": [
         "viaplayDecPress"
       ],
@@ -182,10 +180,9 @@
       "utc": "2027-01-05T11:00:00Z",
       "session": "day",
       "outlets": [
-        "Viaplay TV",
-        "Viaplay"
+        "Viaplay TV"
       ],
-      "terrestrial": "not confirmed by primary release",
+      "terrestrial": "Linear Viaplay TV release. The separate app-card schedule has its own start clock and group evidence.",
       "sourceRefs": [
         "viaplayDecPress"
       ],
@@ -203,10 +200,9 @@
       "utc": "2027-01-05T16:30:00Z",
       "session": "evening",
       "outlets": [
-        "Viaplay TV",
-        "Viaplay"
+        "Viaplay TV"
       ],
-      "terrestrial": "not confirmed by primary release",
+      "terrestrial": "Linear Viaplay TV release. The separate app-card schedule has its own start clock and group evidence.",
       "sourceRefs": [
         "viaplayDecPress"
       ],
@@ -306,19 +302,19 @@
         "viaplayJanPress",
         "viaplayOriginalGroup1"
       ],
-      "notes": "Finland verified directly, independent of the ambiguous organizer label Scandinavia. Jan 6 evening and other missing windows not promoted from Telsu listings. No table assignment or entitlement confirmation."
+      "notes": "Exact localized Viaplay cards for Groups 2–3 are kept under directProviderProgrammes. The Finnish January 4 evening title conflict and later cards remain open. Table assignment and playback are unverified."
     },
     {
       "codes": [
         "AU"
       ],
-      "status": "organizer_edition_rights_only",
+      "status": "provider_dated_country_programmes",
       "table1": "Fox Sports",
       "sourceRefs": [
         "organizerRights",
         "foxtelRejected"
       ],
-      "notes": "The search result for a Jan 4-shaped Foxtel URL contained Dec 21 EPG content and is excluded as date-mismatched. Dated programme channel and Kayo identity open. Sydney session equivalents are 22:00 AEDT same date and 03:30 AEDT next date if same feed timing, not listed broadcast starts."
+      "notes": "Five dated Fox Sports 506 HD listings verified on the Foxtel guide. Keep the old December result excluded. Kayo and later blocks are open."
     },
     {
       "codes": [
@@ -357,11 +353,12 @@
         "IS",
         "NL"
       ],
-      "status": "organizer_edition_rights_only",
+      "status": "provider_dated_country_programmes",
       "table1": "Viaplay",
       "sourceRefs": [
         "organizerRights"
-      ]
+      ],
+      "notes": "Exact localized Viaplay cards for Groups 2–3 are kept under directProviderProgrammes. The Finnish January 4 evening title conflict and later cards remain open. Table assignment and playback are unverified."
     },
     {
       "codes": [
@@ -369,12 +366,12 @@
         "NO",
         "SE"
       ],
-      "status": "organizer_region_rights_only",
+      "status": "provider_dated_country_programmes",
       "table1": "Viaplay",
       "sourceRefs": [
         "organizerRights"
       ],
-      "notes": "Scandinavia umbrella only. No country programme verified."
+      "notes": "Exact localized Viaplay cards for Groups 2–3 are kept under directProviderProgrammes. The Finnish January 4 evening title conflict and later cards remain open. Table assignment and playback are unverified."
     },
     {
       "codes": [
@@ -1089,7 +1086,556 @@
           ]
         }
       ],
-      "notes": "Named matches and table slots are official. Rows within each table block share a lower bound. Individual breaks, clocks, playoff qualifiers, direct Group 2 stream cards and country playback remain open."
+      "notes": "Named matches and table slots are official. Rows within each table block share a lower bound. Exact Viaplay and Foxtel group programmes are recorded separately. Individual breaks, match clocks, playoff qualifiers, exact table assignment and playback remain open."
     }
-  ]
+  ],
+  "directProviderProgrammes": {
+    "reviewedAt": "2026-12-30",
+    "viaplay": [
+      {
+        "programmeId": "s26122830318932664",
+        "session": "day",
+        "editionDate": "2027-01-02",
+        "provider": "Viaplay",
+        "table": null,
+        "individualMatch": null,
+        "marketProgrammes": [
+          {
+            "market": "SE",
+            "timeZone": "Europe/Stockholm",
+            "group": 2,
+            "programmeStartUtc": "2027-01-02T11:00:00Z",
+            "programmeEndUtc": "2027-01-02T16:00:00Z",
+            "sourceUrl": "https://viaplay.se/sport/snooker/snooker/championship-league-snooker/s26122830318932664"
+          },
+          {
+            "market": "DK",
+            "timeZone": "Europe/Copenhagen",
+            "group": 2,
+            "programmeStartUtc": "2027-01-02T11:00:00Z",
+            "programmeEndUtc": "2027-01-02T16:00:00Z",
+            "sourceUrl": "https://viaplay.dk/sport/snooker/snooker/championship-league-snooker/s26122830318932664"
+          },
+          {
+            "market": "NO",
+            "timeZone": "Europe/Oslo",
+            "group": 2,
+            "programmeStartUtc": "2027-01-02T11:00:00Z",
+            "programmeEndUtc": "2027-01-02T16:00:00Z",
+            "sourceUrl": "https://viaplay.no/sport/snooker/snooker/championship-league-snooker/s26122830318932664"
+          },
+          {
+            "market": "NL",
+            "timeZone": "Europe/Amsterdam",
+            "group": 2,
+            "programmeStartUtc": "2027-01-02T11:00:00Z",
+            "programmeEndUtc": "2027-01-02T16:00:00Z",
+            "sourceUrl": "https://viaplay.com/nl-nl/sport/snooker/snooker/championship-league-snooker/s26122830318932664"
+          },
+          {
+            "market": "FI",
+            "timeZone": "Europe/Helsinki",
+            "group": 2,
+            "programmeStartUtc": "2027-01-02T11:00:00Z",
+            "programmeEndUtc": "2027-01-02T16:00:00Z",
+            "sourceUrl": "https://viaplay.fi/urheilu/snooker/snooker/championship-league-snooker/s26122830318932664"
+          },
+          {
+            "market": "IS",
+            "timeZone": "Atlantic/Reykjavik",
+            "group": 2,
+            "programmeStartUtc": "2027-01-02T11:00:00Z",
+            "programmeEndUtc": "2027-01-02T16:00:00Z",
+            "sourceUrl": "https://viaplay.is/sport/snooker/snker/championship-league-snooker/s26122830318932664"
+          }
+        ]
+      },
+      {
+        "programmeId": "s26122821391255666",
+        "session": "evening",
+        "editionDate": "2027-01-02",
+        "provider": "Viaplay",
+        "table": null,
+        "individualMatch": null,
+        "marketProgrammes": [
+          {
+            "market": "SE",
+            "timeZone": "Europe/Stockholm",
+            "group": 2,
+            "programmeStartUtc": "2027-01-02T16:30:00Z",
+            "programmeEndUtc": "2027-01-02T21:30:00Z",
+            "sourceUrl": "https://viaplay.se/sport/snooker/snooker/championship-league-snooker/s26122821391255666"
+          },
+          {
+            "market": "DK",
+            "timeZone": "Europe/Copenhagen",
+            "group": 2,
+            "programmeStartUtc": "2027-01-02T16:30:00Z",
+            "programmeEndUtc": "2027-01-02T21:30:00Z",
+            "sourceUrl": "https://viaplay.dk/sport/snooker/snooker/championship-league-snooker/s26122821391255666"
+          },
+          {
+            "market": "NO",
+            "timeZone": "Europe/Oslo",
+            "group": 2,
+            "programmeStartUtc": "2027-01-02T16:30:00Z",
+            "programmeEndUtc": "2027-01-02T21:30:00Z",
+            "sourceUrl": "https://viaplay.no/sport/snooker/snooker/championship-league-snooker/s26122821391255666"
+          },
+          {
+            "market": "NL",
+            "timeZone": "Europe/Amsterdam",
+            "group": 2,
+            "programmeStartUtc": "2027-01-02T16:30:00Z",
+            "programmeEndUtc": "2027-01-02T21:30:00Z",
+            "sourceUrl": "https://viaplay.com/nl-nl/sport/snooker/snooker/championship-league-snooker/s26122821391255666"
+          },
+          {
+            "market": "FI",
+            "timeZone": "Europe/Helsinki",
+            "group": 2,
+            "programmeStartUtc": "2027-01-02T16:25:00Z",
+            "programmeEndUtc": "2027-01-02T21:30:00Z",
+            "sourceUrl": "https://viaplay.fi/urheilu/snooker/snooker/championship-league-snooker/s26122821391255666"
+          },
+          {
+            "market": "IS",
+            "timeZone": "Atlantic/Reykjavik",
+            "group": 2,
+            "programmeStartUtc": "2027-01-02T16:30:00Z",
+            "programmeEndUtc": "2027-01-02T21:30:00Z",
+            "sourceUrl": "https://viaplay.is/sport/snooker/snker/championship-league-snooker/s26122821391255666"
+          }
+        ]
+      },
+      {
+        "programmeId": "s26122803845395888",
+        "session": "day",
+        "editionDate": "2027-01-03",
+        "provider": "Viaplay",
+        "table": null,
+        "individualMatch": null,
+        "marketProgrammes": [
+          {
+            "market": "SE",
+            "timeZone": "Europe/Stockholm",
+            "group": 2,
+            "programmeStartUtc": "2027-01-03T11:00:00Z",
+            "programmeEndUtc": "2027-01-03T16:00:00Z",
+            "sourceUrl": "https://viaplay.se/sport/snooker/snooker/championship-league-snooker/s26122803845395888"
+          },
+          {
+            "market": "DK",
+            "timeZone": "Europe/Copenhagen",
+            "group": 2,
+            "programmeStartUtc": "2027-01-03T11:00:00Z",
+            "programmeEndUtc": "2027-01-03T16:00:00Z",
+            "sourceUrl": "https://viaplay.dk/sport/snooker/snooker/championship-league-snooker/s26122803845395888"
+          },
+          {
+            "market": "NO",
+            "timeZone": "Europe/Oslo",
+            "group": 2,
+            "programmeStartUtc": "2027-01-03T11:00:00Z",
+            "programmeEndUtc": "2027-01-03T16:00:00Z",
+            "sourceUrl": "https://viaplay.no/sport/snooker/snooker/championship-league-snooker/s26122803845395888"
+          },
+          {
+            "market": "NL",
+            "timeZone": "Europe/Amsterdam",
+            "group": 2,
+            "programmeStartUtc": "2027-01-03T11:00:00Z",
+            "programmeEndUtc": "2027-01-03T16:00:00Z",
+            "sourceUrl": "https://viaplay.com/nl-nl/sport/snooker/snooker/championship-league-snooker/s26122803845395888"
+          },
+          {
+            "market": "FI",
+            "timeZone": "Europe/Helsinki",
+            "group": 2,
+            "programmeStartUtc": "2027-01-03T10:55:00Z",
+            "programmeEndUtc": "2027-01-03T16:00:00Z",
+            "sourceUrl": "https://viaplay.fi/urheilu/snooker/snooker/championship-league-snooker/s26122803845395888"
+          },
+          {
+            "market": "IS",
+            "timeZone": "Atlantic/Reykjavik",
+            "group": 2,
+            "programmeStartUtc": "2027-01-03T11:00:00Z",
+            "programmeEndUtc": "2027-01-03T16:00:00Z",
+            "sourceUrl": "https://viaplay.is/sport/snooker/snker/championship-league-snooker/s26122803845395888"
+          }
+        ]
+      },
+      {
+        "programmeId": "s26122819253656554",
+        "session": "evening",
+        "editionDate": "2027-01-03",
+        "provider": "Viaplay",
+        "table": null,
+        "individualMatch": null,
+        "marketProgrammes": [
+          {
+            "market": "SE",
+            "timeZone": "Europe/Stockholm",
+            "group": 2,
+            "programmeStartUtc": "2027-01-03T16:30:00Z",
+            "programmeEndUtc": "2027-01-03T21:30:00Z",
+            "sourceUrl": "https://viaplay.se/sport/snooker/snooker/championship-league-snooker/s26122819253656554"
+          },
+          {
+            "market": "DK",
+            "timeZone": "Europe/Copenhagen",
+            "group": 2,
+            "programmeStartUtc": "2027-01-03T16:30:00Z",
+            "programmeEndUtc": "2027-01-03T21:30:00Z",
+            "sourceUrl": "https://viaplay.dk/sport/snooker/snooker/championship-league-snooker/s26122819253656554"
+          },
+          {
+            "market": "NO",
+            "timeZone": "Europe/Oslo",
+            "group": 2,
+            "programmeStartUtc": "2027-01-03T16:30:00Z",
+            "programmeEndUtc": "2027-01-03T21:30:00Z",
+            "sourceUrl": "https://viaplay.no/sport/snooker/snooker/championship-league-snooker/s26122819253656554"
+          },
+          {
+            "market": "NL",
+            "timeZone": "Europe/Amsterdam",
+            "group": 2,
+            "programmeStartUtc": "2027-01-03T16:30:00Z",
+            "programmeEndUtc": "2027-01-03T21:30:00Z",
+            "sourceUrl": "https://viaplay.com/nl-nl/sport/snooker/snooker/championship-league-snooker/s26122819253656554"
+          },
+          {
+            "market": "FI",
+            "timeZone": "Europe/Helsinki",
+            "group": 2,
+            "programmeStartUtc": "2027-01-03T16:30:00Z",
+            "programmeEndUtc": "2027-01-03T21:30:00Z",
+            "sourceUrl": "https://viaplay.fi/urheilu/snooker/snooker/championship-league-snooker/s26122819253656554"
+          },
+          {
+            "market": "IS",
+            "timeZone": "Atlantic/Reykjavik",
+            "group": 2,
+            "programmeStartUtc": "2027-01-03T16:30:00Z",
+            "programmeEndUtc": "2027-01-03T21:30:00Z",
+            "sourceUrl": "https://viaplay.is/sport/snooker/snker/championship-league-snooker/s26122819253656554"
+          }
+        ]
+      },
+      {
+        "programmeId": "s26122907902369802",
+        "session": "day",
+        "editionDate": "2027-01-04",
+        "provider": "Viaplay",
+        "table": null,
+        "individualMatch": null,
+        "marketProgrammes": [
+          {
+            "market": "SE",
+            "timeZone": "Europe/Stockholm",
+            "group": 3,
+            "programmeStartUtc": "2027-01-04T11:00:00Z",
+            "programmeEndUtc": "2027-01-04T16:00:00Z",
+            "sourceUrl": "https://viaplay.se/sport/snooker/snooker/championship-league-snooker/s26122907902369802"
+          },
+          {
+            "market": "DK",
+            "timeZone": "Europe/Copenhagen",
+            "group": 3,
+            "programmeStartUtc": "2027-01-04T11:00:00Z",
+            "programmeEndUtc": "2027-01-04T16:00:00Z",
+            "sourceUrl": "https://viaplay.dk/sport/snooker/snooker/championship-league-snooker/s26122907902369802"
+          },
+          {
+            "market": "NO",
+            "timeZone": "Europe/Oslo",
+            "group": 3,
+            "programmeStartUtc": "2027-01-04T11:00:00Z",
+            "programmeEndUtc": "2027-01-04T16:00:00Z",
+            "sourceUrl": "https://viaplay.no/sport/snooker/snooker/championship-league-snooker/s26122907902369802"
+          },
+          {
+            "market": "NL",
+            "timeZone": "Europe/Amsterdam",
+            "group": 3,
+            "programmeStartUtc": "2027-01-04T11:00:00Z",
+            "programmeEndUtc": "2027-01-04T16:00:00Z",
+            "sourceUrl": "https://viaplay.com/nl-nl/sport/snooker/snooker/championship-league-snooker/s26122907902369802"
+          },
+          {
+            "market": "FI",
+            "timeZone": "Europe/Helsinki",
+            "group": 3,
+            "programmeStartUtc": "2027-01-04T10:55:00Z",
+            "programmeEndUtc": "2027-01-04T16:00:00Z",
+            "sourceUrl": "https://viaplay.fi/urheilu/snooker/snooker/championship-league-snooker/s26122907902369802"
+          },
+          {
+            "market": "IS",
+            "timeZone": "Atlantic/Reykjavik",
+            "group": 3,
+            "programmeStartUtc": "2027-01-04T11:00:00Z",
+            "programmeEndUtc": "2027-01-04T16:00:00Z",
+            "sourceUrl": "https://viaplay.is/sport/snooker/snker/championship-league-snooker/s26122907902369802"
+          }
+        ]
+      },
+      {
+        "programmeId": "s26122909067695814",
+        "session": "evening",
+        "editionDate": "2027-01-04",
+        "provider": "Viaplay",
+        "table": null,
+        "individualMatch": null,
+        "marketProgrammes": [
+          {
+            "market": "SE",
+            "timeZone": "Europe/Stockholm",
+            "group": 3,
+            "programmeStartUtc": "2027-01-04T16:30:00Z",
+            "programmeEndUtc": "2027-01-04T21:30:00Z",
+            "sourceUrl": "https://viaplay.se/sport/snooker/snooker/championship-league-snooker/s26122909067695814"
+          },
+          {
+            "market": "DK",
+            "timeZone": "Europe/Copenhagen",
+            "group": 3,
+            "programmeStartUtc": "2027-01-04T16:30:00Z",
+            "programmeEndUtc": "2027-01-04T21:30:00Z",
+            "sourceUrl": "https://viaplay.dk/sport/snooker/snooker/championship-league-snooker/s26122909067695814"
+          },
+          {
+            "market": "NO",
+            "timeZone": "Europe/Oslo",
+            "group": 3,
+            "programmeStartUtc": "2027-01-04T16:30:00Z",
+            "programmeEndUtc": "2027-01-04T21:30:00Z",
+            "sourceUrl": "https://viaplay.no/sport/snooker/snooker/championship-league-snooker/s26122909067695814"
+          },
+          {
+            "market": "NL",
+            "timeZone": "Europe/Amsterdam",
+            "group": 3,
+            "programmeStartUtc": "2027-01-04T16:30:00Z",
+            "programmeEndUtc": "2027-01-04T21:30:00Z",
+            "sourceUrl": "https://viaplay.com/nl-nl/sport/snooker/snooker/championship-league-snooker/s26122909067695814"
+          },
+          {
+            "market": "FI",
+            "timeZone": "Europe/Helsinki",
+            "group": null,
+            "providerLabelGroup": 5,
+            "organizerScheduledGroup": 3,
+            "notes": "Finnish card labels Group 5. The shared asset and other markets label Group 3. Organizer dates Group 5 January 8–9.",
+            "programmeStartUtc": "2027-01-04T16:25:00Z",
+            "programmeEndUtc": "2027-01-04T21:30:00Z",
+            "sourceUrl": "https://viaplay.fi/urheilu/snooker/snooker/championship-league-snooker/s26122909067695814"
+          },
+          {
+            "market": "IS",
+            "timeZone": "Atlantic/Reykjavik",
+            "group": 3,
+            "programmeStartUtc": "2027-01-04T16:30:00Z",
+            "programmeEndUtc": "2027-01-04T21:30:00Z",
+            "sourceUrl": "https://viaplay.is/sport/snooker/snker/championship-league-snooker/s26122909067695814"
+          }
+        ]
+      },
+      {
+        "programmeId": "s26122942052738380",
+        "session": "day",
+        "editionDate": "2027-01-05",
+        "provider": "Viaplay",
+        "table": null,
+        "individualMatch": null,
+        "marketProgrammes": [
+          {
+            "market": "SE",
+            "timeZone": "Europe/Stockholm",
+            "group": 3,
+            "programmeStartUtc": "2027-01-05T11:00:00Z",
+            "programmeEndUtc": "2027-01-05T16:00:00Z",
+            "sourceUrl": "https://viaplay.se/sport/snooker/snooker/championship-league-snooker/s26122942052738380"
+          },
+          {
+            "market": "DK",
+            "timeZone": "Europe/Copenhagen",
+            "group": 3,
+            "programmeStartUtc": "2027-01-05T11:00:00Z",
+            "programmeEndUtc": "2027-01-05T16:00:00Z",
+            "sourceUrl": "https://viaplay.dk/sport/snooker/snooker/championship-league-snooker/s26122942052738380"
+          },
+          {
+            "market": "NO",
+            "timeZone": "Europe/Oslo",
+            "group": 3,
+            "programmeStartUtc": "2027-01-05T11:00:00Z",
+            "programmeEndUtc": "2027-01-05T16:00:00Z",
+            "sourceUrl": "https://viaplay.no/sport/snooker/snooker/championship-league-snooker/s26122942052738380"
+          },
+          {
+            "market": "NL",
+            "timeZone": "Europe/Amsterdam",
+            "group": 3,
+            "programmeStartUtc": "2027-01-05T11:00:00Z",
+            "programmeEndUtc": "2027-01-05T16:00:00Z",
+            "sourceUrl": "https://viaplay.com/nl-nl/sport/snooker/snooker/championship-league-snooker/s26122942052738380"
+          },
+          {
+            "market": "FI",
+            "timeZone": "Europe/Helsinki",
+            "group": 3,
+            "programmeStartUtc": "2027-01-05T10:55:00Z",
+            "programmeEndUtc": "2027-01-05T16:00:00Z",
+            "sourceUrl": "https://viaplay.fi/urheilu/snooker/snooker/championship-league-snooker/s26122942052738380"
+          },
+          {
+            "market": "IS",
+            "timeZone": "Atlantic/Reykjavik",
+            "group": 3,
+            "programmeStartUtc": "2027-01-05T11:00:00Z",
+            "programmeEndUtc": "2027-01-05T16:00:00Z",
+            "sourceUrl": "https://viaplay.is/sport/snooker/snker/championship-league-snooker/s26122942052738380"
+          }
+        ]
+      },
+      {
+        "programmeId": "s26122966874033319",
+        "session": "evening",
+        "editionDate": "2027-01-05",
+        "provider": "Viaplay",
+        "table": null,
+        "individualMatch": null,
+        "marketProgrammes": [
+          {
+            "market": "SE",
+            "timeZone": "Europe/Stockholm",
+            "group": 3,
+            "programmeStartUtc": "2027-01-05T16:30:00Z",
+            "programmeEndUtc": "2027-01-05T21:30:00Z",
+            "sourceUrl": "https://viaplay.se/sport/snooker/snooker/championship-league-snooker/s26122966874033319"
+          },
+          {
+            "market": "DK",
+            "timeZone": "Europe/Copenhagen",
+            "group": 3,
+            "programmeStartUtc": "2027-01-05T16:30:00Z",
+            "programmeEndUtc": "2027-01-05T21:30:00Z",
+            "sourceUrl": "https://viaplay.dk/sport/snooker/snooker/championship-league-snooker/s26122966874033319"
+          },
+          {
+            "market": "NO",
+            "timeZone": "Europe/Oslo",
+            "group": 3,
+            "programmeStartUtc": "2027-01-05T16:30:00Z",
+            "programmeEndUtc": "2027-01-05T21:30:00Z",
+            "sourceUrl": "https://viaplay.no/sport/snooker/snooker/championship-league-snooker/s26122966874033319"
+          },
+          {
+            "market": "NL",
+            "timeZone": "Europe/Amsterdam",
+            "group": 3,
+            "programmeStartUtc": "2027-01-05T16:30:00Z",
+            "programmeEndUtc": "2027-01-05T21:30:00Z",
+            "sourceUrl": "https://viaplay.com/nl-nl/sport/snooker/snooker/championship-league-snooker/s26122966874033319"
+          },
+          {
+            "market": "FI",
+            "timeZone": "Europe/Helsinki",
+            "group": 3,
+            "programmeStartUtc": "2027-01-05T16:25:00Z",
+            "programmeEndUtc": "2027-01-05T21:30:00Z",
+            "sourceUrl": "https://viaplay.fi/urheilu/snooker/snooker/championship-league-snooker/s26122966874033319"
+          },
+          {
+            "market": "IS",
+            "timeZone": "Atlantic/Reykjavik",
+            "group": 3,
+            "programmeStartUtc": "2027-01-05T16:30:00Z",
+            "programmeEndUtc": "2027-01-05T21:30:00Z",
+            "sourceUrl": "https://viaplay.is/sport/snooker/snker/championship-league-snooker/s26122966874033319"
+          }
+        ]
+      }
+    ],
+    "foxtel": [
+      {
+        "market": "AU",
+        "provider": "Foxtel",
+        "channel": "Fox Sports 506 HD",
+        "programmeId": "185062208",
+        "programmeStartLocal": "2027-01-02T22:00:00+11:00",
+        "programmeStartUtc": "2027-01-02T11:00:00Z",
+        "programmeEndUtc": "2027-01-02T15:30:00Z",
+        "timeZone": "Australia/Sydney",
+        "table": null,
+        "individualMatch": null,
+        "sourceUrl": "https://www.foxtel.com.au/tv-guide/Live-Championship-League-of-Snooker/185062208"
+      },
+      {
+        "market": "AU",
+        "provider": "Foxtel",
+        "channel": "Fox Sports 506 HD",
+        "programmeId": "185062212",
+        "programmeStartLocal": "2027-01-03T03:30:00+11:00",
+        "programmeStartUtc": "2027-01-02T16:30:00Z",
+        "programmeEndUtc": "2027-01-02T21:00:00Z",
+        "timeZone": "Australia/Sydney",
+        "table": null,
+        "individualMatch": null,
+        "sourceUrl": "https://www.foxtel.com.au/tv-guide/Live-Championship-League-of-Snooker/185062212"
+      },
+      {
+        "market": "AU",
+        "provider": "Foxtel",
+        "channel": "Fox Sports 506 HD",
+        "programmeId": "185062230",
+        "programmeStartLocal": "2027-01-03T22:00:00+11:00",
+        "programmeStartUtc": "2027-01-03T11:00:00Z",
+        "programmeEndUtc": "2027-01-03T15:30:00Z",
+        "timeZone": "Australia/Sydney",
+        "table": null,
+        "individualMatch": null,
+        "sourceUrl": "https://www.foxtel.com.au/tv-guide/Live-Championship-League-of-Snooker/185062230"
+      },
+      {
+        "market": "AU",
+        "provider": "Foxtel",
+        "channel": "Fox Sports 506 HD",
+        "programmeId": "185062234",
+        "programmeStartLocal": "2027-01-04T03:30:00+11:00",
+        "programmeStartUtc": "2027-01-03T16:30:00Z",
+        "programmeEndUtc": "2027-01-03T21:00:00Z",
+        "timeZone": "Australia/Sydney",
+        "table": null,
+        "individualMatch": null,
+        "sourceUrl": "https://www.foxtel.com.au/tv-guide/Live-Championship-League-of-Snooker/185062234"
+      },
+      {
+        "market": "AU",
+        "provider": "Foxtel",
+        "channel": "Fox Sports 506 HD",
+        "programmeId": "185062253",
+        "programmeStartLocal": "2027-01-04T22:00:00+11:00",
+        "programmeStartUtc": "2027-01-04T11:00:00Z",
+        "programmeEndUtc": "2027-01-04T15:30:00Z",
+        "timeZone": "Australia/Sydney",
+        "table": null,
+        "individualMatch": null,
+        "sourceUrl": "https://www.foxtel.com.au/tv-guide/Live-Championship-League-of-Snooker/185062253"
+      }
+    ],
+    "benchmark": {
+      "elapsedWallSeconds": 217,
+      "explicitSearchTerms": 25,
+      "directRequests": 90,
+      "datedListings": 53
+    },
+    "notes": [
+      "Viaplay and Foxtel windows are provider programmes. The organizer names both for Table 1 at edition level. Individual programme metadata does not establish a table or match.",
+      "Exact Group 4 listings, Finnish January 4 evening group label, Foxtel later blocks and Kayo programme ID remain open. Playback and package eligibility unverified."
+    ]
+  }
 }

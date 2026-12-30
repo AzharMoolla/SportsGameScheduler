@@ -5,6 +5,20 @@
   "nextReviewAt": "2027-03-17",
   "globalRankComplete": false,
   "sources": {
+    "knkvMedia202324": {
+      "url": "https://magazine.korfbal.nl/jaarverslag_2023-2024/jaarcijfers-2023-2024.html",
+      "quality": "federation_annual_report",
+      "requiredCredit": "KNKV 2023–24 annual report",
+      "retrievedAt": "2026-12-30",
+      "useReview": "Attributed historical federation metric. Audience location and permission for automated selection remain open."
+    },
+    "orfOlympicSnowboardCross2026": {
+      "url": "https://www.ots.at/presseaussendung/OTS_20260213_OTS0049/olympia-26-im-orf-bis-zu-717000-sahen-medaillen-regen-fuer-oesterreich",
+      "quality": "broadcaster_reported_audience",
+      "requiredCredit": "ORF, February 13, 2026 Olympic coverage release",
+      "retrievedAt": "2026-12-30",
+      "useReview": "Attributed historical broadcast metrics. Automated selection and product reuse remain open."
+    },
     "grandeOdysseeAttendance2026": {
       "url": "https://presseagence.fr/lyon-la-grande-odyssee-2027-les-meilleurs-chiens-de-traineau-au-monde-attendus-pour-un-defi-spectaculaire/",
       "quality": "dated_press_report_of_event_attendance",
@@ -1071,6 +1085,78 @@
     }
   ],
   "competitionAudience": [
+    {
+      "id": "knkv-korfbal-league-2023-24-viewing-hours",
+      "source": "knkvMedia202324",
+      "kind": "league",
+      "sport": "korfball",
+      "subject": "Dutch Korfbal League 2023–24",
+      "metric": "platform_viewing_hours",
+      "value": 263363,
+      "unit": "hours_viewed",
+      "market": "NL operator",
+      "period": "2023–24 season",
+      "platforms": [
+        "KNKV reported coverage"
+      ],
+      "comparableCohort": null,
+      "use": "historical_research_only",
+      "caveat": "Federation report. Viewing geography and unique viewers remain open. Wider KNKV content hours are a separate cohort."
+    },
+    {
+      "id": "at-orf-olympic-mens-snowboard-cross-2026-average",
+      "source": "orfOlympicSnowboardCross2026",
+      "kind": "event",
+      "sport": "snowboard-cross",
+      "subject": "2026 Olympic men’s snowboard cross, ORF programme",
+      "metric": "tv_average_viewers",
+      "value": 302000,
+      "unit": "viewers",
+      "market": "AT",
+      "period": "2026-02-12",
+      "platforms": [
+        "ORF"
+      ],
+      "comparableCohort": null,
+      "use": "historical_research_only",
+      "caveat": "Single broadcaster, programme and market. Different measure from cumulative reach. No direct rank for upcoming World Cup events."
+    },
+    {
+      "id": "at-orf-olympic-mens-snowboard-cross-2026-peak",
+      "source": "orfOlympicSnowboardCross2026",
+      "kind": "event",
+      "sport": "snowboard-cross",
+      "subject": "2026 Olympic men’s snowboard cross, ORF programme",
+      "metric": "tv_peak_viewers",
+      "value": 351000,
+      "unit": "viewers",
+      "market": "AT",
+      "period": "2026-02-12",
+      "platforms": [
+        "ORF"
+      ],
+      "comparableCohort": null,
+      "use": "historical_research_only",
+      "caveat": "Single broadcaster, programme and market. Different measure from cumulative reach. No direct rank for upcoming World Cup events."
+    },
+    {
+      "id": "at-orf-olympic-mens-snowboard-cross-2026-share",
+      "source": "orfOlympicSnowboardCross2026",
+      "kind": "event",
+      "sport": "snowboard-cross",
+      "subject": "2026 Olympic men’s snowboard cross, ORF programme",
+      "metric": "tv_audience_share",
+      "value": 36,
+      "unit": "percent_share",
+      "market": "AT",
+      "period": "2026-02-12",
+      "platforms": [
+        "ORF"
+      ],
+      "comparableCohort": null,
+      "use": "historical_research_only",
+      "caveat": "Single broadcaster, programme and market. Different measure from cumulative reach. No direct rank for upcoming World Cup events."
+    },
     {
       "id": "fr-grande-odyssee-2026-reported-route-attendance",
       "source": "grandeOdysseeAttendance2026",

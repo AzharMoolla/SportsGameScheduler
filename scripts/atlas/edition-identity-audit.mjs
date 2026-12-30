@@ -84,6 +84,18 @@ function fixtureKeys(row) {
     ? row.source.match(/^https:\/\/www\.ihf\.info\/competitions\/(?:men|women)\/\d+\/[a-z0-9-]+\/\d+\/match-center\/(\d+)$/)
     : null
   if (ihfMatch && row.nativeId === ihfMatch[1]) keys.push(`ihf-match:${row.nativeId}`)
+  const wplGuide = typeof row.leagueMatchCentre === 'string'
+    ? row.leagueMatchCentre.match(/^https:\/\/www\.wplt20\.com\/matches\/([^/]+)\/[a-z0-9-]+\/?$/)
+    : null
+  if (wplGuide && matchUuid.test(wplGuide[1]) && wplGuide[1] === row.nativeGuid) {
+    keys.push(`wpl-match:${row.nativeGuid.toLowerCase()}`)
+  }
+  const wplClubGuide = typeof row.clubLocator?.url === 'string'
+    ? row.clubLocator.url.match(/^https:\/\/www\.mumbaiindians\.com\/scores\/[a-z-]+-match-([a-z]+\d+)\/?$/)
+    : null
+  if (wplClubGuide && wplClubGuide[1] === row.clubLocator.id) {
+    keys.push(`mumbai-indians-match:${row.clubLocator.id}`)
+  }
   for (const field of fixtureLinks) {
     if (typeof row[field] !== 'string') continue
     try {
