@@ -81,6 +81,19 @@ test('edition index uses a reviewed through date when a batch covers later fixtu
   assert.throws(() => readEditionIndex(lookup('2027-02-29')), /date range/)
 })
 
+test('month-level editions sort by calendar bounds and preserve month precision', () => {
+  const source = (month, receipt = { competitionMonth: month }) => file =>
+    file === 'atlas-wiki-benchmark.md'
+      ? `## Upcoming events and country coverage\n| [Cup](cup.json) | ${month} | Exact days pending. | One source |`
+      : JSON.stringify(receipt)
+  const row = readEditionIndex(source('2028-02'))[0]
+  assert.equal(row.month, '2028-02')
+  assert.equal(row.date, '2028-02-01')
+  assert.equal(row.through, '2028-02-29')
+  assert.throws(() => readEditionIndex(source('2028-13')), /edition month/)
+  assert.throws(() => readEditionIndex(source('2028-02', { competitionMonth: '2028-03' })), /does not match/)
+})
+
 test('edition index safeguards individual edition keys in a shared research batch', () => {
   const heading = '## Upcoming events and country coverage\n'
   const batch = '| [Road racing](batch.json) | 2026-12-31 | Two cities. | 1m |\n'

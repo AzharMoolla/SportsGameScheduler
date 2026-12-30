@@ -36,6 +36,10 @@ Selected award: **2026 Colombian National Tejo Championship, senior women team g
 | PT | U | QA | U | RU | U | SA | U |
 | SE | U | TR | U | US | U | ZA | U |
 
+## Colombia's 2027 National Games
+
+The Juegos Nacionales office lists Tejo for Montería, Córdoba, and currently shows 23 delegations. The federation's technical guide separates five medal categories for each gender, including individual, pairs and teams. It puts the second qualifier in the first half of 2027. The organizer publishes November for the Games as a whole. The Tejo court, competition dates, start clocks and Colombia viewing remain open. The 23 is a directory count and the 2026 Boyacá schools festival's 60-plus children are a separate development-programme participation figure. [Tejo edition page](https://juegosnacionales.gov.co/deportes/tejo) · [Technical guide](https://d362y93fgkfrg5.cloudfront.net/legal/xxiii-juegos-deportivos-nacionales/instructivos-de-competencia/tejo.pdf) · [Games timeline](https://juegosnacionales.gov.co/cronograma) · [Grouped national programme and host cities](atlas-colombia-juegos-nacionales-2027-bundle.json) · [Boyacá schools festival](https://www.boyaca.gov.co/ninos-y-ninas-de-las-escuelas-de-formacion-de-la-liga-de-tejo-de-boyaca-participaron-en-festival-deportivo-en-tunja/)
+
 ## Research receipt
 
 Precision/regional pass began December 27, 2026 at 12:08:25 UTC. Writing and structural validation completed at 12:11:42 UTC. Wall elapsed was 3 minutes 17 seconds, approximately equal to active elapsed without idle wait, averaging 49.25 seconds per draft. All four validated with 12 facets, forty unique market codes, no semicolons and one final newline. This was 18 seconds shorter than D220 with the same 21 phrases, and 70 seconds shorter than the preceding canine pass with four more phrases. Source extraction, award scope and rights gaps differ, so these are observations rather than a controlled benchmark or accepted completeness result.

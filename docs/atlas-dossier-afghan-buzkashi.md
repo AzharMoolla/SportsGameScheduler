@@ -30,3 +30,5 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Reuse archive subject SP-0636. Recheck the federation for the exact match clock, a full result sheet and a territory-specific replay. Preserve both dates attached to the historical photograph until provenance resolves.
+
+The December 16 final has a dated Associated Press news video with the 5–1 result and the championship presentation. This is historical news footage and supplies neither a full replay nor a licence for Silbo to reuse the footage. The Khorasan Times reports that the final took place before noon local. The precise start is still open. Afghanistan International reported that the prior day's semifinals did not take place, so retain the published final and leave the semifinal progression separate. [AP Archive clip](https://www.youtube.com/watch?v=E5Mpwk0Dc94) · [Dari match report](https://khorasantimes.com/?p=45633) · [Semifinal reporting](https://www.afintl.com/202612153190)

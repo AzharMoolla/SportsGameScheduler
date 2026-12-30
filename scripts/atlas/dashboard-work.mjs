@@ -21,6 +21,12 @@ function nextCoveredWindow(row, asOf) {
   return (row.coveredWindows ?? [row]).find(window => window.through >= asOf)
 }
 
+function editionDate({ month, date, through = date }) {
+  const time = value => `<time datetime="${escape(value)}">${escape(value)}</time>`
+  if (month) return `${time(month)} · day pending`
+  return through === date ? time(date) : `${time(date)} to ${time(through)}`
+}
+
 function upcomingEditionWork(rows, asOf) {
   const firstDay = Date.parse(asOf)
   const nextWeek = new Date(firstDay + 7 * 86_400_000).toISOString().slice(0, 10)
@@ -35,8 +41,8 @@ function upcomingEditionWork(rows, asOf) {
   const due = next.filter(row => row.date < nextWeek)
   const later = next.filter(row => row.date >= nextWeek)
   const section = (title, items) => items.length ? `<details><summary>${title} · ${number(items.length)}</summary><ul>
-    ${items.map(({ title, href, date, through, evidence }) =>
-      `<li><time datetime="${date}">${date}</time>${through === date ? '' : ` to <time datetime="${through}">${through}</time>`} · <a href="${escape(href)}">${escape(title)}</a> · ${escape(evidence)}</li>`).join('')}
+    ${items.map(row =>
+      `<li>${editionDate(row)} · <a href="${escape(row.href)}">${escape(row.title)}</a> · ${escape(row.evidence)}</li>`).join('')}
     </ul></details>` : ''
   return `<li><strong>Verify upcoming events and where to watch · ${number(rows.length)} recorded batches</strong>
     <p>The first group includes date windows overlapping ${asOf} to ${new Date(firstDay + 6 * 86_400_000).toISOString().slice(0, 10)}. Receipts give the specific competition dates and viewing evidence. Grouped receipts show the next date window when it is recorded separately.</p>
@@ -121,7 +127,7 @@ ${draftWork}${reviewWork}
         ${openProfiles.length ? `<details><summary>See priority profiles and open evidence</summary><ul class="facetList">${openProfiles.map(row =>
           `<li><a href="${escape(row.dossier)}">${escape(row.title)}</a> · ${row.state === 'awaiting' ? 'First evidence review' :
             row.state === 'stale' ? 'Review evidence changed' : row.gaps.map(gap => escape(requirementTitles.get(gap.id) ?? gap.id)).join(', ')}
-            ${row.nextEdition ? ` · <a href="${escape(row.nextEdition.href)}">${escape(row.nextEdition.title)}</a> · ${escape(row.nextEdition.date)}` : ''}</li>`).join('')}</ul></details>` : ''}
+            ${row.nextEdition ? ` · <a href="${escape(row.nextEdition.href)}">${escape(row.nextEdition.title)}</a> · ${editionDate(row.nextEdition)}` : ''}</li>`).join('')}</ul></details>` : ''}
         <a href="atlas-wiki-benchmark.md#upcoming-events-and-country-coverage">Upcoming events and country coverage</a> · <a href="#batches">Find a draft by sport</a> · <a href="atlas-wiki-scope.md">Profile evidence and release checks</a></li>` : ''}
       ${holds.length ? `<li><strong>Reopen scope holds when new evidence appears · ${number(holds.length)}</strong><p>Revisit an entry when an organizer publishes its missing rules, event or results.</p><a href="data/atlas-wiki-followup-holds.json">See each open question and its sources</a></li>` : ''}
       <li><strong>Add cleared sports and calendars in small batches</strong><p>Match each sport and fixture to its existing database record first. Check source terms, refresh cadence and request budgets before turning on a feed.</p><a href="atlas-refresh-policy.md">Refresh policy</a> · <a href="other-sports-source-map.md">Candidate calendars</a></li>
