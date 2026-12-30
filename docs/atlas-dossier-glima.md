@@ -27,6 +27,21 @@ All 40 initial markets appear once. Current in-market playback was untested.
 
 - **40 other markets with unknown local video provider and playback** — AE AR AT AU BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE IN IT JP KE KR LU MA MX NG NL NO NZ PL PT QA RU SA SE TR US ZA.
 
+## 2027 federation calendar
+
+| Competition | Date in Iceland | Venue and clock status |
+| --- | --- | --- |
+| Bikarglíma Íslands | January 30 | Reyðarfjörður. Exact hall and start open. |
+| Grunnskólamót and Sveitaglíma | February 20 | Íþróttahúsið Búðardal. Competition clock open. |
+| Íslandsmeistaramót | March 20 | Íþróttahús Kennaraháskólans, Reykjavík. Start open. |
+| Íslandsglíma | April 17 | Íþróttahús Kennaraháskólans, Reykjavík. Start open. |
+
+The February 20–21 training camp has morning hours of 10:00–11:30 GMT. The competition dates above remain date-only. Icelandic and international viewing options and ticket information remain open. [Federation calendar](https://glima.is/motaskra-til-vors-2027/) · [Municipal Reykjavík hall](https://reykjavik.is/ithrottahus-kennarahaskolans)
+
+The federation named Kristín Embla Guðjónsdóttir and Hákon Gunnarsson its 2026 athletes of the year. It separately credits Kristín with a fifth Freyjumenið and Hákon with a second consecutive Glímukóngur Íslands title. Keep year-end awards and competition trophies separate. An older federation-wide participation count has a changed club scope. No comparable sport audience figure is available. [Awards](https://glima.is/glimufolk-arsins-efnilegustu-ungumennin-og-eldhuginn-2026/) · [Federation counting discussion](https://glima.is/wp-content/uploads/2026/04/Fundur-12-10.-februar-2026.pdf#page=2)
+
+A first-watch recommendation can pair Glíma and Gouren through standing throws and clothing grips. The Icelandic rules specify a belt and its grips. In Gouren the wrestlers grip a reinforced jacket and follow different fall and scoring rules. [GLÍ belt specifications](https://glima.is/wp-content/uploads/2025/10/Reglugerdir-GLI-2023.pdf#page=14) · [Fédération de Gouren](https://www.gouren.bzh/gouren/presentation)
+
 ## Refresh and reuse
 
 Use edition, federation, men’s or women’s category and tournament date. Keep whole-meet anchors separate from exact bout timing or match media. Recheck official competition notices and results each edition and add Icelandic broadcast evidence at source.

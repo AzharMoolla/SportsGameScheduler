@@ -46,7 +46,22 @@
     "ng": "https://www.dstv.com/en-ng/new-dstv-packages/decoder/sports/",
     "zaGrid": "https://wsd.supersport.com/media/ms_schedule.asp?selChan=0&selDate=2027-01-14&selDays=7&selRegion=1&selSport=0&selType=L",
     "ngGrid": "https://wsd.supersport.com/media/ms_schedule.asp?selChan=0&selDate=2027-01-14&selDays=7&selRegion=2&selSport=0&selType=L",
-    "africaGrid": "https://wsd.supersport.com/media/ms_schedule.asp?selChan=0&selDate=2027-01-14&selDays=7&selRegion=3&selSport=0&selType=L"
+    "africaGrid": "https://wsd.supersport.com/media/ms_schedule.asp?selChan=0&selDate=2027-01-14&selDays=7&selRegion=3&selSport=0&selType=L",
+    "skyGB14": "https://www.skysports.com/watch/liveonsky/more/cricket/20270114",
+    "skyGB15": "https://www.skysports.com/watch/liveonsky/more/cricket/20270115",
+    "skyGB16": "https://www.skysports.com/watch/liveonsky/more/cricket/20270116",
+    "skyGB18": "https://www.skysports.com/watch/liveonsky/more/cricket/20270118",
+    "skyGB19": "https://www.skysports.com/watch/liveonsky/more/cricket/20270119",
+    "skyGB20": "https://www.skysports.com/watch/liveonsky/more/cricket/20270120",
+    "skyGB21": "https://www.skysports.com/watch/liveonsky/more/cricket/20270121",
+    "skyGB22": "https://www.skysports.com/watch/liveonsky/more/cricket/20270122",
+    "skyGB24": "https://www.skysports.com/watch/liveonsky/more/cricket/20270124",
+    "skyGB26": "https://www.skysports.com/watch/liveonsky/more/cricket/20270126",
+    "skyGBGuide": "https://www.skysports.com/watch/cricket-on-sky",
+    "skyGB17": "https://www.skysports.com/watch/liveonsky/more/cricket/20270117",
+    "originalEditionProgramme": "https://www.wplt20.com/cms/files/vnnp2s7xqnss/hirRCGHhg7hoLrEfALEkB/48a8af05402475e8a3aae829c74f5445/TATA_WPL_Schedule_2027_1.pdf#page=1",
+    "dgoNepalSchedule": "https://dgostream.com/sports/cricket/wpl",
+    "dgoNepalViewer": "https://www.watchdgo.com/en"
   },
   "fixtures": [
     {
@@ -95,6 +110,44 @@
             "africaGrid",
             "ng"
           ]
+        },
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "channel": "13:50",
+          "type": "dated_carrier_listing",
+          "local": "2027-01-14T13:50:00Z",
+          "utc": "2027-01-14T13:50:00Z",
+          "timezone": "Europe/London",
+          "sources": [
+            "skyGB14",
+            "skyGBGuide"
+          ]
+        },
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "channel": "14:00",
+          "type": "dated_carrier_listing",
+          "local": "2027-01-14T14:00:00Z",
+          "utc": "2027-01-14T14:00:00Z",
+          "timezone": "Europe/London",
+          "sources": [
+            "skyGB14",
+            "skyGBGuide"
+          ]
+        },
+        {
+          "market": "NP",
+          "provider": "DGO Sports",
+          "type": "live",
+          "local": "2027-01-14T19:45:00+05:45",
+          "utc": "2027-01-14T14:00:00Z",
+          "timezone": "Asia/Kathmandu",
+          "sources": [
+            "dgoNepalSchedule",
+            "dgoNepalViewer"
+          ]
         }
       ]
     },
@@ -113,7 +166,49 @@
       "startUtc": "2027-01-15T14:00:00Z",
       "precision": "scheduled start",
       "clubLocator": null,
-      "programmes": []
+      "programmes": [
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "channel": "13:50",
+          "type": "dated_carrier_listing",
+          "local": "2027-01-15T13:50:00Z",
+          "utc": "2027-01-15T13:50:00Z",
+          "timezone": "Europe/London",
+          "sources": [
+            "skyGB15",
+            "skyGBGuide"
+          ]
+        },
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "channel": "16:00",
+          "type": "dated_carrier_listing",
+          "local": "2027-01-15T16:00:00Z",
+          "utc": "2027-01-15T16:00:00Z",
+          "timezone": "Europe/London",
+          "sources": [
+            "skyGB15",
+            "skyGBGuide"
+          ],
+          "notes": "Listed start follows scheduled first ball. Full-match scope is unverified."
+        },
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "channel": "16:00",
+          "type": "dated_carrier_listing",
+          "local": "2027-01-15T16:00:00Z",
+          "utc": "2027-01-15T16:00:00Z",
+          "timezone": "Europe/London",
+          "sources": [
+            "skyGB15",
+            "skyGBGuide"
+          ],
+          "notes": "Listed start follows scheduled first ball. Full-match scope is unverified."
+        }
+      ]
     },
     {
       "id": "wpl:2027:match-3",
@@ -161,6 +256,19 @@
             "africaGrid",
             "ng"
           ]
+        },
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "channel": "13:50",
+          "type": "dated_carrier_listing",
+          "local": "2027-01-16T13:50:00Z",
+          "utc": "2027-01-16T13:50:00Z",
+          "timezone": "Europe/London",
+          "sources": [
+            "skyGB16",
+            "skyGBGuide"
+          ]
         }
       ]
     },
@@ -196,7 +304,34 @@
       "startUtc": "2027-01-18T14:00:00Z",
       "precision": "scheduled start",
       "clubLocator": null,
-      "programmes": []
+      "programmes": [
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "channel": "13:50",
+          "type": "dated_carrier_listing",
+          "local": "2027-01-18T13:50:00Z",
+          "utc": "2027-01-18T13:50:00Z",
+          "timezone": "Europe/London",
+          "sources": [
+            "skyGB18",
+            "skyGBGuide"
+          ]
+        },
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "channel": "13:50",
+          "type": "dated_carrier_listing",
+          "local": "2027-01-18T13:50:00Z",
+          "utc": "2027-01-18T13:50:00Z",
+          "timezone": "Europe/London",
+          "sources": [
+            "skyGB18",
+            "skyGBGuide"
+          ]
+        }
+      ]
     },
     {
       "id": "wpl:2027:match-6",
@@ -213,7 +348,34 @@
       "startUtc": "2027-01-19T14:00:00Z",
       "precision": "scheduled start",
       "clubLocator": null,
-      "programmes": []
+      "programmes": [
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "channel": "13:50",
+          "type": "dated_carrier_listing",
+          "local": "2027-01-19T13:50:00Z",
+          "utc": "2027-01-19T13:50:00Z",
+          "timezone": "Europe/London",
+          "sources": [
+            "skyGB19",
+            "skyGBGuide"
+          ]
+        },
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "channel": "13:50",
+          "type": "dated_carrier_listing",
+          "local": "2027-01-19T13:50:00Z",
+          "utc": "2027-01-19T13:50:00Z",
+          "timezone": "Europe/London",
+          "sources": [
+            "skyGB19",
+            "skyGBGuide"
+          ]
+        }
+      ]
     },
     {
       "id": "wpl:2027:match-7",
@@ -230,7 +392,34 @@
       "startUtc": "2027-01-20T14:00:00Z",
       "precision": "scheduled start",
       "clubLocator": null,
-      "programmes": []
+      "programmes": [
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "channel": "13:50",
+          "type": "dated_carrier_listing",
+          "local": "2027-01-20T13:50:00Z",
+          "utc": "2027-01-20T13:50:00Z",
+          "timezone": "Europe/London",
+          "sources": [
+            "skyGB20",
+            "skyGBGuide"
+          ]
+        },
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "channel": "13:50",
+          "type": "dated_carrier_listing",
+          "local": "2027-01-20T13:50:00Z",
+          "utc": "2027-01-20T13:50:00Z",
+          "timezone": "Europe/London",
+          "sources": [
+            "skyGB20",
+            "skyGBGuide"
+          ]
+        }
+      ]
     },
     {
       "id": "wpl:2027:match-8",
@@ -247,7 +436,34 @@
       "startUtc": "2027-01-21T14:00:00Z",
       "precision": "scheduled start",
       "clubLocator": null,
-      "programmes": []
+      "programmes": [
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "channel": "13:50",
+          "type": "dated_carrier_listing",
+          "local": "2027-01-21T13:50:00Z",
+          "utc": "2027-01-21T13:50:00Z",
+          "timezone": "Europe/London",
+          "sources": [
+            "skyGB21",
+            "skyGBGuide"
+          ]
+        },
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "channel": "13:50",
+          "type": "dated_carrier_listing",
+          "local": "2027-01-21T13:50:00Z",
+          "utc": "2027-01-21T13:50:00Z",
+          "timezone": "Europe/London",
+          "sources": [
+            "skyGB21",
+            "skyGBGuide"
+          ]
+        }
+      ]
     },
     {
       "id": "wpl:2027:match-9",
@@ -264,7 +480,34 @@
       "startUtc": "2027-01-22T14:00:00Z",
       "precision": "scheduled start",
       "clubLocator": null,
-      "programmes": []
+      "programmes": [
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "channel": "13:50",
+          "type": "dated_carrier_listing",
+          "local": "2027-01-22T13:50:00Z",
+          "utc": "2027-01-22T13:50:00Z",
+          "timezone": "Europe/London",
+          "sources": [
+            "skyGB22",
+            "skyGBGuide"
+          ]
+        },
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "channel": "13:50",
+          "type": "dated_carrier_listing",
+          "local": "2027-01-22T13:50:00Z",
+          "utc": "2027-01-22T13:50:00Z",
+          "timezone": "Europe/London",
+          "sources": [
+            "skyGB22",
+            "skyGBGuide"
+          ]
+        }
+      ]
     },
     {
       "id": "wpl:2027:match-10",
@@ -284,7 +527,21 @@
         "id": "dcwmin01232027276074",
         "url": "https://www.mumbaiindians.com/scores/dc-vs-mi-match-dcwmin01232027276074"
       },
-      "programmes": []
+      "programmes": [
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "channel": "13:50",
+          "type": "dated_carrier_listing",
+          "local": "2027-01-23T13:50:00Z",
+          "utc": "2027-01-23T13:50:00Z",
+          "timezone": "Europe/London",
+          "sources": [
+            "skyGB22",
+            "skyGBGuide"
+          ]
+        }
+      ]
     },
     {
       "id": "wpl:2027:match-11",
@@ -301,7 +558,21 @@
       "startUtc": "2027-01-24T14:00:00Z",
       "precision": "scheduled start",
       "clubLocator": null,
-      "programmes": []
+      "programmes": [
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "channel": "13:50",
+          "type": "dated_carrier_listing",
+          "local": "2027-01-24T13:50:00Z",
+          "utc": "2027-01-24T13:50:00Z",
+          "timezone": "Europe/London",
+          "sources": [
+            "skyGB24",
+            "skyGBGuide"
+          ]
+        }
+      ]
     },
     {
       "id": "wpl:2027:match-12",
@@ -318,31 +589,61 @@
       "startUtc": "2027-01-26T14:00:00Z",
       "precision": "scheduled start",
       "clubLocator": null,
-      "programmes": []
+      "programmes": [
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "channel": "13:50",
+          "type": "dated_carrier_listing",
+          "local": "2027-01-26T13:50:00Z",
+          "utc": "2027-01-26T13:50:00Z",
+          "timezone": "Europe/London",
+          "sources": [
+            "skyGB26",
+            "skyGBGuide"
+          ]
+        },
+        {
+          "market": "GB",
+          "provider": "Sky Sports",
+          "channel": "13:50",
+          "type": "dated_carrier_listing",
+          "local": "2027-01-26T13:50:00Z",
+          "utc": "2027-01-26T13:50:00Z",
+          "timezone": "Europe/London",
+          "sources": [
+            "skyGB26",
+            "skyGBGuide"
+          ]
+        }
+      ]
     }
   ],
   "marketEvidence": [
     {
       "market": "IN",
       "provider": "JioHotstar, Star Sports Network",
-      "state": "primary term rights, outlet corroborated",
-      "detail": "BCCI’s global 2023–27 rights award to Viacom18 covers the edition. Reliance documents the JioStar succession. JioStar identifies WPL as JioHotstar inventory and named Star Sports for the prior edition. Current 2027 mapping is corroborated in secondary reporting. Individual programmes, channel numbers and clocks are open.",
+      "state": "primary edition outlet and term rights",
+      "detail": "The organizer’s 2027 edition schedule names Star Sports and JioHotstar. Match-level programmes, channels and clocks remain open. Use the revised schedule for Mumbai venue evidence.",
       "sources": [
         "ind",
         "ril",
         "jio",
         "jio2026",
-        "indSecondary"
+        "indSecondary",
+        "originalEditionProgramme"
       ]
     },
     {
       "market": "GB",
       "provider": "Sky Sports, NOW",
-      "state": "primary live season rights",
-      "detail": "Sky’s four-year deal covers WPL through 2027. NOW UK names WPL and Sky Sports Cricket in its cricket guide. A fixture-specific programme, clock and channel remain open.",
+      "state": "primary dated carrier guide",
+      "detail": "Sky lists 20 channel assignments across 11 fixtures. The January 17 match is absent from the checked programme. Individual Sky item IDs, programme ends and playback are open.",
       "sources": [
         "sky",
-        "now"
+        "now",
+        "skyGBGuide",
+        "skyGB17"
       ]
     },
     {
@@ -399,12 +700,22 @@
         "africaGrid",
         "ng"
       ]
+    },
+    {
+      "market": "NP",
+      "provider": "DGO Sports",
+      "state": "exact live programme",
+      "detail": "The provider names the opening fixture and 19:45 Nepal time. Exact stream, plan and playback remain open.",
+      "sources": [
+        "dgoNepalSchedule",
+        "dgoNepalViewer"
+      ]
     }
   ],
   "holds": [
     "Native WPL identifier for match 10 is open. BCCI’s schedule and the official Mumbai Indians club match centre establish the fixture and club game code.",
     "The match centre’s 2:00 pm display in the checked context is UTC in embedded metadata. Local is 19:30 IST. Africa programme times are distinct scheduled four-hour broadcast slots and begin ten minutes before play.",
-    "All playback remains open. Willow current live rights, India and UK exact programmes and further SuperSport fixtures remain open."
+    "All playback remains open. Keep Willow current live rights, India match-level programmes, exact Irish carriage, Bangladesh and Sri Lanka outlets and later SuperSport fixtures open."
   ],
   "benchmark": {
     "startedAtUtc": "2026-12-28T08:57:04Z",
@@ -564,9 +875,18 @@
     "fixtureLocalUtcPairs": 12,
     "nativeNumericAndGuidLocators": 11,
     "officialClubFallback": 1,
-    "exactProgrammeTimePairs": 4,
+    "exactProgrammeTimePairs": 25,
     "requestedMarkets": 6,
-    "extraMarkets": 1
+    "extraMarkets": 2
   },
-  "importEligible": false
+  "importEligible": false,
+  "followup": {
+    "reviewedOn": "2026-12-30",
+    "elapsedWallSeconds": 173,
+    "explicitSearchTerms": 17,
+    "directRequests": 36,
+    "gbFixtures": 11,
+    "gbProgrammeListings": 20,
+    "npProgrammeListings": 1
+  }
 }

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "stage": "edition_research",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "publicGitPublicationEligible": true,
+  "reviewedAt": "2026-12-30",
+  "edition": {
+    "key": "alpine:fis-world-cup:2027:men:wengen",
+    "organizerEventId": "62946",
+    "sportCandidateId": "WIKI-c3d70cacd8981791",
+    "label": "Wengen Men’s Alpine World Cup",
+    "venue": "Lauberhorn, Wengen, Switzerland",
+    "timeZone": "Europe/Zurich"
+  },
+  "sources": {
+    "fis": "https://www.fis-ski.com/DB/general/event-details.html?eventid=62946&seasoncode=2027&sectorcode=AL",
+    "organizer": "https://www.lauberhorn.ch/rennen/",
+    "replacement": "https://www.swiss-ski.ch/ski-alpin/news/news/wengen-uebernimmt-den-abgesagten-super-g-von-copper-mountain"
+  },
+  "races": [
+    {
+      "codex": "0079",
+      "discipline": "Super-G",
+      "sessions": [
+        {
+          "run": 1,
+          "localStart": "2027-01-14T12:30:00+01:00",
+          "startsAtUtc": "2027-01-14T11:30:00Z"
+        }
+      ],
+      "replacesCancelledRaceAt": "Copper Mountain, Colorado, USA"
+    },
+    {
+      "codex": "0033",
+      "discipline": "Super-G",
+      "sessions": [
+        {
+          "run": 1,
+          "localStart": "2027-01-15T12:30:00+01:00",
+          "startsAtUtc": "2027-01-15T11:30:00Z"
+        }
+      ]
+    },
+    {
+      "codex": "0034",
+      "discipline": "Downhill",
+      "sessions": [
+        {
+          "run": 1,
+          "localStart": "2027-01-16T12:30:00+01:00",
+          "startsAtUtc": "2027-01-16T11:30:00Z"
+        }
+      ]
+    },
+    {
+      "codex": "0035",
+      "discipline": "Slalom",
+      "sessions": [
+        {
+          "run": 1,
+          "localStart": "2027-01-17T10:00:00+01:00",
+          "startsAtUtc": "2027-01-17T09:00:00Z"
+        },
+        {
+          "run": 2,
+          "localStart": "2027-01-17T13:00:00+01:00",
+          "startsAtUtc": "2027-01-17T12:00:00Z"
+        }
+      ]
+    }
+  ],
+  "cancelledTraining": {
+    "codex": "0032",
+    "dateLocal": "2027-01-14",
+    "discipline": "Downhill training"
+  },
+  "viewing": [
+    {
+      "codex": "0033",
+      "run": 1,
+      "market": "US",
+      "provider": "Peacock",
+      "programmeId": "08213d90-c59f-3acf-a6c7-9e04e2199009",
+      "sourceUrl": "https://www.peacocktv.com/sports/mens-super-g-wengen/08213d90-c59f-3acf-a6c7-9e04e2199009",
+      "evidence": "Exact schedule card. Display timezone was unlabelled, so competition clocks come from FIS.",
+      "playbackVerified": false
+    },
+    {
+      "codex": "0034",
+      "run": 1,
+      "market": "US",
+      "provider": "Peacock",
+      "programmeId": "b6f420b1-5282-33de-9440-85a1d5ad0dc2",
+      "sourceUrl": "https://www.peacocktv.com/sports/mens-downhill-wengen/b6f420b1-5282-33de-9440-85a1d5ad0dc2",
+      "evidence": "Exact schedule card. Display timezone was unlabelled, so competition clocks come from FIS.",
+      "playbackVerified": false
+    },
+    {
+      "codex": "0035",
+      "run": 1,
+      "market": "US",
+      "provider": "Peacock",
+      "programmeId": "f47b9523-d867-3e56-9304-c67c12653d32",
+      "sourceUrl": "https://www.peacocktv.com/sports/mens-slalom-wengen-run-1/f47b9523-d867-3e56-9304-c67c12653d32",
+      "evidence": "Exact schedule card. Display timezone was unlabelled, so competition clocks come from FIS.",
+      "playbackVerified": false
+    },
+    {
+      "codex": "0035",
+      "run": 2,
+      "market": "US",
+      "provider": "Peacock",
+      "programmeId": "ddfe3bf5-a651-3a80-a979-4936200c492f",
+      "sourceUrl": "https://www.peacocktv.com/sports/mens-slalom-wengen-run-2/ddfe3bf5-a651-3a80-a979-4936200c492f",
+      "evidence": "Exact schedule card. Display timezone was unlabelled, so competition clocks come from FIS.",
+      "playbackVerified": false
+    },
+    {
+      "market": "JP",
+      "provider": "J SPORTS",
+      "codex": "0034",
+      "run": 1,
+      "programmeId": "113972_1314735",
+      "programmeStartLocal": "2027-01-16T20:15:00+09:00",
+      "programmeEndLocal": "2027-01-16T23:30:00+09:00",
+      "programmeStartUtc": "2027-01-16T11:15:00Z",
+      "programmeEndUtc": "2027-01-16T14:30:00Z",
+      "sourceUrl": "https://www.jsports.co.jp/program_guide/06/01/113972_1314735/",
+      "playbackVerified": false
+    }
+  ],
+  "holds": [
+    "Exact January 14 replacement-race programme remains open. Ticket information and host displays do not establish household broadcast rights."
+  ]
+}

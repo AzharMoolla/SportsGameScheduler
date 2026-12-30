@@ -1,5 +1,11 @@
 # Snowboard cross
 
+The FIS Jahorina World Cup lists separate women’s and men’s races on February 13 and 14, 2027. The shared finals blocks begin at 11:30 CET both days. Qualification clocks remain open where the calendar and technical programme differ. Italy’s FISI timing page cross-references the existing Secret Garden edition independently. [Jahorina calendar](https://www.fis-ski.com/DB/general/event-details.html?eventid=64546&seasoncode=2027&sectorcode=SB) · [Jahorina race receipts](atlas-fis-jahorina-snowboard-cross-2027-bundle.json) · [FISI Secret Garden](https://onlinepubblico.fisi.org/competizione/57865/gara-internazionale-a-secret-garden)
+
+RaiPlay lists Italian full-programme replays for both Cervinia races in December 2026. The separate FIS archive has two ReWatch entries labelled women’s snowboard cross. Exact January Secret Garden and February Jahorina local offers remain open. [RaiPlay race one](https://www.raiplay.it/video/2026/12/Snowboard-Coppa-del-Mondo-2026-2027---Snowboard-Cross---gara-1-12-12-2026-7fc686da-88a3-485c-9036-3b5ab706b3e7.html) · [RaiPlay race two](https://www.raiplay.it/video/2026/12/Snowboard-Coppa-del-Mondo-2026-2027---Cervinia-SBX-gara-2-e51c894f-1269-42ef-ae76-f917004915bf.html) · [FIS archive](https://watch.fis-ski.com/en/entity/fis_event/VsDIz1gdE10Dqqjw1EvIe)
+
+ORF reported a 302,000 average audience, 351,000 peak and 36% share for its Austria broadcast of the February 2026 Olympic men’s snowboard cross programme. Store those as three measures for that broadcast. World Cup attendance and later season reach remain open. [ORF audience release](https://www.ots.at/presseaussendung/OTS_20260213_OTS0049/olympia-26-im-orf-bis-zu-717000-sahen-medaillen-regen-fuer-oesterreich)
+
 Atlas identity `WIKI-bc2204bfbb5f02f0` · research batch `WIKI-D218` · evidence checked 2026-12-27.
 
 ## First-pass dossier
