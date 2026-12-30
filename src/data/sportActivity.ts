@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { getSupabaseClient } from '../lib/supabase'
+import { getPublicScheduleClient } from '../lib/supabase'
 import { useNow } from '../lib/useNow'
 import { getSport } from '../domain/sports'
 
@@ -12,7 +12,7 @@ async function loadActivity(): Promise<ActivityEvent[]> {
   if (cache && Date.now() - cache.fetchedAt < 300000) return cache.events
   if (pending) return pending
   pending = (async () => {
-    const client = await getSupabaseClient()
+    const client = await getPublicScheduleClient()
     if (!client) return []
     const events: ActivityEvent[] = []
     const now = Date.now()

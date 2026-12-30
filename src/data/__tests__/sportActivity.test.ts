@@ -15,7 +15,7 @@ vi.mock('react', () => ({
 
 vi.mock('../../lib/useNow', () => ({ useNow: () => Date.now() }))
 vi.mock('../../lib/supabase', () => ({
-  getSupabaseClient: async () => ({ from: mocks.from }),
+  getPublicScheduleClient: async () => ({ from: mocks.from }),
 }))
 
 afterEach(() => {
