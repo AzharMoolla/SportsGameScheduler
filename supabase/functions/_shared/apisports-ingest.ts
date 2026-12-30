@@ -19,7 +19,13 @@ export async function ingestApiSportsGames(
   if(!Number.isFinite(Date.parse(observedAt))) throw new Error('Invalid source observation time')
   // MMA records remain source evidence until card grouping/order has been verified.
   if(endpoint==='mma') return {created:0,updated:0,linked:0,staged:raw.length}
-  const games=raw.map(row=>normalizeApiSportsGame(endpoint,row)).filter(row=>row!==null)
+  const games=raw.map(row=>normalizeApiSportsGame(endpoint,row)).filter(row=>row!==null).filter(game=>{
+    // EASL voided Abra's remaining 2026–27 games. Keep the upstream observations in staging.
+    // https://www.gmanetwork.com/news/sports/basketball/1014146/easl-acknowledges-abra-s-exit-but-remains-mum-on-alleged-unpaid-financial-obligations/story/
+    return !(game.league.id==='basketball:386' &&
+      (game.home.id==='basketball:7347' || game.away.id==='basketball:7347') &&
+      game.startsAt>='2026-12-30' && game.startsAt<'2027-04-01')
+  })
   if(!games.length) return {created:0,updated:0,linked:0,staged:raw.length}
   const check=<T>(result:{data:T,error:unknown})=>{if(result.error) throw result.error;return result.data}
   let catalog = catalogs.get(sportKey)

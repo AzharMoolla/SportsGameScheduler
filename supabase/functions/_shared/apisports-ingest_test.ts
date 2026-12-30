@@ -1,5 +1,30 @@
 import { ingestApiSportsGames } from './apisports-ingest.ts'
 
+Deno.test('EASL withdrawal holds Abra future rows in staging without affecting other games', async()=>{
+  const outsideHold = new Error('normal ingest reached the sport catalogue')
+  const db = {from:()=>{throw outsideHold}} as unknown as Parameters<typeof ingestApiSportsGames>[0]
+  const abra = {id:7347,name:'Abra Weavers'}
+  const taoyuan = {id:6026,name:'Taoyuan Pauian Pilots'}
+  const row = {
+    id:524406,date:'2027-01-30T11:10:00Z',status:{short:'NS'},league:{id:386,name:'EASL'},
+    teams:{home:taoyuan,away:abra},scores:{home:null,away:null},
+  }
+  const observed = '2027-01-29T12:00:00Z'
+  for (const mode of ['staged','cached'] as const) {
+    const held = await ingestApiSportsGames(db,'basketball','basketball','2027-01-30',[row],observed,mode)
+    if (held.created || held.updated || held.linked || held.staged!==1) throw new Error('Expected source-only result')
+  }
+  for (const valid of [
+    {...row,league:{id:426,name:'MPBL'}},
+    {...row,teams:{home:taoyuan,away:{id:758,name:'Ryukyu Golden Kings'}}},
+    {...row,date:'2026-12-09T10:40:00Z'},
+    {...row,date:'2027-10-03T11:10:00Z'},
+  ]) {
+    const result = await ingestApiSportsGames(db,'basketball','basketball','2027-01-30',[valid],observed,'staged').catch(error=>error)
+    if (result!==outsideHold) throw new Error('An unaffected fixture was held')
+  }
+})
+
 const cases = [
   {name:'unchanged observation refreshes only the check time', checked:'2026-12-12T22:00:00Z', status:'scheduled', short:'NS', official:false, changes:false},
   {name:'new provider final is sent as a partial result change', checked:'2026-12-12T22:00:00Z', status:'scheduled', short:'FT', official:false, changes:true},
