@@ -63,6 +63,25 @@ test('Women’s Premier League viewing retains channel names and market clocks',
   assert.ok(willow.every(listing => Date.parse(listing.local) === Date.parse(listing.utc)))
 })
 
+test('European Aquatics club fixtures keep the identity in the schedule URL fragment', () => {
+  const receipt = JSON.parse(readFileSync(new URL(
+    '../../docs/atlas-european-aquatics-women-january-2027-bundle.json', import.meta.url,
+  ), 'utf8'))
+  const fixtures = receipt.editions.flatMap(edition => edition.fixtures)
+  assert.equal(fixtures.length, 20)
+  assert.equal(fixtures.filter(fixture => fixture.startsAtUtc).length, 5)
+  assert.equal(new Set(fixtures.flatMap(fixture => fixture.viewing ? [fixture.viewing.programmeId] : [])).size, 4)
+  const [alimos] = fixtures
+  const resultUrl = alimos.organizerMatchUrl.replace('/startlist/', '/results/')
+  const report = auditEditionIdentities([
+    { file: 'all', receipt },
+    { file: 'result', receipt: { fixtures: [{ officialMatchUrl: resultUrl }] } },
+  ])
+  assert.equal(report.fixtureObservations, 21)
+  assert.equal(report.distinctFixtureKeys, 20)
+  assert.deepEqual(report.repeatedKeys.map(row => row.key), ['ea-club-match:' + alimos.eaClubMatchPath])
+})
+
 test('edition index retains one ordered, keyed receipt and rejects repeated editions', () => {
   const heading = '## Upcoming events and country coverage\n'
   const first = '| [Cup](one.json) | 2027-01-01 | Two games. | 1m |\n'

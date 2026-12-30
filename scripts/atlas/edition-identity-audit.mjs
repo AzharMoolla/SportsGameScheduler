@@ -101,6 +101,13 @@ function fixtureKeys(row, ibsfRace) {
   }
   for (const field of fixtureLinks) {
     if (typeof row[field] !== 'string') continue
+    const aquaticsClubMatch = row[field].match(
+      /^https:\/\/europeanaquatics\.org\/sports\/water-polo\/club-competitions\/schedule\/#\/match-details\/(?:startlist|results|matchstats)\/([A-Z]{3}\/\d+\/[A-Z]\d{2}\/\d+\/[A-Z0-9]{3}\/[A-Z0-9]{3}\/EA\d{2})$/,
+    )
+    if (aquaticsClubMatch) {
+      keys.push('ea-club-match:' + aquaticsClubMatch[1])
+      continue
+    }
     try {
       const url = new URL(normalizeUrl(row[field]))
       if (!url.username && !url.password && ![...url.searchParams.keys()].some(

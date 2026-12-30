@@ -65,3 +65,5 @@ The Australian Waterpolo League’s January 21 opening round has eight match IDs
 - [World Aquatics Olympic history](https://www.worldaquatics.com/news/3899494/water-polo-at-the-paris-2024-olympics-qualified-noc-quota-positions)
 - [World Aquatics LA28 viewer and qualification guide](https://www.worldaquatics.com/news/4498571/la28-olympic-games-angeles-2028-water-polo-qualification-system-finalised-ioc-world-aquatics)
 - [Australian Waterpolo League opening round research](atlas-australian-waterpolo-league-january-2027-bundle.json)
+
+The European Aquatics women’s schedule adds 20 January club matches across seven host countries. Five have venue-local clocks and four have exact EuroAquaticsTV programme cards. Each player asks for login. Keep the Glyfada–Barceloneta programme time separate from the fixture clock and leave individual country entitlements open. The new archival photo reference shows a 2017 France–Italy women’s World League match. [Club calendar, viewing and photo evidence](atlas-european-aquatics-women-january-2027-bundle.json)
