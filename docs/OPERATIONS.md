@@ -66,7 +66,7 @@ share one 26-hour fixture health report per slot, and its timestamp and coverage
 | `cleanup-past-events`, retention jobs | daily 06:47–07:47 | | Housekeeping |
 | `silbo-operations` (GitHub) | `13 6,18 * * *` | | Crawl + data health + endpoint checks + dry-run drafts |
 | `Silbo social publishing` (GitHub `silbo-buffer-drafts`) | `23 13,17 * * *` | One post per platform per day; second slot is a retry | Daily roundup to Buffer/X/Bluesky |
-| Recovery backup (`AzharMoolla/silbo-recovery`) | 00:17, 04:17, 11:17 and 18:17 UTC | One immutable daily dump. Later completed runs verify an existing fresh archive. | Encrypted database + Auth archive, with retry opportunities |
+| Recovery backup (`AzharMoolla/silbo-recovery`) | 00:17, 04:17, 11:17, 18:17 and 22:17 UTC | One immutable daily dump. Later completed runs verify an existing fresh archive. | Encrypted database + Auth archive, with retry opportunities |
 
 `private.enqueue_hydration` refuses overlapping batches (160 s across workers) and enforces the daily caps.
 
@@ -100,6 +100,21 @@ Check a delayed backup by comparing the cron expression in the GitHub run title 
 Backup failures and staleness form one email incident with at most one reminder/day and
 one recovery message. The R2 monitor checks all listing pages. Every private workflow
 checks current freshness even when an immutable archive makes its upload unnecessary.
+
+The hourly Cloudflare monitor can dispatch `backup.yml` on `main` once the newest
+archive reaches 22 hours or the bucket lacks a daily archive. A current UTC-date archive
+or an active backup run suppresses dispatch. The monitor uses a conditional R2 write to
+claim the attempt before making the request. It allows two attempts per UTC day with a
+two-hour cooldown, including after a request failure. The 26-hour email check continues
+independently of dispatch.
+
+Activation requires the recovery repository's GitHub App installation and the Worker
+secrets `RECOVERY_GITHUB_CLIENT_ID`, `RECOVERY_GITHUB_INSTALLATION_ID` and
+`RECOVERY_GITHUB_PRIVATE_KEY`. Keep the installation limited to `silbo-recovery` with
+Actions write. The app signs a short-lived JWT, and each installation token is requested
+for that one repository and permission. The key never belongs in GitHub Actions or
+Supabase. Without all three credentials the ordinary verification still runs. An absent
+installation leaves the fallback inactive.
 
 A healthy full fixture audit updates its own checkpoint before endpoint checks and
 draft rendering. A subsequent failure still fails and reports the overall run. The
