@@ -62,10 +62,12 @@
     "sonyRenewal": "https://ausopen.com/articles/news/ao-and-sony-pictures-networks-india-extend-broadcast-partnership",
     "sonySportsAccess": "https://help.sonyliv.com/categories/cat-subscription/articles/where-can-i-watch-sony-sports-live",
     "sonyPromo": "https://www.sonyliv.com/sports-clips/tennis-ao-2027-serving-sunshine-1090555311?watch=true",
+    "sonyAo27LiveAnnouncement": "https://www.youtube.com/watch?v=qLqPJdxwMHo",
     "espnRenewal": "https://ausopen.com/articles/news/australian-open-and-espn-international-extend-partnership",
     "espnBrazil2026": "https://brazil.espnpressroom.com/press-releases/2026/01/espn-exibe-o-australian-open-2026-e-abre-mais-uma-temporada-historica-do-tenis/amp/",
     "disneyBrazilAccess": "https://help.disneyplus.com/pt-BR/article/disneyplus-live-sports",
     "stan": "https://www.stan.com.au/watch/sport/tennis/australian-open",
+    "aoOpeningWeekPublishedClocks": "https://ausopen.com/articles/news/ao-opening-week-alcaraz-rybakina-headline-blockbuster-charity-matches",
     "spainWBD": "https://press-spain.max.com/post/destacados-mensuales-hbo-max-deportes-enero-2027",
     "spainPackage": "https://help.hbomax.com/es-es/answer/detail/000002560",
     "germanyEurosport": "https://www.eurosport.de/tennis/nick-kyrgios-nach-dopingsperre-vor-ruckkehr-bei-turnier-in-australien-wildcard-fur-australian-open_sto23361819/story.shtml",
@@ -110,18 +112,19 @@
     },
     {
       "market": "IN",
-      "status": "country_partnership_exact_programme_open",
+      "status": "dated_edition_broadcast_announcement",
       "sources": [
         "india",
         "sonyRenewal",
         "sonySportsAccess",
-        "sonyPromo"
+        "sonyPromo",
+        "sonyAo27LiveAnnouncement"
       ],
       "directoryProviders": [
         "Sony Sports"
       ],
-      "rights": "Tennis Australia renewed the multi-language TV and digital partnership in December 2025. It names Sony Sports Network and Sony LIV across India and the subcontinent. The organizer announcement does not give an expiration or date-specific 2027 programme.",
-      "programme": [],
+      "rights": "Tennis Australia renewed the multi-language TV and digital partnership in December 2025. Sony's India announcement confirms live coverage of the 2027 Australian Open from January 17 on Sony Sports Network and Sony LIV. Rights expiry and exact qualifying distribution remain open.",
+      "programme": [{"title": "Australian Open 2027 main draw coverage", "from": "2027-01-17", "mode": "scheduled_live_edition", "clock": null}],
       "access": "Sony LIV advertises live sports subscriptions. Exact AO27 tier, DTH channel, device/geo eligibility and fixture listing are open.",
       "promoOnly": "Sony LIV dates its Serving Sunshine feature to AO27. This is promotional coverage, not a main-draw live programme.",
       "playbackVerified": false
@@ -167,7 +170,8 @@
       "status": "dated_programmes",
       "sources": [
         "stan",
-        "directory"
+        "directory",
+        "aoOpeningWeekPublishedClocks"
       ],
       "rights": "Stan's official local catalogue lists AO27 tournament programming, including dated main-draw day channels and separate AO Now studio programmes.",
       "programme": [
@@ -201,6 +205,89 @@
         }
       ],
       "access": "Paid Stan Sport add-on to a Stan base plan. Browser and Stan app are named. 4K on selected plans only. Older FAQ copy carries mismatched years, so the AO27 section is the source for exact programme dates.",
+      "openingWeekClockBasis": "Stan's published programme clocks for the January 16 mixed and lightning doubles cards match the official Melbourne schedule at 12:00 and 16:30. AEDT conversion is cross-checked but the Stan catalogue does not mark its own zone explicitly. These are programme clocks, with individual match starts, exact player access and Nine qualifying coverage open.",
+      "openingWeekProgrammes": [
+        {
+          "date": "2027-01-11",
+          "kind": "qualifying day block",
+          "day": 1,
+          "mode": "scheduled_live",
+          "entryId": "8661254",
+          "rawCardClock": "10:00",
+          "displayLocal": "2027-01-11T10:00:00+11:00",
+          "inferredProgrammeUtc": "2027-01-10T23:00:00Z"
+        },
+        {
+          "date": "2027-01-11",
+          "kind": "AO Now studio",
+          "day": 1,
+          "mode": "scheduled_studio",
+          "entryId": "8682585",
+          "rawCardClock": "12:00",
+          "displayLocal": "2027-01-11T12:00:00+11:00",
+          "inferredProgrammeUtc": "2027-01-11T01:00:00Z"
+        },
+        {
+          "date": "2027-01-12",
+          "kind": "qualifying day block",
+          "day": 2,
+          "mode": "scheduled_live",
+          "entryId": "8661260",
+          "rawCardClock": "10:00",
+          "displayLocal": "2027-01-12T10:00:00+11:00",
+          "inferredProgrammeUtc": "2027-01-11T23:00:00Z"
+        },
+        {
+          "date": "2027-01-12",
+          "kind": "AO Now studio",
+          "day": 2,
+          "mode": "scheduled_studio",
+          "entryId": "8682590",
+          "rawCardClock": "12:00",
+          "displayLocal": "2027-01-12T12:00:00+11:00",
+          "inferredProgrammeUtc": "2027-01-12T01:00:00Z"
+        },
+        {
+          "date": "2027-01-13",
+          "kind": "qualifying day block",
+          "day": 3,
+          "mode": "scheduled_live",
+          "entryId": "8661259",
+          "rawCardClock": "10:00",
+          "displayLocal": "2027-01-13T10:00:00+11:00",
+          "inferredProgrammeUtc": "2027-01-12T23:00:00Z"
+        },
+        {
+          "date": "2027-01-13",
+          "kind": "AO Now studio",
+          "day": 3,
+          "mode": "scheduled_studio",
+          "entryId": "8682592",
+          "rawCardClock": "12:00",
+          "displayLocal": "2027-01-13T12:00:00+11:00",
+          "inferredProgrammeUtc": "2027-01-13T01:00:00Z"
+        },
+        {
+          "date": "2027-01-14",
+          "kind": "qualifying day block",
+          "day": 4,
+          "mode": "scheduled_live",
+          "entryId": "8661265",
+          "rawCardClock": "11:00",
+          "displayLocal": "2027-01-14T11:00:00+11:00",
+          "inferredProgrammeUtc": "2027-01-14T00:00:00Z"
+        },
+        {
+          "date": "2027-01-14",
+          "kind": "AO Now studio",
+          "day": 4,
+          "mode": "scheduled_studio",
+          "entryId": "8682586",
+          "rawCardClock": "12:00",
+          "displayLocal": "2027-01-14T12:00:00+11:00",
+          "inferredProgrammeUtc": "2027-01-14T01:00:00Z"
+        }
+      ],
       "playbackVerified": false
     },
     {

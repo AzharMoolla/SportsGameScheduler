@@ -1097,8 +1097,17 @@ test('Australian Open keeps main-draw dates, doors, rights and programme claims 
     assert.equal(row.playbackVerified, false)
     assert.ok(row.sources.every(source => bundle.sources[source]))
   }
-  for (const code of ['NG', 'ZA', 'IN', 'BR', 'US', 'CA', 'NZ', 'GB', 'IE', 'CN']) assert.equal(markets.get(code).programme.length, 0)
+  for (const code of ['NG', 'ZA', 'BR', 'US', 'CA', 'NZ', 'GB', 'IE', 'CN']) assert.equal(markets.get(code).programme.length, 0)
   for (const code of ['JP', 'AU', 'ES', 'DE']) assert.ok(markets.get(code).programme.length)
+  const india = markets.get('IN').programme
+  assert.equal(india.length, 1)
+  assert.equal(india[0].mode, 'scheduled_live_edition')
+  assert.equal(india[0].clock, null)
+  const australianOpeningWeek = markets.get('AU').openingWeekProgrammes
+  assert.equal(australianOpeningWeek.filter(row => row.mode === 'scheduled_live').length, 4)
+  assert.equal(australianOpeningWeek.filter(row => row.mode === 'scheduled_studio').length, 4)
+  assert.equal(new Set(australianOpeningWeek.map(row => row.entryId)).size, australianOpeningWeek.length)
+  for (const row of australianOpeningWeek) assert.equal(Date.parse(row.displayLocal), Date.parse(row.inferredProgrammeUtc))
   const japan = markets.get('JP').programme
   assert.equal(japan.length, 7)
   assert.equal(Date.parse(japan[0].local), Date.parse(japan[0].utc))

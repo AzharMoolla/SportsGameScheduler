@@ -37,3 +37,5 @@ Deduplicate on FIE edition 86, event 243, and the individual gold-medal stage. K
 ## January edition evidence
 
 The [Fujairah junior and cadet foil schedule](atlas-fie-junior-january-2027-bundle.json) keeps competition and age classes distinct. Exact video programmes remain open. The adult French championship image remains a documented historical reference to the weapon.
+
+The senior women’s World Cup in Singapore runs January 15–17 at Singapore EXPO Hall 3. The organizer gives 09:00 SGT session starts for the individual pools and preliminary rounds, the individual final tableau and the team event. FIE routes viewers to FencingTV. An exact programme and market access remain open. [Edition receipt](atlas-fie-singapore-womens-foil-2027-bundle.json)

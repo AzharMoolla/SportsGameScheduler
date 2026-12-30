@@ -55,3 +55,5 @@ Key the FIS season, sector, codex and event ID. Keep provider-by-run records. Re
 ## Release evidence follow-up
 
 The January 23, 2027 Kitzbühel downhill starts at 11:30 CET. J SPORTS lists that race for Japan at 19:15 JST programme time. ORF lists the Austrian stop. The two services have separate coverage scope, and playback remains open. [Host calendar](https://hahnenkamm.com/rennen-2027/sportprogramm-2027/) · [J SPORTS Japan programme](https://www.jsports.co.jp/program_guide/06/01/113974_1314860/) · [ORF schedule](https://tv.orf.at/stories/ski_weltcup114.html)
+
+ARD Media lists a provisional Germany linear window from 11:20 to 13:00 CET on January 23, subject to rights acquisition. That window and Japan’s exact J SPORTS listing are distinct reports for FIS downhill codex 0040. German live streaming and replay remain open. [ARD broadcast plan](https://www.ard-media.de/fileadmin/user_upload/tv/Downloads/Sport_Live_Angebote/2026/ARD_MEDIA_Werbeangebot_Wintersport_2026-27_NEU.pdf#page=38) · [FIS edition 62947](https://www.fis-ski.com/DB/general/event-details.html?eventid=62947&seasoncode=2027&sectorcode=AL)
