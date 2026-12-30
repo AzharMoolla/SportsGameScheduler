@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Join on 2026 Nationals, main draw, men's doubles, final date and pairings. The same pairs played the Short Hills final, so edition and event identifiers matter. Recheck official channel metadata before adding any country watch link.
+
+## Upcoming calendar review
+
+The January APTA Tour stops are Fairfield, Ridgewood, Boston and Indy. Fairfield’s women’s and men’s main tour draws have IDs 2425 and 2427. Its January 8 host social is separate from January 9–10 competition. [Edition evidence](atlas-racket-codes-january-2027-bundle.json).

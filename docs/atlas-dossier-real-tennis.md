@@ -44,3 +44,7 @@ as separately scoped records. Check upcoming dates on T&RA and IRTPA, and
 refresh the results and video links around each final. A supported public
 results API remains unverified. [IRTPA draw 499](https://irtpa.com/tournament-draw/?id=499),
 [T&RA combined Open fixtures](https://www.tennisandrackets.com/real-tennis/tournaments-fixtures/british-open-singles-and-doubles-championships-2026).
+
+## Upcoming calendar review
+
+Sydney hosts the Real Tennis Australian Open, January 5–14. The organizer lists 24 explicit starts and one following match. The singles final is at 16:00 AEDT on January 13 and the doubles final is at 15:00 AEDT on January 14. [Edition evidence](atlas-racket-codes-january-2027-bundle.json).

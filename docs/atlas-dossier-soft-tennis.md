@@ -51,3 +51,7 @@ record.
   editorial reports and highlights at their own asset scope.
 - Refresh the technical rules at new federation releases and the
   credited tournament photo metadata at reuse.
+
+## Upcoming calendar review
+
+Tokyo Indoor publishes 30 court-order slots and the 09:00 JST door time. Aichi publishes a 10:00 JST first competition block. The Osaka invitation provides the date. Match-specific streaming remains open. [Edition evidence](atlas-racket-codes-january-2027-bundle.json).

@@ -33,3 +33,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Key by ITF edition, Senior Pro draw, tie stage and rubber. Add a country watch link only when the broadcaster or player provides match-level scope and current access. Audit any reused Spain–Brazil links against the edition.
+
+## Upcoming calendar review
+
+The ITF BT200 in Xangri-Lá lists January 14 qualifying and a January 15–17 main draw. The individual circuit event has a separate ID from the national-team World Cup. [Edition evidence](atlas-racket-codes-january-2027-bundle.json).

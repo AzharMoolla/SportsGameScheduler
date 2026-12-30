@@ -45,3 +45,7 @@ Match key `mens-singles:pst2:final`. All 40 country codes follow the
   footage and current entitlement as distinct evidence records.
 - Retain the licensed file metadata and credit with the sport identity.
   Recheck it before use and keep participation out of audience rankings.
+
+## Upcoming calendar review
+
+IPSTA Oceania lists five clay courts in Hawthorn, with January 21–24 as an event window. The event lists PST5. The older rules table only establishes bounce allowances for PST1–PST4. [Edition evidence](atlas-racket-codes-january-2027-bundle.json).
