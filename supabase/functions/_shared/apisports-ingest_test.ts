@@ -11,12 +11,15 @@ const cases = [
   {name:'an unknown status cannot move a known fixture', checked:'2026-12-12T22:00:00Z', status:'scheduled', short:'TBD', official:false, changes:false, outOfWindow:true},
   {name:'a revised start in the same day follows the matching native fixture', checked:'2026-12-12T22:00:00Z', status:'scheduled', short:'NS', official:false, changes:false, changedStart:true, retimed:true},
   {name:'a league created during refresh is reused on the next date', checked:'2026-12-12T22:00:00Z', status:'scheduled', short:'NS', official:false, changes:false, newLeague:true},
+  {name:'an unlinked source still scans the window and reuses the matching canonical fixture', checked:'2026-12-12T22:00:00Z', status:'scheduled', short:'NS', official:false, changes:false, unlinked:true},
 ]
 
 for (const sample of cases) Deno.test(sample.name,async()=>{
   const writes:Array<{table:string;operation:string;payload:Record<string,unknown>}>=[]
   const calls:Array<{name:string;args:Record<string,unknown>}>=[]
   const projection:string[]=[]
+  const candidateIds:Array<string[]>=[]
+  const candidateLimits:number[]=[]
   const tables:string[]=[]
   const raw={id:1,timestamp:1797163200,status:{short:sample.short},league:{id:12,name:'NBA'},teams:{home:{id:1,name:'Home'},away:{id:2,name:'Away'}},
     scores:sample.short==='NS'?{home:null,away:null}:{home:2,away:1}}
@@ -38,11 +41,16 @@ for (const sample of cases) Deno.test(sample.name,async()=>{
     let operation='select'
     const builder={
       select:(fields:string)=>{if(table==='events')projection.push(fields);return builder},
-      eq:()=>builder,is:()=>builder,in:()=>builder,gte:()=>builder,lte:()=>builder,limit:()=>builder,or:()=>builder,
+      eq:()=>builder,is:()=>builder,gte:()=>builder,lte:()=>builder,or:()=>builder,
+      in:(field:string,ids:string[])=>{
+        if(table==='events' && operation==='select' && field==='id') candidateIds.push(ids)
+        return builder
+      },
+      limit:(size:number)=>{if(table==='events'&&operation==='select')candidateLimits.push(size);return builder},
       single:()=>Promise.resolve({data:{id:table==='leagues'?'league':'sport'},error:null}),
       upsert:(payload:Record<string,unknown>)=>{operation='upsert';writes.push({table,operation,payload});return builder},
       update:(payload:Record<string,unknown>)=>{operation='update';writes.push({table,operation,payload});return builder},
-      then:(resolve:(value:unknown)=>unknown)=>Promise.resolve({error:null,data:table==='leagues'&&!sample.newLeague?[{id:'league',name:'NBA',provider_key:'apisports',provider_league_id:'basketball:12'}]:table==='events'&&operation==='select'&&!sample.outOfWindow?[old]:table==='event_external_ids'&&operation==='select'?[{event_id:'existing',external_id:'basketball:1'}]:[]}).then(resolve),
+      then:(resolve:(value:unknown)=>unknown)=>Promise.resolve({error:null,data:table==='leagues'&&!sample.newLeague?[{id:'league',name:'NBA',provider_key:'apisports',provider_league_id:'basketball:12'}]:table==='events'&&operation==='select'&&!sample.outOfWindow?[old]:table==='event_external_ids'&&operation==='select'&&!sample.unlinked?[{event_id:'existing',external_id:'basketball:1'}]:[]}).then(resolve),
     }
     return builder
   }} as unknown as Parameters<typeof ingestApiSportsGames>[0]
@@ -52,6 +60,10 @@ for (const sample of cases) Deno.test(sample.name,async()=>{
   const freshness=writes.find(w=>w.table==='events'&&w.operation==='update')
   if(!sample.outOfWindow && freshness?.payload.last_checked_at!==observation) throw new Error('In-window checks must use the actual observation time')
   if(projection.length!==1 || projection[0].includes('*') || !projection[0].includes('result:metadata->result')) throw new Error('Candidate read returned extra metadata')
+  if(sample.unlinked ? candidateIds.length!==0 || candidateLimits[0]!==1000
+    : candidateIds.length!==1 || candidateIds[0].join(',')!=='existing' || candidateLimits.length!==0) {
+    throw new Error('Known fixtures must use canonical IDs and unlinked fixtures must keep the candidate window')
+  }
   if(writes.some(w=>w.table==='events'&&w.operation==='upsert')) throw new Error('An existing event was sent as a full row')
   if(writes.some(w=>w.table==='competitors')) throw new Error('A team was sent as a full row')
   const participantCalls = calls.filter(call => call.name === 'apply_apisports_fixture_participants')
