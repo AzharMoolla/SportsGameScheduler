@@ -539,3 +539,15 @@ and shows the league cancellation. Both queue records are resolved and have
 official source links. The local SQL check rejected a matching event on the
 same venue day and rerunning the migration did not duplicate either update.
 [Merged correction](https://github.com/AzharMoolla/SportsGameScheduler/pull/97) · [LBPRC result](https://ligapr.com/noticias/diaz-sella-el-triunfo-de-carolina) · [LNH round programme](https://www.lnh.fr/medias/shares/cp-lnh-les-enjeux-de-la-10e-journee-daikin-starligue-et-proligue_6ab4fe303d510ace.pdf#page=2)
+
+The 09:57 UTC expiring-fixture check recorded success with zero eligible
+fixtures. It made no worker request. The 09:56 sample found 642 public events
+starting within 48 hours, all checked in the preceding 48 hours.
+
+The December 30 World Athletics source check joined the official indoor
+calendar's 81 competition IDs to 81 distinct existing production events.
+Seventy-nine are date-only. The two verified meeting starts remain Luxembourg
+and Karlsruhe. Liévin already has the corrected February 10 date. The official
+calendar target last succeeded at 05:31 UTC with zero failures and has its
+next check scheduled for December 31 around 05:31 UTC. No additional
+production fixture rows were needed. [Indoor Tour receipt](atlas-world-athletics-indoor-2027-bundle.json)
