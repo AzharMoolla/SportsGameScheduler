@@ -36,6 +36,10 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 | CA | The Canadian Sportsnet schedule identifies its own selected games as 2, 4 and 6. The Game 5 Canadian live provider and current replay stay open in this dossier. [Canadian finals schedule](https://www.sportsnet.ca/nba/article/schedule-announced-for-2026-nba-finals/) |
 | AE AT BE CH CN DK EG FI GH IN KE LU MA NG NL NO PL QA RU SA SE ZA | Locally applicable live or archived full-game destinations remain open for these markets. [NBA exact official Game 5 highlights](https://www.youtube.com/watch?v=mQPbdoRZYY8) are a separate clip listing. |
 
+## Bosnia and Kosovo club competitions
+
+The [Bosnia round receipt](docs/atlas-bosnia-liga14-round12-2026-bundle.json) pairs seven fixtures with federation videos. Široki–Živinice has a dated programme with 249 public player territory entries. In the [Kosovo season receipt](docs/atlas-kosovo-superliga-2026-27-bundle.json), the federation assigns women's regular-season games to its YouTube channel and men's games to national services. Official and live-statistics IDs link to the same game. Two guest replay probes did not expose country metadata.
+
 ## Maintenance
 
 Join by NBA season, Finals round, series, game 5 and official game ID 0042500405. Amazon also lists Chile, Colombia and Greece outside the 40-market panel. Keep these extra entries separately scoped. Regular-season coverage and conditional games 6 and 7 do not establish actual finals telecasts.
