@@ -181,13 +181,78 @@
     {
       "service": "SQUASHTV",
       "type": "live streaming",
-      "status": "announced_for_current_edition",
+      "status": "seven dated provider programmes",
       "eventFirstDate": "2027-01-10",
       "eventLastDate": "2027-01-15",
-      "url": "https://squash.tv/",
+      "url": "https://www.squash.tv/tournament/rich-pakistan-open-2027/",
       "source": "https://www.psasquashtour.com/news/orfi-zakaria-named-as-top-seeds-as-pakistan-open-returns-to-psa-calendar/",
       "markets": null,
-      "scope": "PSA directly announces live viewing for this edition. No country list, event asset, time grid, access test or round-specific claim."
+      "scope": "PSA names SQUASHTV for this edition. The provider lists seven starts across six days, including two parallel opening courts. The listings do not establish territorial access, playback or individual court assignments.",
+      "programmes": [
+        {
+          "programmeId": "107608",
+          "title": "Round 1, Glass Court",
+          "access": "premium",
+          "local": "2027-01-10T12:00:00+05:00",
+          "utc": "2027-01-10T07:00:00Z",
+          "timeZone": "Asia/Karachi",
+          "source": "https://www.squash.tv/event/round-1-glass-court-26/"
+        },
+        {
+          "programmeId": "107607",
+          "title": "Round 1, Court 3",
+          "access": "free with registration",
+          "local": "2027-01-10T12:00:00+05:00",
+          "utc": "2027-01-10T07:00:00Z",
+          "timeZone": "Asia/Karachi",
+          "source": "https://www.squash.tv/event/round-1-court-3-17/"
+        },
+        {
+          "programmeId": "107606",
+          "title": "Round 2, day one",
+          "access": "premium",
+          "local": "2027-01-11T12:00:00+05:00",
+          "utc": "2027-01-11T07:00:00Z",
+          "timeZone": "Asia/Karachi",
+          "source": "https://www.squash.tv/event/round-2-day-1-23/"
+        },
+        {
+          "programmeId": "107605",
+          "title": "Round 2, day two",
+          "access": "premium",
+          "local": "2027-01-12T12:00:00+05:00",
+          "utc": "2027-01-12T07:00:00Z",
+          "timeZone": "Asia/Karachi",
+          "source": "https://www.squash.tv/event/round-2-day-2-21/"
+        },
+        {
+          "programmeId": "107604",
+          "title": "Quarter-finals",
+          "access": "premium",
+          "local": "2027-01-13T12:00:00+05:00",
+          "utc": "2027-01-13T07:00:00Z",
+          "timeZone": "Asia/Karachi",
+          "source": "https://www.squash.tv/event/quarter-finals-81/"
+        },
+        {
+          "programmeId": "107603",
+          "title": "Semi-finals",
+          "access": "premium",
+          "local": "2027-01-14T14:00:00+05:00",
+          "utc": "2027-01-14T09:00:00Z",
+          "timeZone": "Asia/Karachi",
+          "source": "https://www.squash.tv/event/semi-finals-113/"
+        },
+        {
+          "programmeId": "107602",
+          "title": "Finals",
+          "access": "premium",
+          "local": "2027-01-15T15:00:00+05:00",
+          "utc": "2027-01-15T10:00:00Z",
+          "timeZone": "Asia/Karachi",
+          "source": "https://www.squash.tv/event/finals-93/"
+        }
+      ]
     },
     {
       "service": "myco",
@@ -235,11 +300,12 @@
     },
     {
       "item": "Court complex and court split",
-      "reason": "PSA names DA Creek Club. The older edition named Asif Nawaz Squash Complex. Current draw contains parallel match slots but no verified court mapping or current-edition subvenue naming."
+      "reason": "PSA names DA Creek Club. SQUASHTV separates the Glass Court and Court 3 on opening day. Individual match assignments still need a current draw with court mapping."
     }
   ],
-  "constraints": "Public text only. No media loaded, playback tested, tracked edits or DB changes.",
+  "constraints": "Public text and listing metadata only. Playback and country entitlement are unverified. No media or database writes.",
   "researchOnly": true,
   "canonicalImportEligible": false,
-  "productPublishEligible": false
+  "productPublishEligible": false,
+  "programmesCheckedOn": "2026-12-30"
 }

@@ -37,6 +37,14 @@ test('Women’s Premier League viewing retains channel names and market clocks',
   assert.equal(nepal.length, 1)
   assert.equal(nepal[0].local, '2027-01-14T19:45:00+05:45')
   assert.equal(Date.parse(nepal[0].local), Date.parse(nepal[0].utc))
+  assert.equal(bundle.fixtures.length, 22)
+  assert.equal(new Set(bundle.fixtures.map(fixture => fixture.id)).size, 22)
+  assert.ok(bundle.fixtures.every(fixture => Date.parse(fixture.startLocal) === Date.parse(fixture.startUtc)))
+  const willow = listings.filter(listing => listing.provider === 'Willow by Cricbuzz on TrillerTV')
+  assert.equal(willow.length, 8)
+  assert.equal(new Set(willow.map(listing => listing.programmeId)).size, 4)
+  assert.deepEqual([...new Set(willow.map(listing => listing.market))].sort(), ['CA', 'US'])
+  assert.ok(willow.every(listing => Date.parse(listing.local) === Date.parse(listing.utc)))
 })
 
 test('edition index retains one ordered, keyed receipt and rejects repeated editions', () => {
