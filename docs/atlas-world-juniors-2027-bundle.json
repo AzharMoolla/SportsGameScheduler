@@ -924,7 +924,7 @@
     "checkedApproxUtc": "2026-12-28T13:00Z"
   },
   "playoffViewingEvidence": {
-    "observedOn": "2026-12-29",
+    "observedOn": "2026-12-30",
     "productionEligible": false,
     "playbackVerified": false,
     "competitionSchedule": "schedule",
@@ -944,6 +944,18 @@
       "fiWbdScheduleScope": "https://press.warnerbrosdiscovery.fi/post/nuorten-mm-kisat-kruunaavat-tv5-n-ja-hbo-maxin-joulu-tammikuun-j",
       "deMagentaClock": "https://www.presseportal.de/pm/147981/6415020",
       "caRdsEditionContext": "https://www.bellmedia.ca/advertising-sales/opportunities/iihf-world-junior-championship/",
+      "caRdsHostConfirmation": "https://www.hockeycanada.ca/fr-ca/news/roster-set-for-world-juniors-2027-wjc",
+      "caRdsProgrammeIndex": "https://mapletvguide.com/fr/emission/championnat-mondial-de-hockey-junior-de-l-iihf-2027/",
+      "caRdsQfLiveGuide": "https://mapletvguide.com/fr/chaine/rds-reseau-des-sports/saturday/",
+      "caRdsSfLiveGuide": "https://mapletvguide.com/fr/chaine/rds-reseau-des-sports/monday/",
+      "caRdsMedalLiveGuide": "https://mapletvguide.com/fr/chaine/rds-reseau-des-sports/tuesday/",
+      "caRdsQfDateGuide": "https://www.tvpassport.com/tv-listings/stations/rds-reseau-des-sports-hd/5582/2027-01-02",
+      "caRdsSfDateGuide": "https://www.tvpassport.com/tv-listings/stations/rds-reseau-des-sports-hd/5582/2027-01-04",
+      "caRdsMedalDateGuide": "https://www.tvpassport.com/tv-listings/stations/rds-reseau-des-sports-hd/5582/2027-01-05",
+      "caRdsInfoQfDateGuide": "https://www.tvpassport.com/tv-listings/stations/rds-info-hd/10849/2027-01-02",
+      "usDirectvNhlNetwork": "https://www.directv.com/guide/channels/NHL-Network-HD-ch215-028e8e6c-3ecd-4248-a436-1f3284a3f955",
+      "usDirectvChannelPackages": "https://www.directv.com/sports/nhl-hockey/",
+      "usDirectvSportsPack": "https://www.directv.com/support/article/000077270",
       "caTsnWatch": "https://www.tsn.ca/live/schedule",
       "czechGuide02": "https://www.ceskatelevize.cz/tv-program/02.01.2027/",
       "czechGuide04": "https://www.ceskatelevize.cz/tv-program/04.01.2027/",
@@ -953,8 +965,8 @@
     "territoryNotes": {
       "FI": "The rights holder assigns Finland games, semifinals and medal games to TV5 and names Max for the full edition. Exact TV5 linear windows are recorded separately. A Finland quarterfinal slot join remains provisional pending the confirmed bracket.",
       "DE": "Germany-only paid SportEurope listings are distinct from Telekom’s separate free MagentaSport routes. Unlabelled display clocks are retained without assigning a local time to the cards.",
-      "CA": "TSN national broadcast schedule supplies nine dated game windows. The three published 20:00 ET programmes start 30 minutes before puck time. Do not reuse those TSN clocks for RDS. RDS retains edition rights evidence with exact feed timing open.",
-      "US": "NHL Network publishes eight live playoff windows. DIRECTV's public NHL Network carrier catalogue corroborates the same eight clocks and supplies native IDs. The January 2 relegation game does not appear in NHL Network's published live list. Local subscription and playback remain open.",
+      "CA": "TSN national broadcast schedule supplies nine dated game windows. Three TSN evening programmes start 30 minutes before puck time. Two public Canadian guides list eight French RDS playoff windows, including the three corresponding evening windows at puck time. The guide joins use the unique puck clocks. The RDS relegation window and full-game playback remain open.",
+      "US": "NHL Network publishes eight live playoff windows. DIRECTV's public NHL Network carrier catalogue corroborates the same eight clocks and supplies native IDs. DIRECTV identifies channel 215 and published package options. The January 2 relegation game does not appear in NHL Network's published live list. Subscriber playback remains open.",
       "GB": "IIHF.tv edition policy lists no UK blackout. No separately verified local programme link, playback or package.",
       "NG": "IIHF.tv edition policy lists no Nigerian blackout. No separately verified local programme link, playback or package.",
       "CZ": "ČT sport Plus lists four quarterfinals, both semifinals and bronze. ČT sport lists the gold final live and a morning game-only recording. Game numbers use the stage and their unique matching clock; teams remain TBD."
@@ -1429,6 +1441,132 @@
       }
     ],
     "platformFollowup": {
+      "canadaFrench": {
+        "provider": "RDS",
+        "spokenLanguage": "fr",
+        "territory": [
+          "CA"
+        ],
+        "timeZone": "America/Toronto",
+        "rightsSource": "caRdsHostConfirmation",
+        "programmeIndexSource": "caRdsProgrammeIndex",
+        "mode": "listed_live_linear",
+        "joinStatus": "provisional_by_unique_start_clock",
+        "scope": "Generic tournament entries matched by unique puck time and venue where listed. The RDS Info simulcast is one additional feed for QF3. The 16:00 ET QF2 guide segment belongs to the same game. Weekday guide links roll forward. TV Passport URLs preserve the dates.",
+        "nextCheck": "After the bracket is published, recheck named RDS entries and the January 2 relegation listing. Subscriber playback and event-specific player URLs remain open.",
+        "playbackVerified": false,
+        "programmes": [
+          {
+            "gameNumber": 22,
+            "networks": [
+              "RDS"
+            ],
+            "source": "caRdsQfLiveGuide",
+            "corroboratingSource": "caRdsQfDateGuide",
+            "programmeLocal": "2027-01-02T13:00:00-05:00",
+            "programmeUtc": "2027-01-02T18:00:00Z",
+            "programmeId": null
+          },
+          {
+            "gameNumber": 23,
+            "networks": [
+              "RDS"
+            ],
+            "source": "caRdsQfLiveGuide",
+            "corroboratingSource": "caRdsQfDateGuide",
+            "programmeLocal": "2027-01-02T15:30:00-05:00",
+            "programmeUtc": "2027-01-02T20:30:00Z",
+            "programmeId": null
+          },
+          {
+            "gameNumber": 24,
+            "networks": [
+              "RDS",
+              "RDS Info"
+            ],
+            "source": "caRdsQfLiveGuide",
+            "corroboratingSource": "caRdsQfDateGuide",
+            "programmeLocal": "2027-01-02T18:00:00-05:00",
+            "programmeUtc": "2027-01-02T23:00:00Z",
+            "programmeId": null,
+            "alternateNetworkSource": "caRdsInfoQfDateGuide"
+          },
+          {
+            "gameNumber": 25,
+            "networks": [
+              "RDS"
+            ],
+            "source": "caRdsQfLiveGuide",
+            "corroboratingSource": "caRdsQfDateGuide",
+            "programmeLocal": "2027-01-02T20:30:00-05:00",
+            "programmeUtc": "2027-01-03T01:30:00Z",
+            "programmeId": null
+          },
+          {
+            "gameNumber": 26,
+            "networks": [
+              "RDS"
+            ],
+            "source": "caRdsSfLiveGuide",
+            "corroboratingSource": "caRdsSfDateGuide",
+            "programmeLocal": "2027-01-04T16:30:00-05:00",
+            "programmeUtc": "2027-01-04T21:30:00Z",
+            "programmeId": null
+          },
+          {
+            "gameNumber": 27,
+            "networks": [
+              "RDS"
+            ],
+            "source": "caRdsSfLiveGuide",
+            "corroboratingSource": "caRdsSfDateGuide",
+            "programmeLocal": "2027-01-04T20:30:00-05:00",
+            "programmeUtc": "2027-01-05T01:30:00Z",
+            "programmeId": null
+          },
+          {
+            "gameNumber": 28,
+            "networks": [
+              "RDS"
+            ],
+            "source": "caRdsMedalLiveGuide",
+            "corroboratingSource": "caRdsMedalDateGuide",
+            "programmeLocal": "2027-01-05T16:30:00-05:00",
+            "programmeUtc": "2027-01-05T21:30:00Z",
+            "programmeId": null
+          },
+          {
+            "gameNumber": 29,
+            "networks": [
+              "RDS"
+            ],
+            "source": "caRdsMedalLiveGuide",
+            "corroboratingSource": "caRdsMedalDateGuide",
+            "programmeLocal": "2027-01-05T20:30:00-05:00",
+            "programmeUtc": "2027-01-06T01:30:00Z",
+            "programmeId": null
+          }
+        ]
+      },
+      "unitedStatesCarrier": {
+        "provider": "DIRECTV",
+        "territory": [
+          "US"
+        ],
+        "network": "NHL Network",
+        "channelNumber": "215",
+        "catalogueSource": "usDirectvNhlNetwork",
+        "packagesSource": "usDirectvChannelPackages",
+        "addOnSource": "usDirectvSportsPack",
+        "includedOptions": [
+          "MySports Genre Pack",
+          "Ultimate Signature",
+          "Premier Signature"
+        ],
+        "addOn": "Sports Pack",
+        "scope": "Published channel availability with a compatible US plan. Sports Pack is available on satellite and streaming Signature packages. Local subscriber entitlement and full-game playback remain open.",
+        "playbackVerified": false
+      },
       "guestCatalogueReview": {
         "editionCatalogue": "https://iihf.tv/pages/u9VLw1ZDxh",
         "territoryTerms": "https://iihftv.helpscoutdocs.com/article/179-territory-terms",
