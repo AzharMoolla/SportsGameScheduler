@@ -370,6 +370,10 @@ The Rugby Football League's 2022 annual report supplies two UK comparisons acros
 
 On July 19, 2026 the men’s FIFA World Cup final averaged 1,037,000 RTÉ TV viewers in Ireland and peaked at 1,160,000. The All-Ireland senior hurling final averaged 778,000 and peaked at 862,000. RTÉ’s reported streaming figures were approximately 1.4 million and 350,000, respectively. Keep average, peak and stream views in three separate two-event cohorts. The stream counts do not provide unique viewers or enable addition to the television figures. The day supports a domestic editorial comparison, with no inference about weekly league audiences or global following. [Irish Examiner reporting RTÉ figures](https://www.irishexaminer.com/sport/business-of-sport/arid-41883508.html)
 
+### Serbian women’s basketball box-score attendance
+
+On December 23 the federation recorded 250 spectators for Ras–Kraljevo and 100 for Vojvodina 021–Duga. This is a two-match venue attendance cohort for Round 12. It cannot establish a league audience, a television figure, or a popularity floor. Each federation fixture links its own historical video separately from the attendance field. [Ras–Kraljevo](https://rkscs.rs/utakmica/1zls/70), [Vojvodina 021–Duga](https://rkscs.rs/utakmica/1zls/67)
+
 ### Additional audience sources awaiting reuse clearance
 
 South Korea's government-commissioned KCC-2025-39 report has a dedicated comparison of self-reported viewing frequency for designated events, including the men's FIFA World Cup and World Baseball Classic. Its Paralympics question uses a separate table. The publisher marks the report KOGL Type 4, which limits commercial use and changes. Retain links for research and reopen only with explicit permission for the intended use or an equivalent open dataset. [Publisher notice](https://www.kmcc.go.kr/user.do?boardId=1022&boardSeq=68800&mode=view&page=A02160300) · [Viewing table, page 106](https://www.kmcc.go.kr/download.do?fileSeq=70190#page=123) · [Publisher rights policy](https://www.kmcc.go.kr/user.do?page=A06030000)
