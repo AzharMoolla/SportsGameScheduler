@@ -921,3 +921,12 @@ Boccia’s Montréal organizer session cards and Japan’s corrected preliminary
 | Four exact-name identity holds | 3m04s | 69 search phrases and additional direct checks | One sourced parent-context decision and three updated reopening conditions. |
 
 The outputs use different evidence units. A repeat telecast, a season announcement, an exact programme and a completed profile each count in their own ledger. The fast guide passes reused one publisher schedule across multiple dates. Keep the first pass to one competition, source family and missing evidence type. Escalate to another source family only when the first cannot establish the required precision. Token counts were not measured for this group. Use search phrases, direct requests and verified outputs as the observed measures.
+
+## December 30 broadcaster catalogue benchmark
+
+| Pass | Elapsed | Search terms | Direct requests | Exact findings |
+| --- | ---: | ---: | ---: | --- |
+| Zonhoven base country pass | 2m 28s | 20 | 26 | Four first-party HBO Max assets across Germany and Denmark, and two Danish TV 2 Play schedule rows. |
+| Zonhoven catalogue-ID reuse | 2m 16s | 22 | 44 | Six localized HBO Max programme cards across Britain, Italy and Poland, plus two Sky Ireland linear schedule rows with the Republic of Ireland channel assignment. |
+
+The second pass reused continental asset IDs in Italy and Poland. Great Britain had separate TNT asset identifiers and Ireland required joining the Sky region, channel and dated programme receipts. Count country and carrier evidence separately from fixture IDs. Neither pass measured token cost, subscription entitlement or in-country playback. [Stored edition evidence](atlas-cyclocross-besancon-zonhoven-2026-27-bundle.json)
