@@ -3,8 +3,9 @@ import AxeBuilder from '@axe-core/playwright'
 
 test('global search opens, finds date-only fixtures, navigates with keyboard and fits narrow screens', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('mp.onboarded', '1'))
+  let requests = 0
   await page.route('**/rest/v1/rpc/search_public_schedule', route => route.fulfill({ json: [
-    { event_id: '11111111-1111-4111-8111-111111111111', title: 'Toronto tournament', starts_at: '2027-01-07T00:00:00Z', starts_at_tbd: true, sport_key: 'tennis', league_name: 'Tour' },
+    { event_id: '11111111-1111-4111-8111-111111111111', title: ++requests === 1 ? 'Toronto tournament' : 'Toronto tournament updated', starts_at: '2027-01-07T00:00:00Z', starts_at_tbd: true, sport_key: 'tennis', league_name: 'Tour' },
   ] }))
   await page.setViewportSize({ width: 320, height: 800 })
   await page.goto('/')
@@ -27,7 +28,8 @@ test('global search opens, finds date-only fixtures, navigates with keyboard and
   await field.press('Escape')
   await expect(page.getByRole('button', { name: 'Search sports schedules', exact: true })).toBeFocused()
   await page.getByRole('button', { name: 'Search sports schedules', exact: true }).click()
-  await expect(result).toBeVisible()
+  await expect(field).toBeFocused()
+  await expect(page.getByRole('option', { name: /Toronto tournament updated/ })).toBeVisible()
   await field.press('Enter')
   await expect(page).toHaveURL(/\/events\/11111111-1111-4111-8111-111111111111/)
 })
