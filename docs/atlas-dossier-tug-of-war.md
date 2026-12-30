@@ -20,3 +20,5 @@ Historical organizer coverage is shared in the linked edition record.
 | Discovery and editorial | Strength sport and rowing fans share an interest in synchronized effort. A guide can show rope marks and pull progression and explain the mixed weight division. Caption with the full sport name. |
 
 See the [shared Chengdu 2025 evidence](atlas-world-games-chengdu-2025-bundle.json). Named broadcasters are recorded once for the edition. Match-level coverage, current replay and territory access remain unknown for these 40 markets: AE AR AT AU BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE IN IT JP KE KR LU MA MX NG NL NO NZ PL PT QA RU SA SE TR US ZA.
+
+The 154th Waipu Highland Games use a local eight-puller format. On-site access is confirmed for December 31, 2026. The adult competition clock remains open because the organizer lists two different starts. [Waipu edition evidence](atlas-waipu-highland-games-2026-bundle.json)

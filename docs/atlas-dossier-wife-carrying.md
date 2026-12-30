@@ -30,3 +30,5 @@ Each country appears once in the [initial markets plan](data/atlas-wiki-research
 ## Maintenance
 
 Store the hundredth-second timing value and the race class. Confirm the 2027 timetable and any media arrangements with the relevant edition page.
+
+The 154th Waipu Highland Games list a kilted wife carrying race at 14:15 NZDT on December 31, 2026. Treat it as a local competition with an independent format. The venue and entry route are confirmed and remote viewing is open. [Waipu edition evidence](atlas-waipu-highland-games-2026-bundle.json)
