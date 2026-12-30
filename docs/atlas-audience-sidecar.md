@@ -53,6 +53,14 @@ the long tail must include a verified eligible-event source before a test can
 measure whether those events would have been selected. The seven-day acceptance
 run remains open.
 
+The first three dates in the Toronto December 27–January 2 audit window now have confirmed public captures for both X and Bluesky. Each capture revision matches its GitHub publishing run. Replaying the selector files from those revisions produced the published seven-item lineup in order on both channels. The audience sidecar found zero rank-eligible measurements for the published items in the Canadian market. Continue the seven-day comparison through January 2. [December 27](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/52152700142) · [December 28](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/52408054377) · [December 29](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/52611074621)
+
+| Toronto date | Public candidates | Eligible | Items published per channel |
+| --- | ---: | ---: | ---: |
+| December 27 | 261 | 257 | 7 |
+| December 28 | 235 | 233 | 7 |
+| December 29 | 281 | 280 | 7 |
+
 ### Seven-day replay command
 
 Run `node scripts/atlas/roundup-week-audit.mjs CA 2026-12-27 <snapshot-files>`

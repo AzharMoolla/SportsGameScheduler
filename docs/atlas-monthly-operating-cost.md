@@ -42,6 +42,18 @@ Event markers can appear from a verified start and venue. A feed-backed live lab
 
 Human checkups scale with exceptions and rights changes. A planning example uses 500 sources with 2–5% requiring review per month at 10–20 minutes each, plus 100 market-rights packages on staggered quarterly checks at 10–20 minutes each. That is roughly **7–20 hours per month** for recurring review at this coverage level. At US$25 per hour that is about US$175–$500 per month in labor. At US$50 it is US$350–$1,000. The model excludes initial discovery, new dossiers, rights clearance and hands-on incident work. Replace the assumptions after measuring exception and rights-change volume.
 
+## Sensitivity for the wider Atlas
+
+Sports, league schedules and country rights records can reuse a single source. In December the draft inventory contained 998 sport profiles and 256 indexed research batches. Neither count determines the number of approved live endpoints. To budget larger coverage, the table scales the same endpoint mix and assumes 20 rights packages to review quarterly for every 100 endpoints.
+
+| Approved distinct endpoints | Illustrative monthly checks | Illustrative human review |
+| ---: | ---: | ---: |
+| 500 | 35,000–52,000 | 7–20 hours/month |
+| 1,000 | 71,000–103,000 | 14–39 hours/month |
+| 2,500 | 177,000–258,000 | 36–97 hours/month |
+
+Each source check is budgeted as one outgoing request, with additional allowance needed for pagination and retries. Each rights package is a shared contract or publication scope with country exceptions. A wide catalogue can use the same platform allowances when requests are spread through the month and unchanged responses leave no per-fixture write. The supplier bill then depends mainly on which commercial feeds are required, and the operational review cost depends on how many exceptions the system generates. A continuously refreshed globe that shows confirmed live state for many simultaneous events belongs in a separate feed scenario. Measure response sizes, changed records, exceptions and age of the oldest due check when increasing coverage.
+
 Before adding a paid tier or source, capture a baseline for egress, log ingestion and disk, then measure the next rollout against it. Evaluate the direct incremental supplier price for a new feed separately from its storage, requests and QA. Check the week after the January 6 cycle reset against current daily targets and the January 20 restriction notice.
 
 At the December 30 follow-up the provider-source table occupied about 75 MB including indexes, out of the dashboard’s roughly 250 MB database usage. It holds evidence used for later fixture recovery. Treat that as a reason to measure growth and replay needs before setting a payload retention period. It provides no basis to subtract 75 MB from the current bill or to estimate a month of transfer savings.
