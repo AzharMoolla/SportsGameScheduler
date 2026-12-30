@@ -40,3 +40,5 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Join on F50 event, host dates and competition phase. Keep season-trophy race and local Grand Prix final separate. Refresh named regional and local provider evidence when the next event date or replay offer changes.
+
+The January skiff pass covers three separate championships in Mosman, Yeppoon and Auckland. Readers can learn how single-handed O’pen Skiff fleets, multihanded skiffs and conditional wind-driven starts differ. Each guide can point to the relevant noticeboard and its local viewing evidence. [Australian and New Zealand skiff editions](atlas-australasia-skiff-championships-2027-bundle.json)
