@@ -1,6 +1,6 @@
 # Broomball research dossier
 
-Reviewed 27 December 2026. Accepted candidate `WIKI-52e0986f502d9a9f`, archive subject `SP-0043`,
+Reviewed 30 December 2026. Accepted candidate `WIKI-52e0986f502d9a9f`, archive subject `SP-0043`,
 Frozen occurrences `WIKI-OCC-0855` and `WIKI-OCC-2246`. First review [WIKI-I036](data/atlas-wiki-i036-first-review.json), pack `WIKI-D171`.
 Sample: men’s final of the 2026 Canadian Senior Broomball Nationals, Alma, Quebec.
 
@@ -16,7 +16,7 @@ Sample: men’s final of the 2026 Canadian Senior Broomball Nationals, Alma, Que
 | Venue | Centre sportif Mario-Tremblay tournament site, Alma, Quebec. The federation’s published competition records distinguish Grande Glace and Petite Glace. Confirm the final’s rink sheet before tying it to a video segment. [Official venue examples](https://broomball.msa4.rampinteractive.com/team/13344/2470/21469/357262/games) |
 | Honours and results | Les Boys defeated defending champion Ottawa Nationals 1–0 for its first national championship. [Broomball Canada report](https://broomball.msa4.rampinteractive.com/article/111928) |
 | Athletes and teams | Les Boys and Ottawa Nationals are verified finalists. The title match scorer and minute remain open in the linked federation summary. [Broomball Canada report](https://broomball.msa4.rampinteractive.com/article/111928) |
-| Viewing and audience | Broomball Canada publishes a Saturday Rink 1 stream archive. Match timestamp and rink confirmation remain open. The organizer reports nearly 1,000 athletes and coaching staff across the four divisions, a participation measure. [Saturday archive](https://www.youtube.com/watch?v=KX5D-vbgOVs) · [Participation report](https://broomball.msa4.rampinteractive.com/article/111928) |
+| Viewing and audience | Broomball Canada publishes a Saturday Rink 1 stream archive. Its title-day video had 7,136 indexed views on December 30, 2026. This is cumulative programme viewing across multiple games. The men's final timecode remains open. The organizer reports nearly 1,000 athletes and coaching staff across four divisions, a participation measure. [Saturday archive](https://www.youtube.com/watch?v=KX5D-vbgOVs) · [Participation report](https://broomball.msa4.rampinteractive.com/article/111928) |
 | Image and rights | Mass Communication Specialist 2nd Class Amanda S. Kitchner photographed a broomball game involving USS Curtis Wilbur sailors and the Tomakomai team on 5 February 2014. The U.S. Navy asset is identified as public domain in the U.S. [Wikimedia Commons asset and status](https://commons.wikimedia.org/wiki/File:Broomball_140205-N-IY633-247.jpg) |
 
 ## Viewing coverage
@@ -31,3 +31,30 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Scope imports by federation, Alma edition, senior men and title-game stage. Verify the actual Rink 1 segment and match roster before surfacing an exact watch destination. Use a separate record for international competitions.
+
+## Whitehorse Worlds
+
+The [2026 Whitehorse edition](atlas-ifba-whitehorse-2026-results-bundle.json) records
+111 distinct games, three rinks and five competition days. In the women's gold
+final, Team USA beat Australia 1–0. Helicopters beat Australia 3–1 in the men's
+gold final. The starts were 10:00 and 13:00 Yukon Standard Time on November 7.
+Broomball Australia announced a separate five-minute pre-roll for both games
+through the subscription service HomeTeam Live. Current playable recordings
+and individual programme IDs remain open. [Australian programme notice](https://www.broomball.au/news/worlds-2026-australia-friday-gold-finals)
+· [Final scores](https://www.broomball.au/news/worlds-2026-australia-final-results)
+
+## 2027 editions
+
+The [2027 calendar receipt](atlas-broomball-2027-tournaments-bundle.json) covers
+January 30 at Okoboji, March 31–April 3 for Canadian U20s in Elmira, and April
+13–17 for Canadian seniors in Nisku. The two national hosts link the same
+Broomball Canada channel and have separate future fixture grids. Okoboji's
+08:00 starts the scheduled tournament block. Ice location and individual
+starts stay at their verified precision.
+
+## Related guide
+
+For ice hockey viewers, begin with rink spacing, the goaltender and the net.
+Then look for the ball, broom-shaped stick and traction shoes. Broomball
+movement and restarts follow their own rules. [Broomball Canada initiation guide](https://cloud3.rampinteractive.com/broomballcanada/Broomball%20Initiation%20Guide.pdf#page=6)
+· [IIHF rules](https://www.iihf.com/rules-regulations)
