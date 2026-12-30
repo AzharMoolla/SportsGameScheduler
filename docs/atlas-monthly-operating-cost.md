@@ -28,6 +28,8 @@ The current cycle had roughly seven days left at the reading. A 10–14 GB egres
 
 ## Cost model for routine Atlas checkups
 
+The current checked-in schedule registry has 72 source records. Four are active date calendars and 68 are listed for review. The separately reconciled research index groups 3,301 distinct URLs, including 457 initial source groups. These include research citations, reference pages and viewing evidence. Enrol approved recurring endpoints from that inventory only when they provide a needed refresh. [Schedule registry](data/schedule-sources.json) · [Research source index](data/atlas-research-source-index.json)
+
 An illustrative deployment with 500 distinct authorized source endpoints would use about **35,400–51,600 requests/month** at the cadence below. One endpoint can cover many events, sports, competitions or countries. This scenario describes request load and assumes one request per check before retries and pagination. It does not establish 500 enrolled sources or make a coverage promise. The existing offline planner has similar daily and near-event intervals, URL deduplication, and source and host limits. [Atlas refresh policy](atlas-refresh-policy.md)
 
 | Source role | Count assumed | Polling assumption | Monthly requests |
@@ -40,7 +42,7 @@ At an assumed 50–250 KB per full response, this model moves about 1.8–12.9 G
 
 Event markers can appear from a verified start and venue. A feed-backed live label needs timely source evidence. For an in-play feed, budget the active event window and cache the public result once, then stop polling at confirmed final status. Keep short retry and timeout limits. A global one-minute poll on all 500 endpoints would generate about 21.6 million requests per month and would require source-specific rate and licensing review.
 
-Human checkups scale with exceptions and rights changes. A planning example uses 500 sources with 2–5% requiring review per month at 10–20 minutes each, plus 100 market-rights packages on staggered quarterly checks at 10–20 minutes each. That is roughly **7–20 hours per month** for recurring review at this coverage level. At US$25 per hour that is about US$175–$500 per month in labor. At US$50 it is US$350–$1,000. The model excludes initial discovery, new dossiers, rights clearance and hands-on incident work. Replace the assumptions after measuring exception and rights-change volume.
+Human checkups scale with exceptions and rights changes. A planning example uses 500 sources with 2–5% requiring review per month at 10–20 minutes each, plus 100 market-rights packages on staggered quarterly checks at 10–20 minutes each. That is roughly **7–20 hours per month** for recurring review at this coverage level. At US$25 per hour that is about US$175–$500 per month in labor. At US$50 it is US$350–$1,000. At this 500-endpoint scenario, platform costs plus recurring human review total about US$225–$600/month at US$25/hour, or US$400–$1,100 at US$50/hour, before domain and tax. The model excludes initial discovery, new dossiers, rights clearance and hands-on incident work. Replace the assumptions after measuring exception and rights-change volume.
 
 ## Sensitivity for the wider Atlas
 

@@ -1238,6 +1238,102 @@
       "programmeLeadMinutes": 0,
       "accessNote": "The Fubo public schedule labels this a new live showing. Account package, access and replay remain unverified.",
       "playbackVerified": false
+    },
+    {
+      "matchNumber": 153,
+      "markets": [
+        "NG"
+      ],
+      "zone": "Africa/Lagos",
+      "service": "DStv ESPN 218",
+      "id": "0x09507ED0",
+      "source": "https://www.dstv.com/umbraco/api/TvGuide/GetProgrammeByEventId/?country=nga&unit=dstv&eventId=0x09507ED0",
+      "type": "dated live programme in Nigeria EPG",
+      "idNamespace": "DStv EPG event ID",
+      "episodeId": "E1W0000156270183",
+      "episodeNumber": 66,
+      "programmeStartLocal": "2027-01-01T17:15:00+01:00",
+      "programmeStartUtc": "2027-01-01T16:15:00Z",
+      "programmeEndLocal": "2027-01-01T19:30:00+01:00",
+      "programmeEndUtc": "2027-01-01T18:30:00Z",
+      "clockRole": "published programme start and end",
+      "programmeLeadMinutes": 15,
+      "consumerGuide": "https://www.dstv.com/en-ng/explore/tv-guide/",
+      "corroboratingGuide": "https://supersport.com/apix/guide/v6/tvguide?countryCode=ng&startDateTime=2027-01-01&endDateTime=2027-01-02&removeCompletedEvents=true",
+      "accessNote": "Nigeria programme checked, package and playback unverified.",
+      "playbackVerified": false
+    },
+    {
+      "matchNumber": 147,
+      "markets": [
+        "NG"
+      ],
+      "zone": "Africa/Lagos",
+      "service": "DStv ESPN 218",
+      "id": "0x09507ED2",
+      "source": "https://www.dstv.com/umbraco/api/TvGuide/GetProgrammeByEventId/?country=nga&unit=dstv&eventId=0x09507ED2",
+      "type": "dated live programme in Nigeria EPG",
+      "idNamespace": "DStv EPG event ID",
+      "episodeId": "E1W0000156270185",
+      "episodeNumber": 65,
+      "programmeStartLocal": "2027-01-02T17:15:00+01:00",
+      "programmeStartUtc": "2027-01-02T16:15:00Z",
+      "programmeEndLocal": "2027-01-02T19:30:00+01:00",
+      "programmeEndUtc": "2027-01-02T18:30:00Z",
+      "clockRole": "published programme start and end",
+      "programmeLeadMinutes": 15,
+      "consumerGuide": "https://www.dstv.com/en-ng/explore/tv-guide/",
+      "corroboratingGuide": "https://supersport.com/apix/guide/v6/tvguide?countryCode=ng&startDateTime=2027-01-02&endDateTime=2027-01-03&removeCompletedEvents=true",
+      "accessNote": "Nigeria programme checked, package and playback unverified.",
+      "playbackVerified": false
+    },
+    {
+      "matchNumber": 159,
+      "markets": [
+        "NG"
+      ],
+      "zone": "Africa/Lagos",
+      "service": "DStv ESPN 218",
+      "id": "0x0949B458",
+      "source": "https://www.dstv.com/umbraco/api/TvGuide/GetProgrammeByEventId/?country=nga&unit=dstv&eventId=0x0949B458",
+      "type": "dated live programme in Nigeria EPG",
+      "idNamespace": "DStv EPG event ID",
+      "episodeId": "E1W0000155825208",
+      "episodeNumber": 64,
+      "programmeStartLocal": "2027-01-08T17:45:00+01:00",
+      "programmeStartUtc": "2027-01-08T16:45:00Z",
+      "programmeEndLocal": "2027-01-08T20:00:00+01:00",
+      "programmeEndUtc": "2027-01-08T19:00:00Z",
+      "clockRole": "published programme start and end",
+      "programmeLeadMinutes": 15,
+      "consumerGuide": "https://www.dstv.com/en-ng/explore/tv-guide/",
+      "corroboratingGuide": "https://supersport.com/apix/guide/v6/tvguide?countryCode=ng&startDateTime=2027-01-08&endDateTime=2027-01-09&removeCompletedEvents=true",
+      "accessNote": "Nigeria programme checked, package and playback unverified.",
+      "playbackVerified": false
+    },
+    {
+      "matchNumber": 156,
+      "markets": [
+        "NG"
+      ],
+      "zone": "Africa/Lagos",
+      "service": "DStv ESPN 218",
+      "id": "0x09507EB6",
+      "source": "https://www.dstv.com/umbraco/api/TvGuide/GetProgrammeByEventId/?country=nga&unit=dstv&eventId=0x09507EB6",
+      "type": "dated live programme in Nigeria EPG",
+      "idNamespace": "DStv EPG event ID",
+      "episodeId": "E1W0000156270191",
+      "episodeNumber": 62,
+      "programmeStartLocal": "2027-01-09T17:15:00+01:00",
+      "programmeStartUtc": "2027-01-09T16:15:00Z",
+      "programmeEndLocal": "2027-01-09T19:25:00+01:00",
+      "programmeEndUtc": "2027-01-09T18:25:00Z",
+      "clockRole": "published programme start and end",
+      "programmeLeadMinutes": 15,
+      "consumerGuide": "https://www.dstv.com/en-ng/explore/tv-guide/",
+      "corroboratingGuide": "https://supersport.com/apix/guide/v6/tvguide?countryCode=ng&startDateTime=2027-01-09&endDateTime=2027-01-10&removeCompletedEvents=true",
+      "accessNote": "Nigeria programme checked, package and playback unverified.",
+      "playbackVerified": false
     }
   ],
   "officialSeasonProviderMap": [
@@ -1887,5 +1983,10 @@
         }
       ]
     }
-  ]
+  ],
+  "ngFollowup": {
+    "reviewedOn": "2026-12-30",
+    "liveProgrammes": 4,
+    "notes": "Use SuperSport utcStart to cross-check the local DStv time. The separate start field can look like UTC while displaying a WAT clock. Repeats are distinct programmes. This is country-filtered schedule evidence."
+  }
 }
