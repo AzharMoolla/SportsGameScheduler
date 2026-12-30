@@ -105,6 +105,41 @@
           ]
         }
       ]
+    },
+    "openingDayLinearConflict": {
+      "checkedDate": "2026-12-30",
+      "market": "IN",
+      "date": "2027-01-03",
+      "status": "concurrent_football_listed_on_candidate_channel",
+      "provider": "DD Sports",
+      "companionService": "Waves OTT",
+      "guide": "https://www.tvsports.in/channel/dd-sports",
+      "corroboratingGuide": "https://www.fotmob.com/en-GB/tv-guide/in/dd-sports",
+      "footballRightsSource": "https://indianfootballleague.in/indian-football-league-breaks-new-ground-with-multi-platform-broadcast-deal-for-2026-27-season/",
+      "overlaps": [
+        {
+          "hockeyMatchId": 9144,
+          "kickoffLocal": "2027-01-03T16:00:00+05:30",
+          "kickoffUtc": "2027-01-03T10:30:00Z",
+          "listedFootball": "Sreenidi Deccan FC vs Samaleswari SC",
+          "footballProgrammeEvidence": "https://www.fotmob.com/en-GB/matches/sreenidi-deccan-fc-vs-samaleswari-sc/21am5fflc"
+        },
+        {
+          "hockeyMatchId": 9119,
+          "kickoffLocal": "2027-01-03T18:30:00+05:30",
+          "kickoffUtc": "2027-01-03T13:00:00Z",
+          "listedFootball": "Bengaluru United vs Gokulam FC",
+          "footballProgrammeEvidence": "https://www.fotmob.com/en-GB/matches/gokulam-fc-vs-bengaluru-united/1r9zyh343"
+        }
+      ],
+      "finding": "Both DD Sports guides list football starting at the two HIL opening times. The detailed India guide also names Waves OTT for those football matches, and the football organizer confirms both services. This is a schedule conflict for the listed DD Sports feed. A separate Waves or DD feed, delayed telecast or another platform remains possible and needs its own HIL programme evidence.",
+      "otherRouteChecks": [
+        {
+          "provider": "FanCode",
+          "source": "https://www.fancode.com/hockey",
+          "finding": "The public Indian hockey page promotes the FIH Pro League; no named HIL opener surfaced."
+        }
+      ]
     }
   },
   "identity": {
@@ -921,7 +956,7 @@
   "release": {
     "fixtures": "38 candidate schedule rows with unique native IDs and exact source clocks. Keep unknown entrants as bracket placeholders.",
     "viewing": "Hold current provider and country-specific publication pending upcoming broadcaster, platform or league confirmation",
-    "suggestedRecheck": "Recheck opening-day programme metadata for both genders when Indian operators and HIL publish their January 3 listings"
+    "suggestedRecheck": "Reopen when HIL announces 2027 broadcasters or a provider publishes a named January 3 hockey card, including any separately identified DD or Waves feed"
   },
   "benchmarks": {
     "startedAtUtc": "2026-12-28T08:29:17Z",

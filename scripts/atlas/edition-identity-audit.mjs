@@ -17,6 +17,7 @@ const explicitNamespaces = new Map([
   ['MLB StatsAPI gamePk', 'mlb-game'],
   ['LFH public fixture data-match-id', 'lfh-match'],
   ['CBV ChampionshipMatch_ID', 'cbv-match'],
+  ['Sports Bull Haruko competition match ID', 'sports-bull-haruko-match'],
 ])
 const matchUuid = /^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i
 const fixtureLinks = [

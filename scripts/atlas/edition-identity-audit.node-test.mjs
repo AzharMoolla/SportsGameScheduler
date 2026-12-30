@@ -338,3 +338,20 @@ test('RFEDH match numbers stay scoped to the federation competition', () => {
   assert.equal(report.distinctFixtureKeys, 3)
   assert.deepEqual(report.repeatedKeys.map(row => row.key), ['rfedh-league-match:741:3628:33'])
 })
+
+test('Haruko counts only competition match IDs and joins each free programme to the listed fixtures', () => {
+  const receipt = JSON.parse(readFileSync(new URL('../../docs/atlas-haruko-high-school-volleyball-2027-bundle.json', import.meta.url), 'utf8'))
+  const report = auditEditionIdentities([{ file: 'haruko', receipt }])
+  assert.equal(report.distinctFixtureKeys, 102)
+  assert.deepEqual(report.repeatedKeys, [])
+
+  const tverFixtures = new Set(receipt.tver.programmes.flatMap(programme => programme.fixtureIds))
+  assert.equal(receipt.tver.programmes.length, 20)
+  assert.equal(tverFixtures.size, 100)
+
+  const finals = receipt.fixtures.filter(fixture => fixture.round === 'final')
+  assert.equal(finals.length, 2)
+  assert.ok(finals.every(fixture => !tverFixtures.has(fixture.nativeId)))
+  assert.equal(finals.find(fixture => fixture.gender === 'men').startsAt, '2027-01-10T04:30:00Z')
+  assert.equal(finals.find(fixture => fixture.gender === 'women').startsAt, '2027-01-10T02:00:00Z')
+})
