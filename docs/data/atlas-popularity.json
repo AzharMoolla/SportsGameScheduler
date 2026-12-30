@@ -1217,6 +1217,20 @@
       "requiredCredit": "IHF Competitions / YouTube",
       "useReview": "Exact public replay metadata. Index crawl times differ and audience comparisons remain open.",
       "retrievedAt": "2026-12-30"
+    },
+    "ceskyHokejExtraligaJunioru178129Attendance": {
+      "url": "https://www.hokej.cz/zapas/2928710",
+      "quality": "match_box_score_spectator_count",
+      "retrievedAt": "2026-12-30",
+      "requiredCredit": "Hokej.cz / Komerční banka extraliga juniorů",
+      "useReview": "Per-match arena attendance. The two selected reverse fixtures have separate clocks and venues."
+    },
+    "ceskyHokejExtraligaJunioru178241Attendance": {
+      "url": "https://www.hokej.cz/zapas/2928822",
+      "quality": "match_box_score_spectator_count",
+      "retrievedAt": "2026-12-30",
+      "requiredCredit": "Hokej.cz / Komerční banka extraliga juniorů",
+      "useReview": "Per-match arena attendance. The two selected reverse fixtures have separate clocks and venues."
     }
   },
   "sportInterest": [
@@ -8283,6 +8297,46 @@
       ],
       "comparableCohort": null,
       "caveat": "Public index crawl dates differ. Keep the count as an observation and omit it from comparative rank."
+    },
+    {
+      "id": "czech-extraliga-juniors-178129-attendance",
+      "source": "ceskyHokejExtraligaJunioru178129Attendance",
+      "kind": "match",
+      "sport": "ice-hockey",
+      "competition": "Komerční banka extraliga juniorů 2026–27",
+      "subject": "Bílí Tygři Liberec–HC KOMETA BRNO",
+      "market": "CZ",
+      "metric": "match_attendance",
+      "unit": "spectators",
+      "value": 62,
+      "period": "2026-12-22",
+      "platforms": [
+        "In-venue"
+      ],
+      "observedOn": "2026-12-30",
+      "comparableCohort": "czech-extraliga-junioru-2026-liberec-kometa-reverse-fixtures",
+      "use": "directional_research_only",
+      "caveat": "Two distinct fixtures at different venues. No league average, broadcast audience or unique attendance inference."
+    },
+    {
+      "id": "czech-extraliga-juniors-178241-attendance",
+      "source": "ceskyHokejExtraligaJunioru178241Attendance",
+      "kind": "match",
+      "sport": "ice-hockey",
+      "competition": "Komerční banka extraliga juniorů 2026–27",
+      "subject": "HC KOMETA BRNO–Bílí Tygři Liberec",
+      "market": "CZ",
+      "metric": "match_attendance",
+      "unit": "spectators",
+      "value": 89,
+      "period": "2026-11-27",
+      "platforms": [
+        "In-venue"
+      ],
+      "observedOn": "2026-12-30",
+      "comparableCohort": "czech-extraliga-junioru-2026-liberec-kometa-reverse-fixtures",
+      "use": "directional_research_only",
+      "caveat": "Two distinct fixtures at different venues. No league average, broadcast audience or unique attendance inference."
     }
   ],
   "surveyCohorts": [

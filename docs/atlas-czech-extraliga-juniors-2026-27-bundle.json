@@ -1,0 +1,5540 @@
+{
+  "schema": "silbo-atlas-cesky-hokej-juniors-v1",
+  "editionKey": "cesky-hokej:extraliga-junioru:2026-27",
+  "checkedOn": "2026-12-30",
+  "coveredWindows": [
+    {
+      "date": "2027-01-03",
+      "through": "2027-02-20"
+    }
+  ],
+  "timezone": "Europe/Prague",
+  "competition": "Komerční banka extraliga juniorů, 2026–27 regular season",
+  "seasonTechnicalRules": "https://www.czehockey.cz/data/document/20261107/165439_a06c_CH-RozpisSoutezi2026-2027-final.pdf#page=152",
+  "sources": {
+    "currentFederationIndex": "https://ceskyhokej.cz/competition/games/1?gameListWidget-page=8",
+    "secondFederationIndex": "https://ceskyhokej.cz/competition/games/1?gameListWidget-page=9",
+    "initialPdf": "https://stredocesky.ceskyhokej.cz/data/document/20260615/171458_e8c3_KB-extraliga-junioru.pdf",
+    "standings": "https://www.czehockey.cz/competition/standings/1"
+  },
+  "counts": {
+    "fixtures": 360,
+    "finished": 250,
+    "upcoming": 107,
+    "postponedWithoutReplacement": 3,
+    "round33": 8,
+    "round33SourceDisagreements": 6
+  },
+  "watchMarkets": {
+    "domestic": {
+      "market": "CZ",
+      "namedService": "CzechIceHockey.TV",
+      "url": "https://www.czechicehockey.tv/",
+      "clubReference": "https://www.hokejpelhrimov.cz/article/2654-Domaci-zapasy-Lednich-medvedu-online-na-internetu",
+      "state": "fixture_service_pointer_no_exact_players",
+      "onlyScope": "Eight inspected round 33 match pages"
+    },
+    "unknownCountryPlayback": [
+      "AE",
+      "AR",
+      "AT",
+      "AU",
+      "BE",
+      "BR",
+      "CA",
+      "CH",
+      "CN",
+      "DE",
+      "DK",
+      "EG",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GH",
+      "ID",
+      "IE",
+      "IN",
+      "IT",
+      "JP",
+      "KE",
+      "KR",
+      "LU",
+      "MA",
+      "MX",
+      "NG",
+      "NL",
+      "NO",
+      "NZ",
+      "PL",
+      "PT",
+      "QA",
+      "RU",
+      "SA",
+      "SE",
+      "TR",
+      "US",
+      "ZA"
+    ],
+    "listSource": "Atlas 40-market panel, plus the Czech domestic lead"
+  },
+  "media": {
+    "url": "https://commons.wikimedia.org/wiki/File:2026-08-30_B%C3%ADl%C3%AD_Tyg%C5%99i_Liberec_gegen_Iserlohn_Roosters_(Sachsenlotto-Cup_2026)_by_Sandro_Halank%E2%80%93097.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Sandro Halank, Wikimedia Commons",
+    "scope": "Actual senior Liberec ice hockey, Sachsenlotto Cup, August 2026. General visual reference with junior edition photo open."
+  },
+  "statusRule": "Prefer the current official fixture detail over the initial PDF or a conflicting listing. Three postponed IDs disappear from the main calendar but retain their own detail pages. The original time has historical scope and 0–0 is a placeholder.",
+  "refresh": "Recheck late changes and exact stream destinations within two days of a selected fixture. Revisit the three postponed IDs for official replacements without creating duplicate games.",
+  "fixtures": [
+    {
+      "officialId": "178048",
+      "round": 1,
+      "date": "2026-09-04",
+      "local": "17:00",
+      "startsAt": "2026-09-04T15:00:00Z",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "HC Oceláři Třinec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178048",
+      "status": "result_published",
+      "score": [
+        2,
+        1
+      ],
+      "periods": "0:0, 1:1, 0:0 - 1:0"
+    },
+    {
+      "officialId": "178049",
+      "round": 1,
+      "date": "2026-09-04",
+      "local": "17:30",
+      "startsAt": "2026-09-04T15:30:00Z",
+      "home": "Mountfield HK, a.s.",
+      "away": "HC VÍTKOVICE RIDERA",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178049",
+      "status": "result_published",
+      "score": [
+        0,
+        1
+      ],
+      "periods": "0:1, 0:0, 0:0"
+    },
+    {
+      "officialId": "178050",
+      "round": 1,
+      "date": "2026-09-04",
+      "local": "18:00",
+      "startsAt": "2026-09-04T16:00:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178050",
+      "status": "result_published",
+      "score": [
+        3,
+        4
+      ],
+      "periods": "1:1, 2:1, 0:1 - 0:1"
+    },
+    {
+      "officialId": "178051",
+      "round": 1,
+      "date": "2026-09-04",
+      "local": "18:30",
+      "startsAt": "2026-09-04T16:30:00Z",
+      "home": "HC RT TORAX PORUBA 2011",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178051",
+      "status": "result_published",
+      "score": [
+        4,
+        3
+      ],
+      "periods": "0:0, 1:3, 2:0 - 1:0"
+    },
+    {
+      "officialId": "178052",
+      "round": 1,
+      "date": "2026-09-04",
+      "local": "17:30",
+      "startsAt": "2026-09-04T15:30:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "BYD Energie Karlovy Vary",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178052",
+      "status": "result_published",
+      "score": [
+        0,
+        2
+      ],
+      "periods": "0:1, 0:1, 0:0"
+    },
+    {
+      "officialId": "178053",
+      "round": 1,
+      "date": "2026-09-04",
+      "local": "17:00",
+      "startsAt": "2026-09-04T15:00:00Z",
+      "home": "Bílí Tygři Liberec",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178053",
+      "status": "result_published",
+      "score": [
+        2,
+        3
+      ],
+      "periods": "0:0, 0:2, 2:1"
+    },
+    {
+      "officialId": "178054",
+      "round": 1,
+      "date": "2026-09-04",
+      "local": "18:00",
+      "startsAt": "2026-09-04T16:00:00Z",
+      "home": "HC Slavia Praha",
+      "away": "BANES Motor České Budějovice",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178054",
+      "status": "result_published",
+      "score": [
+        2,
+        0
+      ],
+      "periods": "1:0, 0:0, 1:0"
+    },
+    {
+      "officialId": "178055",
+      "round": 1,
+      "date": "2026-09-04",
+      "local": "17:00",
+      "startsAt": "2026-09-04T15:00:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178055",
+      "status": "result_published",
+      "score": [
+        4,
+        3
+      ],
+      "periods": "0:1, 3:0, 1:2"
+    },
+    {
+      "officialId": "178056",
+      "round": 2,
+      "date": "2026-09-05",
+      "local": "14:00",
+      "startsAt": "2026-09-05T12:00:00Z",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "HC VÍTKOVICE RIDERA",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178056",
+      "status": "result_published",
+      "score": [
+        5,
+        2
+      ],
+      "periods": "1:0, 2:1, 2:1"
+    },
+    {
+      "officialId": "178057",
+      "round": 2,
+      "date": "2026-09-05",
+      "local": "12:00",
+      "startsAt": "2026-09-05T10:00:00Z",
+      "home": "Mountfield HK, a.s.",
+      "away": "HC Oceláři Třinec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178057",
+      "status": "result_published",
+      "score": [
+        3,
+        2
+      ],
+      "periods": "1:0, 0:1, 1:1 - 1:0"
+    },
+    {
+      "officialId": "178058",
+      "round": 2,
+      "date": "2026-09-05",
+      "local": "12:00",
+      "startsAt": "2026-09-05T10:00:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178058",
+      "status": "result_published",
+      "score": [
+        5,
+        3
+      ],
+      "periods": "1:0, 1:1, 3:2"
+    },
+    {
+      "officialId": "178059",
+      "round": 2,
+      "date": "2026-09-05",
+      "local": "15:30",
+      "startsAt": "2026-09-05T13:30:00Z",
+      "home": "HC RT TORAX PORUBA 2011",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178059",
+      "status": "result_published",
+      "score": [
+        5,
+        6
+      ],
+      "periods": "0:2, 2:3, 3:0 - 0:1"
+    },
+    {
+      "officialId": "178060",
+      "round": 2,
+      "date": "2026-09-05",
+      "local": "15:30",
+      "startsAt": "2026-09-05T13:30:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178060",
+      "status": "result_published",
+      "score": [
+        3,
+        2
+      ],
+      "periods": "1:0, 0:2, 2:0"
+    },
+    {
+      "officialId": "178061",
+      "round": 2,
+      "date": "2026-09-05",
+      "local": "12:00",
+      "startsAt": "2026-09-05T10:00:00Z",
+      "home": "Bílí Tygři Liberec",
+      "away": "BYD Energie Karlovy Vary",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178061",
+      "status": "result_published",
+      "score": [
+        1,
+        4
+      ],
+      "periods": "0:3, 1:1, 0:0"
+    },
+    {
+      "officialId": "178062",
+      "round": 2,
+      "date": "2026-09-05",
+      "local": "12:00",
+      "startsAt": "2026-09-05T10:00:00Z",
+      "home": "HC Slavia Praha",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178062",
+      "status": "result_published",
+      "score": [
+        3,
+        5
+      ],
+      "periods": "1:1, 1:4, 1:0"
+    },
+    {
+      "officialId": "178063",
+      "round": 2,
+      "date": "2026-09-05",
+      "local": "15:00",
+      "startsAt": "2026-09-05T13:00:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "BANES Motor České Budějovice",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178063",
+      "status": "result_published",
+      "score": [
+        4,
+        7
+      ],
+      "periods": "1:0, 2:2, 1:5"
+    },
+    {
+      "officialId": "178064",
+      "round": 3,
+      "date": "2026-09-11",
+      "local": "18:15",
+      "startsAt": "2026-09-11T16:15:00Z",
+      "home": "HC Sparta Praha",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178064",
+      "status": "result_published",
+      "score": [
+        4,
+        1
+      ],
+      "periods": "1:0, 2:1, 1:0"
+    },
+    {
+      "officialId": "178065",
+      "round": 3,
+      "date": "2026-09-11",
+      "local": "18:00",
+      "startsAt": "2026-09-11T16:00:00Z",
+      "home": "Rytíři Kladno",
+      "away": "HC ŠKODA PLZEŇ",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178065",
+      "status": "result_published",
+      "score": [
+        1,
+        7
+      ],
+      "periods": "0:1, 1:4, 0:2"
+    },
+    {
+      "officialId": "178066",
+      "round": 3,
+      "date": "2026-09-11",
+      "local": "18:00",
+      "startsAt": "2026-09-11T16:00:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "BK Mladá Boleslav",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178066",
+      "status": "result_published",
+      "score": [
+        2,
+        1
+      ],
+      "periods": "0:0, 1:0, 0:1 - 1:0"
+    },
+    {
+      "officialId": "178067",
+      "round": 3,
+      "date": "2026-09-11",
+      "local": "17:00",
+      "startsAt": "2026-09-11T15:00:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178067",
+      "status": "result_published",
+      "score": [
+        4,
+        3
+      ],
+      "periods": "1:0, 1:1, 2:2"
+    },
+    {
+      "officialId": "178068",
+      "round": 3,
+      "date": "2026-09-11",
+      "local": "18:00",
+      "startsAt": "2026-09-11T16:00:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "HC KOMETA BRNO",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178068",
+      "status": "result_published",
+      "score": [
+        2,
+        1
+      ],
+      "periods": "0:0, 1:1, 0:0 - 1:0"
+    },
+    {
+      "officialId": "178069",
+      "round": 3,
+      "date": "2026-09-11",
+      "local": "17:30",
+      "startsAt": "2026-09-11T15:30:00Z",
+      "home": "HC Litvínov",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178069",
+      "status": "result_published",
+      "score": [
+        3,
+        1
+      ],
+      "periods": "0:1, 1:0, 2:0"
+    },
+    {
+      "officialId": "178070",
+      "round": 3,
+      "date": "2026-09-11",
+      "local": "16:30",
+      "startsAt": "2026-09-11T14:30:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "HC DYNAMO PARDUBICE",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178070",
+      "status": "result_published",
+      "score": [
+        3,
+        1
+      ],
+      "periods": "2:1, 1:0, 0:0"
+    },
+    {
+      "officialId": "178071",
+      "round": 3,
+      "date": "2026-09-11",
+      "local": "18:15",
+      "startsAt": "2026-09-11T16:15:00Z",
+      "home": "HC Dukla Jihlava",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178071",
+      "status": "result_published",
+      "score": [
+        6,
+        5
+      ],
+      "periods": "2:2, 0:1, 3:2 - 1:0"
+    },
+    {
+      "officialId": "178072",
+      "round": 4,
+      "date": "2026-09-12",
+      "local": "12:00",
+      "startsAt": "2026-09-12T10:00:00Z",
+      "home": "HC Sparta Praha",
+      "away": "HC ŠKODA PLZEŇ",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178072",
+      "status": "result_published",
+      "score": [
+        6,
+        2
+      ],
+      "periods": "1:0, 1:1, 4:1"
+    },
+    {
+      "officialId": "178073",
+      "round": 4,
+      "date": "2026-09-12",
+      "local": "13:00",
+      "startsAt": "2026-09-12T11:00:00Z",
+      "home": "Rytíři Kladno",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178073",
+      "status": "result_published",
+      "score": [
+        8,
+        7
+      ],
+      "periods": "1:3, 4:2, 3:2"
+    },
+    {
+      "officialId": "178074",
+      "round": 4,
+      "date": "2026-09-12",
+      "local": "13:00",
+      "startsAt": "2026-09-12T11:00:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178074",
+      "status": "result_published",
+      "score": [
+        6,
+        3
+      ],
+      "periods": "1:1, 3:0, 2:2"
+    },
+    {
+      "officialId": "178075",
+      "round": 4,
+      "date": "2026-09-12",
+      "local": "12:00",
+      "startsAt": "2026-09-12T10:00:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "BK Mladá Boleslav",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178075",
+      "status": "result_published",
+      "score": [
+        2,
+        1
+      ],
+      "periods": "1:0, 1:1, 0:0"
+    },
+    {
+      "officialId": "178076",
+      "round": 4,
+      "date": "2026-09-12",
+      "local": "13:00",
+      "startsAt": "2026-09-12T11:00:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178076",
+      "status": "result_published",
+      "score": [
+        2,
+        4
+      ],
+      "periods": "1:2, 0:1, 1:1"
+    },
+    {
+      "officialId": "178077",
+      "round": 4,
+      "date": "2026-09-12",
+      "local": "13:00",
+      "startsAt": "2026-09-12T11:00:00Z",
+      "home": "HC Litvínov",
+      "away": "HC KOMETA BRNO",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178077",
+      "status": "result_published",
+      "score": [
+        4,
+        2
+      ],
+      "periods": "1:1, 1:1, 2:0"
+    },
+    {
+      "officialId": "178078",
+      "round": 4,
+      "date": "2026-09-12",
+      "local": "15:30",
+      "startsAt": "2026-09-12T13:30:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178078",
+      "status": "result_published",
+      "score": [
+        4,
+        3
+      ],
+      "periods": "1:1, 1:1, 2:1"
+    },
+    {
+      "officialId": "178079",
+      "round": 4,
+      "date": "2026-09-12",
+      "local": "15:15",
+      "startsAt": "2026-09-12T13:15:00Z",
+      "home": "HC Dukla Jihlava",
+      "away": "HC DYNAMO PARDUBICE",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178079",
+      "status": "result_published",
+      "score": [
+        3,
+        6
+      ],
+      "periods": "0:3, 2:1, 1:2"
+    },
+    {
+      "officialId": "178080",
+      "round": 5,
+      "date": "2026-09-18",
+      "local": "18:00",
+      "startsAt": "2026-09-18T16:00:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "HC DYNAMO PARDUBICE",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178080",
+      "status": "result_published",
+      "score": [
+        4,
+        3
+      ],
+      "periods": "0:2, 1:0, 2:1 - 1:0"
+    },
+    {
+      "officialId": "178081",
+      "round": 5,
+      "date": "2026-09-18",
+      "local": "17:30",
+      "startsAt": "2026-09-18T15:30:00Z",
+      "home": "HC RT TORAX PORUBA 2011",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178081",
+      "status": "result_published",
+      "score": [
+        1,
+        5
+      ],
+      "periods": "0:1, 1:3, 0:1"
+    },
+    {
+      "officialId": "178082",
+      "round": 5,
+      "date": "2026-09-18",
+      "local": "12:30",
+      "startsAt": "2026-09-18T10:30:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "BANES Motor České Budějovice",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178082",
+      "status": "result_published",
+      "score": [
+        2,
+        9
+      ],
+      "periods": "0:5, 2:3, 0:1"
+    },
+    {
+      "officialId": "178083",
+      "round": 5,
+      "date": "2026-09-18",
+      "local": "17:00",
+      "startsAt": "2026-09-18T15:00:00Z",
+      "home": "Bílí Tygři Liberec",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178083",
+      "status": "result_published",
+      "score": [
+        0,
+        2
+      ],
+      "periods": "0:2, 0:0, 0:0"
+    },
+    {
+      "officialId": "178084",
+      "round": 5,
+      "date": "2026-09-18",
+      "local": "15:00",
+      "startsAt": "2026-09-18T13:00:00Z",
+      "home": "HC Slavia Praha",
+      "away": "BYD Energie Karlovy Vary",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178084",
+      "status": "result_published",
+      "score": [
+        2,
+        3
+      ],
+      "periods": "1:1, 1:1, 0:0 - 0:1"
+    },
+    {
+      "officialId": "178086",
+      "round": 5,
+      "date": "2026-09-18",
+      "local": "18:15",
+      "startsAt": "2026-09-18T16:15:00Z",
+      "home": "HC Sparta Praha",
+      "away": "HC Oceláři Třinec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178086",
+      "status": "result_published",
+      "score": [
+        3,
+        2
+      ],
+      "periods": "1:0, 1:1, 1:1"
+    },
+    {
+      "officialId": "178087",
+      "round": 5,
+      "date": "2026-09-18",
+      "local": "18:00",
+      "startsAt": "2026-09-18T16:00:00Z",
+      "home": "Rytíři Kladno",
+      "away": "HC VÍTKOVICE RIDERA",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178087",
+      "status": "result_published",
+      "score": [
+        2,
+        3
+      ],
+      "periods": "0:0, 0:3, 2:0"
+    },
+    {
+      "officialId": "178085",
+      "round": 5,
+      "date": "2026-10-20",
+      "local": "17:00",
+      "startsAt": "2026-10-20T15:00:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178085",
+      "status": "result_published",
+      "score": [
+        5,
+        2
+      ],
+      "periods": "2:1, 2:0, 1:1"
+    },
+    {
+      "officialId": "178088",
+      "round": 6,
+      "date": "2026-09-19",
+      "local": "12:30",
+      "startsAt": "2026-09-19T10:30:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178088",
+      "status": "result_published",
+      "score": [
+        4,
+        1
+      ],
+      "periods": "2:0, 1:1, 1:0"
+    },
+    {
+      "officialId": "178089",
+      "round": 6,
+      "date": "2026-09-19",
+      "local": "12:30",
+      "startsAt": "2026-09-19T10:30:00Z",
+      "home": "HC RT TORAX PORUBA 2011",
+      "away": "HC DYNAMO PARDUBICE",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178089",
+      "status": "result_published",
+      "score": [
+        2,
+        7
+      ],
+      "periods": "2:0, 0:4, 0:3"
+    },
+    {
+      "officialId": "178090",
+      "round": 6,
+      "date": "2026-09-19",
+      "local": "12:30",
+      "startsAt": "2026-09-19T10:30:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178090",
+      "status": "result_published",
+      "score": [
+        4,
+        1
+      ],
+      "periods": "1:0, 2:0, 1:1"
+    },
+    {
+      "officialId": "178091",
+      "round": 6,
+      "date": "2026-09-19",
+      "local": "12:00",
+      "startsAt": "2026-09-19T10:00:00Z",
+      "home": "Bílí Tygři Liberec",
+      "away": "BANES Motor České Budějovice",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178091",
+      "status": "result_published",
+      "score": [
+        3,
+        4
+      ],
+      "periods": "2:1, 1:1, 0:1 - 0:1"
+    },
+    {
+      "officialId": "178092",
+      "round": 6,
+      "date": "2026-09-19",
+      "local": "11:15",
+      "startsAt": "2026-09-19T09:15:00Z",
+      "home": "HC Slavia Praha",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178092",
+      "status": "result_published",
+      "score": [
+        7,
+        2
+      ],
+      "periods": "2:0, 2:1, 3:1"
+    },
+    {
+      "officialId": "178094",
+      "round": 6,
+      "date": "2026-09-19",
+      "local": "13:00",
+      "startsAt": "2026-09-19T11:00:00Z",
+      "home": "HC Sparta Praha",
+      "away": "HC VÍTKOVICE RIDERA",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178094",
+      "status": "result_published",
+      "score": [
+        1,
+        2
+      ],
+      "periods": "0:0, 1:1, 0:0 - 0:1"
+    },
+    {
+      "officialId": "178095",
+      "round": 6,
+      "date": "2026-09-19",
+      "local": "13:00",
+      "startsAt": "2026-09-19T11:00:00Z",
+      "home": "Rytíři Kladno",
+      "away": "HC Oceláři Třinec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178095",
+      "status": "result_published",
+      "score": [
+        5,
+        6
+      ],
+      "periods": "1:2, 2:1, 2:3"
+    },
+    {
+      "officialId": "178093",
+      "round": 6,
+      "date": "2026-10-13",
+      "local": "17:00",
+      "startsAt": "2026-10-13T15:00:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "BYD Energie Karlovy Vary",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178093",
+      "status": "result_published",
+      "score": [
+        2,
+        1
+      ],
+      "periods": "1:1, 1:0, 0:0"
+    },
+    {
+      "officialId": "178096",
+      "round": 7,
+      "date": "2026-09-25",
+      "local": "18:00",
+      "startsAt": "2026-09-25T16:00:00Z",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "BK Mladá Boleslav",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178096",
+      "status": "result_published",
+      "score": [
+        5,
+        1
+      ],
+      "periods": "1:1, 3:0, 1:0"
+    },
+    {
+      "officialId": "178097",
+      "round": 7,
+      "date": "2026-09-25",
+      "local": "14:30",
+      "startsAt": "2026-09-25T12:30:00Z",
+      "home": "Mountfield HK, a.s.",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178097",
+      "status": "result_published",
+      "score": [
+        8,
+        1
+      ],
+      "periods": "3:1, 2:0, 3:0"
+    },
+    {
+      "officialId": "178098",
+      "round": 7,
+      "date": "2026-09-25",
+      "local": "18:00",
+      "startsAt": "2026-09-25T16:00:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178098",
+      "status": "result_published",
+      "score": [
+        3,
+        1
+      ],
+      "periods": "1:0, 0:1, 2:0"
+    },
+    {
+      "officialId": "178099",
+      "round": 7,
+      "date": "2026-09-25",
+      "local": "17:00",
+      "startsAt": "2026-09-25T15:00:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "HC ŠKODA PLZEŇ",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178099",
+      "status": "result_published",
+      "score": [
+        2,
+        5
+      ],
+      "periods": "0:1, 0:3, 2:1"
+    },
+    {
+      "officialId": "178100",
+      "round": 7,
+      "date": "2026-09-25",
+      "local": "19:00",
+      "startsAt": "2026-09-25T17:00:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178100",
+      "status": "result_published",
+      "score": [
+        4,
+        3
+      ],
+      "periods": "1:0, 2:3, 1:0"
+    },
+    {
+      "officialId": "178101",
+      "round": 7,
+      "date": "2026-09-25",
+      "local": "12:00",
+      "startsAt": "2026-09-25T10:00:00Z",
+      "home": "HC Litvínov",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178101",
+      "status": "result_published",
+      "score": [
+        3,
+        2
+      ],
+      "periods": "1:1, 2:1, 0:0"
+    },
+    {
+      "officialId": "178102",
+      "round": 7,
+      "date": "2026-09-25",
+      "local": "17:30",
+      "startsAt": "2026-09-25T15:30:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "HC KOMETA BRNO",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178102",
+      "status": "result_published",
+      "score": [
+        1,
+        2
+      ],
+      "periods": "0:0, 1:1, 0:1"
+    },
+    {
+      "officialId": "178103",
+      "round": 7,
+      "date": "2026-09-25",
+      "local": "18:00",
+      "startsAt": "2026-09-25T16:00:00Z",
+      "home": "HC Dukla Jihlava",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178103",
+      "status": "result_published",
+      "score": [
+        2,
+        6
+      ],
+      "periods": "1:1, 0:3, 1:2"
+    },
+    {
+      "officialId": "178104",
+      "round": 8,
+      "date": "2026-09-26",
+      "local": "16:45",
+      "startsAt": "2026-09-26T14:45:00Z",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178104",
+      "status": "result_published",
+      "score": [
+        7,
+        1
+      ],
+      "periods": "2:0, 2:0, 3:1"
+    },
+    {
+      "officialId": "178105",
+      "round": 8,
+      "date": "2026-09-26",
+      "local": "16:00",
+      "startsAt": "2026-09-26T14:00:00Z",
+      "home": "Mountfield HK, a.s.",
+      "away": "BK Mladá Boleslav",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178105",
+      "status": "result_published",
+      "score": [
+        3,
+        4
+      ],
+      "periods": "1:2, 1:1, 1:1"
+    },
+    {
+      "officialId": "178106",
+      "round": 8,
+      "date": "2026-09-26",
+      "local": "13:00",
+      "startsAt": "2026-09-26T11:00:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "HC ŠKODA PLZEŇ",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178106",
+      "status": "result_published",
+      "score": [
+        2,
+        1
+      ],
+      "periods": "0:0, 0:1, 1:0 - 1:0"
+    },
+    {
+      "officialId": "178107",
+      "round": 8,
+      "date": "2026-09-26",
+      "local": "12:00",
+      "startsAt": "2026-09-26T10:00:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178107",
+      "status": "result_published",
+      "score": [
+        2,
+        3
+      ],
+      "periods": "0:2, 0:0, 2:1"
+    },
+    {
+      "officialId": "178108",
+      "round": 8,
+      "date": "2026-09-26",
+      "local": "17:00",
+      "startsAt": "2026-09-26T15:00:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178108",
+      "status": "result_published",
+      "score": [
+        3,
+        0
+      ],
+      "periods": "1:0, 1:0, 1:0"
+    },
+    {
+      "officialId": "178109",
+      "round": 8,
+      "date": "2026-09-26",
+      "local": "17:30",
+      "startsAt": "2026-09-26T15:30:00Z",
+      "home": "HC Litvínov",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178109",
+      "status": "result_published",
+      "score": [
+        2,
+        4
+      ],
+      "periods": "1:0, 1:1, 0:3"
+    },
+    {
+      "officialId": "178110",
+      "round": 8,
+      "date": "2026-09-26",
+      "local": "13:30",
+      "startsAt": "2026-09-26T11:30:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178110",
+      "status": "result_published",
+      "score": [
+        2,
+        0
+      ],
+      "periods": "0:0, 1:0, 1:0"
+    },
+    {
+      "officialId": "178111",
+      "round": 8,
+      "date": "2026-09-26",
+      "local": "12:00",
+      "startsAt": "2026-09-26T10:00:00Z",
+      "home": "HC Dukla Jihlava",
+      "away": "HC KOMETA BRNO",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178111",
+      "status": "result_published",
+      "score": [
+        0,
+        8
+      ],
+      "periods": "0:3, 0:2, 0:3"
+    },
+    {
+      "officialId": "178112",
+      "round": 9,
+      "date": "2026-09-28",
+      "local": "18:00",
+      "startsAt": "2026-09-28T16:00:00Z",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178112",
+      "status": "result_published",
+      "score": [
+        7,
+        1
+      ],
+      "periods": "3:1, 4:0, 0:0"
+    },
+    {
+      "officialId": "178113",
+      "round": 9,
+      "date": "2026-09-28",
+      "local": "18:00",
+      "startsAt": "2026-09-28T16:00:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178113",
+      "status": "result_published",
+      "score": [
+        1,
+        2
+      ],
+      "periods": "0:2, 0:0, 1:0"
+    },
+    {
+      "officialId": "178114",
+      "round": 9,
+      "date": "2026-09-28",
+      "local": "18:00",
+      "startsAt": "2026-09-28T16:00:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178114",
+      "status": "result_published",
+      "score": [
+        5,
+        3
+      ],
+      "periods": "1:1, 3:0, 1:2"
+    },
+    {
+      "officialId": "178115",
+      "round": 9,
+      "date": "2026-09-28",
+      "local": "16:30",
+      "startsAt": "2026-09-28T14:30:00Z",
+      "home": "HC Slavia Praha",
+      "away": "HC ŠKODA PLZEŇ",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178115",
+      "status": "result_published",
+      "score": [
+        8,
+        3
+      ],
+      "periods": "4:0, 1:1, 3:2"
+    },
+    {
+      "officialId": "178116",
+      "round": 9,
+      "date": "2026-09-28",
+      "local": "18:00",
+      "startsAt": "2026-09-28T16:00:00Z",
+      "home": "HC Sparta Praha",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178116",
+      "status": "result_published",
+      "score": [
+        4,
+        2
+      ],
+      "periods": "1:0, 1:1, 2:1"
+    },
+    {
+      "officialId": "178117",
+      "round": 9,
+      "date": "2026-09-28",
+      "local": "17:30",
+      "startsAt": "2026-09-28T15:30:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "HC VÍTKOVICE RIDERA",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178117",
+      "status": "result_published",
+      "score": [
+        0,
+        1
+      ],
+      "periods": "0:1, 0:0, 0:0"
+    },
+    {
+      "officialId": "178118",
+      "round": 9,
+      "date": "2026-09-28",
+      "local": "17:00",
+      "startsAt": "2026-09-28T15:00:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178118",
+      "status": "result_published",
+      "score": [
+        5,
+        2
+      ],
+      "periods": "1:0, 4:2, 0:0"
+    },
+    {
+      "officialId": "178119",
+      "round": 9,
+      "date": "2026-09-28",
+      "local": "13:00",
+      "startsAt": "2026-09-28T11:00:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178119",
+      "status": "result_published",
+      "score": [
+        4,
+        3
+      ],
+      "periods": "1:2, 2:0, 0:1 - 1:0"
+    },
+    {
+      "officialId": "178120",
+      "round": 10,
+      "date": "2026-10-02",
+      "local": "17:00",
+      "startsAt": "2026-10-02T15:00:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "HC KOMETA BRNO",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178120",
+      "status": "result_published",
+      "score": [
+        4,
+        2
+      ],
+      "periods": "2:0, 0:0, 2:2"
+    },
+    {
+      "officialId": "178122",
+      "round": 10,
+      "date": "2026-10-02",
+      "local": "15:00",
+      "startsAt": "2026-10-02T13:00:00Z",
+      "home": "HC Slavia Praha",
+      "away": "HC DYNAMO PARDUBICE",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178122",
+      "status": "result_published",
+      "score": [
+        3,
+        6
+      ],
+      "periods": "0:1, 2:3, 1:2"
+    },
+    {
+      "officialId": "178123",
+      "round": 10,
+      "date": "2026-10-02",
+      "local": "17:00",
+      "startsAt": "2026-10-02T15:00:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178123",
+      "status": "result_published",
+      "score": [
+        5,
+        2
+      ],
+      "periods": "1:0, 2:2, 2:0"
+    },
+    {
+      "officialId": "178124",
+      "round": 10,
+      "date": "2026-10-02",
+      "local": "18:15",
+      "startsAt": "2026-10-02T16:15:00Z",
+      "home": "HC Sparta Praha",
+      "away": "BANES Motor České Budějovice",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178124",
+      "status": "result_published",
+      "score": [
+        6,
+        3
+      ],
+      "periods": "3:2, 2:1, 1:0"
+    },
+    {
+      "officialId": "178125",
+      "round": 10,
+      "date": "2026-10-02",
+      "local": "18:00",
+      "startsAt": "2026-10-02T16:00:00Z",
+      "home": "Rytíři Kladno",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178125",
+      "status": "result_published",
+      "score": [
+        4,
+        5
+      ],
+      "periods": "1:0, 1:2, 2:2 - 0:1"
+    },
+    {
+      "officialId": "178126",
+      "round": 10,
+      "date": "2026-10-02",
+      "local": "18:00",
+      "startsAt": "2026-10-02T16:00:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "BYD Energie Karlovy Vary",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178126",
+      "status": "result_published",
+      "score": [
+        1,
+        0
+      ],
+      "periods": "0:0, 0:0, 0:0 - 1:0"
+    },
+    {
+      "officialId": "178127",
+      "round": 10,
+      "date": "2026-10-02",
+      "local": "17:00",
+      "startsAt": "2026-10-02T15:00:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178127",
+      "status": "result_published",
+      "score": [
+        4,
+        2
+      ],
+      "periods": "1:1, 2:0, 1:1"
+    },
+    {
+      "officialId": "178121",
+      "round": 10,
+      "date": "2026-10-28",
+      "local": "15:30",
+      "startsAt": "2026-10-28T14:30:00Z",
+      "home": "Bílí Tygři Liberec",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178121",
+      "status": "result_published",
+      "score": [
+        3,
+        2
+      ],
+      "periods": "2:0, 1:1, 0:1"
+    },
+    {
+      "officialId": "178128",
+      "round": 11,
+      "date": "2026-10-03",
+      "local": "12:30",
+      "startsAt": "2026-10-03T10:30:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178128",
+      "status": "result_published",
+      "score": [
+        3,
+        1
+      ],
+      "periods": "2:0, 0:1, 1:0"
+    },
+    {
+      "officialId": "178130",
+      "round": 11,
+      "date": "2026-10-03",
+      "local": "14:15",
+      "startsAt": "2026-10-03T12:15:00Z",
+      "home": "HC Slavia Praha",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178130",
+      "status": "result_published",
+      "score": [
+        2,
+        5
+      ],
+      "periods": "0:0, 1:2, 1:3"
+    },
+    {
+      "officialId": "178131",
+      "round": 11,
+      "date": "2026-10-03",
+      "local": "13:00",
+      "startsAt": "2026-10-03T11:00:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "HC DYNAMO PARDUBICE",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178131",
+      "status": "result_published",
+      "score": [
+        6,
+        1
+      ],
+      "periods": "2:0, 1:0, 3:1"
+    },
+    {
+      "officialId": "178133",
+      "round": 11,
+      "date": "2026-10-03",
+      "local": "14:15",
+      "startsAt": "2026-10-03T12:15:00Z",
+      "home": "Rytíři Kladno",
+      "away": "BANES Motor České Budějovice",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178133",
+      "status": "result_published",
+      "score": [
+        3,
+        7
+      ],
+      "periods": "0:1, 0:2, 3:4"
+    },
+    {
+      "officialId": "178134",
+      "round": 11,
+      "date": "2026-10-03",
+      "local": "13:00",
+      "startsAt": "2026-10-03T11:00:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178134",
+      "status": "result_published",
+      "score": [
+        5,
+        3
+      ],
+      "periods": "1:0, 1:3, 3:0"
+    },
+    {
+      "officialId": "178135",
+      "round": 11,
+      "date": "2026-10-03",
+      "local": "12:00",
+      "startsAt": "2026-10-03T10:00:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "BYD Energie Karlovy Vary",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178135",
+      "status": "result_published",
+      "score": [
+        1,
+        4
+      ],
+      "periods": "0:0, 1:2, 0:2"
+    },
+    {
+      "officialId": "178132",
+      "round": 11,
+      "date": "2026-10-19",
+      "local": "18:00",
+      "startsAt": "2026-10-19T16:00:00Z",
+      "home": "HC Sparta Praha",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178132",
+      "status": "result_published",
+      "score": [
+        2,
+        3
+      ],
+      "periods": "1:1, 0:0, 1:2"
+    },
+    {
+      "officialId": "178129",
+      "round": 11,
+      "date": "2026-12-22",
+      "local": "16:00",
+      "startsAt": "2026-12-22T15:00:00Z",
+      "home": "Bílí Tygři Liberec",
+      "away": "HC KOMETA BRNO",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178129",
+      "status": "result_published",
+      "score": [
+        5,
+        2
+      ],
+      "periods": "1:0, 4:1, 0:1",
+      "corroboration": {
+        "liveTextUrl": "https://www.onlajny.com/match/index/date/2026-12-22/id/540433",
+        "boxScoreUrl": "https://www.hokej.cz/zapas/2928710",
+        "silboSourceId": "hockey:427092",
+        "attendance": {
+          "metric": "match_spectators",
+          "count": 62
+        }
+      }
+    },
+    {
+      "officialId": "178139",
+      "round": 12,
+      "date": "2026-10-08",
+      "local": "13:00",
+      "startsAt": "2026-10-08T11:00:00Z",
+      "home": "HC RT TORAX PORUBA 2011",
+      "away": "HC ŠKODA PLZEŇ",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178139",
+      "status": "result_published",
+      "score": [
+        3,
+        5
+      ],
+      "periods": "1:1, 1:2, 1:2"
+    },
+    {
+      "officialId": "178136",
+      "round": 12,
+      "date": "2026-10-09",
+      "local": "18:00",
+      "startsAt": "2026-10-09T16:00:00Z",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "BYD Energie Karlovy Vary",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178136",
+      "status": "result_published",
+      "score": [
+        6,
+        2
+      ],
+      "periods": "5:0, 0:0, 1:2"
+    },
+    {
+      "officialId": "178137",
+      "round": 12,
+      "date": "2026-10-09",
+      "local": "18:00",
+      "startsAt": "2026-10-09T16:00:00Z",
+      "home": "Mountfield HK, a.s.",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178137",
+      "status": "result_published",
+      "score": [
+        2,
+        3
+      ],
+      "periods": "0:1, 0:1, 2:0 - 0:1"
+    },
+    {
+      "officialId": "178140",
+      "round": 12,
+      "date": "2026-10-09",
+      "local": "18:00",
+      "startsAt": "2026-10-09T16:00:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178140",
+      "status": "result_published",
+      "score": [
+        2,
+        1
+      ],
+      "periods": "1:0, 0:0, 1:1"
+    },
+    {
+      "officialId": "178142",
+      "round": 12,
+      "date": "2026-10-09",
+      "local": "16:30",
+      "startsAt": "2026-10-09T14:30:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "HC Oceláři Třinec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178142",
+      "status": "result_published",
+      "score": [
+        4,
+        1
+      ],
+      "periods": "0:0, 2:1, 2:0"
+    },
+    {
+      "officialId": "178143",
+      "round": 12,
+      "date": "2026-10-09",
+      "local": "18:15",
+      "startsAt": "2026-10-09T16:15:00Z",
+      "home": "HC Dukla Jihlava",
+      "away": "HC VÍTKOVICE RIDERA",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178143",
+      "status": "result_published",
+      "score": [
+        3,
+        5
+      ],
+      "periods": "1:0, 1:3, 1:2"
+    },
+    {
+      "officialId": "178138",
+      "round": 12,
+      "date": "2026-10-11",
+      "local": "12:00",
+      "startsAt": "2026-10-11T10:00:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178138",
+      "status": "result_published",
+      "score": [
+        5,
+        2
+      ],
+      "periods": "1:0, 2:0, 2:2"
+    },
+    {
+      "officialId": "178141",
+      "round": 12,
+      "date": "2026-12-01",
+      "local": "18:00",
+      "startsAt": "2026-12-01T17:00:00Z",
+      "home": "Bílí Tygři Liberec",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178141",
+      "status": "result_published",
+      "score": [
+        9,
+        1
+      ],
+      "periods": "2:0, 3:1, 4:0"
+    },
+    {
+      "officialId": "178146",
+      "round": 13,
+      "date": "2026-10-07",
+      "local": "13:00",
+      "startsAt": "2026-10-07T11:00:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "HC ŠKODA PLZEŇ",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178146",
+      "status": "result_published",
+      "score": [
+        1,
+        5
+      ],
+      "periods": "0:1, 1:3, 0:1"
+    },
+    {
+      "officialId": "178144",
+      "round": 13,
+      "date": "2026-10-10",
+      "local": "13:00",
+      "startsAt": "2026-10-10T11:00:00Z",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178144",
+      "status": "result_published",
+      "score": [
+        4,
+        1
+      ],
+      "periods": "2:0, 1:0, 1:1"
+    },
+    {
+      "officialId": "178145",
+      "round": 13,
+      "date": "2026-10-10",
+      "local": "12:30",
+      "startsAt": "2026-10-10T10:30:00Z",
+      "home": "Mountfield HK, a.s.",
+      "away": "BYD Energie Karlovy Vary",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178145",
+      "status": "result_published",
+      "score": [
+        1,
+        8
+      ],
+      "periods": "0:2, 1:3, 0:3"
+    },
+    {
+      "officialId": "178147",
+      "round": 13,
+      "date": "2026-10-10",
+      "local": "14:00",
+      "startsAt": "2026-10-10T12:00:00Z",
+      "home": "HC RT TORAX PORUBA 2011",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178147",
+      "status": "result_published",
+      "score": [
+        3,
+        4
+      ],
+      "periods": "0:1, 0:1, 3:1 - 0:1"
+    },
+    {
+      "officialId": "178149",
+      "round": 13,
+      "date": "2026-10-10",
+      "local": "13:00",
+      "startsAt": "2026-10-10T11:00:00Z",
+      "home": "Bílí Tygři Liberec",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178149",
+      "status": "result_published",
+      "score": [
+        3,
+        5
+      ],
+      "periods": "1:0, 2:3, 0:2"
+    },
+    {
+      "officialId": "178150",
+      "round": 13,
+      "date": "2026-10-10",
+      "local": "16:30",
+      "startsAt": "2026-10-10T14:30:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "HC VÍTKOVICE RIDERA",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178150",
+      "status": "result_published",
+      "score": [
+        3,
+        0
+      ],
+      "periods": "2:0, 0:0, 1:0"
+    },
+    {
+      "officialId": "178151",
+      "round": 13,
+      "date": "2026-10-10",
+      "local": "12:00",
+      "startsAt": "2026-10-10T10:00:00Z",
+      "home": "HC Dukla Jihlava",
+      "away": "HC Oceláři Třinec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178151",
+      "status": "result_published",
+      "score": [
+        4,
+        2
+      ],
+      "periods": "0:1, 3:1, 1:0"
+    },
+    {
+      "officialId": "178148",
+      "round": 13,
+      "date": "2026-11-10",
+      "local": "18:00",
+      "startsAt": "2026-11-10T17:00:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178148",
+      "status": "result_published",
+      "score": [
+        3,
+        5
+      ],
+      "periods": "0:1, 1:2, 2:2"
+    },
+    {
+      "officialId": "178152",
+      "round": 14,
+      "date": "2026-10-16",
+      "local": "15:00",
+      "startsAt": "2026-10-16T13:00:00Z",
+      "home": "HC Slavia Praha",
+      "away": "BK Mladá Boleslav",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178152",
+      "status": "result_published",
+      "score": [
+        3,
+        1
+      ],
+      "periods": "0:0, 1:1, 2:0"
+    },
+    {
+      "officialId": "178153",
+      "round": 14,
+      "date": "2026-10-16",
+      "local": "12:00",
+      "startsAt": "2026-10-16T10:00:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178153",
+      "status": "result_published",
+      "score": [
+        6,
+        5
+      ],
+      "periods": "2:3, 3:1, 0:1 - 1:0"
+    },
+    {
+      "officialId": "178154",
+      "round": 14,
+      "date": "2026-10-16",
+      "local": "18:15",
+      "startsAt": "2026-10-16T16:15:00Z",
+      "home": "HC Sparta Praha",
+      "away": "HC DYNAMO PARDUBICE",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178154",
+      "status": "result_published",
+      "score": [
+        6,
+        4
+      ],
+      "periods": "0:1, 2:3, 4:0"
+    },
+    {
+      "officialId": "178155",
+      "round": 14,
+      "date": "2026-10-16",
+      "local": "18:30",
+      "startsAt": "2026-10-16T16:30:00Z",
+      "home": "Rytíři Kladno",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178155",
+      "status": "result_published",
+      "score": [
+        4,
+        11
+      ],
+      "periods": "0:5, 1:4, 3:2"
+    },
+    {
+      "officialId": "178156",
+      "round": 14,
+      "date": "2026-10-16",
+      "local": "15:30",
+      "startsAt": "2026-10-16T13:30:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "HC Oceláři Třinec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178156",
+      "status": "result_published",
+      "score": [
+        3,
+        1
+      ],
+      "periods": "0:1, 2:0, 1:0"
+    },
+    {
+      "officialId": "178157",
+      "round": 14,
+      "date": "2026-10-16",
+      "local": "17:00",
+      "startsAt": "2026-10-16T15:00:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178157",
+      "status": "result_published",
+      "score": [
+        1,
+        2
+      ],
+      "periods": "1:0, 0:1, 0:1"
+    },
+    {
+      "officialId": "178158",
+      "round": 14,
+      "date": "2026-10-16",
+      "local": "19:00",
+      "startsAt": "2026-10-16T17:00:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "BANES Motor České Budějovice",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178158",
+      "status": "result_published",
+      "score": [
+        5,
+        2
+      ],
+      "periods": "2:2, 1:0, 2:0"
+    },
+    {
+      "officialId": "178159",
+      "round": 14,
+      "date": "2026-10-16",
+      "local": "17:30",
+      "startsAt": "2026-10-16T15:30:00Z",
+      "home": "HC Litvínov",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178159",
+      "status": "result_published",
+      "score": [
+        3,
+        2
+      ],
+      "periods": "2:0, 1:1, 0:1"
+    },
+    {
+      "officialId": "178160",
+      "round": 15,
+      "date": "2026-10-17",
+      "local": "15:30",
+      "startsAt": "2026-10-17T13:30:00Z",
+      "home": "HC Slavia Praha",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178160",
+      "status": "result_published",
+      "score": [
+        1,
+        2
+      ],
+      "periods": "0:0, 0:1, 1:1"
+    },
+    {
+      "officialId": "178161",
+      "round": 15,
+      "date": "2026-10-17",
+      "local": "13:00",
+      "startsAt": "2026-10-17T11:00:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "BK Mladá Boleslav",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178161",
+      "status": "result_published",
+      "score": [
+        3,
+        1
+      ],
+      "periods": "1:1, 1:0, 1:0"
+    },
+    {
+      "officialId": "178162",
+      "round": 15,
+      "date": "2026-10-17",
+      "local": "13:00",
+      "startsAt": "2026-10-17T11:00:00Z",
+      "home": "HC Sparta Praha",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178162",
+      "status": "result_published",
+      "score": [
+        5,
+        1
+      ],
+      "periods": "2:0, 1:0, 2:1"
+    },
+    {
+      "officialId": "178163",
+      "round": 15,
+      "date": "2026-10-17",
+      "local": "15:45",
+      "startsAt": "2026-10-17T13:45:00Z",
+      "home": "Rytíři Kladno",
+      "away": "HC DYNAMO PARDUBICE",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178163",
+      "status": "result_published",
+      "score": [
+        1,
+        9
+      ],
+      "periods": "0:2, 1:1, 0:6"
+    },
+    {
+      "officialId": "178164",
+      "round": 15,
+      "date": "2026-10-17",
+      "local": "13:00",
+      "startsAt": "2026-10-17T11:00:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178164",
+      "status": "result_published",
+      "score": [
+        3,
+        2
+      ],
+      "periods": "1:0, 2:1, 0:1"
+    },
+    {
+      "officialId": "178165",
+      "round": 15,
+      "date": "2026-10-17",
+      "local": "12:30",
+      "startsAt": "2026-10-17T10:30:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "HC VÍTKOVICE RIDERA",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178165",
+      "status": "result_published",
+      "score": [
+        2,
+        3
+      ],
+      "periods": "1:1, 0:1, 1:0 - 0:1"
+    },
+    {
+      "officialId": "178166",
+      "round": 15,
+      "date": "2026-10-17",
+      "local": "16:15",
+      "startsAt": "2026-10-17T14:15:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178166",
+      "status": "result_published",
+      "score": [
+        5,
+        2
+      ],
+      "periods": "2:1, 0:1, 3:0"
+    },
+    {
+      "officialId": "178167",
+      "round": 15,
+      "date": "2026-10-17",
+      "local": "13:00",
+      "startsAt": "2026-10-17T11:00:00Z",
+      "home": "HC Litvínov",
+      "away": "BANES Motor České Budějovice",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178167",
+      "status": "result_published",
+      "score": [
+        1,
+        3
+      ],
+      "periods": "0:0, 1:1, 0:2"
+    },
+    {
+      "officialId": "178170",
+      "round": 16,
+      "date": "2026-10-22",
+      "local": "18:15",
+      "startsAt": "2026-10-22T16:15:00Z",
+      "home": "Rytíři Kladno",
+      "away": "HC KOMETA BRNO",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178170",
+      "status": "result_published",
+      "score": [
+        1,
+        4
+      ],
+      "periods": "0:1, 1:0, 0:3"
+    },
+    {
+      "officialId": "178172",
+      "round": 16,
+      "date": "2026-10-22",
+      "local": "17:30",
+      "startsAt": "2026-10-22T15:30:00Z",
+      "home": "HC Litvínov",
+      "away": "BK Mladá Boleslav",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178172",
+      "status": "result_published",
+      "score": [
+        2,
+        3
+      ],
+      "periods": "0:0, 0:1, 2:2"
+    },
+    {
+      "officialId": "178168",
+      "round": 16,
+      "date": "2026-10-23",
+      "local": "14:30",
+      "startsAt": "2026-10-23T12:30:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "HC DYNAMO PARDUBICE",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178168",
+      "status": "result_published",
+      "score": [
+        3,
+        5
+      ],
+      "periods": "1:2, 2:2, 0:1"
+    },
+    {
+      "officialId": "178169",
+      "round": 16,
+      "date": "2026-10-23",
+      "local": "18:00",
+      "startsAt": "2026-10-23T16:00:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178169",
+      "status": "result_published",
+      "score": [
+        2,
+        1
+      ],
+      "periods": "0:0, 1:1, 0:0 - 1:0"
+    },
+    {
+      "officialId": "178171",
+      "round": 16,
+      "date": "2026-10-23",
+      "local": "18:15",
+      "startsAt": "2026-10-23T16:15:00Z",
+      "home": "HC Sparta Praha",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178171",
+      "status": "result_published",
+      "score": [
+        4,
+        3
+      ],
+      "periods": "2:2, 1:0, 1:1"
+    },
+    {
+      "officialId": "178173",
+      "round": 16,
+      "date": "2026-10-23",
+      "local": "18:00",
+      "startsAt": "2026-10-23T16:00:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178173",
+      "status": "result_published",
+      "score": [
+        2,
+        1
+      ],
+      "periods": "2:0, 0:1, 0:0"
+    },
+    {
+      "officialId": "178175",
+      "round": 16,
+      "date": "2026-10-23",
+      "local": "13:00",
+      "startsAt": "2026-10-23T11:00:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "HC ŠKODA PLZEŇ",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178175",
+      "status": "result_published",
+      "score": [
+        5,
+        1
+      ],
+      "periods": "2:0, 3:1, 0:0"
+    },
+    {
+      "officialId": "178174",
+      "round": 16,
+      "date": "2026-11-23",
+      "local": "18:15",
+      "startsAt": "2026-11-23T17:15:00Z",
+      "home": "HC Dukla Jihlava",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178174",
+      "status": "result_published",
+      "score": [
+        5,
+        4
+      ],
+      "periods": "1:0, 2:2, 1:2 - 1:0"
+    },
+    {
+      "officialId": "178182",
+      "round": 17,
+      "date": "2026-10-19",
+      "local": "15:30",
+      "startsAt": "2026-10-19T13:30:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178182",
+      "status": "result_published",
+      "score": [
+        3,
+        1
+      ],
+      "periods": "2:0, 0:1, 1:0"
+    },
+    {
+      "officialId": "178176",
+      "round": 17,
+      "date": "2026-10-24",
+      "local": "13:00",
+      "startsAt": "2026-10-24T11:00:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "HC DYNAMO PARDUBICE",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178176",
+      "status": "result_published",
+      "score": [
+        2,
+        1
+      ],
+      "periods": "1:1, 0:0, 1:0"
+    },
+    {
+      "officialId": "178177",
+      "round": 17,
+      "date": "2026-10-24",
+      "local": "12:30",
+      "startsAt": "2026-10-24T10:30:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178177",
+      "status": "result_published",
+      "score": [
+        0,
+        1
+      ],
+      "periods": "0:0, 0:0, 0:0 - 0:1"
+    },
+    {
+      "officialId": "178178",
+      "round": 17,
+      "date": "2026-10-24",
+      "local": "13:00",
+      "startsAt": "2026-10-24T11:00:00Z",
+      "home": "HC Sparta Praha",
+      "away": "HC KOMETA BRNO",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178178",
+      "status": "result_published",
+      "score": [
+        6,
+        2
+      ],
+      "periods": "2:1, 2:1, 2:0"
+    },
+    {
+      "officialId": "178179",
+      "round": 17,
+      "date": "2026-10-24",
+      "local": "13:00",
+      "startsAt": "2026-10-24T11:00:00Z",
+      "home": "Rytíři Kladno",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178179",
+      "status": "result_published",
+      "score": [
+        1,
+        3
+      ],
+      "periods": "0:0, 1:1, 0:2"
+    },
+    {
+      "officialId": "178180",
+      "round": 17,
+      "date": "2026-10-24",
+      "local": "13:00",
+      "startsAt": "2026-10-24T11:00:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "BK Mladá Boleslav",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178180",
+      "status": "result_published",
+      "score": [
+        4,
+        3
+      ],
+      "periods": "0:0, 1:1, 2:2 - 1:0"
+    },
+    {
+      "officialId": "178181",
+      "round": 17,
+      "date": "2026-10-24",
+      "local": "16:30",
+      "startsAt": "2026-10-24T14:30:00Z",
+      "home": "HC Litvínov",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178181",
+      "status": "result_published",
+      "score": [
+        3,
+        4
+      ],
+      "periods": "0:1, 2:0, 1:2 - 0:1"
+    },
+    {
+      "officialId": "178183",
+      "round": 17,
+      "date": "2026-10-24",
+      "local": "12:00",
+      "startsAt": "2026-10-24T10:00:00Z",
+      "home": "HC Dukla Jihlava",
+      "away": "HC ŠKODA PLZEŇ",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178183",
+      "status": "result_published",
+      "score": [
+        1,
+        7
+      ],
+      "periods": "1:1, 0:4, 0:2"
+    },
+    {
+      "officialId": "178184",
+      "round": 18,
+      "date": "2026-10-30",
+      "local": "17:00",
+      "startsAt": "2026-10-30T16:00:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178184",
+      "status": "result_published",
+      "score": [
+        4,
+        2
+      ],
+      "periods": "1:1, 0:1, 3:0"
+    },
+    {
+      "officialId": "178185",
+      "round": 18,
+      "date": "2026-10-30",
+      "local": "18:00",
+      "startsAt": "2026-10-30T17:00:00Z",
+      "home": "HC Slavia Praha",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178185",
+      "status": "result_published",
+      "score": [
+        5,
+        2
+      ],
+      "periods": "1:1, 2:0, 2:1"
+    },
+    {
+      "officialId": "178186",
+      "round": 18,
+      "date": "2026-10-30",
+      "local": "17:00",
+      "startsAt": "2026-10-30T16:00:00Z",
+      "home": "Bílí Tygři Liberec",
+      "away": "HC Oceláři Třinec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178186",
+      "status": "result_published",
+      "score": [
+        1,
+        5
+      ],
+      "periods": "0:1, 0:4, 1:0"
+    },
+    {
+      "officialId": "178187",
+      "round": 18,
+      "date": "2026-10-30",
+      "local": "13:00",
+      "startsAt": "2026-10-30T12:00:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "HC VÍTKOVICE RIDERA",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178187",
+      "status": "result_published",
+      "score": [
+        4,
+        3
+      ],
+      "periods": "0:1, 1:1, 3:1"
+    },
+    {
+      "officialId": "178188",
+      "round": 18,
+      "date": "2026-10-30",
+      "local": "18:30",
+      "startsAt": "2026-10-30T17:30:00Z",
+      "home": "HC RT TORAX PORUBA 2011",
+      "away": "BYD Energie Karlovy Vary",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178188",
+      "status": "result_published",
+      "score": [
+        0,
+        1
+      ],
+      "periods": "0:0, 0:0, 0:0 - 0:1"
+    },
+    {
+      "officialId": "178189",
+      "round": 18,
+      "date": "2026-10-30",
+      "local": "18:00",
+      "startsAt": "2026-10-30T17:00:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178189",
+      "status": "result_published",
+      "score": [
+        2,
+        3
+      ],
+      "periods": "0:0, 0:1, 2:1 - 0:1"
+    },
+    {
+      "officialId": "178190",
+      "round": 18,
+      "date": "2026-10-30",
+      "local": "17:00",
+      "startsAt": "2026-10-30T16:00:00Z",
+      "home": "Mountfield HK, a.s.",
+      "away": "BANES Motor České Budějovice",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178190",
+      "status": "result_published",
+      "score": [
+        4,
+        3
+      ],
+      "periods": "2:0, 2:2, 0:1"
+    },
+    {
+      "officialId": "178191",
+      "round": 18,
+      "date": "2026-11-24",
+      "local": "17:30",
+      "startsAt": "2026-11-24T16:30:00Z",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178191",
+      "status": "result_published",
+      "score": [
+        4,
+        3
+      ],
+      "periods": "2:1, 0:1, 2:1"
+    },
+    {
+      "officialId": "178199",
+      "round": 19,
+      "date": "2026-10-28",
+      "local": "17:00",
+      "startsAt": "2026-10-28T16:00:00Z",
+      "home": "Mountfield HK, a.s.",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178199",
+      "status": "result_published",
+      "score": [
+        6,
+        1
+      ],
+      "periods": "1:0, 2:1, 3:0"
+    },
+    {
+      "officialId": "178192",
+      "round": 19,
+      "date": "2026-10-31",
+      "local": "14:00",
+      "startsAt": "2026-10-31T13:00:00Z",
+      "home": "HC Slavia Praha",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178192",
+      "status": "result_published",
+      "score": [
+        2,
+        4
+      ],
+      "periods": "1:0, 0:1, 1:3"
+    },
+    {
+      "officialId": "178193",
+      "round": 19,
+      "date": "2026-10-31",
+      "local": "13:00",
+      "startsAt": "2026-10-31T12:00:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178193",
+      "status": "result_published",
+      "score": [
+        6,
+        2
+      ],
+      "periods": "3:1, 0:1, 3:0"
+    },
+    {
+      "officialId": "178194",
+      "round": 19,
+      "date": "2026-10-31",
+      "local": "13:00",
+      "startsAt": "2026-10-31T12:00:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "HC Oceláři Třinec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178194",
+      "status": "result_published",
+      "score": [
+        1,
+        4
+      ],
+      "periods": "0:2, 0:0, 1:2"
+    },
+    {
+      "officialId": "178195",
+      "round": 19,
+      "date": "2026-10-31",
+      "local": "13:00",
+      "startsAt": "2026-10-31T12:00:00Z",
+      "home": "Bílí Tygři Liberec",
+      "away": "HC VÍTKOVICE RIDERA",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178195",
+      "status": "result_published",
+      "score": [
+        5,
+        4
+      ],
+      "periods": "2:2, 2:0, 0:2 - 1:0"
+    },
+    {
+      "officialId": "178196",
+      "round": 19,
+      "date": "2026-10-31",
+      "local": "13:00",
+      "startsAt": "2026-10-31T12:00:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "BYD Energie Karlovy Vary",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178196",
+      "status": "result_published",
+      "score": [
+        2,
+        5
+      ],
+      "periods": "1:3, 1:0, 0:2"
+    },
+    {
+      "officialId": "178197",
+      "round": 19,
+      "date": "2026-10-31",
+      "local": "13:30",
+      "startsAt": "2026-10-31T12:30:00Z",
+      "home": "HC RT TORAX PORUBA 2011",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178197",
+      "status": "result_published",
+      "score": [
+        3,
+        1
+      ],
+      "periods": "0:1, 2:0, 1:0"
+    },
+    {
+      "officialId": "178198",
+      "round": 19,
+      "date": "2026-10-31",
+      "local": "13:00",
+      "startsAt": "2026-10-31T12:00:00Z",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "BANES Motor České Budějovice",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178198",
+      "status": "result_published",
+      "score": [
+        3,
+        2
+      ],
+      "periods": "1:1, 1:0, 0:1 - 1:0"
+    },
+    {
+      "officialId": "178200",
+      "round": 20,
+      "date": "2026-11-13",
+      "local": "15:00",
+      "startsAt": "2026-11-13T14:00:00Z",
+      "home": "Mountfield HK, a.s.",
+      "away": "HC KOMETA BRNO",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178200",
+      "status": "result_published",
+      "score": [
+        3,
+        2
+      ],
+      "periods": "3:1, 0:0, 0:1"
+    },
+    {
+      "officialId": "178201",
+      "round": 20,
+      "date": "2026-11-13",
+      "local": "17:30",
+      "startsAt": "2026-11-13T16:30:00Z",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178201",
+      "status": "result_published",
+      "score": [
+        4,
+        0
+      ],
+      "periods": "0:0, 3:0, 1:0"
+    },
+    {
+      "officialId": "178202",
+      "round": 20,
+      "date": "2026-11-13",
+      "local": "15:30",
+      "startsAt": "2026-11-13T14:30:00Z",
+      "home": "HC Dukla Jihlava",
+      "away": "BK Mladá Boleslav",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178202",
+      "status": "result_published",
+      "score": [
+        2,
+        1
+      ],
+      "periods": "0:0, 1:1, 1:0"
+    },
+    {
+      "officialId": "178203",
+      "round": 20,
+      "date": "2026-11-13",
+      "local": "12:00",
+      "startsAt": "2026-11-13T11:00:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178203",
+      "status": "result_published",
+      "score": [
+        6,
+        1
+      ],
+      "periods": "0:0, 1:0, 5:1"
+    },
+    {
+      "officialId": "178204",
+      "round": 20,
+      "date": "2026-11-13",
+      "local": "12:00",
+      "startsAt": "2026-11-13T11:00:00Z",
+      "home": "HC Litvínov",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178204",
+      "status": "result_published",
+      "score": [
+        3,
+        2
+      ],
+      "periods": "0:1, 1:1, 1:0 - 1:0"
+    },
+    {
+      "officialId": "178206",
+      "round": 20,
+      "date": "2026-11-13",
+      "local": "17:00",
+      "startsAt": "2026-11-13T16:00:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178206",
+      "status": "result_published",
+      "score": [
+        5,
+        1
+      ],
+      "periods": "2:1, 1:0, 2:0"
+    },
+    {
+      "officialId": "178207",
+      "round": 20,
+      "date": "2026-11-13",
+      "local": "18:00",
+      "startsAt": "2026-11-13T17:00:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178207",
+      "status": "result_published",
+      "score": [
+        5,
+        0
+      ],
+      "periods": "0:0, 3:0, 2:0"
+    },
+    {
+      "officialId": "178205",
+      "round": 20,
+      "date": "2026-11-25",
+      "local": "17:30",
+      "startsAt": "2026-11-25T16:30:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "HC ŠKODA PLZEŇ",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178205",
+      "status": "result_published",
+      "score": [
+        2,
+        4
+      ],
+      "periods": "0:0, 0:2, 2:2"
+    },
+    {
+      "officialId": "178208",
+      "round": 21,
+      "date": "2026-11-14",
+      "local": "13:00",
+      "startsAt": "2026-11-14T12:00:00Z",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "HC KOMETA BRNO",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178208",
+      "status": "result_published",
+      "score": [
+        2,
+        3
+      ],
+      "periods": "2:1, 0:2, 0:0"
+    },
+    {
+      "officialId": "178209",
+      "round": 21,
+      "date": "2026-11-14",
+      "local": "12:30",
+      "startsAt": "2026-11-14T11:30:00Z",
+      "home": "Mountfield HK, a.s.",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178209",
+      "status": "result_published",
+      "score": [
+        3,
+        2
+      ],
+      "periods": "1:0, 0:2, 2:0"
+    },
+    {
+      "officialId": "178210",
+      "round": 21,
+      "date": "2026-11-14",
+      "local": "16:00",
+      "startsAt": "2026-11-14T15:00:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "BK Mladá Boleslav",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178210",
+      "status": "result_published",
+      "score": [
+        4,
+        2
+      ],
+      "periods": "0:2, 1:0, 3:0"
+    },
+    {
+      "officialId": "178211",
+      "round": 21,
+      "date": "2026-11-14",
+      "local": "12:30",
+      "startsAt": "2026-11-14T11:30:00Z",
+      "home": "HC Dukla Jihlava",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178211",
+      "status": "result_published",
+      "score": [
+        4,
+        3
+      ],
+      "periods": "1:1, 1:2, 1:0 - 1:0"
+    },
+    {
+      "officialId": "178212",
+      "round": 21,
+      "date": "2026-11-14",
+      "local": "15:30",
+      "startsAt": "2026-11-14T14:30:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178212",
+      "status": "result_published",
+      "score": [
+        4,
+        1
+      ],
+      "periods": "1:0, 1:0, 2:1"
+    },
+    {
+      "officialId": "178213",
+      "round": 21,
+      "date": "2026-11-14",
+      "local": "13:00",
+      "startsAt": "2026-11-14T12:00:00Z",
+      "home": "HC Litvínov",
+      "away": "HC ŠKODA PLZEŇ",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178213",
+      "status": "result_published",
+      "score": [
+        3,
+        7
+      ],
+      "periods": "2:0, 0:1, 1:6"
+    },
+    {
+      "officialId": "178214",
+      "round": 21,
+      "date": "2026-11-14",
+      "local": "13:00",
+      "startsAt": "2026-11-14T12:00:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178214",
+      "status": "result_published",
+      "score": [
+        5,
+        1
+      ],
+      "periods": "1:0, 2:0, 2:1"
+    },
+    {
+      "officialId": "178215",
+      "round": 21,
+      "date": "2026-11-14",
+      "local": "12:45",
+      "startsAt": "2026-11-14T11:45:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178215",
+      "status": "result_published",
+      "score": [
+        7,
+        0
+      ],
+      "periods": "1:0, 3:0, 3:0"
+    },
+    {
+      "officialId": "178216",
+      "round": 22,
+      "date": "2026-11-17",
+      "local": "17:00",
+      "startsAt": "2026-11-17T16:00:00Z",
+      "home": "Mountfield HK, a.s.",
+      "away": "HC DYNAMO PARDUBICE",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178216",
+      "status": "result_published",
+      "score": [
+        4,
+        5
+      ],
+      "periods": "1:2, 1:1, 2:1 - 0:1"
+    },
+    {
+      "officialId": "178217",
+      "round": 22,
+      "date": "2026-11-17",
+      "local": "18:30",
+      "startsAt": "2026-11-17T17:30:00Z",
+      "home": "HC RT TORAX PORUBA 2011",
+      "away": "HC KOMETA BRNO",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178217",
+      "status": "result_published",
+      "score": [
+        4,
+        0
+      ],
+      "periods": "1:0, 1:0, 2:0"
+    },
+    {
+      "officialId": "178219",
+      "round": 22,
+      "date": "2026-11-17",
+      "local": "14:45",
+      "startsAt": "2026-11-17T13:45:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178219",
+      "status": "result_published",
+      "score": [
+        4,
+        2
+      ],
+      "periods": "1:0, 1:1, 2:1"
+    },
+    {
+      "officialId": "178220",
+      "round": 22,
+      "date": "2026-11-17",
+      "local": "18:30",
+      "startsAt": "2026-11-17T17:30:00Z",
+      "home": "Rytíři Kladno",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178220",
+      "status": "result_published",
+      "score": [
+        4,
+        5
+      ],
+      "periods": "1:1, 1:1, 2:2 - 0:1"
+    },
+    {
+      "officialId": "178221",
+      "round": 22,
+      "date": "2026-11-17",
+      "local": "17:00",
+      "startsAt": "2026-11-17T16:00:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "HC Oceláři Třinec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178221",
+      "status": "result_published",
+      "score": [
+        5,
+        2
+      ],
+      "periods": "2:0, 1:1, 2:1"
+    },
+    {
+      "officialId": "178222",
+      "round": 22,
+      "date": "2026-11-17",
+      "local": "17:30",
+      "startsAt": "2026-11-17T16:30:00Z",
+      "home": "HC Litvínov",
+      "away": "BYD Energie Karlovy Vary",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178222",
+      "status": "result_published",
+      "score": [
+        1,
+        3
+      ],
+      "periods": "0:1, 0:0, 1:2"
+    },
+    {
+      "officialId": "178223",
+      "round": 22,
+      "date": "2026-11-17",
+      "local": "12:30",
+      "startsAt": "2026-11-17T11:30:00Z",
+      "home": "HC Dukla Jihlava",
+      "away": "BANES Motor České Budějovice",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178223",
+      "status": "result_published",
+      "score": [
+        3,
+        5
+      ],
+      "periods": "1:0, 1:2, 1:3"
+    },
+    {
+      "officialId": "178218",
+      "round": 22,
+      "date": "2026-11-18",
+      "local": "17:00",
+      "startsAt": "2026-11-18T16:00:00Z",
+      "home": "Bílí Tygři Liberec",
+      "away": "BK Mladá Boleslav",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178218",
+      "status": "result_published",
+      "score": [
+        5,
+        1
+      ],
+      "periods": "2:0, 2:0, 1:1"
+    },
+    {
+      "officialId": "178224",
+      "round": 23,
+      "date": "2026-11-20",
+      "local": "17:00",
+      "startsAt": "2026-11-20T16:00:00Z",
+      "home": "Bílí Tygři Liberec",
+      "away": "HC DYNAMO PARDUBICE",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178224",
+      "status": "result_published",
+      "score": [
+        3,
+        4
+      ],
+      "periods": "1:3, 2:0, 0:1"
+    },
+    {
+      "officialId": "178225",
+      "round": 23,
+      "date": "2026-11-20",
+      "local": "13:00",
+      "startsAt": "2026-11-20T12:00:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178225",
+      "status": "result_published",
+      "score": [
+        4,
+        2
+      ],
+      "periods": "2:1, 2:1, 0:0"
+    },
+    {
+      "officialId": "178226",
+      "round": 23,
+      "date": "2026-11-20",
+      "local": "17:00",
+      "startsAt": "2026-11-20T16:00:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "HC Oceláři Třinec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178226",
+      "status": "result_published",
+      "score": [
+        3,
+        2
+      ],
+      "periods": "0:1, 3:0, 0:1"
+    },
+    {
+      "officialId": "178227",
+      "round": 23,
+      "date": "2026-11-20",
+      "local": "18:00",
+      "startsAt": "2026-11-20T17:00:00Z",
+      "home": "HC Slavia Praha",
+      "away": "HC VÍTKOVICE RIDERA",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178227",
+      "status": "result_published",
+      "score": [
+        4,
+        5
+      ],
+      "periods": "1:1, 1:1, 2:2 - 0:1"
+    },
+    {
+      "officialId": "178228",
+      "round": 23,
+      "date": "2026-11-20",
+      "local": "17:00",
+      "startsAt": "2026-11-20T16:00:00Z",
+      "home": "Rytíři Kladno",
+      "away": "BYD Energie Karlovy Vary",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178228",
+      "status": "result_published",
+      "score": [
+        2,
+        5
+      ],
+      "periods": "1:3, 1:2, 0:0"
+    },
+    {
+      "officialId": "178229",
+      "round": 23,
+      "date": "2026-11-20",
+      "local": "18:15",
+      "startsAt": "2026-11-20T17:15:00Z",
+      "home": "HC Sparta Praha",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178229",
+      "status": "result_published",
+      "score": [
+        6,
+        1
+      ],
+      "periods": "2:0, 1:0, 3:1"
+    },
+    {
+      "officialId": "178230",
+      "round": 23,
+      "date": "2026-11-20",
+      "local": "18:30",
+      "startsAt": "2026-11-20T17:30:00Z",
+      "home": "HC RT TORAX PORUBA 2011",
+      "away": "BANES Motor České Budějovice",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178230",
+      "status": "result_published",
+      "score": [
+        2,
+        4
+      ],
+      "periods": "1:2, 1:0, 0:2"
+    },
+    {
+      "officialId": "178231",
+      "round": 23,
+      "date": "2026-11-20",
+      "local": "18:00",
+      "startsAt": "2026-11-20T17:00:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178231",
+      "status": "result_published",
+      "score": [
+        3,
+        4
+      ],
+      "periods": "0:1, 1:2, 2:0 - 0:1"
+    },
+    {
+      "officialId": "178232",
+      "round": 24,
+      "date": "2026-11-21",
+      "local": "15:30",
+      "startsAt": "2026-11-21T14:30:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "HC DYNAMO PARDUBICE",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178232",
+      "status": "result_published",
+      "score": [
+        3,
+        4
+      ],
+      "periods": "1:2, 2:1, 0:0 - 0:1"
+    },
+    {
+      "officialId": "178233",
+      "round": 24,
+      "date": "2026-11-21",
+      "local": "13:00",
+      "startsAt": "2026-11-21T12:00:00Z",
+      "home": "Bílí Tygři Liberec",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178233",
+      "status": "result_published",
+      "score": [
+        4,
+        6
+      ],
+      "periods": "1:2, 2:2, 1:2"
+    },
+    {
+      "officialId": "178234",
+      "round": 24,
+      "date": "2026-11-21",
+      "local": "12:00",
+      "startsAt": "2026-11-21T11:00:00Z",
+      "home": "HC Slavia Praha",
+      "away": "HC Oceláři Třinec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178234",
+      "status": "result_published",
+      "score": [
+        1,
+        3
+      ],
+      "periods": "0:2, 1:0, 0:1"
+    },
+    {
+      "officialId": "178235",
+      "round": 24,
+      "date": "2026-11-21",
+      "local": "13:00",
+      "startsAt": "2026-11-21T12:00:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "HC VÍTKOVICE RIDERA",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178235",
+      "status": "result_published",
+      "score": [
+        3,
+        6
+      ],
+      "periods": "2:1, 0:3, 1:2"
+    },
+    {
+      "officialId": "178236",
+      "round": 24,
+      "date": "2026-11-21",
+      "local": "13:00",
+      "startsAt": "2026-11-21T12:00:00Z",
+      "home": "HC Sparta Praha",
+      "away": "BYD Energie Karlovy Vary",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178236",
+      "status": "result_published",
+      "score": [
+        4,
+        5
+      ],
+      "periods": "2:2, 1:2, 1:0 - 0:1"
+    },
+    {
+      "officialId": "178237",
+      "round": 24,
+      "date": "2026-11-21",
+      "local": "13:00",
+      "startsAt": "2026-11-21T12:00:00Z",
+      "home": "Rytíři Kladno",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178237",
+      "status": "result_published",
+      "score": [
+        4,
+        1
+      ],
+      "periods": "0:0, 3:1, 1:0"
+    },
+    {
+      "officialId": "178239",
+      "round": 24,
+      "date": "2026-11-21",
+      "local": "12:00",
+      "startsAt": "2026-11-21T11:00:00Z",
+      "home": "HC RT TORAX PORUBA 2011",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178239",
+      "status": "result_published",
+      "score": [
+        7,
+        3
+      ],
+      "periods": "1:1, 2:1, 4:1"
+    },
+    {
+      "officialId": "178238",
+      "round": 24,
+      "date": "2026-11-23",
+      "local": "18:00",
+      "startsAt": "2026-11-23T17:00:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "BANES Motor České Budějovice",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178238",
+      "status": "result_published",
+      "score": [
+        4,
+        2
+      ],
+      "periods": "0:1, 2:0, 2:1"
+    },
+    {
+      "officialId": "178240",
+      "round": 25,
+      "date": "2026-11-27",
+      "local": "18:30",
+      "startsAt": "2026-11-27T17:30:00Z",
+      "home": "HC RT TORAX PORUBA 2011",
+      "away": "BK Mladá Boleslav",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178240",
+      "status": "result_published",
+      "score": [
+        1,
+        4
+      ],
+      "periods": "0:0, 0:1, 1:3"
+    },
+    {
+      "officialId": "178241",
+      "round": 25,
+      "date": "2026-11-27",
+      "local": "18:00",
+      "startsAt": "2026-11-27T17:00:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178241",
+      "status": "result_published",
+      "score": [
+        2,
+        6
+      ],
+      "periods": "1:3, 0:3, 1:0",
+      "corroboration": {
+        "liveTextUrl": "https://www.onlajny.com/match/index/date/2026-11-27/id/540545",
+        "boxScoreUrl": "https://www.hokej.cz/zapas/2928822",
+        "silboSourceId": "hockey:427207",
+        "attendance": {
+          "metric": "match_spectators",
+          "count": 89
+        }
+      }
+    },
+    {
+      "officialId": "178242",
+      "round": 25,
+      "date": "2026-11-27",
+      "local": "14:30",
+      "startsAt": "2026-11-27T13:30:00Z",
+      "home": "Mountfield HK, a.s.",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178242",
+      "status": "result_published",
+      "score": [
+        2,
+        5
+      ],
+      "periods": "0:0, 0:3, 2:2"
+    },
+    {
+      "officialId": "178243",
+      "round": 25,
+      "date": "2026-11-27",
+      "local": "18:00",
+      "startsAt": "2026-11-27T17:00:00Z",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "HC ŠKODA PLZEŇ",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178243",
+      "status": "result_published",
+      "score": [
+        4,
+        3
+      ],
+      "periods": "2:0, 0:1, 1:2 - 1:0"
+    },
+    {
+      "officialId": "178244",
+      "round": 25,
+      "date": "2026-11-27",
+      "local": "18:15",
+      "startsAt": "2026-11-27T17:15:00Z",
+      "home": "HC Dukla Jihlava",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178244",
+      "status": "result_published",
+      "score": [
+        3,
+        1
+      ],
+      "periods": "1:1, 2:0, 0:0"
+    },
+    {
+      "officialId": "178245",
+      "round": 25,
+      "date": "2026-11-27",
+      "local": "16:29",
+      "startsAt": "2026-11-27T15:29:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178245",
+      "status": "result_published",
+      "score": [
+        2,
+        3
+      ],
+      "periods": "0:2, 1:0, 1:0 - 0:1"
+    },
+    {
+      "officialId": "178246",
+      "round": 25,
+      "date": "2026-11-27",
+      "local": "14:00",
+      "startsAt": "2026-11-27T13:00:00Z",
+      "home": "HC Litvínov",
+      "away": "HC Oceláři Třinec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178246",
+      "status": "result_published",
+      "score": [
+        1,
+        4
+      ],
+      "periods": "0:1, 0:2, 1:1"
+    },
+    {
+      "officialId": "178247",
+      "round": 25,
+      "date": "2026-11-27",
+      "local": "18:00",
+      "startsAt": "2026-11-27T17:00:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "HC VÍTKOVICE RIDERA",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178247",
+      "status": "result_published",
+      "score": [
+        3,
+        0
+      ],
+      "periods": "2:0, 1:0, 0:0"
+    },
+    {
+      "officialId": "178248",
+      "round": 26,
+      "date": "2026-11-28",
+      "local": "15:40",
+      "startsAt": "2026-11-28T14:40:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "BK Mladá Boleslav",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178248",
+      "status": "result_published",
+      "score": [
+        2,
+        0
+      ],
+      "periods": "0:0, 0:0, 2:0"
+    },
+    {
+      "officialId": "178249",
+      "round": 26,
+      "date": "2026-11-28",
+      "local": "12:00",
+      "startsAt": "2026-11-28T11:00:00Z",
+      "home": "HC RT TORAX PORUBA 2011",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178249",
+      "status": "result_published",
+      "score": [
+        3,
+        2
+      ],
+      "periods": "1:0, 1:1, 1:1"
+    },
+    {
+      "officialId": "178250",
+      "round": 26,
+      "date": "2026-11-28",
+      "local": "16:15",
+      "startsAt": "2026-11-28T15:15:00Z",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178250",
+      "status": "result_published",
+      "score": [
+        3,
+        2
+      ],
+      "periods": "2:0, 0:1, 0:1 - 1:0"
+    },
+    {
+      "officialId": "178251",
+      "round": 26,
+      "date": "2026-11-28",
+      "local": "16:00",
+      "startsAt": "2026-11-28T15:00:00Z",
+      "home": "Mountfield HK, a.s.",
+      "away": "HC ŠKODA PLZEŇ",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178251",
+      "status": "result_published",
+      "score": [
+        4,
+        1
+      ],
+      "periods": "1:0, 0:1, 3:0"
+    },
+    {
+      "officialId": "178252",
+      "round": 26,
+      "date": "2026-11-28",
+      "local": "12:30",
+      "startsAt": "2026-11-28T11:30:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178252",
+      "status": "result_published",
+      "score": [
+        2,
+        6
+      ],
+      "periods": "1:0, 1:4, 0:2"
+    },
+    {
+      "officialId": "178253",
+      "round": 26,
+      "date": "2026-11-28",
+      "local": "12:00",
+      "startsAt": "2026-11-28T11:00:00Z",
+      "home": "HC Dukla Jihlava",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178253",
+      "status": "result_published",
+      "score": [
+        6,
+        4
+      ],
+      "periods": "1:1, 4:1, 1:2"
+    },
+    {
+      "officialId": "178254",
+      "round": 26,
+      "date": "2026-11-28",
+      "local": "13:00",
+      "startsAt": "2026-11-28T12:00:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "HC Oceláři Třinec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178254",
+      "status": "result_published",
+      "score": [
+        2,
+        1
+      ],
+      "periods": "0:1, 1:0, 1:0"
+    },
+    {
+      "officialId": "178255",
+      "round": 26,
+      "date": "2026-11-28",
+      "local": "12:30",
+      "startsAt": "2026-11-28T11:30:00Z",
+      "home": "HC Litvínov",
+      "away": "HC VÍTKOVICE RIDERA",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178255",
+      "status": "result_published",
+      "score": [
+        2,
+        3
+      ],
+      "periods": "1:1, 1:0, 0:1 - 0:1"
+    },
+    {
+      "officialId": "178256",
+      "round": 27,
+      "date": "2026-12-04",
+      "local": "17:30",
+      "startsAt": "2026-12-04T16:30:00Z",
+      "home": "HC Litvínov",
+      "away": "HC DYNAMO PARDUBICE",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178256",
+      "status": "result_published",
+      "score": [
+        3,
+        6
+      ],
+      "periods": "1:2, 1:2, 1:2"
+    },
+    {
+      "officialId": "178257",
+      "round": 27,
+      "date": "2026-12-04",
+      "local": "15:30",
+      "startsAt": "2026-12-04T14:30:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178257",
+      "status": "result_published",
+      "score": [
+        5,
+        2
+      ],
+      "periods": "1:1, 3:1, 1:0"
+    },
+    {
+      "officialId": "178258",
+      "round": 27,
+      "date": "2026-12-04",
+      "local": "17:00",
+      "startsAt": "2026-12-04T16:00:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "HC KOMETA BRNO",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178258",
+      "status": "result_published",
+      "score": [
+        4,
+        2
+      ],
+      "periods": "1:1, 2:1, 1:0"
+    },
+    {
+      "officialId": "178259",
+      "round": 27,
+      "date": "2026-12-04",
+      "local": "18:00",
+      "startsAt": "2026-12-04T17:00:00Z",
+      "home": "HC Slavia Praha",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178259",
+      "status": "result_published",
+      "score": [
+        3,
+        0
+      ],
+      "periods": "1:0, 0:0, 2:0"
+    },
+    {
+      "officialId": "178260",
+      "round": 27,
+      "date": "2026-12-04",
+      "local": "18:00",
+      "startsAt": "2026-12-04T17:00:00Z",
+      "home": "Rytíři Kladno",
+      "away": "BK Mladá Boleslav",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178260",
+      "status": "result_published",
+      "score": [
+        0,
+        4
+      ],
+      "periods": "0:2, 0:0, 0:2"
+    },
+    {
+      "officialId": "178261",
+      "round": 27,
+      "date": "2026-12-04",
+      "local": "17:30",
+      "startsAt": "2026-12-04T16:30:00Z",
+      "home": "HC Sparta Praha",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178261",
+      "status": "result_published",
+      "score": [
+        1,
+        2
+      ],
+      "periods": "0:1, 1:1, 0:0"
+    },
+    {
+      "officialId": "178263",
+      "round": 27,
+      "date": "2026-12-04",
+      "local": "18:00",
+      "startsAt": "2026-12-04T17:00:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178263",
+      "status": "result_published",
+      "score": [
+        2,
+        1
+      ],
+      "periods": "1:0, 1:1, 0:0"
+    },
+    {
+      "officialId": "178262",
+      "round": 27,
+      "date": "2027-02-07",
+      "local": "12:00",
+      "startsAt": "2027-02-07T11:00:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "BANES Motor České Budějovice",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178262",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3215"
+    },
+    {
+      "officialId": "178264",
+      "round": 28,
+      "date": "2026-12-05",
+      "local": "13:00",
+      "startsAt": "2026-12-05T12:00:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "HC DYNAMO PARDUBICE",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178264",
+      "status": "result_published",
+      "score": [
+        3,
+        1
+      ],
+      "periods": "1:1, 1:0, 1:0"
+    },
+    {
+      "officialId": "178265",
+      "round": 28,
+      "date": "2026-12-05",
+      "local": "13:00",
+      "startsAt": "2026-12-05T12:00:00Z",
+      "home": "HC Litvínov",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178265",
+      "status": "result_published",
+      "score": [
+        5,
+        2
+      ],
+      "periods": "1:1, 3:0, 1:1"
+    },
+    {
+      "officialId": "178266",
+      "round": 28,
+      "date": "2026-12-05",
+      "local": "12:00",
+      "startsAt": "2026-12-05T11:00:00Z",
+      "home": "HC Slavia Praha",
+      "away": "HC KOMETA BRNO",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178266",
+      "status": "result_published",
+      "score": [
+        1,
+        4
+      ],
+      "periods": "0:1, 1:0, 0:3"
+    },
+    {
+      "officialId": "178267",
+      "round": 28,
+      "date": "2026-12-05",
+      "local": "13:00",
+      "startsAt": "2026-12-05T12:00:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178267",
+      "status": "result_published",
+      "score": [
+        7,
+        1
+      ],
+      "periods": "2:0, 4:1, 1:0"
+    },
+    {
+      "officialId": "178268",
+      "round": 28,
+      "date": "2026-12-05",
+      "local": "12:45",
+      "startsAt": "2026-12-05T11:45:00Z",
+      "home": "HC Sparta Praha",
+      "away": "BK Mladá Boleslav",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178268",
+      "status": "result_published",
+      "score": [
+        1,
+        2
+      ],
+      "periods": "0:1, 1:1, 0:0"
+    },
+    {
+      "officialId": "178269",
+      "round": 28,
+      "date": "2026-12-05",
+      "local": "17:15",
+      "startsAt": "2026-12-05T16:15:00Z",
+      "home": "Rytíři Kladno",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178269",
+      "status": "result_published",
+      "score": [
+        2,
+        3
+      ],
+      "periods": "0:0, 1:1, 1:2"
+    },
+    {
+      "officialId": "178271",
+      "round": 28,
+      "date": "2026-12-05",
+      "local": "12:00",
+      "startsAt": "2026-12-05T11:00:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178271",
+      "status": "result_published",
+      "score": [
+        3,
+        6
+      ],
+      "periods": "0:2, 1:3, 2:1"
+    },
+    {
+      "officialId": "178270",
+      "round": 28,
+      "date": "2027-01-13",
+      "local": "17:30",
+      "startsAt": "2027-01-13T16:30:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "BANES Motor České Budějovice",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178270",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3223"
+    },
+    {
+      "officialId": "178272",
+      "round": 29,
+      "date": "2026-12-12",
+      "local": "18:00",
+      "startsAt": "2026-12-12T17:00:00Z",
+      "home": "Bílí Tygři Liberec",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178272",
+      "status": "result_published",
+      "score": [
+        2,
+        3
+      ],
+      "periods": "0:1, 1:0, 1:2"
+    },
+    {
+      "officialId": "178273",
+      "round": 29,
+      "date": "2026-12-12",
+      "local": "15:30",
+      "startsAt": "2026-12-12T14:30:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "HC ŠKODA PLZEŇ",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178273",
+      "status": "result_published",
+      "score": [
+        0,
+        3
+      ],
+      "periods": "0:0, 0:0, 0:3"
+    },
+    {
+      "officialId": "178274",
+      "round": 29,
+      "date": "2026-12-12",
+      "local": "12:00",
+      "startsAt": "2026-12-12T11:00:00Z",
+      "home": "Mountfield HK, a.s.",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178274",
+      "status": "result_published",
+      "score": [
+        3,
+        4
+      ],
+      "periods": "2:1, 1:2, 0:0 - 0:1"
+    },
+    {
+      "officialId": "178275",
+      "round": 29,
+      "date": "2026-12-12",
+      "local": "13:00",
+      "startsAt": "2026-12-12T12:00:00Z",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178275",
+      "status": "result_published",
+      "score": [
+        13,
+        4
+      ],
+      "periods": "2:3, 5:0, 6:1"
+    },
+    {
+      "officialId": "178277",
+      "round": 29,
+      "date": "2026-12-12",
+      "local": "14:00",
+      "startsAt": "2026-12-12T13:00:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "HC KOMETA BRNO",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178277",
+      "status": "result_published",
+      "score": [
+        2,
+        4
+      ],
+      "periods": "0:1, 1:2, 1:1"
+    },
+    {
+      "officialId": "178278",
+      "round": 29,
+      "date": "2026-12-12",
+      "local": "14:35",
+      "startsAt": "2026-12-12T13:35:00Z",
+      "home": "HC Dukla Jihlava",
+      "away": "BYD Energie Karlovy Vary",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178278",
+      "status": "result_published",
+      "score": [
+        2,
+        3
+      ],
+      "periods": "2:0, 0:2, 0:1"
+    },
+    {
+      "officialId": "178279",
+      "round": 29,
+      "date": "2026-12-12",
+      "local": "15:00",
+      "startsAt": "2026-12-12T14:00:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178279",
+      "status": "result_published",
+      "score": [
+        5,
+        3
+      ],
+      "periods": "1:1, 3:0, 1:2"
+    },
+    {
+      "officialId": "178276",
+      "round": 29,
+      "date": "2027-01-19",
+      "local": "17:00",
+      "startsAt": "2027-01-19T16:00:00Z",
+      "home": "HC RT TORAX PORUBA 2011",
+      "away": "HC Oceláři Třinec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178276",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3229"
+    },
+    {
+      "officialId": "178287",
+      "round": 30,
+      "date": "2026-12-11",
+      "local": "17:20",
+      "startsAt": "2026-12-11T16:20:00Z",
+      "home": "HC Dukla Jihlava",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178287",
+      "status": "result_published",
+      "score": [
+        4,
+        2
+      ],
+      "periods": "1:0, 2:0, 1:2"
+    },
+    {
+      "officialId": "178280",
+      "round": 30,
+      "date": "2026-12-13",
+      "local": "13:00",
+      "startsAt": "2026-12-13T12:00:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178280",
+      "status": "result_published",
+      "score": [
+        2,
+        9
+      ],
+      "periods": "0:2, 1:3, 1:4"
+    },
+    {
+      "officialId": "178281",
+      "round": 30,
+      "date": "2026-12-13",
+      "local": "14:30",
+      "startsAt": "2026-12-13T13:30:00Z",
+      "home": "Bílí Tygři Liberec",
+      "away": "HC ŠKODA PLZEŇ",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178281",
+      "status": "result_published",
+      "score": [
+        5,
+        6
+      ],
+      "periods": "1:2, 2:0, 2:3 - 0:1"
+    },
+    {
+      "officialId": "178282",
+      "round": 30,
+      "date": "2026-12-13",
+      "local": "13:00",
+      "startsAt": "2026-12-13T12:00:00Z",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178282",
+      "status": "result_published",
+      "score": [
+        3,
+        5
+      ],
+      "periods": "0:1, 2:0, 1:4"
+    },
+    {
+      "officialId": "178283",
+      "round": 30,
+      "date": "2026-12-13",
+      "local": "12:00",
+      "startsAt": "2026-12-13T11:00:00Z",
+      "home": "Mountfield HK, a.s.",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178283",
+      "status": "result_published",
+      "score": [
+        7,
+        5
+      ],
+      "periods": "2:1, 1:1, 4:3"
+    },
+    {
+      "officialId": "178284",
+      "round": 30,
+      "date": "2026-12-13",
+      "local": "13:00",
+      "startsAt": "2026-12-13T12:00:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "HC KOMETA BRNO",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178284",
+      "status": "result_published",
+      "score": [
+        3,
+        2
+      ],
+      "periods": "0:0, 0:1, 2:1 - 1:0"
+    },
+    {
+      "officialId": "178285",
+      "round": 30,
+      "publishedGameNumber": "3238",
+      "home": "HC RT TORAX PORUBA 2011",
+      "away": "HC VÍTKOVICE RIDERA",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178285",
+      "startsAt": null,
+      "status": "postponed_replacement_open",
+      "originalFederationDate": "2026-12-13",
+      "originalFederationClock": "13:00",
+      "silboSourceId": "hockey:427250",
+      "postponementUrl": "https://www.onlajny.com/match/index/date/2026-12-13/id/540589/type/last"
+    },
+    {
+      "officialId": "178286",
+      "round": 30,
+      "date": "2026-12-13",
+      "local": "12:00",
+      "startsAt": "2026-12-13T11:00:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "BYD Energie Karlovy Vary",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178286",
+      "status": "result_published",
+      "score": [
+        1,
+        2
+      ],
+      "periods": "0:1, 0:0, 1:0 - 0:1"
+    },
+    {
+      "officialId": "178288",
+      "round": 31,
+      "date": "2026-12-17",
+      "local": "17:30",
+      "startsAt": "2026-12-17T16:30:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178288",
+      "status": "result_published",
+      "score": [
+        7,
+        4
+      ],
+      "periods": "1:0, 2:2, 4:2"
+    },
+    {
+      "officialId": "178289",
+      "round": 31,
+      "publishedGameNumber": "3242",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178289",
+      "startsAt": null,
+      "status": "postponed_replacement_open",
+      "originalFederationDate": "2026-12-17",
+      "originalFederationClock": "18:00",
+      "silboSourceId": "hockey:427255",
+      "postponementUrl": "https://www.onlajny.com/match/index/date/2026-12-17/id/540593"
+    },
+    {
+      "officialId": "178290",
+      "round": 31,
+      "date": "2026-12-17",
+      "local": "15:30",
+      "startsAt": "2026-12-17T14:30:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178290",
+      "status": "result_published",
+      "score": [
+        4,
+        6
+      ],
+      "periods": "1:3, 1:1, 2:2"
+    },
+    {
+      "officialId": "178292",
+      "round": 31,
+      "date": "2026-12-17",
+      "local": "18:00",
+      "startsAt": "2026-12-17T17:00:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178292",
+      "status": "result_published",
+      "score": [
+        6,
+        1
+      ],
+      "periods": "4:0, 2:1, 0:0"
+    },
+    {
+      "officialId": "178293",
+      "round": 31,
+      "date": "2026-12-17",
+      "local": "18:30",
+      "startsAt": "2026-12-17T17:30:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178293",
+      "status": "result_published",
+      "score": [
+        3,
+        6
+      ],
+      "periods": "1:0, 1:2, 1:4"
+    },
+    {
+      "officialId": "178294",
+      "round": 31,
+      "date": "2026-12-17",
+      "local": "17:00",
+      "startsAt": "2026-12-17T16:00:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178294",
+      "status": "result_published",
+      "score": [
+        3,
+        4
+      ],
+      "periods": "2:1, 1:1, 0:1 - 0:1"
+    },
+    {
+      "officialId": "178295",
+      "round": 31,
+      "date": "2026-12-17",
+      "local": "17:00",
+      "startsAt": "2026-12-17T16:00:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178295",
+      "status": "result_published",
+      "score": [
+        3,
+        2
+      ],
+      "periods": "0:1, 2:1, 1:0"
+    },
+    {
+      "officialId": "178291",
+      "round": 31,
+      "date": "2026-12-22",
+      "local": "18:00",
+      "startsAt": "2026-12-22T17:00:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178291",
+      "status": "result_published",
+      "score": [
+        8,
+        4
+      ],
+      "periods": "4:2, 3:2, 1:0"
+    },
+    {
+      "officialId": "178303",
+      "round": 32,
+      "date": "2026-12-18",
+      "local": "16:00",
+      "startsAt": "2026-12-18T15:00:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "HC DYNAMO PARDUBICE",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178303",
+      "status": "result_published",
+      "score": [
+        4,
+        3
+      ],
+      "periods": "2:0, 0:1, 1:2 - 1:0"
+    },
+    {
+      "officialId": "178296",
+      "round": 32,
+      "date": "2026-12-19",
+      "local": "15:30",
+      "startsAt": "2026-12-19T14:30:00Z",
+      "home": "Rytíři Kladno",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178296",
+      "status": "result_published",
+      "score": [
+        1,
+        11
+      ],
+      "periods": "0:5, 1:1, 0:5"
+    },
+    {
+      "officialId": "178297",
+      "round": 32,
+      "date": "2026-12-19",
+      "local": "15:20",
+      "startsAt": "2026-12-19T14:20:00Z",
+      "home": "HC Dukla Jihlava",
+      "away": "HC VÍTKOVICE RIDERA",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178297",
+      "status": "result_published",
+      "score": [
+        2,
+        7
+      ],
+      "periods": "2:4, 0:0, 0:3"
+    },
+    {
+      "officialId": "178298",
+      "round": 32,
+      "date": "2026-12-19",
+      "local": "12:30",
+      "startsAt": "2026-12-19T11:30:00Z",
+      "home": "HC Sparta Praha",
+      "away": "HC ŠKODA PLZEŇ",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178298",
+      "status": "result_published",
+      "score": [
+        2,
+        5
+      ],
+      "periods": "0:1, 1:3, 1:1"
+    },
+    {
+      "officialId": "178299",
+      "round": 32,
+      "date": "2026-12-19",
+      "local": "12:00",
+      "startsAt": "2026-12-19T11:00:00Z",
+      "home": "HC RT TORAX PORUBA 2011",
+      "away": "BANES Motor České Budějovice",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178299",
+      "status": "result_published",
+      "score": [
+        6,
+        4
+      ],
+      "periods": "3:0, 0:4, 3:0"
+    },
+    {
+      "officialId": "178300",
+      "round": 32,
+      "date": "2026-12-19",
+      "local": "12:30",
+      "startsAt": "2026-12-19T11:30:00Z",
+      "home": "Mountfield HK, a.s.",
+      "away": "HC KOMETA BRNO",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178300",
+      "status": "result_published",
+      "score": [
+        3,
+        0
+      ],
+      "periods": "0:0, 1:0, 2:0"
+    },
+    {
+      "officialId": "178301",
+      "round": 32,
+      "date": "2026-12-19",
+      "local": "12:00",
+      "startsAt": "2026-12-19T11:00:00Z",
+      "home": "HC Slavia Praha",
+      "away": "BK Mladá Boleslav",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178301",
+      "status": "result_published",
+      "score": [
+        5,
+        3
+      ],
+      "periods": "1:1, 2:0, 2:2"
+    },
+    {
+      "officialId": "178302",
+      "round": 32,
+      "publishedGameNumber": "3255",
+      "home": "HC Litvínov",
+      "away": "BYD Energie Karlovy Vary",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178302",
+      "startsAt": null,
+      "status": "postponed_replacement_open",
+      "originalFederationDate": "2026-12-19",
+      "originalFederationClock": "16:30",
+      "silboSourceId": "hockey:427264",
+      "postponementUrl": "https://www.onlajny.com/match/index/date/2026-12-19/id/540606"
+    },
+    {
+      "officialId": "178304",
+      "round": 33,
+      "date": "2027-01-03",
+      "local": "15:45",
+      "startsAt": "2027-01-03T14:45:00Z",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178304",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3257",
+      "scheduleMirror": {
+        "onlajnyId": "540608",
+        "sourceUrl": "https://www.onlajny.com/match/index/date/2027-01-03/id/540608",
+        "localDate": "2027-01-03",
+        "localStart": "12:00",
+        "match": "older_clock_or_day_conflicts_with_federation"
+      },
+      "watchRoute": {
+        "market": "CZ",
+        "service": "CzechIceHockey.TV",
+        "url": "https://www.czechicehockey.tv/",
+        "state": "fixture_lists_service_generic_link_exact_channel_and_country_playback_open"
+      }
+    },
+    {
+      "officialId": "178305",
+      "round": 33,
+      "date": "2027-01-03",
+      "local": "13:00",
+      "startsAt": "2027-01-03T12:00:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "HC Oceláři Třinec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178305",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3258",
+      "scheduleMirror": {
+        "onlajnyId": "540609",
+        "sourceUrl": "https://www.onlajny.com/match/index/date/2027-01-03/id/540609",
+        "localDate": "2027-01-03",
+        "localStart": "12:00",
+        "match": "older_clock_or_day_conflicts_with_federation"
+      },
+      "watchRoute": {
+        "market": "CZ",
+        "service": "CzechIceHockey.TV",
+        "url": "https://www.czechicehockey.tv/",
+        "state": "fixture_lists_service_generic_link_exact_channel_and_country_playback_open"
+      }
+    },
+    {
+      "officialId": "178306",
+      "round": 33,
+      "date": "2027-01-03",
+      "local": "13:00",
+      "startsAt": "2027-01-03T12:00:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178306",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3259",
+      "scheduleMirror": {
+        "onlajnyId": "540610",
+        "sourceUrl": "https://www.onlajny.com/match/index/date/2027-01-03/id/540610",
+        "localDate": "2027-01-03",
+        "localStart": "12:00",
+        "match": "older_clock_or_day_conflicts_with_federation"
+      },
+      "watchRoute": {
+        "market": "CZ",
+        "service": "CzechIceHockey.TV",
+        "url": "https://www.czechicehockey.tv/",
+        "state": "fixture_lists_service_generic_link_exact_channel_and_country_playback_open"
+      }
+    },
+    {
+      "officialId": "178310",
+      "round": 33,
+      "date": "2027-01-03",
+      "local": "16:00",
+      "startsAt": "2027-01-03T15:00:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178310",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3263",
+      "scheduleMirror": {
+        "onlajnyId": "540614",
+        "sourceUrl": "https://www.onlajny.com/match/index/date/2027-01-03/id/540614",
+        "localDate": "2027-01-03",
+        "localStart": "12:00",
+        "match": "older_clock_or_day_conflicts_with_federation"
+      },
+      "watchRoute": {
+        "market": "CZ",
+        "service": "CzechIceHockey.TV",
+        "url": "https://www.czechicehockey.tv/",
+        "state": "fixture_lists_service_generic_link_exact_channel_and_country_playback_open"
+      }
+    },
+    {
+      "officialId": "178311",
+      "round": 33,
+      "date": "2027-01-03",
+      "local": "17:00",
+      "startsAt": "2027-01-03T16:00:00Z",
+      "home": "Bílí Tygři Liberec",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178311",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3264",
+      "scheduleMirror": {
+        "onlajnyId": "540615",
+        "sourceUrl": "https://www.onlajny.com/match/index/date/2027-01-03/id/540615",
+        "localDate": "2027-01-03",
+        "localStart": "12:00",
+        "match": "older_clock_or_day_conflicts_with_federation"
+      },
+      "watchRoute": {
+        "market": "CZ",
+        "service": "CzechIceHockey.TV",
+        "url": "https://www.czechicehockey.tv/",
+        "state": "fixture_lists_service_generic_link_exact_channel_and_country_playback_open"
+      }
+    },
+    {
+      "officialId": "178309",
+      "round": 33,
+      "date": "2027-01-04",
+      "local": "16:00",
+      "startsAt": "2027-01-04T15:00:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178309",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3262",
+      "scheduleMirror": {
+        "onlajnyId": "540613",
+        "sourceUrl": "https://www.onlajny.com/match/index/date/2027-01-04/id/540613",
+        "localDate": "2027-01-04",
+        "localStart": "16:00",
+        "match": "agrees"
+      },
+      "watchRoute": {
+        "market": "CZ",
+        "service": "CzechIceHockey.TV",
+        "url": "https://www.czechicehockey.tv/",
+        "state": "fixture_lists_service_generic_link_exact_channel_and_country_playback_open"
+      }
+    },
+    {
+      "officialId": "178307",
+      "round": 33,
+      "date": "2027-01-11",
+      "local": "17:30",
+      "startsAt": "2027-01-11T16:30:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178307",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3260",
+      "scheduleMirror": {
+        "onlajnyId": "540611",
+        "sourceUrl": "https://www.onlajny.com/match/index/date/2027-01-03/id/540611",
+        "localDate": "2027-01-03",
+        "localStart": "11:25",
+        "match": "older_clock_or_day_conflicts_with_federation"
+      },
+      "watchRoute": {
+        "market": "CZ",
+        "service": "CzechIceHockey.TV",
+        "url": "https://www.czechicehockey.tv/",
+        "state": "fixture_lists_service_generic_link_exact_channel_and_country_playback_open"
+      }
+    },
+    {
+      "officialId": "178308",
+      "round": 33,
+      "date": "2027-01-26",
+      "local": "17:15",
+      "startsAt": "2027-01-26T16:15:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178308",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3261",
+      "scheduleMirror": {
+        "onlajnyId": "540612",
+        "sourceUrl": "https://www.onlajny.com/match/index/date/2027-01-26/id/540612",
+        "localDate": "2027-01-26",
+        "localStart": "17:15",
+        "match": "agrees"
+      },
+      "watchRoute": {
+        "market": "CZ",
+        "service": "CzechIceHockey.TV",
+        "url": "https://www.czechicehockey.tv/",
+        "state": "fixture_lists_service_generic_link_exact_channel_and_country_playback_open"
+      }
+    },
+    {
+      "officialId": "178312",
+      "round": 34,
+      "date": "2027-01-07",
+      "local": "18:00",
+      "startsAt": "2027-01-07T17:00:00Z",
+      "home": "Rytíři Kladno",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178312",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3265"
+    },
+    {
+      "officialId": "178313",
+      "round": 34,
+      "date": "2027-01-07",
+      "local": "18:00",
+      "startsAt": "2027-01-07T17:00:00Z",
+      "home": "HC Sparta Praha",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178313",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3266"
+    },
+    {
+      "officialId": "178314",
+      "round": 34,
+      "date": "2027-01-07",
+      "local": "18:30",
+      "startsAt": "2027-01-07T17:30:00Z",
+      "home": "HC RT TORAX PORUBA 2011",
+      "away": "HC VÍTKOVICE RIDERA",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178314",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3267"
+    },
+    {
+      "officialId": "178315",
+      "round": 34,
+      "date": "2027-01-07",
+      "local": "18:00",
+      "startsAt": "2027-01-07T17:00:00Z",
+      "home": "Mountfield HK, a.s.",
+      "away": "HC ŠKODA PLZEŇ",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178315",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3268"
+    },
+    {
+      "officialId": "178316",
+      "round": 34,
+      "date": "2027-01-07",
+      "local": "18:00",
+      "startsAt": "2027-01-07T17:00:00Z",
+      "home": "HC Slavia Praha",
+      "away": "BANES Motor České Budějovice",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178316",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3269"
+    },
+    {
+      "officialId": "178317",
+      "round": 34,
+      "date": "2027-01-07",
+      "local": "17:30",
+      "startsAt": "2027-01-07T16:30:00Z",
+      "home": "HC Litvínov",
+      "away": "HC KOMETA BRNO",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178317",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3270"
+    },
+    {
+      "officialId": "178318",
+      "round": 34,
+      "date": "2027-01-07",
+      "local": "17:30",
+      "startsAt": "2027-01-07T16:30:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "BK Mladá Boleslav",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178318",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3271"
+    },
+    {
+      "officialId": "178319",
+      "round": 34,
+      "date": "2027-01-07",
+      "local": "16:00",
+      "startsAt": "2027-01-07T15:00:00Z",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "BYD Energie Karlovy Vary",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178319",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3272"
+    },
+    {
+      "officialId": "178320",
+      "round": 35,
+      "date": "2027-01-09",
+      "local": "17:00",
+      "startsAt": "2027-01-09T16:00:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178320",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3273"
+    },
+    {
+      "officialId": "178321",
+      "round": 35,
+      "date": "2027-01-09",
+      "local": "16:00",
+      "startsAt": "2027-01-09T15:00:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "HC DYNAMO PARDUBICE",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178321",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3274"
+    },
+    {
+      "officialId": "178322",
+      "round": 35,
+      "date": "2027-01-09",
+      "local": "12:00",
+      "startsAt": "2027-01-09T11:00:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "HC Oceláři Třinec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178322",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3275"
+    },
+    {
+      "officialId": "178323",
+      "round": 35,
+      "date": "2027-01-09",
+      "local": "15:30",
+      "startsAt": "2027-01-09T14:30:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178323",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3276"
+    },
+    {
+      "officialId": "178324",
+      "round": 35,
+      "date": "2027-01-09",
+      "local": "17:00",
+      "startsAt": "2027-01-09T16:00:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178324",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3277"
+    },
+    {
+      "officialId": "178325",
+      "round": 35,
+      "date": "2027-01-09",
+      "local": "15:30",
+      "startsAt": "2027-01-09T14:30:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178325",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3278"
+    },
+    {
+      "officialId": "178326",
+      "round": 35,
+      "date": "2027-01-09",
+      "local": "13:00",
+      "startsAt": "2027-01-09T12:00:00Z",
+      "home": "Bílí Tygři Liberec",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178326",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3279"
+    },
+    {
+      "officialId": "178327",
+      "round": 35,
+      "date": "2027-01-09",
+      "local": "12:00",
+      "startsAt": "2027-01-09T11:00:00Z",
+      "home": "HC Dukla Jihlava",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178327",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3280"
+    },
+    {
+      "officialId": "178328",
+      "round": 36,
+      "date": "2027-01-14",
+      "local": "15:30",
+      "startsAt": "2027-01-14T14:30:00Z",
+      "home": "Rytíři Kladno",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178328",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3281"
+    },
+    {
+      "officialId": "178329",
+      "round": 36,
+      "date": "2027-01-14",
+      "local": "18:45",
+      "startsAt": "2027-01-14T17:45:00Z",
+      "home": "HC RT TORAX PORUBA 2011",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178329",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3282"
+    },
+    {
+      "officialId": "178330",
+      "round": 36,
+      "date": "2027-01-14",
+      "local": "18:00",
+      "startsAt": "2027-01-14T17:00:00Z",
+      "home": "Mountfield HK, a.s.",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178330",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3283"
+    },
+    {
+      "officialId": "178331",
+      "round": 36,
+      "date": "2027-01-14",
+      "local": "18:00",
+      "startsAt": "2027-01-14T17:00:00Z",
+      "home": "HC Slavia Praha",
+      "away": "HC VÍTKOVICE RIDERA",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178331",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3284"
+    },
+    {
+      "officialId": "178332",
+      "round": 36,
+      "date": "2027-01-14",
+      "local": "17:30",
+      "startsAt": "2027-01-14T16:30:00Z",
+      "home": "HC Litvínov",
+      "away": "HC ŠKODA PLZEŇ",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178332",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3285"
+    },
+    {
+      "officialId": "178333",
+      "round": 36,
+      "date": "2027-01-14",
+      "local": "16:00",
+      "startsAt": "2027-01-14T15:00:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "BANES Motor České Budějovice",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178333",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3286"
+    },
+    {
+      "officialId": "178334",
+      "round": 36,
+      "date": "2027-01-14",
+      "local": "18:15",
+      "startsAt": "2027-01-14T17:15:00Z",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "HC KOMETA BRNO",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178334",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3287"
+    },
+    {
+      "officialId": "178335",
+      "round": 36,
+      "date": "2027-01-14",
+      "local": "15:30",
+      "startsAt": "2027-01-14T14:30:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "BK Mladá Boleslav",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178335",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3288"
+    },
+    {
+      "officialId": "178336",
+      "round": 37,
+      "date": "2027-01-16",
+      "local": "16:00",
+      "startsAt": "2027-01-16T15:00:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178336",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3289"
+    },
+    {
+      "officialId": "178337",
+      "round": 37,
+      "date": "2027-01-16",
+      "local": "12:00",
+      "startsAt": "2027-01-16T11:00:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "BYD Energie Karlovy Vary",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178337",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3290"
+    },
+    {
+      "officialId": "178338",
+      "round": 37,
+      "date": "2027-01-16",
+      "local": "12:15",
+      "startsAt": "2027-01-16T11:15:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "HC DYNAMO PARDUBICE",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178338",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3291"
+    },
+    {
+      "officialId": "178339",
+      "round": 37,
+      "date": "2027-01-16",
+      "local": "17:00",
+      "startsAt": "2027-01-16T16:00:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "HC Oceláři Třinec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178339",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3292"
+    },
+    {
+      "officialId": "178340",
+      "round": 37,
+      "date": "2027-01-16",
+      "local": "12:00",
+      "startsAt": "2027-01-16T11:00:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178340",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3293"
+    },
+    {
+      "officialId": "178341",
+      "round": 37,
+      "date": "2027-01-16",
+      "local": "16:30",
+      "startsAt": "2027-01-16T15:30:00Z",
+      "home": "Bílí Tygři Liberec",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178341",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3294"
+    },
+    {
+      "officialId": "178342",
+      "round": 37,
+      "date": "2027-01-16",
+      "local": "12:00",
+      "startsAt": "2027-01-16T11:00:00Z",
+      "home": "HC Dukla Jihlava",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178342",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3295"
+    },
+    {
+      "officialId": "178343",
+      "round": 37,
+      "date": "2027-01-16",
+      "local": "13:30",
+      "startsAt": "2027-01-16T12:30:00Z",
+      "home": "HC Sparta Praha",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178343",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3296"
+    },
+    {
+      "officialId": "178344",
+      "round": 38,
+      "date": "2027-01-21",
+      "local": "15:30",
+      "startsAt": "2027-01-21T14:30:00Z",
+      "home": "Rytíři Kladno",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178344",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3297"
+    },
+    {
+      "officialId": "178345",
+      "round": 38,
+      "date": "2027-01-21",
+      "local": "18:00",
+      "startsAt": "2027-01-21T17:00:00Z",
+      "home": "Mountfield HK, a.s.",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178345",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3298"
+    },
+    {
+      "officialId": "178346",
+      "round": 38,
+      "date": "2027-01-21",
+      "local": "18:00",
+      "startsAt": "2027-01-21T17:00:00Z",
+      "home": "HC Slavia Praha",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178346",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3299"
+    },
+    {
+      "officialId": "178347",
+      "round": 38,
+      "date": "2027-01-21",
+      "local": "17:30",
+      "startsAt": "2027-01-21T16:30:00Z",
+      "home": "HC Litvínov",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178347",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3300"
+    },
+    {
+      "officialId": "178348",
+      "round": 38,
+      "date": "2027-01-21",
+      "local": "17:30",
+      "startsAt": "2027-01-21T16:30:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "HC VÍTKOVICE RIDERA",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178348",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3301"
+    },
+    {
+      "officialId": "178349",
+      "round": 38,
+      "date": "2027-01-21",
+      "local": "18:15",
+      "startsAt": "2027-01-21T17:15:00Z",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "HC ŠKODA PLZEŇ",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178349",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3302"
+    },
+    {
+      "officialId": "178350",
+      "round": 38,
+      "date": "2027-01-21",
+      "local": "15:30",
+      "startsAt": "2027-01-21T14:30:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "BANES Motor České Budějovice",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178350",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3303"
+    },
+    {
+      "officialId": "178351",
+      "round": 38,
+      "date": "2027-01-21",
+      "local": "18:00",
+      "startsAt": "2027-01-21T17:00:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "HC KOMETA BRNO",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178351",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3304"
+    },
+    {
+      "officialId": "178352",
+      "round": 39,
+      "date": "2027-01-23",
+      "local": "12:00",
+      "startsAt": "2027-01-23T11:00:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178352",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3305"
+    },
+    {
+      "officialId": "178353",
+      "round": 39,
+      "date": "2027-01-23",
+      "local": "12:15",
+      "startsAt": "2027-01-23T11:15:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "BK Mladá Boleslav",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178353",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3306"
+    },
+    {
+      "officialId": "178354",
+      "round": 39,
+      "date": "2027-01-23",
+      "local": "13:00",
+      "startsAt": "2027-01-23T12:00:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "BYD Energie Karlovy Vary",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178354",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3307"
+    },
+    {
+      "officialId": "178355",
+      "round": 39,
+      "date": "2027-01-23",
+      "local": "12:00",
+      "startsAt": "2027-01-23T11:00:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "HC DYNAMO PARDUBICE",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178355",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3308"
+    },
+    {
+      "officialId": "178356",
+      "round": 39,
+      "date": "2027-01-23",
+      "local": "14:00",
+      "startsAt": "2027-01-23T13:00:00Z",
+      "home": "Bílí Tygři Liberec",
+      "away": "HC Oceláři Třinec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178356",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3309"
+    },
+    {
+      "officialId": "178357",
+      "round": 39,
+      "date": "2027-01-23",
+      "local": "12:00",
+      "startsAt": "2027-01-23T11:00:00Z",
+      "home": "HC Dukla Jihlava",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178357",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3310"
+    },
+    {
+      "officialId": "178358",
+      "round": 39,
+      "date": "2027-01-23",
+      "local": "12:45",
+      "startsAt": "2027-01-23T11:45:00Z",
+      "home": "HC Sparta Praha",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178358",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3311"
+    },
+    {
+      "officialId": "178359",
+      "round": 39,
+      "date": "2027-01-23",
+      "local": "12:00",
+      "startsAt": "2027-01-23T11:00:00Z",
+      "home": "HC RT TORAX PORUBA 2011",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178359",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3312"
+    },
+    {
+      "officialId": "178360",
+      "round": 40,
+      "date": "2027-01-28",
+      "local": "15:30",
+      "startsAt": "2027-01-28T14:30:00Z",
+      "home": "Rytíři Kladno",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178360",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3313"
+    },
+    {
+      "officialId": "178361",
+      "round": 40,
+      "date": "2027-01-28",
+      "local": "15:30",
+      "startsAt": "2027-01-28T14:30:00Z",
+      "home": "HC Slavia Praha",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178361",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3314"
+    },
+    {
+      "officialId": "178362",
+      "round": 40,
+      "date": "2027-01-28",
+      "local": "17:30",
+      "startsAt": "2027-01-28T16:30:00Z",
+      "home": "HC Litvínov",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178362",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3315"
+    },
+    {
+      "officialId": "178363",
+      "round": 40,
+      "date": "2027-01-28",
+      "local": "17:30",
+      "startsAt": "2027-01-28T16:30:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178363",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3316"
+    },
+    {
+      "officialId": "178364",
+      "round": 40,
+      "date": "2027-01-28",
+      "local": "18:00",
+      "startsAt": "2027-01-28T17:00:00Z",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178364",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3317"
+    },
+    {
+      "officialId": "178365",
+      "round": 40,
+      "date": "2027-01-28",
+      "local": "15:30",
+      "startsAt": "2027-01-28T14:30:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "HC VÍTKOVICE RIDERA",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178365",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3318"
+    },
+    {
+      "officialId": "178366",
+      "round": 40,
+      "date": "2027-01-28",
+      "local": "18:00",
+      "startsAt": "2027-01-28T17:00:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "HC ŠKODA PLZEŇ",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178366",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3319"
+    },
+    {
+      "officialId": "178367",
+      "round": 40,
+      "date": "2027-01-28",
+      "local": "15:30",
+      "startsAt": "2027-01-28T14:30:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "BANES Motor České Budějovice",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178367",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3320"
+    },
+    {
+      "officialId": "178368",
+      "round": 41,
+      "date": "2027-01-30",
+      "local": "12:15",
+      "startsAt": "2027-01-30T11:15:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178368",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3321"
+    },
+    {
+      "officialId": "178369",
+      "round": 41,
+      "date": "2027-01-30",
+      "local": "15:15",
+      "startsAt": "2027-01-30T14:15:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "HC KOMETA BRNO",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178369",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3322"
+    },
+    {
+      "officialId": "178370",
+      "round": 41,
+      "date": "2027-01-30",
+      "local": "12:00",
+      "startsAt": "2027-01-30T11:00:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "BK Mladá Boleslav",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178370",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3323"
+    },
+    {
+      "officialId": "178371",
+      "round": 41,
+      "date": "2027-01-30",
+      "local": "17:30",
+      "startsAt": "2027-01-30T16:30:00Z",
+      "home": "Bílí Tygři Liberec",
+      "away": "BYD Energie Karlovy Vary",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178371",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3324"
+    },
+    {
+      "officialId": "178372",
+      "round": 41,
+      "date": "2027-01-30",
+      "local": "12:00",
+      "startsAt": "2027-01-30T11:00:00Z",
+      "home": "HC Dukla Jihlava",
+      "away": "HC DYNAMO PARDUBICE",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178372",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3325"
+    },
+    {
+      "officialId": "178373",
+      "round": 41,
+      "date": "2027-01-30",
+      "local": "15:45",
+      "startsAt": "2027-01-30T14:45:00Z",
+      "home": "HC Sparta Praha",
+      "away": "HC Oceláři Třinec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178373",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3326"
+    },
+    {
+      "officialId": "178374",
+      "round": 41,
+      "date": "2027-01-30",
+      "local": "12:00",
+      "startsAt": "2027-01-30T11:00:00Z",
+      "home": "HC RT TORAX PORUBA 2011",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178374",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3327"
+    },
+    {
+      "officialId": "178375",
+      "round": 41,
+      "date": "2027-01-30",
+      "local": "12:00",
+      "startsAt": "2027-01-30T11:00:00Z",
+      "home": "Mountfield HK, a.s.",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178375",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3328"
+    },
+    {
+      "officialId": "178376",
+      "round": 42,
+      "date": "2027-02-04",
+      "local": "15:30",
+      "startsAt": "2027-02-04T14:30:00Z",
+      "home": "Rytíři Kladno",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178376",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3329"
+    },
+    {
+      "officialId": "178377",
+      "round": 42,
+      "date": "2027-02-04",
+      "local": "15:30",
+      "startsAt": "2027-02-04T14:30:00Z",
+      "home": "HC Litvínov",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178377",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3330"
+    },
+    {
+      "officialId": "178378",
+      "round": 42,
+      "date": "2027-02-04",
+      "local": "17:30",
+      "startsAt": "2027-02-04T16:30:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178378",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3331"
+    },
+    {
+      "officialId": "178379",
+      "round": 42,
+      "date": "2027-02-04",
+      "local": "15:30",
+      "startsAt": "2027-02-04T14:30:00Z",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178379",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3332"
+    },
+    {
+      "officialId": "178380",
+      "round": 42,
+      "date": "2027-02-04",
+      "local": "15:30",
+      "startsAt": "2027-02-04T14:30:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178380",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3333"
+    },
+    {
+      "officialId": "178381",
+      "round": 42,
+      "date": "2027-02-04",
+      "local": "15:30",
+      "startsAt": "2027-02-04T14:30:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178381",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3334"
+    },
+    {
+      "officialId": "178382",
+      "round": 42,
+      "date": "2027-02-04",
+      "local": "15:30",
+      "startsAt": "2027-02-04T14:30:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "HC VÍTKOVICE RIDERA",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178382",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3335"
+    },
+    {
+      "officialId": "178383",
+      "round": 42,
+      "date": "2027-02-04",
+      "local": "15:30",
+      "startsAt": "2027-02-04T14:30:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "HC ŠKODA PLZEŇ",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178383",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3336"
+    },
+    {
+      "officialId": "178384",
+      "round": 43,
+      "date": "2027-02-06",
+      "local": "12:00",
+      "startsAt": "2027-02-06T11:00:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178384",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3337"
+    },
+    {
+      "officialId": "178385",
+      "round": 43,
+      "date": "2027-02-06",
+      "local": "12:00",
+      "startsAt": "2027-02-06T11:00:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "BANES Motor České Budějovice",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178385",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3338"
+    },
+    {
+      "officialId": "178386",
+      "round": 43,
+      "date": "2027-02-06",
+      "local": "12:00",
+      "startsAt": "2027-02-06T11:00:00Z",
+      "home": "Bílí Tygři Liberec",
+      "away": "HC KOMETA BRNO",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178386",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3339"
+    },
+    {
+      "officialId": "178387",
+      "round": 43,
+      "date": "2027-02-06",
+      "local": "12:00",
+      "startsAt": "2027-02-06T11:00:00Z",
+      "home": "HC Dukla Jihlava",
+      "away": "BK Mladá Boleslav",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178387",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3340"
+    },
+    {
+      "officialId": "178388",
+      "round": 43,
+      "date": "2027-02-06",
+      "local": "12:00",
+      "startsAt": "2027-02-06T11:00:00Z",
+      "home": "HC Sparta Praha",
+      "away": "BYD Energie Karlovy Vary",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178388",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3341"
+    },
+    {
+      "officialId": "178389",
+      "round": 43,
+      "date": "2027-02-06",
+      "local": "12:00",
+      "startsAt": "2027-02-06T11:00:00Z",
+      "home": "HC RT TORAX PORUBA 2011",
+      "away": "HC DYNAMO PARDUBICE",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178389",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3342"
+    },
+    {
+      "officialId": "178390",
+      "round": 43,
+      "date": "2027-02-06",
+      "local": "12:00",
+      "startsAt": "2027-02-06T11:00:00Z",
+      "home": "Mountfield HK, a.s.",
+      "away": "HC Oceláři Třinec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178390",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3343"
+    },
+    {
+      "officialId": "178391",
+      "round": 43,
+      "date": "2027-02-06",
+      "local": "12:00",
+      "startsAt": "2027-02-06T11:00:00Z",
+      "home": "HC Slavia Praha",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178391",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3344"
+    },
+    {
+      "officialId": "178392",
+      "round": 44,
+      "date": "2027-02-18",
+      "local": "15:30",
+      "startsAt": "2027-02-18T14:30:00Z",
+      "home": "Rytíři Kladno",
+      "away": "HC Litvínov",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178392",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3345"
+    },
+    {
+      "officialId": "178393",
+      "round": 44,
+      "date": "2027-02-18",
+      "local": "17:30",
+      "startsAt": "2027-02-18T16:30:00Z",
+      "home": "HC Oceláři Třinec",
+      "away": "HC Slavia Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178393",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3346"
+    },
+    {
+      "officialId": "178394",
+      "round": 44,
+      "date": "2027-02-18",
+      "local": "15:30",
+      "startsAt": "2027-02-18T14:30:00Z",
+      "home": "HC DYNAMO PARDUBICE",
+      "away": "Mountfield HK, a.s.",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178394",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3347"
+    },
+    {
+      "officialId": "178395",
+      "round": 44,
+      "date": "2027-02-18",
+      "local": "15:30",
+      "startsAt": "2027-02-18T14:30:00Z",
+      "home": "BYD Energie Karlovy Vary",
+      "away": "HC RT TORAX PORUBA 2011",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178395",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3348"
+    },
+    {
+      "officialId": "178396",
+      "round": 44,
+      "date": "2027-02-18",
+      "local": "15:30",
+      "startsAt": "2027-02-18T14:30:00Z",
+      "home": "BK Mladá Boleslav",
+      "away": "HC Sparta Praha",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178396",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3349"
+    },
+    {
+      "officialId": "178397",
+      "round": 44,
+      "date": "2027-02-18",
+      "local": "15:30",
+      "startsAt": "2027-02-18T14:30:00Z",
+      "home": "HC KOMETA BRNO",
+      "away": "HC Dukla Jihlava",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178397",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3350"
+    },
+    {
+      "officialId": "178398",
+      "round": 44,
+      "date": "2027-02-18",
+      "local": "15:30",
+      "startsAt": "2027-02-18T14:30:00Z",
+      "home": "BANES Motor České Budějovice",
+      "away": "Bílí Tygři Liberec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178398",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3351"
+    },
+    {
+      "officialId": "178399",
+      "round": 44,
+      "date": "2027-02-18",
+      "local": "15:30",
+      "startsAt": "2027-02-18T14:30:00Z",
+      "home": "HC ŠKODA PLZEŇ",
+      "away": "HC VÍTKOVICE RIDERA",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178399",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3352"
+    },
+    {
+      "officialId": "178400",
+      "round": 45,
+      "date": "2027-02-20",
+      "local": "12:00",
+      "startsAt": "2027-02-20T11:00:00Z",
+      "home": "HC VÍTKOVICE RIDERA",
+      "away": "Rytíři Kladno",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178400",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3353"
+    },
+    {
+      "officialId": "178401",
+      "round": 45,
+      "date": "2027-02-20",
+      "local": "12:00",
+      "startsAt": "2027-02-20T11:00:00Z",
+      "home": "Bílí Tygři Liberec",
+      "away": "HC ŠKODA PLZEŇ",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178401",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3354"
+    },
+    {
+      "officialId": "178402",
+      "round": 45,
+      "date": "2027-02-20",
+      "local": "12:00",
+      "startsAt": "2027-02-20T11:00:00Z",
+      "home": "HC Dukla Jihlava",
+      "away": "BANES Motor České Budějovice",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178402",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3355"
+    },
+    {
+      "officialId": "178403",
+      "round": 45,
+      "date": "2027-02-20",
+      "local": "12:00",
+      "startsAt": "2027-02-20T11:00:00Z",
+      "home": "HC Sparta Praha",
+      "away": "HC KOMETA BRNO",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178403",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3356"
+    },
+    {
+      "officialId": "178404",
+      "round": 45,
+      "date": "2027-02-20",
+      "local": "12:00",
+      "startsAt": "2027-02-20T11:00:00Z",
+      "home": "HC RT TORAX PORUBA 2011",
+      "away": "BK Mladá Boleslav",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178404",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3357"
+    },
+    {
+      "officialId": "178405",
+      "round": 45,
+      "date": "2027-02-20",
+      "local": "12:00",
+      "startsAt": "2027-02-20T11:00:00Z",
+      "home": "Mountfield HK, a.s.",
+      "away": "BYD Energie Karlovy Vary",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178405",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3358"
+    },
+    {
+      "officialId": "178406",
+      "round": 45,
+      "date": "2027-02-20",
+      "local": "12:00",
+      "startsAt": "2027-02-20T11:00:00Z",
+      "home": "HC Slavia Praha",
+      "away": "HC DYNAMO PARDUBICE",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178406",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3359"
+    },
+    {
+      "officialId": "178407",
+      "round": 45,
+      "date": "2027-02-20",
+      "local": "12:00",
+      "startsAt": "2027-02-20T11:00:00Z",
+      "home": "HC Litvínov",
+      "away": "HC Oceláři Třinec",
+      "officialFixtureUrl": "https://ceskyhokej.cz/game/detail/178407",
+      "status": "federation_scheduled",
+      "publishedGameNumber": "3360"
+    }
+  ],
+  "productionWrites": 0
+}
