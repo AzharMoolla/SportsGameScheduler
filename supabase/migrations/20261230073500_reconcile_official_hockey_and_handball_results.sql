@@ -1,18 +1,20 @@
 with verified (
   provider_event_id, provider_league_id, title, home_external_id, away_external_id,
-  original_start, confirmed_start, sport, source, external_id, source_league, source_url,
+  original_start, confirmed_start, venue_timezone, sport, source, external_id, source_league, source_url,
   companion_url, home_score, away_score, result_ending
 ) as (
   values
     ('hockey:438030', 'hockey:60', 'Pensacola Ice Flyers vs Athens Rock Lobsters',
       'hockey:716', 'hockey:2419',
       timestamptz '2026-12-27 22:05Z', timestamptz '2026-12-27 22:05Z',
+      'America/Chicago',
       'hockey', 'sphl_official', '5975', 'sphl',
       'https://www.thesphl.com/stats/game-center/5975',
       'https://iceflyers.com/preview-december-27-vs-athens/', 1, 5, 'regulation'),
     ('handball:196859', 'handball:140', 'Dunajska Streda W vs Plzen W',
       'handball:2349', 'handball:2146',
       timestamptz '2026-11-14 17:00Z', timestamptz '2026-11-21 17:00Z',
+      'Europe/Bratislava',
       'handball', 'doprastav_liga_official', 'afed7117-c134-4ab5-b2d7-07f4115538dd', 'doprastav-liga',
       'https://www.hcdac.sk/gyozelemmel-zarta-2026-os-bajnoki-szerepleset-hc-dac',
       'https://www.hcdac.sk/', 29, 23, 'regulation')
@@ -44,8 +46,8 @@ with verified (
     and not exists (
       select 1 from public.events other
       where other.id <> e.id and other.league_id = e.league_id and other.canonical_event_id is null
-        and other.starts_at >= date_trunc('day', v.confirmed_start, 'UTC')
-        and other.starts_at < date_trunc('day', v.confirmed_start, 'UTC') + interval '1 day'
+        and (other.starts_at at time zone v.venue_timezone)::date =
+          (v.confirmed_start at time zone v.venue_timezone)::date
         and ((other.home_competitor_id, other.away_competitor_id) in
           ((h.id, a.id), (a.id, h.id)))
     )
