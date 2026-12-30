@@ -1,5 +1,5 @@
 {
-  "scope": "First senior FIL Alpine Luge World Cup round in January 2027. Public event and programme-text research.",
+  "scope": "Senior FIL Alpine Luge World Cup round in January 2027 and the separately numbered junior meeting at the same venue. Public event and programme research.",
   "edition": {
     "sport": "Luge",
     "atlasIdentity": "WIKI-4f316e332d1d50de",
@@ -25,7 +25,13 @@
       "region": "South Tyrol",
       "country": "IT",
       "timeZone": "Europe/Rome",
-      "localOffset": "+01:00"
+      "localOffset": "+01:00",
+      "directionsPin": {
+        "latitude": 46.608398,
+        "longitude": 10.682700,
+        "precision": "venue directions",
+        "source": "https://www.suedtirol.info/en/en/experiences-and-events/events-south-tyrol/pdp-event.51389FA73E474503AB2E93CB6E11CC1F.junior-world-cup-final-on-luge-on-natural-track.laas-lasa"
+      }
     },
     "separateJuniorEdition": {
       "name": "2nd Alpine Luge Juniors World Cup",
@@ -35,7 +41,37 @@
       },
       "fisiCompetitionId": "60271",
       "filId": "367",
-      "source": "https://onlinepubblico.fisi.org/competizione/60271/2nd-alpine-luge-juniors-world-cup-2"
+      "source": "https://onlinepubblico.fisi.org/competizione/60271/2nd-alpine-luge-juniors-world-cup-2",
+      "filEvent": "https://www.fil-luge.org/en/media/2nd-alpine-luge-juniors-world-cup",
+      "invitation": "https://www.fil-luge.org/cdn/uploads/2026-27-ausschreibung-2-fil-junioren-alpin-rodel-weltcup-1.pdf#page=35",
+      "categoryIds": {
+        "women": "G_FYL0042",
+        "men": "G_MYL0043",
+        "doubles": "G_AYL0044"
+      },
+      "schedule": [
+        {
+          "label": "Technical meeting",
+          "startsAtLocal": "2027-01-04T19:00:00+01:00",
+          "startsAtUtc": "2027-01-04T18:00:00Z"
+        },
+        {
+          "label": "Doubles classification",
+          "localDate": "2027-01-05",
+          "scheduledRelativeStart": "45 minutes after the preceding training finishes"
+        },
+        {
+          "label": "Women's and men's first singles run block",
+          "startsAtLocal": "2027-01-06T09:00:00+01:00",
+          "startsAtUtc": "2027-01-06T08:00:00Z"
+        },
+        {
+          "label": "Women's and men's singles final run block",
+          "startsAtLocal": "2027-01-06T11:00:00+01:00",
+          "startsAtUtc": "2027-01-06T10:00:00Z"
+        }
+      ],
+      "viewing": "The junior FIL page has no TV assignment. The senior doubles YouTube listing applies to FIL 362 only."
     }
   },
   "sources": {
@@ -171,6 +207,23 @@
   ],
   "viewing": {
     "exactProgrammeCount": 0,
+    "datedCompetitionCoverage": [
+      {
+        "market": "IT",
+        "scope": "Italy-facing federation announcement, with access and country allowlist open",
+        "reference": "FIL-362/doubles",
+        "fisiCategoryId": "GSAYL0036",
+        "publishedLabel": "Men's doubles",
+        "competitionStartsLocal": "2027-01-03T14:00:00+01:00",
+        "competitionStartsUtc": "2027-01-03T13:00:00Z",
+        "programmeStartsUtc": null,
+        "programmeEndsUtc": null,
+        "provider": "FIL YouTube",
+        "channelId": "UC2Kk9l6zlkq--dtWBuHGfdA",
+        "channelUrl": "https://www.youtube.com/@FILuge/streams",
+        "source": "https://www.fisi.org/il-programma-delle-gare-settimanali-partono-tour-de-ski-di-sci-di-fondo-e-quattro-trampolini-di-salto-con-gli-sci/"
+      }
+    ],
     "rights": [
       {
         "tier": "Discipline rights framework",
@@ -212,9 +265,10 @@
     "markets": [
       {
         "market": "IT",
-        "state": "held",
-        "finding": "Host market. FIL allows domestic licensing with approval. No Laas programme found on event/host pages or in Rai/RaiPlay and Rai Alto Adige programme searches.",
+        "state": "dated_doubles_coverage",
+        "finding": "The FISI weekly guide assigns FIL YouTube to the senior doubles classification. Exact video, programme times and playback remain open.",
         "sources": [
+          "https://www.fisi.org/il-programma-delle-gare-settimanali-partono-tour-de-ski-di-sci-di-fondo-e-quattro-trampolini-di-salto-con-gli-sci/",
           "https://www.fil-luge.org/cdn/uploads/fil-mediaguide-alpineluge-2026-27-en.pdf#page=53",
           "https://www.fil-luge.org/en/media/3rd-alpine-luge-world-cup-1",
           "https://www.vinschgau.net/en/silandro-and-lasa/service-info/current-information/top-events/rid-51389fa73e474503ab2e93cb6e11cc1f-europameisterschaft-in-naturbahnrodeln.html"

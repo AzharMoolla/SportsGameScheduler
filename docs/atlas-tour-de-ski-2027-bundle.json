@@ -38,6 +38,12 @@
     "chStage1": "https://www.srf.ch/play/tv/-/video/langlauf-tour-de-ski-1--etappe-in-les-rousses-klassik-sprint-frauen--maenner?urn=urn%3Aswisstxt%3Avideo%3Asrf%3A1855389",
     "deStage2": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-langlauf-massenstart-frauen-2-januar-2027-100",
     "deSchedule": "https://presseportal.zdf.de/pressemappe/zdfsportstudio-live-wintersport-saison-20262027",
+    "deArdGuide": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-ab-mittwoch-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
+    "deArdJan01": "https://www.sportschau.de/wintersport/wintersport-im-ersten,livestream-wintersport-im-ersten-130.html",
+    "deZdfJan02Mixed": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-biathlon-ski-alpin-langlauf-2-januar-2027-100",
+    "deArdJan03Women": "https://www.sportschau.de/wintersport/langlauf/verfolgung-der-frauen-in-les-rousses,livestream-langlauf-les-rousses-100.html",
+    "deZdfJan05Mixed": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-wintersport-vierschanzentournee-langlauf-tour-de-ski-5-januar-2027-100",
+    "deZdfPress": "https://presseportal.zdf.de/pressemappe/sportstudio-live",
     "seStage2": "https://viaplay.se/sport/langd/viaplay-vinter/langd-d-20km-masstart-klassisk/s26122411441466211",
     "seGuide": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027?lokalmeny=1&mobilmeny=1",
     "noGuide": "https://www.vg.no/sport/i/3B6Qp0/tour-de-ski-2026-2027-program",
@@ -443,14 +449,87 @@
       "market": "DE",
       "evidence": [
         {
+          "provider": "ARD Sportschau",
+          "source": "deArdJan01",
+          "programmeId": "c88412a2-67f6-43bc-b2db-8639bb540d0a",
+          "stages": [1],
+          "fisCodices": ["0026", "0025"],
+          "status": "mixed_programme_with_dated_race_segments",
+          "programmeLocal": "2027-01-01T14:00:00+01:00",
+          "programmeUtc": "2027-01-01T13:00:00Z",
+          "programmeEndLocal": "2027-01-01T19:01:00+01:00",
+          "programmeEndUtc": "2027-01-01T18:01:00Z",
+          "geoBlockFlag": true,
+          "segments": [{ "label": "Sprint finals", "source": "deArdGuide", "programmeLocal": "2027-01-01T14:15:00+01:00", "programmeUtc": "2027-01-01T13:15:00Z" }],
+          "note": "The guide lists both finals. The separate women's race clock and qualifying coverage remain open."
+        },
+        {
+          "provider": "ZDF",
+          "source": "deZdfJan02Mixed",
+          "programmeId": "6963b390-5360-4792-8640-6dc5aba5c88d",
+          "stages": [2],
+          "fisCodices": ["0027"],
+          "group": "women",
+          "status": "mixed_programme_with_dated_race_segment",
+          "programmeLocal": "2027-01-02T09:50:00+01:00",
+          "programmeUtc": "2027-01-02T08:50:00Z",
+          "segments": [{ "label": "Women's mass start coverage", "precision": "approximate", "programmeLocal": "2027-01-02T10:35:00+01:00", "programmeUtc": "2027-01-02T09:35:00Z" }],
+          "note": "The race is scheduled for 10:25 CET. Coverage from the start remains open."
+        },
+        {
           "provider": "ZDF",
           "source": "deStage2",
+          "programmeId": "40892105-c800-48ed-a37c-603528ab281c",
           "stages": [
             2
           ],
+          "fisCodices": ["0028"],
           "group": "men",
           "status": "exact_catalogue_listing",
-          "note": "The page slug contains Frauen, while its displayed title names the men's race. Keep the link held pending an opening-day match check."
+          "programmeLocal": "2027-01-02T14:15:00+01:00",
+          "programmeUtc": "2027-01-02T13:15:00Z",
+          "note": "The displayed title, editorial guide, related card and ZDF press identify the men's race. The URL contains Frauen and the technical availability field is 14:05 CET."
+        },
+        {
+          "provider": "ARD Sportschau",
+          "source": "deArdJan03Women",
+          "programmeId": "c951b456-0f43-4d46-b2f4-7c861308430d",
+          "stages": [3],
+          "fisCodices": ["0029"],
+          "group": "women",
+          "status": "exact_catalogue_listing",
+          "programmeLocal": "2027-01-03T13:20:00+01:00",
+          "programmeUtc": "2027-01-03T12:20:00Z",
+          "programmeEndLocal": "2027-01-03T15:20:00+01:00",
+          "programmeEndUtc": "2027-01-03T14:20:00Z",
+          "geoBlockFlag": true
+        },
+        {
+          "provider": "ARD Sportschau",
+          "source": "deArdGuide",
+          "stages": [3],
+          "fisCodices": ["0030"],
+          "group": "men",
+          "status": "dated_coverage_guide_only",
+          "programmeLocal": "2027-01-03T15:30:00+01:00",
+          "programmeUtc": "2027-01-03T14:30:00Z"
+        },
+        {
+          "provider": "ZDF",
+          "source": "deZdfJan05Mixed",
+          "programmeId": "74933b42-4376-4579-a61b-cd2cccdb4147",
+          "stages": [4],
+          "fisCodices": ["0031", "0582"],
+          "status": "mixed_programme_with_dated_race_segments",
+          "programmeLocal": "2027-01-05T12:00:00+01:00",
+          "programmeUtc": "2027-01-05T11:00:00Z",
+          "programmeEndLocal": "2027-01-05T18:00:00+01:00",
+          "programmeEndUtc": "2027-01-05T17:00:00Z",
+          "segments": [
+            { "fisCodex": "0031", "group": "men", "precision": "approximate", "programmeLocal": "2027-01-05T13:10:00+01:00", "programmeUtc": "2027-01-05T12:10:00Z" },
+            { "fisCodex": "0582", "group": "women", "precision": "approximate", "programmeLocal": "2027-01-05T15:55:00+01:00", "programmeUtc": "2027-01-05T14:55:00Z" }
+          ],
+          "note": "ZDF press and the updated player agree on the container. The FIS races are scheduled for 13:15 and 15:40 CET. The women's segment is listed after the race starts, with the delivered mode and complete coverage open."
         },
         {
           "provider": "ZDF",
@@ -463,7 +542,8 @@
           "status": "dated_schedule_evidence"
         }
       ],
-      "playback": "unverified"
+      "playback": "unverified",
+      "note": "ARD flags geoblocking on its two direct cards without a public allowlist. ZDF lists the programmes for Germany. ZDF's metadata does not establish additional countries."
     },
     {
       "market": "DK",
