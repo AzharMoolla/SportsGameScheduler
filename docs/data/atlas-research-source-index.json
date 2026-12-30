@@ -3,8 +3,8 @@
   "scope": "URL/provenance dependency index only; not entity deduplication, permission clearance or approved fetch targets",
   "counts": {
     "originalUrlGroups": 457,
-    "totalUrlGroups": 9251,
-    "newResearchUrls": 8794,
+    "totalUrlGroups": 9277,
+    "newResearchUrls": 8820,
     "referencedExistingUrls": 89
   },
   "sources": [
@@ -14998,6 +14998,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-98ecf7fe050706faeb83",
+      "url": "https://commons.wikimedia.org/wiki/File:Ski-orienteering.jpg",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-world-ski-orienteering-lillehammer-2027-bundle.json",
+          "pointer": "/assets/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-cdcf6ca8767ce4f86130",
       "url": "https://commons.wikimedia.org/wiki/File:SLNSW_32508_State_16_ft_skiff_sailing_championship_Belmont_Lake_Macquarie.jpg",
       "originalSourceIds": [],
@@ -16145,6 +16159,11 @@
         {
           "file": "docs/atlas-sepaktakraw-photo-metadata-292.json",
           "pointer": "/candidates/0/licenceUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-world-ski-orienteering-lillehammer-2027-bundle.json",
+          "pointer": "/assets/0/licenseUrl",
           "role": "license_reference"
         }
       ],
@@ -17501,6 +17520,49 @@
         {
           "file": "docs/atlas-wkbl-january-2027-bundle.json",
           "pointer": "/fixtures/5/nativeMatchSource",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-026d9e33e9929c270dfc",
+      "url": "https://datasport.com/en/events/internationale-inferno-rennen-muerren-2027",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-inferno-muerren-2027-bundle.json",
+          "pointer": "/sources/timingProvider",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-inferno-muerren-2027-bundle.json",
+          "pointer": "/races/0/providerIdentity/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-inferno-muerren-2027-bundle.json",
+          "pointer": "/races/1/providerIdentity/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-inferno-muerren-2027-bundle.json",
+          "pointer": "/races/2/providerIdentity/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-8b9c2bacdc6d9aa3560e",
+      "url": "https://datasport.com/race/internationale-inferno-rennen-muerren-2027",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-inferno-muerren-2027-bundle.json",
+          "pointer": "/sources/results",
           "role": "research_reference"
         }
       ],
@@ -26792,6 +26854,20 @@
         {
           "file": "docs/atlas-fisu-changchun-ski-orienteering-2027-bundle.json",
           "pointer": "/edition/iofEventor/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-198aeaf9f909cf613ead",
+      "url": "https://eventor.orienteering.sport/Events/Show/8958",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-world-ski-orienteering-lillehammer-2027-bundle.json",
+          "pointer": "/sources/eventor",
           "role": "research_reference"
         }
       ],
@@ -49268,6 +49344,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-2b99fc6bf77e137b22e3",
+      "url": "https://jungfrauregion.swiss/en/events/detail-events/inferno-ski-race-181c6c8c-8dff-47d3-96d7-a075fe8ddb1b.html",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-inferno-muerren-2027-bundle.json",
+          "pointer": "/sources/spectatorTourism",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-8030e66acbd684c4954c",
       "url": "https://jvmhockey.se/jvm-spelschema/",
       "originalSourceIds": [],
@@ -65403,6 +65493,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-ad376e10ab972a8dd978",
+      "url": "https://orienteering.sport/2026-skio-world-cup-norwegians-ulvensoen-and-baklid-are-clear-winners/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-world-ski-orienteering-lillehammer-2027-bundle.json",
+          "pointer": "/sources/historicLeaders",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-5d625c8ab0e2477301bc",
       "url": "https://orienteering.sport/2027-winter-universiade-with-ski-orienteering-takes-place-in-changchun-china/",
       "originalSourceIds": [],
@@ -65416,6 +65520,20 @@
         {
           "file": "docs/atlas-fisu-changchun-ski-orienteering-2027-bundle.json",
           "pointer": "/viewing/iofLive/evidence/0",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-7a34e3f6a5587dfedd22",
+      "url": "https://orienteering.sport/event/world-ski-orienteering-championships-2026/live/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-world-ski-orienteering-lillehammer-2027-bundle.json",
+          "pointer": "/sources/historicEvent",
           "role": "research_reference"
         }
       ],
@@ -65440,6 +65558,11 @@
         {
           "file": "docs/atlas-fisu-changchun-ski-orienteering-2027-bundle.json",
           "pointer": "/viewing/iofLive/evidence/2",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-world-ski-orienteering-lillehammer-2027-bundle.json",
+          "pointer": "/sources/editionHub",
           "role": "research_reference"
         }
       ],
@@ -65512,6 +65635,34 @@
         {
           "file": "docs/atlas-fisu-changchun-ski-orienteering-2027-bundle.json",
           "pointer": "/viewing/iofLive/evidence/1",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-b49cf5230f2a924031f7",
+      "url": "https://orienteering.sport/new-versions-of-iof-rules-published/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-world-ski-orienteering-lillehammer-2027-bundle.json",
+          "pointer": "/sources/ruleChange",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-442ae21d21ce128d2fcb",
+      "url": "https://orienteering.sport/wsoc-deininger-and-baklid-claim-golds-after-tough-pursuit-race/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-world-ski-orienteering-lillehammer-2027-bundle.json",
+          "pointer": "/sources/historicChampion",
           "role": "research_reference"
         }
       ],
@@ -69113,6 +69264,20 @@
         {
           "file": "docs/atlas-four-hills-2026-27-bundle.json",
           "pointer": "/sources/deJoynInnsbruck",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-ada633a76e77f939d771",
+      "url": "https://ranking.orienteering.sport/download?doctype=wcup-pdf&group=Men&wcup=46#page=2",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-world-ski-orienteering-lillehammer-2027-bundle.json",
+          "pointer": "/sources/worldCupDates",
           "role": "research_reference"
         }
       ],
@@ -131344,6 +131509,137 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-7e1a5ea9e5ab203dc2cb",
+      "url": "https://www.inferno-muerren.ch/download/pictures/e0/if8jmkjaoj442edlds48zhwprkvzyv/pistenplan_inferno_2027.pdf",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-inferno-muerren-2027-bundle.json",
+          "pointer": "/edition/venue/courseMap",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-ef5a09d10390a50a26fd",
+      "url": "https://www.inferno-muerren.ch/en",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-inferno-muerren-2027-bundle.json",
+          "pointer": "/sources/organizer",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-789ed365bde2ee75ca99",
+      "url": "https://www.inferno-muerren.ch/en/archives/media-archives/2026",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-inferno-muerren-2027-bundle.json",
+          "pointer": "/sources/historicMedia",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-inferno-muerren-2027-bundle.json",
+          "pointer": "/assets/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-a047faed527a36f0b0e3",
+      "url": "https://www.inferno-muerren.ch/en/edition/entry-form-and-race-info/course-inspection",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-inferno-muerren-2027-bundle.json",
+          "pointer": "/sources/course",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-a317699e5c02536071b3",
+      "url": "https://www.inferno-muerren.ch/en/edition/entry-form-and-race-info/start-numbers",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-inferno-muerren-2027-bundle.json",
+          "pointer": "/sources/raceNumbers",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-403571cf1a2880088480",
+      "url": "https://www.inferno-muerren.ch/en/edition/entry-form-and-race-info/super-combination",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-inferno-muerren-2027-bundle.json",
+          "pointer": "/sources/combination",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-5a991b936dba5c13f5d3",
+      "url": "https://www.inferno-muerren.ch/en/edition/news",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-inferno-muerren-2027-bundle.json",
+          "pointer": "/sources/changes",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-e7d656c330acbea83901",
+      "url": "https://www.inferno-muerren.ch/en/edition/programme",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-inferno-muerren-2027-bundle.json",
+          "pointer": "/sources/programme",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-ec0a12a9eaee45c396a8",
+      "url": "https://www.inferno-muerren.ch/en/pictures-and-media/movie-tv-radio",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-inferno-muerren-2027-bundle.json",
+          "pointer": "/sources/currentMedia",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-dec8932ad322d5215295",
       "url": "https://www.infobae.com/peru/deportes/2026/12/24/asi-se-jugara-la-fecha-1-por-la-fase-2-de-la-liga-peruana-de-voley-20262027-partidos-horarios-y-canal-tv-del-reinicio-del-torneo/",
       "originalSourceIds": [],
@@ -136200,6 +136496,20 @@
         {
           "file": "docs/atlas-global-validation-13.json",
           "pointer": "/rowReconciliation/37/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-6e80177ad9bbc430d3b6",
+      "url": "https://www.lillehammerorienteringsklubb.no/about-5",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-world-ski-orienteering-lillehammer-2027-bundle.json",
+          "pointer": "/sources/host",
           "role": "research_reference"
         }
       ],
@@ -142506,6 +142816,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-58852962fa69110d3035",
+      "url": "https://www.olympedia.org/venues/63",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-world-ski-orienteering-lillehammer-2027-bundle.json",
+          "pointer": "/edition/venue/coordinates/source",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-4046f9f0f94b5a2709a0",
       "url": "https://www.olympiakomitea.fi/en/current/news/study-the-olympic-team-is-finlands-most-popular-national-team/",
       "originalSourceIds": [],
@@ -142541,6 +142865,34 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-c0bbe48d647c59fd18b6",
+      "url": "https://www.olympiaparken.no/aktiviteter/langrenn",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-world-ski-orienteering-lillehammer-2027-bundle.json",
+          "pointer": "/sources/venue",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-8526f37d3dea3af6a187",
+      "url": "https://www.olympiaparken.no/webkamera",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-world-ski-orienteering-lillehammer-2027-bundle.json",
+          "pointer": "/viewerAccess/webcam",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -147994,6 +148346,53 @@
         {
           "file": "docs/atlas-australasia-skiff-championships-2027-bundle.json",
           "pointer": "/discoverySource",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-3bf3c587b85f6d862567",
+      "url": "https://www.radiobeo.ch/empfang/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-inferno-muerren-2027-bundle.json",
+          "pointer": "/sources/radioReception",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-457816f6b8d911abdb04",
+      "url": "https://www.radiobeo.ch/online-player/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-inferno-muerren-2027-bundle.json",
+          "pointer": "/sources/radioPlayer",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-inferno-muerren-2027-bundle.json",
+          "pointer": "/viewing/radio/destination",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-5a0b54218b5067c22b9c",
+      "url": "https://www.radiobeo.ch/wp-content/uploads/2026/09/BeoZytig_A4_Herbst_2026.pdf#page=2",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-inferno-muerren-2027-bundle.json",
+          "pointer": "/sources/radioSchedule",
           "role": "research_reference"
         }
       ],
@@ -181832,6 +182231,7 @@
     "docs/atlas-bavarian-open-2027-bundle.json",
     "docs/atlas-rfef-supercopa-femenina-2027-bundle.json",
     "docs/atlas-fis-tignes-big-air-2027-bundle.json",
+    "docs/atlas-inferno-muerren-2027-bundle.json",
     "docs/atlas-bwf-malaysia-open-2027-bundle.json",
     "docs/atlas-squash-tournament-of-champions-2027-bundle.json",
     "docs/atlas-u19-womens-t20-world-cup-2027-bundle.json",
@@ -181873,6 +182273,7 @@
     "docs/atlas-england-south-africa-netball-feb2027-bundle.json",
     "docs/atlas-iron-series-surfers-paradise-2027-bundle.json",
     "docs/atlas-illf-luta-livre-series-2027-bundle.json",
+    "docs/atlas-world-ski-orienteering-lillehammer-2027-bundle.json",
     "docs/atlas-uec-track-elite-berlin-2027-bundle.json",
     "docs/atlas-fis-jahorina-snowboard-cross-2027-bundle.json",
     "docs/atlas-npfl-2026-27-break-watch-bundle.json",
