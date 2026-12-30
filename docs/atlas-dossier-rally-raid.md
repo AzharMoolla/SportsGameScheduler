@@ -23,6 +23,8 @@ Accepted candidate `WIKI-dfeecb9f5e5dfbe2` · Objective `WIKI-D296` · Source oc
 
 Historic distribution, any exact public listing and present user playback are recorded independently. Confirm current playback from the destination market before marking a link playable.
 
+ASO lists conflicting special-stage distances in the heading and body of the January 9 Portimão prologue. The organizers’ guides explain the common timed-special format and distinguish the Dakar roadbook from WRC crew pace notes. A licensed 2013 action photo gives the design team a historical car-class reference, with stage unspecified. L’Équipe reports reach of 17 million for its 2026 coverage and a 504,000-viewer daily recap average. [Prologue](https://www.dakar.com/en/the-prologue-0/car) · [Dakar format](https://www.dakar.com/en/dakar-world/therace) · [WRC format](https://www.wrc.com/en/misc/about-wrc) · [Photo provenance](https://commons.wikimedia.org/wiki/File:RallyDakar2013_(8371057162).jpg) · [Audience](https://www.lequipe.fr/Medias/Actualites/Succes-d-audience-pour-le-dakar-2026-sur-la-chaine-l-equipe/1635346)
+
 | Market | Viewing evidence |
 | --- | --- |
 | AE | Official Stage 12 highlights lead. Country-specific rights and local playback open. |

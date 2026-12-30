@@ -23,6 +23,8 @@ Championship in Nusa Dua, Bali.
 | Photo lead | Vinod Divakaran's Doha Stadium Plus Qatar photograph shows Efren Reyes competing at the World 9-Ball Pool Championship in Doha in 2012. Commons records Flickr-verified CC BY 2.0. Credit Vinod Divakaran and Doha Stadium Plus Qatar, link the file and license, and note changes. This is a men's event photo illustrating the exact discipline. Standalone licensed women's competition and 2026 event photos remain open. [Exact Nine-ball action file](https://commons.wikimedia.org/wiki/File:Efren_Reyes_in_the_World_9-Ball_Pool_Championship_%282%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [Exact women's final photography lead](https://absolute-pool.com/2026/10/04/chou-dethrones-seoa-to-become-eighth-two-time-womens-world-9-ball-champion-in-indonesia/) |
 | Discovery context | Link Eight-ball and snooker fans via position play and safeties. A Bali final guide can show how the lowest-ball rule changes shot selection and why a four-rack set can swing quickly. [WPA rules](https://www.wpapool.com/wp-content/uploads/2026/01/2026.01.02-WPA-Rules.pdf), [Final play report](https://absolute-pool.com/2026/10/04/chou-dethrones-seoa-to-become-eighth-two-time-womens-world-9-ball-champion-in-indonesia/) |
 
+Matchroom reported over six million Facebook accounts reached, about seven million Facebook plays and over one million YouTube views for its March 2021 Championship League Pool. Matchroom adapted the Championship League Snooker competition format for that edition. Each sport keeps its own game rules. [Matchroom edition and audience](https://worldnineballtour.com/news/huge-numbers-tune-in-for-predator-championship-league-pool/)
+
 ## Viewing coverage
 
 | Market or scope | Evidence and destination |

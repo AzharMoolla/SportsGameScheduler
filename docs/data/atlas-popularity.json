@@ -962,6 +962,27 @@
       "requiredCredit": "FIH YouTube",
       "retrievedAt": "2026-12-29",
       "useReview": "Public search index exposed a view counter. Direct guest request did not expose metadata."
+    },
+    "astroMalaysiaOpen2024": {
+      "url": "https://astromedia.com.my/wp-content/uploads/2024/07/Astro-Group-Update-Q1FY2025_updated.pdf#page=36",
+      "quality": "broadcaster_reported_audience",
+      "requiredCredit": "Astro Q1FY2025 update, slide 36, Kantar Media DTAM MY",
+      "retrievedAt": "2026-12-30",
+      "useReview": "Attributed historical research. Product reuse and automated selection remain open."
+    },
+    "matchroomPool2021": {
+      "url": "https://worldnineballtour.com/news/huge-numbers-tune-in-for-predator-championship-league-pool/",
+      "quality": "organizer_reported_platform_counts",
+      "requiredCredit": "Matchroom, inaugural 2021 Championship League Pool release",
+      "retrievedAt": "2026-12-30",
+      "useReview": "Attributed historical research. Product reuse and automated selection remain open."
+    },
+    "equipeDakar2026": {
+      "url": "https://www.lequipe.fr/Medias/Actualites/Succes-d-audience-pour-le-dakar-2026-sur-la-chaine-l-equipe/1635346",
+      "quality": "broadcaster_reported_audience",
+      "requiredCredit": "L’Équipe, 2026 Dakar audience release",
+      "retrievedAt": "2026-12-30",
+      "useReview": "Attributed historical research. Product reuse and automated selection remain open."
     }
   },
   "sportInterest": [
@@ -1169,7 +1190,9 @@
       "unit": "approximate spectators along route",
       "market": "FR venue",
       "period": "2026 edition",
-      "platforms": ["Alpine route"],
+      "platforms": [
+        "Alpine route"
+      ],
       "comparableCohort": null,
       "use": "directional_research_only",
       "caveat": "The report says nearly 70,000. It gives no counting method or unique-visitor figure. This is neither TV reach nor a popularity rank."
@@ -7093,6 +7116,96 @@
       "comparableCohort": null,
       "use": "directional_research_only",
       "caveat": "The index snapshots have different crawl dates. These highlight counters are held out of relative rankings and do not measure the live or full-game audience."
+    },
+    {
+      "id": "my-astro-malaysia-open-2024-live-tv",
+      "source": "astroMalaysiaOpen2024",
+      "kind": "event",
+      "sport": "badminton",
+      "subject": "2024 BWF Malaysia Open",
+      "metric": "tv_reported_viewers",
+      "value": 3800000,
+      "unit": "viewers",
+      "market": "MY",
+      "period": "2024 Malaysia Open",
+      "platforms": [
+        "Astro TV"
+      ],
+      "comparableCohort": null,
+      "use": "historical_research_only",
+      "caveat": "The Kantar DTAM age 4+ TV universe was 15.262 million. Exact unique and exposure threshold details remain open."
+    },
+    {
+      "id": "my-astro-malaysia-open-2024-digital",
+      "source": "astroMalaysiaOpen2024",
+      "kind": "event",
+      "sport": "badminton",
+      "subject": "2024 BWF Malaysia Open",
+      "metric": "platform_edition_video_plays",
+      "value": 280000,
+      "unit": "views",
+      "market": "MY operator",
+      "period": "2024 Malaysia Open",
+      "platforms": [
+        "Astro digital services"
+      ],
+      "comparableCohort": null,
+      "use": "historical_research_only",
+      "caveat": "Digital views. Platform geography, view threshold and overlap with TV remain open."
+    },
+    {
+      "id": "matchroom-pool-2021-facebook-plays",
+      "source": "matchroomPool2021",
+      "kind": "event",
+      "sport": "nine-ball",
+      "subject": "2021 Championship League Pool",
+      "metric": "platform_edition_video_plays",
+      "value": 7000000,
+      "unit": "plays",
+      "market": "Market unspecified",
+      "period": "2021-03-22 to 2021-03-29",
+      "platforms": [
+        "Facebook"
+      ],
+      "comparableCohort": null,
+      "use": "historical_research_only",
+      "caveat": "Rounded organizer estimate. Geography, unique viewers and comparison group remain open."
+    },
+    {
+      "id": "fr-equipe-dakar-2026-coverage-reach",
+      "source": "equipeDakar2026",
+      "kind": "event",
+      "sport": "rally-raid",
+      "subject": "2026 Dakar on La chaîne L’Équipe",
+      "metric": "tv_reported_cumulative_reach",
+      "value": 17000000,
+      "unit": "viewers",
+      "market": "FR",
+      "period": "2026 Dakar",
+      "platforms": [
+        "La chaîne L’Équipe"
+      ],
+      "comparableCohort": null,
+      "use": "historical_research_only",
+      "caveat": "Broadcaster cumulative reach. Measurement threshold and overlap remain open."
+    },
+    {
+      "id": "fr-equipe-dakar-2026-recap-average",
+      "source": "equipeDakar2026",
+      "kind": "event",
+      "sport": "rally-raid",
+      "subject": "2026 Dakar daily Grand Résumé",
+      "metric": "tv_average_viewers",
+      "value": 504000,
+      "unit": "viewers",
+      "market": "FR",
+      "period": "2026 Dakar",
+      "platforms": [
+        "La chaîne L’Équipe"
+      ],
+      "comparableCohort": null,
+      "use": "historical_research_only",
+      "caveat": "Daily recap average. Different programme scope from cumulative reach."
     }
   ],
   "surveyCohorts": [
