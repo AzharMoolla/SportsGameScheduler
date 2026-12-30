@@ -258,6 +258,33 @@ do $$ declare first_claims text[]; second_claims text[]; begin
   assert not exists(select 1 from private.event_reconciliation_queue where external_id='basketball:196');
 end $$;
 `
+const archiveDeadlineChecks = `
+update private.event_reconciliation_queue set next_attempt_at=now()+interval '1 day';
+insert into public.events(provider_key,provider_event_id,status,starts_at)
+values
+  ('apisports','basketball:801','scheduled',now()-interval '3 days'),
+  ('apisports','basketball:802','scheduled',now()-interval '3 days'),
+  ('apisports','basketball:803','scheduled',now()-interval '3 days'),
+  ('apisports','basketball:804','scheduled',now()-interval '4 days'),
+  ('apisports','basketball:805','scheduled',now()-interval '44 days'),
+  ('apisports','basketball:806','scheduled',now()-interval '43 days'),
+  ('apisports','basketball:807','postponed',now()-interval '35 days');
+insert into private.event_reconciliation_queue(event_id,external_id,attempts,outcome,next_attempt_at)
+select id,provider_event_id,1,'postponed',now()-interval '1 day'
+from public.events where provider_event_id='basketball:807';
+do $$ declare ids text[]; begin
+  select array_agg(x.external_id) into ids from public.claim_event_reconciliations() x;
+  assert cardinality(ids)=4, 'Recovery call budget expanded';
+  assert 'basketball:805'=any(ids), 'The oldest fixture nearing archive missed its first check';
+  assert 'basketball:807'=any(ids), 'A normal postponed retry lost its slot';
+  assert not ('basketball:806'=any(ids)), 'More than one fixture got deadline priority';
+  assert (select count(*) from unnest(ids) as claim(id)
+    where id in ('basketball:801','basketball:802','basketball:803','basketball:804'))=2;
+  select array_agg(x.external_id) into ids from public.claim_event_reconciliations() x;
+  assert 'basketball:806'=any(ids) and not ('basketball:805'=any(ids)),
+    'Next fixture nearing archive should be claimed without crossing an active lease';
+end $$;
+`
 const icsLookupChecks = `
 grant select on public.event_external_ids to service_role;
 insert into public.events(id,provider_key,provider_event_id,title,payload_hash) values
@@ -389,7 +416,9 @@ const sql = 'begin;\n' + seed + migrations.map(readMigration).join('\n') + check
   readMigration('20261228035617_preserve_certified_provider_fixture_observations.sql') +
   certifiedScheduleChecks + readMigration('20261228041831_recheck_postponed_provider_fixtures.sql') +
   postponedChecks + readMigration('20261228100605_include_older_unqueued_provider_fixtures.sql') +
-  enrollmentWindowChecks + readMigration('20261228110637_batch_ics_event_lookups.sql') + icsLookupChecks +
+  enrollmentWindowChecks + readMigration('20261228130520_prioritize_reconciliations_near_archive_deadline.sql') +
+  readMigration('20261230145300_reserve_apisports_archive_deadline_claim.sql') +
+  archiveDeadlineChecks + readMigration('20261228110637_batch_ics_event_lookups.sql') + icsLookupChecks +
   readMigration('20261228115712_apply_thesportsdb_fixture_observation.sql') + theSportsDbFixtureChecks +
   readMigration('20261228121411_insert_thesportsdb_fixture_batch.sql') + theSportsDbInsertChecks + '\nrollback;'
 const container = process.argv[2] ?? 'silbo-ops-qa-20261221'
