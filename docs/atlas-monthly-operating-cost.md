@@ -28,7 +28,7 @@ The current cycle had roughly seven days left at the reading. A 10–14 GB egres
 
 ## Cost model for routine Atlas checkups
 
-The current checked-in schedule registry has 72 source records. Four are active date calendars and 68 are listed for review. The separately reconciled research index groups 3,301 distinct URLs, including 457 initial source groups. These include research citations, reference pages and viewing evidence. Enrol approved recurring endpoints from that inventory only when they provide a needed refresh. [Schedule registry](data/schedule-sources.json) · [Research source index](data/atlas-research-source-index.json)
+The current checked-in schedule registry has 72 source records. Four are active date calendars and 68 are listed for review. Production has four active publishing calendar targets and four dry-run targets. The current research index groups 8,516 distinct URLs, including 457 initial source groups. These include research citations, reference pages and viewing evidence. Enrol approved recurring endpoints from that inventory only when they provide a needed refresh. [Schedule registry](data/schedule-sources.json) · [Research source index](data/atlas-research-source-index.json)
 
 An illustrative deployment with 500 distinct authorized source endpoints would use about **35,400–51,600 requests/month** at the cadence below. One endpoint can cover many events, sports, competitions or countries. This scenario describes request load and assumes one request per check before retries and pagination. It does not establish 500 enrolled sources or make a coverage promise. The existing offline planner has similar daily and near-event intervals, URL deduplication, and source and host limits. [Atlas refresh policy](atlas-refresh-policy.md)
 

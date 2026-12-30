@@ -3,7 +3,8 @@ import assert from 'node:assert/strict'
 import {mkdtempSync,mkdirSync,writeFileSync,readFileSync,rmSync} from 'node:fs'
 import {tmpdir} from 'node:os'
 import {resolve,join,dirname} from 'node:path'
-import {researchIndex,loadResearchDocuments} from './build-research-index.mjs'
+import {researchIndex,loadResearchDocuments,withEditionReceipts} from './build-research-index.mjs'
+import {readEditionIndex} from './edition-index.mjs'
 const core={uniqueUrlCount:1,sources:[{normalized_url:'https://example.org/events',staging_source_id:'original-id',observations:[{original_source_id:'P3-001'}]}]}
 test('repeated research references share source identity and preserve original provenance',()=>{
   const result=researchIndex(core,[{file:'one',data:{source:'https://example.org/events'}},{file:'two',data:{url:'https://example.org/events?utm_source=x'}}])
@@ -20,6 +21,17 @@ test('duplicate documents do not multiply sources or provenance references',()=>
   assert.equal(result.sources.length,2)
   assert.equal(result.counts.newResearchUrls,1)
   assert.deepEqual(result.sources.find(source=>source.newToOriginalRegistry).references,[{file:'one',pointer:'/source',role:'research_reference'}])
+})
+
+test('leave credential-shaped URLs out of the public source index', () => {
+  const data = [
+    'https://example.test/calendar?event=17',
+    'https://example.test/calendar?token=example',
+    'https://reader:example@example.test/calendar',
+  ]
+  const report = researchIndex(core, [{ file: 'edition', data }])
+  assert.equal(report.counts.newResearchUrls, 1)
+  assert.ok(report.sources.some(row => row.url.endsWith('?event=17')))
 })
 
 function withDocuments(run) {
@@ -44,10 +56,14 @@ test('selected documents retain their path and parsed data',()=>withDocuments(ro
 test('explicit real selection loads every reviewed input and retains held output',()=>{
   const root=resolve(import.meta.dirname,'../..')
   const files=JSON.parse(readFileSync(resolve(import.meta.dirname,'research-index-inputs.json'),'utf8'))
-  const docs=loadResearchDocuments(root,files)
+  const editions=readEditionIndex()
+  const selection=withEditionReceipts(files,editions)
+  assert(selection.length>files.length)
+  for (const edition of editions.filter(row=>row.receipt)) assert(selection.includes('docs/'+edition.file))
+  const docs=loadResearchDocuments(root,selection)
   const report=researchIndex(JSON.parse(readFileSync(resolve(root,'docs/data/atlas-sources-reconciled.json'),'utf8')),docs)
   report.indexedFiles=docs.map(doc=>doc.file)
-  assert.deepEqual(report.indexedFiles,files)
+  assert.deepEqual(report.indexedFiles,selection)
   assert(report.sources.every(source=>source.productionEligible===false))
   assert.equal(new Set(report.sources.map(source=>source.sourceId)).size,report.sources.length)
 })
