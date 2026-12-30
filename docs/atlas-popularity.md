@@ -374,6 +374,19 @@ On July 19, 2026 the men’s FIFA World Cup final averaged 1,037,000 RTÉ TV vie
 
 On December 23 the federation recorded 250 spectators for Ras–Kraljevo and 100 for Vojvodina 021–Duga. This is a two-match venue attendance cohort for Round 12. It cannot establish a league audience, a television figure, or a popularity floor. Each federation fixture links its own historical video separately from the attendance field. [Ras–Kraljevo](https://rkscs.rs/utakmica/1zls/70), [Vojvodina 021–Duga](https://rkscs.rs/utakmica/1zls/67)
 
+### MPBL national finals and IHF Zagreb medal matches
+
+The four MPBL domestic finals archives show 385,000–460,000 rounded cumulative
+video views in one December 30 channel snapshot. Game 3 has the largest
+observed counter. The uploads are different ages, and the counts combine any
+live and replay views. Neither unique audience nor location is reported.
+[MPBL programme and source records](atlas-easl-and-mpbl-2026-27-bundle.json)
+
+The 2026 beach handball world championship lists 350, 550 and 750 spectators
+for three Central Court medal matches. Women’s gold has a blank spectator
+field. Three video counters with different crawl dates stay out of comparison.
+[IHF venue and platform records](atlas-ihf-beach-handball-2026-2027-bundle.json)
+
 ### Additional audience sources awaiting reuse clearance
 
 South Korea's government-commissioned KCC-2025-39 report has a dedicated comparison of self-reported viewing frequency for designated events, including the men's FIFA World Cup and World Baseball Classic. Its Paralympics question uses a separate table. The publisher marks the report KOGL Type 4, which limits commercial use and changes. Retain links for research and reopen only with explicit permission for the intended use or an equivalent open dataset. [Publisher notice](https://www.kmcc.go.kr/user.do?boardId=1022&boardSeq=68800&mode=view&page=A02160300) · [Viewing table, page 106](https://www.kmcc.go.kr/download.do?fileSeq=70190#page=123) · [Publisher rights policy](https://www.kmcc.go.kr/user.do?page=A06030000)
