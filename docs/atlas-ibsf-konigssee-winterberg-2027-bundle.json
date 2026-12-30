@@ -417,14 +417,108 @@
     },
     {
       "country": "CA",
-      "status": "unverified_local_provider_lead",
-      "provider": "CBC Gem / CBC Sports",
+      "status": "exact-stop-heat-programmes-listed",
+      "provider": "CBC Sports",
       "evidence": [
-        "cbcThirdPartyLead",
-        "ibsfOldBroadcasterList",
         "cbcSchedule"
       ],
-      "openScope": "Historical IBSF rights/geo sheet explicitly covered 2023/24. Current schedule retrieval via web search was blocked by robots and no exact primary January listings were verified. Current rights and playback are open."
+      "openScope": "CBC publishes scheduled Canadian sports web coverage. The viewing destination is the CBC Sports hub; item players, CBC Gem carriage, playback, plan and Winterberg remain open.",
+      "reviewedAt": "2026-12-30",
+      "stop": "konigssee",
+      "displayTimezone": "America/Toronto",
+      "programmes": [
+        {
+          "ibsfCompetitionId": "505608",
+          "heat": 1,
+          "programmeId": "4d0a9411-6238-403c-b495-32fd19d8477e",
+          "programmeStartUtc": "2027-01-15T10:00:00Z",
+          "programmeEndUtc": "2027-01-15T11:05:00Z"
+        },
+        {
+          "ibsfCompetitionId": "505607",
+          "heat": 1,
+          "programmeId": "91039057-b872-4798-be0f-79ab0ff126cb",
+          "programmeStartUtc": "2027-01-15T11:30:00Z",
+          "programmeEndUtc": "2027-01-15T12:35:00Z"
+        },
+        {
+          "ibsfCompetitionId": "505608",
+          "heat": 2,
+          "programmeId": "dbfa5974-309b-42aa-a818-20bfc2888a5b",
+          "programmeStartUtc": "2027-01-15T13:00:00Z",
+          "programmeEndUtc": "2027-01-15T13:50:00Z"
+        },
+        {
+          "ibsfCompetitionId": "505607",
+          "heat": 2,
+          "programmeId": "7d4b698c-2689-42eb-8b5a-17d9592e8b37",
+          "programmeStartUtc": "2027-01-15T14:20:00Z",
+          "programmeEndUtc": "2027-01-15T15:10:00Z"
+        },
+        {
+          "ibsfCompetitionId": "505620",
+          "heat": null,
+          "programmeId": "7c1eb7b1-9318-490d-bc2b-45007585c7a6",
+          "programmeStartUtc": "2027-01-15T16:30:00Z",
+          "programmeEndUtc": "2027-01-15T17:30:00Z"
+        },
+        {
+          "ibsfCompetitionId": "505611",
+          "heat": 1,
+          "programmeId": "002d949c-96f8-441c-8602-d821ec0db699",
+          "programmeStartUtc": "2027-01-16T09:30:00Z",
+          "programmeEndUtc": "2027-01-16T10:17:00Z"
+        },
+        {
+          "ibsfCompetitionId": "505611",
+          "heat": 2,
+          "programmeId": "77a077d5-f65d-4d3b-9fd4-ccce069cec64",
+          "programmeStartUtc": "2027-01-16T11:00:00Z",
+          "programmeEndUtc": "2027-01-16T11:50:00Z"
+        },
+        {
+          "ibsfCompetitionId": "505617",
+          "heat": 1,
+          "programmeId": "11bfee3a-ec94-4853-91c1-65e8c8d3be59",
+          "programmeStartUtc": "2027-01-16T12:50:00Z",
+          "programmeEndUtc": "2027-01-16T13:37:00Z"
+        },
+        {
+          "ibsfCompetitionId": "505617",
+          "heat": 2,
+          "programmeId": "24396e9e-58b2-4767-ab31-e79458b97e26",
+          "programmeStartUtc": "2027-01-16T14:20:00Z",
+          "programmeEndUtc": "2027-01-16T15:10:00Z"
+        },
+        {
+          "ibsfCompetitionId": "505612",
+          "heat": 1,
+          "programmeId": "424ab388-f59f-425d-8f51-3e05fd1e478a",
+          "programmeStartUtc": "2027-01-17T09:30:00Z",
+          "programmeEndUtc": "2027-01-17T10:15:00Z"
+        },
+        {
+          "ibsfCompetitionId": "505612",
+          "heat": 2,
+          "programmeId": "9ee75d6b-8e3b-4b8d-ba30-56a265d2a4fd",
+          "programmeStartUtc": "2027-01-17T11:00:00Z",
+          "programmeEndUtc": "2027-01-17T11:50:00Z"
+        },
+        {
+          "ibsfCompetitionId": "505610",
+          "heat": 1,
+          "programmeId": "c2810c03-c271-402c-becb-36e0b6a1dbc3",
+          "programmeStartUtc": "2027-01-17T13:00:00Z",
+          "programmeEndUtc": "2027-01-17T13:45:00Z"
+        },
+        {
+          "ibsfCompetitionId": "505610",
+          "heat": 2,
+          "programmeId": "cef500c9-5ebf-4ac9-8f2f-a3c049cad402",
+          "programmeStartUtc": "2027-01-17T14:30:00Z",
+          "programmeEndUtc": "2027-01-17T15:20:00Z"
+        }
+      ]
     },
     {
       "country": "DK",
@@ -449,11 +543,12 @@
     "Winterberg has separate IBSF result IDs for the simultaneous European Championships classification. Treat as seven race starts with seven classification aliases.",
     "The late Jan 31 ZDF schedule repeats men’s two-man from Winterberg at 17:05, whereas IBSF and host identify Jan 31 as four-man and women’s two-woman. Exclude that inconsistent TV segment pending broadcaster clarification.",
     "Königssee ORF SPORT+ and ZDF quote different men’s two-man heat 2 programme clocks. These measure their own programme listings.",
-    "Winterberg primary venue URL retains a 2026 slug, while the page title and race dates explicitly state 2027. January 8–10 does not identify this World Cup stop."
+    "Winterberg primary venue URL retains a 2026 slug, while the page title and race dates explicitly state 2027. January 8–10 does not identify this World Cup stop.",
+    "Königssee men’s skeleton heat 2 IBSF countdown is 14:00 UTC while the host and CBC show 14:20 UTC. CBC two-woman heat starts are 15 minutes later than the IBSF countdown."
   ],
   "recheck": [
     "Three days and again on race day for exact pages/asset geo and updated race or programme clocks.",
-    "Use direct CBC event listings, current licensed rights announcement or Canadian federation stop-specific viewing notice before promoting Canada.",
+    "Recheck Canada for exact item links and Winterberg programme evidence.",
     "Recheck ZDF January 31 inconsistent linear slot and ORF Winterberg programme when finalized.",
     "Separate actual start, final classification and replay survival once competition completes."
   ],

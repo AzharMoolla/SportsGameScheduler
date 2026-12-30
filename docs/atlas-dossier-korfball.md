@@ -51,4 +51,8 @@ other IKF events stay with their own editions.
 
 ## Release evidence follow-up
 
+The January 9–10 Dutch Korfbal League round has five scheduled fixtures with club-confirmed dates, times and venues. Each named Eyecons listing shows a programme start 30 minutes before kickoff. Amsterdam time is inferred from the club schedule because the player lists no offset. Live content requires an Eyecons account. Per-match price, replay and in-country playback remain open. The January league round and the October world championship have distinct viewing evidence. [Club calendar](https://www.ckvunitas-perspectief.nl/site/teams/1/competitie/101228) · [PKC viewing route](https://pkc-korfbal.nl/korfbal/livestream/) · [Five fixture and programme receipts](atlas-netherlands-korfbal-league-round8-2027-bundle.json)
+
+KNKV reported 263,363 Korfbal League viewing hours in 2023–24. It separately reported 398,751 viewing hours and about 1.1 million unique viewers across its wider content cohort. Market, audience overlap and international rank remain open. [KNKV annual figures](https://magazine.korfbal.nl/jaarverslag_2023-2024/jaarcijfers-2023-2024.html)
+
 The 2023 official media pack places the October 29 final at 14:45 Taipei time. The video’s October 28 upload metadata is a separate field. Continental qualifiers and the 2027 host’s final day are recorded without assigning times to unresolved matchups. [Official 2023 schedule](https://korfball.sport/news/media-pack-interviews-squad-lists-and-more-from-the-ikf-world-championship-2023) · [Historic final video](https://www.youtube.com/watch?v=etA6NXqp_nA) · [2027 final schedule](https://www.worldkorfball27.nl/2026/10/15/ticketverkoop-finaledagen-wk-korfbal-2027-van-start/)

@@ -13,7 +13,8 @@
     "pkcOfficialWatch": "https://pkc-korfbal.nl/korfbal/livestream/",
     "platformCompetitionContext": "https://sportway.com/sportway-media-group-acquires-eyecons-to-expand-and-strengthen-dutch-sports-coverage/",
     "links": "https://korfbalinc.world/matches?datum=2026-11-28",
-    "terms": "https://eyecons.com/terms-and-conditions"
+    "terms": "https://eyecons.com/terms-and-conditions",
+    "clubRoundSchedule": "https://www.ckvunitas-perspectief.nl/site/teams/1/competitie/101228"
   },
   "fixtures": [
     {
@@ -26,8 +27,15 @@
       "city": "Papendrecht",
       "country": "NL",
       "secondaryFixtureUrl": "https://korfbalinc.nl/wedstrijd/16709-pkc-deetossnel",
-      "watchLead": "https://eyecons.com/events/pkcvertom-deetossnelqls-7830",
-      "watchEvidence": "Exact Eyecons URL linked by the independent fixture publisher. Public fetch returned the platform shell."
+      "watchEvidence": {
+        "provider": "Eyecons",
+        "market": "NL",
+        "assetId": "7830",
+        "programmeStartsLocalInferred": "2027-01-09T15:00:00+01:00",
+        "sourceUrl": "https://eyecons.com/events/pkcvertom-deetossnelqls-7830",
+        "evidence": "First-party title, event ID and programme time. Local timezone inferred from the Dutch fixture.",
+        "playbackVerified": false
+      }
     },
     {
       "match": "DVO–Fortuna",
@@ -39,8 +47,15 @@
       "city": "Bennekom",
       "country": "NL",
       "secondaryFixtureUrl": "https://korfbalinc.nl/wedstrijd/16627-dvo-fortuna",
-      "watchLead": "https://eyecons.com/events/dvotransus-fortunaruitenheer-7808",
-      "watchEvidence": "Exact Eyecons URL linked by the independent fixture publisher. Public fetch returned the platform shell."
+      "watchEvidence": {
+        "provider": "Eyecons",
+        "market": "NL",
+        "assetId": "7808",
+        "programmeStartsLocalInferred": "2027-01-09T18:00:00+01:00",
+        "sourceUrl": "https://eyecons.com/events/dvotransus-fortunaruitenheer-7808",
+        "evidence": "First-party title, event ID and programme time. Local timezone inferred from the Dutch fixture.",
+        "playbackVerified": false
+      }
     },
     {
       "match": "TOP–Unitas",
@@ -52,8 +67,15 @@
       "city": "Sassenheim",
       "country": "NL",
       "secondaryFixtureUrl": "https://korfbalinc.nl/wedstrijd/16644-top-sassenheim-unitas",
-      "watchLead": "https://eyecons.com/events/top-s-unitasperspectief-7809",
-      "watchEvidence": "Exact Eyecons URL linked by the independent fixture publisher. Public fetch returned the platform shell."
+      "watchEvidence": {
+        "provider": "Eyecons",
+        "market": "NL",
+        "assetId": "7809",
+        "programmeStartsLocalInferred": "2027-01-09T19:00:00+01:00",
+        "sourceUrl": "https://eyecons.com/events/top-s-unitasperspectief-7809",
+        "evidence": "First-party title, event ID and programme time. Local timezone inferred from the Dutch fixture.",
+        "playbackVerified": false
+      }
     },
     {
       "match": "KZ–Dalto",
@@ -65,8 +87,15 @@
       "city": "Koog aan de Zaan",
       "country": "NL",
       "secondaryFixtureUrl": "https://korfbalinc.nl/wedstrijd/16668-kz-dalto",
-      "watchLead": "https://eyecons.com/events/kzkeukensalecom-daltoklaverblad-verzekeringen-7810",
-      "watchEvidence": "Exact Eyecons URL linked by the independent fixture publisher. Public fetch returned the platform shell."
+      "watchEvidence": {
+        "provider": "Eyecons",
+        "market": "NL",
+        "assetId": "7810",
+        "programmeStartsLocalInferred": "2027-01-09T19:45:00+01:00",
+        "sourceUrl": "https://eyecons.com/events/kzkeukensalecom-daltoklaverblad-verzekeringen-7810",
+        "evidence": "First-party title, event ID and programme time. Local timezone inferred from the Dutch fixture.",
+        "playbackVerified": false
+      }
     },
     {
       "match": "LDODK–DOS ’46",
@@ -78,13 +107,21 @@
       "city": "Gorredijk",
       "country": "NL",
       "secondaryFixtureUrl": "https://korfbalinc.nl/wedstrijd/16705-ldodk-dos-46",
-      "watchLead": "https://eyecons.com/events/ldodkrinsma-modeplein-dos-46vdk-groep-7811",
-      "watchEvidence": "Exact Eyecons URL linked by the independent fixture publisher. Public fetch returned the platform shell."
+      "watchEvidence": {
+        "provider": "Eyecons",
+        "market": "NL",
+        "assetId": "7811",
+        "programmeStartsLocalInferred": "2027-01-10T14:30:00+01:00",
+        "sourceUrl": "https://eyecons.com/events/ldodkrinsma-modeplein-dos-46vdk-groep-7811",
+        "evidence": "First-party title, event ID and programme time. Local timezone inferred from the Dutch fixture.",
+        "playbackVerified": false
+      }
     }
   ],
   "limits": [
-    "PKC confirms its exact round fixture and separately names Eyecons as its club streaming provider. Four other starts use named Korfbalinc edition rows.",
-    "Dutch platform and league context supports local discovery research. No reviewed territory authorization, exact offer price, replay, or availability beyond the Netherlands. Eyecons terms require an account for live content.",
-    "Federation native IDs and independently attributed date on the provider cards remain open. No public link promotion or import."
-  ]
+    "Unitas publishes the five-fixture round calendar. PKC also confirms its match and names Eyecons.",
+    "Eyecons requires an account for live content. Exact price, replay and territorial entitlement are unverified.",
+    "Federation native fixture IDs remain open. Exact local viewing listings are separate from fixture and country rights IDs."
+  ],
+  "reviewedAt": "2026-12-30"
 }
