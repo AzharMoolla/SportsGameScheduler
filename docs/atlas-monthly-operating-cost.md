@@ -28,7 +28,7 @@ The current cycle had roughly seven days left at the reading. A 10–14 GB egres
 
 ## Cost model for routine Atlas checkups
 
-The current checked-in schedule registry has 72 source records. Four are active date calendars and 68 are listed for review. Production has four active publishing calendar targets and four dry-run targets. The current research index groups 8,516 distinct URLs, including 457 initial source groups. These include research citations, reference pages and viewing evidence. Enrol approved recurring endpoints from that inventory only when they provide a needed refresh. [Schedule registry](data/schedule-sources.json) · [Research source index](data/atlas-research-source-index.json)
+The checked-in schedule registry has 72 source records at this review. Four are active date calendars and 68 are listed for review. Production has four active publishing calendar targets and four dry-run targets. The December 30 cost baseline counted 8,516 distinct URL groups, including 457 initial source groups. These include research citations, reference pages and viewing evidence. Enrol approved recurring endpoints from that inventory when they provide a needed refresh. [Schedule registry](data/schedule-sources.json) · [Research source index](data/atlas-research-source-index.json)
 
 An illustrative deployment with 500 distinct authorized source endpoints would use about **35,400–51,600 requests/month** at the cadence below. One endpoint can cover many events, sports, competitions or countries. This scenario describes request load and assumes one request per check before retries and pagination. It does not establish 500 enrolled sources or make a coverage promise. The existing offline planner has similar daily and near-event intervals, URL deduplication, and source and host limits. [Atlas refresh policy](atlas-refresh-policy.md)
 
@@ -48,11 +48,13 @@ Human checkups scale with exceptions and rights changes. A planning example uses
 
 Sports, league schedules and country rights records can reuse a single source. In December the draft inventory contained 998 sport profiles and 256 indexed research batches. Neither count determines the number of approved live endpoints. To budget larger coverage, the table scales the same endpoint mix and assumes 20 rights packages to review quarterly for every 100 endpoints.
 
-| Approved distinct endpoints | Illustrative monthly checks | Illustrative human review |
-| ---: | ---: | ---: |
-| 500 | 35,000–52,000 | 7–20 hours/month |
-| 1,000 | 71,000–103,000 | 14–39 hours/month |
-| 2,500 | 177,000–258,000 | 36–97 hours/month |
+| Approved distinct endpoints | Illustrative monthly checks | Human review per month | Base software + review at $25/hour |
+| ---: | ---: | ---: | ---: |
+| 500 | 35,000–52,000 | 7–20 hours | About $225–$600/month |
+| 1,000 | 71,000–103,000 | 14–39 hours | About $400–$1,075/month |
+| 2,500 | 177,000–258,000 | 36–97 hours | About $950–$2,525/month |
+
+These totals hold software at the $50–$100 schedule and viewing scenario to show the effect of review time. At 2,500 sources the total depends on actual provider licensing, adopted polling intervals and volume. The existing database and request caps still govern any rollout.
 
 Each source check is budgeted as one outgoing request, with additional allowance needed for pagination and retries. Each rights package is a shared contract or publication scope with country exceptions. A wide catalogue can use the same platform allowances when requests are spread through the month and unchanged responses leave no per-fixture write. The supplier bill then depends mainly on which commercial feeds are required, and the operational review cost depends on how many exceptions the system generates. A continuously refreshed globe that shows confirmed live state for many simultaneous events belongs in a separate feed scenario. Measure response sizes, changed records, exceptions and age of the oldest due check when increasing coverage.
 
