@@ -122,6 +122,9 @@ export function auditEditionIdentities(rows) {
   let fixtureObservations = 0
 
   for (const { file, receipt } of rows) {
+    const bowlsEdition = receipt?.edition?.editionKey
+    const isPotters = /^world-bowls-tour:potters:\d{4}$/.test(bowlsEdition) &&
+      receipt?.selectedScope?.fixtureSource === 'https://www.pottersresorts.com/world-bowls/schedule/'
     const ibsfEvents = new Set()
     for (const source of Object.values(receipt?.sources ?? {})) {
       if (typeof source !== 'string' || !URL.canParse(source)) continue
@@ -145,6 +148,10 @@ export function auditEditionIdentities(rows) {
         return
       }
       const keys = fixtureKeys(node, ibsfRaces.has(node))
+      if (isPotters && /^fixtures\[\d+\]$/.test(path) && /^[A-Za-z0-9 ]+$/.test(node.officialPrintedMatchLabel ?? '')) {
+        const label = node.officialPrintedMatchLabel.trim().toLowerCase().replaceAll(/ +/g, '-')
+        if (label) keys.add(`${bowlsEdition}:${label}`)
+      }
       if (keys.size) {
         fixtureObservations++
         sourcesWithFixtureKeys.add(file)

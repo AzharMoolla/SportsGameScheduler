@@ -4,6 +4,22 @@ import test from 'node:test'
 import { auditEditionIdentities } from './edition-identity-audit.mjs'
 import { readEditionIndex } from './edition-index.mjs'
 
+test('Potters match labels are scoped to their edition and exclude viewing entries', () => {
+  const receipt = JSON.parse(readFileSync(new URL('../../docs/atlas-world-indoor-bowls-potters-2027-bundle.json', import.meta.url), 'utf8'))
+  assert.equal(receipt.fixtures.length, 76)
+  const fixture = receipt.fixtures.find(row => row.officialPrintedMatchLabel === 'Open Singles Final')
+  assert.equal(fixture.utcStart, '2027-01-24T14:00:00Z')
+  const copy = { ...receipt, fixtures: [fixture], programmes: [fixture] }
+  const otherYear = { ...copy, edition: { editionKey: 'world-bowls-tour:potters:2028' } }
+  const report = auditEditionIdentities([
+    { file: 'full', receipt },
+    { file: 'repeat', receipt: copy },
+    { file: 'next', receipt: otherYear },
+  ])
+  assert.equal(report.fixtureObservations, 78)
+  assert.deepEqual(report.repeatedKeys.map(row => row.key), ['world-bowls-tour:potters:2027:open-singles-final'])
+})
+
 test('Women’s Premier League audit joins exact native and club fixture locators', () => {
   const nativeGuid = '10514d40-cdf3-41f5-8953-0e5872418d14'
   const leagueMatchCentre = 'https://www.wplt20.com/matches/' + nativeGuid + '/rcb-vs-mi'
