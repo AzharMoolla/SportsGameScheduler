@@ -950,7 +950,7 @@
     {
       "market": "IN",
       "directoryProvider": "Sony India and Tennis Channel",
-      "evidenceState": "undated_organizer_directory_lead",
+      "evidenceState": "indexed_dated_day_blocks_direct_link_unresolved",
       "reviewedSources": [
         "broadcasters"
       ],
@@ -1057,10 +1057,12 @@
     {
       "market": "NZ",
       "directoryProvider": "Sky NZ",
-      "evidenceState": "undated_organizer_directory_lead",
+      "evidenceState": "rights_holder_territorial_extension",
       "reviewedSources": [
         "broadcasters"
       ],
+      "rightsSourceUrl": "https://www.nzx.com/announcements/481757",
+      "scope": "Sky explicitly includes New Zealand United Cup broadcast rights in its Tennis Australia extension. The linked Australian Open platform details do not establish a United Cup channel, streaming offer or exact programme.",
       "localPlaybackVerified": false
     },
     {
@@ -2002,6 +2004,46 @@
         "firstPartyDatedMarketProgramme": false,
         "exactMatchListing": null,
         "localPlaybackVerified": false,
+        "indexedReviewDate": "2026-12-30",
+        "indexedDayBlockScope": "Prime Video India catalogue evidence for the Sony LIV paid channel, indexed with a rupee subscription offer. Each starts an hour before the first host tie listed for the day. Individual tie coverage, subscriber playback and deep-link availability remain open. The mismatched Jio linear listing still says 2026.",
+        "indexedDayBlocks": [
+          {
+            "day": 1,
+            "assetId": "0FG5N9XFBY9CULRY13YZIXEF2M",
+            "catalogueUrl": "https://www.primevideo.com/detail/0FG5N9XFBY9CULRY13YZIXEF2M?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&tr=in",
+            "broadcastStartLocal": "2027-01-01T06:30:00+05:30",
+            "broadcastStartUtc": "2027-01-01T01:00:00Z",
+            "nextHostTieForClockComparison": "tennis:united-cup:2027:2027-01-01:perth:day",
+            "directNonlocalHttpStatus": 404
+          },
+          {
+            "day": 2,
+            "assetId": "0KLRGLPW9LPIFVEQM56DSM3XX7",
+            "catalogueUrl": "https://www.primevideo.com/detail/0KLRGLPW9LPIFVEQM56DSM3XX7?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&tr=in",
+            "broadcastStartLocal": "2027-01-02T04:00:00+05:30",
+            "broadcastStartUtc": "2027-01-01T22:30:00Z",
+            "nextHostTieForClockComparison": "tennis:united-cup:2027:2027-01-02:sydney:day",
+            "directNonlocalHttpStatus": 404
+          },
+          {
+            "day": 3,
+            "assetId": "0S2E05OAWLUQCNB2VNRUJ5ZWTM",
+            "catalogueUrl": "https://www.primevideo.com/detail/0S2E05OAWLUQCNB2VNRUJ5ZWTM?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&tr=in",
+            "broadcastStartLocal": "2027-01-03T04:00:00+05:30",
+            "broadcastStartUtc": "2027-01-02T22:30:00Z",
+            "nextHostTieForClockComparison": "tennis:united-cup:2027:2027-01-03:sydney:day",
+            "directNonlocalHttpStatus": 404
+          },
+          {
+            "day": 4,
+            "assetId": "0TEYBRWQ97N8MIGF1PO4CKPUKZ",
+            "catalogueUrl": "https://www.primevideo.com/detail/0TEYBRWQ97N8MIGF1PO4CKPUKZ?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&tr=in",
+            "broadcastStartLocal": "2027-01-04T04:00:00+05:30",
+            "broadcastStartUtc": "2027-01-03T22:30:00Z",
+            "nextHostTieForClockComparison": "tennis:united-cup:2027:2027-01-04:sydney:day",
+            "directNonlocalHttpStatus": 404
+          }
+        ],
         "platforms": [
           {
             "brand": "Tennis Channel International",
@@ -2013,7 +2055,7 @@
           },
           {
             "brand": "SonyLIV",
-            "scope": "Generic local Sony service FAQ only. An exact 2027 Sony Sports or SonyLIV listing is held.",
+            "scope": "Sony's local FAQ is generic. Prime Video India's indexed paid add-on identifies four 2027 day blocks. Standalone SonyLIV and linear Sony Sports listings remain open.",
             "sourceRefs": [
               "sonyLIVFaq"
             ]

@@ -33,6 +33,12 @@
     "deZDF": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-vierschanzentournee-29-dezember-2026-oberstdorf-100",
     "deARD": "https://www.sportschau.de/wintersport/skispringen/die-vierschanzentournee-aus-garmisch-partenkirchen%2Clivestream-vierschanzentournee-garmisch-partenkirchen-100.html",
     "deADRQual": "https://www.sportschau.de/wintersport/skispringen/skispringen-der-frauen%2Clivestream-quali-frauen-vst-100.html",
+    "deArdStreamIndex": "https://www.sportschau.de/streams/",
+    "deArdInnsbruckWomenQual": "https://www.sportschau.de/wintersport/skispringen/skispringen-der-frauen,livestream-quali-frauen-vst-102.html",
+    "deArdInnsbruckCombined": "https://www.sportschau.de/wintersport/skispringen/springen-der-frauen-und-qualifikation-der-maenner-in-innsbruck,livestream-skispringen-frauen-maenner-innsbruck-100.html",
+    "deArdInnsbruckMen": "https://www.sportschau.de/wintersport/skispringen/springen-der-maenner-in-innsbruck,livestream-skispringen-maenner-innsbruck-100.html",
+    "deZdfBischofshofenMen": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-vierschanzentournee-skispringen-bischofshofen-6-januar-2027-100",
+    "deJoynInnsbruck": "https://ran.joyn.de/sports/wintersport/skispringen/vierschanzentournee-in-innsbruck-live-im-free-tv-und-stream-alle-sendezeiten-ab-der-qualifikation-233241",
     "atORF": "https://sport.orf.at/stories/3166391/",
     "atORFStart": "https://sport.orf.at/stories/3166513/",
     "chSRF": "https://www.srf.ch/play/tv/-/video/skispringen-vierschanzentournee-1--station-in-oberstdorf?urn=urn%3Aswisstxt%3Avideo%3Asrf%3A1855385",
@@ -42,6 +48,15 @@
     "jpJSports": "https://www.jsports.co.jp/program_guide/06/04/113348_3315965/",
     "noGuide": "https://www.vg.no/sport/i/GPQXXB/hoppuka-2026-2027-program",
     "gbIeTNT": "https://www.tntsports.co.uk/ski-jumping/calendar-results.shtml",
+    "gbTntProgramme0335": "https://www.tvguide.co.uk/schedule/936390a7-be40-5fbb-ba78-b35fc2e68fe1/live-ski-jumping-world-cup",
+    "gbTntProgramme0334": "https://www.tvguide.co.uk/schedule/4d610cd4-e718-569f-a420-66697b8f1c9e/live-ski-jumping-world-cup",
+    "gbTntProgramme0025": "https://www.tvguide.co.uk/schedule/5e4e9b88-b2a4-5066-892b-ee915dfc88d6/live-ski-jumping-world-cup",
+    "gbTntProgramme0336": "https://www.tvguide.co.uk/schedule/a1cbaee6-1d50-56fd-9976-a46ae31a243e/live-ski-jumping-world-cup",
+    "gbTntProgramme0338": "https://www.tvguide.co.uk/schedule/4babfcd2-a311-54e2-a172-90cfb9626609/live-ski-jumping-world-cup",
+    "gbTntProgramme0337": "https://www.tvguide.co.uk/schedule/bb42e425-f382-5865-9c4b-98305ad3bec2/live-ski-jumping-world-cup",
+    "gbTntProgramme0026": "https://www.tvguide.co.uk/schedule/e07280dc-7c32-5f63-9722-6f726ccf29fb/live-ski-jumping-world-cup",
+    "ieTntSportsGuide": "https://sportsguide.ie/channels/tnt-sports",
+    "ieVirginTntPackage": "https://www.virginmedia.ie/television/premium-channels/",
     "czCT": "https://www.ceskatelevize.cz/tv-program/Skoky%20na%20ly%C5%BE%C3%ADch/",
     "naFAST": "https://www.fis-ski.com/inside-fis/news/2026-27/fis-world-cup-enters-new-era-of-broadcast-distribution-in-north-america",
     "fisTV": "https://watch.fis-ski.com/en/home?lid=f8lcgc36mzeu",
@@ -627,6 +642,44 @@
           "timezoneEvidence": "domestic winter-time schedule context",
           "note": null,
           "playbackVerified": false
+        },
+        {
+          "level": "exact_provider_schedule",
+          "provider": "ARD Sportschau",
+          "source": "deArdInnsbruckWomenQual",
+          "codex": ["0333"],
+          "broadcastBeginsLocal": "2027-01-02T13:30:00+01:00",
+          "timezoneEvidence": "deArdStreamIndex publishes the UTC availability clock",
+          "playbackVerified": false
+        },
+        {
+          "level": "exact_provider_schedule",
+          "provider": "ARD Sportschau",
+          "source": "deArdInnsbruckCombined",
+          "codex": ["0334"],
+          "alsoMentionsCodex": ["0335"],
+          "broadcastBeginsLocal": "2027-01-02T17:00:00+01:00",
+          "timezoneEvidence": "deArdStreamIndex publishes the UTC availability clock",
+          "note": "The combined stream opens after the 15:30 women's competition start. Hold full live women's coverage on this player. The deJoynInnsbruck linear guide separately lists Das Erste at 15:30 and 17:35.",
+          "playbackVerified": false
+        },
+        {
+          "level": "exact_provider_schedule",
+          "provider": "ARD Sportschau",
+          "source": "deArdInnsbruckMen",
+          "codex": ["0025"],
+          "broadcastBeginsLocal": "2027-01-03T16:00:00+01:00",
+          "timezoneEvidence": "deArdStreamIndex publishes the UTC availability clock",
+          "playbackVerified": false
+        },
+        {
+          "level": "exact_provider_schedule",
+          "provider": "ZDF livestream",
+          "source": "deZdfBischofshofenMen",
+          "codex": ["0026"],
+          "broadcastBeginsLocal": "2027-01-06T16:10:00+01:00",
+          "timezoneEvidence": "German publisher page gives domestic schedule clock",
+          "playbackVerified": false
         }
       ],
       "playbackVerified": false
@@ -1135,15 +1188,90 @@
     },
     {
       "market": "GB",
-      "level": "editorial_calendar_lead",
+      "level": "secondary_dated_tv_guide",
       "offers": [
         {
-          "level": "editorial_calendar_lead",
-          "provider": "TNT Sports",
-          "source": "gbIeTNT",
-          "codex": [],
-          "broadcastBeginsLocal": null,
-          "note": "Publisher event index does not establish an offer.",
+          "level": "secondary_dated_tv_guide",
+          "provider": "TNT Sports 2",
+          "source": "gbTntProgramme0335",
+          "codex": [
+            "0335"
+          ],
+          "broadcastBeginsLocal": "2027-01-02T14:15:00+00:00",
+          "durationMinutes": 105,
+          "note": "UK linear programme guide labels this live. Actual playback and UK streaming entitlement remain open.",
+          "playbackVerified": false
+        },
+        {
+          "level": "secondary_dated_tv_guide",
+          "provider": "TNT Sports 2",
+          "source": "gbTntProgramme0334",
+          "codex": [
+            "0334"
+          ],
+          "broadcastBeginsLocal": "2027-01-02T16:30:00+00:00",
+          "durationMinutes": 75,
+          "note": "UK linear programme guide labels this live. Actual playback and UK streaming entitlement remain open.",
+          "playbackVerified": false
+        },
+        {
+          "level": "secondary_dated_tv_guide",
+          "provider": "TNT Sports 3",
+          "source": "gbTntProgramme0025",
+          "codex": [
+            "0025"
+          ],
+          "broadcastBeginsLocal": "2027-01-03T15:00:00+00:00",
+          "durationMinutes": 165,
+          "note": "UK linear programme guide labels this live. Actual playback and UK streaming entitlement remain open.",
+          "playbackVerified": false
+        },
+        {
+          "level": "secondary_dated_tv_guide",
+          "provider": "TNT Sports 1",
+          "source": "gbTntProgramme0336",
+          "codex": [
+            "0336"
+          ],
+          "broadcastBeginsLocal": "2027-01-05T11:15:00+00:00",
+          "durationMinutes": 45,
+          "note": "UK linear programme guide labels this live. Actual playback and UK streaming entitlement remain open.",
+          "playbackVerified": false
+        },
+        {
+          "level": "secondary_dated_tv_guide",
+          "provider": "TNT Sports 1",
+          "source": "gbTntProgramme0338",
+          "codex": [
+            "0338"
+          ],
+          "broadcastBeginsLocal": "2027-01-05T13:00:00+00:00",
+          "durationMinutes": 105,
+          "note": "UK linear programme guide labels this live. Actual playback and UK streaming entitlement remain open.",
+          "playbackVerified": false
+        },
+        {
+          "level": "secondary_dated_tv_guide",
+          "provider": "TNT Sports 1",
+          "source": "gbTntProgramme0337",
+          "codex": [
+            "0337"
+          ],
+          "broadcastBeginsLocal": "2027-01-05T15:30:00+00:00",
+          "durationMinutes": 75,
+          "note": "UK linear programme guide labels this live. Actual playback and UK streaming entitlement remain open.",
+          "playbackVerified": false
+        },
+        {
+          "level": "secondary_dated_tv_guide",
+          "provider": "TNT Sports 3",
+          "source": "gbTntProgramme0026",
+          "codex": [
+            "0026"
+          ],
+          "broadcastBeginsLocal": "2027-01-06T15:00:00+00:00",
+          "durationMinutes": 180,
+          "note": "UK linear programme guide labels this live. Actual playback and UK streaming entitlement remain open.",
           "playbackVerified": false
         }
       ],
@@ -1163,15 +1291,90 @@
     },
     {
       "market": "IE",
-      "level": "editorial_calendar_lead",
+      "level": "composite_country_guide_and_programme",
       "offers": [
         {
-          "level": "editorial_calendar_lead",
-          "provider": "TNT Sports",
-          "source": "gbIeTNT",
-          "codex": [],
-          "broadcastBeginsLocal": null,
-          "note": "Publisher event index does not establish an offer.",
+          "level": "composite_country_guide_and_programme",
+          "provider": "TNT Sports 2",
+          "source": "ieTntSportsGuide",
+          "codex": [
+            "0335"
+          ],
+          "broadcastBeginsLocal": "2027-01-02T14:15:00+00:00",
+          "durationMinutes": 105,
+          "phaseEvidence": "gbTntProgramme0335",
+          "carrierSource": "ieVirginTntPackage",
+          "note": "Irish local listing names the channel, date and window. The corresponding UK Press Association card names the venue and phase. Irish streaming access remains open.",
+          "playbackVerified": false
+        },
+        {
+          "level": "composite_country_guide_and_programme",
+          "provider": "TNT Sports 2",
+          "source": "ieTntSportsGuide",
+          "codex": [
+            "0334"
+          ],
+          "broadcastBeginsLocal": "2027-01-02T16:30:00+00:00",
+          "durationMinutes": 75,
+          "phaseEvidence": "gbTntProgramme0334",
+          "carrierSource": "ieVirginTntPackage",
+          "note": "Irish local listing names the channel, date and window. The corresponding UK Press Association card names the venue and phase. Irish streaming access remains open.",
+          "playbackVerified": false
+        },
+        {
+          "level": "composite_country_guide_and_programme",
+          "provider": "TNT Sports 3",
+          "source": "ieTntSportsGuide",
+          "codex": [
+            "0025"
+          ],
+          "broadcastBeginsLocal": "2027-01-03T15:00:00+00:00",
+          "durationMinutes": 165,
+          "phaseEvidence": "gbTntProgramme0025",
+          "carrierSource": "ieVirginTntPackage",
+          "note": "Irish local listing names the channel, date and window. The corresponding UK Press Association card names the venue and phase. Irish streaming access remains open.",
+          "playbackVerified": false
+        },
+        {
+          "level": "composite_country_guide_and_programme",
+          "provider": "TNT Sports 1",
+          "source": "ieTntSportsGuide",
+          "codex": [
+            "0336"
+          ],
+          "broadcastBeginsLocal": "2027-01-05T11:15:00+00:00",
+          "durationMinutes": 45,
+          "phaseEvidence": "gbTntProgramme0336",
+          "carrierSource": "ieVirginTntPackage",
+          "note": "Irish local listing names the channel, date and window. The corresponding UK Press Association card names the venue and phase. Irish streaming access remains open.",
+          "playbackVerified": false
+        },
+        {
+          "level": "composite_country_guide_and_programme",
+          "provider": "TNT Sports 1",
+          "source": "ieTntSportsGuide",
+          "codex": [
+            "0338"
+          ],
+          "broadcastBeginsLocal": "2027-01-05T13:00:00+00:00",
+          "durationMinutes": 105,
+          "phaseEvidence": "gbTntProgramme0338",
+          "carrierSource": "ieVirginTntPackage",
+          "note": "Irish local listing names the channel, date and window. The corresponding UK Press Association card names the venue and phase. Irish streaming access remains open.",
+          "playbackVerified": false
+        },
+        {
+          "level": "composite_country_guide_and_programme",
+          "provider": "TNT Sports 1",
+          "source": "ieTntSportsGuide",
+          "codex": [
+            "0337"
+          ],
+          "broadcastBeginsLocal": "2027-01-05T15:30:00+00:00",
+          "durationMinutes": 75,
+          "phaseEvidence": "gbTntProgramme0337",
+          "carrierSource": "ieVirginTntPackage",
+          "note": "Irish local listing names the channel, date and window. The corresponding UK Press Association card names the venue and phase. Irish streaming access remains open.",
           "playbackVerified": false
         }
       ],
