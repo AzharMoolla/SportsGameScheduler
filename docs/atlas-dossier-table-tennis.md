@@ -23,6 +23,10 @@ and its [independent QA](atlas-table-tennis-watch-validation-221.md).
 | Photo lead | Pierre-Yves Beaudouin photographed the Zhang Jike–Wang Hao men's singles final at the 2013 World Championships in Paris. The named file declares CC BY-SA 4.0. Retain the competition and date, creator credit and license, and mark changes with applicable ShareAlike. [Exact match photo](https://commons.wikimedia.org/wiki/File:Mondial_Ping_-_Men%27s_Singles_-_Final_-_Zhang_Jike_vs_Wang_Hao_-_43.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Discovery context | Connect tennis and badminton fans through return placement and point construction. A short guide can show how spin changes a return or follow a rally from the serve into an attack. In coverage, keep singles, doubles, team and Para labels explicit. [FFTT competition guide](https://www.fftt.com/competition-coupe-du-monde-2027/), [ITTF statutes](https://www.ittf.com/statutes/) |
 
+## January series openers
+
+The [Vadodara schedule receipt](atlas-wtt-vadodara-2027-bundle.json) tracks the January 3–6 Youth Contender and January 8–12 senior Feeder as distinct editions at Sama Indoor Sports Complex. Use the Feeder’s provisional “not before” times to recheck the final draw. The 2027 broadcast routes are open.
+
 ## Viewing coverage
 
 | Markets | Event and window | Evidence state | Destination |
