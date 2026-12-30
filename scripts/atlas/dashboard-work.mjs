@@ -17,8 +17,7 @@ function sourceList(rows, batches) {
     }).join('')}</details>`
 }
 
-function upcomingEditionWork(asOf) {
-  const rows = readEditionIndex()
+function upcomingEditionWork(rows, asOf) {
   const firstDay = Date.parse(asOf)
   const nextWeek = new Date(firstDay + 7 * 86_400_000).toISOString().slice(0, 10)
   const due = rows.filter(row => row.through >= asOf && row.date < nextWeek)
@@ -34,11 +33,39 @@ function upcomingEditionWork(asOf) {
     <a href="atlas-wiki-benchmark.md#upcoming-events-and-country-coverage">Evidence and timings</a></li>`
 }
 
+export function prioritizeDossierWork(records, profiles, editions, asOf) {
+  const direct = new Map(records.filter(row => row.dossier).map(row => [row.dossier, row.candidateId]))
+  const byPack = Map.groupBy(records.filter(row => row.plannedDossierBatchId), row => row.plannedDossierBatchId)
+  const nextEdition = new Map()
+  for (const row of editions) {
+    if (row.through < asOf) continue
+    const { receipt } = row
+    const edition = receipt?.edition
+    const packIds = [receipt?.dossierPack, edition?.dossierPack, edition?.plannedDossierBatchId]
+      .map(pack => byPack.get(pack)).filter(matches => matches?.length === 1).map(matches => matches[0].candidateId)
+    const ids = [direct.get(row.file), direct.get(receipt?.dossier), receipt?.sportCandidateId, receipt?.candidateId,
+      edition?.sportCandidateId, edition?.candidateId, ...packIds,
+      ...(Array.isArray(receipt?.sportCandidateIds) ? receipt.sportCandidateIds : []),
+      ...(Array.isArray(edition?.sports) ? edition.sports.map(sport => sport.candidateId) : [])]
+    for (const id of ids) {
+      if (id && !nextEdition.has(id)) nextEdition.set(id, row)
+    }
+  }
+
+  const reviewed = new Set(profiles.map(row => row.candidateId))
+  const open = profiles.filter(row => row.state !== 'verified')
+  const awaiting = records.filter(row => row.dossier && nextEdition.has(row.candidateId) && !reviewed.has(row.candidateId))
+    .map(row => ({ candidateId: row.candidateId, title: row.researchTitle ?? row.label, dossier: row.dossier, state: 'awaiting' }))
+  return [...open, ...awaiting].map(row => ({ ...row, nextEdition: nextEdition.get(row.candidateId) }))
+    .sort((a, b) => (a.nextEdition?.date ?? '9999-12-31').localeCompare(b.nextEdition?.date ?? '9999-12-31'))
+}
+
 export function renderWorkQueue(scope, accepted, holds, dossierQueue, plan, asOf, audienceCohorts) {
   const batches = new Map(plan.reconciliationBatches.map(batch => [batch.id, batch]))
   const { summary: release, profiles } = dossierQueue
   const requirementTitles = new Map(plan.requirements.map(row => [row.id, row.title]))
-  const openProfiles = profiles.filter(row => row.state !== 'verified')
+  const editions = readEditionIndex()
+  const openProfiles = prioritizeDossierWork(accepted.records, profiles, editions, asOf)
   const { stages } = scope
   const groups = [
     ['discipline_candidate', 'Decide which disciplines need their own profile', 'Check governing rules and an exact competition. Reuse the existing profile when the scope matches.'],
@@ -74,12 +101,13 @@ export function renderWorkQueue(scope, accepted, holds, dossierQueue, plan, asOf
     <ol class="workQueue">
       <li><strong>Check live jobs and drain the older fixture backlog</strong><p>Track first attempts and confirmed outcomes. Escalate stalled retries or fresh failures using the production receipts.</p><a href="atlas-operations-checkpoint.md">Latest operations check</a></li>
       <li><strong>Keep Supabase within the plan limits</strong><p>Compare egress and log ingestion after the billing reset. Check for repeat scans or crawler spikes before increasing refresh volume.</p><a href="atlas-operations-checkpoint.md#current-supabase-usage">Usage evidence</a></li>
-      ${upcomingEditionWork(asOf)}
+      ${upcomingEditionWork(editions, asOf)}
 ${draftWork}${reviewWork}
       ${pendingVerification ? `<li><strong>Verify draft profiles for release · ${number(pendingVerification)}</strong><p>Check calendars, results, places, country-specific viewing, photo rights and the sport guide. Start with upcoming events and reuse verified evidence across the same edition.</p><p>${number(awaitingReview)} await review. ${number(release.withOpenGaps)} have a review with open evidence. ${release.stale ? number(release.stale) + ' changed since review.' : ''}</p>
-        ${openProfiles.length ? `<details><summary>See reviewed profiles with gaps</summary><ul class="facetList">${openProfiles.map(row =>
-          `<li><a href="${escape(row.dossier)}">${escape(row.title)}</a> · ${row.state === 'stale' ? 'Review evidence changed' :
-            row.gaps.map(gap => escape(requirementTitles.get(gap.id) ?? gap.id)).join(', ')}</li>`).join('')}</ul></details>` : ''}
+        ${openProfiles.length ? `<details><summary>See priority profiles and open evidence</summary><ul class="facetList">${openProfiles.map(row =>
+          `<li><a href="${escape(row.dossier)}">${escape(row.title)}</a> · ${row.state === 'awaiting' ? 'First evidence review' :
+            row.state === 'stale' ? 'Review evidence changed' : row.gaps.map(gap => escape(requirementTitles.get(gap.id) ?? gap.id)).join(', ')}
+            ${row.nextEdition ? ` · <a href="${escape(row.nextEdition.href)}">${escape(row.nextEdition.title)}</a> · ${escape(row.nextEdition.date)}` : ''}</li>`).join('')}</ul></details>` : ''}
         <a href="atlas-wiki-benchmark.md#upcoming-events-and-country-coverage">Upcoming events and country coverage</a> · <a href="#batches">Find a draft by sport</a> · <a href="atlas-wiki-scope.md">Profile evidence and release checks</a></li>` : ''}
       ${holds.length ? `<li><strong>Reopen scope holds when new evidence appears · ${number(holds.length)}</strong><p>Revisit an entry when an organizer publishes its missing rules, event or results.</p><a href="data/atlas-wiki-followup-holds.json">See each open question and its sources</a></li>` : ''}
       <li><strong>Add cleared sports and calendars in small batches</strong><p>Match each sport and fixture to its existing database record first. Check source terms, refresh cadence and request budgets before turning on a feed.</p><a href="atlas-refresh-policy.md">Refresh policy</a> · <a href="other-sports-source-map.md">Candidate calendars</a></li>

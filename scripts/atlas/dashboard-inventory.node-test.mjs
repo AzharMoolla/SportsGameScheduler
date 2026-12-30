@@ -5,9 +5,31 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { mkdtempSync, rmSync, writeFileSync, readFileSync } from 'node:fs'
 import { inventoryView, withInventory, reviewedRoutes, firstReview, discoverReviews, reviewSummary, dossierView } from './dashboard-inventory.mjs'
+import { prioritizeDossierWork } from './dashboard-work.mjs'
 
 const load=part=>JSON.parse(readFileSync(new URL('../../docs/data/atlas-wiki-'+part+'.json',import.meta.url),'utf8'))
 const plan=load('research-plan'), base=load('baseline'), recon=load('reconciliation')
+
+test('the same evidence queue brings upcoming first reviews and open profiles forward once', () => {
+  const draft = (id, label) => ({ candidateId: id, label, dossier: label + '.md' })
+  const [soon, later, expired, verified, noEdition] = [
+    draft('a', 'Soon'), draft('b', 'Later'), draft('c', 'Expired'), draft('d', 'Verified'), draft('e', 'Other'),
+  ]
+  const drafts = [soon, later, expired, verified, noEdition]
+  const reviews = [{ ...later, state: 'open' }, { ...verified, state: 'verified' }, { ...noEdition, state: 'open' }]
+  const editions = [
+    { file: expired.dossier, date: '2026-12-15', through: '2026-12-28' },
+    { file: 'opening.json', date: '2026-12-29', through: '2027-01-02', receipt: { sportCandidateId: 'a' } },
+    { file: 'league.json', date: '2027-01-03', through: '2027-01-03', receipt: { edition: { sports: [
+      { candidateId: 'b' }, { candidateId: 'd' },
+    ] } } },
+    { file: soon.dossier, date: '2027-01-07', through: '2027-01-07' },
+  ]
+  const queue = prioritizeDossierWork(drafts, reviews, editions, '2026-12-30')
+  assert.deepEqual(queue.map(row => [row.candidateId, row.state, row.nextEdition?.file]), [
+    ['a', 'awaiting', 'opening.json'], ['b', 'open', 'league.json'], ['e', 'open', undefined],
+  ])
+})
 
 test('the public tracker offers one ordered queue with a first-review link for every open entry',()=>{
   const root=fileURLToPath(new URL('../../',import.meta.url))
