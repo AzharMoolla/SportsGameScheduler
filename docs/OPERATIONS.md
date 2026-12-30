@@ -135,6 +135,14 @@ draft rendering. A subsequent failure still fails and reports the overall run. T
 next scheduled run can use the active window if the last healthy full audit is
 under 18 hours old. A failed or incomplete fixture audit leaves the full check due.
 
+The World Athletics global calendar is a parked research source. Its maintenance
+endpoint can preview one official page with `{"preview":true}`. Preview makes
+no database writes. The normal staging path compares payloads by organizer
+competition ID and writes only new or changed records to `provider_event_sources`.
+One page can contain up to 50 competitions. The source's advertised count
+describes its full filtered catalogue. Calendar days have date precision and
+cannot establish a live session or an exact start. No scheduled job is attached.
+
 ### Plan limits: watch egress, not calls
 
 Supabase Free limits checked on December 30 include 5 GB egress and 1 GB log ingestion per month, and 500 MB database. Workers Free:
