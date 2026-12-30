@@ -309,3 +309,16 @@ test('A-League double-headers keep separate fixture IDs and detect URL aliases',
   assert.equal(report.distinctFixtureKeys, 5)
   assert.deepEqual(report.repeatedKeys.map(row => row.key), [`apl-match:${women}`])
 })
+
+test('Lund fixture IDs join a match-page URL and ignore an unscoped manifest', () => {
+  const prefix = 'https://lundaspelenbasketball.cupmanager.net/2027/result/match/'
+  const manifest = { matchCentrePrefix: prefix, fixtureManifest: [{ nativeFixtureIds: ['89670855', '90700030'] }] }
+  const report = auditEditionIdentities([
+    { file: 'lund.json', receipt: { ...manifest, edition: { key: 'basketball:lundaspelen:2027' } } },
+    { file: 'unscoped.json', receipt: manifest },
+    { file: 'match.json', receipt: { fixtureUrl: prefix + '90700030' } },
+  ])
+  assert.equal(report.fixtureObservations, 3)
+  assert.equal(report.distinctFixtureKeys, 2)
+  assert.deepEqual(report.repeatedKeys.map(row => row.key), ['fixture-url:' + prefix + '90700030'])
+})

@@ -130,6 +130,31 @@ export function auditEditionIdentities(rows) {
   let fixtureObservations = 0
 
   for (const { file, receipt } of rows) {
+    function recordFixture(keys, path) {
+      if (!keys.size) return
+      fixtureObservations++
+      sourcesWithFixtureKeys.add(file)
+      for (const key of keys) {
+        if (!byKey.has(key)) byKey.set(key, [])
+        byKey.get(key).push({ file, path: path || '.' })
+      }
+    }
+
+    const editionKey = receipt?.edition?.key
+    const lundYear = typeof editionKey === 'string' && editionKey.match(/^basketball:lundaspelen:(\d{4})$/)?.[1]
+    const lundMatchCentre = lundYear &&
+      `https://lundaspelenbasketball.cupmanager.net/${lundYear}/result/match/`
+    if (lundMatchCentre && receipt.matchCentrePrefix === lundMatchCentre && Array.isArray(receipt.fixtureManifest)) {
+      for (const [dayIndex, day] of receipt.fixtureManifest.entries()) {
+        if (!Array.isArray(day.nativeFixtureIds)) continue
+        for (const [index, id] of day.nativeFixtureIds.entries()) {
+          if (typeof id === 'string' && /^\d+$/.test(id)) {
+            recordFixture(new Set([`fixture-url:${lundMatchCentre}${id}`]), `fixtureManifest[${dayIndex}].nativeFixtureIds[${index}]`)
+          }
+        }
+      }
+    }
+
     const bowlsEdition = receipt?.edition?.editionKey
     const isPotters = /^world-bowls-tour:potters:\d{4}$/.test(bowlsEdition) &&
       receipt?.selectedScope?.fixtureSource === 'https://www.pottersresorts.com/world-bowls/schedule/'
@@ -160,14 +185,7 @@ export function auditEditionIdentities(rows) {
         const label = node.officialPrintedMatchLabel.trim().toLowerCase().replaceAll(/ +/g, '-')
         if (label) keys.add(`${bowlsEdition}:${label}`)
       }
-      if (keys.size) {
-        fixtureObservations++
-        sourcesWithFixtureKeys.add(file)
-        for (const key of keys) {
-          if (!byKey.has(key)) byKey.set(key, [])
-          byKey.get(key).push({ file, path: path || '.' })
-        }
-      }
+      recordFixture(keys, path)
       for (const [key, child] of Object.entries(node)) visit(child, path ? path + '.' + key : key)
     }
     visit(receipt)
