@@ -33,6 +33,10 @@ edition.
 
 ## Refresh and reuse
 
+Courchevel has independent MSO timing records for the January 14 vertical and January 16 individual. The organizer programme supplies the four fixture clocks. Keep the timing service’s registration times separate. ISMF also publishes the January 22 sprint and January 24 vertical in Andorra, with a rest day on January 23. The sprint’s planned TV window is 12:00–13:00 CET for the semifinals and finals. The provider, country rights and exact player remain open. [Courchevel vertical timing](https://www.mso.swiss/en/events/2622-ismf-wc-courchevel-vertical) · [Courchevel individual timing](https://www.mso.swiss/en/events/2623-ismf-wc-courchevel-individual) · [Andorra programme](https://ismf-ski.com/events/ismf-andorra-world-cup-2/) · [Both edition receipts](atlas-ismf-courchevel-andorra-2027-bundle.json)
+
+Ski mountaineering vertical and vertical mountain running give viewers a concrete cross-sport comparison. Rémi Bonnet and Axelle Gachet-Mollaret won the 2026 Courchevel vertical on skis and set 2025 running course marks at Fully of 27:21 and 32:52. The timed ascent and pacing carry across, with different equipment, rules and surfaces. [ISMF race report](https://ismf-ski.com/axelle-and-remi-dominate-again-in-ismf-world-cup-courchevel-vertical-records-stand/) · [Fully course records](https://kmvertical.ch/) · [International Skyrunning Federation](https://www.skyrunning.com/vk-open-championship/)
+
 - Use the ISMF calendar for discovery, organizer notice for confirmed dates and
   local programme for revised start times. Keep Open and World Cup sessions
   separate and use official timing results for placements.

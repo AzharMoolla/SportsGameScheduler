@@ -1,17 +1,16 @@
 # Latest Silbo operations check
 
-Start with the [December 29 operating receipts](#december-29-late-morning-release) and the [current usage measurements](#current-supabase-usage). The [Atlas work queue](atlas-dashboard.html#work) carries the open work. Earlier dated receipts start with the December 27 audit at 19:47 EST.
+Start with the [December 30 operating receipts](#december-30-recovery-incident-and-usage) and the [monthly operating cost estimate](atlas-monthly-operating-cost.md). The [Atlas work queue](atlas-dashboard.html#work) carries open research and operational tasks. Earlier dated receipts start with the December 27 audit at 19:47 EST.
 
 | Routine | Latest receipt |
 | --- | --- |
-| Database job scheduler | All 380 recorded executions across active jobs in the preceding 26 hours succeeded. The weekly calendar-candidate job last ran December 21 and was due December 28 at 05:47 UTC. |
-| Database HTTP dispatch | All 79 retained responses in the preceding six hours returned HTTP 200, with zero recorded timeouts. |
-| Active source refresh | 70 API targets and four published calendar targets. Zero targets with a nonzero failure count and zero more than 12 hours past their due time. |
-| Provider worker receipts | All 118 recorded sync results in the preceding 26 hours were successful. The receipts cover API-Sports, OpenF1, PandaScore and TheSportsDB. |
-| Fixture audit | The evening active-window audit passed on 2,200 public records with zero duplicate groups and zero quarantined rows. It reported 10 bracket participant placeholders. [Hosted audit](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/52178924458) |
-| Social | December 27 delivered to both X and Bluesky. The second scheduled run skipped delivery after the ledger confirmed both. [Publishing](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/52152700142) · [Retry](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/52174307702) |
-| Backups | The 20:46 UTC check reported a healthy encrypted archive, 19.08 hours old, and suppressed the routine alert. [Health check](https://github.com/AzharMoolla/silbo-recovery/actions/runs/52169098327) |
-| GitHub failures | Two December 27 pull-request CI runs failed. One was a header layout assertion, and one was browser screenshot capture after passing the email presentation assertions. The corrected branches passed their later runs. [Header fix CI](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/52115500561) · [Email fix CI](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/52129380879) |
+| Database job scheduler | 355 successful recorded runs in the rolling day ending on December 30 around 07:24 UTC. |
+| Active source refresh | The December 30 05:31 UTC calendar refresh confirmed the two updated World Athletics meeting clocks on their existing IDs. The WTA and Australian summer tennis calendars had no changes. |
+| Provider worker receipts | December 30 06:57 API-Sports and 07:13 TheSportsDB passed. The new API-Sports catalogue reuse is active and awaits a regular production refresh. [Provider change](https://github.com/AzharMoolla/SportsGameScheduler/pull/88) |
+| Fixture reconciliation | Three official outcomes and a separate confirmed reschedule alias were reconciled on December 30. [Results](https://github.com/AzharMoolla/SportsGameScheduler/pull/87) · [Reschedule alias](https://github.com/AzharMoolla/SportsGameScheduler/pull/90) |
+| Social | December 29 delivered to both X and Bluesky after GitHub registered the scheduled run more than seven hours late. [Publishing receipt](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/52611074621) |
+| Backups | December 30 encrypted archive verified at 05:55 UTC. An independent Cloudflare check reached the alert function at 06:47 UTC and saw a fresh archive. A controlled GitHub App dispatch passed. [Archive](https://github.com/AzharMoolla/silbo-recovery/actions/runs/52690382742) · [App test](https://github.com/AzharMoolla/silbo-recovery/actions/runs/52695611230) |
+| Usage | December 30 at 07:24 UTC had 9.608 / 5 GB uncached egress and 2.556 / 1 GB log ingestion. The cycle ends January 6. [Organization meter](https://supabase.com/dashboard/org/ottsqmypdidmrzhddkmr/usage) |
 
 ## Older fixture backlog
 
