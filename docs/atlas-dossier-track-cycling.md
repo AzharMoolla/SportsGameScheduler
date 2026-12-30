@@ -119,3 +119,9 @@ denominator are open. Neither the attendance figures nor the highlight
 view counter establishes a standalone pursuit-final audience or market
 ranking. Recheck once a broadcaster or organizer publishes audience
 measurement tied to a dated pursuit session, geography and denominator.
+
+## Scheduled viewing in France
+
+France Télévisions and the French federation confirm streaming windows for the French Elite Track Championships at Bourges. France.tv Sport and HBO Max schedule January 16 from 17:00 to 20:30 CET and January 17 from 15:00 to 18:00 CET. The federation publishes disciplines by session. Friday coverage, exact player links, replay and other markets remain open. This event is separate from Berlin Sixdays and the European championships. [Federation schedule](https://velo.ffc.fr/informations-championnats-france-cyclisme-piste/) · [Broadcaster announcement](https://www.francetvpro.fr/contenu-de-presse/79901770)
+
+The organizer of Sixdays Bremen announces SportEurope.TV coverage across January 15–18. That edition and its UCI identifier remain separate from Bourges. Exact programme clocks and package scope remain open. [Organizer](https://messe-bremen.de/pressdetails/18151-2/) · [UCI event 80787](https://www.uci.org/competition-details/2027/PIS/80787)
