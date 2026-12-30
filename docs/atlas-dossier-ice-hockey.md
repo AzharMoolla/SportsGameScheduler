@@ -26,7 +26,17 @@ North American professional league. [Accepted identity](data/atlas-wiki-accepted
 | --- | --- | --- |
 | `echl:2025-26:sheet:26586` | Kelly Cup Finals Game 6, Florida Everblades at Kansas City Mavericks, June 15, Independence, Missouri | Scheduled and certified start 19:05 CDT (June 16 00:05 UTC). Final 5–4 Florida in second overtime. The official ECHL game report credits Isaac Nurse with the winner at 15:24 of the second overtime. Florida's club recap gives both 15:24 and 15:34. Use the official report's 15:24 for the recorded result. [Game sheet](https://lscluster.hockeytech.com/game_reports/official-game-report.php?client_code=echl&game_id=26586), [club recap](https://www.floridaeverblades.com/news/2026/06/blades-win-fifth-kelly-cup-with-5-4-double-ot-win) |
 | `echl:2026-27:sheet:25882` | Regular-season Game 396, New Mexico Goatheads at Tulsa Oilers, December 20, Tulsa, Oklahoma | Scheduled and certified start 15:05 CST (21:05 UTC). Tulsa won 5–4 in a shootout. Match start and participants qualify this result independently of their other games on December 18 and 19. [Game sheet](https://lscluster.hockeytech.com/game_reports/official-game-report.php?client_code=echl&game_id=25882), [Silbo reconciliation](https://github.com/AzharMoolla/SportsGameScheduler/pull/22) |
-| `echl:2026-27:regular:426` | Regular-season Game 426, Reading Royals at Trois-Rivières Lions, December 28, Trois-Rivières, Quebec | Scheduled 19:00 EST (December 29 00:00 UTC). Forthcoming at review. The same teams have a separate December 27 afternoon meeting at the same arena. [Club match page](https://lions3r.com/fr/matchs/2026/12/28/royals-de-reading-vs-lions-de-trois-rivieres), [December 28 broadcaster listing](https://www.flohockey.tv/events/16024295/information), [December 27 broadcaster listing](https://www.flohockey.tv/events/16023547/information) |
+| `echl:2026-27:regular:426` | Reading Royals at Trois-Rivières Lions, December 28, Colisée Vidéotron | Announced 19:00 EST. The certified sheet records 19:02 EST, December 29 at 00:02 UTC, and a 2–1 Reading win. The sheet records 2,004 attendees. FloHockey gives separate exact replay ID 16709394. [Certified game sheet](https://lscluster.hockeytech.com/game_reports/official-game-report.php?client_code=echl&game_id=25912) · [Full replay catalogue](https://www.flohockey.tv/video/16709394-replay-home-2026-reading-vs-trois-rivieres-dec-28-7-pm) |
+
+## Arena map reference points
+
+| Venue | Latitude, longitude | Basis |
+| --- | --- | --- |
+| Colisée Vidéotron, Trois-Rivières | 46.32271, −72.59175 | Local tourism directory’s venue point. [Tourisme Trois-Rivières](https://www.tourismetroisrivieres.com/fr/sports/installations-sportives/colisee-videotron) |
+| WeStreet Ice Center, Tulsa | 36.10180, −95.92029 | OpenStreetMap venue feature. [Mapcarta](https://mapcarta.com/W1164873610) |
+| Cable Dahmer Arena, Independence | 39.03986, −94.35779 | OpenStreetMap arena feature. [Mapcarta](https://mapcarta.com/W371972190) |
+
+These points are at venue precision. Entrances, doors and the indoor ice surface would need a more specific source. Ice hockey fans can discover Para ice hockey through familiar goals, the puck and defensive positioning. Its seated equipment and eligibility have their own rules. [Hockey Canada](https://www.hockeycanada.ca/en-ca/team-canada/men/sledge/history/sledge-hockey-facts) · [World Para Ice Hockey](https://www.paralympic.org/index.php/ice-hockey/classification)
 
 ## 40-market viewing snapshot
 

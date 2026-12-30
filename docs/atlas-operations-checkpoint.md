@@ -488,6 +488,8 @@ At the 14:25 UTC workflow check, GitHub had no registered run for the December 2
 
 ## December 30 recovery incident and usage
 
+The 09:13 UTC regular run completed on hydration dispatcher version 13 and TheSportsDB hydrator version 41. Both function logs and the stored receipt returned success. The worker used three provider calls and fetched 36 observations with zero changes. Four separately verified older records stayed on their original IDs. North Dakota beat SIUE 83–78 in overtime, Rehovot beat Beer Sheva 32–30, UNLV–Montana State was cancelled, and Leipzig–Rostock moved to February 9 at 19:00 CET. [Dispatcher](https://github.com/AzharMoolla/SportsGameScheduler/pull/95) · [Fixture corrections](https://github.com/AzharMoolla/SportsGameScheduler/pull/96)
+
 The hydration check compared scheduler results with completed worker receipts. All seven days of successful replies from allowlisted workers had an explicit success field. Dispatcher version 13 now requires that field and waits for a saved receipt before it reports success. The same ticket check rejected a request without a ticket. [Dispatcher change](https://github.com/AzharMoolla/SportsGameScheduler/pull/95)
 
 A matched-hour log comparison found 56 upstream activity reads and 50,746 returned rows before the cache release at 05:30–06:30 UTC, and seven reads and 6,371 returned rows at 08:00–09:00 UTC. Traffic can differ between periods, and the responses did not report content lengths. Use the billing meter for actual egress. Recovery monitor requests returned HTTP 200 at 06:47, 07:47 and 08:47 UTC. [Activity change](https://github.com/AzharMoolla/SportsGameScheduler/pull/85)

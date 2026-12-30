@@ -66,3 +66,5 @@ Atlas identity `WIKI-e4465a6e0087775c` · dossier pack `WIKI-D412` · reviewed D
 
 Check any revised stage clock against the same local organizer. Verify the
 correct market and service for each listed stage before promoting a link.
+
+The Les Rousses race organizer and FIS live schedule agree that the January 2 women’s mass start is at 10:25 CET and the January 3 women’s pursuit is at 13:20 CET. Earlier schedules retain 10:15 and 13:15. Check the final start list. [Organizer race programme](https://www.worldcupstationdesrousses.fr/ski-de-fond-jura-competition-internationale-39/) · [FIS calendar](https://www.fis-ski.com/db/general/live.html?sectorcode=cc) · [Earlier FIS programme](https://assets.fis-ski.com/DB/v2/download/competition-attachment/04ce1602-62dd-4f79-a1ad-c2664f9b9df2.pdf)

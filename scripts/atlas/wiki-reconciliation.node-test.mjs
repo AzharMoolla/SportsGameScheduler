@@ -678,7 +678,10 @@ test('Tour de Ski keeps host programme clocks and market-specific coverage separ
   }
   const austrianWomen = bundle.marketPanel.find(row => row.market === 'AT').evidence.find(row => row.source === 'atWomenMass')
   assert.equal(austrianWomen.programmeUtc, '2027-01-02T09:20:00Z')
-  assert.equal(bundle.stages[1].sessions.find(row => row.group === 'women').utc, '2027-01-02T09:15:00Z')
+  assert.equal(bundle.stages[1].sessions.find(row => row.group === 'women').utc, '2027-01-02T09:25:00Z')
+  assert.equal(bundle.stages[2].sessions.find(row => row.group === 'women').utc, '2027-01-03T12:20:00Z')
+  assert.equal(bundle.fisNativeSchedule.races.find(row => row.codex === '0027').earlierClockEvidence.timeCET, '10:15')
+  assert.equal(bundle.fisNativeSchedule.races.find(row => row.codex === '0029').earlierClockEvidence.timeCET, '13:15')
   const norway = bundle.marketPanel.find(row => row.market === 'NO')
   assert.deepEqual(norway.evidence.filter(offer => offer.status === 'country_guide_evidence').map(offer => [offer.provider, offer.stages]), [
     ['Viaplay', [1, 2, 3]], ['TV 2', [4, 5, 6, 7, 8]],

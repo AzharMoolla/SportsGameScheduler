@@ -78,7 +78,9 @@
     "usPursuitWomen": "https://www.youtube.com/watch?v=eBo5JUOMBQ0",
     "usPursuitMen": "https://www.youtube.com/watch?v=4IOZyZYskjc",
     "noLinearGuide": "https://www.sportsidioten.no/langrenn/langrenn-pa-tv/",
-    "noFederation": "https://prod.skiforbundet.no/langrenn/nyhetsarkiv/2026/12/uttak-tour-de-ski/"
+    "noFederation": "https://prod.skiforbundet.no/langrenn/nyhetsarkiv/2026/12/uttak-tour-de-ski/",
+    "frOrganizerLatest": "https://www.worldcupstationdesrousses.fr/ski-de-fond-jura-competition-internationale-39/",
+    "fisLesRoussesProgramme": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/04ce1602-62dd-4f79-a1ad-c2664f9b9df2.pdf"
   },
   "venues": {
     "lesRousses": {
@@ -140,9 +142,11 @@
         {
           "group": "women",
           "kind": "race",
-          "local": "2027-01-02T10:15:00+01:00",
-          "utc": "2027-01-02T09:15:00Z",
-          "actualUtc": null
+          "local": "2027-01-02T10:25:00+01:00",
+          "utc": "2027-01-02T09:25:00Z",
+          "actualUtc": null,
+          "source": "frOrganizerLatest",
+          "clockStatus": "published race schedule, earlier notices retained"
         },
         {
           "group": "men",
@@ -163,9 +167,11 @@
         {
           "group": "women",
           "kind": "race",
-          "local": "2027-01-03T13:15:00+01:00",
-          "utc": "2027-01-03T12:15:00Z",
-          "actualUtc": null
+          "local": "2027-01-03T13:20:00+01:00",
+          "utc": "2027-01-03T12:20:00Z",
+          "actualUtc": null,
+          "source": "frOrganizerLatest",
+          "clockStatus": "published race schedule, earlier notices retained"
         },
         {
           "group": "men",
@@ -1786,7 +1792,20 @@
         "competitionLocal": "2027-01-02T10:25:00+01:00",
         "competitionUtc": "2027-01-02T09:25:00Z",
         "state": "conflicting_published_clocks",
-        "note": "FIS live HTML and FISI list 10:25 CET. The host and US federation schedule still display the equivalent of 10:15 CET. Preserve both race observations and the separate provider airtimes."
+        "note": "The organizer’s current race page, FIS live calendar and FISI now agree on 10:25 CET. The resort agenda, federation attachment and US listing still include the earlier 10:15. Recheck start lists, and keep programme and actual clocks separate.",
+        "preferredClockEvidence": [
+          "frOrganizerLatest",
+          "fisNative",
+          "fisiDated"
+        ],
+        "earlierClockEvidence": {
+          "timeCET": "10:15",
+          "sources": [
+            "frHost",
+            "fisLesRoussesProgramme",
+            "usNationalSchedule"
+          ]
+        }
       },
       {
         "codex": "0028",
@@ -1808,7 +1827,20 @@
         "competitionLocal": "2027-01-03T13:20:00+01:00",
         "competitionUtc": "2027-01-03T12:20:00Z",
         "state": "conflicting_published_clocks",
-        "note": "FIS live HTML and FISI list 13:20 CET. The host and US federation schedule show the equivalent of 13:15 CET."
+        "note": "The organizer’s current race page, FIS live calendar and FISI now agree on 13:20 CET. The resort agenda, federation attachment and US listing still include the earlier 13:15. Recheck start lists, and keep programme and actual clocks separate.",
+        "preferredClockEvidence": [
+          "frOrganizerLatest",
+          "fisNative",
+          "fisiDated"
+        ],
+        "earlierClockEvidence": {
+          "timeCET": "13:15",
+          "sources": [
+            "frHost",
+            "fisLesRoussesProgramme",
+            "usNationalSchedule"
+          ]
+        }
       },
       {
         "codex": "0030",
