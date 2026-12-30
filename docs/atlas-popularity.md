@@ -33,6 +33,7 @@ Astro reports 3.8 million live TV viewers and 280,000 digital views for the 2024
 
 | Cohort | Observed audience order |
 | --- | --- |
+| Malaysian Kantar DTAM Astro TV viewers, three 2024 badminton editions | All England Open 4.2 million, Malaysia Open 3.8 million and Victor China Open 3.0 million. The broadcaster reports these selected editions with different schedule lengths. [Astro slide 36](https://astromedia.com.my/wp-content/uploads/2024/07/Astro-Group-Update-Q1FY2025_updated.pdf#page=36) |
 | Canadian Numeris unduplicated TV reach, 2026 curling editions | Brier 5.205 million, Scotties 5.088 million, men's worlds 4.756 million, women's worlds 4.176 million. The domestic and world editions carried different round-robin schedules. [Curling Canada, p. 17](https://www.curling.ca/wp-content/uploads/2026/10/CC_AnnualReport.ENG_.FINAL3_.pdf#page=17) |
 | UK Barb ITV/STV network TV-set peak, two 2026 World Cup matches | England–Norway 16.8 million, England–Croatia 15.3 million. The measure includes live viewing and same-day playback on TV sets. [Ofcom, p. 39](https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/multi-sector/media-nations/2026/media-nations-2026-uk-report.pdf?v=423157#page=39) |
 | UK Barb BBC network TV-set peak, two 2026 World Cup matches | England–Argentina 21.5 million, England–Mexico 7.9 million, with the BBC network's own TV-set coverage. [Ofcom, p. 39](https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/multi-sector/media-nations/2026/media-nations-2026-uk-report.pdf?v=423157#page=39) |
