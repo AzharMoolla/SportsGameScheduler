@@ -1,7 +1,7 @@
 import { createClient } from 'npm:@supabase/supabase-js@2'
 import { authorizeMaintenance } from '../_shared/maintenance-auth.ts'
 import { normalizeText } from '../_shared/provider-reconcile.ts'
-import { ingestApiSportsGames } from '../_shared/apisports-ingest.ts'
+import { ingestApiSportsGames, type ApiSportsCatalog } from '../_shared/apisports-ingest.ts'
 import { reconcileApiSportsEvents } from '../_shared/apisports-reconcile.ts'
 
 const endpoints = [
@@ -24,6 +24,7 @@ Deno.serve(async req => {
   const reconcileOnly=body.reconcile_only===true
   const deadline=Date.now()+100000
   const output=[]
+  const catalogs: ApiSportsCatalog = new Map()
   // Repairing old games must never stop today's schedule from refreshing.
   const reconciliations=body.cached||body.sample?[]:await reconcileApiSportsEvents(
     db,key,deadline,reconcileOnly&&body.expiring_only===true)
@@ -44,7 +45,7 @@ Deno.serve(async req => {
         const observations=(data??[]).map(row=>Date.parse(row.last_seen_at))
         if(observations.some(stamp=>!Number.isFinite(stamp))) throw new Error('Cached sources lack observation times')
         const observedAt=observations.length ? new Date(Math.min(...observations)).toISOString() : new Date().toISOString()
-        const counts=await ingestApiSportsGames(db,endpoint,sport,date,(data??[]).map(row=>row.raw_payload),observedAt,'cached')
+        const counts=await ingestApiSportsGames(db,endpoint,sport,date,(data??[]).map(row=>row.raw_payload),observedAt,'cached',catalogs)
         output.push({endpoint,date,status:'cached_success',...counts})
         continue
       }
@@ -90,7 +91,7 @@ Deno.serve(async req => {
           const {error}=await db.from('provider_event_sources').upsert(sources,{onConflict:'provider_key,external_id'})
           if(error) throw error
         }
-        const counts=await ingestApiSportsGames(db,endpoint,sport,date,rows,observedAt,'staged')
+        const counts=await ingestApiSportsGames(db,endpoint,sport,date,rows,observedAt,'staged',catalogs)
         const {error}=await db.from('provider_sync_runs').insert({provider_key:'apisports',sport_key:sport,
           status:'success',fetched_count:rows.length,changed_count:counts.created+counts.updated,started_at:started,finished_at:new Date().toISOString()})
         if(error) throw error

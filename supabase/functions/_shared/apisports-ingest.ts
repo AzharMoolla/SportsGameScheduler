@@ -3,6 +3,9 @@ import { normalizeApiSportsGame, sameApiSportsResult, apiSportsResultMetadata } 
 import { normalizeText } from './provider-reconcile.ts'
 import { canonicalLeagueId } from './league-identity.ts'
 
+type League = { id: string; name: string; country: string | null; provider_key: string | null; provider_league_id: string | null }
+export type ApiSportsCatalog = Map<string, { sportId: string; leagues: League[] }>
+
 export async function ingestApiSportsGames(
   db: SupabaseClient,
   endpoint: string,
@@ -11,6 +14,7 @@ export async function ingestApiSportsGames(
   raw: Record<string, unknown>[],
   observedAt: string,
   sourceMode: 'staged' | 'cached',
+  catalogs: ApiSportsCatalog = new Map(),
 ) {
   if(!Number.isFinite(Date.parse(observedAt))) throw new Error('Invalid source observation time')
   // MMA records remain source evidence until card grouping/order has been verified.
@@ -18,9 +22,16 @@ export async function ingestApiSportsGames(
   const games=raw.map(row=>normalizeApiSportsGame(endpoint,row)).filter(row=>row!==null)
   if(!games.length) return {created:0,updated:0,linked:0,staged:raw.length}
   const check=<T>(result:{data:T,error:unknown})=>{if(result.error) throw result.error;return result.data}
-  const sport=check(await db.from('sports').select('id').eq('key',sportKey).single())
-  if(!sport) throw new Error('Unknown canonical sport')
-  const leagues=check(await db.from('leagues').select('id,name,country,provider_key,provider_league_id').eq('sport_id',sport.id).eq('is_public',true))??[]
+  let catalog = catalogs.get(sportKey)
+  if (!catalog) {
+    const sport = check(await db.from('sports').select('id').eq('key',sportKey).single())
+    if (!sport) throw new Error('Unknown canonical sport')
+    const leagues = check(await db.from('leagues').select('id,name,country,provider_key,provider_league_id')
+      .eq('sport_id',sport.id).eq('is_public',true)) ?? []
+    catalog = { sportId: sport.id, leagues }
+    catalogs.set(sportKey, catalog)
+  }
+  const { sportId, leagues } = catalog
   const leagueMap=new Map<string,string>()
   for(const game of games){
     if(leagueMap.has(game.league.id)) continue
@@ -29,9 +40,11 @@ export async function ingestApiSportsGames(
     const matches=leagues.filter(row=>normalizeText(row.name)===normalizeText(game.league.name) &&
       (!row.country || !game.league.country || normalizeText(row.country)===normalizeText(game.league.country)))
     if(matches.length===1){leagueMap.set(game.league.id,matches[0].id);continue}
-    const row=check(await db.from('leagues').upsert({sport_id:sport.id,provider_key:'apisports',provider_league_id:game.league.id,
+    const row=check(await db.from('leagues').upsert({sport_id:sportId,provider_key:'apisports',provider_league_id:game.league.id,
       name:game.league.name,country:game.league.country,is_public:true},{onConflict:'provider_key,provider_league_id'}).select('id').single())
     if(!row) throw new Error('League write returned no identity')
+    leagues.push({ id: row.id, name: game.league.name, country: game.league.country ?? null,
+      provider_key: 'apisports', provider_league_id: game.league.id })
     leagueMap.set(game.league.id,canonicalLeagueId(row.id))
   }
   const seeds=[...new Map(games.flatMap(game=>[game.home,game.away]).map(team=>[team.id,team])).values()]
@@ -40,7 +53,7 @@ export async function ingestApiSportsGames(
   for (let offset = 0; offset < seeds.length; offset += 500) {
     const teams = seeds.slice(offset, offset + 500).map(team => ({ external_id: team.id, name: team.name }))
     const competitors = check(await db.rpc('resolve_apisports_team_identifiers', {
-      p_sport_id: sport.id,
+      p_sport_id: sportId,
       p_teams: teams,
     })) ?? []
     for (const row of competitors) competitorMap.set(row.provider_competitor_id, row.id)
@@ -50,7 +63,7 @@ export async function ingestApiSportsGames(
   const to=new Date(Date.parse(`${date}T00:00:00Z`)+36*3600000).toISOString()
   const existing=check(await db.from('events')
     .select('id,provider_key,provider_event_id,league_id,title,starts_at,status,last_checked_at,result:metadata->result,result_source_url:metadata->>result_source_url')
-    .eq('sport_id',sport.id).eq('visibility','public').is('canonical_event_id',null).is('custom_league_id',null)
+    .eq('sport_id',sportId).eq('visibility','public').is('canonical_event_id',null).is('custom_league_id',null)
     .in('provider_key',['thesportsdb','apisports','pandascore','openf1','apisports_f1','ics'])
     .gte('starts_at',from).lte('starts_at',to).limit(1000))??[]
   if(existing.length===1000) throw new Error('Candidate window needs pagination before importing')
@@ -96,7 +109,7 @@ export async function ingestApiSportsGames(
         }
       }
     }else{
-      newEvents.push({id:eventId,sport_id:sport.id,league_id:leagueMap.get(game.league.id),provider_key:'apisports',provider_event_id:game.id,
+      newEvents.push({id:eventId,sport_id:sportId,league_id:leagueMap.get(game.league.id),provider_key:'apisports',provider_event_id:game.id,
         kind:'match',title:game.title,status:game.status,starts_at:game.startsAt,starts_at_tbd:false,timezone:'UTC',visibility:'public',
         home_competitor_id:competitorMap.get(game.home.id),away_competitor_id:competitorMap.get(game.away.id),
         metadata:{source_endpoint:endpoint,...resultMetadata},version:1,source_confidence:'provider',last_checked_at:observedAt})

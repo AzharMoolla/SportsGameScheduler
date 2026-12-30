@@ -10,12 +10,14 @@ const cases = [
   {name:'a final with a moved date patches the original fixture and score together', checked:'2026-12-12T22:00:00Z', status:'scheduled', short:'FT', official:false, changes:false, outOfWindow:true, retimed:true},
   {name:'an unknown status cannot move a known fixture', checked:'2026-12-12T22:00:00Z', status:'scheduled', short:'TBD', official:false, changes:false, outOfWindow:true},
   {name:'a revised start in the same day follows the matching native fixture', checked:'2026-12-12T22:00:00Z', status:'scheduled', short:'NS', official:false, changes:false, changedStart:true, retimed:true},
+  {name:'a league created during refresh is reused on the next date', checked:'2026-12-12T22:00:00Z', status:'scheduled', short:'NS', official:false, changes:false, newLeague:true},
 ]
 
 for (const sample of cases) Deno.test(sample.name,async()=>{
   const writes:Array<{table:string;operation:string;payload:Record<string,unknown>}>=[]
   const calls:Array<{name:string;args:Record<string,unknown>}>=[]
   const projection:string[]=[]
+  const tables:string[]=[]
   const raw={id:1,timestamp:1797163200,status:{short:sample.short},league:{id:12,name:'NBA'},teams:{home:{id:1,name:'Home'},away:{id:2,name:'Away'}},
     scores:sample.short==='NS'?{home:null,away:null}:{home:2,away:1}}
   const old={id:'existing',title:'Home vs Away',starts_at:sample.changedStart?'2026-12-13T08:00:00Z':'2026-12-13T12:00:00Z',league_id:'league',provider_key:'apisports',
@@ -32,19 +34,21 @@ for (const sample of cases) Deno.test(sample.name,async()=>{
     }
     calls.push({name,args});return Promise.resolve({data:1,error:null})
   },from:(table:string)=>{
+    tables.push(table)
     let operation='select'
     const builder={
       select:(fields:string)=>{if(table==='events')projection.push(fields);return builder},
       eq:()=>builder,is:()=>builder,in:()=>builder,gte:()=>builder,lte:()=>builder,limit:()=>builder,or:()=>builder,
-      single:()=>Promise.resolve({data:{id:'sport'},error:null}),
+      single:()=>Promise.resolve({data:{id:table==='leagues'?'league':'sport'},error:null}),
       upsert:(payload:Record<string,unknown>)=>{operation='upsert';writes.push({table,operation,payload});return builder},
       update:(payload:Record<string,unknown>)=>{operation='update';writes.push({table,operation,payload});return builder},
-      then:(resolve:(value:unknown)=>unknown)=>Promise.resolve({error:null,data:table==='leagues'?[{id:'league',name:'NBA',provider_key:'apisports',provider_league_id:'basketball:12'}]:table==='events'&&operation==='select'&&!sample.outOfWindow?[old]:table==='event_external_ids'&&operation==='select'?[{event_id:'existing',external_id:'basketball:1'}]:[]}).then(resolve),
+      then:(resolve:(value:unknown)=>unknown)=>Promise.resolve({error:null,data:table==='leagues'&&!sample.newLeague?[{id:'league',name:'NBA',provider_key:'apisports',provider_league_id:'basketball:12'}]:table==='events'&&operation==='select'&&!sample.outOfWindow?[old]:table==='event_external_ids'&&operation==='select'?[{event_id:'existing',external_id:'basketball:1'}]:[]}).then(resolve),
     }
     return builder
   }} as unknown as Parameters<typeof ingestApiSportsGames>[0]
   const observation=sample.retimed&&sample.short==='FT'?'2026-12-13T14:00:00.000Z':'2026-12-12T23:00:00.000Z'
-  const result=await ingestApiSportsGames(db,'basketball','basketball','2026-12-13',[raw],observation,sample.cached?'cached':'staged')
+  const catalogs = new Map()
+  const result=await ingestApiSportsGames(db,'basketball','basketball','2026-12-13',[raw],observation,sample.cached?'cached':'staged',catalogs)
   const freshness=writes.find(w=>w.table==='events'&&w.operation==='update')
   if(!sample.outOfWindow && freshness?.payload.last_checked_at!==observation) throw new Error('In-window checks must use the actual observation time')
   if(projection.length!==1 || projection[0].includes('*') || !projection[0].includes('result:metadata->result')) throw new Error('Candidate read returned extra metadata')
@@ -101,4 +105,9 @@ for (const sample of cases) Deno.test(sample.name,async()=>{
       throw new Error('A start change requires the original linked identity, teams, league and source start')
     }
   }
+  await ingestApiSportsGames(db,'basketball','basketball','2026-12-14',[raw],observation,sample.cached?'cached':'staged',catalogs)
+  if (tables.filter(table=>table==='sports').length !== 1
+      || tables.filter(table=>table==='leagues').length !== (sample.newLeague ? 2 : 1)
+      || writes.filter(write=>write.table==='leagues').length !== Number(sample.newLeague ?? false)
+      || Number(projection.length) !== 2) throw new Error('Only the sport and league catalogue should be reused')
 })
