@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "researchDate": "2026-12-30",
+  "researchOnly": true,
+  "publicationEligible": false,
+  "importEligible": false,
+  "playbackVerified": false,
+  "edition": {
+    "key": "basketball:greece-wbl1:2026-27:round12",
+    "country": "GR",
+    "timezone": "Europe/Athens",
+    "dates": ["2027-01-03", "2027-01-04"]
+  },
+  "sources": {
+    "organizerSchedule": "https://www.basket.gr/wbl1/schedule/",
+    "programmeGuide": "https://on2tv.gr/",
+    "organizerScheduleChange": "https://www.basket.gr/ellinika/eidhseis/enimerosi-gia-to-programma-9-11-2/195061/",
+    "independentSchedule": "https://sportsx.gr/elite-league/a1-gynaikon"
+  },
+  "fixtures": [
+    {"teams":["Kavala Panthers","Athinaikos Qualco"],"venue":"Alexandra Dimoglou Municipal Sports Centre","startsLocal":"2027-01-03T12:30:00+02:00","startsUtc":"2027-01-03T10:30:00Z","watch":{"id":"l_BDsN5FwJo","url":"https://www.youtube.com/watch?v=l_BDsN5FwJo","startsUtc":"2027-01-03T10:30:00Z"}},
+    {"teams":["AO Amyntas","Panathlitikos Sykeon"],"venue":"Angelos Zoupas Indoor Gymnasium, Ymittos","startsLocal":"2027-01-03T13:30:00+02:00","startsUtc":"2027-01-03T11:30:00Z","watch":{"id":"O93Cf3QKtjI","url":"https://www.youtube.com/watch?v=O93Cf3QKtjI","startsUtc":"2027-01-03T11:30:00Z"}},
+    {"teams":["Panserraikos Fibran","Olympiacos"],"venue":"Koilada Municipal Sports Centre, Serres","startsLocal":"2027-01-03T16:30:00+02:00","startsUtc":"2027-01-03T14:30:00Z","watch":{"id":"JNU0cnpZU4k","url":"https://www.youtube.com/watch?v=JNU0cnpZU4k","startsUtc":"2027-01-03T15:00:00Z","status":"clock_conflict","otherGuideLocal":"17:00"}},
+    {"teams":["Kronos BC Plasis","Aris Thessaloniki"],"venue":"New Agios Dimitrios Indoor Gymnasium","startsLocal":"2027-01-03T17:00:00+02:00","startsUtc":"2027-01-03T15:00:00Z","watch":{"id":"NJRzF2Gp5cc","url":"https://www.youtube.com/watch?v=NJRzF2Gp5cc","startsUtc":"2027-01-03T15:00:00Z"}},
+    {"teams":["PAOK","Panathinaikos"],"venue":"PAOK Sports Arena, Pylaia","startsLocal":"2027-01-03T17:30:00+02:00","startsUtc":"2027-01-03T15:30:00Z","watch":{"id":"xWxhIAxSplo","url":"https://www.youtube.com/watch?v=xWxhIAxSplo","startsUtc":"2027-01-03T15:30:00Z"}},
+    {"teams":["PAS Giannina","Proteas Voulas"],"venue":"Sideris Karadimas Indoor Gymnasium, Ioannina","startsLocal":"2027-01-04T17:00:00+02:00","startsUtc":"2027-01-04T15:00:00Z","previousLocalStart":"2027-01-02T17:00:00+02:00","watch":{"id":"95rUNsYEyr8","url":"https://www.youtube.com/watch?v=95rUNsYEyr8","startsUtc":"2027-01-04T15:00:00Z"}}
+  ],
+  "programmeTerritories": {
+    "provider": "HellenicBF YouTube channel",
+    "providerTerritoryCount": 249,
+    "coverageScope": "All six public upcoming player responses list the same set of 249 territories. The service reports LIVE_STREAM_OFFLINE until airtime. The named country codes describe metadata, with playback to check after the streams start.",
+    "panelMarkets": ["AE","AR","AT","AU","BE","BR","CA","CH","CN","DE","DK","EG","ES","FI","FR","GB","GH","GR","ID","IE","IN","IT","JP","KE","KR","LU","MA","MX","NG","NL","NO","NZ","PL","PT","QA","RU","SA","SE","TR","US","ZA"]
+  },
+  "qa": {
+    "identity": "Track ordered clubs and round in the official federation schedule. The broadcast ID identifies the programme. The schedule’s logo paths mix club and club-team namespaces and do not identify the fixture.",
+    "clockConflict": "Panserraikos–Olympiacos lists 16:30 EET in the federation competition calendar. Its matching programme and programme guide give 17:00 EET. Keep both and hold its verified live coverage timing.",
+    "refresh": "Check the six published programme pages at go-live. Recheck the Panserraikos tip against an updated federation or club notice."
+  }
+}
