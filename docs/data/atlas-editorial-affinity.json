@@ -1966,6 +1966,96 @@
         ],
         "recommendationApproved": false
       }
+    },
+    {
+      "id": "golf-to-disc-golf-stroke-play",
+      "subjects": [
+        "WIKI-d1112d414a10c30a",
+        "WIKI-04130accbda1c03e"
+      ],
+      "evidenceRefs": [
+        "atlas-dossier-golf.md",
+        "atlas-dossier-disc-golf.md"
+      ],
+      "sharedTrait": "Both stroke-play codes aggregate the shots or throws and penalties over holes.",
+      "difference": "Golf strikes a ball into a hole. Disc golf throws toward a basket or other defined target.",
+      "directionalReview": {
+        "reviewedOn": "2026-12-30",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "golf-to-disc-golf-stroke-play/governing-rules-20261230",
+        "sources": [
+          {
+            "url": "https://www.randa.org/rog/the-rules-of-golf/rule-3",
+            "edition": "Rules of Golf",
+            "locator": "Rule 3.3 stroke play"
+          },
+          {
+            "url": "https://www.pdga.com/rules/official-rules-disc-golf/808",
+            "edition": "Official Rules of Disc Golf",
+            "locator": "Rule 808 scoring"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-d1112d414a10c30a",
+            "toCandidateId": "WIKI-04130accbda1c03e",
+            "readerUse": "Use par and a hole-by-hole card to follow the round.",
+            "transferLimit": "Read disc golf’s throw count, penalties and target rules."
+          },
+          {
+            "fromCandidateId": "WIKI-04130accbda1c03e",
+            "toCandidateId": "WIKI-d1112d414a10c30a",
+            "readerUse": "Transfer scorecard reading and course management to a stroke-play leaderboard.",
+            "transferLimit": "Use golf’s ball, stroke and hole rules."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "cornhole-horseshoes-cancellation-scoring",
+      "subjects": [
+        "WIKI-c83bf92526d58d24",
+        "WIKI-c783b22efa64b4a9"
+      ],
+      "evidenceRefs": [
+        "atlas-dossier-cornhole.md",
+        "atlas-dossier-horseshoes.md"
+      ],
+      "sharedTrait": "ACL cornhole and NHPA cancellation play both compare points across opposing attempts.",
+      "difference": "The cornhole bag, board and hole have different point values and cancellation details from horseshoes near a stake. NHPA also governs count-all.",
+      "directionalReview": {
+        "reviewedOn": "2026-12-30",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "cornhole-horseshoes-cancellation-scoring/governing-rules-20261230",
+        "sources": [
+          {
+            "url": "https://www.iplaycornhole.com/about/acl-information/rules-regulations",
+            "edition": "American Cornhole League rules",
+            "locator": "Scoring Method"
+          },
+          {
+            "url": "https://www.horseshoepitching.com/wp-content/uploads/2025/10/RGS2024revjan2024.pdf#page=15",
+            "edition": "NHPA RGS 2024",
+            "locator": "Rule 3, cancellation or count-all"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-c83bf92526d58d24",
+            "toCandidateId": "WIKI-c783b22efa64b4a9",
+            "readerUse": "Identify the target and look for cancellation in the published match format.",
+            "transferLimit": "Ringers and shoe measurements have their own scoring rules."
+          },
+          {
+            "fromCandidateId": "WIKI-c783b22efa64b4a9",
+            "toCandidateId": "WIKI-c83bf92526d58d24",
+            "readerUse": "Watch alternate throws and read the net score for each round.",
+            "transferLimit": "A board and hole replace the stake and ringer."
+          }
+        ],
+        "recommendationApproved": false
+      }
     }
   ]
 }

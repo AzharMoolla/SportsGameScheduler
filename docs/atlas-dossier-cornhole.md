@@ -54,3 +54,7 @@ Shared pair began 27 December 2026 at 10:40:07 UTC. Structural validation finish
 12. `site.iplaycornhole.com cornhole history founded 2015 ACL`
 
 Only Cornhole and Horseshoes Markdown drafts written. No Git, database, UI, production, spending, jobs, outreach or media downloads. Adopted edition, actual first toss, exact final score and territorial archive access remain open.
+
+## Upcoming calendar review
+
+Myrtle Beach has twelve competition blocks and three door times in the ACL schedule. Its US ESPN+ and organizer social routes are listed at edition scope. The international entitlement and exact video programmes are open. [Edition evidence](atlas-acl-myrtle-beach-open-2027-bundle.json).

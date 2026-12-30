@@ -47,3 +47,7 @@ as separate viewing records.
   preserve market and asset scope for any public watch link.
 - Recheck replay expiry and media credit when reusing an archived match
   lead or photo.
+
+## Upcoming calendar review
+
+The Asia Tour has eight numbered stages from Malaysia to Okinawa. Eleven PDGA records cover those stages, two separately sanctioned Samui divisions, the Hanoi warm-up and a standalone Chiang Mai edition. Exact competition video rights remain separate from scores. [Edition evidence](atlas-pdga-asia-tour-and-chiang-mai-2027-bundle.json).
