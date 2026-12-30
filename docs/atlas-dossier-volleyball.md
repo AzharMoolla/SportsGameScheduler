@@ -1,5 +1,7 @@
 # Volleyball research dossier
 
+The [LOVB and MLV season receipt](atlas-us-womens-pro-volleyball-january-2027-bundle.json) includes 110 LOVB fixtures and their US assignments. LOVB names YouTube for international viewers. Individual country playback is open. It also records seven completed set results and scoped audience observations from the league channel and USA Network. The MLV competition, January schedule and Disney+ rights evidence have a separate edition.
+
 Reviewed 29 December 2026. The frozen `Volleyball` subject covers the indoor
 six-a-side code here. Accepted archive subject `SP-0095`, candidate
 `WIKI-25d274acb87f7e2d`, occurrences `WIKI-OCC-0963` and `WIKI-OCC-2484`,
