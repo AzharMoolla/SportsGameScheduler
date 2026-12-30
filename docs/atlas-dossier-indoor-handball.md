@@ -66,6 +66,10 @@ viewer threshold and aggregation method unspecified. Use this as historical
 local audience evidence for that final. [IHF match report](https://www.ihf.info/sites/default/files/competitions/7c2253d6-1efd-4495-b237-6171c39fac97/pdf/108PBP.PDF#page=1),
 [RTL measurement release](https://www.rtl.hr/tv-emisije/vrijeme-je-za-rukomet/rekordna-gledanost-rukometnog-finala-na-rtl-u-utakmica-hrvatska-danska-najgledaniji-je-televizijski-program-u-proteklih-godinu-dana.html).
 
+## Asian Women’s Championship, Almaty
+
+The [2026 Asian Women’s Championship receipt](atlas-ahf-womens-handball-2026-almaty-bundle.json) joins all 33 completed matches across AHF and IHF. Qazsport lists 14 live fixtures and three other linear slots in Kazakhstan. The Japanese federation reported Qazsport web coverage. Current local playback remains unverified. Published attendance was 1,000 for the final and 600 for Korea–Kazakhstan. The scores and broadcaster positions are preserved separately.
+
 ## Maintenance
 
 - Join fixture and rights by organizer, edition, division and match ID.
