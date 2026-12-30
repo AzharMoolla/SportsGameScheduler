@@ -983,6 +983,13 @@
       "requiredCredit": "L’Équipe, 2026 Dakar audience release",
       "retrievedAt": "2026-12-30",
       "useReview": "Attributed historical research. Product reuse and automated selection remain open."
+    },
+    "videoResearchHakone2026Kanto": {
+      "url": "https://www.videor.co.jp/pdf/hakone-ekiden.pdf",
+      "quality": "primary_audience_measurement_historical_table",
+      "requiredCredit": "Video Research, Kanto area, Nippon TV Hakone Ekiden historical ratings table",
+      "retrievedAt": "2026-12-30",
+      "useReview": "Attributed historical facts for research. Automated selection reuse is open."
     }
   },
   "sportInterest": [
@@ -7314,6 +7321,44 @@
       "comparableCohort": null,
       "use": "historical_research_only",
       "caveat": "Astro reports live TV viewers in its Kantar age 4+ Malaysia panel. The distinct edition window, format and audience definition remain attached to this measurement."
+    },
+    {
+      "id": "jp-kanto-hakone-2026-outbound-tv-rating",
+      "source": "videoResearchHakone2026Kanto",
+      "kind": "event",
+      "competition": "102nd Hakone Ekiden",
+      "sport": "ekiden",
+      "subject": "102nd Hakone Ekiden Outbound",
+      "metric": "tv_programme_average_personal_rating",
+      "value": 17,
+      "unit": "percent of Kanto individual TV panel universe",
+      "market": "JP",
+      "period": "2026-01-02 from 07:50 JST (375 minutes)",
+      "platforms": [
+        "Nippon TV"
+      ],
+      "comparableCohort": "jp-kanto-videoresearch-hakone-2026-individual-tv",
+      "use": "historical_research_only",
+      "caveat": "Kanto individual programme average for the main coverage window. The two windows have different lengths. Household ratings and national television estimates use separate bases."
+    },
+    {
+      "id": "jp-kanto-hakone-2026-return-tv-rating",
+      "source": "videoResearchHakone2026Kanto",
+      "kind": "event",
+      "competition": "102nd Hakone Ekiden",
+      "sport": "ekiden",
+      "subject": "102nd Hakone Ekiden Return",
+      "metric": "tv_programme_average_personal_rating",
+      "value": 18.4,
+      "unit": "percent of Kanto individual TV panel universe",
+      "market": "JP",
+      "period": "2026-01-03 from 07:50 JST (388 minutes)",
+      "platforms": [
+        "Nippon TV"
+      ],
+      "comparableCohort": "jp-kanto-videoresearch-hakone-2026-individual-tv",
+      "use": "historical_research_only",
+      "caveat": "Kanto individual programme average for the main coverage window. The two windows have different lengths. Household ratings and national television estimates use separate bases."
     }
   ],
   "surveyCohorts": [

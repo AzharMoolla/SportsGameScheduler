@@ -1,6 +1,6 @@
 # Atlas dossier — Hakone-style university ekiden
 
-Research candidate `WIKI-6efc677e905247a8` · Objective `WIKI-D068` · Review 2026-12-28. [Frozen intake](data/atlas-wiki-i015-first-review.json).
+Research candidate `WIKI-6efc677e905247a8` · Objective `WIKI-D068` · Review 2026-12-30. [Frozen intake](data/atlas-wiki-i015-first-review.json).
 
 ## Twelve research facets
 
@@ -15,8 +15,8 @@ Research candidate `WIKI-6efc677e905247a8` · Objective `WIKI-D068` · Review 20
 | 7. Results and people | Aoyama Gakuin won the 102nd edition in 10:37:34. Asahi Kuroda led the fifth leg in a course record. [University result](https://www.aoyama.ac.jp/sports_info/2025/news_20260103) · [Official classification](https://www.hakone-ekiden.jp/_assets/2026/749386d4bb7d77c6dadeb49729cd4743b4986ad4.pdf#page=1) |
 | 8. Titles | Aoyama Gakuin set the 102nd edition overall record, with separate outbound and inbound records. The 103rd results remain open. |
 | 9. Viewing | The organizer names Japanese live TVer for both legs. NTV lists its January 2 broadcast at 06:45–14:05 JST and January 3 at 06:45–14:18 JST. Its programme window starts before the race. [Viewing guide](https://www.hakone-ekiden.jp/spectators/index.php) · [NTV schedule](https://www.ntv.co.jp/hakone/special_television) · [TVer hub](https://tver.jp/channels/hakone-ekiden?tab=top) |
-| 10. Audience | The 2026 university report lists 21 participating schools. The organizer publishes historic Japanese television ratings, including 32.1% for the 2019 return leg. Those are participation and historic television ratings respectively. [Organizer history](https://www.hakone-ekiden.jp/about/) |
-| 11. Action photo | Syced’s photograph documents the 2026 return day, January 3. [File and credit](https://commons.wikimedia.org/wiki/File:Hakone_Ekiden_2026_(20571).jpg) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| 10. Audience | Video Research reports 17.0% outbound and 18.4% return for the 2026 race programme among individuals in the Kanto TV panel. Household rates are a separate measure. The next edition's ratings are due January 4 at about 10:00 JST. [Video Research](https://www.videor.co.jp/pdf/hakone-ekiden.pdf) |
+| 11. Action photo | Cage.okada photographed Toshinori Watanabe on the tenth leg in 2016. The Commons file is a crop by Hijikatayyy under CC BY 2.0. Syced’s photograph documents the 2026 return day under CC0. [2016 file and credit](https://commons.wikimedia.org/wiki/File:Toshinori_Watanabe_running_the_10th_section_in_the_92nd_Hakone_Ekiden.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [2026 file and credit](https://commons.wikimedia.org/wiki/File:Hakone_Ekiden_2026_(20571).jpg) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | 12. Discovery | Pair with other road team relays and endurance events. Show leg progression, directional course and exchange locations as separate pieces of viewing and map data. |
 
 ## January 2027 edition
@@ -40,6 +40,8 @@ The outbound distance is 107.5 km and the return distance is 109.6 km.
 Locations here are published checkpoints. Precise coordinates and live leg
 positions remain open.
 
+The [edition receipt](atlas-hakone-ekiden-2027-bundle.json) records the two race days, ten route legs and eight exact Japanese programme windows. Nippon TV also publishes a [checkpoint standings page](https://www.ntv.co.jp/hakone/backnumber/103/tsuka/.html).
+
 | Fixture day | Race starts in UTC | NTV broadcast in JST |
 | --- | --- | --- |
 | January 2 | January 1 23:00 | 06:45–14:05 |
@@ -56,8 +58,8 @@ for that network's programme and course notes.
 
 | Market | Viewing evidence |
 | --- | --- |
-| JP | Exact 103rd-edition NTV and [TVer](https://tver.jp/channels/hakone-ekiden?tab=top) announcements. Exact playback and replay expiry to verify at race time. |
-| Other 39 initial markets | No verified consumer carrier or playback. TVer documents Japan-only availability. Separate entitlement from any international provider independently announced for this event. [TVer help](https://help.tver.jp/hc/ja/articles/5106803908633) |
+| JP | Nippon TV has two nationwide linear windows. TVer lists two full video streams and two fixed-camera feeds. Cultural Broadcasting has two exact web audio windows. Playback and replay expiry remain open. [TVer schedule](https://tver.jp/channels/hakone-ekiden?tab=top) · [Cultural Broadcasting player](https://www.joqr.co.jp/hakone/player/) |
+| Other 39 initial markets | TVer documents Japan-only viewing. Cultural Broadcasting announces overseas web audio with some regional failures and rights-related omissions. Country-level access remains open, including Canada and the US. [TVer help](https://help.tver.jp/hc/ja/articles/5106803908633) · [Cultural Broadcasting player](https://www.joqr.co.jp/hakone/player/) |
 
 ## Refresh and reuse
 
