@@ -130,29 +130,32 @@ Review their use before copying detailed observations into a public product.
   Rwanda. The study identifies that subgroup as directional. These are
   observations about an unweighted mobile sample. [GeoPoll report](https://www.geopoll.com/blog/africa-sports-report-2026/)
 
-- **South Korea.** In the Korea Professional Sports Association's 2025
-  multi-response live-broadcast question, KBO baseball led at 42.4%, followed
-  by K League 1 (22.7%) and women's V-League volleyball (9.8%). The survey
-  used telephone interviews with 3,001 residents aged 19–59 between November
-  2025 and January 2026. Korea Research separately found that domestic pro
-  baseball led its June 2026 professional-sport interest question. Maintain
-  separate series for viewing, highlights and interest. The exact K League 1
-  row provides a future join candidate. [KPSA Q4](https://www.prosports.or.kr/resources/upload/etc/260601_1.pdf#page=55),
-  [KPSA methods](https://www.prosports.or.kr/resources/upload/etc/260601_1.pdf#page=9),
-  [Korea Research June 2026](https://hrcopinion.co.kr/archives/37486)
-- **Italy.** Among adults in the Italian public sample for UEFA's 2025
-  reputation tracker, soccer led the measured sport-interest categories,
-  followed by tennis and a combined motorsport category. FIGC also reports
-  distinct soccer-fan and registered-player cohorts. Use the public column
-  for the country research baseline. Find the sample size before using it
-  as a weighted input. [FIGC ReportCalcio 2026](https://files.figc.it/resources/figc/uploads/pdf/ReportCalcio2026/hd/FIGC-ReportCalcio2026_EN_alta.pdf#page=37)
-- **Türkiye and Indonesia.** AXA/Kantar's published Türkiye summary ranks
-  soccer first and volleyball second by regular following among adults.
-  Fieldwork dates and sample size are outstanding. Nielsen Fan Insights
-  places soccer first by fandom in Indonesia in its published country
-  comparison. Keep both measures separate from telecast reach and flag
-  the limited published methodology before using them in scoring.
-  [AXA/Kantar release](https://www.axasigorta.com.tr/basin-bultenleri/axa-turkiye-den-spor-haritasi-futbol-genel-ilginin-zirvesinde-kadinlarda-voleybol-onde),
+- **South Korea.** KPSA ranks eight domestic competitions across three questions
+  in one weighted sample of 3,001 residents aged 19–59. KBO leads live broadcast
+  experience (42.4%), first preference (35.5%) and venue attendance experience
+  (18.9%). Men's basketball ranks third on venue attendance and fourth on live
+  viewing. The questions measure separate actions in the same survey
+  population. Use the named competition and metric when
+  drawing comparisons. The three evidence pages share one source review.
+  [Methods](https://www.prosports.or.kr/resources/upload/etc/260601_1.pdf#page=48) ·
+  [First preference](https://www.prosports.or.kr/resources/upload/etc/260601_1.pdf#page=51) ·
+  [Attendance](https://www.prosports.or.kr/resources/upload/etc/260601_1.pdf#page=53) ·
+  [Live viewing](https://www.prosports.or.kr/resources/upload/etc/260601_1.pdf#page=55)
+- **Italy.** UEFA's 2025 tracker gives 16 named public sport and activity
+  categories. Football (59%) leads tennis (45%) and motorsport (30%) in the
+  adult general-public column. Keep the football-fan and registered-player
+  columns separate. The published page gives fieldwork months and describes
+  the sample as representative. Its sample size is open.
+  [FIGC ReportCalcio 2026](https://files.figc.it/resources/figc/uploads/pdf/ReportCalcio2026/hd/FIGC-ReportCalcio2026_EN_alta.pdf#page=37)
+- **Türkiye.** The August 2026 Sia Insight panel ranks six published following
+  categories among 411 adults in three large provinces. Football (63%),
+  volleyball (38%) and basketball (26%) lead. Apply this rank only to that
+  urban panel. AXA/Kantar separately ranks regular following among adults.
+  Its fieldwork dates and sample size are open.
+  [Sia panel](https://www.marketingturkiye.com.tr/haberler/reytingi-en-yuksek-sporcular/) ·
+  [AXA/Kantar release](https://www.axasigorta.com.tr/basin-bultenleri/axa-turkiye-den-spor-haritasi-futbol-genel-ilginin-zirvesinde-kadinlarda-voleybol-onde)
+- **Indonesia.** Nielsen Fan Insights places soccer first by fandom in its
+  published comparison. Detailed sampling methodology is open.
   [Nielsen Indonesia](https://www.nielsen.com/id/insights/2026/aanhpi-sports-fans-fifa-world-cup/)
 - **Spain.** Preserve the SPSG followership barometer as a lead. Verify the
   denominator and the original ranked table before recording a country

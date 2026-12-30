@@ -191,9 +191,9 @@
     },
     "kpsaKoreaLive2025": {
       "url": "https://www.prosports.or.kr/resources/upload/etc/260601_1.pdf#page=55",
-      "methodologyUrl": "https://www.prosports.or.kr/resources/upload/etc/260601_1.pdf#page=9",
+      "methodologyUrl": "https://www.prosports.or.kr/resources/upload/etc/260601_1.pdf#page=48",
       "quality": "primary_association_full_report",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "reviewAfter": "2027-01-15",
       "useReview": "Research reference. Detailed data reuse and fixture joins remain open."
     },
@@ -205,8 +205,9 @@
     "figcItalyPublicReputation2025": {
       "url": "https://files.figc.it/resources/figc/uploads/pdf/ReportCalcio2026/hd/FIGC-ReportCalcio2026_EN_alta.pdf#page=37",
       "quality": "association_report_of_survey",
-      "retrievedAt": "2026-12-27",
-      "reviewAfter": "2027-02-01"
+      "retrievedAt": "2026-12-30",
+      "reviewAfter": "2027-02-01",
+      "useReview": "Research reference. Sample size and commercial reuse clearance outstanding."
     },
     "kantarTurkiyeFollowership2025": {
       "url": "https://www.axasigorta.com.tr/basin-bultenleri/axa-turkiye-den-spor-haritasi-futbol-genel-ilginin-zirvesinde-kadinlarda-voleybol-onde",
@@ -1081,6 +1082,29 @@
       "requiredCredit": "Canada Soccer, Abacus Data July 2026",
       "retrievedAt": "2026-12-30",
       "useReview": "Scoped attributed research. Commercial automated use remains unreviewed."
+    },
+    "kpsaKoreaFavorite2025": {
+      "url": "https://www.prosports.or.kr/resources/upload/etc/260601_1.pdf#page=51",
+      "quality": "primary_association_full_report",
+      "retrievedAt": "2026-12-30",
+      "reviewAfter": "2027-03-30",
+      "useReview": "Research reference. Confirm commercial reuse and canonical competition joins before rollout.",
+      "methodologyUrl": "https://www.prosports.or.kr/resources/upload/etc/260601_1.pdf#page=48"
+    },
+    "kpsaKoreaAttendance2025": {
+      "url": "https://www.prosports.or.kr/resources/upload/etc/260601_1.pdf#page=53",
+      "quality": "primary_association_full_report",
+      "retrievedAt": "2026-12-30",
+      "reviewAfter": "2027-03-30",
+      "useReview": "Research reference. Confirm commercial reuse and canonical competition joins before rollout.",
+      "methodologyUrl": "https://www.prosports.or.kr/resources/upload/etc/260601_1.pdf#page=48"
+    },
+    "siaTurkiyeUrbanSportFollowing2026": {
+      "url": "https://www.marketingturkiye.com.tr/haberler/reytingi-en-yuksek-sporcular/",
+      "quality": "commissioner_release_of_primary_poll_summary",
+      "retrievedAt": "2026-12-30",
+      "reviewAfter": "2027-03-30",
+      "useReview": "Research reference for the urban panel. Population weights and commercial reuse clearance outstanding."
     }
   },
   "sportInterest": [
@@ -11192,6 +11216,286 @@
         }
       ],
       "caveat": "Small rank differences in rounded percentages leave sampling uncertainty. The full question table contains separate answer tiers. Compare only this close-following measure."
+    },
+    {
+      "id": "kr-kpsa-2025-live-broadcast",
+      "source": "kpsaKoreaLive2025",
+      "market": "KR",
+      "fieldwork": {
+        "from": "2025-11-06",
+        "through": "2026-01-28"
+      },
+      "method": "KPSA public telephone survey with proportional regional allocation and population weighting. Multiple response in Q4.",
+      "entityType": "competition",
+      "population": "South Korea residents aged 19–59",
+      "sampleSize": 3001,
+      "metric": "Reported having watched a live broadcast during 2025",
+      "unit": "Percent of sample population",
+      "rankScope": "Eight named domestic professional leagues and tours in the national column.",
+      "observations": [
+        {
+          "subject": "KBO",
+          "value": 42.4
+        },
+        {
+          "subject": "K League 1",
+          "value": 22.7
+        },
+        {
+          "subject": "Korean V-League Women",
+          "value": 9.8
+        },
+        {
+          "subject": "KBL",
+          "value": 6.9
+        },
+        {
+          "subject": "Korean V-League Men",
+          "value": 5.8
+        },
+        {
+          "subject": "WKBL",
+          "value": 3.3
+        },
+        {
+          "subject": "KLPGA",
+          "value": 1.8
+        },
+        {
+          "subject": "KPGA",
+          "value": 1.1
+        }
+      ],
+      "caveat": "Self-reported annual experience. Measured programme audiences and viewer counts are outside this cohort. Survey point estimates within this question. The report gives an overall sampling margin of ±1.8 percentage points, so close rankings warrant caution."
+    },
+    {
+      "id": "kr-kpsa-2025-preferred-competition",
+      "source": "kpsaKoreaFavorite2025",
+      "market": "KR",
+      "fieldwork": {
+        "from": "2025-11-06",
+        "through": "2026-01-28"
+      },
+      "method": "KPSA public telephone survey with proportional regional allocation and population weighting. Single response in Q2.",
+      "entityType": "competition",
+      "population": "South Korea residents aged 19–59",
+      "sampleSize": 3001,
+      "metric": "Named as most preferred professional league or tour",
+      "unit": "Percent of sample population",
+      "rankScope": "Eight named domestic professional leagues and tours in the national column.",
+      "observations": [
+        {
+          "subject": "KBO",
+          "value": 35.5
+        },
+        {
+          "subject": "K League 1",
+          "value": 20.8
+        },
+        {
+          "subject": "Korean V-League Women",
+          "value": 3.8
+        },
+        {
+          "subject": "KBL",
+          "value": 2.4
+        },
+        {
+          "subject": "Korean V-League Men",
+          "value": 1.3
+        },
+        {
+          "subject": "WKBL",
+          "value": 0.2
+        },
+        {
+          "subject": "KLPGA",
+          "value": 0.9
+        },
+        {
+          "subject": "KPGA",
+          "value": 0.3
+        }
+      ],
+      "caveat": "Preferences among named options. Other, no preference and unaware responses are outside the rank. Survey point estimates within this question. The report gives an overall sampling margin of ±1.8 percentage points, so close rankings warrant caution."
+    },
+    {
+      "id": "kr-kpsa-2025-venue-attendance",
+      "source": "kpsaKoreaAttendance2025",
+      "market": "KR",
+      "fieldwork": {
+        "from": "2025-11-06",
+        "through": "2026-01-28"
+      },
+      "method": "KPSA public telephone survey with proportional regional allocation and population weighting. Multiple response in Q3.",
+      "entityType": "competition",
+      "population": "South Korea residents aged 19–59",
+      "sampleSize": 3001,
+      "metric": "Reported attending as a spectator during 2025",
+      "unit": "Percent of sample population",
+      "rankScope": "Eight named domestic professional leagues and tours in the national column.",
+      "observations": [
+        {
+          "subject": "KBO",
+          "value": 18.9
+        },
+        {
+          "subject": "K League 1",
+          "value": 7.1
+        },
+        {
+          "subject": "Korean V-League Women",
+          "value": 1.1
+        },
+        {
+          "subject": "KBL",
+          "value": 1.8
+        },
+        {
+          "subject": "Korean V-League Men",
+          "value": 0.9
+        },
+        {
+          "subject": "WKBL",
+          "value": 0.3
+        },
+        {
+          "subject": "KLPGA",
+          "value": 0.3
+        },
+        {
+          "subject": "KPGA",
+          "value": 0.1
+        }
+      ],
+      "caveat": "Self-reported venue attendance experience. The measure does not count admissions or describe attendance frequency. Survey point estimates within this question. The report gives an overall sampling margin of ±1.8 percentage points, so close rankings warrant caution."
+    },
+    {
+      "id": "it-figc-uefa-2025-public-sport-interest",
+      "source": "figcItalyPublicReputation2025",
+      "market": "IT",
+      "fieldwork": {
+        "from": "2025-01-01",
+        "through": "2025-12-31",
+        "precision": "month"
+      },
+      "method": "UEFA Grow Reputation Tracker as presented in FIGC ReportCalcio. The report describes a population-representative sample. It dates the displayed snapshot December 31.",
+      "entityType": "sport",
+      "population": "Italian adults, age 18 and over",
+      "sampleSize": null,
+      "metric": "Interest in named sport or activity",
+      "unit": "Percent of sample population",
+      "rankScope": "Sixteen named categories in the Italian public column.",
+      "observations": [
+        {
+          "subject": "Association football",
+          "value": 59
+        },
+        {
+          "subject": "Tennis",
+          "value": 45
+        },
+        {
+          "subject": "Motorsport",
+          "value": 30
+        },
+        {
+          "subject": "Athletics",
+          "value": 25
+        },
+        {
+          "subject": "Volleyball",
+          "value": 25
+        },
+        {
+          "subject": "Swimming",
+          "value": 24
+        },
+        {
+          "subject": "Cycling",
+          "value": 24
+        },
+        {
+          "subject": "Basketball",
+          "value": 20
+        },
+        {
+          "subject": "Skiing",
+          "value": 18
+        },
+        {
+          "subject": "Gym and fitness",
+          "value": 13
+        },
+        {
+          "subject": "Fencing",
+          "value": 8
+        },
+        {
+          "subject": "Boxing",
+          "value": 7
+        },
+        {
+          "subject": "Martial arts",
+          "value": 5
+        },
+        {
+          "subject": "Padel",
+          "value": 4
+        },
+        {
+          "subject": "Ice hockey",
+          "value": 3
+        },
+        {
+          "subject": "Handball",
+          "value": 3
+        }
+      ],
+      "caveat": "Interest, with no sample size published on this page. Category aggregates retain their printed scope. Football fans and FIGC registered players are separate cohorts."
+    },
+    {
+      "id": "tr-sia-2026-three-province-sport-following",
+      "source": "siaTurkiyeUrbanSportFollowing2026",
+      "market": "TR",
+      "fieldwork": {
+        "from": "2026-08-03",
+        "through": "2026-08-17"
+      },
+      "method": "Computer-assisted web survey of Sia Live Panel participants for Marketing Türkiye.",
+      "entityType": "sport",
+      "population": "Adult panel participants from three large provinces in Türkiye",
+      "sampleSize": 411,
+      "metric": "Reported following the sport or category",
+      "unit": "Percent of sample population",
+      "rankScope": "Six named categories published for the three-province panel.",
+      "observations": [
+        {
+          "subject": "Association football",
+          "value": 63
+        },
+        {
+          "subject": "Volleyball",
+          "value": 38
+        },
+        {
+          "subject": "Basketball",
+          "value": 26
+        },
+        {
+          "subject": "Tennis",
+          "value": 8
+        },
+        {
+          "subject": "Combat sports",
+          "value": 8
+        },
+        {
+          "subject": "Motorsport",
+          "value": 8
+        }
+      ],
+      "caveat": "The panel is limited to three provinces. The published article does not give all province names or weights. The separate AXA/Kantar regular-following question has its own denominator and definitions."
     }
   ],
   "unresearchedSportsAreUnknown": true,
