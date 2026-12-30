@@ -551,3 +551,25 @@ and Karlsruhe. Liévin already has the corrected February 10 date. The official
 calendar target last succeeded at 05:31 UTC with zero failures and has its
 next check scheduled for December 31 around 05:31 UTC. No additional
 production fixture rows were needed. [Indoor Tour receipt](atlas-world-athletics-indoor-2027-bundle.json)
+
+The 10:47 UTC Cloudflare recovery check reached the alert endpoint at
+10:47:44 UTC and returned HTTP 200. It was the fifth consecutive hourly
+success after activation. The backup workflow list still showed the healthy
+05:55 UTC archive and the controlled check. The first naturally eligible
+dispatch continues to depend on archive age.
+
+Migration `20261230104500` reconciled the two original November 17 Cuban
+National Series IDs. Pinar del Río won 4–2 in game 273. Sancti Spíritus won
+10–6 in game 279, with the November 18 continuation at 10:30 Havana time
+recorded separately from the original slot. A SQL replay wrote zero more
+rows, and the conflict test left both candidates open. Production readback
+confirmed the two resolved queue entries and retained the next day's
+separate 4–2 and 5–3 finals. [Merged correction](https://github.com/AzharMoolla/SportsGameScheduler/pull/99) · [Game 273](https://www.baseballdecuba.com/content/files/2026/11/BEIM_Box-Score-Juego-273.pdf) · [Game 279](https://www.baseballdecuba.com/content/files/2026/11/BEIM_Box-Score-Juego-279.pdf)
+
+Las Tunas–Holguín (November 22) was suspended with Holguín leading 3–0
+in the third inning. An official ruling or continuation result remains open.
+The Romanian hockey federation confirms a November 13 Csíkszereda–Steaua
+final, while a public event page lists the same teams on November 17 and the
+federation's weekly report has only another pairing at that slot. Evidence
+linking the November 17 record to the November 13 game is still missing.
+[Cuban round report](https://www.baseballdecuba.com/pinar-del-rio-asegura-su-boleto-a-la-postemporada-en-una-jornada-de-tres-nocauts/) · [Romanian federation results](https://frhg.ro/championships/championship-0) · [Federation weekly schedule](https://frhg.ro/news/one-news-262)
