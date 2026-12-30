@@ -61,3 +61,19 @@ Each source check is budgeted as one outgoing request, with additional allowance
 Before adding a paid tier or source, capture a baseline for egress, log ingestion and disk, then measure the next rollout against it. Evaluate the direct incremental supplier price for a new feed separately from its storage, requests and QA. Check the week after the January 6 cycle reset against current daily targets and the January 20 restriction notice.
 
 At the December 30 follow-up the provider-source table occupied about 75 MB including indexes, out of the dashboard’s roughly 250 MB database usage. It holds evidence used for later fixture recovery. Treat that as a reason to measure growth and replay needs before setting a payload retention period. It provides no basis to subtract 75 MB from the current bill or to estimate a month of transfer savings.
+
+## Globe delivery estimate
+
+The offline measurement combines seven source-checked fixture rows from the World Juniors and United Cup rehearsals. It then uses the same response shape with distinct synthetic IDs, clubs, venues and organizer URLs to test larger sizes. Run `node scripts/atlas/benchmark-globe-payload.mjs` to reproduce. The estimate describes the map and list data only, before headers, page assets, basemap tiles and imagery.
+
+| Rows per response | Gzip response | Payload at 100,000 responses/month | Payload at 1 million responses/month | Origin payload at 1 million responses and 98% cache hits |
+| ---: | ---: | ---: | ---: | ---: |
+| 7 reviewed rows | 1.1 KB | 0.11 GB | 1.07 GB | 0.02 GB |
+| 50 synthetic | 5.4 KB | 0.54 GB | 5.39 GB | 0.11 GB |
+| 100 synthetic | 10.0 KB | 1.00 GB | 9.96 GB | 0.20 GB |
+| 250 synthetic | 23.6 KB | 2.36 GB | 23.61 GB | 0.47 GB |
+| 500 synthetic | 46.2 KB | 4.62 GB | 46.23 GB | 0.92 GB |
+
+The 98% cache-hit case is a sensitivity assumption. Cloudflare bills according to invocation and CPU usage. Workers Free includes 100,000 dynamic requests per day. At a million monthly requests, a shared public snapshot could fit Free if combined account peaks and CPU stay within the daily limits. Workers Paid starts at $5 and includes 10 million requests/month and 30 million CPU milliseconds before overages. The origin column assumes one equivalently compressed source response per miss. Measure actual Supabase egress separately because building a snapshot can read more bytes than it delivers. [Cloudflare Workers pricing](https://developers.cloudflare.com/workers/platform/pricing/)
+
+For a scheduled globe, budget a shared public snapshot and record origin reads, cache hits and transferred bytes during rehearsal. Keep authenticated or country-specific viewing lookups on their existing scoped path. The illustration uses at most 500 rows total, so separately measure a response containing 500 markers plus a full list-only collection before enabling that shape. Live source checks and supplier licensing remain separate costs.
