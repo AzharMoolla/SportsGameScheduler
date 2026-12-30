@@ -1,6 +1,6 @@
 # Sports and competition audience baseline
 
-This research snapshot was updated on 28 December 2026. It establishes audience
+This research snapshot was updated on 30 December 2026. It establishes audience
 baselines for daily social selection and future sport-family, market and
 lesser-followed breakdowns. The live publisher still uses its existing selector.
 
@@ -401,3 +401,11 @@ South Korea's government-commissioned KCC-2025-39 report has a dedicated compari
 Germany's latest annual Media Perspektiven review uses AGF's television panel and selected broadcasts. AGF's terms reserve rights in the underlying data and extracts. The separate ARD TV-Trend study measures perceived broadcaster quality among adults who already watch each sport, so it can inform broadcaster research but cannot supply comparative sport audience ranks. [German annual review](https://www.media-perspektiven.de/publikationsarchiv/2026/detailseite-2026/tendenzen-im-zuschauerverhalten-2025) · [AGF data terms](https://www.agf.de/en/data/working-with-agf-data-and-copyrights) · [ARD survey scope](https://www.ard-media.de/fileadmin/user_upload/1_-_Dateiuploads_2026/Media_Market_Insights/Studien/Downloads/ARD_MEDIA_TV-Trend_2025.pdf#page=8)
 
 Brazilian coverage of Ibope's 2026 Sponsorlink surf survey identifies a possible historical research cohort. The public reporting describes a nationwide online adult sample and counts declared interest. Retrieve the primary questionnaire, earlier-wave scope and terms before adding estimates or comparing years. This survey is about surfing interest, with no WSL event-viewership estimate. [Trade reporting](https://maquinadoesporte.com.br/wsl/ibope-aponta-532-milhoes-de-fas-de-surfe-no-brasil-e-crescimento-de-113-desde-2019/) · [Method details](https://veja.abril.com.br/esporte/base-de-fas-de-surfe-no-brasil-mais-que-dobra-segundo-pesquisa-do-ibope/)
+
+## U.S. named-category fandom and the YouGov market sample
+
+Ipsos’s December 4–6 probability sample gives NFL fandom at 47%, college football at 33%, baseball at 32% and men’s basketball at 29% among 1,012 U.S. adults. The 681-person sports-fan subset uses its own proportions. Pickleball’s 5% is the lowest published value among the 15 named adult options. Respondents could name several categories. The October baseball and women’s basketball labels use a different scope. [Ipsos topline](https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/Ipsos%20MLB%20Lockout%20Poll%20Topline%2012.11.2026_1.pdf#page=1)
+
+YouGov’s February 2025–January 2026 wave gives association football followership in 36 separate markets. Examples include Indonesia 41%, Great Britain 35%, Mexico 27%, Japan 16%, Canada 14% and the U.S. 12%. The survey excerpt provides one sport per market and omits market sample sizes. Each point remains a market observation. [YouGov chart](https://d3nkl3psvxxpe9.cloudfront.net/documents/WP-2026-04-US-World-Cup-Report-FINAL.pdf#page=6)
+
+Six Ostrava 2026 ball hockey medal games now have official spectator counts. The men’s A final drew 5,689 and the women’s final drew 3,012. Both were at Ostravar Aréna. The men’s B bronze game drew 87 in the smaller Multifunctional Arena. These values belong to the six-game venue attendance cohort. [Official scorecard receipts](atlas-isbhf-ostrava-2026-bundle.json)

@@ -1,0 +1,248 @@
+{
+  "schema": "atlas-research-receipt-v1",
+  "batch": "atlas-dec30-watch-newlands-test-2027",
+  "checkedAt": "2026-12-30T22:51:40Z",
+  "benchmark": {
+    "approximateWallMinutes": 4,
+    "approximateSearchPhrases": 55,
+    "method": "Check existing Atlas aliases. Match governing-body and board fixtures, daily official ticket records, venue operator and public coordinates. Verify dated watch routes and territory separately from coverage leads and media licence."
+  },
+  "event": {
+    "name": "South Africa Men v England Men, 3rd Test",
+    "sport": "Cricket",
+    "discipline": "Men's Test cricket",
+    "series": "England tour of South Africa 2026–27, Dafabet Test Series",
+    "championship": "ICC Men's World Test Championship",
+    "home": "South Africa Men",
+    "away": "England Men",
+    "startDate": "2027-01-03",
+    "endDate": "2027-01-07",
+    "timezone": "Africa/Johannesburg",
+    "startLocal": "2027-01-03T10:30:00+02:00",
+    "startUtc": "2027-01-03T08:30:00Z",
+    "city": "Cape Town",
+    "country": "ZA",
+    "venue": "YesPlay Newlands Cricket Ground",
+    "venueAliases": [
+      "Newlands Cricket Ground",
+      "World Sports Betting Newlands Cricket Ground"
+    ],
+    "address": "146 Campground Road, Newlands, Cape Town, 7700, South Africa",
+    "venueAddressNote": "The venue operator gives an exact street number and postal code 7700. CSA ticket pages use 7800 with the same road and venue. Use the venue operator address for the venue record.",
+    "coordinates": {
+      "latitude": -33.973644,
+      "longitude": 18.468839,
+      "precision": "Venue point from the venue operator's embedded map. Wikimedia Commons independently places the ground close to this point. Gate and pitch centres have separate identities."
+    },
+    "sourceUrl": "https://www.ecb.co.uk/matches/113402/overview",
+    "eventIds": {
+      "ecbMatchId": "113402",
+      "csaMatchId": null,
+      "iccMatchId": null,
+      "superSportMatchId": "e76f3377-3f50-4946-8b61-76735ec4b361",
+      "willowMatchId": "148050",
+      "fanCodeMatchId": "4251130",
+      "fanCodeTourId": "20046938"
+    },
+    "matchIdNote": "CSA's ticketing provider publishes daily event IDs below. The CSA and ICC fixture listings substantiate the match and dates. A native match-level identifier was not verified for either authority. Keep each provider's identifier under its own namespace.",
+    "officialMatchUrl": "https://www.ecb.co.uk/matches/113402/overview"
+  },
+  "sources": {
+    "csaTourAnnouncement": "https://www.cricket.co.za/csa-announces-unmissable-2026-27-home-season-for-the-proteas-men/",
+    "csaCalendar": "https://www.cricket.co.za/up-next/?fixture_type=111",
+    "ecbTourGuide": "https://www.ecb.co.uk/news/4618999/all-you-need-to-know-about-england-mens-test-tour-of-south-africa",
+    "iccTourSchedule": "https://www.icc-cricket.com/news/south-africa-unveil-schedule-for-key-wtc-series",
+    "iccWtcFixtures": "https://www.icc-cricket.com/tournaments/world-test-championship/matches",
+    "iccAppointments": "https://www.icc-cricket.com/about/cricket/match-officials/match-official-appointments?appview=true",
+    "venueOperator": "https://newlandscricket.com/contact-us/",
+    "venueCoordinatesCrossCheck": "https://commons.wikimedia.org/wiki/Category:Newlands_Cricket_Ground"
+  },
+  "competitionSchedule": {
+    "note": "One Test with up to five days of scheduled play. Daily first ball is 10:30 SAST / 08:30 UTC. Later days are conditional on the match continuing. CSA's agenda mislabels January 4 as Australia on one row while showing South Africa and England. The organizer's dated ticket page and Willow schedule confirm day 2 belongs to this Test.",
+    "columns": [
+      "match day",
+      "local scheduled start",
+      "UTC scheduled start",
+      "CSA Ticketpro ID or public event slug",
+      "official ticket listing"
+    ],
+    "rows": [
+      [
+        1,
+        "2027-01-03T10:30:00+02:00",
+        "2027-01-03T08:30:00Z",
+        "69f9e68db5177366af66e55f",
+        "https://tickets.cricket.co.za/events/69f9e68db5177366af66e55f?lang=en-GB"
+      ],
+      [
+        2,
+        "2027-01-04T10:30:00+02:00",
+        "2027-01-04T08:30:00Z",
+        "69f9e6df107f83b5c2cb99d9",
+        "https://tickets.cricket.co.za/events/69f9e6df107f83b5c2cb99d9"
+      ],
+      [
+        3,
+        "2027-01-05T10:30:00+02:00",
+        "2027-01-05T08:30:00Z",
+        "69f9e73f011a6a94c5a67382",
+        "https://tickets.cricket.co.za/events/69f9e73f011a6a94c5a67382?lang=en"
+      ],
+      [
+        4,
+        "2027-01-06T10:30:00+02:00",
+        "2027-01-06T08:30:00Z",
+        "south-africa-vs-england-day-4-ll59w9",
+        "https://tickets.cricket.co.za/event/south-africa-vs-england-day-4-ll59w9"
+      ],
+      [
+        5,
+        "2027-01-07T10:30:00+02:00",
+        "2027-01-07T08:30:00Z",
+        "69f9e7a491b2b434292da97c",
+        "https://tickets.cricket.co.za/events/69f9e7a491b2b434292da97c?lang=en"
+      ]
+    ],
+    "scheduledOfficials": {
+      "referee": "Jeff Crowe",
+      "onFieldUmpires": [
+        "Kumar Dharmasena",
+        "Paul Reiffel"
+      ],
+      "tvUmpire": "Nitin Menon",
+      "fourthUmpire": "Bongani Jele"
+    }
+  },
+  "viewing": {
+    "broadcasterSlots": [
+      {
+        "markets": [
+          "ZA"
+        ],
+        "provider": "SuperSport via DStv",
+        "type": "host-board rights and exact broadcaster match page",
+        "url": "https://supersport.com/cricket/match/e76f3377-3f50-4946-8b61-76735ec4b361",
+        "rightsUrl": "https://supersport.com/cricket/news/5b684b6e-b376-41d5-b65d-98442bf907d3/supersport-and-csa-announce-new-broadcast-deal",
+        "accessUrl": "https://www.dstv.com/en-za/news/149042/complete-guide-to-new-dstv-packages/",
+        "access": "Eligible paid DStv package. South African DStv's September 2026 guide includes SuperSport Cricket in Sports. Exact daily programme and live asset still need confirmation."
+      },
+      {
+        "markets": [
+          "GB"
+        ],
+        "provider": "Sky Sports Cricket and NOW",
+        "type": "official all-days assignment and season rights announcement",
+        "url": "https://www.skysports.com/cricket/news/13619744/england-cricket-tour-of-south-africa-venues-dates-and-squads-with-three-test-matches-and-three-one-day-internationals-live-on-sky-sports",
+        "rightsUrl": "https://www.skygroup.sky/en-gb/article/sky-sports-to-show-england-men-s-tour-of-south-africa-as-part-of-cricket-south-africa-rights-deal",
+        "accessUrl": "https://www.nowtv.com/gb/help/article/watching-cricket-with-now",
+        "access": "Applicable Sky Sports subscription or NOW membership carrying Sky Sports Cricket. ECB identifies first ball at 08:30 GMT and Sky notes some sessions also air on Main Event. Day-by-day Main Event and replay details remain unverified."
+      },
+      {
+        "markets": [
+          "GB"
+        ],
+        "provider": "talkSPORT",
+        "type": "radio commentary assignment",
+        "url": "https://www.ecb.co.uk/news/4618999/all-you-need-to-know-about-england-mens-test-tour-of-south-africa",
+        "access": "ECB names talkSPORT audio for the entire tour. Exact station feed and scheduled programme URL remain unverified."
+      },
+      {
+        "markets": [
+          "CA",
+          "US"
+        ],
+        "provider": "Willow by Cricbuzz via TrillerTV",
+        "type": "exact publisher live assets and country entitlement",
+        "url": "https://www.trillertv.com/watch/south-africa-vs-england-t3-d1/2plfy/",
+        "day2Url": "https://www.trillertv.com/watch/south-africa-vs-england-t3-d2/2plfz/",
+        "seriesScheduleUrl": "https://www.willow.tv/cricket-schedule/upcoming-series/international",
+        "scorecardUrl": "https://www.willow.tv/live-cricket-scorecard/148050/rsa-vs-eng-3rd-test-england-tour-of-south-africa-2026-27",
+        "accessUrl": "https://support.trillertv.com/hc/en-us/articles/43148738758939-What-is-included-in-my-Willow-subscription",
+        "access": "Separate Willow paid subscription on TrillerTV in the USA and Canada. Day 1 at 03:30 EST / 08:30 UTC. Willow lists all five days. Verify the later days' actual play and specific asset URLs when posted."
+      },
+      {
+        "markets": [
+          "US"
+        ],
+        "provider": "DIRECTV, Willow HD",
+        "type": "exact day 3 carrier card",
+        "url": "https://www.directv.com/guide/SPORT/Test-Cricket-South-Africa-vs-England-53d33763-e2a7-79b2-1418-ee998de2412b",
+        "access": "DIRECTV sign-in and eligible package, with MySportsExtra listed. The 2h 40m programme runtime on this card does not establish complete coverage or the complete day schedule."
+      },
+      {
+        "markets": [
+          "IN"
+        ],
+        "provider": "FanCode",
+        "type": "exact publisher live asset",
+        "url": "https://www.fancode.com/cricket/tour/england-tour-of-south-africa-2026-27-20046938/matches/south-africa-vs-england-4251130/live-match-info",
+        "marketEvidenceUrl": "https://www.wisden.com/series/south-africa-vs-england-m-2026/cricket-news/sa-vs-eng-tests-live-streaming-and-tv-channels",
+        "accessUrl": "https://www.fancode.com/about/tnc",
+        "access": "FanCode lists exact live event at 14:00 IST / 08:30 UTC. India series coverage is independently corroborated. Check exact checkout entitlement and available pass at the publisher."
+      },
+      {
+        "markets": [
+          "AU"
+        ],
+        "provider": "Foxtel, Fox Sports",
+        "type": "exact linear broadcast EPG evidence",
+        "url": "https://www.foxtel.com.au/tv-guide/Live-Test-South-Africa-v-England/185063579",
+        "scheduleUrl": "https://www.foxtel.com.au/tv-guide/grid/2027/01/03/1823",
+        "accessUrl": "https://www.foxtel.com.au/watch/cricket.html/",
+        "access": "Eligible Foxtel sports service. The grid lists the channel 505 programme from 19:00 AEDT / 08:00 UTC on day 1. Independently listed 506 begins at 19:30 AEDT / 08:30 UTC, matching play. This can be a separate feed or guide discrepancy. Confirm the current Foxtel guide before using a single channel as exclusive. An exact Kayo asset remains unverified."
+      }
+    ],
+    "heldMarketEvidence": [
+      {
+        "market": "ZA",
+        "lead": "SABC 2 / SABC+ free-to-air candidate",
+        "sourceUrl": "https://www.sabcsport.com/cricket/news/england-call-up-james-rew-as-batting-cover-ahead-deciding-test-at-newlands",
+        "status": "SABC covers the fixture editorially. Reports for the earlier Tests do not establish the station, stream or schedule for this Test."
+      },
+      {
+        "market": "NZ",
+        "lead": "Disney+ candidate",
+        "sourceUrl": "https://www.techradar.com/entertainment/cricket/watch-south-africa-vs-england-2026-2nd-test-free",
+        "status": "Secondary reporting names Disney+ for the prior Test. Exact third-Test listing and rights remain unverified."
+      },
+      {
+        "market": "NG",
+        "lead": "DStv Nigeria, SuperSport Cricket Africa",
+        "sourceUrl": "https://www.dstv.com/en-ng/new-dstv-packages/",
+        "status": "Official local channel carriage and paid package evidence. Exact event telecast or live platform entitlement needs a local programme listing."
+      },
+      {
+        "market": "GH",
+        "lead": "DStv Ghana, SuperSport Cricket Africa",
+        "sourceUrl": "https://www.dstv.com/en-gh/new-dstv-packages/",
+        "status": "Official local channel carriage and paid package evidence. Exact event telecast or live platform entitlement needs a local programme listing."
+      },
+      {
+        "market": "KE",
+        "lead": "DStv Kenya, SuperSport Cricket Africa 232",
+        "sourceUrl": "https://www.dstv.com/media/r4jnd1ue/dstv_for_business_channel_list_kenya_feb2026.pdf#page=1",
+        "currentPackageUrl": "https://www.dstv.com/en-ke/news/151704/the-new-dstv-era-more-sport-more-entertainment-more-value-across-africa/",
+        "status": "Kenya business lineup lists 232 and the newer local package article mentions cricket. Exact telecast, residential channel number and live entitlement remain unverified."
+      }
+    ],
+    "scope": "No paid playback tested. A provider's rights for ICC World Cups or the World Test Championship Final do not establish rights to this bilateral Test. Recheck near the daily starts for local broadcaster feeds and on official publication for replay, remote markets or channel revisions."
+  },
+  "photoCandidate": {
+    "caption": "Newlands Cricket Ground during day 3 of South Africa v Australia, 29 October 2026.",
+    "scope": "Dated venue and earlier Test photo for editorial illustration of Newlands.",
+    "author": "EGilham / Gilham Visuals",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:RSA_vs_AUS_Day_3-Newlands_Cricket_Ground_01.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/RSA_vs_AUS_Day_3-Newlands_Cricket_Ground_01.jpg",
+    "credit": "EGilham, Wikimedia Commons, CC BY-SA 4.0. Link the source and licence, identify changes, and use the same or a compatible licence for a distributed adaptation.",
+    "decision": "Keep metadata only. The file page flags personality rights. Retain the pictured opponent and October date in the caption."
+  },
+  "researchOnly": true,
+  "canonicalImportEligible": false,
+  "productPublishEligible": false,
+  "edition": {
+    "key": "cricket:south-africa-england-mens-tests:2026-27:test-3",
+    "sportCandidateId": "WIKI-19cf6ecd6aedee8a"
+  }
+}

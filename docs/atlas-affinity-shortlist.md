@@ -1,7 +1,7 @@
 # Sports to explore from a fan's favourites
 
 The [editorial comparison set](data/atlas-editorial-affinity.json) records
-53 sport pairs. Each pair has a shared trait, a meaningful difference and
+70 sport pairs. Each pair has a shared trait, a meaningful difference and
 references to the existing sport research. The three owner examples are
 covered. The polo comparison uses the Argentine outdoor rules and standard
 water polo. The American football comparison uses the NFL rules and rugby union.
