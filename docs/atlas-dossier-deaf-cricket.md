@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Keep one NCIC edition identifier and distinct draw and fixture keys for the Deaf and Hard of Hearing final and other finals. Add exact start, full chase, confirmed ground and current replay only from match-scoped sources. Reopen the federation’s next championship once it is scheduled.
+
+## Ballarat 2027
+
+The provisional draw has 13 men's and seven women's Deaf and Hard of Hearing slots. Store their draws separately from the other classifications and the showcase. Cricket Victoria announces tournament streams on Cricket Australia's YouTube channel. Each match player and overseas availability remain open. [2027 fixture and rights receipt](atlas-ncic-ballarat-2027-bundle.json)

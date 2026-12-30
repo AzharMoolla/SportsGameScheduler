@@ -44,3 +44,7 @@ Ski mountaineering vertical and vertical mountain running give viewers a concret
   Expire any confirmed live claim at session end and review replay separately.
 - Recheck rules at the next federation release. Preserve the dated results,
   audience observation and license evidence with their original scope.
+
+## Historical programme comparisons
+
+Eurovision Sport lists exact Boí Taüll 2026 replays for the men's and women's sprints (1:12) and mixed relay (1:52:40). ISMF also lists its 2026 sprint stream. The local 8 Mont-Blanc published separate 2026 Courchevel vertical and sprint videos. Store these as historical assets with current country playback open. The January 2027 Courchevel and Andorra rights remain separate. [Boí Taüll sprint](https://eurovisionsport.com/en/mediacard/skiing/EVS_260131_20260131ISMFBoiTaull_1) · [Boí Taüll mixed relay](https://eurovisionsport.com/en/mediacard/skiing/EVS_260201_20260131ISMFBoiTaull_2A) · [ISMF sprint](https://www.youtube.com/watch?v=o4oByY92Urc) · [Courchevel vertical](https://www.youtube.com/watch?v=yfnqrz9rz2Q) · [Courchevel sprint](https://www.youtube.com/watch?v=NkyTL9nizA4)
