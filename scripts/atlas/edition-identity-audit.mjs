@@ -41,6 +41,12 @@ function fixtureKeys(row, ibsfRace) {
       row.nativeMatchSource === `https://datalab.wkbl.or.kr/gameinfo?id=${row.nativeMatchId}`) {
     keys.push(`wkbl-datalab-match:${row.nativeMatchId}`)
   }
+  const rfedhSchedule = /^https:\/\/www\.hockey\.fedhielo\.com\/league\/(\d+)\?liga=(\d+)$/
+  const rfedhLeague = rfedhSchedule.exec(row.scheduleSource)
+  if (rfedhLeague && Number.isSafeInteger(row.matchNumber) && row.matchNumber > 0 &&
+      row.fixtureKey === `rfedh:lnhh:2026-27:${rfedhLeague[2]}:${row.matchNumber}`) {
+    keys.push(`rfedh-league-match:${rfedhLeague[1]}:${rfedhLeague[2]}:${row.matchNumber}`)
+  }
   if (row.gameCentre && URL.canParse(row.gameCentre)) {
     const url = new URL(row.gameCentre)
     const match = url.searchParams.get('match')

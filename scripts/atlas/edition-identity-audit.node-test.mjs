@@ -322,3 +322,19 @@ test('Lund fixture IDs join a match-page URL and ignore an unscoped manifest', (
   assert.equal(report.distinctFixtureKeys, 2)
   assert.deepEqual(report.repeatedKeys.map(row => row.key), ['fixture-url:' + prefix + '90700030'])
 })
+
+test('RFEDH match numbers stay scoped to the federation competition', () => {
+  const fixture = (competition, matchNumber) => ({
+    matchNumber,
+    scheduleSource: `https://www.hockey.fedhielo.com/league/741?liga=${competition}`,
+    fixtureKey: `rfedh:lnhh:2026-27:${competition}:${matchNumber}`,
+  })
+  const original = fixture(3628, 33)
+  const report = auditEditionIdentities([
+    { file: 'schedule.json', receipt: { fixtures: [original, fixture(3628, 36), fixture(3629, 33)] } },
+    { file: 'recheck.json', receipt: { fixtures: [original, { ...original, fixtureKey: 'unscoped' }] } },
+  ])
+  assert.equal(report.fixtureObservations, 4)
+  assert.equal(report.distinctFixtureKeys, 3)
+  assert.deepEqual(report.repeatedKeys.map(row => row.key), ['rfedh-league-match:741:3628:33'])
+})
