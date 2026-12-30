@@ -292,6 +292,30 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
     if (error) throw error
     for (const row of data ?? []) linkedIds.set(row.external_id, row.event_id)
   }
+  const officialPdcIds = new Set<string>()
+  const ambiguousPdcIds = new Set<string>()
+  const pdcDays = ctx.sportKey === 'darts' ? raw.filter(ev =>
+    ev.idEvent && /^paddy power world darts championship day\s+(18|19|20)$/i.test(ev.strEvent ?? '')
+  ) : []
+  if (pdcDays.length) {
+    const { data, error } = await supabase.rpc('link_pdc_competition_days', {
+      p_observations: pdcDays.map(ev => {
+        const clock = startsAtFor(ev, ctx.sportKey)
+        return {
+          provider_event_id: ev.idEvent, league_id: ctx.leagueId, title: ev.strEvent,
+          starts_at: clock.iso, starts_at_tbd: clock.tbd,
+          status: normalizeTheSportsDbStatus(ev.strStatus, ev.strPostponed),
+          checked_at: new Date().toISOString(),
+        }
+      }),
+    })
+    if (error) throw error
+    for (const link of data ?? []) {
+      if (!link.event_id) { ambiguousPdcIds.add(link.provider_event_id); continue }
+      linkedIds.set(link.provider_event_id, link.event_id)
+      officialPdcIds.add(link.provider_event_id)
+    }
+  }
   const starts = teamSport ? [...new Set(raw.filter(ev => ev.idEvent && !existing.has(ev.idEvent) && !linkedIds.has(ev.idEvent))
     .map(ev => startsAtFor(ev, ctx.sportKey)).filter(time => time.iso && !time.tbd).map(time => time.iso!))] : []
   const candidates: TeamFixtureIdentity[] = []
@@ -313,11 +337,13 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
   const sourceRows: Array<Record<string, unknown>> = []
   function recordLink(ev: RawEvent, eventId: string, title: string, startsAt: string | null) {
     const observedAt = new Date().toISOString()
+    const identity = ev.idEvent && officialPdcIds.has(ev.idEvent)
+      ? 'verified-pdc-competition-day' : 'exact-known-team-fixture'
     sourceLinks.push({ provider_key: 'thesportsdb', external_id: ev.idEvent, event_id: eventId,
-      source_confidence: 'provider', match_confidence: 100, last_seen_at: observedAt, metadata: { identity: 'exact-known-team-fixture' } })
+      source_confidence: 'provider', match_confidence: 100, last_seen_at: observedAt, metadata: { identity } })
     sourceRows.push({ provider_key: 'thesportsdb', external_id: ev.idEvent, event_id: eventId, sport_key: ctx.sportKey,
       provider_league_id: ev.idLeague ?? null, normalized_title: title, starts_at: startsAt,
-      raw_payload: ev, last_seen_at: observedAt, metadata: { identity: 'exact-known-team-fixture' } })
+      raw_payload: ev, last_seen_at: observedAt, metadata: { identity } })
     counters.linked++
   }
 
@@ -331,6 +357,7 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
     // A partial target keeps its cursor so the next run replays it idempotently.
     if (Date.now() > deadline - 20_000 || counters.changed >= 80) { incomplete = true; break }
     if (!ev.idEvent) continue
+    if (ambiguousPdcIds.has(ev.idEvent)) { counters.ambiguous++; continue }
     const prior = existing.get(ev.idEvent)
     const { iso, tbd, verifiedClock } = retainVerifiedDayClock(startsAtFor(ev, ctx.sportKey), prior)
     const sourceStatus = normalizeTheSportsDbStatus(ev.strStatus, ev.strPostponed)
