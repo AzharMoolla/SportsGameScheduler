@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict'
+import { test } from 'vitest'
 import { parseWorldAthleticsCalendar } from './calendar.ts'
 
 const meet = {
@@ -23,7 +24,7 @@ function page(documents: unknown[] | null, count = 3000, initialError = false) {
     .map(chunk => `<script>self.__next_f.push(${JSON.stringify([1, chunk])})</script>`).join('')
 }
 
-Deno.test('reads streamed calendar rows and retains only competition data', () => {
+test('reads streamed calendar rows and retains only competition data', () => {
   const result = parseWorldAthleticsCalendar(page([meet]))
   assert.equal(result.totalAdvertised, 3000)
   assert.deepEqual(result.competitions.map(row => [row.externalId, row.startDate, row.countryCode, row.disciplines]),
@@ -32,7 +33,7 @@ Deno.test('reads streamed calendar rows and retains only competition data', () =
   assert.ok(!JSON.stringify(result).includes('omit@example.com'))
 })
 
-Deno.test('distinguishes an empty filter result from source failures', () => {
+test('distinguishes an empty filter result from source failures', () => {
   assert.deepEqual(parseWorldAthleticsCalendar(page([], 0)), { totalAdvertised: 0, competitions: [] })
   assert.throws(() => parseWorldAthleticsCalendar('<html></html>'), /data is missing/)
   assert.throws(() => parseWorldAthleticsCalendar(page([], 4)), /incomplete catalogue/)
@@ -40,7 +41,7 @@ Deno.test('distinguishes an empty filter result from source failures', () => {
   assert.throws(() => parseWorldAthleticsCalendar(page([meet], 1, true)), /incomplete catalogue/)
 })
 
-Deno.test('rejects duplicate identities and dates that would be rolled over', () => {
+test('rejects duplicate identities and dates that would be rolled over', () => {
   assert.throws(() => parseWorldAthleticsCalendar(page([meet, meet])), /duplicate competition IDs/)
   assert.throws(() => parseWorldAthleticsCalendar(page([{ ...meet, ISOEndDate: '2027-02-29' }])), /invalid date/)
   assert.throws(() => parseWorldAthleticsCalendar(page([{ ...meet, ISOEndDate: '2026-12-29' }])), /invalid competition/)
