@@ -1371,6 +1371,13 @@
       "requiredCredit": "FEDEBEIS 2026 youth championship venue attendance, February 4",
       "retrievedAt": "2026-12-30",
       "useReview": "Attributed historical counts at the published cutoff. Counts support comparisons among venues within this edition and period."
+    },
+    "badukTvWagcRound8Replay2026": {
+      "url": "https://www.youtube.com/watch?v=bK43nQq_PQw",
+      "quality": "public_platform_metadata",
+      "requiredCredit": "BadukTV YouTube round 8 archive",
+      "retrievedAt": "2026-12-30",
+      "useReview": "Cumulative public archive views observed December 30 using an index snapshot reportedly crawled three days earlier."
     }
   },
   "sportInterest": [
@@ -8800,7 +8807,7 @@
       "metric": "publisher_reported_social_video_views",
       "value": 474711,
       "unit": "reported Instagram views",
-      "market": "global",
+      "market": "GLOBAL",
       "period": "2026-11-01 to 2026-11-30",
       "platforms": [
         "Instagram"
@@ -8819,7 +8826,7 @@
       "metric": "publisher_reported_social_video_views_lower_bound",
       "value": 850000,
       "unit": "reported Facebook and Instagram views, lower bound",
-      "market": "global",
+      "market": "GLOBAL",
       "period": "2026-08",
       "platforms": [
         "Facebook",
@@ -9094,6 +9101,25 @@
       "comparableCohort": "pa-fedebeis-juvenil-2026-venue-attendance-cutoff",
       "use": "directional_research_only",
       "caveat": "Figures aggregate attendance by venue through the same reporting cutoff with different match counts. Measure admissions, with unique spectators and per-match attendance unknown."
+    },
+    {
+      "id": "go-wagc-mungyeong-2026-baduktv-round8-replay-views",
+      "source": "badukTvWagcRound8Replay2026",
+      "kind": "event",
+      "sport": "go",
+      "subject": "46th WAGC round 8, BadukTV replay",
+      "competition": "World Amateur Go Championship",
+      "metric": "video_views",
+      "value": 8955,
+      "unit": "YouTube video views",
+      "market": "GLOBAL",
+      "period": "2026-12-30 indexed observation",
+      "platforms": [
+        "YouTube"
+      ],
+      "comparableCohort": null,
+      "use": "directional_research_only",
+      "caveat": "Cumulative views of one broadcaster upload and its cached observation. Live audience, unique viewers and viewer countries remain open."
     }
   ],
   "surveyCohorts": [

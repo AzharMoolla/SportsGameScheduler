@@ -1,0 +1,482 @@
+{
+  "schema": "atlas-research-receipt-v1",
+  "asOf": "2026-12-30",
+  "atlasSubject": {
+    "name": "Go",
+    "aliases": [
+      "baduk",
+      "weiqi",
+      "igo"
+    ],
+    "candidateId": "WIKI-15bb2ceaae0c3d51",
+    "occurrenceIds": [
+      "WIKI-OCC-2152"
+    ]
+  },
+  "dedupe": "Use Grand Prix circuit year 2026, Vienna and the January 2027 edition date. The local calendar year differs from the circuit year in the official title. Keep the adjacent Lanke Cup Vienna Open in the Aula, the February EGF Pro Qualification, the 2025 Stockholm finale and the 2027 circuit's early-2028 finale as separate editions. Join organizer result rows to the field by edition-scoped participant identity and add native game IDs only when published.",
+  "edition": {
+    "key": "egf-grand-prix-finale-2026-vienna-2027-01-28",
+    "name": "European Grand Prix Finale 2026",
+    "organizerEventPathKey": "GPF2026",
+    "circuitYear": 2026,
+    "city": "Vienna",
+    "country": "AT",
+    "startDateLocal": "2027-01-28",
+    "endDateLocal": "2027-01-31",
+    "timeZone": "Europe/Vienna",
+    "utcOffsetAtEdition": "+01:00",
+    "datePrecision": "day",
+    "status": "scheduled",
+    "startSessionKey": "opening-ceremony",
+    "venue": "Alte Kapelle, University of Vienna Campus",
+    "organizers": [
+      "European Go Federation",
+      "Austrian Go Federation",
+      "Go7"
+    ],
+    "supporters": [
+      "Lanke Weiqi"
+    ],
+    "source": "https://www.eurogofed.org/grandprix/GPF2026/info.html",
+    "home": "https://www.eurogofed.org/grandprix/GPF2026/index.html",
+    "calendar": "https://www.eurogofed.org/calendar/",
+    "announcement": "https://www.eurogofed.org/grand-prix-finale-2026/"
+  },
+  "venueReference": {
+    "address": "Spitalgasse 2, courtyard 1, 1090 Vienna, Austria",
+    "floor": "first floor",
+    "latitude": 48.216823,
+    "longitude": 16.352783,
+    "precision": "organizer_room_building_pin",
+    "organizerMap": "https://www.google.com/maps?q=48.216823,16.352783",
+    "source": "https://event.univie.ac.at/en/campus/old-chapel",
+    "accessibility": "The university says the room is inaccessible for people with limited mobility.",
+    "publicSpectatorAdmission": null,
+    "scope": "The venue pin identifies the building. The organizer does not announce an on-site spectator offer."
+  },
+  "schedule": {
+    "source": "https://www.eurogofed.org/grandprix/GPF2026/info.html",
+    "precision": "scheduled_local_minute_or_daypart",
+    "sessionCount": 9,
+    "timedSessionCount": 8,
+    "timedCompetitiveSessionCount": 6,
+    "sessions": [
+      {
+        "key": "opening-ceremony",
+        "name": "Opening ceremony",
+        "dateLocal": "2027-01-28",
+        "timeLocal": "14:30",
+        "daypart": null,
+        "startsAt": "2027-01-28T13:30:00Z",
+        "kind": "ceremony",
+        "plannedGames": 0
+      },
+      {
+        "key": "pool-round-1",
+        "name": "Pool round 1",
+        "dateLocal": "2027-01-28",
+        "timeLocal": "15:00",
+        "daypart": null,
+        "startsAt": "2027-01-28T14:00:00Z",
+        "kind": "play",
+        "plannedGames": 8
+      },
+      {
+        "key": "pool-round-2",
+        "name": "Pool round 2",
+        "dateLocal": "2027-01-29",
+        "timeLocal": "09:30",
+        "daypart": null,
+        "startsAt": "2027-01-29T08:30:00Z",
+        "kind": "play",
+        "plannedGames": 8
+      },
+      {
+        "key": "pool-round-3",
+        "name": "Pool round 3",
+        "dateLocal": "2027-01-29",
+        "timeLocal": "13:30",
+        "daypart": null,
+        "startsAt": "2027-01-29T12:30:00Z",
+        "kind": "play",
+        "plannedGames": 8
+      },
+      {
+        "key": "pool-tiebreaks",
+        "name": "Pool tiebreaks if required",
+        "dateLocal": "2027-01-29",
+        "timeLocal": null,
+        "daypart": "afternoon",
+        "startsAt": null,
+        "kind": "conditional_play",
+        "plannedGames": null
+      },
+      {
+        "key": "quarterfinals",
+        "name": "Quarterfinals",
+        "dateLocal": "2027-01-30",
+        "timeLocal": "10:00",
+        "daypart": null,
+        "startsAt": "2027-01-30T09:00:00Z",
+        "kind": "play",
+        "plannedGames": 4
+      },
+      {
+        "key": "semifinals-and-placement",
+        "name": "Semifinals and 5th–8th place semifinals",
+        "dateLocal": "2027-01-30",
+        "timeLocal": "14:30",
+        "daypart": null,
+        "startsAt": "2027-01-30T13:30:00Z",
+        "kind": "play",
+        "plannedGames": 4
+      },
+      {
+        "key": "finals-and-placement",
+        "name": "Finals for 1st, 3rd, 5th and 7th",
+        "dateLocal": "2027-01-31",
+        "timeLocal": "10:00",
+        "daypart": null,
+        "startsAt": "2027-01-31T09:00:00Z",
+        "kind": "play",
+        "plannedGames": 4
+      },
+      {
+        "key": "prizegiving",
+        "name": "Prizegiving",
+        "dateLocal": "2027-01-31",
+        "timeLocal": "14:00",
+        "daypart": null,
+        "startsAt": "2027-01-31T13:00:00Z",
+        "kind": "ceremony",
+        "plannedGames": 0
+      }
+    ],
+    "note": "Tiebreaks are conditional. Four placement games are expected in the Sunday session; actual first moves and per-board times will require game records."
+  },
+  "fixtureRecheck": {
+    "checkedOn": "2026-12-30",
+    "status": "round_schedule_and_bracket_structure_before_draw",
+    "organizerResults": "https://www.eurogofed.org/grandprix/GPF2026/results.html",
+    "publicConfig": "https://www.eurogofed.org/grandprix/GPF2026/assets/js/config.js",
+    "nativeGamesCsv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQDBMH1g6fkdTILnrpOK4cNyUVT-0DboUyq9tGT9SLRJ7-7Bp4-tez4dfKwnp_vhHTNKTt6OQlxkrXV/pub?gid=1820268956&single=true&output=csv",
+    "nativeGameFeedResponseStatus": 200,
+    "exactFixtureCount": 0,
+    "fixtures": [],
+    "liveBoardLinkCount": 0,
+    "poolSlots": 24,
+    "tiebreakSlots": 8,
+    "placementBracketSlots": 12,
+    "quarterfinalPairingSlots": [
+      "A1–C2",
+      "B2–D1",
+      "A2–C1",
+      "B1–D2"
+    ],
+    "publishedFields": [
+      "pool",
+      "round",
+      "player1",
+      "color_p1",
+      "player2",
+      "color_p2",
+      "result",
+      "game_link"
+    ],
+    "placeholderScope": "The organiser sheet contains blank pool rows and unassigned bracket slots. Player names, table numbers, results and individual game links were absent. Source bracket formulas are structural placeholders only.",
+    "dateReconciliation": "The public page, announcement and calendar place the event in 2027, despite an outdated date string in the site's configuration JavaScript. Use the published schedule as the date authority."
+  },
+  "entries": {
+    "status": "published_results_roster_pending_draw",
+    "count": 16,
+    "source": "https://www.eurogofed.org/grandprix/GPF2026/players.html",
+    "nativeRosterCsv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQDBMH1g6fkdTILnrpOK4cNyUVT-0DboUyq9tGT9SLRJ7-7Bp4-tez4dfKwnp_vhHTNKTt6OQlxkrXV/pub?gid=0&single=true&output=csv",
+    "playerProfilesCsv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRKN8ecN4Hj9yKNV2WU4ghTiscgDAPRhqpGbcnPuYLRyd-caP6ZcDE-tOJnQgN0mynAfmVygsCTaBu6/pub?gid=0&single=true&output=csv",
+    "profileFeedMatchCount": 16,
+    "players": [
+      {
+        "name": "Andrii Kravets",
+        "rank": "4p",
+        "egfAffiliation": "UA",
+        "initials": "AK",
+        "bonusPoints": 30,
+        "egdPin": null,
+        "pool": null
+      },
+      {
+        "name": "Lukáš Podpěra",
+        "rank": "7d",
+        "egfAffiliation": "CZ",
+        "initials": "LP",
+        "bonusPoints": 21.3,
+        "egdPin": 13201914,
+        "pool": null
+      },
+      {
+        "name": "Ali Jabarin",
+        "rank": "3p",
+        "egfAffiliation": "EU",
+        "initials": "AJ",
+        "bonusPoints": 21.3,
+        "egdPin": 14637810,
+        "pool": null
+      },
+      {
+        "name": "Damen Woo",
+        "rank": "7d",
+        "egfAffiliation": "GB",
+        "initials": "DW",
+        "bonusPoints": 12,
+        "egdPin": 16598450,
+        "pool": null
+      },
+      {
+        "name": "Jui-Hsuan Wu",
+        "rank": "6d",
+        "egfAffiliation": "FR",
+        "initials": "JW",
+        "bonusPoints": 10,
+        "egdPin": 20949346,
+        "pool": null
+      },
+      {
+        "name": "Yuze Xing",
+        "rank": "6d",
+        "egfAffiliation": "DE",
+        "initials": "YX",
+        "bonusPoints": 9,
+        "egdPin": 18525012,
+        "pool": null
+      },
+      {
+        "name": "Michael Cheung",
+        "rank": "5d",
+        "egfAffiliation": "GB",
+        "initials": "MC",
+        "bonusPoints": 9,
+        "egdPin": 20374068,
+        "pool": null
+      },
+      {
+        "name": "Arved Pittner",
+        "rank": "6d",
+        "egfAffiliation": "DE",
+        "initials": "AP",
+        "bonusPoints": 8.3,
+        "egdPin": 16398371,
+        "pool": null
+      },
+      {
+        "name": "Stjepan Medak",
+        "rank": "6d",
+        "egfAffiliation": "HR",
+        "initials": "SM",
+        "bonusPoints": 8,
+        "egdPin": 17437574,
+        "pool": null
+      },
+      {
+        "name": "Davide Bernardis",
+        "rank": "6d",
+        "egfAffiliation": "IT",
+        "initials": "DB",
+        "bonusPoints": 8,
+        "egdPin": 17886946,
+        "pool": null
+      },
+      {
+        "name": "Pál Balogh",
+        "rank": "7d",
+        "egfAffiliation": "HU",
+        "initials": "PB",
+        "bonusPoints": 8,
+        "egdPin": 10498246,
+        "pool": null
+      },
+      {
+        "name": "Jan Sebela",
+        "rank": "4d",
+        "egfAffiliation": "CZ",
+        "initials": "JS",
+        "bonusPoints": 6,
+        "egdPin": 15462359,
+        "pool": null
+      },
+      {
+        "name": "Stanisław Frejlak",
+        "rank": "2p",
+        "egfAffiliation": "PL",
+        "initials": "SF",
+        "bonusPoints": 6,
+        "egdPin": null,
+        "pool": null
+      },
+      {
+        "name": "Ioan Elian Grigoriu",
+        "rank": "6d",
+        "egfAffiliation": "RO",
+        "initials": "IG",
+        "bonusPoints": 6,
+        "egdPin": 15974420,
+        "pool": null
+      },
+      {
+        "name": "František Čáha",
+        "rank": "3d",
+        "egfAffiliation": "CZ",
+        "initials": "FC",
+        "bonusPoints": 5,
+        "egdPin": 15686935,
+        "pool": null
+      },
+      {
+        "name": "Jan Komín",
+        "rank": "5d",
+        "egfAffiliation": "CZ",
+        "initials": "JK",
+        "bonusPoints": 4,
+        "egdPin": 19637596,
+        "pool": null
+      }
+    ],
+    "notes": "The results roster has 16 names. A 17th profile-sheet row has no matching results-roster row and is held outside the field. EGF affiliation codes are recorded as published, including EU as a regional code. Pool, playing color and final seed remain unassigned."
+  },
+  "rulesGuide": {
+    "source": "https://www.eurogofed.org/grandprix/GPF2026/info.html",
+    "generalRules": "https://www.eurogofed.org/egf/tourrules.htm",
+    "beginnerSource": "https://intergofed.org/about-go/",
+    "system": "Four pools of four play round robin. The top two in each pool advance to an eight-player placement bracket.",
+    "ruleset": "EGF Japanese rules with 6.5 komi, even games",
+    "mainClock": {
+      "baseMinutes": 45,
+      "incrementSeconds": 20
+    },
+    "tiebreakClock": {
+      "baseMinutes": 20,
+      "incrementSeconds": 10
+    },
+    "spectatorPrimer": [
+      {
+        "term": "Liberty",
+        "description": "An empty point touching a stone or connected group horizontally or vertically. A group is captured when it loses its last liberty."
+      },
+      {
+        "term": "Atari",
+        "description": "A group with one liberty left can be captured on the next move if it cannot escape."
+      },
+      {
+        "term": "Komi",
+        "description": "Points added to White's score to compensate for Black playing first."
+      },
+      {
+        "term": "Ko",
+        "description": "In a basic ko fight, the player whose stone was just captured must make a move elsewhere before recapturing."
+      },
+      {
+        "term": "Fischer clock",
+        "description": "The clock adds time for each move. The main games start with 45 minutes per player and add 20 seconds per move."
+      }
+    ],
+    "watchingTip": "Follow one group as it gains or loses liberties and switch to the commentary to see how a local fight changes the rest of the board."
+  },
+  "viewing": {
+    "checkedOn": "2026-12-30",
+    "confirmedCountryOffers": [],
+    "playbackVerified": false,
+    "territoryStatus": "unannounced",
+    "territoryScope": "EGF announces online distribution. No country entitlements, country exclusions or access terms were verified for the Vienna edition. A public channel page cannot establish live country availability.",
+    "offers": [
+      {
+        "type": "live_game_board",
+        "status": "organizer_announced",
+        "publisher": "European Go Federation / Online Go Server",
+        "landingUrl": "https://www.eurogofed.org/grandprix/GPF2026/results.html",
+        "providerUrl": "https://online-go.com/",
+        "source": "https://www.eurogofed.org/grandprix/GPF2026/info.html",
+        "scope": "The organiser says OGS will carry every round. The public announcement gives no board-by-board allocation or count. No exact game URL was live.",
+        "territories": null
+      },
+      {
+        "type": "live_game_board",
+        "status": "organizer_named_platform",
+        "publisher": "IZIS",
+        "landingUrl": "https://www.eurogofed.org/grandprix/GPF2026/index.html",
+        "source": "https://www.eurogofed.org/grandprix/GPF2026/index.html",
+        "scope": "The EGF home page names IZIS alongside OGS. A Vienna-specific IZIS event or board URL has not surfaced. The local host's committed three-board offer applies to the separate Lanke Cup side event.",
+        "territories": null
+      },
+      {
+        "type": "video_commentary",
+        "status": "organizer_announced_channel",
+        "publisher": "European Go Federation on Twitch",
+        "landingUrl": "https://www.twitch.tv/europeangofederation",
+        "providerSchedule": "https://www.twitch.tv/europeangofederation/schedule",
+        "source": "https://www.eurogofed.org/grandprix/GPF2026/info.html",
+        "firstBroadcastDateLocal": "2027-01-28",
+        "delayAfterActualStartMinutes": 40,
+        "exactProgrammeUrl": null,
+        "scope": "The EGF plans live commentary after play starts. There is no edition-specific scheduled video or country statement at the check. Treat the delay as relative to actual play, rather than a fixed start time.",
+        "territories": null
+      }
+    ],
+    "twitchCountryPolicy": "https://help.twitch.tv/s/article/geoblocking?language=en_US",
+    "boardArchiveLead": "https://gogameslive.eu/"
+  },
+  "previousEdition": {
+    "name": "European Grand Prix Finale 2025",
+    "city": "Stockholm",
+    "country": "SE",
+    "startDateLocal": "2026-01-08",
+    "endDateLocal": "2026-01-11",
+    "winner": "Damen Woo",
+    "runnerUp": "Lukáš Podpěra",
+    "source": "https://www.eurogofed.org/damen-woo-6d-wins-the-grand-prix-finale/",
+    "replayBoardArchive": "https://www.eurogofed.org/GP2025/gp_pairings.html",
+    "scope": "Stockholm's coverage used four board feeds and Twitch commentary. Its board count, accounts and retention window require new evidence for Vienna."
+  },
+  "relatedEdition": {
+    "name": "Lanke Cup Vienna Open 2027",
+    "source": "https://go7.at/lanke-cup-vienna-open-2027/",
+    "startDateLocal": "2027-01-30",
+    "endDateLocal": "2027-01-31",
+    "venue": "Aula, University of Vienna Campus",
+    "boardLead": "https://gogameslive.eu/",
+    "note": "The side event separately announces at least three IZIS boards. A shared campus and weekend do not establish common individual video or board offers."
+  },
+  "images": [
+    {
+      "role": "real_play_reference",
+      "source": "https://commons.wikimedia.org/wiki/File:Go_game_(1907214193).jpg",
+      "creator": "Germán Poo-Caamaño",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "scope": "Players at a Go club in Auckland in November 2007. Use as a sport illustration with attribution and change disclosure."
+    },
+    {
+      "role": "real_tournament_reference",
+      "source": "https://commons.wikimedia.org/wiki/File:GO_Tournament.jpg",
+      "creator": "AvantaR",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "scope": "An actual tournament in Łaziska Górne. Credit the creator, disclose changes and follow the share-alike terms for adaptations."
+    },
+    {
+      "role": "venue_context",
+      "source": "https://commons.wikimedia.org/wiki/File:UniCampus_Altes_AKH_Wien_2019_15_Spitalgasse_2.jpg",
+      "creator": "Manfred Werner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "scope": "Photograph of the Vienna campus. Credit, change disclosure and share-alike terms apply."
+    }
+  ],
+  "refresh": {
+    "firstRecheckLocal": "2027-01-25",
+    "drawAndBoardCheckLocal": "2027-01-28",
+    "resultsCheckLocal": "2027-02-01",
+    "scope": "Recheck the organizer results feed for named pool draw and board destinations. Check Twitch as the opening round approaches and record actual country evidence only when available. After the final, capture exact results and SGF links without treating a board record as video."
+  },
+  "researchOnly": true,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false
+}
