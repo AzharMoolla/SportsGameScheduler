@@ -1,4 +1,4 @@
--- Two corroborated finals and three dated league reschedules. Preserve the existing provider identities.
+-- Two corroborated finals and two dated league reschedules. Preserve the existing provider identities.
 with verified (provider_id, league, home_id, away_id, before_at, after_at, timezone, precision,
   source_key, source_id, source_league, confidence, source_url, companion_url, home_team, away_team,
   home_score, away_score, raw_status) as (
@@ -21,12 +21,6 @@ with verified (provider_id, league, home_id, away_id, before_at, after_at, timez
      'https://www.handball.cz/souteze/muzi/extraliga/detail/zapas/97798661-c166-4c80-acb6-856c0c9a17d9',
      'https://m.onlajny.com/match/index/date/2026-11-21/id/535018',
      'HCB Karviná', 'HC Dukla Praha', null, null, 'NS'),
-    ('hockey:443865', 'hockey:74', '1491', '1085', '2026-12-09 19:00Z',
-     '2027-01-25 19:00Z', 'Europe/Prague', 'exact',
-     'cz_university_hockey_official', '2461', 'ullh', 'official',
-     'https://www.univerzitnihokej.cz/zapas/2461-aka-rup',
-     'https://www.czehockey.cz/game/detail/234058',
-     'ZČU Akademici Plzeň', 'UPCE Riders Pardubice', null, null, 'NS'),
     ('basketball:523879', 'basketball:61', '6123', '6580', '2026-12-03 17:00Z',
      '2027-01-26 17:00Z', 'Europe/Vilnius', 'exact',
      'nkl_official', '125907', 'nkl', 'official',
