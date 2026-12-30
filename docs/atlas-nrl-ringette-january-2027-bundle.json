@@ -34,7 +34,7 @@
       "venue": "Centre Slush Puppie",
       "timeZone": "America/Toronto",
       "source": "https://mdra.msa4.rampinteractive.com/article/115385",
-      "note": "Metcalfe and District Ringette Association announces date, venue and planned play-by-play by an association member. Teams, exact games and clock not verified. October 2026 Gatineau televised edition is distinct."
+      "note": "Metcalfe and District Ringette Association announces date, venue and planned play-by-play. AWSN's January schedule supplies seven named live programme windows. Organizer match IDs and puck-drop clocks remain open. October 2026 Gatineau coverage belongs to an earlier hub."
     },
     {
       "id": "richmond-2027-01-30",
@@ -91,7 +91,7 @@
         "2027-01-31"
       ],
       "source": "https://www.awsn.tv/post/all-women-s-sports-network-and-national-ringette-league-announce-broadcast-partnership-renewal-for-2",
-      "scope": "Provider's 2026–27 announcement names Jan 30–31 live coverage with location and count then TBD. Club schedules establish the contemporaneous BC Thunder hub in Richmond; broadcaster-side location and individual matches still unverified. Keep dated national/international plan distinct from particular consumer EPGs."
+      "scope": "Provider's 2026–27 announcement names Jan 30–31 live coverage with location and count then TBD. Canadian Pluto release reporting names Waterloo. Club schedules place the West hub in Richmond on those dates. Event-level listings are required to attach a broadcast to Richmond."
     },
     {
       "tier": "current_season_ca_partner",
@@ -113,7 +113,7 @@
         "https://www.ringette.ca/news/national-ringette-league-expands-awsn-partnership-for-second-season/",
         "https://rockymountainrage.ca/"
       ],
-      "status": "Current Ringette Canada series rights and club programme route. January public screening verified. No exact household programme."
+      "status": "Canadian monthly Pluto reporting names the Gatineau hub on Jan 9–10, and AWSN's first-party guide gives seven exact network programmes for the hub. Consumer Pluto listings, playback and the separate Richmond watch-party feed remain unverified."
     },
     {
       "country": "GB",
@@ -154,7 +154,7 @@
     },
     {
       "key": "gatineau-game-detail",
-      "reason": "Date and venue evidenced by related regional association; no exact games, start times, dedicated asset, or placement in AWSN’s published January coverage."
+      "reason": "Regional association supplies the date and venue. AWSN supplies seven programme titles, broadcast starts and asset IDs. Native league match IDs and organizer puck-drop clocks are still open."
     },
     {
       "key": "calgary-rath-at-edmonton-wam",
@@ -163,7 +163,7 @@
     },
     {
       "key": "january-household-epg",
-      "reason": "Exact media clocks and authorized market access were not found. No January-specific date inheritance from earlier CBC/Sports, Pluto listings or Ringette Canada video."
+      "reason": "The Gatineau network guide has exact AWSN programme times and Canada has dated Pluto carriage reporting. Direct household Pluto entries, exact CBC or federation YouTube cards, and local January playback remain unverified."
     }
   ],
   "fixtures": [
@@ -333,8 +333,190 @@
       "note": null
     }
   ],
+  "januaryTelecastVerification": {
+    "checkedOn": "2026-12-30",
+    "network": "AWSN",
+    "networkSchedule": "https://www.awsn.tv/schedule",
+    "state": "dated_first_party_live_programmes",
+    "hubId": "gatineau-2027-01-09",
+    "programmeIdNamespace": "AWSN XMLTV assetID",
+    "dateBasis": "The feed uses UTC−05:00. Listed on-air times stay separate from puck-drop times. EPG title order does not establish home and away.",
+    "feeds": {
+      "january9": "https://d3bd0tgyk368z1.cloudfront.net/feeds/epg/awsn/awsn2027-01-09.xml",
+      "january10": "https://d3bd0tgyk368z1.cloudfront.net/feeds/epg/awsn/awsn2027-01-10.xml"
+    },
+    "playbackVerified": false,
+    "programmes": [
+      {
+        "programmeId": "9fa6dc10-fd36-11f1-b0bc-9d19b9f3f8b6_2027-01-09_014e3aac10_amagi_live",
+        "listedTitle": "NRL '26/27 QC: EO vs. Waterloo",
+        "participants": [
+          "Eastern Ontario Capitals",
+          "Waterloo Wildfire"
+        ],
+        "networkChannelId": "5244",
+        "scheduledStartLocal": "2027-01-09T07:58:00-05:00",
+        "scheduledStartUtc": "2027-01-09T12:58:00Z",
+        "scheduledEndLocal": "2027-01-09T09:33:16-05:00",
+        "scheduledEndUtc": "2027-01-09T14:33:16Z",
+        "mode": "listed_live_premiere"
+      },
+      {
+        "programmeId": "023b10d0-fd37-11f1-b0bc-9d19b9f3f8b6_2027-01-09_7030f9ac94_amagi_live",
+        "listedTitle": "NRL '26/27 QC: Gatineau vs. Rive-Sud",
+        "participants": [
+          "Gatineau Fusion",
+          "Rive-Sud Revolution"
+        ],
+        "networkChannelId": "5244",
+        "scheduledStartLocal": "2027-01-09T09:58:00-05:00",
+        "scheduledStartUtc": "2027-01-09T14:58:00Z",
+        "scheduledEndLocal": "2027-01-09T11:33:54-05:00",
+        "scheduledEndUtc": "2027-01-09T16:33:54Z",
+        "mode": "listed_live_premiere"
+      },
+      {
+        "programmeId": "044b7a40-fd37-11f1-b0bc-9d19b9f3f8b6_2027-01-09_d363deece7_amagi_live",
+        "listedTitle": "NRL '26/27 QC: EO vs. Montreal",
+        "participants": [
+          "Eastern Ontario Capitals",
+          "Montreal Mission"
+        ],
+        "networkChannelId": "5244",
+        "scheduledStartLocal": "2027-01-09T13:58:00-05:00",
+        "scheduledStartUtc": "2027-01-09T18:58:00Z",
+        "scheduledEndLocal": "2027-01-09T15:33:35-05:00",
+        "scheduledEndUtc": "2027-01-09T20:33:35Z",
+        "mode": "listed_live_premiere"
+      },
+      {
+        "programmeId": "4df3d4d0-fd37-11f1-b0bc-9d19b9f3f8b6_2027-01-09_a63a3676ad_amagi_live",
+        "listedTitle": "NRL '26/27 QC: Waterloo vs. Rive-Sud",
+        "participants": [
+          "Waterloo Wildfire",
+          "Rive-Sud Revolution"
+        ],
+        "networkChannelId": "5244",
+        "scheduledStartLocal": "2027-01-09T15:58:00-05:00",
+        "scheduledStartUtc": "2027-01-09T20:58:00Z",
+        "scheduledEndLocal": "2027-01-09T17:30:00-05:00",
+        "scheduledEndUtc": "2027-01-09T22:30:00Z",
+        "mode": "listed_live_premiere"
+      },
+      {
+        "programmeId": "4ecc3370-fd37-11f1-b0bc-9d19b9f3f8b6_2027-01-09_3f9d51fb29_amagi_live",
+        "listedTitle": "NRL '26/27 QC: Gatineau vs. Montreal",
+        "participants": [
+          "Gatineau Fusion",
+          "Montreal Mission"
+        ],
+        "networkChannelId": "5244",
+        "scheduledStartLocal": "2027-01-09T19:58:00-05:00",
+        "scheduledStartUtc": "2027-01-10T00:58:00Z",
+        "scheduledEndLocal": "2027-01-09T21:30:00-05:00",
+        "scheduledEndUtc": "2027-01-10T02:30:00Z",
+        "mode": "listed_live_premiere"
+      },
+      {
+        "programmeId": "e860be50-fd3e-11f1-b0bc-9d19b9f3f8b6_2027-01-10_22f26769d2_amagi_live",
+        "listedTitle": "NRL '26/27 QC: Rive-Sud vs. EO",
+        "participants": [
+          "Rive-Sud Revolution",
+          "Eastern Ontario Capitals"
+        ],
+        "networkChannelId": "5244",
+        "scheduledStartLocal": "2027-01-10T07:58:00-05:00",
+        "scheduledStartUtc": "2027-01-10T12:58:00Z",
+        "scheduledEndLocal": "2027-01-10T09:33:35-05:00",
+        "scheduledEndUtc": "2027-01-10T14:33:35Z",
+        "mode": "listed_live_premiere"
+      },
+      {
+        "programmeId": "f6c8f200-fd3e-11f1-b0bc-9d19b9f3f8b6_2027-01-10_19b058120d_amagi_live",
+        "listedTitle": "NRL '26/27 QC: Gatineau vs. Waterloo",
+        "participants": [
+          "Gatineau Fusion",
+          "Waterloo Wildfire"
+        ],
+        "networkChannelId": "5244",
+        "scheduledStartLocal": "2027-01-10T09:58:00-05:00",
+        "scheduledStartUtc": "2027-01-10T14:58:00Z",
+        "scheduledEndLocal": "2027-01-10T11:30:00-05:00",
+        "scheduledEndUtc": "2027-01-10T16:30:00Z",
+        "mode": "listed_live_premiere"
+      }
+    ],
+    "canada": {
+      "route": "AWSN on Pluto TV Canada",
+      "evidenceType": "Canada platform release reporting plus exact AWSN linear schedule",
+      "sources": [
+        "https://mobilesyrup.com/2026/12/23/new-on-paramount-plus-pluto-tv-canada-january-2027",
+        "https://www.iphoneincanada.ca/2026/12/23/whats-new-on-paramount-canada-and-pluto-tv-january-2027/"
+      ],
+      "note": "Both Canadian monthly guides name live Gatineau on January 9–10. Specific household guide entries, playback and CBC or federation YouTube cards remain open."
+    },
+    "unresolved": [
+      {
+        "dates": [
+          "2027-01-09"
+        ],
+        "location": "Red Deer, AB",
+        "event": "Edmonton RUSH vs. Rocky Mountain Rage exhibition",
+        "source": "https://rockymountainrage.ca/schedule/",
+        "note": "The club publishes 16:15 Alberta time. The federation guest live-stream tab lists prior events without a named upcoming exhibition. The AWSN Quebec hub coverage is separate.",
+        "channelChecked": "https://www.youtube.com/channel/UC1xFJrOj5_ic3irMhxhtxMA/streams"
+      },
+      {
+        "dates": [
+          "2027-01-16",
+          "2027-01-17"
+        ],
+        "location": "Montréal, QC",
+        "event": "East Hub 6",
+        "source": "https://easternontarioaaringette.msa4.rampinteractive.com/content/national-ringette-league-nrl-team-info",
+        "note": "Eastern Ontario's association places the January 16–17 East hub in Montréal and the January 9–10 East hub in Gatineau. Named streams for Montréal and for the separate January 16 Calgary RATH fixture remain open."
+      },
+      {
+        "dates": [
+          "2027-01-30",
+          "2027-01-31"
+        ],
+        "location": "Richmond, BC",
+        "event": "BC Thunder West hub",
+        "source": "https://www.bcthundernrl.ca/schedule",
+        "note": "Club fixtures anchor Richmond. The AWSN announcement gives the dates with location undetermined. Canadian Pluto calendars name Waterloo. A named listing is needed before attaching Richmond fixtures to that network window."
+      }
+    ],
+    "futureFeedChecks": {
+      "dates": [
+        "2027-01-16",
+        "2027-01-17",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "httpStatus": 403,
+      "interpretation": "No readable programming in the future daily feeds. Retry when the provider extends its guide."
+    }
+  },
+  "relatedResearchLead": {
+    "country": "FI",
+    "competition": "Ringeten SM",
+    "identityScope": "Separate Finnish competition.",
+    "federationScoreboard": "https://tulospalvelu.ringette.fi/index.php?kieli=en",
+    "providerCatalogue": "https://www.ruutu.fi/ohjelmat/ringette",
+    "provider": "Ruutu+ Urheilu",
+    "sample": {
+      "match": "Jyske vs. Haukat",
+      "programmeId": "100473817",
+      "programmeUrl": "https://www.ruutu.fi/stream/100473817",
+      "programmeStartLocal": "2027-01-09T12:25:00+02:00",
+      "metadataAccessOpensLocal": "2027-01-09T12:11:00+02:00"
+    },
+    "scope": "Dated Finnish match programmes are visible. Join exact fixtures to the federation score service and verify territorial access in a separate pass."
+  },
   "measurement": {
     "elapsedWallSeconds": 180,
+    "followupElapsedWallSeconds": 277,
     "hostHubs": 2,
     "scheduledMatchClocks": 6,
     "provisionalAdditionalClocks": 2,
@@ -342,7 +524,7 @@
     "leagueMatchIds": 0,
     "datedPublicViewingOffers": 1,
     "datedHubBroadcastPlans": 1,
-    "homeProgrammeClocks": 0
+    "homeProgrammeClocks": 7
   },
   "researchOnly": true,
   "productionEligible": false,

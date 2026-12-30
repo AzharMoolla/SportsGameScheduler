@@ -69,3 +69,7 @@ The [organizer’s OnGlide tracking destination](https://wgc2026.onglide.com/pl)
 ## Refresh and reuse
 
 Use event edition, 18 Metre class and task number 10. Keep launch scheduling, selected pilot start and finish, task duration and cumulative class points as independent values. Preserve no-task days and archived tracker state separately.
+
+### Following the Chilean events
+
+The January 2027 Sailplane Grand Prix and Andes Open share the Vitacura airfield. The Grand Prix schedules three provisional video days and daily position tracking. To follow the scored race, wait for the organizer to publish the task, then compare the route, start and points across pilots. An aircraft ping may reflect practice, a launch or a race depending on the task state. [Two-edition schedule and viewing receipt](atlas-vitacura-gliding-january-2027-bundle.json)

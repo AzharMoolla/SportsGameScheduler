@@ -1,6 +1,6 @@
 {
   "schema": "atlas-research-receipt-v1",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "atlasSubject": {
     "name": "Snow baseball",
     "candidateId": "WIKI-f6baef30544e986a",
@@ -27,10 +27,49 @@
     "startsAt": null,
     "source": "https://yokote-taikyo.org/event/"
   },
+  "municipalSchedule": {
+    "publicationIndex": "https://www.city.yokote.lg.jp/kurashi/1001140/1010772/1010778/1012073.html",
+    "indexUpdatedOn": "2026-12-18",
+    "scheduleUrl": "https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/012/073/r9.1.pdf#page=1",
+    "dateLocal": "2027-01-31",
+    "participantRange": "Elementary school students through adults",
+    "organizer": "Yokote City Sports Association",
+    "detail": "The municipality confirms the 2027 third edition on the same temporary grounds named by the organizer. The participant-range column concerns who plays. It provides no start time, matchups, entry fee or spectator policy."
+  },
+  "venueReference": {
+    "landmark": "Yokote Gymnasium (横手体育館), Jōri",
+    "address": "2-2-40 Jōri, Yokote, Akita 013-0060, Japan",
+    "coordinates": {
+      "latitude": 39.31312556,
+      "longitude": 140.55250334,
+      "referenceType": "municipal_gym_map_anchor"
+    },
+    "municipalityFacilityPage": "https://www.city.yokote.lg.jp/shisetsu/1005542/1004542.html",
+    "mapLink": "https://maps.google.com/maps?q=39.31312556027939,140.55250333692905",
+    "locationCrossCheck": "https://mapcarta.com/ja/W1075323291",
+    "nearbyOutdoorUseNote": "https://www.city.yokote.lg.jp/kanko/1001533/1012813.html",
+    "scope": "The point is the municipal facility link for the old Jōri gym, used as a nearby reference. The 2027 event lists the adjoining outdoor grounds. The temporary diamond, parcel boundaries and entrances are unverified. IRISO Arena Yokote is the separately listed municipal arena."
+  },
+  "fixtureRecheck": {
+    "checkedOn": "2026-12-30",
+    "status": "edition_day_only",
+    "competitionPage": "https://yokote-taikyo.org/business/%E9%9B%AA%E4%B8%8A%E9%87%8E%E7%90%83w%E6%9D%AF-%E6%A8%AA%E6%89%8B%E5%A4%A7%E4%BC%9A/",
+    "organizerNewsArchive": "https://yokote-taikyo.org/2026/12/",
+    "exactFixtureCount": 0,
+    "fixtures": [],
+    "finding": "The event and municipal calendars confirm January 31. The public organizer item and searches naming the prior edition's finalists did not surface a 2027 draw, named entrant, kickoff time or bracket."
+  },
   "viewing": {
     "status": "unverified",
     "confirmedOffers": [],
-    "scope": "Public admission, live coverage, event playback and territory availability are unverified for the 2027 edition, including in Japan."
+    "scope": "Public admission, live coverage, event playback and territory availability are unverified for the 2027 edition, including in Japan.",
+    "japanRecheck": {
+      "checkedOn": "2026-12-30",
+      "publisher": "Tokusan TV on YouTube",
+      "channelLiveTab": "https://www.youtube.com/channel/UCfkM3u-0uSKADDitZLpXcfA/streams",
+      "channelSearch": "https://www.youtube.com/channel/UCfkM3u-0uSKADDitZLpXcfA/search?query=%E9%9B%AA%E4%B8%8A%E9%87%8E%E7%90%83",
+      "finding": "The channel search returned the prior edition's linked recording. The guest live tab and Japanese broadcaster searches yielded no edition-specific 2027 listing."
+    }
   },
   "previousEdition": {
     "key": "yokote-snow-baseball-w-cup-2026-02-01",
@@ -61,7 +100,7 @@
     {
       "key": "yokote-2027-draw-admission-and-coverage",
       "reason": "Start time, draw, spectator information, and event-specific viewing are pending.",
-      "recheck": "Check Yokote City Sports Association weekly and 48 hours before the edition, then check once within 72 hours after it for results."
+      "recheck": "Check for the organizer's draw and spectator or broadcast notice. Recheck the linked Tokusan TV channel after the event for an edition-specific recording."
     }
   ]
 }

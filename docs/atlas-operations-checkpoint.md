@@ -573,3 +573,5 @@ final, while a public event page lists the same teams on November 17 and the
 federation's weekly report has only another pairing at that slot. Evidence
 linking the November 17 record to the November 13 game is still missing.
 [Cuban round report](https://www.baseballdecuba.com/pinar-del-rio-asegura-su-boleto-a-la-postemporada-en-una-jornada-de-tres-nocauts/) · [Romanian federation results](https://frhg.ro/championships/championship-0) · [Federation weekly schedule](https://frhg.ro/news/one-news-262)
+
+The November head-to-head table records four completed Las Tunas–Holguín games, all won by Las Tunas. The November 22 rain suspension has no recorded final. Silbo holds the exact provider row pending a federation ruling or resumption record. [Head-to-head table](https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/clasificatoria/tabla-enfrentamientos) · [Regular stage close](https://www.jit.cu/huracanes-y-tigres-ultimos-clasificados-a-postemporada/)

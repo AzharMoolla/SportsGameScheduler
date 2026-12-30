@@ -1415,5 +1415,39 @@
       "scheduleUrl": "https://qazsporttv.kz/ru/program/2026-12-03",
       "assetUrl": null
     }
-  ]
+  ],
+  "providerCorrections": {
+    "changeNotice": "https://handball.or.jp/system/prog/content.php?article_idno=1821&c=1&sc=1&sd=g",
+    "finalResults": "https://asianhandball.org/21awhc/s/",
+    "scope": "Thailand moved from Group B to Group A in the revised schedule. The provider retained two scheduled slots from the earlier group draw.",
+    "migration": "20261230230633_reconcile_superseded_ahf_group_fixtures",
+    "verification": "Production readback confirmed cancelled and reconciliation resolved, with no final scores on the two old slots.",
+    "superseded": [
+      {
+        "providerIdentity": "handball:205414",
+        "originalLocalDate": "2026-11-23",
+        "teamCodes": [
+          "KOR",
+          "THA"
+        ]
+      },
+      {
+        "providerIdentity": "handball:205417",
+        "originalLocalDate": "2026-11-24",
+        "teamCodes": [
+          "AUS",
+          "THA"
+        ]
+      }
+    ],
+    "separatePlacement": {
+      "providerIdentity": "handball:205615",
+      "localDate": "2026-12-01",
+      "status": "finished",
+      "scores": {
+        "THA": 24,
+        "AUS": 20
+      }
+    }
+  }
 }

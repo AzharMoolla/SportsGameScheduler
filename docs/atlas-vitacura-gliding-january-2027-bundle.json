@@ -1,0 +1,145 @@
+{
+  "schema": "atlas-research-receipt-v1",
+  "checkedAt": "2026-12-30T23:12:00Z",
+  "researchOnly": true,
+  "importEligible": false,
+  "sportCandidateId": "WIKI-8febec0ac7eab7a8",
+  "venue": {
+    "name": "Vitacura Municipal Airfield",
+    "venueCode": "SCLC",
+    "organizerSite": "Club de Planeadores de Vitacura",
+    "address": "Avenida Santa María 6299, Vitacura, Santiago, Chile",
+    "timezone": "America/Santiago",
+    "coordinates": {
+      "latitude": -33.380833,
+      "longitude": -70.582222,
+      "scope": "Published airfield reference",
+      "source": "https://aipchile.dgac.gob.cl/designador/SCLC"
+    },
+    "addressSource": "https://www.dgac.gob.cl/transparencia/i4pdf/MunicipaldeVitacura.pdf#page=1",
+    "taskRoute": null
+  },
+  "editions": [
+    {
+      "key": "gliding:faigp-series-13:chile-2027",
+      "name": "FAI Sailplane Grand Prix of Chile",
+      "sequence": "Series 13 qualifier 7 of 11",
+      "class": "15 metre",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-09",
+      "country": "CL",
+      "editionSource": "https://sgp.aero/chile-2027",
+      "organizerPreview": "https://sgp.aero/news/high-altitude-high-stakes-series-13-touches-down-in-vitacura-for-the-fai-sailplane-grand-prix-of-chile",
+      "roster": {
+        "count": 13,
+        "status": "Provisional",
+        "countries": [
+          "CL",
+          "IT",
+          "PL"
+        ],
+        "examples": [
+          "Sebastian Kawa",
+          "Thomas Gostner",
+          "René Vidal",
+          "Carlos Rocca",
+          "Stanisław Biela"
+        ],
+        "source": "https://sgp.aero/news/high-altitude-high-stakes-series-13-touches-down-in-vitacura-for-the-fai-sailplane-grand-prix-of-chile"
+      },
+      "registration": {
+        "nativeEventRegistrationId": "97",
+        "source": "https://stadium.crosscountry.aero/eventRegistration/97",
+        "scope": "Registration identity only"
+      },
+      "resultsEditionHub": "https://sgp.aero/chile-2027",
+      "knownTaskCount": 0
+    },
+    {
+      "key": "gliding:andes-open-nacional:2027",
+      "name": "64º Campeonato Nacional de Vuelo a Vela / Andes Open 2027",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-09",
+      "country": "CL",
+      "editionSource": "https://www.soaringspot.com/en/andesopen2027/",
+      "results": "https://www.soaringspot.com/en/andesopen2027/results",
+      "knownTaskCount": 0,
+      "roster": {
+        "count": 7,
+        "status": "Provisional Open entries, one incomplete",
+        "source": "https://www.soaringspot.com/en/andesopen2027/pilots"
+      },
+      "downloads": {
+        "url": "https://www.soaringspot.com/en/andesopen2027/downloads",
+        "scope": "Generic waypoint pack, event course held"
+      }
+    }
+  ],
+  "coverage": {
+    "plannedVideo": {
+      "countryScope": "Organizer addresses worldwide fans through its public YouTube channel. No individual programme asset, booking clock, playback or country-specific entitlement has been checked.",
+      "publisher": "FAI Sailplane Grand Prix Media Group",
+      "editionKey": "gliding:faigp-series-13:chile-2027",
+      "announcement": "https://sgp.aero/news/high-altitude-high-stakes-series-13-touches-down-in-vitacura-for-the-fai-sailplane-grand-prix-of-chile",
+      "genericBroadcastHub": "https://sgp.aero/live",
+      "channel": "https://www.youtube.com/@faisailplanegp",
+      "localDates": [
+        "2027-01-03",
+        "2027-01-08",
+        "2027-01-09"
+      ],
+      "additionalDaysConditional": true
+    },
+    "officialLiveTracking": {
+      "url": "https://sgp.aero/livetracking",
+      "editionKey": "gliding:faigp-series-13:chile-2027",
+      "scope": "January 3–9 on competition days. Telemetry is listed separately from video. Individual task timing and loading conditions remain open.",
+      "announcement": "https://sgp.aero/news/high-altitude-high-stakes-series-13-touches-down-in-vitacura-for-the-fai-sailplane-grand-prix-of-chile"
+    },
+    "independentTelemetry": [
+      {
+        "editionKey": "gliding:faigp-series-13:chile-2027",
+        "url": "https://glidingatlas.com/championships/sgp-chile-2027/"
+      },
+      {
+        "editionKey": "gliding:andes-open-nacional:2027",
+        "url": "https://glidingatlas.com/championships/nacional-chile-2027/"
+      }
+    ],
+    "andesOpenVideo": "No exact full-motion programme or territorial carriage established."
+  },
+  "timePolicy": {
+    "operatingWindow": {
+      "notice": "C6009/26",
+      "source": "https://aipchile.dgac.gob.cl/notam?designador=SCLC",
+      "localDateRange": [
+        "2027-01-02",
+        "2027-01-09"
+      ],
+      "utcDaily": [
+        "16:00",
+        "22:00"
+      ],
+      "localDaily": [
+        "13:00",
+        "19:00"
+      ],
+      "scope": "Airfield administrative window only"
+    },
+    "briefingTime": null,
+    "launchTime": null,
+    "gateOpenTime": null,
+    "taskIdentity": null,
+    "refresh": "Check official hub and Soaring Spot once daily from January 2 until the first task. Update race timing on a published competition task. Update video upon publication of a dated programme asset or after results."
+  },
+  "duplicates": {
+    "sharedVenue": "Keep separate edition keys when dates overlap at the same airfield.",
+    "separateWorldFinal": "https://glidingatlas.com/blog/sailplane-grand-prix-world-final-vitacura-2028/"
+  },
+  "imageReference": {
+    "url": "https://commons.wikimedia.org/wiki/File:Szybowiec_SZD-56_Diana_2_nad_Andami_w_Chile.jpg",
+    "creator": "Kawior",
+    "license": "CC BY-SA 3.0",
+    "scope": "Diana 2 sailplane in flight above the Chilean Andes in 2009. Archive action photo available with attribution. This does not depict the 2027 racing."
+  }
+}
