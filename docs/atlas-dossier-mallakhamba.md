@@ -6,7 +6,7 @@ Reviewed December 27, 2026. Accepted candidate `WIKI-8d59e837d300961d`, batch `W
 | --- | --- |
 | Identity | Accepted spelling Mallakhamba, with Mallakhamb as a research alias including SP-0223. Pole, rope and hanging apparatus belong within this profile, not four separate accepted identities. [NCERT](https://www.ncert.nic.in/textbook/pdf/iehp105.pdf#page=7) |
 | History | NCERT identifies historical wrestler-pole roots and modern competitive development. Exact antiquity and revival claims require historical-source qualification rather than treating every modern retelling as primary evidence. [Educational authority](https://www.ncert.nic.in/textbook/pdf/iehp105.pdf#page=7) |
-| Rules | SGFI hosts Mallakhamb Federation rules and MFI has a code-of-points PDF indexed, but direct document opens failed. Exact effective edition and selected meet adoption remain open. Do not infer current championship rules from file crawl date. [SGFI rule lead](https://www.sgfi.org.in/Content/FileUpload/PDF/Rules_Mallakhamb.pdf), [MFI code lead](https://project.mallakhambfederationofindia.in/ckfinder/userfiles/files/COP%20MFI%20PDF.pdf) |
+| Rules | Indexed SGFI school rules establish age groups, apparatus and judging. The indexed MFI code describes a separate top-eight apparatus championship with a qualifying threshold, while the school rules use their own competition structure. The 2026 invitational’s adopted version is still unverified. [SGFI rules](https://www.sgfi.org.in/Content/FileUpload/PDF/Rules_Mallakhamb.pdf#page=6) · [MFI code](https://project.mallakhambfederationofindia.in/ckfinder/userfiles/files/COP%20MFI%20PDF.pdf#page=13) |
 | Beginner guide | Editorial cue: distinguish apparatus awards from all-round and team totals. Controlled poses and transitions are judged performances, not race times. [Organizer](https://takshashilauniv.ac.in/mallakhamb-championship-2026/) |
 | Organizations and competitions | Takshashila University organized State Level Open Invitational Mallakhamb Championship 2026 under Tamil Nadu Mallakhamb Association auspices. A state invitational is not a national title. [Primary organizer](https://takshashilauniv.ac.in/mallakhamb-championship-2026/) |
 | Calendar and precision | December 5–6, 2026, with final-day report explicitly December 6. Exact apparatus session times not retained. [Organizer](https://takshashilauniv.ac.in/mallakhamb-championship-2026/) |
@@ -18,6 +18,8 @@ Reviewed December 27, 2026. Accepted candidate `WIKI-8d59e837d300961d`, batch `W
 | Discovery context | Gymnastics is an editorial discovery connection. It does not establish World Gymnastics governance or aliasing with every pole-based discipline. |
 
 ## Markets
+
+The January 3–5 World Girmitiya Games list Mallakhamb as an exhibition at SAI Regional Centre Kolkata. Individual start and viewing are unverified. The edition receipt also records an attributed 2018 pole-performance photo. [Kolkata schedule, viewing and image references](atlas-world-girmitiya-games-2027-bundle.json)
 
 `U` means territorial entitlement for the selected competition is unresolved, not unavailable. Reports, historical photos and public video destinations do not establish current country rights. All forty markets remain open, including host and domestic markets. No watch destination activated.
 

@@ -28,3 +28,5 @@ Accepted candidate `WIKI-11590816e644e75e` · Objective `WIKI-D273` · Review 20
 ## Refresh and reuse
 
 Follow current IYSF event timetable and per-category result table. Store the previous programme rather than letting the rolling federation homepage erase the edition proof.
+
+The January 3–5 World Girmitiya Games list Yogasana as an exhibition at SAI Regional Centre Kolkata. The organizer’s competition stream schedule and the exhibition clock are open. Retain the separate June 2026 Ahmedabad tournament reference and its credited publication lead. [Kolkata edition evidence](atlas-world-girmitiya-games-2027-bundle.json) · [Ahmedabad organizer results](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2269562&lang=2&reg=48)
