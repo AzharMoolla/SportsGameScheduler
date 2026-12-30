@@ -1,6 +1,6 @@
 # Wheelchair basketball research dossier
 
-Reviewed 29 December 2026. Reuses archive subject `SP-0061`, frozen candidate
+Reviewed 30 December 2026. Reuses archive subject `SP-0061`, frozen candidate
 `WIKI-4a6bd17b156e2eac` and occurrences `WIKI-OCC-0630` and `WIKI-OCC-2287`
 under `WIKI-I027`. The sampled competition is the completed Ottawa 2026 IWBF
 World Championships for senior women's and men's five-a-side teams.
@@ -64,6 +64,23 @@ expiry are open for all 40 markets.
   [Senior European Championships](https://www.iwbf.org/events/2027-iwbf-european-championships)
 
 Exact fixtures and local viewing for these future editions remain open.
+
+## Nigeria calendar and African tournament watch
+
+The [competition calendar receipt](atlas-wheelchair-basketball-2027-competition-calendar-bundle.json)
+records four IWBF-listed 2027 editions separately. Munich Masters and Geneva overlap
+but use different 3x3 categories. Liverpool uses the five-a-side national-team
+format. São Paulo is a women’s U25 event with a provisional competition week.
+The Nigeria federation statement adds five domestic programme leads and possible
+Johannesburg and Dakar senior championships. The IPC guide still marks the Africa
+qualifiers as TBD. The January clinic and Dakar congress sit outside competition.
+Exact current remote programmes are open.
+
+The same receipt carries both April 2, 2026 African finals in Luanda. Algeria
+defeated South Africa 45–30 in the women's final. Morocco defeated South Africa
+59–42 in the men's final. The official schedule gives 16:15 and 18:00 local
+starts. One linked finals-day archive serves as a historical watch reference.
+Its territorial and current playback status remain open.
 
 ## Maintenance
 
