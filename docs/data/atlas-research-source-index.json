@@ -3,9 +3,9 @@
   "scope": "URL/provenance dependency index only; not entity deduplication, permission clearance or approved fetch targets",
   "counts": {
     "originalUrlGroups": 457,
-    "totalUrlGroups": 8881,
-    "newResearchUrls": 8424,
-    "referencedExistingUrls": 88
+    "totalUrlGroups": 8898,
+    "newResearchUrls": 8441,
+    "referencedExistingUrls": 89
   },
   "sources": [
     {
@@ -14746,6 +14746,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-b2aac8a308d0f142df10",
+      "url": "https://commons.wikimedia.org/wiki/File:SLNSW_9849_Surf_boat_race.jpg",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-new-zealand-surf-calendar-january-2027-bundle.json",
+          "pointer": "/editions/0/photo/source",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-da7369e725dfd446da49",
       "url": "https://commons.wikimedia.org/wiki/File:Snow_Polo_World_Cup_St._Moritz_2019_2.jpg",
       "originalSourceIds": [],
@@ -14793,6 +14807,20 @@
         {
           "file": "docs/atlas-photo-metadata-validation-115.json",
           "pointer": "/sourceReconciliation/sources/1/normalizedUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-c26d273b6fe6342dd463",
+      "url": "https://commons.wikimedia.org/wiki/File:Surfers_at_Piha_Beach_(7187483494).jpg",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-new-zealand-surf-calendar-january-2027-bundle.json",
+          "pointer": "/editions/1/photo/source",
           "role": "research_reference"
         }
       ],
@@ -16181,6 +16209,11 @@
         {
           "file": "docs/atlas-image-research-02.json",
           "pointer": "/entries/7/licenseUrl",
+          "role": "license_reference"
+        },
+        {
+          "file": "docs/atlas-new-zealand-surf-calendar-january-2027-bundle.json",
+          "pointer": "/editions/1/photo/license",
           "role": "license_reference"
         },
         {
@@ -18146,6 +18179,20 @@
         {
           "file": "docs/atlas-open-interest-proxy-validation-222.json",
           "pointer": "/qaRequests/1/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-89a59412a82290e6bb4c",
+      "url": "https://docs.liveheats.com/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-new-zealand-surf-calendar-january-2027-bundle.json",
+          "pointer": "/acquisition/documentation",
           "role": "research_reference"
         }
       ],
@@ -51975,6 +52022,48 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-f423e7ef4ee70e3c98cf",
+      "url": "https://liveheats.co.nz/surfingnz/events",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-new-zealand-surf-calendar-january-2027-bundle.json",
+          "pointer": "/editions/1/scoreProvider/renderedDirectory",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-7b24e288d6b5e0f84716",
+      "url": "https://liveheats.com/api/graphql",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-new-zealand-surf-calendar-january-2027-bundle.json",
+          "pointer": "/acquisition/endpoint",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-453d9ea4e66538deb9cc",
+      "url": "https://liveheats.com/events/600845",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-new-zealand-surf-calendar-january-2027-bundle.json",
+          "pointer": "/editions/1/scoreProvider/eventUrl",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-05a87d1f58767181c963",
       "url": "https://liveheats.com/slsa/events",
       "originalSourceIds": [
@@ -64099,6 +64188,20 @@
           "file": "docs/data/atlas-venue-footprint-01.json",
           "pointer": "/policies_reviewed/0",
           "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-1fcd5cced05980bcdccc",
+      "url": "https://organiser.liveheats.com/for-developers",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-new-zealand-surf-calendar-january-2027-bundle.json",
+          "pointer": "/acquisition/commercialTerms",
+          "role": "policy_reference"
         }
       ],
       "productionEligible": false
@@ -79500,7 +79603,46 @@
         "OCE-SRC-007"
       ],
       "newToOriginalRegistry": false,
-      "references": [],
+      "references": [
+        {
+          "file": "docs/atlas-new-zealand-surf-calendar-january-2027-bundle.json",
+          "pointer": "/editions/1/organizerCalendar",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-455bcbb5492114fa6ee8",
+      "url": "https://surfingnz.co.nz/live-stream/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-new-zealand-surf-calendar-january-2027-bundle.json",
+          "pointer": "/editions/1/viewing/providerVideoDirectory",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-31a7ab5c32a482664500",
+      "url": "https://surfingnz.co.nz/national-championships/",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-new-zealand-surf-calendar-january-2027-bundle.json",
+          "pointer": "/editions/1/organizerSource",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-new-zealand-surf-calendar-january-2027-bundle.json",
+          "pointer": "/editions/1/venue/coordinateEvidence",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -121966,6 +122108,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-30d640a107ba7149b4c0",
+      "url": "https://www.hastingsdc.govt.nz/hastings/reserves/waimarama-domain",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-new-zealand-surf-calendar-january-2027-bundle.json",
+          "pointer": "/editions/0/venue/publicDirections",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-a7f4dc539ecf9fcda8ac",
       "url": "https://www.have-tickets.com/detail/YnI5empESjRYdHlEcjJSUnBpNmh2Zz09.html",
       "originalSourceIds": [],
@@ -155127,6 +155283,48 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-4b6dd10aae48bf7725c4",
+      "url": "https://www.surflifesaving.org.nz/calendar/2027/january/2027-central-region-championships",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-new-zealand-surf-calendar-january-2027-bundle.json",
+          "pointer": "/editions/0/organizerSource",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-96d7348dd06dde960cf7",
+      "url": "https://www.surflifesaving.org.nz/media/bc0ehvmn/2027-central-region-champs-senior-1.pdf",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-new-zealand-surf-calendar-january-2027-bundle.json",
+          "pointer": "/editions/0/seniorCircular",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-edddaf06a4ead3ecabf3",
+      "url": "https://www.surflifesaving.org.nz/media/bc0ehvmn/2027-central-region-champs-senior-1.pdf#page=10",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-new-zealand-surf-calendar-january-2027-bundle.json",
+          "pointer": "/editions/0/venue/currentOrganizerSiteMap",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-1ce5fa51c740eb7775d9",
       "url": "https://www.surflifesaving.org.nz/media/emmafobr/slsnz-partner-resources-2026-27.pdf#page=15",
       "originalSourceIds": [
@@ -155134,6 +155332,20 @@
       ],
       "newToOriginalRegistry": false,
       "references": [],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-fa40a67c9512be2c278b",
+      "url": "https://www.surflifesaving.org.nz/media/vvrep5na/2027-central-region-champs-junior.pdf",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-new-zealand-surf-calendar-january-2027-bundle.json",
+          "pointer": "/editions/0/juniorCircular",
+          "role": "research_reference"
+        }
+      ],
       "productionEligible": false
     },
     {
@@ -155169,6 +155381,20 @@
         {
           "file": "docs/data/atlas-source-permissions-01.json",
           "pointer": "/records/6/robots/url",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-f45964a2d89b68eb1386",
+      "url": "https://www.surflifesaving.org.nz/sport/national-competitions/nz-surf-boat-series-202627",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-new-zealand-surf-calendar-january-2027-bundle.json",
+          "pointer": "/editions/0/surfBoatSeries",
           "role": "research_reference"
         }
       ],
@@ -172046,6 +172272,20 @@
       "productionEligible": false
     },
     {
+      "sourceId": "atlas-url-786df5060f61f677eea5",
+      "url": "https://www.youtube.com/embed/zgsUjG9YE_g",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-new-zealand-surf-calendar-january-2027-bundle.json",
+          "pointer": "/editions/1/viewing/historicalHighlights",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
       "sourceId": "atlas-url-6b5eaa5e0141601e6111",
       "url": "https://www.youtube.com/eurorinkhockeytv",
       "originalSourceIds": [],
@@ -172160,6 +172400,20 @@
         {
           "file": "docs/atlas-isu-world-cup-speed-skating-kearns-2027-bundle.json",
           "pointer": "/viewing/channels/6/destination",
+          "role": "research_reference"
+        }
+      ],
+      "productionEligible": false
+    },
+    {
+      "sourceId": "atlas-url-efda56a9d341debf0ba3",
+      "url": "https://www.youtube.com/user/SurfLifeSavingNZ",
+      "originalSourceIds": [],
+      "newToOriginalRegistry": true,
+      "references": [
+        {
+          "file": "docs/atlas-new-zealand-surf-calendar-january-2027-bundle.json",
+          "pointer": "/editions/0/viewing/videoChannel",
           "role": "research_reference"
         }
       ],
@@ -176437,6 +176691,7 @@
     "docs/atlas-afghanistan-premier-league-t20-2027-bundle.json",
     "docs/atlas-world-indoor-bowls-potters-2027-bundle.json",
     "docs/atlas-caf-interclub-january-2027-bundle.json",
+    "docs/atlas-new-zealand-surf-calendar-january-2027-bundle.json",
     "docs/atlas-nordic-combined-eisenerz-2027-bundle.json",
     "docs/atlas-copa-princesa-spain-2027-bundle.json",
     "docs/atlas-us-junior-short-track-2027-bundle.json",

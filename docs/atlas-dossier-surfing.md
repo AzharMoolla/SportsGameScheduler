@@ -32,3 +32,5 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Store Peru as a host market beyond the initial panel. Key the final by edition, shortboard draw, heat number, women’s class and stage. Verify exact segment and locations against the broadcaster before adding a market-facing replay.
+
+Surfing New Zealand’s January 10–16 championships at Piha have 28 advertised divisions, a provisional seven-day programme and an edition-specific LiveHeats score card. Confirm the final local heat draw after registration closes. [New Zealand edition evidence](atlas-new-zealand-surf-calendar-january-2027-bundle.json)
