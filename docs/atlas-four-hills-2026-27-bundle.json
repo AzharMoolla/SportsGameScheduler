@@ -80,6 +80,19 @@
     "fiViaplayHolidayPress": "https://www.epressi.com/tiedotteet/media/joulunajan-huippu-urheilut-viaplaylla-tour-de-ski-yksinoikeudella-ja-nhlaa-seka-valioliigaa-parhaaseen-katseluaikaan.html",
     "fiViaplayFreeToAir": "https://www.epressi.com/tiedotteet/urheilu-ja-vapaa-aika/viaplay-tv-tammikuussa-maksuttomia-maistiaisia-tour-de-skista-valioliigasta-ja-nhlsta.html",
     "fiTelsuJan3": "https://www.telsu.fi/sunnuntai/viaplay_3_urheilu",
+    "frCanalWomenGarmisch": "https://www.canalplus.com/sport/saut-a-ski-tournee-des-4-tremplins-a-garmisch-partenkirchen/h/49297974_50025",
+    "frCanalMenEurosport1": "https://www.canalplus.com/sport/saut-a-ski-tournee-des-4-tremplins-a-garmisch-partenkirchen/h/49321484_50025",
+    "frCanalMenEurosport360": "https://www.canalplus.com/sport/saut-a-ski-tournee-des-4-tremplins-a-garmisch-partenkirchen/h/49414440_50025/streaming/",
+    "nlTvgidsGarmischMen": "https://www.tvgids.nl/nieuws/sport/schansspringen-vierschansentoernooi-garmisch-partenkirchen-domen-prevc-rechtstreeks-verslag-eurosport-1-2027-01-01",
+    "nlTvgidsGarmischProgramme": "https://www.tvgids.nl/sport/schansspringen-vierschansentoernooi-garmisch-partenkirchen-m",
+    "seViaplayWomenQual": "https://viaplay.se/sport/backhoppning/viaplay-vinter/backhoppning-d-stor-backe/s26122195707579762",
+    "seViaplayWomenGarmisch": "https://viaplay.se/sport/backhoppning/viaplay-vinter/backhoppning-d-stor-backe/s26122262732959394",
+    "seViaplayMenQual": "https://viaplay.se/sport/backhoppning/viaplay-vinter/backhoppning-h-stor-backe/s26122253789987430",
+    "seViaplayMenGarmisch": "https://viaplay.se/sport/backhoppning/viaplay-vinter/backhoppning-h-stor-backe/s26122262012924912",
+    "seGuideWomenQual": "https://www.tv.nu/s/p_1650876_20261231",
+    "seGuideWomenGarmisch": "https://www.tv.nu/s/p_1651198_20261231",
+    "seGuideMenQual": "https://www.tv.nu/s/p_1651197_20261231",
+    "seGuideMenGarmisch": "https://www.tv.nu/s/p_1651242_20270101",
     "czCT1229": "https://www.ceskatelevize.cz/tv-program/29.12.2026/",
     "czCT1230": "https://www.ceskatelevize.cz/tv-program/30.12.2026/",
     "czCT1231": "https://www.ceskatelevize.cz/tv-program/31.12.2026/",
@@ -1088,8 +1101,36 @@
     },
     {
       "market": "FR",
-      "level": "country_evidence_open",
-      "offers": [],
+      "level": "exact_dated_broadcaster_programme",
+      "offers": [
+        {
+          "level": "exact_dated_broadcaster_programme",
+          "provider": "Eurosport 1 via CANAL+",
+          "source": "frCanalWomenGarmisch",
+          "codex": ["0332"],
+          "broadcastBeginsLocal": "2026-12-31T13:45:00+01:00",
+          "note": "One-hour subscription programme. Full event coverage and catch-up are open.",
+          "playbackVerified": false
+        },
+        {
+          "level": "exact_dated_broadcaster_programme",
+          "provider": "Eurosport 1 via CANAL+",
+          "source": "frCanalMenEurosport1",
+          "codex": ["0024"],
+          "broadcastBeginsLocal": "2027-01-01T16:00:00+01:00",
+          "note": "The advertised 30-minute slot ends at the 16:30 event start. Hold full live coverage on this feed.",
+          "playbackVerified": false
+        },
+        {
+          "level": "exact_dated_broadcaster_programme",
+          "provider": "Eurosport 360 1 via CANAL+",
+          "source": "frCanalMenEurosport360",
+          "codex": ["0024"],
+          "broadcastBeginsLocal": "2027-01-01T16:00:00+01:00",
+          "note": "The separate 2h45 subscription listing spans the 16:30 event start. Playback and replay remain open.",
+          "playbackVerified": false
+        }
+      ],
       "playbackVerified": false
     },
     {
@@ -1614,8 +1655,18 @@
     },
     {
       "market": "NL",
-      "level": "country_evidence_open",
-      "offers": [],
+      "level": "secondary_dated_tv_guide",
+      "offers": [
+        {
+          "level": "secondary_dated_tv_guide",
+          "provider": "Eurosport 1",
+          "source": "nlTvgidsGarmischMen",
+          "codex": ["0024"],
+          "broadcastBeginsLocal": "2027-01-01T16:15:00+01:00",
+          "note": "The Dutch guide marks this 16:15–17:40 listing live. Carrier and streaming verification remain open. The separate relative-dated ARD listing is held.",
+          "playbackVerified": false
+        }
+      ],
       "playbackVerified": false
     },
     {
@@ -2063,8 +2114,45 @@
     },
     {
       "market": "SE",
-      "level": "country_evidence_open",
-      "offers": [],
+      "level": "exact_dated_broadcaster_programme",
+      "offers": [
+        {
+          "level": "exact_dated_broadcaster_programme",
+          "provider": "Viaplay Vinter",
+          "source": "seViaplayWomenQual",
+          "codex": ["0330"],
+          "broadcastBeginsLocal": "2026-12-31T12:10:00+01:00",
+          "note": "Paid streaming listing. TV.nu confirms the Swedish local clock at 12:10, corresponding to the provider page crawler's 11:10 display.",
+          "playbackVerified": false
+        },
+        {
+          "level": "exact_dated_broadcaster_programme",
+          "provider": "Viaplay Vinter",
+          "source": "seViaplayWomenGarmisch",
+          "codex": ["0332"],
+          "broadcastBeginsLocal": "2026-12-31T13:55:00+01:00",
+          "note": "Paid streaming listing. TV.nu confirms the Swedish local clock at 13:55, corresponding to the provider page crawler's 12:55 display.",
+          "playbackVerified": false
+        },
+        {
+          "level": "exact_dated_broadcaster_programme",
+          "provider": "Viaplay Vinter",
+          "source": "seViaplayMenQual",
+          "codex": ["0331"],
+          "broadcastBeginsLocal": "2026-12-31T16:25:00+01:00",
+          "note": "Paid streaming listing. TV.nu confirms the Swedish local clock at 16:25, corresponding to the provider page crawler's 15:25 display.",
+          "playbackVerified": false
+        },
+        {
+          "level": "exact_dated_broadcaster_programme",
+          "provider": "Viaplay Vinter",
+          "source": "seViaplayMenGarmisch",
+          "codex": ["0024"],
+          "broadcastBeginsLocal": "2027-01-01T16:20:00+01:00",
+          "note": "Paid streaming listing. TV.nu confirms the Swedish local clock at 16:20, corresponding to the provider page crawler's 15:20 display.",
+          "playbackVerified": false
+        }
+      ],
       "playbackVerified": false
     },
     {
