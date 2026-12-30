@@ -939,6 +939,10 @@
     "sources": {
       "caTsnPlayoffSchedule": "https://www.tsn.ca/hockey-canada/article/canadian-hockey-on-tsn-national-broadcast-schedule-2/",
       "playoffIihfSchedule": "https://www.iihf.com/tournaments/2027/iihf-world-junior-championship-2027/games",
+      "fiElisaPlayoffs": "https://elisaviihde.fi/haku/tulevat?q=J%C3%A4%C3%A4kiekon%20nuorten%20MM",
+      "fiTv5Bronze": "https://www.telsu.fi/tiistai/viisi",
+      "fiWbdScheduleScope": "https://press.warnerbrosdiscovery.fi/post/nuorten-mm-kisat-kruunaavat-tv5-n-ja-hbo-maxin-joulu-tammikuun-j",
+      "deMagentaClock": "https://www.presseportal.de/pm/147981/6415020",
       "caRdsEditionContext": "https://www.bellmedia.ca/advertising-sales/opportunities/iihf-world-junior-championship/",
       "caTsnWatch": "https://www.tsn.ca/live/schedule",
       "czechGuide02": "https://www.ceskatelevize.cz/tv-program/02.01.2027/",
@@ -947,6 +951,8 @@
       "czechGuide06": "https://www.ceskatelevize.cz/tv-program/06.01.2027/"
     },
     "territoryNotes": {
+      "FI": "The rights holder assigns Finland games, semifinals and medal games to TV5 and names Max for the full edition. Exact TV5 linear windows are recorded separately. A Finland quarterfinal slot join remains provisional pending the confirmed bracket.",
+      "DE": "Germany-only paid SportEurope listings are distinct from Telekom’s separate free MagentaSport routes. Unlabelled display clocks are retained without assigning a local time to the cards.",
       "CA": "TSN national broadcast schedule supplies nine dated game windows. The three published 20:00 ET programmes start 30 minutes before puck time. Do not reuse those TSN clocks for RDS. RDS retains edition rights evidence with exact feed timing open.",
       "US": "NHL Network publishes eight live playoff windows. DIRECTV's public NHL Network carrier catalogue corroborates the same eight clocks and supplies native IDs. The January 2 relegation game does not appear in NHL Network's published live list. Local subscription and playback remain open.",
       "GB": "IIHF.tv edition policy lists no UK blackout. No separately verified local programme link, playback or package.",
@@ -1499,10 +1505,24 @@
           }
         ]
       },
+      "finland": {
+        "provider": "TV5 via Elisa Viihde",
+        "timeZone": "Europe/Helsinki",
+        "source": "fiElisaPlayoffs",
+        "rightsSource": "fiWbdScheduleScope",
+        "scope": "Local TV5 programme windows. Dates follow Finnish time. Subscriber playback and a Max-specific programme card are open.",
+        "programmes": [
+          {"gameNumber": 23, "joinStatus": "pending_bracket_confirmation", "programmeId": "49979517", "programmeLocal": "2027-01-02T22:30:00+02:00", "programmeUtc": "2027-01-02T20:30:00Z", "endsLocal": "2027-01-03T01:00:00+02:00"},
+          {"gameNumber": 26, "programmeId": "49991820", "programmeLocal": "2027-01-04T23:30:00+02:00", "programmeUtc": "2027-01-04T21:30:00Z", "endsLocal": "2027-01-05T02:00:00+02:00"},
+          {"gameNumber": 27, "programmeId": "49996373", "programmeLocal": "2027-01-05T03:30:00+02:00", "programmeUtc": "2027-01-05T01:30:00Z", "endsLocal": "2027-01-05T06:00:00+02:00"},
+          {"gameNumber": 28, "programmeId": "49996429", "programmeLocal": "2027-01-05T23:30:00+02:00", "programmeUtc": "2027-01-05T21:30:00Z", "endsLocal": "2027-01-06T02:00:00+02:00", "corroboratingSource": "fiTv5Bronze", "note": "The dated TV5 guide explicitly specifies Edmonton. Hold the stale Göteborg and matchup text in the carrier catalogue."},
+          {"gameNumber": 29, "programmeId": "50001034", "programmeLocal": "2027-01-06T03:30:00+02:00", "programmeUtc": "2027-01-06T01:30:00Z", "endsLocal": "2027-01-06T06:00:00+02:00"}
+        ]
+      },
       "germany": {
         "provider": "SportEurope catalogue tagged MagentaSport",
         "scope": "Dated German-language catalogue, tournament and bracket ordinal. The offer itself is paid and guest playback remains unverified. Telekom’s separate free MagentaSport policy cannot be applied to these cards.",
-        "territoryEvidence": "German offer lead. Purchase location entitlement open.",
+        "territoryEvidence": "The newer catalogue cards explicitly say Germany-only. Actual in-market entitlement and playback remain open.",
         "rounds": [
           {
             "ord": 1,
@@ -1521,6 +1541,36 @@
             "gameNumber": 24,
             "displayedAt": "2027-01-02 23:00",
             "url": "https://sporteurope.tv/u20-eishockey-wm-2027/xxx-vs-yyy-magentasport-3"
+          },
+          {
+            "gameNumber": 25,
+            "stage": "QF4",
+            "displayedAt": "2027-01-03 01:30",
+            "url": "https://sporteurope.tv/u20-eishockey-wm-2027/xxx-vs-yyy-magentasport-1"
+          },
+          {
+            "gameNumber": 26,
+            "stage": "SF1",
+            "displayedAt": "2027-01-04 21:30",
+            "url": "https://sporteurope.tv/u20-eishockey-wm-2027/xxx-vs-yyy-magentasport-4"
+          },
+          {
+            "gameNumber": 27,
+            "stage": "SF2",
+            "displayedAt": "2027-01-05 01:30",
+            "url": "https://sporteurope.tv/u20-eishockey-wm-2027/xxx-vs-yyy-magentasport-5"
+          },
+          {
+            "gameNumber": 28,
+            "stage": "bronze",
+            "displayedAt": "2027-01-05 21:30",
+            "url": "https://sporteurope.tv/u20-eishockey-wm-2027/xxx-vs-yyy-magentasport-6"
+          },
+          {
+            "gameNumber": 29,
+            "stage": "gold",
+            "displayedAt": "2027-01-06 01:30",
+            "url": "https://sporteurope.tv/u20-eishockey-wm-2027/xxx-vs-yyy-magentasport-7"
           }
         ],
         "clockBasis": "The displayed time zone is unverified. Retain official fixture times and do not convert these programme clocks.",
