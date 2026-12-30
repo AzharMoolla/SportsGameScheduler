@@ -339,6 +339,18 @@ test('RFEDH match numbers stay scoped to the federation competition', () => {
   assert.deepEqual(report.repeatedKeys.map(row => row.key), ['rfedh-league-match:741:3628:33'])
 })
 
+test('FRVB audit counts fixture UUIDs with held clocks and excludes historical calibration rows', () => {
+  const receipt = JSON.parse(readFileSync(new URL('../../docs/atlas-rwanda-volleyball-january-2027-bundle.json', import.meta.url), 'utf8'))
+  const first = receipt.fixtures[0]
+  const report = auditEditionIdentities([
+    { file: 'opener', receipt },
+    { file: 'followup', receipt: { fixtures: [{ ...first, frvbMatchId: first.frvbMatchId.toUpperCase() }] } },
+  ])
+  assert.equal(report.distinctFixtureKeys, 4)
+  assert.equal(report.fixtureObservations, 5)
+  assert.deepEqual(report.repeatedKeys.map(row => row.key), [`frvb-match:${first.frvbMatchId}`])
+})
+
 test('Haruko counts only competition match IDs and joins each free programme to the listed fixtures', () => {
   const receipt = JSON.parse(readFileSync(new URL('../../docs/atlas-haruko-high-school-volleyball-2027-bundle.json', import.meta.url), 'utf8'))
   const report = auditEditionIdentities([{ file: 'haruko', receipt }])

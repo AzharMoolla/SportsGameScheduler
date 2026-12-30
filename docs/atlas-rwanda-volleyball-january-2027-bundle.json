@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "stage": "opening_matchday_source_ids_with_clock_and_viewing_holds",
+  "reviewedAt": "2026-12-30T23:13:30Z",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "publicGitPublicationEligible": true,
+  "edition": {
+    "key": "volleyball:rw:rnv-league:2026-27:second-leg-opening",
+    "name": "Rwanda National Volleyball League 2026–27 second-leg opening",
+    "sportCandidateId": "WIKI-25d274acb87f7e2d",
+    "sportIdentityId": "SP-0095",
+    "sportContext": "Senior indoor volleyball",
+    "season": "2026-2027",
+    "country": "RW",
+    "timeZone": "Africa/Kigali",
+    "localDate": "2027-01-09",
+    "organizer": "Fédération Rwandaise de Volleyball",
+    "competitions": [
+      {
+        "nativeId": "76433177-80d6-4d96-aa13-1d428591de1b",
+        "name": "RNVL Women 2026-2027",
+        "slug": "rnvl-women",
+        "division": "women"
+      },
+      {
+        "nativeId": "7ed37f80-8fa6-435f-aeb7-baec406867cb",
+        "name": "RNVL Men 2026-2027",
+        "slug": "rnvl-men",
+        "division": "men"
+      }
+    ]
+  },
+  "counts": {
+    "nativeOpeningFixtures": 4,
+    "women": 2,
+    "men": 2,
+    "canonicalStartTimesVerified": 0,
+    "verifiedFixtureViewingRoutes": 0,
+    "verifiedFixtureTicketRoutes": 0,
+    "currentVenueLabels": 1
+  },
+  "sources": {
+    "restartAnnouncement": "https://www.rwandavolleyball.rw/news/rnvl-second-leg-to-resume-on-january-9-2027",
+    "publicMatchCentre": "https://www.rwandavolleyball.rw/results",
+    "publicLeague": "https://www.rwandavolleyball.rw/league",
+    "publicReadSource": {
+      "namespace": "FRVB Match Centre",
+      "endpoint": "https://rjbnrsgmwirhxeegjmlf.supabase.co/rest/v1/match_results",
+      "competitionTable": "competitions",
+      "dateFilter": "2027-01-08 inclusive through 2027-01-12 exclusive",
+      "notes": "The federation Match Centre's anonymous public read supplied four upcoming records in the checked window, all dated January 9. No claim that its feed is the complete matchday programme. Retain field values and identifiers only. No authentication material is retained."
+    },
+    "legacyHomeFeaturedCards": "https://www.rwandavolleyball.rw/",
+    "independentRestartCorroboration": "https://www.newvision.co.ug/category/sports/daudi-okello-joins-rwandas-police-vc-ahead-of-NV_246413_122026"
+  },
+  "venue": {
+    "key": "rw:southern:gisagara:district-gymnasium",
+    "name": "Gisagara District Gymnasium",
+    "aliases": [
+      "Gymnase Gisagara",
+      "Gisagara Arena"
+    ],
+    "country": "RW",
+    "sector": "Ndora",
+    "district": "Gisagara",
+    "region": "Southern Province",
+    "buildingCoordinates": null,
+    "coordinateScope": "sector_only_no_pin",
+    "governmentFacilitySource": "https://www.mod.gov.rw/docs-media/news-detail/abadepite-basuzumye-uko-politiki-ylterambere-rya-siporo-mu-myaka-2020-2030-ishyirwa-mu-bikorwa-mu-karere-ka-gisagara",
+    "districtVenueSource": "https://www.gisagara.gov.rw/",
+    "eventAssignmentNote": "The live federation list gives Gisagara Arena on all four records, including the two currently featured men's rows. An older indexed version of the federation homepage gives Kigali on those two cards. A current venue-specific bulletin or date-stamped fixture notice would settle the conflict before geospatial publication."
+  },
+  "clockAudit": {
+    "status": "hold_normalization_pending_dated_local_schedule",
+    "explanation": "On November 29 the same official field stored 15:00+00:00 and 18:00+00:00 for two BK Arena matches advertised for 15:00 and 18:00 locally. The identical clock strings imply possible local wall time placed in a UTC field. The four January candidate clock strings are preserved for confirmation. Do not treat either interpretation as a verified UTC start.",
+    "officialLocalScheduleSource": "https://rwandavolleyball.rw/",
+    "independentLocalScheduleSource": "https://thedawnrwanda.com/index.php/2026/11/27/apr-police-reg-and-gisagara-set-for-key-volleyball-league-fixtures-on-sunday/sports/",
+    "calibration": [
+      {
+        "localDate": "2026-11-29",
+        "homeTeam": "Gisagara VC",
+        "awayTeam": "APR Volleyball Club",
+        "nativeId": "248eaaf8-03fe-45cc-bf5d-c43f0d306ef1",
+        "publishedLocalWallClock": "15:00",
+        "rawPlayedAt": "2026-11-29T15:00:00+00:00"
+      },
+      {
+        "localDate": "2026-11-29",
+        "homeTeam": "REG VC",
+        "awayTeam": "Police VC",
+        "nativeId": "8c04c6e8-fa71-4b6e-9ec7-ebcd09247978",
+        "publishedLocalWallClock": "18:00",
+        "rawPlayedAt": "2026-11-29T18:00:00+00:00"
+      }
+    ]
+  },
+  "fixtures": [
+    {
+      "frvbMatchId": "33db3a6b-2a2c-4e8a-8dfd-5edf1c3203a3",
+      "nativeCompetitionId": "76433177-80d6-4d96-aa13-1d428591de1b",
+      "division": "women",
+      "homeTeam": "APR Women's VC",
+      "awayTeam": "Ruhango Women's VC",
+      "localDate": "2027-01-09",
+      "sourceStatus": "upcoming",
+      "venueKey": "rw:southern:gisagara:district-gymnasium",
+      "rawVenue": "Gisagara Arena ",
+      "venueStatus": "current_match_record",
+      "rawCompetition": "RNVL-Women ",
+      "rawPlayedAt": "2027-01-09T11:00:00+00:00",
+      "candidateLocalWallClock": "11:00",
+      "startsLocal": null,
+      "startsUtc": null,
+      "nativeStage": null,
+      "nativeHomeTeamId": null,
+      "nativeAwayTeamId": null,
+      "officialFixtureUrl": null,
+      "featured": false,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "frvbMatchId": "5efe2550-4357-46bf-a231-4aa674082572",
+      "nativeCompetitionId": "76433177-80d6-4d96-aa13-1d428591de1b",
+      "division": "women",
+      "homeTeam": "Police Women's VC",
+      "awayTeam": "Kepler Women's VC",
+      "localDate": "2027-01-09",
+      "sourceStatus": "upcoming",
+      "venueKey": "rw:southern:gisagara:district-gymnasium",
+      "rawVenue": "Gisagara Arena",
+      "venueStatus": "current_match_record",
+      "rawCompetition": "RNVL-Women",
+      "rawPlayedAt": "2027-01-09T13:00:00+00:00",
+      "candidateLocalWallClock": "13:00",
+      "startsLocal": null,
+      "startsUtc": null,
+      "nativeStage": null,
+      "nativeHomeTeamId": null,
+      "nativeAwayTeamId": null,
+      "officialFixtureUrl": null,
+      "featured": false,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "frvbMatchId": "1bad8c0e-5d5c-4dc8-93b6-513e3b03234b",
+      "nativeCompetitionId": "7ed37f80-8fa6-435f-aeb7-baec406867cb",
+      "division": "men",
+      "homeTeam": "Kigali VC",
+      "awayTeam": "APR Volleyball Club",
+      "localDate": "2027-01-09",
+      "sourceStatus": "upcoming",
+      "venueKey": "rw:southern:gisagara:district-gymnasium",
+      "rawVenue": "Gisagara Arena",
+      "venueStatus": "current_match_record_older_feature_card_differs",
+      "rawCompetition": "RNVL",
+      "rawPlayedAt": "2027-01-09T15:00:00+00:00",
+      "candidateLocalWallClock": "15:00",
+      "startsLocal": null,
+      "startsUtc": null,
+      "nativeStage": null,
+      "nativeHomeTeamId": null,
+      "nativeAwayTeamId": null,
+      "officialFixtureUrl": null,
+      "featured": true,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "frvbMatchId": "661aff39-0596-4cc2-befb-3b1790476f66",
+      "nativeCompetitionId": "7ed37f80-8fa6-435f-aeb7-baec406867cb",
+      "division": "men",
+      "homeTeam": "Police VC",
+      "awayTeam": "Gisagara VC",
+      "localDate": "2027-01-09",
+      "sourceStatus": "upcoming",
+      "venueKey": "rw:southern:gisagara:district-gymnasium",
+      "rawVenue": "Gisagara Arena ",
+      "venueStatus": "current_match_record_older_feature_card_differs",
+      "rawCompetition": "RNVL ",
+      "rawPlayedAt": "2027-01-09T18:00:00+00:00",
+      "candidateLocalWallClock": "18:00",
+      "startsLocal": null,
+      "startsUtc": null,
+      "nativeStage": null,
+      "nativeHomeTeamId": null,
+      "nativeAwayTeamId": null,
+      "officialFixtureUrl": null,
+      "featured": true,
+      "ticketUrl": null,
+      "exactViewing": null
+    }
+  ],
+  "viewing": {
+    "status": "opener_assignment_unverified",
+    "confirmedMarkets": [],
+    "unknownMarkets": [
+      "RW",
+      "UG",
+      "KE",
+      "TZ",
+      "BI",
+      "CD"
+    ],
+    "nearTermPublisherLeads": [
+      {
+        "publisher": "FRVB – Rwanda Volleyball",
+        "url": "https://www.youtube.com/@RwandaVolleyball/streams",
+        "role": "The federation named this channel for the same season's November 29 matchday. January game-level links and territorial access are open.",
+        "announcementSource": "https://rwandavolleyball.rw/"
+      },
+      {
+        "publisher": "Kigali Today",
+        "url": "https://www.youtube.com/watch?v=4s1o9l7B6T4",
+        "role": "Archive for the same Gisagara and Police clubs in the March 2026 men's playoffs. This is a broadcaster lead for follow-up."
+      }
+    ],
+    "historicalAssignment": {
+      "localDate": "2026-11-29",
+      "nativeMatchId": "8c04c6e8-fa71-4b6e-9ec7-ebcd09247978",
+      "title": "RNVL - MEN || REG VC VS POLICE VC",
+      "url": "https://www.youtube.com/live/yjoSMsJdB08",
+      "evidence": "FRVB's match record returned the video ID and Police VC posted the same ID for that November match.",
+      "clubSource": "https://teapaw.org/rnpvcofficial/with_replies?cursor=DAAHCgABHZCodyL__-oLAAIAAAATMjEyNzEyOTUwNjIzODYwNzM3MwgAAwAAAAIAAA"
+    }
+  },
+  "photoReference": {
+    "source": "https://www.amakurumashya.rw/volleyball-gisagara-yeretse-police-ko-ariyo-mutware-wurugo-kepler-inyura-muri-apr-amafoto/",
+    "description": "Prior RNVL men's indoor play at Gisagara Gymnasium on November 1, 2025. Editorial visual reference.",
+    "license": "reuse_permission_unverified",
+    "downloaded": false
+  },
+  "followUp": {
+    "recheckBefore": "2027-01-08",
+    "priorities": [
+      "Confirm date-specific local start clocks and any Gisagara versus Kigali change through the federation or a club fixture notice.",
+      "Collect match-specific official watch and ticket URLs and access terms first for Rwanda, then for any licensed East African territories or other markets with evidence.",
+      "Confirm exact building coordinates and preferred guest entry before map publication."
+    ],
+    "deduplication": "Use FRVB's native competition and match IDs. Keep home/away labels as supplied and skip merges with the previous season's January 9 fixtures, beach tour or regional club championship."
+  }
+}

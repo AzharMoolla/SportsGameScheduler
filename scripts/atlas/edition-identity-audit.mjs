@@ -27,6 +27,9 @@ const fixtureLinks = [
 
 function fixtureKeys(row, ibsfRace) {
   const keys = []
+  if (typeof row.frvbMatchId === 'string' && matchUuid.test(row.frvbMatchId)) {
+    keys.push('frvb-match:' + row.frvbMatchId.toLowerCase())
+  }
   for (const [field, namespace] of Object.entries(identities)) {
     const id = row[field]
     if ((typeof id === 'string' && /^[\w:-]+$/.test(id)) || Number.isSafeInteger(id)) {

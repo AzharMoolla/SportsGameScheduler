@@ -1,0 +1,918 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "stage": "official_regular_calendar_with_playoff_date_slots",
+  "reviewedAt": "2026-12-30T23:21:06Z",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "publicGitPublicationEligible": true,
+  "edition": {
+    "key": "baseball:pa:probeis:2027",
+    "name": "Liga Profesional de Béisbol de Panamá 2027",
+    "aliases": [
+      "PROBEIS 2027",
+      "Liga PROBEIS 2026–27"
+    ],
+    "sportCandidateId": "WIKI-6499a6369ed23b93",
+    "sportIdentityId": "SP-0120",
+    "sportContext": "Adult professional winter baseball",
+    "country": "PA",
+    "timeZone": "America/Panama",
+    "editionNumber": 15,
+    "organizer": "PROBEIS",
+    "regularLocalFrom": "2027-01-05",
+    "regularLocalThrough": "2027-01-21",
+    "nonPlayingRegularDates": [
+      "2027-01-11",
+      "2027-01-18"
+    ],
+    "playoffQualification": "Regular-season leader advances directly to final. No. 2 and No. 3 meet in a best-of-three semifinal. Final is best of five.",
+    "followOnCompetition": "Serie de las Américas 2027",
+    "teams": [
+      {
+        "key": "aguilas-metropolitanas",
+        "name": "Águilas Metropolitanas",
+        "graphicLabel": "AGUILAS",
+        "status": "returning_2024_25_champion"
+      },
+      {
+        "key": "federales-de-chiriqui",
+        "name": "Federales de Chiriquí",
+        "graphicLabel": "FEDERALES",
+        "status": "returning"
+      },
+      {
+        "key": "jaguares-de-colon",
+        "name": "Jaguares de Colón",
+        "graphicLabel": "JAGUARES",
+        "status": "new_franchise"
+      },
+      {
+        "key": "nueva-era",
+        "name": "Nueva Era",
+        "aliases": [
+          "New Era"
+        ],
+        "graphicLabel": "NUEVA ERA",
+        "status": "new_franchise"
+      }
+    ]
+  },
+  "counts": {
+    "regularFixtures": 30,
+    "regularTeams": 4,
+    "activeRegularDays": 15,
+    "regularGamesPerTeam": 15,
+    "venues": 4,
+    "venuePinsWithOpenFootprints": 3,
+    "playoffDateSlots": 8,
+    "nativeGameIds": 0,
+    "exactCurrentViewingRoutes": 0,
+    "regularSeriesGameCounts": {
+      "Federales de Chiriquí / Águilas Metropolitanas": 4,
+      "Jaguares de Colón / Nueva Era": 4,
+      "Nueva Era / Águilas Metropolitanas": 6,
+      "Federales de Chiriquí / Jaguares de Colón": 6,
+      "Federales de Chiriquí / Nueva Era": 5,
+      "Jaguares de Colón / Águilas Metropolitanas": 5
+    },
+    "regularGameCountsByVenue": {
+      "pa:panama:estadio-nacional-rod-carew": 7,
+      "pa:colon:estadio-roberto-mariano-bula": 9,
+      "pa:la-chorrera:estadio-mariano-rivera": 2,
+      "pa:panama:estadio-juan-demostenes-arosemena": 12
+    }
+  },
+  "sources": {
+    "officialCalendar": {
+      "publisher": "PROBEIS (official account, co-published by Águilas Metropolitanas)",
+      "sourceType": "public_six_slide_schedule_graphic",
+      "url": "https://www.instagram.com/p/Dhf_Tc_miax/",
+      "publicEmbed": "https://www.instagram.com/p/Dhf_Tc_miax/embed/captioned/",
+      "publicPostShortcode": "Dhf_Tc_miax",
+      "slideShortcodes": [
+        "Dhf-lgDA-WN",
+        "Dhf-lheAEMy",
+        "Dhf-ljgAamV",
+        "Dhf-lmggtaX",
+        "Dhf-lpjgARL",
+        "Dhf-lrtgN8a"
+      ],
+      "captureMethod": "Read visible schedule facts from the organizer's six public carousel slides. No media embedded in this receipt.",
+      "updateCaveat": "A post is a dated schedule snapshot. Match Centre or revised calendar and game identifiers were not available in the reviewed sources. The former league domain now redirects to a landing page."
+    },
+    "pressConferenceReporting": [
+      "https://www.prensa.com/deportes/cuatro-equipos-disputaran-la-nueva-temporada-de-probeis/",
+      "https://www.cospanama.com/beisbol-nacional/beisbol/probeis-regresa-casi-dos-anos-ausencia-n6102482",
+      "https://www.tvn-2.com/tvmax/probeis/probeis-beisbol-citas-internacionales-federales-aguilas-serie-de-las-americas-caracas_1_2277236.html",
+      "https://www.rpctv.com/beisbol/probeis-ya-tiene-fecha-inicio-2027-n6102531"
+    ],
+    "directReleaseRecap": "https://www.critica.com.pa/deportes/liga-probeis-tendra-temporada-2027-con-cuatro-equipos-522521"
+  },
+  "venues": [
+    {
+      "key": "pa:panama:estadio-nacional-rod-carew",
+      "name": "Estadio Nacional Rod Carew",
+      "locality": "Ancón, Panamá District, Panamá",
+      "facilitySource": "https://pandeportes.gob.pa/estadio-nacional-rod-carew-listo-para-el-clasificatorio-al-clasico-mundial/",
+      "mapPin": {
+        "latitude": 9.041408,
+        "longitude": -79.545412,
+        "scope": "OSM stadium footprint bounding-box centre",
+        "osmWayId": 1313061742,
+        "osmVersion": 2
+      }
+    },
+    {
+      "key": "pa:colon:estadio-roberto-mariano-bula",
+      "name": "Estadio Roberto Mariano Bula",
+      "locality": "Calle 11, Avenida Santa Isabel, Barrio Sur, Colón",
+      "facilitySource": "https://pandeportes.gob.pa/presidente-mulino-cumple-promesa-y-entrega-a-los-colonenses-el-nuevo-estadio-de-beisbol-roberto-mariano-bula/",
+      "addressSource": "https://cdn.corprensa.com/la-prensa/uploads/2026/06/02/Asamblea%20Nacional%20-%20Estadio%20Roberto%20Mariano%20Bula.pdf#page=26",
+      "mapPin": {
+        "latitude": 9.356278,
+        "longitude": -79.895948,
+        "scope": "OSM stadium footprint bounding-box centre",
+        "osmWayId": 623893089,
+        "osmVersion": 7
+      }
+    },
+    {
+      "key": "pa:la-chorrera:estadio-mariano-rivera",
+      "name": "Estadio Mariano Rivera",
+      "locality": "La Chorrera, Panamá Oeste",
+      "facilitySource": "https://lachorrera.municipios.gob.pa/la-chorrera-sigue-avanzando/",
+      "mapPin": null
+    },
+    {
+      "key": "pa:panama:estadio-juan-demostenes-arosemena",
+      "name": "Estadio Juan Demóstenes Arosemena",
+      "locality": "Curundú, Panamá District, Panamá",
+      "facilitySource": "https://www.mef.gob.pa/2022/09/estadio-juan-demostenes-arosemena-posee-63-de-avance/",
+      "mapPin": {
+        "latitude": 8.970068,
+        "longitude": -79.54202,
+        "scope": "OSM stadium footprint bounding-box centre",
+        "osmWayId": 550798044,
+        "osmVersion": 11
+      }
+    }
+  ],
+  "mapData": {
+    "license": "https://www.openstreetmap.org/copyright",
+    "attribution": "© OpenStreetMap contributors, ODbL"
+  },
+  "fixtures": [
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-05:aguilas-metropolitanas:federales-de-chiriqui",
+      "nativeGameId": null,
+      "localDate": "2027-01-05",
+      "startsLocal": "2027-01-05T19:00:00-05:00",
+      "startsUtc": "2027-01-06T00:00:00Z",
+      "listedTeams": [
+        "Águilas Metropolitanas",
+        "Federales de Chiriquí"
+      ],
+      "homeTeam": "Águilas Metropolitanas",
+      "awayTeam": "Federales de Chiriquí",
+      "venueKey": "pa:panama:estadio-nacional-rod-carew",
+      "sourceSlideIndex": 1,
+      "sourceColumn": 1,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-05:jaguares-de-colon:nueva-era",
+      "nativeGameId": null,
+      "localDate": "2027-01-05",
+      "startsLocal": "2027-01-05T19:00:00-05:00",
+      "startsUtc": "2027-01-06T00:00:00Z",
+      "listedTeams": [
+        "Nueva Era",
+        "Jaguares de Colón"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:colon:estadio-roberto-mariano-bula",
+      "sourceSlideIndex": 1,
+      "sourceColumn": 2,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-06:aguilas-metropolitanas:nueva-era",
+      "nativeGameId": null,
+      "localDate": "2027-01-06",
+      "startsLocal": "2027-01-06T14:00:00-05:00",
+      "startsUtc": "2027-01-06T19:00:00Z",
+      "listedTeams": [
+        "Nueva Era",
+        "Águilas Metropolitanas"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:panama:estadio-juan-demostenes-arosemena",
+      "sourceSlideIndex": 1,
+      "sourceColumn": 1,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-06:federales-de-chiriqui:jaguares-de-colon",
+      "nativeGameId": null,
+      "localDate": "2027-01-06",
+      "startsLocal": "2027-01-06T19:00:00-05:00",
+      "startsUtc": "2027-01-07T00:00:00Z",
+      "listedTeams": [
+        "Federales de Chiriquí",
+        "Jaguares de Colón"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:colon:estadio-roberto-mariano-bula",
+      "sourceSlideIndex": 1,
+      "sourceColumn": 2,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-07:federales-de-chiriqui:nueva-era",
+      "nativeGameId": null,
+      "localDate": "2027-01-07",
+      "startsLocal": "2027-01-07T19:00:00-05:00",
+      "startsUtc": "2027-01-08T00:00:00Z",
+      "listedTeams": [
+        "Federales de Chiriquí",
+        "Nueva Era"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:panama:estadio-nacional-rod-carew",
+      "sourceSlideIndex": 1,
+      "sourceColumn": 1,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-07:aguilas-metropolitanas:jaguares-de-colon",
+      "nativeGameId": null,
+      "localDate": "2027-01-07",
+      "startsLocal": "2027-01-07T19:00:00-05:00",
+      "startsUtc": "2027-01-08T00:00:00Z",
+      "listedTeams": [
+        "Águilas Metropolitanas",
+        "Jaguares de Colón"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:colon:estadio-roberto-mariano-bula",
+      "sourceSlideIndex": 1,
+      "sourceColumn": 2,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-08:aguilas-metropolitanas:nueva-era",
+      "nativeGameId": null,
+      "localDate": "2027-01-08",
+      "startsLocal": "2027-01-08T14:00:00-05:00",
+      "startsUtc": "2027-01-08T19:00:00Z",
+      "listedTeams": [
+        "Águilas Metropolitanas",
+        "Nueva Era"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:panama:estadio-juan-demostenes-arosemena",
+      "sourceSlideIndex": 1,
+      "sourceColumn": 1,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-08:federales-de-chiriqui:jaguares-de-colon",
+      "nativeGameId": null,
+      "localDate": "2027-01-08",
+      "startsLocal": "2027-01-08T16:00:00-05:00",
+      "startsUtc": "2027-01-08T21:00:00Z",
+      "listedTeams": [
+        "Jaguares de Colón",
+        "Federales de Chiriquí"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:la-chorrera:estadio-mariano-rivera",
+      "sourceSlideIndex": 1,
+      "sourceColumn": 2,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-09:aguilas-metropolitanas:nueva-era",
+      "nativeGameId": null,
+      "localDate": "2027-01-09",
+      "startsLocal": "2027-01-09T14:00:00-05:00",
+      "startsUtc": "2027-01-09T19:00:00Z",
+      "listedTeams": [
+        "Águilas Metropolitanas",
+        "Nueva Era"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:panama:estadio-juan-demostenes-arosemena",
+      "sourceSlideIndex": 2,
+      "sourceColumn": 1,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-09:federales-de-chiriqui:jaguares-de-colon",
+      "nativeGameId": null,
+      "localDate": "2027-01-09",
+      "startsLocal": "2027-01-09T16:00:00-05:00",
+      "startsUtc": "2027-01-09T21:00:00Z",
+      "listedTeams": [
+        "Jaguares de Colón",
+        "Federales de Chiriquí"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:la-chorrera:estadio-mariano-rivera",
+      "sourceSlideIndex": 2,
+      "sourceColumn": 2,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-10:federales-de-chiriqui:nueva-era",
+      "nativeGameId": null,
+      "localDate": "2027-01-10",
+      "startsLocal": "2027-01-10T11:00:00-05:00",
+      "startsUtc": "2027-01-10T16:00:00Z",
+      "listedTeams": [
+        "Nueva Era",
+        "Federales de Chiriquí"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:panama:estadio-nacional-rod-carew",
+      "sourceSlideIndex": 2,
+      "sourceColumn": 2,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-10:aguilas-metropolitanas:jaguares-de-colon",
+      "nativeGameId": null,
+      "localDate": "2027-01-10",
+      "startsLocal": "2027-01-10T14:00:00-05:00",
+      "startsUtc": "2027-01-10T19:00:00Z",
+      "listedTeams": [
+        "Jaguares de Colón",
+        "Águilas Metropolitanas"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:panama:estadio-juan-demostenes-arosemena",
+      "sourceSlideIndex": 2,
+      "sourceColumn": 1,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-12:aguilas-metropolitanas:federales-de-chiriqui",
+      "nativeGameId": null,
+      "localDate": "2027-01-12",
+      "startsLocal": "2027-01-12T12:00:00-05:00",
+      "startsUtc": "2027-01-12T17:00:00Z",
+      "listedTeams": [
+        "Águilas Metropolitanas",
+        "Federales de Chiriquí"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:panama:estadio-nacional-rod-carew",
+      "sourceSlideIndex": 2,
+      "sourceColumn": 1,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-12:jaguares-de-colon:nueva-era",
+      "nativeGameId": null,
+      "localDate": "2027-01-12",
+      "startsLocal": "2027-01-12T14:00:00-05:00",
+      "startsUtc": "2027-01-12T19:00:00Z",
+      "listedTeams": [
+        "Jaguares de Colón",
+        "Nueva Era"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:panama:estadio-juan-demostenes-arosemena",
+      "sourceSlideIndex": 2,
+      "sourceColumn": 2,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-13:aguilas-metropolitanas:nueva-era",
+      "nativeGameId": null,
+      "localDate": "2027-01-13",
+      "startsLocal": "2027-01-13T12:00:00-05:00",
+      "startsUtc": "2027-01-13T17:00:00Z",
+      "listedTeams": [
+        "Nueva Era",
+        "Águilas Metropolitanas"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:panama:estadio-nacional-rod-carew",
+      "sourceSlideIndex": 3,
+      "sourceColumn": 1,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-13:federales-de-chiriqui:jaguares-de-colon",
+      "nativeGameId": null,
+      "localDate": "2027-01-13",
+      "startsLocal": "2027-01-13T14:00:00-05:00",
+      "startsUtc": "2027-01-13T19:00:00Z",
+      "listedTeams": [
+        "Jaguares de Colón",
+        "Federales de Chiriquí"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:panama:estadio-juan-demostenes-arosemena",
+      "sourceSlideIndex": 3,
+      "sourceColumn": 2,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-14:aguilas-metropolitanas:jaguares-de-colon",
+      "nativeGameId": null,
+      "localDate": "2027-01-14",
+      "startsLocal": "2027-01-14T14:00:00-05:00",
+      "startsUtc": "2027-01-14T19:00:00Z",
+      "listedTeams": [
+        "Jaguares de Colón",
+        "Águilas Metropolitanas"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:panama:estadio-nacional-rod-carew",
+      "sourceSlideIndex": 3,
+      "sourceColumn": 1,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-14:federales-de-chiriqui:nueva-era",
+      "nativeGameId": null,
+      "localDate": "2027-01-14",
+      "startsLocal": "2027-01-14T18:00:00-05:00",
+      "startsUtc": "2027-01-14T23:00:00Z",
+      "listedTeams": [
+        "Federales de Chiriquí",
+        "Nueva Era"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:panama:estadio-nacional-rod-carew",
+      "sourceSlideIndex": 3,
+      "sourceColumn": 2,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-15:aguilas-metropolitanas:federales-de-chiriqui",
+      "nativeGameId": null,
+      "localDate": "2027-01-15",
+      "startsLocal": "2027-01-15T14:00:00-05:00",
+      "startsUtc": "2027-01-15T19:00:00Z",
+      "listedTeams": [
+        "Federales de Chiriquí",
+        "Águilas Metropolitanas"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:panama:estadio-juan-demostenes-arosemena",
+      "sourceSlideIndex": 3,
+      "sourceColumn": 1,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-15:jaguares-de-colon:nueva-era",
+      "nativeGameId": null,
+      "localDate": "2027-01-15",
+      "startsLocal": "2027-01-15T19:00:00-05:00",
+      "startsUtc": "2027-01-16T00:00:00Z",
+      "listedTeams": [
+        "Jaguares de Colón",
+        "Nueva Era"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:colon:estadio-roberto-mariano-bula",
+      "sourceSlideIndex": 3,
+      "sourceColumn": 2,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-16:aguilas-metropolitanas:nueva-era",
+      "nativeGameId": null,
+      "localDate": "2027-01-16",
+      "startsLocal": "2027-01-16T14:00:00-05:00",
+      "startsUtc": "2027-01-16T19:00:00Z",
+      "listedTeams": [
+        "Nueva Era",
+        "Águilas Metropolitanas"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:panama:estadio-juan-demostenes-arosemena",
+      "sourceSlideIndex": 3,
+      "sourceColumn": 1,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-16:federales-de-chiriqui:jaguares-de-colon",
+      "nativeGameId": null,
+      "localDate": "2027-01-16",
+      "startsLocal": "2027-01-16T18:00:00-05:00",
+      "startsUtc": "2027-01-16T23:00:00Z",
+      "listedTeams": [
+        "Federales de Chiriquí",
+        "Jaguares de Colón"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:colon:estadio-roberto-mariano-bula",
+      "sourceSlideIndex": 3,
+      "sourceColumn": 2,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-17:federales-de-chiriqui:nueva-era",
+      "nativeGameId": null,
+      "localDate": "2027-01-17",
+      "startsLocal": "2027-01-17T12:00:00-05:00",
+      "startsUtc": "2027-01-17T17:00:00Z",
+      "listedTeams": [
+        "Nueva Era",
+        "Federales de Chiriquí"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:panama:estadio-juan-demostenes-arosemena",
+      "sourceSlideIndex": 4,
+      "sourceColumn": 1,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-17:aguilas-metropolitanas:jaguares-de-colon",
+      "nativeGameId": null,
+      "localDate": "2027-01-17",
+      "startsLocal": "2027-01-17T16:00:00-05:00",
+      "startsUtc": "2027-01-17T21:00:00Z",
+      "listedTeams": [
+        "Águilas Metropolitanas",
+        "Jaguares de Colón"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:colon:estadio-roberto-mariano-bula",
+      "sourceSlideIndex": 4,
+      "sourceColumn": 2,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-19:aguilas-metropolitanas:federales-de-chiriqui",
+      "nativeGameId": null,
+      "localDate": "2027-01-19",
+      "startsLocal": "2027-01-19T14:00:00-05:00",
+      "startsUtc": "2027-01-19T19:00:00Z",
+      "listedTeams": [
+        "Federales de Chiriquí",
+        "Águilas Metropolitanas"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:panama:estadio-juan-demostenes-arosemena",
+      "sourceSlideIndex": 4,
+      "sourceColumn": 1,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-19:jaguares-de-colon:nueva-era",
+      "nativeGameId": null,
+      "localDate": "2027-01-19",
+      "startsLocal": "2027-01-19T19:00:00-05:00",
+      "startsUtc": "2027-01-20T00:00:00Z",
+      "listedTeams": [
+        "Nueva Era",
+        "Jaguares de Colón"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:colon:estadio-roberto-mariano-bula",
+      "sourceSlideIndex": 4,
+      "sourceColumn": 2,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-20:aguilas-metropolitanas:nueva-era",
+      "nativeGameId": null,
+      "localDate": "2027-01-20",
+      "startsLocal": "2027-01-20T14:00:00-05:00",
+      "startsUtc": "2027-01-20T19:00:00Z",
+      "listedTeams": [
+        "Águilas Metropolitanas",
+        "Nueva Era"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:panama:estadio-juan-demostenes-arosemena",
+      "sourceSlideIndex": 4,
+      "sourceColumn": 1,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-20:federales-de-chiriqui:jaguares-de-colon",
+      "nativeGameId": null,
+      "localDate": "2027-01-20",
+      "startsLocal": "2027-01-20T19:00:00-05:00",
+      "startsUtc": "2027-01-21T00:00:00Z",
+      "listedTeams": [
+        "Federales de Chiriquí",
+        "Jaguares de Colón"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:colon:estadio-roberto-mariano-bula",
+      "sourceSlideIndex": 4,
+      "sourceColumn": 2,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-21:federales-de-chiriqui:nueva-era",
+      "nativeGameId": null,
+      "localDate": "2027-01-21",
+      "startsLocal": "2027-01-21T12:00:00-05:00",
+      "startsUtc": "2027-01-21T17:00:00Z",
+      "listedTeams": [
+        "Nueva Era",
+        "Federales de Chiriquí"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:panama:estadio-juan-demostenes-arosemena",
+      "sourceSlideIndex": 5,
+      "sourceColumn": 1,
+      "ticketUrl": null,
+      "exactViewing": null
+    },
+    {
+      "key": "baseball:pa:probeis:2027:2027-01-21:aguilas-metropolitanas:jaguares-de-colon",
+      "nativeGameId": null,
+      "localDate": "2027-01-21",
+      "startsLocal": "2027-01-21T19:00:00-05:00",
+      "startsUtc": "2027-01-22T00:00:00Z",
+      "listedTeams": [
+        "Águilas Metropolitanas",
+        "Jaguares de Colón"
+      ],
+      "homeTeam": null,
+      "awayTeam": null,
+      "venueKey": "pa:colon:estadio-roberto-mariano-bula",
+      "sourceSlideIndex": 5,
+      "sourceColumn": 2,
+      "ticketUrl": null,
+      "exactViewing": null
+    }
+  ],
+  "playoffSlots": [
+    {
+      "localDate": "2027-01-22",
+      "round": "semifinal",
+      "gameNumber": 1,
+      "ifNeeded": false,
+      "slots": [
+        "Regular season No. 2",
+        "Regular season No. 3"
+      ],
+      "sourceSlideIndex": 5,
+      "startsLocal": null,
+      "startsUtc": null,
+      "venueKey": null
+    },
+    {
+      "localDate": "2027-01-23",
+      "round": "semifinal",
+      "gameNumber": 2,
+      "ifNeeded": false,
+      "slots": [
+        "Regular season No. 2",
+        "Regular season No. 3"
+      ],
+      "sourceSlideIndex": 5,
+      "startsLocal": null,
+      "startsUtc": null,
+      "venueKey": null
+    },
+    {
+      "localDate": "2027-01-24",
+      "round": "semifinal",
+      "gameNumber": 3,
+      "ifNeeded": true,
+      "slots": [
+        "Regular season No. 2",
+        "Regular season No. 3"
+      ],
+      "sourceSlideIndex": 5,
+      "startsLocal": null,
+      "startsUtc": null,
+      "venueKey": null
+    },
+    {
+      "localDate": "2027-01-26",
+      "round": "final",
+      "gameNumber": 1,
+      "ifNeeded": false,
+      "slots": [
+        "Regular season No. 1",
+        "Semifinal winner"
+      ],
+      "sourceSlideIndex": 6,
+      "startsLocal": null,
+      "startsUtc": null,
+      "venueKey": null
+    },
+    {
+      "localDate": "2027-01-27",
+      "round": "final",
+      "gameNumber": 2,
+      "ifNeeded": false,
+      "slots": [
+        "Regular season No. 1",
+        "Semifinal winner"
+      ],
+      "sourceSlideIndex": 6,
+      "startsLocal": null,
+      "startsUtc": null,
+      "venueKey": null
+    },
+    {
+      "localDate": "2027-01-28",
+      "round": "final",
+      "gameNumber": 3,
+      "ifNeeded": false,
+      "slots": [
+        "Regular season No. 1",
+        "Semifinal winner"
+      ],
+      "sourceSlideIndex": 6,
+      "startsLocal": null,
+      "startsUtc": null,
+      "venueKey": null
+    },
+    {
+      "localDate": "2027-01-29",
+      "round": "final",
+      "gameNumber": 4,
+      "ifNeeded": true,
+      "slots": [
+        "Regular season No. 1",
+        "Semifinal winner"
+      ],
+      "sourceSlideIndex": 6,
+      "startsLocal": null,
+      "startsUtc": null,
+      "venueKey": null
+    },
+    {
+      "localDate": "2027-01-30",
+      "round": "final",
+      "gameNumber": 5,
+      "ifNeeded": true,
+      "slots": [
+        "Regular season No. 1",
+        "Semifinal winner"
+      ],
+      "sourceSlideIndex": 6,
+      "startsLocal": null,
+      "startsUtc": null,
+      "venueKey": null
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "field": "January 5 Nueva Era vs Jaguares venue",
+      "accepted": "Estadio Roberto Mariano Bula, Colón",
+      "basis": "Organizer calendar slide 1 and COS / La Prensa opening reports",
+      "alternate": {
+        "value": "Estadio Mariano Rivera, La Chorrera",
+        "source": "https://www.panamaamerica.com.pa/deportes/probeis-arrancara-con-cuatro-equipos-1284023"
+      }
+    },
+    {
+      "field": "Regular-season close",
+      "accepted": "2027-01-21",
+      "basis": "Organizer calendar slide 5 explicitly contains two Jan 21 games.",
+      "alternate": {
+        "value": "2027-01-20",
+        "source": "https://www.cospanama.com/beisbol-nacional/beisbol/probeis-regresa-casi-dos-anos-ausencia-n6102482"
+      }
+    },
+    {
+      "field": "Regular-season game count",
+      "accepted": 30,
+      "basis": "Organizer publishes 15 matchdays of two fixtures. Named clubs each appear 15 times.",
+      "alternate": {
+        "value": "12 games per team",
+        "source": "https://www.critica.com.pa/deportes/liga-probeis-tendra-temporada-2027-con-cuatro-equipos-522521"
+      }
+    }
+  ],
+  "viewing": {
+    "status": "current_competition_assignments_unverified",
+    "confirmedMarkets": [],
+    "marketsForReview": [
+      "PA",
+      "CA",
+      "US",
+      "MX",
+      "CO",
+      "VE",
+      "NI",
+      "DO",
+      "PR"
+    ],
+    "currentPublisherLeads": [
+      {
+        "publisher": "PROBEIS TV",
+        "url": "https://www.youtube.com/@Probeispanamatvbeisbol/streams",
+        "scope": "Official league-owned channel. Current fixture stream links unverified."
+      },
+      {
+        "publisher": "SERTV Deportes",
+        "url": "https://www.youtube.com/@sertvdeportes/streams",
+        "scope": "Prior 2024–25 rights and delivery by TV, radio and digital channels. Current rights unverified.",
+        "source": "https://sertv.gob.pa/sertv-y-probeis-firman-acuerdo/"
+      },
+      {
+        "publisher": "TVMAX / TVN Pass",
+        "url": "https://www.tvn-2.com/tvmax/probeis/",
+        "scope": "Historical broadcaster and current PROBEIS news. TVMAX's Jan 5 19:00 announced sports slot covers FEDEBEIS youth Colón–Panamá Oeste.",
+        "collisionSource": "https://www.tvn-2.com/tvmax/beisbol/nacional/campeonato-juvenil/beisbol-juvenil-calendario-campeonato-nacional-los-santos-veraguas-cocle-panama-oeste-chiriqui-occidente-darien_1_2277551.html"
+      }
+    ],
+    "ticketStatus": "no_exact_current_purchase_route",
+    "ticketLead": {
+      "source": "https://www.metrolibre.com/deportes/probeis-2027-quiere-motivar-a-los-fanaticos-del-beisbol-DK28224052",
+      "scope": "League officers were reported to discuss a US$2 general entry price and possible free games. Opener-specific admission unverified."
+    }
+  },
+  "photos": [
+    {
+      "type": "actual_venue",
+      "scope": "Estadio Nacional Rod Carew in May 2015",
+      "source": "https://commons.wikimedia.org/wiki/File:Estadio_Rod_Carew,_Panam%C3%A1.jpg",
+      "credit": "123Hollic",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "downloaded": false
+    },
+    {
+      "type": "historical_league_game",
+      "scope": "Águilas Metropolitanas in 2024–25 PROBEIS play",
+      "source": "https://www.metrolibre.com/deportes/probeis-se-potencia-CL28231939",
+      "credit": "Cortesía, as published by Metro Libre",
+      "license": "reuse_permission_unverified",
+      "downloaded": false
+    }
+  ],
+  "followUp": {
+    "recheckBefore": "2027-01-04",
+    "priorities": [
+      "Check official or club notices for moved slots, batting-home designations, and current ticket links.",
+      "Find matchup-specific authorized streams or channels and verify territories or blackouts. Recheck home Panama first.",
+      "Find stable native scorecard identifiers and map the La Chorrera facility footprint before pin publication."
+    ],
+    "deduplication": "Distinct edition from FEDEBEIS youth, PROBEIS Kids / Teens and the Serie de las Américas. Calendar card shortcodes identify source slides only. If native game IDs appear, cross-match the edition, scheduled local date, unordered clubs and venue before adding a game."
+  }
+}

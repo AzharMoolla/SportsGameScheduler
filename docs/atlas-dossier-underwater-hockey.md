@@ -36,3 +36,5 @@ Join on 2026 Age Group Worlds, Women's U24, final, teams and date. Keep the prec
 ## Release evidence follow-up
 
 CMAS and FFESSM identify the 2027 Elite Championships for April 14–24 in Clermont-Ferrand. The organizer announces CMAS TV via More-Sport. Individual match times, in-market availability and playback are open. [2027 organizer dates](https://hockeysub.ffessm.fr/uwh-worlds-2027-general-informations) · [Venue](https://hockeysub.ffessm.fr/uwh-worlds-2027-location) · [Coverage announcement](https://hockeysub.ffessm.fr/uwh-worlds-2027-competition)
+
+Australia’s January 2027 championships give a different viewing example. Seven divisions share a competition pool split into two courts, and the organizer has set 22 opening-day video reservations in a dedicated playlist. The published reminder gives the stream clock. The official draw will establish the match clock and court. [Hobart viewing and venue receipt](atlas-hobart-underwater-hockey-nationals-2027-bundle.json)
