@@ -2,6 +2,8 @@ import { authorizeMaintenance } from '../_shared/maintenance-auth.ts'
 import { preserveFinalResult } from '../_shared/result-state.ts'
 import { mergeCombatEnrichment } from '../_shared/combat-enrichment.ts'
 import { retainVerifiedDayClock, theSportsDbStartsAt } from '../_shared/thesportsdb-time.ts'
+import { normalizeTheSportsDbStatus } from '../_shared/thesportsdb-status.ts'
+import { verifiedTheSportsDbTerminalStatus, type ResultCheck } from '../_shared/thesportsdb-result-check.ts'
 import { exactTeamFixture, identicalProviderOpponents, type TeamFixtureIdentity } from '../_shared/team-fixture-identity.ts'
 import { expandLeagueIds } from '../_shared/league-identity.ts'
 import { prioritizeObservations } from '../_shared/refresh-priority.ts'
@@ -70,7 +72,7 @@ class PartialTarget extends BudgetSpent {}
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
-type Counters = { calls: number; leaguesVerified: number; teams: number; fetched: number; events: number; changed: number; linked: number; ambiguous: number }
+type Counters = { calls: number; leaguesVerified: number; teams: number; fetched: number; events: number; changed: number; linked: number; ambiguous: number; resultCheckFailures: number }
 
 function makeApi(counters: Counters) {
   return async function api(path: string): Promise<Record<string, unknown>> {
@@ -89,15 +91,6 @@ function makeApi(counters: Counters) {
 type RawEvent = Record<string, string | null>
 
 type CompetitorSeed = { id: string; name: string; badge?: string | null; country?: string | null; kind?: 'team' | 'person' }
-
-function normalizeStatus(raw: string | null | undefined): string {
-  const s = (raw ?? '').toLowerCase()
-  if (/finish|full time|\bft\b|\baet\b|ended|final/.test(s)) return 'finished'
-  if (/postpon/.test(s)) return 'postponed'
-  if (/cancel|abandon/.test(s)) return 'cancelled'
-  if (/live|in play|1st|2nd|half|quarter|\bq[1-4]\b|\bht\b|\bin[1-9]\b|\bs[1-5]\b/.test(s)) return 'live'
-  return 'scheduled'
-}
 
 function startsAtFor(ev: RawEvent, sportKey?: string): { iso: string | null; tbd: boolean } {
   return theSportsDbStartsAt(ev, sportKey)
@@ -299,6 +292,30 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
     if (error) throw error
     for (const row of data ?? []) linkedIds.set(row.external_id, row.event_id)
   }
+  const officialPdcIds = new Set<string>()
+  const ambiguousPdcIds = new Set<string>()
+  const pdcDays = ctx.sportKey === 'darts' ? raw.filter(ev =>
+    ev.idEvent && /^paddy power world darts championship day\s+(18|19|20)$/i.test(ev.strEvent ?? '')
+  ) : []
+  if (pdcDays.length) {
+    const { data, error } = await supabase.rpc('link_pdc_competition_days', {
+      p_observations: pdcDays.map(ev => {
+        const clock = startsAtFor(ev, ctx.sportKey)
+        return {
+          provider_event_id: ev.idEvent, league_id: ctx.leagueId, title: ev.strEvent,
+          starts_at: clock.iso, starts_at_tbd: clock.tbd,
+          status: normalizeTheSportsDbStatus(ev.strStatus, ev.strPostponed),
+          checked_at: new Date().toISOString(),
+        }
+      }),
+    })
+    if (error) throw error
+    for (const link of data ?? []) {
+      if (!link.event_id) { ambiguousPdcIds.add(link.provider_event_id); continue }
+      linkedIds.set(link.provider_event_id, link.event_id)
+      officialPdcIds.add(link.provider_event_id)
+    }
+  }
   const starts = teamSport ? [...new Set(raw.filter(ev => ev.idEvent && !existing.has(ev.idEvent) && !linkedIds.has(ev.idEvent))
     .map(ev => startsAtFor(ev, ctx.sportKey)).filter(time => time.iso && !time.tbd).map(time => time.iso!))] : []
   const candidates: TeamFixtureIdentity[] = []
@@ -320,11 +337,13 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
   const sourceRows: Array<Record<string, unknown>> = []
   function recordLink(ev: RawEvent, eventId: string, title: string, startsAt: string | null) {
     const observedAt = new Date().toISOString()
+    const identity = ev.idEvent && officialPdcIds.has(ev.idEvent)
+      ? 'verified-pdc-competition-day' : 'exact-known-team-fixture'
     sourceLinks.push({ provider_key: 'thesportsdb', external_id: ev.idEvent, event_id: eventId,
-      source_confidence: 'provider', match_confidence: 100, last_seen_at: observedAt, metadata: { identity: 'exact-known-team-fixture' } })
+      source_confidence: 'provider', match_confidence: 100, last_seen_at: observedAt, metadata: { identity } })
     sourceRows.push({ provider_key: 'thesportsdb', external_id: ev.idEvent, event_id: eventId, sport_key: ctx.sportKey,
       provider_league_id: ev.idLeague ?? null, normalized_title: title, starts_at: startsAt,
-      raw_payload: ev, last_seen_at: observedAt, metadata: { identity: 'exact-known-team-fixture' } })
+      raw_payload: ev, last_seen_at: observedAt, metadata: { identity } })
     counters.linked++
   }
 
@@ -338,9 +357,13 @@ async function upsertEvents(ctx: Ctx, raw: RawEvent[], counters: Counters, deadl
     // A partial target keeps its cursor so the next run replays it idempotently.
     if (Date.now() > deadline - 20_000 || counters.changed >= 80) { incomplete = true; break }
     if (!ev.idEvent) continue
+    if (ambiguousPdcIds.has(ev.idEvent)) { counters.ambiguous++; continue }
     const prior = existing.get(ev.idEvent)
     const { iso, tbd, verifiedClock } = retainVerifiedDayClock(startsAtFor(ev, ctx.sportKey), prior)
-    const incomingStatus = normalizeStatus(ev.strStatus ?? ev.strPostponed)
+    const sourceStatus = normalizeTheSportsDbStatus(ev.strStatus, ev.strPostponed)
+    const revisedClock = iso != null && !tbd && Date.parse(iso) !== Date.parse(prior?.starts_at ?? '')
+    const incomingStatus = prior?.status === 'cancelled' && sourceStatus === 'scheduled' && !revisedClock
+      ? 'cancelled' : sourceStatus
     const title = ev.strEvent ?? `${ev.strHomeTeam ?? ''} vs ${ev.strAwayTeam ?? ''}`.trim()
     // A reviewed alias observation must not reopen or rewrite the canonical event.
     const knownLink = prior?.canonical_event_id || (!prior ? linkedIds.get(ev.idEvent) : null)
@@ -483,6 +506,8 @@ type Target = {
   next_season: string | null
   priority: number
   failure_count: number
+  published_window_from: string | null
+  published_window_through: string | null
 }
 
 async function updateTarget(id: Target['id'], values: Record<string, unknown>) {
@@ -500,12 +525,40 @@ async function scheduleNext(target: Target, failures: number, extra: Record<stri
     if (error) throw error
     nextEventAt = data?.[0]?.starts_at ?? null
   }
-  const wait = refreshIntervalMs({ nextEventAt, priority: target.priority, failures })
+  const wait = refreshIntervalMs({
+    nextEventAt, priority: target.priority, failures,
+    publishedWindow: { from: target.published_window_from, through: target.published_window_through },
+  })
   await updateTarget(target.id, { ...extra, failure_count: failures, next_due_at: new Date(Date.now() + wait).toISOString() })
 }
 
 function stale(ts: string | null, ttl: number, now: number) {
   return !ts || now - new Date(ts).getTime() > ttl
+}
+
+async function reconcileRecentResults(api: ReturnType<typeof makeApi>, counters: Counters) {
+  const { data, error } = await supabase.rpc('claim_thesportsdb_result_checks', {
+    p_limit: CALL_BUDGET - counters.calls,
+  })
+  if (error) throw error
+  for (const check of (data ?? []) as ResultCheck[]) {
+    try {
+      const response = await api(`lookupevent.php?id=${check.external_id}`)
+      const observations = Array.isArray(response.events) ? response.events : []
+      counters.fetched += observations.length
+      const status = verifiedTheSportsDbTerminalStatus(check, observations)
+      if (!status) continue
+      const { data: changed, error: saveError } = await supabase.rpc('finish_thesportsdb_result_check', {
+        p_event_id: check.event_id, p_external_id: check.external_id,
+        p_attempted_at: check.attempted_at, p_status: status,
+      })
+      if (saveError) throw saveError
+      if (changed) counters.changed++
+    } catch (error) {
+      if (error instanceof RateLimited || error instanceof BudgetSpent) throw error
+      counters.resultCheckFailures++
+    }
+  }
 }
 
 Deno.serve(async (req) => {
@@ -516,7 +569,7 @@ Deno.serve(async (req) => {
     return Response.json({ ok: false, error: 'THESPORTSDB_API_KEY not configured' }, { status: 500 })
   }
 
-  const counters: Counters = { calls: 0, leaguesVerified: 0, teams: 0, fetched: 0, events: 0, changed: 0, linked: 0, ambiguous: 0 }
+  const counters: Counters = { calls: 0, leaguesVerified: 0, teams: 0, fetched: 0, events: 0, changed: 0, linked: 0, ambiguous: 0, resultCheckFailures: 0 }
   const api = makeApi(counters)
   const now = Date.now()
   const body = await req.json().catch(() => ({})) as { sportKey?: string; providerLeagueId?: string; future?: boolean }
@@ -532,7 +585,7 @@ Deno.serve(async (req) => {
 
   let targetQuery = supabase
     .from('provider_targets')
-    .select('id, provider_league_id, sport_key, expected_name, current_season, verified_at, teams_synced_at, events_synced_at, next_synced_at, next_season, priority, failure_count')
+    .select('id, provider_league_id, sport_key, expected_name, current_season, verified_at, teams_synced_at, events_synced_at, next_synced_at, next_season, priority, failure_count, published_window_from, published_window_through')
     .eq('provider_key', 'thesportsdb')
     .eq('is_active', true)
     .order(body.future ? 'next_season_due_at' : 'next_due_at', { ascending: true, nullsFirst: true })
@@ -676,6 +729,13 @@ Deno.serve(async (req) => {
        await scheduleNext(target, target.failure_count + 1, { last_status: 'error', last_error: safeError(targetError) })
      }
     }
+    // The regular rotation runs first. Start recovery only when two paced requests fit.
+    if (!body.future && !body.sportKey && !body.providerLeagueId &&
+        [1, 13].includes(new Date(now).getUTCHours()) &&
+        counters.calls < CALL_BUDGET && counters.changed < 79 &&
+        Date.now() - now < 100_000 - 2 * (15_000 + CALL_SPACING_MS) - 5_000) {
+      await reconcileRecentResults(api, counters)
+    }
   } catch (error) {
     if (error instanceof RateLimited) stopped = 'rate_limited'
     else if (error instanceof BudgetSpent) stopped = 'budget'
@@ -694,7 +754,8 @@ Deno.serve(async (req) => {
       status: 'success',
       fetched_count: counters.fetched,
       changed_count: counters.changed,
-      error: stopped === 'done' ? null : `stopped: ${stopped}`,
+      error: stopped !== 'done' ? `stopped: ${stopped}` : counters.resultCheckFailures
+        ? `result lookup failures: ${counters.resultCheckFailures}` : null,
       finished_at: new Date().toISOString(),
     })
     .eq('id', run.id)

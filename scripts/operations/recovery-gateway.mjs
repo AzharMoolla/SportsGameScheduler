@@ -1,4 +1,6 @@
 // Opaque ciphertext only. No database credentials or encryption key belong here.
+import { dispatchRecovery } from './recovery-dispatch.mjs'
+
 const LIMIT=64*1024*1024
 const json=(value,status=200)=>Response.json(value,{status,headers:{'Cache-Control':'no-store'}})
 export async function latestDailyArchive(bucket){
@@ -12,13 +14,27 @@ export async function latestDailyArchive(bucket){
  }
  throw Error('Recovery listing exceeded its bounded page budget')
 }
-export async function checkRecovery(env,now=Date.now()){
- const latest=await latestDailyArchive(env.RECOVERY)
+function archiveHealth(latest,now){
  const ageHours=latest?(now-latest.uploaded.getTime())/3600000:null
- const healthy=ageHours!==null&&ageHours<26
+ return {healthy:ageHours!==null&&ageHours<26,latest:latest?.key??null,ageHours}
+}
+async function notifyRecovery(env,health){
+ const {healthy}=health
  const response=await fetch('https://bgbkqxdsjnbsizwkslsr.supabase.co/functions/v1/recovery-alert',{method:'POST',headers:{Authorization:`Bearer ${env.ALERT_TOKEN}`,'Content-Type':'application/json'},body:JSON.stringify({reason:healthy?'backup_recovered':'backup_stale'})})
  if(!response.ok)throw Error('Recovery health notification failed')
- return {healthy,latest:latest?.key??null,ageHours,alert:await response.json()}
+ return {...health,alert:await response.json()}
+}
+export async function checkRecovery(env,now=Date.now()){
+ return notifyRecovery(env,archiveHealth(await latestDailyArchive(env.RECOVERY),now))
+}
+async function monitorRecovery(env){
+ const latest=await latestDailyArchive(env.RECOVERY),now=Date.now()
+ const [notify,dispatch]=await Promise.allSettled([
+  notifyRecovery(env,archiveHealth(latest,now)),dispatchRecovery(env,latest,now),
+ ])
+ if(dispatch.status==='rejected')throw dispatch.reason
+ if(dispatch.value.state==='dispatched')console.log(JSON.stringify(dispatch.value))
+ if(notify.status==='rejected')throw notify.reason
 }
 async function authorized(request,token){
  if(!token)return false
@@ -27,7 +43,7 @@ async function authorized(request,token){
  return a.reduce((difference,v,i)=>difference|(v^b[i]),0)===0
 }
 export default {
- async scheduled(_event,env,ctx){ctx.waitUntil(checkRecovery(env))},
+ async scheduled(_event,env,ctx){ctx.waitUntil(monitorRecovery(env))},
  async fetch(request,env){
   const path=new URL(request.url).pathname
   const upload=await authorized(request,env.UPLOAD_TOKEN)
@@ -35,9 +51,7 @@ export default {
   if(!upload&&!restore)return json({error:'Unauthorized'},401)
   if(path==='/check'&&request.method==='POST'&&upload)return json(await checkRecovery(env))
   if(path==='/status'&&request.method==='GET'&&upload){
-   const latest=await latestDailyArchive(env.RECOVERY)
-   const ageHours=latest?(Date.now()-latest.uploaded.getTime())/3600000:null
-   return json({healthy:ageHours!==null&&ageHours<26,latest:latest?.key??null,ageHours})
+   return json(archiveHealth(await latestDailyArchive(env.RECOVERY),Date.now()))
   }
   if(path==='/repair-set'&&request.method==='POST'&&upload){
    const now=new Date(),today=now.toISOString().slice(0,10)

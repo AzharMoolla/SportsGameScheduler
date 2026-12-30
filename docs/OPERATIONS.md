@@ -1,7 +1,9 @@
 # Silbo operations: one place to look
 
-Updated 2026-12-26. Postgres + pg_cron + edge functions in Supabase project `bgbkqxdsjnbsizwkslsr` (free plan),
-plus GitHub Actions for checks, social drafts and backups. No other platforms.
+Updated 2026-12-30. Supabase project `bgbkqxdsjnbsizwkslsr` runs Postgres
+maintenance and edge workers on the Free plan. GitHub Actions runs application
+checks, the daily social posts and backups. Cloudflare runs the public app and the
+backup monitor. Cloudflare R2 holds the encrypted archives.
 
 ## The rules
 
@@ -57,6 +59,7 @@ share one 26-hour fixture health report per slot, and its timestamp and coverage
 | `hydrate-current-schedules` (pg_cron) | `13 * * * *` | 20 TheSportsDB calls, 100 s, 80 changed rows per run; cap of 30 batches/day | Takes the due TheSportsDB targets, most overdue first; full season at most every 24 h |
 | `hydrate-published-future-seasons` | `35 1,9,17 * * *` | Same batch cap | Separate next-season due time. Weekly for distant or unpublished seasons, faster as fixtures approach |
 | `hydrate-apisports-near-term` | `57 0,6,12,18 * * *` | 8 batches/day | API-Sports near-term fixtures |
+| `reconcile-expiring-apisports` | `57 3,9,15,21 * * *` | Shares the 8-batch API-Sports cap and reserves the remaining regular slots | At most four exact IDs, only when a due fixture is within 3 h 10 min of its 45-day archive cutoff |
 | `hydrate-esports-matches` | `17 6,18 * * *` | 4 batches/day | PandaScore |
 | `hydrate-f1-sessions` | `47 4 * * *` | 2/day | OpenF1 |
 | `hydrate-individual-rosters` | `17 2 * * *` | 2/day | Players |
@@ -66,9 +69,14 @@ share one 26-hour fixture health report per slot, and its timestamp and coverage
 | `cleanup-past-events`, retention jobs | daily 06:47–07:47 | | Housekeeping |
 | `silbo-operations` (GitHub) | `13 6,18 * * *` | | Crawl + data health + endpoint checks + dry-run drafts |
 | `Silbo social publishing` (GitHub `silbo-buffer-drafts`) | `23 13,17 * * *` | One post per platform per day; second slot is a retry | Daily roundup to Buffer/X/Bluesky |
-| Recovery backup (`AzharMoolla/silbo-recovery`) | 00:17, 04:17, 11:17 and 18:17 UTC | One immutable daily dump. Later completed runs verify an existing fresh archive. | Encrypted database + Auth archive, with retry opportunities |
+| Recovery backup (`AzharMoolla/silbo-recovery`) | 00:17, 04:17, 11:17, 18:17 and 22:17 UTC | One immutable daily dump. Later completed runs verify an existing fresh archive. | Encrypted database + Auth archive, with retry opportunities |
 
 `private.enqueue_hydration` refuses overlapping batches (160 s across workers) and enforces the daily caps.
+The dispatcher records success only after a worker returns a matching HTTP
+result with an explicit successful status and the database saves its receipt.
+When a cron command succeeds but fixtures look stale, check the worker's
+`maintenance_hydration_requests` receipt as well as `cron.job_run_details`.
+[Dispatcher verification](https://github.com/AzharMoolla/SportsGameScheduler/pull/95)
 
 API-Sports also reconciles up to four older unresolved game IDs per invocation, inside
 the existing endpoint request ledger. Confirmed outcomes update the original ID. Missing
@@ -81,20 +89,63 @@ A confirmed postponement can be rechecked after seven days while it remains in t
 A failed recovery never stops the normal refresh. See the
 [21 December release](releases/2026-12-21-operations-reliability.md).
 
+TheSportsDB can recheck two recent unresolved public fixtures at 01:13 and 13:13 UTC.
+The regular refresh runs first and recovery uses its remaining request and time budget.
+Fixtures enter after 36 hours and age out after ten days. An unconfirmed lookup can retry
+after 36 hours. An update requires the same provider event ID, provider league and
+confirmed start or date. Only final and cancelled statuses close a result check. The
+existing fixture identity, start precision and saved references remain intact.
+[Result recovery](https://github.com/AzharMoolla/SportsGameScheduler/pull/73)
+
+A verified competition date range can keep the existing provider target in rotation
+when its fixture feed goes quiet. Store the organizer URL alongside the start and
+expiry. The API keeps its six-hour minimum and existing request limit, and error
+backoff still applies. The current PDC World Championship window expires at
+04:00 UTC on January 4. Quiet-season intervals resume automatically.
+
 Check a delayed backup by comparing the cron expression in the GitHub run title with its actual start time, then confirm the object verification receipt and the age of the latest verified archive. A late run can succeed by confirming an existing archive without making a new dump. The independent archive-age check determines whether a warning is due. [Recovery workflow](https://github.com/AzharMoolla/silbo-recovery/actions/workflows/backup.yml)
 
 Backup failures and staleness form one email incident with at most one reminder/day and
 one recovery message. The R2 monitor checks all listing pages. Every private workflow
 checks current freshness even when an immutable archive makes its upload unnecessary.
 
+The hourly Cloudflare monitor can dispatch `backup.yml` on `main` once the newest
+archive reaches 22 hours or the bucket lacks a daily archive. A current UTC-date archive
+or an active backup run suppresses dispatch. The monitor uses a conditional R2 write to
+claim the attempt before making the request. It allows two attempts per UTC day with a
+two-hour cooldown, including after a request failure. The 26-hour email check continues
+independently of dispatch.
+
+Activation requires the recovery repository's GitHub App installation and the Worker
+secrets `RECOVERY_GITHUB_CLIENT_ID`, `RECOVERY_GITHUB_INSTALLATION_ID` and
+`RECOVERY_GITHUB_PRIVATE_KEY`. Keep the installation limited to `silbo-recovery` with
+Actions write. The app signs a short-lived JWT, and each installation token is requested
+for that one repository and permission. The key never belongs in GitHub Actions or
+Supabase. Without all three credentials the ordinary verification still runs. An absent
+installation leaves the fallback inactive.
+
+At 06:33 UTC on December 30, the recovery-only installation accepted a controlled
+dispatch and the workflow verified the existing archive. The monitor still depends
+on an available GitHub runner. Track a missing run in GitHub and confirm archive
+freshness with the monitor. GitHub can start a scheduled run late or drop it.
+[Dispatch receipt](https://github.com/AzharMoolla/silbo-recovery/actions/runs/52695611230)
+
 A healthy full fixture audit updates its own checkpoint before endpoint checks and
 draft rendering. A subsequent failure still fails and reports the overall run. The
 next scheduled run can use the active window if the last healthy full audit is
 under 18 hours old. A failed or incomplete fixture audit leaves the full check due.
 
+The World Athletics global calendar is a parked research source. Its maintenance
+endpoint can preview one official page with `{"preview":true}`. Preview makes
+no database writes. The normal staging path compares payloads by organizer
+competition ID and writes only new or changed records to `provider_event_sources`.
+One page can contain up to 50 competitions. The source's advertised count
+describes its full filtered catalogue. Calendar days have date precision and
+cannot establish a live session or an exact start. No scheduled job is attached.
+
 ### Plan limits: watch egress, not calls
 
-Limits checked 2026-12-24. Supabase Free: 5 GB egress and 1 GB log ingestion per month, 500 MB database. Workers Free:
+Supabase Free limits checked on December 30 include 5 GB egress and 1 GB log ingestion per month, and 500 MB database. Workers Free:
 100,000 invocations per day. GitHub Actions is free for this public repository; the private backup repository uses the
 account's included minutes.
 
@@ -103,7 +154,8 @@ database requests were logged in 24 hours: 61,645 from ExaSearchBot running the 
 7,127 from Supabase functions. So:
 
 - Anonymous public reads go through `/api/data/` on our Worker (`worker/public-data.ts`) and are cached 5-60 minutes.
-  Signed-in reads and writes go direct. If the cache fails, the browser falls back to Supabase.
+  Public sport activity uses that shared cache even in a signed-in session. Private reads and writes go direct.
+  If the cache fails, the browser falls back to Supabase.
 - ExaSearchBot gets the complete HTML without the app's scripts, so it can still index every page.
 - Images and fonts skip the Worker. Entity pages are cached 30 minutes.
 
@@ -115,6 +167,10 @@ database requests were logged in 24 hours: 61,645 from ExaSearchBot running the 
   of test runs made over 10,000 live requests.
 
 If egress rises again, open Supabase Logs, group `edge_logs` by user agent, and look for a new crawler first.
+On December 30 around 07:24 UTC, the organization meter showed 9.608 GB egress and
+2.556 GB log ingestion in that billing cycle. Compare hourly meter readings for billed
+volume. Request and row counts are troubleshooting signals.
+[Usage meter](https://supabase.com/dashboard/org/ottsqmypdidmrzhddkmr/usage) · [Shared sports activity cache](https://github.com/AzharMoolla/SportsGameScheduler/pull/85)
 
 ### Capacity maths (TheSportsDB)
 
@@ -142,8 +198,8 @@ If egress rises again, open Supabase Logs, group `edge_logs` by user agent, and 
 | GitHub warning "Fixture records quarantined" | A few bad records, held back from social | None unless the count keeps growing |
 | `silbo-operations` failed: "Fixture data health failed" | Pipeline-wide outage or a widespread import defect | Run the freshness query below; check `provider_sync_runs` for the last runs' `error` |
 | `silbo-operations` failed: crawl/endpoint | Site, sitemap, billing or notifications endpoint down | Open the failing URL; check the Cloudflare Worker and the function logs |
-| Email "Silbo backup job failed" | Backup workflow errored | Open the failed run in `AzharMoolla/silbo-recovery` and re-run it |
-| Email "Silbo backup is overdue" | No archive in 26 h (GitHub skipped scheduled runs) | Run the backup workflow manually (`gh workflow run -R AzharMoolla/silbo-recovery backup.yml`) |
+| Email "Silbo backup job failed" | Backup workflow errored | Review its failing step and check whether a later run verified a fresh archive. Rerun after correcting a persisting failure. |
+| Email "Silbo backup is overdue" | No verified archive inside the 26-hour window | Compare the archive age with the latest recovery workflow and Cloudflare monitor receipt. If the archive is still overdue and GitHub has no active run, dispatch `backup.yml` in the private recovery repository. |
 | Email "Silbo backup service recovered" | Informational | None |
 
 ## Freshness query (SQL editor)
@@ -162,5 +218,5 @@ order by 3 desc;
 ## Known follow-ups
 
 - EuroCup Basketball uses TheSportsDB id 4547, and the Australian NBL uses id 4434. Existing EuroCup fixtures retain their IDs.
-- GitHub cron is best effort and has skipped backup slots; a Supabase-triggered `workflow_dispatch` would remove that
-  dependency but needs a GitHub token stored in Supabase Vault (owner decision).
+- The first production fallback at an eligible archive age still needs an automated
+  receipt. Native scheduling and Cloudflare dispatch share GitHub Actions execution.

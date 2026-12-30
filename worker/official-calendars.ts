@@ -1,4 +1,19 @@
-type CalendarEvent = { uid: string; title: string; start: string; end: string; location: string; url: string }
+type CalendarEvent = {
+  uid: string; title: string; start: string; end: string; location: string; url: string
+  meetingClock?: { utc: string; source: string }
+}
+
+// Match the federation meet ID and date before using a more precise organizer clock.
+const verifiedIndoorMeetingClocks = new Map([
+  [7244492, {
+    date: '2027-01-17', utc: '20270117T150000Z',
+    source: 'https://www.coque.lu/de/evenements/cmcm-luxembourg-indoor-meeting-2027',
+  }],
+  [7242037, {
+    date: '2027-02-07', utc: '20270207T150000Z',
+    source: 'https://meeting-karlsruhe.de/news/jetzt-tickets-fuer-das-init-indoor-meeting-karlsruhe-2027-sichern/',
+  }],
+])
 const months = ['january','february','march','april','may','june','july','august','september','october','november','december']
 const text = (html: string) => html.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&#(?:160|xA0);|&nbsp;/gi, ' ').replace(/\s+/g, ' ').trim()
 function date(year: number, month: string, day: number) {
@@ -112,7 +127,15 @@ export function parseIndoorCalendar(html: string): CalendarEvent[] {
     if (typeof row.name !== 'string' || typeof venue !== 'string') throw new Error('Indoor event identity/dates need review')
     const name = text(row.name), location = text(venue)
     if (!Number.isSafeInteger(row.id) || !name || !location || start<'2026-12-01' || start>'2027-04-01' || end<start || Date.parse(end)-Date.parse(start)>7*86400_000) throw new Error('Indoor event identity/dates need review')
-    return {uid:'wa-indoor:'+row.id,title:name+' · meeting dates',start,end:nextDay(end),location,url:'https://worldathletics.org/competition/calendar-results/results/'+row.id}
+    const verified = verifiedIndoorMeetingClocks.get(row.id)
+    const meetingClock = verified?.date === start && end === start ? verified : undefined
+    return {
+      uid: 'wa-indoor:' + row.id,
+      title: name + (meetingClock ? '' : ' · meeting dates'),
+      start, end: nextDay(end), location,
+      url: 'https://worldathletics.org/competition/calendar-results/results/' + row.id,
+      meetingClock,
+    }
   })
   if (new Set(events.map(event=>event.uid)).size !== events.length) throw new Error('Indoor source contains duplicate identities')
   return events
@@ -127,7 +150,17 @@ function fold(line: string) {
 export function officialCalendarIcs(events: CalendarEvent[], title: string, now = new Date()) {
   const stamp = now.toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'')
   return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Silbo Sports//Official calendar facts//EN','CALSCALE:GREGORIAN',`X-WR-CALNAME:${title}`,
-    ...events.flatMap(event => ['BEGIN:VEVENT',`UID:${event.uid}@silbosports.com`,`DTSTAMP:${stamp}`,`DTSTART;VALUE=DATE:${event.start.replaceAll('-','')}`,`DTEND;VALUE=DATE:${event.end.replaceAll('-','')}`,`SUMMARY:${escapeIcs(event.title)}`,`LOCATION:${escapeIcs(event.location)}`,`URL:${event.url}`,'DESCRIPTION:Published event dates only. Individual sessions and start times are not yet confirmed. Check the official source.','STATUS:CONFIRMED','END:VEVENT']), 'END:VCALENDAR',''].map(fold).join('\r\n')
+    ...events.flatMap(event => [
+      'BEGIN:VEVENT', `UID:${event.uid}@silbosports.com`, `DTSTAMP:${stamp}`,
+      ...(event.meetingClock
+        ? [`DTSTART:${event.meetingClock.utc}`]
+        : [`DTSTART;VALUE=DATE:${event.start.replaceAll('-', '')}`, `DTEND;VALUE=DATE:${event.end.replaceAll('-', '')}`]),
+      `SUMMARY:${escapeIcs(event.title)}`, `LOCATION:${escapeIcs(event.location)}`, `URL:${event.url}`,
+      event.meetingClock
+        ? `DESCRIPTION:${escapeIcs('Published meeting start. Individual discipline times and the meeting end are unconfirmed. Organizer: ' + event.meetingClock.source)}`
+        : 'DESCRIPTION:Published event dates only. Individual sessions and start times are not yet confirmed. Check the official source.',
+      'STATUS:CONFIRMED', 'END:VEVENT',
+    ]), 'END:VCALENDAR', ''].map(fold).join('\r\n')
 }
 
 export async function officialCalendarResponse(pathname: string, request: Request, ctx?: {waitUntil: (promise: Promise<unknown>) => void}): Promise<Response | null> {
@@ -140,7 +173,8 @@ export async function officialCalendarResponse(pathname: string, request: Reques
   const config = configs[pathname as keyof typeof configs]
   if (!config) return null
   const cache = typeof caches === 'undefined' ? undefined : (caches as CacheStorage & {default?: Cache}).default
-  const key = new Request(`https://silbosports.com${pathname}?adapter=1`)
+  const adapterVersion = pathname === '/calendars/world-athletics-indoor-2027.ics' ? 2 : 1
+  const key = new Request(`https://silbosports.com${pathname}?adapter=${adapterVersion}`)
   const hit = await cache?.match(key)
   if (hit) return new Response(request.method === 'HEAD' ? null : hit.body,hit)
   try {

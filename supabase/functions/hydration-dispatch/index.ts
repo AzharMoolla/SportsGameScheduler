@@ -1,4 +1,5 @@
 import { createClient } from 'npm:@supabase/supabase-js@2'
+import { readWorkerReceipt } from './receipt.ts'
 
 // Database-issued, short-lived, single-use tickets authorize cron dispatch.
 // The service credential stays inside this function and the existing workers.
@@ -20,6 +21,7 @@ Deno.serve(async (req) => {
     .gt('created_at', new Date(Date.now() - 10 * 60_000).toISOString())
     .select('worker, payload').maybeSingle()
   if (error || !data || !workers.has(data.worker)) return new Response('Unauthorized', { status: 401 })
+  let receipt: Awaited<ReturnType<typeof readWorkerReceipt>> | { ok: false; result: { error: string } }
   try {
     const response = await fetch(`${url}/functions/v1/${data.worker}`, {
       method: 'POST',
@@ -27,18 +29,13 @@ Deno.serve(async (req) => {
       body: JSON.stringify(data.payload),
       signal: AbortSignal.timeout(135_000),
     })
-    const result = await response.json().catch(() => ({ error: 'Worker returned non-JSON response' }))
-    const ok = response.ok && result.ok !== false
-    await db.from('maintenance_hydration_requests').update({
-      finished_at: new Date().toISOString(), status: ok ? 'success' : 'failed',
-      result: { http_status: response.status, ...result },
-    }).eq('id', body.ticket)
-    return Response.json({ ok, worker: data.worker, result }, { status: ok ? 200 : 502 })
+    receipt = await readWorkerReceipt(response)
   } catch {
-    await db.from('maintenance_hydration_requests').update({
-      finished_at: new Date().toISOString(), status: 'failed',
-      result: { error: 'Worker timed out or could not be reached; inspect provider_sync_runs before retrying' },
-    }).eq('id', body.ticket)
-    return Response.json({ ok: false, worker: data.worker }, { status: 502 })
+    receipt = { ok: false, result: { error: 'Worker timed out or could not be reached; inspect provider_sync_runs before retrying' } }
   }
+  const { data: saved, error: saveError } = await db.from('maintenance_hydration_requests').update({
+    finished_at: new Date().toISOString(), status: receipt.ok ? 'success' : 'failed', result: receipt.result,
+  }).eq('id', body.ticket).eq('status', 'running').select('id').maybeSingle()
+  if (saveError || !saved) return Response.json({ ok: false, error: 'Could not save worker receipt' }, { status: 502 })
+  return Response.json({ ...receipt, worker: data.worker }, { status: receipt.ok ? 200 : 502 })
 })

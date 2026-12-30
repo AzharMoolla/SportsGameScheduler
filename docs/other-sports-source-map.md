@@ -57,7 +57,7 @@ Applied July 3, 2026 against Supabase project `gcnbgdpicgeahxscpsfc`.
 
 | Adapter | Function | Live result | Promotion status |
 | --- | --- | --- | --- |
-| World Athletics calendar | `provider-hydrate-world-athletics` | 25 dry-run `provider_event_sources`; upstream page advertised 38,551 calendar/result records | Keep source-only until terms review and meet/session/discipline modeling are complete |
+| World Athletics calendar | `provider-hydrate-world-athletics` | Parked. December 30 verification read 50 organizer competition IDs from a catalogue filtered to 2,940 entries. Production has no deployment or staged rows for this adapter. | Complete reuse terms review and meet, session and discipline modeling before commissioning ingestion. |
 | TFRRS results search | `provider-hydrate-tfrrs` | 30 dry-run result-page `provider_event_sources` | Useful NCAA/US college track evidence; not a future fixture source |
 | Cricsheet people register | `provider-hydrate-cricsheet` | 18,242 cricket `competitors`; 26,092 `competitor_aliases` | Identity batch is live for reconciliation; no schedule/event promotion |
 | API-Sports MMA verifier | `provider-verify-apisports-mma` | Free plan verified; categories returned 18 rows; `fights?season=2024` returned 637 rows with fighter ids/logos/status/category fields | Current/future fights are plan-limited on Free; paid month needed before undercard/live-alert importer |

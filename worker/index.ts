@@ -557,18 +557,24 @@ type CompetitorRow = {
   league_id: string | null
   leagues: { name: string | null } | null
   sports: { key: string | null } | null
+  slots: { fixture: ListEventRow }[]
 }
 
 async function teamMeta(env: Env, id: string): Promise<Meta | null> {
+  const nowIso = new Date(Date.now() - 3 * 3600_000).toISOString()
+  // A competitor can have only one participation row per fixture. Filter before limiting the join.
   const rows = await supabaseSelect<CompetitorRow>(
     env,
-    `competitors?id=eq.${encodeURIComponent(id)}&kind=neq.custom_team&select=name,kind,country,league_id,leagues(name),sports(key)&limit=1`,
+    `competitors?id=eq.${encodeURIComponent(id)}&kind=neq.custom_team` +
+      `&select=name,kind,country,league_id,leagues(name),sports(key),slots:event_competitors(fixture:events!inner(${LIST_SELECT}))` +
+      `&slots.fixture.visibility=eq.public&slots.fixture.canonical_event_id=is.null&slots.fixture.status=neq.finished` +
+      `&slots.fixture.starts_at=gte.${nowIso}&slots.order=fixture(starts_at).asc,event_id.asc&slots.limit=24&limit=1`,
   )
   const row = rows?.[0]
   if (!row?.name) return null
 
   const noun = row.kind === 'person' ? 'player' : 'team'
-  const events = await teamEvents(env, id)
+  const events = row.slots.map(({ fixture }) => fixture)
   const description = `${row.name} upcoming schedule in your local timezone${
     events.length ? ` — next up: ${events[0].title}.` : '.'
   } Follow ${row.name}, see where to watch, and sync every fixture to your calendar with Silbo Sports.`
@@ -620,12 +626,6 @@ async function sportMeta(env: Env, key: string): Promise<Meta | null> {
     heading: `${info.label} schedule & live times`,
     summaryHtml,
   }
-}
-
-// Team/player upcoming events, resolved through the event_competitors join (no league_id needed on
-// the fixture). Two small reads keep it robust across PostgREST embedded-filter quirks.
-async function teamEvents(env: Env, competitorId: string): Promise<ListEventRow[]> {
-  return upcomingEvents(env, `event_competitors.competitor_id=eq.${encodeURIComponent(competitorId)}`, ',event_competitors!inner(competitor_id)')
 }
 
 // --- helpers ----------------------------------------------------------------
