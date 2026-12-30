@@ -134,6 +134,26 @@ test('World Athletics competition IDs require a matching federation locator', ()
   assert.deepEqual(report.repeatedKeys.map(row => row.key), ['world-athletics-competition:7244492'])
 })
 
+test('IBSF counts organizer races while ignoring heat programmes', () => {
+  const ibsf = 'https://www.ibsf.org/en/races-and-results?tx_fmresults_list%5Bevent_id%5D=200916&tx_fmresults_list%5Bseason_id%5D=1000060'
+  const stop = {
+    organizerEventId: '200916',
+    races: [{ ibsfCompetitionId: '505636' }],
+    programmes: [{ ibsfCompetitionId: '505636', heat: 2 }],
+  }
+  const report = auditEditionIdentities([
+    { file: 'one.json', receipt: { ...stop, sources: { ibsf } } },
+    { file: 'two.json', receipt: { stops: [stop], sources: { ibsf } } },
+    { file: 'three.json', receipt: { ...stop, organizerEventId: '200915', sources: { ibsf } } },
+    { file: 'four.json', receipt: { ...stop, sources: { ibsf: ibsf.replace('www.ibsf.org', 'example.com') } } },
+  ])
+  assert.equal(report.fixtureObservations, 2)
+  assert.deepEqual(report.repeatedKeys, [{
+    key: 'ibsf-competition:505636',
+    references: [{ file: 'one.json', path: 'races[0]' }, { file: 'two.json', path: 'stops[0].races[0]' }],
+  }])
+})
+
 test('Canadian ringette and IHF links identify exact fixtures across receipts', () => {
   const ringette = {
     officialGameUrl: 'https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160690',

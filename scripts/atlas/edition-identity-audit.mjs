@@ -24,7 +24,7 @@ const fixtureLinks = [
   'hostGameSummaryUrl', 'organizerMatchUrl', 'sourceMatchUrl', 'sourceGameUrl', 'fisRaceUrl', 'officialRaceUrl',
 ]
 
-function fixtureKeys(row) {
+function fixtureKeys(row, ibsfRace) {
   const keys = []
   for (const [field, namespace] of Object.entries(identities)) {
     const id = row[field]
@@ -55,6 +55,9 @@ function fixtureKeys(row) {
     ? row.source.match(/^https:\/\/www\.biathlonworld\.com\/(?:[a-z]{2}\/)?(?:results|startlist)\/(BT\d{4}[A-Z0-9_]+)\/?(?:[?#].*)?$/)
     : null
   if (ibuSource) keys.push(`ibu-race:${ibuSource[1]}`)
+  if (ibsfRace && /^\d{6}$/.test(row.ibsfCompetitionId)) {
+    keys.push(`ibsf-competition:${row.ibsfCompetitionId}`)
+  }
   const nzcArchive = /^https:\/\/archive\.blackcaps\.co\.nz\/Scorecards\/\d+\/\d+\.html$/
   if (nzcArchive.test(row.sourceMatchUrl) && /^w?tt\d+$/.test(row.archiveMatchId)) {
     keys.push(`nzc-t20-archive-match:${row.archiveMatchId}`)
@@ -119,13 +122,29 @@ export function auditEditionIdentities(rows) {
   let fixtureObservations = 0
 
   for (const { file, receipt } of rows) {
+    const ibsfEvents = new Set()
+    for (const source of Object.values(receipt?.sources ?? {})) {
+      if (typeof source !== 'string' || !URL.canParse(source)) continue
+      const url = new URL(source)
+      if (url.origin === 'https://www.ibsf.org' && url.pathname === '/en/races-and-results' &&
+          !url.username && !url.password) {
+        const event = url.searchParams.get('tx_fmresults_list[event_id]')
+        const season = url.searchParams.get('tx_fmresults_list[season_id]')
+        if (/^\d{6}$/.test(event) && /^\d{7}$/.test(season)) ibsfEvents.add(event)
+      }
+    }
+    // Heat programme rows reuse the competition ID, so only organizer race lists qualify.
+    const stops = Array.isArray(receipt?.stops) ? receipt.stops : []
+    const ibsfRaces = new Set([receipt, ...stops]
+      .filter(stop => ibsfEvents.has(stop?.organizerEventId) && Array.isArray(stop.races))
+      .flatMap(stop => stop.races))
     function visit(node, path = '') {
       if (!node || typeof node !== 'object') return
       if (Array.isArray(node)) {
         node.forEach((item, index) => visit(item, `${path}[${index}]`))
         return
       }
-      const keys = fixtureKeys(node)
+      const keys = fixtureKeys(node, ibsfRaces.has(node))
       if (keys.size) {
         fixtureObservations++
         sourcesWithFixtureKeys.add(file)

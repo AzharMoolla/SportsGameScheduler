@@ -41,4 +41,4 @@ Initial markets are `AE AR AT AU BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE IN
 
 ## January edition and design evidence
 
-The [January Taipei evidence](atlas-nineball-taipei-2027-bundle.json) keeps the Chinese Taipei Open, youth NXTGEN and World Pool Masters as separate editions. WNT confirms both Masters tables. Finland has a named Viaplay TV slot. Staging retains the exact photo reference above and the youth edition has separate image consent rules.
+The [January Taipei evidence](atlas-nineball-taipei-2027-bundle.json) keeps the Chinese Taipei Open, youth NXTGEN and World Pool Masters as separate editions. WNT confirms both Masters tables. Two dated Czech and Slovak Nova Sport 6 Open windows have local service routes, with additional Slovak guide windows for the Open and Masters. Finland’s Viaplay TV clock remains evidence while the Taipei edition join awaits a correction to Elisa’s Hildesheim listing. The youth edition has separate image consent rules.

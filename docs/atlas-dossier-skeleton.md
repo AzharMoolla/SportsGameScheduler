@@ -39,3 +39,9 @@ Store the venue/edition once with bobsleigh and keep heat and discipline IDs sep
 ## Release evidence follow-up
 
 Winterberg’s January 29 men’s 10:00 CET block covers both heats. The same starts carry European Championship classification as well as World Cup results. Keep the classifications without doubling event records. The start may change, and local programme rights remain open. [Winterberg programme](https://www.veltins-eisarena.de/veranstaltungen/events/meldungen/ibsf-bob-skeleton-weltcup-2026) · [IBSF season calendar](https://onlinepubblico.fisi.org/competizione/60459)
+
+St. Moritz–Celerina has three separately numbered skeleton races and four
+bobsleigh races at one venue. CBC lists five Canadian skeleton viewing windows
+and eight bobsleigh windows. The men's first coverage window starts fifteen
+minutes after the IBSF and event organizer's scheduled race start. Exact player
+links, playback and archive expiry remain open. [Edition receipt](atlas-ibsf-st-moritz-2027-bundle.json) · [CBC streaming schedule](https://www.cbc.ca/sports/streaming-schedule)

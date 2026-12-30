@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "verifiedOn": "2026-12-28",
+  "verifiedOn": "2026-12-30",
   "dossier": "atlas-dossier-nine-ball.md",
   "editions": [
     {
@@ -75,16 +75,35 @@
     },
     {
       "edition": "world-pool-masters",
-      "scope": "dated broadcaster listing",
+      "scope": "dated broadcaster listing with edition join held",
       "provider": "Viaplay TV",
       "market": "FI",
       "source": "https://www.epressi.com/tiedotteet/urheilu-ja-vapaa-aika/viaplay-tv-tammikuussa-maksuttomia-maistiaisia-tour-de-skista-valioliigasta-ja-nhlsta.html",
       "eventStart": null,
       "programmeStartLocal": "2027-01-14T10:00:00+02:00",
       "programmeStartUtc": "2027-01-14T08:00:00Z",
-      "access": "Viaplay TV release names the tournament and Jan 14 programme; the row does not identify antenna delivery."
+      "access": "Viaplay TV names the tournament and January 14 clock. Elisa's listing names Halle39 in Hildesheim under season 2026, and the press release does not specify a city. Keep the scheduled clock as provenance pending a corrected edition join.",
+      "conflictingMetadata": "https://elisaviihde.fi/tallenteet/selaa/tallenna-huippu-urheilua"
     }
   ],
+  "novaSport6": {
+    "source": "https://tv.nova.cz/program?channel=nova-sport-6",
+    "timeZone": "Europe/Prague",
+    "carriage": [
+      { "market": "CZ", "service": "Oneplay Extra Sport", "source": "https://www.oneplay.cz/faq/20-obsah/234-jake-sportovni-kanaly-mohu-sledovat-v-ramci-planu-extra-sport" },
+      { "market": "SK", "service": "Voyo maximum", "source": "https://voyo.markiza.sk/voyo-news/917870-voyo-prinasa-maximum-sportu-startuje-nove-predplatne-s-ligou-majstrov-f1-ci-ufc" }
+    ],
+    "windows": [
+      { "edition": "chinese-taipei-open", "markets": ["CZ", "SK"], "startLocal": "2027-01-09T10:00:00+01:00", "startUtc": "2027-01-09T09:00:00Z", "endLocal": "2027-01-09T14:00:00+01:00", "endUtc": "2027-01-09T13:00:00Z", "guideMode": "live in Slovak guide", "sources": ["https://vtelevizi.cz/detail/11559133-chinese-taipei-open-2027", "https://telkac.zoznam.sk/25986983/chinese-taipei-open-2027"] },
+      { "edition": "chinese-taipei-open", "markets": ["CZ", "SK"], "startLocal": "2027-01-10T10:00:00+01:00", "startUtc": "2027-01-10T09:00:00Z", "endLocal": "2027-01-10T13:00:00+01:00", "endUtc": "2027-01-10T12:00:00Z", "guideMode": "live in Slovak guide", "sources": ["https://vtelevizi.cz/detail/11559147-chinese-taipei-open-2027", "https://telkac.zoznam.sk/25992323/chinese-taipei-open-2027"] },
+      { "edition": "chinese-taipei-open", "markets": ["SK"], "startLocal": "2027-01-09T04:00:00+01:00", "startUtc": "2027-01-09T03:00:00Z", "endLocal": "2027-01-09T08:30:00+01:00", "endUtc": "2027-01-09T07:30:00Z", "guideMode": "live", "sources": ["https://telkac.zoznam.sk/tv-program-stanice/233/"] },
+      { "edition": "chinese-taipei-open", "markets": ["SK"], "startLocal": "2027-01-10T04:00:00+01:00", "startUtc": "2027-01-10T03:00:00Z", "endLocal": "2027-01-10T08:30:00+01:00", "endUtc": "2027-01-10T07:30:00Z", "guideMode": "live", "sources": ["https://telkac.zoznam.sk/tv-program-stanice/233/"] },
+      { "edition": "world-pool-masters", "markets": ["SK"], "startLocal": "2027-01-12T11:00:00+01:00", "startUtc": "2027-01-12T10:00:00Z", "guideMode": "live, Taipei named", "sources": ["https://program-online.tv/program/nova-sport-6/12.1.2027"] },
+      { "edition": "chinese-taipei-open", "markets": ["SK"], "startLocal": "2027-01-12T15:00:00+01:00", "startUtc": "2027-01-12T14:00:00Z", "guideMode": "recorded", "sources": ["https://program-online.tv/program/nova-sport-6/12.1.2027"] },
+      { "edition": "world-pool-masters", "markets": ["SK"], "startLocal": "2027-01-12T22:00:00+01:00", "startUtc": "2027-01-12T21:00:00Z", "guideMode": "recorded", "sources": ["https://program-online.tv/program/nova-sport-6/12.1.2027"] }
+    ],
+    "open": ["Direct players", "Playback and exclusivity", "Table or matchup scope", "January 8 dawn-listing date conflict"]
+  },
   "holds": [
     {
       "markets": [

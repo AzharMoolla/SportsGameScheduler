@@ -523,3 +523,19 @@ UC Irvine confirmed its November 15 game moved to November 16. Eastern Washingto
 Flooding moved the December 4 Hapoel Kiryat Ono–Maccabi Tel Aviv fixture to December 6 and changed the home team. Production migrations `20261230081600` and `20261230081700` kept the original Silbo ID, applied the 33–32 Maccabi result at 18:30 UTC, corrected home and away roles, and resolved the queue entry. An isolated replay confirmed a stale participant update cannot reverse an officially certified result’s roles. Production verification confirmed the roles, result, source and migration records. [Merged change](https://github.com/AzharMoolla/SportsGameScheduler/pull/92) · [Federation postponement notice](https://handballisr.co.il/news.asp?id=36517) · [Federation result schedule](https://handballisr.co.il/team.asp?TId=5&cYear=2027)
 
 The Polish handball federation moved Gdańsk–Jeziorak to January 16 and lists a placeholder time. Migration `20261230082100` updated the original Silbo event at date-only precision and closed the stale queue record. The confirmed day remains available in the official source window for future clock checks. [Merged change](https://github.com/AzharMoolla/SportsGameScheduler/pull/93) · [Federation match card](https://rozgrywki.zprp.pl/index.php?Mecz=207679&Rozgrywki=12016&Sezon=195)
+
+The scheduled 09:35 UTC future-season refresh saved a successful worker receipt
+after one provider call, 15 observations and zero changes. The rolling
+database scheduler snapshot recorded 355 successes and zero failures. The
+09:47 UTC Cloudflare recovery check returned HTTP 200 while the 05:55 UTC
+encrypted archive was still fresh. This was the fourth consecutive hourly
+success after activation. The new runbook records which receipt to check when
+a GitHub slot registers late. [Operations runbook update](https://github.com/AzharMoolla/SportsGameScheduler/pull/98)
+
+Migration `20261230094000` applied two league-confirmed outcomes. The original
+Mayagüez–Carolina event now shows Carolina's 6–4 win on December 2 in Puerto
+Rico at the announced 19:21 AST. Massy–Draguignan retains its November 13 ID
+and shows the league cancellation. Both queue records are resolved and have
+official source links. The local SQL check rejected a matching event on the
+same venue day and rerunning the migration did not duplicate either update.
+[Merged correction](https://github.com/AzharMoolla/SportsGameScheduler/pull/97) · [LBPRC result](https://ligapr.com/noticias/diaz-sella-el-triunfo-de-carolina) · [LNH round programme](https://www.lnh.fr/medias/shares/cp-lnh-les-enjeux-de-la-10e-journee-daikin-starligue-et-proligue_6ab4fe303d510ace.pdf#page=2)
