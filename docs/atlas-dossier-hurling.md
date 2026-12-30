@@ -1,6 +1,6 @@
 # Hurling research dossier
 
-Reviewed 27 December 2026. **Hurling** is admitted candidate
+Reviewed 30 December 2026. **Hurling** is admitted candidate
 `WIKI-1323837aa06b0f39`, with archive subject `SP-0012` and frozen
 occurrences `WIKI-OCC-0873` and `WIKI-OCC-2467`, under
 `WIKI-I037`. Attach to dossier pack `WIKI-D175`. The sampled fixture
@@ -18,7 +18,7 @@ Limerick and Galway.
 | Venue and geography | Croke Park, Dublin, Ireland. Record the match venue separately from the county identities of Limerick and Galway. [Official fixture and venue](https://munster.gaa.ie/event/2026-all-ireland-senior-hurling-championship-final-limerick-v-galway/) |
 | Titles and athletes | Limerick defeated Galway 1–29 to 1–18 for the Liam MacCarthy Cup. Captain Cian Lynch lifted the trophy. Cathal O'Neill scored a goal and four points for Limerick. [Official result and scorers](https://munster.gaa.ie/event/2026-all-ireland-senior-hurling-championship-final-limerick-v-galway/), [Trophy presentation](https://www.breakingnews.ie/sport/limerick-win-sixth-all-ireland-in-nine-years-after-commanding-win-over-galway-1929119.html) |
 | Viewing | GAA announced RTÉ, BBC coverage in Britain and availability in 180 territories through GAA+. RTÉ named RTÉ2 and RTÉ Player for the match. Northern Ireland has its own broadcaster and online eligibility details. Full current replay and the GAA+ country roster remain open. [GAA final briefing](https://www.gaa.ie/article/the-final-fling), [RTÉ match announcement](https://www.rte.ie/sport/hurling/2026/0714/1583304-all-ireland-hurling-final-all-you-need-to-know/), [GAA+ territory policy](https://help.gaaplus.ie/support/solutions/articles/77000600632-where-can-i-watch-gaa-what-content-is-available-) |
-| Audience | The GAA's pre-match briefing expected almost one million RTÉ viewers and described a capacity crowd of 82,000. Preserve the first as a forecast and the second as stated capacity. Audited attendance and exact realized audience remain open. [GAA final briefing](https://www.gaa.ie/article/the-final-fling) |
+| Audience | The Irish Examiner reports RTÉ measured 778,000 average TV viewers, 862,000 peak and approximately 350,000 stream views for the July 19 final in Ireland. Keep the stream figure separate from linear viewing. The 82,000 in the GAA briefing described capacity. Audited match attendance remains open. [RTÉ figures as reported by the Irish Examiner](https://www.irishexaminer.com/sport/business-of-sport/arid-41883508.html), [GAA final briefing](https://www.gaa.ie/article/the-final-fling) |
 | Photo | **Sheila1988** photographed Dublin versus Kilkenny in 2010. Commons records the actual hurling match photo as CC BY-SA 4.0. Keep the creator and match credit, link the license, indicate edits and apply share-alike where required. A cleared image from the 2026 final remains open. [Exact match action photo](https://commons.wikimedia.org/wiki/File:Dublin_v_Kilkenny,_2010.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Discovery and editorial use | Link Gaelic football and hurling through their county teams and shared venue culture. Explain the hurley, sliotar, goals and points using the Limerick–Galway final. Keep the two Gaelic games' scoring rules attached to the relevant chapters. [GAA sports overview](https://www.gaa.ie/the-gaa/games), [GAA April 2026 rules for the two codes](https://learning.gaa.ie/sites/default/files/2026-04/GAA%20Rule%20Book%20April%202026.pdf), [Final recap](https://munster.gaa.ie/event/2026-all-ireland-senior-hurling-championship-final-limerick-v-galway/) |
 
@@ -39,6 +39,10 @@ describes separate island-of-Ireland, Britain and international treatment.
 The [shared Gaelic service evidence](atlas-gaelic-watch-176.md) is provider
 context. The Hurling result, media offer and replay check remain tied to
 this exact final.
+
+## Upcoming provincial competition
+
+The [Munster preseason edition receipt](atlas-munster-hurling-league-2027-bundle.json) records six organizer fixture IDs and throw-in clocks from January 3 to 12. Five have dated StreamSport purchase cards. The January 16 final has a TG4 YouTube announcement. Exact country access and the Cork–Waterford option remain open.
 
 ## Maintenance
 
