@@ -1,4 +1,4 @@
-import { generateKeyPairSync, verify } from 'node:crypto'
+import { createHash, generateKeyPairSync, verify } from 'node:crypto'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { dispatchRecovery } from './recovery-dispatch.mjs'
 import gateway from './recovery-gateway.mjs'
@@ -16,9 +16,9 @@ function bucket(initial = null) {
   let saved = initial
   return {
     head: vi.fn(async () => saved),
-    put: vi.fn(async (_key, _body, { onlyIf, customMetadata }) => {
+    put: vi.fn(async (_key, body, { onlyIf, customMetadata }) => {
       if (saved ? onlyIf.etagMatches !== saved.etag : onlyIf.etagDoesNotMatch !== '*') return null
-      saved = { etag: 'etag-' + customMetadata.attempts, customMetadata }
+      saved = { etag: createHash('md5').update(body).digest('hex'), customMetadata }
       return saved
     }),
   }
@@ -82,6 +82,15 @@ describe('independent backup dispatch', () => {
     expect(results).toContainEqual({ state: 'dispatched', runId: 321 })
     expect(results).toContainEqual({ state: 'already_claimed' })
     expect(request.mock.calls.filter(([url]) => url.endsWith('/dispatches'))).toHaveLength(1)
+
+    const retry = now + 2 * 60 * 60_000
+    const retries = await Promise.all([
+      dispatchRecovery({ ...credentials, RECOVERY }, older, retry),
+      dispatchRecovery({ ...credentials, RECOVERY }, older, retry),
+    ])
+    expect(retries).toContainEqual({ state: 'dispatched', runId: 321 })
+    expect(retries).toContainEqual({ state: 'already_claimed' })
+    expect(request.mock.calls.filter(([url]) => url.endsWith('/dispatches'))).toHaveLength(2)
   })
 
   it('bounds failed requests as well as successful ones and accepts an empty legacy acknowledgement', async () => {

@@ -71,9 +71,10 @@ export async function dispatchRecovery(env, archive, now = Date.now()) {
   if (!Array.isArray(queue?.workflow_runs)) throw new Error('Recovery workflow queue response is invalid')
   if (queue.workflow_runs.some(run => run.status !== 'completed')) return { state: 'already_running' }
 
-  const claim = await bucket.put(checkpoint, '', {
+  const next = { day, attempts: String(attempts + 1), retryAfter: String(now + 2 * hour) }
+  const claim = await bucket.put(checkpoint, JSON.stringify(next), {
     onlyIf: previous ? { etagMatches: previous.etag } : { etagDoesNotMatch: '*' },
-    customMetadata: { day, attempts: String(attempts + 1), retryAfter: String(now + 2 * hour) },
+    customMetadata: next,
   })
   if (!claim) return { state: 'already_claimed' }
 
