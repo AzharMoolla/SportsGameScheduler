@@ -1,0 +1,599 @@
+{
+  "schema": "atlas-research-receipt-v1",
+  "checkedAt": "2026-12-30T23:50:20.484Z",
+  "researchOnly": true,
+  "importEligible": false,
+  "sportCandidateId": "WIKI-1485f042e63bfadb",
+  "edition": {
+    "key": "jai-alai:fipv-world-championship-colonia:2026",
+    "name": "54 m Cesta Punta at the 20th FIPV World Championship",
+    "localFrom": "2026-10-16",
+    "localThrough": "2026-10-20",
+    "country": "UY",
+    "city": "Colonia del Sacramento",
+    "zone": "America/Montevideo",
+    "venue": "Frontón Real de San Carlos",
+    "source": "https://fipv.eus/pub/index.asp?IdCampeonato=9&idioma=ca",
+    "scope": "Colonia fronton only. The FIPV world championship was co-hosted with Argentina."
+  },
+  "identity": "Use FIPV championship 9, competition 53 or 54, phase and signed match-sheet UUID. The October 17 men's round robin and October 20 men's final are distinct matches.",
+  "sources": {
+    "hostProgramme": "https://www.coloniatickets.uy/evento/XX-Campeonato-del-Mundo-de-Pelota-Vasca--Colonia/32027",
+    "operatorVideoIndex": "https://www.fipv.net/noticia/todas-las-jornadas-del-campeonato-del-mundo-en-youtube",
+    "resultsReport": "https://kirolakeitb.eus/es/pelota/2026/10/20/primer-oro-plata-historia-euskal-selekzioa-campeonato-mundo-pelota-argentina-uruguay/",
+    "menGoldPdf": "https://api.fipv.eus/api/Acta/1E2D7BF3-EED0-4DB2-BF3C-128BABAF3501"
+  },
+  "counts": {
+    "officialFixtureRows": 15,
+    "roundRobinResults": 12,
+    "medalResults": 3,
+    "venueArchiveCards": 5,
+    "verifiedMatchChapters": 0
+  },
+  "clockEvidence": {
+    "scope": "Federation scheduled clocks, no claims of observed first throw.",
+    "medalConflicts": [
+      {
+        "division": "men",
+        "stage": "bronze",
+        "federationLocal": "16:00",
+        "ticketLocal": "15:00"
+      },
+      {
+        "division": "women",
+        "stage": "gold",
+        "federationLocal": "14:00",
+        "ticketLocal": "16:00",
+        "signedSheet": "https://api.fipv.eus/api/Acta/00796405-80F8-48ED-B143-FA2CB3FDC10B"
+      }
+    ],
+    "womenBronze": "Federation menu returns no draw rows. Keep the ticket programme slot separate.",
+    "menGold": "Federation phase, signed sheet and host programme align at 17:00 local. Official result identifies USA despite a contradictory headline."
+  },
+  "competitionPhases": [
+    {
+      "division": "men",
+      "competition": 53,
+      "phase": 231,
+      "stage": "round_robin",
+      "url": "https://fipv.eus/pub/competicion.asp?idioma=ca&idCompeticion=53",
+      "fixtures": [
+        {
+          "localDate": "2026-10-16",
+          "startLocal": "2026-10-16T16:00:00-03:00",
+          "startUtc": "2026-10-16T19:00:00Z",
+          "teamCodes": [
+            "EUS",
+            "ESP"
+          ],
+          "sets": [
+            2,
+            0
+          ],
+          "setPoints": [
+            [
+              15,
+              3
+            ],
+            [
+              15,
+              12
+            ]
+          ],
+          "signedSheetId": "661B8637-3B2E-41E8-A157-6845FCF98778",
+          "officialFixtureUrl": "https://api.fipv.eus/api/Acta/661B8637-3B2E-41E8-A157-6845FCF98778"
+        },
+        {
+          "localDate": "2026-10-16",
+          "startLocal": "2026-10-16T17:00:00-03:00",
+          "startUtc": "2026-10-16T20:00:00Z",
+          "teamCodes": [
+            "FRA",
+            "USA"
+          ],
+          "sets": [
+            0,
+            2
+          ],
+          "setPoints": [
+            [
+              7,
+              15
+            ],
+            [
+              3,
+              15
+            ]
+          ],
+          "signedSheetId": "095E29D6-4FCA-4DB3-9111-80A3B11DC4D1",
+          "officialFixtureUrl": "https://api.fipv.eus/api/Acta/095E29D6-4FCA-4DB3-9111-80A3B11DC4D1"
+        },
+        {
+          "localDate": "2026-10-17",
+          "startLocal": "2026-10-17T16:00:00-03:00",
+          "startUtc": "2026-10-17T19:00:00Z",
+          "teamCodes": [
+            "EUS",
+            "USA"
+          ],
+          "sets": [
+            0,
+            2
+          ],
+          "setPoints": [
+            [
+              8,
+              15
+            ],
+            [
+              11,
+              15
+            ]
+          ],
+          "signedSheetId": "849A1B0E-DEDD-4077-9119-A31652F0F84A",
+          "officialFixtureUrl": "https://api.fipv.eus/api/Acta/849A1B0E-DEDD-4077-9119-A31652F0F84A"
+        },
+        {
+          "localDate": "2026-10-17",
+          "startLocal": "2026-10-17T17:00:00-03:00",
+          "startUtc": "2026-10-17T20:00:00Z",
+          "teamCodes": [
+            "FRA",
+            "ESP"
+          ],
+          "sets": [
+            2,
+            0
+          ],
+          "setPoints": [
+            [
+              15,
+              4
+            ],
+            [
+              15,
+              8
+            ]
+          ],
+          "signedSheetId": "99D31958-F2F3-4EC0-807F-850C2A47E26F",
+          "officialFixtureUrl": "https://api.fipv.eus/api/Acta/99D31958-F2F3-4EC0-807F-850C2A47E26F"
+        },
+        {
+          "localDate": "2026-10-18",
+          "startLocal": "2026-10-18T16:00:00-03:00",
+          "startUtc": "2026-10-18T19:00:00Z",
+          "teamCodes": [
+            "EUS",
+            "FRA"
+          ],
+          "sets": [
+            2,
+            0
+          ],
+          "setPoints": [
+            [
+              15,
+              6
+            ],
+            [
+              15,
+              6
+            ]
+          ],
+          "signedSheetId": "12EB2B0A-9250-496B-B4FC-529B32C6667C",
+          "officialFixtureUrl": "https://api.fipv.eus/api/Acta/12EB2B0A-9250-496B-B4FC-529B32C6667C"
+        },
+        {
+          "localDate": "2026-10-18",
+          "startLocal": "2026-10-18T17:00:00-03:00",
+          "startUtc": "2026-10-18T20:00:00Z",
+          "teamCodes": [
+            "USA",
+            "ESP"
+          ],
+          "sets": [
+            2,
+            0
+          ],
+          "setPoints": [
+            [
+              15,
+              12
+            ],
+            [
+              15,
+              10
+            ]
+          ],
+          "signedSheetId": "C908C159-9D00-45F2-920B-7C16E1A8A52B",
+          "officialFixtureUrl": "https://api.fipv.eus/api/Acta/C908C159-9D00-45F2-920B-7C16E1A8A52B"
+        }
+      ]
+    },
+    {
+      "division": "men",
+      "competition": 53,
+      "phase": 232,
+      "stage": "bronze",
+      "url": "https://fipv.eus/pub/competicion.asp?idioma=ca&idCompeticion=53",
+      "fixtures": [
+        {
+          "localDate": "2026-10-20",
+          "startLocal": "2026-10-20T16:00:00-03:00",
+          "startUtc": "2026-10-20T19:00:00Z",
+          "teamCodes": [
+            "FRA",
+            "ESP"
+          ],
+          "sets": [
+            2,
+            0
+          ],
+          "setPoints": [
+            [
+              15,
+              8
+            ],
+            [
+              15,
+              14
+            ]
+          ],
+          "signedSheetId": "52A457A8-DFB1-49DA-B119-5B35938F0BCD",
+          "officialFixtureUrl": "https://api.fipv.eus/api/Acta/52A457A8-DFB1-49DA-B119-5B35938F0BCD"
+        }
+      ]
+    },
+    {
+      "division": "men",
+      "competition": 53,
+      "phase": 233,
+      "stage": "gold",
+      "url": "https://fipv.eus/pub/competicion.asp?idioma=ca&idCompeticion=53",
+      "fixtures": [
+        {
+          "localDate": "2026-10-20",
+          "startLocal": "2026-10-20T17:00:00-03:00",
+          "startUtc": "2026-10-20T20:00:00Z",
+          "teamCodes": [
+            "USA",
+            "EUS"
+          ],
+          "sets": [
+            1,
+            2
+          ],
+          "setPoints": [
+            [
+              9,
+              15
+            ],
+            [
+              15,
+              10
+            ],
+            [
+              4,
+              10
+            ]
+          ],
+          "signedSheetId": "1E2D7BF3-EED0-4DB2-BF3C-128BABAF3501",
+          "officialFixtureUrl": "https://api.fipv.eus/api/Acta/1E2D7BF3-EED0-4DB2-BF3C-128BABAF3501"
+        }
+      ]
+    },
+    {
+      "division": "women",
+      "competition": 54,
+      "phase": 234,
+      "stage": "round_robin",
+      "url": "https://fipv.eus/pub/competicion.asp?idioma=ca&idCompeticion=54",
+      "fixtures": [
+        {
+          "localDate": "2026-10-16",
+          "startLocal": "2026-10-16T14:00:00-03:00",
+          "startUtc": "2026-10-16T17:00:00Z",
+          "teamCodes": [
+            "ESP",
+            "MEX"
+          ],
+          "sets": [
+            2,
+            0
+          ],
+          "setPoints": [
+            [
+              15,
+              0
+            ],
+            [
+              15,
+              0
+            ]
+          ],
+          "signedSheetId": "99660C8E-67B8-45E2-8695-93AE85A0D7EF",
+          "officialFixtureUrl": "https://api.fipv.eus/api/Acta/99660C8E-67B8-45E2-8695-93AE85A0D7EF"
+        },
+        {
+          "localDate": "2026-10-16",
+          "startLocal": "2026-10-16T15:00:00-03:00",
+          "startUtc": "2026-10-16T18:00:00Z",
+          "teamCodes": [
+            "EUS",
+            "FRA"
+          ],
+          "sets": [
+            2,
+            0
+          ],
+          "setPoints": [
+            [
+              15,
+              1
+            ],
+            [
+              15,
+              7
+            ]
+          ],
+          "signedSheetId": "3B3DE1F6-3FD4-46B6-BC16-574FA39281A7",
+          "officialFixtureUrl": "https://api.fipv.eus/api/Acta/3B3DE1F6-3FD4-46B6-BC16-574FA39281A7"
+        },
+        {
+          "localDate": "2026-10-17",
+          "startLocal": "2026-10-17T14:00:00-03:00",
+          "startUtc": "2026-10-17T17:00:00Z",
+          "teamCodes": [
+            "ESP",
+            "FRA"
+          ],
+          "sets": [
+            2,
+            0
+          ],
+          "setPoints": [
+            [
+              15,
+              4
+            ],
+            [
+              15,
+              6
+            ]
+          ],
+          "signedSheetId": "0D20CE1A-D0AC-4A24-A0D9-E4B6F68C4C56",
+          "officialFixtureUrl": "https://api.fipv.eus/api/Acta/0D20CE1A-D0AC-4A24-A0D9-E4B6F68C4C56"
+        },
+        {
+          "localDate": "2026-10-17",
+          "startLocal": "2026-10-17T15:00:00-03:00",
+          "startUtc": "2026-10-17T18:00:00Z",
+          "teamCodes": [
+            "EUS",
+            "MEX"
+          ],
+          "sets": [
+            2,
+            0
+          ],
+          "setPoints": [
+            [
+              15,
+              0
+            ],
+            [
+              15,
+              0
+            ]
+          ],
+          "signedSheetId": "AFD6ED2B-DB31-4546-9B68-7E94DC8C3722",
+          "officialFixtureUrl": "https://api.fipv.eus/api/Acta/AFD6ED2B-DB31-4546-9B68-7E94DC8C3722"
+        },
+        {
+          "localDate": "2026-10-18",
+          "startLocal": "2026-10-18T14:00:00-03:00",
+          "startUtc": "2026-10-18T17:00:00Z",
+          "teamCodes": [
+            "ESP",
+            "EUS"
+          ],
+          "sets": [
+            2,
+            0
+          ],
+          "setPoints": [
+            [
+              15,
+              6
+            ],
+            [
+              15,
+              13
+            ]
+          ],
+          "signedSheetId": "7E88B831-395A-4134-BFE9-DBD63AF25A0F",
+          "officialFixtureUrl": "https://api.fipv.eus/api/Acta/7E88B831-395A-4134-BFE9-DBD63AF25A0F"
+        },
+        {
+          "localDate": "2026-10-18",
+          "startLocal": "2026-10-18T15:00:00-03:00",
+          "startUtc": "2026-10-18T18:00:00Z",
+          "teamCodes": [
+            "FRA",
+            "MEX"
+          ],
+          "sets": [
+            2,
+            0
+          ],
+          "setPoints": [
+            [
+              15,
+              0
+            ],
+            [
+              15,
+              0
+            ]
+          ],
+          "signedSheetId": "889E5E26-2300-47BC-95C2-6608D58C1B10",
+          "officialFixtureUrl": "https://api.fipv.eus/api/Acta/889E5E26-2300-47BC-95C2-6608D58C1B10"
+        }
+      ]
+    },
+    {
+      "division": "women",
+      "competition": 54,
+      "phase": 235,
+      "stage": "bronze",
+      "url": "https://fipv.eus/pub/competicion.asp?idioma=ca&idCompeticion=54",
+      "fixtures": []
+    },
+    {
+      "division": "women",
+      "competition": 54,
+      "phase": 236,
+      "stage": "gold",
+      "url": "https://fipv.eus/pub/competicion.asp?idioma=ca&idCompeticion=54",
+      "fixtures": [
+        {
+          "localDate": "2026-10-20",
+          "startLocal": "2026-10-20T14:00:00-03:00",
+          "startUtc": "2026-10-20T17:00:00Z",
+          "teamCodes": [
+            "ESP",
+            "EUS"
+          ],
+          "sets": [
+            2,
+            0
+          ],
+          "setPoints": [
+            [
+              15,
+              9
+            ],
+            [
+              15,
+              12
+            ]
+          ],
+          "signedSheetId": "00796405-80F8-48ED-B143-FA2CB3FDC10B",
+          "officialFixtureUrl": "https://api.fipv.eus/api/Acta/00796405-80F8-48ED-B143-FA2CB3FDC10B"
+        }
+      ]
+    }
+  ],
+  "media": {
+    "publisher": "Pelota CAP TV OFICIAL",
+    "scope": "FIPV links this channel. The five Colonia venue archives cover multiple matches with no public match chapters and do not establish local playback.",
+    "guestPlayerScope": "Initial metadata listed 249 territories for each. Seven example markets were read on each returned card. A later probe returned no metadata list.",
+    "archiveCards": [
+      {
+        "id": "J86FmAFThpE",
+        "url": "https://www.youtube.com/watch?v=J86FmAFThpE",
+        "publisherDescription": "SEDE COLONIA - URUGUAY - JORNADA 1 PARTE 2",
+        "programmeStartUtc": "2026-10-16T23:32:04+00:00",
+        "programmeEndUtc": "2026-10-17T02:07:52+00:00",
+        "listedTerritoryCount": 249,
+        "exampleMarketCodes": [
+          "AR",
+          "CA",
+          "ES",
+          "GB",
+          "NG",
+          "US",
+          "UY"
+        ],
+        "observedViews": 18220
+      },
+      {
+        "id": "AomyvXTi9tI",
+        "url": "https://www.youtube.com/watch?v=AomyvXTi9tI",
+        "publisherDescription": "SEDE COLONIA - URUGUAY - JORNADA 2",
+        "programmeStartUtc": "2026-10-17T16:59:04+00:00",
+        "programmeEndUtc": "2026-10-17T21:06:18+00:00",
+        "listedTerritoryCount": 249,
+        "exampleMarketCodes": [
+          "AR",
+          "CA",
+          "ES",
+          "GB",
+          "NG",
+          "US",
+          "UY"
+        ],
+        "observedViews": 19375
+      },
+      {
+        "id": "lNZZ6HXBY4A",
+        "url": "https://www.youtube.com/watch?v=lNZZ6HXBY4A",
+        "publisherDescription": "SEDE COLONIA - URUGUAY - FINALES",
+        "programmeStartUtc": "2026-10-20T17:53:17+00:00",
+        "programmeEndUtc": "2026-10-20T22:48:38+00:00",
+        "listedTerritoryCount": 249,
+        "exampleMarketCodes": [
+          "AR",
+          "CA",
+          "ES",
+          "GB",
+          "NG",
+          "US",
+          "UY"
+        ],
+        "observedViews": 25110
+      },
+      {
+        "id": "EzCYsRs_wUg",
+        "url": "https://www.youtube.com/watch?v=EzCYsRs_wUg",
+        "publisherDescription": "CESTA PUNTA - SEDE COLONIA - JORNADA 1",
+        "programmeStartUtc": "2026-10-16T18:55:33+00:00",
+        "programmeEndUtc": "2026-10-16T19:42:51+00:00",
+        "listedTerritoryCount": 249,
+        "exampleMarketCodes": [
+          "AR",
+          "CA",
+          "ES",
+          "GB",
+          "NG",
+          "US",
+          "UY"
+        ],
+        "observedViews": 17604
+      },
+      {
+        "id": "caYXkN5PgME",
+        "url": "https://www.youtube.com/watch?v=caYXkN5PgME",
+        "publisherDescription": "SEDE COLONIA - URUGUAY - JORNADA 3",
+        "programmeStartUtc": "2026-10-18T17:56:16+00:00",
+        "programmeEndUtc": "2026-10-18T21:26:14+00:00",
+        "listedTerritoryCount": 249,
+        "exampleMarketCodes": [
+          "AR",
+          "CA",
+          "ES",
+          "GB",
+          "NG",
+          "US",
+          "UY"
+        ],
+        "observedViews": 21801
+      }
+    ],
+    "regionalHighlights": "https://kirolakeitb.eus/es/pelota/2026/10/20/euskal-selekzioa-campeon-del-mundo-cesta-punta-parejas/",
+    "matchChapter": null
+  },
+  "benchmark": {
+    "method": "Six public federation phase reads, three inspected signed match sheets, five venue-specific archive cards, host programme and broadcaster comparison."
+  },
+  "coveredWindows": [
+    {
+      "date": "2026-10-16",
+      "through": "2026-10-18"
+    },
+    {
+      "date": "2026-10-20",
+      "through": "2026-10-20"
+    }
+  ]
+}

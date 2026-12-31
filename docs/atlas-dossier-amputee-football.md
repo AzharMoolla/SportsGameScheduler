@@ -16,7 +16,7 @@ Sample: men’s WAFF World Cup 2026 Mexico final, San Juan de los Lagos, Jalisco
 | Venue | San Martín Stadium, San Juan de los Lagos, Jalisco, Mexico. [WAFF final preview](https://amputeefootball.org/2026/11/20/world-cup-2026-mexico-morocco-and-ghana-reach-the-final/) |
 | Honours and results | Ghana defeated Morocco 1–0 for the world title. Türkiye beat Brazil for bronze in a separate match. [WAFF final report](https://amputeefootball.org/2026/11/24/world-cup-2026-mexico-ghana-crowned-world-champions-morocco-second-turkiye-claim-bronze/) |
 | Athletes and teams | WAFF attributes the winning move to a shot by Ghana captain Richard Opentil that deflected off the defence early in the second half. The official scoring credit and exact minute remain open. [WAFF final report](https://amputeefootball.org/2026/11/24/world-cup-2026-mexico-ghana-crowned-world-champions-morocco-second-turkiye-claim-bronze/) |
-| Viewing and audience | WAFF announced that the final would stream live on its YouTube channel. The exact match has a WAFF watch URL. Twenty-four entrants measure participation. Final audience data remains open. [Announcement](https://amputeefootball.org/2026/11/20/world-cup-2026-mexico-morocco-and-ghana-reach-the-final/) · [Exact final asset](https://www.youtube.com/watch?v=GliA57-bcbQ) · [Edition hub](https://amputeefootball.org/world-cup-2026/) |
+| Viewing and audience | WAFF’s exact final video had 857,395 cumulative YouTube views in the indexed metadata checked December 30. The index had crawled the page four days earlier. Unique viewers, live audience and audience countries remain open. The WAFF opening report describes athletes from 22 countries, a separate participant count. [Exact final asset](https://www.youtube.com/watch?v=GliA57-bcbQ) · [WAFF opening report](https://amputeefootball.org/2026/11/13/waff-world-cup-2026-san-juan-de-los-lagos-mexico-13-22-november-2026-3/) |
 | Image and rights | CeeGee, 2017 European championship final Türkiye–England match action, CC BY-SA 4.0. Preserve credit and share-alike where required for adaptations. Label the older fixture. [Wikimedia Commons asset and licence](https://commons.wikimedia.org/wiki/File:2017EAFCfinalTURvsENG_(79).jpg) |
 
 ## Viewing coverage
@@ -32,3 +32,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Join by WAFF edition, men’s category and final stage. Keep event time in host local time with zone and store Morocco-facing publication time separately. Recheck the exact asset when availability changes.
+
+## Watching the Polish Cup
+
+The January 9–10 Polish Cup has eleven timed matches, including two women’s friendlies. TVP Sport has separate free domestic streams for Saturday’s quarterfinals and semifinals and Sunday’s placement matches and final. The organizer also announces a YouTube route. The exact YouTube videos and international access remain open. Before the first match, watch how the six outfield players use their crutches to close passing lanes. [Polish Cup schedule and viewing](atlas-poland-amputee-football-cup-2027-bundle.json)

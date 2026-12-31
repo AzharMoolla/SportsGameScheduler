@@ -1,0 +1,459 @@
+{
+  "schema": "atlas-research-receipt-v1",
+  "asOf": "2026-12-30",
+  "atlasSubject": {
+    "name": "Jai alai",
+    "aliases": [
+      "cesta punta",
+      "zesta punta"
+    ],
+    "candidateId": "WIKI-1485f042e63bfadb",
+    "occurrenceIds": [
+      "WIKI-OCC-0986",
+      "WIKI-OCC-1047"
+    ]
+  },
+  "dedupe": "Keep December 28 play and January 4 continuation under the same round and match position. The two fixtures share a provider session ID; use 11460 plus position 1 or 2 to distinguish them. The January 7 semifinal has a separate provider round ID. ETB1 and Kirolak programme times are media evidence. Other Jai Alai League editions, the Euskotren Winter Series, and Dania competitions have separate identities.",
+  "edition": {
+    "key": "gernika-eusko-label-winter-series-2026-27",
+    "name": "Eusko Label Winter Series 2026–2027",
+    "editionNumber": 6,
+    "category": "men's doubles",
+    "city": "Gernika-Lumo",
+    "region": "Bizkaia, Basque Country",
+    "country": "ES",
+    "sportDiscipline": "cesta punta",
+    "timeZone": "Europe/Madrid",
+    "venue": "Frontón Gernika Jai-Alai Pilotalekua",
+    "status": "ongoing",
+    "startDateLocal": "2026-10-26",
+    "endDateLocal": "2027-02-13",
+    "organizer": "Eraman! Jai Alai Gara",
+    "competitionCircuit": "Jai Alai League",
+    "groups": 2,
+    "initialPairs": 8,
+    "competitionPage": "https://jaialaileague.eus/txapelketa/eusko-label-winter-series-4/",
+    "organizerTicketPage": "https://www.eramanjaialai.com/eusko-label-winter-series-2026-2027/",
+    "broadcasterCalendar": "https://kirolakeitb.eus/es/pelota/cesta-punta/eusko-label-winter-series/2026/10/08/clasificaciones-resultados-calendario-eusko-label-winter-series-2026-2027/",
+    "changeNotice": "https://jaialaileague.eus/winter-series-data-berria/"
+  },
+  "venueReference": {
+    "name": "Frontón Municipal Gernika Jai-Alai",
+    "address": "Carlos Gangoiti kalea 14, 48300 Gernika-Lumo, Bizkaia, Spain",
+    "latitude": 43.31721,
+    "longitude": -2.67848,
+    "precision": "venue_building",
+    "source": "https://www.euskadi.eus/equipamiento/fronton-municipal-gernika-jai-alai/57521601/web01-a2kijoko/es/",
+    "mapSource": "https://mapcarta.com/es/36059174",
+    "underlyingMapFeature": "https://www.openstreetmap.org/way/289996027"
+  },
+  "nativeSources": {
+    "checkedOn": "2026-12-30",
+    "competitionTaxonomyId": 3,
+    "seasonId": 185,
+    "category": "gizonezkoak",
+    "editionRecordOriginalId": 6938,
+    "editionRecordSpanishId": 11448,
+    "discoveredThrough": "https://jaialaileague.eus/txapelketa/eusko-label-winter-series-4/",
+    "publicReadEndpoints": [
+      {
+        "purpose": "edition listing",
+        "url": "https://api.jaialaileague.eus/jaialai/v1/web/txapelketak?season=185&lang=es"
+      },
+      {
+        "purpose": "group fixtures and results",
+        "url": "https://api.jaialaileague.eus/jaialai/v1/web/results?tournament=3&season=185&category=gizonezkoak&lang=eu"
+      },
+      {
+        "purpose": "upcoming fixtures",
+        "url": "https://api.jaialaileague.eus/jaialai/v1/web/next-matches?limit=30&lang=es"
+      },
+      {
+        "purpose": "semifinal and final round slots",
+        "url": "https://api.jaialaileague.eus/jaialai/v1/web/cup?tournament=3&season=185&category=gizonezkoak&lang=eu"
+      }
+    ],
+    "scope": "Public endpoints serving the league website, checked with HTTP 200. Stable numeric rounds and position are retained. Provider offers no published ingestion contract in these sources."
+  },
+  "january4Session": {
+    "key": "quarterfinal-group-last-session",
+    "stage": "quarterfinal_groups",
+    "round": 10,
+    "nativeRoundId": 11460,
+    "originalDateLocal": "2026-12-28",
+    "scheduledDateLocal": "2027-01-04",
+    "timeLocal": "19:00",
+    "startsAt": "2027-01-04T18:00:00Z",
+    "fixtureCount": 2,
+    "source": "https://jaialaileague.eus/winter-series-data-berria/",
+    "fixtures": [
+      {
+        "key": "winter-series-2026-27-group-b-laduche-manci-goitia-oyhenard",
+        "nativeRoundId": 11460,
+        "nativeSessionServiceId": "6ac7a2259fae4f9df6cb6eb9",
+        "nativePosition": 1,
+        "group": "B",
+        "status": "suspended_resume_set_2",
+        "originalDateLocal": "2026-12-28",
+        "scheduledDateLocal": "2027-01-04",
+        "courtSessionKey": "quarterfinal-group-last-session",
+        "scheduledFirstBallAt": "2026-12-28T18:00:00Z",
+        "scheduledJanuaryStartAt": "2027-01-04T18:00:00Z",
+        "januaryStartPrecision": "scheduled_restarting_session_open",
+        "home": {
+          "displayName": "Laduche-Manci",
+          "nativePairId": 1316,
+          "athletes": [
+            {
+              "nativePlayerId": 738,
+              "name": "Laduche",
+              "slug": "laduche"
+            },
+            {
+              "nativePlayerId": 1026,
+              "name": "Manci",
+              "slug": "manci"
+            }
+          ]
+        },
+        "away": {
+          "displayName": "Goitia-Oyhenard",
+          "nativePairId": 6937,
+          "athletes": [
+            {
+              "nativePlayerId": 340,
+              "name": "Goitia",
+              "slug": "goitia"
+            },
+            {
+              "nativePlayerId": 1341,
+              "name": "Oyhenard",
+              "slug": "oyhenard"
+            }
+          ]
+        },
+        "statusNote": "The match began on December 28 and stopped after the first set because of court humidity. Resume with the existing set score and keep the original match identity.",
+        "recordedSets": [
+          {
+            "set": 1,
+            "homePoints": 12,
+            "awayPoints": 15,
+            "dateLocal": "2026-12-28"
+          }
+        ],
+        "winner": null
+      },
+      {
+        "key": "winter-series-2026-27-group-a-erkiaga-salegi-olharan-gorka",
+        "nativeRoundId": 11460,
+        "nativeSessionServiceId": "6ac7a2259fae4f9df6cb6eb9",
+        "nativePosition": 2,
+        "group": "A",
+        "status": "rescheduled_before_start",
+        "originalDateLocal": "2026-12-28",
+        "scheduledDateLocal": "2027-01-04",
+        "courtSessionKey": "quarterfinal-group-last-session",
+        "scheduledFirstBallAt": null,
+        "scheduledJanuaryStartAt": null,
+        "januaryStartPrecision": "after_first_match",
+        "home": {
+          "displayName": "Erkiaga-Salegi",
+          "nativePairId": 6935,
+          "athletes": [
+            {
+              "nativePlayerId": 43,
+              "name": "Erkiaga",
+              "slug": "erkiaga"
+            },
+            {
+              "nativePlayerId": 1335,
+              "name": "Salegi",
+              "slug": "salegi"
+            }
+          ]
+        },
+        "away": {
+          "displayName": "Olharan-Gorka",
+          "nativePairId": 797,
+          "athletes": [
+            {
+              "nativePlayerId": 81,
+              "name": "Olharan",
+              "slug": "olharan"
+            },
+            {
+              "nativePlayerId": 740,
+              "name": "Gorka",
+              "slug": "g-sorozabal"
+            }
+          ]
+        },
+        "statusNote": "The second fixture starts from its first ball after the resumed match. The league feed repeats the session's 19:00 for both positions. The second fixture's actual start minute remains open.",
+        "recordedSets": [],
+        "winner": null
+      }
+    ]
+  },
+  "futureRoundSlots": {
+    "source": "https://api.jaialaileague.eus/jaialai/v1/web/cup?tournament=3&season=185&category=gizonezkoak&lang=eu",
+    "providerCalendar": "https://kirolakeitb.eus/es/pelota/cesta-punta/eusko-label-winter-series/2026/10/08/clasificaciones-resultados-calendario-eusko-label-winter-series-2026-2027/",
+    "confirmedQualifiedPairs": [
+      "Olharan-Gorka",
+      "Barandika-Basque"
+    ],
+    "qualificationEvidence": "https://jaialaileague.eus/egun-handia-eusko-label-winter-seriesean/",
+    "entrantDrawStatus": "League plans to publish the semifinal pairings after January 4 play.",
+    "rounds": [
+      {
+        "nativeRoundId": 11461,
+        "stage": "semifinal_group",
+        "semifinalGroupRound": 1,
+        "dateLocal": "2027-01-07",
+        "timeLocal": "19:30",
+        "startsAt": "2027-01-07T18:30:00Z",
+        "participantStatus": "awaiting_names",
+        "home": null,
+        "away": null,
+        "originalDateLocal": "2027-01-04",
+        "status": "rescheduled"
+      },
+      {
+        "nativeRoundId": 11462,
+        "stage": "semifinal_group",
+        "semifinalGroupRound": 2,
+        "dateLocal": "2027-01-11",
+        "timeLocal": "19:30",
+        "startsAt": "2027-01-11T18:30:00Z",
+        "participantStatus": "awaiting_names",
+        "home": null,
+        "away": null,
+        "status": "scheduled"
+      },
+      {
+        "nativeRoundId": 11463,
+        "stage": "semifinal_group",
+        "semifinalGroupRound": 3,
+        "dateLocal": "2027-01-18",
+        "timeLocal": "19:30",
+        "startsAt": "2027-01-18T18:30:00Z",
+        "participantStatus": "awaiting_names",
+        "home": null,
+        "away": null,
+        "status": "scheduled"
+      },
+      {
+        "nativeRoundId": 11464,
+        "stage": "semifinal_group",
+        "semifinalGroupRound": 4,
+        "dateLocal": "2027-01-25",
+        "timeLocal": "19:30",
+        "startsAt": "2027-01-25T18:30:00Z",
+        "participantStatus": "awaiting_names",
+        "home": null,
+        "away": null,
+        "status": "scheduled"
+      },
+      {
+        "nativeRoundId": 11465,
+        "stage": "semifinal_group",
+        "semifinalGroupRound": 5,
+        "dateLocal": "2027-02-01",
+        "timeLocal": "19:30",
+        "startsAt": "2027-02-01T18:30:00Z",
+        "participantStatus": "awaiting_names",
+        "home": null,
+        "away": null,
+        "status": "scheduled"
+      },
+      {
+        "nativeRoundId": 11466,
+        "stage": "semifinal_group",
+        "semifinalGroupRound": 6,
+        "dateLocal": "2027-02-08",
+        "timeLocal": "19:30",
+        "startsAt": "2027-02-08T18:30:00Z",
+        "participantStatus": "awaiting_names",
+        "home": null,
+        "away": null,
+        "status": "scheduled"
+      },
+      {
+        "nativeRoundId": 11453,
+        "stage": "final",
+        "semifinalGroupRound": null,
+        "dateLocal": "2027-02-13",
+        "timeLocal": "21:00",
+        "startsAt": "2027-02-13T20:00:00Z",
+        "participantStatus": "awaiting_names",
+        "home": null,
+        "away": null,
+        "status": "scheduled"
+      }
+    ]
+  },
+  "inPersonTickets": {
+    "status": "prior_ticket_honored",
+    "organizerPage": "https://www.eramanjaialai.com/eusko-label-winter-series-2026-2027/",
+    "checkoutUrl": "https://eramanjaialai.intellitickets.com/selection/event/date?productId=10230331397680",
+    "checkoutProductId": "10230331397680",
+    "rescheduledProgrammeSource": "https://kirolakeitb.eus/es/pelota/cesta-punta/eusko-label-winter-series/2026/12/29/4-enero-reanudara-10-jornada-winter-series/",
+    "scope": "The broadcaster relays the organizer's statement that December 28 tickets remain valid on January 4. The guest checkout still displays January 4 at 19:30, the old semifinal slot. Use the league change notice for court times and verify fresh sale inventory separately.",
+    "inventoryVerified": false
+  },
+  "viewing": {
+    "checkedOn": "2026-12-30",
+    "status": "announced_with_exact_asset_unresolved",
+    "playbackVerified": false,
+    "localChannelEvidence": [
+      {
+        "dateLocal": "2027-01-04",
+        "startLocal": "21:45",
+        "startsAt": "2027-01-04T20:45:00Z",
+        "scheduleStatus": "named_broadcaster_editorial_conflicting_grid",
+        "relativeToPlay": "delayed",
+        "service": "ETB1",
+        "distribution": "regional_linear",
+        "country": "ES",
+        "regionScope": "Basque regional channel, footprint and packages vary",
+        "schedule": "https://kirolakeitb.eus/es/pelota/cesta-punta/eusko-label-winter-series/2026/12/29/4-enero-reanudara-10-jornada-winter-series/",
+        "landingUrl": "https://www.eitb.eus/es/television/programacion/",
+        "nativePlayerAssetId": null,
+        "fixtureScope": "January 4 round 10 double bill"
+      },
+      {
+        "dateLocal": "2027-01-07",
+        "startLocal": "19:30",
+        "startsAt": "2027-01-07T18:30:00Z",
+        "scheduleStatus": "broadcaster_announced",
+        "relativeToPlay": "live",
+        "service": "ETB2 ON",
+        "distribution": "digital_channel",
+        "country": null,
+        "schedule": "https://kirolakeitb.eus/es/pelota/cesta-punta/eusko-label-winter-series/2026/12/29/4-enero-reanudara-10-jornada-winter-series/",
+        "landingUrl": "https://etbon.eus/",
+        "nativePlayerAssetId": null,
+        "fixtureScope": "First semifinal-group match. Pairings pending."
+      }
+    ],
+    "digitalOffers": [
+      {
+        "dateLocal": "2027-01-04",
+        "startLocal": "21:45",
+        "relativeToPlay": "delayed",
+        "service": "Kirolak EITB",
+        "schedule": "https://kirolakeitb.eus/es/pelota/cesta-punta/eusko-label-winter-series/2026/12/29/4-enero-reanudara-10-jornada-winter-series/",
+        "landingUrl": "https://kirolakeitb.eus/es/kirolak-360/en-directo/",
+        "nativePlayerAssetId": null
+      },
+      {
+        "dateLocal": "2027-01-07",
+        "startLocal": "19:30",
+        "relativeToPlay": "live",
+        "service": "Kirolak EITB",
+        "schedule": "https://kirolakeitb.eus/es/pelota/cesta-punta/eusko-label-winter-series/2026/12/29/4-enero-reanudara-10-jornada-winter-series/",
+        "landingUrl": "https://kirolakeitb.eus/es/kirolak-360/en-directo/",
+        "nativePlayerAssetId": null
+      }
+    ],
+    "programmeConflicts": [
+      {
+        "source": "https://www.eitb.eus/es/",
+        "dateLocal": "2027-01-04",
+        "startLocal": "21:30",
+        "label": "Eusko Label Winter Series: 10ª Jornada",
+        "status": "conflicts_with_named_21_45_article"
+      },
+      {
+        "source": "https://kirolakeitb.eus/es/pelota/cesta-punta/eusko-label-winter-series/",
+        "dateLocal": "2027-01-04",
+        "nativePlayerAssetId": 18077941,
+        "nativeChapter": 11,
+        "sourceChannel": "1_ETB1HD",
+        "startsAt": "2027-01-04T21:55:00+01:00",
+        "endsAt": "2027-01-04T23:30:00+01:00",
+        "status": "old_semifinal_placeholder_hold",
+        "finding": "Card still labels round 11 with both teams blank. January 4 is now round 10."
+      },
+      {
+        "source": "https://kirolakeitb.eus/es/pelota/cesta-punta/eusko-label-winter-series/",
+        "alternateListing": "https://kirolakeitb.eus/es/kirolak-360/en-directo/",
+        "dateLocal": "2026-12-28",
+        "nativePlayerAssetId": 18077940,
+        "nativeChapter": 10,
+        "sourceChannel": "25_OKA1HD",
+        "startsAt": "2026-12-28T21:53:50+01:00",
+        "endsAt": "2026-12-28T22:51:58+01:00",
+        "status": "prior_window_only",
+        "finding": "Names both matches but refers to December 28. Extent of playable archive and coverage of the subsequent resumption remain unverified."
+      }
+    ],
+    "previousClip": {
+      "source": "https://kirolakeitb.eus/es/pelota/cesta-punta/eusko-label-winter-series/2026/12/28/video-ultimos-pelotazos-partido-laduche-manci-vs-goitia-oyhenard-humedad-gernika-jai-alai/",
+      "scope": "Editorial clip of the stoppage after the first set on December 28."
+    },
+    "territoryStatus": "local_announced_online_entitlements_open",
+    "countryScope": "January 4 ETB1 is a regional Spanish TV announcement. Online geo-entitlements, specific foreign offers, package prices and playback remain unverified. ETB2 ON describes international distribution at channel level. A separate event check is required for France and other markets.",
+    "digitalChannelPolicy": "https://www.eitb.eus/es/grupo-eitb/detalle/10179457/etb1-y-etb2-culminan-su-adaptacion-al-entorno-digital-y-lanzan-sus-versiones-digitales-etb1-on-y-etb2-on/"
+  },
+  "images": [
+    {
+      "role": "current_edition_action_reference",
+      "source": "https://kirolakeitb.eus/es/pelota/cesta-punta/eusko-label-winter-series/2026/12/29/4-enero-reanudara-10-jornada-winter-series/",
+      "creator": "Eraman",
+      "scope": "The broadcaster credits Eraman for an image depicting the December 28 session. Image reuse permission remains unverified.",
+      "reuse": "permission_unverified"
+    },
+    {
+      "role": "licensed_sport_action_at_venue",
+      "source": "https://commons.wikimedia.org/wiki/File:3_Erika_Mugartegi_(urdinez)_eta_Elaia_Gogenola_(berdez)_Gernika_Jai_Alai._Zesta-Puntako_Nazioen_Liga.jpg",
+      "creator": "Gorkaazk",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "photoDateLocal": "2025-06-04",
+      "scope": "Real cesta punta at the same frontón during a Nations League edition. Attribution and change disclosure apply."
+    }
+  ],
+  "refresh": {
+    "firstRecheckLocal": "2027-01-04",
+    "secondRecheckLocal": "2027-01-07",
+    "scope": "On January 4 reconcile the ETB1 guide and Kirolak card against both named fixtures, then retain each match's scores under its existing identity. Read the semifinal draw after the round is complete. Recheck the January 7 exact programme and market access once it appears. Reuse the league round slots as official names arrive."
+  },
+  "researchOnly": true,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "coveredWindows": [
+    {
+      "date": "2027-01-04",
+      "through": "2027-01-04"
+    },
+    {
+      "date": "2027-01-07",
+      "through": "2027-01-07"
+    },
+    {
+      "date": "2027-01-11",
+      "through": "2027-01-11"
+    },
+    {
+      "date": "2027-01-18",
+      "through": "2027-01-18"
+    },
+    {
+      "date": "2027-01-25",
+      "through": "2027-01-25"
+    },
+    {
+      "date": "2027-02-01",
+      "through": "2027-02-01"
+    },
+    {
+      "date": "2027-02-08",
+      "through": "2027-02-08"
+    },
+    {
+      "date": "2027-02-13",
+      "through": "2027-02-13"
+    }
+  ]
+}
