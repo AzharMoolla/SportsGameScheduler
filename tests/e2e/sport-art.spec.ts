@@ -12,8 +12,10 @@ for (const sport of refreshed) {
     for (const mode of ['broadcast', 'program']) {
       const revision = sport === 'football' ? (mode === 'program' ? 'v14' : 'v15') : mode === 'program' && sport === 'combat' ? 'v8' : sport === 'hockey' ? 'v7' : remaining.includes(sport) ? 'v6' : sport === 'soccer' ? 'v1' : 'v2'
       const bannerRevision = sport === 'football' ? (mode === 'program' ? 'v14' : 'v15') : mode === 'broadcast' && sport === 'combat' ? 'v12' : mode === 'program' && ['combat', 'olympic', 'custom'].includes(sport) ? 'v8' : sport === 'hockey' ? 'v7' : remaining.includes(sport) ? 'v6' : sport === 'tennis' ? (mode === 'program' ? 'v5' : 'v4') : sport === 'golf' ? 'v3' : sport === 'soccer' && mode === 'program' ? 'v1' : 'v2'
-      const toggle = page.getByRole('button', { name: mode === 'broadcast' ? 'Switch to Broadcast Dark' : 'Switch to Program Light', exact: true })
-      if (await toggle.isVisible()) await toggle.click()
+      const targetLabel = mode === 'broadcast' ? 'Switch to Broadcast Dark' : 'Switch to Program Light'
+      const toggle = page.getByRole('button', { name: /^Switch to (Broadcast Dark|Program Light)$/ })
+      await expect(toggle).toBeVisible()
+      if (await toggle.getAttribute('aria-label') === targetLabel) await toggle.click()
       const banner = page.locator('.sport-channel-banner--concept')
       await expect(banner.getByRole('heading', { level: 1 })).toBeVisible()
       await expect(banner).toHaveCSS('background-image', new RegExp(`${sport}-${mode}-${bannerRevision}.webp`))

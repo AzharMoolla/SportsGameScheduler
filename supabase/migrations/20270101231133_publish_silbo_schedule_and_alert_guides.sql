@@ -94,5 +94,42 @@ The final is **best of 13 sets**. The first player to win seven sets takes the t
 In the UK, Sky Sports lists live coverage on its darts channel, and Sky names NOW as a streaming option. Programme coverage can begin before the first dart. Check the [Sky Sports schedule](https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results) for current viewing details. For other markets, check the local broadcaster or the PDC’s tournament information.
 
 See [Silbo’s darts schedule](/sports/darts) for the broader calendar, including future competition dates. If you are also following the other January tournament at Alexandra Palace, see the [Masters snooker session guide](/blog/masters-snooker-2027-session-times).
+$article$, 'Silbo Sports', 'published', now()),
+  ('arber-ibu-cup-biathlon-2027-race-times', 'Arber IBU Cup biathlon schedule for January 2027', 'Six races at the Hohenzollern Ski Stadium, with local start times, admission and official race listings.', 'Find the Arber IBU Cup race schedule for January 7, 9 and 10, 2027, with venue time, stadium entry and how to find current start lists.', null, $article$
+The Arber IBU Cup races take place on **January 7, 9 and 10, 2027** at the Hohenzollern Ski Stadium in Germany. The host lists six races. All the times below are **CET (UTC+1)**. [Official Arber programme](https://www.biathlon-dahoam.de/ibucup2027-programm/)
+
+## Race starts in Arber
+
+- Thursday, January 7: women’s short individual at 10:30 and men’s short individual at 14:30.
+- Saturday, January 9: women’s sprint at 10:40 and men’s sprint at 14:30.
+- Sunday, January 10: women’s pursuit at 10:45 and men’s pursuit at 13:45.
+
+The short individual and sprint are timed races. The pursuit begins with gaps linked to the prior sprint results, which makes the race order at the finish easier to follow. Check the [IBU race calendar](https://www.biathlonworld.com/calendar?CupLevel=2&SeasonId=2627&EventId=BT2627SIBUCP04) for current entries and results.
+
+## Admission and following from home
+
+The organizer lists stadium entry from **09:30 on race days** and a **€7 day ticket** at the venue box office as checked January 1. The event page recommends public transport or a ski bus to **Arbersee** because nearby parking is limited. [Admission details](https://www.biathlon-dahoam.de/ibucup2027-tickets/) · [Venue directions](https://www.biathlon-dahoam.de/infos/anfahrt-zum-stadion/)
+
+Use the IBU calendar for start lists and results. The federation’s [live video page](https://www.biathlonworld.com/watchlive) is a place to check for a programme. An exact 2027 Arber video listing was still unconfirmed when this guide was checked.
+
+For another way to follow racing on skis, see the [World Ski Orienteering Championships guide](/blog/world-ski-orienteering-championships-2027-lillehammer).
+$article$, 'Silbo Sports', 'published', now()),
+  ('world-ski-orienteering-championships-2027-lillehammer', 'World Ski Orienteering Championships 2027 schedule', 'The Lillehammer programme lists four senior race days and separate places for timing, results and tracking.', 'See the February 2027 Lillehammer World Ski Orienteering Championships race schedule, local CET times, and how to find official results and GPS.', null, $article$
+The 2027 World Ski Orienteering Championships run **February 9–14 in Lillehammer, Norway**. The International Orienteering Federation lists the senior long, relay, middle and sprint starts below. The published schedule is in **CET (UTC+1)**. [IOF championship programme](https://orienteering.sport/event/world-ski-orienteering-championships-2027/welcome-2/)
+
+## When are the senior races?
+
+- Wednesday, February 10: long distance at 10:00.
+- Friday, February 12: relay at 09:30.
+- Saturday, February 13: middle distance at 09:30.
+- Sunday, February 14: sprint at 09:30.
+
+The published time applies to the listed opening of the men’s and women’s blocks. Use the individual start lists when they are available for a specific competitor. The organizer lists the venue at [Birkebeineren Ski Stadium](https://eventor.orienteering.sport/Events/Show/8958).
+
+## How to follow a race
+
+Athletes ski to checkpoints using a map. They have to balance skiing speed with route choices, so the quickest-looking route on the map is often different from the quickest route on the snow. If the organizer publishes split times or GPS tracking, follow the choices between checkpoints and compare where competitors gain or lose time.
+
+The IOF edition page has dedicated areas for results, splits and tracking. It did not list a verified 2027 live video feed when this guide was checked. Open the relevant race section for the links the organizer publishes closest to competition. For a different winter discipline, see the [Arber IBU Cup biathlon schedule](/blog/arber-ibu-cup-biathlon-2027-race-times).
 $article$, 'Silbo Sports', 'published', now())
 on conflict (slug) do nothing;
