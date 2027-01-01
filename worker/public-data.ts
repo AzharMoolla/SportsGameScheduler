@@ -26,9 +26,14 @@ export async function publicData(request: Request, env: { SUPABASE_URL: string; 
   try { upstream.search = stableQuery(url.search) } catch { return refuse(400) }
   const single = request.headers.get('accept') === OBJECT
   const cache = typeof caches === 'undefined' ? undefined : (caches as CacheStorage & { default?: Cache }).default
-  const key = new Request(`${url.origin}${PUBLIC_DATA_PREFIX}${table}${upstream.search}${single ? '&__single=1' : ''}`)
-  const hit = await cache?.match(key)
-  if (hit) return hit
+  const format = single ? 'object' : 'array'
+  const key = new Request(url.origin + '/api/data-cache/v2/' + format + '/' + table + upstream.search)
+  const hit = await cache?.match(key).catch(() => undefined)
+  if (hit) {
+    const response = new Response(hit.body, hit)
+    response.headers.set('X-Silbo-Data-Cache', 'HIT')
+    return response
+  }
   let res: Response
   try {
     res = await fetch(upstream, { signal: AbortSignal.timeout(10_000), headers: {
@@ -38,7 +43,7 @@ export async function publicData(request: Request, env: { SUPABASE_URL: string; 
   if (res.status !== 200) return new Response(res.body, { status: res.status, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' } })
   const response = new Response(res.body, { headers: {
     'Content-Type': res.headers.get('content-type') ?? 'application/json', 'Cache-Control': `public, max-age=60, s-maxage=${ttl}`,
-    'X-Robots-Tag': 'noindex', 'X-Content-Type-Options': 'nosniff',
+    'X-Robots-Tag': 'noindex', 'X-Content-Type-Options': 'nosniff', 'X-Silbo-Data-Cache': 'MISS',
   } })
   if (cache) {
     const job = cache.put(key, response.clone()).catch(() => {})

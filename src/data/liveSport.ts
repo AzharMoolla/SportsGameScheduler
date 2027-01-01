@@ -7,7 +7,7 @@ import { fightDiscipline, type FightHistory } from '../lib/fightTiming'
 import { approvedSportsImage } from '../lib/mediaRights'
 import type { SupabaseClient } from '@supabase/supabase-js'
 import { useEffect, useState } from 'react'
-import { getSupabaseClient } from '../lib/supabase'
+import { getPublicScheduleClient, getSupabaseClient } from '../lib/supabase'
 import { readCache, retryRead, writeCache } from '../lib/resilience'
 import { WATCH_FIELDS, type WatchLinkRow } from './watchLinks'
 
@@ -127,7 +127,7 @@ function cachedScheduleToState(canonicalSportKey: string, cached: CachedSchedule
   }
 }
 
-async function loadEventParticipants(supabase: SupabaseClient, eventIds: string[]) {
+async function loadEventParticipants(supabase: Pick<SupabaseClient, 'from'>, eventIds: string[]) {
   const eventCompetitors = new Map<string, EventParticipant[]>()
   if (!eventIds.length) return eventCompetitors
   const competitorRows = (await retryRead(() =>
@@ -171,7 +171,7 @@ export function useSportSchedule(canonicalSportKey: string): SportSchedule {
       })
     }
 
-    getSupabaseClient().then(async (supabase) => {
+    getPublicScheduleClient().then(async (supabase) => {
       if (!supabase) {
         if (!cancelled && !cached) setState({ forKey: canonicalSportKey, leagues: [], events: [], configured: false, lastUpdated: null })
         return

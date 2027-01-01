@@ -5,6 +5,8 @@ maintenance and edge workers on the Free plan. GitHub Actions runs application
 checks, the daily social posts and backups. Cloudflare runs the public app and the
 backup monitor. Cloudflare R2 holds the encrypted archives.
 
+The [Atlas delivery and usage budget](atlas-delivery-budget.md) covers editorial sources, R2 artwork, public cache measurement and growing alert demand.
+
 ## The rules
 
 TheSportsDB league targets and calendar sources use `supabase/functions/_shared/refresh-policy.ts`.

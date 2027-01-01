@@ -7,7 +7,7 @@ const url = import.meta.env.VITE_SUPABASE_URL as string | undefined
 const key = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY as string | undefined
 
 let clientPromise: Promise<SupabaseClient | null> | null = null
-let publicClientPromise: Promise<Pick<SupabaseClient, 'from'> | null> | null = null
+let publicClientPromise: Promise<Pick<SupabaseClient, 'from' | 'rpc'> | null> | null = null
 
 export const isSupabaseConfigured = Boolean(url && key)
 
