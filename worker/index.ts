@@ -22,7 +22,7 @@ import type { PosterData } from './preview-layout'
 import { canonicalLeagueId, expandLeagueIds } from '../supabase/functions/_shared/league-identity'
 import { sportsEventSchema } from '../supabase/functions/_shared/sports-event'
 import { officialCalendarResponse } from './official-calendars'
-import { PUBLIC_DATA_PREFIX, publicData } from './public-data'
+import { PUBLIC_DATA_PREFIX, publicData, type PublicDataEnv } from './public-data'
 import { PUBLIC_STATIC_PATHS, PRIVATE_PATH, ENTITY_PATH, sitemapXml, readableSummary, articleHtml, sportEditorialHtml } from '../scripts/seo-policy'
 
 // Crawlers that run the whole app on every page. Our HTML already carries the facts, links and
@@ -30,11 +30,9 @@ import { PUBLIC_STATIC_PATHS, PRIVATE_PATH, ENTITY_PATH, sitemapXml, readableSum
 // ExaSearchBot alone made 61,645 of about 93,000 database requests on 23-24 December 2026.
 const NO_SCRIPT_CRAWLER = /ExaSearchBot/i
 
-interface Env {
+interface Env extends PublicDataEnv {
   ASSETS: { fetch: (request: Request | string) => Promise<Response> }
   CF_VERSION_METADATA?: { id: string }
-  SUPABASE_URL: string
-  SUPABASE_PUBLISHABLE_KEY: string
 }
 
 // Minimal ambient declaration so this file is self-contained without @cloudflare/workers-types.
