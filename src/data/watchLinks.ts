@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { WATCH_PROVIDERS, safeWatchUrl, watchLinkFor } from '../lib/watchProviders'
-import { getSupabaseClient } from '../lib/supabase'
+import { getPublicScheduleClient } from '../lib/supabase'
 
 export type WatchOption = {
   key: string
@@ -71,9 +71,9 @@ function eventRows(eventId: string): Promise<WatchLinkRow[]> {
       const requests = new Map(pendingEvents)
       pendingEvents.clear()
       try {
-        const supabase = await getSupabaseClient()
+        const supabase = await getPublicScheduleClient()
         if (!supabase) throw new Error('Watch data unavailable')
-        const ids = [...requests.keys()]
+        const ids = [...requests.keys()].sort()
         for (let i = 0; i < ids.length; i += 50) {
           const group = ids.slice(i, i + 50)
           const rows: WatchLinkRow[] = []
@@ -424,7 +424,7 @@ export function mapWatchRows(rows: WatchLinkRow[], query: WatchQuery): WatchOpti
 }
 
 async function loadWatchLinkRows(query: WatchQuery): Promise<{ rows: WatchLinkRow[]; configured: boolean }> {
-  const supabase = await getSupabaseClient()
+  const supabase = await getPublicScheduleClient()
   if (!supabase) return { rows: [], configured: false }
 
   try {

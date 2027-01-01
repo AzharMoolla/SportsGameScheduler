@@ -33,3 +33,38 @@ it('serves allowed tables with the public key only and refuses the rest', async 
   }
   expect(upstream).toHaveBeenCalledTimes(1)
 })
+
+it('reuses an anonymous response, with independent keys for row and array formats', async () => {
+  const entries = new Map<string, Response>()
+  vi.stubGlobal('caches', { default: {
+    match: async (key: Request) => entries.get(key.url)?.clone(),
+    put: async (key: Request, response: Response) => { entries.set(key.url, response) },
+  } })
+  const upstream = vi.fn(async (_url: URL, init: RequestInit) => (
+    new Headers(init.headers).get('accept') === 'application/vnd.pgrst.object+json'
+      ? Response.json({ id: 1 }) : Response.json([{ id: 1 }])
+  ))
+  vi.stubGlobal('fetch', upstream)
+  const url = 'https://silbosports.com/api/data/events?select=id'
+  const first = await worker.fetch(new Request(url), env)
+  const second = await worker.fetch(new Request(url), env)
+  const single = await worker.fetch(new Request(url, { headers: { accept: 'application/vnd.pgrst.object+json' } }), env)
+  expect(first.headers.get('X-Silbo-Data-Cache')).toBe('MISS')
+  expect(second.headers.get('X-Silbo-Data-Cache')).toBe('HIT')
+  expect(await second.json()).toEqual([{ id: 1 }])
+  expect(await single.json()).toEqual({ id: 1 })
+  expect(upstream).toHaveBeenCalledTimes(2)
+})
+
+it('falls through to a public origin when the edge cache lookup fails', async () => {
+  const put = vi.fn()
+  vi.stubGlobal('caches', { default: {
+    match: async () => { throw new Error('cache unavailable') },
+    put,
+  } })
+  vi.stubGlobal('fetch', vi.fn(async () => new Response(null, { status: 503 })))
+  const response = await worker.fetch(new Request('https://silbosports.com/api/data/watch_links'), env)
+  expect(response.status).toBe(503)
+  expect(response.headers.get('Cache-Control')).toBe('no-store')
+  expect(put).not.toHaveBeenCalled()
+})

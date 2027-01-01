@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { secondarySports } from '../domain/sports'
-import { getSupabaseClient } from '../lib/supabase'
+import { getPublicScheduleClient } from '../lib/supabase'
 
 export type SportCoverage = { sport_key: string; upcoming_count: number; timed_count: number; next_starts_at: string | null }
 let cache: { at: number; rows: SportCoverage[] } | undefined
@@ -16,7 +16,7 @@ export function coverageForSport(rows: SportCoverage[], sportKey: string): Sport
 async function loadCoverage() {
   if (cache && Date.now() - cache.at < 300000) return cache.rows
   pending ??= (async () => {
-    const client = await getSupabaseClient()
+    const client = await getPublicScheduleClient()
     if (!client) throw new Error('Schedule coverage unavailable')
     const { data, error } = await client.rpc('public_sport_coverage', {}, { get: true })
     if (error) throw error
