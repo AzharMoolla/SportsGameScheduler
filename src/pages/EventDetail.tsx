@@ -43,9 +43,9 @@ export function EventDetailPage() {
   const now = useNow()
 
   useDocumentMeta({
-    title: event ? `${event.title} — when & where to watch | Silbo Sports` : 'Event — Silbo Sports',
+    title: event ? `${event.title} — schedule and event details | Silbo Sports` : 'Event — Silbo Sports',
     description: event
-      ? `${event.title}${event.leagueName ? ` · ${event.leagueName}` : ''} — start time in your local timezone, where to watch, and add to your schedule.`
+      ? `${event.title}${event.leagueName ? ` · ${event.leagueName}` : ''} — event details, start time when confirmed, and calendar options.`
       : undefined,
     canonicalPath: event?.id ? `/events/${event.id}` : eventId ? `/events/${eventId}` : undefined,
     // A finished/past fixture is perishable: noindex,follow so dead fixtures don't rot in the index

@@ -1,3 +1,5 @@
+import { getSportGuide } from '../src/content/sportGuides.ts'
+
 export const SEO_ORIGIN = 'https://silbosports.com'
 export const PUBLIC_STATIC_PATHS = ['/', '/explore', '/other-sports', '/pricing', '/discord', '/about', '/how-it-works', '/faq', '/blog', '/privacy', '/terms']
 export const PRIVATE_PATH = /^\/(?:account|my-schedule|calendar|exports|settings|admin|custom-leagues|s)(?:\/|$)/
@@ -17,6 +19,14 @@ export function readableSummary(heading: string, body: string) {
 export function safeArticleHref(href: string) {
   if (/^\/(?!\/)/.test(href)) return href
   try { const url = new URL(href); return url.protocol === 'https:' && !url.username && !url.password ? url.href : null } catch { return null }
+}
+export function sportEditorialHtml(canonicalKey: string) {
+  const guide = getSportGuide(canonicalKey)
+  if (!guide?.links) return ''
+  return '<h2>' + escapeXml(guide.heading) + '</h2>' +
+    [...guide.intro, guide.howToWatch].map(text => '<p>' + escapeXml(text) + '</p>').join('') +
+    '<ul>' + guide.links.map(link => '<li><a href="' + escapeXml(link.href) + '">' +
+      escapeXml(link.label) + '</a></li>').join('') + '</ul>'
 }
 export function articleHtml(markdown: string) {
   const inline = (text: string) => {

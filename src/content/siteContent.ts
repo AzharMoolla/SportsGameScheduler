@@ -31,6 +31,14 @@ export const aboutContent = {
   ],
 }
 
+export const scheduleHelpLinks = [
+  { label: 'Create and share a league schedule', href: '/blog/make-a-league-schedule' },
+  { label: 'Publish a tournament schedule from a spreadsheet', href: '/blog/publish-tournament-schedule-from-csv' },
+  { label: 'Get alerts for games you follow', href: '/blog/sports-game-alerts-email-push-calendar' },
+]
+
+export const scheduleEvidenceLink = { label: 'How we verify schedules and viewing links', href: '/blog/how-silbo-verifies-sports-schedules' }
+
 export const howItWorksContent = {
   title: 'How Silbo Sports works',
   intro:
@@ -51,7 +59,7 @@ export const howItWorksContent = {
     {
       heading: '3. Sync, export or get reminded',
       paragraphs: [
-        'Add any event to your phone or desktop calendar, or subscribe once to a live calendar feed that updates in place when times change. Export your schedule as a calendar file, a shareable image or plain text, and include calendar reminders before an event starts. Each event page also lists where to watch in your region.',
+        'Add any event to your phone or desktop calendar, or subscribe once to a live calendar feed that updates in place when times change. Export your schedule as a calendar file, a shareable image or plain text, and include calendar reminders before an event starts. Where regional viewing options are available, the event page links to them.',
       ],
     },
   ],
@@ -91,7 +99,11 @@ export const faqContent = {
     },
     {
       q: 'How do reminders work?',
-      a: 'Once you sign in you can enable email or push reminders and choose how far ahead of an event you want to be notified. You can change or turn them off at any time from Alert settings.',
+      a: 'With a signed-in Silbo Fan account, enable email or browser push in Alert settings and choose a lead time for the teams, competitions or events you follow. You can also follow a synced custom league that you own.',
+    },
+    {
+      q: 'Can I share a tournament schedule from a spreadsheet?',
+      a: 'Create a schedule in Community Schedules and import a CSV of the confirmed fixtures. Sign in to sync your schedule and enable a read-only share link. Guests can download a calendar file.',
     },
     {
       q: 'What data do you collect?',
