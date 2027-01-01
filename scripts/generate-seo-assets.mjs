@@ -600,6 +600,10 @@ const staticRoutesWithBodies = staticRoutes.map((route) => ({
 const routes = [...staticRoutesWithBodies, ...sportRoutesWithBodies, ...dbRoutes]
 await Promise.all(routes.map((route) => writeRouteHtml(baseHtml, route)))
 await writeSitemap(routes, inventory)
+const guideRoots = new Set(['/about', '/how-it-works', '/faq', '/other-sports', '/blog'])
+const guideRoutes = routes.filter(route => guideRoots.has(route.path) ||
+  route.path.startsWith('/sports/') || route.path.startsWith('/blog/'))
+await fs.writeFile(path.join(distDir, 'sitemap-guides.xml'), sitemapXml(guideRoutes), 'utf8')
 await writeBrandAssets(distDir, { rootDir: root })
 await import('./build-previews.mjs')
 

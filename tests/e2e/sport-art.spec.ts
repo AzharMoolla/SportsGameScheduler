@@ -20,8 +20,8 @@ for (const sport of refreshed) {
       await expect(banner.getByRole('link', { name: /Sync schedule/i })).toBeVisible()
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBeTruthy()
       await banner.screenshot({ path: `docs/design-review/sport-art-${remaining.includes(sport) ? 'v6' : 'v1'}/${sport}-${mode}-${testInfo.project.name}.png` })
-      const desktopMenu = await page.locator('.sport-switcher-trigger').isVisible()
-      if (desktopMenu) await page.locator('.sport-switcher-trigger').click()
+      const desktopMenu = testInfo.project.name === 'desktop-chromium'
+      if (desktopMenu) await page.getByRole('navigation', { name: 'Main navigation' }).getByRole('button', { name: 'Sports', exact: true }).click()
       else await page.getByRole('navigation', { name: 'Primary mobile navigation' }).getByRole('link', { name: 'Sports', exact: true }).click()
       const icon = desktopMenu
         ? page.getByRole('menu').locator(`img[src="/assets/sport-icons/studio/${sport}-${mode}-${revision}.webp"]`)

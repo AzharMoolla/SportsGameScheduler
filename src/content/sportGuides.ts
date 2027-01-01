@@ -199,7 +199,7 @@ export const sportGuides: Partial<Record<CanonicalSportKey, SportGuide>> = {
     ],
     links: [
       { label: '2027 World Darts Championship final', href: '/blog/world-darts-championship-final-2027-start-time' },
-      { label: 'PDC championship schedule', href: 'https://ideo.pdc.tv/wcfaq' },
+      { label: 'PDC championship schedule', href: 'https://www.pdc.tv/wcfaq/ticket-guide' },
     ],
   },
   baseball: {

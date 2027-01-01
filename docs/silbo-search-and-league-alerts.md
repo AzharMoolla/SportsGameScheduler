@@ -16,6 +16,12 @@ DubDubDone’s [search release](https://github.com/AzharMoolla/DubDubDone/commit
 
 Record launch indexability and ability to fetch content before looking for changes in Search Console. Over 28 days, monitor impressions, clicks, indexing and search terms for the six canons and the two sport hubs. For AI discovery, use a stable set of factual questions and inspect cited URLs. Track actual referral visits when attribution is available. A crawler HTTP pass demonstrates fetchability. Google’s guidance gives priority to useful original content; `llms.txt` is a descriptive public directory. [Google Search guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) · [OpenAI crawler guidance](https://developers.openai.com/api/docs/bots)
 
+## Search Console baseline
+
+The January 1 review showed 18 impressions and zero clicks over December 3–30, 2026, with average position 43.3. Three months showed 33 impressions and four clicks. Most visible niche queries were variants of snooker schedules and fixtures. The indexing report updated December 27 listed nine indexed pages, 7,947 discovered but unindexed pages and 1,280 crawled but unindexed pages. Google's last main sitemap read on December 31 succeeded and discovered 9,998 URLs. URL Inspection reported the canonical snooker hub as unknown to Google at baseline.
+
+The site publishes a focused sport-guide sitemap alongside the full schedule sitemap. The smaller file covers publicly supported sport hubs, public help and published articles. Report indexing for that set separately from the large rotating fixture inventory.
+
 ## League and tournament maker
 
 1. Confirm the complete organizer path for a season and a CSV tournament, including malformed dates, reschedules, timezone, duplicate imports and privacy. Bring the existing controls and named help pages into the same journey.

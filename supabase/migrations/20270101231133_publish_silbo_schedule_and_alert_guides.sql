@@ -7,7 +7,7 @@ A local league calendar is easiest to use when it comes from one place. Start wi
 
 Open [Community Schedules](/custom-leagues), enter the league name and sport, and choose **Create league**. Open **Manage** and confirm the league time zone. Add teams or individual competitors, then enter each fixture with a name, date and start time. Add the venue and an arrival time if people need to be there ahead of play.
 
-Take a moment to check the time zone before entering games. A 6:30 p.m. home game is entered as 6:30 p.m. at the venue. A family member opening the schedule from another time zone can then see the corresponding start where they are.
+Take a moment to check the time zone before entering games. A 6:30 p.m. home game is entered as 6:30 p.m. at the venue. The share page labels times in the league timezone. A downloaded calendar lets each person view those same start times in their own calendar timezone.
 
 ## Share one schedule
 
@@ -83,7 +83,7 @@ Alexandra Palace lists BBC Sport among the broadcasters. WST also names TNT Spor
 [WST Play](https://play.wst.tv/live) lists the tournament beginning January 10 at 13:00 UTC. Live access depends on local rights. See the [WST territory guide](https://www.wst.tv/wst-play-availability/) before subscribing, especially if you are outside Britain. For other competitions, see [Silbo’s snooker schedule](/sports/snooker).
 $article$, 'Silbo Sports', 'published', now()),
   ('world-darts-championship-final-2027-start-time', '2027 World Darts Championship final start time and format', 'The PDC final is scheduled for 20:00 GMT on January 3 at Alexandra Palace. Here is how the sets work and where to check UK viewing.', 'Find the January 3 PDC World Darts Championship final start time, UK broadcast options, and what a best-of-13-sets match means.', 'darts', $article$
-The 2026/27 PDC World Darts Championship final is scheduled for **Sunday, January 3, 2027 at 20:00 GMT** at Alexandra Palace in London. That is **15:00 EST** in Toronto or New York and **12:00 PST** in Los Angeles. The semi-finals are scheduled for **Saturday, January 2 at 19:30 GMT**. [PDC competition schedule](https://ideo.pdc.tv/wcfaq)
+The 2026/27 PDC World Darts Championship final is scheduled for **Sunday, January 3, 2027 at 20:00 GMT** at Alexandra Palace in London. That is **15:00 EST** in Toronto or New York and **12:00 PST** in Los Angeles. The semi-finals are scheduled for **Saturday, January 2 at 19:30 GMT**. [PDC competition schedule](https://www.pdc.tv/wcfaq/ticket-guide)
 
 ## How many sets win the final?
 

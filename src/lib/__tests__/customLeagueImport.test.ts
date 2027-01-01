@@ -60,3 +60,18 @@ describe('parseCustomLeagueEventsCsv', () => {
     expect(result.events[0].status).toBe('postponed')
   })
 })
+
+test('holds untimed games and invalid clocks while preserving verified offset starts', () => {
+  const result = parseCustomLeagueEventsCsv([
+    'date,time,start,title',
+    '2027-02-14,,,Awaiting start',
+    '2027-02-30,18:30,,Invalid date',
+    '2027-03-14,02:30,,Clock-change gap',
+    ',,2027-02-30T09:30:00-05:00,Invalid explicit date',
+    ',,2027-11-07T01:30:00-05:00,Confirmed offset',
+  ].join('\n'), { makeId: () => 'event-1', timezone: 'America/Toronto' })
+  expect(result.events.map(event => ({ title: event.title, at: event.startsAt }))).toEqual([
+    { title: 'Confirmed offset', at: '2027-11-07T06:30:00.000Z' },
+  ])
+  expect(result.errors).toEqual([2, 3, 4, 5].map(row => `Row ${row}: missing or invalid date/time.`))
+})
