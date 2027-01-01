@@ -1,5 +1,5 @@
 import { afterEach, expect, test, vi } from 'vitest'
-import { useSportActivity } from '../sportActivity'
+import { collectActivityPages, useSportActivity } from '../sportActivity'
 
 const mocks = vi.hoisted(() => ({
   from: vi.fn(),
@@ -60,4 +60,11 @@ test('sport activity reads wait for a visible tab and resume after it returns', 
   tab.dispatchEvent(new Event('visibilitychange'))
   await vi.advanceTimersByTimeAsync(0)
   expect(mocks.from).toHaveBeenCalledTimes(3)
+})
+
+test('an unavailable later snapshot page discards the partial page set', async () => {
+  const fixture = { id: 'a', title: 'Fixture', starts_at: '2027-01-02T12:00:00Z', starts_at_tbd: false, status: 'scheduled', round: null, sports: null, leagues: null }
+  const read = vi.fn(async (offset: number) => offset === 0 ? Array(1000).fill(fixture) : null)
+  await expect(collectActivityPages(read)).resolves.toBeNull()
+  expect(read.mock.calls).toEqual([[0], [1000]])
 })
