@@ -2,10 +2,11 @@ import { afterEach, expect, it, vi } from 'vitest'
 import worker from '../../worker/index'
 import { stableQuery } from '../../worker/public-data'
 import { edgeCachedPath } from '../../src/lib/publicData'
+import { ACTIVITY_SNAPSHOT_MS } from '../../src/lib/publicActivity'
 
 const env = { ASSETS: { fetch: async () => { throw new Error('no asset read expected') } }, SUPABASE_URL: 'https://db.test', SUPABASE_PUBLISHABLE_KEY: 'public' }
 const base = 'https://db.test/rest/v1/'
-afterEach(() => vi.unstubAllGlobals())
+afterEach(() => { vi.unstubAllGlobals(); vi.useRealTimers() })
 
 it('sends only anonymous public reads through the edge cache', () => {
   expect(edgeCachedPath('https://db.test', 'public', `${base}events?select=id`, { headers: { Authorization: 'Bearer public' } })).toBe('/api/data/events?select=id')
@@ -67,4 +68,63 @@ it('falls through to a public origin when the edge cache lookup fails', async ()
   expect(response.status).toBe(503)
   expect(response.headers.get('Cache-Control')).toBe('no-store')
   expect(put).not.toHaveBeenCalled()
+})
+
+it('reuses a public activity page across cold edge locations and rejects arbitrary cache keys', async () => {
+  vi.useFakeTimers().setSystemTime(new Date('2027-01-01T23:08:00Z'))
+  vi.stubGlobal('caches', undefined)
+  const slot = Math.floor(Date.now() / ACTIVITY_SNAPSHOT_MS)
+  const root = 'https://silbosports.com/api/data/sport-activity?'
+  let stored: { bytes: ArrayBuffer; customMetadata: Record<string, string> } | undefined
+  const bucket = {
+    get: vi.fn(async () => stored ? { body: new Response(stored.bytes).body!, customMetadata: stored.customMetadata } : null),
+    put: vi.fn(async (_: string, bytes: ArrayBuffer, options: { customMetadata: Record<string, string> }) => {
+      stored = { bytes, customMetadata: options.customMetadata }
+    }),
+  }
+  const upstream = vi.fn<(url: URL, init: RequestInit) => Promise<Response>>(async () => Response.json([{ id: 'fixture' }]))
+  vi.stubGlobal('fetch', upstream)
+  const bindings = { ...env, PUBLIC_SCHEDULE_CACHE: bucket }
+  const read = (offset: number, version = slot, rest = '') => worker.fetch(
+    new Request(root + 'offset=' + offset + '&slot=' + version + rest, { headers: { Authorization: 'Bearer personal-session' } }),
+    bindings,
+  )
+  const first = await read(1000)
+  expect(first.headers.get('X-Silbo-Data-Cache')).toBe('MISS')
+  const reused = await read(1000)
+  expect(reused.headers.get('X-Silbo-Data-Cache')).toBe('R2-HIT')
+  expect(await reused.json()).toEqual([{ id: 'fixture' }])
+  expect((await read(2001)).status).toBe(400)
+  expect((await read(1000, slot - 2)).status).toBe(400)
+  expect((await read(1000, slot, '&limit=90000')).status).toBe(400)
+  expect(upstream).toHaveBeenCalledTimes(1)
+  const [query, init] = upstream.mock.calls[0]
+  expect(query.pathname).toBe('/rest/v1/events')
+  expect(query.searchParams.get('visibility')).toBe('eq.public')
+  expect(query.searchParams.get('limit')).toBe('1000')
+  expect(query.searchParams.get('offset')).toBe('1000')
+  expect(new Headers(init.headers).get('authorization')).toBe('Bearer public')
+
+  vi.setSystemTime(new Date(Date.now() + 4 * ACTIVITY_SNAPSHOT_MS))
+  const rotated = await read(1000, slot + 4)
+  expect(rotated.headers.get('X-Silbo-Data-Cache')).toBe('MISS')
+  expect(upstream).toHaveBeenCalledTimes(2)
+})
+
+it('serves the public activity page from the database if R2 is unavailable', async () => {
+  vi.stubGlobal('caches', undefined)
+  const bucket = {
+    get: vi.fn(async () => { throw new Error('R2 unavailable') }),
+    put: vi.fn(async () => { throw new Error('R2 unavailable') }),
+  }
+  const upstream = vi.fn(async () => Response.json([{ id: 'fixture' }]))
+  vi.stubGlobal('fetch', upstream)
+  const slot = Math.floor(Date.now() / ACTIVITY_SNAPSHOT_MS)
+  const response = await worker.fetch(
+    new Request('https://silbosports.com/api/data/sport-activity?offset=0&slot=' + slot),
+    { ...env, PUBLIC_SCHEDULE_CACHE: bucket },
+  )
+  expect(response.headers.get('X-Silbo-Data-Cache')).toBe('MISS')
+  expect(await response.json()).toEqual([{ id: 'fixture' }])
+  expect(upstream).toHaveBeenCalledTimes(1)
 })

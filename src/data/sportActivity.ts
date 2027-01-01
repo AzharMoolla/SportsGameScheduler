@@ -2,11 +2,43 @@ import { useEffect, useState } from 'react'
 import { getPublicScheduleClient } from '../lib/supabase'
 import { useNow } from '../lib/useNow'
 import { getSport } from '../domain/sports'
+import {
+  ACTIVITY_EXCLUDED_STATUSES, ACTIVITY_FUTURE_MS, ACTIVITY_PAGE_OFFSETS,
+  ACTIVITY_PAGE_SIZE, ACTIVITY_RECENT_MS, ACTIVITY_SELECT, ACTIVITY_SNAPSHOT_MS,
+} from '../lib/publicActivity'
 
 export type ActivityEvent = { id: string; title: string; startsAt: Date; sportKey: string; leagueName: string; status: string; startsAtTbd: boolean; metadata: Record<string, unknown> }
-const DAY = 86400000
 let cache: { fetchedAt: number; events: ActivityEvent[] } | undefined
 let pending: Promise<ActivityEvent[]> | undefined
+
+type ActivityRow = {
+  id: string; title: string; starts_at: string; starts_at_tbd: boolean; status: string; round: string | null
+  sports: { key: string } | null; leagues: { name: string } | null
+}
+
+async function sharedActivityPage(offset: number, now: number): Promise<ActivityRow[] | null> {
+  if (typeof window === 'undefined' || window.location.hostname !== 'silbosports.com') return null
+  try {
+    const slot = Math.floor(now / ACTIVITY_SNAPSHOT_MS)
+    const response = await fetch('/api/data/sport-activity?offset=' + offset + '&slot=' + slot, { credentials: 'omit', signal: AbortSignal.timeout(12_000) })
+    if (response.ok && response.headers.get('content-type')?.includes('application/json')) {
+      const rows: unknown = await response.json()
+      if (Array.isArray(rows)) return rows
+    }
+  } catch { /* The existing public query can still serve the page. */ }
+  return null
+}
+
+export async function collectActivityPages(read: (offset: number) => Promise<ActivityRow[] | null>) {
+  const rows: ActivityRow[] = []
+  for (const offset of ACTIVITY_PAGE_OFFSETS) {
+    const page = await read(offset)
+    if (page === null) return null
+    rows.push(...page)
+    if (page.length < ACTIVITY_PAGE_SIZE) break
+  }
+  return rows
+}
 
 async function loadActivity(): Promise<ActivityEvent[]> {
   if (cache && Date.now() - cache.fetchedAt < 300000) return cache.events
@@ -15,21 +47,28 @@ async function loadActivity(): Promise<ActivityEvent[]> {
     const client = await getPublicScheduleClient()
     if (!client) return []
     const events: ActivityEvent[] = []
+    const seen = new Set<string>()
     const now = Date.now()
-    for (let offset = 0; offset < 3000; offset += 1000) {
+    const source = async (offset: number) => {
       const { data, error } = await client.from('events')
-        .select('id,title,starts_at,starts_at_tbd,status,round:metadata->>round,sports(key),leagues(name)')
-        .eq('visibility', 'public').is('canonical_event_id', null).not('status', 'in', '(finished,cancelled,postponed)')
-        .gte('starts_at', new Date(now - 3 * 3600000).toISOString())
-        .lte('starts_at', new Date(now + 28 * DAY).toISOString())
-        .order('starts_at').order('id').range(offset, offset + 999)
+        .select(ACTIVITY_SELECT)
+        .eq('visibility', 'public').is('canonical_event_id', null).not('status', 'in', ACTIVITY_EXCLUDED_STATUSES)
+        .gte('starts_at', new Date(now - ACTIVITY_RECENT_MS).toISOString())
+        .lte('starts_at', new Date(now + ACTIVITY_FUTURE_MS).toISOString())
+        .order('starts_at').order('id').range(offset, offset + ACTIVITY_PAGE_SIZE - 1)
       if (error) throw error
-      for (const row of data ?? []) {
-        const r = row as unknown as { id: string; title: string; starts_at: string; starts_at_tbd: boolean; status: string; round: string | null; sports: { key: string } | null; leagues: { name: string } | null }
-        if (!r.sports?.key || !Number.isFinite(Date.parse(r.starts_at))) continue
-        events.push({ id: r.id, title: r.title, startsAt: new Date(r.starts_at), startsAtTbd: r.starts_at_tbd, status: r.status, metadata: r.round ? { round: r.round } : {}, sportKey: r.sports.key, leagueName: r.leagues?.name ?? '' })
-      }
-      if ((data?.length ?? 0) < 1000) break
+      return (data ?? []) as unknown as ActivityRow[]
+    }
+    const rows = await collectActivityPages(offset => sharedActivityPage(offset, now))
+      ?? await collectActivityPages(source) ?? []
+    for (const row of rows) {
+      if (!row.sports?.key || !Number.isFinite(Date.parse(row.starts_at)) || seen.has(row.id)) continue
+      seen.add(row.id)
+      events.push({
+        id: row.id, title: row.title, startsAt: new Date(row.starts_at), startsAtTbd: row.starts_at_tbd,
+        status: row.status, metadata: row.round ? { round: row.round } : {},
+        sportKey: row.sports.key, leagueName: row.leagues?.name ?? '',
+      })
     }
     cache = { fetchedAt: Date.now(), events }
     return events
@@ -40,7 +79,7 @@ async function loadActivity(): Promise<ActivityEvent[]> {
 export function isPromotableEvent(event: ActivityEvent, now: number) {
   const start = event.startsAt.getTime()
   return !event.startsAtTbd && !['finished', 'cancelled', 'postponed'].includes(event.status)
-    && start >= now - 3 * 3600000 && start <= now + 28 * DAY
+    && start >= now - ACTIVITY_RECENT_MS && start <= now + ACTIVITY_FUTURE_MS
 }
 
 // Explicit, source-verified season window. A calendar date alone never qualifies a promo.

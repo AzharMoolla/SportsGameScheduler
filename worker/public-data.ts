@@ -1,3 +1,10 @@
+import { ACTIVITY_PAGE_OFFSETS, ACTIVITY_SNAPSHOT_MS, activityQuery } from '../src/lib/publicActivity'
+
+interface ActivityBucket {
+  get(key: string): Promise<{ body: ReadableStream<Uint8Array>; customMetadata?: Record<string, string> } | null>
+  put(key: string, bytes: ArrayBuffer, options: { customMetadata: Record<string, string> }): Promise<unknown>
+}
+
 // Shared, short-lived cache in front of anonymous public schedule reads. Without it every page view
 // re-downloads the same fixtures from Supabase, whose free plan allows 5 GB of egress a month.
 // Uses only the publishable key, so row-level security still decides what can be read; requests
@@ -17,14 +24,31 @@ export function stableQuery(search: string): string {
     (_, op: string, iso: string) => `${op}.${new Date(Math.floor(Date.parse(iso.replace(/%3A/gi, ':')) / 300_000) * 300_000).toISOString()}`)
 }
 
-export async function publicData(request: Request, env: { SUPABASE_URL: string; SUPABASE_PUBLISHABLE_KEY: string }, url: URL, ctx?: { waitUntil: (p: Promise<unknown>) => void }): Promise<Response> {
+export interface PublicDataEnv {
+  SUPABASE_URL: string
+  SUPABASE_PUBLISHABLE_KEY: string
+  PUBLIC_SCHEDULE_CACHE?: ActivityBucket
+}
+
+export async function publicData(request: Request, env: PublicDataEnv, url: URL, ctx?: { waitUntil: (p: Promise<unknown>) => void }): Promise<Response> {
   const table = url.pathname.slice(PUBLIC_DATA_PREFIX.length)
-  const ttl = Object.hasOwn(TTL, table) ? TTL[table] : 0
+  const activity = table === 'sport-activity'
+  const offset = activity ? Number(url.searchParams.get('offset')) : 0
+  const slot = activity ? Number(url.searchParams.get('slot')) : 0
+  const now = Date.now()
+  const currentSlot = Math.floor(now / ACTIVITY_SNAPSHOT_MS)
+  const snapshotStart = slot * ACTIVITY_SNAPSHOT_MS
+  const ttl = activity ? 300 : Object.hasOwn(TTL, table) ? TTL[table] : 0
   const refuse = (status: number) => new Response(null, { status, headers: { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' } })
   if (!ttl || request.method !== 'GET' || url.search.length > 12_000) return refuse(404)
-  const upstream = new URL(`${env.SUPABASE_URL}/rest/v1/${table}`)
-  try { upstream.search = stableQuery(url.search) } catch { return refuse(400) }
-  const single = request.headers.get('accept') === OBJECT
+  if (activity) {
+    const previous = slot === currentSlot - 1 && now % ACTIVITY_SNAPSHOT_MS < 60_000
+    if (!ACTIVITY_PAGE_OFFSETS.includes(offset) || (slot !== currentSlot && !previous) ||
+      url.search !== '?offset=' + offset + '&slot=' + slot) return refuse(400)
+  }
+  const upstream = new URL(`${env.SUPABASE_URL}/rest/v1/${activity ? 'events' : table}`)
+  try { upstream.search = activity ? activityQuery(snapshotStart, offset).toString() : stableQuery(url.search) } catch { return refuse(400) }
+  const single = !activity && request.headers.get('accept') === OBJECT
   const cache = typeof caches === 'undefined' ? undefined : (caches as CacheStorage & { default?: Cache }).default
   const format = single ? 'object' : 'array'
   const key = new Request(url.origin + '/api/data-cache/v2/' + format + '/' + table + upstream.search)
@@ -34,20 +58,43 @@ export async function publicData(request: Request, env: { SUPABASE_URL: string; 
     response.headers.set('X-Silbo-Data-Cache', 'HIT')
     return response
   }
-  let res: Response
+  const snapshotKey = 'activity/v1/' + (slot % 4) + '/' + offset
+  const snapshotVersion = String(slot)
+  const bucket = activity ? env.PUBLIC_SCHEDULE_CACHE : undefined
+  let cacheStatus = 'MISS'
+  let res: Response | undefined
+  if (bucket) {
+    const stored = await bucket.get(snapshotKey).catch(() => null)
+    if (stored?.customMetadata?.version === snapshotVersion) {
+      cacheStatus = 'R2-HIT'
+      res = new Response(stored.body, { headers: { 'Content-Type': 'application/json' } })
+    } else if (stored) {
+      await stored.body.cancel().catch(() => {})
+    }
+  }
   try {
-    res = await fetch(upstream, { signal: AbortSignal.timeout(10_000), headers: {
+    res ??= await fetch(upstream, { signal: AbortSignal.timeout(10_000), headers: {
       apikey: env.SUPABASE_PUBLISHABLE_KEY, authorization: `Bearer ${env.SUPABASE_PUBLISHABLE_KEY}`, accept: single ? OBJECT : 'application/json',
     } })
   } catch { return refuse(502) }
   if (res.status !== 200) return new Response(res.body, { status: res.status, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' } })
   const response = new Response(res.body, { headers: {
     'Content-Type': res.headers.get('content-type') ?? 'application/json', 'Cache-Control': `public, max-age=60, s-maxage=${ttl}`,
-    'X-Robots-Tag': 'noindex', 'X-Content-Type-Options': 'nosniff', 'X-Silbo-Data-Cache': 'MISS',
+    'X-Robots-Tag': 'noindex', 'X-Content-Type-Options': 'nosniff', 'X-Silbo-Data-Cache': cacheStatus,
   } })
-  if (cache) {
-    const job = cache.put(key, response.clone()).catch(() => {})
-    if (ctx) ctx.waitUntil(job); else await job
+  const jobs: Promise<unknown>[] = []
+  if (cache) jobs.push(cache.put(key, response.clone()).catch(() => {}))
+  if (bucket && cacheStatus === 'MISS') {
+    const snapshot = response.clone()
+    jobs.push(snapshot.arrayBuffer().then(bytes => {
+      if (bytes.byteLength <= 1024 * 1024) {
+        return bucket.put(snapshotKey, bytes, { customMetadata: { version: snapshotVersion } })
+      }
+    }).catch(() => {}))
+  }
+  if (jobs.length) {
+    if (ctx) ctx.waitUntil(Promise.all(jobs))
+    else await Promise.all(jobs)
   }
   return response
 }
