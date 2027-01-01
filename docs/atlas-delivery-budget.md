@@ -57,6 +57,16 @@ The private `silbo-public-schedule-cache` R2 bucket serves these public activity
 
 At full traffic through one new snapshot per slot per page, the new path makes at most 288 planned origin page reads in a 24-hour day, with extra misses possible when locations race to fill an empty slot, when storage fails, or when a page exceeds its size limit. That is a design estimate; count origin reads after deployment to establish actual savings. R2 request costs are separate from the Supabase usage meter, and all R2 buckets on the account share its plan allowances.
 
+The two nonempty pages verified on production on January 1 held 1,817 fixtures and 452,748 uncompressed bytes. Their private R2 downloads had the same SHA-256 checksums as the live responses. At 23:43 UTC, after five-minute edge expiry, both pages returned R2-HIT with the original checksums. Those two edge misses needed no Supabase request.
+
+## Database space and alert budgets
+
+The read-only PostgreSQL snapshot on January 1 measured 239.9 MB for the database. The largest relations including indexes were provider observations at 76.7 MB, events at 56.7 MB and event participants at 28.0 MB. Provider observations older than 45 days accounted for about 18.5 MB in stored raw payload values. That is a candidate inventory for a future archival review, rather than a measured disk saving. Keep payloads needed by active reconciliation, rights terms or retention rules available to the jobs that use them. Review source permissions, dependent queries and a complete restore before retiring any Postgres copy.
+
+As artwork grows, store reference and production masters by digest in R2, with the set of published renditions and rights attached to the asset record. A thousand 3–8 MB masters would occupy about 3–8 GB before additional variants and retained revisions. Keep tabular rights and searchable schedule details in Postgres.
+
+Monitor accepted email sends, reschedule/cancellation corrections and duplicate delivery attempts separately from fixture reads. Preserve push and calendar options and batch deliveries with the existing receipt rules. Review email-provider usage when normal volume approaches its daily or monthly limits. New delivery infrastructure needs a comparison against the current Resend delivery and bounce handling. [Resend pricing](https://resend.com/pricing)
+
 ## Measure the spend before changing the plan
 
 - Use the organization usage meter for actual uncached egress and log ingestion. Record time, billing-cycle counter and status. Usage can lag. Use at least two matched daily windows for the first production comparison, then compare normal daily burn over a full week. At 30 days, the Free limits imply about 167 MB/day uncached egress and 33 MB/day of log ingestion, before reserve. Treat a seven-day projection above 80% as a prompt to identify the driver while there is room to act.

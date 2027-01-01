@@ -23,7 +23,7 @@ import { canonicalLeagueId, expandLeagueIds } from '../supabase/functions/_share
 import { sportsEventSchema } from '../supabase/functions/_shared/sports-event'
 import { officialCalendarResponse } from './official-calendars'
 import { PUBLIC_DATA_PREFIX, publicData, type PublicDataEnv } from './public-data'
-import { PUBLIC_STATIC_PATHS, PRIVATE_PATH, ENTITY_PATH, sitemapXml, readableSummary, articleHtml } from '../scripts/seo-policy'
+import { PUBLIC_STATIC_PATHS, PRIVATE_PATH, ENTITY_PATH, sitemapXml, readableSummary, articleHtml, sportEditorialHtml } from '../scripts/seo-policy'
 
 // Crawlers that run the whole app on every page. Our HTML already carries the facts, links and
 // JSON-LD they index, so they get it without the app's scripts and make no database reads.
@@ -48,7 +48,7 @@ const ORIGIN = 'https://silbosports.com'
 // Silbo converts every time to the visitor's zone client-side; the crawlable copy is rendered in
 // UTC (formatWhen appends "UTC") so the fact is unambiguous for engines reading the static shell.
 const LOCAL_TIME_NOTE =
-  'Silbo Sports shows each start time converted to your local timezone, lists where to watch, and lets you add fixtures to your calendar or get a reminder before kickoff.'
+  'Silbo Sports shows each start time converted to your local timezone, shows regional viewing options when available, and lets you add fixtures to your calendar or get a reminder before kickoff.'
 
 type Meta = {
   title: string
@@ -484,8 +484,8 @@ async function eventMeta(env: Env, id: string): Promise<Meta | null> {
   const wherePart = venue ? ` at ${venue}` : ''
 
   const description = when
-    ? `${row.title}${leaguePart} kicks off ${when}${wherePart}. See the start time in your local timezone, where to watch, and add it to your calendar with Silbo Sports.`
-    : `${row.title}${leaguePart}${wherePart}. Start time, where to watch, and add to your calendar in your local timezone with Silbo Sports.`
+    ? `${row.title}${leaguePart} starts ${when}${wherePart}. See the start time in your local timezone and add it to your calendar with Silbo Sports.`
+    : `${row.title}${leaguePart}${wherePart}. See the schedule and check for a confirmed start time with Silbo Sports.`
 
   const summaryHtml =
     // Lead with the literal question + answer ("What time is X? X starts …") so the crawlable copy
@@ -505,7 +505,7 @@ async function eventMeta(env: Env, id: string): Promise<Meta | null> {
 
   return {
     previewVersion: await eventRevision(row),
-    title: `${row.title} — ${status || 'start time & where to watch'} | Silbo Sports`,
+    title: `${row.title} — ${status || (when ? 'start time' : 'schedule')} | Silbo Sports`,
     description: status ? clamp(`${row.title}${leaguePart} — ${status}.`, 300) : clamp(description, 300),
     canonical: `${ORIGIN}/events/${id}`,
     heading: status ? row.title + " — " + status : when ? `${row.title} — ${when}` : row.title,
@@ -615,6 +615,7 @@ async function sportMeta(env: Env, key: string): Promise<Meta | null> {
     leagueLinksHtml(events) +
     `<p>Upcoming ${escapeHtml(info.label.toLowerCase())} fixtures:</p>` +
     fixtureListHtml(events) +
+    sportEditorialHtml(info.canonical) +
     `<p>${escapeHtml(LOCAL_TIME_NOTE)}</p>`
 
   return {

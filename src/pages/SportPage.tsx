@@ -219,6 +219,11 @@ function SportGuideSection({ canonicalKey, sportLabel }: { canonicalKey: string;
         {guide.intro.map((paragraph, i) => <p key={i}>{paragraph}</p>)}
         <p>{guide.howToWatch}</p>
       </details>
+      {guide.links?.map(link => (
+        <p key={link.href}>
+          {link.href.startsWith('/') ? <Link to={link.href}>{link.label}</Link> : <a href={link.href}>{link.label}</a>}
+        </p>
+      ))}
       {guide.faqs.map(faq => (
         <details key={faq.q}><summary>{faq.q}</summary><p>{faq.a}</p></details>
       ))}

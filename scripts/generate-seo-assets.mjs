@@ -5,8 +5,8 @@ import { createClient } from '@supabase/supabase-js'
 import { writeBrandAssets } from './generate-brand-assets.mjs'
 import { canonicalLeagueId } from '../supabase/functions/_shared/league-identity.ts'
 import { sportsEventSchema } from '../supabase/functions/_shared/sports-event.ts'
-import { readableSummary, sitemapXml, articleHtml } from './seo-policy.ts'
-import { faqContent } from '../src/content/siteContent.ts'
+import { readableSummary, sitemapXml, articleHtml, sportEditorialHtml } from './seo-policy.ts'
+import { faqContent, scheduleHelpLinks, scheduleEvidenceLink } from '../src/content/siteContent.ts'
 
 const root = process.cwd()
 const distDir = path.join(root, 'dist')
@@ -271,7 +271,8 @@ function staticPageBody(routePath, blogBody = '') {
         paragraphsHtml([
           'Silbo covers major professional, international, college, federation, and community sports. Times, venues, and broadcast details are aggregated from public or licensed third-party sources and may change, so important travel and purchase decisions should be confirmed with the official organizer.',
           'Silbo Sports is free to use, with no ads or affiliate promotions. Our focus is clear schedules, local times and useful calendar tools for fans.',
-        ]),
+        ]) + '<p><a href="' + escapeXml(scheduleEvidenceLink.href) + '">' + escapeXml(scheduleEvidenceLink.label) +
+        '</a> · <a href="mailto:support@silbosports.com">Report a schedule correction</a></p>',
     ),
     '/how-it-works': ssrSection(
       'How Silbo Sports works',
@@ -281,7 +282,9 @@ function staticPageBody(routePath, blogBody = '') {
         paragraphsHtml(['Silbo converts each published kickoff, tip-off, first pitch, race start, and fight card to your selected timezone. Event pages also show available venue and regional broadcast information.']) +
         '<h2>3. Sync, export, or get reminded</h2>' +
         paragraphsHtml(['Download one event, subscribe to a private updating calendar feed, export a schedule as an image or text, or opt into an email or push reminder.']) +
-        '<p><a href="/explore">Explore sports schedules</a> | <a href="/faq">Read common questions</a></p>',
+        '<h2>League, tournament and alert guides</h2><ul>' + scheduleHelpLinks.map(link =>
+          '<li><a href="' + escapeXml(link.href) + '">' + escapeXml(link.label) + '</a></li>',
+        ).join('') + '</ul><p><a href="/explore">Explore sports schedules</a> | <a href="/faq">Read common questions</a></p>',
     ),
     '/faq': ssrSection(
       'Silbo Sports frequently asked questions',
@@ -496,8 +499,8 @@ async function fetchDbRoutes() {
 
   const eventRoutes = events.map((event) => ({
     path: `/events/${event.id}`,
-    title: `${event.title} - when & where to watch | Silbo Sports`,
-    description: `${event.title}${event.leagues?.name ? ` - ${event.leagues.name}` : ''}. Start time, venue, where to watch, follow, and add to calendar.`,
+    title: `${event.title} - schedule and event details | Silbo Sports`,
+    description: `${event.title}${event.leagues?.name ? ` - ${event.leagues.name}` : ''}. Event details, published start time, and calendar options.`,
     priority: '0.7',
     changefreq: 'daily',
     jsonLdId: 'jsonld-event',
@@ -584,7 +587,8 @@ const { routes: dbRoutes, sportBodies, blogBody, inventory } = await fetchDbRout
 // Attach the live fixture body to each static /sports shell (the path the Worker serves on error).
 const sportRoutesWithBodies = sportRoutes.map((route) => {
   const routeKey = route.path.replace('/sports/', '')
-  const inner = sportBodies.get(SPORT_CANONICAL[routeKey])
+  const canonical = SPORT_CANONICAL[routeKey]
+  const inner = (sportBodies.get(canonical) ?? '') + sportEditorialHtml(canonical)
   return inner ? { ...route, bodyHtml: ssrSection(route.title.replace(' - Silbo Sports', ''), inner) } : route
 })
 
@@ -596,6 +600,10 @@ const staticRoutesWithBodies = staticRoutes.map((route) => ({
 const routes = [...staticRoutesWithBodies, ...sportRoutesWithBodies, ...dbRoutes]
 await Promise.all(routes.map((route) => writeRouteHtml(baseHtml, route)))
 await writeSitemap(routes, inventory)
+const guideRoots = new Set(['/about', '/how-it-works', '/faq', '/other-sports', '/blog'])
+const guideRoutes = routes.filter(route => guideRoots.has(route.path) ||
+  route.path.startsWith('/sports/') || route.path.startsWith('/blog/'))
+await fs.writeFile(path.join(distDir, 'sitemap-guides.xml'), sitemapXml(guideRoutes), 'utf8')
 await writeBrandAssets(distDir, { rootDir: root })
 await import('./build-previews.mjs')
 

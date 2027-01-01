@@ -164,7 +164,7 @@ export function CustomLeagueAdminPage() {
     setMessage(
       [
         result.events.length ? `Imported ${result.events.length} event${result.events.length === 1 ? '' : 's'}.` : '',
-        result.errors.length ? `${result.errors.length} row${result.errors.length === 1 ? '' : 's'} skipped.` : '',
+        result.errors.length ? `${result.errors.length} row${result.errors.length === 1 ? '' : 's'} skipped. ${result.errors.slice(0, 3).join(' ')}` : '',
       ]
         .filter(Boolean)
         .join(' '),

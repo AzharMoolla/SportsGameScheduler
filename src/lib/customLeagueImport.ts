@@ -1,4 +1,4 @@
-import { leagueTimeToUtc } from './leagueTime'
+import { leagueTimeToUtc, leagueWallTimestamp } from './leagueTime'
 import type { CustomEvent } from './store'
 
 type ParseOptions = {
@@ -76,15 +76,21 @@ function normalizeStatus(value: string | undefined): CustomEvent['status'] {
 }
 
 function parseStart(row: Record<string, string>, timezone?: string) {
-  const explicit = row.startsAt?.trim()
-  const date = row.date?.trim()
-  const time = row.time?.trim() || '12:00'
-  const value = explicit || (date ? `${date}T${time.length === 5 ? `${time}:00` : time}` : '')
-  if (!value) return null
+  const match = /^(\d{4}-\d{2}-\d{2})[T ](\d{2}:\d{2}(?::\d{2})?)(\.\d{1,3})?(Z|[+-]\d{2}:?\d{2})?$/i
+    .exec(row.startsAt?.trim() || [row.date?.trim(), row.time?.trim()].join('T'))
+  if (!match) return null
 
-  let parsed: Date
-  try { parsed = timezone && !/(Z|[+-]\d{2}:?\d{2})$/.test(value) ? leagueTimeToUtc(value.slice(0,10), value.slice(11), timezone) : new Date(value) } catch { return null }
-  return Number.isNaN(parsed.getTime()) ? null : parsed
+  const [, date, time, fraction = '', offset = ''] = match
+  try {
+    if (timezone && !offset) {
+      const at = leagueTimeToUtc(date, time, timezone)
+      return new Date(at.getTime() + Number(fraction) * 1000)
+    }
+    const at = new Date(leagueWallTimestamp(date, time) + fraction + offset)
+    return Number.isFinite(at.getTime()) ? at : null
+  } catch {
+    return null
+  }
 }
 
 export function parseCustomLeagueEventsCsv(text: string, options: ParseOptions): ParsedCsv {

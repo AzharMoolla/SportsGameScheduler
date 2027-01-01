@@ -4,7 +4,7 @@ import { ArrowRight, CalendarDays, Search, Share2 } from 'lucide-react'
 import { brand } from '../domain/brand'
 import { LinkButton, EmptyState } from '../components/ui'
 import { useDocumentMeta, useJsonLd } from '../lib/seo'
-import { aboutContent, faqContent, howItWorksContent, type Faq } from '../content/siteContent'
+import { aboutContent, faqContent, howItWorksContent, scheduleHelpLinks, scheduleEvidenceLink, type Faq } from '../content/siteContent'
 
 // Standalone editorial pages — substantive, original content that gives the site real depth beyond
 // the scheduling tool for sports fans. Shares the clean legal
@@ -50,6 +50,11 @@ export function AboutPage() {
           ))}
         </Section>
       ))}
+      <p>
+        <Link to={scheduleEvidenceLink.href}>{scheduleEvidenceLink.label}</Link>
+        {' · '}
+        <a href="mailto:support@silbosports.com">Report a schedule correction</a>
+      </p>
       <div className="flex flex-wrap gap-2 border-t border-primary/15 pt-6">
         <LinkButton to="/how-it-works" variant="ghost">
             How it works <ArrowRight size={15} />
@@ -85,6 +90,11 @@ export function HowItWorksPage() {
           </Section>
         )
       })}
+      <Section id="league-tournament-alert-guides" heading="League, tournament and alert guides">
+        <ul>
+          {scheduleHelpLinks.map(link => <li key={link.href}><Link to={link.href}>{link.label}</Link></li>)}
+        </ul>
+      </Section>
       <div className="flex flex-wrap gap-2 border-t border-primary/15 pt-6">
         <LinkButton to="/explore">
             Start exploring <ArrowRight size={15} />

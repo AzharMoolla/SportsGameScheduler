@@ -7,7 +7,7 @@ export type StructuredEventInput = {
 }
 export function eventDescription(event: StructuredEventInput) {
   const parts=[event.title,event.leagueName?`in ${event.leagueName}`:null,event.venue?`at ${event.venue}`:null].filter(Boolean)
-  return `${parts.join(' ')}. See the start time in your local timezone, find where to watch, and add it to your calendar with Silbo Sports.`
+  return `${parts.join(' ')}. See the published schedule, local start time when confirmed, and calendar options on Silbo Sports.`
 }
 export function eventStructuredData(event: StructuredEventInput) {
   if(!Number.isFinite(event.startsAt.getTime()))return null

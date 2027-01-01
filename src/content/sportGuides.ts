@@ -22,6 +22,7 @@ export type SportGuide = {
   howToWatch: string
   /** 3–5 real, answerable questions. Also emitted as FAQPage JSON-LD. */
   faqs: SportFaq[]
+  links?: { label: string; href: string }[]
 }
 
 export const sportGuides: Partial<Record<CanonicalSportKey, SportGuide>> = {
@@ -164,6 +165,41 @@ export const sportGuides: Partial<Record<CanonicalSportKey, SportGuide>> = {
     faqs: [
       { q: 'Which Olympic sports are covered?', a: 'Coverage spans the major Olympic and federation sports as their schedules are published, brought together so you do not have to check each federation’s site separately.' },
       { q: 'Are medal sessions highlighted?', a: 'Sessions are shown with their local start times so you can pick out finals and medal events from the wider programme and add just those to your calendar.' },
+    ],
+  },
+  snooker: {
+    heading: 'Snooker schedules, frames and session times',
+    banner: 'Find published snooker starts in your local time, and check the session when knockout matches are split across an afternoon and evening.',
+    intro: [
+      'A snooker match is scored in frames. In a best-of-11 match, the first player to take six frames wins. Longer matches can be divided into sessions that resume with the same frame score.',
+      'Check whether an organizer lists the tournament date, a session time or a named match. If you are attending, confirm the doors time separately with the venue.',
+    ],
+    howToWatch: 'The local broadcaster depends on your market. Use the World Snooker Tour’s territory guide before choosing a streaming subscription.',
+    faqs: [
+      { q: 'Is a session a complete match?', a: 'Sometimes. A session can contain one full match, or it can be part of a longer match that resumes later.' },
+      { q: 'How many frames win a best-of-19 match?', a: 'The first player to win ten frames takes the match.' },
+    ],
+    links: [
+      { label: '2027 Masters sessions and final', href: '/blog/masters-snooker-2027-session-times' },
+      { label: 'Official snooker rules', href: 'https://www.wpbsa.com/rules/' },
+      { label: 'World Snooker Tour viewing territories', href: 'https://www.wst.tv/wst-play-availability/' },
+    ],
+  },
+  darts: {
+    heading: 'Darts schedules, sessions, legs and sets',
+    banner: 'See darts sessions in your local time, then use the organizer’s order of play to find where a match sits within a session.',
+    intro: [
+      'A darts session can contain several matches, so the published session start gives you a window for the first match. Later matches start after the preceding games finish.',
+      'Formats vary by competition. The PDC World Championship uses sets. In a best-of-13-sets final, the first player to seven sets wins.',
+    ],
+    howToWatch: 'Check the named edition and the channel or stream for your country. Broadcast coverage can open before the first match.',
+    faqs: [
+      { q: 'What is the difference between a leg and a set?', a: 'A leg is one game of 501 in the PDC World Championship. A set groups several legs together.' },
+      { q: 'Does the listed time apply to every match in a session?', a: 'It applies to the session start. Individual matches later in that session depend on the order of play and how long the earlier matches last.' },
+    ],
+    links: [
+      { label: '2027 World Darts Championship final', href: '/blog/world-darts-championship-final-2027-start-time' },
+      { label: 'PDC championship schedule', href: 'https://www.pdc.tv/wcfaq/ticket-guide' },
     ],
   },
   baseball: {
