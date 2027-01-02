@@ -29,3 +29,9 @@ Research candidate `WIKI-dfb66f5ab213fe84` · Objective `WIKI-D267` · Intake `W
 ## Refresh and reuse
 
 Use the archival Gatka identifier through reconciliation. Store date, district classification and awards independently, confirm dateline discrepancies, and revisit exact media scope at each edition.
+
+### Source review, January 2, 2027
+
+### 2027 distinct events
+
+Punjab is announced as 15th Nationals host with dates pending. Do not attach Pythian coverage or its January schedule to the next national championship.

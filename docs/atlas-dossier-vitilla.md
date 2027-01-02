@@ -28,3 +28,9 @@ Research candidate `WIKI-db32d6f0ebf74167` · Objective `WIKI-D081` · Intake `W
 ## Refresh and reuse
 
 Refresh only when an organizer confirms a new edition or provides exact historical materials. Preserve series, qualifiers and final as linked scopes. Recheck the final date from an independently dated fixture and hold reproduction until media permission is sourced.
+
+### Source review, January 2, 2027
+
+### Season recurrence guard
+
+U.S. organizer says typically ten Sundays May–July. This is a recurring description, not an exact 2027 schedule. The 2026 NYC results must not be merged into the rigoball or original Red Bull edition.

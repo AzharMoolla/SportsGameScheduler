@@ -69,3 +69,9 @@ Territory status is scoped to the sampled event. A public catalogue entry record
 ## Refresh and reuse
 
 Check Ottawa’s dated schedule and named streaming destinations before listing it as live. Retain 2026 ICAA scoreboard and ESPN archive provenance independently.
+
+### Source review, January 2, 2027
+
+### Historical U.S. and upcoming organizer channels
+
+ESPN2 documents the 2026 broadcast clock. The February organizer announcement to stream on YouTube and Twitch is a 2027 provider lead, with no scope claim for Canada or another country until its programme is posted.

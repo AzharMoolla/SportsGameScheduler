@@ -31,3 +31,9 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Retain adaptive sport class and competitive eligibility as separate sourced data. Join on international date, final, teams and official score. Recheck current channel playback before presenting it as a local watch route.
+
+### Source review, January 2, 2027
+
+### Qualification status and fallback calendar
+
+IPCH withdrew the prior Slovenian host dates, with alternate location and June/July still under consideration. Germany’s March 20 league window and the IPCH-endorsed Besnate tournament are separately scheduled.

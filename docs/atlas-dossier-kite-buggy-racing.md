@@ -31,3 +31,9 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Match GPA round identity and date to separate Handle and Depower result documents. Keep the score page asset type separate from live video. Recheck at a future round’s official live results window.
+
+### Source review, January 2, 2027
+
+### Round 3 daylight saving change
+
+The 2026 live notice names both classes in joint planning. The earlier selected class calendar names Depower. Sunday’s 2027 clock is a briefing and should never be ingested as the race start.

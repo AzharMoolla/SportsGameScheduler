@@ -65,3 +65,9 @@ Issued search phrases, 19 total, excluding opens/finds/clicks:
 - `site.ncaa.com "2026" "Luke Lilledahl" "McGowan" "2-1"`
 - `"2026" "Keatseangslip" wheelchair pickleball gold`
 - `"2026" "Wheelchair National Championships" "15-5" winner`
+
+### Source review, January 2, 2027
+
+### Revised 2027 wheelchair tour dates
+
+Use current Feb 6–7 and March 25–28 event listing over the older dates. Keep these tour stops distinct from the unannounced USA Pickleball standalone Nationals successor.

@@ -47,3 +47,9 @@ race, confirm course and broadcasters in the final week, then capture actual
 timing and penalties from the event record. Recheck full-replay links before
 recommendations or after a report, and license imagery per asset.
 [Related duathlon dossier](atlas-dossier-duathlon.md).
+
+### Source review, January 2, 2027
+
+### Official women’s replay identity
+
+RTVE schedule is useful for historical Teledeporte distribution, but its individual placeholder reverses gender relative to the federation. Preserve the official TriathlonLive asset as the exact match locator and leave current geographic playback open.

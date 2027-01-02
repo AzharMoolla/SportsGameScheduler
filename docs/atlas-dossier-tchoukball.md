@@ -42,3 +42,9 @@ from any country.
   Record a separate replay observation after the event.
 - Recheck FITB's standards and host event regulations when updated. Preserve
   the existing photo and license metadata. No downloads or uploads were needed.
+
+### Source review, January 2, 2027
+
+### Upcoming club and country events
+
+The Swiss and European routes share the original match asset. Do not count the links as multiple rights or separate audience tallies. European club cups are separate from the Singapore Worlds.

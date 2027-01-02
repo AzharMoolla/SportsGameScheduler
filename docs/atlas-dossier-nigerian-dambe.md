@@ -69,3 +69,9 @@ Issued phrases:
 Only the five assigned Markdown dossiers were written. No registry, Git, database, production, contacts, spending, media downloads or generated media. Text competition facts and photo metadata only. No fight instruction, technique sequence, injury detail, practical training or weapon guidance included. No audiovisual performance fetched or played.
 
 Source reuse: `.cache/atlas-traditional-competition-second-pass.json`. New exact organizer events and edition page repair the earlier undated Lagos result context. The selected bout result remains first-party indexed news evidence because direct news retrieval encounters a challenge. Full judge sheets, exact clock, individual photo credit and present territorial rights remain open.
+
+### Source review, January 2, 2027
+
+### Organizer site availability
+
+Original organizer paths currently return a host account-suspended page. Use independently dated reporting and the verified original uploader as dated receipts. The lightweight highlights and full-event feed are different assets.

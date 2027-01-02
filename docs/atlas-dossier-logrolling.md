@@ -28,3 +28,9 @@ Accepted candidate `WIKI-96640a138e693598` · Objective `WIKI-D444` · Review 20
 ## Refresh and reuse
 
 Maintain a dated finding for the 2026 no-live-stream notice. The 2027 festival has separately announced July 22–24; verify the discipline programme when published.
+
+### Source review, January 2, 2027
+
+### Keep finals separate from timing portal Live link
+
+The exact official ranks bind via the different PrimeTime event anchors. Organizer’s 2026 livestream notice explains the coverage gap.

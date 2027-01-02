@@ -45,3 +45,9 @@ Sample scopes `boys:sub-10` and `girls:sub-14`. Markets follow the
   territory and access details for each future playable link.
 - Keep team participation, viewership and photo license metadata scoped
   to their own sources. Preserve the roda photo's traditional context.
+
+### Source review, January 2, 2027
+
+### Charlotte confirmation level
+
+USCF confirms host city. Detail pages both say venue and date are pending, so the broad WCF calendar marker needs confirmation before creating an exact event time.

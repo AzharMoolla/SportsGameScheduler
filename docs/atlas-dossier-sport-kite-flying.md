@@ -31,3 +31,9 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Store Nations result, scored category and clip as distinct evidence. Refresh when ISKF announces another edition. Verify territorial feeds or replay windows by event.
+
+### Source review, January 2, 2027
+
+### Match Round 2 and festival at the correct scope
+
+The 215-second Round 2 and 69-second French editorial asset serve different purposes. The 2027 festival date is usable independently of the World Kite Cup.

@@ -26,3 +26,9 @@ The [initial 40-market panel](data/atlas-wiki-research-plan.json) tracks provide
 | Markets | Scoped evidence and destination |
 | --- | --- |
 | AE, AR, AT, AU, BE, BR, CA, CH, CN, DE, DK, EG, ES, FI, FR, GB, GH, ID, IE, IN, IT, JP, KE, KR, LU, MA, MX, NG, NL, NO, NZ, PL, PT, QA, RU, SA, SE, TR, US, ZA | Exact line-touch live or replay destination, territorial rights and playback remain open. [AKA edition results](https://www.kite.org/2026-aka-convention-muncie-indiana/) |
+
+### Source review, January 2, 2027
+
+### Exact division identity
+
+The official result is for the non-cutting line-touch division. Adjacent fighter and Rokkaku programme entries cannot set that division’s date, results or viewing rights.

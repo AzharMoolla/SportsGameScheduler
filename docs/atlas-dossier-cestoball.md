@@ -42,3 +42,9 @@ the [40-market plan](data/atlas-wiki-research-plan.json).
   review leaves automated collection permission open. [Source-policy review](atlas-source-permissions-01.md).
 - Carry existing photo rights with the asset reference and collect audience
   measures by territory, platform, metric and date before using them in ranking.
+
+### Source review, January 2, 2027
+
+### Cestoball future scope
+
+January group gatherings and clinics in Barcelona and Corrientes are separately listed. The federation’s [competition calendar](https://cestoball.ar/eventos/) provides no confirmed Argentine national successor date in this pass.

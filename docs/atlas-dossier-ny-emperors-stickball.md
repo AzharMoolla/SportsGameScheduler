@@ -30,3 +30,9 @@ The [initial 40-market panel](data/atlas-wiki-research-plan.json) tracks provide
 ## Maintenance
 
 Verify completion and bracket before displaying scores. Retain the date as a local scheduled event window and assign media at the edition level.
+
+### Source review, January 2, 2027
+
+### Official league schedule does not include October
+
+The 2026 PDF shows April 12 opening and 09:00, 10:15, 11:30 and 12:45 regular fixture times. Keep those on league dates instead of assigning them to the October tournament.

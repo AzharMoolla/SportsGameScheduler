@@ -65,3 +65,9 @@ Issued search phrases, 19 total, excluding opens/finds/clicks:
 - `site.ncaa.com "2026" "Luke Lilledahl" "McGowan" "2-1"`
 - `"2026" "Keatseangslip" wheelchair pickleball gold`
 - `"2026" "Wheelchair National Championships" "15-5" winner`
+
+### Source review, January 2, 2027
+
+### Rink-specific sources
+
+Preserve separate assets for both rinks until a verified match schedule or timecode identifies the exact final. Current federation calendar still lists only 2026 nationals.

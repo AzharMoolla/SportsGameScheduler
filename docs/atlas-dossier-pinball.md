@@ -74,3 +74,9 @@ Twenty-six issued search phrases follow. Direct files, categories, primary pages
 All four have scored completed awards. Scrabble apparent standings disagreement resolved by separate 3–2 playoff record. Mahjong result full name is corroborated between EMA indexed extraction and national organizer, with exact venue and direct EMA extraction still open. Backgammon result uses MSO primary co-host rather than promoting conflicting secondary world-title histories. Three reusable historical activity photos retained. Pinball has a credited archival actual-play photo with permission hold. Official selected-match viewing routes exist for Pinball, Scrabble and Backgammon, while all forty current territorial entitlements per profile remain unresolved.
 
 Only four own new Markdown files written. No Git, database, production, UI, spending, jobs, outreach or media downloads.
+
+### Source review, January 2, 2027
+
+### Asset and fixture date
+
+Retain July 20 as upload and June 7 as fixture date. January and March North American titles circulating in specialist calendars require their own primary timetable or stream; they are separate from the June world championship.

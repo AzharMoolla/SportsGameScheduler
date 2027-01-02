@@ -69,3 +69,9 @@ Territory status is scoped to the sampled event. A public catalogue entry record
 ## Refresh and reuse
 
 Check senior organizer updates before December 29 and results after December 31. Preserve the distinct 2025 sub-junior scores.
+
+### Source review, January 2, 2027
+
+### Separate junior and senior calendar
+
+Use the organizer’s distinctions in age groups and venues. The Jaipur newspaper source spells the senior venue Chaugan Stadium. Confirmation of 2027 dates or a public exact match archive remains open.

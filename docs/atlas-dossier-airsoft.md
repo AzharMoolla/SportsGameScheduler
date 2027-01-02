@@ -69,3 +69,9 @@ Territory status is scoped to the sampled event. A public catalogue entry record
 ## Refresh and reuse
 
 Track division-specific exact fixtures in Al Ain and check edition-specific provider announcements before publishing a viewing link.
+
+### Source review, January 2, 2027
+
+### Distinct territorial evidence
+
+Use the direct provider’s final-day catalogue for access-state research. The 2027 federation dates confirm the sport’s inclusion but do not extend 2026 watch operations or rights.

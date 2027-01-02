@@ -43,3 +43,9 @@ live access are unknown in all tested source scopes.
 - Keep the credited image reference and license gap together. A future sourced
   audience measurement needs country, date, metric and platform before it can
   support a popularity signal.
+
+### Source review, January 2, 2027
+
+### Local fixture lead awaiting first party
+
+The third-party January 20 listing shows 18:00 SAST near Hoërskool Lydenburg. Do not turn that into a confirmed federation event or add a viewing offer without a club listing.

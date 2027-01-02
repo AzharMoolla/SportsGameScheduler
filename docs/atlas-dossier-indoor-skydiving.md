@@ -69,3 +69,9 @@ The [FAI ISC signed scorecard](https://results.worldskydiving.org/competitions/r
 ## Refresh and reuse
 
 Use FAI calendar ID `17943`, results set `1093` and signed class `845`. Preserve competition schedule and judge signoff as distinct timestamps, and keep co-located championships and other skydiving editions separate.
+
+### Source review, January 2, 2027
+
+### March world event
+
+Use host’s March 15–20 dates and March 20 planned finale/medals over outdated roster details. Registration closes February 7, which is not part of the competition dates.

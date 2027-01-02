@@ -71,3 +71,7 @@ Issued search phrases, 21 total, excluding opens/finds/clicks:
 ### Source review, January 2, 2027
 
 [Municipal grant](https://www.comune.firenze.it/istruzione/novita/area-stampa/comunicati-stampa/calcio-storico-al-le-procedure-la-finale-delledizione-2026) assigns Tekmerion exclusive Italy and foreign TV rights. [Toscana TV](https://www.toscanatv.it/notizie/attualita/calcio-storico-la-finale-in-diretta-su-toscana-tv/) identifies the [exact Crown player](https://www.youtube.com/live/x8Hwxp7twpQ), which advanced in Canada during ordinary viewing. Italian terrestrial timetable and on-demand Canada are not proof of worldwide redistribution rights. [2027 procurement](https://affidamenti.comune.fi.it/node/17292) is conditional.
+
+### Single-gap follow-up, January 2, 2027
+
+Link [Florence’s municipal regulation](https://www.comune.fi.it/system/files/2024-03/Calcio%20Storico21032024.pdf#page=4) to the [Shukhuti heritage dossier](https://www.repo.proextour.eu/en/place/leloburti) as a comparison for readers of place-based ball sports. The records use distinct local traditions, teams, rules, venue and viewing rights.

@@ -26,3 +26,9 @@ Sample — 2026 German Championship, Women’s Senior classification. Completed.
 | AE, AR, AT, AU, BE, BR, CA, CH, CN, DE, DK, EG, ES, FI, FR, GB, GH, ID, IE, IN, IT, JP, KE, KR, LU, MA, MX, NG, NL, NO, NZ, PL, PT, QA, RU, SA, SE, TR, US, ZA | No exact organizer media outlet or replay found. Official results and a credited editorial photo gallery are available. | Open |
 
 Refresh when the DFB posts the 2027 national timeline and venue breakdown.
+
+### Source review, January 2, 2027
+
+### Correct successor host city
+
+Use Duisburg from DFB, never Düsseldorf. Distinguish the narrative programme clock from timing receipt and keep 2027 date/stream open.

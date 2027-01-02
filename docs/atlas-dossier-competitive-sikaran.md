@@ -53,3 +53,9 @@ Issued phrases:
 Only the two assigned Markdown dossiers were written. No registry, Git, database, production, contacts, spend, media downloads or generated media. High-level competition metadata and photo provenance only. No technique, attack, injury or training guidance included. No audiovisual performance fetched or played.
 
 Reused `.cache/atlas-traditional-competition-second-pass.json` PIA, municipal and FEU locators. PIA and FEU text were available in indexed first-party results, while direct retrieval failed or challenged. Altavas municipal page retrieved. Full adopted rules, exact venue/clock, opponent/score, licensed real contest-action image and present territorial rights remain open.
+
+### Source review, January 2, 2027
+
+### Open Belt classification
+
+Use the national report for the selected adult class and use council resolutions only for corresponding cited classifications. The exact opponent and full replay are open.

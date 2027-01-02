@@ -1330,3 +1330,17 @@ No production writes. [Work queue](atlas-dashboard.html#work).
 - Six gymnastics and field-sport profiles distinguish local Knoxville winter fixtures, IRV’s Bielefeld clock and historic Prague worldwide ticket terms from current exact playback.
 
 No production writes. [Work queue](atlas-dashboard.html#work).
+
+## First-review checkpoint 24
+
+36 further first reviews and four additional single-gap profiles closed. Corpus: 689 of 998 reviewed, 219 verified at recorded scope, 470 with evidence to recover, 309 awaiting first review. No stale dossier reviews.
+
+- Six Caribbean and diaspora bat-and-ball profiles record original Banana Bowl and Pelotica broadcasts, Caribbean event and New York venue distinctions, plus future league fixtures.
+- Six kite and other tournament profiles add exact timings, Next round dates and known publisher offers at their checked scope.
+- Six aquatic and paddle-adjacent profiles capture Bydgoszcz’s reconciled date, playable Vlist coverage and the organizer’s no-stream notice for 2026 Logrolling.
+- Six court sport profiles capture exact Cestoball, beach korfball and Tchoukball results, and the withdrawal of prior Powerchair Hockey qualifier hosting dates.
+- Six heritage tournament profiles map domestic historic options and precise 2027 hosting announcements when corroborated.
+- Six timing and venue profiles add IFPA exact replay playback, STIHL’s current official dates and separate rink archives for Wheelchair Lacrosse.
+- Four single gaps closed with scoped discovery links for Hardball Squash and Calcio Fiorentino, and verified representative photo licenses for Beach Rugby and SlamBall. Exact-event photo rights remain their own work.
+
+No production writes. [Work queue](atlas-dashboard.html#work).

@@ -31,3 +31,9 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Join by European stop, match 4225, sand discipline and final stage. Use numeric score with organizer text to settle conflicting template winner flags. Store worldwide historical live announcement with its own edition date and keep replay access a separate check.
+
+### Source review, January 2, 2027
+
+### Sand event under a roof
+
+KNKV’s Aalsmeer listing is for an indoor venue with beach playing surface. Treat the age/class and 13:00 session as separately scheduled provisions. No 2027 international beach date was confirmed.

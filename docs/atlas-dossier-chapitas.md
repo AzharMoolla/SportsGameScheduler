@@ -30,3 +30,9 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Verify the Ministry’s final fixture or bracket before assigning opponent, start and score. Maintain separate local rule and media records for each organizer.
+
+### Source review, January 2, 2027
+
+### Separate December final and viewing market
+
+Both sports have events at the same Caracas plaza. Keep the December chapita final and September rubber-ball final separate. Venezuela is outside the current 40-market panel.

@@ -69,3 +69,9 @@ Issued phrases:
 - site.mlwwiffleball.com "rules" "2026"
 - site.pdofp.org "2026" "No Glove" "Harrison"
 - site.lastmanstands.com "2026" "SA Champs" "live"
+
+### Source review, January 2, 2027
+
+### Upcoming schedule and player identity
+
+The February Monterrey fixtures each list 19:00 CST and the league YouTube route. The 2027 Banana Bowl is September 25 at New Nissan Stadium in Nashville, with clubs, exact time and rights still unannounced.

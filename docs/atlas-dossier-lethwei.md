@@ -78,3 +78,9 @@ Issued search phrases, 32 across the cohort, excluding opens/finds/clicks:
 - `"CCB-ORDRE-RESULTATS_VF.pdf" "1ère"`
 - `"Dieppe" "2026" "BAFFROY" canne`
 - `"2026" "canne" "Kemper" championne`
+
+### Source review, January 2, 2027
+
+### Local programme date
+
+Historical broadcast and all-finals archive can be used as viewing leads, without assuming exact contest timecode or current rights outside Myanmar.

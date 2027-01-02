@@ -26,3 +26,9 @@ Sample — 19th Beachbasketball Fair-Play-Cup at Naturerlebnisbad Göttingen-Gro
 | AE, AR, AT, AU, BE, BR, CA, CH, CN, DE, DK, EG, ES, FI, FR, GB, GH, ID, IE, IN, IT, JP, KE, KR, LU, MA, MX, NG, NL, NO, NZ, PL, PT, QA, RU, SA, SE, TR, US, ZA | Historical in-person event verified. No market-specific broadcast or replay destination verified. | Open |
 
 Refresh when the local organizer publishes next year’s programme or a complete 2026 class result.
+
+### Source review, January 2, 2027
+
+### Youth event scope
+
+Montevideo’s free youth tournament is a separate event with January 4–25 registration, exact game clocks not published. Keep the entry scoped to teams and venue, with no marketing based on individual minor details.

@@ -84,3 +84,7 @@ Issued search phrases, 34 across the cohort, excluding opens/finds/clicks:
 ### Source review, January 2, 2027
 
 [Official replay](https://www.youtube.com/watch?v=3y8NFVs8mLI) explicitly gives the score and date, and lists 29:36 with 75,322 views. [ESPN2](https://espnpressroom.com/press-release/espn-unveils-exclusive-slamball-summer-broadcast-schedule-more-than-60-hours-of-action-launches-on-opening-night-live-from-las-vegas/) names the US 23:00 EDT slot and [league’s 2023 distribution notice](https://slamballleague.com/slamball-league-series-6-adds-international-broadcast-distribution/) confirms historical Star+ Latin America, ESPN in Caribbean/Oceania and Douyin China, with current market renewal open.
+
+### Single-gap follow-up, January 2, 2027
+
+Retain [Gotoenter’s 2008 season action](https://commons.wikimedia.org/wiki/File:Corey_vs_Ivan_in_2008.jpg) in the design notes. Credit the source and [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) and note alterations. Avoid a precise event date in the caption. Do not use the separate Wilson–Cassidy asset, whose embedded photographer and agency conflict with the Commons attribution.

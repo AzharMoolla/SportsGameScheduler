@@ -31,3 +31,9 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Use league, World Cup, edition, five-player pro division and final stage as the event identity. Track the 3v3, Premier Field and season championship separately. Confirm service rights and archive availability for each future edition, with no reliance on team domicile.
+
+### Source review, January 2, 2027
+
+### Preserve annual venue evidence
+
+A prior Tampa venue is not sufficient to resolve the upcoming fixture venue. Current MLPB Plus listing is gated and does not establish new Tampa broadcasts.

@@ -53,3 +53,9 @@ Issued phrases:
 Only the two assigned Markdown dossiers were written. No registry, Git, database, production, contacts, spend, media downloads or generated media. High-level competition metadata and photo provenance only. No technique, attack, injury or training guidance included. No audiovisual performance fetched or played.
 
 Reused `.cache/atlas-traditional-competition-second-pass.json` OCA and governing context. Added local post-event venue and photograph-credit evidence. Exact rules, individual medal mapping, clocks and licensed action image remain open. The contradictory 2026 AKP edition-year and closing-date evidence is excluded from this selected 2023 championship record.
+
+### Source review, January 2, 2027
+
+### Preserve independent organizers
+
+WKN’s Tunisia fixture includes a named Kun Khmer programme, without confirming title match status or an equivalent KIF world championship. Streaming remains open.

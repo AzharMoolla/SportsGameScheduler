@@ -31,3 +31,9 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Confirm the official game sheet and first-pitch clock. Keep the historical 2025 reporting conflict out of the 2026 score record.
+
+### Source review, January 2, 2027
+
+### Resolve event and fixture separately
+
+Retain Aug 16 as a discipline schedule lead only. The final’s exact date and clock have separate evidence requirements.

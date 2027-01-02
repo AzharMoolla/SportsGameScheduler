@@ -69,3 +69,9 @@ The official host published Day 14 highlights. Named carriers below have Games-l
 ## Refresh and reuse
 
 Match Games edition, virtual category and round when retrieving results. Recheck match-day coverage versus general carrier rights. Revisit present replay entitlement and photo permission separately.
+
+### Source review, January 2, 2027
+
+### Malaysia event scope
+
+Official national competition lists VTKD categories, with provisional events on January 16–17. The exact VTKD draw and stream are open. Keep future SEA Games proposal distinct.

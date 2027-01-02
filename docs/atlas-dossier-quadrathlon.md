@@ -32,3 +32,9 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Watch the WQF calendar and event-day start order. Keep festival streams and discipline-level coverage separate. Require dated organizer timing confirmation before settling the schedule/results-header discrepancy. Apply photographer permission independently of competition access.
+
+### Source review, January 2, 2027
+
+### Quad date and 2027 renewal
+
+Three independent public records align on July 11, whereas June 27 is a disputed PDF header. Jan registration is not an event clock. July 10, 2027 Bydgoszcz is separate from June’s 2027 Worlds.

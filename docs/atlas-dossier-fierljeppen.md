@@ -41,3 +41,9 @@ The indexed video has no confirmed country mapping.
   adding a consumer link. Verify a replay separately after live coverage ends.
 - Recheck regulations at the next published version or season notice.
   Preserve the historical distances and individual photo credit once.
+
+### Source review, January 2, 2027
+
+### Vlist and future applications
+
+Keep the Dutch NK and Frisian Championship distinct, and treat Buitenpost lobbying as a lead rather than an awarded 2027 Dutch venue.

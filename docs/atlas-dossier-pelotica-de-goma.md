@@ -78,3 +78,9 @@ Issued search phrases, 32 across the cohort, excluding opens/finds/clicks:
 - `"Pelotica de Goma" "2026" "Foto:" final`
 - `"batandtrapleague-canterbury.uk" "rules"`
 - `site.brannbollsyran.com "regler" "spelare"`
+
+### Source review, January 2, 2027
+
+### Video offset and Split 5
+
+Keep the approximate media offsets separate from real-time clocks. The Split 5 roadmap outlines open play through August 2027 and tryouts June–July without a named venue, schedule or viewer offer.

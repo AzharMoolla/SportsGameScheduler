@@ -55,3 +55,7 @@ Only the five assigned Markdown files were written. No registry, database, produ
 ### Source review, January 2, 2027
 
 The [exact match](https://www.rugbyeurope.eu/competitions/season-2526/7s-tournaments-2026/womens-beach-rugby-chisinau-2026/moldova-v-poland-final) embeds the [Day 2 replay programme](https://www.youtube.com/watch?v=2Yja_ReH4OA) at its direct replay route. The match cue is not visually verified. Recorded session 12:56:22–21:41:41 EEST and its 8,288 views are programme-scope only. The [Moldovan host](https://www.fmf.md/noutate/18549/rugby-pe-plaja-nationala-feminina-a-moldoveicampioana-europeana-iar-reprezentativa-masculina-%E2%80%93-vicecampioana?lang=ru) corroborates the final score and arena but gives inconsistent earlier results, which were excluded.
+
+### Single-gap follow-up, January 2, 2027
+
+Keep [Stephan’s Bondi Beach photo](https://commons.wikimedia.org/wiki/File:Beach_Rugby_(1557869281).jpg) as draft design provenance under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Attribute Stephan, credit the source and link the license, flag any changes, and label it as historical representative photography. Exact selected-final photo is a separate permission lead.

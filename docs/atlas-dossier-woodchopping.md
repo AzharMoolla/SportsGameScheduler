@@ -28,3 +28,9 @@ Accepted candidate `WIKI-47f193f49c4e545c` · Objective `WIKI-D413` · Review 20
 ## Refresh and reuse
 
 Use the official event ID and discipline code and publish separate attempt, round and aggregate fields. Refresh records only from approved governing results and track replay expiry by territory.
+
+### Source review, January 2, 2027
+
+### Keep precise dates from current database
+
+Use database Oct 29 and Oct 30 for the currently reported Gothenburg team/individual split. It supersedes the older Oct 28–29 press lead. Exact March class times nor streaming are confirmed.
