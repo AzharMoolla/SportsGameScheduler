@@ -69,3 +69,7 @@ Provider coverage, program listings and current playback access each need separa
 ## Refresh and reuse
 
 Refresh phase timing after weather delays and store observed local date rollover only from official timing. Recheck the provider's archive status and geographic restrictions independently of result updates. Keep sport ID, sanction, edition, class, phase and delivery asset independently keyed. Retain the asset credit, source URL, license terms and edit history.
+
+### Source review, January 2, 2027
+
+[Contemporaneous report](https://www.autoweek.com/racing/nascar/a73474608/how-larson-pulled-off-wild-nascar-knoxville-double/) records 01:41 CDT on Sunday August 16 for the finish after rain delays. The organizer's August 15 programme date remains the edition label. [Exact organizer highlights](https://www.youtube.com/watch?v=0zyG32KLz_4) have 138,883 cumulative views and run 10:44. Exact green and verified country full replay remain open.

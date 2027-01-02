@@ -33,3 +33,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Key the women’s programme on `679055`. Store actual programme course lengths with eligibility and award scopes. Store provider archive and territory evidence independently. Recheck if TriathlonLive or the federation publishes exact local offers or a correction to the result.
+
+### Source review, January 2, 2027
+
+[Official replay](https://www.youtube.com/watch?v=H_TNprAMslA) shows 1:06:50 and 18,193 views on check, with 08:51 GST streaming activation distinct from race schedule. [TriathlonLive](https://www.triathlonlive.io/video/YbZR7zSPqbUj~RRXof2-2hT~IUUUXrzNxE) lists a 1:05:50 alternate asset. [Matthew Manning’s real 2011 action photo](https://www.dvidshub.net/image/447660) gives swimmer Beata Huntington and historical event context for representative use. [Edmonton](https://triathlon.org/news/edmonton-to-host-the-2027-world-triathlon-multisport-championships-on-1625-july) schedules July 23 subject to the new programme.

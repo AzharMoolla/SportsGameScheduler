@@ -30,3 +30,7 @@ The edition’s official Sunday stream is a shared search and viewing lead. No t
 ## Refresh and reuse
 
 Use FIA Karting edition, KZ class and final stage as the event key. Preserve schedule, observed green flag and government or federation-issued classification separately. Update current playback only after checking the exact final segment and geography.
+
+### Source review, January 2, 2027
+
+[Official KZ classification](https://www.fiakarting.com/event/2026-le-mans-karting-international/KZ/results) and [timing analysis](https://www.race-baron.com/analyses/fia-karting-world-championship-kz-final-2026-09-20) add the 22-lap distance, margin and class. The [host recap](https://www.lemans-karting.com/articles/la-derniere-journee-des-championnats-du-monde-fia-karting-kz-2026-en-direct/) confirms free onsite access and embeds the Sunday FIA stream across all classes. An [older third-party snapshot](https://thesportsaccess.com/fiakartingchampionship/) gives 81,885 views of the shared archive with no exact observation date.

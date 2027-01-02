@@ -33,3 +33,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Key on the ARWS host edition and team bib and keep full, shortened and provisional stages distinguishable. Preserve raw time, penalty, rest credit and adjusted time. Refresh the jury classification only for a published correction and recheck entertainment rights when a named channel schedules an exact programme.
+
+### Source review, January 2, 2027
+
+[Exact jury PDF](https://www.raidinfrance.com/wp-content/uploads/2026/10/classement-arwc2026-final-ranking-1.pdf) separates raw time, penalty and rest credit. [Organizer montage](https://www.youtube.com/watch?v=HN8WDwc9tqY) lists 27:32 and 4,344 cumulative views. The French documentary has no confirmed provider or date. [Croatia 2027 event](https://arworldseries.com/races/adventure-race-croatia-arwc-2027-2027-croatia) lists 700 km, six course days, 80-team cap and a site to be announced.

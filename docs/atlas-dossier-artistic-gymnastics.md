@@ -71,3 +71,7 @@ links when each organizer posts event-level rights and after a replay changes.
 Treat the 2026 signed result as complete. FIG serves public HTML and PDF
 results. A supported public results API was not established. [Rotterdam event](https://live.gymnastics.sport/event_detail.php?idevent=17247),
 [Official 2027 Chengdu edition](https://www.worldgymnastics.sport/site/events/detail.php?id=17648).
+
+### Source review, January 2, 2027
+
+[Official US Quad calendar](https://www.collegiatequad.com/broadcast-schedule/) lists January 9 ABC 14:00 EST Oklahoma, LSU, UCLA, Florida and January 10 ESPN 13:00 EST Georgia, Utah, Clemson, North Carolina. [Venue](https://www.bonsecoursarena.com/events/detail/sprouts-farmers-market-collegiate-quad-greenville-sc-tickets-2027) is Bon Secours Wellness Arena, Greenville. [Cottbus](https://www.turnier-der-meister.de/) publishes qualifications 16:30 CET Feb25–26 and provisional finals 13:45 CET Feb27–28; ticket page clocks differ. Exact territory entitlement remains separate.

@@ -65,3 +65,7 @@ Fifteen search phrases were issued. Direct navigation, guessed document reads, c
 15. `site.commons.wikimedia.org "File:" "Trampoline gymnastics" license`
 
 Only four own new Markdown dossiers written. No Git, database, production, UI, spending, jobs, outreach or media downloads. Structural validation is not accepted factual-completeness scoring.
+
+### Source review, January 2, 2027
+
+[Eurovision programme](https://eurovisionsport.com/en/explore/competition/20260924figpesaro/info) lists September 27 men’s dynamic final at 15:00 CEST. [Volare TV reporting](https://www.sportface.it/ginnastica/mondiali-ginnastica-acrobatica-2026-pesaro-italia-sportface-tv/2828879) confirms Italian Sportface TV live rights. The [Puurs directive](https://www.worldgymnastics.sport/asset.php?id=fidb_24269#page=1) and organizer agree Binder rather than older listing. [APG Live](https://ambitious-pro-gymnastics.be/apg-live-stream/) names a February 10 09:00 CET combined FIAC/World Cup opening broadcast, separate from February 11–12 qualifications and February 13 finals.

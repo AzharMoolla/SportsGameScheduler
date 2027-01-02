@@ -33,3 +33,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Deduplicate on World Triathlon programme `678953`. Keep shared parent schedule and venue records distinct from edition-specific leg lengths, classes, results, video and permissions. Refresh once after official corrections, then when a rights notice or playback window changes.
+
+### Source review, January 2, 2027
+
+[Timing](https://triathlon.org/timing/678953?segment=2000) gives 1 km / 19.7 km / 6.3 km and the 07:20 GST configured start. Preview distances need not be carried into final fact table. [Exact TriathlonLive replay](https://www.triathlonlive.io/video/X8p0gJDBG7Og~RRXof2-2hT~IUUUXrzNxE) is listed with 2:05:25; country access untested. The [2027 Edmonton programme](https://triathlon.org/news/edmonton-to-host-the-2027-world-triathlon-multisport-championships-on-1625-july) dates cross triathlon July 20 at Hawrelak Park with exact clocks and viewing open.

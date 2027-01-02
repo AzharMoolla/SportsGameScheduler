@@ -69,3 +69,7 @@ Historic distribution, any exact public listing and present user playback are re
 ## Refresh and reuse
 
 Recheck the organizer's calendar before each round, then bracket and result after the finals block. Version segment rights per season and snapshot archive link states seventy-two hours after publication or during a replay refresh. Store the governing sport ID, edition/round and exact class or phase as separate keys. Retain the photo credit, original license and edit obligations if the asset is approved for use.
+
+### Source review, January 2, 2027
+
+[Top 16 finale stream](https://www.youtube.com/watch?v=9LxRDzGCtgM) showed 33,090 indexed views. [RACER deal](https://news.formulad.com/2026/featured/formula-drift-signs-exclusive-broadcast-deal-with-racer-network/) advertises registration for Final 16 live and distinguishes other coverage. The exact tandem start, individual viewers and local-replay entitlement remain open.

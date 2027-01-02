@@ -33,3 +33,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Deduplicate on programme `677593` and keep U23 and junior result programs scoped as award views of shared timing. Retain the weather revision and earlier course description for provenance. Recheck rights when a full race archive or local broadcaster publishes an exact event listing.
+
+### Source review, January 2, 2027
+
+[Padola video](https://www.youtube.com/watch?v=UFFXr9vfq-A) labels 1:04:53 highlights and 8,336 views. Keep exact full replay as a gap. [FITRI](https://www.fitri.it/news/primo-piano/presentata-la-stagione-gare-2027-campionati-italiani-e-circuiti-nazionali.html) and the [official Cogne timer](https://www.nextrace.net/gara/2201-gran-paradiso-winter-triathlon-2027/info) show the January 16–17 festival and adult race Sunday January 17. Named remote providers, specific starts and 2027 World Championship location remain separate.

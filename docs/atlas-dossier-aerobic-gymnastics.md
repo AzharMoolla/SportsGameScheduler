@@ -41,3 +41,7 @@ No production watch destination activated.
 ## Research receipt
 
 Part of the four-profile World Gymnastics pass recorded in [Acrobatics receipt](atlas-dossier-acrobatic-gymnastics.md#research-receipt). Draft only, exact identity checked and canonical binding null. No production change.
+
+### Source review, January 2, 2027
+
+[Official order](https://live.gymnastics.sport/schedule.php?idevent=18173) shows 18:20–18:46 CEST and the [Swiss Timing list](https://live.gymnastics.sport/link.php?id=6447#page=2) names all Korean competitors. [RTVE exact date archive](https://www.rtve.es/play/videos/gimnasia/campeonato-del-mundo/17222706/) reported rights expired. [Eurovision’s Step & Dance highlights](https://eurovisionsport.com/en/mediacard/gymnastics/EVS_52123) produced DRM environment error, not geographic denial. [Cantanhede](https://www.worldgymnastics.sport/site/events/detail.php?id=18652) is March 19–21.

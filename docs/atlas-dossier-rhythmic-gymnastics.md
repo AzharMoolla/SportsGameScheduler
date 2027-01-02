@@ -54,3 +54,7 @@ refresh. Official live-scoring HTML and the signed final PDF are reusable
 references. A supported public results API was unverified.
 [Frankfurt official results and schedule](https://live.gymnastics.sport/event_detail.php?idevent=17544),
 [EBU rights calendar](https://sportsrightscatalogue.ebu.ch/home).
+
+### Source review, January 2, 2027
+
+[RTVE Group A](https://www.rtve.es/play/videos/gimnasia-ritmica/campeonato-del-mundo-all-around-individual-grupo/17191888/) explicitly denied Canadian access and [B](https://www.rtve.es/play/videos/gimnasia-ritmica/campeonato-del-mundo-all-around-individual-grupo/17191696/) remains a separately listed 2:22:22 replay. Current Spain listings show end of 2028 availability, with in-country playback untested. [Portimão registration](https://www.worldgymnastics.sport/site/events/detail.php?id=18791) January 9–10 and [Tartu](https://missvalentine.eu/) February 26–28 GP need individual coverage updates. Tartu’s watch link goes to a 2026 asset.

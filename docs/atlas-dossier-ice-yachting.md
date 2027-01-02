@@ -32,3 +32,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Monitor the official notice board near the planned regatta because host lake and race days can move. Keep scheduled window, postponed race days, actual fleet racing and final table publication separate. Preserve DN fleet and classification on each result.
+
+### Source review, January 2, 2027
+
+The [2026 result](https://www.sailwave.com/results/2026%20IDNIYRA%20North%20Americans.htm) lists 22 Gold Fleet entrants. The [2027 notice](https://www.idniyra.org/2027-world-north-american-championships-registration/) schedules a January 27 21:00 CST location announcement, January 31 Gold Cup, and February 2 earliest North American starts. [Exact-edition imagery from Rachel Bartel/Harken](https://www.idniyra.org/2026-dn-north-american-awards-photo-gallery/) is a permission lead.

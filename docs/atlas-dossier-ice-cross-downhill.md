@@ -57,3 +57,7 @@ Fifteen issued search phrases follow. Direct opens, clicks and finds are additio
 13. `site.commons.wikimedia.org/wiki/File: "Cycle speedway" "CC"`
 14. `site.commons.wikimedia.org "Ellon Pedal Car Race 2019" author`
 15. `site.commons.wikimedia.org/wiki/File: "model yacht" "Author"`
+
+### Source review, January 2, 2027
+
+[ATSX event 234](https://data.atsx.org/Event/234) and [organizer bracket](https://ice-cross.at/events/10?category=27) confirm the February 8 2025 selected race. The [January 28–30, 2027 event](https://ice-cross.at/events/1) provides programme windows and organizer advertises [onsite video screens](https://ice-cross.at/zuschauer). No remote offer verified.

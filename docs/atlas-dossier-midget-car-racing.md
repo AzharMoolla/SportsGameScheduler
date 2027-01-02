@@ -69,3 +69,7 @@ Provider coverage, program listings and current playback access each need separa
 ## Refresh and reuse
 
 Keep preliminary, transfer and A-main dates distinct. Recheck the champion clip metadata against its content labels and verify the technical edition before attaching rules. Keep sport ID, sanction, edition, class, phase and delivery asset independently keyed. Retain the asset credit, source URL, license terms and edit history.
+
+### Source review, January 2, 2027
+
+The [Flo exact Championship Feature](https://www.floracing.com/video/15228108-championship-feature-2025-chili-bowl-nationals-saturday) is titled and described as the January 17, 2026 event despite a legacy 2025 slug. The [correct Saturday full archive](https://www.floracing.com/video/15228122-full-replay-chili-bowl-nationals-saturday-11726) lasts 14:01:42. Exact first green, watch territory and present subscribed playback remain open.

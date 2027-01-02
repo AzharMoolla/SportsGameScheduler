@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Keep Alto Sangro as one announced round. Check official notice release, subdivision, and venue/weather updates within 30 days of the round, then verify the official result and rights window after the last scheduled day. Retain the 2019 video as a separately identified historical asset.
+
+### Source review, January 2, 2027
+
+[Local host](https://www.snowkiteroccaraso.com/en/snowkite-world-cup/) confirms February 18–21. [Current provisional entry list](https://www.snowkiteroccaraso.com/en/worldcup2027/iscritti/) has 13 registered participants from five countries, independent of the 100+ participation projection. Verify the timing instructions and rights at publication.

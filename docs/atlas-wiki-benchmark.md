@@ -1201,3 +1201,14 @@ Added **14 first reviews**, reaching **368 reviewed, 173 verified at their recor
 - Three racket and net reviews confirmed Canadian playback of the Roundnet men’s pairs final, corrected the Racketlon exact draw date and covered the Swiss touchtennis draw with its separate divisions. Current upcoming providers and individual country access remain open where the organizer lists only fixtures.
 
 Updated the existing Adaptive Standing Tennis and Para-badminton evidence without counting new reviews. No production writes. [Work queue](atlas-dashboard.html#work).
+
+### Racing, winter sport, endurance and gymnastics sources
+
+Added **23 first reviews**, reaching **391 reviewed, 180 verified at their recorded scopes, 211 with open requirements and 607 awaiting first review** among 998 drafts. Zero stale dossier checks.
+
+- Six motorsport analyses preserve actual, scheduled and broadcast clocks separately. NASCAR’s actual opening green was 15:17 EST. Knoxville’s title result crossed midnight into August 16. Exact replay, full session and subscription offers remain distinct.
+- Six winter and ice-adjacent profiles recorded their next competitions where announced, with attached local fixture IDs or edition windows. Finnish skittles now has the exact club final upload, with a blocked Canadian check and unresolved player-name conflict.
+- Six endurance reviews linked the exact Abu Dhabi TriathlonLive catalogues and dated Edmonton 2027 formats separately. Aquathlon gained a representative credited U.S. Marine Corps action photo. Lensahn’s Double and Triple championship stay separate from each other and from the 2026 offer.
+- Five FIG and Parkour reviews confirmed future ABC/ESPN coverage for the exact U.S. Collegiate Quad, Germany’s Cottbus schedule and Puurs World Cup’s organizer promotion. Spain’s historic Aero archive expired. Its Rhythmic Group A archive explicitly rejected Canadian access. The relevant Parkour challenge was account verification, with no geographic conclusion.
+
+No production writes. [Work queue](atlas-dashboard.html#work).

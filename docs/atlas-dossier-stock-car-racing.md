@@ -41,3 +41,7 @@ Series relationships and regional leads establish research destinations. The org
 ## Refresh and reuse
 
 Use season, series and race identifier as the key. Preserve the event winner, champion and optional stage winners as separate records. Keep full race, in-car camera, radio and highlights as separate products. Verify race schedules close to the event.
+
+### Source review, January 2, 2027
+
+The [Jayski exact race log](https://www.jayski.com/nascar-cup-series/2026-nascar-cup-series-homestead-miami-race-page/) and [NASCAR official first-green clip](https://www.nascar.com/videos/franchise/nascar-cup-series-highlights/the-chase-comes-down-to-this-green-flag-at-homestead/) distinguish actual 15:17 EST from planned 15:13 and 15:00 listing. [Race-specific reports](https://www.tomadadetempo.com.br/2026/11/05/nascar-programacao-horarios-e-transmissao-homestead-miami-2026/) list ESPN5, XSports, Disney+ Premium and PHIZTV in Brazil and Sport TV in Portugal. The [UK schedule](https://www.wheresthematch.com/channels/Premier-Sports.asp?sportid=20) lists Premier Sports 2 at 19:00 UK, a programme start. [Official archive](https://www.youtube.com/watch?v=hCT-kN-iQ_s) shows 158,316 indexed cumulative views.

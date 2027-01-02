@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Keep the Double under the meeting parent with separate distance and class. Confirm a disputed athlete country via a primary entry record and recheck programme and viewing when the next edition schedule is issued.
+
+### Source review, January 2, 2027
+
+[2027 IUTA programme](https://iutasport.com/races/double-triple-ultra-triathlon-in-lensahn-germany-copy) lists Double July 30 12:00 and Triple World Championship 07:00, both CEST. [NDR’s 2026 short](https://www.ndr.de/fernsehen/sendungen/schleswig-holstein_magazin/zum-33-mal-der-triple-ultra-triathlon-2026-in-lensahn%2Cshmag-11954.html) covers Triple only and lists an August 2, 2028 availability date. No evidence of a Double race replay. Keep Hansen’s athlete flag open.

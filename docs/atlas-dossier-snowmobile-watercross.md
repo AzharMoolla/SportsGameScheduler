@@ -69,3 +69,7 @@ US host and official results are documented. Live and replay rights remain open 
 ## Refresh and reuse
 
 Use organizer, place, confirmed weekend and class for reconciliation. Keep season points separate. Check schedules near the event for date corrections and update verified viewing links only from exact edition evidence.
+
+### Source review, January 2, 2027
+
+[Organizer](https://grantsburgwatercross.com/) announces July 16–18, 2027. [The local listing](https://burnettcountyfun.com/event/world-championship-snowmobile-watercross-2/) corroborates the previous July 17–19 weekend, but not the inconsistent internal Sunday label or selected Pro Open start.

@@ -69,3 +69,7 @@ Provider coverage, program listings and current playback access each need separa
 ## Refresh and reuse
 
 Check for race order changes before the event. Validate event classification against any season profile discrepancies, then track the replay independently. Keep sport ID, sanction, edition, class, phase and delivery asset independently keyed. Retain the asset credit, source URL, license terms and edit history.
+
+### Source review, January 2, 2027
+
+[INEX](https://www.inexseries.com/media/news/woodall-canup-moseley-carter-outlast-chaos-dillon-motor-speedway.html) gives 21 Pro cars and 35 laps. [Canonical Championship Day player](https://uslegendcars.tv/videos/52719) supersedes 46695 with 7:24:07 and advertised $24.99 monthly subscription. Archived metadata 12:45 EST and legacy 14:00 EST are programme clocks. Timing operator [MyRacePass](https://www.myracepass.com/events/618027/races) was challenged from this environment, so actual Pro green remains open.

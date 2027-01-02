@@ -46,3 +46,7 @@ and provider evidence separately, and recheck the exact edition replay after
 release or on a failed-link report. Preserve the race photo's year,
 photographer and terms at the asset level.
 [Related triathlon dossier](atlas-dossier-triathlon.md).
+
+### Source review, January 2, 2027
+
+[Official YouTube session](https://www.youtube.com/watch?v=UMwqoG_51uo) lasts 4:09:05 with 58,953 cumulative views. The scheduled race clock 11:15 GST is distinct from stream activation 11:01:13. [TriathlonLive exact programme](https://www.triathlonlive.io/video/XGhMk7ijprj7~RRXof2-2hT~IUUUXrzNxE) gives an official second route. [Edmonton](https://triathlon.org/news/edmonton-to-host-the-2027-world-triathlon-multisport-championships-on-1625-july) dates elite individual July 17, with July 18 standard age group and relay.

@@ -69,3 +69,7 @@ The [organizer’s Profixio results](https://www.profixio.com/app/oabik-rinkband
 ## Refresh and reuse
 
 Anchor to OABIK `oabik-rinkbandy-2026-2027`, category `1186188`, fixture `5`, and the club team record. Keep the organizer rules and fixture-period conflict visible. Avoid assigning rink bandy broadcasts based on full-size bandy listings.
+
+### Source review, January 2, 2027
+
+[Official fixtures](https://www.profixio.com/app/oabik-rinkbandy-2026-2027/category/1186188) list Metier–DNV 1 January 4 at 21:00 CET and Oslo Arkitektene–DNB January 7 at 22:00 CET. Both use Bærum Ishall Hovedarena, and lack verified public player links.

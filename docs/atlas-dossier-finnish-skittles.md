@@ -69,3 +69,7 @@ Twenty-one issued search phrases follow. Direct pages, files, categories, clicks
 All four retain real historical activity-photo references with inspected reuse terms, not selected-event depictions. Tejo date disagreement is open. IFBA PDF cover version supersedes stale extraction title. Kyykkä full rulebook repeat extraction failed, with dated meeting decision and federation summary retained instead. Kubb selected Stockholm award is deliberately separate from Gotland world title. Unknown rights and exact final starts are unresolved evidence, not filled benchmark points.
 
 Only four own new Markdown files written. No Git, database, production, UI, spending, jobs, outreach or media downloads.
+
+### Source review, January 2, 2027
+
+[Exact June final upload](https://www.youtube.com/watch?v=mWPNpxYo6Dw) verifies the publisher and scope. July Ripe Kimari had the same matchup but remains separate. [Federation](https://kyykkaliitto.fi/kilpailutulokset-2026/) names Roope Louhikoski and [club recap](https://oulunkyykka.fi/) gives Roope Miettunen, with identity unresolved.

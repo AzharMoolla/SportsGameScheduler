@@ -44,3 +44,7 @@ any player, clipping footage or importing listings.
   destinations at each round. Preserve unknown territories and replay expiry.
 - Keep any future competition photo, license and creator tied to its image
   record. Keep festival-wide, venue and viewing numbers as separate metrics.
+
+### Source review, January 2, 2027
+
+[2026 FISE full session](https://www.youtube.com/watch?v=iZGmi0RBkuk) includes men’s Freestyle and women’s Speed. The organizer short is the athlete’s first final run, with no marker to assert that run earned 31.70. The [French Molotov listing](https://www.molotov.tv/fr_fr/p/6579380/sports-extremes-fise-montpellier) establishes a France catalogue destination, no playback test. The [2027 calendar](https://www.japanparkourcommission.jp/news/4956/) lists Montpellier in May and Den Haag in October.
