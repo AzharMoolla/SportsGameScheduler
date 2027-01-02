@@ -37,3 +37,7 @@ Initial markets are `AE AR AT AU BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE IN
 - Deduplicate by organizer, series, edition, division and match ID. Keep the same teams' group match, men's final and women's final as separate records.
 - Refresh event dates and venue at the bulletin, entry-window and match-order stages. Refresh streaming links when the federation publishes a new listing and before an editorial feature links an archive.
 - Reuse the licensed archival reference for still evaluation. Record any new 2026 image grant from the photographer or rights holder before treating the match photo as reusable.
+
+### Source review, January 2, 2027
+
+[Exact DIBF archive](https://www.youtube.com/watch?v=UqQWrf87w2g) lists 8,034 seconds and 5,165 public cumulative views. 17:18:32 CEST stream activation predates the 17:30 [scheduled final](https://www.ciss.org/championships/lublin-2026/bk/regulations). [2027 bulletin](https://www.ciss.org/pdf/bulletin-Pescara2027.pdf#page=8) separates Pala Elettra 1 and 2 competition from staff training facilities. Exact game draw and rights pending.

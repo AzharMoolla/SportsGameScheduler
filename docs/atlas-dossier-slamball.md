@@ -80,3 +80,7 @@ Issued search phrases, 34 across the cohort, excluding opens/finds/clicks:
 - `"Socca World Cup 2026" "final" "YouTube" Germany Brazil`
 - `site.soccafederation.com "photographer" Essen`
 - `site.piterbasket.com "турнир" "команда" "первое"`
+
+### Source review, January 2, 2027
+
+[Official replay](https://www.youtube.com/watch?v=3y8NFVs8mLI) explicitly gives the score and date, and lists 29:36 with 75,322 views. [ESPN2](https://espnpressroom.com/press-release/espn-unveils-exclusive-slamball-summer-broadcast-schedule-more-than-60-hours-of-action-launches-on-opening-night-live-from-las-vegas/) names the US 23:00 EDT slot and [league’s 2023 distribution notice](https://slamballleague.com/slamball-league-series-6-adds-international-broadcast-distribution/) confirms historical Star+ Latin America, ESPN in Caribbean/Oceania and Douyin China, with current market renewal open.

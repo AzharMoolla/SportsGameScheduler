@@ -1263,3 +1263,13 @@ Added **19 first reviews**, reaching **481 reviewed, 194 verified at their recor
 - Seven wall-court profiles refer to six distinct events because both Paddle ball and Four wall paddleball sample the same Pro Singles NPA final. Their profile IDs remain separate and link to the same fixture. For squash and racquetball, exact archive counters and match-versus-broadcast start times are separate. SDA’s combined final and men’s recap both played in the Canadian test.
 
 No production writes. [Work queue](atlas-dashboard.html#work).
+
+### Strength sports, Japanese-governed competitions and basketball variants
+
+Added **24 first reviews**, reaching **505 reviewed, 202 verified at their recorded scopes, 303 with open requirements and 493 awaiting first review** among 998 drafts. Zero stale dossier checks.
+
+- Six strength-sport reviews resolved official weights and scorecards, the kettlebell team-scoring pack, the exact Swiss stone-throwing results, and the first-party CrossFit and IWF session leads. A class schedule or channel does not certify an exact overall ceremony or its audience. Swiss SRF’s arena figure and historical broadcast remain separately scoped.
+- Twelve regional and world competition records tied official programmes, medal rounds, and available archive paths to exact titles. Sanda’s championship outcome is a round-robin result, not a knockout final. Jūkendo’s January/February calendar lead concerns separate Tankendo and cannot fill a fixture. A Chanbara event clip played in Canada, with exact selected finalists still unbound.
+- Six basketball variants distinguish exact replays from edited recaps and independent formats. The Deaf basketball broadcast starts before its scheduled tip-off, the Pop-A-Shot recap differs from the televised programme window, and the Gdańsk Piterbasket archive supplies no winner. SlamBall’s historical broadcaster list is separate from any current rights renewal.
+
+No production writes. [Work queue](atlas-dashboard.html#work).

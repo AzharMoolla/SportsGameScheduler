@@ -44,3 +44,7 @@ Kumdo Association. Reuse permission remains open. [FIK affiliates](https://www.k
 ## Refresh and reuse
 
 Use FIK’s edition report and the senior men’s individual final as the stable result scope. Keep session timetable, actual final clock and separate publication destinations distinct. Recheck the organizer at announcement of the next European edition and verify each synced rights or replay record by market.
+
+### Source review, January 2, 2027
+
+[Publisher exact Wright–Guadarrama replay](https://www.youtube.com/watch?v=XFU2mYPrQ7k) differs from separate European team final media. [2027 Worlds](https://20wkc.jp/en) names May27–30 with men's individual May29 and authorized recording distribution controls. The exact named country provider remains pending.

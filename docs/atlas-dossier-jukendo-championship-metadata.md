@@ -49,3 +49,7 @@ Source reuse receipt: `.cache/atlas-20261228-scope-hold-sixth-thirtyfive-second-
 ## Research benchmark
 
 Three-profile source-reuse cohort began 28 December 2026 at 03:00:22 UTC. Zero new search phrases, no fresh technical documents or media fetched. Validated at 03:02:17 UTC. Wall time 115 seconds, approximate active time 115 seconds without an independent timer. Three dossiers, 38.3 seconds per profile and 1.57 profiles per minute. Seven unique public URLs reused across the cohort. Exact accepted IDs/packs, twelve facets, forty unique market codes, unknown-rights accounting, permission holds and terminal-newline/style checks passed.
+
+### Source review, January 2, 2027
+
+[Published result](https://jukendo.info/kyogikai/12341/) explicitly names Division2 Nihonbara–Obihiro and distinguishes winners of other categories. [Event reportage](https://f-spo-neo-tsubasan.jp/2026/05/25/zennihon-jyukendo-20260419/) names 194 entries across four divisions. The [uploaded 70th Final](https://www.youtube.com/watch?v=Dz4vqjgTCb0) lacks exact division detail, so exact player and territory remain unverified.

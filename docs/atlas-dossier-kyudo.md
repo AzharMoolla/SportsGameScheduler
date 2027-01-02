@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Key by All Japan championship, edition and men’s division. Store local schedule independently of stream publication metadata. The women’s championship is a separate event. Recheck the source around the next announced edition.
+
+### Source review, January 2, 2027
+
+[Governing PDF](https://all-nippon-kyudo.sakura.ne.jp/pdf/schedule/taikai/20260919_timetable.pdf#page=3) supplies the 13:40 JST men’s final on Sep20 and a QR route to the [exact men’s programme](https://www.youtube.com/watch?v=SR4_nq04BL0). Women’s competition follows September21. [Kyoto organizer](https://www.kyotofu-kyudo.jp/index.html) gives January17 09:00 JST as general opening and not an individual shot clock.

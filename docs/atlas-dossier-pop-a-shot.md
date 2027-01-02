@@ -69,3 +69,7 @@ Territory status is scoped to the sampled event. A public catalogue entry record
 ## Refresh and reuse
 
 Verify the on-site competition clock before using an actual start. Refresh Dallas before the January qualifier and preserve the qualification result separately from the national title.
+
+### Source review, January 2, 2027
+
+[Exact brand stream link](https://www.youtube.com/watch?v=kCOlA0V6iSw) is 49:50 edited coverage and showed 12,298 public plays; [Disney’s first-party TV slot](https://disneyparksblog.com/wdw/espn8-the-ocho-at-disney-world/) is August7 at 19:00 EDT, while local date claims differ. [Dallas](https://popashot.net/pages/dallas-27) specifies bracket after 20:00 CST, Punch Bowl Social. Follow national-series published dates for Denver, Atlanta, Minneapolis and Arlington.

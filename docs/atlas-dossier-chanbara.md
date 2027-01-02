@@ -30,3 +30,7 @@ Research candidate `WIKI-cb83cffc90d0031f` · Objective `WIKI-D266` · Intake `W
 ## Refresh and reuse
 
 Match championship edition, day, category and team type before publication. Recheck federation result corrections, frame credit and local media access separately.
+
+### Source review, January 2, 2027
+
+[Official gallery](https://www2.internationalsportschanbara.net/photo/2026w/) has four inside-event clips. The first 50.533s clip played in Canada signed out. Generic labels do not establish either selected final. [2027 calendar](https://www.spochan.or.jp/jp/championship/) names January17 kindergarten, March22 children’s national, and tentative November7 51st Worlds.

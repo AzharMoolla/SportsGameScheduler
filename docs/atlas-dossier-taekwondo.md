@@ -31,3 +31,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Key the edition, World Taekwondo sport code, sex, weight and final. Store the weekday schedule, round result and exact playback independently. Leave generic World Taekwondo and national-origin broadcaster references at their evidenced scopes.
+
+### Source review, January 2, 2027
+
+[Official programme page28](https://results.worldtaekwondo.org/resultbooks/astana-2026-world-taekwondo-grand-prix-final-result-book-6b0eb4712d0ff.pdf#page=28) gives scheduled contest230 at 17:12, [page128](https://results.worldtaekwondo.org/resultbooks/astana-2026-world-taekwondo-grand-prix-final-result-book-6b0eb4712d0ff.pdf#page=128) exact round scores. [Court 2 session](https://www.youtube.com/watch?v=BjrWqNuYCrk) and [category winning-moment clip](https://www.youtube.com/watch?v=FvPk5LaD4bQ) do not establish played full-bout replay or any specific country rights. [Kazakhstan official future Worlds host](https://www.gov.kz/org/sport/press/news/details/1091343?directionId=267&lang=en) separate, dates provisional.

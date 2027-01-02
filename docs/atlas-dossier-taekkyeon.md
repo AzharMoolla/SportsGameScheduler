@@ -40,3 +40,7 @@ rights grant or country mapping.
 - Reuse the governing and heritage references across editions. Review rule text
   when a new version is issued. Update any audience measure only against a named
   source, date and geography.
+
+### Source review, January 2, 2027
+
+[Revised primary programme](https://koreataekkyon.com/competition-assets/d871f5e0558f888d11ee.pdf#page=1) schedules May17 semifinal and final group 09:30–11:30 KST, medals 11:30–12:30. [Korea Taekkyeon](https://koreataekkyon.com/competitions.html?event=tk2_calendar-40) identifies the event. April draw and July Gunsan video archives do not verify the individual May result playback.

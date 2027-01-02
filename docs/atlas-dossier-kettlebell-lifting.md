@@ -41,3 +41,7 @@ No production watch destination activated.
 ## Research receipt
 
 Part of the four-profile strength-family pass recorded in [Bodybuilding receipt](atlas-dossier-bodybuilding.md#research-receipt). Draft evidence only. Exact accepted identity checked, canonical binding null. No runtime, database, UI or publication change.
+
+### Source review, January 2, 2027
+
+The [official regulations DOCX](https://giri-iukl.com/assets/files/polozheniya/2026/IUKL_Regulations_WorldChamp2026_New-Delhi.docx) dates the events Oct5 long cycle, Oct6 jerk, Oct7 snatch and Oct8 relays/team summaries. A 10:00 competition-day appointment is not a medal-ceremony clock. [IUKL recap](https://giri-iukl.com/news/2026/world-championships-2026-in-new-delhi) confirms Russia, India and Mongolia order, without points or eligible-count detail.

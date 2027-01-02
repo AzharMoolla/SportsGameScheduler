@@ -30,3 +30,7 @@ Accepted candidate `WIKI-347fdda003644283` · Objective `WIKI-D251` · Review 20
 ## Refresh and reuse
 
 Key by organizer, edition, discipline and grading division. Refresh upon final programme publication, official standings or exact replay release. Preserve coverage scope by territory.
+
+### Source review, January 2, 2027
+
+[Organizer 2026 schedule](https://worldtangsoodo.com/2025/12/world-championship-2026/) places Black Belt July17. [Archive](https://www.youtube.com/watch?v=LDuY-DJtlD0) is July18 opening ceremony and unplayable in tested context; excludes Becky Sheppard's competition footage. [2027 Providence](https://worldtangsoodo.com/2026/09/19755/) is separately US Nationals.

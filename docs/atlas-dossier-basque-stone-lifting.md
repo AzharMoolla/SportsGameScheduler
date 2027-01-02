@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Use the federation’s annual event notice and completed result as separate references. Match alternative programme titles by venue and edition date before adding a media entry.
+
+### Source review, January 2, 2027
+
+[Asteasu programme](https://ataria.eus/asteasu/1797445473342-indartsuenen-arteko-lehia-larunbatean-asteasun) lists 200 rectangular, 175 cylinder, 150 cube and 125 sphere kg in that order. [Exact winner account](https://goierri.hitza.eus/2026/12/21/garmendia-harri-handien-txapeldun/) gives 7, 15, 11 and 15 successful lifts. [Published result](https://28kanala.eus/asteasu/1797847506891-gari-garmendia-eh-ko-harri-handien-txapelketako-garaile) corroborates total and remaining podium, with locally observed name conflict elsewhere retained only as source variation.

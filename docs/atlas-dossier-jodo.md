@@ -29,3 +29,7 @@ Research candidate `WIKI-b47f25c60c13ea8e` · Objective `WIKI-D267` · Intake `W
 ## Refresh and reuse
 
 Match AJKF event ID, exact division and round. Confirm amendments to scoring or a public archive and store rights at asset level. Maintain the existing Kendō relationship without coalescing identities.
+
+### Source review, January 2, 2027
+
+[EKF Ishido notice](https://www.ekf-eu.com/index.php?agendaId=A47533&page=agenda) names Jan31 2027 Jōdō and Jan30 Iaido. [Europeans](https://www.ekf-eu.com/index.php?agendaId=A41408&page=agenda) dates Sept9–13 Papendal. Verify 2026 Yokohama play source before listing; 2024 opposite result is a different event.

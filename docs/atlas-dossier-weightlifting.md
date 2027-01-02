@@ -38,3 +38,7 @@ Other market codes are `AE AR AT AU BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE
 
 - Match organizer series, edition, discipline, category version and group before reconciling sessions. Keep federation athlete IDs where available and preserve corrected slips separately from the early session plan.
 - Check the next edition when rules, entry lists and session times publish. Refresh watch destinations around the live window or when an archive is selected for reuse.
+
+### Source review, January 2, 2027
+
+[IWF start book](https://iwf.sport/wp-content/uploads/downloads/2026/10/2026-IWF-WCH_START-BOOK-v1.1.pdf#page=42) adds group session 23 and separate weigh-in. [Weightlifting House](https://eustore.weightliftinghouse.com/blogs/news/2026-world-weightlifting-championships-results?country=DE) names subscription replays and [highlight](https://www.youtube.com/watch?v=k_SloxiR0VA) shows the selected class snatch ending. [Current IWF TV schedule](https://tv.worldlift.org/en/schedule/) does not list this exact women's session. Treat reported country offers as rights leads, not a claimed playable global archive.

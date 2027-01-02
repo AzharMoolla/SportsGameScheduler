@@ -69,3 +69,7 @@ The panel covers the selected event. Current local playback requires country-spe
 ## Refresh and reuse
 
 Refresh from the host programme and category scorecard when a correction appears. Retain the Kihapp category ID and the local session clock at their own scopes.
+
+### Source review, January 2, 2027
+
+[Exact Kihapp result](https://www.kihapp.com/categories/5073408?page=4) links match20 and flag result. [Short club recap](https://www.youtube.com/watch?v=6Izfbn4AQrQ) is an edition clip with no exact marker. [2027 championship](https://www.wtc2027.se/ja/competitions/) schedules July29–Aug1 and men's Hokei Aug1 without an individual event time or named viewing.

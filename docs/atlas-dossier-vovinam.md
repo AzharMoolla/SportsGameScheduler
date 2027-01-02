@@ -69,3 +69,7 @@ The [EVVF channel](https://www.youtube.com/channel/UCp1Xa8OP2J_9G0HqyfahEEQ) lis
 ## Refresh and reuse
 
 Use EVVF edition seven, host Awans, and separate Junior, Senior and combined ranking IDs. Add verified daily clocks only if an organizer program or result receipt supplies them.
+
+### Source review, January 2, 2027
+
+[Italy’s official medal table](https://vovinamvietvodao.it/blog/news/italia-campione-europa-vovinam-2026/) identifies combined title. [Melzi affiliate video](https://www.ganjingworld.com/video/1j0fv7rgkqs3QdP6gvWkwOegq1tt1c) is an exact subdiscipline clip, not the overall title ceremony, with 35 views. [Algeria 2027](https://vovinam.world/wvvf-ordinary-congress-2025/) voted host, July21–27 Algiers reported elsewhere, no exact rights.

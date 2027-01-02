@@ -33,3 +33,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Use the EKF championship edition plus team stage as the key. Keep the seminar, grade examinations and individual competitions separate. Recheck the next host calendar and the final’s clip or timecode if the organizer archives it.
+
+### Source review, January 2, 2027
+
+[EKF](https://www.ekf-eu.com/index.php?agendaId=A47533&page=agenda) gives Jan30 Iaido, and [Czech event](https://czech-kendo.cz/calendar/119-1-otevrene-mistrovstvi-ceske-republiky-v-iaido) includes Jan22 09:30 opening. [Magglingen](https://www.ekf-eu.com/documents/34EIC2027SWITZERLAND.pdf#page=1) gives Oct8–10. The team-day producer videos have separately indexed dates that can conflict with the event schedule. Exact Belgium–France video cue not confirmed.

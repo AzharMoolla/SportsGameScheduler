@@ -69,3 +69,7 @@ Nineteen issued search phrases follow. Direct source, PDF, file-page and link re
 19. `site.commons.wikimedia.org "File:" "Bodybuilding" "posing" "Author"`
 
 Only four own new Markdown dossiers written. No Git, database, production, UI, spending, jobs, outreach or media downloads. Remaining gaps include IFBB date/stage and testing finality, adopted IUKL documents, exact archive access and territorial evidence for the other three sports.
+
+### Source review, January 2, 2027
+
+[IFBB La Masia October30](https://www.youtube.com/watch?v=d7dSRS-Zsx8) has 69,152 indexed views across its full programme. The [run order](https://ifbb.com/wp-content/uploads/2026/01/WORLD-CHAMP-RUNNING-ORDER-LA-MASIA.pdf) supports venue/date as class context and neither exact men's overall placement time nor final archive marker. [Official results](https://ifbb.com/wp-content/uploads/2026/11/RESULTS-IFBB-World-Championships_-Nov_2026.pdf#page=26) remain labelled provisional.

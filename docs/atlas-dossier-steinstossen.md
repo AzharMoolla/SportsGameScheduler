@@ -29,3 +29,7 @@ Research candidate WIKI-2d716089fe523087 · Objective WIKI-D367 · Reviewed 2026
 ## Refresh and reuse
 
 Key by competition organizer, venue, edition, category and round. Recheck the schedule before each new edition and reconcile the result once issued. Revisit the broadcaster link only for a dated programme or follow-up replay. Dated records stay in staging pending source and publication review.
+
+### Source review, January 2, 2027
+
+[Official five-person table](https://esaf2025.ch/wp-content/uploads/2025/09/schlussrangliste-esaf-2025-steinstossen.pdf#page=3) gives all distances. [SRF programme](https://www.srf.ch/sport/mehr-sport/schwingen/steinstossen-am-esaf-hutmacher-bricht-in-der-quali-21-jaehrigen-rekord) describes live 14:45 on SRF1 and Sport App; other published entries vary. [SRF coverage](https://www.srf.ch/sport/mehr-sport/schwingen/koenig-der-steinstoesser-favorit-hutmacher-geschlagen-betschart-holt-den-titel) estimates 56,500 in arena and gives short clips, not audited exact attendance or unrestricted replay.

@@ -41,3 +41,7 @@ No production watch destination activated.
 ## Research receipt
 
 Part of the four-profile strength-family pass recorded in [Bodybuilding receipt](atlas-dossier-bodybuilding.md#research-receipt). Draft evidence only. Exact accepted identity checked, canonical binding null. No runtime, database, UI or publication change.
+
+### Source review, January 2, 2027
+
+[Games fan programme](https://games.crossfit.com/the-2026-crossfit-games-fan-experience) names SAP Center after final day competition. [FloElite](https://www.floelite.com/video/16092498-replay-the-crossfit-games-jul-26-8-am) lists an 8:48:19 July26 replay behind its normal package. [Official men's final heats compilation](https://www.youtube.com/watch?v=ZsThSp2yXbo) covers a different grouping. Award cue and country playback remain open. [Organizer](https://games.crossfit.com/video/2027-crossfit-games-moves-to-pamplona-spain) confirms July29–Aug1 2027 in Navarra Arena, Pamplona.

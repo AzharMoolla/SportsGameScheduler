@@ -80,3 +80,7 @@ Issued search phrases, 34 across the cohort, excluding opens/finds/clicks:
 - `"Socca World Cup 2026" "final" "YouTube" Germany Brazil`
 - `site.soccafederation.com "photographer" Essen`
 - `site.piterbasket.com "турнир" "команда" "первое"`
+
+### Source review, January 2, 2027
+
+[Federation dated Gdańsk source](https://piterbasket.com/news/1275.shtml) remains result-free. [Derivative 3Kosze organizer](https://www.ksplaybasket.pl/blog/turniej-3kosze-w-liczbach-i-efektach) separately documents active Czajków event with 70 entrants and 18 teams. [Credited gallery](https://www.ksplaybasket.pl/blog/turniej-3kosze-w-czajkowie-foty-cz-5) is for the other code and its right status pending.

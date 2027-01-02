@@ -11,3 +11,7 @@ For a beginner guide, start with how the two baskets, possession and skating sha
 - [Paris 2010 event notice](https://cdrs75.com/index.php/articles/vie-des-clubs/604-competes-pour-tous-avec-arollo-le-18-juillet)
 - [Ivry 2019 results report](https://www.rollerenligne.com/bilan-du-premier-tournoi-europeen-de-jeux-de-balles-a-roller-2019)
 - [Skating competition index](https://worldskateball.com/fr/competitions)
+
+### Source review, January 2, 2027
+
+[Contemporaneous host report](https://www.rollerenligne.com/bilan-du-premier-tournoi-europeen-de-jeux-de-balles-a-roller-2019/) confirms 26–12 and 4–0 group different scopes. [Current rules](https://www.wskateball.org/assets/rules/skatebasket-en.pdf) are 2025 and cannot establish historical adoption. [WSBF](https://worldskateball.com/fr/competitions) Oman event is Skate Ball, not Skate Basket.

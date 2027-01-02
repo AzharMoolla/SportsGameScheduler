@@ -29,3 +29,7 @@ Research candidate `WIKI-bb371dd822ecff5d` · Objective `WIKI-D124` · Intake `W
 ## Refresh and reuse
 
 Recheck the Fort Fairfield municipal listing and next-stage reports for exact held status and edition-specific public results. Maintain separate records for the town qualifier and Caribou finals.
+
+### Source review, January 2, 2027
+
+[Fort Fairfield notice](https://www.fortfairfield.org/event/fort-fairfield-hot-shot-competition/) confirms exact appointment and top four per age/sex then Caribou. [Skowhegan](https://skowheganme.myrec.com/info/activities/program_details.aspx?ProgramID=29962) lists separate Feb27 2027 grade times 12:00, 12:45, 13:30 and 14:15 EST. Do not infer regional affiliation or live broadcast.
