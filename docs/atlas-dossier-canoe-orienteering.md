@@ -13,7 +13,7 @@ Selected event: 2026 USCA National Canoe and Kayak Orienteering Championships, w
 | Rules | USCA's appendix distinguishes orienteering from marathon and sprint races, with class-specific standings. Exact 2026 adopted revision and scoring application need edition confirmation. No paddling or route-selection instruction is provided. |
 | Beginner guide | Editorial cue: distinguish navigational championship classification from the marathon standings held during Nationals. Winning a boat class does not automatically mean an all-class title. |
 | Organizations and competitions | United States Canoe Association supplies authority for this selected scope. No IOF or ICF sanction inferred. The inherited general-interest orienteering.net.au page does not establish federation authority. |
-| Calendar and precision | The specific 2026 schedule places orienteering on Thursday. The generic appendix says Wednesday, so weekday must remain edition-specific. Exact date and actual start held because the linked detailed schedule was inaccessible. [2026 calendar](https://uscanoe.org/2026-usca-nationals-schedule/) |
+| Calendar and precision | Thursday August 6, 2026, 15:00 EDT (19:00 UTC), directly scheduled. Exact actual start, finish and route launch remain open. [Detailed organizer schedule](https://uscanoe.org/wp-content/uploads/2026/03/2026-Event-Schedule-Lock-Haven-Nationals.docx) |
 | Venues | Detailed schedule filename identifies Lock Haven Nationals. Exact orienteering course, launch, water body and address are unverified and not inherited from a marathon venue. [Organizer schedule gateway](https://uscanoe.org/2026-usca-nationals-schedule/) |
 | Titles and athletes | No verified 2026 orienteering champion or score retained. No marathon or youth sprint winner substituted. A final classification is required before creating a completed-result record. |
 | Viewing | USCA calendar and rules are text discovery destinations. No exact broadcast, replay, US entitlement or expiry verified. |
@@ -58,3 +58,7 @@ Issued phrases:
 - `site.uscanoe.org "2026" "Orienteering" results`
 
 No audiovisual playback, music reproduction, image generation, media downloads, contacts, registry, Git, production or database work. Only the six assigned dossier Markdown files were written.
+
+### Source review, January 2, 2027
+
+The USCA Word programme was retrieved directly. Under Thursday August 6 it gives the Orienteering Event start at 3:00 p.m. Lock Haven local (15:00 EDT or 19:00 UTC) without naming its launch. Lockport Boat Launch is assigned to nearby marathon programming and must not be copied to the orienteering record. The 2026 rulebook permits optional Tuesday/Wednesday/Thursday and supersedes the generic appendix’s Wednesday for this event. [Detailed USCA schedule](https://uscanoe.org/wp-content/uploads/2026/03/2026-Event-Schedule-Lock-Haven-Nationals.docx) · [Current 2026 rules](https://uscanoe.org/wp-content/uploads/2026/01/USCA-Competition-Rules-2026-updated.pdf#page=23) · [Edition](https://uscanoe.org/2026-usca-nationals/)

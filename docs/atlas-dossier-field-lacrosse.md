@@ -49,3 +49,7 @@ access when setting a playable link. Keep highlights distinct.
   before promoting an archived match.
 - Preserve audience scope and the photo's rights and attribution
   independently from broadcast and match records.
+
+### Source review, January 2, 2027
+
+Game 106 is the existing parent/field shared fixture. The native first draw line reads Q1 15:00, which is in-game time. USA Lacrosse names Shea Dolce Player of Match with eight saves and seven in the first half. Ally Kennedy’s tournament MVP is separate. The standard and extended official uploads showed 9,378 and 6,295 cumulative views, respectively. WL TV announced free live medal-round coverage and the host’s overall post-event archive guidance describes paid access. ABEMA/BS Asahi reporting applies to Japan’s own matches. Tokyo June 18–27, 2027 and Wrocław July 8–17 Division II are separate men’s field tournaments, with announced date precision. [Game 106](https://worldlacrosse.sport/events/2026-world-lacrosse-womens-championship/game-details/?game_id=106) · [Game Player of Match](https://www.usalacrosse.com/news-media-blog/usa-women-dominate-canada-win-fifth-straight-world-championship) · [Historic free medal round](https://worldlacrosse.sport/wlwc2026-medal-round-free-on-wl-tv/) · [Standard highlights](https://www.youtube.com/watch?v=WOwlEpBuruc) · [Extended highlights](https://www.youtube.com/watch?v=lFC950JS8mg) · [2027 World Lacrosse calendar](https://worldlacrosse.sport/sanctioned-event-calendar/category/mens-field/)

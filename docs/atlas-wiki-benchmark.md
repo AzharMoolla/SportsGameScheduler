@@ -1150,3 +1150,14 @@ The next **15 first reviews** bring the queue to **293 reviewed, 155 fully verif
 - New-season league sources track NHRA broadcaster changes and dates, FIA Euro Rallycross opening dates and WRC Monte Carlo. No venue or programme was copied to a new database entry. Updated Fencing and Judo sources are repairs of existing reviews and earn zero first-review credit.
 
 The selected final-stage audience numbers remain tagged by edition attendance, national television ratings or asset counters as sourced. Restricted timing logs remain linked for verification. No production writes. [Work queue](atlas-dashboard.html#work).
+
+### Adaptive hockey, orienteering, judged events and lacrosse
+
+This pass added **14 first reviews**, reaching **307 reviewed, 162 fully verified at their recorded scopes, 145 with open requirements and 691 awaiting first review** out of 998 drafts. Zero reviewed dossiers are stale.
+
+- WIKI-D168/D170/D171 recovered the exact Floor Hockey gold score and scheduled window, the official Blind Hockey 9–1 scoreboard with a Canada playback check, and the Special Hockey schedule page and named fixture. Confirmed 2027 tournament programmes retain conflicting or date-only limits as published.
+- WIKI-D307 recovered three primary schedules, including the USCA discipline-specific 15:00 EDT listing. The US and Finnish locations use their published scopes, with paddling and car courses left open where sources give only the host or start headquarters.
+- WIKI-D282 recovered exact British Disability Gymnastics apparatus scores and individual medal routine archives, the official IBTF finals day programme and stream metrics, the distinct IFAGG Trophy event and current rules, and the members-only WJF Advanced Overall archive.
+- WIKI-D176/D177/D431 share the Tokyo women's field specimen across two profile records using native game 106. Sixes adds the exact ESPN archive and region-specific historical carriers. The Intercrosse result is separate and its precise day, archive and photo rights remain open.
+
+SuperEnduro and Grasstrack each cleared one existing photo requirement with licensed historical action, separate from exact Gliwice and Aduard permissions. The renewed Canadian Artistic Swimming publishing sources establish historic Toronto coverage, with the exact current Women's Duet Free replay still open. This improvement does not count as a first review or a gap closure. No production writes. [Work queue](atlas-dashboard.html#work).

@@ -39,3 +39,7 @@ Selected medal: **IFAGG Trophy 2026, Senior Mixed Teams Long Programme, Escola P
 ## Research receipt
 
 Part of the performance-sports four-profile pass recorded in [Cheerleading receipt](atlas-dossier-cheerleading.md#research-receipt). Exact accepted identity checked, canonical binding null. Draft only, no production change.
+
+### Source review, January 2, 2027
+
+The exact Trophy identity is IFAGG 00248. The wider World Championships card is 00240 and is shared only as the overall programme parent. The 2026–28 approved mixed long programme uses up to 30 points in each round (TV, AV and EX each up to ten), with medal totals drawn from two rounds. The November 27 authorized short link resolves to a JFAGG-configured SmartStream page. It is the whole scheduled day and no surviving exact final, timecode or territory access was demonstrated. [Exact Trophy card](https://www.ifagg.com/v2/page.php?event=00248&n=8) · [Adopted long programme](https://www.ifagg.com/v2/doc/IFAGG_Competition_rules_Long_program_MIXED-TEAMS_2026-2028.pdf) · [Effective appendix](https://www.ifagg.com/v2/doc/IFAGG_Competition_rules_APPENDIX_Long_program_2026-2028.pdf) · [Authorized player](https://ovp-player.smartstream.ne.jp/jfagg/output/player/258df84c37404b90afc6227d679fd027/index.html?mp=20d9846c7fe24e1982bcf37493ba770f&ts=1794824471)

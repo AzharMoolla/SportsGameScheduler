@@ -69,3 +69,7 @@ This panel covers the selected event. Availability and territory rights require 
 ## Refresh and reuse
 
 Check the FIIC-branded match and standings sources at each season. Clarify current federation ownership and rule revision before expanding to a governing-body assumption. Preserve the known final result despite incomplete fixture granularity.
+
+### Source review, January 2, 2027
+
+The exact FIIC event is Panthers Cup edition 9.5. Its result and contemporary report confirm PS Bandits defeated L.A. Panthers 21–10. Eight invitees are event participants. Published 15–16 August window leaves the actual final day and exact Nizzatal hall open. Request the match sheet or tournament day programme before narrowing it. The exact image caption is retained while WAZ photographer and file reuse remain held. No evidence links the result to World Lacrosse’s other formats. [Exact tournament](https://intercrosse.cz/en/tournaments/panthers-cup-2026) · [Completed final report](https://intercrosse.cz/en/blog/panthers-cup-returns-to-velbert)

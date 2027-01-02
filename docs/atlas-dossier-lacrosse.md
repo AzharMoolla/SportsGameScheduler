@@ -69,3 +69,7 @@ This table summarizes the canonical [field-lacrosse evidence](atlas-dossier-fiel
 ## Refresh and reuse
 
 Reference `field-lacrosse:world-lacrosse-womens-championship:2026-tokyo` and `women:gold-medal:usa-canada` for the existing event. Parent and discipline surfaces should use the same match, rights and asset records. Keep other lacrosse formats scoped to their own editions.
+
+### Source review, January 2, 2027
+
+Refer to the Field Lacrosse dossier for the exact event source audit of native World Lacrosse game 106. This is the same USA–Canada final at the same stadium and date. Reuse its replay asset IDs, views and match award in linked discovery views. Count the fixture, publication assets and audience evidence once even when both profiles resolve to it. [Existing Field Lacrosse dossier](atlas-dossier-field-lacrosse.md) · [Native game](https://worldlacrosse.sport/events/2026-world-lacrosse-womens-championship/game-details/?game_id=106)

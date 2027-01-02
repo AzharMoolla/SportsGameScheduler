@@ -16,7 +16,7 @@ Sample — WJF 22 Advanced Overall Championship, European Juggling Convention 20
 | Venue and geography | Gala Show Tent, European Juggling Convention, Arnhem, Netherlands. Exact field coordinates remain open. [WJF 22 programme and results](https://www.thewjf.com/wjf22/) |
 | Awards and result | Kevin Niittyviita won with 43.11, ahead of Jean-Baptiste Diot on 33.20 and Matt Walmsley on 29.86. [WJF 22 programme and results](https://www.thewjf.com/wjf22/) |
 | Athletes and audience | The edition result names all three podium competitors. Verified attendance and audience for the Advanced Overall draw remain open. [WJF 22 programme and results](https://www.thewjf.com/wjf22/) |
-| Viewing | The federation links an edition video. Its link did not resolve in this check and exact Advanced Overall coverage and country playback remain open. [WJF 22 programme and results](https://www.thewjf.com/wjf22/) [WJF-listed edition video](https://www.youtube.com/watch?v=osJv-8K4v58) |
+| Viewing | WJF membership catalogue lists the exact remastered Advanced Overall replay. Public short video is a multi-event preview. Member and country playback unverified. [Exact catalogue](https://www.thewjf.com/membership/) · [Public preview](https://www.youtube.com/watch?v=osJv-8K4v58) |
 | Photo | Maze Ziemer’s credited Arnhem convention gallery permits only private use. The provenance of any exact Advanced Overall image in that gallery remains open. Independently licensed action coverage remains open. [Photographer’s EJC 2025 gallery terms](https://www.patreon.com/ConventionPhotography/posts/ejc-2025-arnhem-137539795) |
 
 ## Viewing coverage
@@ -26,3 +26,7 @@ The [initial 40-market panel](data/atlas-wiki-research-plan.json) tracks provide
 | Markets | Scoped evidence and destination |
 | --- | --- |
 | AE, AR, AT, AU, BE, BR, CA, CH, CN, DE, DK, EG, ES, FI, FR, GB, GH, ID, IE, IN, IT, JP, KE, KR, LU, MA, MX, NG, NL, NO, NZ, PL, PT, QA, RU, SA, SE, TR, US, ZA | Federation listing for the edition remains a video lead. Exact title content, local rights and playback remain open. [WJF 22 programme and results](https://www.thewjf.com/wjf22/) [WJF-listed edition video](https://www.youtube.com/watch?v=osJv-8K4v58) |
+
+### Source review, January 2, 2027
+
+WJF separately lists the exact remastered Advanced Overall Championship for members. Its 3:23 public preview indicates several WJF events and showed 1,231 cumulative views. The exact score breakdown is Niittyviita 15.32/16.38/11.41, Diot 11.90/13.11/8.19 and Walmsley 8.45/11.85/9.56 for balls/rings/clubs; listed awards are $1,000/$500/$300. Keep historical 2007 Matěj Baťha CC BY-SA 2.5 action separate from the private-use Arnhem gallery. [Official results](https://www.thewjf.com/wjf22/) · [Exact member archive offer](https://www.thewjf.com/membership/) · [Preview](https://www.youtube.com/watch?v=osJv-8K4v58) · [Historical action](https://commons.wikimedia.org/wiki/File:EJC_2007_-_Clubs.jpg)

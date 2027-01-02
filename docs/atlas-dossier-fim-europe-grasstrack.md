@@ -53,3 +53,7 @@ Seven-profile cohort began 28 December 2026 at 03:02:53 UTC. Subgroup 2 began 03
 ### Source review, January 2, 2027
 
 FIM Europe’s native event 2045 (IMN 522/02) and the local promoter both list 17:00 CEST main programme, with presentation at 16:30. The exact A Final published duration is 101.619 seconds, without a verified wall-clock start. Official classification 14000 lists winner Hummel, Meijerink second and Shanes third. Heat points 20/9/18 are separate from the final order. TapesUp lists the full edition’s on-demand replay at £15 and publishes an original 15:45 BST broadcast time, 16:45 CEST. The listed sale and broadcast do not establish current playback. [Event 2045](https://results.fim-europe.eu/api/events/2045) · [Rules V5](https://www.fim-europe.com/wp-content/uploads/2026/08/2-2026-Track-Racing-Rules-V5.pdf#page=45) · [Classifications](https://results.fim-europe.eu/api/merge/14000) · [Exact on-demand listing](https://www.tapesup.tv/fixtures/pgteRA-2026-european-grasstrack-final-aduard-ned/info) · [Specialist result and duration](https://www.baansportfansite.nl/en/news/2900/romano-hummel-crowned-european-grass-track-champion-in-aduard)
+
+### Single-gap follow-up, January 2, 2027
+
+Martin Kania’s own 2007 race photograph from Klein-Krotzenburg is a representative motorcycle Grasstrack image under CC BY-SA 4.0. Keep capture date, original event and creator with the asset. It does not determine exact 2026 Aduard image rights. [Historical action file](https://commons.wikimedia.org/wiki/File:Grasbahnrennen_MSC_Klein-Krotzenburg_2007.jpg)

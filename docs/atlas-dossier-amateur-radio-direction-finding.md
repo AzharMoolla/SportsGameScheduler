@@ -61,3 +61,7 @@ Nineteen issued search phrases follow. Direct opens, clicks and finds are additi
 17. `site.hyrox.com rulebook 2026 2027`
 18. `site.pipa.be "Barbulescu Nicu" "2026" "Barcelona"`
 19. `site.iditarod.com "2026 Race Rules"`
+
+### Source review, January 2, 2027
+
+JARL bulletin gives November 10 09:15–14:30 JST for the classic, with 08:45 gathering. Scharlau’s start list wave is 2, with no minute departure. Official W65 lists five classified competitors representing four country codes. National delegation counts and bulletin entry snapshot are separate. The playlist opened as a generic shell with no exact race confirmation. ARRL announces a later separate World edition September 26–October 2, 2027 in Mungyeong. [Original bulletin](https://www.jarl.com/2026reg3ardf/book/2026r3_bulletin_4.pdf#page=5) · [Official start list](https://www.jarl.com/2026reg3ardf/competition/startlist_c35.pdf) · [W65 result](https://www.jarl.com/2026reg3ardf/competition/result-i_c35.pdf#page=2) · [2027 ARRL calendar](https://www.arrl.org/amateur-radio-direction-finding)
