@@ -47,3 +47,7 @@ Only these four dossier Markdown files written. No Git, database, UI, production
 Shared source overlap: IWWF supplies both wake disciplines, and Swiss federation waterski.ch hosts two separate IWWF 2026 rulebooks. This shares retrieval context without treating the rules as interchangeable. World Sailing/iQFOiL evidence is unique to Windsurfing. ICF/Paddle Worldwide and Planet Canoe are unique to the selected SUP edition. Commons is a shared repository with four independently checked files, creators and licences. No race result, score, athlete or image was reused as proof of another sport.
 
 Open items: adopted local bulletins, exact primary judged score, final run time and territorial replay access.
+
+### Source review, January 2, 2027
+
+FISSW’s [August 8 programme](https://fissw.com/mondiali-wakeboard-2026/programma-completo-2026-iwwf-world-wakeboard-championships/) lists a **09:00 CEST first category**, with Open Men after Open Women. The federation promoted its [official live stream](https://fissw.com/2026/2026-iwwf-world-wakeboard-championships-in-diretta-streaming-su-fissw-tv/). IWWF has a [Day 6 session archive](https://www.youtube.com/watch?v=5B5urP_DxyI), distinct from the awards video, with 6,563 indexed views. [Wakeboard UK](https://www.wakeboard.co.uk/Competitions/Details/220) lists Brown at 82.33 and Dal Lago at 80.00 in the Open Men classification. Exact start and winning run cue remain open.

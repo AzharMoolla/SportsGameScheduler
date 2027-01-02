@@ -64,3 +64,7 @@ Exact four admissions and blank dossier paths checked. Czech, Turkish and Polish
 20. `site.commons.wikimedia.org "Hemsball"`
 21. `site.speed-ball.pl "14–15 listopada 2026" "Michał"`
 22. `site.gosbf.org.tr "10-13" "2026" "HEMSBALL" ŞAMPİYONASI`
+
+### Source review, January 2, 2027
+
+The [Czech federation](https://www.svaznarodnihazene.cz/cechy-morava/c-m-2026) scheduled the **May 10 men’s match at 12:00 CEST**. Česká televize’s [exact episode](https://www.ceskatelevize.cz/porady/10132144283-hazena/226471291152201/) first aired **May 12 at 21:05 CEST**. Its metadata reports 6,603 seconds and playable status at check time. The programme bundles men’s, women’s and Saturday material. The federation’s scorers independently total 21–19 for Čechy. The men’s cue, verified playback and audience are open. The local municipality’s several-hundred attendance description applies to the women’s game. Commons records a [public-domain period game photograph](https://commons.wikimedia.org/wiki/File:%C5%BBe%C5%84ski_Ob%C3%B3z_ZS_w_Grandziczach._Gra_w_Hazena.jpg) from a women’s Házená game at Grandzicze before 1931. The exact modern gallery remains held for permission.

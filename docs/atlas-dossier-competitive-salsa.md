@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Separate each Salsa Shine age, solo and duo category from Salsa On One, Salsa On Two and Bachata. Refresh when WDSF announces the next dated draw. Preserve a day-level video link until exact timecodes are verified.
+
+### Source review, January 2, 2027
+
+WDSF’s [Floor A schedule](https://www.worlddancesport.org/News/wdsf-world-championships-caribbean-dances-alicante-2026-info-livestream-3924) places the October 9 solo final at **20:43 CEST**. The [class record](https://www.worlddancesport.org/Competitions/Detail/World-Championship-Alicante-Adult-Salsa-Shine-Female-65763) narrows entries by round to 37, 24, 12 and six. [Official scores](https://www.worlddancesport.org/Competitions/Scores/World-Championship-Alicante-Adult-Salsa-Shine-Solo-Female-65763) give Sablone 34.501, Biscalchin 32.225 and Turcan 30.200. The [official Day 1 live tab](https://www.worlddancesport.org/Events/LiveStreams/8678?ShowAllLiveStreams=False) points to Vimeo event 6207797. Its embed reported not embeddable in the checked client. No local playback or an exact final cue is claimed.

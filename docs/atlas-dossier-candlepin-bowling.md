@@ -43,3 +43,9 @@ Shared pair began 27 December 2026 at 11:01:31 UTC. Twenty issued phrases are re
 Failed direct standings retrievals: [left division](https://academylanes.com/standings/mens-worlds-left-side.pdf) and [right division](https://academylanes.com/standings/mens-worlds-right-side.pdf). The embedded viewer also supplied no readable rows. A dated primary final and readable standings are meaningful reopening triggers. No bypass attempted.
 
 Only these two new Markdown dossiers written. No Git, database, UI, production, spending, jobs, outreach or media downloads. Exact dates, certified title, adopted event rules, licensed event-action photo and territorial viewing remain open.
+
+### Source review, January 2, 2027
+
+The updated source review supersedes the date, standings reachability, viewing and audience lead above. The two venue standings PDFs were retrieved. Their embedded creation and HTTP modification dates are November 6, 2026. The January 12, 2027 printed header is separate. There are 12 rows per division. [Left standings](https://academylanes.com/standings/mens-worlds-left-side.pdf) · [Right standings](https://academylanes.com/standings/mens-worlds-right-side.pdf)
+
+The host listing gives November 2–8 in America/New_York, and the final rebroadcast player metadata labels the recorded match November 7 and the publication November 8. Raw A+ Accounting and Drywall Concepts/Huff Powersports are named exact finalists. Retain the actual start, certified winner and score as explicit holds until the scorer, final bracket or an accessible exact-match scoreboard appears. Replay listings do not establish territory playback. [Host listing mirror](https://www.glartent.com/US/Haverhill/101818270021681/Academy-Lanes) · [Exact rebroadcast](https://www.youtube.com/watch?v=tiHD2o5SkHw) · [Playoff day](https://www.youtube.com/watch?v=RSiMcGr1TWM)

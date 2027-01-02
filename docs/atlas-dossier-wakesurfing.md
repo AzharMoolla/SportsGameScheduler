@@ -45,3 +45,7 @@ Only these four dossier Markdown files written. No Git, database, UI, production
 Shared source overlap: IWWF supplies both wake disciplines, and Swiss federation waterski.ch hosts two separate IWWF 2026 rulebooks. This shares retrieval context without treating the rules as interchangeable. World Sailing/iQFOiL evidence is unique to Windsurfing. ICF/Paddle Worldwide and Planet Canoe are unique to the selected SUP edition. Commons is a shared repository with four independently checked files, creators and licences. No race result, score, athlete or image was reused as proof of another sport.
 
 Open items: exact selected-final day and run time, local bulletin amendments, final-session timecode and territorial archive entitlement.
+
+### Source review, January 2, 2027
+
+IWWF [Bulletin 2](https://ems.iwwf.sport/Competitions/DownloadCompetitionAttachments?d=639244479154303825_Bulletin+2+-+2026+IWWF+Wakesurf+Worlds+-+FINAL.pdf&p=Competitions+attachments%5Cb4b2d3a5-6fb6-4ad1-9579-ad760b660aca%5C639244479154303825_Bulletin+2+-+2026+IWWF+Wakesurf+Worlds+-+FINAL.pdf&pfn=Bulletin+2#page=11) places Open Men Surf on **October 17 after the 13:00 Women Surf final and before the scheduled 14:45 Women Skim**, China Standard Time. It dates live coverage to October 12–17. The [official Day 6 Finals archive](https://www.youtube.com/watch?v=cWhF3S7qxRA) is the matching session. [The video index](https://thesportsaccess.com/iwwfsport/?tubepress_page=1) lists 9:12:30 and 7,727 cumulative views. Tyler Stewart’s exact timecode and outside-market playback remain open.

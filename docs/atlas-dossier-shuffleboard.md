@@ -39,3 +39,7 @@ Selected award: **42nd ISA World Championship, Women's Singles, Jessica Cegiela 
 ## Research receipt
 
 Part of the four-profile pass recorded in [Duckpin bowling receipt](atlas-dossier-duckpin-bowling.md#research-receipt). Primary event window and narrower reported play dates are kept distinct. Exact adopted 2025 rules, final score, match archive and market rights remain open.
+
+### Source review, January 2, 2027
+
+The [Hohenroda organizers](https://hohenroda2025.shuffleboarder.de/tournament-format/) publish the adopted 2025 format and [playing rules](https://hohenroda2025.shuffleboarder.de/playing-rules/). The [round 21 match card](https://isa25.shuffleboarder.de/export/runden/round__21.pdf?i=654873) and [live results](https://isa25.shuffleboarder.de/en/matches/124) match women’s title game 592 at **14:30 CEST / 12:30 UTC on October 3**. They disagree on court 1 versus court 10. [ISA’s exact combined finals archive](https://www.youtube.com/watch?v=0JyfZtS6ask) identifies Cegiela and Zorich and had 1,322 cumulative views January 2. The PDF’s 16:24:23 timestamp is report generation.

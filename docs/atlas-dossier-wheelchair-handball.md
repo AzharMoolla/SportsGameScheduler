@@ -47,3 +47,7 @@ are a separate asset from the full final replay listing.
   the organizer's international lead.
 - Refresh the IHF rulebook by effective date and the photo permissions
   at the exact asset. Keep attendance and match ratings scoped.
+
+### Source review, January 2, 2027
+
+The [IHF final archive](https://www.youtube.com/watch?v=i926OL5R9-s) runs 1:14:33 and shows a 19:35:48 CEST activation, distinct from the **20:00 CEST scheduled whistle**. It listed 5,216 cumulative views. [RFEBM](https://www.rfebm.com/balonmanosillaruedas-sigue-en-directo-la-final-ante-japon/) also points viewers to the exact final. The [IHF attendance report](https://www.ihf.info/media-center/news/international-day-persons-disabilities-wheelchair-handball-reaches-new-heights) gives more than 2,000 at Granollers. [Birgit Fostervold’s CC BY-SA 4.0 match photo](https://commons.wikimedia.org/wiki/File:Knock%C3%BC_SC_vs_Follo,_Las_Vegas_2026_03.jpg) depicts the sport at a separate 2026 competition.

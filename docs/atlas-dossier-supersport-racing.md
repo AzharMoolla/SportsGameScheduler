@@ -7,7 +7,7 @@ Accepted candidate `WIKI-23b50c641a2601c7` · Objective `WIKI-D303` · Source oc
 | Facet | Evidence and scope |
 | --- | --- |
 | 1. Sport and identity | Production-derived motorcycle circuit competition. This sample is FIM World Supersport (WorldSSP). WorldSBK, WorldSPB, WorldWCR, WorldSSP300 and national Supersport classes stay distinct. |
-| 2. History | The [WorldSBK championship history](https://www.worldsbk.com/en/news/2017/05/22/1988-worldsbk-is-born/973439) establishes the parent racing weekend’s history. Retain WorldSSP’s class chronology separately from the 1988 debut of the parent headline class. |
+| 2. History | The [WorldSBK championship history](https://www.worldsbk.com/en/news/2017/05/22/1988-worldsbk-is-born/973439) establishes the parent racing weekend’s history. WorldSSP became a World Series in 1997 and a FIM World Championship in 1999. |
 | 3. Rules and regulations | The [2026 FIM WorldSSP regulations](https://www.fim-moto.com/fileadmin/2026_FIM_WorldSBK_WorldSSP_WorldSPB_WorldWCR_World_Championship_Regulations_update_10_08.pdf#page=76) define its eligibility, homologation and class rules. Session format is set separately by the round schedule. |
 | 4. Terms and roles | WorldSSP is the class label, Superpole identifies qualifying, and Race 1 and Race 2 are separate results. Rider, team and manufacturer have separate championship standings. |
 | 5. Competition and source | WorldSSP Race 1, 2026 Pirelli Spanish Round, Oct 17. [Promoter timetable](https://www.worldsbk.com/en/news/2026/10/13/schedule-full-official-schedule-for-the-jerezs-grand-finale-to-the-2026-season/1177426) and [race report](https://prod.worldsbk.com/en/news/2026/10/17/arenas-stamps-his-name-in-p1-in-worldssps-opening-race-at-jerez-alcoba-stages-furious-comeback-for-second-place-at-home/1178624). |
@@ -69,3 +69,7 @@ VideoPass and the highlight upload are exact asset listings. The promoter guide,
 ## Refresh and reuse
 
 Match promoter race asset, season, round and class before deduplication. Recheck rights and platforms on award and expiry, and exact access before display. Retain source notices and pursue permission before storing or reusing protected timing data.
+
+### Source review, January 2, 2027
+
+The [promoter’s exact timing sheet](https://resources.worldsbk.com/files/results/2026/JER/SSP/001/CLA/Results.pdf?v=4a84e69d0bd5f9d35ff86717e3769d589b2ec7099ae7e751aeea6def96d0124a#page=2) records the Jerez Race 1 session from **14:00:41 to 14:33:20 CEST** on October 17. Treat the sheet as a verification source under its reuse notice. The [VideoPass replay](https://www.worldsbk.com/en/videos/2026/10/17/worldssp-race-1-pirelli-spanish-round/1178638?playlistId=959839) runs 1:03:40, and the [race highlights](https://www.youtube.com/watch?v=_HCKQix353A) showed 33,186 cumulative views. [Promoter history](https://www.worldsbk.com/en/news/2022/07/28/feature-worldssps-illustrious-history-as-300th-race-beckons-at-most/965796) sets the 1997 World Series and 1999 FIM class distinction. [TOM EMBLETON’s CC BY 2.0 photo](https://commons.wikimedia.org/wiki/File:Sheridan_Morais_2012_SSP_Donington.jpg) documents real WorldSSP racing at Donington 2012.

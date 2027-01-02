@@ -32,3 +32,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Key records by edition, sanction, exact ball class, division, stage and entrants. Recheck the match bracket clock and archive.
+
+### Source review, January 2, 2027
+
+The [USHA preview](https://www.ushandball.org/2026-whc-world-wallball-championships/) and [Handball Vault bracket](https://www.handballvault.com/tournament/49831/bracket/18597) put the men’s Big Ball Open final at **14:00 EDT / 18:00 UTC on September 19**. The [exact TensFinest upload](https://youtu.be/i1JV29DdUUs), filmed by Felipe Borges, runs 1:09:32 and had 4,735 cumulative views at the January 2 check. USHA’s result gives the final game as 11–5 while WPH gives 11–6. Preserve both claims and check the original scoreboard before normalizing that game.

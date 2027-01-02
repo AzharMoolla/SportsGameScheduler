@@ -1101,3 +1101,17 @@ The next packs added **20 first reviews** using the same profile IDs, with **231
 - WIKI-D120, WIKI-D104, WIKI-D112/D113 and WIKI-D004 reviewed eleven golf, cue, bowling and judged-performance profiles. The exact PBA stepladder chapter starts at 1:05:40 in its archive. The Boccette dataset keeps the earlier same-pair group match distinct from the Rai-covered final.
 
 Current audience figures are asset, field or venue aggregates as labeled. Historic viewing tests and publisher listings specify their known scope. No Atlas entries were written to production.
+
+### Aquatics, handball, judged dance and racing
+
+The next shared-source packs added **17 first reviews**. The checkpoint is **248 reviewed, 131 fully verified at their recorded scopes, 117 with open requirements, and 750 awaiting first review** out of 998 profiles with drafts. Zero reviewed dossiers are stale.
+
+| Existing packs | First reviews | Source reuse |
+| --- | ---: | --- |
+| WIKI-D202, WIKI-D162 and WIKI-D163 | 4 | Federation records, historic rights listings and exact wall and wheelchair finals. A mixed Czech programme retains its missing men’s replay cue. |
+| WIKI-D220 | 3 | Dated event bulletins paired with exact session archives. Windsurfing stores the UK route separately from the class archive. |
+| WIKI-D003 and WIKI-D303 | 5 | WDSF and WRRC stage records, WorldSBK timing and official FIM schedules. Fees, reconstructed clocks and actual market playback carry distinct scopes. |
+| WIKI-D112 | 2 | Exact finals listings and primary score or standings evidence. Candlepin still needs the championship result and actual clock. |
+| World Aquatics shared source pass | 3 | Exact timing, rights and archive records for Swimming, Synchronized swimming and WP4. Sweden and Austria’s session expiry is tracked separately from historic listings. |
+
+Two subsequent single-gap profiles cleared independently of the original 13: Cheerleading has its exact national competition rules, and Five-pin bowling has the association’s separate Singles Finals stream. The 11 retained gaps from the original pass still have a source trigger, and tougher cases stay attached to their existing profile and evidence facet. No production write. [Work queue](atlas-dashboard.html#work).

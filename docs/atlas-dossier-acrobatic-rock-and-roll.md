@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Keep World Cup Main Class Free Style separate from Main Class Contact Style World Championship. Link both foot technique and acrobatic rounds to one draw. Recheck the dated timetable, broadcaster and exact asset before publishing a watch link.
+
+### Source review, January 2, 2027
+
+The [WRRC timetable](https://dev.wrrc-registration.com/acms/doc/2026-3453/TIMETABLE_24.10.2026_CRACOW_.pdf) schedules the October 24 foot technique final at **18:30–18:45 CEST** and acrobatic final **19:55–20:10 CEST**. Megyesi and Gartmeier ranked first in both portions with [23.79](https://dev.wrrc-registration.com/results/2026-3453/rez_2623.htm) and [101.56](https://dev.wrrc-registration.com/results/2026-3453/rez_2631.htm), winning the [overall standings](https://dev.wrrc-registration.com/results/2026-3453/kat_2557.htm) with 83 points. [Specialist footwork](https://www.rock-n-swing.com/video/4525/veronika-megyesi-christian-gartmeier-world-cup-krakow-2026-final) and the [linked acrobatics recording](https://www.rock-n-swing.com/?id=4714&lang=en&section=video) identify their exact routines. WRRC’s live scoring is not the video service.

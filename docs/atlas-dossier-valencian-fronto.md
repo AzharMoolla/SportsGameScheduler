@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Recheck the federation archive for the men’s replay and tabulated final result. Join this title on edition, category, match stage and pair of entrants.
+
+### Source review, January 2, 2027
+
+The [federation’s exact men’s replay](https://www.youtube.com/watch?v=PCDSwwd29Co) runs 1:20:24 and listed 2,062 cumulative views January 2. Its metadata activates at 17:29:09 CET against the **17:30 CET scheduled match**. The [official winner account](https://fedpival.es/noticies/adrian-es-el-nou-campio-individual-de-fronto/) confirms Adrián saved four match points, with the [local report](https://laveudelpuig.es/noticias/albert-se-corona-campeon-autonomico-alejandro-roza-la-epica-tras-una-espectacular-remontada-y-puma-acusa-los-problemas-fisicos/) confirming 41–40. The adjacent women’s asset is separate.

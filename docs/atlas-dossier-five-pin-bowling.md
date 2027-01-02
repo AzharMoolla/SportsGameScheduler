@@ -65,4 +65,8 @@ Only Five-pin bowling and Candlepin bowling Markdown dossiers written. No Git, d
 
 ### Source review, January 2, 2027
 
-The [C5PBA schedule](https://c5pba.ca/files/1371.pdf) lists the June 6 singles stepladder for **14:00–16:30 NDT**. Its [completed final sheet](https://www.c5pba.ca/files/1520.pdf#page=7) gives **Chafe 369–350 Frank**. The [men’s entries](https://www.c5pba.ca/files/1520.pdf#page=11) include 11 regional or provincial bowlers. The [provincial finals stream](https://www.youtube.com/watch?v=GClu5DMS_Ys) activates at 12:19:49 NDT and ends 14:52:11. It overlaps teams and part of singles. Exact title coverage still needs an archive cue.
+The [C5PBA schedule](https://c5pba.ca/files/1371.pdf) lists the June 6 singles stepladder for **14:00–16:30 NDT**. Its [completed final sheet](https://www.c5pba.ca/files/1520.pdf#page=7) gives **Chafe 369–350 Frank**. The [men’s entries](https://www.c5pba.ca/files/1520.pdf#page=11) include 11 regional or provincial bowlers. The [provincial finals stream](https://www.youtube.com/watch?v=GClu5DMS_Ys) activates at 12:19:49 NDT and ends 14:52:11. It overlaps teams and part of singles. The later, separately titled Singles Finals asset establishes the session, with its individual title-game cue open.
+
+### Single-gap follow-up, January 2, 2027
+
+The second provincial channel [C5PBA Singles Finals](https://www.youtube.com/watch?v=UwCr0qZF1mE&hl=en) names the exact June 6 singles session, runs 1:43:12, and showed 2,147 cumulative views January 2. Its activation was **15:03:27–16:46:42 NDT**, after the first channel’s mixed Finals stream ended 14:52:11. This identifies the later singles broadcast while leaving the Chafe–Frank score cue and actual first-ball clock open.

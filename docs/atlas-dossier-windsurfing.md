@@ -67,3 +67,7 @@ Only these four dossier Markdown files written. No Git, database, UI, production
 Shared source overlap: IWWF supplies both wake disciplines, and Swiss federation waterski.ch hosts two separate IWWF 2026 rulebooks. This shares retrieval context without treating the rules as interchangeable. World Sailing/iQFOiL evidence is unique to Windsurfing. ICF/Paddle Worldwide and Planet Canoe are unique to the selected SUP edition. Commons is a shared repository with four independently checked files, creators and licences. No race result, score, athlete or image was reused as proof of another sport.
 
 Open items: exact adopted class documents, final start, selected-final video and territorial playback.
+
+### Source review, January 2, 2027
+
+The [race committee’s Notice 21](https://2026iqworldsweymouth.sailti.com/uploaded_files/Document_154840_20260911205632_en.pdf) gives **12:05 BST / 11:05 UTC** as the intended women’s first warning on September 12. The [amended NoR and sailing instructions](https://2026iqworldsweymouth.sailti.com/uploaded_files/Document_135639_20260824083420_en.pdf) define the top-ten cut and four-board final. [RYA](https://www.rya.org.uk/news/stream-the-musto-iqfoil-world-championship/) names the free exclusive UK [Eurovision Sport coverage](https://eurovisionsport.com/pt/mediacard/sailing/EVS_260912_20260912RYAWeymouth_1_event). The [class Medal Series archive](https://www.youtube.com/watch?v=683oI7eqAZQ) separately indexed 12,764 cumulative views. Exact grand-final clock and current market playback remain open.

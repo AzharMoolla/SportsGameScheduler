@@ -37,3 +37,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Keep country, provider, edition stage, rights window, exact session and playback as separate fields. Recheck the publisher list and supplied provider page at the next edition announcement or when surfacing a watch link.
+
+### Source review, January 2, 2027
+
+The [official Microplus result](https://world-aquatics-results.microplustimingservices.com/SWAWC2605/#/result/SWA/RE/W/DUETFREE----------/FNL-/000100--) and [Toronto Pan Am Sports Centre](https://tickets.tpasc.ca/events/41670-day-pass-june-21-world-aquatics-artistic-swimming-world-cup-super-final) give June 21 **11:30 EDT / 15:30 UTC** for Women’s Duet Free, distinct from 10:00 Mixed and 09:00 admission. [USA Artistic Swimming](https://www.usaartisticswim.org/2026-world-aquatics-artistic-swimming-world-cup-superfinal) named Peacock for the event, without an exact surviving women’s final asset. [World Aquatics’ exact still set](https://www.worldaquatics.com/photos/4524980/womens-duet-free-artistic-swimming-world-cup-2026-super-final-toronto) names Antoine Saito and requires permission verification before reuse. The official result records 18 ranked duets across 18 country codes. China scored 315.0224, Italy 299.7271 and Spain 296.8302. The official order starts with Sweden at #1 and places China #17 and Italy #18. No individual start clocks or routine audience are shown.
