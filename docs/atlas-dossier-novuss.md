@@ -44,3 +44,9 @@ carriage and current replay access remain unknown there as well.
   only alongside a specific event, video URL, territory and time window.
 - Keep licensed photo metadata with the image source, creator and visual-review
   status. Keep audience, participation and ranking measurements distinct.
+
+### Source review, January 2, 2027
+
+### Latvian team calendar
+
+The federation program has separate top league dates Jan 23, Feb 6, Feb 20 and Mar 6. Route each concurrent pool separately. The ICS feed is a future source, with no new ingest configured.

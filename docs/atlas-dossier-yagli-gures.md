@@ -67,3 +67,9 @@ Issued phrases:
 Only the five assigned Markdown dossiers were written. No registry, Git, database, production, contacts, spending, media downloads or generated media. Text competition facts and photo metadata only. No fight instruction, technique sequence, injury detail, practical training or weapon guidance included. No audiovisual performance fetched or played.
 
 Source reuse: `.cache/atlas-traditional-competition-second-pass.json`. The new government notice repairs champion confirmation. Secondary DHA supplies final date and opponent. Direct TGGF page retrieval failed, although official indexed gateways were observed. Full result attachment, adopted rules, exact clock, licensed action image and territorial rights remain open.
+
+### Source review, January 2, 2027
+
+### Kırkpınar 2027
+
+The 2026 17:28 pairing announcement does not supply an actual competition start. The 666th festival venue and window are confirmed, with exact chief-final programme and territory links pending.

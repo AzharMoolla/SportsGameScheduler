@@ -1307,3 +1307,14 @@ No production writes. [Work queue](atlas-dashboard.html#work).
 - Twelve animal competition profiles resolve the Lysekil venue move, Longville Week 8 date, Calaveras exact finals asset, Tielt amended result and the Towcester actual race clock. Keep broadcaster catalogues, participation and license data scoped to their source.
 
 No production writes. [Work queue](atlas-dashboard.html#work).
+
+## First-review checkpoint 22
+
+30 further first reviews. Corpus: 625 of 998 reviewed, 215 verified at recorded scope, 410 with evidence to recover and 373 awaiting first review.
+
+- Twelve tournament reviews distinguish a Kurash round-robin bout, a post-midnight Hind Kesari withdrawal and separate regional wrestling schedules. The Canarian federation’s 2027 fixture ID and RTVC domestic package are recorded separately from exact TV listings.
+- Six shared race and calendar reviews capture the organizer’s Zagreb and Bali schedules, exact upcoming NFAA windows with IANA timezones and the officially sourced Mountain events.
+- Six motorsport research cases use race IDs, exact results and publisher-scope availability. A physical National Banger offer and edited Monster Jam episode remain separate from digital full replay rights.
+- Six table, boules and ice event profiles have new calendar and viewing evidence, including the Novuss team ICS, FFB separate calendar feeds, and FFPJP exact final archive. Follow-ups retain exact match timing, licensed images and local playback where still open.
+
+No production writes. [Work queue](atlas-dashboard.html#work).

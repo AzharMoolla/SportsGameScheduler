@@ -29,3 +29,9 @@ Research candidate `WIKI-858bbac7be4cdd3a` · Objective `WIKI-D240` · Intake `W
 ## Refresh and reuse
 
 Confirm a future title date with the organizer before adding a fixture. Retain the advertised 2026 window and overnight result separately until a primary timed record is available.
+
+### Source review, January 2, 2027
+
+### Overnight session and result scope
+
+The ABP feed activated May 17 at 21:13:41 IST and ended May 18 at 00:04:40. UNI places the title decision after midnight. Until an uninterrupted segment is confirmed, keep the full-session link as a lead and the 9–7 score on its semifinal.

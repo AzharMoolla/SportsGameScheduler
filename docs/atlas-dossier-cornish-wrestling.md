@@ -69,3 +69,9 @@ This panel covers the selected competition. Country playback and territorial rig
 ## Refresh and reuse
 
 Refresh the host and CWA calendars before their summer schedules. Use code and class alongside edition in the event identity. Keep festival coverage, dated outcomes and photo permission as separate facts.
+
+### Source review, January 2, 2027
+
+### Lorient event classes
+
+The two titles are confirmed by the Fédération de Gouren’s report. Keep the separate −65 kg event key and leave the exact open-weight final pairing and start time pending.

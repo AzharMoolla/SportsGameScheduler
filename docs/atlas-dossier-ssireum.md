@@ -44,3 +44,9 @@ Match key `mens:cheonha-jangsa:final`. Markets follow the
 - Keep cumulative session views, final-only ratings and attendance at
   their reported scopes. Preserve the photo's source, credit and
   license independently from all media-rights evidence.
+
+### Source review, January 2, 2027
+
+### Satba exact tournament session
+
+The official feed covers quarterfinals through the final and third-place match. Activation was 14:17:44 KST and the end was 15:51:42. The KBS programme clock and actual title-match first exchange are separate.

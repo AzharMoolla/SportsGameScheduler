@@ -28,3 +28,9 @@ Accepted candidate `WIKI-99d650f842be3e6d` · Objective `WIKI-D295` · Review 20
 ## Refresh and reuse
 
 Watch the year-labelled rules and schedule for changes in event or class boundaries. Store edition, class and round/attempt as separate keys.
+
+### Source review, January 2, 2027
+
+### 2027 registration status
+
+The promoter confirms the 40th Bloomsburg edition and Mud Bog registration, with exact class and programme schedules pending.

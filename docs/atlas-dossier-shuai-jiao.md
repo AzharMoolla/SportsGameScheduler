@@ -67,3 +67,9 @@ Issued phrases:
 Only the five assigned Markdown dossiers were written. No registry, Git, database, production, contacts, spending, media downloads or generated media. Text competition facts and photo metadata only. No fight instruction, technique sequence, injury detail, practical training or weapon guidance included. No audiovisual performance fetched or played.
 
 Source reuse: `.cache/atlas-traditional-competition-second-pass.json`. Exact Boston bracket/result, adopted rule revision, individual bout clocks, credited licensed event image and present viewing rights remain open. Reused the second-pass WFMAF rules, championship and schedule sources. No authority or result was transferred from another Shuai Jiao organizer.
+
+### Source review, January 2, 2027
+
+### WFMAF schedule trigger
+
+The main site’s floor sessions are the broadest safe timing evidence. Close the competition and viewing gaps only when the host republishes the detailed division draw, result or archive.

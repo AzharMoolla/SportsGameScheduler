@@ -79,3 +79,9 @@ Issued search phrases, 33 across the cohort, excluding opens/finds/clicks:
 - `site.apcefpr.com.br "2026" "Sinuca Brasileira" "Marcelo"`
 - `site.ffbillard.com "2026" "libre" "Oissel" "vidéo"`
 - `"Sinuca brasileira" "fotografia" licença`
+
+### Source review, January 2, 2027
+
+### Team calendar and individual follow-up
+
+The March 20–21, 2027 French feed listing covers the Team N1 final. The equivalent individual date, precise 2026 final clock and exact archive remain open.

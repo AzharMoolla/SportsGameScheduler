@@ -10,3 +10,9 @@ A starter guide can describe the striker and pocket board with rules attributed 
 - [Centre SÈVE’s 2013 report and tournament results](https://www.agrireseau.net/legumesdeserre/documents/InfoSEVE21_WEB.pdf#page=6)
 - [Centre SÈVE’s 2023 programme](https://event.fourwaves.com/0267c264-0a7a-42d2-811d-b7fc4a2b3478/pages/f6cb1706-884c-4ec7-bbe7-53e42e21317b)
 - [Centre SÈVE’s 2025 recap](https://centreseve.recherche.usherbrooke.ca/journees-centre-seve-2025-3/)
+
+### Source review, January 2, 2027
+
+### Organizer schedule and historical reference
+
+The post-event recap confirms November 19–20 for the conference without stating tournament results. The 2027 organizer mention has no exact date.

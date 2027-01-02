@@ -70,3 +70,9 @@ Issued search phrases across the five-profile cohort:
 - site.mcklpoa.ca "Lake" association Ontario crokicurl
 - site.taistelupetankki.fi "compid=155"
 - "Suomen mestaruuskisat 2026" taistelupetankki voittaja
+
+### Source review, January 2, 2027
+
+### Related local January events
+
+Regina’s Frost listing supports January 29–31, time TBD. Travel Wisconsin lists the national competition in Altoona on Jan 30, separate from the preceding family tournament.

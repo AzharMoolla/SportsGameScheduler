@@ -58,3 +58,9 @@ Started 28 December 2026 at 02:20:06 UTC after pinning the assigned thirty-five 
 - `site.monsterjam.com/en-us/news "Photos from Monster Jam World Finals XXV"`
 
 Only this dossier written during its checkpoint. No registry, production, database, Git, contacts, downloaded media, image generation or audiovisual playback. This is drafting/research throughput, not accepted completion.
+
+### Source review, January 2, 2027
+
+### Official 2027 dates supersede earlier listing
+
+July 2–3 supersedes the older July 1–3 window. Racing and Freestyle have no exact start announced. Use the 17:00 EDT July 3 opening ceremony only as its own programme entry.

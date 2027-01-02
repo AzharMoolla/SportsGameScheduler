@@ -69,3 +69,9 @@ The country panel reports evidence for the selected competition. Published sched
 ## Refresh and reuse
 
 Follow the national and venue calendars ahead of the meeting and validate any class timing or replay against the final organizer result. Store on-track and verified outcomes separately if discrepancies appear.
+
+### Source review, January 2, 2027
+
+### Class 5 sources
+
+The playable 2,760-second independent compilation has classes and reruns. Treat it as a result compilation. Wiltshire League is a 2027 host lead pending the definitive exact date.

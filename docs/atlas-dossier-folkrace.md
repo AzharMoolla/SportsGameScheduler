@@ -28,3 +28,9 @@ Accepted candidate `WIKI-2aee007b196e61cb` · Objective `WIKI-D293` · Review 20
 ## Refresh and reuse
 
 Refresh the federation rulebook before the season, the invitation at fixture creation and the timing record after the final. Key by SBF competition ID, class and heat number.
+
+### Source review, January 2, 2027
+
+### Motala timing precision
+
+Use the 16:42:30 result as completion evidence. Neither the published 10:00 programme clock nor the result stamp is a literal Senior A start.

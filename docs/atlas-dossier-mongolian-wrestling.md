@@ -69,3 +69,9 @@ The panel covers the selected event. A publicly visible page does not establish 
 ## Refresh and reuse
 
 Refresh the main festival programme and organizer rights evidence before July. Capture official results and rank awards after the event. Revisit an archived result only for an official correction, rank update or exact replay mapping.
+
+### Source review, January 2, 2027
+
+### Observed final window
+
+The announced 19:00–19:30 local window is distinct from the liveblog's report at 22:37. Retain the latter as an observed upper bound, with no exact starting time.

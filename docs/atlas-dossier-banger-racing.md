@@ -69,3 +69,9 @@ The country panel reports evidence for the selected competition. Published sched
 ## Refresh and reuse
 
 Monitor sanctioner rules annually and capture the promoter’s World Final programme and final result separately. Add meeting-level broadcast notices without implying air time for the main race.
+
+### Source review, January 2, 2027
+
+### Physical footage and teaser year
+
+Current physical source displayed £12.99 and 3h28 across the final and supports. The embedded 2025 teaser has a different edition. The link is a physical offer, with no purchase made and no digital playback inferred.

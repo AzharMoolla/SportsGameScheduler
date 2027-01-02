@@ -68,3 +68,9 @@ Edition key `archery:nfaa:outdoor-target-nationals:2026`. The
 | ZA | Exact local entitlement unresolved. |
 
 Document source owners and expiry before using any player in production.
+
+### Source review, January 2, 2027
+
+### NFAA calendar and time-zone correction
+
+The timekeeper wrapper uses fixed UTC−06, which does not match Yankton’s August UTC−05. Keep the authoritative local programme and IANA zone. The official 2027 August 7–8 card supersedes earlier general calendar text.

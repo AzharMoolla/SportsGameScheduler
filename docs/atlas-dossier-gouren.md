@@ -31,3 +31,9 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Key sanctioning federation, championship edition, senior sex and weight category. Keep age divisions, other classes and festival formats separate. Reuse event footage only when its exact match or class can be marked.
+
+### Source review, January 2, 2027
+
+### Shared Brittany calendar
+
+Upcoming Guipavas adult and Vannes junior challenges are different events. Concarneau hosts International Back Hold on Feb 20. Track the Trégunc recording at edition level until the class segment is established.

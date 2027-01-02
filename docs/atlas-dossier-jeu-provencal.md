@@ -31,3 +31,9 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Key by edition, triplette format and final stage. Keep doublette editions separate. Check the organizer’s next dated calendar, then verify official video rights and local destinations before promoting viewing.
+
+### Source review, January 2, 2027
+
+### 2027 qualifying windows
+
+Gard qualifying is March 27–29. The 08:00 local start on March 27 is CET and the March 28–29 clocks are CEST. Keep the qualifiers and July–August national edition separate.

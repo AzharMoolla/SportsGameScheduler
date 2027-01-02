@@ -69,3 +69,9 @@ This panel covers the selected competition. Country playback and territorial rig
 ## Refresh and reuse
 
 Refresh the Ceres programme before the Games. Add result data only from an exact matching class. Link the Scottish Wrestling Bond rule version to each organizer and preserve the source-specific 2023 outcome confidence.
+
+### Source review, January 2, 2027
+
+### Ceres class and 2027 check
+
+Use the year on the awards photo. The 2026 published wrestling block is a separate event. Independent June 26, 2027 listings need organizer confirmation and a separate class start.

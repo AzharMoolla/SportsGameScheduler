@@ -37,3 +37,9 @@ Initial markets are `AE AR AT AU BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE IN
 
 - Deduplicate by CEB edition, discipline, cadre size, stroke rule and match number. Store scoring target, points, visits and high runs in distinct fields.
 - Recheck new organizer draws and rules editions as published. Keep live account scope, public-facing replay, club embed and exact archive photo rights distinct.
+
+### Source review, January 2, 2027
+
+### Exact match key and next dates
+
+FFB lists February 19–21 Masters TN3 and March 26–28 French final. Venues remain pending. The Antalya guest-access policy ended before the final and does not establish final spectator access.

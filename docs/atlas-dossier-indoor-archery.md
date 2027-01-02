@@ -65,3 +65,9 @@ Atlas identity `WIKI-9773c7782d5ec608` · dossier pack `WIKI-D320` · reviewed D
 | ZA | Exact local entitlement unresolved. |
 
 Document source owners and expiry before using any player in production.
+
+### Source review, January 2, 2027
+
+### Memphis 2027
+
+The Friday Feb 5 Pro-Am is scheduled at 17:00 CST. The organizer lists the Pro shoot-off for Saturday Feb 6 at 20:00 CST. Keep later media rights separate pending the named direct webcast.

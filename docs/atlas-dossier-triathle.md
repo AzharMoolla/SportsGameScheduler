@@ -69,3 +69,9 @@ These rows describe the selected event. Current local playback requires country-
 ## Refresh and reuse
 
 Reuse the Funchal parent meeting, venue and preview receipt from Laser Run. Store independent women's final, men's final and mixed relay keys. Recheck clock conflicts and exact watch links on publication or when a federation correction appears.
+
+### Source review, January 2, 2027
+
+### Bali programme
+
+The venue-local 2027 mixed race and semis are July 16 and 17 at 08:00 WITA. The July 18 finals are at 08:00 WITA, equivalent to 00:00 UTC. Keep the overall combined calendar window and discipline-level programme separate.

@@ -69,3 +69,9 @@ This panel covers the selected competition. Country playback and territorial rig
 ## Refresh and reuse
 
 Check the association diary before each season and reconcile results after the exact host day. Preserve the date and class in the event key and store the Ludorum table under a separate season key.
+
+### Source review, January 2, 2027
+
+### Official Grasmere result
+
+The official association table confirms the class podium and uses a distinct sanction label. Use class and event data for tracker work. Individual youth names and images are unnecessary for discovery or promotion.

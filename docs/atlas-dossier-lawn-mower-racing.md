@@ -28,3 +28,9 @@ Accepted candidate `WIKI-c68a21e7518ad541` · Objective `WIKI-D294` · Review 20
 ## Refresh and reuse
 
 Verify the specific edition of the endurance calendar each year. Retain separate event and championship identities and keep a media reference separate from a watch claim.
+
+### Source review, January 2, 2027
+
+### Correct official scheduled hours
+
+BLMRA explicitly confirms the Aug 8 12:00–21:00 BST window and private attendance scope. The posted results support a team-level identity even though names vary across sources.

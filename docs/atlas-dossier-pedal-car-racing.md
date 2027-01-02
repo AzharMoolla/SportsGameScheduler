@@ -57,3 +57,9 @@ Fifteen issued search phrases follow. Direct opens, clicks and finds are additio
 13. `site.commons.wikimedia.org/wiki/File: "Cycle speedway" "CC"`
 14. `site.commons.wikimedia.org "Ellon Pedal Car Race 2019" author`
 15. `site.commons.wikimedia.org/wiki/File: "model yacht" "Author"`
+
+### Source review, January 2, 2027
+
+### Federation race form
+
+Select 2026 then R5 Blackbushe Endurance. The 2027 federation calendar lists Evesham Mar 21, Hereford May 2, Shenington Jul 3–4 with a noon BST start on July 3, Blackbushe Sep 4–5 and Curborough Oct 9.

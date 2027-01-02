@@ -31,3 +31,9 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Use federation, season, phase, category, and both club identifiers. Store alias accents and sponsor names independently. Record local island time separately from broadcast preview. Use the published full team score and leave apparent chronology differences in source notes.
+
+### Source review, January 2, 2027
+
+### Upcoming fixture and rights checks
+
+Federation 207 lists Jan 9 Unión Gáldar–Castillo at 20:00 WET and Jan 10 Adargoma–Castro Morales at 12:00 WET. July 16 semifinals at 18:00 and 20:00 WEST and July 18 final at 12:30 WEST are scheduled in the men’s card. Check exact RTVC selections when released and keep the women's competition separate.

@@ -58,3 +58,9 @@ Issued phrases:
 - `site.uscanoe.org "2026" "Orienteering" results`
 
 No audiovisual playback, music reproduction, image generation, media downloads, contacts, registry, Git, production or database work. Only the six assigned dossier Markdown files were written.
+
+### Source review, January 2, 2027
+
+### Organizer programme and aftermovie
+
+Use each provisional local 2025 time on its own race and leave actual starts open. The 2027 organizer estimates more than 30 boats and about 400 students, which is a forecast.
