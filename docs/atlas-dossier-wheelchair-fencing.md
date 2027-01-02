@@ -31,3 +31,7 @@ Italy’s federation reported Castro’s exact result. That report is editorial 
 ## Refresh and reuse
 
 Use the organizer, edition, gender, weapon, category and stage as the event key. Preserve the category start separately from the clock for the final. Archive the completed result without polling it. During a future edition, check the host viewing notice after the timetable is published and verify any exact final replay separately by viewing market. Keep Hong Kong’s FIE rights with that separate edition.
+
+### Source review, January 2, 2027
+
+World Para Fencing directly embeds World Abilitysport’s October 7 programme combining men’s épée B and women’s foil A semis and finals. Its January 2 counter showed 1,776 total asset views. That count is programme-level and no observed actual men’s final start or territorial eligibility is asserted. [Governing exact result and embed](https://parafencing.org/news/coutya-wins-birthday-gold-at-home-para-fencing-european-championships/) · [Official archive](https://www.youtube.com/watch?v=1qsRnnCM_I0)

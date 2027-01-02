@@ -11,8 +11,8 @@ Selected event: 2025 World ParaVolley men's standing beach world championship fi
 | Rules | Governing page names 2025–2028 Official Beach ParaVolley Rules and Diagrams, three-player teams, no substitutes and scoped classification conditions. Exact final-adopted revision and event-specific variations remain unverified. Indoor sitting rules are not substituted. [Official discipline rules](https://worldparavolley.org/beach-paravolley-rules-and-regulations/) |
 | Beginner guide | Editorial cue: 2–0 means sets, with 21–13 and 21–10 set points. Eligibility is not inferred from photographs. [Result](https://worldparavolley.org/poland-power-in-pompei-beach-for-golden-repeat-at-beach-paravolley-worlds/) |
 | Organizations and competitions | World ParaVolley championship within the World Abilitysport Beach Games. The Games' 18–25 October window is larger than a single final. No assertion of Paralympic programme inclusion follows. [Edition page](https://worldparavolley.org/2025-beach-paravolley-world-chmpionships/) |
-| Calendar and precision | The 24 October 2025 report calls it Friday's final, contextually mapping to that date. Europe/Istanbul is editorial timezone mapping. Exact times unknown. [Report](https://worldparavolley.org/poland-power-in-pompei-beach-for-golden-repeat-at-beach-paravolley-worlds/) |
-| Venues | Pompei Beach, Mersin, Turkiye. Exact court unknown. This is not Pompeii, Italy. [Federation](https://worldparavolley.org/poland-power-in-pompei-beach-for-golden-repeat-at-beach-paravolley-worlds/) |
+| Calendar and precision | October 24, 2025 at 15:00 TRT (12:00 UTC) scheduled. Actual first serve remains open. [Official schedule and results](https://worldparavolley.org/2025-beach-paravolley-world-chmpionships/) |
+| Venues | Pompei Beach Court 1, Mersin, Türkiye. [Official championship programme](https://worldparavolley.org/2025-beach-paravolley-world-chmpionships/) |
 | Titles and athletes | Poland beat Latvia 2–0, 21–13 and 21–10. Individual MVP unknown. [Official result](https://worldparavolley.org/poland-power-in-pompei-beach-for-golden-repeat-at-beach-paravolley-worlds/) |
 | Viewing | Federation results and video-channel destinations exist, but no exact full-final stream or current territorial entitlement was verified. Other Games sports' broadcasts are not transferred to this final. [Edition destination](https://worldparavolley.org/2025-beach-paravolley-world-chmpionships/) |
 | Audience | No audited final audience. Reported teams and participating countries are not viewers. |
@@ -71,3 +71,7 @@ Issued phrases, 23 across five profiles, excluding opens/finds/clicks:
 - "Mersin" "2025" "beach paravolley" "photo" credit
 - site.iqasport.org "World Cup 2025" "July 13"
 - site.lne-ec.com "reglamento" 2026
+
+### Source review, January 2, 2027
+
+The pre-final report and official consolidated table set Court 1 at 15:00 TRT (12:00 UTC) October 24 at Pompei Beach, Mersin. Poland won 2–0, 21–13 and 21–10. Nine teams represented six countries. Edition invitation specifies World ParaVolley rules and says final competition-specific rules would be circulated. Reopen viewing when the Games or federation archive identifies the exact men’s final. The official gallery is a rights-held action lead. [Schedule and results](https://worldparavolley.org/2025-beach-paravolley-world-chmpionships/) · [Pre-final announcement](https://worldparavolley.org/usa-1-kazakhstan-storm-into-mersin-2025-world-champs-semis-challenge-pool-winners-poland-and-latvia/) · [Rules adoption](https://worldabilitysport.org/wp-content/uploads/2025/06/INVITATION-2025-World-Abilitysport-Beach-Games.pdf#page=8)

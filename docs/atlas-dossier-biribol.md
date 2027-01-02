@@ -7,12 +7,12 @@ Selected competition or award: **2026 Campeonato Paulista second-stage final, Sa
 | Facet | Evidence and coverage |
 | --- | --- |
 | Identity | Exact accepted Biribol, pool net team sport. Selected state-series stage is not the end-of-season championship final or water polo. [Municipal sporting report](https://www.santos.sp.gov.br/?q=noticia%2Fequipe-de-santos-volta-a-vencer-no-paulista-de-biribol-e-segue-lider) |
-| History | Accepted code and rule source are Brazilian. Exact founder/date chronology was not independently retained from a primary historical document in this pass, so remains open. A category summary is not founding proof. |
+| History | The city of Birigui attributes the sport to Dario Miguel Pedro and the 1960s. No exact founding year inferred. [Municipal history](https://www.birigui.sp.gov.br/noticia/view/3655/prefeitura-de-birigui-recebe-inscricoes-para-aulas-gratuitas-de-biribol) |
 | Rules | Accepted governing evidence is Biribol.com rules, undated. Section 1 specifies 8 × 4 metre pool and 1.30 metre water. No verified 2026 technical revision or automatic applicability of unrelated São Paulo games regulations. [Rules](https://www.biribol.com/regras-oficiais.html) |
 | Beginner guide | Editorial cue: follow exchanges over a net while players stand in the pool. Set score and stage ranking points are different units. Do not describe swimming-goal or Water polo rules. [Rules](https://www.biribol.com/regras-oficiais.html) |
 | Organizations and competitions | Santos FC/Fupes/Ases is the participating team supported by municipal sports organization. Selected competition is second stage of Campeonato Paulista. [First-party team report](https://www.santos.sp.gov.br/?q=noticia%2Fequipe-de-santos-volta-a-vencer-no-paulista-de-biribol-e-segue-lider) |
 | Calendar and precision | April 25, 2026, inferred directly from April 28 report's “dia 25” in its month context. Exact final start remains unknown. Later November championship title is a separate record. [Dated report](https://www.santos.sp.gov.br/?q=noticia%2Fequipe-de-santos-volta-a-vencer-no-paulista-de-biribol-e-segue-lider) |
-| Venues | Olímpia, São Paulo, Brazil. Exact pool/facility is absent from retained report. Presidente Prudente belongs to the next stage, not selected final. [Primary venue context](https://www.santos.sp.gov.br/?q=noticia%2Fequipe-de-santos-volta-a-vencer-no-paulista-de-biribol-e-segue-lider) |
+| Venues | Centro Aquático de Biribol Jaime Trinca Júnior, inside Ginásio de Esportes, Olímpia, São Paulo. [Official host](https://www.olimpia.sp.gov.br/portal/noticias/0/3/8310/) |
 | Titles and athletes | Santos beat Birigui 2–0 in the stage final. Fábio de Carvalho was final standout and Thiago Toledo stage MVP. Set point totals remain unknown. [Official municipal account](https://www.santos.sp.gov.br/?q=noticia%2Fequipe-de-santos-volta-a-vencer-no-paulista-de-biribol-e-segue-lider) |
 | Viewing | Exact documentary destination is municipal result report. No selected final stream/replay confirmed. Biribol.com homepage links with generic destinations and stale countdown cannot serve as exact current match watch proof. [Result](https://www.santos.sp.gov.br/?q=noticia%2Fequipe-de-santos-volta-a-vencer-no-paulista-de-biribol-e-segue-lider), [Separate general portal](https://www.biribol.com/) |
 | Audience | Report gives ranking points, not audience. No audited attendance or stream figure retained. Santos's later state title confirms season activity but supplies no retrospective viewer number. |
@@ -70,3 +70,7 @@ Exact accepted identities and missing dossier paths checked before writing. Port
 26. `site.miryang.go.kr "2026" "밀양아리랑배" "족구"`
 27. `"Biribol (3308048192)"`
 28. `"Biriball.jpg" author`
+
+### Source review, January 2, 2027
+
+The municipality confirms the pool name, the Paulista stage, and 12 men’s teams. Birigui’s municipal history attributes the origin to Dario Miguel Pedro in the 1960s, and Santos confirms the 2–0 stage final. There is no exact viewership count. Reopen technical rules on stage regulations, replay on a scoped FEPAB or official host archive, and set points on an official score sheet. [Olímpia site and teams](https://www.olimpia.sp.gov.br/portal/noticias/0/3/8310/) · [Birigui history](https://www.birigui.sp.gov.br/noticia/view/3655/prefeitura-de-birigui-recebe-inscricoes-para-aulas-gratuitas-de-biribol) · [Santos result](https://www.santos.sp.gov.br/?q=node%2F171537)

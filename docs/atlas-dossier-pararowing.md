@@ -36,7 +36,7 @@ to the [championship announcement](https://www.worldrowing.com/2026/08/21/how-to
 | ES | TVE/Teledeporte named by World Rowing. [RTVE's dated guide](https://www.rtve.es/play/noticias/20260826/mundial-remo-hora-donde-ver/17201196.shtml) discusses both the championship and a Spanish PR1 entrant. Its [August 29 finals-session listing](https://www.rtve.es/play/videos/otros-deportes/remo-campeonato-del-mundo-finales/17205720/) matches the day and morning finals block. Exact PR1 W1x segment and current playback remain unverified. |
 | AU | Fox Sports and Kayo Sports named at championship level. Para-session scope remains open. |
 | CA | CBC and beIN Sports named at championship level. Para-session scope remains open. |
-| CH | SRF, RTS and RSI named at championship level. Para-session scope remains open. |
+| CH | RSI exact PR1 finish and separate awards catalogue. Direct finish clip explicitly refused a Canada browser for being outside Switzerland. Switzerland playback remains untested. [Exact Swiss clip](https://www.rsi.ch/play/tv/sport-rsi/video/canottaggio-larrivo-della-finale-pr1-dei-mondiali-con-ghiringhelli-la2-sport-live-29-08-2026-11h00?urn=urn%3Arsi%3Avideo%3A4030465) |
 | CN | CCTV named at championship level. Para-session scope remains open. |
 | DE | ARD/ZDF named at championship level. Para-session scope remains open. |
 | DK | Sport Live named at championship level. Para-session scope remains open. |
@@ -47,7 +47,7 @@ to the [championship announcement](https://www.worldrowing.com/2026/08/21/how-to
 | PL | TVP/TVP Sport named at championship level. Para-session scope remains open. |
 | PT | RTP named at championship level. Para-session scope remains open. |
 | RU | Match TV named at championship level. Para-session scope remains open. |
-| US | beIN Sports and Unbeaten named at championship level. Para-session scope remains open. |
+| US | Overnght lists the 3h22 August 29 morning block with a group of A finals and medal ceremonies. Login gating observed and exact PR1 chapter unverified. beIN/Unbeaten at edition level. [Domestic US session](https://www.overnght.com/event/3f079755-0b8e-478c-884a-4d0ecd320beb?src=card) |
 | AE AR AT BE BR EG FI FR GB GH ID IN JP KE KR LU MA MX NG NO QA SA SE TR ZA | Country-specific broadcast availability and PR1 race viewing remain unknown. The federation's own all-race announcement is a shared discovery lead. The [Belgian race report](https://www.paralympic.be/nl/nieuws/laurence-vandevyver-pakt-eerste-belgische-medaille-ooit-op-wk-g-roeien) verifies an athlete result for Belgium. |
 
 Current replay playback, expiry and territorial entitlement remain open
@@ -64,3 +64,7 @@ and scope evidence. Any external videos remain publisher-controlled.
   session. Update access and territory separately as new evidence appears.
 - Track rule revisions by organizer and year and preserve historical class
   labels. Keep event-wide audience and para-only evidence on separate records.
+
+### Source review, January 2, 2027
+
+Official report lists PR1 W1x championship event 81 with six distinct A finalists in race 142 and four distinct B finalists in race 135. Overlapping heats are not new athletes. Swiss RSI has a 7:35 race-finish clip and separate 3:34 awards clip. Those publication and broadcast clocks are separate from 11:20 CEST in the host race programme. World Rowing’s official audio archive had 10,615 cumulative views for all Day 6 Session 1. The shorter Eurovision highlights page names Para classes but exact-race inclusion was not verified. Dutch NOS published an 11:05 CEST A-finals listing that now marks live coverage ended, with exact PR1 coverage pending. American Overnght offers a login-gated morning programme. Independent live text at 11:29 CEST described the race underway and at 11:37 posted its result. Those are timestamps of the coverage, not the starting gun. [NOS ended livestream](https://nos.nl/collectie/14021/livestream/2628618-wk-roeien-kijk-live-mee-naar-de-a-finales-met-veel-nederlanders-in-actie) · [Overnght listing](https://www.overnght.com/event/3f079755-0b8e-478c-884a-4d0ecd320beb?src=card) · [Italian live text](https://www.oasport.it/2026/08/live-canottaggio-mondiali-2026-in-diretta-litalia-si-affida-al-quattro-di-coppia/) [Primary event summary](https://d3fpn4c9813ycf.cloudfront.net/pdfDocuments/WCH_2026_1/WCH_2026_1_ROWWSCULL1--PR1-------------------_C74BX6520.PDF) · [Swiss exact coverage](https://www.rsi.ch/sport/altri/Ad-Amsterdam-arriva-la-prima-medaglia-iridata-per-Ghiringhelli--4030507.html) · [Audio session](https://www.youtube.com/watch?v=-WioOjqbCC8) · [Eurovision catalogue](https://eurovisionsport.com/en/mediacard/rowing/EVS_51888)

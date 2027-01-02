@@ -1128,3 +1128,15 @@ This pass added **19 first reviews**. The queue reached **267 reviewed, 137 full
 | WIKI-D207 | 4 | Official Kin-Ball men’s final programme and exact replay, separate June qualifying and July finals data for Longue Paume, exact Juego Internacional scores, and the official Polish Speed-ball venue and format. |
 
 Use original candidate IDs and follow-up triggers. Nadan panthu kali stays in the same pack awaiting an original 2015 source. A later unrelated event does not supply its result. No production writes. [Work queue](atlas-dashboard.html#work).
+
+### Verified Para sport and combat competition records
+
+The next **11 first reviews** bring the tracker to **278 reviewed, 144 fully verified at their recorded scopes, 134 with open requirements, and 720 awaiting first review**. Zero reviewed dossiers are stale.
+
+| Existing packs | First reviews | Evidence now recorded |
+| --- | ---: | --- |
+| WIKI-D418 | 3 | Official Para biathlon result corrects the local clock to 10:00 CET. Bahrain exact replay played anonymously in Canada. Swiss PR1 finish catalogue reports geographic restriction outside Switzerland. |
+| WIKI-D269/D270/D231 | 4 | French and Hong Kong fencing routes, exact Cardiff archive, Tokyo Judo gold-block order, and the signed Tbilisi Para Judo bracket that corrects Basoc’s final opponent. |
+| WIKI-D195/D251 | 4 | Mersin Court 1 programme, Olímpia pool and stage report, exact 2014 360ball edition footage, and Astana K44 bout 231 official scores. 360ball final results and the Astana gold replay cue remain open. |
+
+Portfolio throughput is measured by unique first reviews. Three consecutive intervals between pushed commits added 20, 17 and 19 first reviews, in roughly 10, 16 and 11 minutes of elapsed time respectively. Those intervals include concurrent source checks, integration and QA. Per-agent time or token efficiency require separate measurement. A bounded source pass for D195 and Para taekwondo took roughly four minutes for four evidence receipts before integration. Preserve source and asset permission in the existing dossier facets. No production writes. [Work queue](atlas-dashboard.html#work).
