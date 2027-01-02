@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Use WINA edition, country, age, 7s format, mixed draw and court to key the final. Preserve team perspective in score imports and compare a video’s recording day with fixture date.
+
+### Source review, January 2, 2027
+
+[Action Sports Court1](https://www.youtube.com/watch?v=xsks5cA4LEo) has native Aug22 08:21:49–18:40:16 SAST broadcast bounds and covers the scheduled 12:15 final slot. Do not exclude on an alternate video index date or claim final segment verified without a marker. 6,071 represents the whole programme.

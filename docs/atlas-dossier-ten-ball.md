@@ -46,3 +46,5 @@ Neither source establishes current full-final rights outside that market.
 ### Source review, January 2, 2027
 
 The [Las Vegas issuer](https://www.griffslv.com/events) gives the February 6–7 ten-ball Moby Dick event without naming its country player. Canadian exact 2026 final listings both reached verification challenges. Keep Box and Pro Billiard counts independently and don't treat historical Vietnamese HTV as living replay evidence.
+
+The [February 6–7 Moby Dick promoter](https://mobbilliards.com/tourdates/2027-moby-dick-1000-entry-576-under-bar-table-10-ball-championship/) names 10:00 PST both days, with GriffsTV serving tables 2, 3, 5, 7 and 8 and M.O.B. Productions serving table 4. These are published player offerings, with exact individual schedules and regional playback pending.

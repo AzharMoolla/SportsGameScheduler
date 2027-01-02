@@ -43,3 +43,7 @@ Shared pair began 27 December 2026 at 10:40:07 UTC. Twelve issued search phrases
 Failed digest URL: [NHPA World Tournament Edition Digest 2026](https://www.horseshoepitching.com/wp-content/uploads/2026/09/World-Tournament-Edition-Digest-2026-4.pdf). No access bypass attempted. Fresh reopening trigger is a readable primary result or digest, exact adopted rules, a dated final schedule or a territorial video announcement.
 
 Only two new dossier Markdown files written. No Git, database, UI, production, spending, jobs, outreach or media downloads. The unresolved title-proof and viewing fields remain explicit.
+
+### Source review, January 2, 2027
+
+[Men's class 930](https://www.nhpa-eshoe.com/Home/FeaturedEvents/GameClassDetails?eventId=2826059&eventClassId=930) and [women's class 931](https://www.nhpa-eshoe.com/Home/FeaturedEvents/GameClassDetails?eventId=2826059&eventClassId=931) are distinct official NHPA event/result records, with a 15–0 win-loss mark for each champion. The [local centre schedule](https://resources.finalsite.net/images/v1782311774/dcek12wius/o5mbvixeppftz1dskezj/JuneGreenheckTurnerCommunityCenterNewsletter1.pdf#page=4) gives times by class block and [2027 Kennewick](https://www.mobile.visittri-cities.com/events/signature/nhpa/) gives July19–24.

@@ -39,3 +39,7 @@ Selected award: **2026 World Senior Bocce Raffa Championships, Men's Precision S
 ## Research receipt
 
 Part of the four-profile pass recorded in [Duckpin bowling receipt](atlas-dossier-duckpin-bowling.md#research-receipt). CBI and Bocce Australia direct page reads failed, but indexed primary result and report text were retrievable. This limitation is preserved. Final score, exact final date, adopted precision appendix, licensed photo and viewing markets remain open.
+
+### Source review, January 2, 2027
+
+[CBI shot-level page 6](https://cbi-prv.org/documents/presc-results-.pdf#page=6) establishes 26–15 final, corroborated by [RSI](https://www.rsi.ch/sport/altri/Ryan-Regazzoni-porta-a-casa-un-oro-dal-Brasile--4174771.html). Its 32 and 29 are semifinal totals, even though the summary PDF header calls those values final. The [municipality](https://www.garibaldi.rs.gov.br/noticias/garibaldi-abre-oficialmente-o-campeonato-mundial-de-bochas-2026) gives 14:00 BRT finals block without a first-throw clock.

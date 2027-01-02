@@ -69,3 +69,7 @@ Twenty-one issued search phrases follow. Direct primary pages, PDFs, category/fi
 Three historical real activity photographs have verified reuse terms. Boccette has an exact credited official action-video route with exclusive rights and unresolved photographer/still permission, not a completed photo clearance. PBA and Boccette have real selected-event historical broadcast notices. Current country-specific archive entitlement remains unresolved across all 160 states. Irish selected-final date and route binding remain provisional within a long multi-series archive. Boccette publication metadata conflicts with completed final narrative. These gaps are not completed benchmark points.
 
 Only four own new Markdown files written. No Git, database, production, UI, spending, jobs, outreach or media downloads.
+
+### Source review, January 2, 2027
+
+The [dated Cork programme](https://www.irishexaminer.com/sport/othersport/arid-41877248.html) presents July 12 at 11:00 IST and [governing results](https://www.irishroadbowling.ie/post/bowling-results-monday-06th-to-sunday-12th-july) give the winner and last-shot notation. [Exact archive](https://www.youtube.com/watch?v=TSDdnbySBBI) matches the two athletes with country access still open.

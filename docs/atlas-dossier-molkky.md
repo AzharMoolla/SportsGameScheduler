@@ -40,3 +40,9 @@ Other market codes are `AE AR AT AU BE BR CA CH CN DE DK EG ES FR GB GH ID IE IN
   market independently of the host's global-facing link.
 - Preserve the playback-starts observation and its date, and update the
   rules reference on an official revision.
+
+### Source review, January 2, 2027
+
+The [official final video](https://www.youtube.com/watch?v=W32JEa6Yn3o) names Moon Prism Power and Phöenixxx. The [Day 3 archive](https://www.youtube.com/watch?v=v37sDaQkM7A) has separate broader coverage. Finnish Yle’s exact historical programme expired and the official YouTube country status wasn’t played. [IMO schedule](https://www.international-molkky.org/world-championships) supplies August 12–15 in Yverdon-les-Bains and organizer cap 320.
+
+The [Finnish federation](https://www.molkkyliitto.fi/tulokset/mm-kisat/) separates 512 registrations from 479 teams that competed, and counts 24 nations across Worlds plus Nations Cup. The IMO reports 23 for the main championship. These are participation measures. [Japanese specialist report](https://blog.jajapatatas.com/entry/event/world_2026) gives the winner’s 4–3 final, separate from the original archive.

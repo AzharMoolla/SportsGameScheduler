@@ -69,3 +69,7 @@ Twenty-one issued search phrases follow. Direct primary pages, PDFs, category/fi
 Three historical real activity photographs have verified reuse terms. Boccette has an exact credited official action-video route with exclusive rights and unresolved photographer/still permission, not a completed photo clearance. PBA and Boccette have real selected-event historical broadcast notices. Current country-specific archive entitlement remains unresolved across all 160 states. Irish selected-final date and route binding remain provisional within a long multi-series archive. Boccette publication metadata conflicts with completed final narrative. These gaps are not completed benchmark points.
 
 Only four own new Markdown files written. No Git, database, production, UI, spending, jobs, outreach or media downloads.
+
+### Source review, January 2, 2027
+
+[Slovenia governing body](https://www.bzs.si/v-ziv0-sp-clani-mix-rijeka-2026) gives November14 13:30 CET and the finalist Jaka Kosirnik. Its 18 differs from the French [official table](https://ffsb-actualites.fr/wp-content/uploads/2026/11/RAPPORT-CM-2026-SB-RIJEKA-CROATIE.pdf#page=10) at 19. The [official FIB results image](https://drive.google.com/file/d/13eU9Zc3Hq1tZQfT3RpnSMrVUXrNPZIVv/view) corroborates Belay 22–19 Kosirnik and lists Mario Grančić and Gabriele Graziano bronze. Its reused 2015 logo does not alter the 2026 result scope confirmed by the French report. [Croatian organizer](https://bocanje-ibs.hr/vijest.php?id=2951) identifies Kosci TV by name without exact audio/video cue.

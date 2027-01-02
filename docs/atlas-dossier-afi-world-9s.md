@@ -30,3 +30,7 @@ The [initial 40-market panel](data/atlas-wiki-research-plan.json) tracks provide
 ## Maintenance
 
 Use AFI’s exact season and division. Preserve the separate historical results table and confirm the 2026 score before storing it.
+
+### Source review, January 2, 2027
+
+[AFI fixture](https://www.aflinternational.com/world9s/fixture/) supplies 16:00 AEDT Field1 for the 2026 Men’s Div1 final. Its [2027 event page](https://www.aflinternational.com/world9s/) confirms February 6 and named teams. [Venue](https://www.aflinternational.com/world9s/venue/) explicitly establishes Comely Banks. Do not derive Div1 full replay from BarTV’s different pools or other divisions.

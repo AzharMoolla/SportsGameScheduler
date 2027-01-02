@@ -51,3 +51,7 @@ The NSWRL report was retrieved and carries three different final categories. Its
 Five-profile drafting cohort started 28 December 2026 at 01:22:58 UTC. Drafting and validation finished at 01:25:36 UTC, 158 seconds wall and approximately active, or 31.6 seconds per draft. No independent active timer was used. Zero search phrases issued. Reused the preceding football/rugby review receipt, then opened exact existing locators to verify results, scope, time and credit gaps. Only text/PDF metadata was read, without audiovisual playback. This is observed drafting throughput, not accepted or publication-ready completion.
 
 Only the five assigned Markdown files were written. No registry, database, production, Git, contact or media download.
+
+### Source review, January 2, 2027
+
+[NSWRL advance](https://www.nswrl.com.au/news/2026/08/27/castlereagh-league--grand-final-preview/) explicitly names Dunedoo–Coolah and places all grand finals at Tom Knight Memorial Oval on the Saturday following Thursday August 27. It lists tag after 11:00 Youth League; do not assume an exact tag start.

@@ -69,3 +69,9 @@ This panel covers the selected event. Availability and territory rights require 
 ## Refresh and reuse
 
 Refresh the organizer draw during finals week and reconcile with the championship recap after completion. Store event-time, match-time and media publish time independently. Keep Junior Nationals venue and scheduling changes separate.
+
+### Source review, January 2, 2027
+
+[Australian Oztag](https://api.oztag.com.au/events/) lists the November 5–7, 2027 seniors event at C.ex Coffs, as a separate edition. The [individual event](https://api.oztag.com.au/event/2027-australian-championships-seniors/) sometimes challenged access. Its country viewing provider is not counted until direct confirmation.
+
+[Australian Oztag exact official 2026 finals archive](https://www.youtube.com/watch?v=3BJWOWxNip8) is 46:35 and showed 1,978 cumulative views on the publisher’s channel. The same teams appear in a separate 2025 final, so date and 3–2 result are required to bind this asset. Playback by country remains open.

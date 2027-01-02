@@ -1233,3 +1233,13 @@ Added **18 first reviews**, reaching **432 reviewed, 190 verified at their recor
 - Six cue-sport profiles record native schedule and result IDs where available, including the Bali final Table 1, Blois’s planned 18:00 CEST final and the Russian Pyramid scoreboard’s 13:04 local recording. Parent Pool/Nine-ball and Carom/Three-cushion both explicitly reuse their same sampled real fixture. Upcoming Taipei, UMB, Belgian and Derby City fixtures remain independently scoped.
 
 No production writes. [Work queue](atlas-dashboard.html#work).
+
+### Target games and regional team sport schedules
+
+Added **12 first reviews**, reaching **444 reviewed, 192 verified at their recorded scopes, 252 with open requirements and 554 awaiting first review** among 998 drafts. Zero stale dossier checks.
+
+- Six target-game reviews reconciled the governing scorecards with reported totals in Brazil and Croatia. Raffa’s phase-specific card resolves 26–15 over a mislabelled semifinals field. The FIB Volo bracket and French federation independently resolve 22–19 over a conflicting opponent score. Golf Croquet’s four-game final score is recorded.
+- Six regional team reviews locate the exact federation Oztag replay, use the native dated Indoor Netball Court 1 programme, and retain the FIT and polocrosse final’s respective market referrals and archive counters. League Tag’s date and venue are confirmed through the host’s fixture preview, with exact kickoff still open.
+- Upcoming January and February appointments stay separate from earlier events. For example, the Moby Dick promoter named six February 10-ball live tables, without implying rights for the separate U.S. Open.
+
+No production writes. [Work queue](atlas-dashboard.html#work).

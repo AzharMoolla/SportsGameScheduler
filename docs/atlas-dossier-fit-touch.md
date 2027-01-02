@@ -30,3 +30,7 @@ The [initial 40-market panel](data/atlas-wiki-research-plan.json) tracks provide
 ## Maintenance
 
 Use FIT match 8809 and Mixed Open as the identifiers. Save both time references while verifying why the final-series schedule and asset title differ.
+
+### Source review, January 2, 2027
+
+Both FIT venue and [mixed knockout schedule](https://www.internationaltouch.org/events/world-cup/2024/mixed:final-series/) give 15:00 local and the [exact upload](https://www.youtube.com/watch?v=DzjGMKUgSIA) lists 26,988 cumulative views. [FIT upcoming calendar](https://www.internationaltouch.org/news/2026/dec/24/a-thank-you-from-the-federation-of-international-touch-chair-peter-topp/) names May13–16 Shanghai Asia Opens, August12–15 Stirling Atlantic Opens, and Nov17–20 Auckland Youth. Country rights for those futures remain open.

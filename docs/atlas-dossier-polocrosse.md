@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Join by Underberg edition, senior men and Test 3. Store match and series scores separately. Keep the women’s and development rounds separate even where dates and venues match. Recheck the precise published asset when the archive changes.
+
+### Source review, January 2, 2027
+
+[Exact third Test](https://www.youtube.com/watch?v=WgtOlJhWnEE) shows 4,878 views and activation Aug2 13:44:41 SAST, a broadcast start. [Upcoming federation page](https://www.polocrosse.org.au/2027-world-cup/) gives July 23–August 1 2027 Zimbabwe World Cup at Thornpark, with exact draw and viewing pending.
