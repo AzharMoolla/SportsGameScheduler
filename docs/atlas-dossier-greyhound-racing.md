@@ -11,7 +11,7 @@ Accepted candidate `WIKI-0f6c6b698a574874` · Objective `WIKI-D021` · Source oc
 | 3. Rules and regulations | The [GBGB Rules of Racing](https://rules.gbgb.org.uk/) define the racing code, integrity and welfare scope. Use exact race distance, category and event rankings. A licence reference is scoped to the course and meeting. |
 | 4. Terms and roles | Category One is a GBGB competition classification. The Derby final follows qualifying rounds. Track distance and elapsed time identify different numeric fields. |
 | 5. Competition and source | English Greyhound Derby final, Saturday June 6 2026, 500 m flat, Towcester. [Official Category One table](https://www.gbgb.org.uk/racing/open-races/2025-category-one-schedule/) has a legacy URL but displays the 2026 schedule. [Exact race report](https://www.gbgb.org.uk/lennies-eddie-etches-name-into-history-with-all-the-way-star-sports-orchestrate-ltd-english-greyhound-derby-win/). |
-| 6. Location and timing | Towcester Racecourse, Towcester, Northamptonshire, United Kingdom, Europe/London BST (UTC+1). Exact actual off time remains open. The 28.20-second result is elapsed race time. |
+| 6. Location and timing | Towcester Racecourse, Towcester, Northamptonshire, United Kingdom, Europe/London BST (UTC+1). Advertised off 21:18 BST; [timing archive](https://www.sportinglife.com/greyhounds/racecards/2026-06-07/towcester/racecard/503558) records actual off 21:22:54 BST. The 28.20-second result is elapsed race time. |
 | 7. Athletes and outcome | Lennies Eddie won in 28.20 seconds. Ballymac Deniro finished second and Ballymac Duffle third. [GBGB report](https://www.gbgb.org.uk/lennies-eddie-etches-name-into-history-with-all-the-way-star-sports-orchestrate-ltd-english-greyhound-derby-win/). |
 | 8. Titles and trophies | The English Derby title was awarded to Lennies Eddie, trained by Paul Hennessy. It was Hennessy's third English Derby win, with each at a different venue. [GBGB race history](https://www.gbgb.org.uk/lennies-eddie-etches-name-into-history-with-all-the-way-star-sports-orchestrate-ltd-english-greyhound-derby-win/). |
 | 9. Viewing and territory | GBGB publishes dated result coverage. A verified non-wagering live or replay destination for this exact final and territory remains open. |
@@ -69,3 +69,9 @@ The Great Britain result and historical governing scope are documented. Other ju
 ## Refresh and reuse
 
 Refresh GBGB fixture and result records by meeting, venue and race class. Recheck licence and welfare status for any later event, and review neutral viewing source rights before display.
+
+### Source review, January 2, 2027
+
+### Exact Derby clock and archive
+
+Use the displayed actual off clock, 20:22:54 UTC, and keep the scheduled time separate. GBGB explicitly says five ran, resolving the conflicting six-runner aggregator label. The venue lists first rounds May 6–8, 2027, and the June 12 centenary final.

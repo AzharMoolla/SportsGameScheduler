@@ -30,3 +30,7 @@ The [initial 40-market panel](data/atlas-wiki-research-plan.json) tracks listing
 ## Maintenance
 
 Keep the sponsor result attached to the novice division and edition window. Confirm day-level programme before database scheduling.
+
+### Source review, January 2, 2027
+
+[Sponsor award](https://www.scottishwoodlands.co.uk/about-us/news/gregor-hits-the-highland-show-heights/) confirms novice result. [Programme](https://www.thebusiness.scot/the-rhs-top-10-royal-highland-show-2026/) general June21 15:00 not necessarily this class. [2027 host](https://www.royalhighlandshow.org/what-s-on?edition=2027) names June17–20.

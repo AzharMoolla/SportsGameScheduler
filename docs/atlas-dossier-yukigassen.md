@@ -77,3 +77,9 @@ Japan has an organizer [video library](https://www.yukigassen.jp/about/movie)
 with labelled programmes from earlier years. The 2027 programme lists
 broadcasters as supporters. An edition-specific live or replay entitlement
 remains open.
+
+### Source review, January 2, 2027
+
+### Showa-Shinzan archive and 2027 programme
+
+A 5:52 community clip of the 2026 final advanced in Canada. Track it as a clip with unverified completeness and license. The 2027 programme lists Feb 20 pools, 09:30–15:00 JST, and Feb 21 general elimination, 08:30–15:30 JST. Attach the individual final slot when published.

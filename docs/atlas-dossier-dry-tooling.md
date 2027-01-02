@@ -30,3 +30,7 @@ The [initial 40-market panel](data/atlas-wiki-research-plan.json) tracks listing
 ## Maintenance
 
 Use published final categories and entered numbers from the result, with the published schedule only as planned timing.
+
+### Source review, January 2, 2027
+
+[Schedule](https://fedme.es/34-deportistas-listos-para-el-campeonato-de-espana-de-drytooling-fedme-2026-en-getafe/) and [official rankings](https://www.fclm.com/wp-content/uploads/2026/11/Ranking-FINAL-DryTooling-2026.pdf#page=1) retain timed attempts independent of scheduled run clocks. 2025 FEDME full feed is different.

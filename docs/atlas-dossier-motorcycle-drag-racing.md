@@ -12,7 +12,7 @@ Accepted candidate `WIKI-8e9d0beba69230fc` · Objective `WIKI-D301` · Source oc
 | 4. Terms and roles | Elapsed time records the measured pass, while trap speed is the recorded finish-area speed. The earlier proposed elimination windows, final elapsed time and actual clock launch are separate fields. |
 | 5. Competition and source | FIA/FIM Main Event, 2026 FIM Europe European Championship opening round, Top Fuel Bike final, May 25. The meeting ran May 22–25. [FIM Europe event report](https://www.fim-europe.com/drag-racing-european-championship-and-drag-racing-junior-cup%E2%80%A8santa-pod-raceway-delivers-spectacular-opening-round-for-the-2026-season/) and [Santa Pod Racers Club result index](https://www.santapodracersclub.com/results?event=Main+Event&season=2026). |
 | 6. Location and timing | Santa Pod Raceway, Podington near Wellingborough, United Kingdom, Europe/London BST (UTC+1). The [May 25 organizer timetable](https://eurodragster.net/filesource/134229210215555025.pdf#page=1) gives provisional windows for earlier elimination rounds. Exact final starting clock remains open. |
-| 7. Athletes and outcome | Rikard Gustafsson beat Nigel Midgley. FIM Europe prints 5.937 seconds and 240.30 mph. [Eurodragster reporting](https://eurodragster.net/news/story/2560) and [Dragbike.com](https://www.dragbike.com/2026-fim-e-main-event-delivered-at-santa-pod-raceway/) give the pass as 5.9378 seconds. Retain the source precision with each claim. |
+| 7. Athletes and outcome | Rikard Gustafsson beat Neil Midgley, per the [official named race slips](https://santapodresults.com/2026/Main%20Event/Finals.pdf). FIM Europe prints 5.937 seconds and 240.30 mph. [Eurodragster reporting](https://eurodragster.net/news/story/2560) and [Dragbike.com](https://www.dragbike.com/2026-fim-e-main-event-delivered-at-santa-pod-raceway/) give the pass as 5.9378 seconds. Retain the source precision with each claim. |
 | 8. Titles and trophies | This win is the Top Fuel Bike event class result. [Sanctioning report](https://www.fim-europe.com/drag-racing-european-championship-and-drag-racing-junior-cup%E2%80%A8santa-pod-raceway-delivers-spectacular-opening-round-for-the-2026-season/). Use separate season and class championship records. |
 | 9. Viewing and territory | [Official Santa Pod TV archive for the May 25 race card](https://www.youtube.com/watch?v=1KWFKCrtn_g). The final’s segmented clip and its territorial rights remain open. |
 | 10. Audience evidence | The May 25 public upload displayed about 92,907 cumulative views in the Dec 27 index. Final-only, unique and market viewership remain open. |
@@ -69,3 +69,9 @@ The British host archive is recorded for the exact day. Local playback and attri
 ## Refresh and reuse
 
 Refresh after organizer timing revisions and publication of sanctioning results. Match the host event, class and bracket position. Preserve the full archive as a fallback while verifying exact timestamps, media rights and event-local access.
+
+### Source review, January 2, 2027
+
+### Race slip correction
+
+The official slips identify **Neil Midgley**. May 25 at 19:27:35 BST is the timekeeper result stamp and should stay separate from the actual green light. The named 2027 opening event has no verified broadcaster yet.

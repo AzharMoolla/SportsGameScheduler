@@ -32,3 +32,9 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Key by venue, edition, Class 5 fleet and scoring scope. Mark aggregate winners separately from individual starts and Mini Yacht results. Recheck the next final dates and media evidence when the host announces them.
+
+### Source review, January 2, 2027
+
+### Class 5 series result
+
+Use the dated overall order and retain Saturday as cancelled. The day-one assembly time does not create a start clock. Mini 5.60 footage has a separate class and cannot close Class 5 viewing. The exact combined-event start-line still is a rights candidate only.

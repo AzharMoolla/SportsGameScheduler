@@ -37,3 +37,9 @@ Initial markets are `AE AR AT AU BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE IN
 
 - Deduplicate by governing series, edition, national teams and stage. Preserve the calendar and competition dates at their separate precision.
 - Recheck the confirmed rules version when the next competition bulletin publishes. Add a local viewing record only where the provider or organizer confirms scope. Revisit the exact highlights link when needed for a guide.
+
+### Source review, January 2, 2027
+
+### Naples source separation
+
+The Nov 21 quarterfinal schedule lists Romania–UAE at 16:30 CET on Court 1 and Spain–Denmark at 18:15 on Court 3. These are useful time references for the bracket, without establishing the exact final time.

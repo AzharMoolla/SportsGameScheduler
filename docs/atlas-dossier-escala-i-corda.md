@@ -74,3 +74,9 @@ Issued search phrases, 26 total across the cohort. Opens, finds and clicks are s
 - `"site:fijb.org" "Montserrat" "campeón" 2026`
 - `site.benidorm.org "2026" "Nadal" "pilota"`
 - `site.fedpival.es "Óscar" "Xato" "70-30" "2026"`
+
+### Source review, January 2, 2027
+
+### Club schedule and territory guard
+
+Federation fixture 879 lists Jan 9 versus CPV Torrent A, Jan 23 versus Massamagrell D and Feb 6 versus Traverauto Riba-roja A, all at 18:00 CET. The group schedule does not establish a club fixture broadcaster. The Supercopa final used separate edition key 1181.

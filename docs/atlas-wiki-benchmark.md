@@ -1297,3 +1297,13 @@ Added **30 first reviews**, reaching **565 reviewed, 215 verified at their recor
 - Six horse sport profiles use two observed official OFF clocks, the 18:10 CEST scheduled U21 horseball final and separate pony and horseball championship provider context. The Pato venue transfer and exact result are confirmed by the federation and its distinct archive.
 
 No production writes. [Work queue](atlas-dashboard.html#work).
+
+## First-review checkpoint 21
+
+30 further first reviews. Corpus: 595 of 998 reviewed, 215 verified at recorded scope, 380 with evidence to recover and 403 awaiting first review.
+
+- Six outdoor and six local-competition dossiers identify the original schedules and geography. The Swiss EHV Hornussen replay played in Canada. The Showa-Shinzan Yukigassen community clip also played in Canada, with completeness and rights open.
+- Six racing profiles distinguish a timing stamp from a race start and exact Canadian UCI highlights from full-replay access. The venue postponement supersedes the original Shakopee dates.
+- Twelve animal competition profiles resolve the Lysekil venue move, Longville Week 8 date, Calaveras exact finals asset, Tielt amended result and the Towcester actual race clock. Keep broadcaster catalogues, participation and license data scoped to their source.
+
+No production writes. [Work queue](atlas-dashboard.html#work).

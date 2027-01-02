@@ -49,3 +49,7 @@ or session scope with the local authority or organizer.
 - Recheck attendance and public organizer media after the event.
   Preserve the previous edition as a separate record. Keep rankings,
   scores and competition rights inapplicable for this gathering.
+
+### Source review, January 2, 2027
+
+[2027 registration](https://guaracanyoningfestival.com/) is February1. [2026 recap](https://www.youtube.com/watch?v=qIdVfmj2I5E) and [participant report](https://cadenaser.com/aragon/2026/04/25/mas-de-300-entusiastas-del-barranquismo-llenan-este-fin-de-semana-adahuesca-en-el-guara-canyoning-festival-2026-radio-huesca/) support past edition scope only, and not future carriage.

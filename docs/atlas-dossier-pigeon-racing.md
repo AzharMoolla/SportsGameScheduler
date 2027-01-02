@@ -61,3 +61,9 @@ Nineteen issued search phrases follow. Direct opens, clicks and finds are additi
 17. `site.hyrox.com rulebook 2026 2027`
 18. `site.pipa.be "Barbulescu Nicu" "2026" "Barcelona"`
 19. `site.iditarod.com "2026 Race Rules"`
+
+### Source review, January 2, 2027
+
+### International clock and next-year status
+
+The international class destination and governing programme agree on the old-birds event. Keep national welfare approval and July 2 listed status separate from final liberation clearance and the forthcoming release clock.

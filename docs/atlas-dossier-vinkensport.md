@@ -30,3 +30,9 @@ The [initial 40-market panel](data/atlas-wiki-research-plan.json) tracks listing
 ## Maintenance
 
 Refresh using the organizer calendar and separate national and provincial results, even on a shared programme date.
+
+### Source review, January 2, 2027
+
+### Award amendment and 2027 host
+
+Use AVIBO’s amended distribution sheet over provisional trophy statements. The 2027 organizer notice confirms Kruisem on June 6 without an exact start or viewer link.

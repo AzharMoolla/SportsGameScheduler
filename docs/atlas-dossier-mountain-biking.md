@@ -39,3 +39,9 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Store UCI edition `74366`, XCO, elite women and country classification as stable event scope. Keep start, video coverage window and media availability on separate timestamps. Reuse only the explicit market matrix for this edition and prioritize exact provider listings before pointing users to a replay.
+
+### Source review, January 2, 2027
+
+### Replays by asset and country
+
+The UCI exact highlights advanced in Canada. Historical FloBikes U.S. and Canadian carriage does not restore access to the exact Flo replay today. The British BBC exact historical programme is currently unavailable. Confirm the 2027 time and rights on their own edition.

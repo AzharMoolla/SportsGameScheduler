@@ -49,3 +49,7 @@ Source reuse receipt: `.cache/atlas-20261228-context-fourth-thirtyfive-second-pa
 ## Research benchmark
 
 Six-profile drafting cohort began 28 December 2026 at 02:47:19 UTC, separate from scope review. Two new search phrases concerned only the ICSF final location and date. This dossier reuses audited evidence. Cohort validated at 02:53:55 UTC. Wall time 396 seconds, approximate active time 396 seconds without a separate timer. Six dossiers, 66 seconds per profile and 0.91 profiles per minute. Validation checked exact accepted IDs/packs, twelve facets, forty unique panel codes, unknown-rights accounting, closed gates, source links and one terminal newline.
+
+### Source review, January 2, 2027
+
+[Official results](https://www.gymfed.cz/1592-matej-cigl-prekonal-svetovy-rekord-ve-splhu-na-lane.html) distinguish latest elapsed records, [venue appointments](https://www.palacpardubice.cz/akce/mistrovstvi-cr-ve-splhu-na-lane-2026/) give race blocks, [ISOS men’s](https://isos.svetsplhu.cz/results/182?resultView=true&category=3) and [women’s](https://isos.svetsplhu.cz/results/182?resultView=true&category=5) are specific categories.

@@ -4,7 +4,7 @@ Reviewed 28 December 2026. Candidate `WIKI-d264a204a275c54a`, objective `WIKI-D0
 
 Research only. Production, import, product publication and affinity approval remain false. Canonical binding null. Accepted bounded research scope, without registry mutation.
 
-Selected event: 2026 European Championship, 9–11 October 2026, Båstad, Sweden, on the SKHRF organizer page. EE edition rules differ from Swedish national rules.
+Selected event: 2026 European Championship, 9–11 October 2026, completed in Lysekil, Sweden, after a move from Båstad. [Municipal notice](https://lysekil.se/sidor/nyheter/2026/2026-10-07-em-i-kaninhoppning-i-lysekil). EE edition rules differ from Swedish national rules.
 
 | Facet | Evidence and coverage |
 | --- | --- |
@@ -14,7 +14,7 @@ Selected event: 2026 European Championship, 9–11 October 2026, Båstad, Sweden
 | Beginner guide | Editorial spectator cue: read the exact class and edition result. A national category, European category and general pet activity are not interchangeable competitive outcomes. |
 | Organizations and competitions | Sveriges Kaninhoppares Riksförbund publishes national competition information and the European edition page. Results navigation establishes organized competition, while exact final class tables still require verification. [Organizer edition](https://skhrf.se/em-2026/) |
 | Calendar and precision | Official dates 9–11 October 2026. Actual class starts, final clocks and timezone-bearing fixtures unverified. Dates do not prove every planned class ran. [Programme](https://skhrf.se/em-2026/) |
-| Venues | Båstad, Sweden is explicit. Exact hall, street address and coordinates remain unknown, without borrowing a previous championship venue. |
+| Venues | Lysekil, Sweden, is verified. Exact hall label and pin remain open pending reconciliation of the cited venue and map. |
 | Titles and athletes | No selected European class champion, rabbit/handler entry identity, score or complete classification verified in retained text. Results navigation alone is not a transcribed result. |
 | Viewing | Federation pages are information sources. Specific live/replay asset, complete coverage, broadcaster, paywall and territorial entitlement unverified. Watch null, including SE. |
 | Audience | No independently audited attendance or viewer total verified. Entry numbers, federation activity and social engagement are not audience estimates. |
@@ -49,3 +49,9 @@ Source reuse receipt: `.cache/atlas-20261228-scope-hold-first-thirtyfive-second-
 ## Research benchmark
 
 Six-profile drafting cohort began 28 December 2026 at 02:47:19 UTC, separate from scope review. Two new search phrases concerned only the ICSF final location and date. This dossier reuses audited evidence. Cohort validated at 02:53:55 UTC. Wall time 396 seconds, approximate active time 396 seconds without a separate timer. Six dossiers, 66 seconds per profile and 0.91 profiles per minute. Validation checked exact accepted IDs/packs, twelve facets, forty unique panel codes, unknown-rights accounting, closed gates, source links and one terminal newline.
+
+### Source review, January 2, 2027
+
+### Venue move and exact class results
+
+The municipality confirms Lysekil and the official spreadsheet records the event as completed. Båstad was the earlier announced location. Retain city-level coordinates pending the difference between Gullmarens CentreCourt and the Czech federation’s Lysekils Idrottshall map label. The 2027 European host remains unannounced.

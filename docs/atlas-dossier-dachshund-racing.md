@@ -30,3 +30,9 @@ The [initial 40-market panel](data/atlas-wiki-research-plan.json) tracks listing
 ## Maintenance
 
 Anchor result and photo references to Cincinnati 2026. Read the organizer schedule again before reusing the published time for later festivals.
+
+### Source review, January 2, 2027
+
+### Keep competing participation estimates
+
+The programme clock is the start for the listed event. The two outlets describe different dog counts, so retain each with its own source instead of summing or averaging.

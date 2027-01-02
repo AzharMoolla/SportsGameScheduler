@@ -30,3 +30,9 @@ The [initial 40-market panel](data/atlas-wiki-research-plan.json) tracks listing
 ## Maintenance
 
 Keep fair attendance separate from final attendance. Verify any new edition’s date, time and ranked class against the official schedule.
+
+### Source review, January 2, 2027
+
+### Full finals asset
+
+Link to the local publisher page. The source MP4 is about 1.83 GB, so link directly through the publisher and keep it out of the Atlas export, proxy and backup.

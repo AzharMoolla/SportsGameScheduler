@@ -71,3 +71,9 @@ Twenty-seven issued search phrases. Direct opens, failed opens, PDF reads, categ
 25. `site.crossminton.org "rules" "pdf" 2026`
 26. `"Coiffard" "Kaatz" "04.07.2026"`
 27. `"Coiffard" "Kaatz" "July 4" 2026`
+
+### Source review, January 2, 2027
+
+### ICO fixture cluster
+
+Separate upcoming finder entries include Jan 9 Verbuvativka, Jan 16 Berlin, Jan 23 Brzeszcze, and February Freiburg and Laško. The July 4 indoor finals window and public visitor access are separate time fields.

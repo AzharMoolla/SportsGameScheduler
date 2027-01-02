@@ -69,3 +69,9 @@ The US-oriented event notice names FloRacing, Friday Prime Video and FS2 encores
 ## Refresh and reuse
 
 Check ISOC revisions around weather, confirm actual race day and store class-specific results. Recheck TV and online access when an event is rescheduled and as replays reach expiry.
+
+### Source review, January 2, 2027
+
+### Shakopee postponed by venue
+
+Venue cancellation of the January 8–9 dates supersedes the earlier series or FS2 listings. New dates are pending. Deadwood January 22–23 is a separate fixture. A pre-roll ad is excluded as evidence of Canadian playback.

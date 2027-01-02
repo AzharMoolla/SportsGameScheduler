@@ -31,3 +31,9 @@ Supplemental TT market. Outside the initial panel. Tobago Channel 5 posted exact
 ## Maintenance
 
 Ask for the exact championship result sheet before assigning Happy Feet to a named heat or to the overall title.
+
+### Source review, January 2, 2027
+
+### Buccoo viewing trigger
+
+Use Channel 5’s exact festival archive as a locator. The exact heat, results sheet and player offset remain pending. Do not treat next year’s Easter date as organizer-confirmed.

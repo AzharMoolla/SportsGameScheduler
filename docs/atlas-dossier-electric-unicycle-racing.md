@@ -69,3 +69,9 @@ Czechia is outside the 40-market panel, with organizer event footage but class a
 ## Refresh and reuse
 
 Match organizer event slug, vehicle class and dated timekeeper classification. Treat season service coverage, embedded clips, full replays and individual local playback separately. Refresh on schedule or results revisions.
+
+### Source review, January 2, 2027
+
+### Timing and provisional dates
+
+Use the post-podium EUC summary. The separately published best lap is 33.24 and best round is Race 4 at 1:40.15. Strasbourg’s March 20 entry is provisional. Wait for the Pardubice race card to resolve May 29 versus June 26.

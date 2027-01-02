@@ -30,3 +30,9 @@ The [initial 40-market panel](data/atlas-wiki-research-plan.json) tracks listing
 ## Maintenance
 
 Maintain school organizer and exact year. Store the edition scores separately from comparative historical records.
+
+### Source review, January 2, 2027
+
+### Willaston 2027 source trigger
+
+Cheshire tourism lists June 26, 2027, gates 13:00 and scheduled competition 14:00 BST. Wait for the school association to update its event page and tickets before marking the calendar organizer-confirmed.

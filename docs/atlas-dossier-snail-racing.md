@@ -30,3 +30,9 @@ The [initial 40-market panel](data/atlas-wiki-research-plan.json) tracks listing
 ## Maintenance
 
 Use the organizer’s title and year for keys. Keep publicity appearances and individual local titles under their own entries.
+
+### Source review, January 2, 2027
+
+### Archive year and programme split
+
+Use the 2026 British and German reportage as scoped coverage leads. Keep the upcoming noon registration time distinct from the final start. The organizer's current embedded historical films do not document the 2026 final.

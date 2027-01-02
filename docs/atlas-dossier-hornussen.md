@@ -61,3 +61,9 @@ Four exact admissions and missing dossier paths checked before writing. Italian,
 17. `site.commons.wikimedia.org "Raspall" "Author"`
 18. `site.federtamburello.it "Dossena" "2026" "campione"`
 19. `site.fedpival.es "Open de Frontó" "30" "2026" final`
+
+### Source review, January 2, 2027
+
+### Round 13 replay and next season
+
+Canada playback of the federation partner’s exact match advanced. July 11 at 11:00 CEST agrees with the Canadian local display of 05:00 EDT. Keep fixture score and season ranking points as separate fields. The 2027 federation date sheet sets Round 1 on April 10–11 and Round 13 on July 10–11, with club-specific cards pending.

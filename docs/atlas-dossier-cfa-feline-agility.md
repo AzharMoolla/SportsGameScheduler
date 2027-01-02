@@ -28,3 +28,9 @@ Accepted candidate `WIKI-c183ea05733698b6` · Objective `WIKI-D044` · Review 20
 ## Refresh and reuse
 
 Keep season rank and event outcomes in distinct tables. Refresh club event dates around each show and verify scoreboard results independently of picture or placement archives.
+
+### Source review, January 2, 2027
+
+### CFA show windows
+
+Separate 2027 CFA shows include Nashville Cat Club in Lebanon Jan 2–3 and Roses in Snow in Oaks Feb 27–28. Neither is a new Triple Crown edition.

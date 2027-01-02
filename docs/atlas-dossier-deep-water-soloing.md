@@ -30,3 +30,7 @@ The [initial 40-market panel](data/atlas-wiki-research-plan.json) tracks listing
 ## Maintenance
 
 Link the separate women’s and men’s final results to the shared event parent. Record a final timestamp only once confirmed.
+
+### Source review, January 2, 2027
+
+[Organizer detailed results](https://www.thenorthface.com/en-gb/climbfestival) and [event recap](https://www.youtube.com/watch?v=CpKWv_ppmBo) establish results and separate edited coverage. 16,000 capacity/visitor claim in [agency retrospective](https://www.mongooseagency.com/our-work/experiences/the-north-face-climb-festival) is festival-wide, neither finals audience nor unique online viewers.

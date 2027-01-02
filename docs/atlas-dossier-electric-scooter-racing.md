@@ -69,3 +69,9 @@ No exact April 2026 stream or country rights were verified. France has an exact 
 ## Refresh and reuse
 
 Recheck the FFM schedule when the sporting regulation is amended and results first appear. Match federation event ID, group, and session before adding fields. Treat event-level team totals and session results separately.
+
+### Source review, January 2, 2027
+
+### Native event and 2027 calendar
+
+The March and April organizer windows include days before the FFM race dates. Treat the June-onward rounds as separate entries and keep live video unverified until a player is posted.

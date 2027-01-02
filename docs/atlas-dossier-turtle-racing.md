@@ -11,7 +11,7 @@ Completed sample — 2026 Longville Turtle Fest, week 8 ranked races.
 | Rules, terminology and roles | Programme families include resort and general races. Exact official 2026 rank sheets or rule version remain open. [Chamber event calendar](https://www.longville.com/events) [Exact week 8 report](https://www.pineconepresscitizen.com/news/2026/aug/03/week-8-turtle-fest-family-talent-or-sibling-luck/) |
 | Governance and sources | Longville Chamber of Commerce provides the recurring programme and venue, with local papers tracking individual week results. [Chamber event calendar](https://www.longville.com/events) [Official chamber programme](https://www.longville.com/images/2026guide.pdf#page=5) [Exact week 8 report](https://www.pineconepresscitizen.com/news/2026/aug/03/week-8-turtle-fest-family-talent-or-sibling-luck/) |
 | Competitions and leagues | Summer Turtle Fest contains each Wednesday race separately. Week 8 and earlier rounds have separate titles. [Official chamber programme](https://www.longville.com/images/2026guide.pdf#page=5) [Exact week 8 report](https://www.pineconepresscitizen.com/news/2026/aug/03/week-8-turtle-fest-family-talent-or-sibling-luck/) [Earlier week report](https://www.pineconepresscitizen.com/news/2026/jun/20/smiles-and-laughter-on-main-street-in-longville/) |
-| Event and status | Completed week 8. Likely 29 July 2026 based on the chamber programme and 3 August recap. Exact race times remain open in America/Chicago. [Official chamber programme](https://www.longville.com/images/2026guide.pdf#page=5) [Exact week 8 report](https://www.pineconepresscitizen.com/news/2026/aug/03/week-8-turtle-fest-family-talent-or-sibling-luck/) |
+| Event and status | Completed week 8. 29 July 2026, corroborated by the chamber programme and numbered local reports. Published event programme from 13:00 CDT, exact Grand Race clock open. [Official chamber programme](https://www.longville.com/images/2026guide.pdf#page=5) [Exact week 8 report](https://www.pineconepresscitizen.com/news/2026/aug/03/week-8-turtle-fest-family-talent-or-sibling-luck/) |
 | Venue and geography | Main Street in central Longville, Minnesota, United States. [Chamber event calendar](https://www.longville.com/events) [Official chamber programme](https://www.longville.com/images/2026guide.pdf#page=5) |
 | Awards and result | The local exact-week report identifies Aakash Verma as the Grand Winner and a different winner for Slowpoke. Official sheet remains open. [Exact week 8 report](https://www.pineconepresscitizen.com/news/2026/aug/03/week-8-turtle-fest-family-talent-or-sibling-luck/) |
 | Athletes and audience | Local accounts identify participating families and resorts. Verified attendance and remote audience remain open. [Exact week 8 report](https://www.pineconepresscitizen.com/news/2026/aug/03/week-8-turtle-fest-family-talent-or-sibling-luck/) [Earlier week report](https://www.pineconepresscitizen.com/news/2026/jun/20/smiles-and-laughter-on-main-street-in-longville/) |
@@ -30,3 +30,9 @@ The [initial 40-market panel](data/atlas-wiki-research-plan.json) tracks listing
 ## Maintenance
 
 Confirm week numbering and calendar date against an event-specific record before importing. Retain Grand, Slowpoke and Resort ranks separately.
+
+### Source review, January 2, 2027
+
+### Week 8 date and image scope
+
+The Chamber and consecutively numbered local reports identify July 29. The 13:00 CDT programme time is not a precise Grand Race clock. Keep the licensed Nisswa action caption labeled as a representative photo.

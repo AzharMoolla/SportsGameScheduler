@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Retain `26X013` as a possible external tournament ID until official corroboration. Search the organizer result or cancellation archive once before promoting. Recheck future announced dates in the current organizer programme each season.
+
+### Source review, January 2, 2027
+
+[Event listing](https://happeningnext.com/event/aka-pro-am-freestyle-kneeboard-competition-eid3a0dku0ir0) and [federation venue source](https://www.usawaterski.org/news/2026/november/02/barefoot-worlds-recap) confirm event location lineage separately. Do not transfer earlier TWBC rights or 2027 Warm-Up skiing to this exact pro/am.
