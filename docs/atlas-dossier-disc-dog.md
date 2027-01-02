@@ -65,3 +65,7 @@ Seventeen issued search phrases follow. Direct page, PDF, file, category, click 
 Three historical activity image references have verified reuse terms. Rally has a credited historical action photo with permission hold. Current 2026 USDDN rules were retrieved rather than treating the accepted 2025 link as current. Retrieved USDDN finals archive did not expose 2026 results, so a completed Czech national open category was selected instead. All forty territorial states remain unresolved. These drafts and timings are not accepted completeness or benchmark results.
 
 Only four own new Markdown files written. No Git, database, production, UI, spending, jobs, outreach or media downloads.
+
+### Source review, January 2, 2027
+
+[Host site](https://dogfrisbee.cz/) gives exact grounds, coordinates and Field1 programme windows. [Czech club](https://discdog.cz/aktuality/6511-2/) reports 103 teams from eight countries and national Open Freestyle outcome. [2027 club list](https://discdog.cz/) gives Sept10–12 same city explicitly labelled pending confirmation.

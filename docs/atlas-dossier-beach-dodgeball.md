@@ -70,3 +70,7 @@ Issued search phrases across the five-profile cohort:
 - site.mcklpoa.ca "Lake" association Ontario crokicurl
 - site.taistelupetankki.fi "compid=155"
 - "Suomen mestaruuskisat 2026" taistelupetankki voittaja
+
+### Source review, January 2, 2027
+
+[Major League Dodgeball exact final](https://www.youtube.com/watch?v=uViIQv5YHXY) is 19:18 and records standings and date. The old asset l33porVJ2Vc is Doreen–Bulleen pool play and is excluded. [Licensed sand play](https://commons.wikimedia.org/wiki/File:Beach_Dodgeball.jpg) from 2013 predates 2024 codification, so caption as historical activity.

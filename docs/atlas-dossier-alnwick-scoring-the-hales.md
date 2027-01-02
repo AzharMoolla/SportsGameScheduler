@@ -29,3 +29,7 @@ Research candidate `WIKI-d1a15fab7ca3b7b4` · Objective `WIKI-D136` · Intake `W
 ## Refresh and reuse
 
 Recheck the 2027 local schedule and post-event score independently. The historical archive and the newspaper's exact 2026 photo remain separate publication records.
+
+### Source review, January 2, 2027
+
+[Town council](https://alnwick-tc.gov.uk/news/traditional-shrove-tuesday-fun-and-games/) establishes castle ceremony preceding the match and first-to-two scoring. [Eyewitness clips](https://hoppersguide.com/alnwick-shrovetide-football-beyond/) show kickoff and first hale, not the deciding second. February 9, 2027 remains forecast pending fresh council event notice.

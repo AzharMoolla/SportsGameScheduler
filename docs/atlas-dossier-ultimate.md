@@ -48,3 +48,7 @@ any region restrictions against the exact destination as needed.
   exact asset access and expiry before recommending a replay.
 - Keep market-level audience evidence separate from tournament
   participation and individually licensed photographs.
+
+### Source review, January 2, 2027
+
+[Exact public Ultiworld match](https://www.youtube.com/watch?v=1x5QW8DQFaE) lasts 1:39:46 and showed 16,512 public views. Its [paid VOD](https://ultiworld.com/video/200538/showcase-scandal-vs-grut-womens-gold-medal-match/) lists 1:43:24 as different media. [2027 U24 organizer](https://www.wu24.sport/tournament-info/) gives Logroño June19–26. [Broadcast rights agreement](https://ultiworld.com/2025/06/14/wfdf-ultiworld-sign-four-year-broadcast-partnership-agreement/) includes under-24 with exceptions and no confirmed upcoming match lineup.

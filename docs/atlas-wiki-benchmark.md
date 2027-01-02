@@ -1243,3 +1243,13 @@ Added **12 first reviews**, reaching **444 reviewed, 192 verified at their recor
 - Upcoming January and February appointments stay separate from earlier events. For example, the Moby Dick promoter named six February 10-ball live tables, without implying rights for the separate U.S. Open.
 
 No production writes. [Work queue](atlas-dashboard.html#work).
+
+### Heritage games, judged skating and flying-disc sources
+
+Added **18 first reviews**, reaching **462 reviewed, 193 verified at their recorded scopes, 269 with open requirements and 536 awaiting first review** among 998 drafts. Zero stale dossier checks.
+
+- Six separate British and Scottish traditional fixtures were enriched with dated local coverage. Cornwall’s two contests retain separate winners and dates. Alnwick’s castle ceremony, kickoff, first score clip and postgame retrieval are different records. A licensed ceremony, credited news still or short eyewitness clip does not establish an unrestricted full replay.
+- Six dodgeball, apparatus and skating profiles distinguish scheduled and played fixtures. The exact Canadian Singapore Classic Slalom player advanced normally. World Skate’s Paraguay Vert finals were rained out; women’s awards reverted to semifinal scores. Historical assets or currently stale Ontario court links stay off the 2027 watch route pending provider updates.
+- Six flying-disc profiles used precise organizer match and programme citations. Guts match 19 now has the exact court, scheduled start and both game scores. Ultimate’s two official upload variants retain independent counters and access. The Bangkok Guts venue remains open because the event bulletin gives conflicting facilities.
+
+No production writes. [Work queue](atlas-dashboard.html#work).

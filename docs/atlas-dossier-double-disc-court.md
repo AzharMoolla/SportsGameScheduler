@@ -67,3 +67,7 @@ Twenty-one issued search phrases follow. Direct primary, PDF, photo-file and cat
 Two historical activity photos are reusable, Carrom and Table hockey. Guts has a reusable historical team photo, not action. DDC has exact activity-image lead with photographer/licence permission hold. Carrom selected national result is a signed primary sheet whose indexed extraction is available while direct text read was blank. Worlds results and scenic destination imagery were not substituted. No fabricated matches or image credits.
 
 Only four own new Markdown dossiers written. No Git, database, production, UI, spending, jobs, outreach or media downloads. All 40 territorial states stay open and evidence gaps are not completed benchmark points.
+
+### Source review, January 2, 2027
+
+[Festival programme](https://frisbee-festival-munich.de/programm) schedules DDC final 15:00–16:00 CEST, after 14:15 bronze and 13:30 semi. [Participant club](https://www.tsv-schapen.de/) confirms 11 teams and exact winning pair vs runner-up. [DDC calendar](https://www.doubledisccourt.de/turniere/) lists plans for Münster July10–11.

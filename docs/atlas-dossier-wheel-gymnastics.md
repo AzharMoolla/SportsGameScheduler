@@ -39,3 +39,7 @@ Selected award: **2026 IRV Wheel Gymnastics World Championships, Senior Women's 
 ## Research receipt
 
 Part of the performance-sports four-profile pass recorded in [Cheerleading receipt](atlas-dossier-cheerleading.md#research-receipt). Exact accepted identity checked, canonical binding null. Draft only, no production change.
+
+### Source review, January 2, 2027
+
+[Host programme](https://www.goettingen26.com/) separates scheduled 16:30–18:30 CEST from the delayed final-day session. [IRV retrospective](https://wheelgymnastics.sport/final-day-of-the-2026-irv-wheel-gymnastics-world-championships/) gives qualitative sell-out. [German Open directive](https://wheelgymnastics.sport/files/uploads/2026/11/Invitation-German-Open-2027-1.pdf#page=1) names February 27, Almhalle Bielefeld and event-specific 2026 CoP.

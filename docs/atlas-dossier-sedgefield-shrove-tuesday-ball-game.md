@@ -29,3 +29,7 @@ Research candidate `WIKI-f949df080a1749e9` · Objective `WIKI-D136` · Intake `W
 ## Refresh and reuse
 
 Verify the next public edition with a local schedule and a post-event result. Recheck media license and still subject before adding any image.
+
+### Source review, January 2, 2027
+
+[Exact 2026 independent video](https://www.youtube.com/watch?v=v1VbavMW_HI) lists 2,974 sampled views. [Reuters in-play image](https://www.reutersconnect.com/item/people-participate-in-the-annual-sedgefield-ball-game-on-shrove-tuesday-in-sedgefield/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlJOSkE2NlVCSQ) has exact date and photo credit without reuse approval. [Customs calendar](https://calendarcustoms.com/articles/sedgefield-football/) gives provisional February 9 for 2027.

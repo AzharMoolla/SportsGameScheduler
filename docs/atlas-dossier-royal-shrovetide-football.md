@@ -29,3 +29,7 @@ Research candidate `WIKI-c56792fb58642f51` · Objective `WIKI-D136` · Intake `W
 ## Refresh and reuse
 
 Verify the two dates annually and keep day scores separate from the aggregate. Confirm the 2027 outcome after play. Keep image credit and playback entitlements specific to each asset.
+
+### Source review, January 2, 2027
+
+[Covering reporter](https://behindlocalnews.substack.com/p/the-reporter-who-covers-the-most) says Derbyshire Live’s Facebook stream encompassed both days, with 16 hours available at report time. [Day 1 independent footage](https://www.youtube.com/watch?v=rFd_aVHvzdk) has narrower scope. [2027 listing](https://www.visitderby.co.uk/events/ashbourne-royal-shrovetide-football-2027) confirms February 9–10, no current rights.

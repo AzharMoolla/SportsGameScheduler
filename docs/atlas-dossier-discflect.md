@@ -26,3 +26,7 @@ Research candidate WIKI-b13f4e198b024ccc · Objective WIKI-D275 · Reviewed 2026
 ## Refresh
 
 Use tournament organizer, edition, day and division before applying a result or viewing record. Check ambiguously imported rows against the named event and date.
+
+### Source review, January 2, 2027
+
+[PDFA tournament routes](https://pdfa.com/tournaments/) separate parent Basque event despite copied Woodbridge sections. Only explicitly labelled Bilbao amateur rows support 4–0. Match-level venue, rights and numeric score remain pending.

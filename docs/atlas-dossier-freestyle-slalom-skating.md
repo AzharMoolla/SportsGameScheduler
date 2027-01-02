@@ -58,3 +58,9 @@ Issued phrases:
 - `site.uscanoe.org "2026" "Orienteering" results`
 
 No audiovisual playback, music reproduction, image generation, media downloads, contacts, registry, Git, production or database work. Only the six assigned dossier Markdown files were written.
+
+### Source review, January 2, 2027
+
+[World Skate's current playlist](https://www.youtube.com/playlist?list=PL_H1M6tsUUpB8QMXdTpFUacE9zAKujw-D) identifies the exact Singapore 2025 edition but event-level cues and playback still need verification. [Representative licensed slalom photograph](https://commons.wikimedia.org/wiki/File:Foco_Roberta_in_azione_durante_una_run_di_Skate_Slalom.jpg) shows real 2013 run action, separate from the championship. Edition participant count is not audience.
+
+The [exact World Skate Classic Final](https://worldskate.tv/video?extra=&metaname=Organization&metaseason=2025&metavalue=World+Skate&videoId=e-28287) played in an ordinary signed-out Canadian browser with no account gate observed. Its 5:08:17 duration is programme-scope. The [official recap](https://www.youtube.com/watch?v=iu94fIzswr0) is a different asset and labels the men's gold medal as Zhu Kun Qi. Confirm the original written result before promoting the differing alternate name. [Trofeo del Conero](https://coneroroller.it/news/trofeo-del-conero-2027-sarnano) is March 19–21, 2027 at Palasport di Sarnano with Classic, Battle and Pairs.

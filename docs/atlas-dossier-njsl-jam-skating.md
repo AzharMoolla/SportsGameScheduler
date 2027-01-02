@@ -49,3 +49,7 @@ Reused scope receipt: `.cache/atlas-20261228-scope-hold-seventh-thirtyfive-secon
 ## Research benchmark
 
 Seven-profile cohort began 28 December 2026 at 03:02:53 UTC. Subgroup 3 began 03:06:35 UTC for Hirvenhiihto and Jam skating. Zero search phrases. Two Hirvenhiihto metadata pages and five NJSL edition/schedule/rulebook/result pages revisited or followed. Subgroup 3 validated at 03:08:36 UTC, 121 seconds for two dossiers. Cohort validated at 03:08:36 UTC. Wall time 343 seconds, approximate active time 343 seconds without a separate timer. Seven dossiers, 49 seconds per profile and 1.22 profiles per minute. Zero issued search phrases, 16 unique public reference URLs, 14 exact primary/service metadata destinations revisited or followed. Exact accepted IDs/packs, twelve facets, forty unique market codes, current unknown-rights accounting, closed gates and terminal-newline/style checks passed.
+
+### Source review, January 2, 2027
+
+[Men’s official result](https://nationaljamskatingleague.com/events/24/routines/18) and [women’s result](https://nationaljamskatingleague.com/events/24/routines/19) give individual Routine finalists. Battle runs later in separate brackets and their embeds do not show this event. [Next organizer season](https://nationaljamskatingleague.com/events) is July 14–17 with venue and watch unresolved.

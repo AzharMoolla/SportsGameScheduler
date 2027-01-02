@@ -29,3 +29,7 @@ Research candidate `WIKI-773921803cb57859` · Objective `WIKI-D133` · Intake `W
 ## Refresh and reuse
 
 Track event day, local programme, side, class and ba recipient separately. Refresh holiday dates annually and after organizer amendments. Confirm archive and photo rights at the individual asset level.
+
+### Source review, January 2, 2027
+
+[The Orcadian](https://orcadian.co.uk/sean-cursiter-close-to-heaven-as-doonies-win-christmas-day-mens-ba/) confirms Doonies and Cursiter and embeds David Henderson’s footage. Exact continuous coverage and filmed finish remain open. The distinct [January 1 listing](https://www.gardenhouseorkney.com/whats-on/new-years-day-ba-2026) gives times for both age divisions, with outcome recording separate from schedule.

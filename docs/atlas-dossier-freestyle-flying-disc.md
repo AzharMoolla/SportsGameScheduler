@@ -28,3 +28,7 @@ Accepted candidate `WIKI-c444d3afaf5ad3a6` · Objective `WIKI-D274` · Review 20
 ## Refresh and reuse
 
 Review the sanction and edition schedule before each new tournament. Keep the organizer-linked results locator, exact division and platform archive expiry in separate fields.
+
+### Source review, January 2, 2027
+
+[FPA exact results](https://events.freestyledisc.org/results/48721b44-142a-437d-9d6e-5979dd06435c?division=Open+Co-op) give team ranking and [detailed secondary results](https://www.shrednow.com/2026-fpa-world-championships-results/) give 183.88 over 168.12. [Munich programme](https://frisbee-festival-munich.de/programm) lists 15:30–16:30 CEST on the separate Freestyle Field. [Medellín](https://freestyledisc.org/see-you-in-medellin-fpaw-2027-host-announced/) is announced, with Colombian July29–Aug1 vs FPA calendar July29–Aug2 source discrepancy pending final competitive bulletin.

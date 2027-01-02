@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Join by WDBF Bangkok 2026, foam equipment, mixed division and gold-medal stage. Keep Canada–Malaysia separate from the women’s foam and mixed cloth finals. Supplemental market research covers TH (host) and MY (winner), both outside this 40-market panel. Preserve Malaysia’s national result coverage and use the broadcaster’s common lead with country playback open.
+
+### Source review, January 2, 2027
+
+[WDBF schedule](https://www.dodgeballhub.com/events/worlds-2026/schedule?zoomLevel=2) binds match 15 and Hall 1 Court 1. [Exact full match](https://www.youtube.com/watch?v=PS8ZekX7uBc) lists CA but verification challenge prevented playback. [Ontario host](https://www.dodgeballontario.org/2027-provincials) promises 2027 five live courts, but their existing Court 1 link is 2026 and must be held.

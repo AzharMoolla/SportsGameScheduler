@@ -29,3 +29,7 @@ Research candidate `WIKI-3ac89bfa7c66a61c` · Objective `WIKI-D134` · Intake `W
 ## Refresh and reuse
 
 Recheck the local schedule and then the reported result following the January 2027 edition. Keep the day, competition clock, exact year and image permission separate.
+
+### Source review, January 2, 2027
+
+[Radio local](https://www.hellorayo.co.uk/greatest-hits/lincolnshire/news/haxey-hood-returns-to-lincolnshire-for-2026) lists 15:00 as the scheduled 2026 main contest and [local winners/gallery](https://www.welivehere-haxey.group/) confirms Carpenters Arms. [Tradition’s own site](https://haxeyhood.weebly.com/) verifies January 6, 2027 and noon pub tour, not the true contest opening minute.
