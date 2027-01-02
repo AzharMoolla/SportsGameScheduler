@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Join by Move United, 2026, national title stage, date and wheelchair team IDs. Keep the Dallas tournament championship and other seasons distinct. Grade the radio transcript as reported scoring until a primary match result is found. Recheck the 2026 archive before adding a viewer link.
+
+### Source review, January 2, 2027
+
+The [final’s official page](https://moveunitedsport.org/usa-wheelchair-football-league/2026-usawfl-championship-game/) gives 11:05 CST. [Move United’s recording](https://www.youtube.com/watch?v=WiYK0_tNrFo) still lists the national final, with over 1 hour 51 minutes. The Canada catalogue loads and playback remains unverified after a sign-in challenge. [Organizer rankings and schedule](https://moveunitedsport.org/usa-wheelchair-football-league/2027-usawfl-tournaments/) identify the winner and the four 2027 tournament weekends; confirm exact kicks and viewing as each draw is released. [CC0 representative gameplay](https://commons.wikimedia.org/wiki/File:Manual_Wheelchair_Football_Player.JPG) is a 2010 image without identified fixture.

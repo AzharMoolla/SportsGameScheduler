@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Pair the county fixture and official result by competition, senior grade, participants, venue and local date. Recheck the annual TG4 announcement and exact replay expiry. Keep senior-final mean audience and cumulative finals-day figures tied to their published measures.
+
+### Source review, January 2, 2027
+
+The [RTÉ exact condensed highlights](https://www.youtube.com/watch?v=RvJ0sN9B-rE) advanced under Canadian signed-out testing. The separate [December TG4 episode](https://www.tg4.ie/en/player/BC-6409472075112) is 51 minutes and catalogue-only in that test. [TG4 audience data](https://www.tg4.ie/en/information/press/press-releases/2026-2/over-half-a-million-tune-in-live-to-the-tg4-ladies-football-finals/) keeps all-finals reach and streams separate. [LGFA rights release](https://ladiesgaelic.ie/tg4-confirms-5-year-sponsorship-and-broadcast-extension-of-ladies-gaelic-football-championships/) extends the intercounty deal through 2032; validate each fixture and territory separately.

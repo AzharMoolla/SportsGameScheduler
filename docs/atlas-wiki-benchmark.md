@@ -1171,3 +1171,13 @@ This pass added **19 first reviews**, reaching **326 reviewed, 166 fully verifie
 - WIKI-D201 added four school or association formats. The 2026 Gaelic senior championship date is March 14, not the following day’s adult grades. Rugby Fives confirms the exact final court and day. Eton’s five source videos have individual coverage and view counts. Downball keeps its future Melbourne competition separate from East Doncaster’s school results.
 
 One existing Sidecar audience gap cleared with the official Main archive’s separate platform counter. Review facts stay attached to existing stable profiles. Current archive status, geographic access, aggregate audience and permissions remain distinct in the evidence. No production writes. [Work queue](atlas-dashboard.html#work).
+
+### Small-sided and adaptive football, traditional bat games, and Gaelic and rugby league finals
+
+Added **15 first reviews**, reaching **341 reviewed, 169 verified at their recorded scopes, 172 with open requirements and 657 awaiting first review** of 998 drafts. Zero stale reviews.
+
+- WIKI-D140/D141/D143/D144/D156 group adaptive and small-sided football around organizers, rights and exact match archives. Records distinguish France-only highlights, a Canadian automated-access challenge, a Slovak licensing removal, and a Mexican DAZN replay listing with unverified entitlement.
+- WIKI-D082 reviewed four traditional bat games together. Finland now has three distinct finals archive listings and the exact January 6 Talvisuper offer. Umeå separates official schedule, result publication, and short clips. Welsh archive and corporate Elle gaps remain attached to their historical records.
+- WIKI-D148/D149/D159 used governing-body schedules and player cards for four new reviews. A free-account NRL full final is distinct from the open YouTube asset. RTÉ published the measured Gaelic football final audience and ladies’ exact highlights played from Canada.
+
+Five existing dossiers were refreshed without adding a first review: CP football, Rugby League, Wheelchair Rugby League, Hurling, and Camogie. Two confirmed IRL fixtures and the 2027 GAA and LGFA dates have event precision and country viewing tracked independently. No production writes. [Work queue](atlas-dashboard.html#work).

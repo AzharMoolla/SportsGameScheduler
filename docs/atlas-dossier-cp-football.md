@@ -31,4 +31,4 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 
 ## Maintenance
 
-Join by federation, edition, men’s category and match 910. Keep the October World Cup separate from August 2026 competitions and any women’s event. Recheck the SBS listing and platform geography when the replay window changes, and seek a verified exact IFCPF final asset separately.
+Join by federation, edition, men’s category and match 910. Keep the October World Cup separate from August 2026 competitions and any women’s event. Recheck the SBS listing and platform geography when the replay window changes. The recovered [exact IFCPF final replay](https://www.youtube.com/watch?v=fLImXFm9ucY) identifies match 910 on the federation channel, 2:34:30 and about 9,100 cumulative archive views at the January 2 check. The Canadian signed-out catalogue loaded but a YouTube anti-bot challenge prevented playback. Keep the full match separate from the Australian SBS offer and the original worldwide announcement.

@@ -80,3 +80,7 @@ Issued search phrases, 34 across the cohort, excluding opens/finds/clicks:
 - `"Socca World Cup 2026" "final" "YouTube" Germany Brazil`
 - `site.soccafederation.com "photographer" Essen`
 - `site.piterbasket.com "турнир" "команда" "первое"`
+
+### Source review, January 2, 2027
+
+The contemporary [municipal bulletin](https://www.pontault-combault.fr/sites/default/files/bm_382.pdf#page=23) places the final on August 25 and reports 4–0 from UMS Easy Riders over Roller Holland. A later report presents 5–0 and a surviving exact score sheet is needed. [Tour & Taxis](https://www.rollerenligne.com/evenements-roller/coupe-du-monde-de-roller-soccer-2019-a-bruxelles-belgique/) is the tournament site. The bulletin linked club Facebook video historically; [BRUZZ](https://www.bruzz.be/videoreeks/donderdag-22-augustus-2019/video-voetballen-met-rolschaatsen-op-het-wk-rollersoccer-op) is tournament reportage and does not settle current final playback.

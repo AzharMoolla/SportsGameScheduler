@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Recheck final replay per country and update only the London edition offer. Preserve UK terms without inferring Ireland coverage through Sky.
+
+### Source review, January 2, 2027
+
+The [match feed](https://www.worldsevensfootball.com/tournament/london-england/match/final-2635648) places the opening period at 14:30:09 BST on May 30, separately from the 14:30 scheduled time. The [organizer](https://www.worldsevensfootball.com/news/chelsea-fc-women-crowned-world-sevens-football-london-champions-as-three-day-spectacular-sets) reported 3,000 fans. [DAZN Mexico](https://www.dazn.com/es-MX/home/dh8agec2lqqh1rpwzu7f9vx4y/6a5a5mafht9ufj9l7cj7u3abx) lists the exact 2h40m replay; entitlement and viewing from Mexico were not tested. [Sky](https://www.skysports.com/football/video/13549311/chelsea-6-5-manchester-united-world-sevens-highlights) lists the exact UK highlights. Spain and Brazil catalogue tiles did not yield working exact child URLs in this pass. Continue to check Canada, USA and Australia local catalogue highlights separately.

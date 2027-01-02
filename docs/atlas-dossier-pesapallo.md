@@ -45,3 +45,7 @@ not tested.
   [New multi-year media deal](https://www.superpesis.fi/ajankohtaista/superpesis-on-solminut-uuden-monivuotisen-mediasopimuksen-sanoma-media-finlandin).
 - Recheck the rule version at the governing release and use match-specific
   attendance, broadcast or streaming measures with their own metric and scope.
+
+### Source review, January 2, 2027
+
+Finland's [Game 1](https://www.ruutu.fi/video/100325547), [Game 2](https://www.ruutu.fi/video/100325551) and [title game](https://www.ruutu.fi/video/100325553) Ruutu+ Urheilu cards list distinct full assets. The September 18 card shows 3h08 and a scheduled programme label from 15:45. [Game 3 highlights](https://www.ruutu.fi/video/100342717) are separately listed. January 6 [Talvisuper](https://www.superpesis.fi/ajankohtaista/historiallisia-debyytteja-kun-talvisuper-avaa-pesapallovuoden-2027-loppiaisena) is Kempeleen Kiri vs Sotkamon Jymy at 19:00 EET. Its [Ruutu+ fixture](https://www.ruutu.fi/stream/100446892) shows 18:36 scheduled player availability and 18:50 programme, with Finnish commentary. Paid local offer remains distinct from entitlement and observed frames.

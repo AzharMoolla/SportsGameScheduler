@@ -32,3 +32,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Recheck the archived timetable for the women’s final kickoff and confirm the rights state of any named full replay. Keep rights evidence scoped to 2019.
+
+### Source review, January 2, 2027
+
+The [NRL Game 1](https://www.nrl.com/draw/womens-rugby-league-world-cup-9s/2019/final/game-1/) schedule specifies 19:45 AEDT, earlier than the separate men’s event. Actual kickoff remains unknown. The [exact 38:29 NRL full archive](https://www.nrl.com/watch/matches/womens-rugby-league-world-cup-9s/2019/final/full-match-replay-jillaroos-9s-v-ferns-9s---final-2019/) requires a free NRL account according to the player’s signed-out prompt. The [YouTube asset](https://www.youtube.com/watch?v=3U03ZJzrYRs) has its own platform audience and label. Fox lists the historic Australian Kayo offer, while QRL lists WatchNRL elsewhere excluding Australia, New Zealand and Pacific islands. Current playback is unverified.

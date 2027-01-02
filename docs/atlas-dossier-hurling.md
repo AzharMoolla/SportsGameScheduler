@@ -55,3 +55,7 @@ The [Munster preseason edition receipt](atlas-munster-hurling-league-2027-bundle
 - Keep audience forecasts and stated capacity distinguishable from
   later measured viewing or attendance. Preserve photo credit and
   license at asset scope.
+
+### Source review, January 2, 2027
+
+[RTÉ exact highlights](https://www.rte.ie/video/id/35279/) and the [official YouTube upload](https://www.youtube.com/watch?v=bIMrYzju6u4) list the same final. The Canadian YouTube check encountered an automated-access challenge; do not interpret that as a geography restriction. The [TG4 holiday schedule](https://www.tg4.ie/ga/eolas/preas/nuacht-raitis/2026-2/scoth-an-spoirt-o-2026-mar-chuid-de-sceideal-spoirt-tg4-an-nollaig-seo/) lists the Limerick–Galway re-edit for January 2, 2027 at 12:15 GMT. Current direct player remains open. The [GAA plan](https://www.gaa.ie/api/images/image/upload/t_q-best/prd/umdqsbqqaz0qjnnh48yo.pdf#page=4) gives July 18 for its 2027 men’s final, with time and exact country options pending.

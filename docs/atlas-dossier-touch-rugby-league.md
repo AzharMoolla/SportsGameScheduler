@@ -51,3 +51,7 @@ RFL report, identity page and 2024 rules PDF were retrieved. The report is an ev
 Five-profile drafting cohort started 28 December 2026 at 01:22:58 UTC. Drafting and validation finished at 01:25:36 UTC, 158 seconds wall and approximately active, or 31.6 seconds per draft. No independent active timer was used. Zero search phrases issued. Reused the preceding football/rugby review receipt, then opened exact existing locators to verify results, scope, time and credit gaps. Only text/PDF metadata was read, without audiovisual playback. This is observed drafting throughput, not accepted or publication-ready completion.
 
 Only the five assigned Markdown files were written. No registry, database, production, Git, contact or media download.
+
+### Source review, January 2, 2027
+
+Match and roster evidence remains at the [RFL charity event](https://www.rugby-league.com/article/65023/pocklington-premier-touch-rugby-league-charity-tournament-raises-awareness-%26-funds-for-brain-tumour-research). The [FA facilities table](https://www.thefa.com/-/media/cfa/eastridingfa/files/facilities/er-playing-pitch-strategy-2019-2024.ashx#page=120) establishes The Balk postal address at the multi-pitch Henry Thirsk Amenity Centre. Full score, exact pitch, match duration, audience video and photo grant have distinct follow-up triggers.

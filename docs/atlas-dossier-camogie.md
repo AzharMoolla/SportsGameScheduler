@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Join by Camogie Association, 2026, senior inter-county grade and final. The senior club championship, underage matches and other grades require their own competition records and coverage releases.
+
+### Source review, January 2, 2027
+
+[Munster GAA](https://munster.gaa.ie/event/2026-glen-dimplex-senior-camogie-championship-final/) confirms 16:15 IST and reports 33,419 at the senior final within a shared three-grade day. Unique senior admissions are not inferred. The [Camogie Association’s exact highlights](https://www.youtube.com/watch?v=sjNBFPJ5pNM) played signed out in Canada. A separate RTÉ asset encountered a sign-in challenge. [Camogie Association’s master plan](https://camogie.ie/news/camogie-master-fixtures-plan-2027/) lists the 2027 final for August 8 and the [RTÉ deal](https://camogie.ie/news/rte-reaffirms-its-commitment-to-camogie-coverage-with-new-multi-year-deal/) covers three championship finals through 2027. Validate individual programme and geography as schedules appear.

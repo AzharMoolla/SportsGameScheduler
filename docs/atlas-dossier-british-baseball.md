@@ -69,3 +69,7 @@ Country-level rights and current local playback require evidence for the sample 
 ## Refresh and reuse
 
 Preserve stable archival source IDs. Add scorecards, start time or match-specific photographs only if their date, venue and code match. Keep period media rights at its own asset and event granularity.
+
+### Source review, January 2, 2027
+
+The [National Library catalogue](https://archives.library.wales/index.php/1982-to-1929) identifies the requestable file covering 1892–1929, despite the slug. No scan exposed the inaugural scorecard. A conflicting reproduced historical innings account does not supersede the [formal 122–118 result](https://www.womensarchivewales.org/getfile/documents/Projects/Women%20in%20Sport%20Wales/women-s-baseball-wales-.pdf#page=1). Keep start time, exact final attendance and film unresolved.

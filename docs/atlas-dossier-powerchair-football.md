@@ -24,3 +24,7 @@ Historical live claims, current replay access and current rights are unknown for
 40 planning markets: AE AR AT AU BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE IN IT JP KE KR LU MA MX NG NL NO NZ PL PT QA RU SA SE TR US ZA. No playback was tested.
 Check the tournament organizer before adding future fixtures and recheck exact
 territory, channel and replay window after the next dated broadcast notice.
+
+### Source review, January 2, 2027
+
+The [venue grid](https://wc.powersoccer.app/venue-schedule) lists the championship G54 October 23 at 15:00 ART on Court 1. The [first-party report](https://www.bleushandisport.com/actualites/les-bleus-champions-du-monde-pour-la-troisieme-fois-consecutive/) confirms the extra-time win and scorers. The [official FIPFA full final](https://www.youtube.com/watch?v=Wr_wh4pJwQs) lists 2:03:41 and about 36,000 lifetime plays. A Canadian signed-out session encountered the site’s automated-access check instead of frames.

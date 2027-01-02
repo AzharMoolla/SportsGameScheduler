@@ -78,3 +78,7 @@ Issued search phrases, 32 across the cohort, excluding opens/finds/clicks:
 - `"Pelotica de Goma" "2026" "Foto:" final`
 - `"batandtrapleague-canterbury.uk" "rules"`
 - `site.brannbollsyran.com "regler" "spelare"`
+
+### Source review, January 2, 2027
+
+The [bracket](https://brannbollsyran.cupmanager.net/2026/result/latest) and [SVT reporting](https://www.svt.se/nyheter/lokalt/vasterbotten/folj-allt-fran-brannbollscupen-i-umea?inlagg=e188d37fb73908da33c988ca62f5f886) distinguish the organizer's 16:00 CEST final appointment from the 16:32 result post and later celebration/interview. The [June 4–5, 2027 cup](https://www.brannbollsyran.com/english/) is separate from the May music festival. Sweden's exact full replay and gate still need verification.

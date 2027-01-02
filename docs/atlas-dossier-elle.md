@@ -65,3 +65,7 @@ Twenty-one issued search phrases. Direct opens, category and file metadata, PDF 
 19. `"2026" "oină" "19-13" CSM`
 20. `site.csmramnicusarat.ro oina 2026`
 21. `"2026" "Cupa Regelui" "oină" site:romaniaregala.ro`
+
+### Source review, January 2, 2027
+
+The [HDFC event report](https://www.linkedin.com/posts/hdfc-bank-srilanka_celebrating-teamwork-and-tradition-hdfc-activity-7492476481739321344-GaG7) uses the source strings “Duminda Danjeewa” for Best Batsman and “Duminda Sanjeewa” for Player of the Final. Preserve both display strings without resolving the entity. The [licensed university action reference](https://commons.wikimedia.org/wiki/File:Slugel_(An_Elle_match_in_progress).jpg) is a separate game and complements the existing Jude4 image. No exact corporate first play, audience or replay was found.

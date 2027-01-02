@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Use the IBSA competition, edition, B1 code, men’s category and final stage to match future source updates. Recheck the exact organizer video when users report an access problem. Start separate records for later editions and different categories.
+
+### Source review, January 2, 2027
+
+France Télévisions reports the [exact final audience](https://www.francetelevisions.fr/groupe/notre-actualite/lequipe-de-france-de-cecifoot-championne-deurope-et-championne-des-audiences-59617). The [IBSA full final](https://www.youtube.com/watch?v=Zx-mKY4lmvA) still lists in Canada signed out, where an automated-access check prevented playback. The [France TV short](https://www.youtube.com/watch?v=W4NJx84XIT8) explicitly declined Canada; the [Molotov French exact-event catalogue](https://www.molotov.tv/fr_fr/p/6583412/cecifoot-championnat-d-europe) is a separate record without observed frames. Keep France's live provider and online records distinct.

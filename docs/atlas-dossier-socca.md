@@ -80,3 +80,7 @@ Issued search phrases, 34 across the cohort, excluding opens/finds/clicks:
 - `"Socca World Cup 2026" "final" "YouTube" Germany Brazil`
 - `site.soccafederation.com "photographer" Essen`
 - `site.piterbasket.com "турнир" "команда" "первое"`
+
+### Source review, January 2, 2027
+
+The [official fixture](https://www.internationalsoccafederation.com/match/brazil-germany-2026-09-06/) gives 20:00 CEST. SPORT1’s [German programme](https://www.sport1.de/news/fussball/2026/09/kleinfeld-wm-max-kruse-fuehrt-deutschland-ins-finale) began at 19:55. The [association’s exact standalone final](https://www.youtube.com/watch?v=ZMqn19-WvlU) showed 25,759 cumulative views. The separate Triller finals programme ended earlier than the men’s final; its country offer cannot verify this match. [2027 European host](https://soccafederation.com/news/poland-to-host-socca-euro-2027-as-kuyavia-pomerania-secures-hosting-rights/) supplies a June month window only.

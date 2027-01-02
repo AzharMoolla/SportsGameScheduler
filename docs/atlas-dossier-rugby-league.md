@@ -41,3 +41,7 @@ Join against IRL match 2581 and preserve NRL match centre as secondary organizer
 ## Exact audience follow-up
 
 [NRL](https://www.nrl.com/news/2026/11/16/exceptionally-succesful-world-cup-sets-records-from-opening-game-to-finals/) reports 4.52 million reach and a 2.49 million average for the men’s final. The [Australian government event recap](https://www.infrastructure.gov.au/department/media/news/australian-teams-shine-rugby-league-world-cup-wraps) confirms that Suncorp’s 52,461 crowd includes both finals. These counts represent different measures and scopes.
+
+### Source review, January 2, 2027
+
+The [NRL measured final audience](https://www.nrl.com/news/2026/11/16/exceptionally-succesful-world-cup-sets-records-from-opening-game-to-finals/) separates 838,000 on 7plus, 4.52 million reach and 2.49 million average. The [Premier Sports US catalogue](https://premiersports.com/us/live-now-on-demand) names the exact archive without established playback. The [GB Prime Video product](https://www.primevideo.com/detail/0N80ICL5C6HYMMTOKTBVLQ6BT5?jic=8%7CEgNhbGw%3D&tr=gb) reports unavailable in a signed-out check, with no inference about other UK providers. January 23 [IRL 2669](https://www.internationalrugbyleague.com/match-details/2669) senior Greece vs Canada is scheduled 16:30 AEDT at Lidcombe Oval, separate from the 14:30 youth fixture. February 6 [IRL 2667](https://www.internationalrugbyleague.com/match-details/2667) Italy–Portugal is scheduled 15:00 CET at Club Le Torri. Exact offers for both future fixtures remain open.

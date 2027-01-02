@@ -33,3 +33,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 Refresh after the EMF award of the next host and at publication of the draw and broadcaster schedule. Maintain exact event stage, fixture kickoff and programme start as different fields.
 
 Supplemental markets outside the 40-country panel. **SK** STVR Šport listed live at 20:15 with current replay access open. **UA** Exact-event online coverage reported by local media with present playback open. **AZ** Participant market with local channel agreement still open. [STVR listing](https://www.stvr.sk/program?date=2026-06-04) · [Ukrainian viewing report](https://xsport.com.ua/futbol/ukraina-proty-azerbaydzhanu-de-i-koly-dyvytysia-final-yevro-2026-z-minifutbolu-10970/)
+
+### Source review, January 2, 2027
+
+The Slovak [STVR archive](https://www.stvr.sk/televizia/archiv/23081/600901) names the exact 75-minute final but explicitly withholds online viewing for licensing. The [EMF final short](https://www.youtube.com/watch?v=7zW0EIoIX1U) is 2:25. The host [final-day metrics](https://malyfutbal.sk/me-v-malom-futbale-v-bratislave-malo-sancu-vidiet-bezmala-50-tisic-navstevnikov/) include an exhibition and neither they nor the Slovak TV edition reach measure exact final audience. [Brno 2027](https://minifootball.com/wmf-world-cup-2027-to-take-place-in-brno-from-2-to-11-june/) gets a separate edition key.
