@@ -54,3 +54,7 @@ Shared pair began 27 December 2026 at 10:55:43 UTC. Structural validation finish
 12. `site.etonfives.com laws game Eton fives 2026`
 
 Only Eton fives and Rugby fives Markdown dossiers written. No Git, database, UI, production, spending, jobs, outreach or media downloads. Dated current-law revision, actual match clocks, licensed action imagery and territorial playback remain open.
+
+### Source review, January 2, 2027
+
+The association’s completed report embeds five exact game IDs in order, PLwt-peo9qM, hinQ3tX1UJM, cTjFvXVXjUs, pXajX1y0jWk, tGYVBJTuJ3I. The first recording is about 46:09 while the match report gives more than an hour for the game, so assess full coverage separately. Games 3, 4 and 5 show separate totals. The 2027 final is advertised April 4 14:30 BST at Eton, distinct from 2026 Berkhamsted. [Exact segments](https://etonfives.com/competition-archive/kinnaird/3867-kinnaird-final-houlden-young-hang-on-to-win-in-final-for-the-ages) · [Original 2026 schedule](https://www.etonfives.com/events/events/kinnaird-cup-final-11) · [2027 venue and date](https://www.etonfives.com/events/key-dates-2026-27)

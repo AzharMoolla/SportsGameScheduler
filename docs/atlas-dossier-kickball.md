@@ -10,7 +10,7 @@ Reviewed December 27, 2026. Accepted candidate `WIKI-ebee9139c75d87d1`, batch `W
 | Beginner guide | Editorial cue: follow the kicked ball, outs and runners reaching home. Runs are the reported final score, not sets. [Rules](https://kickball.com/rules/) |
 | Organizations and competitions | Selected primary organizer archive covers multiple Club Sport cities despite its playNOLA branding. Do not label every listed competition New Orleans. [Archive](https://www.playnola.com/hall-of-fame?sport=Kickball&yr=2026) |
 | Calendar and precision | Spring 2026 Tuesday Super Social B playoffs are completed in the archive. Exact final date remains unknown. TNS advertises November 7–8, 2026 at Alario Sports Complex beneath a July 2027 heading, an unresolved calendar inconsistency rather than a verified result. [Archive](https://www.playnola.com/hall-of-fame?sport=Kickball&yr=2026), [TNS](https://tnskickball.com/tour/) |
-| Venues | Selected archive names Roosevelt Park. Municipality and exact field are not verified, so no geocoded venue or local ticket claim. [Primary archive](https://www.playnola.com/hall-of-fame?sport=Kickball&yr=2026) |
+| Venues | Franklin D. Roosevelt Park, 1615 9th Street, Sacramento, California. Exact diamond remains unverified. [League archive](https://www.xososports.com/archives) · [City location](https://www.cityofsacramento.gov/ypce/parks/park-directory/e-f/franklin-d-roosevelt-park) |
 | Titles and athletes | Fresh Kicks of Ball-Air defeated The Theme Team 6–4 for that Spring 2026 Super Social B title. This is a local division title, not a national championship. [Organizer account](https://www.playnola.com/hall-of-fame?sport=Kickball&yr=2026) |
 | Viewing | Result page is the exact information destination. TNS Watch Now links are not evidence of this local final replay or territorial clearance. [Result archive](https://www.playnola.com/hall-of-fame?sport=Kickball&yr=2026) |
 | Audience | No audited attendance or viewing figures retained. Team participation and promotional copy are not viewer totals. |
@@ -65,3 +65,7 @@ Twenty-three issued search phrases follow. Direct opens and finds are additional
 21. `"tnatyapatya.com" "Kozhikode"`
 22. `"tnatyapatya.com" "BRONZE"`
 23. `"Atya patya" "photo" federation`
+
+### Source review, January 2, 2027
+
+Xoso lists the Tuesday 2026 spring recreational season between February 24 and April 28 at Sacramento’s Roosevelt Park. PlayNOLA’s shared championship archive records the 6–4 same division result. The municipality lists Franklin D. Roosevelt Park at 1615 9th Street Sacramento. The last listed season date cannot assign the exact final. DVIDS adult tournament base-slide image is a representative historical action photo credited to Cpl. Michelle Piehl, separate from the league event. [Xoso schedule archive](https://www.xososports.com/archives) · [Match result](https://www.playnola.com/hall-of-fame?sport=Kickball&yr=2026) · [Sacramento venue](https://www.cityofsacramento.gov/ypce/parks/park-directory/e-f/franklin-d-roosevelt-park) · [Public-domain action](https://www.dvidshub.net/image/1401218/kickin-with-wing-committed-and-engaged-spouses-hold-kickball-tournament)

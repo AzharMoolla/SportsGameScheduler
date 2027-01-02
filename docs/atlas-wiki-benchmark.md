@@ -1161,3 +1161,13 @@ This pass added **14 first reviews**, reaching **307 reviewed, 162 fully verifie
 - WIKI-D176/D177/D431 share the Tokyo women's field specimen across two profile records using native game 106. Sixes adds the exact ESPN archive and region-specific historical carriers. The Intercrosse result is separate and its precise day, archive and photo rights remain open.
 
 SuperEnduro and Grasstrack each cleared one existing photo requirement with licensed historical action, separate from exact Gliwice and Aduard permissions. The renewed Canadian Artistic Swimming publishing sources establish historic Toronto coverage, with the exact current Women's Duet Free replay still open. This improvement does not count as a first review or a gap closure. No production writes. [Work queue](atlas-dashboard.html#work).
+
+### Cricket, WBSC and fives source review
+
+This pass added **19 first reviews**, reaching **326 reviewed, 166 fully verified at their recorded scopes, 160 with open requirements and 672 awaiting first review** out of 998 drafted profiles. Zero stale dossier checks.
+
+- WIKI-D086/D087/D088/D090 added eight cricket-format reviews. Confirmed Canadian playback for the authorized Hundred, Last Man Stands and Table Cricket assets. Record the Karachi Tape Ball scorecard and ball-by-ball discrepancy separately. Keep Table Cricket's reported one-run and two-run margins unresolved pending the match sheet.
+- WIKI-D074/D078/D080/D081 added seven bat-and-ball reviews. Exact WBSC set times and stage identities were verified, Canada played both adaptive baseball replays, and the Forest Park Game 47 result is separate from Game 46 in timing and field. The Kickball competition is in Sacramento.
+- WIKI-D201 added four school or association formats. The 2026 Gaelic senior championship date is March 14, not the following day’s adult grades. Rugby Fives confirms the exact final court and day. Eton’s five source videos have individual coverage and view counts. Downball keeps its future Melbourne competition separate from East Doncaster’s school results.
+
+One existing Sidecar audience gap cleared with the official Main archive’s separate platform counter. Review facts stay attached to existing stable profiles. Current archive status, geographic access, aggregate audience and permissions remain distinct in the evidence. No production writes. [Work queue](atlas-dashboard.html#work).

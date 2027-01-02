@@ -28,3 +28,7 @@ Research candidate `WIKI-ecf9be8f70e4922d` · Objective `WIKI-D090` · Intake `W
 ## Refresh and reuse
 
 Match ministry hosts, edition, and team display name. Keep Village Olympics and Public Service rules separate, verify exact dates and results from official notices, and record photo license and match rights before display.
+
+### Source review, January 2, 2027
+
+Newsday recounts the ministry tournament at Constantine Park, Macoya, April 2–13, with April 14 report date separate. Government’s award announcement names Agri Crew champion. The event consultant reports 32 teams, more than 600 players and 64 matches at edition level. Exact opening report from TTT Live Online lists 920 cumulative views. That is a news asset, not evidence of exact title streaming. Gallery is unavailable and no reuse rights are inferred. [Government result](https://www.mpaai.gov.tt/media-releases/agri-crew-ministry-agriculture-lands-and-fisheries-are-2024-public-service-windball/) · [Competition venue and dates](https://newsday.co.tt/2024/06/26/14-public-officers-ttbizlink-get-awards/) · [Opening report](https://www.youtube.com/watch?v=3QoQF3QBgL8)

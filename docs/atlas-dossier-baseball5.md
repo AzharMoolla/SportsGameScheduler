@@ -40,3 +40,7 @@ Other market codes are `AE AR AT AU BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE
   announcement expires at its stated end. Replays require a separate check.
 - Recheck rulebook editions when the governing federation issues changes.
   Request photo permission once against the asset and keep the grant with it.
+
+### Source review, January 2, 2027
+
+Official WBSC Game 56 on Juan Igor González Field 2 was rescheduled to 19:30 AST December 13. Native boxes record individual set starts at 20:52, 21:18 and 22:18 AST and separate set outcomes of 1–7, 8–1 and 11–6 from Chinese Taipei’s perspective. A blank duration, zero attendance and placeholder end in generated metadata do not establish an unplayed match or no audience. WBSC final and bronze archives count 43,630 and 17,177 cumulative views, respectively. Venue and event are stable; storing individual set keys avoids counting them as separate finals. [Official set 1](https://www.wbsc.org/en/events/2026-III-baseball5-world-cup/schedule-and-results/box-score/212384) · [Set 2](https://www.wbsc.org/en/events/2026-III-baseball5-world-cup/schedule-and-results/box-score/212385) · [Set 3](https://www.wbsc.org/en/events/2026-III-baseball5-world-cup/schedule-and-results/box-score/212386) · [Exact final video](https://www.youtube.com/watch?v=tO16xZQ50VM) · [Historic licensed image](https://commons.wikimedia.org/wiki/File:Cuba_Baseball5_game.jpg)

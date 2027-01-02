@@ -69,3 +69,7 @@ Territory status is scoped to the sampled event. A public catalogue entry record
 ## Refresh and reuse
 
 Check annual school or specialist competition programmes. Confirm date and permission before any use of youth photography.
+
+### Source review, January 2, 2027
+
+School reports more than 60 participants on the two 2026 activity dates and identifies the winning and runner-up pairs without numeric result. Retain school names only at squad/organizer scope, not participant copying. Handball Australia advertises a separate Melbourne School Downball competition on February 28, 2027 at 14:00–16:00 AEDT, State Netball and Hockey Centre. Keep the new event independent from East Doncaster’s tournament and reopen on a fixture draw. [School recap](https://www.eastdonsc.vic.edu.au/smartnews/issue-16-2/?template=print) · [Separate 2027 organiser programme](https://handballaustralia.com.au/checkout/menu.php)

@@ -16,7 +16,7 @@ Sample event is Game 2 of the 2026 NBBA World Series championship at Stuart Spor
 | Results and trophy | Indy Thunder beat Gateway Archers 11–9 in Game 2 for its seventh title. Gateway won the separate first game 22–16 to force the decider. [NBBA wrap](https://www.nbba.org/2026-nbba-beep-baseball-world-series-is-concluded/) · [NBBA Stats Hub](https://stats.nbba.org/world-series/2026) |
 | Participants | Indy Thunder and Gateway Archers reached the championship. Justin Holland received both all-offensive and all-defensive honors. [NBBA wrap](https://www.nbba.org/2026-nbba-beep-baseball-world-series-is-concluded/) |
 | Audience | Organizer reports 21 teams, 84 games and 12 livestreams. These measure tournament and media output. Comparable viewer totals and attention scores are open. [NBBA wrap](https://www.nbba.org/2026-nbba-beep-baseball-world-series-is-concluded/) |
-| Viewing | NBBA links a specific alternate Game 2 replay. ISC Sports Network lists 2026 championship programming. Present-day access, plan requirements and broader territory grants are open. [NBBA Game 2](https://www.youtube.com/watch?v=-14kQbN3jH4) · [ISC listings](https://www.iscsportsnetwork.com/beep-ball) |
+| Viewing | Exact NBBA alternate Game 2 replay played anonymously in a Canada browser. ISC official coverage and province/country entitlements remain separate. [Exact alternate replay](https://www.youtube.com/watch?v=-14kQbN3jH4) · [Historic league coverage](https://www.nbba.org/2026-nbba-beep-baseball-world-series-is-concluded/) |
 | Action image | John Naughton credited for Iowa Capital Dispatch’s real-game editorial images. Use the exact caption when requesting standalone permission. The publisher guidelines cover photos accompanying eligible article republication and call for separate permission for standalone uses. [Credited coverage](https://www.newsfromthestates.com/article/keep-your-ear-ball-beep-ball-engages-sight-impaired-athletes) · [Publisher photo terms](https://iowacapitaldispatch.com/republishing-guidelines/) |
 
 ## Viewing coverage
@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Key by NBBA World Series, edition, championship stage and game number. Record the game-specific score rather than merging with the opening result. Verify ISC matching assets and territory conditions before publishing. Recheck the next official World Series schedule after it is published.
+
+### Source review, January 2, 2027
+
+The exact NBBA alternate Game 2 1:48:23 video played and progressed anonymously in Canada. The finish chapter at 1:28:52 is a video cue; the August 16 UTC archived premiere is separate from the August 8 competition. Its 332 cumulative views do not cover the primary historical ISC production. NBBA states both championship games ran on ISC network, app and YouTube. Its later official 2027 Wichita event is July 18–25, with July 24 09:30 CDT ceremony/Game 1 and a contingent Game 2 thirty minutes afterward. [Exact alternate game](https://www.youtube.com/watch?v=-14kQbN3jH4&t=5332s) · [Organizer 2026 distribution and scores](https://www.nbba.org/2026-nbba-beep-baseball-world-series-is-concluded/) · [2027 organiser calendar](https://www.nbba.org/2027ws/)

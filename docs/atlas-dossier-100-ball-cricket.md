@@ -34,3 +34,7 @@ The [organiser list](https://www.thehundred.com/news/4537848/where-to-watch-the-
 | Other 24 markets | Unresolved |
 
 Research draft. Canonical binding, production routing, replay playback and publication are pending. Image references only. Refresh when an edition or rights announcement changes and preserve identity on corrections.
+
+### Source review, January 2, 2027
+
+The Hundred’s exact 14:08 extended video played anonymously in Canada. The separately branded Willow and Cricbuzz exact competition listing names the US and Canada, and the checked Willow page showed a subscription gate and highlight listings without a Match Replay item. UK Sky names the exact women’s result highlight. The organizer’s 550,000 tickets and 7.5% average TV growth cover the entire season. Reported finals day gate of 27,416 covers both games. 2027 official announcement sets August 3 opener, August 27–28 semis and August 29 finals, with January fixture release planned. [Exact publisher highlight](https://www.thehundred.com/video/4560611) · [North America gate](https://www.willow.tv/live-cricket-stream/145368/trew-vs-sulw-final-the-hundred-womens-competition-2026) · [Historic UK highlight](https://www.skysports.com/cricket/video/13573751/trent-rockets-vs-sunrisers-leeds-the-hundred-women-s-final-highlights) · [2026 season report](https://www.thehundred.com/news/4559490/broadcast-and-digital-growth-soars-in-sixth-year-of-the-hundred) · [2027 competition schedule](https://www.thehundred.com/news/4616800/the-hundred-confirms-2027-dates-and-move-to-semi-finals)

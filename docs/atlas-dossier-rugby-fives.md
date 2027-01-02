@@ -41,3 +41,7 @@ Selected match: **2026 National Singles Championship for the Jesters Club Cup, E
 Shared pair began 27 December 2026 at 10:55:43 UTC. Twelve issued phrases are recorded in the [Eton fives receipt](atlas-dossier-eton-fives.md#research-receipt). Readable primary result resolved the 2026 finalists and game scores. Advance dates, publication dates and rankings dates remain separate. Photo licence is accurately recorded as a held GPL lead rather than a cleared CC image.
 
 Only these two new Markdown dossiers written. No Git, database, UI, production, spending, jobs, outreach or media downloads. Exact final timestamp, verified 2026 final video, photo provenance clearance and territorial playback remain open.
+
+### Source review, January 2, 2027
+
+RFA’s tournament result service under Sunday 29 November lists FINAL – Nationals on Court 6 at St Paul’s School, Lonsdale Road, with Ed Kay 15/15 (2) and Ben Beltrami 1/7 (0). It supplies no exact wall clock. An edition-level 10:00 trophies start is not tied to the nationals match. No exact game video rights found. [Official Sunday bracket](https://tournifyapp.com/live/rfanatsingles2026/schedule) · [RFA result](https://therfa.uk/national-singles-2026/)
