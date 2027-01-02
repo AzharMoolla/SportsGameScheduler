@@ -58,3 +58,7 @@ Issued phrases:
 - `site.uscanoe.org "2026" "Orienteering" results`
 
 No audiovisual playback, music reproduction, image generation, media downloads, contacts, registry, Git, production or database work. Only the six assigned dossier Markdown files were written.
+
+### Source review, January 2, 2027
+
+The [IUF permanent result archive](https://unicycling.org/wp-content/uploads/2025/08/ResultsUnicon21.zip) contains `Street_Expert_Male_Final_results20240726-5638-xouur7.pdf` and female `Street_Expert_Female_Final_results20240726-27425-194hlsu.pdf`. The [Bemidji organizer schedule](https://www.unicon21.us/schedules/livestreams) lists July 26 14:00 local. [Exact stream](https://www.youtube.com/watch?v=pyo11ttW5eE) indexed 2,182 in the observation.

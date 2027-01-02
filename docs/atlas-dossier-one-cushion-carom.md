@@ -38,3 +38,9 @@ Other market codes are `AE AR AT AU BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE
 
 - Reconcile by CEB parent edition, discipline and match 149. Preserve scores, individual runs and average scope separately.
 - Refresh fixture confirmations when the next CEB programme and scorecards publish. Recheck exact replay rights on reuse. Keep direct replay access separate from Kozoom's live or membership product.
+
+### Source review, January 2, 2027
+
+[Kozoom exact final](https://www.youtube.com/watch?v=Jmckm-WS9OA) lists about 12K when the Canadian prompt intervened. [Kozoom Belgian nationals](https://tv.kozoom.com/nl/event/40300) advertises a paid pack and the [Belgian federation](https://www.frbb-kbbb.be/multidisciplines/presentation/2026-2027) scopes it Jan10–17. Confirm discipline clock and exact player country entitlement separately.
+
+[Belgium’s federation programme](https://drive.google.com/file/d/1SWZ8eIJskVPhRktwFvZdK3lnfSzbIVkM/view), pages 5–7, places Peter De Backer–Patrick Niessen (CL-BAN01) and Maarten Janssen–Francis Forton (CL-BAN02) on January 14 at 13:00 CET, on tables 1 and 4. January 16 at 15:30 CET names separate final CL-BAN07 table 1 and bronze CL-BAN08 table 4. [Kozoom](https://tv.kozoom.com/nl/event/40300) advertises the event bundle, with individual court streams and playback still unverified.

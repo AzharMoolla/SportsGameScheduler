@@ -58,3 +58,7 @@ Issued phrases:
 - `site.uscanoe.org "2026" "Orienteering" results`
 
 No audiovisual playback, music reproduction, image generation, media downloads, contacts, registry, Git, production or database work. Only the six assigned dossier Markdown files were written.
+
+### Source review, January 2, 2027
+
+[Result archive](https://unicycling.org/wp-content/uploads/2025/08/ResultsUnicon21.zip) file `ResultsUnicon21/Trials_Expert_results20240726-27425-2f2xaf.pdf` confirms both Expert divisions. The [July 24 finals](https://www.youtube.com/watch?v=TU0IIMG1ULk) are distinct from July 18 Speed Trials. Equal women’s scores do not establish which tie-break the judges used.

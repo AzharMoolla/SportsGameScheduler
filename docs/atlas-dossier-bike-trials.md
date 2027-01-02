@@ -31,3 +31,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Key the edition, wheel-size class and final as separate identities. Retain final section scores, World Cup points and overall rankings as separate measurement types. Treat the opening date as the parent date and use the final programme clock for the individual session.
+
+### Source review, January 2, 2027
+
+[UCI’s 2027 notice](https://www.uci.org/pressrelease/third-round-of-the-2027-uci-trials-world-cup-will-not-take-place-in-oberderdingen/UbvDaHBNEUWbfo0E88K3R) supersedes provisional Oberderdingen round, which is cancelled pending replacement. Cambrils and Rzeszów remain listed. [Haute-Savoie organizer](https://www.hautesavoie2027.com/sites/default/files/2026-11/guide-billetterie_haute_savoie_2027_en.pdf#page=11) separately sequences the championship elite finals on September 3 in Sallanches.

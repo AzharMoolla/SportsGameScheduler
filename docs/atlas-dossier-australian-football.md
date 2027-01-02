@@ -35,3 +35,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Join by AFL Premiership, edition, men’s competition and match 9028. Keep the 2026 live and replay records independent, and verify new broadcaster rights each season.
+
+### Source review, January 2, 2027
+
+[ABC’s exact liveblog](https://www.abc.net.au/news/2026-09-26/afl-grand-final-fremantle-brisbane-live-blog/107196404) supports play underway around scheduled 14:30 AEST. [7plus](https://7plus.com.au/afl-premiership-season?episode-id=AFLG26-264) lists the exact full archive, no in-market playback check. [AFL](https://www.afl.com.au/news/1624378/brisbane-lions-fremantle-dockers-classic-breaks-grand-final-record) and [MCC](https://www.mcc.org.au/news/2026/september/lions-secure-a-hat-trick-at-the-g) report 100,023 onsite and separately scoped TV and digital numbers. UK [Radio Times](https://www.radiotimes.com/tv/sport/afl-grand-final-2026-tv/) names TNT Sports 1/HBO Max historically, and current WatchAFL account rules explicitly exclude Russia.

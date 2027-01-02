@@ -71,3 +71,11 @@ Twenty-seven issued search phrases. Direct opens, failed opens, PDF reads, categ
 25. `site.crossminton.org "rules" "pdf" 2026`
 26. `"Coiffard" "Kaatz" "04.07.2026"`
 27. `"Coiffard" "Kaatz" "July 4" 2026`
+
+### Source review, January 2, 2027
+
+[UMB](https://www.umb-carom.org/news/518) assigns planned 18:00 CEST. [SOOP exact VOD](https://vod.sooplive.com/player/208289491) 2:01:30, 93,034 provider views, Korean commentary. Canadian opening ad played; recheck expected first match frames separately. [Viersen notice](https://files.umb-carom.org/Uploads/-438166121W.C.%20Viersen%202027_General%20Information.pdf) lists UMBtv and Feb18 11:00 CET ceremony.
+
+[Linked profile](atlas-dossier-three-cushion-billiards.md). The Blois Merckx–Bao final is the same UMB event 371 in both dossiers. Reuse the final fixture and Korean SOOP asset 208289491 across the Carom parent and Three-cushion discipline records. Team event 404 in Viersen is a different competition.
+
+The same [SOOP exact full final](https://vod.sooplive.com/player/208289491) advanced during a signed-out Canada check after preroll. The listing is 2:01:30, while the main player ran for 1:57:00. Keep both scoped metadata values, and map to the same fixture/VOD record.

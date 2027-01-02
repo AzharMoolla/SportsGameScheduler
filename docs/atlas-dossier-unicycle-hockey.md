@@ -69,3 +69,7 @@ This panel covers the selected event. Availability and territory rights require 
 ## Refresh and reuse
 
 Follow the official result index for stable references because underlying score file links can expire. Review source time fields and validate the replay chapter before connecting it to the gold final.
+
+### Source review, January 2, 2027
+
+[Primary Hockey A bracket](https://unicon2026.reg.unicycling-software.com/en/public_results/107) confirms winner and score orientation. The [exact SportEurope listing](https://sporteurope.tv/fr/unicyclingworldchampionships/hockey-final-teamsport) is indexed by name but redirects to channel during a current request, so treat as a locatable route with unresolved full-final playback.

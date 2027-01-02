@@ -30,3 +30,7 @@ identity within the multi-tournament edition.
 Keep the final's exact broadcaster record separate from the rights to use or
 embed its footage. Recheck a current edition schedule for any new rounds,
 and validate the archive entitlement and date on the service before promoting it.
+
+### Source review, January 2, 2027
+
+[2026 Finals Sunday exact archive](https://xpool.live/series/derby-city-classic-finals-sunday?v=day-10-finals-3exgqY) is a paywalled Day 10 bundle, with 12:30 EST programme start independent of the One Pocket final. [Organizer’s 2027 rules](https://www.derbycityclassic.com/pages/rules) give 09:30 draw and 10:00 match play Jan24. Exact 2027 watch provider still open.

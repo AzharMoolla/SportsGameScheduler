@@ -48,3 +48,5 @@ Hami Video schedules the Taiwan opening-day and second-day live programmes on �
 ### Single-gap follow-up, January 2, 2027
 
 The [organizer’s Open card](https://worldnineballtour.com/events/2027-chinese-taipei-open/) and [AZBilliards edition ID 252279](https://www.azbilliards.com/tournament/252279-2027-universal-chinese-taipei-open/) confirm January 6–10 for the Open. Neither publishes match IDs, tables or exact fixture clocks here. [WNT’s final wildcard announcement](https://worldnineballtour.com/news/eagle-eye-lands-in-taipei-jayson-shaw-completes-the-world-pool-masters-wildcard-line-up/) says the two deepest local Open finishers complete the 20-player Masters field. Check for the Open draw January 5–6 Taipei time and the Masters draw after the Open finishes January 10.
+
+[Linked profile](atlas-dossier-pool.md). The Bali final is the same WPA women’s Nine-ball fixture in both dossiers. Reuse CueScore tournament 89957104, match 119, Table 1, across the parent Pool and child Nine-ball views. Do not create a second result or replay record.

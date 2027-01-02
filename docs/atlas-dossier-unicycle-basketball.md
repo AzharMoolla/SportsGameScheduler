@@ -70,3 +70,7 @@ Issued search phrases, 24 across this five-profile cohort. Opens, clicks and fin
 - site.commons.wikimedia.org "File:" "Unicycle_basketball" -svg
 - site.commons.wikimedia.org "St Columb" "Hurling" File
 - "Torneo Campeones" "2026" "bolo" ganador
+
+### Source review, January 2, 2027
+
+[Organizer rankings](https://unicon2026.reg.unicycling-software.com/de/results) and the [participant club recap](https://berkeleyunicycling.org/2026/09/15/unicon-22-recap/) agree Swish over Woom, 63–56. [Exact match archive](https://www.youtube.com/watch?v=JCczo6rph7A) is a different creator from organizer highlights and the separately published third-place game.

@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Preserve the 1 August discipline clock independently of conflicting parent opening dates. Recheck classification against final records. Reassess discipline streams when the next edition publishes.
+
+### Source review, January 2, 2027
+
+[Organizer table](https://unicon2026.reg.unicycling-software.com/en/public_results/102) gives the three published times. [Contemporary course report](https://konstantinhoehne.de/2026/08/1-august-downhill/) gives 15 women, 25 men and author’s 500m/160m estimate. Times correspond to classification, not one individual run; actual winner run clock remains open.

@@ -64,3 +64,7 @@ This pack shares research method and media repository, not a common governing ru
 Exact-event action-photo clearance remains open. Russian pyramid has a reusable family-action image whose variant is unverified. Danish historical action is a named related Skomager variant with archive rights notes. Bar billiards has a reusable equipment photograph rather than action. Bank pool retains a precise organizer image lead on permission and action-provenance hold. These are visible gaps, not four cleared action-photo results.
 
 Only four own Markdown dossiers written. No Git, database, production, UI, spending, jobs, outreach or media downloads. Open date, historic-rule, video-territory and image gaps remain research holds, not completed benchmark points.
+
+### Source review, January 2, 2027
+
+[Exact match UI](https://bill4you.ru/rus-billiard/tournament/12963/match/1631018) set to UTC+5 displays 13:04 recorded start. With UTC+3 it shows 11:04 for the same instant. [Federation calendar](https://fbsrf.ru/node/144) schedules Jan4–11 Yekaterinburg youth Free Pyramid and Jan27–31 Kasimov adult Combined Pyramid. Keep both separate, with round times/viewing pending.

@@ -80,3 +80,7 @@ has separate territory and retention conditions.
 - Distinguish offer terms from game access, exact asset from general
   provider coverage and revised audience from the preliminary release.
   Keep photo rights independently credited.
+
+### Source review, January 2, 2027
+
+[DAZN exact rights announcement](https://dazngroup.com/press-room/dazn-brings-nfl-game-pass-subscribers-the-ultimate-super-bowl-lx-experience/) has full replay and Game in 40 for NFL Game Pass subject to territorial terms. [Prime catalogue](https://www.primevideo.com/-/es_419/detail/0S6QCPTEFUVCOFRM7EDCN2UDLW) labels the exact game, without a geography conclusion from locale strings. [Bell](https://www.bellmedia.ca/the-lede/press/6-8-million-viewers-watch-super-bowl-lx-on-tsn-ctv-rds-crave-reaching-nearly-16-million-canadians/) confirms 6.8m Canadian average versus nearly 16m reported reach. Exclude unaffiliated YouTube full-game copies.

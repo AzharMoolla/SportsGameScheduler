@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Check AF1’s annual rules, finals schedule and market-specific telecast announcements. Close the 2026 live assignment when archiving the final and preserve the full replay separately. Add CBS Sports only with applicable 2027 season and event scope.
+
+### Source review, January 2, 2027
+
+[Sling](https://watch.sling.com/1/program/32a179587ccbd441a5df04de006263d6/browse) names VICE and the Championship for the exact teams and date. A browser entitlement error prevents current play verification, and the 14:00 platform listing lacks timezone. [AF1’s exact replay](https://www.youtube.com/watch?v=V0pMgUwz-4I) shows 34,092 indexed views and an automated challenge.

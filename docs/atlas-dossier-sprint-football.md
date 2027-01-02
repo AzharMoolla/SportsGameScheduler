@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Review CSFL rules and schedule each season and capture date-specific host broadcast metadata for the championship. Keep the US result, Mexico exhibition material, reported attendance and streaming audience scoped to their own records.
+
+### Source review, January 2, 2027
+
+[Army exact CSFL stream](https://www.youtube.com/watch?v=022jHGq4g6s) confirms publisher/title. A [third-party mirror receipt](https://tubeflix.theradio.fm/watch/022jHGq4g6s) displays 11,929 views with unstated observation time and no authoritative current tally. 239 is primary attendance. Keep these as independent fields.

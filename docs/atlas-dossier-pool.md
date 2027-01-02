@@ -71,3 +71,9 @@ Twenty-seven issued search phrases. Direct opens, failed opens, PDF reads, categ
 25. `site.crossminton.org "rules" "pdf" 2026`
 26. `"Coiffard" "Kaatz" "04.07.2026"`
 27. `"Coiffard" "Kaatz" "July 4" 2026`
+
+### Source review, January 2, 2027
+
+[CueScore match 119](https://cuescore.com/tournament/2026%2BKamui%2BWPA%2BWomen%27s%2B9-ball%2BWorld%2BChampionship/89957104) shows 18:17 WITA on Table 1. [Box archive](https://www.youtube.com/watch?v=TIP5E1WiYS4) identifies the exact final, with approximately 55K views in the Canadian signed-out listing before a verification prompt. [WNT TV](https://worldnineballtour.com/news/twenty-stars-one-historic-title-the-2027-world-pool-masters-takes-shape-in-taipei/) is advertised for every match on both Taipei Masters tables, without independently confirmed local markets.
+
+[Linked profile](atlas-dossier-nine-ball.md). The Bali final is the same WPA women’s Nine-ball fixture in both dossiers. Reuse CueScore tournament 89957104, match 119, Table 1, across the parent Pool and child Nine-ball views. Do not create a second result or replay record.

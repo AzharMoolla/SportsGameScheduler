@@ -42,3 +42,7 @@ ON Live Esports (VTVcab) as a Vietnamese local-content distribution partner.
 Neither source establishes current full-final rights outside that market.
 [HTV](https://htv.vn/dan-sao-pool-the-gioi-den-viet-nam-du-giai-dau-tien-thuong-nua-trieu-usd-222260920070812533.htm),
 [VTV local distribution report](https://vtv.vn/predator-pro-billiard-series-2026-khep-lai-chang-viet-nam-co-thu-ba-lan-len-ngoi-vo-dich-the-gioi-101260929113231539.htm)
+
+### Source review, January 2, 2027
+
+The [Las Vegas issuer](https://www.griffslv.com/events) gives the February 6–7 ten-ball Moby Dick event without naming its country player. Canadian exact 2026 final listings both reached verification challenges. Keep Box and Pro Billiard counts independently and don't treat historical Vietnamese HTV as living replay evidence.

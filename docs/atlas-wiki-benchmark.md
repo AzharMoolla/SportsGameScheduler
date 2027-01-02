@@ -1223,3 +1223,13 @@ Added **23 first reviews**, reaching **414 reviewed, 185 verified at their recor
 - Six paddling, wing and sailing reviews identify the exact Whakaata Māori Va’a final catalogue, separate NBC final winner clip, and official Pau rafting U23 crew and session recordings. Add upcoming dates where controlling bodies published them, and keep exact race viewing unresolved while appointment times or rights are unconfirmed.
 
 No production writes. [Work queue](atlas-dashboard.html#work).
+
+### Gridiron, Australian football, unicycling and cue-sport follow-ups
+
+Added **18 first reviews**, reaching **432 reviewed, 190 verified at their recorded scopes, 242 with open requirements and 566 awaiting first review** among 998 drafts. Zero stale dossier checks.
+
+- Six field football profiles distinguish exact match audiences, country broadcasters, archive access and announced in-person attendance. Super Bowl and Grey Cup reach, average and peaks stay separate. An AFL rights exception and the case of an unlocated wheelchair final are documented rather than extrapolated.
+- Six trials, team unicycling and downhill profiles recover exact IUF finals and score files, official replays, representative licensed images, and the updated UCI 2027 race calendar. Street and obstacle Trials retain separate days and videos.
+- Six cue-sport profiles record native schedule and result IDs where available, including the Bali final Table 1, Blois’s planned 18:00 CEST final and the Russian Pyramid scoreboard’s 13:04 local recording. Parent Pool/Nine-ball and Carom/Three-cushion both explicitly reuse their same sampled real fixture. Upcoming Taipei, UMB, Belgian and Derby City fixtures remain independently scoped.
+
+No production writes. [Work queue](atlas-dashboard.html#work).

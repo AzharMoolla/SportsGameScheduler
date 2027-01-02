@@ -25,3 +25,7 @@ in Blois, France, separate from the World Championship for National Teams.
 | --- | --- |
 | FR | [France-facing federation notice](https://www.ffbillard.com/articles/billard-francais-3-bandes-championnat-du-monde-2026-3662.html) identifies SOOP. Local entitlement and current replay remain open. |
 | Other 39 initial markets | No territorial evidence or current full-match access was verified. |
+
+[Linked profile](atlas-dossier-carom-billiards.md). The Blois Merckx–Bao final is the same UMB event 371 in both dossiers. Reuse the final fixture and Korean SOOP asset 208289491 across the Carom parent and Three-cushion discipline records. Team event 404 in Viersen is a different competition.
+
+The same [SOOP exact full final](https://vod.sooplive.com/player/208289491) advanced during a signed-out Canada check after preroll. The listing is 2:01:30, while the main player ran for 1:57:00. Keep both scoped metadata values, and map to the same fixture/VOD record.

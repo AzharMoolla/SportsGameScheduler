@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Join by AFL Victoria, league season, Championship Division and final stage. Keep the Community Division championship separate. Recheck the league account around future fixtures and advance the photo only if licensed or explicitly authorized.
+
+### Source review, January 2, 2027
+
+The [league syndication](https://www.findglocal.com/AU/Melbourne/186453271966104/Victorian-Wheelchair-Football-League) lists the separate Community and Championship starts. The club’s two reel leads never substitute for an exact full replay or a country viewing grant, and both were inaccessible in this check.

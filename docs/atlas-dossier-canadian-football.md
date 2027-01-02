@@ -32,3 +32,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Join by 2026 CFL season and 113th Grey Cup. Retain scheduled local time, published ET and observed kickoff separately with citations. Review rights by season and phase because the later media agreement has different terms.
+
+### Source review, January 2, 2027
+
+[Bell release](https://www.bellmedia.ca/the-lede/press/the-113th-grey-cup-captivates-canada-reaching-10-7-million-unique-viewers-across-tsn-ctv-crave-and-rds/) keeps Canada 4.0m preliminary Numeris average, 5.3m peak 21:50 EST, 10.7m cross-platform reach and 100,000 TikTok live views in separate measurements. [CFL club recap](https://www.bluebombers.prod.s.cfl.ca/article/113th-grey-cup-10-facts-notes-quotes) confirms 32,419 announced attendance. Do not infer current replay from historical telecasts.
