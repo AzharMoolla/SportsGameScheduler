@@ -42,3 +42,7 @@ territory wording and current playback status independently.
 Use each new edition's schedule and rights announcement. Recheck localized service
 routes shortly before play. Retain original delayed coverage, exact viewing URL and
 current replay entitlement as separate observations.
+
+### Source review, January 2, 2027
+
+January 2026 v3 competition rules distinguish a successful timed finish from falls and false starts. The federation’s event-specific viewing split names TV Azteca for Mexico, YouTube for North America and Oceania, and YouTube live plus delayed IB Sports for South Korea. Mexico keeps its specific row where regional scope overlaps. China’s Bilibili is a federation-listed general route; the separately announced additional Chinese platforms cover Lead qualifications. The exact YouTube Speed finals replay remains indexed, and the January 2 check client reached sign-in. [Competition rules](https://images.ifsc-climbing.org/ifsc/image/private/t_q_good/prd/jaq7awz9jmqwpddwnbpr.pdf) · [Territory schedule](https://www.worldclimbing.com/events/world-climbing-series-wujiang-2026/news/where-to-watch-the-world-climbing-series-wujiang-2026) · [Exact replay](https://www.youtube.com/watch?v=Qxt9TkYSVfY)

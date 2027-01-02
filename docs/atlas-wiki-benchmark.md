@@ -1115,3 +1115,16 @@ The next shared-source packs added **17 first reviews**. The checkpoint is **248
 | World Aquatics shared source pass | 3 | Exact timing, rights and archive records for Swimming, Synchronized swimming and WP4. Sweden and Austria’s session expiry is tracked separately from historic listings. |
 
 Two subsequent single-gap profiles cleared independently of the original 13: Cheerleading has its exact national competition rules, and Five-pin bowling has the association’s separate Singles Finals stream. The 11 retained gaps from the original pass still have a source trigger, and tougher cases stay attached to their existing profile and evidence facet. No production write. [Work queue](atlas-dashboard.html#work).
+
+### Climbing, multisport and regional championship source review
+
+This pass added **19 first reviews**. The queue reached **267 reviewed, 137 fully verified at their recorded scopes, 130 reviewed with open requirements, and 731 awaiting first review** out of 998 drafted profiles. Zero stale reviewed dossiers.
+
+| Existing packs | First reviews | Evidence now recorded |
+| --- | ---: | --- |
+| WIKI-D222/D224 | 3 | World Climbing guides, ORF’s historical Austrian broadcasts and three exact official archives. Keep published venue, TV, revised programme and actual start clocks separate. |
+| WIKI-D328/D371 | 7 | UIPM and CISM programme and signed results, Pony Club’s verified Open phase timetable, and two exact ÖTILLÖ streams. Hold the Swimrun timing discrepancy until the native result is readable. |
+| WIKI-D093 | 5 | Exact Oină and Palant finales, licensed representative Oină and Schlagball play, future Danish school schedule. Lapta’s unrelated Cyprus photograph was rejected, and the federation’s actual championship gallery is held for permission. |
+| WIKI-D207 | 4 | Official Kin-Ball men’s final programme and exact replay, separate June qualifying and July finals data for Longue Paume, exact Juego Internacional scores, and the official Polish Speed-ball venue and format. |
+
+Use original candidate IDs and follow-up triggers. Nadan panthu kali stays in the same pack awaiting an original 2015 source. A later unrelated event does not supply its result. No production writes. [Work queue](atlas-dashboard.html#work).

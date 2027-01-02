@@ -35,3 +35,7 @@ Other market codes are `AE AR AU BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE IN
 
 - Reconcile by federation event, Para discipline, class and round, with event and asset IDs for rights. Keep separate fixtures for the co-located non-Para series.
 - Recheck class, start time and local viewing when the next edition schedule and event-level provider notices publish. Revisit historical stream availability for use in an article or guide.
+
+### Source review, January 2, 2027
+
+ORF’s Austria programme agrees with the federation’s 16:00 CEST June 16 finals programme, while the venue’s restrictions document lists access/event window 16:30–21:00. Both records have their own scope. Neither proves an individual B2 start. The federation’s report identifies Le Bon and Hamanoue as the B2 winners and describes nearly 300 entries across the whole Para edition. Dated exact finals coverage remains 34,853 indexed archive views. [ORF programme](https://tv.orf.at/program/orfs/2606_Klettern102.html) · [Host restrictions](https://www.worldclimbingseries.com/fileadmin/user_upload/2026/20260512_Einschraenkungen_KI_2026_participantsinfo.pdf#page=1) · [Finals results](https://www.worldclimbing.com/events/world-climbing-para-series-innsbruck-2026/news/usa-lead-gold-rush-at-para-series-innsbruck-2026) · [Official finals replay](https://www.youtube.com/watch?v=g5dYOqcJAxI)

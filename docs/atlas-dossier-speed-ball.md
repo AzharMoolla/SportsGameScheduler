@@ -12,7 +12,7 @@ Selected competition or award: **2026 Polish junior championship U14 boys' Speed
 | Beginner guide | Editorial cue: timed valid-hit aggregate differs from point/set score in head-to-head singles. Do not describe 244 as opponent's goals or a 244-point match margin. [Category result](https://speed-ball.pl/category/aktualnosci/) |
 | Organizations and competitions | Federacja Speed-ball Polska reports national U10/U14 championship, distinct from 2026 Cairo World Championships and national U18 event. [Primary result](https://speed-ball.pl/category/aktualnosci/) |
 | Calendar and precision | November 14–15, 2026 tournament window. Exact boys' solo session day and start remain unknown. World Championship travel window cannot supply this national session time. [Dated federation event](https://speed-ball.pl/category/aktualnosci/) |
-| Venues | Wysoka Głogowska near Rzeszów, Poland. Exact sports hall absent from retained result text. Wiślica was separate 2023 photo event. [Primary venue context](https://speed-ball.pl/category/aktualnosci/) |
+| Venues | Hala Sportowa Szkoły Podstawowej, Wysoka Głogowska 299, Poland. The 2023 Wiślica photo depicts another event. [Official programme](https://speed-ball.pl/event/mistrzostwa-polski-u14/) |
 | Titles and athletes | Michał Wąsik won U14 boys' Speed-Solo with 244, Konrad Janiszewski second with 237 and Tymoteusz Techmański third with 228. Public official sporting results only, no child account, schooling or contact data collected. [Official scored award](https://speed-ball.pl/category/aktualnosci/) |
 | Viewing | Federation result is exact documentary destination. No authorized selected-session replay or country entitlement retained. Main image placeholder text is not proof an actual event image was published. [Result page](https://speed-ball.pl/category/aktualnosci/) |
 | Audience | No audited attendance or streaming audience retained. Medals and participant counts cannot stand for viewers. |
@@ -64,3 +64,7 @@ Exact four admissions and blank dossier paths checked. Czech, Turkish and Polish
 20. `site.commons.wikimedia.org "Hemsball"`
 21. `site.speed-ball.pl "14–15 listopada 2026" "Michał"`
 22. `site.gosbf.org.tr "10-13" "2026" "HEMSBALL" ŞAMPİYONASI`
+
+### Source review, January 2, 2027
+
+The event’s own programme names the sports hall at Wysoka Głogowska 299 and lists Saturday 10:15 CET and Sunday 10:00 CET Speed-Solo blocks. Saturday series also seed doubles under the event regulation. The result record alone does not identify which start time corresponds to the 244-point title result. Reopen on a score sheet with the segment bearing that mark or an exact authorized replay. [Event programme and regulation](https://speed-ball.pl/event/mistrzostwa-polski-u14/) · [Federation results](https://speed-ball.pl/category/aktualnosci/)

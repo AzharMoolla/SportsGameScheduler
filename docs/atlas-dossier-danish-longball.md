@@ -29,3 +29,7 @@ Research candidate `WIKI-b38a5cb9f861cc37` · Objective `WIKI-D093` · Intake `W
 ## Refresh and reuse
 
 Recheck after the June 1 2027 registration deadline and once fixtures or results are posted. Keep event hours separate from individual fixtures. Review organizer permission and consent before adding youth competition imagery or media.
+
+### Source review, January 2, 2027
+
+The organizer reconfirms June 22, 2027 at 08:30–14:00 CEST, and registration closes June 1. Fyn’s signed annual report documents the recurring event and student officials. Check the organizer after June 1 for the draw, then after June 22 for scoped team results. Public viewing and photo use depend on an explicit organizer notice. [2027 organizer listing](https://skoleidraet.dk/kredsaktiviteter/langboldstaevne-6/) · [Fyn annual report](https://skoleidraet.dk/wp-content/uploads/2026/02/2025-Formandsberetning-DS-Fyn.pdf#page=5)

@@ -26,3 +26,7 @@ The historical clip is sport discovery only. Country-level and exact fixture cov
 | All 40 markets | Unresolved, including Germany |
 
 Research draft. Canonical binding, production routing, replay playback and publication are pending. Image references only. Refresh when an edition or rights announcement changes and preserve identity on corrections.
+
+### Source review, January 2, 2027
+
+Langeoog News confirms the women’s win and names its coaches Kira Korthaus and Oli Flügel. Final score 109–83 comes from the results ledger. Keep the tentative noon slot and actual start separate. The Commons image is actual 2010 beach match action between the same islands, credited Hhjung2013 and CC BY-SA 4.0. Exact 2026 image set terms remain a separate hold. [Women’s report](https://www.langeoognews.de/langeoog-aktuell/aktuelles/damen/) · [Official results archive](https://www.langeoognews.de/buddelei-sport/schlagball/regeln-1/) · [Licensed 2010 image](https://commons.wikimedia.org/wiki/File:Schlagball.jpg)

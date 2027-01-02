@@ -69,3 +69,7 @@ These rows describe the selected event. Current local playback requires country-
 ## Refresh and reuse
 
 Store the Oct 31 corroborated race date, the 14:00 session reference and a null precise start. Retain the results portal date conflict. Check federation event and broadcaster direct evidence before adding an exact watch destination.
+
+### Source review, January 2, 2027
+
+The invitation lists October 31 men’s semifinals first, followed by finals and Para Laser Run. The retained independent 14:00 WET time is for the combined finals block. UIPM’s completed report confirms Saturday and identifies 12 separate men’s finals. The competition portal’s different unzoned clock stays a rejected exact-start candidate. Do not use look-alike channels redirecting to an unrelated streaming service. The December 30 rules listing is for the 2027 guidelines and cannot establish Funchal adoption. Reopen timing when the 2026 technical-meeting start sheet appears, viewing when UIPM or the Portuguese organizer publishes an exact archive, and media when the credited photographer confirms the selected file licence. [UIPM invitation](https://www.uipmworld.org/sites/default/files/uipm_2026_biathle-triathle-laser_run_wch_invitation_letter_final_2.pdf#page=3) · [Completed report](https://www.uipmworld.org/news/uipm-2026-biathle-triathle-laser-run-world-championships-cobb-gbr-conquers-rivals-style) · [Published session](https://thevitesseclub.com/schedule/)
