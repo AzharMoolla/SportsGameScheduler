@@ -1,6 +1,6 @@
 # Latest Silbo operations check
 
-Start with the [January 1 delivery and search receipts](#january-1-delivery-storage-and-search) and the [monthly operating cost estimate](atlas-monthly-operating-cost.md). The [December 30 incident receipts](#december-30-recovery-incident-and-usage) are retained below. The [Atlas work queue](atlas-dashboard.html#work) carries open research and operational tasks. Earlier dated receipts start with the December 27 audit at 19:47 EST.
+Start with [audience and search](#audience-and-search), the [January 1 delivery and search receipts](#january-1-delivery-storage-and-search) and the [monthly operating cost estimate](atlas-monthly-operating-cost.md). The [December 30 incident receipts](#december-30-recovery-incident-and-usage) are retained below. The [Atlas work queue](atlas-dashboard.html#work) carries open research and operational tasks. Earlier dated receipts start with the December 27 audit at 19:47 EST.
 
 ## January 1 delivery, storage and search
 
@@ -11,6 +11,18 @@ Cloudflare’s second cache holds public activity snapshots in a separate privat
 The search release includes eight sourced guides, a guide sitemap, and a correction to keep untimed tournament imports from creating timed fixtures. Its January 1 Search Console baseline was 18 impressions and zero clicks in the previous 28-day report. Google accepted the 36-URL guide sitemap and confirmed priority crawl requests for the snooker hub and sports alerts guide. The production crawl check passed all 20 checks. The live league and tournament maker design follow-up is with the Design Workshop. The implementation plan links public alert discovery to the existing private workspace and records Yahoo and Sleeper feasibility for a future roster connection. The current NBA, NFL and NHL team records had no parent-linked player rosters in the January 1 read. The scheduled roster job serves individual sports. A fantasy pilot needs a permitted source for current team membership before it can match rostered players reliably. [Search and league-alert changes](https://github.com/AzharMoolla/SportsGameScheduler/pull/125)
 
 The current Stripe account enabled charges, payouts and checkout. Both USD subscription prices matched the offer. Stripe listed no outstanding webhook delivery failures and Silbo had no incomplete live billing event receipts. The latest database operations, source watch and backup verification runs passed. The Mailflare review found a potential shared inbox for support. Outbound delivery still depends on a separate provider. Silbo retained the existing Resend alert path. [Operations](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/53154845366) · [Source watch](https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/53175227207) · [Recovery](https://github.com/AzharMoolla/silbo-recovery/actions/runs/53183369422)
+
+## Audience and search
+
+Cloudflare excludes Silbo QA from its browser analytics starting January 2, 2027 at 05:19 UTC. Production verified that the public blog HTML still includes the beacon. The QA header, enrollment URL and subsequent cookie-marked request each omitted it. The desktop and in-app QA browsers were enrolled. [Cloudflare QA exclusion rule](https://dash.cloudflare.com/81382f9b2e06bc42d9ef6e1ae2c91144/silbosports.com/rules/configuration-rules/b39407cf30ea4897b31673f534370a55)
+
+Open the [QA enrollment link](https://silbosports.com/?silbo-qa=on) once per test browser, profile or device. The host-only cookie lasts 90 days. For an isolated production test runner, send `X-Silbo-Traffic: qa` only to `silbosports.com`, or start its browser context with the enrollment URL. Repository Playwright uses localhost. The scheduled HTTP probes do not run browser JavaScript. Keep **Exclude bots = Yes** in Web Analytics. Normal browsing from an unmarked profile can still count, and a browser with tracking blocked can be absent. Zone requests and unique IPs are useful for infrastructure and crawler volume.
+
+| Checked | Cloudflare browser audience | Google Search Console | Notes |
+| --- | --- | --- | --- |
+| January 2 pre-filter baseline | 14 visits and 14 page views in 24 hours. 50 visits in seven days. Known bots filtered. | December 3–30 report showed 18 impressions and zero clicks. | Internal QA may be present. This row is historical. |
+
+The local weekly audience and SEO review records browser visits, page views and attributable referrals alongside Google impressions, clicks and guide sitemap/indexing. The first eligible full calendar week is January 3–9. Record each system's actual date range, allowing for reporting lag. Compare completed post-filter weeks and label unavailable data explicitly. Cloudflare counts visits and may count several from one person. [Browser analytics](https://dash.cloudflare.com/81382f9b2e06bc42d9ef6e1ae2c91144/web-analytics/overview/visits?siteTag~in=ab8c97d37f244f10a2eb029fc95ddf77&excludeBots=Yes) · [Search Console](https://search.google.com/search-console?resource_id=sc-domain%3Asilbosports.com)
 
 ## December 30 checkpoint
 
