@@ -41,3 +41,9 @@ Selected publisher-scoped edition: **36th Junior National Throwball Championship
 Shared pair began 27 December 2026 at 10:52:54 UTC. Twelve issued search phrases are listed in the [Tennikoit receipt](atlas-dossier-tennikoit.md#research-receipt). The same-number junior-calendar disagreement was checked against separate publishers and retained. December event-recognition notices were not used as a legal adjudication or merged into the June result. Exact event authority remains an explicit acceptance gate.
 
 Only these two new Markdown dossiers written. No Git, database, UI, production, spending, jobs, outreach or media downloads. A jointly reconciled calendar, readable adopted rules, reliable final asset and territorial offer are meaningful reopening triggers.
+
+### Source review, January 2, 2027
+
+The [same-claimant circular](https://throwballindia.org/storage/pages/documents/Circular_36th_Junior_National.pdf#page=3) anchors the June 5–7 times at the venue. [Day 3](https://www.youtube.com/watch?v=KQJ0unYWbW4) runs 4:06:16, covers the correct edition and lists about 3,400 public views, with a Canadian sign-in challenge. The match cue and the stream publisher’s formal affiliation are still open.
+
+The [selected claimant’s website](https://throwballindia.org/) links directly to the exact [Throwball Live uploader](https://www.youtube.com/@throwballindia). Its [complete 2022–2026 rulebook](https://throwballindia.org/pdf/TFI%20Rule%20Book%20Throwball.pdf) also loads. Keep the exact juvenile adoption and match segment open pending targeted text and playback confirmation.

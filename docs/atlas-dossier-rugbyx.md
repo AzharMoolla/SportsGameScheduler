@@ -51,3 +51,7 @@ The USA Rugby locator in the prior receipt was inaccessible in this pass. Organi
 Five-profile drafting cohort started 28 December 2026 at 01:22:58 UTC. Drafting and validation finished at 01:25:36 UTC, 158 seconds wall and approximately active, or 31.6 seconds per draft. No independent active timer was used. Zero search phrases issued. Reused the preceding football/rugby review receipt, then opened exact existing locators to verify results, scope, time and credit gaps. Only text/PDF metadata was read, without audiovisual playback. This is observed drafting throughput, not accepted or publication-ready completion.
 
 Only the five assigned Markdown files were written. No registry, database, production, Git, contact or media download.
+
+### Source review, January 2, 2027
+
+The [exact men's final recording](https://www.youtube.com/watch?v=C7Ed6wMzASQ) establishes the full official 14:13 asset and 196,526 public views sampled from metadata, with no observed individual market playback. [Argentina 25–15 Ireland](https://www.aplenorugby.com.ar/site/los-pumas/seven/58864/los-pumas-7s-campeones-en-el-rugby-x) and five tries to three agree between specialist reports. The [USA Rugby photo credit](https://eagles.rugby/news/usa-womens-and-mens-sevens-conclude-rugbyx) belongs to the same edition, with rights and exact fixture unverified.

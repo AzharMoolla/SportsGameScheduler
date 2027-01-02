@@ -36,3 +36,7 @@ Other market codes are `AE AR AT AU BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE
 
 - Key the event by organizer, edition, discipline, division and EPBF match identifier. Retain the score discrepancy and the separate distributor venue-label discrepancy as source facts.
 - Correct the final only on confirmed organizer scoring evidence. Recheck the exact replay and country access when a guide depends on playback.
+
+### Source review, January 2, 2027
+
+The [EPBF order of play](https://www.epbf.com/tournaments/european-championships/live/1385/order-of-play/) anchors the final to March 1 in Antalya, F-SE63. The exact U.S. [DIRECTV programme](https://www.directv.com/guide/EPISODE/2026-Predator-European-Championships-Slovenia-2026-Predator-European-Championships-Mens-Straight-Pool-7439ddf6-e6b0-ac9e-d68c-7514b0c8ed2e) binds the players and date despite conflicting parent branding. Public long stream Day 2 part 2 remains a cue lead only. Day 3 part 2 starts March 2 and was excluded from this final.

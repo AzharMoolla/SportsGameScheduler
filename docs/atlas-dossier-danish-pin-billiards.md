@@ -64,3 +64,7 @@ This pack shares research method and media repository, not a common governing ru
 Exact-event action-photo clearance remains open. Russian pyramid has a reusable family-action image whose variant is unverified. Danish historical action is a named related Skomager variant with archive rights notes. Bar billiards has a reusable equipment photograph rather than action. Bank pool retains a precise organizer image lead on permission and action-provenance hold. These are visible gaps, not four cleared action-photo results.
 
 Only four own Markdown dossiers written. No Git, database, production, UI, spending, jobs, outreach or media downloads. Open date, historic-rule, video-territory and image gaps remain research holds, not completed benchmark points.
+
+### Source review, January 2, 2027
+
+The [published programme](https://spiller.ddbu-admin.dk/pdf_filer/2526/dm_finaler/DM_kegler_Finale.pdf#page=4) lists April 12 match 31 for 13:00 CEST and venue address. The [Table 2 final-day session](https://www.youtube.com/watch?v=K0mA6mGiqZY) lists it among included fixtures and records 6,573 whole-asset views. The stream clock is separate from the players' first shot. The [2027 DDBU host list](https://spiller.ddbu-admin.dk/include/tilmeldinger/dm_arrangoer2627.pdf#page=1) schedules national Keglebillard for April 9–11 in Herning.

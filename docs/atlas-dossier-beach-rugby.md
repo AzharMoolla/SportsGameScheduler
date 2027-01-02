@@ -51,3 +51,7 @@ Competition page and exact W20 destination were retrieved. The destination names
 Five-profile drafting cohort started 28 December 2026 at 01:22:58 UTC. Drafting and validation finished at 01:25:36 UTC, 158 seconds wall and approximately active, or 31.6 seconds per draft. No independent active timer was used. Zero search phrases issued. Reused the preceding football/rugby review receipt, then opened exact existing locators to verify results, scope, time and credit gaps. Only text/PDF metadata was read, without audiovisual playback. This is observed drafting throughput, not accepted or publication-ready completion.
 
 Only the five assigned Markdown files were written. No registry, database, production, Git, contact or media download.
+
+### Source review, January 2, 2027
+
+The [exact match](https://www.rugbyeurope.eu/competitions/season-2526/7s-tournaments-2026/womens-beach-rugby-chisinau-2026/moldova-v-poland-final) embeds the [Day 2 replay programme](https://www.youtube.com/watch?v=2Yja_ReH4OA) at its direct replay route. The match cue is not visually verified. Recorded session 12:56:22–21:41:41 EEST and its 8,288 views are programme-scope only. The [Moldovan host](https://www.fmf.md/noutate/18549/rugby-pe-plaja-nationala-feminina-a-moldoveicampioana-europeana-iar-reprezentativa-masculina-%E2%80%93-vicecampioana?lang=ru) corroborates the final score and arena but gives inconsistent earlier results, which were excluded.

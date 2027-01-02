@@ -32,3 +32,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Join on Berlin 2026, men's draw and match 69. Store the 5–0 as the match result. For discovery, use a German or English event citation alongside any verified timestamp in the 2026 Sunday stream.
+
+### Source review, January 2, 2027
+
+The host [English Sunday archive](https://www.youtube.com/watch?v=dTS38zYZL0w) lasts 5:59:30 and [alternate commentary](https://www.youtube.com/watch?v=YrSufF6k0I4) 7:20:16. Metadata confirms November 29 Sunday despite a conflicting weekday in one description. No confirmed match 69 cue. [Exact results](https://uwr24.de/cc2026/html/schedule_main_cc2026.php?lang=de) independently confirm score and scheduled 14:10 CET. Never sum the two audience counters as if unique.

@@ -75,3 +75,7 @@ Issued phrases, 23 across five profiles, excluding opens/finds/clicks:
 ### Source review, January 2, 2027
 
 The pre-final report and official consolidated table set Court 1 at 15:00 TRT (12:00 UTC) October 24 at Pompei Beach, Mersin. Poland won 2–0, 21–13 and 21–10. Nine teams represented six countries. Edition invitation specifies World ParaVolley rules and says final competition-specific rules would be circulated. Reopen viewing when the Games or federation archive identifies the exact men’s final. The official gallery is a rights-held action lead. [Schedule and results](https://worldparavolley.org/2025-beach-paravolley-world-chmpionships/) · [Pre-final announcement](https://worldparavolley.org/usa-1-kazakhstan-storm-into-mersin-2025-world-champs-semis-challenge-pool-winners-poland-and-latvia/) · [Rules adoption](https://worldabilitysport.org/wp-content/uploads/2025/06/INVITATION-2025-World-Abilitysport-Beach-Games.pdf#page=8)
+
+### Source review, January 2, 2027
+
+[World ParaVolley](https://worldparavolley.org/2025-beach-paravolley-world-chmpionships/) reports nine men’s teams from six countries and that the women’s draw was cancelled due to entries. The 2027 [governing-body edition window](https://worldparavolley.org/gulf-shores-awarded-2027-world-paravolley-standing-beach-volleyball-championships/) spans May 3–10, and [the local competition programme](https://www.gulfcoastvolleyball.org/beachparavolley) runs May 5–9 at Gulf Place Public Beach with 18:00 CDT May 5 opening. Finals planned May 9, exact fixture clock and viewing open.

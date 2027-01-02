@@ -73,3 +73,7 @@ Use Rugby Europe Cup Final `M34` and the Split 2026 men’s leg. Keep leg score,
 ## Split release evidence
 
 The [host entry scope](https://visitsplit.com/hr/8078/rugby-europe-7s-championship-2026) confirms 12 national teams in each competition. The [organizer’s Day 3 finals archive](https://www.youtube.com/watch?v=Blw1wpOmCEo) and [match record](https://www.rugbyeurope.eu/competitions/season-2526/7s-tournaments-2026/split-7s-mens-championship/france-v-italy-final) separate the cup final from ranking matches. Exact replay offset and territorial playback are open.
+
+### Source review, January 2, 2027
+
+The [Rugby Europe exact match](https://www.rugbyeurope.eu/competitions/season-2526/7s-tournaments-2026/split-7s-mens-championship/france-v-italy-final?embedReplay=true) embeds the [Split Finals Day 3 archive](https://www.youtube.com/watch?v=Blw1wpOmCEo) at its match-level replay route. Asset metadata records 2:43:19, 16,761 cumulative views, and 15:51:36Z–18:34:32Z. Exact M34 cue and territory playback remain open.

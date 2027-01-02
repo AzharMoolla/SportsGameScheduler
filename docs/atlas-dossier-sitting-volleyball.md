@@ -57,3 +57,7 @@ fields. Review the 2027 organizer pages when they publish match draws,
 changes or cancellations and before recommending a viewing link. Keep
 webcast leads in research until exact country, date, live/replay distinction
 and access terms are supported. The completed final needs no live polling.
+
+### Source review, January 2, 2027
+
+The [official final match 1318](https://tournaments.worldparavolley.cn/wc2026/match/1318) surfaced an [exact Weizan event video link](https://atqwgl.snet.weizan.cn/v3/course/alive/2076104795?v=1784216395441), separate from the general event room. Exact frames remain unverified. Bosnia’s published [08:30 CEST schedule](https://www.rtvusk.ba/clanak/bih-i-iran-ponovo-odlucuju-o-svjetskom-prvaku-u-sjedecoj-odbojci/16383) shifted and [Klix reports 09:30 CEST actual](https://www.klix.ba/sport/ostali-sportovi/utakmica-finala-sp-a-u-sjedecoj-odbojci-izmedu-bih-i-irana/260717034). Keep as media-reported actual 15:30 China local and not an electronic timing receipt.

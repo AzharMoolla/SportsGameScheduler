@@ -59,3 +59,7 @@ Shared substantive evidence: one WPBSA rulebook serves Snooker and English billi
 15. `site.wpbsa.com "Wu" "2026" "World Champion"`
 
 Two historical activity photographs have verified reusable licences. English billiards and artistic pool retain exact event photo leads on permission/provenance hold. All selected awards have dated 2026 evidence, with extraction and source-type limitations disclosed. Only four own new Markdown dossiers written. No Git, database, production, UI, spending, jobs, outreach or media downloads. These are research drafts with open evidence gaps, not completed benchmark points.
+
+### Source review, January 2, 2027
+
+The [official sessions](https://wbeventsonline.com/?TID=481&page_id=508) and [individual match](https://wbeventsonline.com/?page_id=344&MatchID=37440) show session 15, Final01, 12:00 BST, 300 minutes, Table 1 and referee Kevin Christie. The [World Billiards full final](https://www.youtube.com/watch?v=WDgRaRvm608) lists both opponents and reached 35,483 views at the January 2 check. Viewer geography, observed playback, first shot and reusable still remain open.

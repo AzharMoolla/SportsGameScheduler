@@ -69,3 +69,7 @@ Territory status is scoped to the sampled event. A public catalogue entry record
 ## Refresh and reuse
 
 On league close, check competition table and ensure any match or final added has separate time and venue evidence.
+
+### Source review, January 2, 2027
+
+The [Air Force action photo](https://www.buckley.spaceforce.mil/NEWS/Photos/igphoto/2000071477/) shows a real spike in the February 2013 Wallyball tournament. Credit Airman 1st Class Riley Johnson and apply likeness and non-endorsement limits. The [US Navy February 12 event](https://www.navymwrmidlant.com/activity/11de5f65-7eae-4846-bb24-ab1b565272c1) gives 11:00 EST and named courts; [Bismarck’s March–May season](https://www.bisparks.org/programs-activities/team-sports-adult/wallyball/) has its own dates and local format. Neither is a confirmed live stream.

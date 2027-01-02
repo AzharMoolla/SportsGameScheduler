@@ -36,3 +36,9 @@ Other market codes are `AE AR AT AU BE BR CA CH CN DE DK EG ES FI FR GH ID IE IN
 
 - Reconcile by governing series, city, edition, division and knockout stage. Retain the named Men's A result and the host's date clarification.
 - Refresh when the next edition's handbook and rule-precedence notice publish. Recheck the exact replay and its tier when planning to link the match. Keep the illustrative pool photo scope separate from any future sanctioned-event photo grant.
+
+### Source review, January 2, 2027
+
+The [provider catalogue](https://wpalive.itulix.com/t/wpa-blackball-world-championships-2026) shows the exact 17:00 GMT Men's A final with a basic plan link and no resolved direct player. The [WPA exact result](https://wpapool.com/englands-mens-a-and-frances-womens-a-crowned-world-champions-at-the-2026-wpa-blackball-world-championships/) does not establish archive playback or country availability. Preserve WPA and BPF participant quantities and their own definitions.
+
+The [BPF live results](https://live.leagueapplive.com/results.php?sitename=bpf) independently show the exact 17:00 GMT title fixture with England 13–12 Morocco. Their group result on October 21 was 15–10 and has a separate event row.

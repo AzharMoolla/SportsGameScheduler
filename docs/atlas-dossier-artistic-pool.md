@@ -59,3 +59,7 @@ Shared substantive evidence: one WPBSA rulebook serves Snooker and English billi
 15. `site.wpbsa.com "Wu" "2026" "World Champion"`
 
 Two historical activity photographs have verified reusable licences. English billiards and artistic pool retain exact event photo leads on permission/provenance hold. All selected awards have dated 2026 evidence, with extraction and source-type limitations disclosed. Only four own new Markdown dossiers written. No Git, database, production, UI, spending, jobs, outreach or media downloads. These are research drafts with open evidence gaps, not completed benchmark points.
+
+### Source review, January 2, 2027
+
+The [event report](https://www.azbilliards.com/venom-makes-history-with-philadelphia-double/) confirms 22 entries and the exact separate final opponents for Book and Freestyle. The [Day 4 video](https://www.youtube.com/watch?v=ZvO-BjaAYsU) is the mixed programme, with 6,132 cumulative views at the check. Its separate final cue and complete uninterrupted playback remain open.

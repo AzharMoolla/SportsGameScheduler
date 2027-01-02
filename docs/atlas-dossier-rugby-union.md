@@ -61,3 +61,7 @@ The listings below preserve scope and do not establish current playback.
 ## Final crowd evidence
 
 [New Zealand Rugby’s preview](https://www.allblacks.com/news/hurricanes-v-chiefs-grand-final-2026-preview) expected more than 34,500 spectators and described a 15-minute sellout. The [stadium’s post-event recap](https://www.hnrystadium.co.nz/news/a-grand-final-to-remember-at-hnry-stadium) confirms a capacity crowd. Keep the pre-event estimate separate from a verified turnstile count.
+
+### Source review, January 2, 2027
+
+The [exact organizer final upload](https://www.youtube.com/watch?v=YIGlKPm2snk) returned generic unavailable in the tested signed-out request. That is not an explicit geo decision. [Stan Australia](https://www.stan.com.au/watch/sport/rugby/super-rugby-pacific) still lists the final with offer type, full duration and player entitlement open. [New Zealand Rugby](https://www.allblacks.com/news/dhl-super-rugby-pacific-2027-fixtures-every-new-zealand-team-s-draw) lists February 12 Crusaders–Reds at 19:35 NZDT in Christchurch and February 13 Blues–Hurricanes at 19:05 NZDT in Auckland. Venue reports sell-out for the 2026 final; competing exact gate figures remain unverified.

@@ -61,3 +61,7 @@ Use federation, season, draw and stage to anchor the edition and fixture
 before resolving the roster display aliases from the official result. Refresh
 when FIPAV announces a new season or before showing a replay link. Store asset
 scope and territory independently. The completed final needs no live polling.
+
+### Source review, January 2, 2027
+
+[FIPAV exact 2026 results](https://www.federvolley.it/pallavolo-comunicato-federale-del-22-marzo-2026) list Lea Burgmann, Anya Burgmann, Sarah Riva and Julia Mairhofer. The [FIPAV interview asset](https://www.youtube.com/watch?v=Duah4a6RGqQ) is a dated result-day recording with about 202 indexed views, not a final replay. [FIPAV’s 2027 decision](https://www.federvolley.it/comunicato-stampa-del-27-novembre3) approves the next series with dates and exact country offers open.

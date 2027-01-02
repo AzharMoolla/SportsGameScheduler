@@ -51,3 +51,7 @@ UISP, organizer honours and FIR report were retrieved. The honours archive's 202
 Five-profile drafting cohort started 28 December 2026 at 01:22:58 UTC. Drafting and validation finished at 01:25:36 UTC, 158 seconds wall and approximately active, or 31.6 seconds per draft. No independent active timer was used. Zero search phrases issued. Reused the preceding football/rugby review receipt, then opened exact existing locators to verify results, scope, time and credit gaps. Only text/PDF metadata was read, without audiovisual playback. This is observed drafting throughput, not accepted or publication-ready completion.
 
 Only the five assigned Markdown files were written. No registry, database, production, Git, contact or media download.
+
+### Source review, January 2, 2027
+
+The [2019 programme](https://www.ilpais.it/2019/01/08/tutto-e-pronto-per-la-settima-edizione-del-torneo-di-snow-rugby-di-tarvisio/) supplies the missing dates and links broadcast archives. The [Sunday PM archive](https://youtu.be/bAjyGZ6qxLk) shows 2:07:21 and 948 asset views. Recorded activation 13:30:35 CET does not time the final. The [FIR standings](https://www.federugby.it/frozen-pirates-italia-e-mountain-flowers-austria-conquistano-la-settima-edizione-dello-snow-rugb/) give individual divisions. The [January 9–10 2027 event](https://snowrugby.com/) remains separate while exact time and viewing are verified.

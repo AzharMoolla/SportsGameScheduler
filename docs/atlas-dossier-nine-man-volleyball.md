@@ -71,3 +71,7 @@ Issued phrases, 23 across five profiles, excluding opens/finds/clicks:
 - "Mersin" "2025" "beach paravolley" "photo" credit
 - site.iqasport.org "World Cup 2025" "July 13"
 - site.lne-ec.com "reglamento" 2026
+
+### Source review, January 2, 2027
+
+The [official gold standings](https://ny.nacivt.com/wp-content/uploads/2025/09/mens-gold.png) list the two finalists. [NYC schedule](https://ny.nacivt.com/tournament-info) places the final in the afternoon, and [Javits minutes](https://www.javitscenter.com/media/lwugdlty/september-17-2025.pdf#page=5) report whole-event totals. Two independent final recordings remain catalogue leads from Canada. [NACIVT dashboard](https://dashboard.nacivt.com/) supplies the 2027 Las Vegas window. Separate [Montréal 2026](http://www.mtlnacivt2026.com/) host forecast of 4,000+ attendance does not supply audited gate or 2025 audience.

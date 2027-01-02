@@ -1181,3 +1181,13 @@ Added **15 first reviews**, reaching **341 reviewed, 169 verified at their recor
 - WIKI-D148/D149/D159 used governing-body schedules and player cards for four new reviews. A free-account NRL full final is distinct from the open YouTube asset. RTÉ published the measured Gaelic football final audience and ladies’ exact highlights played from Canada.
 
 Five existing dossiers were refreshed without adding a first review: CP football, Rugby League, Wheelchair Rugby League, Hurling, and Camogie. Two confirmed IRL fixtures and the 2027 GAA and LGFA dates have event precision and country viewing tracked independently. No production writes. [Work queue](atlas-dashboard.html#work).
+
+### Cue sport, rugby and net sport profiles
+
+Added **13 first reviews**, reaching **354 reviewed, 170 verified at their recorded scopes, 184 with open requirements and 644 awaiting first review** among 998 drafts. Zero stale dossier checks.
+
+- WIKI-D096/D098/D105/D107 reviewed six cue formats. English billiards and Bank pool now have exact final records with scheduled starts and result IDs. Blackball retains distinct fixtures for the same opponents. The Straight Pool score discrepancy stays open. Danish pin and Artistic Pool identify mixed-session counters, not standalone final audiences.
+- Four rugby format reviews used organizers and exact result links. RugbyX now has a standalone final and exact score. Snow, beach and underwater programme archives retain distinct scopes and exact match cues still need confirmation, even where the competition and session match.
+- Three volleyball-related reviews record the organizer’s nine-man standings, claimant-owned throwball channel and public-domain wallyball gameplay. Seven existing rugby and volleyball profiles gained local viewing or schedule evidence separately, including explicit geo denial, paid memberships, and a provider’s local archive offer.
+
+Upcoming club and league editions are tracked separately from completed examples. No production writes. [Work queue](atlas-dashboard.html#work).
