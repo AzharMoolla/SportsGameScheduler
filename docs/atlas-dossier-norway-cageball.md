@@ -29,3 +29,7 @@ Research candidate `WIKI-44b235d3de82bdfe` · Objective `WIKI-D141` · Intake `W
 ## Refresh and reuse
 
 Recheck NFF's scheduled March 2027 edition for class and fixture times. Keep youth photo proof and permission scoped to the exact match or publication.
+
+### Source review, January 2, 2027
+
+[Astor rules and schedule hub](https://astorvarmbocageballcup.cupmanager.net/start) defines three courts and four guaranteed matches. The [2026 result route](https://astorvarmbocageballcup.cupmanager.net/2026/result/) said domain does not exist at check. [NFF 2027 listing](https://www.fotball.no/finn-klubbturneringer/turneringssoknad/?tournamentApplicationId=614122) gives 3v3 and 2×7 minutes, separate from 2026 local teams and format.

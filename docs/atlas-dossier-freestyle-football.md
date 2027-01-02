@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Refresh WFFA calendar, bracket and event-specific archive near the next edition. Store format, division, individual participants, final judging score and source lineage independently. Treat the final-day feed schedule as session coverage until a timed match entry is published.
+
+### Source review, January 2, 2027
+
+[Exact battle](https://www.youtube.com/watch?v=wgFPxKWn2l4) and [multi-round WFFA archive](https://www.youtube.com/watch?v=bCXsn7mf-ik) run 344s and 9,825s independently. Exact upload audience counters differ and are not unique viewers. Publisher score 48–47 retained with attribution, and exact judged start remains unverified.

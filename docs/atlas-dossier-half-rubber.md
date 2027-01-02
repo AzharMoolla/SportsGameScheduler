@@ -69,3 +69,7 @@ Country-level rights and current local playback require evidence for the sample 
 ## Refresh and reuse
 
 Check the city activity guide each summer. Confirm dates against the captains' meeting notice, then look for a dated results posting after the event. Preserve the scheduled clock independently of any actual start.
+
+### Source review, January 2, 2027
+
+[City 2026 notice](https://www.isleofpalms.gov/recreation/special-events-holiday-activities/half-rubber-tournament) and [new annual lineup](https://www.isleofpalms.gov/recreation/special-events-holiday-activities) retain both edition dates. [Workshop report](https://www.isleofpalms.gov/sites/default/files/uploads/agendas/workshop-packet-9-9-25.pdf#page=21) supplies exactly eight 2025 entrant teams only. Seek a released tournament bracket or municipal results before binding winners or completion.

@@ -29,3 +29,7 @@ Research candidate WIKI-6454ec2726419686 · Objective WIKI-D032 · Reviewed 2026
 ## Refresh and reuse
 
 Use edition, venue, class and phase keys. Verify each new prize list and report final standings separately. Check named broadcasts shortly before the class and preserve programme evidence where the full replay can no longer be verified.
+
+### Source review, January 2, 2027
+
+[Official May24 schedule](https://www.devonhorseshow.net/wp-content/uploads/2026/05/Tentative-Time-Schedule-LIVE.pdf#page=11) lists 12:00 EDT prelim and 13:00 final judging block; drive-off class510 itself has no exact time. [Winner’s report](https://phelpsmediagroup.com/2026-carriage-pleasure-championship/) provides trophy and team. [USEF Network](https://www.usef.org/media/newsletter/affiliate-news/130-years-of-tradition-devon-horse-show) confirms entire 2026 show historical coverage. [2027 May26–Jun6](https://www.usef.org/?id=3840) parent calendar does not assign the carriage class date.

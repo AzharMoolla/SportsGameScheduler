@@ -67,3 +67,7 @@ Issued search phrases, 21 total, excluding opens/finds/clicks:
 - `site.etoncollege.com "PAH Triumph" date`
 - `site.jorkyballcanada.com "Règlementation" "sets"`
 - `site.commons.wikimedia.org "Eton Field" photograph`
+
+### Source review, January 2, 2027
+
+[Participant schedule](https://www.kofu-field.com/staff_blog/archives/4268) and [result](https://www.kofu-field.com/staff_blog/archives/4276) identify time and outcome. The [exact programme chapter](https://www.youtube.com/watch?v=iBuaaJa_YnQ&t=586s) labels Japan–Canada at 09:46 on Terrain D.Martel. Playback met a login gate. [WJF 2027 guide](https://www.worldjorkyball.com/_files/ugd/b08954_987b8402fb184a5e82a91157601cf143.pdf#page=2) publishes Catania July5–10, Centro Sportivo Playa and Intwo webcast broadcaster pending concrete access.

@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Recheck UEFA and member-association sources before the next edition. Keep the 2024 pilot, 2026 inaugural official cup and FIWFA edition records separate. Preserve regulation and shootout scoring.
+
+### Source review, January 2, 2027
+
+[FIGC knockout schedule](https://www.figc.it/en/figc/news/walking-football-uefa-launches-euro-cup-2026-with-italy-competing-in-nyon-ox77o0oo) gives a window only. [Result report](https://www.figc.it/it/federazione/news/uefa-euro-cup-di-walking-football-a-nyon-litalia-chiude-il-torneo-con-un-magnifico-secondo-posto-qvlozi06) resolves 0–0 and 5–4 shootout. [UEFA video](https://www.uefa.com/news-media/video/02aa-21b8aef213b5-fe7218b7947a-1000--walking-football-euro-cup-2026/) summarizes the edition and cannot establish full-final rights. [FIWFA Bali World Nations Cup](https://fiwfa.org/world-nations-cup-2027/) June17–20 2027 is separately governed.

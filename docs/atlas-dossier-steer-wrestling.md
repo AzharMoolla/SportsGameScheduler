@@ -32,3 +32,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Reuse parent event `3864`, adding a discipline result key. Refresh annual exact dated rights and store the run times as results measured in seconds rather than as start times.
+
+### Source review, January 2, 2027
+
+[NFR Round10 daysheet](https://www.cowboyplus.com/news/2026-nfr-daysheet-round-10) lists Waguespack 11th in presentation order. Use a common parent session3864 for [tie-down](atlas-dossier-tie-down-roping.md), with distinct discipline records. [Broadcast](https://www.cowboyplus.com/watch/video/1068559) 3:12:04, [arena](https://www.cowboyplus.com/watch/video/1068555) 3:04:00 and [nightly highlights](https://www.youtube.com/watch?v=latS4mVEhSg) independent assets. [Tourism schedule](https://www.visitlasvegas.com/event/wrangler-national-finals-rodeo-%28nfr%29-2027/54806/) gives Dec2–11 2027 nightly 17:45 PST.

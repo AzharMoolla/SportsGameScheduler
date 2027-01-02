@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Keep the city and ESPN programme date and the discrepant article timestamp in separate metadata fields. Verify a stable whole-event replay and exact image authorization.
+
+### Source review, January 2, 2027
+
+[ESPN historical US programme](https://espnpressroom.com/press-release/mas-ocho-espns-biggest-boldest-edition-of-espn8-the-ocho-returns-with-43-straight-hours-of-seldom-seen-sports-august-3-5/) gives noon EDT. [Fubo exact locator](https://www.fubo.tv/welcome/program/EP001102650049/omega-ball-mens-invitational) redirects to generic, and [DIRECTV](https://www.directv.com/guide/channels/ESPN8-The-Ocho-HD-ch4108-1376d7e8-791b-4e90-a8f9-2719d1933d6d) retains an indexed specific S2023 E16 schedule listing. Verify current play and other markets independently. [Exact promoter result](https://omegaball.com/blogs/news/omegaball%E2%84%A2-espn-ocho-recap-thrilling-victories-for-drift-and-lobos-fc) gives 7–6–4.

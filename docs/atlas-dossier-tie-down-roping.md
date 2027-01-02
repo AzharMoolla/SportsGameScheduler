@@ -28,3 +28,7 @@ Accepted candidate `WIKI-7fd66f9cde796feb` · Objective `WIKI-D040` · Review 20
 ## Refresh and reuse
 
 Reuse the governing round and fixture IDs. Review any user-facing region display against exact annual rights and clock notices, separately from animal-welfare and jurisdiction discussions.
+
+### Source review, January 2, 2027
+
+[Cowboy+ daysheet](https://www.cowboyplus.com/news/2026-nfr-daysheet-round-10) positions John Douch fourth in draw order, not results. Cite the same [Round10 televised session](https://www.cowboyplus.com/watch/video/1068559) used for [steer wrestling](atlas-dossier-steer-wrestling.md) and maintain distinct discipline-specific event items. [Canada schedule](https://www.thecowboychannelcanada.ca/schedule) is edition-level only.

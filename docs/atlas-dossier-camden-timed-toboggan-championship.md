@@ -27,3 +27,7 @@ Sample — 2026 U.S. National Toboggan Championships, traditional four-person fi
 | AE, AR, AT, AU, BE, BR, CA, CH, CN, DE, DK, EG, ES, FI, FR, GB, GH, ID, IE, IN, IT, JP, KE, KR, LU, MA, MX, NG, NL, NO, NZ, PL, PT, QA, RU, SA, SE, TR, ZA | StreamState edition lead has no verified country entitlement or playable final archive. | Open |
 
 Refresh for the 2027 programme, then verify outlet and final run schedule per crew class.
+
+### Source review, January 2, 2027
+
+[Official 2026 result](https://toboggannationals.com/2026-results/) anchors four-person result. [2027 organizer](https://toboggannationals.com/) lists Feb5–7 but seeks sponsorship for Fox simulcast and StreamState. Do not name a confirmed exact station or player. [Licensed venue reference](https://commons.wikimedia.org/wiki/File:Jack_Williams_Toboggan_Chute.jpg) depicts chute only.

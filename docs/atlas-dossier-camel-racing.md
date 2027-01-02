@@ -42,3 +42,7 @@ programme and official channel near the next fixture. Keep the UAE Sword
 archive stable and recheck only for a correction or link change. A supported
 public results API remains unverified. [DCRC season schedule](https://dubaicrc.ae/news-detail?news_id=MTU2NQ%3D%3D),
 [DCRC official media](https://www.youtube.com/channel/UChdJ3hW7zrf2clCURP29EaQ).
+
+### Source review, January 2, 2027
+
+[Exact Race4](https://www.youtube.com/watch?v=-LS4NUsle60) showed 57,255 indexed cumulative views. The [full session](https://www.youtube.com/watch?v=leYyUrxlmiI) covers four eight-kilometre races. [Abu Dhabi venue context](https://adcrc.me/al-marmoom-heritage-festival-2026/) describes 'most days' timing, not the selected race. [Dubai organizer](https://dubaicrc.ae/news-detail?news_id=MTU2NQ%3D%3D) lists Apr26–May8 2027 festival, exact Sword date and rights open.

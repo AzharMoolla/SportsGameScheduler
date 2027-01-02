@@ -69,3 +69,7 @@ Country-level rights and current local playback require evidence for the sample 
 ## Refresh and reuse
 
 Recheck the club season and archive after the described playoff window. Update year-precision records only when an exact dated result supports the same title. Keep historical rules and current club competition sources versioned.
+
+### Source review, January 2, 2027
+
+[Actual club-hosted 2023 champions photo](https://gatewaycorkball.com/wp-content/uploads/2023/12/2023-corkball-champions.jpg) is linked from [Gateway’s homepage](https://gatewaycorkball.com/). That asset does not establish named team roster, runner-up, venue, full broadcast or reuse. Trigger remains a year-bound bracket, event report or organizer permission.

@@ -34,3 +34,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Use FEI medal results and the organiser’s session records for each title. Preserve venue, scheduled test time, broadcast slot and current player status separately. Keep Aachen Eventing’s dressage test and Para Dressage grades on their own records. [Staged Eventing dossier](atlas-dossier-eventing.md)
+
+### Source review, January 2, 2027
+
+[FEI sport result](https://www.fei.org/stories/sport/dressage/fry-and-glamourdale-double-champions-again-aachen-2026) and [commercial archive inventory](https://magazine.clipmyhorse.tv/artikel/reit-wm-aachen-2026-zeitplan-ergebnisse-und-highlights) map exact Freestyle session to the [Aachen player](https://www.clipmyhorse.tv/de_DE/events/18583/fei-world-championships-2026). Keep [national rights allocations](https://www.fei.org/where-watch-fei-world-championships-2026-aachen-ger) historical and measured audience separate from [highlight plays](https://www.youtube.com/watch?v=rrXkgN0Jha8). [CHIO 2027](https://www.chioaachen.de/en/programme/) is a different meeting.

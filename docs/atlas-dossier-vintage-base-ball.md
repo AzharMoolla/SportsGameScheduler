@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 When the museum posts the programme, check kickoff times, eligible clubs, field assignments, completed results and coverage.
+
+### Source review, January 2, 2027
+
+[Henry Ford](https://www.thehenryford.org/visit/things-to-do/calendar/world-tournament-of-historic-base-ball) confirms Aug14–15 Walnut Grove. Weekly game clocks don't set competition time. [Museum trophy bat](https://www.thehenryford.org/collections/explore/articles/the-history-of-historic-base-ball-in-greenfield-village) is an authentic 1867 collection item from a different event era. [Cmadler activity photo](https://commons.wikimedia.org/wiki/File:Greenfield_Village_base_ball_2011-08-07.jpg) gives named opponents and date under CC BY-SA 3.0.

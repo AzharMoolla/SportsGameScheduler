@@ -1273,3 +1273,15 @@ Added **24 first reviews**, reaching **505 reviewed, 202 verified at their recor
 - Six basketball variants distinguish exact replays from edited recaps and independent formats. The Deaf basketball broadcast starts before its scheduled tip-off, the Pop-A-Shot recap differs from the televised programme window, and the Gdańsk Piterbasket archive supplies no winner. SlamBall’s historical broadcaster list is separate from any current rights renewal.
 
 No production writes. [Work queue](atlas-dashboard.html#work).
+
+### Equestrian, winter, rodeo and regional football and baseball sources
+
+Added **30 first reviews**, reaching **535 reviewed, 208 verified at their recorded scopes, 327 with open requirements and 463 awaiting first review** among 998 drafts. Zero stale dossier checks.
+
+- Six equestrian and carriage profiles reuse the shared FEI rights and programme family, with exact discipline splits and verified class-level dates. Devon’s whole-show historical coverage does not establish an exact replay of its carriage drive-off. Rights-controlled Aachen photography remains a sourcing lead.
+- Six winter profiles distinguish television audience and archive counts from participant totals. 2027 Angel Fire, Camden and Norwegian events are in calendar review, with carriage and exact round clocks still held where unconfirmed.
+- Six related rodeo and camel profiles use a shared Las Vegas NFR performance ID for distinct competitions, and exact Cowboy+ assets for the Fort Worth and Las Vegas rounds. The Camel Polo source confirms an exhibition and BSF participation without assuming opponents or a match winner.
+- Six football records resolve the exact Jorkyball chapter and scheduled start, and add future named local sources for Catania, Finland and Bali with playback still open.
+- Six bat-and-ball variants confirm upcoming appointments and the exact Wiffleball title-clinching video. Corkball and Fuzzball retain the club archive, named-year constraints and image rights as concrete follow-ups.
+
+No production writes. [Work queue](atlas-dashboard.html#work).

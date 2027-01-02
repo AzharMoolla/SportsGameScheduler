@@ -69,3 +69,7 @@ Issued phrases:
 - site.mlwwiffleball.com "rules" "2026"
 - site.pdofp.org "2026" "No Glove" "Harrison"
 - site.lastmanstands.com "2026" "SA Champs" "live"
+
+### Source review, January 2, 2027
+
+[MLW Game4](https://www.youtube.com/watch?v=alvrLnGrPjw) has about 26 minutes and 55,065 views, verified publisher, no observed play in Canada due verification. [United Wiffle’s event guide](https://www.unitedwiffleball.com/2027-macon) gives March13–14 Macon schedule with a Saturday/Sunday label conflict, no final clock or player.

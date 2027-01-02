@@ -17,3 +17,7 @@ Reviewed December 28, 2026. Frozen candidate `WIKI-01aa339644b2691a`, occurrence
 | All 40 initial markets | No territorial viewing evidence admitted in this identity review. Prioritize Norway's exact 2027 programme and preserve separate broadcaster, coverage and access evidence when it becomes available. |
 
 Canonical identity, production use and publication remain open.
+
+### Source review, January 2, 2027
+
+[DFS 2027 invite](https://dfs.no/info/article/innbydelse-til-nm-i-skifelt-2027) confirms Feb13 11:00 and Feb14 10:00 CET first races. [Organizer 2026 report](https://dfs.innocode.no/articles/nm-skifelt-2026) separates the paired sprint and normal-class medals. No exact viewing link identified.

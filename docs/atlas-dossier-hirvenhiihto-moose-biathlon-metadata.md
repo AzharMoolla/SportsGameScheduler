@@ -49,3 +49,7 @@ Reused scope receipt: `.cache/atlas-20261228-scope-hold-seventh-thirtyfive-secon
 ## Research benchmark
 
 Seven-profile cohort began 28 December 2026 at 03:02:53 UTC. Subgroup 3 began 03:06:35 UTC for Hirvenhiihto and Jam skating. Zero search phrases. Exact event/result metadata revisited. Subgroup 3 validated at 03:08:36 UTC, 121 seconds for two dossiers. Cohort validated at 03:08:36 UTC. Wall time 343 seconds, approximate active time 343 seconds without a separate timer. Seven dossiers, 49 seconds per profile and 1.22 profiles per minute. Zero issued search phrases, 16 unique public reference URLs, 14 exact primary/service metadata destinations revisited or followed. Exact accepted IDs/packs, twelve facets, forty unique market codes, current unknown-rights accounting, closed gates and terminal-newline/style checks passed.
+
+### Source review, January 2, 2027
+
+[Association race 30335](https://www.hirviurheilu.com/races/30335) identifies Kari Kortelainen M50 result. [Whole-event recap](https://www.youtube.com/watch?v=RJ-L-7vcKrg) showed 917 views, with a Canadian verification challenge. [2027 national calendar](https://metsastajaliitto.fi/metsastajalle/kilpailutoiminta/metsastysammuntojen-sm-kilpailut) lists March5–7 with exact schedule and regional viewing pending.

@@ -78,3 +78,7 @@ Issued search phrases, 32 across the cohort, excluding opens/finds/clicks:
 - `"Pelotica de Goma" "2026" "Foto:" final`
 - `"batandtrapleague-canterbury.uk" "rules"`
 - `site.brannbollsyran.com "regler" "spelare"`
+
+### Source review, January 2, 2027
+
+[Official 2027 table](https://ombac.org/over-the-line/) gives Men's Open Saturdays 07:30 PDT and Women's Open July17 09:00. Men's Open final is second Sunday, July18 inferred from dates. [2026 municipal closing day](https://www.sandiego.gov/event/73rd-annual-over-line-tournament-2) publishes event window only. Its Men's Century stream is separate and not evidence for Open.

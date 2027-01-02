@@ -47,3 +47,7 @@ Joyn was retrieved as first-party 2023 announcement. waipu.tv was indexed as fir
 Four remaining winter profiles started 28 December 2026 at 01:57:54 UTC. Drafting and contract validation finished at 01:59:36 UTC, 102 seconds wall and approximately active, or 25.5 seconds per draft and 2.35 drafts per minute. No independent active timer used. No new web search phrases or collection in this drafting checkpoint. Reused the thirteen-candidate scope receipt measured at 377 seconds, 23 issued phrases and 31 source locators. This is drafting throughput, not evidence that source gaps are closed.
 
 Only the four assigned Markdown dossiers written at this checkpoint. No registry, production, database, Git, external contact, audiovisual playback, generation or media downloads. Photo metadata is reference-only and does not grant publication permission.
+
+### Source review, January 2, 2027
+
+[ProSieben](https://www.presseportal.de/pm/25171/5634896) confirms television window. [Broadcaster audience](https://www.presseportal.de/pm/25171/5646804) and [independent TV ratings](https://www.dwdl.de/zahlenzentrale/95523/starke_quoten_wok_wm_haelt_vorjahresniveau_fast) have different denominators. Two current exact class edits separate metadata and access.

@@ -16,3 +16,7 @@ Reviewed December 28, 2026. Frozen candidate `WIKI-121a64644c61f326`, occurrence
 | All 40 initial markets | No territorial viewing evidence admitted in this identity review. Prioritize local 2027 coverage in Norway and Finland. |
 
 Canonical identity, production use and publication remain open.
+
+### Source review, January 2, 2027
+
+[NROF 2026 result and PDF](https://www.nrof.no/nasjonalt-mesterskap-i-pistollangrenn-2026/) document the Lygna podium. [2027 official appointment](https://www.nrof.no/aktivitetskalender/nasjonalt-mesterskap-i-pistollangrenn-2027/) gives March13 12:00 CET schedule. No named provider or cleared action image found.

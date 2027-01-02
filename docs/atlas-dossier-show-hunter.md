@@ -26,3 +26,7 @@ Sample: Horse of the Year Show 2026.
 | --- | --- |
 | GB | [Edition guide and marked classes](https://www.horseandhound.co.uk/showing/how-to-watch-hoys-on-tv-290113) connect the historical live programme to ClipMyHorse.TV. Current entitlement and exact class replay remain open. |
 | Other 39 initial markets | Exact local access is unverified. The edition provider catalogue is a shared discovery lead. |
+
+### Source review, January 2, 2027
+
+[HOYS October8](https://hoys.co.uk/news/welsh-ponies-dominate-the-mm-workers-on-day-two-of-hoys/) and [October11](https://hoys.co.uk/news/supreme-champions-crowned-on-sunday-night/) record both separately awarded titles. [GB coverage report](https://www.horseandhound.co.uk/showing/how-to-watch-hoys-on-tv-290113) names sole paid ClipMyHorse for 2026 and no Channel 4 special, with [edition archive](https://www.clipmyhorse.tv/en_GB/events/20031/horse-of-the-year-show-2026) not exact class replay. [2027 HOYS](https://hoys.co.uk/) Oct6–10 and class release date pending.

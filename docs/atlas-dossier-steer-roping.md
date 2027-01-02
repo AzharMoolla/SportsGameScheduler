@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Track NFSR separately from the Vegas Wrangler NFR. Cross-check go-round tables with PRCA finals reports and retain the average and season earnings as separate records. Confirm a licensed service or final-night broadcaster directly before recording a local video route.
+
+### Source review, January 2, 2027
+
+[Exact full event round score](https://buckinrodeo.com/rodeos/national-finals-steer-roping-2026) gives Clay 9.3 seconds and $11,835. [Cowboy+ own search](https://www.cowboyplus.com/search?q=National+Finals+Steer+Roping) surfaces only 2026 preview and season champion interview, with indexed same-date Davie performance a separate event. No full Round10 watch verified.

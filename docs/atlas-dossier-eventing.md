@@ -33,3 +33,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Join by FEI, Aachen 2026, Eventing, jumping phase, date and session number. Do not merge the distinct FEI Jumping championship with the Jumping phase of Eventing. Record live, highlights and news as independent modes, and revalidate exact replay availability on rights-window changes.
+
+### Source review, January 2, 2027
+
+[Archive inventory](https://magazine.clipmyhorse.tv/artikel/reit-wm-aachen-2026-zeitplan-ergebnisse-und-highlights) separately lists 13:00 and 15:30 CEST and points to [FEI.TV Aachen](https://www.clipmyhorse.tv/de_DE/events/18583/fei-world-championships-2026). [Country matrix](https://www.fei.org/where-watch-fei-world-championships-2026-aachen-ger) separates actual historical Part2 carriage from event-wide distribution. [Individual](https://www.youtube.com/watch?v=rVFHueNGjps) and [team](https://www.youtube.com/watch?v=1LwezYbLsoM) highlight counts cannot be combined as total unique audience.

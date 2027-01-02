@@ -32,3 +32,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Keep test score, final aggregate and separate squads or pairs distinct. Verify start-time updates against the competition’s timing service. Treat edition commentary, session archive and national channel access as different evidence.
+
+### Source review, January 2, 2027
+
+[Official programme](https://www.aachen2026.com/programme/vaulting/) 08:30 CEST is separate from 08:00 [provider slot](https://magazine.clipmyhorse.tv/artikel/reit-wm-aachen-2026-zeitplan-ergebnisse-und-highlights). [FEI result](https://www.fei.org/stories/sport/vaulting/layher-jabet-and-germany-are-vaulting-world-champions) reports the exact medals and sold-out programme. [Daniel Kaiser’s action](https://www.flickr.com/photos/gallery_fei/55466194555) is all rights reserved. Keep [distinct highlight](https://www.youtube.com/watch?v=rGJvVxd15Ac) platform counter and exact session attendance separate.

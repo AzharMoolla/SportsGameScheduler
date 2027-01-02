@@ -32,3 +32,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Refresh the dates and hosting agreement each edition. Seek a dated carrier guide before assigning national rights, then distinguish live, replay and clip recordings. Preserve same-round ties and the separate fastest-time award.
+
+### Source review, January 2, 2027
+
+[WPRA rounds](https://services.wpra.com/api/file/rodeo/5828/2026%20WPRA%20National%20Breakaway%20Finals%20Ground%20Rules%2010.5.26.pdf#page=5) and Cowboy+ [broadcast](https://www.cowboyplus.com/watch/video/1072201) and [arena](https://www.cowboyplus.com/watch/video/1072199) confirm Saturday Dec19 19:00 CST Fort Worth session. Keep exact clock, player segment, and Canadian EPG verification pending. The two assets run 2:11:56 and 3:06:20 independently.

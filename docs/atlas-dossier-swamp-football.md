@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Update exact pitch, scheduled games and results after the Finnish organizer posts its edition programme. Verify weather-related changes against the event notice.
+
+### Source review, January 2, 2027
+
+[Official organizer](https://suopotkupallo.fi/info/) gives the arena and July16–17 2027 date. [Organizer rules](https://suopotkupallo.fi/en/saannot/) distinguish each class and substitution. Its [linked tournament portal](https://swamp.torneopal.fi/) did not load at the check, so no actual match clock, draw or provider is inferred.

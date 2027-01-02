@@ -47,3 +47,7 @@ Event and result text were retrieved. Calendar corroboration was indexed. Offici
 Five-profile checkpoint started 28 December 2026 at 01:55:12 UTC. Drafting and contract validation finished at 01:57:23 UTC, 131 seconds wall and approximately active, or 26.2 seconds per draft and 2.29 drafts per minute. No independent active timer used. Reused the preceding thirteen-candidate scope receipt, measured separately at 377 seconds with 23 issued search phrases, 31 locators and nine exact inherited source URLs reused. No new search phrases in this drafting pass. Two targeted official page opens checked the GAA account and CISM release. GAA text retrieved, CISM direct open failed after indexed primary evidence had been retained in the scope receipt.
 
 This measures research and drafting throughput, not accepted completion. Only five assigned Markdown dossiers written. No registry, database, production, Git, external contact, media downloads, generation or audiovisual playback. Photographs remain reference metadata, without permission to publish an asset.
+
+### Source review, January 2, 2027
+
+[Resort 2026 recap](https://www.youtube.com/watch?v=S4eTZJtLBDM) has 522 public asset views and a CA verification challenge. [2027 plan](https://www.angelfireresort.com/event/shovel-races/) returns January29–30, exact class slots open. [Representative action photo](https://commons.wikimedia.org/wiki/File:AngelFireShovelRaces2011.jpg) belongs to this same competition lineage in 2011 and may be reused with attribution/share-alike.

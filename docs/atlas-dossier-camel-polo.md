@@ -69,3 +69,7 @@ Territory status is scoped to the sampled event. A public catalogue entry record
 ## Refresh and reuse
 
 Await the Jaisalmer event-level programme before adding 2027 polo. Preserve the I010/I038 cross-reference without creating a second profile.
+
+### Source review, January 2, 2027
+
+[Government programme](https://utsav.gov.in/public/uploads/event_brochure/event_4032/1769399996986287517.pdf#page=2) lists Jan31 12:30–13:00 IST. [PTI exact festival recap](https://www.youtube.com/watch?v=M-U8sF7Oaqc) confirms the Border Security Force display at Dedansar and 188 indexed views of its wider festival clip. Teams from 2025 not assumed. [2027 Rajasthan calendar](https://www.tourism.rajasthan.gov.in/content/dam/rajasthan-tourism/english/pdf/FairsandFestivals.pdf#page=1) gives Feb18–20 for the festival, not a confirmed polo match.

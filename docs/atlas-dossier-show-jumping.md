@@ -35,3 +35,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Keep each round and its host schedule, local rights, replay and cumulative result distinct. Use one final medal record for the aggregate. Retain Eventing jumping as a separate discipline relationship. [Staged Eventing dossier](atlas-dossier-eventing.md)
+
+### Source review, January 2, 2027
+
+[FEI official result](https://www.fei.org/stories/sport/jumping/guerdat-and-dynamix-de-belheme-are-world-champions) and [exact archive inventory](https://magazine.clipmyhorse.tv/artikel/reit-wm-aachen-2026-zeitplan-ergebnisse-und-highlights) link two rounds of the same title. [National FEI rights](https://www.fei.org/where-watch-fei-world-championships-2026-aachen-ger) preserve local slots including Swiss SRF short vs full, with untested current playback. [Athlete report](https://www.steveguerdat.com/de/News/News/Weltmeisterschaften-in-Aachen-Steve-und-Dynamix-de-Belheme-einfach-unschlagbar.html) gives 45,000 present for day scope, distinct from [focal highlight](https://www.youtube.com/watch?v=bzHmOVldRBY).
