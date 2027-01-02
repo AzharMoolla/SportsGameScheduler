@@ -74,3 +74,7 @@ Twenty-six issued search phrases, including two repeated phrases after context c
 26. `site.cbi-prv.org "Garibaldi Triumphs" "Photo"`
 
 Only these four new Markdown dossiers written. No Git, database, UI, production, spend, jobs, outreach or media downloads. Structural checks do not certify factual completeness or award accepted benchmark points.
+
+### Source review, January 2, 2027
+
+The [2026 NDBC handout](https://www.ndbc.org/pdf/2026-National-Tourney-Informational-Hand-Out.pdf#page=1) says there were **no scheduled shifts**, only an **11:00–18:00 EDT arrival window on May 9**. The [class results](https://www.ndbc.org/pdf/2026_NT_Results_SINGLES-A.pdf) assign Johnson’s 506 handicap result to that date. [Duckpins4Ever’s May 2 opening coverage](https://www.youtube.com/watch?v=yfjgKC4P6jQ) is a separate asset with 2,002 indexed views. Its description carries a discrepant 2024 year label while the title, upload date and NDBC event schedule identify 2026. Recheck exact May 9 coverage or lane record if published.

@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Check official scorecards for exact regional location, match clock and result margin. Keep the Lord’s date attached to the national final.
+
+### Source review, January 2, 2027
+
+The [2025 ECB conditions](https://resources.ecb.co.uk/ecb/document/2025/03/10/6785f25d-2298-4ede-ba08-e904ee0c279c/11.-Indoor.pdf#page=4) give the six-a-side baseline before the March 7 regional, while the [2026 edition](https://resources.ecb.co.uk/ecb/document/2026/03/26/8ff1a38a-64dc-4fbc-9d17-f4ae29a09a29/11.-Indoor.pdf#page=4) appeared March 26. Both state 12 overs and the retirement rule at 25 runs. [Kent Cricket](https://www.kentcricket.co.uk/news/foundation/whitstable-cc-regional-indoor-winners/) confirms the regional winner. The [March 29 national final](https://www.vimpsatthecrease.com/latest-news/hail-waterlooville-national-indoor-sixes-winners) was a different fixture at Lord’s. Recheck the regional scorecard, venue and clock on an official competition or county update.

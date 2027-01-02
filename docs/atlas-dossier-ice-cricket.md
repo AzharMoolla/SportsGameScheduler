@@ -32,3 +32,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Confirm weather-dependent dates before publishing and verify a fixture-level replay separately from the edition’s stream page.
+
+### Source review, January 2, 2027
+
+The [host announcement](https://www.cricket-on-ice.com/news-1/news-archive-2026/live-stream-2026/) assigns pitch 1 to YouTube and pitch 2 to Twitch. Its [official Tallinn–Flamingos archive](https://www.youtube.com/watch?v=4yY85znXAdM) names the February 14 final, runs **1:54:21**, and had **54** cumulative views on January 2. The [scorecard](https://cricheroes.com/scorecard/22440806/cricket-on-ice-2026/tallinn-hippos-vs-flamingo-cricket-club/summary), native ID 22440806, is linked by the event organizer. It is a result identity, distinct from the [same-day stream](https://www.youtube.com/watch?v=h7l8xy75bKI). A country playback test and image permission are still open.

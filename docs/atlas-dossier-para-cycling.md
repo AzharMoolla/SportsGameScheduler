@@ -33,3 +33,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Key the world championship edition and exact WH2 programme, using the timing communiqué as the canonical result evidence. Keep the session aggregate replay distinct from any confirmed class segment. Verify territory restrictions as a separate check after a provider makes an access change.
+
+### Source review, January 2, 2027
+
+UCI DataRide stores [edition 77319](https://dataride.uci.org/iframe/CompetitionResults/77319?disciplineId=8) and displays September 7 across road-race rows. The event-specific [timing communiqué C51](https://www.rsstiming.com/Resultats/UCIPara/RoadWCh/2026Huntsville/doc/C51-ROAD-R-WH2.pdf) and revised schedule give **September 6 at 09:05 CDT**. The [official 4:45:10 morning archive](https://www.youtube.com/watch?v=YObzGiNuaIU) played from an anonymous Canada session early in the video and listed 25,927 views on January 2. Its geoblocking notice remains relevant. The exact WH2 cue and full country entitlement remain open.

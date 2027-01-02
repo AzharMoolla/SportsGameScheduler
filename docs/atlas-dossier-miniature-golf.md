@@ -49,3 +49,7 @@ notice or replay change is published. The public results endpoint is HTML.
 [Organizer competition history](https://www.wagm2026-winterberg.de/informationen.php?l=de),
 [DMV calendar](https://www.minigolfsport.de/sportbetrieb.php?subpage=12&t=Meisterschaften),
 [Official edition scoring](https://minigolf-live.com/turnier1602a/result.htm).
+
+### Source review, January 2, 2027
+
+Winterberg’s [official scores](https://minigolf-live.com/turnier1602a/result.htm) show **22 overall finalists** after the cut. The [competition info](https://minigolf-live.com/turnier1602a/tournamentinfo.htm) records 120 participants and 15 representation codes including WMF. DMV’s [Sunday replay](https://www.youtube.com/watch?v=eGa6-9LuNL8) has 9h 22m of coverage and 2,747 cumulative views on January 2. Its 07:59:21 CEST activation precedes the approximately 11:00 CEST overall final slot.

@@ -60,3 +60,7 @@ Fourteen issued search phrases follow. Direct source, PDF, photo-file and catego
 Three reusable historical activity photographs verified, plus one reusable Gateball playing-field photograph with action gap explicit. None depicts selected 2026 result. Park Golf result requires division scope, Ground Golf team award is separate from grouped individuals, and Gateball next Worlds is 2027. These distinctions prevent a current route or similarly named game replacing the selected event.
 
 Only four own new Markdown dossiers written. No Git, database, production, UI, spending, jobs, outreach or media downloads. Territorial and exact-time holds remain open. Draft production is not a completed benchmark score.
+
+### Source review, January 2, 2027
+
+The [NPGA championship programme](https://www.parkgolf.or.jp/admin/upload/file/meeting/meeting_file2_1778808836.pdf#page=1) schedules **09:00 JST September 12** and **08:15 JST September 13** at Chirotto no Mori. Its 240 places are a cap. The [Championship division report](https://www.youtube.com/watch?v=hmYNnKyiXME) lasts 58:45 and had 11,773 cumulative views on January 2. It covers team and individual play without confirming complete footage of the winner’s round.

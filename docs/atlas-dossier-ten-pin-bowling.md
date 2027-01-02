@@ -69,3 +69,7 @@ Twenty-one issued search phrases follow. Direct primary pages, PDFs, category/fi
 Three historical real activity photographs have verified reuse terms. Boccette has an exact credited official action-video route with exclusive rights and unresolved photographer/still permission, not a completed photo clearance. PBA and Boccette have real selected-event historical broadcast notices. Current country-specific archive entitlement remains unresolved across all 160 states. Irish selected-final date and route binding remain provisional within a long multi-series archive. Boccette publication metadata conflicts with completed final narrative. These gaps are not completed benchmark points.
 
 Only four own new Markdown files written. No Git, database, production, UI, spending, jobs, outreach or media downloads.
+
+### Source review, January 2, 2027
+
+The [PBA full stepladder replay](https://www.youtube.com/watch?v=3k3BKsBfrss&t=3940s) has the championship match chapter at approximately **1:05:40** and listed 111,455 cumulative views on January 2. [The CW](https://www.cwtv.com/series/professional-bowlers-association/?play=94ecd3bf-f2ad-4b77-b8d3-3b69caec59c9) names the exact domestic episode. [USBC](https://bowl.com/news/dombrowski-wins-2026-go-bowling-u-s-open-in-indianapolis) confirms 108 starters. The March 8 broadcast at 16:00 ET is separate from actual match first ball and the replay cue.

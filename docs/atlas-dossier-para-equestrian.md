@@ -34,3 +34,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Track each grade and medal test as a separate competition session. Preserve international archive claims alongside local provider evidence. Keep FEI World Championship programme and Para equestrian Paralympic coverage on separate editions.
+
+### Source review, January 2, 2027
+
+The [host programme](https://www.aachen2026.com/programme/) names the Allianz-Prize as **P3 – III**, Stadium 3, **08:15–09:20 CEST August 23**, with a [Longines start list](https://results.hippodata.de/2026/2696/docs/s_p3-iii_with_logo.pdf) showing eight combinations, the first at 08:15, Van der Horst fifth at **08:47 CEST / 06:47 UTC**, Joergensen at 08:55, and Salvadè at 09:03. The host time also appears in [FEI viewing](https://www.fei.org/where-watch-fei-world-championships-2026-aachen-ger). [FEI athlete 10097221](https://www.fei.org/athlete/10097221) and [horse 108PY05](https://www.fei.org/horse/108PY05/Eismas-Royal-Fonq-Nrw-Nop) anchor the 83.120% winning combination. The [FEI medal clip](https://www.youtube.com/watch?v=QeBgx8lcwjU) showed 3,666 indexed views. The [host’s about 500,000 spectators](https://www.aachen2026.com/news/fei-world-championships-2026-aachen-2026-has-exceeded-even-our-very-high-expectations/) covers the six-discipline edition, and exact Grade III crowd and full archive access remain open.

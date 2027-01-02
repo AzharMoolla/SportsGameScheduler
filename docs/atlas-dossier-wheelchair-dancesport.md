@@ -53,3 +53,7 @@ or republishing any music, visuals or footage.
 - Keep edition, day, class and market viewing scopes separately attributed.
   Verify the class segment, publication expiry and viewing restrictions
   before presenting it as an exact competition replay.
+
+### Source review, January 2, 2027
+
+The [official result protocol](https://paradancesport.org/wp-content/uploads/2026/12/2026-WPDS-European-Championship-Result.pdf#page=34) records six ranked Powerchair entrants and a 0.063-point margin. The governing [stream page](https://paradancesport.org/results-and-rankings/livestream/) lists both November 21 sessions, with day-two morning [asset](https://www.youtube.com/watch?v=qZiq4HLz-rg) at 3,422 cumulative views. Its [afternoon candidate](https://www.youtube.com/watch?v=_QIEzmcvq3I) returned unavailable metadata. The exact routine and current territorial playback remain open.

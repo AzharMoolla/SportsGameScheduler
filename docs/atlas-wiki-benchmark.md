@@ -1091,3 +1091,13 @@ Taipei needs a match draw, with the Masters entrant field depending on the Open�
 | WIKI-D311 BMX disciplines | 2 | Corrected Brisbane heat from 33.585 to 33.386, verified with Tissot and the organizer. Bound the Japanese Sakai final and delayed coverage. |
 
 Checkpoint **211 reviewed, 110 fully verified at their recorded scopes, 101 with open requirements and 787 awaiting first review** out of 998 profiles with drafts. Thirteen follow-ups used the existing profile IDs, with the eight first reviews counted once. [Work queue](atlas-dashboard.html#work).
+
+### Competition, replay and source reconciliation
+
+The next packs added **20 first reviews** using the same profile IDs, with **231 reviewed, 119 fully verified, 112 reviewed with open requirements, and 767 awaiting their first review**.
+
+- WIKI-D085 reviewed four cricket formats. A timezone-aware Australian scorecard, the exact St. Moritz archive, and a Samoan-language completed report improved three dossiers. The English regional final still needs its scorecard and venue.
+- WIKI-D416 and WIKI-D417 reviewed five Para sport profiles. Glasgow’s original and rerun now have distinct native fixture IDs. Poznań’s timing sheet distinguishes its 10:28 plan from 10:27:50 CEST actual start. Aachen’s Longines sheet identifies the winning rider’s scheduled slot, and UCI playback was confirmed for the Huntsville morning session in Canada.
+- WIKI-D120, WIKI-D104, WIKI-D112/D113 and WIKI-D004 reviewed eleven golf, cue, bowling and judged-performance profiles. The exact PBA stepladder chapter starts at 1:05:40 in its archive. The Boccette dataset keeps the earlier same-pair group match distinct from the Rai-covered final.
+
+Current audience figures are asset, field or venue aggregates as labeled. Historic viewing tests and publisher listings specify their known scope. No Atlas entries were written to production.

@@ -29,3 +29,7 @@ separately judged related practice in the same frozen row.
 Malaysia is the host geography and a supplemental viewing market. Local
 distribution remains open. Preserve a separate source-backed identity for
 lion dance before staging its competitions, even with a shared edition.
+
+### Source review, January 2, 2027
+
+The [UTAR organizer](https://news.utar.edu.my/news/2026/Mar/30/02/02.html) reports nine luminous dragon entries and Foo Chow Shi Yi Association Johor as winner. An independent [exact winning performance](https://www.youtube.com/watch?v=KQO-sbqUOhE) premiered March 16, after the March 15 event, and had 5,447 cumulative views January 2. It is a one-troupe recording. Official archive, territory availability and full rules remain open.

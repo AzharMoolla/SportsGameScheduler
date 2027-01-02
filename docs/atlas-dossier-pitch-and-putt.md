@@ -62,3 +62,7 @@ Shared evidence is method and Commons repository, not a governing body or compet
 Photo scope: Footgolf and Swingolf have reusable historical activity imagery. Speed golf has a licensed historical event-athlete image with action phase open. Pitch and putt has a reusable course image with action gap. No photo is labelled as a selected 2026 award. Swingolf completed outcome relies on an identified participating club plus independent journalism, not a fabricated organizer protocol. Its field totals and photo capture date conflicts are held.
 
 Only four own new Markdown dossiers written. No Git, database, production, UI, spending, jobs, outreach or media downloads. All territorial viewing gaps stay open. These are timed research drafts, not completed benchmark points.
+
+### Source review, January 2, 2027
+
+FIPPA’s [third-round tee sheet](https://fippa.org/uploads/news/files/HORARIOS_DIA_3_-_PERU_OPEN.pdf) lists the **08:30 PET / 13:30 UTC shotgun start** on November 29 and places Cortez and Sierra in the group starting at Hole 1-B. This supersedes the earlier provisional tee-time groups. [FIPPA](https://fippa.org/news/570/peru_open) reports 41 participants, and the [gross sheet](https://fippa.org/uploads/news/files/Final_Leaderboard.pdf) has 34 ranked scores. [The host event recap](https://www.crl.pe/noticias/san-antonio-recibio-el-open-peru-international-pitch-putt-2026) names the Cañete venue and keeps Gloria Jiménez’s result separate from the Copa Pacífico. An exact broadcast and cleared final action photo remain open.

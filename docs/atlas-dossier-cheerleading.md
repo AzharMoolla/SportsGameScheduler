@@ -70,3 +70,7 @@ Twenty issued search phrases follow. Direct source, PDF, photo-file and category
 Three historical activity photos have standard Creative Commons licences. Wheel's retained historic activity source has explicit copyright-holder attribution permission. A different Turnfest photo has accreditation restrictions and is held. IBTF full result sheet is inspected, IFAGG Trophy result is a national-body completed report, and wheel's title is an indexed international-body report because repeat direct reads failed.
 
 Only four own new Markdown dossiers written. Each ends with one newline and no trailing blank lines. No Git, database, production, UI, spending, jobs, outreach or media downloads. Open technical/rule and territorial gaps are retained, not treated as completed benchmark points.
+
+### Source review, January 2, 2027
+
+The [ICU official event schedule](https://cheerunion.org/content/uploads/2026/04/icu_wcc_26_es.pdf#page=2) puts the **April 24 Coed Premier Finals at 18:30–19:42 EDT** in **AdventHealth Arena South**, and the awards at 20:30–21:00. The [ICU winning routine](https://www.youtube.com/watch?v=azY60e-dFPo) for USA had 34,219 cumulative views in January 2 publisher metadata. Exact first performance clock and the full competition replay remain separate.

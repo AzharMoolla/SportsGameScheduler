@@ -75,3 +75,7 @@ Thirty-one issued search phrases. Direct opens, failed opens, clicks, finds, PDF
 29. `site.commons.wikimedia.org "Jamie Sadlowski" "Author"`
 30. `site.arimaa.com "photo" "playing" Omar`
 31. `"Arimaa" "photograph" "playing"`
+
+### Source review, January 2, 2027
+
+The [organizer timetable](https://www.worldlongdrive.com/event-details-registration/2026-world-long-drive-world-championships) scheduled the October 17 Open quarterfinals through final block at **16:00 PDT / 23:00 UTC**. The earlier same-day live stream ended 13:54:07 PDT. The [official Final 8 show](https://www.youtube.com/watch?v=6EFLIu3VuZQ), 45:30, is the correct archive for the 421-yard deciding drive and had 37,375 cumulative views January 2. The actual DiLeo–Casto start and final-specific rule handbook remain open.
