@@ -30,3 +30,7 @@ FISI is a local result resource for Italy, with FIS international results. Those
 ## Refresh and reuse
 
 Use codex `ITA0020`, date, slalom and men’s race class as the fixture key. Keep two run slots, actual run times, aggregate race result and season points as separate data fields. Check a new watch link only when a provider or organizer publishes specific edition coverage.
+
+## Predaia archive follow-up
+
+The [Lympik organiser catalogue](https://www.lympik.tv/event/85855/wc-predaia-sl) lists the September 20 slalom replay. The [official men’s sheet](https://www.fis-ski.com/DB/general/results.html?raceid=2948&sectorcode=GS) records the two run starts and 31 and 30 gates respectively. The previous day’s giant slalom archive is separate. Country availability and account access remain open.

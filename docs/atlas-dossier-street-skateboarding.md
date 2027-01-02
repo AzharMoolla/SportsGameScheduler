@@ -39,3 +39,7 @@ Selected award: **World Skate Games ASU26, Men's Street Skateboarding, Ginwoo On
 ## Research receipt
 
 Part of the ASU26 four-profile pass recorded in [Artistic roller skating receipt](atlas-dossier-artistic-roller-skating.md#research-receipt). Exact accepted identity checked, canonical binding null. Draft only, no production change.
+
+## January 2027 evidence review
+
+The [official results](https://results.rolariapp.com/Events/50/Imported?competition=15c83374-2f2d-4894-8ae9-763e583612c3) record **Ginwoo Onodera, 182.26, Juni Kang, 179.32, and Taiga Nagai, 166.18, with eight finalists**. The [calendar evidence](https://www.worldskate.org/news/44-discipline/skateboarding/3973-wsg-asu26-street-skateboarding-world-championship-results.html) gives October 18 at the COP Street Skate Park. Published clock variants conflict, leaving the exact start open. World Skate lists the combined men’s and women’s finals, with a separate men’s recap. [Archive](https://www.youtube.com/watch?v=vI4PocxQehM). Country playback remains open. The [platform counter](https://www.youtube.com/watch?v=vI4PocxQehM) showed 227,666 indexed combined replay views on January 2. It measures cumulative asset views.

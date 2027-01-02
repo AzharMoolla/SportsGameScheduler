@@ -39,3 +39,7 @@ Selected award: **World Skate Games ASU26, Men's Street Scootering, Jack Walsh, 
 ## Research receipt
 
 Part of the ASU26 four-profile pass recorded in [Artistic roller skating receipt](atlas-dossier-artistic-roller-skating.md#research-receipt). Exact accepted identity checked, canonical binding null. Draft only, no production change.
+
+## January 2027 evidence review
+
+The [official results](https://results.rolariapp.com/Events/50/Imported?competition=36429edf-f1ba-4638-99b1-0c80c237be1b) record **Jack Walsh, 188.60, Leonard Bometon, 180.50, and Lucas Di Meglio, 178.07, from 10 ranked finalists**. The [calendar evidence](https://d10.ultimahora.com/world-skate-games-sabado-de-finales-y-definiciones-en-distintas-sedes-del-pais) gives October 10, 19:45–21:30 Paraguay time, a press-published plan at the Paraguayan Olympic Committee campus. Actual start remains open. World Skate lists the 1:14:39 senior men’s Street final. [Archive](https://worldskate.tv/video?extra=&metaname=Competition&metaseason=2026&metavalue=WSK+Games+Asunci%C3%B3n+scstreet26&videoId=e-29470). Country playback remains open. The [platform counter](https://www.youtube.com/watch?v=R_g1mCRlnRA) showed 4,689 indexed highlight views on January 2. It measures cumulative asset views. The [licensed action photo](https://commons.wikimedia.org/wiki/File:Trottinettes_free_style_FISE_Reims_1200625.jpg) shows FISE Reims 2021, credited to Gérald Garitan under CC BY-SA 4.0. It has separate reuse terms from the selected edition.

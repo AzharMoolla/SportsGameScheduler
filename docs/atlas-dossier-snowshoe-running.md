@@ -43,3 +43,7 @@ snow conditions to update scheduled distances and race times ahead of the
 event. WSSF lists January 5, 2027 for La Ciaspolada in Italy as a new edition.
 A supported public results API was unverified. [Timing event 375528](https://my.raceresult.com/375528/results),
 [WSSF 2027 event notice](https://www.worldsnowshoe.org/news/wssf-world-championships).
+
+## Upcoming snowshoe programme
+
+The [53rd Ciaspolada organiser](https://www.ciaspolada.it/it/ciaspolada-trentino/programma/) schedules the World Championship for January 5, 2027 at 10:30 CET (09:30 UTC) at Regole di Malosco, with the separate community race at 10:35. The programme is subject to change and the exact route is weather-dependent. The event video index did not yet identify a player.

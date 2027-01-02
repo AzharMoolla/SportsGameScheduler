@@ -37,3 +37,7 @@ Other market codes are `AE AR AT AU BE BR CA CN DK EG FI FR GB GH ID IE IN JP KE
 - Key the parent by CEV edition and child rows by organizer draw and match ID. Retain completed results and keep venue time separate from broadcast time.
 - Recheck local broadcasters at rights announcement, when the match schedule publishes and before linking replays in content. Store market, content window, scope and observation date for each distributor.
 - Reuse the sourced sport photo for editorial evaluation. Refresh licensing if the reference or use changes.
+
+## Release follow-up
+
+The [CEV official event communication](https://eurobeachvolley.cev.eu/media/10skar35/cev-eurobeachvolley-2026-official-communications-no1.pdf#page=3) sets 32 pairs per draw and defines pool play followed by single elimination. The [men’s result](https://www.cev.eu/articles/beach-volleyball/young-swedes-claim-eurobeachvolley-title-book-ticket-to-la28/) is separate from the women’s result and event level participation.

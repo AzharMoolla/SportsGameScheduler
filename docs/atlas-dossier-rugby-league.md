@@ -37,3 +37,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Join against IRL match 2581 and preserve NRL match centre as secondary organizer evidence. Keep the women’s and men’s matches distinct. Refresh licences when an edition changes or before promoting a live or replay destination.
+
+## Exact audience follow-up
+
+[NRL](https://www.nrl.com/news/2026/11/16/exceptionally-succesful-world-cup-sets-records-from-opening-game-to-finals/) reports 4.52 million reach and a 2.49 million average for the men’s final. The [Australian government event recap](https://www.infrastructure.gov.au/department/media/news/australian-teams-shine-rugby-league-world-cup-wraps) confirms that Suncorp’s 52,461 crowd includes both finals. These counts represent different measures and scopes.

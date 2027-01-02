@@ -130,6 +130,19 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
       profiles = profiles.filter(profile => profile.gaps.some(gap => gap.id === facet))
     }
     result = { ...release, profiles }
+  } else if (filter === '--first-review') {
+    const candidateIds = new Set(acceptance.records.filter(row => row.dossier && !row.releaseReview)
+      .map(row => row.candidateId))
+    const requestedPack = process.argv[3]?.toUpperCase()
+    const { packs } = profileQueue(plan, acceptance)
+    if (requestedPack && !packs.some(pack => pack.id === requestedPack)) {
+      throw new Error('Unknown dossier pack: ' + requestedPack)
+    }
+    const batches = packs.filter(pack => !requestedPack || pack.id === requestedPack)
+      .map(({ id, category, subjects }) => ({ id, category, profiles: subjects.filter(row => candidateIds.has(row.candidateId)) }))
+      .filter(batch => batch.profiles.length > 0)
+    batches.sort((a, b) => b.profiles.length - a.profiles.length || a.id.localeCompare(b.id))
+    result = { awaitingFirstReview: batches.reduce((count, batch) => count + batch.profiles.length, 0), batches }
   } else if (filter === '--scope' || filter === '--review') {
     const reviewDecision = process.argv[3]
     if (filter === '--review' && !reviewDecision) throw new Error('Usage: wiki-queue.mjs --review <first-review decision>')

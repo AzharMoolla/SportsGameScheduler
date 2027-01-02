@@ -44,3 +44,7 @@ Key by publisher, season, draw, stage and matchup. FIBA's linked game UUID
 a successful direct source check. Treat replay chapter time as a playback
 offset. Recheck rights when a new edition is announced or a consumer replay
 link is required. Avoid live polling for the completed fixture.
+
+## Release follow-up
+
+[FIBA’s native recap](https://fiba3x3.basketball/en/news/2026/latvia-and-usa-win-fiba-3x3-world-cup-2026.html) directly confirms the final. Its [festival report](https://fiba3x3.basketball/en/news/2026/the-mountains-take-what-warsaw-taught-us.html) scopes approximately 100,000 fans to seven days and the surrounding grounds, separate from attendance at the women’s final.

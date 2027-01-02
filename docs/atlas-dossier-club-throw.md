@@ -67,3 +67,7 @@ The 2016 archive is scoped to that historical championship. The 40 rows below co
 | ZA | Exact edition market entitlement unresolved. |
 
 Current territorial playback remains untested.
+
+## Tunis evidence update
+
+The [signed result](https://www.paralympic.org/sites/default/files/2026-06/Results%20Book_Tunis%202026-compressed.pdf#page=101) records all six classified athletes with six attempts each. The [NPC video](https://www.youtube.com/watch?v=ydiSkbPxcBQ) title and date identify Day 3, with a Day 2 label in the description. Keep exact Area 3 video and still reuse open.

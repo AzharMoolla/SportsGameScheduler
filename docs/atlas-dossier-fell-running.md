@@ -51,3 +51,7 @@ independent official entry and timing links. Reopen video research on organizer
 publication or a documented link.
 [Trail running](atlas-dossier-trail-running.md),
 [mountain running](atlas-dossier-mountain-running.md).
+
+## Ben Nevis evidence update
+
+The [entry page](https://www.sientries.co.uk/event.php?elid=Y&event_id=17011) and [Scottish Hill Runners archive](https://beta.scottishhillrunners.uk/races/BenNevis?year=2026) record the same edition. [Central Athletic Club](https://www.centralathletics.co.uk/2026/09/06/weekly-update-6-september-2026/) gives 1,345 m as the summit altitude. Keep the course’s cumulative ascent separate.

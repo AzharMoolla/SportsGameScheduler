@@ -69,3 +69,15 @@ Atlas identity `WIKI-d9f21f943c7b8933` · research batch `WIKI-D173` · evidence
 ## Refresh and reuse
 
 Retain video `e-30512`, senior women, gold match, calendar date and competition cluster. Spain also played France in pools, with the same score. Keep exact final title and stage plus source competition ID before merging.
+
+## January 2 release follow-up
+
+The Senior Women gold final is dated October 9, 2026. HockeyItalia21's Senior Women schedule lists the final at 18:30 Asunción time (21:30 UTC). The actual puck-drop clock remains open. [Source](https://hockeyitalia21.com/2026/10/02/i-calendari-dei-tornei-di-hockey-inline-ai-world-skate-games-2026-di-asuncion/)
+
+The event results bind the senior women's competition to Polideportivo Urbano / Velódromo at the Paraguayan Olympic Committee cluster. The published finals schedule assigns this match to COP-Urbano. [Source](https://results.rolariapp.com/Events/50/Imported?competition=6fc59f4d-99a5-4c1f-8810-78364e5ee3d9&handler=Pdf&modality=inline-hockey&scope=games&view=results#page=1)
+
+World Skate TV e-30512 is the 1:20:59 exact Spain–France senior women's final replay card. USARS routes the championship to World Skate TV. Current local playback, separate national services and licensing grants remain unverified. [Source](https://worldskate.tv/video?extra=&metaname=Competition&metaseason=2026&metavalue=WSK+Games+Asunci%C3%B3n+inlinehockeyseniorwomen26&videoId=e-30512)
+
+The host-results mirror classifies ten senior women's national teams. This is a participation proxy. The pre-event group plan listed eleven team names. Spectators and video audiences remain unverified. [Source](https://results.rolariapp.com/Events/50/Imported?competition=6fc59f4d-99a5-4c1f-8810-78364e5ee3d9&handler=Pdf&modality=inline-hockey&scope=games&view=results#page=1)
+
+Dubstar's Buenos Aires 2022 USA–France senior men's bronze game photo is representative match action under CC BY-SA 4.0. Credit, link license and indicate edits. Keep it separate from the 2026 women's match. [Source](https://commons.wikimedia.org/wiki/File:World_Skate_Games_2022_-_Hockey_en_linea_-_EEUU_vs_Francia.jpg)

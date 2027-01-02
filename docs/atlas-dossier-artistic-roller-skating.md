@@ -66,3 +66,15 @@ Sixteen issued search phrases follow. Direct navigation, result mirrors, categor
 Direct ASU26 results pages were empty or failed. Rolari's provenance-linked scooter mirror supplied the selected October 10 date, corroborated by World Skate's October 11 completed report. The official scooter video published October 16 does not change the competition date. MEDIAPRO's indexed production notice did not round-trip to the same article, so it supplies no territorial proof. No mirrors are represented as organizer-owned pages.
 
 Only four own new Markdown dossiers written. No Git, database, production, UI, spending, jobs, outreach or media downloads. Remaining gaps are exact award times, selected-category venue detail, adopted event format variations and territorial playback. Structural checks do not award accepted completeness points.
+
+## January 2 release follow-up
+
+Official-form sheets and host record bind October 7 short and October 8 final. Preserve the short-sheet internal ASU25 typo and do not treat publication/verification clocks as programme starts. [Source](https://datos.asu26.org.py/resultados/b487c5b4-de2a-422a-b410-24627e6ec634)
+
+Host's exact Senior Women Inline result confirms SND Arena, Asunción, Paraguay. [Source](https://datos.asu26.org.py/resultados/b487c5b4-de2a-422a-b410-24627e6ec634)
+
+World Skate TV e-30222 is exact Senior Ladies Inline Short, 1:45:11, at SND Arena. e-30219 is the separate joint junior/senior inline awards. Patin Center lists Argentina's Scamarda and Ortega short/free excerpts with an exact long-programme cue for Scamarda at 16:44. The complete long programme and Ciacia's exact long routine are still open, as is current territorial playback. [Source](https://worldskate.tv/world-skate-games/wsg-2026/wsg-artistic-2026?metaname=Discipline&metavalue=artisticwsg26&p=5)
+
+Host has 14 classified entries across nine published delegation codes for this award. This is participation and does not measure spectators or viewers. [Source](https://datos.asu26.org.py/resultados/b487c5b4-de2a-422a-b410-24627e6ec634)
+
+Club Siluetas Elche's 2019 photo of inline skater Luna Maciá is CC BY-SA 4.0. Use as sport-level skater image. Exact competition action/routine and rights-cleared 2026 winner imagery remain open. [Source](https://commons.wikimedia.org/wiki/File:Patinadora_in-line_de_Siluetas_Elche.jpg)

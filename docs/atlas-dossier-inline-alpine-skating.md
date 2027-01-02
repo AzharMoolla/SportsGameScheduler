@@ -69,3 +69,15 @@ Spain has an exact-edition Teledeporte programme listing on Movistar Plus. Curre
 ## Refresh and reuse
 
 Use championship, country, event abbreviation and team class as deduplication fields. Collect official timings and revisions when published. Refresh provider links at release and expiry and preserve the two frozen occurrences as one sport.
+
+## January 2 release follow-up
+
+Organizer's August 14, 2026 SL-TEAM schedule lists first run 11:45–12:15 and second 12:30–13:00 CEST (09:45–10:15 and 10:30–11:00 UTC) in Villablino. Vola result printed at 12:52 CEST. Report time is not a run start, and host reports temporary weather disruption to some contests. [Source](https://www.xamascada.com/)
+
+Gold team Germany at 3:03.63 comprised Noah Sing, Jörg Bertsch, Elea Börsig and Luna Schwarz. Italy and Spain finished second and third, respectively. Keep it distinct from Thursday's giant slalom teams. [Source](https://www.wriv.de/wp-content/uploads/Final-Ranking-SL-Teams.pdf)
+
+The organizer directly embeds YouTube fuh7TUBRSPw for August 14 morning's two SL-TEAM runs. Direct player oEmbed returns organizer Xamascada Valle de Laciana and the exact SL-TEAM title. Movistar Plus Teledeporte is a separately scoped Spain championship report. Current country playback and rights remain open. [Source](https://www.xamascada.com/streaming-la-xamascada-en-directo/)
+
+Official team results classify seven countries and 28 listed competitors in the team slalom, a participation proxy. Regional press's pre-event estimate near 180 athletes across about ten countries refers to the whole championships. Attendance and match-specific viewer counts remain open. [Source](https://www.wriv.de/wp-content/uploads/Final-Ranking-SL-Teams.pdf)
+
+Henning Schlottmann's July 12, 2015 competition action photo shows Alessandra Veit racing the Internationaler Münchner Inline Cup in Munich. CC BY-SA 3.0; preserve creator and license, indicate changes and apply share-alike. The 2026 Luis Velasco host gallery remains reference-only. [Source](https://commons.wikimedia.org/wiki/File:Inline_alpine_2015_0219.JPG)

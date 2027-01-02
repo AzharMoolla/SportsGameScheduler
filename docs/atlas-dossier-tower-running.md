@@ -48,3 +48,7 @@ announcements, exact heat schedules the week before racing, and provisional
 then final results. Check media only when a schedule or postrace release
 changes, after a reported broken link, or before reuse.
 [Related mountain racing scope](atlas-dossier-skyrunning.md).
+
+## Release review
+
+The [organizer](https://investors.esrtreit.com/news/Press-Releases/news-details/2026/The-Empire-State-Building-Observation-Deck-Hosts-Annual-Run-Up-Presented-by-NYU-Langone-Health-and-Powered-by-Merrell/default.aspx) confirms both champion times in New York. The earlier [Taipei action image](https://commons.wikimedia.org/wiki/File:2007Taipei101RunUp_EliteGroup_Start_ThomasDold.jpg) is a separate licensed sport illustration. Exact edition viewing remains open.

@@ -30,3 +30,7 @@ Latvia is outside the 40-market panel. The Latvian host program establishes the 
 ## Refresh and reuse
 
 Key on FIS race `51849`, senior category, women’s 200 m free sprint and final stage. Keep qualification times and session start separate from the A-final clock and final placements. Refresh new World Cup program and discipline-specific watch destinations at announcement.
+
+## Madona programme evidence
+
+The [FIS qualifying sheet](https://www.fis-ski.com/DB/general/results.html?raceid=51845&sectorcode=CC) lists 21 starters from nine nations, with two DNS excluded from the starter count. [Latvia’s public broadcaster](https://www.lsm.lv/raksts/sports/citi/05.09.2026-latvijas-rollerslepotaji-madona-brangi-papildina-godalgu-krajumu-pasaules-cempionata.a661926/) has a 1:36 event-segment listing. Keep that clip separate from the [FIS full session](https://www.youtube.com/watch?v=jRqnuEPMfqA) and other countries’ viewing rights.

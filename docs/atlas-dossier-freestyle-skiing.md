@@ -86,3 +86,7 @@ The events took place in Livigno in Europe/Rome (CET). Moguls and aerials used t
 ## Refresh and reuse
 
 Apply [POLICY-FIS-20261227](data/atlas-source-policy-overrides.json) and require written permission for any FIS commercial data integration or redistribution. Refresh event schedules and results via independent Olympic material, and replay status separately. Keep governing identity, exact edition and phase, and territorial assets as distinct records. Retain the photo credit, source and license scope.
+
+## FIS timing and viewing update
+
+The [Olympic programme](https://wmr-static-assets.scd.dgplatform.net/wmr/static/_PDF/OWG2026/FRS/2026-02-21/FRS-------------------------------__C08_4.0.pdf#page=1) places men’s medal F2 at 12:55 CET, separate from [F1 at 12:15](https://medias4.fis-ski.com/pdf/2026/FS/8195/2026FS8195RLF1.pdf#page=1). [Ruka’s dated FIS list](https://beta.fis-ski.com/freestyle/news/moguls-aerials-2026-27/ruka-promises-new-chapter-as-breakout-stars-await) names national broadcasters for December 2026, including a delayed Rai Sport window. Keep the [Ruka asset](https://watch.fis-ski.com/en/event/ott_event/u_-h6mSqfiPv5zeHWBCr_) and [March 13, 2027 Montafon programme](https://www.fis-ski.com/DB/general/event-details.html?eventid=63000&seasoncode=2027&sectorcode=FS) on separate edition keys.

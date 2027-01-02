@@ -41,3 +41,7 @@ No production watch destination activated.
 ## Research receipt
 
 Part of the four-profile World Gymnastics pass recorded in [Acrobatics receipt](atlas-dossier-acrobatic-gymnastics.md#research-receipt). Draft only, exact identity checked and canonical binding null. No production change.
+
+## January 2027 evidence review
+
+World Gymnastics lists the [Nanjing venue](https://live.gymnastics.sport/event_detail.php?idevent=18189). Official [timing](https://gym.longinestiming.com/2026/Trampoline-18189/en-us/Default) schedules this final for **November 7, 14:15–14:30 China Standard Time**. The [selected result](https://live.gymnastics.sport/link.php?id=6894) confirms **West Fowler, 30.200**. Portugal’s [RTP Play session](https://www.rtp.pt/play/p17402/e966136/fig-campeonatos-do-mundo-de-trampolins-finais) is historical programme evidence. Current playback, routine timestamps and extra territories remain unverified. [Nanjing’s sports bureau](https://sports.nanjing.gov.cn/gzdt/202611/t20261110_6036303.html) reports 357 participants from 39 countries and regions across the senior championship. This is a participation count. The [historical competition photo](https://commons.wikimedia.org/wiki/File:Lina_Sj%C3%B6berg%27s_kval_hopp_2018.jpg) retains its own creator and reuse terms.

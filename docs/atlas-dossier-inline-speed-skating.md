@@ -51,3 +51,13 @@ embedding or republishing. [Paraguay host-market viewing preview](https://televi
 - Refresh the official watch page when the edition is announced and again
   at session publication. Record local rights and playback separately from
   federation listings, media guides and confederation results.
+
+## January 2 release follow-up
+
+ASU result ID and a pre-event Italian racing programme date the senior men's 1,000 m tournament October 12. Paraguay's October 13 state report schedules finals on Tuesday, October 13, corroborated by a retrospective Italian delegation summary and that day's posted clip. The calendar join cannot settle the actual local date or clock. Keep both dates scoped to their sources. [Source](https://results.rolariapp.com/Events/50/Imported?Competition=02d14c1c-c910-403c-9c67-5f7c4a511e06)
+
+Patinagem Velocidade Portugal catalogues the exact finish film for senior men’s 1,000 m + Distance Sprint Final and credits World Skate TV. Its title, division, all three podium marks and precision match the result. Organizer track session exists separately. Territorial rights and current local playback remain open. [Source](https://www.youtube.com/watch?v=xF-30wL6hVM)
+
+59 result rows include 3 DNS, 4 DNF and 52 timed athletes, including eight finalists. The exact final clip was indexed with 1,568 cumulative views at the January 2 check. Participation and upload engagement are distinct. Spectators, unique viewers and geographic split remain open. [Source](https://results.rolariapp.com/Events/50/Imported?Competition=02d14c1c-c910-403c-9c67-5f7c4a511e06)
+
+Berlin 2017 street-speed racing photo under CC BY 2.5 Australia, sport-level action only. Attribute as requested by creator: Photographs by Gnangarra...commons.wikimedia.org. It is not Asunción track footage. [Source](https://commons.wikimedia.org/wiki/File:Inline_speed_skating_Berlin_2017_gnangarra-101.jpg)

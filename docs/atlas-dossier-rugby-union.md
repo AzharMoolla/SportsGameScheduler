@@ -57,3 +57,7 @@ The listings below preserve scope and do not establish current playback.
   territory, edition, subregion, medium, package and availability window.
 - Retain rights receipts independently of the verified result and the
   action image's license. Keep ticket demand separate from audience size.
+
+## Final crowd evidence
+
+[New Zealand Rugby’s preview](https://www.allblacks.com/news/hurricanes-v-chiefs-grand-final-2026-preview) expected more than 34,500 spectators and described a 15-minute sellout. The [stadium’s post-event recap](https://www.hnrystadium.co.nz/news/a-grand-final-to-remember-at-hnry-stadium) confirms a capacity crowd. Keep the pre-event estimate separate from a verified turnstile count.

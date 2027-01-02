@@ -1060,3 +1060,16 @@ January 2, 2027 checkpoint. The starting queue had 998 drafts, 159 reviewed, 67 
 At this checkpoint the registry reports 171 reviews, 89 fully verified, 82 reviewed with open requirements, and 827 waiting for a first review. The new `--release --shortlist` view excludes unreviewed and stale dossiers and focuses on existing reviews with one or two remaining requirements. Calibrate editorial readiness and market-by-market availability separately; no rows in this pass acquired production publication eligibility.
 
 The Birmingham results book verified the men’s steeplechase and decathlon closing race starts and corrected the heptathlon medalists’ 800 m heat to 19:53 BST. The IPC final corrected the men’s Para snowboard SB-UL podium. The Davos snowboard schedule now separates the combined programme, the men’s finals phase and the bracket final. [Fast profile review](atlas-wiki-scope.md#fast-profile-review) · [Profile queue](atlas-dashboard.html#work)
+
+### Shared-source review batches
+
+The second checkpoint reached **198 reviews, 101 fully verified, 97 with open requirements, and 800 awaiting a first review** out of 998 drafts. The cumulative change is 39 first reviews and 34 more fully verified profiles. These are evidence reviews. Production publication remains a separate step.
+
+| Shared source | First reviews | Evidence gained and cases held |
+| --- | ---: | --- |
+| World Skate Games | 7 | Exact World Skate and timing records across inline, roller, skateboard and scooter disciplines. Street skateboard’s start variants, slalom’s actual times and wider territory playback remain open. |
+| Athletics and snow events | 8 | Related event sources covered throw, tower, fell and snowshoe racing and freestyle, roller and grass skiing and monoski. Several exact media and viewing requirements remain open. |
+| Rugby, basketball and volleyball | 5 | Closely related viewing and rules checks cleared five profiles within their documented edition scopes. |
+| Gymnastics and water sports | 7 | Three Nanjing finals share official timing and Portugal’s programme. Rowing’s federation record superseded a provisional time, and canoeing’s results corrected a report-date mix-up. A four-profile water source check took 5m 53s before integration. |
+
+Sailing resolved an existing historical media and audience gap. Tonal and editorial changes to the subscription journey are handled in Silbo Design. [Review the work queue](atlas-dashboard.html#work) · [Review methodology](atlas-wiki-scope.md#fast-profile-review)

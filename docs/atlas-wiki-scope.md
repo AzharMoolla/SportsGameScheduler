@@ -398,6 +398,8 @@ Run `node scripts/atlas/wiki-queue.mjs --release --shortlist` to list the existi
 2. Batch first reviews of profiles from the same competition or governing family. Verify each profile’s sport-specific rules, session, result and media scope. Keep exact competition photos and a general licensed sport reference separately labelled.
 3. Record the real blocker for any unresolved item. Keep an announced programme distinct from playback. Keep historical qualified evidence and the next edition’s rights separate. Reopen on the specified event or rights change rather than repeating a general search.
 
+Run `node scripts/atlas/wiki-queue.mjs --first-review` to see unreviewed drafts grouped under their existing dossier batches. Add the batch ID to see only its remaining profiles. A batch with shared official results or regulations can reduce source lookups, while each profile still needs its own evidence.
+
 The work queue reports completed reviews, cleared profiles and remaining requirements separately. The [batch benchmark](atlas-wiki-benchmark.md#profile-release-review-triage) records results and the remaining blockers.
 
 The Hakone pilot confirms the competition scope, rules, Japan viewing

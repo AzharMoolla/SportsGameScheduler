@@ -42,3 +42,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 Join on F50 event, host dates and competition phase. Keep season-trophy race and local Grand Prix final separate. Refresh named regional and local provider evidence when the next event date or replay offer changes.
 
 The January skiff pass covers three separate championships in Mosman, Yeppoon and Auckland. Readers can learn how single-handed O’pen Skiff fleets, multihanded skiffs and conditional wind-driven starts differ. Each guide can point to the relevant noticeboard and its local viewing evidence. [Australian and New Zealand skiff editions](atlas-australasia-skiff-championships-2027-bundle.json)
+
+## Profile visual and scoped audience evidence
+
+Use André Lage Freitas’s [Lorient regatta action image](https://commons.wikimedia.org/wiki/File:Regatta_Team.JPG) as a general sailing visual with attribution and share-alike. The Abu Dhabi image clearance is a separate task. SailGP’s [Day 2 webcast](https://www.youtube.com/watch?v=f9LYI910rPo) had 878,149 indexed cumulative views at the January 2 check, spanning multiple races. The [promoter’s season report](https://sailgp.com/news/26/inside-sailgps-breakout-2026-season-13-events-245-million-broadcast-viewers-one-sold-out-fleet/) covers 13 events and gives 245 million broadcast viewers and more than 156,000 spectators. No standalone final audience is inferred.

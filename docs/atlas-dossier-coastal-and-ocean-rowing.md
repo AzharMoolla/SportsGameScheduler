@@ -39,3 +39,7 @@ observations with multi-hour reporting, separate from venue coordinates,
 broadcast rights and final winners. Current published tracking is a
 first-party handoff. Feed permission and terms remain open for any
 recurring ingestion or map embedding. [Organizer map and freshness explanation](https://www.worldstoughestrow.com/live/) · [Organizer departure date](https://www.worldstoughestrow.com/teams/the-daisy-voyage/) · [Route definition](https://www.worldstoughestrow.com/the-atlantic/)
+
+## January 2027 evidence review
+
+The [federation race record](https://world-rowing-api.soticcloud.net/stats/api/race/1e50943a-7d7c-4893-b184-15cce289698d) confirms the men’s coastal solo Final A at **13:45 China Standard Time / 05:45 UTC on October 13**. Its starting field was 18 and the race belongs to coastal endurance. The federation’s [Day 3 replay](https://www.youtube.com/watch?v=GbmuM41tfNc) showed roughly 16,000 cumulative views on January 2. A men’s race cue, unique audience, and rights-cleared competitive still remain open.
