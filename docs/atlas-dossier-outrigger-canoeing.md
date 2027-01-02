@@ -47,3 +47,7 @@ Only these four new dossier Markdown files written. No Git, database, UI, produc
 Source overlap is partial, as approved by the lead after inventory inspection. Marathon and Wildwater use Paddle Worldwide's rule index and separate event reporting. Rafting uses World Rafting's event documents, without claiming its rules are identical to IRF rules. Outrigger uses IVF race rules, event records and first-party broadcast notices. Commons is a shared repository, not shared photo permission. Three selected photos have named creators and reusable licences. The marathon action-photo lead is held for missing creator/source provenance. No score, class or title is transferred across profiles.
 
 Open items: crew roster, selected-race video timecode, exact territorial archive entitlement and any specific event amendments.
+
+### Source review, January 2, 2027
+
+[Whakaata Māori](https://www.maoriplus.co.nz/show/ivf-va-a-world-sprint-championships-2026/day-1/episode-1/play) names the exact Elite Para Mixed V6 500 straight final. The [morning production](https://www.youtube.com/watch?v=ZzfrBRfxmWw) is a different whole-session asset and published August 19 in viewer metadata. [IVF](https://www.ivfiv.org/) distinguishes no 2027 Worlds, November 2028 Cook Islands Distance and March 2030 Aotearoa Sprints.

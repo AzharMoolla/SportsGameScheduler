@@ -57,3 +57,7 @@ Fifteen issued search phrases follow. Direct opens, clicks and finds are additio
 13. `site.hookedtournament.com "winner" 2025`
 14. `"Hooked 2025" "final" "winner"`
 15. `site.gymnastics.sport "2026" "Tumbling" "Code of Points"`
+
+### Source review, January 2, 2027
+
+[IJRU result book](https://gymfed.s3.eu-central-1.amazonaws.com/media/bfe90fa5b7186e5ee79e2e080a699eb2.pdf) identifies finalist record 32286. [Schedule](https://ijru.sport/s/WC25_Schedule_20250801.pdf#page=2) places both singles speed finals in the evening slot. [CBC Sports](https://www.youtube.com/watch?v=ekFhbbTxxQo) and [IJRU](https://www.youtube.com/watch?v=76BTubCTLgs) carry session-specific archives with exact heat offset not verified. [Next Worlds](https://ijru.sport/2027-world-championships) is Oslofjord June 27–July 4, 2027.

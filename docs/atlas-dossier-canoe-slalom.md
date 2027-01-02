@@ -55,3 +55,7 @@ named by the ICF and sit outside this 40-country set.
   exact event listing, access terms and verification date when available.
 - Store field size, venue attendance and media audience separately. Keep
   the file-level photo license and creator with its asset reference.
+
+### Source review, January 2, 2027
+
+[ICF schedule](https://www.canoeicf.com/sites/default/files/2026_icf_csl_wch_okc_competition_schedule_v1_2026.01.22.pdf#page=4) separates the women’s K1 14:05–14:41 CDT 12-boat final from 14:00 TV activation. [NBC Sports](https://www.nbcsports.com/watch/olympics/jessica-fox-flies-to-gold-in-womens-kayak-final-at-icf-canoe-slalom-worlds) provides the exact US winner run clip, semantically separate from full finals. [2027 World Championships](https://www.canoeicf.com/canoe-slalom-world-championships/la-seu-durgell-2027) in La Seu d’Urgell September 7–12; [Prague World Cup](https://www.canoeicf.com/disciplines/canoe-slalom) June 4–6.

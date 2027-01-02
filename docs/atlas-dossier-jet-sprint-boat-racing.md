@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Key by season, date, venue, round, class and crew. Use exact timing for result attributes and retain provider access state separately. Recheck future December Featherston listings against season and day.
+
+### Source review, January 2, 2027
+
+[Official timing](https://www.jetsprint.co.nz/wp-content/uploads/2026/12/27-Round-1-Times.pdf#page=1) establishes the Top 3 times from the round. [Program](https://www.jetsprint.co.nz/featherston/) gives 09:00 NZDT for general racing and strict personal-use spectator imagery limits. [TBC lists the full-day replay](https://new.tbcmotorsport.watch/watch/jetsprints-2026-27-r1-featherston) with a free account required.

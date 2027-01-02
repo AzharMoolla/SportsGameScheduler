@@ -1212,3 +1212,14 @@ Added **23 first reviews**, reaching **391 reviewed, 180 verified at their recor
 - Five FIG and Parkour reviews confirmed future ABC/ESPN coverage for the exact U.S. Collegiate Quad, Germany’s Cottbus schedule and Puurs World Cup’s organizer promotion. Spain’s historic Aero archive expired. Its Rhythmic Group A archive explicitly rejected Canadian access. The relevant Parkour challenge was account verification, with no geographic conclusion.
 
 No production writes. [Work queue](atlas-dashboard.html#work).
+
+### Competition fitness, Asian national sports, paddling and powerboat racing
+
+Added **23 first reviews**, reaching **414 reviewed, 185 verified at their recorded scopes, 229 with open requirements and 584 awaiting first review** among 998 drafts. Zero stale dossier checks.
+
+- Five obstacle, competitive fitness and rope sport profiles separate HYROX chip times from catalogue clocks and share IJRU schedules correctly across two sports. Double Dutch’s 461 was a preliminary record, and the separate 438 won the final. Exact Canada CBC publisher listing applies to the men's single-speed evening programme.
+- Six Asian-led profiles add a published Jianzi final slot and country-specific sources for forthcoming local competitions. The Woodball official result book supplies the 145, 146 and 148-stroke podium. Wushu's exact federation results supply the Taijiquan podium and scheduled afternoon session.
+- Six water-motorsport reviews recovered a precise but unlabelled-as-final drag boat elimination pass, exact Class 1 elapsed positions versus points, and the separate Aquabike Moto 3 result. Sharjah’s exact provider player loaded metadata; Abu Dhabi’s local catalogue did not establish playable entitlement.
+- Six paddling, wing and sailing reviews identify the exact Whakaata Māori Va’a final catalogue, separate NBC final winner clip, and official Pau rafting U23 crew and session recordings. Add upcoming dates where controlling bodies published them, and keep exact race viewing unresolved while appointment times or rights are unconfirmed.
+
+No production writes. [Work queue](atlas-dashboard.html#work).

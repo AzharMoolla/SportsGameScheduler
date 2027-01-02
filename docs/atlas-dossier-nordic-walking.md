@@ -32,3 +32,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Check INWA and the appointed host for the next season. Keep distance, age grade, overall placement and technique award distinct. Verify destination event identity before marking a generic result link valid. Retain age-category medal evidence until a full edition results table can be verified.
+
+### Source review, January 2, 2027
+
+[Exact 5 km labelled clip](https://www.youtube.com/watch?v=ooVPrWuj8_I) shows 1,701 indexed views. The host timing redirect is for skiing. [Municipal athlete evidence](https://gminalyse.pl/wiadomosci/148733/kolejny-medal-marcina-brewczynskiego-na-mistrzostwach-swiata-w-n) supports the age-group bronze only. [Ogre 2027](https://www.inwa-nordicwalking.com/copy-of-world-championships-2026) lists September 10–12 and distinct distance formats.

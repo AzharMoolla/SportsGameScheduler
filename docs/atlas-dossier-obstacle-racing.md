@@ -35,3 +35,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Deduplicate by UIPM edition, format, phase and category. Store the exact schedule row and result separately from the session replay and regional rights. Replace a historical live label with a dated replay status only when the provider confirms it.
+
+### Source review, January 2, 2027
+
+[UIPM event recap](https://static.uipmworld.org/news/uipm-2026-obstacle-world-championships-daolio-rsa-and-kriuchkov-rus-tough-it-out-glory-red-hot) names TV Tokyo Japan, Eurovision Sport Europe, Jio India, Polsat Poland, Stan Australia, TV Start Russia, PX Sports Latin America and SuperSport Africa, with a mixture of live and highlights. Do not promote those to exact 3 km feeds for every country. [UIPM future events](https://www.uipmworld.org/events/obstacle) lists Beijing August 2–8, separate from combined Cairo and continental Tartu.

@@ -56,3 +56,7 @@ Shared pair began 27 December 2026 at 10:46:42 UTC. Structural validation finish
 14. `site.commons.wikimedia.org "File:" "Shuttlecock sport" license`
 
 Only Jianzi and Wushu Markdown drafts written. No Git, database, UI, production, spending, jobs, outreach or media downloads. Primary final-score proof, adopted rules, precise final date and territorial viewing remain open.
+
+### Source review, January 2, 2027
+
+The [host schedule](https://wc26.shuttlecockworld.org/MatchSchedule) gives the exact Saturday Aug29 Men’s Singles final at 14:15–15:00 CEST, Court 1. [VOV](https://english.vov.vn/en/sports/vietnam-tops-world-shuttlecock-championships-with-seven-gold-medals-post1328971.vov) binds the finalists and score. [Hong Kong specific age group event 22](https://www.hkshuttlecock.org/en/activities/22) updates its old January 17 calendar to January 10 at Ma On Shan, 08:00–20:00 HKT, with 128 teams/256 cap and live video open.

@@ -60,3 +60,7 @@ Fourteen issued search phrases follow. Direct source, PDF, photo-file and catego
 Three reusable historical activity photographs verified, plus one reusable Gateball playing-field photograph with action gap explicit. None depicts selected 2026 result. Park Golf result requires division scope, Ground Golf team award is separate from grouped individuals, and Gateball next Worlds is 2027. These distinctions prevent a current route or similarly named game replacing the selected event.
 
 Only four own new Markdown dossiers written. No Git, database, production, UI, spending, jobs, outreach or media downloads. Territorial and exact-time holds remain open. Draft production is not a completed benchmark score.
+
+### Source review, January 2, 2027
+
+[Japan Gateball Union](https://gateball.or.jp/news/19362/) gives January 24–27 2027, superseding its earlier January calendar. [Event manual](https://gateball.or.jp/wp/wp-content/uploads/2026/11/Particulars.pdf) gives 08:00 ICT Classic Jan25 and Triple Jan26–27 at Football Field 2, Phra Nakhon Si Ayutthaya Provincial Stadium. The [Tokyo–Hiroshima exact video](https://www.youtube.com/watch?v=yZisVExAPb4) faces verification before Canadian frames.

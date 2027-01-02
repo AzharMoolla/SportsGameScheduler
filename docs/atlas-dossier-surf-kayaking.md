@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Join by WSKA stop, host date range, Steamer Lane site, Open division and HP class. Add exact heat scoring as a separate record when available. The local organizer lists the next Paddlefest for 26–28 March 2027 and future status should have its own edition record.
+
+### Source review, January 2, 2027
+
+[2027 Paddlefest site](https://www.santacruzpaddlefest.com/) gives March 26–28. Its March 27 ocean-race reference is not an exact 2027 High Performance final schedule. Seek WSKA heat table and media release before publishing an individual start or country watch route.

@@ -26,3 +26,7 @@ The [initial 40-market panel](data/atlas-wiki-research-plan.json) tracks provide
 | Markets | Scoped evidence and destination |
 | --- | --- |
 | AE, AR, AT, AU, BE, BR, CA, CH, CN, DE, DK, EG, ES, FI, FR, GB, GH, ID, IE, IN, IT, JP, KE, KR, LU, MA, MX, NG, NL, NO, NZ, PL, PT, QA, RU, SA, SE, TR, US, ZA | The TrillerTV+ H2O Racing Day 3 item is listed. Scope and subscription status are recorded at listing level. Country rights and authenticated playback remain open. [TrillerTV Moto 3 replay listing](https://www.trillertv.com/watch/aquabike-gp-2026-sardegna-it-d3-m3/2pkmz/) |
+
+### Source review, January 2, 2027
+
+[UIM Moto 3](https://www.aquabike.net/results/2026/world-championship-circuit/regione-sardegna-grand-prix-of-italy/moto-3) confirms result and gaps. The [Triller 2:00:28 listing](https://www.trillertv.com/watch/aquabike-gp-2026-sardegna-it-d3-m3/2pkmz/) includes Runabout GP1 among several classes. Different overall points and championship title stay separate. Exact replay cue and local player access remain pending.

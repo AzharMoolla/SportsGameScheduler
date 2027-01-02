@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Join by H1 Unlimited class, Madison host, APBA Gold Cup edition, final heat and official order. Keep schedule revisions, preliminary points, penalized placement and exact final replay metadata as distinct fields.
+
+### Source review, January 2, 2027
+
+The [official final](https://www.youtube.com/watch?v=SgSfPVwem1w), [winner's onboard](https://www.youtube.com/watch?v=nWWyhms6Qi8) and [Sunday master](https://www.youtube.com/watch?v=QOGGoQUSbS8) are distinct assets. Sunday stream 08:55:41–20:38:04 EDT cannot supply the heat start. Keep the debris delay and programme slot separate.

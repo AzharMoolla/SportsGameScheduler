@@ -26,3 +26,9 @@ The [initial 40-market panel](data/atlas-wiki-research-plan.json) tracks provide
 | Markets | Scoped evidence and destination |
 | --- | --- |
 | AE, AR, AT, AU, BE, BR, CA, CH, CN, DE, DK, EG, ES, FI, FR, GB, GH, ID, IE, IN, IT, JP, KE, KR, LU, MA, MX, NG, NL, NO, NZ, PL, PT, QA, RU, SA, SE, TR, US, ZA | Prasar Bharati Sports is an official Indian publisher and lists edition footage. Exact bracket coverage, territorial rights and playback remain open for all 40 markets. [Prasar Bharati Sports 20 December edition listing](https://www.youtube.com/watch?v=BCiscm_ae9w) |
+
+### Source review, January 2, 2027
+
+[Prasar Bharati session](https://www.youtube.com/watch?v=BCiscm_ae9w) shows approximately 6.3K asset views and a Canadian verification prompt. The individual boys’ final still needs a cue. [Ponnyathankam](https://ponnyathankam.com/) is a separate February 21–27 2027 cultural festival in Kannur, and its free admission does not establish scoring or live rights.
+
+The [host calendar](https://kiyg.telangana.gov.in/schedule) numbers December 20 as Day 10. A separate [Prasar Bharati Day 10 asset](https://www.youtube.com/watch?v=oGM5wspUbno) confirms the label, with about 5.7K accumulated views and a Canadian bot check. DD Sports, Prasar Bharati and WAVES apply to the wider edition announcement. Exact boys’ routine offset and current playback remain pending.

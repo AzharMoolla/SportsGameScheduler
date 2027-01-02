@@ -69,3 +69,7 @@ The country panel reports evidence for the selected competition. Published sched
 ## Refresh and reuse
 
 Check sanctioner editions one by one and verify dated passes before adding numerical scores. Retain published results without assuming timestamps from live or archived video publication.
+
+### Source review, January 2, 2027
+
+[Timing pass](https://www.dragtimeracing.com/runs.php?association=NJBA&search_mode=name&search=Mullican&dt2=2026-03-22%2010%3A38%3A46) is dated March 22 at 10:38:46 local. It proves an elimination pass and no other car/boat in the listed opposite lane, not the actual final launch or opponent. [NJBA](https://njbaracing.net/newsletter26-8) identifies the same vendor as official. The [Sunday full archive](https://www.youtube.com/watch?v=Isvkz_QWm0c) implies an event lead only.

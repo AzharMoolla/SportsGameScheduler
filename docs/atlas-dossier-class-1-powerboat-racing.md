@@ -69,3 +69,7 @@ The country panel reports evidence for the selected competition. Published sched
 ## Refresh and reuse
 
 Reconcile provisional results against the organizer's final timing sheet before filling disputed placings. Keep commercial promotion, rights for a specific stream and personal playback separate.
+
+### Source review, January 2, 2027
+
+[RWO Friday sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vSy0FC7coHw_0UaDP0AX0P1skKHXGv3dpXNdIi7r9CTPMMYBPnE5U0AGsGsI9K6UdrqlR6XXIJMtOJH/pubhtml?gid=1181122793&single=true) has Say Less MF 22:26.62 third on time and `NE` in the separate points column. WHM fourth elapsed at 22:41.28 received 12 points. The [Friday schedule](https://www.powerboatnation.com/key-west-worlds-day-2-essentials-when-and-where-to-catch-tomorrows-action/) puts Class 1 and Super V in the same 14:15 EST programme. Preserve times and points without guessing flag meaning.

@@ -69,3 +69,7 @@ provider listing on race week.
 | TR | Organizer September–October Sardinia event playlist lead, territorial rights open | Unverified |
 | US | Organizer September–October Sardinia event playlist lead, territorial rights open | Unverified |
 | ZA | Organizer September–October Sardinia event playlist lead, territorial rights open | Unverified |
+
+### Source review, January 2, 2027
+
+The [exact Sardinia Medal Series](https://www.youtube.com/watch?v=bceBeRZ9ry0) is separate from its short Day 5 summary. [IWSA official calendar](https://wingfoilracing.com/) shows March 3–7 Hong Kong and March 17–21 Pensacola, superseding old provisional third-party February material. [Event gallery](https://wingfoilracing.com/sardinia-medal-series/) credits Robert Hajduk/IWSA Media.

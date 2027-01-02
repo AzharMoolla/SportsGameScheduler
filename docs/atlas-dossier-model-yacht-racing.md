@@ -57,3 +57,7 @@ Fifteen issued search phrases follow. Direct opens, clicks and finds are additio
 13. `site.commons.wikimedia.org/wiki/File: "Cycle speedway" "CC"`
 14. `site.commons.wikimedia.org "Ellon Pedal Car Race 2019" author`
 15. `site.commons.wikimedia.org/wiki/File: "model yacht" "Author"`
+
+### Source review, January 2, 2027
+
+[Datchet recap](https://www.sail-world.com/news/296416/?source=email) separates final-day remaining heats from the [33:37 Day 5 D/E video](https://www.sail-world.com/video/31279) of the same race number. [2027 Helsinki organiser](https://radiosailing.org.au/events/22246) gives June 18–23 and first-warning times, not actual starts. [Representative photo](https://commons.wikimedia.org/wiki/File:The_World_Radio-controlled_Yacht_Match-racing_Finals_(2067970424).jpg) is radio sailing action only, not class proof.

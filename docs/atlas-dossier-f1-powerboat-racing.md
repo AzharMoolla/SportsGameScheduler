@@ -69,3 +69,7 @@ The country panel reports evidence for the selected competition. Published sched
 ## Refresh and reuse
 
 Reconcile official calendar and classification before adding a completed race. Use an exact platform ID only after resolving the date mismatch or verifying race content.
+
+### Source review, January 2, 2027
+
+[Promoter archive](https://f1h2o.com/events/2026/grand-prix-of-sharjah) Event Videos → December 20 RACE is the exact full asset; anonymous HTML player loaded metadata for 2:00:05.7. [UAE catalogue](https://starzplay.com/ar/admn/movies/f1h2o-world-championship-2026-sharjah/840306728163) shows title and provider branding but returned an empty response in the anonymous fetch. Use the promoter route with entitlement still open, since the direct Triller lead returned 404.

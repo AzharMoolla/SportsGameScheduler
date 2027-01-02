@@ -45,3 +45,7 @@ Only these four new dossier Markdown files written. No Git, database, UI, produc
 Source overlap is partial, as approved by the lead after inventory inspection. Marathon and Wildwater use Paddle Worldwide's rule index and separate event reporting. Rafting uses World Rafting's event documents, without claiming its rules are identical to IRF rules. Outrigger uses IVF race rules, event records and first-party broadcast notices. Commons is a shared repository, not shared photo permission. Three selected photos have named creators and reusable licences. The marathon action-photo lead is held for missing creator/source provenance. No score, class or title is transferred across profiles.
 
 Open items: adopted racing-rule edition, crew names, final session clocks and territorial video.
+
+### Source review, January 2, 2027
+
+The [Czech governing body](https://www.czechcanoe.cz/rafting/cesti-juniori-vybojovali-na-ms-v-raftingu-12-medaili-a-tituly-absolutnich-mistru-sveta) identifies Rozárie Švehlová, Kristýna Znamenáčková, Kateřina Rutarová and Sára Hrdličková of RK Troja, silver in Sprint and gold in RX and Slalom. The [host schedule](https://paucanoe.com/accueil-mondiaux-de-rafting-pau-2026/) and [two wide session archives](https://www.youtube.com/watch?v=RLulvNGTO6M) identify races but do not give crew cues. [Tunceli 2027](https://worldrafting.com/competitions/upcoming-events/754-2027-senior-world-rafting-championships-tunceli-tuerkiye) is a separate Senior Worlds.
