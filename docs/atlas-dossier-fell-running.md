@@ -55,3 +55,7 @@ publication or a documented link.
 ## Ben Nevis evidence update
 
 The [entry page](https://www.sientries.co.uk/event.php?elid=Y&event_id=17011) and [Scottish Hill Runners archive](https://beta.scottishhillrunners.uk/races/BenNevis?year=2026) record the same edition. [Central Athletic Club](https://www.centralathletics.co.uk/2026/09/06/weekly-update-6-september-2026/) gives 1,345 m as the summit altitude. Keep the course’s cumulative ascent separate.
+
+### Single-gap follow-up, January 2, 2027
+
+The [Ben Nevis organizer](https://bennevisrace.co.uk/index.html/) labels its September 2026 visual item as presentation photos. The [2026 BIIB listing](https://biib.run/race/ben-nevis-race-glen-nevis-united-kingdom-25) links earlier video editions. The [official entry](https://www.sientries.co.uk/event/ben-nevis-race-2026) supports the September 5 date and 13:00 BST schedule. Recheck when the organizer or a rights holder publishes a dated replay, or announces a stream for the next edition.

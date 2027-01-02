@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Separate Adult Latin, Professional Division Latin, the Adult Latin GrandSlam and same-day Open events by event role and draw ID. Recheck local partner listings when the next edition’s dated broadcast is published.
+
+### Source review, January 2, 2027
+
+The [Calvià organizer](https://mallorcaworldlatin.com/streaming/) announced COE.tv inside Spain, with programme start at **16:53 Mallorca time** from the quarterfinal to final. It directed overseas viewers to the [adult programme](https://www.youtube.com/watch?v=ddllm5rtdRY). This is a recorded territorial route, separate from a current playback test. The [winner’s Samba solo](https://www.youtube.com/watch?v=_-hJLKNjXkU) had 3,443 indexed views and belongs beside, rather than added to, the full programme’s 34,229 cumulative views from publisher metadata on January 2. Neither counter verifies playback. The WDSF HTML distinguishes its revised **21:02–21:40 CET** display from its original **21:08–21:40 CET**. The organizer’s separate draft was 21:10–21:50. Actual floor onset remains open.

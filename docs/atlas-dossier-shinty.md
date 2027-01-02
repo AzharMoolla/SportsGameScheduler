@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Join by Camanachd Cup, season, senior men and final. Kingussie and Newtonmore also met in the MacTavish Cup, so retain the organizer’s actual competition ID. Recheck replay by exact BBC programme ID when distribution changes.
+
+### Single-gap follow-up, January 2, 2027
+
+The Camanachd Association’s [draft annual report competition section](https://shinty.com/wp-content/uploads/2026/11/2026-Annual-Report-Draft-1-4.pdf#page=14) names the Oban final and confirms BBC ALBA and Radio nan Gàidheal coverage. Its [media section](https://shinty.com/wp-content/uploads/2026/11/2026-Annual-Report-Draft-1-4.pdf#page=17) reports 29,398 combined account follows and 290,069 YouTube views across the season. These are useful sport-level signals with separate denominators. Recheck the final association report or the broadcaster’s final-specific audience figures.

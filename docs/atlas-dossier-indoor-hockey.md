@@ -69,3 +69,7 @@ Atlas identity `WIKI-984044d866b8d1d1` · research batch `WIKI-D167` · evidence
 ## Refresh and reuse
 
 Anchor match 28 to EuroHockey Altius `8513` and FIH match `21075`. Retain native 13:15 CET and broadcaster three-way separation of event pass, live linear coverage and highlights.
+
+### Source review, January 2, 2027
+
+EuroHockey’s [2026 viewing guide](https://eurohockey.org/where-to-watch-the-eurohockey-indoor-championships-2026) names MagentaSport in Germany and separate championship passes. MagentaSport’s [5:13 bronze match highlights](https://www.youtube.com/watch?v=QOr_OX9E4ic) played without sign-in in a Canada session on January 2 and were indexed with 15,343 cumulative views and 142 likes. This is exact match highlights evidence. The [EuroHockeyTV full-match archive](https://www.eurohockeytv.org/en/game/6b0ec180773df64e08b4adb8) names Spain–Germany on January 11. The archive tile reports 11:55 CET and requires sign-in. That is a programme clock, separate from the 13:15 CET published match time. Current full-match entitlement and gold-final attendance remain separate.

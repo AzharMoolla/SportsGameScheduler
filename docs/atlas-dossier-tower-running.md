@@ -52,3 +52,7 @@ changes, after a reported broken link, or before reuse.
 ## Release review
 
 The [organizer](https://investors.esrtreit.com/news/Press-Releases/news-details/2026/The-Empire-State-Building-Observation-Deck-Hosts-Annual-Run-Up-Presented-by-NYU-Langone-Health-and-Powered-by-Merrell/default.aspx) confirms both champion times in New York. The earlier [Taipei action image](https://commons.wikimedia.org/wiki/File:2007Taipei101RunUp_EliteGroup_Start_ThomasDold.jpg) is a separate licensed sport illustration. Exact edition viewing remains open.
+
+### Single-gap follow-up, January 2, 2027
+
+The [host’s postrace release](https://investors.esrtreit.com/news/Press-Releases/news-details/2026/The-Empire-State-Building-Observation-Deck-Hosts-Annual-Run-Up-Presented-by-NYU-Langone-Health-and-Powered-by-Merrell/default.aspx) links to a [press collection](https://esrtreit.bynder.com/share/520EC7DA-C324-4640-9ABC348658931353/?viewType=grid). The collection showed 20 stills and one video titled Purple Sparkle Drone on January 2. No Elite heat replay appears in that collection. The [TWA edition record](https://www.towerrunning.com/races/r3253/) remains the corroborating sporting record. Recheck a host or broadcaster’s dated tape, rather than repeating a search of the same media folder.

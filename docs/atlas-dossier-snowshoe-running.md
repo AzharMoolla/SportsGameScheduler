@@ -47,3 +47,7 @@ A supported public results API was unverified. [Timing event 375528](https://my.
 ## Upcoming snowshoe programme
 
 The [53rd Ciaspolada organiser](https://www.ciaspolada.it/it/ciaspolada-trentino/programma/) schedules the World Championship for January 5, 2027 at 10:30 CET (09:30 UTC) at Regole di Malosco, with the separate community race at 10:35. The programme is subject to change and the exact route is weather-dependent. The event video index did not yet identify a player.
+
+### Single-gap follow-up, January 2, 2027
+
+Good Guy Productions’ [Brillion video](https://www.youtube.com/watch?v=qsTdNsT-LzI) identifies the December 20 championship at Ariens Nordic Center, lists 2:08:16 and showed 46 cumulative views at the check. Anonymous Canadian playback and a senior winner cue were inconclusive. [Trentino TV](https://www.trentinotv.it/news_dettaglio.php?id=19879229) and [RTTR](https://www.radioetv.it/2026/12/30/il-5-gennaio-torna-la-ciaspolada/) published Ciaspolada previews. Check the January 4–5 broadcaster listings and the [organizer programme](https://www.ciaspolada.it/it/ciaspolada-trentino/programma/) for a dated watch announcement or post-race archive.

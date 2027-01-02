@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Key by WDSF GrandSlam Final, edition, Adult Standard and final stage. Tag score versus ranking-point fields. Refresh the federation draw and playback listing when each GrandSlam finale is announced and published.
+
+### Source review, January 2, 2027
+
+The [WDSF final](https://www.youtube.com/watch?v=DYpnI86_sPs) exposed 19,559 cumulative views in publisher metadata on January 2. That client did not play the clip. The independent broadcaster [FloDance](https://www.flodance.com/video/16616803-replay-wdsf-grandslam-final-dec-13-5-pm) catalogs the December 13 session as a 4:51:48 subscription asset, with a soundtrack limitation in the US. Its “5 PM” is an unzoned programme label and its upload timestamp is metadata. The exact Standard final floor time remains open.

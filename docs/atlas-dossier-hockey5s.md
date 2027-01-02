@@ -69,3 +69,7 @@ Atlas identity `WIKI-5b0510c881d6fa22` · research batch `WIKI-D167` · evidence
 ## Refresh and reuse
 
 Keep FIH men’s competition `1958` and match `23531` as durable keys. Distinguish host-local kickoff and viewer-time display. Verify replay separately by country and package.
+
+### Source review, January 2, 2027
+
+The [South African Hockey Association archive](https://www.youtube.com/watch?v=OY0w7Zp415s) names the December 12 men’s gold match and showed 28,216 cumulative views and 97 likes on January 2. Its 46-minute listing marks the first half at 5:42, second half at 22:48 and post-match at 36:23. The test session reached a YouTube sign-in gate before playback. The [paid Watch.Hockey entry](https://watch.hockey/interstitial/1068273) lists an exact 1:53:20 asset. The [FIH match record](https://tms.fih.ch/index.php/matches/23531) supplies the 17:40 Cairo clock and 8–5 score. Verify current playback separately by market.

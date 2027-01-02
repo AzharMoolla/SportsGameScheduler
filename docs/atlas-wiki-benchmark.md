@@ -1077,3 +1077,17 @@ Sailing resolved an existing historical media and audience gap. Tonal and editor
 Camogie and Shinty brought the checkpoint to **200 first reviews completed**, with **102 fully verified, 98 with open requirements, and 798 awaiting review**. Camogie has measured 2026 Finals Day attendance and exact Irish highlights. Shinty has dated BBC ALBA UK coverage and still needs a measured audience for the selected final.
 
 The billiards follow-up brought the queue to **203 first reviews, 102 fully verified, 101 open, and 795 awaiting review**. The Argentine federation provides the exact Five-pins world final replay and venue. The Dutch federation confirms the Artistic world final score. Three-cushion retains its provisional final clock separately from the official result.
+
+### Single-gap follow-up and shared-source packs
+
+Rechecked all 13 single-gap profiles first. Two cleared within their documented scope. The [Grass skiing replay](atlas-dossier-grass-skiing.md#single-gap-follow-up-january-2-2027) covered the deciding run in a Canada session. The [Street skateboarding calendar](atlas-dossier-street-skateboarding.md#single-gap-follow-up-january-2-2027) now records the governing 14:45 Paraguay slot separately from the broadcast activation and the alternative local programme. Eleven profiles retain their remaining question and a concrete source trigger in the existing review record.
+
+Taipei needs a match draw, with the Masters entrant field depending on the Open’s January 10 result. Sumo still needs the dated rule adoption. Brillion and Ciaspolada each retain a viewing route to check, and World Skate’s 1,000 m final needs a confirmed dated cue because the classification and revised schedule conflict. The remaining audience questions require final-specific or clearly scoped source totals.
+
+| Existing pack | First reviews | Result |
+| --- | ---: | --- |
+| WIKI-D167 hockey codes | 3 | Exact South Africa and EuroHockey/Canada assets sourced. Beach hockey gains a municipal local window and site with results held. |
+| WIKI-D003 judged dance | 3 | Exact France Breaking and Spain Calvià routes audited. Shanghai Standard retains the exact floor clock gap. |
+| WIKI-D311 BMX disciplines | 2 | Corrected Brisbane heat from 33.585 to 33.386, verified with Tissot and the organizer. Bound the Japanese Sakai final and delayed coverage. |
+
+Checkpoint **211 reviewed, 110 fully verified at their recorded scopes, 101 with open requirements and 787 awaiting first review** out of 998 profiles with drafts. Thirteen follow-ups used the existing profile IDs, with the eight first reviews counted once. [Work queue](atlas-dashboard.html#work).

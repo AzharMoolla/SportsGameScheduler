@@ -33,3 +33,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Key on UCI stop `77244`, women’s Park, final and local date. Keep per-run scores, best score and season standings scoped independently. Attach final links only to matching Park or Flatland programmes. Keep Olympic coverage and selection distinct from World Cup access.
+
+### Source review, January 2, 2027
+
+The [FISE scorekeeper](https://live.rawmotion.com/fise26sakai) lists 12 women, two heats and the final scores. Its November 29 15:24 Japan-local update was a scoreboard timestamp. The official published Women Elite Park final slot remains **13:45 JST**. The [local broadcaster guide](https://www.isufes.com/en/post/fise-world-series-sakai-2026---ibaraki-sakai-urban-sports-fes-2026-tv-broadcast-and-streaming-annou) identifies an [exact Nippon TV replay cue at 32:23](https://www.youtube.com/watch?v=Qwji5smm7as&t=1943s), alongside the [FISE women’s final asset](https://www.youtube.com/watch?v=U8eoAQSSquk). Publisher metadata gives broadcast activations 13:34:44 JST for FISE and 13:43:17 for Nippon TV. On January 2, separate counters showed 7,186 and 9,497 cumulative views respectively. These are updates to earlier snapshots. [NTV G+](https://www.gtasu.com/prg/ucibmx.html) separately scheduled Japanese TV on December 20 at 21:00 JST and a December 27 repeat at 23:00 for the Park event.

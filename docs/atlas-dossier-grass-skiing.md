@@ -34,3 +34,7 @@ Use codex `ITA0020`, date, slalom and men’s race class as the fixture key. Kee
 ## Predaia archive follow-up
 
 The [Lympik organiser catalogue](https://www.lympik.tv/event/85855/wc-predaia-sl) lists the September 20 slalom replay. The [official men’s sheet](https://www.fis-ski.com/DB/general/results.html?raceid=2948&sectorcode=GS) records the two run starts and 31 and 30 gates respectively. The previous day’s giant slalom archive is separate. Country availability and account access remain open.
+
+### Single-gap follow-up, January 2, 2027
+
+On January 2, the [official Predaia slalom replay](https://www.lympik.tv/event/85855/wc-predaia-sl) played anonymously in a Canada browser session. Lympik lists a 2:57:53 duration and a 37:49 player marker for Filippo Zamboni, bib 21. [FISI Trentino’s completed report](https://comitati.fisi.org/trentino/blog/2026/09/20/zamboni-profeta-in-patria-a-predaia-vince-lo-slalom/) and the [FIS result](https://www.fis-ski.com/DB/general/results.html?raceid=2948&sectorcode=GS) match the September 20 slalom and winner. The deciding second run is visible at **2:57:17**. At **2:57:37** the video shows Zamboni in 53.61, Hüppi at +1.09 and Bertagno at +1.24. This is Canada historical replay evidence. Italy-specific playback and other markets remain open.

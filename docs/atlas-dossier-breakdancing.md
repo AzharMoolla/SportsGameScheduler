@@ -53,3 +53,7 @@ verification. Preserve the publisher's audiovisual permissions.
   coverage only with matching session and territory evidence.
 - Keep licensed historical action images separate from video rights and
   exact-edition photography.
+
+### Source review, January 2, 2027
+
+France’s Sport en France published the exact Royal–Nicka final in an 18:34 [two-final archive](https://www.dailymotion.com/video/xc3xk1m), with the women’s battle at the opening. Its [YouTube copy](https://www.youtube.com/watch?v=7nUL3He_nDA) had 684 cumulative views in publisher metadata on January 2. The [WDSF standalone Royal–Nicka final](https://www.youtube.com/watch?v=y6sNvoslZEg) metadata showed 16,985 views. The two counters describe separate uploads. [Panam Sports](https://www.panamsports.org/en/news-sport/paris-hosts-the-best-breakers-and-hip-hop-freestyle-dancers-on-earth-and-you-can-watch-on-the-panam-sports-channel/) separately dated the December 5–6 finals broadcasts. The standalone WDSF video has a France restriction lead and is excluded from the verified French route pending an entitlement check. The [governing programme](https://www.worlddancesport.org/News/watch-live-2026-wdsf-world-championships-breaking-hip-hop-paris-3979) gives the combined women’s bronze and gold block, with the actual gold-only start still open.

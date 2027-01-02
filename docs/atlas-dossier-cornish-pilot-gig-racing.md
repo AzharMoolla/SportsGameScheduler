@@ -35,3 +35,7 @@ Keep Nut Rock final, GPS replay and organizer results as different records. The 
 ## January 2027 evidence review
 
 The [organizer](https://www.wpgc.uk/race-timetable.html) gives **15:30 BST** as the scheduled Open Senior final on May 3. The [race tracker](https://telltaleapp.ca/races/world-pilot-gig-championships-2026) records a **16:13 BST** gun for the Open Nut Rock final. The [official classification](https://www.wpgc.uk/uploads/1/2/9/6/129648054/2026_wpgc_results.pdf) names Fury, Falmouth. The [GigRower archive](https://www.youtube.com/watch?v=IuPKgIWN4OE) combines Open Senior and 25-and-under and showed 9,569 cumulative views on January 2. Territory checks remain open.
+
+### Single-gap follow-up, January 2, 2027
+
+The [producer recap](https://www.gigrower.co.uk/2026/06/01/wpgc2026-round-up/) explains why there were 13 Open Senior Group A starters. It reports over 80,000 cumulative views as of June 1 across the championships’ streams. The [Nut Rock playback](https://www.youtube.com/watch?v=IuPKgIWN4OE) includes Open Senior and 25-and-under. Preserve these figures as separate metrics. Reopen on a race-only audience or a country or crowd breakdown from the producer or organizer.

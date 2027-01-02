@@ -78,3 +78,7 @@ World Skate TV e-30222 is exact Senior Ladies Inline Short, 1:45:11, at SND Aren
 Host has 14 classified entries across nine published delegation codes for this award. This is participation and does not measure spectators or viewers. [Source](https://datos.asu26.org.py/resultados/b487c5b4-de2a-422a-b410-24627e6ec634)
 
 Club Siluetas Elche's 2019 photo of inline skater Luna Maciá is CC BY-SA 4.0. Use as sport-level skater image. Exact competition action/routine and rights-cleared 2026 winner imagery remain open. [Source](https://commons.wikimedia.org/wiki/File:Patinadora_in-line_de_Siluetas_Elche.jpg)
+
+### Single-gap follow-up, January 2, 2027
+
+The [organizer classification](https://datos.asu26.org.py/resultados/b487c5b4-de2a-422a-b410-24627e6ec634) anchors the October 8 senior women’s result. Of 57 [World Skate archive cards](https://worldskate.tv/world-skate-games/wsg-2026/wsg-artistic-2026?metaname=Discipline&metavalue=artisticwsg26&p=5) checked, e-30222 is the exact senior women’s short, e-30218 is senior men’s long and e-30220 is junior ladies’ long. [Patin Center](https://www.patincenter.com.ar/videos) lists long routines of Argentine competitors at 04:22 and 16:44. The complete senior ladies free programme and Ciacia’s exact long routine remain open.
