@@ -71,3 +71,7 @@ Twenty-seven issued search phrases. Direct opens, failed opens, PDF reads, categ
 25. `site.crossminton.org "rules" "pdf" 2026`
 26. `"Coiffard" "Kaatz" "04.07.2026"`
 27. `"Coiffard" "Kaatz" "July 4" 2026`
+
+### Source review, January 2, 2027
+
+The [order of play](https://tandra.b-cdn.net/uploadedContent/2026-2027-Season/Rackets-Fixtures/U21U24/U21-U24-Order-of-Play.pdf?v=1797262037#page=3) names the Championship Court and 12:30 GMT final block, the [draw](https://tandra.b-cdn.net/uploadedContent/2026-2027-Season/Rackets-Fixtures/U21U24/U21-U24-Draws.pdf?v=1797261998#page=4) expands both initialed names and [scored summary](https://www.tennisandrackets.com/rackets/tournaments-fixtures/under-21-under-24-championships-2026) confirms 3–1. [British Open January14–24](https://www.tennisandrackets.com/rackets/tournaments-and-fixtures/2026-2027) and Jan22–24 women listed with exact rights pending.

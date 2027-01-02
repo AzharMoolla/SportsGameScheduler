@@ -81,3 +81,7 @@ Issued search phrases, 35 total, excluding opens/finds/clicks:
 - `site.paddleballfamily.com/pfa-2nd-annual-sb-singles-tournament-recap "champion"`
 - `site.paddleballfamily.com/tournament-results/ "2026"`
 - `site.paddleballfamily.com/pfa-2nd-annual-sb-singles-tournament-recap date winner`
+
+### Source review, January 2, 2027
+
+[PFA exact result index](https://paddleballfamily.com/tournament-results/) supplies William’s spelling and 'VCP'. [PFA reference](https://paddleballfamily.com/memorial1/) expands VCP to Van Cortlandt Park. [Schedule](https://paddleballfamily.com/events/) lists March4–7 AF Pro Hollywood Beach and June19 2027 Marine Park Classic Ball; fixture-by-fixture watch routes pending.

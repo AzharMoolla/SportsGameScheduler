@@ -69,3 +69,7 @@ The 40-market panel describes the selected fixture. Current local playback requi
 ## Refresh and reuse
 
 Recheck exact match timestamps if SDA adds replay chapters. Refresh the tour schedule near the next event and use the standalone draw match as the sporting key. Keep finals-session and men's recap view metrics distinct.
+
+### Source review, January 2, 2027
+
+[SDA finals programme](https://www.youtube.com/watch?v=y9D_iauTjEM) and [exact men’s recap](https://www.youtube.com/watch?v=0siW37KnrjM) both advanced from Canada. The 4:12:47 and 18:34 durations and their counters remain distinct. [SDA January live events](https://www.sdaprotour.com/live) explicitly names January6–10 Boston and Jan8–10 Pittsburgh, with exact round schedules and rights pending.

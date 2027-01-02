@@ -74,3 +74,7 @@ Issued search phrases, 26 total across the cohort. Opens, finds and clicks are s
 - `"site:fijb.org" "Montserrat" "campeón" 2026`
 - `site.benidorm.org "2026" "Nadal" "pilota"`
 - `site.fedpival.es "Óscar" "Xato" "70-30" "2026"`
+
+### Source review, January 2, 2027
+
+[FPV women’s event 1195](https://fedpival.es/competicio/1195-femenina-supercopa-galotxa-2026/) links the exact scoring and two team entries. [Rolling calendar](https://fedpival.es/calendari/?v=15e46c79400b) lists 11:00 CET at Godelleta on Dec20, linked to the [federation’s result](https://fedpival.es/noticies/el-cpv-meliana-sadjudica-les-dos-finals-de-la-supercopa-de-galotxa-2026-a-godelleta/). No territorial stream confirmed.

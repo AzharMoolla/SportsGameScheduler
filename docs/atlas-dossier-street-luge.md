@@ -24,3 +24,7 @@ Reviewed December 27, 2026. Accepted candidate `WIKI-fa996848ce27d2b1`, batch `W
 | All 40 markets | Unresolved. Competition links or historical programmes require territory-specific verification. |
 
 Research draft. Canonical binding and publication pending. Photo references only. Recheck the schedule near a new edition, date source releases, and keep past competition results, rights and location evidence attached to their edition.
+
+### Source review, January 2, 2027
+
+[World Skate 202.049s clip](https://worldskate.tv/video?extra=&metaname=Competition&metaseason=2026&metavalue=WSK+Games+Asunci%C3%B3n+sldownhillwsg26&videoId=e-30260) advanced signed out in Canada, suitable as scoped highlights only. [Chilean timing](https://r4wrun.com/events/el-rey-de-la-matanza-vol-6-bDTSaXiN/schedule) explicitly has Street Luge Open January 14–17 and shared qualifying January 15 14:00–18:00 and eliminations January 16 same CLST block with 21:00 medals. Individual start and broadcaster remain open.

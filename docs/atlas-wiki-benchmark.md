@@ -1253,3 +1253,13 @@ Added **18 first reviews**, reaching **462 reviewed, 193 verified at their recor
 - Six flying-disc profiles used precise organizer match and programme citations. Guts match 19 now has the exact court, scheduled start and both game scores. Ultimate’s two official upload variants retain independent counters and access. The Bangkok Guts venue remains open because the event bulletin gives conflicting facilities.
 
 No production writes. [Work queue](atlas-dashboard.html#work).
+
+### Regional pelota, skating appointments and wall-court records
+
+Added **19 first reviews**, reaching **481 reviewed, 194 verified at their recorded scopes, 287 with open requirements and 517 awaiting first review** among 998 drafts. Zero stale dossier checks.
+
+- Six wall and street pilota profiles confirm À Punt’s exact historical Alfafar event, Raspall’s confirmed venue and programme, women’s Galotxa division 1195, and Montserrat’s same-day Llargues municipal archive. The two Frontó examples concern different competitions, and the two games in Palla Eh and the two women’s pilota titles retain their exact scopes.
+- Six ice and board-sport profiles distinguish three January ice dance offerings, and Australia’s SBS exact Lausanne dates from the later U.S. feed listing. Chilean Street Luge provides a new event with no local watch URL yet. Canadian playback of the Asunción highlight was observed, while Kassel’s repeat check hit verification. The snowskate demonstration is not a competitive qualifier.
+- Seven wall-court profiles refer to six distinct events because both Paddle ball and Four wall paddleball sample the same Pro Singles NPA final. Their profile IDs remain separate and link to the same fixture. For squash and racquetball, exact archive counters and match-versus-broadcast start times are separate. SDA’s combined final and men’s recap both played in the Canadian test.
+
+No production writes. [Work queue](atlas-dashboard.html#work).

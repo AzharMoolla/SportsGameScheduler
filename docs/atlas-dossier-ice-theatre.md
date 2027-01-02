@@ -58,3 +58,7 @@ Issued phrases:
 - `site.uscanoe.org "2026" "Orienteering" results`
 
 No audiovisual playback, music reproduction, image generation, media downloads, contacts, registry, Git, production or database work. Only the six assigned dossier Markdown files were written.
+
+### Source review, January 2, 2027
+
+[Official US schedule](https://results.usfigureskating.org/events/2026/37071-national-theatre-on-ice/schedule) and [Sr result](https://results.usfigureskating.org/events/2026/37071-national-theatre-on-ice/senior/s2) establish distinct competitions and combined total. [Future host](https://cow-mayflower-hm6l.squarespace.com/toinationals2027) gives June22–26 2027 in Fraser. [Nations Cup](https://isa.org.au/technical/theatre-on-ice/) is a distinct Apr19–23 2028 event in Amiens.

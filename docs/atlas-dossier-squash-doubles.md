@@ -32,3 +32,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Keep the Games and Glasgow World Doubles edition records separate. Recheck for a stable draw URL and match-specific broadcaster replay.
+
+### Source review, January 2, 2027
+
+[Official bracket](https://results.asiangames2026.org/ag2026/reports/ENG.SQUXDOUBLES-----------BRC-FNL-----.C75_6_0.pdf) and [Hong Kong delegation](https://2026ag.hkolympic.org/latest-result/) anchor tie, court and outcome. [HOY](https://hoy.tv/title/28089) announces Hong Kong Games rights, with exact final VOD unverified and adjacent catchup expiry unavailable by fixture. [Lima squash](https://panamsquash.com/2026/10/lima-2027-squash-schedule-8-days/) shows Jul25–Aug1 date range only.

@@ -74,3 +74,7 @@ Issued search phrases, 26 total across the cohort. Opens, finds and clicks are s
 - `"site:fijb.org" "Montserrat" "campeón" 2026`
 - `site.benidorm.org "2026" "Nadal" "pilota"`
 - `site.fedpival.es "Óscar" "Xato" "70-30" "2026"`
+
+### Source review, January 2, 2027
+
+[FPV programme](https://fedpival.es/noticies/ontinyent-presenta-les-finals-de-la-28a-copa-de-raspall/) resolves December 19 16:00 CET at Trinquet d’Ontinyent. The [ADN video](https://www.youtube.com/watch?v=uC2juOngS9o) is dated December16, a 32-second promo with 116 public views. Federation YouTube was announced for this fixture and the actual final archive stays open.

@@ -61,3 +61,9 @@ Four exact admissions and missing dossier paths checked before writing. Italian,
 17. `site.commons.wikimedia.org "Raspall" "Author"`
 18. `site.federtamburello.it "Dossena" "2026" "campione"`
 19. `site.fedpival.es "Open de Frontó" "30" "2026" final`
+
+### Source review, January 2, 2027
+
+[À Punt](https://www.apuntmedia.es/esports/pilota/jose-salvador-pasqual-guanyen-l-open-fronto-2026_1_1891663.html) confirms its own exact Spain live broadcasting and result. Publication 13:55 is independent from [federation 11:30 CEST schedule](https://fedpival.es/noticies/el-iii-open-de-fronto-arranca-este-diumenge-a-alfafar/). Broadcaster story image shows trophy, not cleared in-play footage. This selected doubles fixture and the reviewed Individual Valencian Frontó sample are different events.
+
+[Valencian Frontó](atlas-dossier-valencian-fronto.md) currently samples the other 40é Campionat Autonòmic Individual title. It shares a sport family with the Alfafar Open but the event result and watch provider must remain independently keyed.

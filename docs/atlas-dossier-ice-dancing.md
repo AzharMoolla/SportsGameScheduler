@@ -35,3 +35,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Set stable keys for the team, event edition and segment. Keep rhythm versus free scoring, segment and overall placements, commercial territory and rights source independent. Update region playback only after a same-segment verification.
+
+### Source review, January 2, 2027
+
+[Lausanne organiser ticketing](https://www.ticketmaster.ch/festivals/sports/1124/events?language=en-us) lists rhythm Jan27 11:00 CET, free Jan28 18:30 CET. [SBS rhythm](https://www.sbs.com.au/ondemand/sports-program/isu-european-championships-2027-lausanne-day-1-session-1-live-stream/2524118083700) and [SBS free](https://www.sbs.com.au/ondemand/sports-program/isu-european-championships-2027-lausanne-day-2-session-2-live-stream/2524120131528) list exact Australian sessions. [US Nationals](https://results.usfigureskating.org/events/2027/37050-us-championships/schedule) Jan7 15:15 rhythm and Jan9 13:42 MST free, with US Peacock exact championship coverage. [Canadian Nationals](https://skatecanada.ca/wp-content/uploads/2026/12/2027-Canadian-Championships-Schedule-As-of-December-15.pdf#page=1) gives Jan16 free groups 19:05 and 22:00 EST and medals 22:47. Jan29 NBC/Peacock Lausanne umbrella must not imply earlier Jan28 discipline rights.

@@ -74,3 +74,7 @@ Issued search phrases, 26 total across the cohort. Opens, finds and clicks are s
 - `"site:fijb.org" "Montserrat" "campeón" 2026`
 - `site.benidorm.org "2026" "Nadal" "pilota"`
 - `site.fedpival.es "Óscar" "Xato" "70-30" "2026"`
+
+### Source review, January 2, 2027
+
+[Municipal YouTube](https://www.youtube.com/watch?v=2U6sNK-TEjE) provides the exact finals-day 25,869-second archive and 2,743 views, with a start at 06:47:09 UTC. [Municipal press](https://www.diarimontserrat.es/val/noticia/cpv-montserrat-campio-champions-llargues-2026.html) independently identifies October4 final, street and its local 40–30 report. [FPV](https://fedpival.es/noticies/montserrat-fa-historia-al-conquistar-la-champions-de-llargues-2026-a-casa/) records 8–6 and next Tuscany edition with exact dates open.

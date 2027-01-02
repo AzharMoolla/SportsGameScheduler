@@ -81,3 +81,7 @@ Issued search phrases, 35 total, excluding opens/finds/clicks:
 - `site.paddleballfamily.com/pfa-2nd-annual-sb-singles-tournament-recap "champion"`
 - `site.paddleballfamily.com/tournament-results/ "2026"`
 - `site.paddleballfamily.com/pfa-2nd-annual-sb-singles-tournament-recap date winner`
+
+### Source review, January 2, 2027
+
+[Official NPA recap](https://npa.paddleball.org/npa-national-championship-results/) identifies the deciding tiebreak. The [venue](https://glasscourt.com/location) gives Lombard address. Reuse [NPA Pro Singles fixture](https://www.r2sports.com/website/event-website.asp?TID=54468) with the [Paddle ball profile](atlas-dossier-npa-four-wall-paddleball.md); each sport/profile assessment is distinct, and the one match only has one fixture result.

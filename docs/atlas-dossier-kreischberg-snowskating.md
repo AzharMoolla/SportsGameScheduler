@@ -29,3 +29,7 @@ Research candidate `WIKI-6984d82978d5dd97` · Objective `WIKI-D219` · Intake `W
 ## Refresh and reuse
 
 Check the organizer calendar and exact competition notice for a subsequent event. Keep actual clock, independent standings, action credit and market rights as separate evidence fields.
+
+### Source review, January 2, 2027
+
+[Kreischberg organizer](https://kreischindios.at/aktuelles/europas-erste-snowskate-em-am-kreischberg-schreibt-geschichte/) confirms Sperl and all three formats on Feb28. [APIK Mississauga](https://www.mississauga.ca/events-and-attractions/events-calendar/apik-mississauga-2027/?eventdate=2027-02-07T10%253A00%253A00&schedule=26427) offers 2027 snowskate demos and lessons alongside competition only in ski/snowboard. Quebec La Réserve Harfang February community lead has no exact day. No dedicated replay.

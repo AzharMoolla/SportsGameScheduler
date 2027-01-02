@@ -61,3 +61,7 @@ Four exact admissions and missing dossier paths checked before writing. Italian,
 17. `site.commons.wikimedia.org "Raspall" "Author"`
 18. `site.federtamburello.it "Dossena" "2026" "campione"`
 19. `site.fedpival.es "Open de Frontó" "30" "2026" final`
+
+### Source review, January 2, 2027
+
+[Adopted rules](https://www.fibat.info/wp-content/uploads/2026/12/FIBaT-Indoor-European-Cup-Cles-2026-Regolamento.pdf) and [official programme](https://www.fibat.info/wp-content/uploads/2026/12/FIBaT-Indoor-European-Cup-Cles-2026-Regolamento-e-calendario.pdf?v=5) distinguish the 16:00 CET men’s final in Cles. [Federation result](https://www.fibat.info/indoor-european-cup-2026-results-press-release/) reports whole-event participation and credits Paganotti. Next edition Portugal is announced without exact date or rights.

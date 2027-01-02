@@ -24,3 +24,7 @@ Reviewed December 27, 2026. Accepted candidate `WIKI-65e0804e5340f790`, batch `W
 | All 40 markets | Unresolved. Competition links or historical programmes require territory-specific verification. |
 
 Research draft. Canonical binding and publication pending. Photo references only. Recheck the schedule near a new edition, date source releases, and keep past competition results, rights and location evidence attached to their edition.
+
+### Source review, January 2, 2027
+
+[Final-day video](https://www.youtube.com/watch?v=nb07j16JfAk) lists 39167.53s and about 14,670 indexed views. An initial browser attempt loaded ready metadata but repeat Canadian test encountered verification before play progressed. [Official 2027 Kassel](https://www.world-freestyle.com/en/world-freestyle/) gives Sep3–5. Social estimates of 6,000 visits and 80,000 stream viewers cover the whole event and aren't audited.

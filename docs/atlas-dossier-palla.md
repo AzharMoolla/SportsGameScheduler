@@ -69,3 +69,7 @@ Territory status is scoped to the sampled event. A public catalogue entry record
 ## Refresh and reuse
 
 Check the local club and municipal calendar before each recurring village tournament. Confirm dates and named trophies per venue.
+
+### Source review, January 2, 2027
+
+[Tourism programme](https://www.costadeglietruschi.eu/evento/?id=6261%7C2-torneo-di-san-giovanni-di-palla-eh) fixes event venue and appointments. [Organizer recap](https://www.unirural.org/2-torneo-di-palla-di-s-giovanni-a-sassetta-come-andata/) credits Enzo Ronco and says play ran longer than planned. [Local news](https://www.quinewsvaldicornia.it/piloni-vince-il-torneo-di-palla-eh-a-sassetta.htm) fixes 2–1, but Torniella semifinal squad label conflicts with organizer, and is held.

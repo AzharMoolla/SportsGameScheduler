@@ -32,3 +32,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Store scheduled start, confirmed actual start and result with separate provenance. Check the organizer and destination for the next edition on announcement. Revalidate the exact video after provider changes or before adding a local watch link.
+
+### Source review, January 2, 2027
+
+[IRF exact final](https://www.youtube.com/watch?v=8hZoAd4RPIo) lists original 12:47:38 UTC activation at 09:47:38 in Temuco, 2,061s. The [new Minneapolis event](https://irttour.com/international-racquetball-tour-to-debut-womens-pro-division-invitational-in-minneapolis/) advertises worldwide streaming February25–28, with individual slots and countries pending. [Costa Rica PARC](https://www.panamericanracquetball.com/future-events.html) Mar19–27 and [Lima Games revised calendar](https://www.lima2027.org.pe/images/calendario/calendario-deportivo-panam-lima-2027.pdf#page=3) July23–28 are separate.

@@ -69,3 +69,7 @@ Czechia hosts the xErace edition and is outside the requested 40-market panel. T
 ## Refresh and reuse
 
 Reconcile event slug and class before ingestion. Track multi-class event footage once and attach only evidenced chapters or partners to class records. Refresh organizer rules annually and event timing around confirmed fixtures.
+
+### Source review, January 2, 2027
+
+[Organizer 2027 tour](https://xeracetiming.com/tour-2026/?year=2027) lists nine events in six countries and [official ICS](https://xeracetiming.com/calendar/ics.php?organizer=xErace) provides planned general clocks with individual Open 2WD starts open. [Turin September4](https://xeracetiming.com/race-detail.php?lang=en&race=2027-Turin) 13:00 scheduled event clock, with class registration published.

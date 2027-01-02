@@ -31,3 +31,7 @@ The [initial 40-market panel](data/atlas-wiki-research-plan.json) tracks provide
 ## Maintenance
 
 Use separate tournament IDs for IRT and NPA. Confirm the draw’s match history before storing final start or scores.
+
+### Source review, January 2, 2027
+
+[NPA’s exact results](https://npa.paddleball.org/npa-national-championship-results/) and the [Lombard venue](https://glasscourt.com/location) support the [NPA edition R2 TID 54468](https://www.r2sports.com/website/event-website.asp?TID=54468). Reuse the same named Pro Singles final result as [Four wall paddleball](atlas-dossier-four-wall-paddleball.md). Do not merge accepted profile IDs or duplicate assets. The IRT tournament and Mar–Lavely promotional exhibition remain separate.
