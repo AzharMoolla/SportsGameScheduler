@@ -62,3 +62,9 @@ Shared evidence is method and Commons repository, not a governing body or compet
 Photo scope: Footgolf and Swingolf have reusable historical activity imagery. Speed golf has a licensed historical event-athlete image with action phase open. Pitch and putt has a reusable course image with action gap. No photo is labelled as a selected 2026 award. Swingolf completed outcome relies on an identified participating club plus independent journalism, not a fabricated organizer protocol. Its field totals and photo capture date conflicts are held.
 
 Only four own new Markdown dossiers written. No Git, database, production, UI, spending, jobs, outreach or media downloads. All territorial viewing gaps stay open. These are timed research drafts, not completed benchmark points.
+
+### Source review, January 2, 2027
+
+### Women’s individuals and future dates
+
+Do not use the event’s generic 07:00 schedule as a final group starting clock. Albisola runs separate interregional and Liguria classes Jan 9, and Fiuggi has Serie A1 CS March 14.

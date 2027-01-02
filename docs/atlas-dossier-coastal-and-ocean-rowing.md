@@ -43,3 +43,7 @@ recurring ingestion or map embedding. [Organizer map and freshness explanation](
 ## January 2027 evidence review
 
 The [federation race record](https://world-rowing-api.soticcloud.net/stats/api/race/1e50943a-7d7c-4893-b184-15cce289698d) confirms the men’s coastal solo Final A at **13:45 China Standard Time / 05:45 UTC on October 13**. Its starting field was 18 and the race belongs to coastal endurance. The federation’s [Day 3 replay](https://www.youtube.com/watch?v=GbmuM41tfNc) showed roughly 16,000 cumulative views on January 2. A men’s race cue, unique audience, and rights-cleared competitive still remain open.
+
+### Coastal endurance and beach sprint
+
+The [Qingdao finals-day player](https://www.youtube.com/watch?v=GbmuM41tfNc) advanced in ordinary Canadian-locale playback. The [Antalya Beach Sprint Series](https://worldrowing.com/event/2027-world-rowing-antalya-beach-sprints/) races are March 27–28 within a March 26–28 event envelope. Its last-chance qualification and the Oct 7–10 Oeiras Beach Sprint titles are distinct events.

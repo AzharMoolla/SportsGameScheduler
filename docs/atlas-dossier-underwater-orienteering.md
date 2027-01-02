@@ -31,3 +31,9 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Keep Czechia as the host outside the current 40-market panel. Join on season, round, site, Star Course and classification. On the next CMAS announcement record the new venue date, turnout and a source for any event-level video inventory.
+
+### Source review, January 2, 2027
+
+### Official bulletin clock
+
+Use 10:00 CEST as the shared Star session time. No overlapping score blog or competitor timestamp establishes an exact individual start.

@@ -65,3 +65,9 @@ Issued search phrases, 19 total, excluding opens/finds/clicks:
 - `site.ncaa.com "2026" "Luke Lilledahl" "McGowan" "2-1"`
 - `"2026" "Keatseangslip" wheelchair pickleball gold`
 - `"2026" "Wheelchair National Championships" "15-5" winner`
+
+### Source review, January 2, 2027
+
+### TG4 historical final rights
+
+The [official review](https://www.gaarounders.ie/gaa-rounders-mixed-finals-day-13-september-2026-review/) says it aired through TG4 Sport. Keep the Irish domestic evidence and historical broadcaster asset together while marking current playback by country unresolved.

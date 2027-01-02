@@ -2,7 +2,7 @@
 
 Reviewed December 27, 2026. Accepted candidate `WIKI-e07f1a6e92807bf1`, batch `WIKI-D363`, occurrence `WIKI-OCC-1946`, archive research alias `SP-0360`, Canoe wildwater. Canonical binding remains null. [Accepted identities](data/atlas-wiki-accepted-research-identities.json)
 
-Selected race: **2026 Wildwater Canoeing World Championships, Women's K1 Sprint final, Kristina Novosadova gold, Banja Luka, Bosnia and Herzegovina, 24 May 2026**. Classic, sprint, C1, C2 and team races remain separate.
+Selected race: **2026 Wildwater Canoeing World Championships, Women's K1 Sprint final, Kristina Novosadova gold, Banja Luka, Bosnia and Herzegovina, 23 May 2026**. Classic, sprint, C1, C2 and team races remain separate.
 
 | Facet | Evidence and coverage |
 | --- | --- |
@@ -49,3 +49,7 @@ Open items: pinned adopted rules, precise sprint start/finish, exact final video
 ## January 2027 evidence review
 
 The [official schedule](https://cdn.paddleworldwide.com/media/competition_schedule_saturday_23_may_2026.pdf) and [final classification](https://www.canoeicf.com/sites/default/files/2026_wwc_banja_luka_results_sprint_final_-_day_4.pdf#page=1) place the women’s K1 Sprint final on **May 23 at 10:00 CEST / 08:00 UTC**. The report dated May 24 is a later publication. The [entry list](https://cdn.paddleworldwide.com/media/start_list_sprint_finals.pdf) gives the winner’s own scheduled slot as **10:21 CEST**. The [ICF coverage listing](https://paddleworldwide.com/icf-live-events-2026) identifies the edition. The full final and country playback are still open.
+
+### 2027 calendar follow-up
+
+[Paddle Worldwide](https://paddleworldwide.com/disciplines/wildwater-canoeing/competition-information) lists March 7 Huningue Sprint and March 13–14 Fulda at date level. Keep June 14–19 Sort Sprint Worlds separate from the preceding June 13 classic World Series.

@@ -31,3 +31,9 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Key artistic or sport code, apparatus, division and stage under the shared Prague event. Store exact group member results with the team result. Supplementary market CZ has the event announcement and virtual-ticket offer, with exact current playback open.
+
+### Source review, January 2, 2027
+
+### Lagom historic distribution
+
+Use historical provider terms and distinguish competition days. The Mexican Open and World 2027 pathway are not a new Prague event or a carried-over Lagom viewing offer.

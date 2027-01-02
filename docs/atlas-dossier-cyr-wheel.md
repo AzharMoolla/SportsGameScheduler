@@ -33,3 +33,9 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Use Göttingen as shared parent championship. Store single-ring Cyr, women’s All Around and technical versus artistic component scores distinctly. Refresh future title fixtures from the IRV event and streaming directories.
+
+### Source review, January 2, 2027
+
+### German Open separate Cyr section
+
+The 10:45 CET start is for the combined meeting. The Cyr-specific schedule and viewing provider remain pending.

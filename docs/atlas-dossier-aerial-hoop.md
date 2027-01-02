@@ -31,3 +31,9 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Keep apparatus, Sports or Artistic code, division and stage in the competition identity. Reuse Prague as parent edition. Supplementary market CZ has the host event listing and virtual ticket offer, with exact current playback open. Refresh from IPSF’s next event and exact stage listing.
+
+### Source review, January 2, 2027
+
+### Shared provider, distinct fixture pages
+
+The Lagom event ticket included access to scoped competition days. Keep the federal day schedule with individual scores and preserve any future offer as a new event.

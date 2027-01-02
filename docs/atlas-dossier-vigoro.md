@@ -69,3 +69,9 @@ Country-level rights and current local playback require evidence for the sample 
 ## Refresh and reuse
 
 Refresh the Queensland and Cairns fixture calendars shortly before the competition. Record actual sessions and scores after a representative results sheet appears. Leave the Queensland senior winner table year unresolved until an edition source matches.
+
+### Source review, January 2, 2027
+
+### Independent calendar gap
+
+The Cairns calendar is blank for January in the checked view. Keep Ipswich’s date as a club-listed fixture and wait for the host’s draw before confirming individual event scope.

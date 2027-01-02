@@ -65,3 +65,9 @@ Twenty-one issued search phrases. Direct opens, category and file metadata, PDF 
 19. `"2026" "oină" "19-13" CSM`
 20. `site.csmramnicusarat.ro oina 2026`
 21. `"2026" "Cupa Regelui" "oină" site:romaniaregala.ro`
+
+### Source review, January 2, 2027
+
+### Exact future matches and feed
+
+Use the [public match list and RSS](https://www.stoolball.org.uk/matches) as a future source candidate. Club IDs, club fixture date and exact winter venue identify each event.

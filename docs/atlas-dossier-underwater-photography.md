@@ -32,3 +32,9 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Keep photo and video competitions explicitly distinct. Store the judging result and actual date of public announcement separately from meet span and image capture. At next edition, verify rights by media type and asset owner.
+
+### Source review, January 2, 2027
+
+### Gala and gallery scope
+
+The 18:00 WITA clock schedules awards. It does not time captures or results judging. The category gallery is a provenance source only.

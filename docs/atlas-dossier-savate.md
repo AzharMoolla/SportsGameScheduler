@@ -30,3 +30,9 @@ The organizer offers venue attendance evidence for France. Coverage of French an
 ## Refresh and reuse
 
 Key the fixture using FISav edition, Assaut, women’s senior −60 kg and final stage. Keep the 18:00 local finals block distinct from bout-specific time. Revisit exact viewing when a rights-holder publishes the selected edition or final.
+
+### Source review, January 2, 2027
+
+### 2027 venue precision
+
+Use Budapest at city level until the organizer resolves the conflicting hall descriptions. FISav’s direct women’s award download was unavailable to the reader and remains a first-party verification trigger.

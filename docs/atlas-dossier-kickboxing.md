@@ -31,3 +31,9 @@ The provider’s advertised streaming dates were November 8–14 inside the offi
 ## Refresh and reuse
 
 Use Sportdata edition 2875, category 01 PF 073 S M −74 kg and bout 9015 as the dedupe key. Preserve scheduled slot and result labels as separate facts. Verify detailed playback at exact bout and competition area before attaching a local watch destination. Refresh the next WAKO edition as the official venue, timetable and access provider are released.
+
+### Source review, January 2, 2027
+
+### Separate bout and meet programme
+
+Use the official bout block as published schedule, not actual time. The 2027 Greek appointment is an event interval, with no assumed bout slot or provider.

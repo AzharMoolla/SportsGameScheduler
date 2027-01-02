@@ -64,3 +64,7 @@ organizer footage as external references subject to publisher controls.
 ## January 2027 evidence review
 
 World Rowing’s [official race record](https://world-rowing-api.soticcloud.net/stats/api/race/497002fa-4cce-46bc-b346-830723da1a28) places race 170, W1x Final A, at **14:06 CEST / 12:06 UTC on August 30**. Preserve 13:49 CEST as the earlier provisional programme time. This race record has no independent gun timestamp. [NOS Sport](https://nos.nl/collectie/14021/video/2628928-florijn-behaalt-brons-bij-terugkeer-in-skiff-op-wk-roeien) lists the exact Dutch race highlight. The [host report](https://2026wramsterdam.nl/news/staatsloterij-wk-roeien-met-grote-medailleoogst-teamnl-van-olympisch-niveau/) counts 38,500 event spectators across the regatta and gives no unique visitor split.
+
+### Upcoming fixture types
+
+[World Rowing](https://worldrowing.com/event/2027-world-rowing-championships) sets the Lucerne Worlds for Aug 23–29, 2027. The [Amstel weekend](https://headoftheriver.nl/en/) is March 6–7 and the [London Head](https://www.horr.co.uk/wordpress/celebrating-our-cententary/) March 20 at 14:45 GMT. The [Feb 27 virtual indoor finals](https://worldrowing.com/event/2027-world-rowing-virtual-indoor-championships-presented-by-concept2?tab=information) are a separate format and advertise World Rowing web and YouTube coverage.

@@ -31,3 +31,9 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Use BUCS season 2025–26, mixed draw, final stage and named institutions. Store fixture, innings and clip ID independently. Confirm champion and score from the linked tournament results when available. Avoid applying prior editions to the new competition record.
+
+### Source review, January 2, 2027
+
+### More precise regional dates
+
+BUCS confirms February 27 South, March 13 Central and March 20 North. Each publishes a 09:00–17:00 GMT event window. Match schedules need their own exact times.

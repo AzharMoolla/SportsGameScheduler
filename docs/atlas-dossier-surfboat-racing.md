@@ -34,3 +34,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 Refresh the Open entry circular and exact class schedule when the next edition is published. Verify U23 rundown and the official podium before promoting the club report.
 
 The New Zealand Surf Boat Series assigns Waimārama’s long-course round to January 9, 2027 inside the Central Region championships. The 08:30 NZDT start applies to the overall Saturday competition. Race clocks and viewing remain open. [New Zealand edition evidence](atlas-new-zealand-surf-calendar-january-2027-bundle.json)
+
+### Wingman Open and exact 2026 final
+
+Record the LiveHeats-displayed time, not an independently observed start. The [2026 finals day archive](https://www.youtube.com/watch?v=6BlaBrmY5pY) is indexed, but the exact U23 chapter and current local playback remain open. Separate [regional carnival leads](https://www.pittwateronlinenews.com/Surf-Boats-SNB-2026-27-Season-Carnivals-Freshie.php) are North Steyne Jan 9 and Collaroy Jan 23–24.

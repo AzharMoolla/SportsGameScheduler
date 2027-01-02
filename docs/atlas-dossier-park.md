@@ -65,3 +65,9 @@ Twenty-one issued search phrases. Direct opens, category and file metadata, PDF 
 19. `"2026" "oină" "19-13" CSM`
 20. `site.csmramnicusarat.ro oina 2026`
 21. `"2026" "Cupa Regelui" "oină" site:romaniaregala.ro`
+
+### Source review, January 2, 2027
+
+### Provisional FGI 2027 fixtures
+
+May 22 Majpärk 09:00, June 19 Bakpärk Worlds 08:00, July 3 Frampärk Worlds 08:00, July 7–11 Stångaspelen at 08:00 Wednesday through Saturday and 08:30 Sunday. Keep category clocks provisional.

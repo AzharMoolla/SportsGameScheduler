@@ -28,3 +28,9 @@ Accepted candidate `WIKI-add8dbf66a23881a` · Objective `WIKI-D273` · Review 20
 ## Refresh and reuse
 
 Use the governing tournament ID, discipline, classification and phase. Refresh after organizer schedule revision and final judgment, then retain the immutable source file reference.
+
+### Source review, January 2, 2027
+
+### Sponsor, host and calendar
+
+Florida Sports Coast sponsors the 2027 edition. The sponsor and Florida Cup sources place a potential Florida Worlds in 2028/29, with no confirmed 2027 host from these sources.

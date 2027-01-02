@@ -69,3 +69,9 @@ The panel covers the selected event. Current local playback requires country-spe
 ## Refresh and reuse
 
 Before relisting the full bout, check the Lemino product listing for active catalog status and exact Japanese access. Save the original scorecard and point discrepancy. Reuse the frame only after photographer or publisher clearance.
+
+### Source review, January 2, 2027
+
+### Separate 2027 brand and channels
+
+Lemino lists paid January 22 coverage for THE ACE. Shooto’s January 31 card is not that event. Its own broadcast entry remains blank.

@@ -39,3 +39,7 @@ The [organizer](https://www.wpgc.uk/race-timetable.html) gives **15:30 BST** as 
 ### Single-gap follow-up, January 2, 2027
 
 The [producer recap](https://www.gigrower.co.uk/2026/06/01/wpgc2026-round-up/) explains why there were 13 Open Senior Group A starters. It reports over 80,000 cumulative views as of June 1 across the championships’ streams. The [Nut Rock playback](https://www.youtube.com/watch?v=IuPKgIWN4OE) includes Open Senior and 25-and-under. Preserve these figures as separate metrics. Reopen on a race-only audience or a country or crowd breakdown from the producer or organizer.
+
+### Exact archive and 2027 club calendar
+
+[Official production](https://www.youtube.com/watch?v=IuPKgIWN4OE) lists the Open Senior and 25 & Under final with 9,569 indexed asset views. Ordinary playback challenged. [Telltale](https://telltaleapp.ca/races/world-pilot-gig-championships-2026) labels 15:30 nominal and 16:11/16:13 on replay and listings, with the same times displayed in UTC and London browser settings. Treat those as source labels, not an actual gun time. The [CPGA provisional calendar](https://www.cpga.co.uk/wp-content/uploads/2026/12/Calendar-2027.xlsx.pdf#page=1) lists River Teign Jan 17, Roadford and Three Harbours Jan 23, and February regionals. The [Worlds](https://www.wpgc.uk/2027-registration.html) are April 30–May 2.

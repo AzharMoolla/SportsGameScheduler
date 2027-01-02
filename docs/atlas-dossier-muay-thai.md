@@ -30,3 +30,9 @@ IFMA’s official sessions remain shared edition leads. Malaysia, Ukraine and th
 ## Refresh and reuse
 
 Key the edition by sanctioning body, city, year, class, weight and final stage. Update the competition appointment and opponent score when a primary result book or ring-level decision is published. Keep cultural and professional events separate.
+
+### Source review, January 2, 2027
+
+### Asset scope and associated cups
+
+Ring C and D are indexed and gated in the ordinary playback check. The verified Ring B player does not establish a final timecode, final score or country rights.

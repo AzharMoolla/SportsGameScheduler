@@ -35,3 +35,7 @@ Join by WSKA stop, host date range, Steamer Lane site, Open division and HP clas
 ### Source review, January 2, 2027
 
 [2027 Paddlefest site](https://www.santacruzpaddlefest.com/) gives March 26–28. Its March 27 ocean-race reference is not an exact 2027 High Performance final schedule. Seek WSKA heat table and media release before publishing an individual start or country watch route.
+
+### Kayak HP Open displayed heat time
+
+[LiveHeats](https://www.liveheats.com/events/433634/divisions/776670) displayed 15:39 PDT / 22:39 UTC for the March 29, 2026 final in separate time zone checks. Chris Hobson 16.83, Dave Johnston 14.00, Shawn Hartje 13.33 and Zack Boyd 13.17. The [2027 event](https://www.santacruzpaddlefest.com/) is March 26–28, with no specific kayak final clock yet. The [participant rides clip](https://www.youtube.com/watch?v=RIQxBqDChsc) remains unverified for exact final inclusion and local playback.

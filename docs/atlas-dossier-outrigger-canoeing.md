@@ -51,3 +51,7 @@ Open items: crew roster, selected-race video timecode, exact territorial archive
 ### Source review, January 2, 2027
 
 [Whakaata Māori](https://www.maoriplus.co.nz/show/ivf-va-a-world-sprint-championships-2026/day-1/episode-1/play) names the exact Elite Para Mixed V6 500 straight final. The [morning production](https://www.youtube.com/watch?v=ZzfrBRfxmWw) is a different whole-session asset and published August 19 in viewer metadata. [IVF](https://www.ivfiv.org/) distinguishes no 2027 Worlds, November 2028 Cook Islands Distance and March 2030 Aotearoa Sprints.
+
+### Day 1 playback and timing
+
+The [IVF Day 1 replay](https://www.youtube.com/watch?v=_ZrUmuHChRo) and [Māori+ morning session](https://www.youtube.com/watch?v=ZzfrBRfxmWw) advanced in ordinary Canadian-locale playback. The [official result](https://www.ivfiv.org/uploads/1/3/7/9/137911945/results_-_day_1.pdf#page=1) displays race 001 at 09:59 SGT on Aug 20 and fourth as Hawai‘i 15 New Hope in 2:54.22. Exact race offset remains open. Keep NZ account access separate.

@@ -28,3 +28,9 @@ Accepted candidate `WIKI-713819c26bac75a6` · Objective `WIKI-D276` · Review 20
 ## Refresh and reuse
 
 Use division, seeding/round and stable team names. Normalize each broadcaster's display zone to UTC and treat incomplete standings separately from completed final scores.
+
+### Source review, January 2, 2027
+
+### Knoxville and exact historical final
+
+The winter league is a local round-robin calendar and has no confirmed broadcast. Use EST through March 10 and EDT on March 17. The exact $14.99 historical national event offer remains separate.

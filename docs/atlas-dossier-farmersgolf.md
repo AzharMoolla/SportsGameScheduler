@@ -28,3 +28,9 @@ Accepted candidate `WIKI-42b25206e19b4164` · Objective `WIKI-D118` · Review 20
 ## Refresh and reuse
 
 Refresh organizer qualifier and ONK date annually, verify local edition grounds and result indices. The recap names Geesteren for 2027; carry venue and date as announced fields only once matched.
+
+### Source review, January 2, 2027
+
+### Farmer’s golf event scopes
+
+The first-Dutch title is not the overall title. The inferred 72-stroke second-place score remains a corroboration lead only. The next host is reported locally and awaits an exact date.

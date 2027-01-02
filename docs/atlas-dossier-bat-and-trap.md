@@ -78,3 +78,9 @@ Issued search phrases, 32 across the cohort, excluding opens/finds/clicks:
 - `"Pelotica de Goma" "2026" "Foto:" final`
 - `"batandtrapleague-canterbury.uk" "rules"`
 - `site.brannbollsyran.com "regler" "spelare"`
+
+### Source review, January 2, 2027
+
+### Publication date safeguard
+
+The separate [Marine Travel Ground charity tournament](https://cantrugby.co.uk/news/bat-trap-is-back-at-the-marine-travel-ground/) began July 18 at noon. Keep its date and venue off the undated Duncan Rouse final.

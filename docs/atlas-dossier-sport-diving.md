@@ -31,3 +31,9 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Store programme date window separately from heat date and attach the silver result to athlete, club and class when the official heat sheet is available. Keep the school account and CMAS or FFESSM result sheet as distinct provenance. Verify any replay against exact event and capture time.
+
+### Source review, January 2, 2027
+
+### Exact FFESSM PDFs
+
+Use the distinct November 28 senior and junior documents and leave the precise senior athlete row and clock pending.

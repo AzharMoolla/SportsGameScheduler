@@ -31,3 +31,9 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Update the rights record when a new legal destination lists the exact bout. Preserve the documented Japanese offer limits.
+
+### Source review, January 2, 2027
+
+### Japanese replay expiry
+
+The Japanese historical stream and its exact expiry explain the observed missing object. The new Tokyo card uses a separate event and still needs its service page, access window and market conditions.

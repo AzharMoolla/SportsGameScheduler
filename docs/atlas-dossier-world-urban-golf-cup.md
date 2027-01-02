@@ -26,3 +26,9 @@ Research candidate `WIKI-1695341e0397d7c6` · Objective `WIKI-D123` · Intake `W
 | All 40 markets | Exact full-event coverage and local playback unverified in AE, AR, AT, AU, BE, BR, CA, CH, CN, DE, DK, EG, ES, FI, FR, GB, GH, ID, IE, IN, IT, JP, KE, KR, LU, MA, MX, NG, NL, NO, NZ, PL, PT, QA, RU, SA, SE, TR, US, ZA. |
 
 Recheck the next edition when the Collective names a host. Use the organizer’s final course and competition programme to verify location and clock before intake.
+
+### Source review, January 2, 2027
+
+### Local qualifier and future World Cup
+
+Eddelak is a local related fixture. The governing collective references planning for the next World Cup and 2027 European host solicitation, without confirmed equivalent dates.

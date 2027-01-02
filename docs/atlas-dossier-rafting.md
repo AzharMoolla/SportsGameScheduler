@@ -49,3 +49,7 @@ Open items: adopted racing-rule edition, crew names, final session clocks and te
 ### Source review, January 2, 2027
 
 The [Czech governing body](https://www.czechcanoe.cz/rafting/cesti-juniori-vybojovali-na-ms-v-raftingu-12-medaili-a-tituly-absolutnich-mistru-sveta) identifies Rozárie Švehlová, Kristýna Znamenáčková, Kateřina Rutarová and Sára Hrdličková of RK Troja, silver in Sprint and gold in RX and Slalom. The [host schedule](https://paucanoe.com/accueil-mondiaux-de-rafting-pau-2026/) and [two wide session archives](https://www.youtube.com/watch?v=RLulvNGTO6M) identify races but do not give crew cues. [Tunceli 2027](https://worldrafting.com/competitions/upcoming-events/754-2027-senior-world-rafting-championships-tunceli-tuerkiye) is a separate Senior Worlds.
+
+### Federation consolidation and Pacific Cup
+
+The [United Rafting consolidation notice](https://worldrafting.com/images/2026/Pau/Press%20Release%2021.04.2026.pdf#page=1) is dated April 21, 2026. The [2027 Pacific Cup](https://worldrafting.com/competitions/upcoming-events/782-2027-pacific-cup) is March 2–5 in Murchison, New Zealand. March 4 NZDT programme lists 09:00 sprint, 10:30 slalom and 15:00 downriver. March 5 lists 09:30 Friendship Sprint, 11:00 H2H and 16:30 awards. The [first](https://www.youtube.com/watch?v=8dhzlJ6r6l4) and [second](https://www.youtube.com/watch?v=RLulvNGTO6M) 2026 Pau slalom run listings are one discipline only. Canadian-locale playback challenged.

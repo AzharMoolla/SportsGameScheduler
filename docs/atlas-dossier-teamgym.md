@@ -58,3 +58,9 @@ Sixteen issued search phrases follow. Direct opens, clicks and finds are additio
 14. `site.europeangymnastics.com TeamGym code points 2025 2028`
 15. `site.wgi.org "2026 SW" "1st"`
 16. `site.wgi.org "2026" "FloMarching" "Color Guard"`
+
+### Source review, January 2, 2027
+
+### TeamGym schedule and host conflict
+
+Use 13:00 local as the programme clock and keep award and competition times separate. On the new European event calendar, retain the ambiguous Farum Arena in Køge text as an unresolved Nordic venue rather than choosing a pin.

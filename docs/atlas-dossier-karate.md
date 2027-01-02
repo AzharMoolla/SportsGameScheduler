@@ -36,3 +36,9 @@ China is the host market. The local event report provides results and venue info
 ## Refresh and reuse
 
 Deduplicate on Sportdata event 1156 and men’s team kata gold-medal stage. Track athlete roster, report and seven-judge outcome separately. Maintain the independent edition-level regional rights, explicit country memberships and exact official video as distinct source records. Recheck future event rights at announcement and playback shortly before or after the advertised session.
+
+### Source review, January 2, 2027
+
+### Named market rights and Istanbul
+
+Historical 2026 rights are scoped to the WKF announcements. The EBU and StarTimes routes cover named 2027 Premier League events through their separate arrangements, without inferring Panam Sports renewal. Istanbul Jan 31 men’s **individual** kata final was scheduled 15:27 TRT (12:27 UTC), distinct from the completed team fixture.

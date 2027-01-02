@@ -1318,3 +1318,15 @@ No production writes. [Work queue](atlas-dashboard.html#work).
 - Six table, boules and ice event profiles have new calendar and viewing evidence, including the Novuss team ICS, FFB separate calendar feeds, and FFPJP exact final archive. Follow-ups retain exact match timing, licensed images and local playback where still open.
 
 No production writes. [Work queue](atlas-dashboard.html#work).
+
+## First-review checkpoint 23
+
+28 further first reviews. Corpus: 653 of 998 reviewed, 215 verified at recorded scope, 438 with evidence to recover and 345 awaiting first review. The newer aquatic evidence on existing reviews is merged by candidate ID.
+
+- Four first-review CMAS profiles and eight existing aquatic profiles add date corrections, exact disciplines, official standings and explicitly scoped video access. Canada-locale playback advanced on the Va’a and Qingdao assets. The Cornish Pilot Gig audience gap remains open despite a known session-asset count.
+- Six golf variant profiles document Q1 appointments and distinguish participation and audience.
+- Six broadcast and combat event profiles use named historic providers and separate future rights. The exact Shoot Boxing U-NEXT item was checked after its documented archive expiry.
+- Six bat-and-ball profiles distinguish GAA’s historical TG4 broadcast, BUCS first-inning footage and winter Stoolball events.
+- Six gymnastics and field-sport profiles distinguish local Knoxville winter fixtures, IRV’s Bielefeld clock and historic Prague worldwide ticket terms from current exact playback.
+
+No production writes. [Work queue](atlas-dashboard.html#work).
