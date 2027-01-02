@@ -52,3 +52,7 @@ correction. Reuse the broader running identity evidence without carrying across
 other races' providers, route or rankings.
 [Mountain running](atlas-dossier-mountain-running.md),
 [fell running](atlas-dossier-fell-running.md).
+
+## Release follow-up
+
+[TF1+ Part 6](https://www.tf1.fr/l-equipe/autres-sports/videos/hoka-utmb-mont-blanc-2026-partie-6-57747218.html) is a listed French premium edition segment. The [organizer’s Spanish archive](https://www.youtube.com/watch?v=xxFowpOplYE) covers both CCC and UTMB, and neither link establishes a market licence for another country. Organizer practical information lists the [2027 UTMB race start](https://montblanc.utmb.world/races-runners/runners/infos-pratiques) on August 25. Its weekday change is edition-specific.

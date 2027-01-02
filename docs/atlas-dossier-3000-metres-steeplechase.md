@@ -16,7 +16,7 @@ Atlas identity `WIKI-e8e46d75264d63b2` · dossier pack `WIKI-D071` · reviewed D
 | 8. Titles and athletes | Frederik Ruppert 8:25.33, Ruben Querinjean 8:25.61, Karl Bebendorf 8:26.65. These are finish times from the finals and exclude heats. [Results](https://www.watchathletics.com/page/7997/men-s-3000m-steeplechase-results-european-athletics-championships-2026) |
 | 9. Viewing | Organizer's final-day medal compilation is a highlights lead, with exact race replay and playback open. [Day seven highlights](https://www.youtube.com/watch?v=77kISOu2s04) [Edition viewing hub](https://eurovisionsport.com/en/explore/competition/20260810eabirmingham/info) |
 | 10. Audience | The championship has an edition-level broadcaster report. No reviewed comparable audience data for this sampled event or component. [Edition report](https://www.european-athletics.com/stories/birmingham-2026-smashes-broadcast-records-across-continent) |
-| 11. Real-play image | Sandro Halank's competition photo from the 2022 men's European Championships race is marked CC BY-SA 4.0. Review athlete personality rights for the intended use. [Photo record](https://commons.wikimedia.org/wiki/File:2022-08-19_European_Championships_2022_%E2%80%93_Men%27s_3000_Metres_Steeplechase_by_Sandro_Halank%E2%80%93050.jpg), [License](https://creativecommons.org/licenses/by-sa/4.0/) |
+| 11. Real-play image | André Zehetbauer’s action photograph shows the water jump in the Berlin 2009 men’s world final. The file records an existing crop and CC BY-SA 2.0. Retain attribution, crop provenance and compatible reuse terms. [Action file](https://commons.wikimedia.org/wiki/File:3000_steeple_final_Berlin_2009.jpg) · [Licence](https://creativecommons.org/licenses/by-sa/2.0/) |
 | 12. Discovery | Connect 5,000 m track racing for pack tactics, hurdles for the barrier lineage and cross-country running for endurance and changes of terrain. |
 
 ## Viewing markets
@@ -67,3 +67,7 @@ Markets share the same historical Birmingham edition. Only named national routes
 | ZA | No individually confirmed exact edition market entitlement. |
 
 Current territorial playback remains untested.
+
+## Official timing and viewing follow-up
+
+Birmingham’s [official result book](https://european-athletics.directus.app/assets/39204a7d-9527-4377-a013-a9bf4678885a/ATH-------------------------------_B99_v1.0.pdf#page=89) reports the men’s final START TIME at 20:50 BST, matching the [session timetable](https://tickets.birmingham26.com/timetable). [ARD’s edition archive](https://www.ardmediathek.de/video/sportschau-leichtathletik-em-2026/zwei-hindernis-medaillen-fuer-den-dlv/sportschau/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvNWY5OGQwNmMtZDc2Yi00NGE3LWJkMjItYzQxMGYzMmY5NTJk) lists the exact edited race and [European Athletics](https://www.youtube.com/watch?v=11__wlOO-Nc) lists the final replay. Archive access by territory is open.

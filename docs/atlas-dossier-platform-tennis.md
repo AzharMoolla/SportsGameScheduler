@@ -35,3 +35,7 @@ Join on 2026 Nationals, main draw, men's doubles, final date and pairings. The s
 ## Upcoming calendar review
 
 The January APTA Tour stops are Fairfield, Ridgewood, Boston and Indy. Fairfield’s women’s and men’s main tour draws have IDs 2425 and 2427. Its January 8 host social is separate from January 9–10 competition. [Edition evidence](atlas-racket-codes-january-2027-bundle.json).
+
+## Cleared profile visual reference
+
+Use the credited [court](https://commons.wikimedia.org/wiki/File:Platform_tennis_court.JPG) or [paddle-and-balls photograph](https://commons.wikimedia.org/wiki/File:Platform_tennis_racquets_and_balls.JPG) by Arbitrarily0 as a contextual visual. Both carry [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), including attribution and share-alike for distributed adaptations. The 2026 APTA match photograph remains a separate permission request.

@@ -390,6 +390,16 @@ and findings under each open item. Add a requirement ID such as `viewing` or
 confirmation against the latest draft before its findings contribute to these
 counts. Every item keeps its existing candidate ID and dossier.
 
+### Fast profile review
+
+Run `node scripts/atlas/wiki-queue.mjs --release --shortlist` to list the existing reviewed profiles with one or two unresolved requirements. This is a shortlist for evidence work. A single rights or rulebook gap can still require a publisher decision. Group remaining tasks by federation, competition, broadcaster, or media source and open the shared source once. Reuse its evidence only where the edition, discipline, and territory match.
+
+1. Start with one documented gap and a new evidence trigger, such as a published replay, dated programme, official result or asset licence. Enter it against the same profile and edition IDs.
+2. Batch first reviews of profiles from the same competition or governing family. Verify each profile’s sport-specific rules, session, result and media scope. Keep exact competition photos and a general licensed sport reference separately labelled.
+3. Record the real blocker for any unresolved item. Keep an announced programme distinct from playback. Keep historical qualified evidence and the next edition’s rights separate. Reopen on the specified event or rights change rather than repeating a general search.
+
+The work queue reports completed reviews, cleared profiles and remaining requirements separately. The [batch benchmark](atlas-wiki-benchmark.md#profile-release-review-triage) records results and the remaining blockers.
+
 The Hakone pilot confirms the competition scope, rules, Japan viewing
 announcements and action photo license. The review keeps live playback,
 other viewing markets, source reuse permission and precise location evidence

@@ -42,3 +42,5 @@ Initial markets are `AE AR AT AU BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE IN
 ## January edition and design evidence
 
 The [January Taipei evidence](atlas-nineball-taipei-2027-bundle.json) keeps the Chinese Taipei Open, youth NXTGEN and World Pool Masters as separate editions. WNT confirms both Masters tables. Two dated Czech and Slovak Nova Sport 6 Open windows have local service routes, with additional Slovak guide windows for the Open and Masters. Finland’s Viaplay TV clock remains evidence while the Taipei edition join awaits a correction to Elisa’s Hildesheim listing. The youth edition has separate image consent rules.
+
+Hami Video schedules the Taiwan opening-day and second-day live programmes on 博斯無限台 from 11:00 to 21:00 Taiwan time on January 6 and 7. These are broadcast windows. Published table assignments, source reuse permission and local playback remain open. [Taiwan programme](https://hamivideo.hinet.net/more.do?key=1&menuId=128&type=card_channel_epg) · [Channel destination](https://hamivideo.hinet.net/channel/OTT_LIVE_0000001882.do)

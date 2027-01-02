@@ -59,3 +59,7 @@ edition. Update race-day access and start arrangements from its own rules
 page. Datasport provides public race and results pages. A supported public
 API was unverified. [Datasport race and ranking](https://datasport.com/en/race/sierre-zinal-2026/ranking),
 [Sierre-Zinal date and rules](https://www.sierre-zinal.com/en/rules-regulations-340.html).
+
+## Release follow-up
+
+The [dated Swiss RTS 2 guide](https://tv-programme.com/trail-sierre-zinal-sport/trail-sierre-zinal-e1153403) lists 10:30 CEST. The [organizer archive](https://www.sierre-zinal.com/en/revive-sierre-zinal-2026-127.html) provides the race programme, which is separate from current market entitlement. The [organizer registration page](https://www.sierre-zinal.com/fr/inscriptions-sierre-zinal-53eme-edition-186.html) dates the 54th edition to August 7, 2027.

@@ -21,12 +21,12 @@ Selected competition scope: **2026 ACL World Championships, Pro Teams final, Hig
 
 ## Forty-market viewing split
 
-`U` = exact territorial grant and current archive entitlement unresolved. `ESPN2 listing / U` records the selected edition's network signal without asserting a current United States subscription or playback grant. No international entitlement is inferred from a network brand. No production watch link activated.
+`U` = exact territorial grant and current archive entitlement unresolved. `ESPNU live / ESPN2 re-air / U` records the dated organizer-listed US broadcasts. `ACL Game 3 / U` records the archive played in the available Canadian session. Both leave current full-final entitlement open. No international entitlement is inferred from a network brand. No production watch link activated.
 
 | Code | Status | Code | Status | Code | Status | Code | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE | U | AR | U | AT | U | AU | U |
-| BE | U | BR | U | CA | U | CH | U |
+| BE | U | BR | U | CA | ACL Game 3 / U | CH | U |
 | CN | U | DE | U | DK | U | EG | U |
 | ES | U | FI | U | FR | U | GB | U |
 | GH | U | ID | U | IE | U | IN | U |
@@ -34,7 +34,7 @@ Selected competition scope: **2026 ACL World Championships, Pro Teams final, Hig
 | LU | U | MA | U | MX | U | NG | U |
 | NL | U | NO | U | NZ | U | PL | U |
 | PT | U | QA | U | RU | U | SA | U |
-| SE | U | TR | U | US | ESPN2 listing / U | ZA | U |
+| SE | U | TR | U | US | ESPNU live / ESPN2 re-air / U | ZA | U |
 
 ## Research receipt
 
@@ -58,3 +58,7 @@ Only Cornhole and Horseshoes Markdown drafts written. No Git, database, UI, prod
 ## Upcoming calendar review
 
 Myrtle Beach has twelve competition blocks and three door times in the ACL schedule. Its US ESPN+ and organizer social routes are listed at edition scope. The international entitlement and exact video programmes are open. [Edition evidence](atlas-acl-myrtle-beach-open-2027-bundle.json).
+
+## Pro Teams final follow-up
+
+ACL scheduled the 2026 final live on ESPNU July 31 at 20:30 EDT, with an August 9 ESPN2 re-air at 13:00 EDT. The organizer’s separate Game 3 replay ran 22:23, played in the available Canadian session, and showed 598,539 cumulative views on January 2, 2027. The counter covers Chamness versus Richards in the deciding game. Full-final unique viewership, linear TV numbers and current full-final replay remain open. [ACL broadcast schedule](https://www.iplaycornhole.com/about/acl-information/acl-news/2026-release-worlds-tix) · [Official deciding-game video](https://www.youtube.com/watch?v=0dPc1-hn_5o)

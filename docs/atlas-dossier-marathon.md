@@ -55,3 +55,7 @@ broadcasters the week before the race, and refresh timings once after the
 official publication and again only on correction. Review recaps and
 full-replay destinations after the event and whenever a provider changes or a
 broken link is reported. [Cross country running dossier](atlas-dossier-cross-country-running.md).
+
+## Release follow-up
+
+[ESPN’s US release](https://espnpressroom.com/press-release/espn-to-present-live-multiplatform-coverage-of-130th-boston-marathon-presented-by-bank-of-america-on-april-20/) specifies ESPN2 from 09:00 to 12:30 EDT and the separate ESPN Deportes Spanish window from 09:30 to 12:30. The [FloTrack entry](https://www.flotrack.org/video/15810345-replay-boston-marathon-apr-20-1-pm) lists an April 20 edition replay. The [B.A.A. 2027 notice](https://www.baa.org/news/2027-boston-marathon-presented-by-bank-of-america-registration-update/) dates the next Boston Marathon to April 19 and records 33,656 time-qualifier applications. That is an applications count.

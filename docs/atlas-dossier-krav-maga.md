@@ -33,3 +33,7 @@ The federation publishes three provisional competition starts at the Hall des Sp
 ## Refresh and reuse
 
 Use FFKDA, the competition title and edition year to match the existing championship edition. Keep local event dates, venues, divisions, podium evidence and viewing evidence in separate fields. Recheck the 2027 calendar when a programme appears. Add individual sessions after the federation publishes them and review country access if it announces a viewing provider. Complete the 2026 podium only from a federation result sheet or an identified regional result.
+
+## Additional training photo reference
+
+DVIDS marks Sgt. Jennifer Spradlin’s September 5, 2012 photograph from a civilian class in Renton, Washington as public domain, subject to its published use guidance. The [catalogue](https://www.dvidshub.net/image/661751/krav-maga-teaches-real-world-fighting-techniques-improves-fitness-endurance) preserves the creator and date. Competition imagery remains subject to its own terms.

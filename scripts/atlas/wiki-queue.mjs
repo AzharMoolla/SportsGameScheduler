@@ -119,11 +119,17 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   if (filter === '--release') {
     const facet = process.argv[3]
     const release = dossierReleaseQueue(plan, acceptance, readDossier)
-    if (facet && !Object.hasOwn(release.openByFacet, facet)) throw new Error('Unknown release facet: ' + facet)
-    result = {
-      ...release,
-      profiles: facet ? release.profiles.filter(profile => profile.gaps.some(gap => gap.id === facet)) : release.profiles,
+    const shortlist = facet === '--shortlist'
+    if (facet && !shortlist && !Object.hasOwn(release.openByFacet, facet)) {
+      throw new Error('Unknown release facet: ' + facet)
     }
+    let profiles = release.profiles
+    if (shortlist) {
+      profiles = profiles.filter(profile => profile.state === 'open' && profile.gaps.length <= 2)
+    } else if (facet) {
+      profiles = profiles.filter(profile => profile.gaps.some(gap => gap.id === facet))
+    }
+    result = { ...release, profiles }
   } else if (filter === '--scope' || filter === '--review') {
     const reviewDecision = process.argv[3]
     if (filter === '--review' && !reviewDecision) throw new Error('Usage: wiki-queue.mjs --review <first-review decision>')

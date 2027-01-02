@@ -69,3 +69,7 @@ A shared [exact final video listing](https://www.youtube.com/watch?v=sSBcgNzFOR4
 ## Refresh and reuse
 
 Use the official Games competition ID `54bfc78d-d6ff-4a17-b258-12d76b43d255`, sport, discipline, gender and final status. Store scheduled slot, weather changes, technical score and final viewing object separately. Recheck if World Skate publishes corrected markings or a direct local replay.
+
+## Release follow-up
+
+The [World Skate OTT catalogue](https://worldskate.tv/world-skate-games/wsg-2026/wsg-inline-skateboarding-2026/skateboarding-vert-wcr) and [exact final video](https://www.youtube.com/watch?v=sSBcgNzFOR4) identify the men’s Vert final. The indexed YouTube count of 36,157 views was observed on January 2, 2027 and measures one video. [World Skate rules](https://www.worldskate.org/skateboarding/about/regulations.html?download=5584%3Askateboarding-vert-competition-rules) provide the discipline-specific competition reference.

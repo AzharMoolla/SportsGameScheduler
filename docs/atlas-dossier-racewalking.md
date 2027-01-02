@@ -30,3 +30,7 @@ All 40 initial markets appear once. No territorial rights contract or current in
 ## Refresh and reuse
 
 Deduplicate the scheduled row on result meet ID, discipline, gender and race edition. Preserve open finish and domestic title order as scoped views of the same timed results. Keep individual chip or split times separate from wall-clock gun time. Recheck the host and official course annually when a new edition appears, and revisit the record status at World Athletics ratification. Hold the archive result and viewing evidence as separate records with independent source dates. For future matches, refresh a confirmed local watch link before race week and clear stale live status when the exact session closes.
+
+## Release follow-up
+
+The [competition and technical rules](https://worldathletics.org/download/download?filename=794c3f06-a35c-4659-b936-404051a854c2.pdf&urlslug=C1.1+%26+C2.1+-+Competition+Rules+%26+Technical+Rules#page=152) list the standard distances effective January 1, 2026. The [JAAF event](https://www.jaaf.or.jp/competition/detail/2070/) and [local result sheet](https://gold.jaic.org/jaic/member/yamagata/kyougi/2026/tkhtrw26/rel004.html) describe the selected marathon race walk alongside separate competitions at the meet.

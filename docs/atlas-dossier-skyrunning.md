@@ -49,3 +49,7 @@ the organizer posts them, after a broken-link report, or before recommending
 the event again. Retain distinct catalogs for the regional provider and the
 shared organizer video. [Mountain running](atlas-dossier-mountain-running.md),
 [trail running](atlas-dossier-trail-running.md).
+
+## Release follow-up
+
+The [ISF European championship notice](https://www.skyrunning.com/2027-skyrunning-european-championships/) identifies SKY on May 8, 2027 in Azpeitia, 26 km with 1,650 m of gain. It gives no exact competition clock. This is a different edition and competition series from the 2026 Worlds.

@@ -24,6 +24,12 @@ Open the [QA enrollment link](https://silbosports.com/?silbo-qa=on) once per tes
 
 The local weekly audience and SEO review records browser visits, page views and attributable referrals alongside Google impressions, clicks and guide sitemap/indexing. The first eligible full calendar week is January 3–9. Record each system's actual date range, allowing for reporting lag. Compare completed post-filter weeks and label unavailable data explicitly. Cloudflare counts visits and may count several from one person. [Browser analytics](https://dash.cloudflare.com/81382f9b2e06bc42d9ef6e1ae2c91144/web-analytics/overview/visits?siteTag~in=ab8c97d37f244f10a2eb029fc95ddf77&excludeBots=Yes) · [Search Console](https://search.google.com/search-console?resource_id=sc-domain%3Asilbosports.com)
 
+### How visitors encounter Silbo Fan
+
+The home and account pages show the existing Fan offer. Managed alerts and live calendar sync have feature-specific upgrade paths, and the public alerts guide links to pricing. The sampled snooker hub and Masters guide have no direct Fan call to action in their initial HTML. The Design Workshop received the contextual placement question for users who arrive at a sport or fixture from search.
+
+For audience reviews, track the pricing page separately from aggregate site visits. Use billing receipts for settled conversions and keep them in the private operations review. Retained checkout-attempt rows are a short-lived cache and do not establish total checkout traffic or attribution. [Fan pricing](https://silbosports.com/pricing) · [Alerts guide](https://silbosports.com/blog/sports-game-alerts-email-push-calendar)
+
 ## December 30 checkpoint
 
 | Routine | Latest receipt |

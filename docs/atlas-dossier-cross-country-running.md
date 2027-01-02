@@ -56,3 +56,7 @@ posts. Check archived access after the event, before a new recommendation,
 and on reader-reported link failures. Retain photo licensing at the asset level.
 [Related marathon dossier](atlas-dossier-marathon.md),
 [trail running dossier](atlas-dossier-trail-running.md).
+
+## Release follow-up
+
+[World Athletics’ January 5 entry sheet](https://assets.aws.worldathletics.org/document/695d0a5c7a5dad25a940fb69.pdf#page=1) lists 145 senior men from 43 federations. The race result has 114 classified finishers. [RTVE](https://www.rtve.es/play/videos/atletismo/atletismo-mundial-cross-country-resumen-masculino/16889713/) has a 33-second exact senior men’s finish clip. Full current Spanish stream entitlement remains open.

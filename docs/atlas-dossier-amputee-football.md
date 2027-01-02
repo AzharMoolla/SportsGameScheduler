@@ -36,3 +36,7 @@ Join by WAFF edition, men’s category and final stage. Keep event time in host 
 ## Watching the Polish Cup
 
 The January 9–10 Polish Cup has eleven timed matches, including two women’s friendlies. TVP Sport has separate free domestic streams for Saturday’s quarterfinals and semifinals and Sunday’s placement matches and final. The organizer also announces a YouTube route. The exact YouTube videos and international access remain open. Before the first match, watch how the six outfield players use their crutches to close passing lanes. [Polish Cup schedule and viewing](atlas-poland-amputee-football-cup-2027-bundle.json)
+
+## Ghana viewing evidence
+
+For the November 2026 Morocco–Ghana final, a [Ghana publication](https://yen.com.gh/sports/football/316201-ghana-morocco-2-players-black-challenge-stop-amputee-world-cup-final/) identified the free WAFF YouTube route and reported no announced domestic free-to-air station as of its publication. [The WAFF final preview](https://amputeefootball.org/2026/11/20/world-cup-2026-mexico-morocco-and-ghana-reach-the-final/) and [exact archive](https://www.youtube.com/watch?v=GliA57-bcbQ) join that route to the final. Current in-country playback and archive expiry remain open.

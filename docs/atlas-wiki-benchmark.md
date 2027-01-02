@@ -1047,3 +1047,16 @@ The edition identity check now recognizes 141 edition keys across 112 of 271 ind
 A reported-survey pass adds 45 estimates from three U.S. Ipsos cohorts and 36 separately scoped association football observations from YouGov’s pre-tournament chart. The U.S. October baseball and women’s basketball categories explicitly retain their different scopes. [Audience evidence](atlas-popularity.md#us-named-category-fandom-and-the-yougov-market-sample)
 
 The snow volleyball and beach 4x4 release reviews add the exact 2026 Uludağ TV listing, one verified 2026 Newport court replay, and 2027 date evidence. FIPAV’s wrong-year link was corrected. The historical Roccaraso venue estimate and Newport archive counter describe different scopes. [Snow volleyball](atlas-dossier-snow-volleyball.md) · [Beach 4x4](atlas-dossier-beach-volleyball-4x4.md)
+
+## Profile release review triage
+
+January 2, 2027 checkpoint. The starting queue had 998 drafts, 159 reviewed, 67 fully verified, 92 reviewed with open requirements, and 839 awaiting a release review. Nine profiles had one remaining requirement and 17 had two. The useful shortcut was an existing stable identity and a newly published source that could answer the specific question.
+
+| Batch | Outcomes | What saved time |
+| --- | --- | --- |
+| Targeted viewing and media | 10 existing reviews cleared. Nine-ball gained dated Taiwan viewing and retained the match-clock and source-reuse question. Sumo retained the Article 9 authority and adoption-date hold. | Agents checked one direct source per promising lead, then joined the programme to the existing edition or fixture. One four-sport viewing search finished in about six minutes. Historical rights stayed attached to their own editions. |
+| Running, stadium athletics, board sports and cross-country | 12 first reviews cleared at their recorded source scopes. | Review a federation or programme once, then check each race, sex/class, venue, licence and result independently. The four-profile board/cross-country source check took about eight to nine minutes without integration time. |
+
+At this checkpoint the registry reports 171 reviews, 89 fully verified, 82 reviewed with open requirements, and 827 waiting for a first review. The new `--release --shortlist` view excludes unreviewed and stale dossiers and focuses on existing reviews with one or two remaining requirements. Calibrate editorial readiness and market-by-market availability separately; no rows in this pass acquired production publication eligibility.
+
+The Birmingham results book verified the men’s steeplechase and decathlon closing race starts and corrected the heptathlon medalists’ 800 m heat to 19:53 BST. The IPC final corrected the men’s Para snowboard SB-UL podium. The Davos snowboard schedule now separates the combined programme, the men’s finals phase and the bracket final. [Fast profile review](atlas-wiki-scope.md#fast-profile-review) · [Profile queue](atlas-dashboard.html#work)

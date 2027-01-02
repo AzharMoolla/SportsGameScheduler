@@ -43,3 +43,7 @@ The senior women’s World Cup in Singapore runs January 15–17 at Singapore EX
 ## Historical replay check
 
 FencingTV lists a separate July 25 Hong Kong 2026 replay for the men's foil and women's épée finals. Its public link redirects to login. Country playback remains open, as does the July 27 senior women's foil full final. Keep the January 2027 FencingTV calendar links scoped to their own events. [Exact men’s foil replay](https://fencingtv.com/competitions/fencing-world-championship-hong-kong-china-2026/rewatch/mens-foil-womens-epee-finals) · [FIE dates and weapon programme](https://fie.org/tournaments/2026/86)
+
+## Italy viewing evidence
+
+Eurosport Italy listed the 2026 Hong Kong women’s foil semifinals and final for 12:00 CEST on July 27 with the men’s sabre medal rounds in the same block. Its 1:03 editorial clip identifies the exact final touch between Martina Favaretto and Arianna Errigo. No evidence from this listing transfers to Fujairah in January 2027. [Italy programme](https://www.eurosport.it/scherma/mondiali-di-scherma-2026-a-hong-kong-cina-litalia-punta-in-alto-dopo-una-stagione-da-protagonista_sto23321646/story.shtml) · [Exact final highlight](https://www.eurosport.it/scherma/favaretto-campionessa-del-mondo-nel-fioretto-errigo-ko-rivivi-la-stoccata-decisiva_vid60090791/video.shtml)

@@ -67,3 +67,7 @@ Markets share the same historical Birmingham edition. Only named national routes
 | ZA | No individually confirmed exact edition market entitlement. |
 
 Current territorial playback remains untested.
+
+## Official timing and replay
+
+The [official 1,500 m report](https://european-athletics.directus.app/assets/39204a7d-9527-4377-a013-a9bf4678885a/ATH-------------------------------_B99_v1.0.pdf#page=231) gives 21:10 BST on August 13 as its reported start. Neugebauer ran 4:38.36 for 8,611 aggregate points, Kaul 4:20.70 for 8,573, and Skotheim 4:25.99 for 8,433. [ARD’s 14-minute archive](https://www.ardmediathek.de/video/sportschau-leichtathletik-em-2026/das-grosse-zehnkampf-finale-im-1500-meter-lauf/sportschau/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvOTY1ZjQ2ZDUtYTY5MC00ZjE0LWIxNDQtM2MyZjBjMmIwYzEz) identifies the exact closing race, with local playback untested.

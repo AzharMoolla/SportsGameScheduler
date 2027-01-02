@@ -67,3 +67,7 @@ Markets share the same historical Birmingham edition. Only named national routes
 | ZA | No individually confirmed exact edition market entitlement. |
 
 Current territorial playback remains untested.
+
+## Confirmed component heat and archive
+
+The [official heat 1 sheet](https://european-athletics.directus.app/assets/39204a7d-9527-4377-a013-a9bf4678885a/ATH-------------------------------_B99_v1.0.pdf#page=480) reports 19:45 BST on August 15. The [heat 2 sheet](https://european-athletics.directus.app/assets/39204a7d-9527-4377-a013-a9bf4678885a/ATH-------------------------------_B99_v1.0.pdf#page=481) gives 19:53 BST (18:53 UTC) for the heat containing all three eventual medalists. These are reported starts at minute precision. [ARD](https://www.ardmediathek.de/video/sportschau-leichtathletik-em-2026/siebenkampf-800-meter-lauf/sportschau/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvZTljMWMwMTUtZWZlYi00MDZlLTlkZmMtZTE4NTlmZDBhZjJl) lists a 13-minute closing-800 m video. Present local playback remains open.
