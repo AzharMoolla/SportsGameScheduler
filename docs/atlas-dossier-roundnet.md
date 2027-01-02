@@ -44,3 +44,9 @@ open a listing does not establish ongoing viewing beyond the site's terms.
 - Recheck the governing rule version on an IRF change announcement. Verify
   territorial access and replay expiry for each video when a local guide
   publishes. Update spectator and video measurements as separately dated facts.
+
+### Source review, January 2, 2027
+
+The [national federation’s exact final](https://www.youtube.com/watch?v=gofmdWvum3E) played from Canada signed out, with public 7,503 cumulative views and 14 likes. The [host court guide](https://roundnet.placedelinfo.org/terrains) identifies featured coverage block S1 near courts 19–20 but does not locate this final. [EURA 2027](https://www.roundnet.eu/host/ets) gives July 10–11 Paris, August 7–8 Mainz and September 10–12 European Squads with venue pending.
+
+[EURA-sanctioned Cairo Open](https://playerzone.roundnetgermany.de/tournaments/898-2027-01-29-cairo-open-eura-sanctioned-event) is January 29–30 in Cairo. Individual match clock, full venue address and Egyptian viewing provider remain open. Registry counts reflect dated entries, not audience.

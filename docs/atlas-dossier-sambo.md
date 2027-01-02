@@ -30,3 +30,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Key FIAS edition, Sport SAMBO, sex, weight and final phase. Date-specific coverage follows the sport, weight and bout scope. Keep FIAS media referrals separate from domestic broadcasters and checked playback.
+
+### Source review, January 2, 2027
+
+The [FIAS official individual clip](https://www.youtube.com/watch?v=6Tmu7f_bDTg) names both opponents and the final, with 938 indexed views. The automated vantage asked for sign-in and did not establish playback or geo availability. [Official bracket](https://www.sambo.sport/upload/documents/documents-for-site/2026/11/05/2026%20World%20SAMBO%20Championships%20%20-%20%2006.11%20-%2008.11.2026%20%20-%20%20Drawing%20%20-%20%20SAMBO%20Men%20-79kg.pdf#page=1) assigns final 37. Keep the exact asset separate from live Bulgarian finals package and 101 participating countries.

@@ -31,3 +31,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Keep the World Series stop, date, category and phase separate from the season ranking. Verify the ring and session time before attaching a playback asset. The Greek host context is outside the first 40-code panel.
+
+### Source review, January 2, 2027
+
+The [book](https://cdn.beachwrestling.org/2026-09/final-book-Katerini_Beach_Wrestling_World_Series%20-%20FINAL.pdf#page=54) gives bout 177 and separates 3–0 technical, 2–0 classification and 02:18. [UWW+](https://uwworg-web.uww.org/uww-plus/videos/eliana-rose-bommarito-usa-vs-daria-konstantynova-ukr-gold-medal-womens-bw-70kg) has an official exact exclusive final replay. Do not substitute Ring B morning coverage or use its counts as the final audience.

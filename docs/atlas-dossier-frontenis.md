@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Key by FIPV edition, 30-metre frontenis, men’s doubles and final stage. Store court, asset ID and any eventual chapter as separate values. Reject matching on generic Jornada 9 title alone. Refresh provider and local access evidence before promoting a watch link.
+
+### Source review, January 2, 2027
+
+[FIPV schedule](https://cdn.prod.website-files.com/661e9ae3e7b570b27e076d86/6ace0b70e0abd005ca8d3066_XX-Campeonato-del-Mundo-de-Pelota-Vasca-CALENDARIO.pdf#page=1) places men’s final at 15:00 ART on October 23. The [CeNARD 30m archive](https://www.youtube.com/watch?v=Pv_veEmZJvg) showed 115,575 views across the whole 11:18:39 programme. The similarly titled 36m session targets a different court.

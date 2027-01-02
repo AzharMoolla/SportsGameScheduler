@@ -49,3 +49,7 @@ Match key `mens-singles:pst2:final`. All 40 country codes follow the
 ## Upcoming calendar review
 
 IPSTA Oceania lists five clay courts in Hawthorn, with January 21–24 as an event window. The event lists PST5. The older rules table only establishes bounce allowances for PST1–PST4. [Edition evidence](atlas-racket-codes-january-2027-bundle.json).
+
+### Source review, January 2, 2027
+
+The [runner-up’s local report](https://tapejaraagora.com.br/aurio-fortunato-conquista-vice-campeonato-mundial-e-coloca-tapejara-entre-os-destaques-do-tenis-adaptado/) corroborates the June 21 Grover–Fortunato final and 2–0 sets, with individual games unverified. [IPSTA](https://www.parastandingtennis.com/post/from-the-court-to-international-competition) names the 2027 World Championships for July 20–25 at Clube do Exército, Brasília, and 100 players at Turin 2026. Its 30-country account differs from the 24 elsewhere in host reporting. Keep the [Hawthorn event](https://www.parastandingtennis.com/event-details-1/ipsta-1000-2027-oceania-para-standing-tennis-tournament) separate, January 21–24, 2027 at Grace Park Hawthorn Club with only an overall schedule, and no confirmed exact match rights.

@@ -32,3 +32,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Key competition style, men’s 74 kg, final and bout number. Use the correct senior event recording and renew status only for the market checked. Keep sport rights and edition rights separate.
+
+### Source review, January 2, 2027
+
+The [Kazakhstan report](https://kaz.tengrisport.kz/tnsport/astanadagyi-kuresten-ach-de-kazakstannyin-algashkyi-finalyi-383717/) refers to 18:59; other contemporaneous timing distinguishes an 18:59 Qazsport telecast and 19:00 bout slot. Record an approximate planned local slot, with first whistle open. The [exact verified QAZSPORT asset](https://www.youtube.com/watch?v=H5N4oGzv9mU) shows 52,523 cumulative views and 12:52 duration, while the research player marked unavailable. [Canada’s federation](https://wrestling.ca/wcl-announces-2026-senior-world-championships-team/) names UWW+ as an edition destination without country playback confirmation.

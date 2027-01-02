@@ -1191,3 +1191,13 @@ Added **13 first reviews**, reaching **354 reviewed, 170 verified at their recor
 - Three volleyball-related reviews record the organizer’s nine-man standings, claimant-owned throwball channel and public-domain wallyball gameplay. Seven existing rugby and volleyball profiles gained local viewing or schedule evidence separately, including explicit geo denial, paid memberships, and a provider’s local archive offer.
 
 Upcoming club and league editions are tracked separately from completed examples. No production writes. [Work queue](atlas-dashboard.html#work).
+
+### National racket, hand-struck wall and UWW/FIAS formats
+
+Added **14 first reviews**, reaching **368 reviewed, 173 verified at their recorded scopes, 195 with open requirements and 630 awaiting first review** among 998 drafts. Zero stale dossier checks.
+
+- Six UWW and FIAS profiles align combat competition identities, weight classes, bout numbers and provider rights. Pankration separates technical and classification scores, and Kazakhstan’s official freestyle archive view count belongs to the exact asset. Baku finals sessions, which cover multiple bouts, retain separate playback and audience scope.
+- Five FIPV and hand-struck profiles use exact federation schedules and evidence. Two frontón sessions preserve distinct venue/day keys, Tucson’s national final has both game scores and a publisher-provided cue, and Frisian kaatsen gets a sourced local time envelope. Ballon au poing’s repeat score cannot establish which edition a clip represents.
+- Three racket and net reviews confirmed Canadian playback of the Roundnet men’s pairs final, corrected the Racketlon exact draw date and covered the Swiss touchtennis draw with its separate divisions. Current upcoming providers and individual country access remain open where the organizer lists only fixtures.
+
+Updated the existing Adaptive Standing Tennis and Para-badminton evidence without counting new reviews. No production writes. [Work queue](atlas-dashboard.html#work).

@@ -67,3 +67,7 @@ Issued phrases:
 Only the five assigned Markdown dossiers were written. No registry, Git, database, production, contacts, spending, media downloads or generated media. Text competition facts and photo metadata only. No fight instruction, technique sequence, injury detail, practical training or weapon guidance included. No audiovisual performance fetched or played.
 
 Source reuse: `.cache/atlas-traditional-competition-second-pass.json`. Reuses UWW congress, programme and result locators from the scope receipt. Current text opens of UWW news returned only a fragment, while indexed first-party article text supplied the dated score and photo credit. Adopted final rulebook, precise hall/mat, actual clock and present rights remain open.
+
+### Source review, January 2, 2027
+
+The [official result book](https://cdn.uww.org/2026-11/results_11_baku_gp.pdf#page=14) records match 756, VBD3, 05:00, 5–2 technical and 3–1 classification. A [federation-branded packet](https://www.sportonx.com/public/uploads/event/86/1788417958_competition_1273_schedule_v3-2026-08-27_14-58-10.pdf#page=1) plus the Hungarian federation confirm the host hall. [Flo](https://www.flograppling.com/events/2JctHL8iftyCGQg0/videos) lists both senior finals mats. Match attribution, exact cue and country access remain follow-ups.

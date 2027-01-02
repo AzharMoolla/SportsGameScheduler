@@ -58,3 +58,7 @@ Sixteen issued search phrases follow. Direct opens, clicks and finds are additio
 14. `site.kloatscheetbond.nl "2026" "NK"`
 15. `"longue paume" "5 juillet 2026" finale`
 16. `"longue paume" "2026" "champion" terrée`
+
+### Source review, January 2, 2027
+
+The [local liveblog](https://omroepzilt.nl/nieuws/algemeen/sport/kaatsen/liveblog-van-de-eerste-tot-de-laatste-slag-mis-niks-van-de-pc/) brackets the start between its 18:15 and 18:39 CEST reports and records the winner at 19:02. [Organizer broadcast notice](https://www.pc-franeker.nl/nieuws/televisie-uitzending-pc-niet-voor-16-00-uur-livestream-vanaf-14-00-uur/) says online live at 14:00, live TV only after sailing concluded. The [Omrop Fryslân archive](https://www.youtube.com/watch?v=ifx3sOxME_A) now supplies an official edition asset; player check challenged sign-in. Exact final segment and availability still need verification.

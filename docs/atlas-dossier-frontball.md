@@ -32,3 +32,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Key by FIPV edition, Frontball, men’s singles, stage and athlete. Do not pair by country alone. Keep historic broadcast interruptions distinct from current playback checks and preserve unconfirmed photo rights as a source lead.
+
+### Source review, January 2, 2027
+
+The [FIPV schedule](https://cdn.prod.website-files.com/661e9ae3e7b570b27e076d86/6ace0b70e0abd005ca8d3066_XX-Campeonato-del-Mundo-de-Pelota-Vasca-CALENDARIO.pdf#page=1) and [CAP Club Banco Provincia Day 10](https://www.youtube.com/watch?v=gYjhV49es8s) support the 12:00 ART scheduled men's title match. The video’s 3:50:23 duration and 27,000 views apply to the full session, while broadcast interruptions were reported for the exact match. Await confirmed cue and uninterrupted coverage.

@@ -56,3 +56,7 @@ Shared pair began 27 December 2026 at 10:58:45 UTC. Structural validation finish
 14. `site.commons.wikimedia.org "one wall handball" "File:" "CC BY"`
 
 Only American handball and Gaelic handball Markdown drafts written. No Git, database, UI, production, spending, jobs, outreach or media downloads. Exact final date, first-game final score, later rule amendments and territorial viewing remain open.
+
+### Source review, January 2, 2027
+
+The [WPH final-day report](https://wphlive.tv/updates-from-the-75th-2026-usha-national-four-wall-championships/amp/) establishes June 6 at 12:30 MST and both game scores. Its [marked segment](https://www.youtube.com/watch?v=6UC5b05_0gI&t=9000s) and the [47:54 USHA standalone](https://www.youtube.com/watch?v=8yiP2bZw_oI) are two different evidence objects. Counters are not summed. The first serve time and reopened country playback remain pending.

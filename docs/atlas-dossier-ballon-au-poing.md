@@ -58,3 +58,7 @@ Sixteen issued search phrases follow. Direct opens, clicks and finds are additio
 14. `site.kloatscheetbond.nl "2026" "NK"`
 15. `"longue paume" "5 juillet 2026" finale`
 16. `"longue paume" "2026" "champion" terrée`
+
+### Source review, January 2, 2027
+
+The [outdoor rule document](https://ballonaupoing.com/wp-content/uploads/2017/05/REGLEMENTATION-DU-JEU-EN-TRADITIONEL.pdf#page=3) supplies exact clauses. [Amiens municipality](https://www.amiens.fr/content/download/66363/1287661/file/2024_01_25%2Bpv.pdf#page=43) names the ballodrome. An [August post-event report](https://gazettesports.fr/2026/08/17/ballon-au-poing-terramesnil-ruin-grand-vainqueur-de-la-saison-2026/) gives 08:00 gathering only. A June matchup also finished 7–3, so any claimed August match recording needs a stronger time or fixture marker.

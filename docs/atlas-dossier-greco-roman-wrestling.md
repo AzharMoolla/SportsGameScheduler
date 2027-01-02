@@ -32,3 +32,7 @@ All 40 initial markets appear once. Current in-market playback was untested.
 ## Refresh and reuse
 
 Key source edition, style, weight and bout number. Store bout duration separately from session clocks. Attach coverage to the correct medal bout or broader session as the evidence supports.
+
+### Source review, January 2, 2027
+
+The [Flo exact archive](https://www.flowrestling.org/video/16303978-130-kg-finals-1-2-darius-attila-vitek-hungary-vs-fardin-shaban-hedayati-iran) labels Mat B. [Hungarian M4](https://m4sport.hu/birkozas/cikk/2026/10/26/az-iraniak-jobbak-voltak-vitek-darius-es-vancza-istvan-is-ezustermes-a-vilagbajnoksagon) says the 130 kg gold match opened its medal programme. [Russia’s Match TV](https://matchtv.ru/boxing/greko_rimskaja_borba/matchtvvideo_NI2377219_translation_Greko_rimskaja_borba_Chempionat_mira_Finaly) lists the exact 1:35:32 finals block with no verified current local playback or precise selected-fight cue.
