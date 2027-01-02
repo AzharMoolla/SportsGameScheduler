@@ -70,3 +70,7 @@ Exact accepted identities and missing dossier paths checked before writing. Port
 26. `site.miryang.go.kr "2026" "밀양아리랑배" "족구"`
 27. `"Biribol (3308048192)"`
 28. `"Biriball.jpg" author`
+
+### Source review, January 2, 2027
+
+[Association](https://jokgu.or.kr/community/8/list.do?_code=10246) and [regional press](https://pajusidae.com/article/24167) bind July4. The [publisher asset](https://www.youtube.com/watch?v=D1Y7bS-0eYs) uses July3 when indexed, a publication metadata date rather than local playing date. [Education office](https://www.gne.go.kr/pr/user/bbs/BD_selectBbs.do?q_bbsDocNo=20261013093532668&q_bbsSn=1509) 2–0 comes from October, and cannot be reused for July.

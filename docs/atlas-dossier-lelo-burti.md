@@ -28,3 +28,7 @@ Research candidate `WIKI-97c97e695a23e804` · Objective `WIKI-D135` · Intake `W
 ## Refresh and reuse
 
 Check municipal reporting before each Easter edition. Record cancellation and ceremony status explicitly. Use verified local results for any winner and clear photo rights before display.
+
+### Source review, January 2, 2027
+
+[Municipality](https://lanchkhuti.gov.ge/?p=17647) confirms Upper Shukhuti and [2026 cancellation](https://lanchkhuti.gov.ge/?p=19564) kept the memorial separate. [1TV exact report](https://1tv.ge/video/leloburti-shukhutshi-3/) was 4:19 and played in Canada. It shows edition reporting rather than an authorized entire match. May2 2027 has traveler reporting only.

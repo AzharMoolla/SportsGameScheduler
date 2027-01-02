@@ -73,3 +73,7 @@ Use event edition, 18 Metre class and task number 10. Keep launch scheduling, se
 ### Following the Chilean events
 
 The January 2027 Sailplane Grand Prix and Andes Open share the Vitacura airfield. The Grand Prix schedules three provisional video days and daily position tracking. To follow the scored race, wait for the organizer to publish the task, then compare the route, start and points across pilots. An aircraft ping may reflect practice, a launch or a race depending on the task state. [Two-edition schedule and viewing receipt](atlas-vitacura-gliding-january-2027-bundle.json)
+
+### Source review, January 2, 2027
+
+[Exact 18m Task10](https://www.soaringspot.com/en/wgc2026/results/18-meter/task-10-on-2026-05-29/daily) records Abadie’s timed interval distinct from 3h30 assigned and 11:15 scheduled launch. [Polish tracking](https://wgc2026.onglide.com/pl) is edition-wide; [TVP3](https://katowice.tvp.pl/93465845/ponad-70-zalog-z-26-krajow-rywalizuje-w-40-szybowcowych-mistrzostwach-swiata-w-rudnikach) is May26 news, not Task10 coverage. Next Rieti 15m/Standard/Club and Celje women’s18m 2027 are different classes and editions.

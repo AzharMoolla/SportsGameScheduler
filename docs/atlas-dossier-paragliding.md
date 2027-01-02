@@ -69,3 +69,7 @@ The [Task 9 tracker playback](https://lt.flymaster.net/bs.php?d=840453480&grp=78
 ## Refresh and reuse
 
 Use CIVL event group `7800` and task `1252` as the stable key. Preserve gate time, observed speed-section timing and overall title separately. Task 3 was stopped with a published official score. Keep that state separate from cancellation and from the Task 9 result.
+
+### Source review, January 2, 2027
+
+[Official Flymaster](https://lt.flymaster.net/bsTaskResultsFiltered.php?idgroup=7800&taskId=1252) has 91.61km and exact Task9. [Route replay](https://lt.flymaster.net/bs.php?d=840453480&grp=7800) is tracking rather than live TV. [DHV](https://www.dhv.de/wettbewerb/race/live-berichte/) includes athlete reporting. [FAI](https://www.fai.org/news/19th-fai-european-paragliding-championships-be-held-montalegre-larouco?id=24536&type=node) announces July22–Aug4 2028 Europe Championship and July25–31 2027 test edition, separately scoped.

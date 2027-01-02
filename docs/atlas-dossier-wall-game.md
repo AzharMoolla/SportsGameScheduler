@@ -67,3 +67,7 @@ Issued search phrases, 21 total, excluding opens/finds/clicks:
 - `site.etoncollege.com "PAH Triumph" date`
 - `site.jorkyballcanada.com "Règlementation" "sets"`
 - `site.commons.wikimedia.org "Eton Field" photograph`
+
+### Source review, January 2, 2027
+
+[School annual result](https://www.etoncollege.com/news-and-diary/school-news/st-andrews-day-celebrations-2026/) confirms Nov28 and 0–0. [2027 term dates](https://www.etoncollege.com/news-and-diary/term-dates/) list Nov27 St Andrew’s day with game details still to be released; no broadcaster or local watch right specified.

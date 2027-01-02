@@ -1285,3 +1285,15 @@ Added **30 first reviews**, reaching **535 reviewed, 208 verified at their recor
 - Six bat-and-ball variants confirm upcoming appointments and the exact Wiffleball title-clinching video. Corkball and Fuzzball retain the club archive, named-year constraints and image rights as concrete follow-ups.
 
 No production writes. [Work queue](atlas-dashboard.html#work).
+
+### Flying, cue and table games, traditional competitions and horse sport
+
+Added **30 first reviews**, reaching **565 reviewed, 215 verified at their recorded scopes, 350 with open requirements and 433 awaiting first review** among 998 drafts. Zero stale dossier checks.
+
+- Six FAI profiles recovered official Guangzhou and Mason City finals archives. Task tracking in paragliding and hang gliding remains identified as tracking, with separate published scores, local rights and future competitions.
+- Six cue and table sports established exact historical date and match results in multiple formats. Canadian Goriziana playback, historically scoped Rai rights, Finnish Kaisa’s impending local cup and bar billiards and skittles calendars remain individually scoped.
+- Six net-and-ball profiles bind the Czech Futnet final, the IFPA Nantes Footbag final and the exact TEQ TV men's singles. Youth team results retain only team-level labels when required.
+- Six traditional fixtures distinguish locality, ritual, scores and television; Calcio Fiorentino’s exact full player and Georgia 1TV’s historical report both advanced in Canada. The later Lelo Burti memorial is a separate record and football was cancelled.
+- Six horse sport profiles use two observed official OFF clocks, the 18:10 CEST scheduled U21 horseball final and separate pony and horseball championship provider context. The Pato venue transfer and exact result are confirmed by the federation and its distinct archive.
+
+No production writes. [Work queue](atlas-dashboard.html#work).

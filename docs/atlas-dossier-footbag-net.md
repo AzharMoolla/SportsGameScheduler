@@ -59,3 +59,7 @@ Seventeen issued search phrases follow. Direct opens, clicks and finds are addit
 15. `site.bossaballsports.com "Turkey" "2009" "Brazil"`
 16. `site.badmintonafrica.com "Five Finals" "2026"`
 17. `site.footbag.org "2026" "Results" "World Footbag"`
+
+### Source review, January 2, 2027
+
+[Nantes](https://metropole.nantes.fr/que-faire-a-nantes/agenda/76994874_championnat-du-monde-de-footbag-2025) locates the finals at Esplanade des Nefs and [IFPA](https://www.youtube.com/watch?v=aWppRg9NfsY) names the exact final. [Archives](https://footbagarchives.com/2025-world-footbag-championships-net/) separately catalogs the four games, with no verified Canadian playback.

@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Keep one fixture through venue revisions using federation, edition number, participants and final stage. Verify an exact player or production listing before promoting either channel lead. Other cups and the preceding Abierto edition retain their own watch evidence.
+
+### Source review, January 2, 2027
+
+[Official venue change](https://pato.org.ar/traslado-de-sede-final-84o-abierto-argentino-de-pato-se-jugara-en-el-complejo-alfredo-lalor-en-pilar/) and [postmatch score](https://chacabucoenred.com/martin-lemme-se-adjudico-el-84o-abierto-argentino-con-el-parque/) confirm final at Pilar. [FAP exact replay](https://www.youtube.com/watch?v=L3b2ifRJq5Y) premiered Dec22 and retains result in published match days. No assumption about legacy Fox rights.

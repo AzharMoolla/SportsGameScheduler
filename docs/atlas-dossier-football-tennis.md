@@ -41,3 +41,7 @@ Other market codes are `AE AR AT AU BE BR CA CH CN DE DK EG ES FI GB GH ID IE IN
 
 - Reconcile by UNIF governing code, series, edition, format, division, stage and match ID. Preserve the December 2 administrative date outside the live competition calendar.
 - Recheck live coverage on the next organizer guide and an exact replay for any planned editorial feature. Record rights by court, country, asset kind and date.
+
+### Source review, January 2, 2027
+
+[Fixture 2677](https://ms2026.rivalio.cz/nohejbal/turnaj/ms-2026-trojice/zapas/2677) fixes scheduled time, with [ČT knockout-day replay](https://www.ceskatelevize.cz/porady/17964499098-ms-v-nohejbalu-muzu-2026-cesko/226471291412004/) and [linear programme](https://www.ceskatelevize.cz/tv-program/06.12.2026/?radit=sestupne) distinct. [UNIF](https://futnetworld.com/news/thank-you-prague-wch-2026.html) confirms Nations Cup and South Korea Worlds without final dates.

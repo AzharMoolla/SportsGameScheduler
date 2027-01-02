@@ -38,3 +38,7 @@ as the next-edition discovery source. Recheck when the 2027 host issues its
 notice or publishes a rights destination or results. Treat the 2026 final
 as complete and preserve its reported score and date evidence. No supported
 public API was established. [Organizer's ID link](https://keskustelu.biljardiverkko.fi/viewtopic.php?t=20799), [Federation competition calendar](https://www.sbil.fi/kaisa/kilpailutoiminta/).
+
+### Source review, January 2, 2027
+
+[Official invitation](https://keskustelu.biljardiverkko.fi/viewtopic.php?t=20799) and [result](https://www.sbil.fi/uutiset/tiina-nakarista-naisten-kaisan-suom/) verify date, address and match. [Nationals calendar](https://www.sbil.fi/kaisa/kilpailutoiminta/) confirms May15 2027. [Oulu Jan2–3 ID1973](https://www.biljardi.org/kaisa/1973/tulosluettelo.php) is distinct from [Kuusaa Jan9–10 ID1975](https://www.biljardi.org/kaisa/1975/tulosluettelo.php); do not infer future provider from promised link space.

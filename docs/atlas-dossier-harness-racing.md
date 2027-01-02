@@ -32,3 +32,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Refresh the race calendar, official race number and draw before the event. Verify actual off-time against the chart or timing authority and store the advance schedules separately. Distinguish gait, card-wide coverage and race-specific viewing.
+
+### Source review, January 2, 2027
+
+[Official chart](https://media.hambletonian.co/hambletonian/2026/charts/hambletonian-2026-charts-v3.pdf#page=1) gives 16:53 EDT actual off versus published 16:35 and 16:51 ads. [Hambletonian 2027](https://ustrottingnews.com/hambo-society-harrahs-hoosier-park-announce-2027-hambletonian-date/) moves to Indiana Aug21; US broadcaster next rights and exact start still open.

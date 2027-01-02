@@ -29,3 +29,7 @@ Research candidate `WIKI-a17abcc163fbdecf` · Objective `WIKI-D137` · Intake `W
 ## Refresh and reuse
 
 Verify each date against dated local notices. Preserve individual game, winning side and credited hailer separately, and check archive rights before publishing a watch link.
+
+### Source review, January 2, 2027
+
+[Local source](https://cumbriacrack.com/2026/03/03/uppies-and-downies-2026-are-you-ready/) publishes scheduled all three dates, 18:30. [Final report](https://cumbriacrack.com/2026/04/11/ive-waited-20-years-for-this-uppies-winner-takes-2026-series/) fixes all results and hailers. The archives are exact live text, not a full video. [2027 calendar projections](https://calendarcustoms.com/articles/workington-football/) are not independently confirmed fixtures.

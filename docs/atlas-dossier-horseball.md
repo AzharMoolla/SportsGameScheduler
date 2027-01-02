@@ -31,3 +31,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Use FIHB, Lamotte-Beuvron 2026, Under 21 and final as deduplication fields. Retain the host’s block time with block precision. Review replay availability on source changes and record other divisions separately.
+
+### Source review, January 2, 2027
+
+[FIHB programme page4](https://www.horse-ball.org/images_pdf/8127_doc_horseball.pdf#page=4) gives 18:10 CEST and U16 separate. [Exact Livehorseball](https://www.youtube.com/watch?v=rOr2qklMNKQ) indexed 1,054 views with no market playback verified. [2027 federation update](https://fihb.net/docs/competition/FIHB%202026-2027%20calendar%20-%20update%20031226.pdf#page=2) confirms Aug2–7 Saint-Lô.

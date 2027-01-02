@@ -69,3 +69,7 @@ The organizer's [edition video](https://app.krosno2026.com/live) and [official t
 ## Refresh and reuse
 
 Key the edition by WatchMeFly `worlds2026` and the competition unit by Flight 5 and Task 19. Preserve tentative slot, task-card revision and completed result independently. Treat weather holds and festival or awards activity as distinct statuses or events. Never infer live athlete locations from the event calendar.
+
+### Source review, January 2, 2027
+
+[Task card](https://watchmefly.net/assets/uploads/enb/flight%205_thupm_1790254259.pdf) and [exact score tracker](https://watchmefly.net/events/event.php?e=worlds2026&v=t) support Flight 5, not generic flight number. [Polish TVP3](https://www.youtube.com/watch?v=vAt-j2MxG0o) publishes Sept24 but no proof of complete task coverage. Future [AlUla 2028 Worlds](https://www.fai.org/news/summary-fai-ballooning-subcommittee-working-group-and-plenary-meetings-2026) November4–11 distinct from [2027 Manacor Europeans](https://watchmefly.net/events/event.php?e=euro2026).

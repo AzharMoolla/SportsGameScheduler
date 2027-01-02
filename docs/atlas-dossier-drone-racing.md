@@ -69,3 +69,7 @@ The [official FAI event stream index](https://www.fai.org/wdrc2026-livestream) a
 ## Refresh and reuse
 
 Key the result on FAI edition, F9U women’s final and event host venue. Distinguish time-to-completion, date of the final, scheduled start and exact video timestamp. Check the primary results export for spelling and record observable local playback separately.
+
+### Source review, January 2, 2027
+
+[Team Japan](https://www.teapawt.net/2026teamjapan) publishes women’s 15:45 JST appointment, 14:45 Guangzhou local. [FAI all-finals archive](https://www.youtube.com/watch?v=PnxrDtXI4MI) 4h57m houses finals from multiple groups and is not the separate short highlight. [FFAM podium](https://www.ffam.asso.fr/fr/actualites/5742-championnat-du-monde-fai-de-drone-racing-2026-en-chine-la-france-sur-le-podium-par-equipes.html) supplies Wanraya Wannapong's surname, with exact replay cue open.

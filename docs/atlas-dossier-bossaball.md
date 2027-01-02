@@ -59,3 +59,7 @@ Seventeen issued search phrases follow. Direct opens, clicks and finds are addit
 15. `site.bossaballsports.com "Turkey" "2009" "Brazil"`
 16. `site.badmintonafrica.com "Five Finals" "2026"`
 17. `site.footbag.org "2026" "Results" "World Footbag"`
+
+### Source review, January 2, 2027
+
+[Cup result](https://www.bossaballsports.com/highlights/tourism/turkey-worldcup-2009/) and [exact Bossaball publication](https://www.youtube.com/watch?v=YyfqspeptDo) verify edition, not continuous full-final coverage. [Current rule material](https://www.bossaballsports.com/bossaball/how-to-play-bossaball/) independent of original event rulebook.

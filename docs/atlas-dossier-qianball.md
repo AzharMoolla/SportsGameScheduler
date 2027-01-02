@@ -52,3 +52,7 @@ Draft started 2026-12-28 03:59:24 UTC. Reused the seven-candidate reopening rece
 This is a research draft with explicit gaps. No registry, build, Git staging, database, production, contact, spending or media-download action. No current event creation, watch clearance, affinity acceptance or new benchmark credit.
 
 Validated 2026-12-28 04:01:00 UTC. Wall and approximate active elapsed 96 seconds, without an independent active timer. Twelve facet rows and 40 unique U market entries checked. Observational drafting throughput only.
+
+### Source review, January 2, 2027
+
+[Coach’s readable historical scan page5](https://sinding-oerre.dk/wp-content/uploads/2018/05/Posten-2008-nr2.pdf#page=5) fixes Saturday singles separate from Sunday doubles, with best-of-five rules applied in that account.

@@ -70,3 +70,7 @@ Issued search phrases, 24 across this five-profile cohort. Opens, clicks and fin
 - site.commons.wikimedia.org "File:" "Unicycle_basketball" -svg
 - site.commons.wikimedia.org "St Columb" "Hurling" File
 - "Torneo Campeones" "2026" "bolo" ganador
+
+### Source review, January 2, 2027
+
+[League archive](https://www.mendiptableskittles.co.uk/league-archive.html) gives clinch after 10–2 at Stoke Inn and April15 7–5 Crown Regil without equating it to a championship final. [2026–27 fixtures](https://www.mendiptableskittles.co.uk/calendar-26-27.html) and [league rule5](https://www.mendiptableskittles.co.uk/league-rules.html) give published Wednesday start 20:30 local.

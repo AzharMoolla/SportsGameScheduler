@@ -30,3 +30,7 @@ The [initial 40-market panel](data/atlas-wiki-research-plan.json) tracks listing
 ## Maintenance
 
 Preserve race 104 independently from the meeting’s flat and other jump entries. Refresh result and replay mapping together.
+
+### Source review, January 2, 2027
+
+[Official Equibase chart](https://tvg.equibase.com/static/chart/summary/RaceCardIndexFH101726USA-EQB.html) fixes actual 16:05 EDT. [At The Races](https://m.attheraces.com/racecard/Far-Hills/17-October-2026/2105?horsename=Western+Fold&raceid=1625910) names the exact GB race replay, with player/entitlement untested. [NYRA whole card](https://www.youtube.com/watch?v=bjLPjnYjcJM) shows 184,438 views across multiple races. [2027 Far Hills](https://farhillsrace.org/) Oct16 remains a future edition.

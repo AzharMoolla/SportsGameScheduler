@@ -69,3 +69,7 @@ Historic rights, provider listings and present local playback have distinct evid
 ## Refresh and reuse
 
 Track host changes and each programme's date separately. Use the signed CIVA ranking to resolve podiums and retain the photographer permission status for exact event artwork. Keep governing identity, exact edition and phase, and territorial assets as distinct records. Retain the photo credit, source and license scope.
+
+### Source review, January 2, 2027
+
+[Organizer archive](https://www.youtube.com/watch?v=cW_ouNBd24o) titles Day Seven Programme Five Final Freestyle and shows 5h34m, 6,804 views. [Flight order](https://www.civa-results.com/2026/WAC26/wfos_seq05.htm) places Oddon twelfth. Do not equate order with first-second clock, or official local tourism embed with extra territorial rights.

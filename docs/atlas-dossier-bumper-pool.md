@@ -11,3 +11,7 @@ A starter guide can explain the dedicated table layout by naming the rule source
 - [Published Greenbelt results](https://www.greenbeltnewsreview.com/issues/GNR19710107.pdf#page=3)
 
 The 2009 GLaDOS photo shows a rectangular bumper pool table, licensed CC BY-SA 3.0. This is an equipment reference. A licensed competition action photograph remains open. [File and licence](https://commons.wikimedia.org/wiki/File:Bumper_pool_table.jpg)
+
+### Source review, January 2, 2027
+
+[December programme](https://www.greenbeltnewsreview.com/issues/GNR19701224.pdf#page=1) and [January result](https://www.greenbeltnewsreview.com/issues/GNR19710107.pdf#page=3) resolve two class champions. Check archival scan middle line before assigning. [March 1971](https://greenbeltnewsreview.com/issues/GNR19710311.pdf#page=4) and [September 1971](https://greenbeltnewsreview.com/wordpress/wp-content/uploads/2025/01/GNR19710902.pdf#page=4) are separately anchored repeat events.

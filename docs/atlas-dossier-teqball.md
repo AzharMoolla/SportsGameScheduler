@@ -45,3 +45,7 @@ Completed 27 December 2026 at 10:18:45 UTC; shared elapsed 1 minute 59 seconds b
 Shared pair began27 December2026 at10:16:46 UTC; query list and reuse details in [Chinlone receipt](atlas-dossier-chinlone.md#research-receipt). Reused supplied FITEQ event618, then inspected official rules summary, final recap, bracket and broadcast preview. Photo creator/licence metadata inspected. No rulebook open licence inferred; brief original paraphrases only.
 
 Twelve facets and forty distinct panel codes. Source-date formatting12.07.2026 means7 December in this chronological FITEQ news list, not12 July; edition dates corroborate that reading. Current rules summary has no visible immutable version. Only these two Markdown drafts written; no pack/index/UI/production, DB, spending, jobs, outreach or media downloads.
+
+### Source review, January 2, 2027
+
+[Official programme](https://fiteqentityprod.blob.core.windows.net/events/618/attachment/TWCHs_2026_Schedule_FINAL.pdf#page=6) schedules 17:30–18:00 CET and Table1. [Exact full match](https://www.youtube.com/watch?v=qcf-TzAWuPU) separate from shared finals programme. [Challenger626](https://www.fiteq.org/events/626/details) is already event dated Feb19–21 Chiang Mai but exact round clocks and rights open.

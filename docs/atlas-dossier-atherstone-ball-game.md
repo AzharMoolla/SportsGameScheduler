@@ -29,3 +29,7 @@ Research candidate `WIKI-37adc4efe5260514` · Objective `WIKI-D136` · Intake `W
 ## Refresh and reuse
 
 Verify date and organizer outside any annual assumption. Maintain result spelling by original source and retain co-winners separately. Recheck editorial credit and license before display.
+
+### Source review, January 2, 2027
+
+[Local MP attendee](https://rachel-taylor.co.uk/2026/02/18/rachel-enjoys-the-826th-atherstone-ball-game/) confirms names. [Police 2027](https://www.warwickshire.police.uk/area/your-area/warwickshire/north-warwickshire-borough/north-warwickshire-east/meetings-and-events/our-priorities) gives Feb9 date while Market Square and station hours identify activity windows, not play. [2026 media clip](https://www.youtube.com/watch?v=tt3QlcSVBow) listed 10,405 views and Canada challenge.

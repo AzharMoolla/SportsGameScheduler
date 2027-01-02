@@ -32,3 +32,7 @@ Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appea
 ## Maintenance
 
 Check the host and scoring service when a dated final timetable becomes available. Maintain separate event IDs for Open and Under 18 and keep timed heats, scoring snapshots and streams independently scoped.
+
+### Source review, January 2, 2027
+
+[Host schedule](https://ffe.ffecompet.com/evenements/championnats-du-monde-de-pony-games) gives two finals-phase days, [IMGA scoring](https://www.mg-scoreboard.de/index.php?final=A&heat=2&id=4862&seite=show_event) fixes title. [FFE combined Day4](https://www.youtube.com/watch?v=tvsakeAYp8c) lists approx 11 hours and 6,582 views. Match-level replay cue unknown; cross-event gallery rights [linked by FFE](https://mediaconnect.com/des-championnats-du-monde-de-pony-games-et-d-europe-de-horse-ball-reussis-au-parc-equestre-federal/) need single-file checks. [Future target](https://mounted-games.org/championships-2027/) dates Sep27–Oct3 2027 Centre Equestre de la Bonde.

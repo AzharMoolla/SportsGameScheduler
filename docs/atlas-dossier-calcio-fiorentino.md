@@ -67,3 +67,7 @@ Issued search phrases, 21 total, excluding opens/finds/clicks:
 - `site.etoncollege.com "PAH Triumph" date`
 - `site.jorkyballcanada.com "Règlementation" "sets"`
 - `site.commons.wikimedia.org "Eton Field" photograph`
+
+### Source review, January 2, 2027
+
+[Municipal grant](https://www.comune.firenze.it/istruzione/novita/area-stampa/comunicati-stampa/calcio-storico-al-le-procedure-la-finale-delledizione-2026) assigns Tekmerion exclusive Italy and foreign TV rights. [Toscana TV](https://www.toscanatv.it/notizie/attualita/calcio-storico-la-finale-in-diretta-su-toscana-tv/) identifies the [exact Crown player](https://www.youtube.com/live/x8Hwxp7twpQ), which advanced in Canada during ordinary viewing. Italian terrestrial timetable and on-demand Canada are not proof of worldwide redistribution rights. [2027 procurement](https://affidamenti.comune.fi.it/node/17292) is conditional.

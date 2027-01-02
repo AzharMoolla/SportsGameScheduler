@@ -29,3 +29,7 @@ Research candidate `WIKI-bae3779b3e13a243` · Objective `WIKI-D133` · Intake `W
 ## Refresh and reuse
 
 Verify the local Easter Monday event before adding annual schedule projections. Tie recorded side wins to their edition. Distinguish archive photography from the sampled result and recheck asset reuse terms.
+
+### Source review, January 2, 2027
+
+[Committee itinerary](https://www.gofundme.com/f/bottle-kicking-2026) supplies approximate 15:20 BST starting slot separate from procession. [HFM](https://harboroughfm.co.uk/hfm-thousands-attend-hallatons-historic-easter-bottlekicking-event/) gives Hallaton 2–0 and approximate duration. [Exact independent clip](https://www.youtube.com/watch?v=JcraUEEvSeI) was bot challenged in Canada. Provisional March29 2027 ceremony requires organizer confirmation.

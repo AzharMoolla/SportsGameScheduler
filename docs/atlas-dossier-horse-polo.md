@@ -86,3 +86,7 @@ carries an editorial-use condition. Commercial or promotional use requires
 permission. A separate 2010 photograph of outdoor play at Hurlingham by
 **Σταύρος** has CC BY 2.0 attribution terms and belongs at discipline level.
 Neither reference was downloaded. [Final press photography terms](https://www.aapolo.com/noticias/detalle/9365) · [Licensed historical action](https://commons.wikimedia.org/wiki/File:Polo_in_Argentina.jpg)
+
+### Source review, January 2, 2027
+
+[USPA official title preview](https://www.youtube.com/watch?v=Efgm3B7JCIE) establishes 16:00 EDT. [Full title replay](https://www.youtube.com/watch?v=FzMvRCH_6Rs) released May3 showed 90,193 indexed views. Historical season-only India Star Sports/beIN offers need exact fixture carry confirmation. [2027 National Polo Center](https://hurlinghampolo.com/new-season-new-chapter-national-polo-center-wellington-announces-2027-winter-season-schedule/) names April18 final in Field One.

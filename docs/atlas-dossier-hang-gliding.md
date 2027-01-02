@@ -69,3 +69,7 @@ The exact [Flymaster tracker replay](https://lt.flymaster.net/bs.php?d=833714880
 ## Refresh and reuse
 
 Use competition group `7638`, Task 1 ID `767` and Class 1. Keep the June 9 cancellation attached to its own numbered task, and preserve scored task sequence separately from date index. Track host-day video and position playback independently.
+
+### Source review, January 2, 2027
+
+[Flymaster exact live result](https://lt.flymaster.net/bsTaskResultsFiltered.php?idgroup=7638&taskId=767) differs modestly from [FAI Airscore alternate calculation](https://airscore.fai.org/task_result/436). Keep the source name with Ploner’s 724.8/725.4. [Track trajectory replay](https://lt.flymaster.net/bs.php?d=833714880&grp=7638) is not an audiovisual offer. [Brazil Worlds](https://www.fai.org/news/hg-class-1-worlds-2027-will-take-place-andradas-brazil) September5–18 2027 are distinct.
