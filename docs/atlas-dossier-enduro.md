@@ -30,3 +30,7 @@ The exact-day highlight and the FIM round recap are shared watch leads. The orga
 ## Refresh and reuse
 
 Deduplicate on FIM EnduroGP 2026, France round 6, Day 2 and overall class. Keep test starts, stage splits, day aggregate and season points distinct. Check promoter and FIM coverage at each round update.
+
+### Source review, January 2, 2027
+
+The official Day 2 timing sheet confirms nine tests, winner overall 53:48.52, Pichon 53:50.38, Holcombe 54:34.27. The 17:53 print header is separate from rider departures, which the organizer scheduled from 08:00 CEST. The first special stage print header at 10:07 is not the stage start. The federation estimates roughly 30,000 cumulative attendance across the France GP. Sunday Day 2 official highlight counted 11,491 views. The Saturday report’s estimate remains separate and is not assigned to Sunday. [Day 2 timing](https://www.endurogp-live.com/images/results/ev06/day2/pdf/B01Enduro_GP.pdf) · [Test classification](https://www.endurogp-live.com/images/results/ev06/day2/pdf/C01Special_Test_1.pdf) · [Organizer schedule](https://www.lesrazmottes.com/fr/event/worlchampionship-endurogp-2026-saint-agreve) · [FFM event audience](https://www.ffmoto.org/actualite/un-grand-prix-de-france-enduro-digne-dun-grand-cru-pour-cette-premiere-historique-en) · [Official Sunday highlight](https://www.youtube.com/watch?v=cuk7M0VZnUo)

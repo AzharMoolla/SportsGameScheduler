@@ -69,3 +69,7 @@ Historic distribution, any exact public listing and present user playback are re
 ## Refresh and reuse
 
 Refresh classification when the steward notices change. Record the round number and race phase with each asset and check its regional access before a local watch link goes live. Store the governing sport ID, edition/round and exact class or phase as separate keys. Retain the photo credit, original license and edit obligations if the asset is approved for use.
+
+### Source review, January 2, 2027
+
+The FIA’s Sunday semifinals and finals window is 16:30–18:30 WEST (15:30–17:30 UTC). The local timetable places RX1 at 18:11 WEST. Restarts keep the observed actual start unresolved. Official organizer channel publishes the 11:05 exact final, 31:27 class semifinals and finals, and full Sunday multi-class coverage. Those counters have unknown overlap and are not summed. The FIA’s 2027 dated calendar lists the first round Riga/Biķernieki May 14–16 and Lousada September 11–12 as date-level commitments. [FIA 2026 preview](https://www.fia-rallycross.com/news/257_Euro-RX-of-Portugal-Preview) · [Local programme](https://www.autosport.pt/maismotores/erx-lousada-by-night-sorriu-a-andre-sousa-e-kristoffersson/) · [Exact final](https://www.youtube.com/watch?v=Vss_-GQES4w) · [Official class archive](https://www.youtube.com/watch?v=35mvRjZM9U0) · [2027 FIA calendar](https://www.fia-rallycross.com/news/315_FIA-European-Rallycross-2027-calendar-revealed-as-new-RX2-category-is-introduced)

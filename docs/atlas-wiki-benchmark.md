@@ -1140,3 +1140,13 @@ The next **11 first reviews** bring the tracker to **278 reviewed, 144 fully ver
 | WIKI-D195/D251 | 4 | Mersin Court 1 programme, Olímpia pool and stage report, exact 2014 360ball edition footage, and Astana K44 bout 231 official scores. 360ball final results and the Astana gold replay cue remain open. |
 
 Portfolio throughput is measured by unique first reviews. Three consecutive intervals between pushed commits added 20, 17 and 19 first reviews, in roughly 10, 16 and 11 minutes of elapsed time respectively. Those intervals include concurrent source checks, integration and QA. Per-agent time or token efficiency require separate measurement. A bounded source pass for D195 and Para taekwondo took roughly four minutes for four evidence receipts before integration. Preserve source and asset permission in the existing dossier facets. No production writes. [Work queue](atlas-dashboard.html#work).
+
+### Shared motorsport records and season handoffs
+
+The next **15 first reviews** bring the queue to **293 reviewed, 155 fully verified at their recorded scopes, 138 with open requirements, and 705 awaiting first review** out of 998 drafts. Zero reviewed dossiers are stale.
+
+- WIKI-D300/D301/D302 added eleven motorcycle codes. EnduroGP uses the exact Sunday classification. Wrocław records its reported rain-delayed start and finish separately from the timetable. Ice Speedway, SuperEnduro, Motocross, Speedway and WorldSBK record their different access gates. US Peacock explicitly refused the Supercross replay in a Canada session.
+- WIKI-D293/D296 added four automobile codes. NHRA's Top Fuel exact video and broader finals programme are distinct. Les Rangiers separates scratch and Category 2 podiums. Lousada records scheduled and actual timing precision independently. Sardegna's published itinerary and independent minute-level course observations are distinct.
+- New-season league sources track NHRA broadcaster changes and dates, FIA Euro Rallycross opening dates and WRC Monte Carlo. No venue or programme was copied to a new database entry. Updated Fencing and Judo sources are repairs of existing reviews and earn zero first-review credit.
+
+The selected final-stage audience numbers remain tagged by edition attendance, national television ratings or asset counters as sourced. Restricted timing logs remain linked for verification. No production writes. [Work queue](atlas-dashboard.html#work).

@@ -69,3 +69,7 @@ An exact paid GP event listing and official highlights are identified. Promoter 
 ## Refresh and reuse
 
 Use FIM season and round IDs with class and final number. Recheck the local timekeeper around GP date, qualification corrections and final postings. Recheck promoter platform and exact replay access policies per season and expiry.
+
+### Source review, January 2, 2027
+
+Gliwice’s official programme lists the December 5 Prestige Final 3 for 20:58 CET, with 18:00 opening and 21:08 awards separate. The exact FIM archive offers paid access at €9.99 round or €64.99 season. Anonymous Canadian client displayed the gate without playing. The official highlights chapter is at 11:25, with 54,129 indexed views for the whole GP asset. Polish federation retrospectively reports 91 riders from 18 countries across the GP. [Local programme](https://www.super-enduro.com.pl/harmonogram_gliwice/) · [Exact results](https://wyniki.motoresults.pl/de/2027/SuperEnduro/MS/Round-1/Prestige/Rennen-3/ergebnisse/r_4433_10319_5) · [FIM replay](https://fim-moto.tv/player/videos/911d3fb4-a98e-40d7-b6b7-9a56c2991485/fim-superenduro-gp-of-poland-round-1) · [Final 3 cue](https://www.youtube.com/watch?v=-BGjBJ69mDk&t=685s) · [Polish federation](https://motosport.pzm.pl/2026/12/10/mistrzostwa-swiata-fim-superenduro-w-gliwicach-przezyjmy-to-jeszcze-raz-oficjalne-aftermovie/)

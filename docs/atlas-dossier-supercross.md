@@ -69,3 +69,7 @@ Historic distribution, any exact public listing and present user playback are re
 ## Refresh and reuse
 
 Recheck the local program clock after track announcements and replace provisional timing status only upon final classification evidence. Re-check the next season's rights specifically for the local user. Store the governing sport ID, edition/round and exact class or phase as separate keys. Retain the photo credit, original license and edit obligations if the asset is approved for use.
+
+### Source review, January 2, 2027
+
+Peacock’s exact May 9 US event archive lists 4h03 and promoter/title context, separate from another same-title, shorter May 12 asset. A Canadian browser was redirected to the physical-US restriction notice. The 2026 international SMX Video Pass is a separate broadcaster package with historical language offerings and no confirmed selected dated replay in Canada. [US replay](https://www.peacocktv.com/sports/supercross-rd.-17-salt-lake-city/e3e1ed7e-9a80-394d-8c1f-42d9daf1b03f) · [International service announcement](https://www.supercrosslive.com/news/2026-smx-video-pass-now-available-to-international-customers/) · [Main-event result](https://www.supercrosslive.com/news/supercross-round-17-recap-salt-lake-city-may-9-2026/)

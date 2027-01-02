@@ -69,3 +69,7 @@ Historic rights, provider listings and present local playback have distinct evid
 ## Refresh and reuse
 
 Version the broadcaster list annually and compare it with the round-specific provider schedules. Do not import restricted timing feed fields until the provider's permission is recorded. Keep governing identity, exact edition and phase, and territorial assets as distinct records. Retain the photo credit, source and license scope.
+
+### Source review, January 2, 2027
+
+WorldSBK VideoPass asset 1179022 explicitly says Carrera Completa and required a subscription or sign-in in a Canadian browser. The exact organizer race highlights showed about 52,000 cumulative views and a test client later reached anti-bot sign-in. The promoter’s season report gives 40,824 attendees for the entire Spanish Round, and 569,619 across the season; neither is a Race 2 audience. Do not ingest restricted timing-sheet fields. [Exact replay](https://www.worldsbk.com/es/videos/2026/10/18/worldsbk-race-2-pirelli-spanish-round/1179022) · [Race highlights](https://www.youtube.com/watch?v=iZHSPbR-DRA) · [Official attendance](https://www.worldsbk.com/en/news/2026/10/29/aumenta-la-presenza-del-pubblico-in-una-storica-stagione-2026-del-worldsbk/1181484)

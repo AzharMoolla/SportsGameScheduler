@@ -69,3 +69,7 @@ Program listings, territorial rights and current local playback have separate ev
 ## Refresh and reuse
 
 Check the national federation timetable and promoter before the round. Store reported public results and leave restricted timing feed fields on hold pending permission. Confirm separate archive and TV windows. Keep sport, competition, class, phase and media asset records independently keyed. Retain image credit, source, use limitations and license details.
+
+### Source review, January 2, 2027
+
+The local event organizer confirms Schmidt won S1GP Race One and reports 20,000 for the entire 39th Superbiker edition. The official S1GP magazine showed about 69,000 cumulative views before browser sign-in block. This weekend asset is separate from the full Race One replay and no live Race One viewer total is verified. The selected event retains 12:25 CEST planned start and the sourced restricted timing-sheet link without importing observed fields. [Local recap](https://www.superbiker.com/2026/10/11/ford-steveny-superbiker-2026-schmidt-simpose-en-grande-finale-et-signe-son-8e-sacre/) · [Official Race One result](https://www.supermotos1gp.com/2026/10/2026_bel_sat_word/) · [Weekend magazine](https://www.youtube.com/watch?v=Rhk1TCdeOnE)

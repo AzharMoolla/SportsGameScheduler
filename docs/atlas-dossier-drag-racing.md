@@ -31,3 +31,7 @@ NHRA.TV is a shared organizer platform lead outside the US. Country-specific rig
 ## Refresh and reuse
 
 Deduplicate on NHRA edition `73891`, Top Fuel class and E4. Record each time-slip measurement separately. Keep session start and broadcast clock separate from the launch clock. Recheck future watch listings when the sanctioner and linear broadcaster release exact programming.
+
+### Source review, January 2, 2027
+
+NHRA has a 1:07 exact Top Fuel final clip and a separate full Pomona Finals programme, which showed 32,063 cumulative indexed views. The launch itself retains an open wall time. Upcoming Pomona Winternationals February 18–21, 2027 and November 11–14 finals are distinct editions. NHRA’s 2027 broadcaster announcement names FloRacing for full qualifying and eliminations, FOX Sports channels for the first 13 events, The CW for the final seven and ESPN Unlimited for relevant CW events. FloRacing’s direct February event is listed, with qualifying and market conditions governed by the offer. [2026 exact pass](https://www.nhra.com/videos/2026/doug-kalitta-wins-top-fuel-2026-n-out-burger-nhra-finals) · [Full 2026 final programme](https://www.youtube.com/watch?v=tFRrz6lWHhY) · [2027 calendar](https://www.nhra.com/news/2026/nhra-releases-20-race-schedule-upcoming-2027-mission-foods-season) · [2027 rights](https://nhra.com/news/2026/nhra-announces-new-media-rights-agreements-fox-sports-cw-network-and-flosports) · [February FloRacing listing](https://www.floracing.com/live/293430)
